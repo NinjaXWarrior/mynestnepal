@@ -1,12 +1,45 @@
+import Header from "@/components/layout/header/Header";
 import "./globals.css";
-import { Inter } from "next/font/google";
+import { Poppins } from "next/font/google";
+import Search from "@/components/layout/header/Search";
+import Footer from "@/components/layout/footer";
+import StartJourney from "@/components/StartJourney";
+import Testimonials from "@/components/Testimonials";
 
-const inter = Inter({ subsets: ["latin"] });
+const poppins = Poppins({
+	subsets: ["latin"],
+	weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+});
 
 export default function RootLayout({ children }) {
 	return (
 		<html lang="en">
-			<body className={inter.className}>{children}</body>
+			<head>
+				<link
+					rel="icon"
+					href="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9b06f7ef-f8a7-4341-aad6-88fdb2896f00/public"
+				/>
+			</head>
+			<body style={poppins.style} className="max-w-[100vw]">
+				<Header />
+
+				<main>
+					{children}
+					<StartJourney />
+					<Testimonials />
+				</main>
+				<Footer />
+				{/* <script src="../js/index.js"></script>
+				<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+				<script
+					src="https://kit.fontawesome.com/d175ec5f92.js"
+					crossorigin="anonymous"
+				></script>
+				<script
+					is:inline
+					src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.6.5/flowbite.min.js"
+				></script> */}
+			</body>
 		</html>
 	);
 }

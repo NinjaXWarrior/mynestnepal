@@ -1,0 +1,34 @@
+---
+import EachFeature from "./EachFeature.astro";
+const props=Astro.props;
+---
+
+<div class="flex flex-col gap-2 md:gap-5 px-7 py-5 bg-[#F4F3FE] rounded-lg my-5">
+  <div class="first flex justify-between">
+    <div class="left">
+      <div class="head text-2xl font-bold">{props.planName}</div>
+      <div class="des text-xs md:text-sm">{props.planDes}</div>
+    </div>
+    <div class="right flex relative">
+      <div class="sup-curr mr-1 text-xs">Rs.</div>
+      <div class="price text-5xl font-bold">{props.planPrice}</div>
+      <div class="text-xs flex h-full items-end pb-2.5">/{props.planDuration}</div>
+    </div>
+  </div>
+  <div class="features flex flex-col gap-4">
+    <div>
+      <div class="head font-semibold">FEATURES</div>
+      <div class="des text-sm">{props.anotherDes}</div>
+    </div>
+    <div class="all-features grid grid-cols-2 gap-2">
+      <slot />
+    </div>
+  </div>
+  <a
+  href="/"
+    class="cta w-[100%] border-2 hover: text-white rounded-lg bg-black flex justify-center py-3"
+    ><div>
+      <span>Get started</span>
+    </div>
+  </a>
+</div>
