@@ -21,7 +21,9 @@ function FAQ({ menuItem }) {
 					{menuItem.map((item, index) => (
 						<AccordionItem value={item.question}>
 							<AccordionTrigger>{item.question}</AccordionTrigger>
-							<AccordionContent>{item.answer}</AccordionContent>
+							<AccordionContent>
+								<div dangerouslySetInnerHTML={{ __html: item.answer }}></div>
+							</AccordionContent>
 						</AccordionItem>
 					))}
 				</Accordion>

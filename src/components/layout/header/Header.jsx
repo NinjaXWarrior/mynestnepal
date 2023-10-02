@@ -4,7 +4,7 @@ import MobileNav from "./MobileNav";
 
 function Header() {
 	return (
-		<header class="sticky top-0 left-0  min-h-[86px] px-4 lg:px-5 py-6 w-full w-auto bg-white z-50 md:4/4 ">
+		<header class=" min-h-[86px] px-4 lg:px-5 py-6 w-auto bg-white z-50 md:4/4 ">
 			<div class="flex items-center gap-4 sm:gap-12 container mx-auto">
 				<a href="/">
 					<img
