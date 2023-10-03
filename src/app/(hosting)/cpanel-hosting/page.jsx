@@ -1,0 +1,40 @@
+import AfterHero from "@/components/layout/AfterHero";
+import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
+import AllConsistsOf from "./components/AllConsistsOf";
+import Comparision from "./components/Comparision";
+import StandardOnAll from "./components/StandardOnAll";
+import LotMoreThan from "./components/LotMoreThan";
+import BigImg from "./components/BigImg";
+import WeLoveHelping from "./components/WeLoveHelping";
+import BestNepaliHosting from "./components/BestNepaliHosting";
+import CMS from "./components/CMS";
+import FAQS from "./components/FAQS";
+
+export const metadata = {
+	title: "Buy Unlimited Web Hosting in Nepal | Cloud Hosting & Servers",
+	keywords:
+		"web hosting in nepal, hosting in nepal, shared hosting in nepal, students hub hosting, developers hub hosting, corporate hub hosting, nest nepal hosting, cloud hosting, web host nepal, web hosting nepal, cheapest hosting in nepal, cheap hosting",
+	description:
+		"Buy best unlimited web hosting in Nepal with free Domain, SSL, cPanel, unlimited Space and bandwidth. 24x7 support, money back and 99.95% uptime guarantee.",
+};
+
+export default async function page() {
+	return (
+		<>
+			<Hero />
+			<AfterHero />
+			<HostingPlans />
+			<AllConsistsOf />
+			{/* <Search /> */}
+			<Comparision />
+			<StandardOnAll />
+			<LotMoreThan />
+			<BigImg />
+			<WeLoveHelping />
+			<BestNepaliHosting />
+			<CMS />
+			<FAQS />
+		</>
+	);
+}
