@@ -1,6 +1,7 @@
 import Header from "@/components/layout/header/Header";
 import "./globals.css";
 import { Poppins } from "next/font/google";
+import 'bootstrap-icons/font/bootstrap-icons.css'
 import Search from "@/components/layout/header/Search";
 import Footer from "@/components/layout/footer";
 import StartJourney from "@/components/StartJourney";
