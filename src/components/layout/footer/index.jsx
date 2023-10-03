@@ -179,7 +179,7 @@ function Footer() {
 									target="_blank"
 									className="px-2 py-1 rounded bg-gray-600"
 								>
-									<i className="fab fa-facebook-f text-black"></i>
+									<i className="bi bi-facebook text-black"></i>
 								</a>
 							</li>
 							<li>
@@ -188,7 +188,7 @@ function Footer() {
 									target="_blank"
 									className="px-2 py-1 rounded bg-gray-600"
 								>
-									<i className="fab fa-twitter text-black"></i>
+									<i className="bi bi-twitter text-black"></i>
 								</a>
 							</li>
 							<li>
@@ -197,7 +197,7 @@ function Footer() {
 									target="_blank"
 									className="px-2 py-1 rounded bg-gray-600"
 								>
-									<i className="fab fa-linkedin text-black"></i>
+									<i className="bi bi-linkedin text-black"></i>
 								</a>
 							</li>
 							<li>
@@ -206,7 +206,7 @@ function Footer() {
 									target="_blank"
 									className="px-2 py-1 rounded bg-gray-600"
 								>
-									<i className="fab fa-instagram text-black"></i>
+									<i className="bi bi-instagram text-black"></i>
 								</a>
 							</li>
 							<li>
@@ -215,7 +215,7 @@ function Footer() {
 									target="_blank"
 									className="px-2 py-1 rounded bg-gray-600"
 								>
-									<i className="fab fa-youtube text-black"></i>
+									<i className="bi bi-youtube text-black"></i>
 								</a>
 							</li>
 						</ul>

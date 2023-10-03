@@ -1,5 +1,6 @@
-import Card from "@/components/reusables/hosting/Card.astro";
+
 import React from "react";
+import Card from "@/components/reusables/hosting/Card";
 
 function HostingPlans() {
 	return (
