@@ -1,8 +1,13 @@
 "use client";
+
+import { useRef } from "react";
+import Ticker from "../reusables/Ticker";
+
 function Hero() {
+	let reference = useRef(null)
 	return (
 		<>
-			<section class="px-4 lg:px-8 pb-8 lg:py-5 lg:pt-0" id="search-plans">
+			<section class="px-4 lg:px-8 pb-8 lg:py-5 lg:pt-0" id="search-plans" ref={reference}>
 				<div class="container mx-auto md:4/4">
 					<div class="flex flex-col lg:flex-row lg:items-center gap-4 lg:gap-8">
 						<form
@@ -220,6 +225,9 @@ function Hero() {
 					</div>
 				</div>
 			</section>
+			{reference &&
+					<Ticker reference={reference} />
+				}
 		</>
 	);
 }

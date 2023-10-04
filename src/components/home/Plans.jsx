@@ -1,7 +1,9 @@
+"use client"
 import EachPlan from "../reusables/home/eachPlan";
 import EachPlanBest from "../reusables/home/eachPlanBest";
 
 function Plans() {
+
 	return (
 		<>
 			<section class="" id="">
@@ -413,6 +415,7 @@ function Plans() {
 						</ul>
 					</EachPlanBest>
 				</div>
+				
 			</section>
 		</>
 	);
