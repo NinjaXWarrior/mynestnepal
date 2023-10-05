@@ -35,47 +35,47 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Free .com</span>&nbsp;Domain
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">2GB Dedicated LVE RAM</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												Unmetered Bandwidth, nvme SSD, & Databases
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">1 Sites</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Free (or Paid)* SSL Certificate</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">2 Cloud Backups Per Day</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Softaculous Installer</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Free Website Migration</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">WordPress Cache Optimization</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="bg-[#FFEEA9] font-medium">
 													Dedicated vCPU : 2 Cores
@@ -108,48 +108,48 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Free .COM, .NET/.ORG </span>
 												&nbsp;Domain
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">4GB Dedicated LVE RAM</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												Unmetered Bandwidth, nvme SSD & Databases
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">5 Sites</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Free (or Paid)* SSL Certificate</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">4 Cloud Backups Per Day</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Softaculous Installer</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Free Website Migration</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">WordPress Cache Optimization</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="bg-[#FFEEA9] font-medium">
 													Dedicated vCPU : 2 Cores
@@ -182,48 +182,48 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Free Domains</span>
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">8GB Dedicated LVE RAM</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												Unmetered Bandwidth, nvme SSD & Databases
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Unlimited Sites</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Free (or Paid)* SSL Certificate</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">8 Cloud Backups Per Day</p>
 										</li>
 
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Softaculous Installer</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Free Website Migration</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">WordPress Cache Optimization</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="bg-[#FFEEA9] font-medium">
 													Dedicated vCPU : 4 Cores

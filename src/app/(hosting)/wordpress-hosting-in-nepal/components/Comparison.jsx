@@ -140,39 +140,39 @@ function Comparison() {
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Free SSL</td>
-							<td>&check;</td>
-							<td>&check;</td>
-							<td>&check;</td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">
 								Litespeed Webserver{" "}
 							</td>
-							<td>&check;</td>
-							<td>&check;</td>
-							<td>&check;</td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Free Migration </td>
-							<td>&check;</td>
-							<td>&check;</td>
-							<td>&check;</td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">
 								WP Cache Optimization{" "}
 							</td>
-							<td>&check;</td>
-							<td>&check;</td>
-							<td>&check;</td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">
 								Daily Automated Backups{" "}
 							</td>
-							<td>&check;</td>
-							<td>&check;</td>
-							<td>&check;</td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
 						</tr>
 					</tbody>
 				</table>

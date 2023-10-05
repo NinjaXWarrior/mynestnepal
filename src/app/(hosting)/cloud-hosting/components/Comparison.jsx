@@ -89,9 +89,9 @@ function Comparison() {
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Free Domain</td>
-								<td>&dash;</td>
-								<td>&dash;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-dash"></i></td>
+								<td><i className="bi bi-dash"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -109,13 +109,13 @@ function Comparison() {
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">cPanel</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Addon Domain </td>
-								<td>&dash;</td>
+								<td><i className="bi bi-dash"></i></td>
 								<td>5</td>
 								<td>Unlimited</td>
 							</tr>
@@ -141,9 +141,9 @@ function Comparison() {
 								<td class="text-right text-sm font-medium">
 									Free Website Backup
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -163,105 +163,105 @@ function Comparison() {
 								<td class="text-right text-sm font-medium">
 									Litespeed Webserver
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									Immunify360 Protection{" "}
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									WP Bruteforce Protection{" "}
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Softaculous</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">AccelerateWP</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									Web Cache Manager
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">PostGreSQL</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									WP Deluxe Toolkit
 								</td>
-								<td>&dash;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-dash"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									Git Version Control
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									Automated Off-Site Backups
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Terminal Access </td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									Python Compatibility{" "}
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									NodeJs Compatibility{" "}
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									Ruby Compatibility{" "}
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 						</tbody>
 					</table>

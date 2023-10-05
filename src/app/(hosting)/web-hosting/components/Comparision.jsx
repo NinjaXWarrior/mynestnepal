@@ -102,10 +102,10 @@ function Comparision() {
 								<td class="text-right text-sm font-medium">
 									Free domain with <br /> annual plan
 								</td>
-								<td>&dash;</td>
-								<td>&dash;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-dash"></i></td>
+								<td><i className="bi bi-dash"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Websites</td>
@@ -162,28 +162,28 @@ function Comparision() {
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Terminal Access</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									Python Compatibility
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									Nodejs Compatibility
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">FTP users</td>
@@ -201,10 +201,10 @@ function Comparision() {
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">PostgreSQL</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Backups</td>
@@ -217,24 +217,24 @@ function Comparision() {
 								<td class="text-right text-sm font-medium">
 									Direct database access
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">DNS management</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 								<td class="text-sm">Premium DNS</td>
 								<td class="text-sm">Premium DNS</td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Access with www.</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -292,115 +292,115 @@ function Comparision() {
 								<td class="text-right text-sm font-medium">
 									Easy application installer
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">phpMyAdmin</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">CloudLinux</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">CageFS</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									Password protected <br />
 									directories
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									SSH access <br />
 									(secure shell)
 								</td>
-								<td>&dash;</td>
-								<td>&dash;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-dash"></i></td>
+								<td><i className="bi bi-dash"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									FTP over SSL (FTPS)
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Raw access logs</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Site statistics</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Premium DNS</td>
-								<td>&dash;</td>
-								<td>&dash;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-dash"></i></td>
+								<td><i className="bi bi-dash"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									SSL certificate <br />
 									(restrictions apply)
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									24/7 hosting <br />
 									expert support
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Cron jobs</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">File manager</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Number of files</td>
@@ -413,41 +413,41 @@ function Comparision() {
 								<td class="text-right text-sm font-medium">
 									125+ free applications
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Web mail</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Python</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">NodeJs</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									99.9% uptime <br />
 									guarantee**
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-dash"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 						</tbody>
 					</table>

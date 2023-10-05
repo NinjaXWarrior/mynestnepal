@@ -121,10 +121,10 @@ function Comparision() {
 									<br /> up to 300 people with
 									<br /> Microsoft Teams
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -134,10 +134,10 @@ function Comparision() {
 									<br />
 									Microsoft Teams
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -148,10 +148,10 @@ function Comparision() {
 									<br /> one place with <br />
 									Microsoft Teams
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -160,10 +160,10 @@ function Comparision() {
 									<br /> email confirmations, <br />
 									and reporting
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -172,20 +172,20 @@ function Comparision() {
 									your team, customers or <br />
 									suppliers
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									Web versions of Word, <br />
 									Excel, PowerPoint, and OneNote
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -196,10 +196,10 @@ function Comparision() {
 									<br /> to five mobile devices
 									<br /> and five tablets
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -208,10 +208,10 @@ function Comparision() {
 									<br /> in the same document,
 									<br /> simultaneously
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							{/* <!--Emails and Calendering--> */}
@@ -220,10 +220,10 @@ function Comparision() {
 									Email hosting with <br />
 									<b>50 GB</b>mailbox
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -231,10 +231,10 @@ function Comparision() {
 									domain name (for example, <br />
 									yourname@yourcompany.com)
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -243,10 +243,10 @@ function Comparision() {
 									desktops, and the web <br />
 									with Exchange
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -255,10 +255,10 @@ function Comparision() {
 									<br /> times, schedule meetings,
 									<br /> and get reminders
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -267,10 +267,10 @@ function Comparision() {
 									<br /> ease using shared <br />
 									calendars
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -279,10 +279,10 @@ function Comparision() {
 									create custom scripts, <br />
 									and more from anywhere
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -291,10 +291,10 @@ function Comparision() {
 									policies with Exchange <br />
 									Online Archiving
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							{/* <!--File Storage --> */}
@@ -305,10 +305,10 @@ function Comparision() {
 									with <b>1 TB</b> of OneDrive <br />
 									cloud storage per user
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -319,10 +319,10 @@ function Comparision() {
 									<br /> are updated across <br />
 									your synced devices
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -331,10 +331,10 @@ function Comparision() {
 									<br /> contacts by providing <br />
 									access or guest links
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -345,10 +345,10 @@ function Comparision() {
 									<br /> permissions can access <br />
 									the information
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -357,10 +357,10 @@ function Comparision() {
 									PC or Mac and mobile <br />
 									devices
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							{/* <!--Security and Compliance --> */}
@@ -371,10 +371,10 @@ function Comparision() {
 									PC or Mac and mobile <br />
 									devices
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -384,10 +384,10 @@ function Comparision() {
 									<br /> threats with Exchange <br />
 									Online Protection
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -399,10 +399,10 @@ function Comparision() {
 									<br /> security and privacy <br />
 									controls
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -414,10 +414,10 @@ function Comparision() {
 									<br />
 									permissions
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -427,10 +427,10 @@ function Comparision() {
 									<br /> passwords after a specified
 									<br /> number of days
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -439,8 +439,8 @@ function Comparision() {
 								</td>
 								<td class="text-sm">Addon Only</td>
 								<td class="text-sm">Addon Only</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							{/* <!-- Support and Deployment --> */}
@@ -450,10 +450,10 @@ function Comparision() {
 									Around-the-clock phone
 									<br /> and online support
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -461,10 +461,10 @@ function Comparision() {
 									Have peace of mind with <br />a financially backed <br />
 									99.9% uptime guarantee
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -481,10 +481,10 @@ function Comparision() {
 								<td class="text-right text-sm font-medium">
 									Licensed for commercial use
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							{/* <!--Tools to build --> */}
@@ -495,10 +495,10 @@ function Comparision() {
 									<br /> customers and employees <br />
 									with Microsoft Forms
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -507,10 +507,10 @@ function Comparision() {
 									customers and employees
 									<br /> with Microsoft Forms
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -519,10 +519,10 @@ function Comparision() {
 									tasks with Microsoft
 									<br /> Teams
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -532,10 +532,10 @@ function Comparision() {
 									<br /> your team with Microsoft
 									<br /> Lists
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -545,10 +545,10 @@ function Comparision() {
 									appointments with <br />
 									Microsoft Bookings
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							{/* <!-- Desktop --> */}
@@ -564,10 +564,10 @@ function Comparision() {
 									Access and Publisher for
 									<br /> PC only)
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -576,10 +576,10 @@ function Comparision() {
 									Microsoft 365 apps on
 									<br /> up to five PCs or Macs4
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							{/* <!-- Advanced Threat --> */}
@@ -592,10 +592,10 @@ function Comparision() {
 									against ransomware and
 									<br /> other cyberthreats
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -608,10 +608,10 @@ function Comparision() {
 									<br /> with Defender <br />
 									for Office 365
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -624,10 +624,10 @@ function Comparision() {
 									<br /> for Microsoft 365
 									<br /> mobile apps
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -640,10 +640,10 @@ function Comparision() {
 									<br /> with Information Rights
 									<br /> Management
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -656,10 +656,10 @@ function Comparision() {
 									reduction and exploit
 									<br /> protection capabilities
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -672,10 +672,10 @@ function Comparision() {
 									<br />, while helping prevent
 									<br /> unauthorized access
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							{/* <!-- PC and Mobile Device Management --> */}
@@ -691,10 +691,10 @@ function Comparision() {
 									<br />
 									easy-to-use setup wizard
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -704,10 +704,10 @@ function Comparision() {
 									<br /> to Windows 11 and
 									<br /> Windows 10 PCs
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -716,10 +716,10 @@ function Comparision() {
 									<br /> 365 apps to Windows 11
 									<br /> and Windows 10 PCs
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -730,10 +730,10 @@ function Comparision() {
 									<br />, and Windows 10
 									<br /> updates
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -747,10 +747,10 @@ function Comparision() {
 									from Intune
 								</td>
 
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 
 							<tr>
@@ -762,10 +762,10 @@ function Comparision() {
 									selective wipe from
 									<br /> Intune
 								</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&dash;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&dash;</td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-x-lg"></i></td>
 							</tr>
 						</tbody>
 					</table>

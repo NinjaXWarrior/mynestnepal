@@ -34,125 +34,125 @@ function HostingPlans() {
 
 							<ul class="space-y-4 mt-12">
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">15</span>&nbsp;cPanel Accounts
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited GB</span>&nbsp;SSD
 										Space
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;Websites
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;Bandwidth
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Automatic</span>&nbsp;malware
 										scans
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">LiteSpeed</span>&nbsp;Web Server
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;SSL
 										Certificate
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Private</span>&nbsp;Nameservers
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Immunify360</span>
 										&nbsp;Protection
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free SSL</span>&nbsp;Certificate
 									</p>
 								</li>
 
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;Email
 										Accounts
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">No</span>&nbsp;Innode Limit
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Daily</span>&nbsp;Off-Site
 										Backup
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free</span>&nbsp;WHM and cPanel
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free</span>&nbsp;Unlimited
 										Migrations*
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">100% Whitelabeled</span>
 										&nbsp;Hosting
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">CloudLinux</span>&nbsp;OS
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">CageFS Hack</span>
 										&nbsp;Protection
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Hassle</span>&nbsp;Free Upgrade
 									</p>
@@ -181,125 +181,125 @@ function HostingPlans() {
 
 							<ul class="space-y-4 mt-12">
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">30</span>&nbsp;cPanel Accounts
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited GB</span>&nbsp;SSD
 										Space
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;Websites
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;Bandwidth
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Automatic</span>&nbsp;malware
 										scans
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">LiteSpeed</span>&nbsp;Web Server
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;SSL
 										Certificate
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Private</span>&nbsp;Nameservers
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Immunify360</span>
 										&nbsp;Protection
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free SSL</span>&nbsp;Certificate
 									</p>
 								</li>
 
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;Email
 										Accounts
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">No</span>&nbsp;Innode Limit
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Daily</span>&nbsp;Off-Site
 										Backup
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free</span>&nbsp;WHM and cPanel
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free</span>&nbsp;Unlimited
 										Migrations*
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">100% Whitelabeled</span>
 										&nbsp;Hosting
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">CloudLinux</span>&nbsp;OS
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">CageFS Hack</span>
 										&nbsp;Protection
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Hassle</span>&nbsp;Free Upgrade
 									</p>
@@ -331,125 +331,125 @@ function HostingPlans() {
 
 							<ul class="space-y-4 mt-12">
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">50</span>&nbsp;cPanel Accounts
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited GB</span>&nbsp;SSD
 										Space
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;Websites
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;Bandwidth
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Automatic</span>&nbsp;malware
 										scans
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">LiteSpeed</span>&nbsp;Web Server
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;SSL
 										Certificate
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Private</span>&nbsp;Nameservers
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Immunify360</span>
 										&nbsp;Protection
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free SSL</span>&nbsp;Certificate
 									</p>
 								</li>
 
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited</span>&nbsp;Email
 										Accounts
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">No</span>&nbsp;Innode Limit
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Daily</span>&nbsp;Off-Site
 										Backup
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free</span>&nbsp;WHM and cPanel
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free</span>&nbsp;Unlimited
 										Migrations*
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">100% Whitelabeled</span>
 										&nbsp;Hosting
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">CloudLinux</span>&nbsp;OS
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">CageFS Hack</span>
 										&nbsp;Protection
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Hassle</span>&nbsp;Free Upgrade
 									</p>
@@ -479,66 +479,66 @@ function HostingPlans() {
 							</a>
 							<ul class="space-y-4 mt-12">
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">100</span>&nbsp;cPanel Accounts
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited GB</span>&nbsp;SSD
 										Space
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited </span>&nbsp;Websites
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited </span>&nbsp;Bandwidth
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Automatic </span>&nbsp;malware
 										scans
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">LiteSpeed </span>&nbsp;Web
 										Server
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited </span>&nbsp;SSL
 										Certificate
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Private </span>&nbsp;Nameservers
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Immunify360 </span>
 										&nbsp;Protection
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free SSL </span>
 										&nbsp;Certificate + Plugin
@@ -546,60 +546,60 @@ function HostingPlans() {
 								</li>
 
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Unlimited </span>&nbsp;Email
 										Accounts
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">No </span>&nbsp;Innode Limit
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Daily </span>&nbsp;Off-Site
 										Backup
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free </span>&nbsp;WHM and cPanel
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Free </span>&nbsp;Unlimited
 										Migrations*
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">100% Whitelabeled</span>
 										&nbsp;Hosting
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">CloudLinux</span>&nbsp;OS
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">CageFS Hack</span>
 										&nbsp;Protection
 									</p>
 								</li>
 								<li class="flex items-center gap-3">
-									<i class="fa-solid fa-check"></i>
+									<i class="bi bi-check2"></i>
 									<p class="text-sm">
 										<span class="font-semibold">Hassle </span>&nbsp;Free Upgrade
 									</p>

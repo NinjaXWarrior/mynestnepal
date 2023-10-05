@@ -107,17 +107,17 @@ function Comparision() {
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Google Mail</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Google Calendar</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Google Meet</td>
@@ -128,38 +128,38 @@ function Comparision() {
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Google Chat</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Google Docs</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Google Sheets</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Google Slides</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Google TV</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">
@@ -181,27 +181,27 @@ function Comparision() {
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Smart Search</td>
-							<td>&dash;</td>
-							<td>&check;</td>
-							<td>&check;</td>
-							<td>&check;</td>
+							<td><i className="bi bi-dash-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">
 								Vault for eDiscovery
 							</td>
-							<td>&dash;</td>
-							<td>&dash;</td>
-							<td>&check;</td>
-							<td>&check;</td>
+							<td><i className="bi bi-dash-lg"></i></td>
+							<td><i className="bi bi-dash-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
+							<td><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">
 								Backup options for <br /> Drive and Gmail
-								<td>&dash;</td>
-								<td>&dash;</td>
-								<td>&dash;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-dash-lg"></i></td>
+								<td><i className="bi bi-dash-lg"></i></td>
+								<td><i className="bi bi-dash-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</td>
 						</tr>
 					</tbody>

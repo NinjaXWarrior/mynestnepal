@@ -150,21 +150,21 @@ function Comparision() {
 								<td class="text-right text-sm font-medium">
 									Unmetered Bandwidth{" "}
 								</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Root Access</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 						</tbody>
 					</table>

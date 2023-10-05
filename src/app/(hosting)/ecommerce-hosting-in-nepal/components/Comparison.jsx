@@ -83,9 +83,9 @@ function Comparison() {
 						<tbody>
 							<tr>
 								<td class="text-right text-sm font-medium">Free Domain</td>
-								<td>&check;</td>
-								<td>&check;</td>
-								<td>&check;</td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
+								<td><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
@@ -145,25 +145,25 @@ function Comparison() {
 								<td class="text-right text-sm font-medium">
 									Softaculous Installer
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									Free Website Migration
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">
 									WordPress Cache Optimization
 								</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
-								<td class="text-sm">&check;</td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 							</tr>
 							<tr>
 								<td class="text-right text-sm font-medium">Dedicated vCPU</td>

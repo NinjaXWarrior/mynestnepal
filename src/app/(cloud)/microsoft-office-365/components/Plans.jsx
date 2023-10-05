@@ -41,36 +41,36 @@ function Plans() {
 							<div>
 								<ul class="space-y-3 mt-4">
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">
 											<span class="font-semibold">Web and mobile </span>versions
 											of Microsoft 365 apps only
 										</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">
 											Chat, call, meet up to{" "}
 											<span class="font-semibold">300 attendees</span>
 										</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">
 											<span class="font-semibold">1 TB </span>of cloud storage
 											per user
 										</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">Business-class email</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">Standard security</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">Anytime phone and web support</p>
 									</li>
 								</ul>
@@ -102,24 +102,24 @@ function Plans() {
 							<div>
 								<ul class="space-y-3 mt-4">
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">
 											Desktop versions of Microsoft 365 apps with premium
 											features
 										</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">Easily host webinars</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">
 											Attendee registration and reporting tools
 										</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">Manage customer appointments</p>
 									</li>
 								</ul>
@@ -151,15 +151,15 @@ function Plans() {
 							<div>
 								<ul class="space-y-3 mt-4">
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">Advanced security</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">Access and data control</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">Cyberthreat protection</p>
 									</li>
 								</ul>
@@ -192,22 +192,22 @@ function Plans() {
 							<div>
 								<ul class="space-y-3 mt-4">
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">
 											Desktop versions of Microsoft 365 apps with premium
 											features
 										</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">1 TB of cloud storage per user</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">Standard security</p>
 									</li>
 									<li class="flex items-center gap-3">
-										<i class="fa-solid fa-check"></i>
+										<i class="bi bi-check2"></i>
 										<p class="text-sm">Anytime phone and web support</p>
 									</li>
 								</ul>

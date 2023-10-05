@@ -74,17 +74,17 @@ function HostingPlans() {
 									<h3 class="font-semibold">Top features</h3>
 									<ul class="space-y-4 mt-4">
 										<li>
-											<i class="fa-solid fa-check"></i> Single Website
+											<i class="bi bi-check2"></i> Single Website
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> 250% Faster Performance
+											<i class="bi bi-check2"></i> 250% Faster Performance
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Unmetered Bandwidth &
+											<i class="bi bi-check2"></i> Unmetered Bandwidth &
 											Storage
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Unlimited Databases &
+											<i class="bi bi-check2"></i> Unlimited Databases &
 											Email Accounts
 										</li>
 									</ul>
@@ -93,14 +93,14 @@ function HostingPlans() {
 									<h3 class="font-semibold">Performance & Security</h3>
 									<ul class="space-y-4 mt-4">
 										<li>
-											<i class="fa-solid fa-check"></i> Let's Encrypt
+											<i class="bi bi-check2"></i> Let's Encrypt
 											Certificate
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> LiteSpeed Web Server
+											<i class="bi bi-check2"></i> LiteSpeed Web Server
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Imunify Malware Scans &
+											<i class="bi bi-check2"></i> Imunify Malware Scans &
 											Protection
 										</li>
 									</ul>
@@ -109,16 +109,16 @@ function HostingPlans() {
 									<h3 class="font-semibold">Utlilities & Tools</h3>
 									<ul class="space-y-4 mt-4">
 										<li>
-											<i class="fa-solid fa-check"></i> Daily Automated Backups
+											<i class="bi bi-check2"></i> Daily Automated Backups
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Softaculous Installer
+											<i class="bi bi-check2"></i> Softaculous Installer
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Free Website Migration
+											<i class="bi bi-check2"></i> Free Website Migration
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> WordPress Cache
+											<i class="bi bi-check2"></i> WordPress Cache
 											Optimization
 										</li>
 										<li class="font-semibold">LVE RAM : 2 GB</li>
@@ -190,21 +190,21 @@ function HostingPlans() {
 									<h3 class="font-semibold">Top features</h3>
 									<ul class="space-y-4 mt-4">
 										<li>
-											<i class="fa-solid fa-check"></i> Free{" "}
+											<i class="bi bi-check2"></i> Free{" "}
 											<span class="font-semibold">.com</span> Domain
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Three Websites
+											<i class="bi bi-check2"></i> Three Websites
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> 400% Faster Performance
+											<i class="bi bi-check2"></i> 400% Faster Performance
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Unmetered Bandwidth &
+											<i class="bi bi-check2"></i> Unmetered Bandwidth &
 											Storage
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Unlimited Databases &
+											<i class="bi bi-check2"></i> Unlimited Databases &
 											Email Accounts
 										</li>
 									</ul>
@@ -213,14 +213,14 @@ function HostingPlans() {
 									<h3 class="font-semibold">Performance & Security</h3>
 									<ul class="space-y-4 mt-4">
 										<li>
-											<i class="fa-solid fa-check"></i> Let's Encrypt
+											<i class="bi bi-check2"></i> Let's Encrypt
 											Certificate
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> LiteSpeed Web Server
+											<i class="bi bi-check2"></i> LiteSpeed Web Server
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Imunify Malware Scans &
+											<i class="bi bi-check2"></i> Imunify Malware Scans &
 											Protection
 										</li>
 									</ul>
@@ -229,16 +229,16 @@ function HostingPlans() {
 									<h3 class="font-semibold">Utlilities & Tools</h3>
 									<ul class="space-y-4 mt-4">
 										<li>
-											<i class="fa-solid fa-check"></i> Daily Automated Backups
+											<i class="bi bi-check2"></i> Daily Automated Backups
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Softaculous Installer
+											<i class="bi bi-check2"></i> Softaculous Installer
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Free Website Migration
+											<i class="bi bi-check2"></i> Free Website Migration
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> WordPress Cache
+											<i class="bi bi-check2"></i> WordPress Cache
 											Optimization
 										</li>
 										<li class="font-semibold">LVE RAM : 4 GB</li>
@@ -310,26 +310,26 @@ function HostingPlans() {
 									<h3 class="font-semibold">Top features</h3>
 									<ul class="space-y-4 mt-4">
 										<li>
-											<i class="fa-solid fa-check"></i> Free{" "}
+											<i class="bi bi-check2"></i> Free{" "}
 											<span class="font-medium">.com/.net/.org</span>
 											Domain
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Unlimited Websites
+											<i class="bi bi-check2"></i> Unlimited Websites
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> 500% Faster Performance
+											<i class="bi bi-check2"></i> 500% Faster Performance
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Unmetered Bandwidth &
+											<i class="bi bi-check2"></i> Unmetered Bandwidth &
 											Storage
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Unlimited Databases &
+											<i class="bi bi-check2"></i> Unlimited Databases &
 											Email Accounts
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> Unlimited Addon &
+											<i class="bi bi-check2"></i> Unlimited Addon &
 											Subdomain
 										</li>
 									</ul>
@@ -338,15 +338,15 @@ function HostingPlans() {
 									<h3 class="font-semibold">Performance & Security</h3>
 									<ul class="space-y-4 mt-4">
 										<li>
-											<i class="fa-solid fa-check"></i> Let's Encrypt
+											<i class="bi bi-check2"></i> Let's Encrypt
 											Certificate
 										</li>
 										<li>
-											<i class="fa-solid fa-check"></i> LiteSpeed Web Server
+											<i class="bi bi-check2"></i> LiteSpeed Web Server
 										</li>
 										<li>
 											{" "}
-											<i class="fa-solid fa-check"></i> Imunify Malware Scans &
+											<i class="bi bi-check2"></i> Imunify Malware Scans &
 											Protection
 										</li>
 									</ul>
@@ -355,19 +355,19 @@ function HostingPlans() {
 									<h3 class="font-semibold">Utlilities & Tools</h3>
 									<ul class="space-y-4 mt-4">
 										<li>
-											<i class="fa-solid fa-check"></i> Daily Automated Backups
+											<i class="bi bi-check2"></i> Daily Automated Backups
 										</li>
 										<li>
 											{" "}
-											<i class="fa-solid fa-check"></i> Softaculous Installer
+											<i class="bi bi-check2"></i> Softaculous Installer
 										</li>
 										<li>
 											{" "}
-											<i class="fa-solid fa-check"></i> Free Website Migration
+											<i class="bi bi-check2"></i> Free Website Migration
 										</li>
 										<li>
 											{" "}
-											<i class="fa-solid fa-check"></i> WordPress Cache
+											<i class="bi bi-check2"></i> WordPress Cache
 											Optimization
 										</li>
 										<li class="font-semibold">LVE RAM : 6 GB</li>

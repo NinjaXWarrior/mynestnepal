@@ -39,48 +39,48 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Standard</span>
 												&nbsp;Performance
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Direct Admin</span>
 												&nbsp;Panel
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unlimited </span>
 												&nbsp;Website
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">10 </span>&nbsp;Emails
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unlimited</span>&nbsp;SSD
 												Storage
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">5 </span>&nbsp;MySQL
 												Databases
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unmetered</span>
 												&nbsp;Bandwidth
@@ -93,7 +93,7 @@ function HostingPlans() {
 											></button>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Weekly&nbsp;Backup</p>
 											<button
 												data-modal-target="weeklyModal"
@@ -103,14 +103,14 @@ function HostingPlans() {
 											></button>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Free 1-click</span>
 												&nbsp;WordPress Install
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="bg-[#FFEEA9] font-medium">
 													Free SSL Certificate:
@@ -125,7 +125,7 @@ function HostingPlans() {
 											></button>
 										</li>
 										<li class="flex items-center gap-3 mb-6">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold bg-[#FFEEA9]">
 													LVE RAM: 2 GB
@@ -164,48 +164,48 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Standard</span>
 												&nbsp;Performance
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">cPanel</span>&nbsp;Control
 												Panel
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unlimited </span>
 												&nbsp;Website
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">25 </span>&nbsp;Emails
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unlimited</span>&nbsp;SSD
 												Storage
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">10 </span>&nbsp;MySQL
 												Databases
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unmetered</span>
 												&nbsp;Bandwidth
@@ -218,7 +218,7 @@ function HostingPlans() {
 											></button>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Daily&nbsp;Backup</p>
 											<button
 												data-modal-target="DailyModal"
@@ -228,14 +228,14 @@ function HostingPlans() {
 											></button>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Free 1-click</span>
 												&nbsp;WordPress Install
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="bg-[#FFEEA9] font-medium">
 													Free SSL Certificate:
@@ -250,7 +250,7 @@ function HostingPlans() {
 											></button>
 										</li>
 										<li class="flex items-center gap-3 mb-6">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold bg-[#FFEEA9]">
 													LVE RAM: 2 GB
@@ -292,42 +292,42 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Boosted</span>
 												&nbsp;Performance
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">cPanel</span>&nbsp;Control
 												Panel
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unlimited </span>
 												&nbsp;Website
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unlimited </span>
 												&nbsp;Emails
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unlimited</span>&nbsp;SSD
 												Storage
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">25 </span>&nbsp;MySQL
 												Databases
@@ -335,7 +335,7 @@ function HostingPlans() {
 										</li>
 
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unmetered</span>
 												&nbsp;Bandwidth
@@ -348,7 +348,7 @@ function HostingPlans() {
 											></button>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Daily&nbsp;Backup</p>
 											<button
 												data-modal-target="DailyModal"
@@ -358,22 +358,22 @@ function HostingPlans() {
 											></button>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Terminal Access</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Python/Nodejs Compatibility</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Free 1-click</span>
 												&nbsp;WordPress Install
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="bg-[#FFEEA9] font-medium">
 													Free SSL Certificate:
@@ -389,7 +389,7 @@ function HostingPlans() {
 										</li>
 
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold bg-[#FFEEA9]">
 													Free Domain
@@ -403,7 +403,7 @@ function HostingPlans() {
 											</p>
 										</li>
 										<li class="flex items-center gap-3 mb-6">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold bg-[#FFEEA9]">
 													LVE RAM: 4 GB
@@ -443,42 +443,42 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Boosted</span>
 												&nbsp;Performance
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">cPanel</span>&nbsp;Control
 												Panel
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unlimited</span>
 												&nbsp;Website
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unlimited </span>
 												&nbsp;Emails
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unlimited</span>&nbsp;SSD
 												Storage
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unlimited</span>&nbsp;MySQL
 												Databases
@@ -486,7 +486,7 @@ function HostingPlans() {
 										</li>
 
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Unmetered</span>
 												&nbsp;Bandwidth
@@ -499,7 +499,7 @@ function HostingPlans() {
 											></button>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Daily&nbsp;Backup</p>
 											<button
 												data-modal-target="DailyModal"
@@ -509,15 +509,15 @@ function HostingPlans() {
 											></button>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Terminal Access</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">Python/Nodejs Compatibility</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">Free 1-click</span>
 												&nbsp;WordPress Install
@@ -525,7 +525,7 @@ function HostingPlans() {
 										</li>
 
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="bg-[#FFEEA9] font-medium">
 													Free SSL Certificate:
@@ -541,7 +541,7 @@ function HostingPlans() {
 										</li>
 
 										<li class="flex items-center gap-3 mb-6">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold bg-[#FFEEA9]">
 													Free Domain
@@ -555,7 +555,7 @@ function HostingPlans() {
 											</p>
 										</li>
 										<li class="flex items-center gap-3 mb-6">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold bg-[#FFEEA9]">
 													LVE RAM: 4 GB

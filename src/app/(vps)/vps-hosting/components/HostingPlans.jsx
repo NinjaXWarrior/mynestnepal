@@ -42,31 +42,31 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">1 </span>&nbsp;vCPU
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">2 GB</span>&nbsp;RAM
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">20 GB</span>&nbsp;nvme-SSD
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">20 TB</span>&nbsp;Traffic
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">1 IPv4 </span>&nbsp; Address
 											</p>
@@ -95,31 +95,31 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">2 </span>&nbsp;vCPU
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">2 GB</span>&nbsp;RAM
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">40 GB</span>&nbsp;nvme-SSD
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">20 TB</span>&nbsp;Traffic
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">1 IPv4</span>&nbsp; Address
 											</p>
@@ -148,31 +148,31 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">3 </span>&nbsp;vCPU
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">4 GB</span>&nbsp;RAM
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">80 GB</span>&nbsp;nvme-SSD
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">20 TB</span>&nbsp; Traffic
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">1 IPv4</span>&nbsp;Address
 											</p>
@@ -204,31 +204,31 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">4 </span>&nbsp;vCPU
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">8 GB</span>&nbsp;RAM
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">160 GB</span>&nbsp;nvme-SSD
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">20 TB</span>&nbsp;Traffic
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">1 IPv4</span>&nbsp; Address
 											</p>
@@ -260,31 +260,31 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">4 </span>&nbsp;vCPU
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">16 GB</span>&nbsp;RAM
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">160 GB</span>&nbsp;nvme-SSD
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">20 TB</span>&nbsp;Traffic
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">1 IPV4</span>&nbsp;Address
 											</p>
@@ -316,31 +316,31 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">8 </span>&nbsp;vCPU
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">16 GB</span>&nbsp;RAM
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">240 GB</span>&nbsp;nvme-SSD
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">20 TB</span>&nbsp;Traffic
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">1 IPv4</span>&nbsp; Address
 											</p>
@@ -372,31 +372,31 @@ function HostingPlans() {
 								<div>
 									<ul class="space-y-3 mt-4">
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">8 </span>&nbsp;vCPU
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">32 GB</span>&nbsp;RAM
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">240 GB</span>&nbsp;nvme-SSD
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">20 TB</span>&nbsp;Traffic
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<i class="fa-solid fa-check"></i>
+											<i class="bi bi-check2"></i>
 											<p class="text-sm">
 												<span class="font-semibold">1 IPv4</span>&nbsp; Address
 											</p>

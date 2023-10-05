@@ -136,10 +136,10 @@ function Comparision() {
 							<td class="text-right text-sm font-medium">
 								Private Nameservers
 							</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">Email Accounts</td>
@@ -157,57 +157,57 @@ function Comparision() {
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">WHM</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">cPanel</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">
 								Automatic <br />
 								Malware Scanner
 							</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">
 								LiteSpeed <br />
 								Web Server
 							</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">
 								Immunify360 <br />
 								Protection
 							</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 						<tr>
 							<td class="text-right text-sm font-medium">
 								Free SSL <br />
 								Certificate
 							</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
-							<td class="text-sm">&check;</td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-check-lg"></i></td>
 						</tr>
 
 						<tr>
@@ -215,10 +215,10 @@ function Comparision() {
 								Innode
 								<br /> Limit
 							</td>
-							<td class="text-sm">&cross;</td>
-							<td class="text-sm">&cross;</td>
-							<td class="text-sm">&cross;</td>
-							<td class="text-sm">&cross;</td>
+							<td class="text-sm"><i className="bi bi-dash-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-dash-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-dash-lg"></i></td>
+							<td class="text-sm"><i className="bi bi-dash-lg"></i></td>
 						</tr>
 
 						<tr>
