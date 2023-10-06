@@ -22,6 +22,7 @@ function RegistrationInNepal() {
 						<h2 class="font-medium leading-[21.6px] text-lg">
 							Make it memorable
 						</h2>
+						<img src="/public/Images/domains/1.png" alt="" />
 						<p class="leading-relaxed mt-2 text-sm">
 							Google is not the only place people can find your website. Users
 							come across your site in different ways, sometimes from word of
