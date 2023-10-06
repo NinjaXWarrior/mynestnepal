@@ -141,8 +141,8 @@ function Comparision() {
 									<td class="text-right text-sm font-medium">
 										WorkDrive Team <br /> storage per user
 									</td>
-									<td class="text-sm">&dash;</td>
-									<td class="text-sm">&dash;</td>
+									<td class="text-sm"><i className='bi bi-dash-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-dash-lg'></i></td>
 									<td class="text-sm">10 GB</td>
 									<td class="text-sm">100 GB</td>
 								</tr>
@@ -160,26 +160,26 @@ function Comparision() {
 									<td class="text-right text-sm font-medium">
 										24x7 Support <br /> (email, chat, and call)
 									</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										99.9% Uptime <br /> guarantee
 									</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Migration tool</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-xl font-bold">Zoho Mail</td>
@@ -190,10 +190,10 @@ function Comparision() {
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Web Mail</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
@@ -216,151 +216,151 @@ function Comparision() {
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Email Groups</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Email Sharing</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Folder Sharing
 										<br /> with Delegation
 									</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Email Recall</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Email Forwarding
 									</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Active Sync</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Email Aliases</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Domain Aliases</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Custom Login</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">White Labeling</td>
-									<td class="text-sm">&dash;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&dash;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-dash-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-dash-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										SAML based <br /> SSO integration
 									</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										S/MIME Encryption
 									</td>
-									<td class="text-sm">&dash;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&dash;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-dash-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-dash-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">TLS Encryption</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Email Retention
 									</td>
-									<td class="text-sm">&dash;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&dash;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-dash-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-dash-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										eDiscovery (Mail)
 									</td>
-									<td class="text-sm">&dash;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&dash;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-dash-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-dash-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Zoho Mail app
 										<br /> for iOS and Android
 									</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Zoho Mail Admin
 										<br /> Mobile App
 									</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Streams Mobile app
 										<br /> for Team collaboration
 									</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
-									<td class="text-sm">&check;</td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
+									<td class="text-sm"><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-xl font-medium">Zoho WorkDrive</td>
@@ -374,17 +374,17 @@ function Comparision() {
 										Online File Storage <br />
 										(Team Storage)
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										File Upload Limit
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
 									<td>1 GB</td>
 									<td>1 GB</td>
 								</tr>
@@ -393,27 +393,27 @@ function Comparision() {
 										Files & Folder
 										<br /> Sharing
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Universal Content
 										<br /> Search
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										External File Sharing
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
 									<td>
 										Multiple external
 										<br /> links per file
@@ -431,36 +431,36 @@ function Comparision() {
 										and SSL/TLS <br />
 										encryption
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Preview of 160+ <br /> file formats
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Team Folders</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Granular access
 										<br /> controls
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 
 								<tr>
@@ -468,40 +468,40 @@ function Comparision() {
 										Roles and
 										<br /> permissions
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Sub-folder
 										<br /> Level Sharing
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Unread
 										<br /> Notifications
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Admin
 										<br /> Dashboard
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
@@ -509,28 +509,28 @@ function Comparision() {
 										<br />
 										Management
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Password Protected
 										<br /> Links
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 
 								<tr>
 									<td class="text-right text-sm font-medium">Desktop Sync</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 
 								<tr>
@@ -548,60 +548,60 @@ function Comparision() {
 										Online Document
 										<br /> Editor
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Online Spreadsheet <br />
 										Software
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Online Presentation
 										<br /> Tool
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Zoho Writer App for <br /> IOS & Android
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Zoho Sheet App for <br /> IOS & Android
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Zoho Show App for <br /> IOS & Android
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 
 								<tr>
@@ -615,54 +615,54 @@ function Comparision() {
 									<td class="text-right text-sm font-medium">
 										Integrated Calendar
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Resource Booking
 									</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Calendar Sync</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Group Calendars
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Appointment Scheduling
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Calendar on Mobile
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-xl font-medium">Tasks</td>
@@ -674,78 +674,78 @@ function Comparision() {
 
 								<tr>
 									<td class="text-right text-sm font-medium">Tasks</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Sub-tasks</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Group Tasks</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Share Tasks</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Recurring Tasks
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Attachment Support
 										<br /> in Tasks
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Add Mail as Tasks
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Link Task to Mail
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Mobile access to <br />
 										Tasks via Streams app
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-xl font-medium">Notes</td>
@@ -756,68 +756,68 @@ function Comparision() {
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Notes</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Group Notes</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Sticky Notes</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Share Notes</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Attachment Support in Notes
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Add Mail as Notes
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Link Note to Mail
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Mobile Access to Notes <br />
 										via Stream Apps
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-xl font-medium">Zoho Cliq</td>
@@ -830,45 +830,45 @@ function Comparision() {
 									<td class="text-right text-sm font-medium">
 										Real Time Messaging
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Group Chat/Channels
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Voice & Video Calls
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Zoho Cliq App for
 										<br /> IOS & Android
 									</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Searchable Messages
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
 									<td>Unlimited</td>
 									<td>Unlimited</td>
 								</tr>
@@ -876,15 +876,15 @@ function Comparision() {
 									<td class="text-right text-sm font-medium">
 										Searchable Messages
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
 									<td>Unlimited</td>
 									<td>Unlimited</td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">File Storage</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
 									<td>100 GB for org</td>
 									<td>100 GB per user</td>
 								</tr>
@@ -893,8 +893,8 @@ function Comparision() {
 										Max. participants
 										<br /> per channel
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
 									<td>100</td>
 									<td>100</td>
 								</tr>
@@ -903,132 +903,132 @@ function Comparision() {
 										User provisioning
 										<br /> and deprovisioning
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Google/Google
 										<br /> Apps sign-on
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Screen Sharing</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Remote Work</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Read Receipts</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Rebranding</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Custom Domain</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Custom Email</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Custom User Roles <br /> & Permission
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										User groups (Teams)
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										{" "}
 										External channels
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										{" "}
 										Multi-team channels
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Announcement channels
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Exclusive security <br /> policy for teams
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Reports</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Guest Chat</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-xl font-medium">Zoho Meeting</td>
@@ -1041,35 +1041,35 @@ function Comparision() {
 									<td class="text-right text-sm font-medium">
 										Video Conferencing
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
 									<td>Upto 10 Participants</td>
 									<td>Upto 100 Participants</td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Screen Sharing</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Cloud Storage for <br /> Upto 10 Recordings
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Zoho Meeting app <br /> for iOS and Android
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-xl font-medium">Zoho Connect</td>
@@ -1084,46 +1084,46 @@ function Comparision() {
 										<br />
 										unlimited groups
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Task & Knowledge
 										<br /> Management
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										External User Access
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
 									<td>5 external users per member</td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">Forums</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 								<tr>
 									<td class="text-right text-sm font-medium">
 										Zoho Connect App
 										<br /> for IOS & Android
 									</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&dash;</td>
-									<td>&check;</td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-dash-lg'></i></td>
+									<td><i className='bi bi-check-lg'></i></td>
 								</tr>
 							</tbody>
 						</table>

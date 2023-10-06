@@ -11,6 +11,7 @@ import RealTime from "./components/RealTime";
 import FAQS from "./components/FAQS";
 import StartJourney from "@/components/StartJourney";
 import Testimonials from "@/components/Testimonials";
+import Include from "./components/Include";
 
 export const metadata = {
 	title: "Buy Zoho Mail in Nepal | Authorized Reseller | Zoho Workplace",
@@ -26,7 +27,7 @@ export default async function page() {
 			<Hero />
 			<AfterHero />
 			<Plans />
-			<Include />
+			<Include/>
 			{/* <Search /> */}
 			<Comparision />
 			<StandardOnAll />

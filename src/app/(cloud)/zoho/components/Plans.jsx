@@ -53,7 +53,7 @@ function Plans() {
 									<div>
 										<ul class="space-y-4 mt-4">
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">5 GB</span> Mail Storage
 													per user
@@ -61,7 +61,7 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Migration</span>
 													Tool
@@ -69,75 +69,75 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Web Based</span> Mail
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Email</span>
 													Groups
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Email</span>
 													Sharing
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Folder Sharing with{" "}
 													<span class="font-semibold">Delegation</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Recall</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Forwarding</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Active <span class="font-semibold">Sync</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Aliases</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Domain <span class="font-semibold">Aliases</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Custom</span> Login
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">SAML</span> based
 													<span class="font-semibold">SSO Integration</span>
@@ -145,20 +145,20 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">TLS</span> Encryption
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Zoho Mail app</span> for
 													iOS & Android
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Zoho Mail Admin</span>{" "}
 													Mobile App
@@ -166,7 +166,7 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Streams Mobile app for{" "}
 													<span class="font-semibold">Team collaboration</span>
@@ -174,20 +174,20 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Integrated <span class="font-semibold">Calendar</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Tasks</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Notes</span>
 												</p>
@@ -232,21 +232,21 @@ function Plans() {
 									<div>
 										<ul class="space-y-4 mt-4">
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">50 GB</span>
 													Mail Storage per user
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">30 MB</span>
 													Email Attachment Limit
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Upto 1 GB Huge</span>{" "}
 													Email Attachment Limit
@@ -254,7 +254,7 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Migration</span>
 													Tool
@@ -262,75 +262,75 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Web Based</span> Mail
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Email</span>
 													Groups
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Email</span>
 													Sharing
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Folder Sharing with{" "}
 													<span class="font-semibold">Delegation</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Recall</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Forwarding</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Active <span class="font-semibold">Sync</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Aliases</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Domain <span class="font-semibold">Aliases</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Custom</span> Login
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">White</span>
 													Labeling
@@ -338,7 +338,7 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">SAML</span> based
 													<span class="font-semibold">SSO Integration</span>
@@ -346,39 +346,39 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">TLS</span> Encryption
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Zoho Mail app</span> for
 													iOS & Android
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">S/MIME</span> Encryption
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Email</span>
 													Retention
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">eDiscovery</span> (Mail)
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Zoho Mail Admin</span>{" "}
 													Mobile App
@@ -386,7 +386,7 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Streams Mobile app for{" "}
 													<span class="font-semibold">Team collaboration</span>
@@ -394,26 +394,26 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Integrated <span class="font-semibold">Calendar</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Resource <span class="font-semibold">Booking</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Tasks</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Notes</span>
 												</p>
@@ -458,7 +458,7 @@ function Plans() {
 									<div>
 										<ul class="space-y-4 mt-4">
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">30 GB</span>
 													Mail Storage per user
@@ -466,7 +466,7 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">10 GB</span>
 													WorkDrive Team storage per user
@@ -474,7 +474,7 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Migration</span>
 													Tool
@@ -482,90 +482,90 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Web Based</span> Mail
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">30 MB</span>
 													Mail Attachment Limit
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Upto 500 MB</span> Huge
 													Mail Attachment Limit
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Email</span>
 													Groups
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Email</span>
 													Sharing
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Folder Sharing with{" "}
 													<span class="font-semibold">Delegation</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Recall</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Forwarding</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Active <span class="font-semibold">Sync</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Aliases</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Domain <span class="font-semibold">Aliases</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Custom</span> Login
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">SAML</span> based
 													<span class="font-semibold">SSO Integration</span>
@@ -573,20 +573,20 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">TLS</span> Encryption
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Zoho Mail app</span> for
 													iOS & Android
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Zoho Mail Admin</span>{" "}
 													Mobile App
@@ -594,7 +594,7 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Streams Mobile app for{" "}
 													<span class="font-semibold">Team collaboration</span>
@@ -602,14 +602,14 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													1 GB{" "}
 													<span class="font-semibold">Online File Storage</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													File & Folder{" "}
 													<span class="font-semibold">Sharing</span>
@@ -617,14 +617,14 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Online{" "}
 													<span class="font-semibold">Document Editor</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Zoho Sheet App{" "}
 													<span class="font-semibold">for IOS & Android</span>
@@ -632,7 +632,7 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Zoho Show App{" "}
 													<span class="font-semibold">for IOS & Android</span>
@@ -640,26 +640,26 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Tasks</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Notes</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Zoho Cliq</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Cloud Storage</span> For
 													upto 10 recordings
@@ -704,7 +704,7 @@ function Plans() {
 									<div>
 										<ul class="space-y-4 mt-4">
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">100 GB</span> Mail Storage
 													per user
@@ -712,21 +712,21 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">100 GB</span> Workdrive
 													Team storage per user
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">40 MB</span>
 													Mail Attachment Limit
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Upto 1 GB</span>
 													Huge Mail Attachment Limit
@@ -734,7 +734,7 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Migration</span>
 													Tool
@@ -742,74 +742,74 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Web Based</span> Mail
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Email</span>
 													Groups
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Email</span>
 													Sharing
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Folder Sharing with{" "}
 													<span class="font-semibold">Delegation</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Recall</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Forwarding</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Active <span class="font-semibold">Sync</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Email <span class="font-semibold">Aliases</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													Domain <span class="font-semibold">Aliases</span>
 												</p>
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">Custom</span> Login
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">White</span>
 													Labeling
@@ -817,14 +817,14 @@ function Plans() {
 											</li>
 
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">SAML</span> based
 													<span class="font-semibold">SSO Integration</span>
 												</p>
 											</li>
 											<li class="flex items-center gap-3">
-												<span>&check;</span>
+												<span><i className="bi bi-check2"></i></span>
 												<p>
 													<span class="font-semibold">S/MIME</span> Integration
 												</p>
@@ -832,34 +832,34 @@ function Plans() {
 										</ul>
 
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												<span class="font-semibold">TLS</span> Encryption
 											</p>
 										</li>
 
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												<span class="font-semibold">Email</span> Retention
 											</p>
 										</li>
 
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												<span class="font-semibold">eDiscovery</span> (Mail)
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												<span class="font-semibold">Zoho Mail app</span>
 												for iOS & Android
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												<span class="font-semibold">Zoho Mail Admin</span>{" "}
 												Mobile App
@@ -867,7 +867,7 @@ function Plans() {
 										</li>
 
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												Streams Mobile app for{" "}
 												<span class="font-semibold">Team collaboration</span>
@@ -875,59 +875,59 @@ function Plans() {
 										</li>
 
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												1 GB{" "}
 												<span class="font-semibold">Online File Storage</span>
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												Admin <span class="font-semibold">Dashboard</span>
 											</p>
 										</li>
 
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												Desktop <span class="font-semibold">Sync</span>
 											</p>
 										</li>
 
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												Integrated <span class="font-semibold">Calendar</span>
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												Resource <span class="font-semibold">Booking</span>
 											</p>
 										</li>
 
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												<span class="font-semibold">Tasks</span>
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												<span class="font-semibold">Notes</span>
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												<span class="font-semibold">Zoho Cliq</span>
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												<span class="font-semibold">Zoho Meeting</span> Upto 100
 												Participants
@@ -935,14 +935,14 @@ function Plans() {
 										</li>
 
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												<span class="font-semibold">Cloud Storage</span>
 												for Upto 10 Recordings
 											</p>
 										</li>
 										<li class="flex items-center gap-3">
-											<span>&check;</span>
+											<span><i className="bi bi-check2"></i></span>
 											<p>
 												<span class="font-semibold">Zoho</span> Connect
 											</p>
