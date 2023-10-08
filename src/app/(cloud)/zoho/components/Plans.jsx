@@ -969,9 +969,7 @@ function Plans() {
 			</div>
 
 			<div class="mx-auto container">
-				<video autoplay muted>
-					<source src="/video/zoho/zoho_video.mp4" type="video/webm" />
-				</video>
+				<video src="/video/zoho/zoho_video.mp4" type="video/webm" autoPlay muted auto/>
 			</div>
 		</>
 	);

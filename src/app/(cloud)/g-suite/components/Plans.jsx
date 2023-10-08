@@ -753,7 +753,7 @@ function Plans() {
 				</div>
 
 				<div class="flex w-full justify-center">
-					<video src="/video/gsuite/gsuite_video.webm" type="video/webm" autoplay loop/>
+					<video src="/video/gsuite/gsuite_video.webm" type="video/webm" autoPlay loop/>
 				</div>
 			</div>
 		</section>

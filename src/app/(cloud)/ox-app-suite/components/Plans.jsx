@@ -351,9 +351,7 @@ function Plans() {
 				</div>
 
 				<div class="flex w-full justify-center">
-					<video autoplay loop>
-						<source src="/video/oxappsuite/video.mp4" type="video/webm" />
-					</video>
+					<video src="/video/oxappsuite/video.mp4" type="video/webm" autoPlay loop />
 				</div>
 			</div>
 		</section>
