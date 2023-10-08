@@ -92,7 +92,7 @@ function Hero() {
 							<p class="uppercase font-bold text-[15] mt-4 tracking-wider text-center lg:text-left">
 								web hosting
 							</p>
-							<p class="mt-6 mb-3 font-[700] text-[60px] text-center lg:text-left font-['source_serif_pro'] relative leading-[48px] non-italic w-[826px]">
+							<p class="w-full mt-6 mb-3 font-[700] lg:text-[60px] md:text-[50px] sm:text-[45px] text-[30px] text-center md:text-left lg:text-left font-['source_serif_pro'] relative leading-[48px] non-italic w-[826px]">
 								Web Hosting made for the Professionals.
 								<span class="absolute top-[16vw] lg:top-[-1vw] end-0 lg:end-10">
 									<img src="/images/hero/square.svg" alt="circle" class="w-5" />
@@ -109,7 +109,7 @@ function Hero() {
 								</span>
 							</p>
 
-							<p class="text-sm opacity-75 w-full lg:w-4/5 text-center lg:text-left">
+							<p class="text-sm opacity-75 w-full lg:w-4/5 text-center lg:text-left md:text-left">
 								Experience lightning-fast page load times, rock-solid security,
 								and round-the-clock friendly support. Join 10,000+ satisfied
 								customers with Best Web Hosting in Nepal, Nest Nepal.
