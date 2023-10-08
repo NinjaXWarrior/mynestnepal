@@ -6,24 +6,24 @@ function AllConsistsOf() {
 		{
 			name: "Scalability",
 			des: "Get Started with what you actually need and upgrade when you need more power and resources.",
-			icon: `<Image src="/images/web-hosting/scalability.png" alt="" height={100} width={100} />
-`,
+			icon: <Image src="/images/web-hosting/scalability.png" alt="" height={80} width={80} />
+,
 		},
 		{
 			name: "24/7 network security",
 			des: "Get peace of mind, knowing network security and DDoS protection is monitored around the clock.",
-			icon: `<Image src="/images/web-hosting/security.png" alt="" height={100} width={100} />
-`,
+			icon: <Image src="/images/web-hosting/security.png" alt="" height={80} width={80} />
+,
 		},
 		{
 			name: "1-click install",
 			des: "Get access to over 150 free apps to create CMS sites (WordPress,	Joomla), forums and blogs through Softaculous.",
-			icon: `<Image src="/images/web-hosting/install.png" alt="" height={100} width={100} />`,
+			icon: <Image src="/images/web-hosting/install.png" alt="" height={80} width={80} />,
 		},
 		{
 			name: "Free SSL Certificate",
 			des: "Powered by Let's Encrypt, each SSL Certificate provided helps secure the connection between your websites and your visitors.",
-			icon: `<Image src="/images/web-hosting/globe.png" alt="" height={100} width={100} />`,
+			icon: <Image src="/images/web-hosting/globe.png" alt="" height={80} width={80} />,
 		},
 	];
 	return (

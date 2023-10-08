@@ -33,7 +33,7 @@ function page() {
 			<StandardOnAll />
 			<AllConsistsOf />
 			<BenefitsOfWeb />
-			<LeftRight />
+			{/* <LeftRight /> */}
 			<PeoplesChoice />
 			<LotMoreThan />
 			<BigImg />
