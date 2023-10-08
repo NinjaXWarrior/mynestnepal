@@ -34,7 +34,7 @@ function Ticker({reference}) {
 
     return (
         <div classname="lg:block relative flex" id="myDiv" ref={myDiv}>
-            <div className={`flex ${show} fixed z-40 bottom-0 left-0 justify-center h-20 w-full backdrop-brightness-75 backdrop-blur-md bg-white shadow-lg shadow-black transition-all duration-700 ease-out`} id="ticker" >
+            <div className={`hidden md:block lg:block flex ${show} fixed z-40 bottom-0 left-0 justify-center h-20 w-full backdrop-brightness-75 backdrop-blur-md bg-white shadow-lg shadow-black transition-all duration-700 ease-out`} id="ticker" >
                 <div onClick={()=>{
                     myDiv.current.style.display="none"
                 }} className=" absolute left-0">
