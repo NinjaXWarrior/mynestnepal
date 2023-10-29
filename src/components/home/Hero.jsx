@@ -8,8 +8,8 @@ function Hero() {
 	return (
 		<>
 			<section class="px-4 lg:px-8 pb-8 lg:py-5 lg:pt-0" id="search-plans" ref={reference}>
-				<div class="container mx-auto md:4/4">
-					<div class="flex flex-col lg:flex-row lg:items-center gap-4 lg:gap-8">
+				<div class="mx-auto md:4/4">
+					<div class="xl:container lg:container md:container sm:container flex flex-col lg:flex-row lg:items-center gap-4 lg:gap-8">
 						<form
 							method="post"
 							action="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query"

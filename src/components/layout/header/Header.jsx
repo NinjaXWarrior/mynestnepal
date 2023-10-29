@@ -4,8 +4,8 @@ import MobileNav from "./MobileNav";
 
 function Header() {
 	return (
-		<header class=" min-h-[86px] px-4 lg:px-5 py-6 w-auto bg-white z-50 md:4/4 ">
-			<div class="flex items-center gap-4 sm:gap-12 container mx-auto">
+		<header class="container min-h-[86px] px-4 lg:px-5 py-6 w-auto bg-white z-50 md:4/4 ">
+			<div class="flex items-center gap-4 sm:gap-12 mx-auto">
 				<a href="/">
 					<img
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/4c2f68d4-02fc-4d38-3a34-e48555ecbb00/public"
