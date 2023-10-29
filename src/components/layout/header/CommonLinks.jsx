@@ -51,7 +51,7 @@ function CommonLinks() {
 		<nav>
 			<NavigationMenu className="container">
 				<NavigationMenuList>
-					<ul class=" flex gap-4 sm:gap-8 items-center capitalize">
+					<ul class="flex flex gap-4 sm:gap-8 items-center capitalize">
 						
 						<li>
 							<a href="https://myaccount.nestwebhost.com/knowledgebase">

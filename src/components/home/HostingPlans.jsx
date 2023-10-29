@@ -2,7 +2,7 @@ import Card from "../reusables/home/Card";
 
 function HostingPlans() {
 	return (
-		<section class="container mx-auto pt-20 ">
+		<section class="xl:container sm:container md:container lg:container mx-auto pt-20 ">
 			<h1 class="md:text-center px-8 text-[#242424] font-black text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
 				Nest Nepal: Best Web Hosting in Nepal to Ever Exist.
 			</h1>

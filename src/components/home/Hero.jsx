@@ -86,13 +86,13 @@ function Hero() {
 					<img src="/images/hero/circle.svg" alt="circle" class="w-6" />
 				</span>
 
-				<div class="container mx-auto md:4/4">
+				<div class="xl:container lg:container md:container mx-auto md:4/4">
 					<div class="relative">
 						<div class="w-full px-3 lg:w-1/2">
 							<p class="uppercase font-bold text-[15] mt-4 tracking-wider text-center lg:text-left">
 								web hosting
 							</p>
-							<p class="w-full mt-6 mb-3 font-[700] lg:text-[60px] md:text-[50px] sm:text-[45px] text-[30px] text-center md:text-left lg:text-left font-['source_serif_pro'] relative leading-[48px] non-italic w-[826px]">
+							<p class="w-full mt-6 mb-3 font-[700] lg:text-[60px] md:text-[50px] sm:text-[45px] text-[38px] text-center md:text-left lg:text-left font-['source_serif_pro'] relative leading-[48px] non-italic w-[826px]">
 								Web Hosting made for the Professionals.
 								<span class="absolute top-[16vw] lg:top-[-1vw] end-0 lg:end-10">
 									<img src="/images/hero/square.svg" alt="circle" class="w-5" />
@@ -114,7 +114,7 @@ function Hero() {
 								and round-the-clock friendly support. Join 10,000+ satisfied
 								customers with Best Web Hosting in Nepal, Nest Nepal.
 							</p>
-							<div class="lg:flex pt-14 gap-10 pl-20 pr-10 lg:pl-0 lg:pr-0">
+							<div class="container lg:flex pt-14 gap-10 pl-20 pr-10 lg:pl-0 lg:pr-0">
 								<div class="flex">
 									<svg
 										width="60"
@@ -190,7 +190,7 @@ function Hero() {
 									</div>
 								</div>
 							</div>
-							<div class="flex gap-4 lg:gap-16 pt-12">
+							<div class="flex gap-4 lg:gap-16 pt-8">
 								<div class="py-2 px-2 border-2 rounded-full border-b-[#19E5E5] border-l-[#19E5E5] border-l-0 border-t-0 border-r-0">
 									<a href="/cloud-hosting">
 										<button class="px-6 py-2 text-md text-[#1719B2] lg:text-lg capitalize font-medium bg-[#1DFFFF] border-2 border-[#19E5E5] hover:bg-[#19E5E5] hover:text-[#1719B2] transition ease-in-out duration-300 rounded-full">
