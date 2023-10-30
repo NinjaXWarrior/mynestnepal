@@ -1,0 +1,323 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+	font-family: "OutlineFont";
+	src: url("/public/fonts/banner-outline/font.otf");
+}
+
+@layer base {
+	:root {
+		--background: 0 0% 100%;
+		--foreground: 222.2 84% 4.9%;
+
+		--card: 0 0% 100%;
+		--card-foreground: 222.2 84% 4.9%;
+
+		--popover: 0 0% 100%;
+		--popover-foreground: 222.2 84% 4.9%;
+
+		--primary: 222.2 47.4% 11.2%;
+		--primary-foreground: 210 40% 98%;
+
+		--secondary: 210 40% 96.1%;
+		--secondary-foreground: 222.2 47.4% 11.2%;
+
+		--muted: 210 40% 96.1%;
+		--muted-foreground: 215.4 16.3% 46.9%;
+
+		--accent: 210 40% 96.1%;
+		--accent-foreground: 222.2 47.4% 11.2%;
+
+		--destructive: 0 84.2% 60.2%;
+		--destructive-foreground: 210 40% 98%;
+
+		--border: 214.3 31.8% 91.4%;
+		--input: 214.3 31.8% 91.4%;
+		--ring: 222.2 84% 4.9%;
+
+		--radius: 0.5rem;
+	}
+
+	.dark {
+		--background: 222.2 84% 4.9%;
+		--foreground: 210 40% 98%;
+
+		--card: 222.2 84% 4.9%;
+		--card-foreground: 210 40% 98%;
+
+		--popover: 222.2 84% 4.9%;
+		--popover-foreground: 210 40% 98%;
+
+		--primary: 210 40% 98%;
+		--primary-foreground: 222.2 47.4% 11.2%;
+
+		--secondary: 217.2 32.6% 17.5%;
+		--secondary-foreground: 210 40% 98%;
+
+		--muted: 217.2 32.6% 17.5%;
+		--muted-foreground: 215 20.2% 65.1%;
+
+		--accent: 217.2 32.6% 17.5%;
+		--accent-foreground: 210 40% 98%;
+
+		--destructive: 0 62.8% 30.6%;
+		--destructive-foreground: 210 40% 98%;
+
+		--border: 217.2 32.6% 17.5%;
+		--input: 217.2 32.6% 17.5%;
+		--ring: 212.7 26.8% 83.9%;
+	}
+}
+
+@layer base {
+	* {
+		@apply border-border;
+	}
+	body {
+		@apply bg-background text-foreground;
+	}
+}
+
+@media screen and (max-width: 640px) {
+	body,
+	html {
+		width: 100vw;
+		overflow-x: hidden;
+	}
+}
+
+@media only screen and (max-width: 767px) {
+	section {
+		padding-top: 0rem;
+	}
+}
+@media only screen and (max-width: 1023px) {
+	.support-image {
+		display: none;
+	}
+
+	.support-container {
+		padding: 30px 0 30px 0;
+	}
+}
+
+@media only screen and (max-width: 660px) {
+	.support-container {
+		padding-right: 30px;
+		padding-left: 30px;
+	}
+}
+.menu-bold {
+	font-weight: 500;
+}
+
+.view-all-options {
+	color: black;
+}
+
+.st1 {
+	fill: #fff;
+}
+.g {
+	fill: none;
+	stroke: #000000;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+.badge-elment {
+	position: absolute;
+	top: 0;
+	left: 50%;
+	transform: translateX(-50%); /* Center the badge horizontally */
+
+	color: white;
+	padding: 5px;
+	z-index: 1; /* Ensure the badge is displayed on top of other elements */
+}
+@media (max-width: 768px) {
+	table.large {
+		display: none;
+	}
+}
+@media only screen and (max-width: 1153px) {
+	.journey-buttons {
+		flex-direction: column;
+	}
+}
+
+.journey-buttons-container {
+	width: 40%;
+	margin-top: 20px;
+}
+@media only screen and (max-width: 597px) {
+	.button-search {
+		margin: auto;
+	}
+	.shortcuts {
+		display: none;
+	}
+}
+
+@media only screen and (min-width: 597px) {
+	.onlymobile {
+		display: none;
+	}
+}
+
+@media only screen and (max-width: 323px) {
+	.find-new-domain-button {
+		display: none;
+	}
+
+	.onlymobile {
+		display: none;
+	}
+
+	.shortcuts {
+		display: none;
+	}
+
+	.max323screensize {
+		display: block;
+	}
+}
+/* min() max(767px)	*/
+@media only screen and (max-width: 767px) {
+	section {
+		padding-top: 0rem;
+	}
+}
+@media only screen and (max-width: 1023px) {
+	.support-image {
+		display: none;
+	}
+
+	.support-container {
+		padding: 30px 0 30px 0;
+	}
+}
+
+@media only screen and (max-width: 660px) {
+	.support-container {
+		padding-right: 30px;
+		padding-left: 30px;
+	}
+}
+@media only screen and (max-width: 1023px) {
+	.support-image {
+		display: none;
+	}
+
+	.support-container {
+		padding: 30px 0 30px 0;
+	}
+}
+
+@media only screen and (max-width: 660px) {
+	.support-container {
+		padding-right: 30px;
+		padding-left: 30px;
+	}
+}
+@media only screen and (min-width: 1024px) {
+	.hero-img {
+		display: none;
+	}
+}
+
+@media only screen and (min-width: 1300px) {
+	.hero-img {
+		display: block;
+	}
+}
+@media only screen and (max-width: 1023px) {
+	.support-image {
+		display: none;
+	}
+
+	.support-container {
+		padding: 30px 0 30px 0;
+	}
+}
+
+@media only screen and (max-width: 660px) {
+	.support-container {
+		padding-right: 30px;
+		padding-left: 30px;
+	}
+}
+@media only screen and (min-width: 1024px) {
+	.hero-img {
+		display: none;
+	}
+}
+
+@media only screen and (min-width: 1300px) {
+	.hero-img {
+		display: block;
+	}
+}
+@media only screen and (max-width: 1023px) {
+	.support-image {
+		display: none;
+	}
+
+	.support-container {
+		padding: 30px 0 30px 0;
+	}
+}
+
+@media only screen and (max-width: 660px) {
+	.support-container {
+		padding-right: 30px;
+		padding-left: 30px;
+	}
+}
+@media only screen and (max-width: 767px) {
+	section {
+		padding-top: 0rem;
+	}
+}
+#map {
+	height: 400px; /* The height is 400 pixels */
+	width: 100%; /* The width is the width of the web page */
+}
+@media only screen and (min-width: 320px) {
+	.cmscss {
+		padding: 50px 20px 50px 20px;
+	}
+}
+@media only screen and (min-width: 1024px) {
+	.easymargintop {
+		margin: 60px 0 40px 0;
+	}
+}
+@media only screen and (min-width: 1024px) {
+	.hero-img {
+		display: none;
+	}
+}
+
+@media only screen and (min-width: 1300px) {
+	.hero-img {
+		display: block;
+	}
+}
+@media only screen and (max-width: 1023px) {
+	.support-image {
+		display: none;
+	}
+
+	.support-container {
+		padding: 30px 0 30px 0;
+	}
+}
+
+@media only screen and (max-width: 660px) {
+	.support-container {
+		padding-right: 30px;
+		padding-left: 30px;
+	}
+}

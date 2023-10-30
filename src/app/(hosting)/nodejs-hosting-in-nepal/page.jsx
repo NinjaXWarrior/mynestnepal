@@ -1,0 +1,48 @@
+import AfterHero from "@/components/layout/AfterHero";
+import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
+import WeLoveHelping from "@/components/reusables/WeLoveHelping";
+import Comparison from "./components/Comparison";
+import Panel from "./components/Panel";
+import SupportAndGuidance from "@/components/reusables/SupportAndGuidance";
+import PoweredByCloud from "./components/PoweredByCloud";
+import Migrate from "./components/Migrate";
+import Features from "./components/Features";
+import BenefitsOfcloud from "../cloud-hosting/components/BenefitsOfcloud";
+import LeftRight from "./components/LeftRight";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import AndMore from "./components/AndMore";
+import LakhsOfPlugins from "./components/LakhsOfPlugins";
+import FAQS from "./components/FAQS";
+
+export const metadata = {
+	title: "Nodejs Hosting in Nepal | Best Nodejs Hosting - Nest Nepal",
+	keyword:
+		"nodejs hosting in nepal, javascript hosting in nepal, express js hosting in nepal, react hosting in nepal, mern stack hosting in nepal, best nodejs hosting in nepal",
+	description:
+		"Deploy Nodejs application or website with Nest Nepal in few minutes. Whether you're looking for nodejs hosting in Nepal or mern stack hosting in Nepal, You can begin with basic nodejs hosting and scale up to dedicated servers as your requirement grows.",
+};
+
+export default async function page() {
+	return (
+		<>
+			<Hero />
+			<AfterHero />
+			<HostingPlans />
+			<WeLoveHelping />
+			<Comparison />
+			{/* <Search /> */}
+			<Panel />
+			<SupportAndGuidance />
+			<PoweredByCloud />
+			<Migrate />
+			<Features />
+			<BenefitsOfcloud />
+			<LeftRight />
+			<PeoplesChoice />
+			<AndMore />
+			<LakhsOfPlugins />
+			<FAQS />
+		</>
+	);
+}
