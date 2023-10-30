@@ -1,11 +1,40 @@
 import MenuItem from "@/components/reusables/header/MenuItem";
+import { useState } from "react";
 
-function MobileNav({ children }) {
+function MobileNav({ ref, children, isActive, handleClick }) {
+
+
+	const [isDomainActive, setIsDomainActive] = useState(false);
+
+	const handleDomainClick = event => {
+		// 👇️ toggle isActive state on click
+		setIsDomainActive(current => !current);
+		console.log(isDomainActive);
+	};
+
+	const [isHostingActive, setIsHostingActive] = useState(false);
+
+	const handleHostingClick = event => {
+		// 👇️ toggle isActive state on click
+		setIsHostingActive(current => !current);
+		console.log(isHostingActive);
+	};
+
+	const [isCloudActive, setIsCloudActive] = useState(false);
+
+	const handleCloudClick = event => {
+		// 👇️ toggle isActive state on click
+		setIsCloudActive(current => !current);
+		console.log(isCloudActive);
+	};
+
+
 	return (
 		<>
 			<nav
-				class="fixed top-0 left-0 h-full px-4 py-8 bg-white text-xl font-medium w-full md:w-[500px] z-50 -translate-x-full transition duration-300 shadow-lg"
+				className={`fixed top-0 left-0 h-full px-4 py-8 bg-white text-xl font-medium w-full md:w-[500px] z-50 transition duration-300 shadow-lg ${isActive ? "" : "-translate-x-full"}`}
 				id="nav"
+				ref={ref}
 			>
 				<div class="flex items-center">
 					<svg
@@ -30,6 +59,7 @@ function MobileNav({ children }) {
 						fill="green"
 						class="w-6 h-6 ml-auto"
 						id="nav-close-btn"
+						onClick={handleClick}
 					>
 						<path
 							fill-rule="evenodd"
@@ -45,6 +75,7 @@ function MobileNav({ children }) {
 							class="flex items-center w-full capitalize font-medium"
 							type="button"
 							id="mobile-menu-opener"
+							onClick={handleDomainClick}
 						>
 							domains
 							<svg
@@ -64,14 +95,32 @@ function MobileNav({ children }) {
 						</button>
 
 						<div
-							class="hidden fixed top-16 left-0 h-full py-8 p-4 bg-white w-full md:w-[500px] space-y-8 capitalize text-base"
+							className={`${isDomainActive ? "" : "hidden"} fixed top-16 left-0 h-full py-8 p-4 bg-white w-full md:w-[500px] space-y-8 capitalize text-base`}
 							id="menu"
 						>
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								fill="none"
+								viewBox="0 0 24 24"
+								stroke-width="1.5"
+								stroke="currentColor"
+								class="w-6 h-6"
+								id="nav-go-back"
+								onClick={handleDomainClick}
+							>
+								<path
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									d="M15.75 19.5L8.25 12l7.5-7.5"
+								></path>
+							</svg>
 							<div>
+
 								<p class="text-lg font-medium mb-4 ml-5">domains</p>
 
 								<ul class="space-y-2">
 									<li>
+
 										<MenuItem href="/domains" menuName="Search Your Domain">
 											<svg
 												height="20px"
@@ -188,6 +237,7 @@ function MobileNav({ children }) {
 							class="flex items-center w-full capitalize font-medium"
 							type="button"
 							id="mobile-menu-opener"
+							onClick={handleHostingClick}
 						>
 							hosting
 							<svg
@@ -207,10 +257,26 @@ function MobileNav({ children }) {
 						</button>
 
 						<div
-							class="hidden fixed top-16 left-0 h-full py-8 p-4 bg-white w-full md:w-[500px] space-y-8 text-base"
+							className={`${isHostingActive ? "" : "hidden"} fixed top-16 left-0 h-full py-8 p-4 bg-white w-full md:w-[500px] space-y-8 text-base`}
 							id="menu"
 							style={{ overflow: "auto" }}
 						>
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								fill="none"
+								viewBox="0 0 24 24"
+								stroke-width="1.5"
+								stroke="currentColor"
+								class="w-6 h-6"
+								id="nav-go-back"
+								onClick={handleHostingClick}
+							>
+								<path
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									d="M15.75 19.5L8.25 12l7.5-7.5"
+								></path>
+							</svg>
 							<div>
 								<p class="text-lg font-medium mb-4 capitalize ml-5">
 									web hosting
@@ -520,6 +586,7 @@ function MobileNav({ children }) {
 							class="flex items-center w-full capitalize font-medium"
 							type="button"
 							id="mobile-menu-opener"
+							onClick={handleCloudClick}
 						>
 							Cloud Solutions
 							<svg
@@ -539,9 +606,25 @@ function MobileNav({ children }) {
 						</button>
 
 						<div
-							class="hidden fixed top-16 left-0 h-full py-8 p-4 bg-white w-full md:w-[500px] space-y-8 capitalize text-base"
+							className={`${isCloudActive ? "" : "hidden"} fixed top-16 left-0 h-full py-8 p-4 bg-white w-full md:w-[500px] space-y-8 capitalize text-base`}
 							id="menu"
 						>
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								fill="none"
+								viewBox="0 0 24 24"
+								stroke-width="1.5"
+								stroke="currentColor"
+								class="w-6 h-6"
+								id="nav-go-back"
+								onClick={handleCloudClick}
+							>
+								<path
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									d="M15.75 19.5L8.25 12l7.5-7.5"
+								></path>
+							</svg>
 							<div>
 								<p class="text-lg font-medium mb-4 ml-5">
 									Email Solution With Productivity

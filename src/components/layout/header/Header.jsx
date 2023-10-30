@@ -1,8 +1,23 @@
+"use client"
+
 import CommonLinks from "./CommonLinks";
 import DesktopNav from "./DesktopNav";
 import MobileNav from "./MobileNav";
+import { useRef, useState } from "react";
+
 
 function Header() {
+	const ref = useRef();
+	
+	const [isActive, setIsActive] = useState(false);
+
+	const handleClick = event => {
+		// 👇️ toggle isActive state on click
+		setIsActive(current => !current);
+		console.log(isActive);
+	};
+
+
 	return (
 		<header class="container min-h-[86px] px-4 lg:px-5 py-6 w-auto bg-white z-50 md:4/4 ">
 			<div class="sm:container md:container lg:container xl:container flex items-center gap-4 sm:gap-12 mx-auto">
@@ -23,6 +38,7 @@ function Header() {
 				</a>
 
 				<svg
+					onClick={handleClick}
 					xmlns="http://www.w3.org/2000/svg"
 					viewBox="0 0 24 24"
 					fill="currentColor"
@@ -37,7 +53,7 @@ function Header() {
 				</svg>
 
 				{/* <NavOverlay /> */}
-				<MobileNav />
+				<MobileNav isActive={isActive} handleClick={handleClick}/>
 				<DesktopNav />
 				<CommonLinks />
 			</div>
