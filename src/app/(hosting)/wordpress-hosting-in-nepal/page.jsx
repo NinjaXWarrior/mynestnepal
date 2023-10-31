@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import Comparison from "./components/Comparison";
+import Search from "./components/Search";
 import Panel from "./components/Panel";
 import InOurHands from "./components/InOurHands";
 import Include from "./components/Include";
@@ -33,7 +34,7 @@ export default async function page() {
 			<HostingPlans />
 			<WeLoveHelping />
 			<Comparison />
-			{/* <Search /> */}
+			<Search />
 			<Panel />
 			<SupportAndGuidance />
 			<WooCommerce />

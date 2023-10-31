@@ -31,7 +31,6 @@ export default async function page() {
 			<WeLoveHelping />
 			<Comparison />
 			<MadeFor />
-			{/* <Search /> */}
 			<BalancedLoads />
 			<SupportAndGuidance />
 			<Efficiency />
