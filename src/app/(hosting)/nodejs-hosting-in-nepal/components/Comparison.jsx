@@ -12,7 +12,7 @@ function Comparison() {
 
 			<div class="overflow-auto" id="comparison">
 				<table
-					class="table-auto w-full mx-auto p-10 border border-collapse text-center min-w-max"
+					class="comparision-table table-auto w-full mx-auto p-10 border border-collapse text-center min-w-max"
 					cellpadding="20px"
 				>
 					<thead>

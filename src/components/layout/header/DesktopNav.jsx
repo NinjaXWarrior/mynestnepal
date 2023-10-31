@@ -198,7 +198,7 @@ function DesktopNav({ children }) {
 						<NavigationMenuContent>
 							<div className="grid grid-cols-4 container mx-auto">
 								<div>
-									<p className="text-lg font-medium mb-4 px-5">web hosting</p>
+									<p className="text-lg font-medium mb-4 px-5">Web Hosting</p>
 
 									<ul className="space-y-2">
 										<li className="text-sm menu-bold">
@@ -330,7 +330,7 @@ function DesktopNav({ children }) {
 									</ul>
 								</div>
 								<div>
-									<p className="text-lg font-medium mb-4 px-5">servers</p>
+									<p className="text-lg font-medium mb-4 px-5">Servers</p>
 
 									<ul className="space-y-2">
 										<li className="text-sm menu-bold">
@@ -413,7 +413,7 @@ function DesktopNav({ children }) {
 									</ul>
 								</div>
 								<div>
-									<p className="text-lg font-medium mb-4 px-5">resellers</p>
+									<p className="text-lg font-medium mb-4 px-5">Resellers</p>
 
 									<ul className="space-y-2">
 										<li className="text-sm menu-bold">

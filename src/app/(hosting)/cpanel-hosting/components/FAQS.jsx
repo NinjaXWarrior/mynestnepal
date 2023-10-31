@@ -1,3 +1,5 @@
+import FAQ from "@/components/reusables/FAQ";
+
 const menuItem = [
 	{
 		question: "What is Shared Hosting?",
