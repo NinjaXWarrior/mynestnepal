@@ -16,6 +16,7 @@ import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import FeelTheAdvantages from "./components/FeelTheAdvantages";
 import HostYourOwnApps from "./components/HostYourOwnApps";
 import FAQS from "./components/FAQS";
+import Search from "./components/Search";
 
 export const metadata = {
 	title: "#1 High Performance Nepal Based VPS Hosting - Nest Nepal",
@@ -33,7 +34,7 @@ export default async function page() {
 			<HostingPlans />
 			<WeLoveHelping />
 			<Comparision />
-			{/* <Search /> */}
+			<Search />
 			<Reliability />
 			<SupportAndGuidance />
 			<Scalability />

@@ -13,6 +13,7 @@ import LeftRight from "./components/LeftRight";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import CMS from "./components/CMS";
 import FAQS from "./components/FAQS";
+import Search from "./components/Search";
 
 export const metadata = {
 	title: "Buy #1 Cloud Based eCommerce Hosting in Nepal | Nest Nepal",
@@ -31,6 +32,7 @@ export default async function page() {
 			<WeLoveHelping />
 			<Comparison />
 			<MadeFor />
+			<Search />
 			<BalancedLoads />
 			<SupportAndGuidance />
 			<Efficiency />

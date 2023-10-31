@@ -14,6 +14,7 @@ import CountTheAdvantages from "./components/CountTheAdvantages";
 import Gamers from "./components/Gamers";
 import FAQS from "./components/FAQS";
 import AllInclude from "../nepal-based-vps-hosting/components/AllInclude";
+import Search from "./components/Search";
 
 export const metadata = {
 	title: "Buy Cheap Cloud VPS Hosting in Nepal - Nest Nepal",
@@ -30,7 +31,7 @@ export default async function page() {
 			<HostingPlans />
 			<WeLoveHelping />
 			<Comparison />
-			{/* <Search /> */}
+			<Search />
 			<VpsHostingInNepal />
 			<SupportAndGuidance />
 			<WhoNeeds />
