@@ -1,35 +1,37 @@
 "use client";
 
 import {
-	Accordion,
-	AccordionContent,
-	AccordionItem,
-	AccordionTrigger,
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
 } from "@/components/ui/accordion";
 
 function FAQ({ menuItem }) {
-	return (
-		<section class="px-4 lg:px-16 py-20 w-2/3 mx-auto">
-			<div class="container mx-auto md:4/4">
-				<p
-					class="text-3xl md:text-5xl font-medium capitalize pb-12 border-b border-blue-300"
-					id="faqs"
-				>
-					frequently asked questions
-				</p>
-				<Accordion type="single" collapsible>
-					{menuItem.map((item, index) => (
-						<AccordionItem value={item.question}>
-							<AccordionTrigger>{item.question}</AccordionTrigger>
-							<AccordionContent>
-								<div dangerouslySetInnerHTML={{ __html: item.answer }}></div>
-							</AccordionContent>
-						</AccordionItem>
-					))}
-				</Accordion>
-			</div>
-		</section>
-	);
+  return (
+    <section class="px-4 lg:px-16 py-20 w-full md:w-2/3 mx-auto">
+      <div class="container mx-auto md:4/4">
+        <p
+          class="text-3xl md:text-5xl font-medium capitalize pb-12 border-b border-blue-300"
+          id="faqs"
+        >
+          frequently asked questions
+        </p>
+        <Accordion type="single" collapsible>
+          {menuItem.map((item, index) => (
+            <AccordionItem value={item.question} className="text-start">
+              <AccordionTrigger className="text-start">
+                {item.question}
+              </AccordionTrigger>
+              <AccordionContent className="text-[15px] leading-8">
+                <div dangerouslySetInnerHTML={{ __html: item.answer }}></div>
+              </AccordionContent>
+            </AccordionItem>
+          ))}
+        </Accordion>
+      </div>
+    </section>
+  );
 }
 
 export default FAQ;

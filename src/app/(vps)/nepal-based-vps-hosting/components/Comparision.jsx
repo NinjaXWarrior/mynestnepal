@@ -1,4 +1,5 @@
 import React from "react";
+import "./Styles.css"
 
 function Comparision() {
 	return (
@@ -12,7 +13,7 @@ function Comparision() {
 
 				<div class="overflow-auto" id="comparison">
 					<table
-						class="table-auto w-full mx-auto p-10 border border-collapse text-center min-w-max"
+						class="comparision-table table-auto w-full mx-auto p-10 border border-collapse text-center min-w-max"
 						cellpadding="20px"
 					>
 						<thead>

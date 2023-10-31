@@ -1,0 +1,7 @@
+.comparision-table tr td {
+  border: 1px solid rgba(128, 128, 128, 0.25) !important;
+}
+
+.comparision-table tr th {
+  border: 1px solid rgba(128, 128, 128, 0.25) !important;
+}
