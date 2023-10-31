@@ -9,7 +9,7 @@ import "./Testimonials.css";
 
 function Testimonials() {
   var settings = {
-    dots: true,
+    dots: false,
     infinite: true,
     speed: 500,
     slidesToShow: 1,
@@ -18,6 +18,7 @@ function Testimonials() {
     autoplaySpeed: 5000,
     pauseOnHover: true,
     adaptiveHeight: true,
+    arrows: false,
   };
 
   return (
