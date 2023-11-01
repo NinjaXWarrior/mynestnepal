@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 function RightLeft(props) {
@@ -18,11 +19,11 @@ function RightLeft(props) {
 					<div class="des text-sm lg:text-md font-light lg:text-left text-center font-['source_serif_pro']">
 						{props.des}
 					</div>
-					<a href={props.link}>
+					<Link href={props.link}>
 						<button class="rounded-sm cta border-2 border-black px-3 py-3 hover:scale-105 transition duration-500 flex flex-col w-fit">
 							<span>{props.buttonName}</span>
 						</button>
-					</a>
+					</Link>
 				</div>
 			</div>
 		</section>

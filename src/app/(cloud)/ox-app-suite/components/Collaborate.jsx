@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 function Collaborate() {
@@ -24,11 +25,11 @@ function Collaborate() {
 							enhance productivity like never before. Try OX App Suite today!
 						</p>
 
-						<a href="#plans">
+						<Link href="#plans">
 							<button class="w-fit text-center py-3 px-8 border-2 border-black hover:rounded font-medium capitalize button-wcg transition ease-in duration-200 hover:scale-110">
 								Configure
 							</button>
-						</a>
+						</Link>
 					</div>
 				</div>
 			</div>

@@ -4,6 +4,7 @@ import CommonLinks from "./CommonLinks";
 import DesktopNav from "./DesktopNav";
 import MobileNav from "./MobileNav";
 import { useRef, useState } from "react";
+import Link from "next/link";
 
 
 function Header() {
@@ -20,7 +21,7 @@ function Header() {
 	return (
 		<header class="container min-h-[86px] px-4 lg:px-5 py-6 w-auto bg-white z-50 md:4/4 ">
 			<div class="sm:container md:container lg:container xl:container flex items-center gap-4 sm:gap-12 mx-auto">
-				<a href="/">
+				<Link href="/">
 					<img
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/4c2f68d4-02fc-4d38-3a34-e48555ecbb00/public"
 						width="50px"
@@ -34,7 +35,7 @@ function Header() {
 						height="25px"
 						class="hidden sm:block"
 					/>
-				</a>
+				</Link>
 
 				<svg
 					onClick={handleClick}

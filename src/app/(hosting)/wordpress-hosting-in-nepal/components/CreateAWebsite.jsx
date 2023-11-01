@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 function CreateAWebsite() {
@@ -37,11 +38,11 @@ function CreateAWebsite() {
               </p>
             </div>
             <div>
-              <a href="/cloud-hosting">
+              <Link href="/cloud-hosting">
                 <button class="w-fit text-center py-3 px-8 border-2 border-black hover:rounded font-medium capitalize button-wcg transition ease-in duration-200 hover:scale-110">
                   Get Started
                 </button>
-              </a>
+              </Link>
             </div>
           </div>
 
@@ -64,11 +65,11 @@ function CreateAWebsite() {
               </p>
             </div>
             <div>
-              <a href="/wordpres-hosting-in-nepal">
+              <Link href="/wordpres-hosting-in-nepal">
                 <button class="w-fit text-center py-3 px-8 border-2 border-black hover:rounded font-medium capitalize button-wcg transition ease-in duration-200 hover:scale-110">
                   Learn More
                 </button>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

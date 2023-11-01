@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 function Comparision() {
@@ -30,11 +31,11 @@ function Comparision() {
                 <p class="text-xs mb-2 font-normal text-gray-500">
                   Renews at same price
                 </p>
-                <a href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-15">
+                <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-15">
                   <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
                     Add to cart
                   </button>{" "}
-                </a>
+                </Link>
               </th>
               <th>
                 <p class="mb-5">Rh-30</p>
@@ -49,14 +50,14 @@ function Comparision() {
                 <p class="text-xs mb-2 font-normal text-gray-500">
                   Renews at same price
                 </p>
-                <a href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-30">
+                <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-30">
                   <button
                     class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300"
                     id="addToCart"
                   >
                     Add to cart
                   </button>
-                </a>
+                </Link>
               </th>
               <th>
                 <p class="mb-5">Rh-50</p>
@@ -71,11 +72,11 @@ function Comparision() {
                 <p class="text-xs mb-2 font-normal text-gray-500">
                   Renews at same price
                 </p>
-                <a href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-50">
+                <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-50">
                   <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
                     Add to cart
                   </button>
-                </a>
+                </Link>
               </th>
               <th>
                 <p class="mb-5">Rh-100</p>
@@ -90,11 +91,11 @@ function Comparision() {
                 <p class="text-xs mb-2 font-normal text-gray-500">
                   Renews at same price
                 </p>
-                <a href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-100">
+                <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-100">
                   <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
                     Add to cart
                   </button>
-                </a>
+                </Link>
               </th>
             </tr>
           </thead>

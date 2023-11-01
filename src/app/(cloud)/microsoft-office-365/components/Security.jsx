@@ -1,42 +1,43 @@
+import Link from "next/link";
 import React from "react";
 
 function Security() {
-	return (
-		<section class="px-4 lg:px-16 py-20">
-			<div class="grid lg:grid-cols-2 gap-16 lg:gap-28 items-center">
-				<div class="mx-auto">
-					<img
-						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/beb96d50-8905-498a-ce5c-0b86ecbb0700/public"
-						alt="best nepali hosting"
-						loading="lazy"
-					/>
-				</div>
+  return (
+    <section class="px-4 lg:px-16 py-20">
+      <div class="grid lg:grid-cols-2 gap-16 lg:gap-28 items-center">
+        <div class="mx-auto">
+          <img
+            src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/beb96d50-8905-498a-ce5c-0b86ecbb0700/public"
+            alt="best nepali hosting"
+            loading="lazy"
+          />
+        </div>
 
-				<div>
-					<p class="mb-4 text-sm tracking-wider">Security</p>
+        <div>
+          <p class="mb-4 text-sm tracking-wider">Security</p>
 
-					<p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
-						Secured by Google
-					</p>
+          <p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
+            Secured by Google
+          </p>
 
-					<p class="mb-8 md:text-xl md:leading-relaxed">
-						Google Workspace comes with multi-factor authentication and
-						world-class encryption offering a highly secure, reliable and
-						compliant environment. Google also has advanced algorithms that
-						detect and alert you about suspicious incidents and ensure top-notch
-						security for your data.
-					</p>
+          <p class="mb-8 md:text-xl md:leading-relaxed">
+            Google Workspace comes with multi-factor authentication and
+            world-class encryption offering a highly secure, reliable and
+            compliant environment. Google also has advanced algorithms that
+            detect and alert you about suspicious incidents and ensure top-notch
+            security for your data.
+          </p>
 
-					<a
-						href="#plans"
-						class="w-full text-center py-3 px-8 border-2 border-black hover:rounded font-medium transition ease-in-out duration-300 capitalize button-wcg"
-					>
-						Get Started
-					</a>
-				</div>
-			</div>
-		</section>
-	);
+          <Link
+            href="#plans"
+            class="w-full text-center py-3 px-8 border-2 border-black hover:rounded font-medium transition ease-in-out duration-300 capitalize button-wcg"
+          >
+            Get Started
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
 }
 
 export default Security;

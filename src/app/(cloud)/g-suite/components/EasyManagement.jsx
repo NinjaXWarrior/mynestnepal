@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 function EasyManagement() {
@@ -17,11 +18,11 @@ function EasyManagement() {
 							Google Workspace easily from the Admin Console.
 						</p>
 
-						<a href="#plans">
+						<Link href="#plans">
 							<button class="w-fit text-center py-3 px-8 border-2 border-black hover:rounded font-medium capitalize button-wcg transition ease-in duration-200 hover:scale-110">
 								Manage Now
 							</button>
-						</a>
+						</Link>
 					</div>
 					<div class="mx-auto">
 						<img

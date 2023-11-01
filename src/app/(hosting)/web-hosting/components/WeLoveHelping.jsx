@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 function WeLoveHelping() {
   return (
     <section class="px-4 lg:px-16 bg-[#3166C2] text-[#ffffff] support-container">
@@ -29,14 +31,14 @@ function WeLoveHelping() {
               consultants are also support technicians so will be able to
               understand your requirements and explain your options.
             </p>
-            <a
+            <Link
               href="https://api.whatsapp.com/send?phone=9779815111199"
               target="_blank"
             >
               <button class=" py-3 px-5 text-[14px] capitalize font-medium bg-[transparent] text-[white] border hover:scale-105 border-white transition ease-in-out duration-300 my-5 px-2">
                 WhatsApp Now
               </button>
-            </a>
+            </Link>
           </div>
         </div>
       </div>
