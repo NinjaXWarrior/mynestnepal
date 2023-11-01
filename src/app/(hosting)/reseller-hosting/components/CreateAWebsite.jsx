@@ -3,7 +3,7 @@ import React from "react";
 function CreateAWebsite() {
 	return (
 		<section class="px-4 lg:px-16 pt-16 pb-16 lg:pb-0 flex flex-col grow-0 justify-center items-center">
-			<div class="container mx-auto md:4/4">
+			<div class="mx-0 md:4/4">
 				<div class="mx-auto flex flex-col gap-4 items-center">
 					<p class="text-center font-bold text-4xl md:text-6xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
 						WordPress Unleashed: Elevate Your Site with Cloud-Powered Hosting

@@ -15,6 +15,7 @@ import SupportAndGuidance from "@/components/reusables/SupportAndGuidance";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping.jsx";
 import Comparison from "./components/Comparison";
 import HostingPlans from "./components/HostingPlans";
+import Search from "./components/Search";
 
 export const metadata = {
 	title: "Cloud Hosting in Nepal | Managed Cloud Host - Nest Nepal",
@@ -32,7 +33,7 @@ export default async function page() {
 			<HostingPlans />
 			<WeLoveHelping />
 			<Comparison />
-			{/* <Search /> */}
+			<Search />
 			<Panel />
 			<SupportAndGuidance />
 			<PoweredByCloud />

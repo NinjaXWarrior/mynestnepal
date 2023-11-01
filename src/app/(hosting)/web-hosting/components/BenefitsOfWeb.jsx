@@ -1,6 +1,6 @@
 function BenefitsOfWeb() {
 	return (
-		<section class="px-4 lg:px-16 mb-10 mt-8" id="features">
+		<section class="px-4 lg:px-16 mb-28 mt-8" id="features">
 			<div class="container mx-auto">
 				<p class="font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] mb-16 md:text-center leading-[42px] md:leading-[72px]">
 					Benefits of Web Hosting

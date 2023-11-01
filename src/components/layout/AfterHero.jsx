@@ -1,7 +1,7 @@
 function AfterHero() {
 	return (
 		<>
-			<section class="px-4 lg:px-16 pt-5 ">
+			<section class="px-4 lg:px-16 pt-5 border mb-10">
 				<div class="container mx-auto">
 					<div class="flex flex-row space-x-5 mb-5 shortcuts relative my-auto">
 						<a href="#plans">

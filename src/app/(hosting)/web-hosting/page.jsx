@@ -17,31 +17,40 @@ import LotMoreThan from "./components/LotMoreThan";
 import Panel from "./components/Panel";
 import StandardOnAll from "./components/StandardOnAll";
 import WeLoveHelping from "./components/WeLoveHelping";
+import Search from "./components/Search";
+
+export const metadata = {
+  title: "Buy Unlimited Web Hosting in Nepal | Cloud Hosting & Servers",
+  keywords:
+    "web hosting in nepal, hosting in nepal, shared hosting in nepal, students hub hosting, developers hub hosting, corporate hub hosting, nest nepal hosting, cloud hosting, web host nepal, web hosting nepal, cheapest hosting in nepal, cheap hosting",
+  description:
+    "Buy best unlimited web hosting in Nepal with free Domain, SSL, cPanel, unlimited Space and bandwidth. 24x7 support, money back and 99.95% uptime guarantee.",
+};
 
 function page() {
-	return (
-		<>
-			<Hero />
-			<AfterHero />
-			<HostingPlans />
-			<WeLoveHelping />
-			<Comparision />
-			{/* <Search /> */}
-			<Panel />
-			<SupportAndGuidance />
-			<BestNepaliHosting />
-			<StandardOnAll />
-			<AllConsistsOf />
-			<BenefitsOfWeb />
-			{/* <LeftRight /> */}
-			<PeoplesChoice />
-			<LotMoreThan />
-			<BigImg />
-			<CMS />
-			<CreateAWebsite />
-			<FAQS />
-		</>
-	);
+  return (
+    <>
+      <Hero />
+      <AfterHero />
+      <HostingPlans />
+      <WeLoveHelping />
+      <Comparision />
+      <Search />
+      <Panel />
+      <SupportAndGuidance />
+      <BestNepaliHosting />
+      <StandardOnAll />
+      <AllConsistsOf />
+      <BenefitsOfWeb />
+      {/* <LeftRight /> */}
+      <PeoplesChoice />
+      <LotMoreThan />
+      <BigImg />
+      <CMS />
+      <CreateAWebsite />
+      <FAQS />
+    </>
+  );
 }
 
 export default page;
