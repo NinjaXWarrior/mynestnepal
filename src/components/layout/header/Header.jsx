@@ -1,48 +1,49 @@
+import Link from "next/link";
 import CommonLinks from "./CommonLinks";
 import DesktopNav from "./DesktopNav";
 import MobileNav from "./MobileNav";
 
 function Header() {
-	return (
-		<header class="container min-h-[86px] px-4 lg:px-5 py-6 w-auto bg-white z-50 md:4/4 ">
-			<div class="sm:container md:container lg:container xl:container flex items-center gap-4 sm:gap-12 mx-auto">
-				<a href="/">
-					<img
-						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/4c2f68d4-02fc-4d38-3a34-e48555ecbb00/public"
-						width="50px"
-						alt="Nest Nepal Logo sm"
-						class="sm:hidden"
-					/>
-					<img
-						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public"
-						alt="Nest Nepal Logo"
-						width="191px"
-						height="25px"
-						class="hidden sm:block"
-					/>
-				</a>
+  return (
+    <header class="container min-h-[86px] px-4 lg:px-5 py-6 w-auto bg-white z-50 md:4/4 ">
+      <div class="sm:container md:container lg:container xl:container flex items-center gap-4 sm:gap-12 mx-auto">
+        <Link href="/">
+          <img
+            src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/4c2f68d4-02fc-4d38-3a34-e48555ecbb00/public"
+            width="50px"
+            alt="Nest Nepal Logo sm"
+            class="sm:hidden"
+          />
+          <img
+            src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public"
+            alt="Nest Nepal Logo"
+            width="191px"
+            height="25px"
+            class="hidden sm:block"
+          />
+        </Link>
 
-				<svg
-					xmlns="http://www.w3.org/2000/svg"
-					viewBox="0 0 24 24"
-					fill="currentColor"
-					class="w-8 h-8 lg:hidden mr-auto"
-					id="nav-open-btn"
-				>
-					<path
-						fill-rule="evenodd"
-						d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zm0 5.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z"
-						clip-rule="evenodd"
-					></path>
-				</svg>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          class="w-8 h-8 lg:hidden mr-auto"
+          id="nav-open-btn"
+        >
+          <path
+            fill-rule="evenodd"
+            d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zm0 5.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z"
+            clip-rule="evenodd"
+          ></path>
+        </svg>
 
-				{/* <NavOverlay /> */}
-				<MobileNav />
-				<DesktopNav />
-				<CommonLinks />
-			</div>
-		</header>
-	);
+        {/* <NavOverlay /> */}
+        <MobileNav />
+        <DesktopNav />
+        <CommonLinks />
+      </div>
+    </header>
+  );
 }
 
 export default Header;

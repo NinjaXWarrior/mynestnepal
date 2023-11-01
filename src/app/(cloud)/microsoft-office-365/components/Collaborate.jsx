@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 function Collaborate() {
@@ -27,7 +28,7 @@ function Collaborate() {
 						what to do next.
 					</p>
 
-					<a
+					<Link
 						href="#plans"
 						class="text-2xl text-blue-500 capitalize underline underline-offset-4 flex items-center gap-2"
 					>
@@ -46,7 +47,7 @@ function Collaborate() {
 								d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
 							></path>
 						</svg>
-					</a>
+					</Link>
 				</div>
 			</div>
 		</section>

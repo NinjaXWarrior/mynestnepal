@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 function BestNepaliHosting() {
@@ -28,11 +29,11 @@ function BestNepaliHosting() {
 							files from multiple devices seamlessly.
 						</p>
 
-						<a href="#plans">
+						<Link href="#plans">
 							<button class="w-fit text-center py-3 px-8 border-2 border-black hover:rounded font-medium capitalize button-wcg transition ease-in duration-200 hover:scale-110">
 								Get Started
 							</button>
-						</a>
+						</Link>
 					</div>
 				</div>
 			</div>

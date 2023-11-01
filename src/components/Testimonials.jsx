@@ -6,6 +6,7 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import "./Testimonials.css";
+import Link from "next/link";
 
 function Testimonials() {
   var settings = {
@@ -39,7 +40,7 @@ function Testimonials() {
               customers have to say
             </p>
 
-            <a
+            <Link
               href="https://www.trustpilot.com/review/nestnepal.com"
               target="_blank"
               class="text-2xl text-blue-500 capitalize underline underline-offset-4 flex items-center gap-2"
@@ -59,7 +60,7 @@ function Testimonials() {
                   d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
                 ></path>
               </svg>
-            </a>
+            </Link>
           </div>
           <Slider {...settings} className="lg:w-1/2">
             {TestimonialsData.map((data, index) => (

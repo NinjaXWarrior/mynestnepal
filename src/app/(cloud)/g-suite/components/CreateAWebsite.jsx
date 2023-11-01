@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 function CreateAWebsite() {
@@ -38,11 +39,11 @@ function CreateAWebsite() {
 							</p>
 						</div>
 						<div>
-							<a href="/office">
+							<Link href="/microsoft-office-365">
 								<button class="w-fit text-center py-3 px-8 border-2 border-black hover:rounded font-medium capitalize button-wcg transition ease-in duration-200 hover:scale-110">
 									Get Office
 								</button>
-							</a>
+							</Link>
 						</div>
 					</div>
 
@@ -66,11 +67,11 @@ function CreateAWebsite() {
 							</p>
 						</div>
 						<div>
-							<a href="/zoho">
+							<Link href="/zoho">
 								<button class="w-fit text-center py-3 px-8 border-2 border-black hover:rounded font-medium capitalize button-wcg transition ease-in duration-200 hover:scale-110">
 									Get Zoho
 								</button>
-							</a>
+							</Link>
 						</div>
 					</div>
 				</div>

@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import React from 'react'
 
 function Card(props) {
@@ -19,7 +20,7 @@ function Card(props) {
                     {props.des}
                 </span>
             </div>
-            <a href={props.link}>
+            <Link href={props.link}>
                 <div
                     class="flex border-2 justify-between hover:w-[85%] hover:border-[#838181] transition-all ease-in-out duration-500 mt-5 px-5 py-3 items-center w-[80%]"
                 >
@@ -28,7 +29,7 @@ function Card(props) {
                         <img src="/images/hosting/RightChevron.svg" alt="" />
                     </div>
                 </div>
-            </a>
+            </Link>
         </div>
     )
 }

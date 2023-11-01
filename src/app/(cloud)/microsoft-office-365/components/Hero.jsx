@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 function Hero() {
@@ -16,11 +17,11 @@ function Hero() {
 							As Low as <br />
 							<span class="text-4xl">Rs. XXX/</span>mo
 						</p>
-						<a href="#plans">
+						<Link href="#plans">
 							<button class="px-8 py-4 text-lg capitalize font-medium g-[#63C9FA] bg-[#63C9FA] hover:bg-[#ffffff] text-[#2F59AF] transition ease-in-out duration-300 my-5">
 								Get a Quotation
 							</button>
-						</a>
+						</Link>
 						<ul class="list-disc pl-4">
 							<li>Cloud-Based</li>
 							<li>Flexible Subscription Model</li>

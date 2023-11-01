@@ -1,43 +1,44 @@
+import Link from "next/link";
 import React from "react";
 
 function BusinessProtection() {
-	return (
-		<section class="px-4 lg:px-16 py-20">
-			<div class="container mx-auto">
-				<div class="grid lg:grid-cols-2 gap-16 lg:gap-28 items-center">
-					<div>
-						<p class="mb-4 uppercase tracking-widest font-light">
-							business protection
-						</p>
+  return (
+    <section class="px-4 lg:px-16 py-20">
+      <div class="container mx-auto">
+        <div class="grid lg:grid-cols-2 gap-16 lg:gap-28 items-center">
+          <div>
+            <p class="mb-4 uppercase tracking-widest font-light">
+              business protection
+            </p>
 
-						<p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
-							Keep your domain locked & in your name
-						</p>
+            <p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
+              Keep your domain locked & in your name
+            </p>
 
-						<p class="mb-8 md:text-xl md:leading-relaxed">
-							Let's say you forget to renew your domain. Or you change the email
-							address on your site account. This is all it takes for someone to
-							step in and transfer your domain name away without your
-							permission.
-						</p>
+            <p class="mb-8 md:text-xl md:leading-relaxed">
+              Let's say you forget to renew your domain. Or you change the email
+              address on your site account. This is all it takes for someone to
+              step in and transfer your domain name away without your
+              permission.
+            </p>
 
-						<a href="#plans">
-							<button class="w-fit text-center py-3 px-8 border-2 border-black hover:rounded font-medium capitalize button-wcg transition ease-in duration-200 hover:scale-110">
-								Get Started
-							</button>
-						</a>
-					</div>
-					<div class="mx-auto">
-						<img
-							src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9983b344-335e-47b3-d608-034a1ca77700/public"
-							alt="business protection"
-							loading="lazy"
-						/>
-					</div>
-				</div>
-			</div>
-		</section>
-	);
+            <Link href="#plans">
+              <button class="w-fit text-center py-3 px-8 border-2 border-black hover:rounded font-medium capitalize button-wcg transition ease-in duration-200 hover:scale-110">
+                Get Started
+              </button>
+            </Link>
+          </div>
+          <div class="mx-auto">
+            <img
+              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9983b344-335e-47b3-d608-034a1ca77700/public"
+              alt="business protection"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  );
 }
 
 export default BusinessProtection;

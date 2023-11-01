@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 function Collaborate() {
@@ -27,12 +28,12 @@ function Collaborate() {
 						what to do next.
 					</p>
 
-					<a
+					<Link
 						href="#plans"
 						class="w-full text-center py-3 px-8 border-2 border-black hover:rounded font-medium transition ease-in-out duration-300 capitalize button-wcg"
 					>
 						Configure
-					</a>
+					</Link>
 				</div>
 			</div>
 		</section>

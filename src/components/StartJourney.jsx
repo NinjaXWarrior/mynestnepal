@@ -1,42 +1,44 @@
-function StartJourney() {
-	return (
-		<section class="px-4 lg:px-16 pt-16 pb-8  flex flex-col grow-0 justify-center items-center bg-[#3166C2] bg-[url(https://www.milesweb.com/img-assets/img-jan23/ftr-pat.png)] bg-no-repeat bg-bottom">
-			<div class="container mx-auto flex flex-col justify-center items-center">
-				<div class="text-center font-bold lg:text-4xl md:text-3xl text-3xl font-['Poppins'] flex gap-4 flex-col justify-center items-center text-[#ffffff]">
-					Embark on your online journey today with the best web hosting company
-					in Nepal!
-				</div>
+import Link from "next/link";
 
-				<div class="mx-auto flex justify-center items-center mt-8 flex-row">
-					<a href="/hosting#plans" class=" mx-2 -my-5">
-						<button class="px-8 py-4 lg:text-xl md:text-base sm:text-base border-2 border-transparent transition-colors duration-700 transform g-[#63C9FA] bg-[#D7E9FD] hover:bg-[#ffffff] text-[#2F59AF] rounded-lg my-10 border-indigo-300">
-							View Plans
-						</button>
-					</a>
-					<a
-						href="https://api.whatsapp.com/send?phone=9779815111199"
-						class="mx-2 -my-5"
-						target="_blank"
-					>
-						<button class="px-8 py-4 lg:text-xl md:text-base sm:text-base border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#faf1f1] hover:text-[#2F59AF] text-[#63C9FA] rounded-lg transition-colors duration-700 transform my-10">
-							WhatsApp
-						</button>
-					</a>
-				</div>
-				{/* <!-- <div class="journey-buttons-container mx-auto">
+function StartJourney() {
+  return (
+    <section class="px-4 lg:px-16 pt-16 pb-8  flex flex-col grow-0 justify-center items-center bg-[#3166C2] bg-[url(https://www.milesweb.com/img-assets/img-jan23/ftr-pat.png)] bg-no-repeat bg-bottom">
+      <div class="container mx-auto flex flex-col justify-center items-center">
+        <div class="text-center font-bold lg:text-4xl md:text-3xl text-3xl font-['Poppins'] flex gap-4 flex-col justify-center items-center text-[#ffffff]">
+          Embark on your online journey today with the best web hosting company
+          in Nepal!
+        </div>
+
+        <div class="mx-auto flex justify-center items-center mt-8 flex-row">
+          <Link href="/hosting#plans" class=" mx-2 -my-5">
+            <button class="px-8 py-4 lg:text-xl md:text-base sm:text-base border-2 border-transparent transition-colors duration-700 transform g-[#63C9FA] bg-[#D7E9FD] hover:bg-[#ffffff] text-[#2F59AF] rounded-lg my-10 border-indigo-300">
+              View Plans
+            </button>
+          </Link>
+          <Link
+            href="https://api.whatsapp.com/send?phone=9779815111199"
+            class="mx-2 -my-5"
+            target="_blank"
+          >
+            <button class="px-8 py-4 lg:text-xl md:text-base sm:text-base border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#faf1f1] hover:text-[#2F59AF] text-[#63C9FA] rounded-lg transition-colors duration-700 transform my-10">
+              WhatsApp
+            </button>
+          </Link>
+        </div>
+        {/* <!-- <div class="journey-buttons-container mx-auto">
             <div
                 class="flex md:flex-row w-full justify-center journey-buttons w-3/4"
             >
                 <div class="mx-5 md:-my-3 flex items-center justify-center">
-                    <a href="/hosting#plans" target="_blank">
+                    <Link href="/hosting#plans" target="_blank">
                         <button
                             class="px-8 py-4 text-2xl transition-colors duration-700 transform g-[#63C9FA] bg-[#D7E9FD] hover:bg-[#ffffff] text-[#2F59AF] rounded-lg my-10 border-indigo-300"
                             >View Plans</button
                         >
-                    </a>
+                    </Link>
                 </div>
                 <div class="mx-5 md:-my-3 flex items-center justify-center">
-                    <a
+                    <Link
                         href="https://api.whatsapp.com/send?phone=9779815111199"
                         target="_blank"
                     >
@@ -44,13 +46,13 @@ function StartJourney() {
                             class="px-8 py-4 text-2xl border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#faf1f1] hover:text-[#2F59AF] text-[#63C9FA] rounded-lg transition-colors duration-700 transform my-10"
                             >WhatsApp</button
                         >
-                    </a>
+                    </Link>
                 </div>
             </div>
         </div> --> */}
-			</div>
-		</section>
-	);
+      </div>
+    </section>
+  );
 }
 
 export default StartJourney;

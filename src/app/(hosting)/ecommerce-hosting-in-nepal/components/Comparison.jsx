@@ -1,182 +1,207 @@
+import Link from "next/link";
 import React from "react";
 
 function Comparison() {
-	return (
-		<>
-			<section class="px-4 lg:px-12 pt-20 pb-5 container md:4/4  mx-auto">
-				<div>
-					<p class="font-bold text-4xl md:text-6xl font-['source_serif_pro'] mb-16 md:text-center leading-[42px] md:leading-[72px]">
-						The Resources Determined Perfectly for the Hosting Plan you Choose
-					</p>
-				</div>
+  return (
+    <>
+      <section class="px-4 lg:px-12 pt-20 pb-5 container md:4/4  mx-auto">
+        <div>
+          <p class="font-bold text-4xl md:text-6xl font-['source_serif_pro'] mb-16 md:text-center leading-[42px] md:leading-[72px]">
+            The Resources Determined Perfectly for the Hosting Plan you Choose
+          </p>
+        </div>
 
-				<div class="overflow-auto" id="comparison">
-					<table
-						class="comparision-table table-auto w-4/4 mx-auto p-10 border border-collapse text-center min-w-max"
-						cellpadding="20px"
-					>
-						<thead>
-							<tr>
-								<th class="divide-y"></th>
-								<th>
-									<p class="mb-5">Starter</p>
-									<p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
-										<span class="text-lg">रू.</span>
-										1,099
-										<span class="text-xl font-[Poppins] font-normal"> /mo</span>
-									</p>
-									<p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-										With a 1-yr term (X% savings)
-									</p>
-									<p class="text-xs mb-2 font-normal text-gray-500">
-										Renews at same price
-									</p>
-									<a href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/starter">
-										<button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-											Add to cart
-										</button>{" "}
-									</a>
-								</th>
-								<th>
-									<p class="mb-5">Extreme</p>
-									<p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
-										<span class="text-lg">रू.</span>
-										2,099
-										<span class="text-xl font-[Poppins] font-normal"> /mo</span>
-									</p>
-									<p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-										With a 1-yr term (X% savings)
-									</p>
-									<p class="text-xs mb-2 font-normal text-gray-500">
-										Renews at same price
-									</p>
-									<a href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme">
-										<button
-											class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300"
-											id="addToCart"
-										>
-											Add to cart
-										</button>
-									</a>
-								</th>
-								<th>
-									<p class="mb-5">Powerful</p>
-									<p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
-										<span class="text-lg">रू.</span>
-										X,XXX
-										<span class="text-xl font-[Poppins] font-normal"> /mo</span>
-									</p>
-									<p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-										With a 3-yr term (70% savings)
-									</p>
-									<p class="text-xs mb-2 font-normal text-gray-500">
-										Renews at same price
-									</p>
-									<a href="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2">
-										<button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-											Get A Quotation
-										</button>
-									</a>
-								</th>
-							</tr>
-						</thead>
-						<tbody>
-							<tr>
-								<td class="text-right text-sm font-medium">Free Domain</td>
-								<td><i className="bi bi-check-lg"></i></td>
-								<td><i className="bi bi-check-lg"></i></td>
-								<td><i className="bi bi-check-lg"></i></td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">
-									Dedicated LVE RAM
-								</td>
-								<td class="text-sm">2GB</td>
-								<td class="text-sm">4GB</td>
-								<td class="text-sm">8GB</td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">NVMe SSD Storage</td>
-								<td class="text-sm">Unlimited</td>
-								<td class="text-sm">Unlimited</td>
-								<td class="text-sm">Unlimited</td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">Bandwidth</td>
-								<td class="text-sm">Unmetered</td>
-								<td class="text-sm">Unmetered</td>
-								<td class="text-sm">Unmetered</td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">
-									Monthly bandwidth
-								</td>
-								<td class="text-sm">Unmetered</td>
-								<td class="text-sm">Unmetered</td>
-								<td class="text-sm">Unmetered</td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">Databases</td>
-								<td class="text-sm">Unmetered</td>
-								<td class="text-sm">Unmetered</td>
-								<td class="text-sm">Unmetered</td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">Websites</td>
-								<td class="text-sm">1</td>
-								<td class="text-sm">5</td>
-								<td class="text-sm">Unlimited</td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">SSL</td>
-								<td class="text-sm">Free/Paid</td>
-								<td class="text-sm">Free/Paid</td>
-								<td class="text-sm">Free/Paid</td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">
-									Cloud Backups <br /> Per Day
-								</td>
-								<td class="text-sm">2</td>
-								<td class="text-sm">4</td>
-								<td class="text-sm">8</td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">
-									Softaculous Installer
-								</td>
-								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
-								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
-								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">
-									Free Website Migration
-								</td>
-								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
-								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
-								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">
-									WordPress Cache Optimization
-								</td>
-								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
-								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
-								<td class="text-sm"><i className="bi bi-check-lg"></i></td>
-							</tr>
-							<tr>
-								<td class="text-right text-sm font-medium">Dedicated vCPU</td>
-								<td class="text-sm">2 Cores </td>
-								<td class="text-sm">2 Cores </td>
-								<td class="text-sm">4 Cores </td>
-							</tr>
-						</tbody>
-					</table>
-				</div>
-			</section>
-		</>
-	);
+        <div class="overflow-auto" id="comparison">
+          <table
+            class="comparision-table table-auto w-4/4 mx-auto p-10 border border-collapse text-center min-w-max"
+            cellpadding="20px"
+          >
+            <thead>
+              <tr>
+                <th class="divide-y"></th>
+                <th>
+                  <p class="mb-5">Starter</p>
+                  <p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
+                    <span class="text-lg">रू.</span>
+                    1,099
+                    <span class="text-xl font-[Poppins] font-normal"> /mo</span>
+                  </p>
+                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
+                    With a 1-yr term (X% savings)
+                  </p>
+                  <p class="text-xs mb-2 font-normal text-gray-500">
+                    Renews at same price
+                  </p>
+                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/starter">
+                    <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
+                      Add to cart
+                    </button>{" "}
+                  </Link>
+                </th>
+                <th>
+                  <p class="mb-5">Extreme</p>
+                  <p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
+                    <span class="text-lg">रू.</span>
+                    2,099
+                    <span class="text-xl font-[Poppins] font-normal"> /mo</span>
+                  </p>
+                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
+                    With a 1-yr term (X% savings)
+                  </p>
+                  <p class="text-xs mb-2 font-normal text-gray-500">
+                    Renews at same price
+                  </p>
+                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme">
+                    <button
+                      class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300"
+                      id="addToCart"
+                    >
+                      Add to cart
+                    </button>
+                  </Link>
+                </th>
+                <th>
+                  <p class="mb-5">Powerful</p>
+                  <p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
+                    <span class="text-lg">रू.</span>
+                    X,XXX
+                    <span class="text-xl font-[Poppins] font-normal"> /mo</span>
+                  </p>
+                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
+                    With a 3-yr term (70% savings)
+                  </p>
+                  <p class="text-xs mb-2 font-normal text-gray-500">
+                    Renews at same price
+                  </p>
+                  <Link href="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2">
+                    <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
+                      Get A Quotation
+                    </button>
+                  </Link>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="text-right text-sm font-medium">Free Domain</td>
+                <td>
+                  <i className="bi bi-check-lg"></i>
+                </td>
+                <td>
+                  <i className="bi bi-check-lg"></i>
+                </td>
+                <td>
+                  <i className="bi bi-check-lg"></i>
+                </td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">
+                  Dedicated LVE RAM
+                </td>
+                <td class="text-sm">2GB</td>
+                <td class="text-sm">4GB</td>
+                <td class="text-sm">8GB</td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">NVMe SSD Storage</td>
+                <td class="text-sm">Unlimited</td>
+                <td class="text-sm">Unlimited</td>
+                <td class="text-sm">Unlimited</td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">Bandwidth</td>
+                <td class="text-sm">Unmetered</td>
+                <td class="text-sm">Unmetered</td>
+                <td class="text-sm">Unmetered</td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">
+                  Monthly bandwidth
+                </td>
+                <td class="text-sm">Unmetered</td>
+                <td class="text-sm">Unmetered</td>
+                <td class="text-sm">Unmetered</td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">Databases</td>
+                <td class="text-sm">Unmetered</td>
+                <td class="text-sm">Unmetered</td>
+                <td class="text-sm">Unmetered</td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">Websites</td>
+                <td class="text-sm">1</td>
+                <td class="text-sm">5</td>
+                <td class="text-sm">Unlimited</td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">SSL</td>
+                <td class="text-sm">Free/Paid</td>
+                <td class="text-sm">Free/Paid</td>
+                <td class="text-sm">Free/Paid</td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">
+                  Cloud Backups <br /> Per Day
+                </td>
+                <td class="text-sm">2</td>
+                <td class="text-sm">4</td>
+                <td class="text-sm">8</td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">
+                  Softaculous Installer
+                </td>
+                <td class="text-sm">
+                  <i className="bi bi-check-lg"></i>
+                </td>
+                <td class="text-sm">
+                  <i className="bi bi-check-lg"></i>
+                </td>
+                <td class="text-sm">
+                  <i className="bi bi-check-lg"></i>
+                </td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">
+                  Free Website Migration
+                </td>
+                <td class="text-sm">
+                  <i className="bi bi-check-lg"></i>
+                </td>
+                <td class="text-sm">
+                  <i className="bi bi-check-lg"></i>
+                </td>
+                <td class="text-sm">
+                  <i className="bi bi-check-lg"></i>
+                </td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">
+                  WordPress Cache Optimization
+                </td>
+                <td class="text-sm">
+                  <i className="bi bi-check-lg"></i>
+                </td>
+                <td class="text-sm">
+                  <i className="bi bi-check-lg"></i>
+                </td>
+                <td class="text-sm">
+                  <i className="bi bi-check-lg"></i>
+                </td>
+              </tr>
+              <tr>
+                <td class="text-right text-sm font-medium">Dedicated vCPU</td>
+                <td class="text-sm">2 Cores </td>
+                <td class="text-sm">2 Cores </td>
+                <td class="text-sm">4 Cores </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </>
+  );
 }
 
 export default Comparison;

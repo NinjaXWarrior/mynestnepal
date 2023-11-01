@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import Ticker from "../reusables/Ticker";
+import Link from "next/link";
 
 function Hero() {
   let reference = useRef(null);
@@ -196,18 +197,18 @@ function Hero() {
               </div>
               <div class="flex gap-4 lg:gap-16 pt-8">
                 <div class="py-2 px-2 border-2 rounded-full border-b-[#19E5E5] border-l-[#19E5E5] border-l-0 border-t-0 border-r-0">
-                  <a href="/cloud-hosting">
+                  <Link href="/cloud-hosting">
                     <button class="px-6 py-2 text-md text-[#1719B2] lg:text-lg capitalize font-medium bg-[#1DFFFF] border-2 border-[#19E5E5] hover:bg-[#19E5E5] hover:text-[#1719B2] transition ease-in-out duration-300 rounded-full">
                       Cloud Hosting
                     </button>
-                  </a>
+                  </Link>
                 </div>
                 <div class="py-2 px-2 border-2 rounded-full border-b-[#19E5E5] border-l-[#19E5E5] border-l-0 border-t-0 border-r-0">
-                  <a href="/reseller-hosting">
+                  <Link href="/reseller-hosting">
                     <button class="px-8 py-2 text-lg capitalize font-medium g-[#63C9FA] border-2 border-[#19E5E5] hover:bg-[#19E5E5] text-white hover:text-[#1719B2] transition ease-in-out duration-300 rounded-full">
                       Reseller Hosting
                     </button>
-                  </a>
+                  </Link>
                 </div>
               </div>
 
