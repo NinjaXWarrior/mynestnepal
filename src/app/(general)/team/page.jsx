@@ -13,8 +13,8 @@ export const metadata = {
 export default async function page() {
 	return (
 		<>
-			<Hero />
-			<Team />
+			{/* <Hero />
+			<Team /> */}
 		</>
 	);
 }

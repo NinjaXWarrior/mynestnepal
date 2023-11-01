@@ -6,7 +6,7 @@ export const metadata = {
 export default async function page() {
 	return (
 		<>
-			<Hero />
+			{/* <Hero />
 			<LotMoreThan />
 			<WhatIsIt />
 			<WhyShallYou />
@@ -16,7 +16,7 @@ export default async function page() {
 			<BigImg />
 			<FAQ />
 			<NeedHelp />
-			<Modal />
+			<Modal /> */}
 		</>
 	);
 }
