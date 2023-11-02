@@ -16,32 +16,42 @@ import FAQS from "./components/FAQS";
 import Search from "./components/Search";
 
 export const metadata = {
-	title: "Buy #1 Cloud Based eCommerce Hosting in Nepal | Nest Nepal",
-	keywords:
-		"ecommerce hosting in nepal, enterprise hosting in nepal, high load hosting, cloud hosting nepal, scalabale hosting in nepal",
-	description:
-		"Get eCommerce Hosting in Nepal starting from Rs. 1099/mo with dedicated resources meant for enterprises, free domain name, scalable cloud servers & a cPanel Account.",
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "Buy #1 Cloud Based eCommerce Hosting in Nepal | Nest Nepal",
+  keywords:
+    "ecommerce hosting in nepal, enterprise hosting in nepal, high load hosting, cloud hosting nepal, scalabale hosting in nepal",
+  description:
+    "Get eCommerce Hosting in Nepal starting from Rs. 1099/mo with dedicated resources meant for enterprises, free domain name, scalable cloud servers & a cPanel Account.",
+
+  openGraph: {
+    title: "Buy #1 Cloud Based eCommerce Hosting in Nepal | Nest Nepal",
+    description:
+      "Get eCommerce Hosting in Nepal starting from Rs. 1099/mo with dedicated resources meant for enterprises, free domain name, scalable cloud servers & a cPanel Account.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+  },
 };
 
 export default async function page() {
-	return (
-		<>
-			<Hero />
-			<AfterHero />
-			<HostingPlans />
-			<WeLoveHelping />
-			<Comparison />
-			<MadeFor />
-			<Search />
-			<BalancedLoads />
-			<SupportAndGuidance />
-			<Efficiency />
-			<AllConsistOf />
-			<BenefitsOfEcom />
-			<LeftRight />
-			<PeoplesChoice />
-			<CMS />
-			<FAQS />{" "}
-		</>
-	);
+  return (
+    <>
+      <Hero />
+      <AfterHero />
+      <HostingPlans />
+      <WeLoveHelping />
+      <Comparison />
+      <MadeFor />
+      <Search />
+      <BalancedLoads />
+      <SupportAndGuidance />
+      <Efficiency />
+      <AllConsistOf />
+      <BenefitsOfEcom />
+      <LeftRight />
+      <PeoplesChoice />
+      <CMS />
+      <FAQS />{" "}
+    </>
+  );
 }

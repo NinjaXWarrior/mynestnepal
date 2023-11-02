@@ -5,21 +5,31 @@ import WhatMakesNestNepal from "./components/WhatMakesNestNepal";
 import WhichIsBestForYou from "./components/WhichIsBestForYou";
 
 export const metadata = {
-	title: "High-Performance Hosting by Nest Nepal - Fast & Secure",
-	description:
-		"Elevate your online presence with Nest Nepal's premium web hosting services. Experience blazing-fast speeds, unwavering reliability, and top-notch security for your website.",
-	keywords:
-		"web hosting, fast hosting, reliable hosting, secure hosting, Nest Nepal hosting, website performance",
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "High-Performance Hosting by Nest Nepal - Fast & Secure",
+  description:
+    "Elevate your online presence with Nest Nepal's premium web hosting services. Experience blazing-fast speeds, unwavering reliability, and top-notch security for your website.",
+  keywords:
+    "web hosting, fast hosting, reliable hosting, secure hosting, Nest Nepal hosting, website performance",
+
+  openGraph: {
+    title: "High-Performance Hosting by Nest Nepal - Fast & Secure",
+    description:
+      "Elevate your online presence with Nest Nepal's premium web hosting services. Experience blazing-fast speeds, unwavering reliability, and top-notch security for your website.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+  },
 };
 
 export default async function page() {
-	return (
-		<>
-			<Hero />
-			<HostingPlans />
-			<WhichIsBestForYou />
-			<WhatMakesNestNepal />
-			<WhatIsHosting />
-		</>
-	);
+  return (
+    <>
+      <Hero />
+      <HostingPlans />
+      <WhichIsBestForYou />
+      <WhatMakesNestNepal />
+      <WhatIsHosting />
+    </>
+  );
 }

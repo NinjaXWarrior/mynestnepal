@@ -19,35 +19,45 @@ import SupportAndGuidance from "@/components/reusables/SupportAndGuidance";
 import WooCommerce from "./components/WooCommerce";
 
 export const metadata = {
-	title: "Managed & Fast WordPress Hosting in Nepal - Nest Nepal",
-	keywords:
-		"wordpress hosting in nepal, wordpress host, cheapest hosting wordpress, wordpress web hosting, wordpress hosting nepal, cheap wordpress hosting, cloud hosting nepal",
-	description:
-		"Nest Nepal offers cheap & optimized wordpress cloud hosting in Nepal that is faster than ever included with free domain name, SSL & 99% guaranteed uptime.",
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "Managed & Fast WordPress Hosting in Nepal - Nest Nepal",
+  keywords:
+    "wordpress hosting in nepal, wordpress host, cheapest hosting wordpress, wordpress web hosting, wordpress hosting nepal, cheap wordpress hosting, cloud hosting nepal",
+  description:
+    "Nest Nepal offers cheap & optimized wordpress cloud hosting in Nepal that is faster than ever included with free domain name, SSL & 99% guaranteed uptime.",
+
+  openGraph: {
+    title: "Managed & Fast WordPress Hosting in Nepal - Nest Nepal",
+    description:
+      "Nest Nepal offers cheap & optimized wordpress cloud hosting in Nepal that is faster than ever included with free domain name, SSL & 99% guaranteed uptime.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+  },
 };
 
 export default async function page() {
-	return (
-		<>
-			<Hero />
-			<AfterHero />
-			<HostingPlans />
-			<WeLoveHelping />
-			<Comparison />
-			<Search />
-			<Panel />
-			<SupportAndGuidance />
-			<WooCommerce />
-			<InOurHands />
-			<Include />
-			<BenefitsOfWordpress />
-			<LeftRight />
-			<PeoplesChoice />
-			<LakhsOfPlugins />
-			<Features />
-			<AndMore />
-			<CreateAWebsite />
-			<FAQS />
-		</>
-	);
+  return (
+    <>
+      <Hero />
+      <AfterHero />
+      <HostingPlans />
+      <WeLoveHelping />
+      <Comparison />
+      <Search />
+      <Panel />
+      <SupportAndGuidance />
+      <WooCommerce />
+      <InOurHands />
+      <Include />
+      <BenefitsOfWordpress />
+      <LeftRight />
+      <PeoplesChoice />
+      <LakhsOfPlugins />
+      <Features />
+      <AndMore />
+      <CreateAWebsite />
+      <FAQS />
+    </>
+  );
 }
