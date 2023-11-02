@@ -17,34 +17,44 @@ import WeHelpYou from "./components/WeHelpYou";
 import FAQS from "./components/FAQS";
 
 export const metadata = {
-	title: "Python hosting in Nepal | Python hosting | Nest Nepal",
-	keywords:
-		"Python hosting in Nepal, web hosting, server hosting, Python web applications, Django Hosting in Nepal, Django web hosting, Django host, Flask, WSGI, Python hosting plans, Python hosting providers, reliable hosting, fast hosting, affordable hosting",
-	description:
-		"Buy the best Django web hosting in Nepal with nvme-SSD space, free ssl, Unlimited websites, & instant provisioning.",
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "Python hosting in Nepal | Python hosting | Nest Nepal",
+  keywords:
+    "Python hosting in Nepal, web hosting, server hosting, Python web applications, Django Hosting in Nepal, Django web hosting, Django host, Flask, WSGI, Python hosting plans, Python hosting providers, reliable hosting, fast hosting, affordable hosting",
+  description:
+    "Buy the best Django web hosting in Nepal with nvme-SSD space, free ssl, Unlimited websites, & instant provisioning.",
+
+  openGraph: {
+    title: "Python hosting in Nepal | Python hosting | Nest Nepal",
+    description:
+      "Buy the best Django web hosting in Nepal with nvme-SSD space, free ssl, Unlimited websites, & instant provisioning.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+  },
 };
 
 export default async function page() {
-	return (
-		<>
-			<Hero />
-			<AfterHero />
-			<HostingPlans />
-			<WeLoveHelping />
-			<Comparison />
-			{/* <Search /> */}
-			<Panel />
-			<SupportAndGuidance />
-			<PoweredByCloud />
-			<Migrate />
-			<Features />
-			<BenefitsOfcloud />
-			<LeftRight />
-			<PeoplesChoice />
-			<AndMore />
-			<LakhsOfPlugins />
-			<WeHelpYou />
-			<FAQS />
-		</>
-	);
+  return (
+    <>
+      <Hero />
+      <AfterHero />
+      <HostingPlans />
+      <WeLoveHelping />
+      <Comparison />
+      {/* <Search /> */}
+      <Panel />
+      <SupportAndGuidance />
+      <PoweredByCloud />
+      <Migrate />
+      <Features />
+      <BenefitsOfcloud />
+      <LeftRight />
+      <PeoplesChoice />
+      <AndMore />
+      <LakhsOfPlugins />
+      <WeHelpYou />
+      <FAQS />
+    </>
+  );
 }

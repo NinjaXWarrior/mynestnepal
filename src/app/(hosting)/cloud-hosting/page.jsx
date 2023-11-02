@@ -18,34 +18,44 @@ import HostingPlans from "./components/HostingPlans";
 import Search from "./components/Search";
 
 export const metadata = {
-	title: "Cloud Hosting in Nepal | Managed Cloud Host - Nest Nepal",
-	keywords:
-		"cloud hosting in nepal, cloud host, cheapest hosting cloud, cloud web hosting, cloud hosting nepal, cheap cloud hosting, cloud hosting nepal",
-	description:
-		"Get the best and fastest cloud hosting in Nepal at an affordable price from Nest Nepal. Enjoy a free domain name, SSL certification, and 99% guaranteed uptime with every purchase.",
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "Cloud Hosting in Nepal | Managed Cloud Host - Nest Nepal",
+  keywords:
+    "cloud hosting in nepal, cloud host, cheapest hosting cloud, cloud web hosting, cloud hosting nepal, cheap cloud hosting, cloud hosting nepal",
+  description:
+    "Get the best and fastest cloud hosting in Nepal at an affordable price from Nest Nepal. Enjoy a free domain name, SSL certification, and 99% guaranteed uptime with every purchase.",
+
+  openGraph: {
+    title: "Cloud Hosting in Nepal | Managed Cloud Host - Nest Nepal",
+    description:
+      "Get the best and fastest cloud hosting in Nepal at an affordable price from Nest Nepal. Enjoy a free domain name, SSL certification, and 99% guaranteed uptime with every purchase.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+  },
 };
 
 export default async function page() {
-	return (
-		<>
-			<Hero />
-			<AfterHero />
-			<HostingPlans />
-			<WeLoveHelping />
-			<Comparison />
-			<Search />
-			<Panel />
-			<SupportAndGuidance />
-			<PoweredByCloud />
-			<Migrate />
-			<Features />
-			<BenefitsOfcloud />
-			<LeftRight />
-			<PeoplesChoice />
-			<AndMore />
-			<LakhsOfPlugins />
-			<WeHelpYou />
-			<FAQS />
-		</>
-	);
+  return (
+    <>
+      <Hero />
+      <AfterHero />
+      <HostingPlans />
+      <WeLoveHelping />
+      <Comparison />
+      <Search />
+      <Panel />
+      <SupportAndGuidance />
+      <PoweredByCloud />
+      <Migrate />
+      <Features />
+      <BenefitsOfcloud />
+      <LeftRight />
+      <PeoplesChoice />
+      <AndMore />
+      <LakhsOfPlugins />
+      <WeHelpYou />
+      <FAQS />
+    </>
+  );
 }

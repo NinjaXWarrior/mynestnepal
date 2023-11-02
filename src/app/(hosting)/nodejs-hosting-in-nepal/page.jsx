@@ -16,33 +16,43 @@ import LakhsOfPlugins from "./components/LakhsOfPlugins";
 import FAQS from "./components/FAQS";
 
 export const metadata = {
-	title: "Nodejs Hosting in Nepal | Best Nodejs Hosting - Nest Nepal",
-	keyword:
-		"nodejs hosting in nepal, javascript hosting in nepal, express js hosting in nepal, react hosting in nepal, mern stack hosting in nepal, best nodejs hosting in nepal",
-	description:
-		"Deploy Nodejs application or website with Nest Nepal in few minutes. Whether you're looking for nodejs hosting in Nepal or mern stack hosting in Nepal, You can begin with basic nodejs hosting and scale up to dedicated servers as your requirement grows.",
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "Nodejs Hosting in Nepal | Best Nodejs Hosting - Nest Nepal",
+  keyword:
+    "nodejs hosting in nepal, javascript hosting in nepal, express js hosting in nepal, react hosting in nepal, mern stack hosting in nepal, best nodejs hosting in nepal",
+  description:
+    "Deploy Nodejs application or website with Nest Nepal in few minutes. Whether you're looking for nodejs hosting in Nepal or mern stack hosting in Nepal, You can begin with basic nodejs hosting and scale up to dedicated servers as your requirement grows.",
+
+  openGraph: {
+    title: "Nodejs Hosting in Nepal | Best Nodejs Hosting - Nest Nepal",
+    description:
+      "Deploy Nodejs application or website with Nest Nepal in few minutes. Whether you're looking for nodejs hosting in Nepal or mern stack hosting in Nepal, You can begin with basic nodejs hosting and scale up to dedicated servers as your requirement grows.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+  },
 };
 
 export default async function page() {
-	return (
-		<>
-			<Hero />
-			<AfterHero />
-			<HostingPlans />
-			<WeLoveHelping />
-			<Comparison />
-			{/* <Search /> */}
-			<Panel />
-			<SupportAndGuidance />
-			<PoweredByCloud />
-			<Migrate />
-			<Features />
-			<BenefitsOfcloud />
-			<LeftRight />
-			<PeoplesChoice />
-			<AndMore />
-			<LakhsOfPlugins />
-			<FAQS />
-		</>
-	);
+  return (
+    <>
+      <Hero />
+      <AfterHero />
+      <HostingPlans />
+      <WeLoveHelping />
+      <Comparison />
+      {/* <Search /> */}
+      <Panel />
+      <SupportAndGuidance />
+      <PoweredByCloud />
+      <Migrate />
+      <Features />
+      <BenefitsOfcloud />
+      <LeftRight />
+      <PeoplesChoice />
+      <AndMore />
+      <LakhsOfPlugins />
+      <FAQS />
+    </>
+  );
 }

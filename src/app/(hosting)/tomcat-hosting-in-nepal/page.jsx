@@ -12,28 +12,38 @@ import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import FAQS from "./components/FAQS";
 
 export const metadata = {
-	title: "Tomcat Hosting in Nepal | Best Tomcat Hosting - Nest Nepal",
-	keyword:
-		"tomcat hosting in nepal, java hosting in nepal, apache hosting in nepal, tomcat apache hosting in nepal",
-	description:
-		"Buy Tomcat Hosting in Nepal from Nest Nepal and enjoy high-performance server capabilities. Get affordable prices and reliable service for your web applications.",
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "Tomcat Hosting in Nepal | Best Tomcat Hosting - Nest Nepal",
+  keyword:
+    "tomcat hosting in nepal, java hosting in nepal, apache hosting in nepal, tomcat apache hosting in nepal",
+  description:
+    "Buy Tomcat Hosting in Nepal from Nest Nepal and enjoy high-performance server capabilities. Get affordable prices and reliable service for your web applications.",
+
+  openGraph: {
+    title: "Tomcat Hosting in Nepal | Best Tomcat Hosting - Nest Nepal",
+    description:
+      "Buy Tomcat Hosting in Nepal from Nest Nepal and enjoy high-performance server capabilities. Get affordable prices and reliable service for your web applications.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+  },
 };
 
 export default async function page() {
-	return (
-		<>
-			<Hero />
-			<Features />
-			<HostingPlans />
-			<SupportAndGuidance />
-			<AndMore />
-			<BenefitsOfTomcatHosting />
-			<CMS />
-			<Migrate />
-			<PoweredByTomcat />
-			<InOurHands />
-			<WeLoveHelping />
-			<FAQS />
-		</>
-	);
+  return (
+    <>
+      <Hero />
+      <Features />
+      <HostingPlans />
+      <SupportAndGuidance />
+      <AndMore />
+      <BenefitsOfTomcatHosting />
+      <CMS />
+      <Migrate />
+      <PoweredByTomcat />
+      <InOurHands />
+      <WeLoveHelping />
+      <FAQS />
+    </>
+  );
 }

@@ -10,21 +10,39 @@ import NoLimits from "./components/NoLimits";
 import WeNeverCompromise from "./components/WeNeverCompromise";
 import FAQS from "./components/FAQS";
 
+export const metadata = {
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "#1 Best Affiliate Program in Nepal | Nest Nepal Affiliates",
+  keywords:
+    "referral program nest nepal, web hosting nepal, hosting in nepal, nepal hosting, nest nepal refer, referral program in nepal",
+  description:
+    "Refer visitors to Nest Nepal and earn up to रु.7,250 for each qualified sign-up. The Affiliate Program helps Nepali Creator to make an easy income.",
+
+  openGraph: {
+    title: "#1 Best Affiliate Program in Nepal | Nest Nepal Affiliates",
+    description:
+      "Refer visitors to Nest Nepal and earn up to रु.7,250 for each qualified sign-up. The Affiliate Program helps Nepali Creator to make an easy income.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+  },
+};
+
 function page() {
-	return (
-		<>
-			<Hero />
-			<WhyIsItBest />
-			<PaidToAfiliates />
-			<HowWorks />
-			<WeTakeCare />
-			<ItConverts />
-			<FreeTemplates />
-			<NoLimits />
-			<WeNeverCompromise />
-			<FAQS />
-		</>
-	);
+  return (
+    <>
+      <Hero />
+      <WhyIsItBest />
+      <PaidToAfiliates />
+      <HowWorks />
+      <WeTakeCare />
+      <ItConverts />
+      <FreeTemplates />
+      <NoLimits />
+      <WeNeverCompromise />
+      <FAQS />
+    </>
+  );
 }
 
 export default page;
