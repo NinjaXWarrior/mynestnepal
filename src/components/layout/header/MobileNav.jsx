@@ -118,7 +118,11 @@ function MobileNav({ ref, children, isActive, handleClick }) {
 
                 <ul class="space-y-2">
                   <li>
-                    <MenuItem href="/domains" menuName="Search Your Domain">
+                    <MenuItem
+                      href="/domains"
+                      menuName="Search Your Domain"
+                      handleClick={handleClick}
+                    >
                       <svg
                         height="20px"
                         viewBox="0 -0.5 25 25"
@@ -146,6 +150,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                   <li>
                     <MenuItem
+                      handleClick={handleClick}
                       menuName="Transfer Your Domain"
                       href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer"
                     >
@@ -180,7 +185,11 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                     </MenuItem>
                   </li>
                   <li>
-                    <MenuItem menuName="WHOIS Lookup" href="/whois">
+                    <MenuItem
+                      handleClick={handleClick}
+                      menuName="WHOIS Lookup"
+                      href="/whois"
+                    >
                       <svg
                         height="20px"
                         viewBox="0 0 24 24"
@@ -283,7 +292,11 @@ function MobileNav({ ref, children, isActive, handleClick }) {
 
                 <ul class="space-y-2">
                   <li>
-                    <MenuItem menuName="Web Hosting" href="/web-hosting">
+                    <MenuItem
+                      handleClick={handleClick}
+                      menuName="Web Hosting"
+                      href="/web-hosting"
+                    >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         height="20"
@@ -326,7 +339,11 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                     </MenuItem>
                   </li>
                   <li>
-                    <MenuItem menuName="Cloud Hosting" href="/cloud-hosting">
+                    <MenuItem
+                      handleClick={handleClick}
+                      menuName="Cloud Hosting"
+                      href="/cloud-hosting"
+                    >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="20"
@@ -349,6 +366,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                   <li>
                     <MenuItem
+                      handleClick={handleClick}
                       menuName="WordPress Hosting"
                       href="/wordpress-hosting-in-nepal"
                     >
@@ -367,6 +385,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                   <li>
                     <MenuItem
+                      handleClick={handleClick}
                       menuName="eCommerce Hosting"
                       href="/ecommerce-hosting-in-nepal"
                     >
@@ -421,6 +440,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                 <ul class="space-y-2">
                   <li>
                     <MenuItem
+                      handleClick={handleClick}
                       menuName="Nepal VPS"
                       href="/nepal-based-vps-hosting/"
                     >
@@ -447,7 +467,11 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                     </MenuItem>
                   </li>
                   <li>
-                    <MenuItem menuName="International VPS" href="/vps-hosting/">
+                    <MenuItem
+                      handleClick={handleClick}
+                      menuName="International VPS"
+                      href="/vps-hosting/"
+                    >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         height="20"
@@ -526,6 +550,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                 <ul class="space-y-2">
                   <li>
                     <MenuItem
+                      handleClick={handleClick}
                       menuName="Reseller Hosting"
                       href="/reseller-hosting/"
                     >
@@ -633,7 +658,11 @@ function MobileNav({ ref, children, isActive, handleClick }) {
 
                 <ul class="space-y-2">
                   <li>
-                    <MenuItem menuName="Google Workspace" href="/g-suite">
+                    <MenuItem
+                      handleClick={handleClick}
+                      menuName="Google Workspace"
+                      href="/g-suite"
+                    >
                       <svg
                         height="20px"
                         viewBox="0 0 16 16"
@@ -660,7 +689,11 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                     </MenuItem>
                   </li>
                   <li>
-                    <MenuItem href="/ox-app-suite" menuName="OX Mail Suite">
+                    <MenuItem
+                      handleClick={handleClick}
+                      href="/ox-app-suite"
+                      menuName="OX Mail Suite"
+                    >
                       <svg
                         version="1.0"
                         xmlns="http://www.w3.org/2000/svg"
@@ -701,7 +734,11 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                     </MenuItem>
                   </li>
                   <li>
-                    <MenuItem menuName="Zoho Workplace" href="/zoho/">
+                    <MenuItem
+                      handleClick={handleClick}
+                      menuName="Zoho Workplace"
+                      href="/zoho/"
+                    >
                       <svg
                         width=""
                         height="20px"
@@ -744,6 +781,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                   <li>
                     <MenuItem
+                      handleClick={handleClick}
                       menuName="Microsoft Office 365"
                       href="/microsoft-office-365"
                     >

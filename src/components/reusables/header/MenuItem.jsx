@@ -1,8 +1,8 @@
 import Link from "next/link";
 
-function MenuItem({ href, menuName, children }) {
+function MenuItem({ href, menuName, handleClick, children }) {
   return (
-    <Link href={href}>
+    <Link href={href} onClick={handleClick}>
       <button
         type="button"
         class="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"

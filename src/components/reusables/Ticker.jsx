@@ -59,7 +59,7 @@ function Ticker({ reference }) {
             />
           </svg>
         </div>
-        <div className="flex items-center gap-10">
+        <div className="flex items-center gap-10 w-full justify-center">
           <div
             id="timer"
             className="flex text-2xl text-white font-semibold bg-red-600 h-20 items-center w-44 justify-center ml-12"
