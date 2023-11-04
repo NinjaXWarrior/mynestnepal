@@ -23,7 +23,7 @@ function FAQ({ menuItem }) {
               <AccordionTrigger className="text-start">
                 {item.question}
               </AccordionTrigger>
-              <AccordionContent className="text-[15px] leading-8">
+              <AccordionContent className="text-[15px] leading-7">
                 <div dangerouslySetInnerHTML={{ __html: item.answer }}></div>
               </AccordionContent>
             </AccordionItem>
