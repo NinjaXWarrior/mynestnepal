@@ -4,6 +4,7 @@ import { useRef } from "react";
 import Ticker from "../reusables/Ticker";
 import Link from "next/link";
 import Script from "next/script";
+import Image from "next/image";
 
 function Hero() {
   const reference = useRef(null);
@@ -91,10 +92,20 @@ function Hero() {
       </section>
       <section class="px-4 lg:px-16 pt-8 pb-16 lg:pb-0 bg-[#3166C2] text-[#ffffff] bg-gradient-to-r from-indigo-900 to-blue-600">
         <span class="absolute bottom-[-30vw] md:bottom-[0vw] lg:top-[45vw] start-[-4vw] md:start-[-1.5vw] lg:start-[-1vw]">
-          <img src="/images/hero/ellipse.svg" alt="circle" class="w-6" />
+          <Image
+            src="/images/hero/ellipse.svg"
+            alt="circle"
+            width={24}
+            height={0}
+          />
         </span>
         <span class="absolute bottom-[-40vw] md:bottom-[0vw] lg:top-[41vw] end-[4vw] lg:start-[45vw]">
-          <img src="/images/hero/circle.svg" alt="circle" class="w-6" />
+          <Image
+            src="/images/hero/circle.svg"
+            alt="circle"
+            width={24}
+            height={0}
+          />
         </span>
 
         <div class="xl:container lg:container md:container mx-auto md:4/4">
@@ -106,17 +117,28 @@ function Hero() {
               <p class="w-full mt-6 mb-3 font-[700] lg:text-[40px] md:text-[50px] sm:text-[45px] text-[38px] text-center md:text-left lg:text-left relative leading-[48px] non-italic w-[826px]">
                 Web Hosting made for the Professionals.
                 <span class="absolute top-[16vw] lg:top-[-1vw] end-0 lg:end-10">
-                  <img src="/images/hero/square.svg" alt="circle" class="w-5" />
+                  <Image
+                    src="/images/hero/square.svg"
+                    alt="circle"
+                    width={20}
+                    height={0}
+                  />
                 </span>
                 <span class="absolute top-[-15vw] md:top-[-8vw] lg:top-[-4vw] end-70 lg:end-50">
-                  <img
+                  <Image
                     src="/images/hero/diamond.svg"
                     alt="circle"
-                    class="w-6"
+                    width={24}
+                    height={0}
                   />
                 </span>
                 <span class="absolute top-[8vw] md:top-[3vw] lg:top-[1vw] start-[-6vw] md:start-[3vw] lg:start-[-3vw]">
-                  <img src="/images/hero/circle.svg" alt="circle" class="w-6" />
+                  <Image
+                    src="/images/hero/circle.svg"
+                    alt="circle"
+                    width={24}
+                    height={0}
+                  />
                 </span>
               </p>
 
@@ -220,15 +242,21 @@ function Hero() {
 
               <div class="hidden lg:block mb-auto pt-14 xl:pt-20">
                 <div>
-                  <img
+                  <Image
                     src="images/hero/Section.svg"
                     alt="Nepal Best Hosting Service Provider"
-                    width="460px"
+                    width={460}
+                    height={0}
                     class="absolute bottom-0 right-20"
                   />
                 </div>
                 <span class="absolute hidden lg:block top-0 end-[10vw]">
-                  <img src="/images/hero/circle.svg" alt="circle" class="w-6" />
+                  <Image
+                    src="/images/hero/circle.svg"
+                    alt="circle"
+                    width={24}
+                    height={0}
+                  />
                 </span>
               </div>
               <div></div>
