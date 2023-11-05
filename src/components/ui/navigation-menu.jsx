@@ -5,6 +5,7 @@ import { ChevronDown } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 import Header from "../layout/header/Header";
+import Link from "next/link";
 
 const NavigationMenu = React.forwardRef(
   ({ className, children, ...props }, ref) => (
@@ -65,7 +66,7 @@ const NavigationMenuContent = React.forwardRef(
       onPointerLeave={(event) => event.preventDefault()}
       ref={ref}
       className={cn(
-        "left-0 top-0 py-10 w-screen data-[motion^=from-]:animate-in data-[motion^=to-]:animate-out data-[motion^=from-]:fade-in data-[motion^=to-]:fade-out data-[motion=from-end]:slide-in-from-right-52 data-[motion=from-start]:slide-in-from-left-52 data-[motion=to-end]:slide-out-to-right-52 data-[motion=to-start]:slide-out-to-left-52",
+        "left-0 top-0 py-10 w-screen data-[motion^=from-]:animate-in data-[motion^=from-]:fade-in data-[motion^=to-]:fade-out data-[motion=from-end]:slide-in-from-right-52 data-[motion=from-start]:slide-in-from-left-52 data-[motion=to-end]:slide-out-to-right-52 data-[motion=to-start]:slide-out-to-left-52",
         className
       )}
       {...props}
@@ -76,20 +77,22 @@ NavigationMenuContent.displayName = NavigationMenuPrimitive.Content.displayName;
 
 const NavigationMenuLink = React.forwardRef(
   ({ href, menuName, children }, ref) => (
-    <NavigationMenuPrimitive.Link ref={ref} href={href}>
-      <button
-        type="button"
-        class="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
-      >
-        <div
+    <Link href={href}>
+      <NavigationMenuPrimitive.Link ref={ref}>
+        <button
           type="button"
-          class="mr-5 inline-flex items-center rounded-lg bg-[#D7E9FD] p-2.5 text-sm font-medium text-white"
+          class="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
         >
-          {children}
-        </div>
-        <div class="text-left">{menuName}</div>
-      </button>
-    </NavigationMenuPrimitive.Link>
+          <div
+            type="button"
+            class="mr-5 inline-flex items-center rounded-lg bg-[#D7E9FD] p-2.5 text-sm font-medium text-white"
+          >
+            {children}
+          </div>
+          <div class="text-left">{menuName}</div>
+        </button>
+      </NavigationMenuPrimitive.Link>
+    </Link>
   )
 );
 
