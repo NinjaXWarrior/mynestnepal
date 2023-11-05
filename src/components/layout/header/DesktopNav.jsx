@@ -23,7 +23,7 @@ function DesktopNav({ children }) {
                   <ul className="space-y-2">
                     <li className="text-sm menu-bold">
                       <NavigationMenuLink
-                        href="/domains"
+                        href="domains"
                         menuName="Search Your Domain"
                       >
                         <svg
@@ -75,7 +75,7 @@ function DesktopNav({ children }) {
                       </NavigationMenuLink>
                     </li>
                     <li className="text-sm menu-bold">
-                      <NavigationMenuLink menuName="WHOIS Lookup" href="/whois">
+                      <NavigationMenuLink menuName="WHOIS Lookup" href="whois">
                         <svg
                           height="20px"
                           viewBox="0 0 24 24"
@@ -87,7 +87,7 @@ function DesktopNav({ children }) {
                       </NavigationMenuLink>
                     </li>
                     <li className="text-sm menu-bold">
-                      <Link href="/domains">
+                      <Link href="domains">
                         <button
                           type="button"
                           className="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
