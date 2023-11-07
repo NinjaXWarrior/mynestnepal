@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -18,7 +19,12 @@ function BestNepaliHosting() {
           <div>
             <p class="mb-4 text-sm tracking-wider">The Best Nepali Hosting</p>
 
-            <p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
+            <p
+              class={
+                "mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               A Smooth Experience to your Clients.
             </p>
 

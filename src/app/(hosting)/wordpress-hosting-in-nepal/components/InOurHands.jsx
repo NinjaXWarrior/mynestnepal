@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -8,7 +9,12 @@ export default function InOurHands() {
         <div class="grid lg:grid-cols-2 gap-16 items-center">
           <div>
             <p class="mb-4 tracking-wider text-sm">Secure With Us</p>
-            <p class="font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] my-5 leading-[42px] md:leading-[72px]">
+            <p
+              class={
+                "font-black text-[#1D2A3B] text-4xl md:text-6xl my-5 leading-[42px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               Your Website in our Hands, Safe and Secure.
             </p>
 

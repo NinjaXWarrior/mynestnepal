@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -6,7 +7,12 @@ function LotMoreThan() {
     <section class="px-4 lg:px-16 py-20">
       <p class="md:text-xl uppercase md:text-center"></p>
 
-      <p class="font-black text-4xl md:text-6xl font-['source_serif_pro'] mt-5 mb-12 md:text-center leading-[42px] md:leading-[72px] text-[##1d2a3b]">
+      <p
+        class={
+          "font-black text-4xl md:text-6xl mt-5 mb-12 md:text-center leading-[42px] md:leading-[72px] text-[##1d2a3b] " +
+          sourceserifprofont
+        }
+      >
         Hosting that is Affordable and Powerful Enough.
       </p>
 

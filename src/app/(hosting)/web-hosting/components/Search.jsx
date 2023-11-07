@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import React from "react";
 
 const Search = () => {
@@ -9,7 +10,12 @@ const Search = () => {
         </p>
 
         <div class="flex mt-4 mb-10 gap-8 items-start flex-col md:flex-row md:items-center justify-between">
-          <p class="font-black text-4xl md:text-6xl font-['source_serif_pro'] text-[#ffffff] leading-[42px] md:leading-[72px]">
+          <p
+            class={
+              "font-black text-4xl md:text-6xl text-[#ffffff] leading-[42px] md:leading-[72px] " +
+              sourceserifprofont
+            }
+          >
             Every Great Idea Starts with a great name.
           </p>
 

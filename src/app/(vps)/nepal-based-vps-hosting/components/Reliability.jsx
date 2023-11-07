@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -9,7 +10,12 @@ function Reliability() {
           <div>
             <p class="mb-4 tracking-wider text-sm">Reliability</p>
 
-            <p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
+            <p
+              class={
+                "mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               Why Nepal Based VPS Hosting ?
             </p>
 

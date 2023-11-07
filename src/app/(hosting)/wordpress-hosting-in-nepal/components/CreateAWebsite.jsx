@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -6,7 +7,12 @@ function CreateAWebsite() {
     <section class="px-4 lg:px-16 pt-16 pb-16 lg:pb-0 flex flex-col grow-0 justify-center items-center">
       <div class="mx-0 md:4/4">
         <div class="mx-auto flex flex-col gap-4 items-center">
-          <p class="text-center font-bold text-4xl md:text-6xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+          <p
+            class={
+              "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+              sourceserifprofont
+            }
+          >
             Unleash Your Website's Potential: Elevate Performance and Scale
             Seamlessly
           </p>
@@ -26,7 +32,11 @@ function CreateAWebsite() {
               <p class="mt-4 uppercase tracking-wider">Cloud Hosting </p>
             </div>
             <div class="">
-              <p class="mt-3 text-6xl font-bold font-['source_serif_pro'] text-[#1D2A3B]">
+              <p
+                class={
+                  "mt-3 text-6xl font-bold text-[#1D2A3B] " + sourceserifprofont
+                }
+              >
                 Power and Flexibility for Your Business
               </p>
             </div>
@@ -54,7 +64,11 @@ function CreateAWebsite() {
               <p class="mt-4 uppercase tracking-wider">Web Hosting</p>
             </div>
             <div>
-              <p class="mt-3 text-6xl font-bold font-['source_serif_pro'] text-[#1D2A3B]">
+              <p
+                class={
+                  "mt-3 text-6xl font-bold text-[#1D2A3B] " + sourceserifprofont
+                }
+              >
                 Reliable & Affordable Solutions
               </p>
             </div>

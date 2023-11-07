@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -11,7 +12,12 @@ function Hero() {
               Best Affordable{" "}
               <h1 style={{ margin: "0" }}>VPS Hosting in Nepal</h1>
             </div>
-            <p class="mt-4 mb-5 font-black text-3xl md:text-[40px] font-['source_serif_pro'] leading-[36px] md:leading-[48px]">
+            <p
+              class={
+                "mt-4 mb-5 font-black text-3xl md:text-[40px] leading-[36px] md:leading-[48px] " +
+                sourceserifprofont
+              }
+            >
               The Performance you've ever Wanted & The Price you'll never get
             </p>
             <p class="font-bold text-2xl font-['source_serif_pro']">

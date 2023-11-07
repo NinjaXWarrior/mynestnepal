@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -6,7 +7,12 @@ function CMS() {
     <>
       <section class="py-20 bg-[#a9edff] w-full">
         <div class="container mx-auto">
-          <p class="md:text-center font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
+          <p
+            class={
+              "md:text-center font-black text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+              sourceserifprofont
+            }
+          >
             Your Best Web-Hosting CMS is just One Click away from you.
           </p>
 
@@ -75,7 +81,12 @@ function CMS() {
               best ecommerce hosting
             </h2>
 
-            <p class="font-bold text-[#1D2A3B] text-3xl md:text-5xl font-['source_serif_pro'] leading-[36px] md:leading-[60px]">
+            <p
+              class={
+                "font-bold text-[#1D2A3B] text-3xl md:text-5xl leading-[36px] md:leading-[60px] " +
+                sourceserifprofont
+              }
+            >
               For Power, Ecommerce Hosting is best.
             </p>
 
@@ -104,7 +115,12 @@ function CMS() {
               best wordpress hosting
             </h2>
 
-            <p class="font-bold text-[#1D2A3B] text-3xl md:text-5xl font-['source_serif_pro'] leading-[36px] md:leading-[60px]">
+            <p
+              class={
+                "font-bold text-[#1D2A3B] text-3xl md:text-5xl leading-[36px] md:leading-[60px] " +
+                sourceserifprofont
+              }
+            >
               It's Hosting made for WordPress.
             </p>
 

@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -8,7 +9,10 @@ function HostingPlans() {
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p
-              class="text-center font-bold text-4xl md:text-6xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center"
+              class={
+                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+                sourceserifprofont
+              }
               id="plans"
             >
               Choose the Best Python Hosting Plan
@@ -416,14 +420,24 @@ function HostingPlans() {
       </section>
 
       <div class="mx-auto flex flex-col gap-4 items-center mt-10 container md:4/4 px-4">
-        <p class="text-center mb-2 font-bold text-4xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+        <p
+          class={
+            "text-center mb-2 font-bold text-4xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+            sourceserifprofont
+          }
+        >
           Compare Nest Nepal Python Hosting tech specs{" "}
           <span class="underline">
             {" "}
             <Link href="#comparison">here</Link>{" "}
           </span>
         </p>
-        <p class="text-center mb-10 font-thin text-lg font-['source_serif_pro'] flex gap-1 flex-col sm:flex-row sm:items-center">
+        <p
+          class={
+            "text-center mb-10 font-thin text-lg flex gap-1 flex-col sm:flex-row sm:items-center " +
+            sourceserifprofont
+          }
+        >
           For Django Hosting with cPanel Control Panel{" "}
           <Link href="/web-hosting">
             <span class="underline">explore options here</span>

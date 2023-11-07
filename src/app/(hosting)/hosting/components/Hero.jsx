@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -7,7 +8,12 @@ function Hero() {
       <div class="container mx-auto px-4 lg:px-8 py-16 text-[#242424] lg:bg-[url('https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/be0ca760-ca0d-453d-000a-eda0f299e700/public')] bg-right bg-no-repeat bg-cover">
         <div class="grid lg:grid-cols-2 items-center">
           <div>
-            <p class="font-black text-3xl md:text-5xl font-['source_serif_pro'] leading-[36px] md:leading-[60px]">
+            <p
+              class={
+                "font-black text-3xl md:text-5xl leading-[36px] md:leading-[60px] " +
+                sourceserifprofont
+              }
+            >
               Best Web Hosting Company in Nepal
             </p>
 

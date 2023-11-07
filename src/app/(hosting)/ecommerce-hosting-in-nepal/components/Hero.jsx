@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -10,7 +11,12 @@ function Hero() {
             <h1 class="uppercase font-bold text-[15] tracking-wider">
               eCommerce Hosting in Nepal
             </h1>
-            <p class="mt-4 mb-5 font-black text-3xl md:text-[40px] font-['source_serif_pro'] leading-[36px] md:leading-[48px]">
+            <p
+              class={
+                "mt-4 mb-5 font-black text-3xl md:text-[40px] leading-[36px] md:leading-[48px] " +
+                sourceserifprofont
+              }
+            >
               Managed & Optimized For Your Online Store
             </p>
             <p class="font-bold text-2xl font-['source_serif_pro']">

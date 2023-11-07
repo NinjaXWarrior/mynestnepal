@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -17,7 +18,12 @@ function PoweredByCloud() {
 
           <div>
             <p class="mb-4 tracking-wider text-sm">eCommerce Business</p>
-            <p class="font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] my-5 leading-[42px] md:leading-[72px]">
+            <p
+              class={
+                "font-black text-[#1D2A3B] text-4xl md:text-6xl my-5 leading-[42px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               Boost your online store with Cloud Django Hosting.
             </p>
 

@@ -1,10 +1,16 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
 function HostingPlans() {
   return (
     <section class="px-4 lg:px-16 py-20 container mx-auto" id="plans">
-      <p class="md:text-center text-[#242424] font-black text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
+      <p
+        class={
+          "md:text-center text-[#242424] font-black text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+          sourceserifprofont
+        }
+      >
         Choose the Right Tomcat Plans
       </p>
 

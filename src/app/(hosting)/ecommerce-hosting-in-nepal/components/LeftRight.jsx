@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -19,7 +20,12 @@ function LeftRight() {
             <div>
               <p class="mb-4 text-sm tracking-wider">scalability</p>
 
-              <p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
+              <p
+                class={
+                  "mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+                  sourceserifprofont
+                }
+              >
                 Take Your Online Business From Ground To Top
               </p>
 
@@ -51,7 +57,12 @@ function LeftRight() {
                 High Uptime & Reliability
               </p>
 
-              <p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
+              <p
+                class={
+                  "mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+                  sourceserifprofont
+                }
+              >
                 Don't worry about the downtime when the sale is up
               </p>
 
