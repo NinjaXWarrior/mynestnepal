@@ -7,6 +7,7 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import "./Testimonials.css";
 import Link from "next/link";
+import { sourceserifprofont } from "./font/sourceserifpro";
 
 function Testimonials() {
   var settings = {
@@ -31,7 +32,12 @@ function Testimonials() {
               testimonials and reviews
             </p>
 
-            <p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['Poppins'] leading-[42px] md:leading-[72px]">
+            <p
+              class={
+                "mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               What Clients are Saying about us
             </p>
 

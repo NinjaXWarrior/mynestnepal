@@ -1,5 +1,6 @@
 "use client";
 
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 import { useState, useEffect } from "react";
@@ -16,7 +17,12 @@ function Comparision() {
       {isClient && (
         <section class="px-4 lg:px-16 pt-20 pb-5">
           <div class="container mx-auto md:4/4"></div>
-          <p class="font-bold text-4xl md:text-6xl font-['source_serif_pro'] mb-16 md:text-center leading-[42px] md:leading-[72px]">
+          <p
+            class={
+              "font-bold text-4xl md:text-6xl mb-16 md:text-center leading-[42px] md:leading-[72px] " +
+              sourceserifprofont
+            }
+          >
             The Features Determined Perfectly for the <br /> G-Suite Plan you
             Choose
           </p>

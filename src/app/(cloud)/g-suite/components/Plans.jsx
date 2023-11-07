@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -6,7 +7,12 @@ function Plans() {
     <section class="px-4 lg:px-5 pb-20 mt-12" id="plans">
       <div class="container mx-auto">
         <div class="mx-auto flex flex-col gap-4 items-center">
-          <p class="text-center font-bold text-4xl md:text-6xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+          <p
+            class={
+              "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+              sourceserifprofont
+            }
+          >
             Get Google WorkSpace with Nest Nepal
           </p>
           <p class="md:text-center text-xl text-[#485c77]">
@@ -740,7 +746,12 @@ function Plans() {
       </div>
       <div class="container mx-auto mt-10 md:4/4">
         <div class="mx-auto flex flex-col gap-4 items-center">
-          <p class="text-center mb-2 font-bold text-4xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+          <p
+            class={
+              "text-center mb-2 font-bold text-4xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+              sourceserifprofont
+            }
+          >
             Compare Nest Nepal Google Workspace tech specs{" "}
             <span class="underline">
               <Link href="#comparison">here</Link>

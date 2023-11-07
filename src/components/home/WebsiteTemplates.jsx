@@ -1,10 +1,16 @@
 import Link from "next/link";
+import { sourceserifprofont } from "../font/sourceserifpro";
 
 function WebsiteTemplates() {
   return (
     <section class="px-4 lg:px-16  md:text-center mb-20">
       <div class="container mx-auto md:4/4">
-        <p class="font-black text-4xl md:text-6xl font-['source_serif_pro']  text-[#1D2A3B] leading-[42px] md:leading-[72px] my-10">
+        <p
+          class={
+            "font-black text-4xl md:text-6xl text-[#1D2A3B] leading-[42px] md:leading-[72px] my-10 " +
+            sourceserifprofont
+          }
+        >
           Awesome website templates for your new awesome website
         </p>
 

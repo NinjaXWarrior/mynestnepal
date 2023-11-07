@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -7,7 +8,10 @@ function Plans() {
       <section class="container px-6  mt-10 flex flex-col justify-between items-start">
         <div class="mx-auto flex flex-col gap-4 items-center">
           <p
-            class="text-center font-bold text-4xl md:text-6xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center"
+            class={
+              "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+              sourceserifprofont
+            }
             id="plans"
           >
             Choose the Best Microsoft Office 365 Plan
@@ -219,7 +223,12 @@ function Plans() {
       </section>
 
       <div class="mx-auto flex flex-col gap-4 items-center mt-10 container md:4/4 px-4">
-        <p class="text-center mb-2 font-bold text-4xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+        <p
+          class={
+            "text-center mb-2 font-bold text-4xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+            sourceserifprofont
+          }
+        >
           Compare Microsoft Office 365 tech specs{" "}
           <span class="underline">
             {" "}

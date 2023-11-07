@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -7,7 +8,12 @@ function Plans() {
       <section class="px-4 lg:px-5 py-16" id="plans">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <p class="text-center font-bold text-4xl md:text-6xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+            <p
+              class={
+                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+                sourceserifprofont
+              }
+            >
               Get Zoho Mail & Workplace with Nest Nepal
             </p>
             <p class="md:text-center text-xl text-[#485c77]">
@@ -1179,7 +1185,12 @@ function Plans() {
       </section>
 
       <div class="mx-auto flex flex-col gap-4 items-center">
-        <p class="text-center mb-2 font-bold text-4xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+        <p
+          class={
+            "text-center mb-2 font-bold text-4xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+            sourceserifprofont
+          }
+        >
           Nest Nepal Zoho Workplace Plan Comparison{" "}
           <span class="underline">
             <Link href="#comparison">here</Link>

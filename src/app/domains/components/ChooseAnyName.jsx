@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -7,7 +8,12 @@ function ChooseAnyName() {
       <div class="container mx-auto">
         <div class="grid lg:grid-cols-2 gap-20 lg:gap-28 items-center">
           <div>
-            <p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
+            <p
+              class={
+                "mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               Choose any name, It's upon you...
             </p>
 
