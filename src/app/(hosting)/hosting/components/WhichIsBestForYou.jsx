@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -5,7 +6,12 @@ function WhichIsBestForYou() {
   return (
     <section class="bg-[#09757a]">
       <div class="container mx-auto px-4 lg:px-16 py-20 text-white">
-        <p class="font-black text-4xl md:text-5xl font-['source_serif_pro'] mb-12 md:text-center leading-[42px] md:leading-[72px]">
+        <p
+          class={
+            "font-black text-4xl md:text-5xl mb-12 md:text-center leading-[42px] md:leading-[72px] " +
+            sourceserifprofont
+          }
+        >
           Which hosting plan is best for you?
         </p>
 

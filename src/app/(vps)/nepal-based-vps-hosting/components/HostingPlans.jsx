@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -8,7 +9,10 @@ function HostingPlans() {
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p
-              class="text-center font-bold text-4xl md:text-6xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center"
+              class={
+                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+                sourceserifprofont
+              }
               id="plans"
             >
               Best Nepal Based VPS Hosting
@@ -405,17 +409,32 @@ function HostingPlans() {
       </section>
 
       <div class="mx-auto flex flex-col gap-4 items-center mt-10 container md:4/4 px-4">
-        <p class="text-center mb-2 font-bold text-4xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+        <p
+          class={
+            "text-center mb-2 font-bold text-4xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+            sourceserifprofont
+          }
+        >
           Compare Nepal Based VPS tech specs{" "}
           <Link href="#comparison" class="underline">
             here
           </Link>
         </p>
-        <p class="text-center  font-thin text-lg font-['source_serif_pro'] flex gap-1 flex-col sm:flex-row sm:items-center">
+        <p
+          class={
+            "text-center  font-thin text-lg flex gap-1 flex-col sm:flex-row sm:items-center " +
+            sourceserifprofont
+          }
+        >
           Windows Licence Cost{" "}
           <span class="font-bold">Rs.1,200 per 2 Core</span>
         </p>
-        <p class="text-center mb-10 font-thin text-lg font-['source_serif_pro'] flex gap-1 flex-col sm:flex-row sm:items-center">
+        <p
+          class={
+            "text-center mb-10 font-thin text-lg flex gap-1 flex-col sm:flex-row sm:items-center " +
+            sourceserifprofont
+          }
+        >
           For International VPS Solutions{" "}
           <Link href="/vps-hosting">
             <span class="underline">explore options here</span>

@@ -1,3 +1,5 @@
+import { sourceserifprofont } from "../font/sourceserifpro";
+
 function PeoplesChoice(children) {
   return (
     <>
@@ -7,7 +9,12 @@ function PeoplesChoice(children) {
           <span class="text-[#00b67a]">Every Day.</span>
         </p>
 
-        <p class="md:text-center text-[#1D2A3B] font-black text-4xl md:text-6xl font-['source_serif_pro'] mt-5 mb-12">
+        <p
+          class={
+            "md:text-center text-[#1D2A3B] font-black text-4xl md:text-6xl mt-5 mb-12 " +
+            sourceserifprofont
+          }
+        >
           The Reason Behind People's Choice...
         </p>
 

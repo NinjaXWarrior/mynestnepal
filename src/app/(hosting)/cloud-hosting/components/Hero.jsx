@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 
 function Hero() {
@@ -11,7 +12,12 @@ function Hero() {
                 <h1 style={{ margin: "0;" }}>Cloud Hosting in Nepal</h1>|
                 Managed Cloud Host - Nest Nepal
               </div>
-              <p class="mt-4 mb-5 font-black text-3xl md:text-[40px] font-['source_serif_pro'] leading-[36px] md:leading-[48px]">
+              <p
+                class={
+                  "mt-4 mb-5 font-black text-3xl md:text-[40px] leading-[36px] md:leading-[48px] " +
+                  sourceserifprofont
+                }
+              >
                 Unleash the Power of Cloud Hosting for Your Business
               </p>
               <p class="font-bold text-2xl font-['source_serif_pro']">

@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -15,7 +16,12 @@ function Hero() {
                 WordPress Hosting In Nepal
               </h1>
             </span>
-            <p class="mt-4 mb-5 font-black text-3xl md:text-[40px] font-['source_serif_pro'] leading-[36px] md:leading-[48px]">
+            <p
+              class={
+                "mt-4 mb-5 font-black text-3xl md:text-[40px] leading-[36px] md:leading-[48px] " +
+                sourceserifprofont
+              }
+            >
               WordPress Hosting in Nepal is Simple & Easy.
             </p>
             <p class="font-bold text-2xl font-['source_serif_pro']">

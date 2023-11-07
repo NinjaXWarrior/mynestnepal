@@ -1,10 +1,16 @@
 import Link from "next/link";
+import { sourceserifprofont } from "./font/sourceserifpro";
 
 function StartJourney() {
   return (
     <section class="px-4 lg:px-16 pt-16 pb-8  flex flex-col grow-0 justify-center items-center bg-[#3166C2] bg-[url(https://www.milesweb.com/img-assets/img-jan23/ftr-pat.png)] bg-no-repeat bg-bottom">
       <div class="container mx-auto flex flex-col justify-center items-center">
-        <div class="text-center font-bold lg:text-4xl md:text-3xl text-3xl font-['Poppins'] flex gap-4 flex-col justify-center items-center text-[#ffffff]">
+        <div
+          class={
+            "text-center font-bold lg:text-4xl md:text-3xl text-3xl flex gap-4 flex-col justify-center items-center text-[#ffffff] " +
+            sourceserifprofont
+          }
+        >
           Embark on your online journey today with the best web hosting company
           in Nepal!
         </div>

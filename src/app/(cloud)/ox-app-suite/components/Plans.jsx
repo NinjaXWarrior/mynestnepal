@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -5,7 +6,12 @@ function Plans() {
   return (
     <section class="px-4 lg:px-16 py-20" id="plans">
       <div class="container mx-auto">
-        <p class="font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] mb-4 md:text-center leading-[42px] md:leading-[72px]">
+        <p
+          class={
+            "font-black text-[#1D2A3B] text-4xl md:text-6xl mb-4 md:text-center leading-[42px] md:leading-[72px] " +
+            sourceserifprofont
+          }
+        >
           Why do you need OX App Suite ?
         </p>
 
@@ -338,7 +344,12 @@ function Plans() {
       </div>
       <div class="container mx-auto mt-10 md:4/4">
         <div class="mx-auto flex flex-col gap-4 items-center">
-          <p class="text-center mb-2 font-bold text-4xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+          <p
+            class={
+              "text-center mb-2 font-bold text-4xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+              sourceserifprofont
+            }
+          >
             Compare Nest Nepal Google Workspace tech specs{" "}
             <span class="underline">
               <Link href="#comparison">here</Link>

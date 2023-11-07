@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -22,7 +23,12 @@ function WooCommerce() {
               width="150px"
               loading="lazy"
             />
-            <p class="font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] my-5 leading-[42px] md:leading-[72px]">
+            <p
+              class={
+                "font-black text-[#1D2A3B] text-4xl md:text-6xl my-5 leading-[42px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               Your Online Store powered by WooCommerce.
             </p>
 

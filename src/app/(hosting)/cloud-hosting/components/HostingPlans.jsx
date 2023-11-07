@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 
 function HostingPlans() {
@@ -7,7 +8,10 @@ function HostingPlans() {
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p
-              class="text-center font-bold text-4xl md:text-6xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center"
+              class={
+                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+                sourceserifprofont
+              }
               id="plans"
             >
               Choose the Best Cloud Hosting Plan
@@ -500,7 +504,12 @@ function HostingPlans() {
       </section>
 
       <div class="mx-auto flex flex-col gap-4 items-center mt-10 container md:4/4 px-4">
-        <p class="text-center mb-2 font-bold text-4xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+        <p
+          class={
+            "text-center mb-2 font-bold text-4xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+            sourceserifprofont
+          }
+        >
           Compare Nest Nepal Cloud Hosting tech specs{" "}
           <span class="underline">
             {" "}

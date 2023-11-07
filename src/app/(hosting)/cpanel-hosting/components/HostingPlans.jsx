@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -6,7 +7,12 @@ function HostingPlans() {
     <>
       <section class="px-4 lg:px-5 py-10" id="plans">
         <div class="mx-auto flex flex-col gap-4 items-center">
-          <p class="text-center font-bold text-4xl md:text-6xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+          <p
+            class={
+              "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+              sourceserifprofont
+            }
+          >
             Choose the Best Web Hosting Plan
           </p>
         </div>
@@ -683,14 +689,24 @@ function HostingPlans() {
       </section>
 
       <div class="mx-auto flex flex-col gap-4 items-center">
-        <p class="text-center mb-2 font-bold text-4xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+        <p
+          class={
+            "text-center mb-2 font-bold text-4xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+            sourceserifprofont
+          }
+        >
           Compare Nest Nepal Web Hosting tech specs{" "}
           <span class="underline">
             {" "}
             <Link href="#comparison">here</Link>{" "}
           </span>
         </p>
-        <p class="text-center mb-10 font-thin text-lg font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+        <p
+          class={
+            "text-center mb-10 font-thin text-lg flex gap-4 flex-col sm:flex-row sm:items-center " +
+            sourceserifprofont
+          }
+        >
           For ASP.NET, .NET or Microsoft SQL database users,
           <span class="underline">explore options here</span>
         </p>

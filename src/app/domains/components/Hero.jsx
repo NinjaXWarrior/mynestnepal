@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Showcase from "@/components/reusables/domains/Showcase";
 import Link from "next/link";
 import React from "react";
@@ -9,7 +10,7 @@ function Hero() {
       id="hero"
     >
       <div class="container mx-auto flex flex-col items-center py-20 gap-5 text-center">
-        <h2 class="text-5xl font-extrabold font-['source_serif_pro']">
+        <h2 class={"text-5xl font-extrabold " + sourceserifprofont}>
           Choose a Best Name for your Business.
         </h2>
         <span class="text-md font-['source_serif_pro']">

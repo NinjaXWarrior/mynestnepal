@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 
 function LeftRight(props) {
@@ -5,7 +6,7 @@ function LeftRight(props) {
 		<section class="mx-auto container flex lg:w-full my-10 px-4 lg:px-8">
 			<div class="flex flex-col lg:flex-row justify-between gap-6 lg:items-left items-center">
 				<div class="left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start">
-					<div class="title text-4xl lg:text-5xl font-bold font-['source_serif_pro'] lg:text-left text-center">
+					<div class={"title text-4xl lg:text-5xl font-bold lg:text-left text-center " + sourceserifprofont}>
 						{props.title}
 					</div>
 					<div class="des text-sm lg:text-md font-light lg:text-left text-center font-['source_serif_pro']">

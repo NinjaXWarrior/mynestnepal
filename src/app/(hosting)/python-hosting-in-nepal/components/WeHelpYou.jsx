@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -7,7 +8,12 @@ function WeHelpYou() {
       <div class="container mx-auto">
         <div class="grid lg:grid-cols-2 gap-16 items-center">
           <div>
-            <p class="font-black text-[#ffffff] text-4xl md:text-5xl font-['source_serif_pro'] leading-[42px] md:leading-[62px] py-8">
+            <p
+              class={
+                "font-black text-[#ffffff] text-4xl md:text-5xl leading-[42px] md:leading-[62px] py-8 " +
+                sourceserifprofont
+              }
+            >
               Our support team is responsible and always ready to assist.
             </p>
 

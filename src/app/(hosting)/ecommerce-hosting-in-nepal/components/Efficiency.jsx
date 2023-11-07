@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -17,7 +18,12 @@ function Efficiency() {
           </div>
           <div>
             <p class="text-sm tracking-wider mb-4">Efficiency</p>
-            <p class="mb-5 font-black text-4xl md:text-6xl font-['source_serif_pro'] leading-[36px] md:leading-[72px]">
+            <p
+              class={
+                "mb-5 font-black text-4xl md:text-6xl leading-[36px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               Your eCommerce, Your Business
             </p>
 
@@ -40,7 +46,12 @@ function Efficiency() {
         <div class="grid lg:grid-cols-2 gap-16 lg:gap-28 items-center">
           <div>
             <p class="text-sm tracking-wider mb-4">Robust Security</p>
-            <p class="mb-5 font-black text-4xl md:text-6xl font-['source_serif_pro'] leading-[36px] md:leading-[72px]">
+            <p
+              class={
+                "mb-5 font-black text-4xl md:text-6xl leading-[36px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               No Worry About Your Online Business
             </p>
 

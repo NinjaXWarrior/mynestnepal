@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { sourceserifprofont } from "../font/sourceserifpro";
 
 function SupportAndAssitance() {
   return (
@@ -9,7 +10,12 @@ function SupportAndAssitance() {
             <div class="md:text-[1rem] bold text-white">
               SUPPORT AND GUIDANCE
             </div>
-            <div class="mt-0 w-[95%] font-black text-4xl md:text-5xl font-['source_serif_pro'] my-5 text-white leading-[42px] md:leading-[72px]">
+            <div
+              class={
+                "mt-0 w-[95%] xl:text-[4rem]/[4.5rem] text-[3rem]/[3.5rem] font-semibold my-5 text-white leading-[42px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               Expert Help for beginners, pros and just about anyone.
             </div>
             <div class="flex flex-row lg:grid mt-7 lg:mt-0 xl:grid-cols-2 h-fit justify-between w-fit lg:w-[80%] text-white">

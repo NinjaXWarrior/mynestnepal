@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -6,7 +7,12 @@ function Comparison() {
     <>
       <section class="px-4 lg:px-12 pt-20 pb-5 container md:4/4  mx-auto">
         <div>
-          <p class="font-bold text-4xl md:text-6xl font-['source_serif_pro'] mb-16 md:text-center leading-[42px] md:leading-[72px]">
+          <p
+            class={
+              "font-bold text-4xl md:text-6xl mb-16 md:text-center leading-[42px] md:leading-[72px] " +
+              sourceserifprofont
+            }
+          >
             The Resources Determined Perfectly for the Hosting Plan you Choose
           </p>
         </div>

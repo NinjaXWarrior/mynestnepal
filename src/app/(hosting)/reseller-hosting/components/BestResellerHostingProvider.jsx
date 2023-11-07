@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -10,7 +11,12 @@ function BestResellerHostingProvider() {
             <p class="tracking-wider mb-4 text-sm">
               The Best Reseller Hosting Provider
             </p>
-            <p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[48px] md:leading-[72px]">
+            <p
+              class={
+                "mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl leading-[48px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               Starting the Reselling business should be easy.
             </p>
 

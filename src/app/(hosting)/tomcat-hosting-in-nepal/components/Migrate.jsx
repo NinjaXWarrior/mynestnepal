@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
@@ -7,7 +8,12 @@ function Migrate() {
       <section class="py-20 container mx-auto">
         <div class="grid lg:grid-cols-2 gap-16 lg:gap-28 items-center">
           <div>
-            <p class="font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] my-5 leading-[48px] md:leading-[72px]">
+            <p
+              class={
+                "font-black text-[#1D2A3B] text-4xl md:text-6xl my-5 leading-[48px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               Free Migration
             </p>
 

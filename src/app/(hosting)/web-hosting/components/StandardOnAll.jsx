@@ -1,3 +1,4 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 
 function StandardOnAll() {
@@ -8,7 +9,12 @@ function StandardOnAll() {
           <div>
             <p class="mb-4 text-sm tracking-wider">Standard On All Plans</p>
 
-            <p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
+            <p
+              class={
+                "mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+                sourceserifprofont
+              }
+            >
               Nothing Acts Faster Than Automated Back Up.
             </p>
 

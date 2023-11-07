@@ -1,10 +1,16 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
 
 function WhoNeeds() {
   return (
     <section class="px-4 lg:px-16 py-20  container mx-auto">
-      <p class="md:text-center font-black text-4xl md:text-6xl font-['source_serif_pro'] text-[#212529 ] leading-[42px] md:leading-[72px] mb-16">
+      <p
+        class={
+          "md:text-center font-black text-4xl md:text-6xl text-[#212529 ] leading-[42px] md:leading-[72px] mb-16 " +
+          sourceserifprofont
+        }
+      >
         Who Needs Best VPS Hosting in Nepal ?
       </p>
 
@@ -21,7 +27,12 @@ function WhoNeeds() {
         <div class="flex flex-col justify-center h-full">
           <p class="mb-4 tracking-wider text-sm">System Administrators</p>
 
-          <p class="mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
+          <p
+            class={
+              "mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+              sourceserifprofont
+            }
+          >
             Perfect for system administrators and developers.
           </p>
 

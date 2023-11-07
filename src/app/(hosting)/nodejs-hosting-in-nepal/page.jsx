@@ -8,12 +8,12 @@ import SupportAndGuidance from "@/components/reusables/SupportAndGuidance";
 import PoweredByCloud from "./components/PoweredByCloud";
 import Migrate from "./components/Migrate";
 import Features from "./components/Features";
-import BenefitsOfcloud from "../cloud-hosting/components/BenefitsOfcloud";
 import LeftRight from "./components/LeftRight";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import AndMore from "./components/AndMore";
 import LakhsOfPlugins from "./components/LakhsOfPlugins";
 import FAQS from "./components/FAQS";
+import BenefitsOfNodejsHosting from "./components/BenefitsOfNodejsHosting";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,7 +47,7 @@ export default async function page() {
       <PoweredByCloud />
       <Migrate />
       <Features />
-      <BenefitsOfcloud />
+      <BenefitsOfNodejsHosting />
       <LeftRight />
       <PeoplesChoice />
       <AndMore />
