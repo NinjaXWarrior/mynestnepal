@@ -14,6 +14,7 @@ import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import CMS from "./components/CMS";
 import FAQS from "./components/FAQS";
 import Search from "./components/Search";
+import NewHero from "./components/NewHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -36,7 +37,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <Hero />
+      <NewHero />
       <AfterHero />
       <HostingPlans />
       <WeLoveHelping />
