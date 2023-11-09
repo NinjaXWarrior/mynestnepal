@@ -6,6 +6,7 @@ import FAQS from "@/components/home/FAQS";
 import Hero from "@/components/home/Hero";
 import HostingPlans from "@/components/home/HostingPlans";
 import NestNepalHosting from "@/components/home/NestNepalHosting";
+import NewHero from "@/components/home/NewHero";
 import OurPartners from "@/components/home/OurPartners";
 import Plans from "@/components/home/Plans";
 import SiteSpeed from "@/components/home/SiteSpeed";
@@ -36,7 +37,7 @@ export const metadata = {
 export default function Home() {
   return (
     <>
-      <Hero />
+      <NewHero />
       <HostingPlans />
       <Plans />
       <PeoplesChoice />

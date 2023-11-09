@@ -21,7 +21,10 @@ export default function RootLayout({ children }) {
           href="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9b06f7ef-f8a7-4341-aad6-88fdb2896f00/public"
         />
       </head>
-      <body style={poppins.style} className="max-w-[100vw]">
+      <body
+        style={{ fontFamily: "'Montserrat', sans-serif" }}
+        className="max-w-[100vw]"
+      >
         <Header />
 
         <main>
