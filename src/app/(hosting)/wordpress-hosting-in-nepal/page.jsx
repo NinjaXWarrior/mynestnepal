@@ -17,6 +17,7 @@ import CreateAWebsite from "./components/CreateAWebsite";
 import FAQS from "./components/FAQ";
 import SupportAndGuidance from "@/components/reusables/SupportAndGuidance";
 import WooCommerce from "./components/WooCommerce";
+import NewHero from "./components/NewHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,7 +40,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <Hero />
+      <NewHero />
       <AfterHero />
       <HostingPlans />
       <WeLoveHelping />

@@ -3,6 +3,8 @@
 import Image from "next/image";
 import Script from "next/script";
 import React, { useEffect } from "react";
+import { sourceserifprofont } from "../font/sourceserifpro";
+import { poppinsfont } from "../font/poppins";
 
 const NewHero = () => {
   const [domain, setDomain] = React.useState("");
@@ -27,10 +29,15 @@ const NewHero = () => {
             <p class="uppercase font-medium text-[15] tracking-wider lg:text-left">
               web hosting
             </p>
-            <p class="w-full mt-3 mb-3 font-[600] lg:text-[40px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic">
+            <p
+              class={
+                "w-full mt-3 mb-3 font-[600] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic " +
+                sourceserifprofont
+              }
+            >
               Faster, Secure & Powerful Web Hosting Services
             </p>
-            <p class="mt-2 text-sm w-full lg:w-4/5 lg:text-left md:text-left leading-7">
+            <p class={"mt-2 text-sm w-full lg:w-4/5 lg:text-left md:text-left leading-7 " + poppinsfont}>
               Enjoy faster page load times, bulletproof security and 24/7
               friendly support. Join over 50000+ customers who rely on us for a
               robust online foundation.
@@ -44,7 +51,7 @@ const NewHero = () => {
               </button>
             </div>
           </div>
-          <div className="xl:flex items-center justify-center hidden relative ps-10">
+          <div className="xl:flex items-center justify-center hidden relative ps-20">
             <Image
               src="/images/hero/main.png"
               width={525}
@@ -77,7 +84,7 @@ const NewHero = () => {
                   required
                 />
                 <select
-                  className="absolute right-10 top-3 border-none outline-none pe-1 me-2"
+                  className="absolute right-10 top-4 border-none outline-none pe-1 me-2"
                   onChange={(e) => {
                     setTdl(e.target.value);
                   }}
