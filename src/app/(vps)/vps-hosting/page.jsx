@@ -15,6 +15,7 @@ import Gamers from "./components/Gamers";
 import FAQS from "./components/FAQS";
 import AllInclude from "../nepal-based-vps-hosting/components/AllInclude";
 import Search from "./components/Search";
+import NewHero from "./components/NewHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -37,7 +38,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <Hero />
+      <NewHero />
       <HostingPlans />
       <WeLoveHelping />
       <Comparison />

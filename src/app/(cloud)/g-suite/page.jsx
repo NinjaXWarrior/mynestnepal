@@ -11,6 +11,7 @@ import Collaborate from "./components/Collaborate";
 import EasyManagement from "./components/EasyManagement";
 import CreateAWebsite from "./components/CreateAWebsite";
 import FAQS from "./components/FAQS";
+import NewHero from "./components/NewHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -33,7 +34,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <Hero />
+      <NewHero />
       <AfterHero />
       <Plans />
       <Include />

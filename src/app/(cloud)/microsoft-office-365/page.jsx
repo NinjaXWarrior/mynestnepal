@@ -10,6 +10,7 @@ import BuildIdeasWithEase from "./components/BuildIdeasWithEase";
 import CoolColaboration from "./components/CoolColaboration";
 import RealTime from "./components/RealTime";
 import FAQS from "./components/FAQS";
+import NewHero from "./components/NewHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -32,7 +33,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <Hero />
+      <NewHero />
       <AfterHero />
       <Plans />
       <Include />
