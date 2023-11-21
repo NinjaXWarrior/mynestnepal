@@ -17,6 +17,7 @@ import FeelTheAdvantages from "./components/FeelTheAdvantages";
 import HostYourOwnApps from "./components/HostYourOwnApps";
 import FAQS from "./components/FAQS";
 import Search from "./components/Search";
+import NewHero from "./components/NewHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,7 +40,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <Hero />
+      <NewHero />
       <AfterHero />
       <HostingPlans />
       <WeLoveHelping />

@@ -18,6 +18,7 @@ import Panel from "./components/Panel";
 import StandardOnAll from "./components/StandardOnAll";
 import WeLoveHelping from "./components/WeLoveHelping";
 import Search from "./components/Search";
+import NewHero from "./components/NewHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,7 +41,7 @@ export const metadata = {
 function page() {
   return (
     <>
-      <Hero />
+      <NewHero />
       <AfterHero />
       <HostingPlans />
       <WeLoveHelping />
