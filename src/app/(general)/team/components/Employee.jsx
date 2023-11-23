@@ -3,7 +3,7 @@ import React from "react";
 
 function Employee(props) {
   return (
-    <Link href={props.Linkedin}>
+    <div href={props.Linkedin}>
       <div
         class="h-[300px] w-[230px] bg-cover bg-center group"
         style={{ backgroundImage: `url(${props.Picture})` }}
@@ -13,7 +13,7 @@ function Employee(props) {
           <p class="font-extralight mt-2">{props.Position}</p>
         </div>
       </div>
-    </Link>
+    </div>
   );
 }
 

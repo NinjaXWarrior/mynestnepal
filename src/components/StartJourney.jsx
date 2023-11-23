@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { sourceserifprofont } from "./font/sourceserifpro";
+import { poppinsfont } from "./font/poppins";
 
 function StartJourney() {
   return (
-    <section class="px-4 lg:px-16 pt-16 pb-8  flex flex-col grow-0 justify-center items-center bg-[#3166C2] bg-[url(https://www.milesweb.com/img-assets/img-jan23/ftr-pat.png)] bg-no-repeat bg-bottom">
+    <section class="px-4 lg:px-16 pt-16 pb-8  flex flex-col grow-0 justify-center items-center bg-[#1D4191]">
       <div class="container mx-auto flex flex-col justify-center items-center">
         <div
           class={
@@ -17,8 +18,13 @@ function StartJourney() {
 
         <div class="mx-auto flex justify-center items-center mt-8 flex-row">
           <Link href="/hosting#plans" class=" mx-2 -my-5">
-            <button class="px-8 py-4 lg:text-xl md:text-base sm:text-base border-2 border-transparent transition-colors duration-700 transform g-[#63C9FA] bg-[#D7E9FD] hover:bg-[#ffffff] text-[#2F59AF] rounded-lg my-10 border-indigo-300">
-              View Plans
+            <button
+              class={
+                "px-8 md:px-16 py-3 text-[16px] border-2 border-transparent transition-colors duration-700 transform g-[#63C9FA] bg-[#D7E9FD] hover:bg-[#ffffff] text-black rounded-[4px] my-10 border-indigo-300 font-[500] " +
+                poppinsfont
+              }
+            >
+              Chat with us
             </button>
           </Link>
           <Link
@@ -26,8 +32,8 @@ function StartJourney() {
             class="mx-2 -my-5"
             target="_blank"
           >
-            <button class="px-8 py-4 lg:text-xl md:text-base sm:text-base border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#faf1f1] hover:text-[#2F59AF] text-[#63C9FA] rounded-lg transition-colors duration-700 transform my-10">
-              WhatsApp
+            <button class="px-8 md:px-16 py-3 text-[16px] border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#faf1f1] hover:text-black text-white rounded-[4px] transition-colors duration-700 transform my-10 font-[500]">
+              Chat with us
             </button>
           </Link>
         </div>

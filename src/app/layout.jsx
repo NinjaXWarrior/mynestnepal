@@ -27,7 +27,7 @@ export default function RootLayout({ children }) {
       >
         <Header />
 
-        <main>
+        <main className="mt-[85px]">
           {children}
           <StartJourney />
           <Testimonials />

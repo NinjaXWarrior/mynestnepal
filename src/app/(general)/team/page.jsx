@@ -1,3 +1,4 @@
+import Employee from "./components/Employee";
 import Hero from "./components/Hero";
 import Team from "./components/Team";
 
@@ -24,6 +25,95 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <Hero />
+      <section class="px-4 lg:px-16 py-20 text-[#212529] text-center">
+        <p class="text-[#1d2a3b] font-light capitalize text-lg">
+          the team behind nest nepal
+        </p>
+
+        <p class="font-black text-4xl md:text-6xl font-['source_serif_pro'] mt-5 capitalize text-[#242424]">
+          we, with passion
+        </p>
+
+        <div class="mt-16 flex flex-wrap gap-8 justify-center text-white capitalize">
+          <Employee
+            Name="Kushal Kafle"
+            Position="Chief Executive Officer"
+            Picture="/images/team/kushal-kafle.jpeg"
+          />
+          <Employee
+            Name="Abiral Lamsal"
+            Position="Chief Technology Officer"
+            Picture="/images/team/abi-lamsal.jpeg"
+          />
+          <Employee
+            Name="subas kandel"
+            Position="chief operating officer"
+            Picture="/images/team/subas-kadel.jpeg"
+          />
+
+          <Employee
+            Name="tirupati pandey"
+            Position="Operations Incharge Officer"
+            Picture="/images/team/tirupati.png"
+          />
+          <Employee
+            Name="yogesh lamichhane"
+            Position="technical Support"
+            Picture="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/d9de3201-f87d-4e79-25cd-a7d2b233c600/public"
+          />
+          <Employee
+            Name="Nimesh K. Pokhrel"
+            Position="Software Developer"
+            Picture="/images/team/nimesh-pokhrel.png"
+          />
+          <Employee
+            Name="Nikesh Singh"
+            Position="Chartered Accountant"
+            Picture="/images/team/nikesh-singh.jpeg"
+          />
+          <Employee
+            Name="Abishek Ghorashini"
+            Position="Finance Head"
+            Picture="/images/team/abishek.jpg"
+          />
+          <Employee
+            Name="Saugat pyakurel"
+            Position="Business Development Officer"
+            Picture="/images/team/saugat.jpeg"
+          />
+          <Employee
+            Name="Himanshu Mahato"
+            Position="Jr. Technical Support"
+            Picture="/images/team/nest-nepal-replacement.png"
+          />
+          <Employee
+            Name="Susheel Khadka"
+            Position="UI / UX Designer"
+            Picture="/images/team/susheel-khadka.jpg"
+          />
+          <Employee
+            Name="Alex Chaudhary"
+            Position="Backend Intern"
+            Picture="/images/team/susheel-khadka.jpg"
+          />
+          <Employee
+            Name="Sandesh"
+            Position="Frontend Intern"
+            Picture="/images/team/susheel-khadka.jpg"
+          />
+          <Employee
+            Name="Laxman Jonchhen"
+            Position="Software Developer"
+            Picture="/images/team/susheel-khadka.jpg"
+          />
+          <Employee
+            Name="Loonibha Tuladhar"
+            Position="Business Development Officer"
+            Picture="/images/team/susheel-khadka.jpg"
+          />
+        </div>
+      </section>
       {/* <Hero />
 			<Team /> */}
     </>

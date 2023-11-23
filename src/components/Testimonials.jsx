@@ -2,12 +2,12 @@
 
 import TestimonialsData from "./TestimonialsData.json";
 
-import Slider from "react-slick";
-import "slick-carousel/slick/slick.css";
-import "slick-carousel/slick/slick-theme.css";
 import "./Testimonials.css";
 import Link from "next/link";
 import { sourceserifprofont } from "./font/sourceserifpro";
+import Slider from "react-slick";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
 
 function Testimonials() {
   var settings = {
@@ -28,20 +28,20 @@ function Testimonials() {
       <div class="container mx-auto">
         <div class="lg:flex gap-20 lg:gap-28 items-center">
           <div class="lg:w-1/2 mb-16 lg:mb-0">
-            <p class="mb-4 text-lg uppercase tracking-wider">
+            <p class="font-[500] mb-4 text-lg uppercase tracking-wider">
               testimonials and reviews
             </p>
 
             <p
               class={
-                "mb-5 font-black text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+                "mb-5 font-[700] text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
                 sourceserifprofont
               }
             >
               What Clients are Saying about us
             </p>
 
-            <p class="mb-5 md:text-xl">
+            <p class="font-[500] mb-5 text-[18px]">
               Don't just take our word for it, here is what some of our
               customers have to say
             </p>
@@ -49,7 +49,7 @@ function Testimonials() {
             <Link
               href="https://www.trustpilot.com/review/nestnepal.com"
               target="_blank"
-              class="text-2xl text-blue-500 capitalize underline underline-offset-4 flex items-center gap-2"
+              class="text-[16px] text-[#1D4191] font-[500] capitalize underline underline-offset-4 flex items-center gap-2 mt-5"
             >
               check trustpilot{" "}
               <svg
@@ -75,7 +75,7 @@ function Testimonials() {
                 key={index}
               >
                 <div class="space-y-5 lg:space-y-10">
-                  <p class="text-sm md:text-base md:leading-8 leading-8 italic">
+                  <p class="text-[18px] md:leading-8 leading-8 font-[400] text-black">
                     {data.testimonial}
                   </p>
 

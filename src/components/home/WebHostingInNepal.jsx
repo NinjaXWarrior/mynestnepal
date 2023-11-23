@@ -1,3 +1,4 @@
+import { poppinsfont } from "../font/poppins";
 import { sourceserifprofont } from "../font/sourceserifpro";
 import PriorityCard from "../reusables/home/priorityCard";
 import Image from "next/image";
@@ -6,14 +7,18 @@ function WebHostingInNepal() {
   return (
     <section class="px-4 lg:px-16 mt-10">
       <div class="container mx-auto md:4/4">
-        <p class="md:text-center md:text-xl uppercase">
-          best web hosting company with a decade of
+        <p
+          class={
+            "text-center md:text-xl uppercase font-[500] " + poppinsfont
+          }
+        >
+          best web hosting company with a decade of &nbsp;
           <span class="text-[#00b67a]">expertise.</span>
         </p>
 
         <p
           class={
-            "md:text-center font-black text-4xl md:text-6xl my-5 text-[#1D2A3B] leading-[42px] md:leading-[72px] " +
+            "text-center font-[700] text-4xl md:text-6xl my-5 text-[#1D2A3B] leading-[42px] md:leading-[72px] " +
             sourceserifprofont
           }
         >
