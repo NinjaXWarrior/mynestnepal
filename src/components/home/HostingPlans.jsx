@@ -1,49 +1,162 @@
+import Image from "next/image";
+import React from "react";
 import { sourceserifprofont } from "../font/sourceserifpro";
-import Card from "../reusables/home/Card";
+import { poppinsfont } from "../font/poppins";
 
 function HostingPlans() {
   return (
-    <section class="xl:container sm:container md:container lg:container mx-auto pt-20 ">
-      <h1
-        className={
-          "md:text-center px-8 text-[#242424] text-4xl md:text-6xl leading-[42px] md:leading-[72px] font-black " +
-          sourceserifprofont
-        }
-      >
-        Nest Nepal: Best Web Hosting in Nepal to Ever Exist.
-      </h1>
-      <h2 class="md:text-center px-8 md:text-xl text-[#485c77] mt-5 mb-16">
-        Nest Nepal is #1 best web hosting in Nepal packed with Unlimited
-        nvme-SSD Disk Space and Bandwidth with Free Domain, SSL & Email
-        Accounts.
-      </h2>
-      <div class="flex flex-col lg:flex-row gap-3 xl:gap-5 items-center md:px-10">
-        <Card
-          cardImg="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/c3eb252c-6064-4a64-8da4-9ef153bd3d00/public"
-          alt="Cloud hosting in Nepal"
-          cardTitle="Cloud Hosting"
-          cardDes="Harness the cloud's potential with our cutting-edge cloud hosting in Nepal."
-          ctaLink="/cloud-hosting"
-        />
-
-        <Card
-          cardImg="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9fd97d98-4b6d-4dd8-641c-11ebae3c4f00/public"
-          alt="VPS hosting in Nepal"
-          cardTitle="VPS Hosting"
-          cardDes="Supercharge your website with our high-performance VPS hosting solutions."
-          ctaLink="/vps-hosting"
-        />
-
-        <Card
-          bestSelling="true"
-          cardImg="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/c12e31d3-605e-4134-e584-b317b6050100/public"
-          alt="WordPress hosting in Nepal"
-          cardTitle="WordPress Hosting"
-          cardDes="Experience the real difference of running WordPress site on Cloud hosting."
-          ctaLink="wordpress-hosting-in-nepal"
-        />
+    <div className="container">
+      <div className="w-full flex flex-col items-center justify-center my-20">
+        <div
+          className={"font-[700] text-5xl text-center " + sourceserifprofont}
+        >
+          Nest Nepal: Best Web Hosting in Nepal to Ever Exist.
+        </div>
+        <div
+          className={
+            "mt-4 text-[#000000] font-[400] text-[18px] max-w-[800px] text-center " +
+            poppinsfont
+          }
+        >
+          Nest Nepal is &#35;1 Best web hosting in Nepal packed with unlimited
+          nvme-SSD Disk Space and bandwidth with free domain, SSL & Email
+          accounts.
+        </div>
       </div>
-    </section>
+      {/* <div>
+        <div className="box-group">
+          <div className="box box1">
+            <div className="box-content">
+              <div className="image-logo">
+                <Image
+                  src="/vps.png"
+                  alt="Wordpress logo"
+                  height={100}
+                  width={100}
+                />
+              </div>
+
+              <div className="box-title">VPS Hosting</div>
+
+              <div className="box-text">
+                Supercharge your website with our high-performance VPS hosting
+                solutions.
+                <button className="learn-more">Learn more</button>
+              </div>
+            </div>
+          </div>
+
+          <div className="box box2">
+            <div className="box-content">
+              <div className="image-logo">
+                <Image
+                  src="/group.png"
+                  alt="Wordpress logo"
+                  height={100}
+                  width={100}
+                />
+              </div>
+
+              <div className="box-title">Cloud Hosting</div>
+
+              <div className="box-text">
+                Harness the cloud’s potential with our cutting-edge cloud
+                hosting in Nepal.
+                <button className="learn-more learn-more2">Learn more</button>
+              </div>
+            </div>
+          </div>
+
+          <div className="box box3">
+            <div className="box-content">
+              <div className="image-logo">
+                <Image
+                  src="/wordpress.png"
+                  alt="Wordpress logo"
+                  height={100}
+                  width={100}
+                />
+              </div>
+
+              <div className="box-title">VPS Hosting</div>
+
+              <div className="box-text">
+                Harness the cloud’s potential with our cutting-edge cloud
+                hosting in Nepal.
+                <button className="learn-more learn-more2">Learn more</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> */}
+      <div className="flex w-full items-center justify-center">
+        <div className="grid grid-cols-1 md:grid-cols-3 auto-rows-fr gap-10 max-w-[1300px]">
+          <div>
+            <div className="bg-[#706AB0] rounded-[16px] p-8 text-white flex flex-col items-center justify-center h-full">
+              <Image src="/images/home/Vps.png" width={100} height={100} />
+              <div
+                className={
+                  "font-[600] text-[18px] text-center mt-4 " + poppinsfont
+                }
+              >
+                VPS hosting
+              </div>
+              <div className={"font-[400] text-center mt-2 " + poppinsfont}>
+                Supercharge your website with our high-performance VPS hosting
+                solutions.
+              </div>
+              <div className="flex items-center justify-center w-full mt-6">
+                <button className="bg-white text-black rounded-[4px] px-10 py-3">
+                  Learn More
+                </button>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div className="bg-[#1D4191] rounded-[16px] p-8 text-white flex flex-col items-center justify-center h-full">
+              <Image src="/images/home/webh.png" width={100} height={100} />
+              <div
+                className={
+                  "font-[600] text-[18px] text-center mt-4 " + poppinsfont
+                }
+              >
+                Cloud hosting
+              </div>
+              <div className={"font-[400] text-center mt-2 " + poppinsfont}>
+                Harness the cloud’s potential with our cutting-edge cloud
+                hosting in Nepal.
+              </div>
+              <div className="flex items-center justify-center w-full mt-6">
+                <button className="bg-white text-black rounded-[4px] px-10 py-3">
+                  Learn More
+                </button>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div className="bg-[#445D48] rounded-[16px] p-8 text-white flex flex-col items-center justify-center h-full">
+              <Image src="/images/home/wordph.png" width={100} height={100} />
+              <div
+                className={
+                  "font-[600] text-[18px] text-center mt-4 " + poppinsfont
+                }
+              >
+                Wordpress hosting
+              </div>
+              <div className={"font-[400] text-center mt-2 " + poppinsfont}>
+                Unleash the power of WordPress with our state-of-the-art
+                WordPress hosting in Nepal.
+              </div>
+              <div className="flex items-center justify-center w-full mt-6">
+                <button className="bg-white text-black rounded-[4px] px-10 py-3">
+                  Learn More
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   );
 }
 

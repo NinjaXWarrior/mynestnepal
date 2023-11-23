@@ -98,7 +98,7 @@ const NavigationMenuLink = React.forwardRef(
 
 const NavigationMenuViewport = React.forwardRef(
   ({ className, ...props }, ref) => (
-    <div className={cn("z-50 fixed left-0 top-[60px]")}>
+    <div className={cn("z-50 fixed left-0 top-[75px]")}>
       <NavigationMenuPrimitive.Viewport
         className={cn(
           "origin-top-center relative mt-1.5 h-[var(--radix-navigation-menu-viewport-height)] w-full overflow-hidden rounded-md border bg-popover text-popover-foreground shadow-lg data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-90 md:w-[var(--radix-navigation-menu-viewport-width)]",

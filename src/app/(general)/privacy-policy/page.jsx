@@ -21,7 +21,7 @@ export default async function page() {
     <>
       <section class="p-4 pb-8 lg:px-16">
         {/* <!-- First header --> */}
-        <h1 class="font-semibold text-3xl text-[#242424] text-center mb-5">
+        <h1 class="font-semibold text-3xl text-[#242424] text-center my-5">
           Welcome to Nest Nepal Privacy Policy
         </h1>
 

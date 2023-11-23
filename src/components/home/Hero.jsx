@@ -1,153 +1,73 @@
 "use client";
 
-import { useRef } from "react";
-import Ticker from "../reusables/Ticker";
-import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
+import Script from "next/script";
+import React, { use, useEffect, useRef } from "react";
+import { sourceserifprofont } from "../font/sourceserifpro";
+import { poppinsfont } from "../font/poppins";
+import Ticker from "../reusables/Ticker";
 
-function Hero() {
+const Hero = () => {
+  const [domain, setDomain] = React.useState("");
+  const [actionQuery, setActionQuery] = React.useState("");
+  const [tdl, setTdl] = React.useState(".com");
+
+  useEffect(() => {
+    if (tdl != "specify") {
+      return setActionQuery(
+        "https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query=" +
+          domain +
+          tdl
+      );
+    }
+    return setActionQuery(
+      "https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query=" +
+        domain
+    );
+  }, [domain, tdl]);
+
   const reference = useRef(null);
 
   return (
     <>
+      {/* mb-28 md:mb-16 */}
       <section
-        class="px-4 lg:px-8 pb-8 lg:py-5 lg:pt-0"
-        id="search-plans"
         ref={reference}
+        class="bg-[#3166C2] text-[rgb(255,255,255)] bg-gradient-to-r from-[#1a2b84] to-[#283c98] relative"
       >
-        <div class="mx-auto md:4/4">
-          <div class="xl:container lg:container md:container sm:container flex flex-col lg:flex-row lg:items-center gap-4 lg:gap-8">
-            <form
-              method="post"
-              action="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query"
-              class="flex-1 flex gap-2 flex-row"
-            >
-              <input
-                type="text"
-                class="flex-1 bg-gray-100 px-5 py-3 outline-none border-gray-50 border-2"
-                placeholder="Search for your next brand"
-                name="query"
-                required
-              />
-              <button
-                type="submit"
-                class="py-3 px-12 uppercase font-medium bg-[#1D4191] text-white w-fit"
-              >
-                search
-              </button>
-            </form>
-            <div class="flex flex-row gap-8 text-[#5F5F5F] w-auto items-center justify-center">
-              <div>
-                <p class="text-[17] font-bold leading-loose">
-                  .com
-                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    <Script
-                      strategy="afterInteractive"
-                      type="text/javascript"
-                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.com&type=register&regperiod=1&format=1"
-                    ></Script>
-                  </span>
-                </p>
-              </div>
-              <div>
-                <p class="text-[17] font-bold leading-loose">
-                  .net
-                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    <Script
-                      strategy="beforeInteractive"
-                      type="text/javascript"
-                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.net&type=register&regperiod=1&format=1"
-                    ></Script>
-                  </span>
-                </p>
-              </div>
-              <div>
-                <p class="text-[17] font-bold leading-loose">
-                  .org
-                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    <Script
-                      strategy="beforeInteractive"
-                      type="text/javascript"
-                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.org&type=register&regperiod=1&format=1"
-                    ></Script>
-                  </span>
-                </p>
-              </div>
-              <div>
-                <p class="text-[17] font-bold leading-loose">
-                  .xyz
-                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    <Script
-                      strategy="beforeInteractive"
-                      type="text/javascript"
-                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.xyz&type=register&regperiod=1&format=1"
-                    ></Script>
-                  </span>
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="px-4 lg:px-16 pt-8 pb-16 lg:pb-0 bg-[#3166C2] text-[#ffffff] bg-gradient-to-r from-indigo-900 to-blue-600">
-        <span class="absolute bottom-[-30vw] md:bottom-[0vw] lg:top-[45vw] start-[-4vw] md:start-[-1.5vw] lg:start-[-1vw]">
-          <Image
-            src="/images/hero/ellipse.svg"
-            alt="circle"
-            width={24}
-            height={0}
-          />
-        </span>
-        <span class="absolute bottom-[-40vw] md:bottom-[0vw] lg:top-[41vw] end-[4vw] lg:start-[45vw]">
-          <Image
-            src="/images/hero/circle.svg"
-            alt="circle"
-            width={24}
-            height={0}
-          />
-        </span>
-
-        <div class="xl:container lg:container md:container mx-auto md:4/4">
-          <div class="relative">
-            <div class="w-full px-3 lg:w-1/2">
-              <p class="uppercase font-bold text-[15] mt-4 tracking-wider text-center lg:text-left">
+        <div className="px-8 lg:px-16 pt-14 pb-14 md:pb-28 lg:py-0">
+          <div className="md:container grid grid-cols-1 xl:grid-cols-2 w-full items-center">
+            <div className="flex flex-col items-start justify-center lg:pt-16 lg:pb-28 md:px-6">
+              <p class="uppercase font-medium text-[15] tracking-wider lg:text-left">
                 web hosting
               </p>
-              <p class="w-full mt-6 mb-3 font-[700] lg:text-[40px] md:text-[50px] sm:text-[45px] text-[38px] text-center md:text-left lg:text-left relative leading-[48px] non-italic w-[826px]">
-                Web Hosting made for the Professionals.
-                <span class="absolute top-[16vw] lg:top-[-1vw] end-0 lg:end-10">
-                  <Image
-                    src="/images/hero/square.svg"
-                    alt="circle"
-                    width={20}
-                    height={0}
-                  />
-                </span>
-                <span class="absolute top-[-15vw] md:top-[-8vw] lg:top-[-4vw] end-70 lg:end-50">
-                  <Image
-                    src="/images/hero/diamond.svg"
-                    alt="circle"
-                    width={24}
-                    height={0}
-                  />
-                </span>
-                <span class="absolute top-[8vw] md:top-[3vw] lg:top-[1vw] start-[-6vw] md:start-[3vw] lg:start-[-3vw]">
-                  <Image
-                    src="/images/hero/circle.svg"
-                    alt="circle"
-                    width={24}
-                    height={0}
-                  />
-                </span>
+              <p
+                class={
+                  "w-full mt-3 mb-3 font-[600] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic " +
+                  sourceserifprofont
+                }
+              >
+                Faster, Secure & Powerful Web Hosting Services
               </p>
-
-              <p class="text-sm opacity-75 w-full lg:w-4/5 text-center lg:text-left md:text-left">
-                Experience lightning-fast page load times, rock-solid security,
-                and round-the-clock friendly support. Join 10,000+ satisfied
-                customers with Best Web Hosting in Nepal, Nest Nepal.
+              <p
+                class={
+                  "mt-2 text-sm w-full lg:w-4/5 lg:text-left md:text-left leading-7 " +
+                  poppinsfont
+                }
+              >
+                Enjoy faster page load times, bulletproof security and 24/7
+                friendly support. Join over 50000+ customers who rely on us for
+                a robust online foundation.
               </p>
-              <div class="container lg:flex pt-14 gap-10 pl-20 pr-10 lg:pl-0 lg:pr-0">
+              <div className="flex mt-8">
+                <button className="bg-[#1DFFFF] rounded-lg py-[12px] px-[24px] text-black hover:bg-[#4fe1e1] transition-all duration-200 ease-in-out">
+                  Host Your Site
+                </button>
+                <button className="ms-6 bg-transparent rounded-lg py-[12px] px-[24px] text-white border border-[#1DFFFF] transition-all duration-200 ease-in-out hover:bg-[#1DFFFF] hover:text-black">
+                  Learn More
+                </button>
+              </div>
+              <div className={"mt-10 flex flex-col lg:flex-row " + poppinsfont}>
                 <div class="flex">
                   <svg
                     width="60"
@@ -191,10 +111,10 @@ function Hero() {
                   </svg>
                   <div class="flex-col pl-4">
                     <p class="font-semibold">10,000+</p>
-                    <p>Websites Hosted</p>
+                    <p className="text-[14px]">Websites Hosted</p>
                   </div>
                 </div>
-                <div class="flex pt-6 lg:pt-0">
+                <div class="flex pt-6 lg:pt-0 lg:ps-8">
                   <svg
                     width="52"
                     height="46"
@@ -219,47 +139,117 @@ function Hero() {
                     <p>
                       Rs. <span class="font-semibold">90</span>/mo
                     </p>
-                    <p>Web Hosting , SSL, Email & Backups</p>
+                    <p className="text-[14px]">
+                      Web Hosting , SSL, Email & Backups
+                    </p>
                   </div>
                 </div>
               </div>
-              <div class="flex gap-4 lg:gap-16 pt-8">
-                <div class="py-2 px-2 border-2 rounded-full border-b-[#19E5E5] border-l-[#19E5E5] border-l-0 border-t-0 border-r-0">
-                  <Link href="/cloud-hosting">
-                    <button class="px-6 py-2 text-md text-[#1719B2] lg:text-lg capitalize font-medium bg-[#1DFFFF] border-2 border-[#19E5E5] hover:bg-[#19E5E5] hover:text-[#1719B2] transition ease-in-out duration-300 rounded-full">
-                      Cloud Hosting
-                    </button>
-                  </Link>
-                </div>
-                <div class="py-2 px-2 border-2 rounded-full border-b-[#19E5E5] border-l-[#19E5E5] border-l-0 border-t-0 border-r-0">
-                  <Link href="/reseller-hosting">
-                    <button class="px-8 py-2 text-lg capitalize font-medium g-[#63C9FA] border-2 border-[#19E5E5] hover:bg-[#19E5E5] text-white hover:text-[#1719B2] transition ease-in-out duration-300 rounded-full">
-                      Reseller Hosting
-                    </button>
-                  </Link>
-                </div>
-              </div>
+            </div>
+            <div className="xl:flex items-center justify-center hidden relative ps-20">
+              <Image
+                src="/images/hero/main.png"
+                width={825}
+                height={825}
+                className="z-[1]"
+              />
+              <Image
+                src="/images/hero/sphere.png"
+                width={850}
+                height={850}
+                className="mix-blend-color-burn absolute top-16 left-7"
+              />
+            </div>
+          </div>
+        </div>
 
-              <div class="hidden lg:block mb-auto pt-14 xl:pt-20">
-                <div>
-                  <Image
-                    src="images/hero/Section.svg"
-                    alt="Nepal Best Hosting Service Provider"
-                    width={460}
-                    height={0}
-                    class="absolute bottom-0 right-20"
+        <div className="absolute -bottom-[200px] md:-bottom-[100px] flex items-center justify-center w-full z-[2]">
+          <div className="bg-white text-black rounded-2xl px-[24px] md:px-[56px] py-[40px] shadow flex flex-col items-center w-full md:w-[75%] xl:w-[60%]">
+            <div className="flex w-full">
+              <form method="post" action={actionQuery} className="flex w-full">
+                <div className="flex relative w-full">
+                  <span className="absolute -top-[10px] left-6 bg-white px-2 text-[14px] text-[#1C3796]">
+                    search for your next brand
+                  </span>
+                  <input
+                    onChange={(e) => setDomain(e.target.value)}
+                    type="text"
+                    placeholder="eg. yourname.com"
+                    className="border border-[#1C3796] w-full me-6 px-5 outline-none rounded-2xl focus-within:border-2 transition-all duration-200 ease-in-out"
+                    required
                   />
+                  <select
+                    className="absolute right-10 top-4 border-none outline-none pe-1 me-2"
+                    onChange={(e) => {
+                      setTdl(e.target.value);
+                    }}
+                  >
+                    <option value=".com">.com</option>
+                    <option value=".net">.net</option>
+                    <option value=".org">.org</option>
+                    <option value=".xyz">.xyz</option>
+                    <option value="specify">specify</option>
+                  </select>
                 </div>
-                <span class="absolute hidden lg:block top-0 end-[10vw]">
-                  <Image
-                    src="/images/hero/circle.svg"
-                    alt="circle"
-                    width={24}
-                    height={0}
-                  />
-                </span>
+
+                <button className="bg-[#1C3796] text-white rounded-[32px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-[#283872]">
+                  Search
+                </button>
+              </form>
+            </div>
+            <div class="mt-5 flex flex-row flex-wrap text-[#5F5F5F] w-full items-center justify-center">
+              <div className="flex items-center justify-center basis-1/3 md:basis-1/4">
+                <p class="font-bold leading-loose">
+                  .com
+                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
+                    Rs.1,499
+                    <Script
+                      strategy="afterInteractive"
+                      type="text/javascript"
+                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.com&type=register&regperiod=1&format=1"
+                    ></Script>
+                  </span>
+                </p>
               </div>
-              <div></div>
+              <div className="flex items-center justify-center basis-1/3 md:basis-1/4">
+                <p class="font-bold leading-loose">
+                  .net
+                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
+                    Rs.1,799
+                    <Script
+                      strategy="beforeInteractive"
+                      type="text/javascript"
+                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.net&type=register&regperiod=1&format=1"
+                    ></Script>
+                  </span>
+                </p>
+              </div>
+              <div className="flex items-center justify-center basis-1/3 md:basis-1/4">
+                <p class="font-bold leading-loose">
+                  .org
+                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
+                    Rs.1,799
+                    <Script
+                      strategy="beforeInteractive"
+                      type="text/javascript"
+                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.org&type=register&regperiod=1&format=1"
+                    ></Script>
+                  </span>
+                </p>
+              </div>
+              <div className="flex items-center justify-center basis-1/3 md:basis-1/4 mt-4 md:mt-0">
+                <p class="font-bold leading-loose">
+                  .xyz
+                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
+                    Rs.249
+                    <Script
+                      strategy="beforeInteractive"
+                      type="text/javascript"
+                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.xyz&type=register&regperiod=1&format=1"
+                    ></Script>
+                  </span>
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -267,6 +257,6 @@ function Hero() {
       {reference && <Ticker reference={reference} />}
     </>
   );
-}
+};
 
 export default Hero;

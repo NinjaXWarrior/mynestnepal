@@ -36,30 +36,30 @@ function Ticker({ reference }) {
   return (
     <div classname="lg:block relative flex" id="myDiv" ref={myDiv}>
       <div
-        className={`${show} flex fixed z-40 bottom-0 left-0 justify-center h-20 w-full backdrop-brightness-75 backdrop-blur-md bg-white shadow-lg shadow-black transition-all duration-700 ease-out`}
+        className={`${show} flex flex-col md:flex-row fixed z-40 bottom-0 left-0 justify-center h-auto md:h-20 w-full backdrop-brightness-75 backdrop-blur-md bg-white shadow-lg shadow-black transition-all duration-700 ease-out`}
         id="ticker"
       >
-        <div
-          onClick={() => {
-            myDiv.current.style.display = "none";
-          }}
-          className=" absolute left-0"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24"
-            fill="gray"
-            className="w-8 h-8 cursor-pointer pl-2 font-bold"
-            id="closeDiv"
+        <div className="order-2 md:order-1 flex items-center justify-center md:gap-8">
+          <div
+            onClick={() => {
+              myDiv.current.style.display = "none";
+            }}
+            className=" absolute left-0"
           >
-            <path
-              fillRule="evenodd"
-              d="M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z"
-              clipRule="evenodd"
-            />
-          </svg>
-        </div>
-        <div className="flex items-center gap-10 w-full justify-center">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="gray"
+              className="w-8 h-8 cursor-pointer pl-2 font-bold"
+              id="closeDiv"
+            >
+              <path
+                fillRule="evenodd"
+                d="M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z"
+                clipRule="evenodd"
+              />
+            </svg>
+          </div>
           <div
             id="timer"
             className="flex text-2xl text-white font-semibold bg-red-600 h-20 items-center w-44 justify-center ml-12"
@@ -83,6 +83,9 @@ function Ticker({ reference }) {
               In Web Hosting + Free Domain &amp; SSL!
             </p>
           </div>
+        </div>
+
+        <div className="order-1 md:order-2 flex items-center ms-8 justify-center my-6 md:my-0">
           <div>
             <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=triennially">
               <button className="h-12 border border-blue-500 rounded-lg text-blue-500 px-10 py-1">

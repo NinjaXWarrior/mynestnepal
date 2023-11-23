@@ -16,7 +16,7 @@ module.exports = {
         md: "728px",
         lg: "984px",
         xl: "1240px",
-        "2xl": "1575px",
+        "2xl": "1375px",
       },
     },
     extend: {

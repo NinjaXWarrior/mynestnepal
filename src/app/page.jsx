@@ -1,12 +1,14 @@
 import BuildAndHost from "@/components/home/BuildAndHost";
 import CMS from "@/components/home/CMS";
 import Clients from "@/components/home/Clients";
+import CustomersHappy from "@/components/home/CustomersHappy";
+import DomainSearch from "@/components/home/DomainSearch";
 import Domains from "@/components/home/Domains";
 import FAQS from "@/components/home/FAQS";
-import Hero from "@/components/home/Hero";
+import HelpingYou from "@/components/home/HelpingYou";
 import HostingPlans from "@/components/home/HostingPlans";
 import NestNepalHosting from "@/components/home/NestNepalHosting";
-import NewHero from "@/components/home/NewHero";
+import Hero from "@/components/home/Hero";
 import OurPartners from "@/components/home/OurPartners";
 import Plans from "@/components/home/Plans";
 import SiteSpeed from "@/components/home/SiteSpeed";
@@ -14,6 +16,7 @@ import SupportAndAssitance from "@/components/home/SupportAndAssitance";
 import Switching from "@/components/home/Switching";
 import WebHostingInNepal from "@/components/home/WebHostingInNepal";
 import WebsiteTemplates from "@/components/home/WebsiteTemplates";
+import WhyNest from "@/components/home/WhyNest";
 import Wordpress from "@/components/home/Wordpress";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 
@@ -37,20 +40,24 @@ export const metadata = {
 export default function Home() {
   return (
     <>
-      <NewHero />
+      <Hero />
+      <CustomersHappy />
       <HostingPlans />
       <Plans />
+      <DomainSearch />
       <PeoplesChoice />
       <CMS />
       <WebHostingInNepal />
-      <WebsiteTemplates />
+      {/* <WebsiteTemplates /> */}
       <BuildAndHost />
-      <SupportAndAssitance />
-      <Switching />
-      <SiteSpeed />
-      <Domains />
-      <Wordpress />
-      <OurPartners />
+      {/* <SupportAndAssitance /> */}
+      {/* <Switching /> */}
+      {/* <SiteSpeed /> */}
+      {/* <Domains /> */}
+      {/* <Wordpress /> */}
+      {/* <OurPartners /> */}
+      <HelpingYou />
+      <WhyNest />
       <NestNepalHosting />
       <Clients />
       <FAQS />

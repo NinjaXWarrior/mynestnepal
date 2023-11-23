@@ -1,5 +1,9 @@
+"use client";
+
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import Image from "next/image";
 import React from "react";
 
@@ -103,149 +107,262 @@ const NewHero = () => {
             <div className={"mt-8 font-[600] text-[24px] " + poppinsfont}>
               We Provide -
             </div>
-            <div className="mt-4 flex flex-row flex-wrap md:flex-nowrap w-full transition-all duration-100 ease-in-out">
-              <div
-                className={
-                  "transition-all duration-400 ease-in-out basis-1/2 md:basis-1/4 hover:basis-2/4 group " +
-                  poppinsfont
-                }
-              >
+            <AnimatePresence>
+              <div className="mt-0 md:mt-4 flex flex-row flex-wrap md:flex-nowrap w-full transition-all duration-100 ease-in-out">
                 <div
                   className={
-                    "me-5 box-glow h-[120px] w-auto rounded-[20px] bg-white hover:bg-[#000573] hover:text-white text-[#3166C2] font-[500] flex flex-col hover:flex-row items-center justify-center " +
+                    "mt-6 md:mt-0 transition-all duration-400 ease-in-out basis-1/2 md:basis-1/4 hover:basis-1/2 group " +
                     poppinsfont
                   }
                 >
-                  <div>
-                    <Image
-                      src="/images/cloud-hosting/scalability.png"
-                      width={70}
-                      height={70}
-                      className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
-                    />
-                  </div>
-                  <div className="flex flex-col justify-start items-start group-hover:p-5">
-                    <div className="text-center text-[14px] leading-5">
-                      Reduced Latency
+                  <div
+                    className={
+                      "overflow-hidden me-5 box-glow h-[120px] w-auto rounded-[20px] bg-white hover:bg-[#000573] hover:text-white text-[#3166C2] font-[500] flex items-center justify-center " +
+                      poppinsfont
+                    }
+                  >
+                    <div className="flex flex-col hover:flex-row items-center justify-center ">
+                      <div>
+                        <Image
+                          src="/images/cloud-hosting/scalability.png"
+                          width={70}
+                          height={70}
+                          className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
+                        />
+                      </div>
+                      <div className="flex flex-col justify-start items-start group-hover:p-5">
+                        <div className="text-center text-[14px] leading-5">
+                          Reduced Latency
+                        </div>
+                        <div
+                          className={
+                            "hidden group-hover:flex text-[14px] text-[#BFBFBF] font-[400] " +
+                            poppinsfont
+                          }
+                        >
+                          Easily adjust to changing business needs with
+                          on-demand resources.
+                        </div>
+                      </div>
                     </div>
-                    <span
-                      className={
-                        "transition-all duration-1000 ease-in-out hidden group-hover:flex text-[14px] text-[#BFBFBF] font-[400] " +
-                        poppinsfont
-                      }
-                    >
-                      Easily adjust to changing business needs with on-demand
-                      resources.
-                    </span>
+                    {/* <div className="group-hover:hidden flex flex-col items-center justify-center transition-all duration-1000 ease-in-out">
+                    <div>
+                      <Image
+                        src="/images/cloud-hosting/scalability.png"
+                        width={70}
+                        height={70}
+                        className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
+                      />
+                    </div>
+                    <div className="flex flex-col justify-start items-start group-hover:p-5">
+                      <div className="text-center text-[14px] leading-5">
+                        Reduced Latency
+                      </div>
+                    </div>
+                  </div>
+                  <motion.div
+                    initial={{ x: 300 }}
+                    whileInView={{ x: 0 }}
+                    transition={{ duration: 0 }}
+                    className="group-hover:flex group-hover:items-center group-hover:justify-center hidden transition-all duration-1000 ease-in-out"
+                  >
+                    <div>
+                      <Image
+                        src="/images/cloud-hosting/scalability.png"
+                        width={70}
+                        height={70}
+                        className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
+                      />
+                    </div>
+                    <div className="flex flex-col justify-start items-start group-hover:p-5">
+                      <div className="text-center text-[14px] leading-5">
+                        Reduced Latency
+                      </div>
+                      <span
+                        className={
+                          "transition-all duration-1000 ease-in-out hidden group-hover:flex text-[14px] text-[#BFBFBF] font-[400] " +
+                          poppinsfont
+                        }
+                      >
+                        Easily adjust to changing business needs with on-demand
+                        resources.
+                      </span>
+                    </div>
+                  </motion.div> */}
                   </div>
                 </div>
-              </div>
-              <div
-                className={
-                  "transition-all duration-400 ease-in-out basis-1/2 md:basis-1/4 hover:basis-2/4 group " +
-                  poppinsfont
-                }
-              >
                 <div
                   className={
-                    "me-5 box-glow h-[120px] w-auto rounded-[20px] bg-white hover:bg-[#000573] hover:text-white text-[#3166C2] font-[500] flex flex-col hover:flex-row items-center justify-center " +
+                    "mt-6 md:mt-0 transition-all duration-400 ease-in-out basis-1/2 md:basis-1/4 hover:basis-1/2 group " +
                     poppinsfont
                   }
                 >
-                  <div>
-                    <Image
-                      src="/images/cloud-hosting/cost.png"
-                      width={70}
-                      height={70}
-                      className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
-                    />
-                  </div>
-                  <div className="flex flex-col justify-start items-start group-hover:p-5">
-                    <div className="text-center text-[14px] leading-5">
-                      Performance
+                  <div
+                    className={
+                      "overflow-hidden me-5 box-glow h-[120px] w-auto rounded-[20px] bg-white hover:bg-[#000573] hover:text-white text-[#3166C2] font-[500] flex flex-col hover:flex-row items-center justify-center " +
+                      poppinsfont
+                    }
+                  >
+                    <div className="group-hover:hidden flex flex-col items-center justify-center transition-all duration-1000 ease-in-out">
+                      <div>
+                        <Image
+                          src="/images/cloud-hosting/cost.png"
+                          width={70}
+                          height={70}
+                          className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
+                        />
+                      </div>
+                      <div className="flex flex-col justify-start items-start group-hover:p-5">
+                        <div className="text-center text-[14px] leading-5">
+                          Performance
+                        </div>
+                      </div>
                     </div>
-                    <span
-                      className={
-                        "transition-all duration-1000 ease-in-out hidden group-hover:flex text-[14px] text-[#BFBFBF] font-[400] " +
-                        poppinsfont
-                      }
+                    <motion.div
+                      initial={{ scale: 0 }}
+                      whileInView={{ scale: 1 }}
+                      transition={{ duration: 0 }}
+                      className="group-hover:flex group-hover:items-center group-hover:justify-center hidden transition-all duration-1000 ease-in-out"
                     >
-                      2X faster with NVME-SSD.
-                    </span>
+                      <div>
+                        <Image
+                          src="/images/cloud-hosting/cost.png"
+                          width={70}
+                          height={70}
+                          className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
+                        />
+                      </div>
+                      <div className="flex flex-col justify-start items-start group-hover:p-5">
+                        <div className="text-center text-[14px] leading-5">
+                          Performance
+                        </div>
+                        <span
+                          className={
+                            "transition-all duration-1000 ease-in-out hidden group-hover:flex text-[14px] text-[#BFBFBF] font-[400] " +
+                            poppinsfont
+                          }
+                        >
+                          2X faster with NVME-SSD.
+                        </span>
+                      </div>
+                    </motion.div>
                   </div>
                 </div>
-              </div>
-              <div
-                className={
-                  "mt-6 md:mt-0 transition-all duration-400 ease-in-out basis-1/2 md:basis-1/4 hover:basis-2/4 group " +
-                  poppinsfont
-                }
-              >
                 <div
                   className={
-                    "me-5 box-glow h-[120px] w-auto rounded-[20px] bg-white hover:bg-[#000573] hover:text-white text-[#3166C2] font-[500] flex flex-col hover:flex-row items-center justify-center " +
+                    "mt-6 md:mt-0 transition-all duration-400 ease-in-out basis-1/2 md:basis-1/4 hover:basis-1/2 group " +
                     poppinsfont
                   }
                 >
-                  <div>
-                    <Image
-                      src="/images/cloud-hosting/reliability.png"
-                      width={70}
-                      height={70}
-                      className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
-                    />
-                  </div>
-                  <div className="flex flex-col justify-start items-start group-hover:p-5">
-                    <div className="text-center text-[14px] leading-5">
-                      Limitless
+                  <div
+                    className={
+                      "overflow-hidden me-5 box-glow h-[120px] w-auto rounded-[20px] bg-white hover:bg-[#000573] hover:text-white text-[#3166C2] font-[500] flex flex-col hover:flex-row items-center justify-center " +
+                      poppinsfont
+                    }
+                  >
+                    <div className="group-hover:hidden flex flex-col items-center justify-center transition-all duration-1000 ease-in-out">
+                      <div>
+                        <Image
+                          src="/images/cloud-hosting/reliability.png"
+                          width={70}
+                          height={70}
+                          className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
+                        />
+                      </div>
+                      <div className="flex flex-col justify-start items-start group-hover:p-5">
+                        <div className="text-center text-[14px] leading-5">
+                          Limitless
+                        </div>
+                      </div>
                     </div>
-                    <span
-                      className={
-                        "transition-all duration-1000 ease-in-out hidden group-hover:flex text-[14px] text-[#BFBFBF] font-[400] " +
-                        poppinsfont
-                      }
+                    <motion.div
+                      initial={{ scale: 0 }}
+                      whileInView={{ scale: 1 }}
+                      transition={{ duration: 0 }}
+                      className="group-hover:flex group-hover:items-center group-hover:justify-center hidden transition-all duration-1000 ease-in-out"
                     >
-                      Unlimited performance with superior perfoemance
-                    </span>
+                      <div>
+                        <Image
+                          src="/images/cloud-hosting/reliability.png"
+                          width={70}
+                          height={70}
+                          className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
+                        />
+                      </div>
+                      <div className="flex flex-col justify-start items-start group-hover:p-5">
+                        <div className="text-center text-[14px] leading-5">
+                          Limitless
+                        </div>
+                        <span
+                          className={
+                            "transition-all duration-1000 ease-in-out hidden group-hover:flex text-[14px] text-[#BFBFBF] font-[400] " +
+                            poppinsfont
+                          }
+                        >
+                          Unlimited performance with superior perfoemance
+                        </span>
+                      </div>
+                    </motion.div>
                   </div>
                 </div>
-              </div>
-              <div
-                className={
-                  "mt-6 md:mt-0 transition-all duration-400 ease-in-out basis-1/2 md:basis-1/4 hover:basis-2/4 group " +
-                  poppinsfont
-                }
-              >
                 <div
                   className={
-                    "me-5 box-glow h-[120px] w-auto rounded-[20px] bg-white hover:bg-[#000573] hover:text-white text-[#3166C2] font-[500] flex flex-col hover:flex-row items-center justify-center " +
+                    "mt-6 md:mt-0 transition-all duration-400 ease-in-out basis-1/2 md:basis-1/4 hover:basis-1/2 group " +
                     poppinsfont
                   }
                 >
-                  <div>
-                    <Image
-                      src="/images/cloud-hosting/accessibility.png"
-                      width={70}
-                      height={70}
-                      className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
-                    />
-                  </div>
-                  <div className="flex flex-col justify-start items-start group-hover:p-5">
-                    <div className="text-center text-[14px] leading-5">
-                      Support
+                  <div
+                    className={
+                      "overflow-hidden me-5 box-glow h-[120px] w-auto rounded-[20px] bg-white hover:bg-[#000573] hover:text-white text-[#3166C2] font-[500] flex flex-col hover:flex-row items-center justify-center " +
+                      poppinsfont
+                    }
+                  >
+                    <div className="group-hover:hidden flex flex-col items-center justify-center transition-all duration-1000 ease-in-out">
+                      <div>
+                        <Image
+                          src="/images/cloud-hosting/accessibility.png"
+                          width={70}
+                          height={70}
+                          className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
+                        />
+                      </div>
+                      <div className="flex flex-col justify-start items-start group-hover:p-5">
+                        <div className="text-center text-[14px] leading-5">
+                          Support
+                        </div>
+                      </div>
                     </div>
-                    <span
-                      className={
-                        "transition-all duration-1000 ease-in-out hidden group-hover:flex text-[14px] text-[#BFBFBF] font-[400] " +
-                        poppinsfont
-                      }
+                    <motion.div
+                      initial={{ scale: 0 }}
+                      whileInView={{ scale: 1 }}
+                      transition={{ duration: 0 }}
+                      className="group-hover:flex group-hover:items-center group-hover:justify-center hidden transition-all duration-1000 ease-in-out"
                     >
-                      Industry experienced Admins and support staff
-                    </span>
+                      <div>
+                        <Image
+                          src="/images/cloud-hosting/accessibility.png"
+                          width={70}
+                          height={70}
+                          className="px-3 pb-3 group-hover:pb-0 group-hover:px-2 group-hover:ms-4 group-hover:me-3"
+                        />
+                      </div>
+                      <div className="flex flex-col justify-start items-start group-hover:p-5">
+                        <div className="text-center text-[14px] leading-5">
+                          Support
+                        </div>
+                        <span
+                          className={
+                            "transition-all duration-1000 ease-in-out hidden group-hover:flex text-[14px] text-[#BFBFBF] font-[400] " +
+                            poppinsfont
+                          }
+                        >
+                          Industry experienced Admins and support staff
+                        </span>
+                      </div>
+                    </motion.div>
                   </div>
                 </div>
-              </div>
-              {/* <div
+                {/* <div
                 className={
                   "box-glow ms-4 md:ms-0 w-auto md:me-8 h-[120px] md:w-[120px] rounded-[20px] bg-white text-[#3166C2] font-[500] flex flex-col items-center justify-center " +
                   poppinsfont
@@ -281,7 +398,8 @@ const NewHero = () => {
                   Better Support
                 </div>
               </div> */}
-            </div>
+              </div>
+            </AnimatePresence>
           </div>
         </div>
       </div>
