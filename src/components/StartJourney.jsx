@@ -16,8 +16,8 @@ function StartJourney() {
           in Nepal!
         </div>
 
-        <div class="mx-auto flex justify-center items-center mt-8 flex-row">
-          <div class=" mx-2 -my-5">
+        <div class="mx-auto flex justify-center items-center my-8 flex-row">
+          <div class=" mx-2">
             <Link
               href="/hosting#plans"
               class={
@@ -28,7 +28,7 @@ function StartJourney() {
               Chat with us
             </Link>
           </div>
-          <div class="mx-2 -my-5" target="_blank">
+          <div class="mx-2 " target="_blank">
             <Link
               href="contact"
               class="px-8 md:px-16 py-3 text-[16px] border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#faf1f1] hover:text-black text-white rounded-[4px] transition-colors duration-700 transform my-10 font-[500]"
