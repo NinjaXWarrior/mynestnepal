@@ -6,6 +6,7 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import { useRef } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import styled from "styled-components";
 
 function PeoplesChoice(children) {
   var settings = {
@@ -40,6 +41,24 @@ function PeoplesChoice(children) {
     ref.current.slickPrev();
   };
 
+  const SliderWrap = styled.div`
+    .slick-slider {
+      .slick-list {
+        .slick-track {
+          display: flex !important;
+          .slick-slide {
+            height: inherit !important;
+            background-color: #f5f7f8 !important;
+            padding: 2rem !important;
+            border-radius: 0.25rem !important;
+            margin-left: 1.25rem !important;
+            margin-right: 1.25rem !important;
+          }
+        }
+      }
+    }
+  `;
+
   return (
     <>
       <section class="px-4 lg:px-16 my-10 container mx-auto">
@@ -57,109 +76,111 @@ function PeoplesChoice(children) {
           The Reason Behind People's Choice...
         </p>
 
-        <Slider {...settings} ref={ref}>
-          <div>
-            <img
-              class="mx-auto sm:mx-0"
-              loading="lazy"
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-              alt="5-star-rating"
-              width="100px"
-            />
-
-            <p class="text-2xl my-5">
-              They have good hosting service as well as very responsive customer
-              service. They provide wide variety and range of hosting plans
-              curated according to customer requirement.
-            </p>
-
+        <SliderWrap>
+          <Slider {...settings} ref={ref}>
             <div>
-              <p class="font-medium">Basanta Thapaliya</p>
-              <p>Nest Nepal Customer</p>
+              <img
+                class="mx-auto sm:mx-0"
+                loading="lazy"
+                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
+                alt="5-star-rating"
+                width="100px"
+              />
+
+              <p class="text-2xl my-5">
+                They have good hosting service as well as very responsive
+                customer service. They provide wide variety and range of hosting
+                plans curated according to customer requirement.
+              </p>
+
+              <div>
+                <p class="font-medium">Basanta Thapaliya</p>
+                <p>Nest Nepal Customer</p>
+              </div>
             </div>
-          </div>
-          <div>
-            <img
-              class="mx-auto sm:mx-0"
-              loading="lazy"
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-              alt="5-star-rating"
-              width="100px"
-            />
-
-            <p class="text-2xl my-5">
-              I have been using Nest Nepal as my hosting seevice provider for
-              quite a while now and to my surprise the support team is always
-              there even in the midnight to assist if anything goes out of
-              track.
-            </p>
-
             <div>
-              <p class="font-medium">Yuvraj Timalsina</p>
-              <p>Nest Nepal Customer</p>
+              <img
+                class="mx-auto sm:mx-0"
+                loading="lazy"
+                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
+                alt="5-star-rating"
+                width="100px"
+              />
+
+              <p class="text-2xl my-5">
+                I have been using Nest Nepal as my hosting seevice provider for
+                quite a while now and to my surprise the support team is always
+                there even in the midnight to assist if anything goes out of
+                track.
+              </p>
+
+              <div>
+                <p class="font-medium">Yuvraj Timalsina</p>
+                <p>Nest Nepal Customer</p>
+              </div>
             </div>
-          </div>
-          <div>
-            <img
-              class="mx-auto sm:mx-0"
-              loading="lazy"
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-              alt="5-star-rating"
-              width="100px"
-            />
-
-            <p class="text-2xl my-5">
-              Nest Nepal is great at its work. Their hosting packages is ideal
-              for any type of works. I have been using their hosting for a year
-              and it's best. Customer Support is also great.
-            </p>
-
             <div>
-              <p class="font-medium">Sulav Parajuli</p>
-              <p>Nest Nepal Customer</p>
+              <img
+                class="mx-auto sm:mx-0"
+                loading="lazy"
+                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
+                alt="5-star-rating"
+                width="100px"
+              />
+
+              <p class="text-2xl my-5">
+                Nest Nepal is great at its work. Their hosting packages is ideal
+                for any type of works. I have been using their hosting for a
+                year and it's best. Customer Support is also great.
+              </p>
+
+              <div>
+                <p class="font-medium">Sulav Parajuli</p>
+                <p>Nest Nepal Customer</p>
+              </div>
             </div>
-          </div>
-          <div>
-            <img
-              class="mx-auto sm:mx-0"
-              loading="lazy"
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-              alt="5-star-rating"
-              width="100px"
-            />
-
-            <p class="text-2xl my-5">
-              NestNepal.com is one of the best webhosting service in Nepal.
-              They've been without fail being the cheapest and quickest
-              webhosting company around.
-            </p>
-
             <div>
-              <p class="font-medium">Dinesh Jung Rana</p>
-              <p>Nest Nepal Customer</p>
+              <img
+                class="mx-auto sm:mx-0"
+                loading="lazy"
+                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
+                alt="5-star-rating"
+                width="100px"
+              />
+
+              <p class="text-2xl my-5">
+                NestNepal.com is one of the best webhosting service in Nepal.
+                They've been without fail being the cheapest and quickest
+                webhosting company around.
+              </p>
+
+              <div>
+                <p class="font-medium">Dinesh Jung Rana</p>
+                <p>Nest Nepal Customer</p>
+              </div>
             </div>
-          </div>
-          <div>
-            <img
-              class="mx-auto sm:mx-0"
-              loading="lazy"
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-              alt="5-star-rating"
-              width="100px"
-            />
-
-            <p class="text-2xl my-5">
-              If you're looking for a top-notch hosting provider in Nepal, then
-              Nest Nepal is the right choice for you. They offer quality
-              services and have the best 24/7 support team in the industry.
-            </p>
-
             <div>
-              <p class="font-medium">Kushal Timalsina</p>
-              <p>Nest Nepal Customer</p>
+              <img
+                class="mx-auto sm:mx-0"
+                loading="lazy"
+                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
+                alt="5-star-rating"
+                width="100px"
+              />
+
+              <p class="text-2xl my-5">
+                If you're looking for a top-notch hosting provider in Nepal,
+                then Nest Nepal is the right choice for you. They offer quality
+                services and have the best 24/7 support team in the industry.
+              </p>
+
+              <div>
+                <p class="font-medium">Kushal Timalsina</p>
+                <p>Nest Nepal Customer</p>
+              </div>
             </div>
-          </div>
-        </Slider>
+          </Slider>
+        </SliderWrap>
 
         <div className="flex flex-col md:flex-row items-center justify-between mt-10 px-4">
           <div>

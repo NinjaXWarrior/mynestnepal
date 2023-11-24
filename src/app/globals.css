@@ -337,16 +337,3 @@
 .box-glow {
   filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.35));
 }
-
-.slick-track {
-  display: flex !important;
-}
-
-.slick-slide {
-  height: inherit !important;
-  background-color: #f5f7f8;
-  padding: 2rem;
-  border-radius: 0.25rem;
-  margin-left: 1.25rem;
-  margin-right: 1.25rem;
-}
