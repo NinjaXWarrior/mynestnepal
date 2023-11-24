@@ -17,28 +17,25 @@ function StartJourney() {
         </div>
 
         <div class="mx-auto flex justify-center items-center mt-8 flex-row">
-          <Link href="/hosting#plans" class=" mx-2 -my-5">
-            <button
+          <div class=" mx-2 -my-5">
+            <Link
+              href="/hosting#plans"
               class={
                 "px-8 md:px-16 py-3 text-[16px] border-2 border-transparent transition-colors duration-700 transform g-[#63C9FA] bg-[#D7E9FD] hover:bg-[#ffffff] text-black rounded-[4px] my-10 border-indigo-300 font-[500] " +
                 poppinsfont
               }
             >
               Chat with us
-            </button>
-          </Link>
-          <Link
-            href="https://api.whatsapp.com/send?phone=9779815111199"
-            class="mx-2 -my-5"
-            target="_blank"
-          >
+            </Link>
+          </div>
+          <div class="mx-2 -my-5" target="_blank">
             <Link
               href="contact"
               class="px-8 md:px-16 py-3 text-[16px] border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#faf1f1] hover:text-black text-white rounded-[4px] transition-colors duration-700 transform my-10 font-[500]"
             >
               Contact us
             </Link>
-          </Link>
+          </div>
         </div>
         {/* <!-- <div class="journey-buttons-container mx-auto">
             <div
