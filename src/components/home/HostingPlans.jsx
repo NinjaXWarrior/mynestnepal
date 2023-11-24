@@ -2,6 +2,7 @@ import Image from "next/image";
 import React from "react";
 import { sourceserifprofont } from "../font/sourceserifpro";
 import { poppinsfont } from "../font/poppins";
+import Link from "next/link";
 
 function HostingPlans() {
   return (
@@ -93,7 +94,12 @@ function HostingPlans() {
         <div className="grid grid-cols-1 md:grid-cols-3 auto-rows-fr gap-10 max-w-[1300px]">
           <div>
             <div className="bg-[#706AB0] rounded-[16px] p-8 text-white flex flex-col items-center justify-center h-full">
-              <Image src="/images/home/Vps.png" width={100} height={100} />
+              <Image
+                src="/images/home/Vps.png"
+                width={100}
+                height={100}
+                alt="VPS logo"
+              />
               <div
                 className={
                   "font-[600] text-[18px] text-center mt-4 " + poppinsfont
@@ -106,15 +112,23 @@ function HostingPlans() {
                 solutions.
               </div>
               <div className="flex items-center justify-center w-full mt-6">
-                <button className="bg-white text-black rounded-[4px] px-10 py-3">
+                <Link
+                  href="vps-hosting"
+                  className="bg-white text-black rounded-[4px] px-10 py-3 hover:scale-[1.04] transition-all duration-300 ease-in-out"
+                >
                   Learn More
-                </button>
+                </Link>
               </div>
             </div>
           </div>
           <div>
             <div className="bg-[#1D4191] rounded-[16px] p-8 text-white flex flex-col items-center justify-center h-full">
-              <Image src="/images/home/webh.png" width={100} height={100} />
+              <Image
+                src="/images/home/webh.png"
+                width={100}
+                height={100}
+                alt="web hosting logo"
+              />
               <div
                 className={
                   "font-[600] text-[18px] text-center mt-4 " + poppinsfont
@@ -127,15 +141,23 @@ function HostingPlans() {
                 hosting in Nepal.
               </div>
               <div className="flex items-center justify-center w-full mt-6">
-                <button className="bg-white text-black rounded-[4px] px-10 py-3">
+                <Link
+                  href="cloud-hosting"
+                  className="bg-white text-black rounded-[4px] px-10 py-3 hover:scale-[1.04] transition-all duration-300 ease-in-out"
+                >
                   Learn More
-                </button>
+                </Link>
               </div>
             </div>
           </div>
           <div>
             <div className="bg-[#445D48] rounded-[16px] p-8 text-white flex flex-col items-center justify-center h-full">
-              <Image src="/images/home/wordph.png" width={100} height={100} />
+              <Image
+                src="/images/home/wordph.png"
+                width={100}
+                height={100}
+                alt="wordpress logo"
+              />
               <div
                 className={
                   "font-[600] text-[18px] text-center mt-4 " + poppinsfont
@@ -148,9 +170,12 @@ function HostingPlans() {
                 WordPress hosting in Nepal.
               </div>
               <div className="flex items-center justify-center w-full mt-6">
-                <button className="bg-white text-black rounded-[4px] px-10 py-3">
+                <Link
+                  href="wordpress-hosting-in-nepal"
+                  className="bg-white text-black rounded-[4px] px-10 py-3 hover:scale-[1.04] transition-all duration-300 ease-in-out"
+                >
                   Learn More
-                </button>
+                </Link>
               </div>
             </div>
           </div>

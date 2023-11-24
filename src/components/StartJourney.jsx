@@ -32,9 +32,12 @@ function StartJourney() {
             class="mx-2 -my-5"
             target="_blank"
           >
-            <button class="px-8 md:px-16 py-3 text-[16px] border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#faf1f1] hover:text-black text-white rounded-[4px] transition-colors duration-700 transform my-10 font-[500]">
-              Chat with us
-            </button>
+            <Link
+              href="contact"
+              class="px-8 md:px-16 py-3 text-[16px] border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#faf1f1] hover:text-black text-white rounded-[4px] transition-colors duration-700 transform my-10 font-[500]"
+            >
+              Contact us
+            </Link>
           </Link>
         </div>
         {/* <!-- <div class="journey-buttons-container mx-auto">

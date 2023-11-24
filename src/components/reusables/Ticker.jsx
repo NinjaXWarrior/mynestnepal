@@ -77,13 +77,13 @@ function Ticker({ reference }) {
             onClick={() => {
               myDiv.current.style.display = "none";
             }}
-            className=" absolute right-6 -top-10"
+            className="bg-blue-600 absolute right-6 -top-8"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
-              fill="gray"
-              className="w-8 h-8 cursor-pointer pl-2 font-bold"
+              fill="white"
+              className="w-8 h-8 cursor-pointer p-1 font-bold"
               id="closeDiv"
             >
               <path
