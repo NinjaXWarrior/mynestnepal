@@ -22,14 +22,24 @@ const CustomersHappy = () => {
               </div>
             </di>
             <div className="hidden md:block">
-              <Image src="/images/home/cust-line.png" width={7} height={7} />
+              <Image
+                src="/images/home/cust-line.png"
+                width={7}
+                height={7}
+                alt="border"
+              />
             </div>
           </div>
           <div className="basis-full md:basis-5/6 ps-8 mt-10 md:mt-0">
             <div className="grid md:grid-cols-6 grid-cols-2 gap-6 md:gap-0">
               <div>
                 <div className="bg-[#FFFFFF] rounded-[16px] p-4 flex flex-col items-center justify-center me-6 h-full">
-                  <Image src="/images/home/glogo.png" width={50} height={50} />
+                  <Image
+                    src="/images/home/glogo.png"
+                    width={50}
+                    height={50}
+                    alt="google logo"
+                  />
                   <div className="flex flex-row items-center justify-between w-full mt-4">
                     <div
                       style={{ fontFamily: "'Inter', sans-serif" }}
@@ -40,6 +50,7 @@ const CustomersHappy = () => {
                         width={15}
                         height={15}
                         className="me-[4px]"
+                        alt="star"
                       />
                       4.9/5
                     </div>
@@ -58,6 +69,7 @@ const CustomersHappy = () => {
                     src="/images/home/trustpilot-2.svg"
                     width={50}
                     height={50}
+                    alt="trustpilot logo"
                   />
                   <div className="flex flex-row items-center justify-between w-full mt-4">
                     <div
@@ -69,6 +81,7 @@ const CustomersHappy = () => {
                         width={15}
                         height={15}
                         className="me-[4px]"
+                        alt="star"
                       />
                       4.9/5
                     </div>
@@ -83,7 +96,12 @@ const CustomersHappy = () => {
               </div>
               <div>
                 <div className="bg-[#FFFFFF] rounded-[16px] p-4 flex flex-col items-center justify-center me-6 h-full">
-                  <Image src="/images/home/fb.png" width={50} height={50} />
+                  <Image
+                    src="/images/home/fb.png"
+                    width={50}
+                    height={50}
+                    alt="facebook logo"
+                  />
                   <div className="flex flex-row items-center justify-between w-full mt-4">
                     <div
                       style={{ fontFamily: "'Inter', sans-serif" }}
@@ -94,6 +112,7 @@ const CustomersHappy = () => {
                         width={15}
                         height={15}
                         className="me-[4px]"
+                        alt="star"
                       />
                       4.9/5
                     </div>
@@ -112,6 +131,7 @@ const CustomersHappy = () => {
                     src="/images/home/ms.png"
                     width={50}
                     height={50}
+                    alt="microsoft logo"
                   />
                   <div className="flex flex-row items-center justify-center w-full mt-4">
                     <div
@@ -128,7 +148,12 @@ const CustomersHappy = () => {
               </div>
               <div>
                 <div className="bg-[#FFFFFF] rounded-[16px] p-4 flex flex-col items-center justify-center me-6 h-full">
-                  <Image src="/images/home/gcloud.png" width={50} height={50} />
+                  <Image
+                    src="/images/home/gcloud.png"
+                    width={50}
+                    height={50}
+                    alt="google cloud logo"
+                  />
                   <div className="flex flex-row items-center justify-center w-full mt-4">
                     <div
                       style={{ fontFamily: "'Inter', sans-serif" }}
@@ -144,7 +169,12 @@ const CustomersHappy = () => {
               </div>
               <div>
                 <div className="bg-[#FFFFFF] rounded-[16px] p-4 flex flex-col items-center justify-center me-6 h-full">
-                  <Image src="/images/home/zoho.png" width={50} height={50} />
+                  <Image
+                    src="/images/home/zoho.png"
+                    width={50}
+                    height={50}
+                    alt="zoho logo"
+                  />
                   <div className="flex flex-row items-center justify-center w-full mt-4">
                     <div
                       style={{ fontFamily: "'Inter', sans-serif" }}

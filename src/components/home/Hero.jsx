@@ -6,6 +6,7 @@ import React, { use, useEffect, useRef } from "react";
 import { sourceserifprofont } from "../font/sourceserifpro";
 import { poppinsfont } from "../font/poppins";
 import Ticker from "../reusables/Ticker";
+import Link from "next/link";
 
 const Hero = () => {
   const [domain, setDomain] = React.useState("");
@@ -60,12 +61,15 @@ const Hero = () => {
                 a robust online foundation.
               </p>
               <div className="flex mt-8">
-                <button className="bg-[#1DFFFF] rounded-lg py-[12px] px-[24px] text-black hover:bg-[#4fe1e1] transition-all duration-200 ease-in-out">
+                <Link
+                  href="web-hosting"
+                  className="bg-[#1DFFFF] rounded-lg py-[12px] px-[24px] text-black hover:bg-[#4fe1e1] transition-all duration-200 ease-in-out"
+                >
                   Host Your Site
-                </button>
-                <button className="ms-6 bg-transparent rounded-lg py-[12px] px-[24px] text-white border border-[#1DFFFF] transition-all duration-200 ease-in-out hover:bg-[#1DFFFF] hover:text-black">
+                </Link>
+                <Link href="hosting" className="ms-6 bg-transparent rounded-lg py-[12px] px-[24px] text-white border border-[#1DFFFF] transition-all duration-200 ease-in-out hover:bg-[#1DFFFF] hover:text-black">
                   Learn More
-                </button>
+                </Link>
               </div>
               <div className={"mt-10 flex flex-col lg:flex-row " + poppinsfont}>
                 <div class="flex">
@@ -152,19 +156,21 @@ const Hero = () => {
                 width={825}
                 height={825}
                 className="z-[1]"
+                alt="guy showing best hosting"
               />
               <Image
                 src="/images/hero/sphere.png"
                 width={850}
                 height={850}
                 className="mix-blend-color-burn absolute top-16 left-7"
+                alt="sphere"
               />
             </div>
           </div>
         </div>
 
         <div className="absolute -bottom-[200px] md:-bottom-[100px] flex items-center justify-center w-full z-[2]">
-          <div className="bg-white text-black rounded-2xl px-[24px] md:px-[56px] py-[40px] shadow flex flex-col items-center w-full md:w-[75%] xl:w-[60%]">
+          <div className="bg-white text-black rounded-2xl px-[24px] md:px-[56px] py-[40px] shadow flex flex-col items-center w-full md:w-[75%] xl:w-[60%] max-w-[1000px]">
             <div className="flex w-full">
               <form method="post" action={actionQuery} className="flex w-full">
                 <div className="flex relative w-full">
@@ -174,7 +180,7 @@ const Hero = () => {
                   <input
                     onChange={(e) => setDomain(e.target.value)}
                     type="text"
-                    placeholder="eg. yourname.com"
+                    placeholder="eg. yourbusinessname"
                     className="border border-[#1C3796] w-full me-6 px-5 outline-none rounded-2xl focus-within:border-2 transition-all duration-200 ease-in-out"
                     required
                   />

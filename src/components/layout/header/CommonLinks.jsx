@@ -17,6 +17,7 @@ import {
 
 import { useEffect } from "react";
 import Link from "next/link";
+import { poppinsfont } from "@/components/font/poppins";
 
 function CommonLinks() {
   // setInterval(() => {
@@ -52,74 +53,12 @@ function CommonLinks() {
     <nav>
       <NavigationMenu className="container">
         <NavigationMenuList>
-          <ul class="flex flex gap-4 sm:gap-8 items-center capitalize">
-            <li>
-              <Link href="https://myaccount.nestwebhost.com/knowledgebase">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke-width="1.5"
-                  stroke="currentColor"
-                  class="w-6 h-6 xl:hidden"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z"
-                  ></path>
-                </svg>
-
-                <div class="hidden xl:block">help</div>
-              </Link>
-            </li>
-            <li class="hidden xl:block">
-              <Link href="https://nestnepal.com/blog/">blog</Link>
-            </li>
-
-            <DropdownMenu>
-              <DropdownMenuTrigger className="outline-none">
-                <span className="hidden xl:block">Sign In</span>
-                <p class="cursor-pointer" id="menu-opener" data-name="signin">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke-width="1.5"
-                    stroke="currentColor"
-                    class="w-6 h-6 xl:hidden"
-                  >
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"
-                    ></path>
-                  </svg>
-                  <span class="hidden xl:flex"></span>
-                </p>
-              </DropdownMenuTrigger>
-              <DropdownMenuContent>
-                <DropdownMenuLabel>Registered Users</DropdownMenuLabel>
-                <p className="ml-2 text-sm">Have An Account? Sign In Now.</p>
-                <DropdownMenuItem>Sign In</DropdownMenuItem>
-                <DropdownMenuSeparator />
-                <DropdownMenuLabel>New Customer</DropdownMenuLabel>
-                <p className="ml-2 text-sm">
-                  New To Nest Nepal? Create An Account
-                  <br /> To Get Started Today.
-                </p>
-                <DropdownMenuItem>Create An Account</DropdownMenuItem>
-                <DropdownMenuSeparator />
-                <DropdownMenuLabel>CONTROL PANEL LINKS</DropdownMenuLabel>
-                <DropdownMenuItem>Manage Hostings</DropdownMenuItem>
-                <DropdownMenuItem>Manage Domains</DropdownMenuItem>
-                <DropdownMenuItem>Manage Invoices</DropdownMenuItem>
-              </DropdownMenuContent>
-            </DropdownMenu>
-
+          <ul class="flex gap-4 sm:gap-8 items-center capitalize">
             <NavigationMenuItem>
               <NavigationMenuTrigger>
-                <span className="hidden xl:block">Contact Us</span>
+                <span className="hidden xl:block font-[400] text-black">
+                  Contact Us
+                </span>
                 <p class="cursor-pointer" id="menu-opener" data-name="phone">
                   <svg
                     class="w-6 h-[31px] pt-2 xl:hidden"
@@ -190,6 +129,71 @@ function CommonLinks() {
                 </div>
               </NavigationMenuContent>
             </NavigationMenuItem>
+            <li>
+              <Link href="https://myaccount.nestwebhost.com/knowledgebase">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="w-6 h-6 xl:hidden"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z"
+                  ></path>
+                </svg>
+
+                <div class={"hidden xl:block font-[400] " + poppinsfont}>
+                  help
+                </div>
+              </Link>
+            </li>
+            <li class={"hidden xl:block font-[400] " + poppinsfont}>
+              <Link href="https://nestnepal.com/blog/">blog</Link>
+            </li>
+
+            <DropdownMenu>
+              <DropdownMenuTrigger className="outline-none">
+                <span className="hidden xl:block">Sign In</span>
+                <p class="cursor-pointer" id="menu-opener" data-name="signin">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="w-6 h-6 xl:hidden"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"
+                    ></path>
+                  </svg>
+                  <span class="hidden xl:flex"></span>
+                </p>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent>
+                <DropdownMenuLabel>Registered Users</DropdownMenuLabel>
+                <p className="ml-2 text-sm">Have An Account? Sign In Now.</p>
+                <DropdownMenuItem>Sign In</DropdownMenuItem>
+                <DropdownMenuSeparator />
+                <DropdownMenuLabel>New Customer</DropdownMenuLabel>
+                <p className="ml-2 text-sm">
+                  New To Nest Nepal? Create An Account
+                  <br /> To Get Started Today.
+                </p>
+                <DropdownMenuItem>Create An Account</DropdownMenuItem>
+                <DropdownMenuSeparator />
+                <DropdownMenuLabel>CONTROL PANEL LINKS</DropdownMenuLabel>
+                <DropdownMenuItem>Manage Hostings</DropdownMenuItem>
+                <DropdownMenuItem>Manage Domains</DropdownMenuItem>
+                <DropdownMenuItem>Manage Invoices</DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
 
             <li>
               <div class="hidden xl:block">

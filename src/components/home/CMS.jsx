@@ -23,19 +23,19 @@ function CMS() {
           <img
             loading="lazy"
             src="/images/home/cms1.png"
-            alt="Nest Nepal provide the best cPanel control panel"
+            alt="Nest Nepal provide the best drupal control panel"
             className="max-w-[125px] max"
           />
           <img
             loading="lazy"
             src="/images/cms/word.png"
-            alt="Nest Nepal provide the litespeed server for faster response time"
+            alt="Nest Nepal provide the wordpress for easy website building"
             className="max-w-[125px]"
           />
           <img
             loading="lazy"
             src="/images/cms/gh.png"
-            alt="Nest Nepal provides the easy to manage wordpress manager"
+            alt="neest nepal provides best ghost cms for easy website building"
             className="max-w-[175px]"
           />
           <img
@@ -53,19 +53,19 @@ function CMS() {
           <img
             loading="lazy"
             src="/images/home/cms2.png"
-            alt="Nest Nepal provide the litespeed server for faster response time"
+            alt="Nest Nepal provides django cms for easy website building"
             className="max-w-[125px]"
           />
           <img
             loading="lazy"
             src="/images/cms/node.png"
-            alt="Nest Nepal provides the easy to manage wordpress manager"
+            alt="Nest Nepal provides nodejs cms for easy website building"
             className="max-w-[175px]"
           />
           <img
             loading="lazy"
             src="/images/home/cms3.png"
-            alt="Nest Nepal provides the drupal cms services for faster site building"
+            alt="Nest Nepal provides postgre cms for easy website building"
             className="max-w-[125px]"
           />
         </div>

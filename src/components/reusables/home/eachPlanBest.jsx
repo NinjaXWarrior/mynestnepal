@@ -88,12 +88,14 @@ function EachPlanBest({
         width={125}
         height={125}
         className="absolute right-1 top-0 z-20"
+        alt="best selling"
       />
       <Image
         src="/images/home/plan2.png"
         width={50}
         height={50}
         className="absolute right-1 top-2 z-0"
+        alt="sphere"
       />
     </div>
   );
