@@ -164,7 +164,7 @@ const Hero = () => {
         </div>
 
         <div className="absolute -bottom-[200px] md:-bottom-[100px] flex items-center justify-center w-full z-[2]">
-          <div className="bg-white text-black rounded-2xl px-[24px] md:px-[56px] py-[40px] shadow flex flex-col items-center w-full md:w-[75%] xl:w-[60%]">
+          <div className="bg-white text-black rounded-2xl px-[24px] md:px-[56px] py-[40px] shadow flex flex-col items-center w-full md:w-[75%] xl:w-[60%] max-w-[1000px]">
             <div className="flex w-full">
               <form method="post" action={actionQuery} className="flex w-full">
                 <div className="flex relative w-full">

@@ -36,33 +36,13 @@ function Ticker({ reference }) {
   return (
     <div classname="lg:block relative flex" id="myDiv" ref={myDiv}>
       <div
-        className={`${show} flex flex-col md:flex-row fixed z-40 bottom-0 left-0 justify-center h-auto md:h-20 w-full backdrop-brightness-75 backdrop-blur-md bg-white shadow-lg shadow-black transition-all duration-700 ease-out`}
+        className={`${show} flex flex-col md:flex-row fixed z-40 bottom-0 left-0 justify-center h-auto md:h-20 w-full backdrop-brightness-75 backdrop-blur-md bg-white shadow-lg shadow-black transition-all duration-700 ease-out px-2 md:px-0`}
         id="ticker"
       >
         <div className="order-2 md:order-1 flex items-center justify-center md:gap-8">
           <div
-            onClick={() => {
-              myDiv.current.style.display = "none";
-            }}
-            className=" absolute left-0"
-          >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 24 24"
-              fill="gray"
-              className="w-8 h-8 cursor-pointer pl-2 font-bold"
-              id="closeDiv"
-            >
-              <path
-                fillRule="evenodd"
-                d="M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z"
-                clipRule="evenodd"
-              />
-            </svg>
-          </div>
-          <div
             id="timer"
-            className="flex text-2xl text-white font-semibold bg-red-600 h-20 items-center w-44 justify-center ml-12"
+            className="flex text-2xl text-white font-semibold bg-red-600 h-20 items-center w-44 justify-center"
           >
             <div className="border border-red-600 border-r-white w-12 pr-2 py-2">
               {hour < 10 && 0}
@@ -92,6 +72,26 @@ function Ticker({ reference }) {
                 BUY NOW
               </button>
             </Link>
+          </div>
+          <div
+            onClick={() => {
+              myDiv.current.style.display = "none";
+            }}
+            className=" absolute right-6 -top-10"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="gray"
+              className="w-8 h-8 cursor-pointer pl-2 font-bold"
+              id="closeDiv"
+            >
+              <path
+                fillRule="evenodd"
+                d="M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z"
+                clipRule="evenodd"
+              />
+            </svg>
           </div>
         </div>
       </div>
