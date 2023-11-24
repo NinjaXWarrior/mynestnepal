@@ -17,6 +17,7 @@ import {
 
 import { useEffect } from "react";
 import Link from "next/link";
+import { poppinsfont } from "@/components/font/poppins";
 
 function CommonLinks() {
   // setInterval(() => {
@@ -70,10 +71,12 @@ function CommonLinks() {
                   ></path>
                 </svg>
 
-                <div class="hidden xl:block">help</div>
+                <div class={"hidden xl:block font-[300] " + poppinsfont}>
+                  help
+                </div>
               </Link>
             </li>
-            <li class="hidden xl:block">
+            <li class={"hidden xl:block font-[300] " + poppinsfont}>
               <Link href="https://nestnepal.com/blog/">blog</Link>
             </li>
 
@@ -119,7 +122,9 @@ function CommonLinks() {
 
             <NavigationMenuItem>
               <NavigationMenuTrigger>
-                <span className="hidden xl:block">Contact Us</span>
+                <span className="hidden xl:block font-[300] text-black">
+                  Contact Us
+                </span>
                 <p class="cursor-pointer" id="menu-opener" data-name="phone">
                   <svg
                     class="w-6 h-[31px] pt-2 xl:hidden"

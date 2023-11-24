@@ -6,6 +6,7 @@ import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import Header from "../layout/header/Header";
 import Link from "next/link";
+import { poppinsfont } from "../font/poppins";
 
 const NavigationMenu = React.forwardRef(
   ({ className, children, ...props }, ref) => (
@@ -48,7 +49,7 @@ const NavigationMenuTrigger = React.forwardRef(
       onPointerLeave={(event) => event.preventDefault()}
       ref={ref}
       className={cn(
-        "cursor-pointer text-gray-500 hover:text-black font-medium focus:text-black ",
+        "cursor-pointer text-gray-500 hover:text-black font-medium focus:text-black " + poppinsfont,
         className
       )}
       {...props}

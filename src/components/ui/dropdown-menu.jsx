@@ -5,10 +5,26 @@ import * as DropdownMenuPrimitive from "@radix-ui/react-dropdown-menu";
 import { Check, ChevronRight, Circle } from "lucide-react";
 
 import { cn } from "@/lib/utils";
+import { poppinsfont } from "../font/poppins";
 
 const DropdownMenu = DropdownMenuPrimitive.Root;
 
-const DropdownMenuTrigger = DropdownMenuPrimitive.Trigger;
+// const DropdownMenuTrigger = DropdownMenuPrimitive.Trigger;
+
+const DropdownMenuTrigger = React.forwardRef(
+	({ className, children, ...props }, ref) => (
+		<DropdownMenuPrimitive.Trigger
+			ref={ref}
+			className={cn(
+				"font-[300] " +poppinsfont,
+				className
+			)}
+			{...props}
+		>
+			{children}{" "}
+		</DropdownMenuPrimitive.Trigger>
+	)
+);
 
 const DropdownMenuGroup = DropdownMenuPrimitive.Group;
 
