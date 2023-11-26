@@ -8,7 +8,7 @@ import AllConsistsOf from "./components/AllConsistsOf";
 import BenefitsOfWeb from "./components/BenefitsOfWeb";
 import BestNepaliHosting from "./components/BestNepaliHosting";
 import BigImg from "./components/BigImg";
-import CMS from "./components/CMS";
+import CMS from "@/components/home/CMS";
 import Comparision from "./components/Comparision";
 import CreateAWebsite from "./components/CreateAWebsite";
 import Hero from "./components/Hero";
@@ -19,6 +19,9 @@ import StandardOnAll from "./components/StandardOnAll";
 import WeLoveHelping from "./components/WeLoveHelping";
 import Search from "./components/Search";
 import NewHero from "./components/NewHero";
+import DomainSearch from "@/components/home/DomainSearch";
+import WhyNest from "./components/WhyNest";
+import Benefits from "./components/Benefits";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,23 +45,26 @@ function page() {
   return (
     <>
       <NewHero />
-      <AfterHero />
+      {/* <AfterHero /> */}
       <HostingPlans />
+      <BenefitsOfWeb />
       <WeLoveHelping />
-      <Comparision />
-      <Search />
-      <Panel />
-      <SupportAndGuidance />
+      {/* <Comparision /> */}
+      {/* <Search /> */}
+      {/* <Panel /> */}
+      {/* <SupportAndGuidance /> */}
+      <Benefits />
       <BestNepaliHosting />
       <StandardOnAll />
-      <AllConsistsOf />
-      <BenefitsOfWeb />
+      {/* <AllConsistsOf /> */}
       {/* <LeftRight /> */}
+      {/* <LotMoreThan /> */}
+      {/* <BigImg /> */}
+      {/* <CMS /> */}
+      {/* <CreateAWebsite /> */}
+      <WhyNest />
+      <DomainSearch />
       <PeoplesChoice />
-      <LotMoreThan />
-      <BigImg />
-      <CMS />
-      <CreateAWebsite />
       <FAQS />
     </>
   );

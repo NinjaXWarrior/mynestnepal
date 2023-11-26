@@ -12,7 +12,7 @@ function FAQ({ menuItem }) {
     <section class="px-4 lg:px-16 py-20 w-full md:w-2/3 mx-auto">
       <div class="container mx-auto md:4/4">
         <p
-          class="text-3xl md:text-5xl font-medium capitalize pb-12 border-b border-blue-300"
+          class="text-3xl md:text-5xl font-medium capitalize pb-12 border-b border-grey-300"
           id="faqs"
         >
           frequently asked questions

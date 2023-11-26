@@ -35,7 +35,7 @@ function EachPlanBest({
             </p>
             <p
               class={
-                "mt-2 mb-2 font-medium text-[#FC5185] text-sm px-1 w-fit " +
+                "mt-2 mb-2 font-medium text-green-400 text-sm px-1 w-fit " +
                 poppinsfont
               }
             >
@@ -59,29 +59,33 @@ function EachPlanBest({
             <div>{children}</div>
           </div>
         </div>
-        <Link href={viewMoreLink} class="mt-auto w-full">
-          <div class="mt-8 lg:mt-15 flex justify-center py-5 px-10 text-black rounded-b-[24px] bg-[#D0DDFF]">
-            <div class="flex gap-1 items-center">
-              <span class={"text-[13px] font-[500] " + poppinsfont}>
-                View All Features
-              </span>
-              <svg
-                class="h-4 w-4"
-                viewBox="0 0 24 24"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M6 9L12 15L18 9"
-                  stroke="#000000"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                ></path>
-              </svg>
+        {viewMoreLink ? (
+          <Link href={viewMoreLink} class="mt-auto w-full">
+            <div class="mt-8 lg:mt-15 flex justify-center py-5 px-10 text-black rounded-b-[24px] bg-[#D0DDFF]">
+              <div class="flex gap-1 items-center">
+                <span class={"text-[13px] font-[500] " + poppinsfont}>
+                  View All Features
+                </span>
+                <svg
+                  class="h-4 w-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M6 9L12 15L18 9"
+                    stroke="#000000"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </div>
             </div>
-          </div>
-        </Link>
+          </Link>
+        ) : (
+          <div className="mt-8"></div>
+        )}
       </div>
       <Image
         src="/images/home/plan1.png"

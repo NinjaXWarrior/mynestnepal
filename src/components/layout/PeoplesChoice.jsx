@@ -4,9 +4,9 @@ import { sourceserifprofont } from "../font/sourceserifpro";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
+import styled from "styled-components";
 import { useRef } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import styled from "styled-components";
 
 function PeoplesChoice(children) {
   var settings = {

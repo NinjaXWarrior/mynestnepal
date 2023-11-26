@@ -1,3 +1,4 @@
+import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -5,7 +6,7 @@ import React from "react";
 
 function RightLeft(props) {
   return (
-    <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-10">
+    <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-20">
       <div class="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center">
         <div class="right-image ">
           <img
@@ -15,6 +16,9 @@ function RightLeft(props) {
           />
         </div>
         <div class="mt-6 lg:mt-0 lg:ms-0 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start">
+          {props.subtitle && (
+            <div className={"font-[400] " + poppinsfont}>{props.subtitle}</div>
+          )}
           <div
             class={
               "title text-4xl lg:text-[48px] leading-[50px] font-bold lg:text-left text-center " +

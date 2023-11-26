@@ -45,33 +45,22 @@ const Hero = () => {
               <p
                 class={
                   "w-full mt-3 mb-3 font-[600] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic " +
-                  sourceserifprofont
+                  poppinsfont
                 }
               >
                 Faster, Secure & Powerful Web Hosting Services
               </p>
               <p
                 class={
-                  "mt-2 text-sm w-full lg:w-4/5 lg:text-left md:text-left leading-7 " +
+                  "mt-2 text-sm w-full lg:w-4/5 lg:text-left md:text-left leading-6 opacity-75 " +
                   poppinsfont
                 }
               >
-                Enjoy faster page load times, bulletproof security and 24/7
-                friendly support. Join over 50000+ customers who rely on us for
-                a robust online foundation.
+                Experience lightning-fast page load times, rock-solid security,
+                and round-the-clock friendly support. Join 10,000+ satisfied
+                customers with Best Web Hosting in Nepal, Nest Nepal.
               </p>
-              <div className="flex mt-8">
-                <Link
-                  href="web-hosting"
-                  className="bg-[#1DFFFF] rounded-lg py-[12px] px-[24px] text-black hover:bg-[#4fe1e1] transition-all duration-200 ease-in-out"
-                >
-                  Host Your Site
-                </Link>
-                <Link href="hosting" className="ms-6 bg-transparent rounded-lg py-[12px] px-[24px] text-white border border-[#1DFFFF] transition-all duration-200 ease-in-out hover:bg-[#1DFFFF] hover:text-black">
-                  Learn More
-                </Link>
-              </div>
-              <div className={"mt-10 flex flex-col lg:flex-row " + poppinsfont}>
+              <div className={"mt-8 flex flex-col lg:flex-row " + poppinsfont}>
                 <div class="flex">
                   <svg
                     width="60"
@@ -149,6 +138,21 @@ const Hero = () => {
                   </div>
                 </div>
               </div>
+              <div className="flex mt-8">
+                <Link
+                  href="web-hosting"
+                  className="bg-[#1DFFFF] rounded-lg py-[12px] px-[24px] text-black hover:bg-[#4fe1e1] transition-all duration-200 ease-in-out"
+                >
+                  Host Your Site
+                </Link>
+                <Link
+                  href="hosting"
+                  className="ms-6 bg-transparent rounded-lg py-[12px] px-[24px] text-white border border-[#1DFFFF] transition-all duration-200 ease-in-out hover:bg-[#1DFFFF] hover:text-black"
+                >
+                  Learn More
+                </Link>
+              </div>
+
             </div>
             <div className="xl:flex items-center justify-center hidden relative ps-20">
               <Image
