@@ -1,33 +1,46 @@
+import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 function LeftRight(props) {
-	return (
-		<section class="mx-auto container flex lg:w-full my-10 px-4 lg:px-8">
-			<div class="flex flex-col lg:flex-row justify-between gap-6 lg:items-left items-center">
-				<div class="left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start">
-					<div class={"title text-4xl lg:text-5xl font-bold lg:text-left text-center " + sourceserifprofont}>
-						{props.title}
-					</div>
-					<div class="des text-sm lg:text-md font-light lg:text-left text-center font-['source_serif_pro']">
-						{props.des}
-					</div>
-					<Link href={props.link}>
-						<button class="rounded-sm cta border-2 border-black px-3 py-3 hover:scale-105 transition duration-500 flex flex-col w-fit">
-							<span>{props.buttonName}</span>
-						</button>
-					</Link>
-				</div>
-				<div class="right-image">
-					<img
-						src={props.image}
-						class="w-[500px] aspect-square rounded-3xl"
-						alt={props.alt}
-					/>
-				</div>
-			</div>
-		</section>
-	);
+  return (
+    <section class="mx-auto container flex lg:w-full my-20 px-4 lg:px-8">
+      <div class="flex flex-col lg:flex-row justify-evenly gap-6 lg:items-left items-center">
+        <div class="order-1 md:order-0 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start">
+          {props.subtitle && (
+            <div className={"font-[400] " + poppinsfont}>{props.subtitle}</div>
+          )}
+          <div
+            class={
+              "title text-4xl lg:text-5xl font-bold lg:text-left text-center " +
+              sourceserifprofont
+            }
+          >
+            {props.title}
+          </div>
+          <div class="des text-sm lg:text-md font-[500] lg:text-left text-center leading-[24px] max-w-[650px]">
+            {props.des}
+          </div>
+          <Link href={props.link}>
+            <button class="rounded-sm cta border-2 border-[#1D4191] bg-[#1D4191] text-white px-10 py-3 hover:scale-105 text-[16px] transition duration-500 flex w-fit">
+              <span>{props.buttonName}</span>
+              <div className="ms-3">
+                <ArrowRight />
+              </div>
+            </button>
+          </Link>
+        </div>
+        <div class="order-0 md:order-1 right-image">
+          <img
+            src={props.image}
+            class="w-[500px] aspect-square rounded-3xl"
+            alt={props.alt}
+          />
+        </div>
+      </div>
+    </section>
+  );
 }
 
 export default LeftRight;

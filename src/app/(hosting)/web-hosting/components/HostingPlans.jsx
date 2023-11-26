@@ -1,10 +1,92 @@
+"use client";
+
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import EachPlan from "@/components/reusables/universal/eachPlan";
+import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 import Link from "next/link";
+import Slider from "react-slick";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+import styled from "styled-components";
+import { useRef } from "react";
 
 function HostingPlans() {
+  var settings = {
+    dots: true,
+    dotsClass: "custom-dots",
+    infinite: false,
+    speed: 500,
+    slidesToShow: 3,
+    slidesToScroll: 1,
+    autoplay: false,
+    autoplaySpeed: 5000,
+    pauseOnHover: true,
+    adaptiveHeight: true,
+    arrows: false,
+    initialSlide: 1,
+    responsive: [
+      {
+        breakpoint: 768, // tablet breakpoint
+        settings: {
+          slidesToShow: 1,
+          slidesToScroll: 1,
+        },
+      },
+    ],
+  };
+
+  const ref = useRef(null);
+
+  const SliderWrap = styled.div`
+    .slick-slider {
+      margin-top: 3.5rem;
+      .slick-list {
+        overflow: visible !important;
+        .slick-track {
+          display: flex !important;
+          .slick-slide {
+            height: inherit !important;
+          }
+        }
+      }
+
+      .custom-dots {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin-top: 2rem !important;
+      }
+
+      .custom-dots li:not(.slick-active) {
+        width: 60px !important;
+      }
+
+      .custom-dots li {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+      }
+
+      .custom-dots li button {
+        width: 35px !important;
+        height: 7px !important;
+        padding: 0 !important;
+        background-color: black !important;
+        border-radius: 10px !important;
+        opacity: 0.25 !important;
+        text-indent: -9999px;
+      }
+
+      .custom-dots li.slick-active button {
+        width: 60px !important;
+        opacity: 1 !important;
+      }
+    }
+  `;
+
   return (
     <>
-      <section class="px-4 lg:px-16" id="plans">
+      <section class="mt-16 px-4 lg:px-16" id="plans">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p
@@ -16,79 +98,62 @@ function HostingPlans() {
               Choose the Best Web Hosting Plan
             </p>
           </div>
-
-          <div class="grid md:grid-cols-4 border divide-x mt-16">
-            {/* <!-- web essential plan starts here --> */}
-            <div class="px-8 py-16">
-              <h2 class="text-lg font-medium">Web Essential</h2>
-              <p class="mt-4 mb-10 text-sm pr-10 font-medium">
-                Affordable web hosting for individuals and small businesses.
-              </p>
-              <p class="text-5xl font-bold font-['source_serif_pro'] flex items-center gap-3">
-                <span class="text-lg">रू.</span>
-                90
-                <span class="text-lg line-through font-['Poppins'] font-light">
-                  300
-                </span>
-                <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-              </p>
-              <p class="mt-5 mb-4 font-bold bg-[#FFEEA9] text-sm px-1 w-fit">
-                With a 3-yr term (70% savings)
-              </p>
-
-              <Link href="https://myaccount.nestwebhost.com/store/web-hosting/web-essential?billingcycle=triennially">
-                <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                  Add to cart
-                </button>
-              </Link>
-
-              {/* <!-- web essential plan features start here --> */}
-              <div class="mt-8 space-y-8">
-                <div>
+          <SliderWrap>
+            <Slider {...settings} ref={ref}>
+              {/* <!-- web essential plan starts here --> */}
+              <EachPlan
+                bgColor="bg-white"
+                productTitle="Web Essential"
+                productMoto="Affordable web hosting for individuals and small businesses."
+                price="90"
+                buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-essential?billingcycle=triennially"
+              >
+                <>
                   <ul class="space-y-3 mt-4">
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Standard</span>
                         &nbsp;Performance
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Direct Admin</span>
                         &nbsp;Panel
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Unlimited </span>
                         &nbsp;Website
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-x text-red-600 text-xl"></i>
                       <p class="text-sm">
-                        <span class="font-semibold">10 </span>&nbsp;Emails
+                        <span className="font-semibold">Unlimited</span> Emails
+                        (10 Emails)
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Unlimited</span>&nbsp;SSD
                         Storage
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">5 </span>&nbsp;MySQL
                         Databases
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Unmetered</span>
                         &nbsp;Bandwidth
@@ -101,7 +166,7 @@ function HostingPlans() {
                       ></button>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">Weekly&nbsp;Backup</p>
                       <button
                         data-modal-target="weeklyModal"
@@ -110,15 +175,31 @@ function HostingPlans() {
                         type="button"
                       ></button>
                     </li>
+                    <li class="flex items-center gap-3 mb-6">
+                      <i class="bi bi-x text-red-600 text-xl"></i>
+                      <p class="text-sm">
+                        <span>Terminal Access</span>
+                      </p>
+                    </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-x text-red-600 text-xl"></i>
+                      <p class="text-sm">Python/Nodejs Compatibility</p>
+                      <button
+                        data-modal-target="weeklyModal"
+                        data-modal-toggle="weeklyModal"
+                        class="fa-solid fa-circle-question"
+                        type="button"
+                      ></button>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Free 1-click</span>
                         &nbsp;WordPress Install
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="bg-[#FFEEA9] font-medium">
                           Free SSL Certificate:
@@ -133,7 +214,13 @@ function HostingPlans() {
                       ></button>
                     </li>
                     <li class="flex items-center gap-3 mb-6">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-x text-red-600 text-xl"></i>
+                      <p class="text-sm">
+                        <span>Free Domain</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3 mb-6">
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold bg-[#FFEEA9]">
                           LVE RAM: 2 GB
@@ -141,79 +228,62 @@ function HostingPlans() {
                       </p>
                     </li>
                   </ul>
-                </div>
-              </div>
-            </div>
-            {/* <!-- web plus plan starts here --> */}
-            <div class="px-8 py-16">
-              <h2 class="text-lg font-medium">Web Plus</h2>
-              <p class="mt-4 mb-10 text-sm font-medium pr-10">
-                Enhanced rich-features for growing businesses and organizations.
-              </p>
-              <p class="text-5xl font-bold font-['source_serif_pro'] flex items-center gap-3">
-                <span class="text-lg">रू.</span>
-                150
-                <span class="text-lg line-through font-['Poppins'] font-light">
-                  500
-                </span>
-                <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-              </p>
-              <p class="mt-5 mb-4 font-bold bg-[#FFEEA9] text-sm px-1 w-fit">
-                With a 3-yr term (70% savings)
-              </p>
-
-              <Link href="https://myaccount.nestwebhost.com/store/web-hosting/web-plus?billingcycle=triennially">
-                <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                  Add to cart
-                </button>
-              </Link>
-
-              <div class="mt-8 space-y-8">
-                <div>
+                </>
+              </EachPlan>
+              {/* <!-- web plus plan starts here --> */}
+              <EachPlan
+                bgColor="bg-white"
+                productTitle="Web Plus"
+                productMoto="Enhanced rich-features for growing businesses and organizations."
+                price="150"
+                buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-plus?billingcycle=triennially"
+              >
+                <>
                   <ul class="space-y-3 mt-4">
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Standard</span>
                         &nbsp;Performance
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">cPanel</span>&nbsp;Control
                         Panel
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Unlimited </span>
                         &nbsp;Website
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-x text-red-600 text-xl"></i>
                       <p class="text-sm">
-                        <span class="font-semibold">25 </span>&nbsp;Emails
+                        <span class="font-semibold">Unlimited </span>
+                        &nbsp;Emails (25 Emails)
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Unlimited</span>&nbsp;SSD
                         Storage
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">10 </span>&nbsp;MySQL
                         Databases
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Unmetered</span>
                         &nbsp;Bandwidth
@@ -226,7 +296,7 @@ function HostingPlans() {
                       ></button>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">Daily&nbsp;Backup</p>
                       <button
                         data-modal-target="DailyModal"
@@ -235,15 +305,31 @@ function HostingPlans() {
                         type="button"
                       ></button>
                     </li>
+                    <li class="flex items-center gap-3 mb-6">
+                      <i className="bi bi-x text-red-600 text-xl"></i>
+                      <p class="text-sm">
+                        <span>Terminal Access</span>
+                      </p>
+                    </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-x text-red-600 text-xl"></i>
+                      <p class="text-sm">Python/Nodejs Compatibility</p>
+                      <button
+                        data-modal-target="weeklyModal"
+                        data-modal-toggle="weeklyModal"
+                        class="fa-solid fa-circle-question"
+                        type="button"
+                      ></button>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Free 1-click</span>
                         &nbsp;WordPress Install
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="bg-[#FFEEA9] font-medium">
                           Free SSL Certificate:
@@ -258,7 +344,13 @@ function HostingPlans() {
                       ></button>
                     </li>
                     <li class="flex items-center gap-3 mb-6">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-x text-red-600 text-xl"></i>
+                      <p class="text-sm">
+                        <span>Free Domain</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3 mb-6">
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold bg-[#FFEEA9]">
                           LVE RAM: 2 GB
@@ -266,227 +358,185 @@ function HostingPlans() {
                       </p>
                     </li>
                   </ul>
-                </div>
-              </div>
-            </div>
-            {/* <!-- web pro plan starts here --> */}
-            <div class="px-8 py-16 bg-[#dcecf9] relative">
-              <div class="bg-[#0c3256] px-3 py-1 rounded uppercase absolute top-4 left-4 text-white font-medium">
-                highly popular
-              </div>
-              <h2 class="text-lg font-medium">Web Pro</h2>
-              <p class="mt-4 mb-10 text-sm font-medium pr-10">
-                Advanced tools for ambitious entrepreneurs for their success.
-              </p>
-              <p class="text-5xl font-bold font-['source_serif_pro'] flex items-center gap-3">
-                <span class="text-lg">रू.</span>
-                270
-                <span class="text-lg line-through font-['Poppins'] font-light">
-                  900
-                </span>
-                <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-              </p>
-              <p class="mt-5 mb-4 font-bold bg-[#FFEEA9] px-1 text-sm w-fit">
-                With a 3-yr term (70% savings)
-              </p>
+                </>
+              </EachPlan>
+              {/* <!-- web pro plan starts here --> */}
+              <EachPlanBest
+                bgColor="bg-[#3066C2]"
+                productTitle="Web Pro"
+                productMoto="Advanced tools for ambitious entrepreneurs for their success."
+                price="270"
+                buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-pro?billingcycle=triennially"
+              >
+                <ul class="space-y-3 mt-4">
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold">Boosted</span>
+                      &nbsp;Performance
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold">cPanel</span>&nbsp;Control
+                      Panel
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold">Unlimited </span>
+                      &nbsp;Website
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold">Unlimited </span>
+                      &nbsp;Emails
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold">Unlimited</span>&nbsp;SSD
+                      Storage
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold">25 </span>&nbsp;MySQL
+                      Databases
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold">Unmetered</span>
+                      &nbsp;Bandwidth
+                    </p>
+                    <button
+                      data-modal-target="bandwidthModal"
+                      data-modal-toggle="bandwidthModal"
+                      class="fa-solid fa-circle-question"
+                      type="button"
+                    ></button>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">Daily&nbsp;Backup</p>
+                    <button
+                      data-modal-target="DailyModal"
+                      data-modal-toggle="DailyModal"
+                      class="fa-solid fa-circle-question"
+                      type="button"
+                    ></button>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">Terminal Access</p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">Python/Nodejs Compatibility</p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold">Free 1-click</span>
+                      &nbsp;WordPress Install
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">
+                      <span class="bg-[#FFEEA9] text-black font-medium">
+                        Free SSL Certificate:
+                      </span>
+                      &nbsp;(Rs.4,499.00 /yr value)
+                    </p>
+                    <button
+                      data-modal-target="sslModal"
+                      data-modal-toggle="sslModal"
+                      class="fa-solid fa-circle-question"
+                      type="button"
+                    ></button>
+                  </li>
 
-              <Link href="https://myaccount.nestwebhost.com/store/web-hosting/web-pro?billingcycle=triennially">
-                <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                  Add to cart
-                </button>
-              </Link>
-
-              <div class="mt-8 space-y-8">
-                <div>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold bg-[#FFEEA9] text-black">
+                        Free Domain
+                      </span>
+                      <button
+                        data-modal-target="freeDomain"
+                        data-modal-toggle="freeDomain"
+                        class="fa-solid fa-circle-question"
+                        type="button"
+                      ></button>
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3 mb-6">
+                    <i class="bi bi-check2 text-white text-lg"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold bg-[#FFEEA9] text-black">
+                        LVE RAM: 4 GB
+                      </span>
+                    </p>
+                  </li>
+                </ul>
+              </EachPlanBest>
+              {/* <!-- web ultimate plan starts here --> */}
+              <EachPlan
+                bgColor="bg-white"
+                productTitle="Web Ultimate"
+                productMoto="Unparalleled performance and unlimited resources for power
+              users."
+                price="360"
+                buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-ultimate?billingcycle=triennially"
+              >
+                <>
                   <ul class="space-y-3 mt-4">
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Boosted</span>
                         &nbsp;Performance
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">cPanel</span>&nbsp;Control
                         Panel
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited </span>
-                        &nbsp;Website
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited </span>
-                        &nbsp;Emails
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>&nbsp;SSD
-                        Storage
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">25 </span>&nbsp;MySQL
-                        Databases
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unmetered</span>
-                        &nbsp;Bandwidth
-                      </p>
-                      <button
-                        data-modal-target="bandwidthModal"
-                        data-modal-toggle="bandwidthModal"
-                        class="fa-solid fa-circle-question"
-                        type="button"
-                      ></button>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">Daily&nbsp;Backup</p>
-                      <button
-                        data-modal-target="DailyModal"
-                        data-modal-toggle="DailyModal"
-                        class="fa-solid fa-circle-question"
-                        type="button"
-                      ></button>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">Terminal Access</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">Python/Nodejs Compatibility</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free 1-click</span>
-                        &nbsp;WordPress Install
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="bg-[#FFEEA9] font-medium">
-                          Free SSL Certificate:
-                        </span>
-                        &nbsp;(Rs.4,499.00 /yr value)
-                      </p>
-                      <button
-                        data-modal-target="sslModal"
-                        data-modal-toggle="sslModal"
-                        class="fa-solid fa-circle-question"
-                        type="button"
-                      ></button>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold bg-[#FFEEA9]">
-                          Free Domain
-                        </span>
-                        <button
-                          data-modal-target="freeDomain"
-                          data-modal-toggle="freeDomain"
-                          class="fa-solid fa-circle-question"
-                          type="button"
-                        ></button>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3 mb-6">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold bg-[#FFEEA9]">
-                          LVE RAM: 4 GB
-                        </span>
-                      </p>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            {/* <!-- web ultimate plan starts here --> */}
-            <div class="px-8 py-16">
-              <h2 class="text-lg font-medium">Web Ultimate</h2>
-              <p class="mt-4 mb-10 text-sm font-medium pr-10">
-                Unparalleled performance and unlimited resources for power
-                users.
-              </p>
-              <p class="text-5xl font-bold font-['source_serif_pro'] flex items-center gap-3">
-                <span class="text-lg">रू.</span>
-                360
-                <span class="text-lg line-through font-['Poppins'] font-light">
-                  1,200
-                </span>
-                <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-              </p>
-              <p class="mt-5 mb-4 font-bold bg-[#FFEEA9] px-1 text-sm w-fit">
-                With a 3-yr term (70% savings)
-              </p>
-
-              <Link href="https://myaccount.nestwebhost.com/store/web-hosting/web-ultimate?billingcycle=triennially">
-                <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                  Add to cart
-                </button>
-              </Link>
-
-              <div class="mt-8 space-y-8">
-                <div>
-                  <ul class="space-y-3 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Boosted</span>
-                        &nbsp;Performance
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">cPanel</span>&nbsp;Control
-                        Panel
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Unlimited</span>
                         &nbsp;Website
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Unlimited </span>
                         &nbsp;Emails
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Unlimited</span>&nbsp;SSD
                         Storage
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Unlimited</span>&nbsp;MySQL
                         Databases
@@ -494,7 +544,7 @@ function HostingPlans() {
                     </li>
 
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Unmetered</span>
                         &nbsp;Bandwidth
@@ -507,7 +557,7 @@ function HostingPlans() {
                       ></button>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">Daily&nbsp;Backup</p>
                       <button
                         data-modal-target="DailyModal"
@@ -517,15 +567,15 @@ function HostingPlans() {
                       ></button>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">Terminal Access</p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">Python/Nodejs Compatibility</p>
                     </li>
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold">Free 1-click</span>
                         &nbsp;WordPress Install
@@ -533,7 +583,7 @@ function HostingPlans() {
                     </li>
 
                     <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="bg-[#FFEEA9] font-medium">
                           Free SSL Certificate:
@@ -549,7 +599,7 @@ function HostingPlans() {
                     </li>
 
                     <li class="flex items-center gap-3 mb-6">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold bg-[#FFEEA9]">
                           Free Domain
@@ -563,7 +613,7 @@ function HostingPlans() {
                       </p>
                     </li>
                     <li class="flex items-center gap-3 mb-6">
-                      <i class="bi bi-check2"></i>
+                      <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
                         <span class="font-semibold bg-[#FFEEA9]">
                           LVE RAM: 4 GB
@@ -571,12 +621,13 @@ function HostingPlans() {
                       </p>
                     </li>
                   </ul>
-                </div>
-              </div>
-            </div>
-          </div>
+                </>
+              </EachPlan>
+            </Slider>
+          </SliderWrap>
+          <div class="grid md:grid-cols-3 mt-16"></div>
 
-          <div class="mx-auto flex flex-col gap-4 items-center mt-10 container md:4/4 px-4">
+          {/* <div class="mx-auto flex flex-col gap-4 items-center mt-10 container md:4/4 px-4">
             <p
               class={
                 "text-center mb-2 font-bold text-4xl flex gap-4 flex-col sm:flex-row sm:items-center " +
@@ -594,7 +645,7 @@ function HostingPlans() {
                 <span class="underline">explore options here</span>
               </Link>
             </p>
-          </div>
+          </div> */}
 
           {/* <!-- free domain backup modal --> */}
           <div

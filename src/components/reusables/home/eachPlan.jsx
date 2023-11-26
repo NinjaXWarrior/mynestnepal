@@ -31,7 +31,7 @@ function EachPlan({
             </p>
             <p
               className={
-                "mt-2 mb-2 text-[#FC5185] text-sm w-fit font-[500] " +
+                "mt-2 mb-2 text-red-500 text-sm w-fit font-[500] " +
                 poppinsfont
               }
             >
@@ -51,33 +51,37 @@ function EachPlan({
             Add to cart
           </Link>
 
-          <div className="w-full mt-6 space-y-8 flex flex-col">
+          <div className="w-full mt-8 space-y-8 flex flex-col">
             <div>{children}</div>
           </div>
         </div>
-        <Link href={viewMoreLink} className="mt-auto w-full">
-          <div className="mt-8 lg:mt-15 flex justify-center py-5 px-10 rounded-b-[24px] bg-[#D0DDFF]">
-            <div className="flex gap-1 items-center">
-              <span className={"text-[13px] font-[500] " + poppinsfont}>
-                View all features
-              </span>
-              <svg
-                className="h-4 w-4"
-                viewBox="0 0 24 24"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M6 9L12 15L18 9"
-                  stroke="#000000"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                ></path>
-              </svg>
+        {viewMoreLink ? (
+          <Link href={viewMoreLink} className="mt-auto w-full">
+            <div className="mt-8 lg:mt-15 flex justify-center py-5 px-10 rounded-b-[24px] bg-[#D0DDFF]">
+              <div className="flex gap-1 items-center">
+                <span className={"text-[13px] font-[500] " + poppinsfont}>
+                  View all features
+                </span>
+                <svg
+                  className="h-4 w-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M6 9L12 15L18 9"
+                    stroke="#000000"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </div>
             </div>
-          </div>
-        </Link>
+          </Link>
+        ) : (
+          <div className="mt-8"></div>
+        )}
       </div>
     </>
   );

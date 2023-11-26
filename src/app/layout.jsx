@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
       </head>
       <body
         style={{ fontFamily: "'Montserrat', sans-serif" }}
-        className="max-w-[100vw]"
+        className="max-w-[100vw] overflow-x-hidden"
       >
         <Header />
 

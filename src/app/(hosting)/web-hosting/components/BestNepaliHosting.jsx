@@ -1,10 +1,21 @@
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import RightLeft from "@/components/reusables/universal/RightLeft";
 import Link from "next/link";
 import React from "react";
 
 function BestNepaliHosting() {
   return (
-    <section class="px-4 lg:px-16 py-20">
+    <>
+      <RightLeft
+        subtitle="Affordable and Beginner friendly."
+        title="Anyone can get it, Anyone can use it."
+        image="/images/web-hosting/web-rl.png"
+        alt="Nest Nepal provides smooth experience to your online business increasing the site speed"
+        des="Web Hosting allows multiple websites to share server resources, making it a cost-effective option for individuals and small businesses starting their online presence."
+        buttonName="Get Started"
+        link="#plans"
+      />
+      {/* <section class="px-4 lg:px-16 py-20">
       <div class="flex flex-wrap container md:4/4 mx-auto">
         <div class="grid lg:grid-cols-2 gap-16 lg:gap-28 items-center">
           <div>
@@ -41,7 +52,8 @@ function BestNepaliHosting() {
           </div>
         </div>
       </div>
-    </section>
+    </section> */}
+    </>
   );
 }
 

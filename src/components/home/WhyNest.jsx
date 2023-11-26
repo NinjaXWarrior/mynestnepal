@@ -7,7 +7,7 @@ const WhyNest = () => {
   return (
     <div className="container w-full flex flex-col mb-24">
       <div className="flex flex-col items-center justify-center">
-        <div className={"lg:text-5xl font-bold " + sourceserifprofont}>
+        <div className={"text-4xl text-center lg:text-5xl font-bold " + sourceserifprofont}>
           Why <span className="text-[#1D4191]">Nest Nepal ?</span>
         </div>
         <div className="mt-4 max-w-[800px] font-[500] text-center">
