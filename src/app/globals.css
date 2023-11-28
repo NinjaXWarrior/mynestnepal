@@ -326,13 +326,23 @@
   }
 }
 
-.comparision-table tr td {
+.comparision-table th {
+  max-width: 250px;
+  width: 250px;
+}
+
+.comparision-table td {
+  max-width: 250px;
+  width: 250px;
+}
+
+/* .comparision-table tr td {
   border: 1px solid rgba(128, 128, 128, 0.25) !important;
 }
 
 .comparision-table tr th {
   border: 1px solid rgba(128, 128, 128, 0.25) !important;
-}
+} */
 
 .box-glow {
   filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.35));

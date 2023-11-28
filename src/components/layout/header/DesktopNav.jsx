@@ -10,14 +10,18 @@ import {
 } from "@/components/ui/navigation-menu";
 import Link from "next/link";
 
-function DesktopNav({ children }) {
+function DesktopNav({ children, setNavbarContentState }) {
   return (
     <nav className="hidden lg:block mr-auto">
       <NavigationMenu>
         <NavigationMenuList>
           <NavigationMenuItem>
-            <NavigationMenuTrigger>Domains</NavigationMenuTrigger>
-            <NavigationMenuContent>
+            <NavigationMenuTrigger onClick={() => setNavbarContentState(true)}>
+              Domains
+            </NavigationMenuTrigger>
+            <NavigationMenuContent
+              setNavbarContentState={setNavbarContentState}
+            >
               <div className="grid grid-cols-4 container mx-auto w-full justify-between items-start">
                 <div className="col-span-3">
                   <ul className="space-y-2">
@@ -193,10 +197,15 @@ function DesktopNav({ children }) {
             </NavigationMenuContent>
           </NavigationMenuItem>
           <NavigationMenuItem>
-            <NavigationMenuTrigger className="ml-6">
+            <NavigationMenuTrigger
+              onClick={() => setNavbarContentState(true)}
+              className="ml-6"
+            >
               Hosting
             </NavigationMenuTrigger>
-            <NavigationMenuContent>
+            <NavigationMenuContent
+              setNavbarContentState={setNavbarContentState}
+            >
               <div className="grid grid-cols-4 container mx-auto justify-between items-start">
                 <div>
                   <p className="text-lg font-medium mb-4 px-5">Web Hosting</p>
@@ -504,10 +513,15 @@ function DesktopNav({ children }) {
             </NavigationMenuContent>
           </NavigationMenuItem>
           <NavigationMenuItem>
-            <NavigationMenuTrigger className="ml-6">
+            <NavigationMenuTrigger
+              onClick={() => setNavbarContentState(true)}
+              className="ml-6"
+            >
               Cloud Solutions
             </NavigationMenuTrigger>
-            <NavigationMenuContent>
+            <NavigationMenuContent
+              setNavbarContentState={setNavbarContentState}
+            >
               <div className="grid grid-cols-4 items-start container justify-between mx-auto">
                 <div className="w-4/4 col-span-3">
                   <p className="text-lg font-medium mb-4 px-5">

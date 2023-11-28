@@ -49,7 +49,6 @@ export default function Home() {
       <CMS />
       <WebHostingInNepal />
       {/* <WebsiteTemplates /> */}
-      <BuildAndHost />
       {/* <SupportAndAssitance /> */}
       {/* <Switching /> */}
       {/* <SiteSpeed /> */}
@@ -59,6 +58,7 @@ export default function Home() {
       <HelpingYou />
       <WhyNest />
       <NestNepalHosting />
+      <BuildAndHost />
       <Clients />
       <FAQS />
     </>

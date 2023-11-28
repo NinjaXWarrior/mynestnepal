@@ -49,7 +49,8 @@ const NavigationMenuTrigger = React.forwardRef(
       onPointerLeave={(event) => event.preventDefault()}
       ref={ref}
       className={cn(
-        "cursor-pointer text-gray-500 hover:text-black font-medium focus:text-black " + poppinsfont,
+        "cursor-pointer text-gray-500 hover:text-black font-medium focus:text-black " +
+          poppinsfont,
         className
       )}
       {...props}
@@ -65,7 +66,11 @@ const NavigationMenuContent = React.forwardRef(
     <NavigationMenuPrimitive.Content
       onPointerMove={(event) => event.preventDefault()}
       onPointerLeave={(event) => event.preventDefault()}
+      onInteractOutside={() => props.setNavbarContentState(false)}
+      onFocusOutside={() => props.setNavbarContentState(false)}
+      disableOutsidePointerEvents={true}
       ref={ref}
+      id="nav-menu-content"
       className={cn(
         "left-0 top-0 py-10 w-screen data-[motion^=from-]:animate-in data-[motion^=from-]:fade-in data-[motion^=to-]:fade-out data-[motion=from-end]:slide-in-from-right-52 data-[motion=from-start]:slide-in-from-left-52 data-[motion=to-end]:slide-out-to-right-52 data-[motion=to-start]:slide-out-to-left-52",
         className
@@ -82,7 +87,10 @@ const NavigationMenuLink = React.forwardRef(
       <NavigationMenuPrimitive.Link ref={ref}>
         <button
           type="button"
-          class="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
+          class={
+            "mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400 " +
+            poppinsfont
+          }
         >
           <div
             type="button"
