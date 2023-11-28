@@ -87,18 +87,19 @@ function EachPlanBest({
           <div className="mt-8"></div>
         )}
       </div>
+      <div className="absolute right-7 top-[0.45rem] font-[600] text-[15px] z-30 text-white">Best Selling</div>
       <Image
         src="/images/home/plan1.png"
         width={125}
         height={125}
-        className="absolute right-1 top-0 z-20"
+        className="absolute right-3 -top-[0.05rem] z-20"
         alt="best selling"
       />
       <Image
         src="/images/home/plan2.png"
-        width={50}
-        height={50}
-        className="absolute right-1 top-2 z-0"
+        width={30}
+        height={30}
+        className="absolute right-3 top-3 z-0"
         alt="sphere"
       />
     </div>
