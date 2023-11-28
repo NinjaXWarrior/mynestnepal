@@ -49,7 +49,7 @@ function page() {
       <HostingPlans />
       <BenefitsOfWeb />
       <WeLoveHelping />
-      {/* <Comparision /> */}
+      <Comparision />
       {/* <Search /> */}
       {/* <Panel /> */}
       {/* <SupportAndGuidance /> */}

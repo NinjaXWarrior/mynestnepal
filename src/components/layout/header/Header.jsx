@@ -5,9 +5,10 @@ import DesktopNav from "./DesktopNav";
 import MobileNav from "./MobileNav";
 import { useRef, useState } from "react";
 import Link from "next/link";
+import { useEffect } from "react";
 
 function Header() {
-  const ref = useRef();
+  const [navbarContentState, setNavbarContentState] = useState(false);
 
   const [isActive, setIsActive] = useState(false);
 
@@ -16,8 +17,19 @@ function Header() {
     setIsActive((current) => !current);
   };
 
+  useEffect(() => {
+    const navBox = document.getElementById("nav-menu-content");
+    const body = document.querySelector("body");
+
+    if (navbarContentState) {
+      body.classList.add("overflow-hidden");
+    } else {
+      body.classList.remove("overflow-hidden");
+    }
+  }, [navbarContentState]);
+
   return (
-    <div className="fixed w-full z-[999] py-6 bg-white top-0 shadow-md">
+    <div className="w-full z-[999] py-6 bg-white top-0 shadow-md">
       <header class="container">
         <div class="flex items-center gap-4 sm:gap-12 mx-auto">
           <Link href="/">
@@ -25,14 +37,14 @@ function Header() {
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/4c2f68d4-02fc-4d38-3a34-e48555ecbb00/public"
               width="50px"
               alt="Nest Nepal Logo sm"
-              class="sm:hidden"
+              class="sm:hidden cursor-pointer"
             />
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public"
               alt="Nest Nepal Logo"
               width="191px"
               height="25px"
-              class="hidden sm:block"
+              class="hidden sm:block cursor-pointer"
             />
           </Link>
 
@@ -53,7 +65,7 @@ function Header() {
 
           {/* <NavOverlay /> */}
           <MobileNav isActive={isActive} handleClick={handleClick} />
-          <DesktopNav />
+          <DesktopNav setNavbarContentState={setNavbarContentState} />
           <CommonLinks />
         </div>
       </header>

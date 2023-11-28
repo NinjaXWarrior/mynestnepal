@@ -23,7 +23,6 @@ function HostingPlans() {
     pauseOnHover: true,
     adaptiveHeight: true,
     arrows: false,
-    initialSlide: 1,
     responsive: [
       {
         breakpoint: 768, // tablet breakpoint
@@ -54,7 +53,18 @@ function HostingPlans() {
         display: flex !important;
         align-items: center !important;
         justify-content: center !important;
-        margin-top: 2rem !important;
+        margin-top: 1rem !important;
+        position: absolute !important;
+        left: calc(50%);
+      }
+
+      @media only screen and (max-width: 768px) {
+        .custom-dots {
+          top: 0;
+          left: 0;
+          right: 0;
+          margin-top: -3.5rem !important;
+        }
       }
 
       .custom-dots li:not(.slick-active) {
@@ -91,7 +101,7 @@ function HostingPlans() {
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p
               class={
-                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
                 sourceserifprofont
               }
             >
@@ -109,7 +119,7 @@ function HostingPlans() {
                 buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-essential?billingcycle=triennially"
               >
                 <>
-                  <ul class="space-y-3 mt-4">
+                  <ul class="space-y-1 mt-4">
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
@@ -239,7 +249,7 @@ function HostingPlans() {
                 buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-plus?billingcycle=triennially"
               >
                 <>
-                  <ul class="space-y-3 mt-4">
+                  <ul class="space-y-1 mt-4">
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">
@@ -368,7 +378,7 @@ function HostingPlans() {
                 price="270"
                 buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-pro?billingcycle=triennially"
               >
-                <ul class="space-y-3 mt-4">
+                <ul class="space-y-1 mt-4">
                   <li class="flex items-center gap-3">
                     <i class="bi bi-check2 text-white text-lg"></i>
                     <p class="text-sm">
@@ -499,7 +509,7 @@ function HostingPlans() {
                 buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-ultimate?billingcycle=triennially"
               >
                 <>
-                  <ul class="space-y-3 mt-4">
+                  <ul class="space-y-1 mt-4">
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2 text-green-600 text-lg"></i>
                       <p class="text-sm">

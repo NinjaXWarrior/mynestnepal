@@ -13,16 +13,16 @@ function EachPlan({
   return (
     <>
       <div
-        className={`mb-8 mx-3 md:mx-5 flex flex-col border border-blue-950 rounded-[24px] w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out`}
+        className={`md:mb-8 mx-3 md:mx-5 flex flex-col border border-blue-950 rounded-[24px] w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out`}
       >
-        <span className="px-5 md:px-10 pt-6 md:pt-10 text-start font-extrabold text-[18px]">
+        <span className="px-5 md:px-10 pt-6 text-start font-extrabold text-[18px]">
           {productTitle}
         </span>
         <div
-          className={`px-5 md:px-10 ${bgColor} flex flex-col items-start w-full pt-4 h-full rounded-[24px]`}
+          className={`px-5 md:px-10 ${bgColor} flex flex-col items-start w-full pt-3 h-full rounded-[24px]`}
         >
-          <div className="">{productMoto}</div>
-          <div className="flex flex-col items-start mt-5">
+          <div className="hidden md:block">{productMoto}</div>
+          <div className="flex flex-col items-start mt-3">
             <p className="text-5xl font-bold font-['source_serif_pro'] gap-3">
               <span className="text-lg">रू.</span>
               {price}
@@ -37,7 +37,7 @@ function EachPlan({
             >
               with a 3-yr term (70% savings)
             </p>
-            <p className="text-xs mb-2 pb-5 font-normal text-gray-500">
+            <p className="text-xs mb-2 pb-2 font-normal text-gray-500">
               Renews at same price
             </p>
           </div>
@@ -51,7 +51,7 @@ function EachPlan({
             Add to cart
           </Link>
 
-          <div className="w-full mt-8 space-y-8 flex flex-col">
+          <div className="w-full mt-4 flex flex-col">
             <div>{children}</div>
           </div>
         </div>
