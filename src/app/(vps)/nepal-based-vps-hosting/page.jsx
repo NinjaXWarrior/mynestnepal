@@ -8,6 +8,8 @@ import BenefitsOfNepalVPS from "./components/BenefitsOfNepalVPS";
 import DomainSearch from "@/components/home/DomainSearch";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
+import WhyNest from "./components/WhyNest";
+import Benefits from "./components/Benefits";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -53,7 +55,7 @@ export default async function page() {
         image="/images/nepal-vps/2.png"
         alt="Boost your Digital Business Potential With Nepal Based VPS Hosting"
       />
-      <DomainSearch />
+      <Benefits />
       <RightLeft
         subtitle="Speed Your eCommerce Stores with us"
         title="Big or Small, We understand it's your Passion."
@@ -81,6 +83,8 @@ export default async function page() {
         image="/images/nepal-vps/5.png"
         alt="Game Server with Lowest Latency isn't a Dream."
       />
+      <WhyNest />
+      <DomainSearch />
       <FAQS />
       <PeoplesChoice />
     </>
