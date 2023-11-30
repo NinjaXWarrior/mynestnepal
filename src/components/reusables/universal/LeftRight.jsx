@@ -5,8 +5,8 @@ import Link from "next/link";
 
 function LeftRight(props) {
   return (
-    <section class="mx-auto container flex lg:w-full my-20 px-4 lg:px-8">
-      <div class="flex flex-col lg:flex-row justify-evenly gap-6 lg:items-left items-center">
+    <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-20">
+      <div class="flex flex-col lg:flex-row justify-around gap-6 items-center w-full">
         <div class="order-1 md:order-0 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start">
           {props.subtitle && (
             <div className={"font-[400] " + poppinsfont}>{props.subtitle}</div>
@@ -19,7 +19,7 @@ function LeftRight(props) {
           >
             {props.title}
           </div>
-          <div class="des text-sm lg:text-md font-[500] lg:text-left text-center leading-[24px] max-w-[650px]">
+          <div class="des text-md lg:text-lg font-[500] lg:text-left text-center leading-[24px] max-w-[650px]">
             {props.des}
           </div>
           <Link href={props.link}>
@@ -34,7 +34,7 @@ function LeftRight(props) {
         <div class="order-0 md:order-1 right-image">
           <img
             src={props.image}
-            class="w-[500px] aspect-square rounded-3xl"
+            class="w-[500px] aspect-square"
             alt={props.alt}
           />
         </div>

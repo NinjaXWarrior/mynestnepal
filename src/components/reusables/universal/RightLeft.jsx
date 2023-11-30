@@ -7,11 +7,11 @@ import React from "react";
 function RightLeft(props) {
   return (
     <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-20">
-      <div class="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center">
+      <div class="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center w-full">
         <div class="right-image ">
           <img
             src={props.image}
-            class="w-[500px] aspect-square rounded-3xl"
+            class="w-[500px] aspect-square"
             alt={props.alt}
           />
         </div>
@@ -27,7 +27,7 @@ function RightLeft(props) {
           >
             {props.title}
           </div>
-          <div class="des text-sm lg:text-md font-[500] lg:text-left text-center leading-[24px] max-w-[650px]">
+          <div class="des text-md lg:text-lg font-[500] lg:text-left text-center leading-[24px] max-w-[650px]">
             {props.des}
           </div>
           <Link href={props.link}>

@@ -10,14 +10,14 @@ const WhyNest = () => {
         <div className={"text-4xl text-center lg:text-5xl font-bold " + sourceserifprofont}>
           Why <span className="text-[#1D4191]">Nest Nepal ?</span>
         </div>
-        <div className="mt-4 max-w-[800px] font-[500] text-center">
+        <div className="mt-4 max-w-[800px] font-[500] text-center text-md md:text-lg">
           With over 5 years of hosting experience, we focus on successful sites
           for web designers, developers, bloggers an online businesses. Our
           community and support helps you create a website fast and easy!
         </div>
       </div>
       <div className="w-full flex items-center justify-center">
-        <div className="grid auto-rows-fr grid-cols-1 md:grid-cols-3 gap-10 mt-16 w-full">
+        <div className="grid auto-rows-fr grid-cols-1 md:grid-cols-3 gap-16 mt-16 w-full">
           <div className="bg-[#B0926A] rounded-[30px] p-10">
             <Image width={100} height={100} src="/images/home/1.png" />
             <div
@@ -27,7 +27,7 @@ const WhyNest = () => {
             </div>
             <div
               className={
-                "text-white text-2xl font-[400] mt-4 max-w-[250px] " +
+                "text-white text-xl font-[400] mt-4 max-w-[250px] " +
                 poppinsfont
               }
             >
@@ -44,7 +44,7 @@ const WhyNest = () => {
             </div>
             <div
               className={
-                "text-white text-2xl font-[400] mt-4 max-w-[250px] " +
+                "text-white text-xl font-[400] mt-4 max-w-[250px] " +
                 poppinsfont
               }
             >
@@ -60,7 +60,7 @@ const WhyNest = () => {
             </div>
             <div
               className={
-                "text-black text-2xl font-[400] mt-4 max-w-[250px] " +
+                "text-black text-xl font-[400] mt-4 max-w-[250px] " +
                 poppinsfont
               }
             >
@@ -77,7 +77,7 @@ const WhyNest = () => {
             </div>
             <div
               className={
-                "text-white text-2xl font-[400] mt-4 max-w-[250px] " +
+                "text-white text-xl font-[400] mt-4 max-w-[250px] " +
                 poppinsfont
               }
             >
@@ -94,7 +94,7 @@ const WhyNest = () => {
             </div>
             <div
               className={
-                "text-white text-2xl font-[400] mt-4 max-w-[250px] " +
+                "text-white text-xl font-[400] mt-4 max-w-[250px] " +
                 poppinsfont
               }
             >
@@ -111,7 +111,7 @@ const WhyNest = () => {
             </div>
             <div
               className={
-                "text-white text-2xl font-[400] mt-4 max-w-[250px] " +
+                "text-white text-xl font-[400] mt-4 max-w-[250px] " +
                 poppinsfont
               }
             >

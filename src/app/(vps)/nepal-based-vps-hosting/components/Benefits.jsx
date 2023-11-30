@@ -1,36 +1,33 @@
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import React from "react";
 
-function Benefits() {
+const Benefits = () => {
   return (
-    <section class="px-4 lg:px-16 py-20" id="features">
-      <div class="container mx-auto">
-        <p
-          class={
-            "font-black text-[#1D2A3B] text-4xl md:text-6xl mb-16 md:text-center leading-[42px] md:leading-[72px] " +
-            sourceserifprofont
-          }
-        >
-          Benefits of Nepal Based VPS Hosting
-        </p>
+    <div className="container w-full my-12 max-w-[1300px]">
+      <div className="text-[20px] font-[400] bg-[#F2F2F2] text-center border-collapse">
+        <div className="grid grid-cols-3 divide-x-2 divide-y-2">
+          <div className="text-[48px] font-[700] col-span-3 bg-white pb-6">
+            Benefits of Cloud Hosting
+          </div>
 
-        <ul class="grid sm:grid-cols-2 md:grid-cols-3 gap-12 text-lg font-light lg:px-8">
-          <li>Reduced Latency</li>
-          <li>Enhanced Performance</li>
-          <li>Improved SEO</li>
-          <li>Data Privacy and Security</li>
-          <li>Better Support</li>
-          <li>Regulatory Compliance</li>
-          <li>Network Stability</li>
-          <li>Cultural Sensitivity</li>
-          <li>Local SEO</li>
-          <li>Faster Updates and Maintenance</li>
-          <li>Lower Network Costs</li>
-          <li>Improved Accessibility</li>
-        </ul>
+          <div className="py-5 px-1">Scalable resources</div>
+          <div className="py-5 px-1">Improved performance & reliability</div>
+          <div className="py-5 px-1">Increased security measures</div>
+
+          <div className="py-5 px-1">Lower costs</div>
+          <div className="py-5 px-1">Access from anywhere</div>
+          <div className="py-5 px-1">High uptime</div>
+
+          <div className="py-5 px-1">Disaster recovery options</div>
+          <div className="py-5 px-1">Fully managed services</div>
+          <div className="py-5 px-1">24/7 support</div>
+
+          <div className="py-5 px-1">Focus on growing business</div>
+          <div className="py-5 px-1">Automated software updates</div>
+          <div className="py-5 px-1">Environmentally friendly solution</div>
+        </div>
       </div>
-    </section>
+    </div>
   );
-}
+};
 
 export default Benefits;

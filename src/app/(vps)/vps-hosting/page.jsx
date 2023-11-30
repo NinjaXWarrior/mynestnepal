@@ -1,21 +1,15 @@
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import Comparison from "./components/Comparison";
-import VpsHostingInNepal from "./components/VpsHostingInNepal";
-import SupportAndGuidance from "@/components/reusables/SupportAndGuidance";
-import WhoNeeds from "./components/WhoNeeds";
-import EmailServer from "./components/EmailServer";
-import Benefits from "./components/Benefits";
-import LeftRight from "./components/LeftRight";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import QualityVpsHosting from "./components/QualityVpsHosting";
-import CountTheAdvantages from "./components/CountTheAdvantages";
-import Gamers from "./components/Gamers";
 import FAQS from "./components/FAQS";
-import AllInclude from "../nepal-based-vps-hosting/components/AllInclude";
-import Search from "./components/Search";
 import NewHero from "./components/NewHero";
+import DomainSearch from "@/components/home/DomainSearch";
+import WhyNest from "./components/WhyNest";
+import Benefits from "./components/Benefits";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import LeftRight from "@/components/reusables/universal/LeftRight";
+import BenefitsOfVPS from "./components/BenefitsOfVPS";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,21 +34,32 @@ export default async function page() {
     <>
       <NewHero />
       <HostingPlans />
+      <BenefitsOfVPS />
       <WeLoveHelping />
       <Comparison />
-      <Search />
-      <VpsHostingInNepal />
-      <SupportAndGuidance />
-      <WhoNeeds />
-      <EmailServer />
-      <AllInclude />
+      <RightLeft
+        subtitle="Dedicated Resources"
+        title="Your Choice of Dedicated Resources"
+        des="VPS hosting provides dedicated resources such as RAM (Random Access Memory), CPU, and storage specifically allocated to your virtual server, ensuring consistent performance and eliminating the risk of resource contention from other users."
+        link="df"
+        buttonName="Get Started"
+        image="/images/vps/1.png"
+        alt="Boost your Digital Business Potential With VPS Hosting"
+      />
+      <LeftRight
+        subtitle="Root Access"
+        title="Your Server, Your Control"
+        des="With VPS hosting, you have administrative access to the server, allowing you to have full control over your hosting environment and make customizations as needed."
+        link="df"
+        buttonName="Get Started"
+        image="/images/vps/2.png"
+        alt="Boost your Digital Business Potential With Nepal Based VPS Hosting"
+      />
       <Benefits />
-      <LeftRight />
-      <PeoplesChoice />
-      <QualityVpsHosting />
-      <CountTheAdvantages />
-      <Gamers />
+      <WhyNest />
+      <DomainSearch />
       <FAQS />
+      <PeoplesChoice />
     </>
   );
 }

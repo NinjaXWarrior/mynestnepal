@@ -1,20 +1,16 @@
-import AfterHero from "@/components/layout/AfterHero";
-import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import Comparison from "./components/Comparison";
-import MadeFor from "./components/MadeFor";
-import BalancedLoads from "./components/BalancedLoads";
-import SupportAndGuidance from "@/components/reusables/SupportAndGuidance";
-import Efficiency from "./components/Efficiency";
-import AllConsistOf from "./components/AllConsistOf";
-import BenefitsOfEcom from "./components/BenefitsOfEcom";
-import LeftRight from "./components/LeftRight";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import CMS from "./components/CMS";
 import FAQS from "./components/FAQS";
-import Search from "./components/Search";
 import NewHero from "./components/NewHero";
+import CMS from "@/components/home/CMS";
+import DomainSearch from "@/components/home/DomainSearch";
+import WhyNest from "./components/WhyNest";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import LeftRight from "@/components/reusables/universal/LeftRight";
+import Benefits from "./components/Benefits";
+import BenefitsOfEcom from "./components/BenefitsOfEcom";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,21 +34,52 @@ export default async function page() {
   return (
     <>
       <NewHero />
-      <AfterHero />
       <HostingPlans />
+      <BenefitsOfEcom />
       <WeLoveHelping />
       <Comparison />
-      <MadeFor />
-      <Search />
-      <BalancedLoads />
-      <SupportAndGuidance />
-      <Efficiency />
-      <AllConsistOf />
-      <BenefitsOfEcom />
-      <LeftRight />
-      <PeoplesChoice />
+      <RightLeft
+        subtitle="Balanced Loads"
+        title="Made for Loads & Traffic Spikes"
+        des="The first class eCommerce Hosting in Nepal. Take the advantage of Global Cloud Platforms which comes with Load Balancers, Free DDoS Protection, White labelled Nameservers, Scalability and Priority support - Included in eCommerce Hosting by Nest Nepal"
+        link="df"
+        buttonName="Get Started"
+        image="/images/ecom/1.png"
+        alt="Boost your Digital Business Potential With eCommerce Hosting"
+      />
+      <LeftRight
+        subtitle="Robust Security"
+        title="No Worry About Your Online Business"
+        des="Our Website Backup automatically backs up your data – every day. You can restore your data with a single click. Plus, we do run a Daily Malware scan to ensure Your WordPress."
+        link="df"
+        buttonName="Get Started"
+        image="/images/ecom/2.png"
+        alt="Boost your Digital Business Potential With eCommerce Hosting"
+      />
+      <DomainSearch />
+      <Benefits />
+      <RightLeft
+        subtitle="Efficiency"
+        title="Your eCommerce, Your Business"
+        des="The eCommerce Hosting in Nepal Plans are made in Such a way that they are highly scalable, Efficient and are Guaranteed with 100% Uptime. This means that your Hosting Server never goes down."
+        link="df"
+        buttonName="Get Started"
+        image="/images/ecom/3.png"
+        alt="Boost your Digital Business Potential With eCommerce Hosting"
+      />
+      <LeftRight
+        subtitle="High Uptime & Reliability"
+        title="Don't worry about the downtime when the sale is up"
+        des="Ecommerce hosting prioritize maintaining a high level of uptime, ensuring that your online store remains accessible to customers at all times. Reliable hosting infrastructure and server optimization measures minimize the risk of downtime, keeping your store open for business."
+        link="df"
+        buttonName="Get Started"
+        image="/images/ecom/4.png"
+        alt="Boost your Digital Business Potential With eCommerce Hosting"
+      />
+      <WhyNest />
       <CMS />
-      <FAQS />{" "}
+      <FAQS />
+      <PeoplesChoice />
     </>
   );
 }

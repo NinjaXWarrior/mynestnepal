@@ -1,23 +1,16 @@
-import AfterHero from "@/components/layout/AfterHero";
-import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import Comparison from "./components/Comparison";
-import Search from "./components/Search";
-import Panel from "./components/Panel";
-import InOurHands from "./components/InOurHands";
-import Include from "./components/Include";
 import BenefitsOfWordpress from "./components/BenefitsOfWordpress";
-import LeftRight from "./components/LeftRight";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import LakhsOfPlugins from "./components/LakhsOfPlugins";
-import Features from "./components/Features";
-import AndMore from "./components/AndMore";
 import CreateAWebsite from "./components/CreateAWebsite";
 import FAQS from "./components/FAQ";
-import SupportAndGuidance from "@/components/reusables/SupportAndGuidance";
-import WooCommerce from "./components/WooCommerce";
 import NewHero from "./components/NewHero";
+import DomainSearch from "@/components/home/DomainSearch";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import LeftRight from "@/components/reusables/universal/LeftRight";
+import Benefits from "./components/Benefits";
+import WhyNest from "./components/WhyNest";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -41,24 +34,52 @@ export default async function page() {
   return (
     <>
       <NewHero />
-      <AfterHero />
       <HostingPlans />
+      <BenefitsOfWordpress />
       <WeLoveHelping />
       <Comparison />
-      <Search />
-      <Panel />
-      <SupportAndGuidance />
-      <WooCommerce />
-      <InOurHands />
-      <Include />
-      <BenefitsOfWordpress />
-      <LeftRight />
-      <PeoplesChoice />
-      <LakhsOfPlugins />
-      <Features />
-      <AndMore />
+      <RightLeft
+        subtitle="wooCommerce"
+        title="Your Online Store powered by WooCommerce."
+        des="From payment and shipping to product screens and category names, you have complete freedom to customize virtually every aspect of your store. With Our Best Affordable WordPress Hosting in Nepal, You get a Blazing fast speed & improved number of customers."
+        link="df"
+        buttonName="Get Started"
+        image="/images/wordpress/1.png"
+        alt="From payment and shipping to product screens and category names, you have complete freedom to customize virtually every aspect of your store."
+      />
+      <LeftRight
+        subtitle="Secure With Us"
+        title="Your Website in our Hands, Safe and Secure."
+        des="Our Website Backup automatically backs up your data – every day. You can restore your data with a single click. Plus, we do run a Daily Malware scan to ensure Your WordPress website is protected."
+        link="df"
+        buttonName="Get Started"
+        image="/images/wordpress/2.png"
+        alt="Our Website Backup automatically backs up your data – every day. You can restore your data with a single click."
+      />
+      <Benefits />
+      <RightLeft
+        subtitle="One-Click WordPress Installation"
+        title="Just A Mouse Click & You're Online."
+        des="It's a convenient one-click installation process, allowing users to quickly set up a WordPress website without the need for manual configuration."
+        link="df"
+        buttonName="Get Started"
+        image="/images/wordpress/3.png"
+        alt="It's a convenient one-click installation process, allowing users to quickly set up a WordPress website without the need for manual configuration."
+      />
+      <LeftRight
+        subtitle="Enhanced Security"
+        title="Never Bother With Intruder again!"
+        des="We prioritize security measures tailored to WordPress websites. This may include malware scanning, firewalls, DDoS protection, and security audits to safeguard your site against potential threats."
+        link="df"
+        buttonName="Get Started"
+        image="/images/wordpress/4.png"
+        alt="We prioritize security measures tailored to WordPress websites. This may include malware scanning, firewalls, DDoS protection, and security audits to safeguard your site against potential threats."
+      />
+      <WhyNest />
+      <DomainSearch />
       <CreateAWebsite />
       <FAQS />
+      <PeoplesChoice />
     </>
   );
 }

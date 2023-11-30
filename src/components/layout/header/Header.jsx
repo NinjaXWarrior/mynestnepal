@@ -13,7 +13,6 @@ function Header() {
   const [isActive, setIsActive] = useState(false);
 
   const handleClick = (event) => {
-    // 👇️ toggle isActive state on click
     setIsActive((current) => !current);
   };
 
