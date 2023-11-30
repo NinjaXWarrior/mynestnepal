@@ -1,53 +1,127 @@
+"use client";
+
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
+import { useRef } from "react";
+import Slider from "react-slick";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+import styled from "styled-components";
+import EachPlan from "@/components/reusables/universal/eachPlan";
+import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 
 function HostingPlans() {
+  var settings = {
+    dots: true,
+    dotsClass: "custom-dots",
+    infinite: false,
+    speed: 500,
+    slidesToShow: 3,
+    slidesToScroll: 1,
+    autoplay: false,
+    autoplaySpeed: 3000,
+    pauseOnHover: true,
+    adaptiveHeight: true,
+    arrows: false,
+    responsive: [
+      {
+        breakpoint: 768, // tablet breakpoint
+        settings: {
+          slidesToShow: 1,
+          slidesToScroll: 1,
+        },
+      },
+    ],
+  };
+
+  const ref = useRef(null);
+
+  const SliderWrap = styled.div`
+    .slick-slider {
+      margin-top: 3.5rem;
+      .slick-list {
+        overflow: visible !important;
+        .slick-track {
+          display: flex !important;
+          .slick-slide {
+            height: inherit !important;
+          }
+        }
+      }
+
+      .custom-dots {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin-top: 1rem !important;
+        position: absolute !important;
+        left: calc(50%);
+      }
+
+      @media only screen and (max-width: 768px) {
+        .custom-dots {
+          top: 0;
+          left: 0;
+          right: 0;
+          margin-top: -3.5rem !important;
+        }
+      }
+
+      .custom-dots li:not(.slick-active) {
+        width: 60px !important;
+      }
+
+      .custom-dots li {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+      }
+
+      .custom-dots li button {
+        width: 35px !important;
+        height: 7px !important;
+        padding: 0 !important;
+        background-color: black !important;
+        border-radius: 10px !important;
+        opacity: 0.25 !important;
+        text-indent: -9999px;
+      }
+
+      .custom-dots li.slick-active button {
+        width: 60px !important;
+        opacity: 1 !important;
+      }
+    }
+  `;
+
   return (
     <>
-      <section class="px-6  mt-10 flex justify-between items-start">
+      <section class="mt-16 px-4 lg:px-16">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p
               class={
-                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center " +
+                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
                 sourceserifprofont
               }
               id="plans"
             >
               Best Nepal Based VPS Hosting
             </p>
-            <p
-              class="text-center text-sm font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center text-gray-500"
-              id="plans"
-            >
-              Get a Lightning Fast Speed with Nepal Based Web Hosting Plans.
-              With Our VPS Hosting Plans, You can deploy your Own Web
-              Application and Make sure its hosted at home.
-            </p>
           </div>
 
-          <div class="grid md:grid-cols-6 border divide-x mt-16">
-            {/* <!-- NP-1 plan starts here --> */}
-            <div class="p-4">
-              <h2 class="text-lg font-medium mb-6">NP-1</h2>
-
-              <p class="text-2xl font-bold font-['source_serif_pro'] flex items-center gap-3 mb-6">
-                <span class="text-md">रू.</span>
-                1,399
-                <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-              </p>
-
-              <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-1">
-                {" "}
-                <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                  Add to cart
-                </button>
-              </Link>
-
-              {/* <!-- NP-1 plan features start here --> */}
-              <div class="mt-8 space-y-8">
-                <div>
+          <SliderWrap>
+            <Slider {...settings} ref={ref}>
+              <EachPlan
+                bgColor="bg-white"
+                productTitle="NP-1"
+                productMoto="Agile VPS, dedicated resources, ample storage, unlimited data access."
+                price="1,399"
+                duration="mo"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-1"
+              >
+                <>
                   <ul class="space-y-3 mt-4">
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
@@ -87,29 +161,17 @@ function HostingPlans() {
                       </p>
                     </li>
                   </ul>
-                </div>
-              </div>
-            </div>
-            {/* <!-- NP-2 plan starts here --> */}
-            <div class="p-4">
-              <h2 class="text-lg font-medium mb-6">NP-2</h2>
-
-              <p class="text-2xl font-bold font-['source_serif_pro'] flex items-center gap-3 mb-6">
-                <span class="text-md">रू.</span>
-                2,799
-                <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-              </p>
-
-              <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-2">
-                {" "}
-                <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                  Add to cart
-                </button>
-              </Link>
-
-              {/* <!-- NP-2 plan features start here --> */}
-              <div class="mt-8 space-y-8">
-                <div>
+                </>
+              </EachPlan>
+              <EachPlanBest
+                bgColor="bg-[#3066C2]"
+                productTitle="NP-2"
+                productMoto="Robust VPS, expanded power, enhanced memory, adaptable storage."
+                price="2,799"
+                duration="mo"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-2"
+              >
+                <>
                   <ul class="space-y-3 mt-4">
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
@@ -149,30 +211,17 @@ function HostingPlans() {
                       </p>
                     </li>
                   </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* <!-- NP-3 plan starts here --> */}
-            <div class="p-4">
-              <h2 class="text-lg font-medium mb-6">NP-3</h2>
-
-              <p class="text-2xl font-bold font-['source_serif_pro'] flex items-center gap-3 mb-6">
-                <span class="text-md">रू.</span>
-                4,199
-                <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-              </p>
-
-              <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-3">
-                {" "}
-                <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                  Add to cart
-                </button>
-              </Link>
-
-              {/* <!-- NP-3 plan features start here --> */}
-              <div class="mt-8 space-y-8">
-                <div>
+                </>
+              </EachPlanBest>
+              <EachPlan
+                bgColor="bg-white"
+                productTitle="NP-3"
+                productMoto="Dynamic VPS, heightened efficiency, increased cores, substantial memory."
+                price="4,199"
+                duration="mo"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-3"
+              >
+                <>
                   <ul class="space-y-3 mt-4">
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
@@ -212,30 +261,17 @@ function HostingPlans() {
                       </p>
                     </li>
                   </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* <!-- NP-4 plan starts here --> */}
-            <div class="p-4">
-              <h2 class="text-lg font-medium mb-6">NP-4</h2>
-
-              <p class="text-2xl font-bold font-['source_serif_pro'] flex items-center gap-3 mb-6">
-                <span class="text-md">रू.</span>
-                5,999
-                <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-              </p>
-
-              <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-4">
-                {" "}
-                <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                  Add to cart
-                </button>
-              </Link>
-
-              {/* <!-- NP-4 plan features start here --> */}
-              <div class="mt-8 space-y-8">
-                <div>
+                </>
+              </EachPlan>
+              <EachPlan
+                bgColor="bg-white"
+                productTitle="NP-4"
+                productMoto="Reliable VPS, substantial power, ample memory, significant storage."
+                price="5,999"
+                duration="mo"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-4"
+              >
+                <>
                   <ul class="space-y-3 mt-4">
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
@@ -275,30 +311,17 @@ function HostingPlans() {
                       </p>
                     </li>
                   </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* <!-- NP-5 plan starts here --> */}
-            <div class="p-4">
-              <h2 class="text-lg font-medium mb-6">NP-5</h2>
-
-              <p class="text-2xl font-bold font-['source_serif_pro'] flex items-center gap-3 mb-6">
-                <span class="text-md">रू.</span>
-                8,999
-                <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-              </p>
-
-              <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-5">
-                {" "}
-                <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                  Add to cart
-                </button>
-              </Link>
-
-              {/* <!-- NP-5 plan features start here --> */}
-              <div class="mt-8 space-y-8">
-                <div>
+                </>
+              </EachPlan>
+              <EachPlan
+                bgColor="bg-white"
+                productTitle="NP-5"
+                productMoto="Productive VPS, high-performing cores, generous memory, flexible storage."
+                price="8,999"
+                duration="mo"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-5"
+              >
+                <>
                   <ul class="space-y-3 mt-4">
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
@@ -338,30 +361,17 @@ function HostingPlans() {
                       </p>
                     </li>
                   </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* <!-- NP-6 plan starts here --> */}
-            <div class="p-4">
-              <h2 class="text-lg font-medium mb-6">NP-6</h2>
-
-              <p class="text-2xl font-bold font-['source_serif_pro'] flex items-center gap-3 mb-6">
-                <span class="text-md">रू.</span>
-                11,999
-                <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-              </p>
-
-              <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-6">
-                {" "}
-                <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                  Add to cart
-                </button>
-              </Link>
-
-              {/* <!-- NP-6 plan features start here --> */}
-              <div class="mt-8 space-y-8">
-                <div>
+                </>
+              </EachPlan>
+              <EachPlan
+                bgColor="bg-white"
+                productTitle="NP-6"
+                productMoto="Superior VPS, extensive cores, abundant memory, substantial storage."
+                price="11,999"
+                duration="mo"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-6"
+              >
+                <>
                   <ul class="space-y-3 mt-4">
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
@@ -401,46 +411,13 @@ function HostingPlans() {
                       </p>
                     </li>
                   </ul>
-                </div>
-              </div>
-            </div>
-          </div>
+                </>
+              </EachPlan>
+            </Slider>
+          </SliderWrap>
+          <div class="grid md:grid-cols-3 mt-16"></div>
         </div>
       </section>
-
-      <div class="mx-auto flex flex-col gap-4 items-center mt-10 container md:4/4 px-4">
-        <p
-          class={
-            "text-center mb-2 font-bold text-4xl flex gap-4 flex-col sm:flex-row sm:items-center " +
-            sourceserifprofont
-          }
-        >
-          Compare Nepal Based VPS tech specs{" "}
-          <Link href="#comparison" class="underline">
-            here
-          </Link>
-        </p>
-        <p
-          class={
-            "text-center  font-thin text-lg flex gap-1 flex-col sm:flex-row sm:items-center " +
-            sourceserifprofont
-          }
-        >
-          Windows Licence Cost{" "}
-          <span class="font-bold">Rs.1,200 per 2 Core</span>
-        </p>
-        <p
-          class={
-            "text-center mb-10 font-thin text-lg flex gap-1 flex-col sm:flex-row sm:items-center " +
-            sourceserifprofont
-          }
-        >
-          For International VPS Solutions{" "}
-          <Link href="/vps-hosting">
-            <span class="underline">explore options here</span>
-          </Link>
-        </p>
-      </div>
     </>
   );
 }

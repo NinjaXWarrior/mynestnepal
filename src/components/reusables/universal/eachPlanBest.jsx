@@ -10,6 +10,7 @@ function EachPlanBest({
   price,
   viewMoreLink,
   buyLink,
+  duration,
 }) {
   return (
     <div className="relative hover:scale-[1.03] transition-all duration-500 ease-in-out">
@@ -31,7 +32,10 @@ function EachPlanBest({
               <span class="text-lg">रू.</span>
               {price}
 
-              <span class="text-xl font-[Poppins] font-normal"> /mo</span>
+              <span class="text-xl font-[Poppins] font-normal">
+                {" "}
+                /{duration}
+              </span>
             </p>
             <p
               class={
@@ -87,7 +91,9 @@ function EachPlanBest({
           <div className="mt-8"></div>
         )}
       </div>
-      <div className="absolute right-7 top-[0.45rem] font-[600] text-[15px] z-30 text-white">Best Selling</div>
+      <div className="absolute right-7 top-[0.45rem] font-[600] text-[15px] z-30 text-white">
+        Best Selling
+      </div>
       <Image
         src="/images/home/plan1.png"
         width={125}

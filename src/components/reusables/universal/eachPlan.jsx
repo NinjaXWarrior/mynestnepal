@@ -9,6 +9,7 @@ function EachPlan({
   price,
   viewMoreLink,
   buyLink,
+  duration,
 }) {
   return (
     <>
@@ -27,7 +28,7 @@ function EachPlan({
               <span className="text-lg">रू.</span>
               {price}
 
-              <span className="text-xl font-[Poppins] font-normal"> /mo</span>
+              <span className="text-xl font-[Poppins] font-normal"> /{duration}</span>
             </p>
             <p
               className={

@@ -13,7 +13,7 @@ const WhyNest = () => {
         </div>
       </div>
       <div className="w-full flex items-center justify-center">
-        <div className="grid auto-rows-fr grid-cols-1 md:grid-cols-3 gap-10 mt-16 w-full">
+        <div className="grid auto-rows-fr grid-cols-1 md:grid-cols-3 gap-16 mt-16 w-full">
           <div className="bg-[#F5F5F5] rounded-[30px] p-10">
             <Image width={100} height={100} src="/images/web-hosting/why1.png" />
             <div
@@ -23,7 +23,7 @@ const WhyNest = () => {
             </div>
             <div
               className={
-                "text-black text-2xl font-[400] mt-4 max-w-[300px] " +
+                "text-black text-xl font-[400] mt-4 max-w-[300px] " +
                 poppinsfont
               }
             >
@@ -41,7 +41,7 @@ const WhyNest = () => {
             </div>
             <div
               className={
-                "text-black text-2xl font-[400] mt-4 max-w-[300px] " +
+                "text-black text-xl font-[400] mt-4 max-w-[300px] " +
                 poppinsfont
               }
             >
@@ -59,7 +59,7 @@ const WhyNest = () => {
             </div>
             <div
               className={
-                "text-black text-2xl font-[400] mt-4 max-w-[300px] " +
+                "text-black text-xl font-[400] mt-4 max-w-[300px] " +
                 poppinsfont
               }
             >

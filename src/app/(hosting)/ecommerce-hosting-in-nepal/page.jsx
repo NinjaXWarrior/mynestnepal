@@ -38,7 +38,7 @@ export default async function page() {
   return (
     <>
       <NewHero />
-      <AfterHero />
+      {/* <AfterHero /> */}
       <HostingPlans />
       <WeLoveHelping />
       <Comparison />

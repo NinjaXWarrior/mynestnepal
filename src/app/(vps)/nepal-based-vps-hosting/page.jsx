@@ -1,23 +1,13 @@
-import AfterHero from "@/components/layout/AfterHero";
-import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import Comparision from "./components/Comparision";
-import Reliability from "./components/Reliability";
-import SupportAndGuidance from "@/components/reusables/SupportAndGuidance";
-import Scalability from "./components/Scalability";
-import FeelSecure from "./components/FeelSecure";
-import AllInclude from "./components/AllInclude";
-import Benefits from "./components/Benefits";
-import WhoNeeds from "./components/WhoNeeds";
-import SystemAdministrators from "./components/SystemAdministrators";
-import Gamers from "./components/Gamers";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import FeelTheAdvantages from "./components/FeelTheAdvantages";
-import HostYourOwnApps from "./components/HostYourOwnApps";
 import FAQS from "./components/FAQS";
-import Search from "./components/Search";
 import NewHero from "./components/NewHero";
+import BenefitsOfNepalVPS from "./components/BenefitsOfNepalVPS";
+import DomainSearch from "@/components/home/DomainSearch";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import LeftRight from "@/components/reusables/universal/LeftRight";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -41,24 +31,58 @@ export default async function page() {
   return (
     <>
       <NewHero />
-      <AfterHero />
       <HostingPlans />
+      <BenefitsOfNepalVPS />
       <WeLoveHelping />
       <Comparision />
-      <Search />
-      <Reliability />
-      <SupportAndGuidance />
-      <Scalability />
-      <FeelSecure />
-      <AllInclude />
-      <Benefits />
-      <WhoNeeds />
-      <SystemAdministrators />
-      <Gamers />
-      <PeoplesChoice />
-      <FeelTheAdvantages />
-      <HostYourOwnApps />
+      <RightLeft
+        subtitle="Scalability"
+        title="Boost your Digital Business Potential With Nepal Based VPS Hosting"
+        des="As a client-first company, we strive to keep the prices affordable for all and help them achieve state of the art services and eventually level up their digital presence. Now unlock all the benefits of VPS Hosting in Nepal without paying hefty price tags."
+        link="df"
+        buttonName="Get Started"
+        image="/images/nepal-vps/1.png"
+        alt="Boost your Digital Business Potential With Nepal Based VPS Hosting"
+      />
+      <LeftRight
+        subtitle="Feel secure with Nepal based Virtual Private Server"
+        title="Boost your Digital Business Potential With Nepal Based VPS Hosting"
+        des="As a client-first company, we strive to keep the prices affordable for all and help them achieve state of the art services and eventually level up their digital presence. Now unlock all the benefits of VPS Hosting in Nepal without paying hefty price tags."
+        link="df"
+        buttonName="Get Started"
+        image="/images/nepal-vps/2.png"
+        alt="Boost your Digital Business Potential With Nepal Based VPS Hosting"
+      />
+      <DomainSearch />
+      <RightLeft
+        subtitle="Speed Your eCommerce Stores with us"
+        title="Big or Small, We understand it's your Passion."
+        des="For ecommerce stores, this flexibility & Speed is a must, as it allows you to cope with traffic spikes and increased pressure caused by payment processing and other sensitive actions."
+        link="df"
+        buttonName="Get Started"
+        image="/images/nepal-vps/3.png"
+        alt="Big or Small, We understand it's your Passion."
+      />
+      <LeftRight
+        subtitle="System Administrators"
+        title="It's Made perfectly for System admins like you."
+        des="If you're a System administrator who is Managing your Business's Online Presence, Nepal Based VPS Hosting may be the Perfect Choice for you. As Your Business is in Nepal, What do you think about Keeping your Website Physically in Nepal ?"
+        link="df"
+        buttonName="Get Started"
+        image="/images/nepal-vps/4.png"
+        alt="It's Made perfectly for System admins like you."
+      />
+      <RightLeft
+        subtitle="Gamers"
+        title="Game Server with Lowest Latency isn't a Dream."
+        des="If you're a Gamer Planning to Game in your Own Server then Nepal Based Server would be the Perfect Choice. We guarantee you the average latency of 5ms."
+        link="df"
+        buttonName="Get Started"
+        image="/images/nepal-vps/5.png"
+        alt="Game Server with Lowest Latency isn't a Dream."
+      />
       <FAQS />
+      <PeoplesChoice />
     </>
   );
 }

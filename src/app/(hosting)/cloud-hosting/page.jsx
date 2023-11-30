@@ -1,22 +1,15 @@
-import AndMore from "./components/AndMore";
-import BenefitsOfcloud from "./components/BenefitsOfcloud";
 import FAQS from "./components/FAQS";
-import Features from "./components/Features";
-import LakhsOfPlugins from "./components/LakhsOfPlugins";
-import LeftRight from "./components/LeftRight";
-import Migrate from "./components/Migrate";
-import Panel from "./components/Panel";
-import PoweredByCloud from "./components/PoweredByCloud";
-import WeHelpYou from "./components/WeHelpYou";
-import Hero from "./components/Hero";
-import AfterHero from "@/components/layout/AfterHero";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import SupportAndGuidance from "@/components/reusables/SupportAndGuidance";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping.jsx";
 import Comparison from "./components/Comparison";
 import HostingPlans from "./components/HostingPlans";
-import Search from "./components/Search";
 import NewHero from "./components/NewHero";
+import BenefitsOfWeb from "../web-hosting/components/BenefitsOfWeb";
+import DomainSearch from "@/components/home/DomainSearch";
+import LeftRight from "@/components/reusables/universal/LeftRight";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import Benefits from "./components/Benefits";
+import WhyNest from "./components/WhyNest";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,23 +33,51 @@ export default async function page() {
   return (
     <>
       <NewHero />
-      <AfterHero />
       <HostingPlans />
+      <BenefitsOfWeb />
       <WeLoveHelping />
       <Comparison />
-      <Search />
-      <Panel />
-      <SupportAndGuidance />
-      <PoweredByCloud />
-      <Migrate />
-      <Features />
-      <BenefitsOfcloud />
-      <LeftRight />
-      <PeoplesChoice />
-      <AndMore />
-      <LakhsOfPlugins />
-      <WeHelpYou />
+      <RightLeft
+        subtitle="eCommerce Business"
+        title="Your Online Store powered by Cloud."
+        des="Looking for a reliable hosting solution to power your online store? Look no further than cloud hosting! With its flexible, scalable, and high-performance infrastructure, cloud hosting is the perfect choice for any online retailer."
+        link="df"
+        buttonName="Get Started"
+        image="/images/cloud-hosting/1.png"
+        alt="Your Online Store powered by Cloud."
+      />
+      <LeftRight
+        subtitle="Transfer to us"
+        title="Free Migration"
+        des="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease. Our migration process is designed to minimize any downtime or disruptions to your website or application."
+        link="df"
+        buttonName="Get Started"
+        image="/images/cloud-hosting/2.png"
+        alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
+      />
+      <Benefits />
+      <RightLeft
+        subtitle="eCommerce Business"
+        title="Your Online Store powered by Cloud."
+        des="Looking for a reliable hosting solution to power your online store? Look no further than cloud hosting! With its flexible, scalable, and high-performance infrastructure, cloud hosting is the perfect choice for any online retailer."
+        link="df"
+        buttonName="Get Started"
+        image="/images/cloud-hosting/3.png"
+        alt="Your Online Store powered by Cloud."
+      />
+      <LeftRight
+        subtitle="Super power Cloud"
+        title="Leverage the power of cloud hosting"
+        des="By leveraging the power of cloud hosting, you can ensure that your website or application is always running smoothly, even during times of high traffic or unexpected spikes in demand. Plus, you'll have access to a range of tools and resources to help you manage your hosting, from automated backups and server scaling to comprehensive security features and round-the-clock support from our expert team."
+        link="df"
+        buttonName="Get Started"
+        image="/images/cloud-hosting/4.png"
+        alt="By leveraging the power of cloud hosting, you can ensure that your website or application is always running smoothly, even during times of high traffic or unexpected spikes in demand."
+      />
+      <WhyNest />
+      <DomainSearch />
       <FAQS />
+      <PeoplesChoice />
     </>
   );
 }
