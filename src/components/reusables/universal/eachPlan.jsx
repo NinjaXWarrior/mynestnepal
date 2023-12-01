@@ -10,6 +10,9 @@ function EachPlan({
   viewMoreLink,
   buyLink,
   duration,
+  buttonName,
+  savings,
+  renews,
 }) {
   return (
     <>
@@ -28,18 +31,20 @@ function EachPlan({
               <span className="text-lg">रू.</span>
               {price}
 
-              <span className="text-xl font-[Poppins] font-normal"> /{duration}</span>
+              <span className="text-xl font-[Poppins] font-normal">
+                {" "}
+                /{duration}
+              </span>
             </p>
             <p
               className={
-                "mt-2 mb-2 text-red-500 text-sm w-fit font-[500] " +
-                poppinsfont
+                "mt-2 mb-2 text-red-500 text-sm w-fit font-[500] " + poppinsfont
               }
             >
-              with a 3-yr term (70% savings)
+              {savings ? savings : "with a 3-yr term (70% savings)"}
             </p>
             <p className="text-xs mb-2 pb-2 font-normal text-gray-500">
-              Renews at same price
+              {renews ? renews : "Renews at same price"}
             </p>
           </div>
           <Link
@@ -49,7 +54,7 @@ function EachPlan({
               poppinsfont
             }
           >
-            Add to cart
+            {buttonName ? buttonName : "Add to cart"}
           </Link>
 
           <div className="w-full mt-4 flex flex-col">

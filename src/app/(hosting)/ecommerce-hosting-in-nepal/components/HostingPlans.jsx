@@ -178,7 +178,7 @@ function HostingPlans() {
               <EachPlanBest
                 bgColor="bg-[#3066C2]"
                 productTitle="Extreme"
-                productMoto="For NGO's, INGO's or Governmental Sites"
+                productMoto="Designed for NGO's, INGO's or Governmental Sites"
                 price="2,099"
                 duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme"
@@ -243,6 +243,7 @@ function HostingPlans() {
                 productTitle="Powerful"
                 productMoto="High performance SSDs for 3X the speed"
                 price="X,XXX"
+                buttonName="Get A Quotation"
                 duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
               >
