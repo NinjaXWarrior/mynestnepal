@@ -1,17 +1,15 @@
-import AfterHero from "@/components/layout/AfterHero";
-import Hero from "./components/Hero";
 import Plans from "./components/Plans";
-import Include from "./components/Include";
 import Comparision from "./components/Comparision";
-import Security from "./components/Security";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import EaseComfortability from "./components/EaseComfortability";
-import Flexibility from "./components/Flexibility";
-import Collaborate from "./components/Collaborate";
-import EasyManagement from "./components/EasyManagement";
 import CreateAWebsite from "./components/CreateAWebsite";
 import FAQS from "./components/FAQS";
 import NewHero from "./components/NewHero";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import DomainSearch from "@/components/home/DomainSearch";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import LeftRight from "@/components/reusables/universal/LeftRight";
+import Secured from "./components/Secured";
+import AllPlans from "./components/AllPlans";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -35,19 +33,42 @@ export default async function page() {
   return (
     <>
       <NewHero />
-      <AfterHero />
       <Plans />
-      <Include />
-      {/* <Search /> */}
-      <Comparision />
-      <Security />
+      <AllPlans />
       <WeLoveHelping />
-      <EaseComfortability />
-      <Flexibility />
-      <Collaborate />
-      <EasyManagement />
+      <Comparision />
+      <Secured />
+      <LeftRight
+        subtitle="Ease & Comfortability"
+        title="Email on your Domain"
+        des="Gain the trust of your customers by getting professional email address on your business domain name with Google mail for business. You can also create as many group addresses as per your requirement, like marketing@yourcompany.com, sales@yourcompany.com"
+        link="df"
+        buttonName="Get Started"
+        image="/images/gsuite/1.png"
+        alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
+      />
+      <RightLeft
+        subtitle="Collaborate"
+        title="Make smart schedules for meetings"
+        des="Host HD video conferences with Google Meet for up to 250 participants within or outside your team. Get great features like built-in screen-sharing, automatic focus on whoever is speaking, intelligent muting to prevent background noise."
+        link="df"
+        buttonName="Get Started"
+        image="/images/gsuite/2.png"
+        alt="Your Online Store powered by Cloud."
+      />
+      <LeftRight
+        subtitle="The Flexibility You Deserve"
+        title="Efficient control from a single place"
+        des="Manage users, groups, permissions and migrate existing accounts to Google Workspace easily from the Admin Console."
+        link="df"
+        buttonName="Get Started"
+        image="/images/gsuite/3.png"
+        alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
+      />
+      <DomainSearch />
       <CreateAWebsite />
       <FAQS />
+      <PeoplesChoice />
     </>
   );
 }

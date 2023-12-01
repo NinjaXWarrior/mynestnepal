@@ -11,6 +11,8 @@ function EachPlanBest({
   viewMoreLink,
   buyLink,
   duration,
+  savings,
+  renews,
 }) {
   return (
     <div className="relative hover:scale-[1.03] transition-all duration-500 ease-in-out">
@@ -43,10 +45,10 @@ function EachPlanBest({
                 poppinsfont
               }
             >
-              with a 3-yr term (70% savings)
+              {savings ? savings : "with a 3-yr term (70% savings)"}
             </p>
             <p class="text-xs mb-2 pb-2 font-normal text-white">
-              Renews at same price
+              {renews ? renews : "Renews at same price"}
             </p>
           </div>
           <Link

@@ -559,7 +559,7 @@ function DesktopNav({ children, setNavbarContentState }) {
                         </svg>
                       </NavigationMenuLink>
                     </li>
-                    <li className="text-sm menu-bold">
+                    {/* <li className="text-sm menu-bold">
                       <NavigationMenuLink
                         href="/ox-app-suite"
                         menuName="OX Mail Suite"
@@ -585,7 +585,7 @@ function DesktopNav({ children, setNavbarContentState }) {
                           ></path>
                         </svg>
                       </NavigationMenuLink>
-                    </li>
+                    </li> */}
                     <li className="text-sm menu-bold">
                       <NavigationMenuLink
                         menuName="Zoho Workplace"
