@@ -1,139 +1,164 @@
+import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import Image from "next/image";
 import React from "react";
 
-function Include() {
+const AllPlans = () => {
   return (
-    <section class="px-4 lg:px-16 py-20 bg-[#ffffff]">
-      <div class="container mx-auto">
-        <div class="grid sm:grid-cols-2 md:grid-cols-2">
-          <div>
-            <p
-              class={
-                "font-black text-[#1D2A3B] text-4xl md:text-6xl mb-16 md:text-center leading-[42px] md:leading-[72px] " +
-                sourceserifprofont
-              }
-            >
-              All Plans Include
-            </p>
-          </div>
-          <div>
-            <p class="leading-relaxed mx-5 text-[#1D2A3B] md:text-left">
-              Business Email and Collaboration tools made for your business, by
-              a company that respects your privacy.
-            </p>
-          </div>
+    <div className="bg-[#F5F5F5] w-full ">
+      <div className="container flex flex-col items-center justify-center py-12">
+        <div className={"font-bold text-4xl " + sourceserifprofont}>
+          Choose Your Best Zoho Mail Plans
         </div>
-        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
-          <div class="grid sm:grid-cols-2 md:grid-cols-2 gap-4 border rounded-md px-3 py-3 items-center">
-            <div>
-              <img
-                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/13a4653e-bad8-44f0-ebef-aa73f99af300/public"
-                alt="office 365"
-                width="100px"
+        <div className="mt-3 max-w-[1000px] text-center">
+          Our !-click app install makes it easy to build your site with the app
+          you love. Need a CMS? Joomla and Drupal are yours for a click. You
+          have 125+apps available with cPanel /Linux hosting
+        </div>
+        <div className="grid grid-cols-2 md:grid-cols-3 w-full mt-10 gap-5">
+          <div className="w-full flex flex-col md:flex-row flex-nowrap md:flex-wrap items-center justify-center border-[#0000001F] border-md border-2 rounded-[16px] py-12 px-8">
+            <div className="basis-1/3">
+              <Image
+                src="/images/zoho/p1.png"
+                alt="df"
+                width="100"
+                height="100"
               />
             </div>
-            <div>
-              <p class="font-black text-[#1D2A3B] text-xl">Zoho Mail</p>
-              <p class="leading-relaxed my-5">
+            <div className="basis-2/3 mt-4 md:mt-0">
+              <div className="font-bold text-center md:text-start">
+                Zoho Mails
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
                 Secure, feature rich email for your business
-              </p>
+              </div>
             </div>
           </div>
-
-          <div class="grid sm:grid-cols-2 md:grid-cols-2 gap-4 border rounded-md px-3 py-3 items-center">
-            <div>
-              <img
-                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/a2db4746-216f-42c6-f4c7-933cd083ce00/public"
-                alt="office 365"
-                width="100px"
+          <div className="w-full flex flex-col md:flex-row flex-nowrap md:flex-wrap items-center justify-center border-[#0000001F] border-md border-2 rounded-[16px] py-12 px-8">
+            <div className="basis-1/3">
+              <Image
+                src="/images/zoho/p2.png"
+                alt="df"
+                width="100"
+                height="100"
               />
             </div>
-            <div>
-              <p class="font-black text-[#1D2A3B] text-xl px-3 py-3">
+            <div className="basis-2/3 mt-4 md:mt-0">
+              <div className="font-bold text-center md:text-start">
                 Zoho Cliq
-              </p>
-              <p class="leading-relaxed my-5">
-                Instant messaging app for your team interactions
-              </p>
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
+                Instant messaging app for your team interaction
+              </div>
             </div>
           </div>
-
-          <div class="grid sm:grid-cols-2 md:grid-cols-2 gap-4 border rounded-md px-3 py-3 items-center">
-            <div>
-              <img
-                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/e3735b58-4120-41ea-6eed-b5a8fc9f3300/public"
-                alt="office 365"
-                width="100px"
+          <div className="w-full flex flex-col md:flex-row flex-nowrap md:flex-wrap items-center justify-center border-[#0000001F] border-md border-2 rounded-[16px] py-12 px-8">
+            <div className="basis-1/3">
+              <Image
+                src="/images/zoho/p3.png"
+                alt="df"
+                width="100"
+                height="100"
               />
             </div>
-            <div>
-              <p class="font-black text-[#1D2A3B] text-xl px-3 py-3">
+            <div className="basis-2/3 mt-4 md:mt-0">
+              <div className="font-bold text-center md:text-start">
                 Zoho Workdrive
-              </p>
-              <p class="leading-relaxed my-5">
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
                 File storage and content collaboration platform for teams
-              </p>
+              </div>
             </div>
           </div>
-
-          <div class="grid sm:grid-cols-2 md:grid-cols-2 gap-4 border rounded-md px-3 py-3 items-center">
-            <div>
-              <img
-                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/0fc58a6f-8679-4b01-ae11-04221344fa00/public"
-                alt="office 365"
-                width="100px"
+          <div className="w-full flex flex-col md:flex-row flex-nowrap md:flex-wrap items-center justify-center border-[#0000001F] border-md border-2 rounded-[16px] py-12 px-8">
+            <div className="basis-1/3">
+              <Image
+                src="/images/zoho/p4.png"
+                alt="df"
+                width="100"
+                height="100"
               />
             </div>
-            <div>
-              <p class="font-black text-[#1D2A3B] text-xl px-3 py-3">
+            <div className="basis-2/3 mt-4 md:mt-0">
+              <div className="font-bold text-center md:text-start">
                 Zoho Docs
-              </p>
-              <p class="leading-relaxed my-5">
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
                 Online word processing tool with real-time collaboration
-              </p>
+              </div>
             </div>
           </div>
-
-          <div class="grid sm:grid-cols-2 md:grid-cols-2 gap-4 border rounded-md px-3 py-3 items-center">
-            <div>
-              <img
-                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/da3f04d6-a00f-4aa4-a918-129580a84300/public"
-                alt="office 365"
-                width="100px"
+          <div className="w-full flex flex-col md:flex-row flex-nowrap md:flex-wrap items-center justify-center border-[#0000001F] border-md border-2 rounded-[16px] py-12 px-8">
+            <div className="basis-1/3">
+              <Image
+                src="/images/zoho/p5.png"
+                alt="df"
+                width="100"
+                height="100"
               />
             </div>
-            <div>
-              <p class="font-black text-[#1D2A3B] text-xl px-3 py-3">
+            <div className="basis-2/3 mt-4 md:mt-0">
+              <div className="font-bold text-center md:text-start">
                 Zoho Connect
-              </p>
-              <p class="leading-relaxed my-5">
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
                 Social Intranet that lets your organization communicate and work
                 together efficiently
-              </p>
+              </div>
             </div>
           </div>
-
-          <div class="grid sm:grid-cols-2 md:grid-cols-2 gap-4 border rounded-md px-3 py-3 items-center">
-            <div>
-              <img
-                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8677976f-8d4e-413f-9d7d-fb9cb2720500/public"
-                alt="office 365"
-                width="100px"
+          <div className="w-full flex flex-col md:flex-row flex-nowrap md:flex-wrap items-center justify-center border-[#0000001F] border-md border-2 rounded-[16px] py-12 px-8">
+            <div className="basis-1/3">
+              <Image
+                src="/images/zoho/p6.png"
+                alt="df"
+                width="100"
+                height="100"
               />
             </div>
-            <div>
-              <p class="font-black text-[#1D2A3B] text-xl px-3 py-3">
+            <div className="basis-2/3 mt-4 md:mt-0">
+              <div className="font-bold text-center md:text-start">
                 Zoho Meetings
-              </p>
-              <p class="leading-relaxed my-5">
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
                 Web conferencing solution to host online meetings
-              </p>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
   );
-}
+};
 
-export default Include;
+export default AllPlans;

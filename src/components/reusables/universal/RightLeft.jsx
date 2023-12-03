@@ -1,6 +1,7 @@
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
@@ -9,9 +10,11 @@ function RightLeft(props) {
     <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-20">
       <div class="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center w-full">
         <div class="right-image ">
-          <img
+          <Image
+            width={500}
+            height={500}
             src={props.image}
-            class="w-[500px] aspect-square"
+            class="aspect-square"
             alt={props.alt}
           />
         </div>

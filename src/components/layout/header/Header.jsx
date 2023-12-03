@@ -6,6 +6,8 @@ import MobileNav from "./MobileNav";
 import { useRef, useState } from "react";
 import Link from "next/link";
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
+import Image from "next/image";
 
 function Header() {
   const [navbarContentState, setNavbarContentState] = useState(false);
@@ -27,6 +29,8 @@ function Header() {
     }
   }, [navbarContentState]);
 
+  const pathname = usePathname();
+
   return (
     <div className="w-full z-[999] py-6 bg-white top-0 shadow-md">
       <header class="container">
@@ -38,13 +42,36 @@ function Header() {
               alt="Nest Nepal Logo sm"
               class="sm:hidden cursor-pointer"
             />
-            <img
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public"
-              alt="Nest Nepal Logo"
-              width="191px"
-              height="25px"
-              class="hidden sm:block cursor-pointer"
-            />
+            {pathname === "/zoho/" ? (
+              <Image
+                src="/images/other/zoho_logo.png"
+                width={192}
+                height={192}
+                class="hidden sm:block cursor-pointer"
+              />
+            ) : pathname === "/microsoft-office-365/" ? (
+              <Image
+                src="/images/other/office_logo.png"
+                width={192}
+                height={192}
+                class="hidden sm:block cursor-pointer"
+              />
+            ) : pathname === "/g-suite/" ? (
+              <Image
+                src="/images/other/gsuite_logo.png"
+                width={192}
+                height={192}
+                class="hidden sm:block cursor-pointer"
+              />
+            ) : (
+              <img
+                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public"
+                alt="Nest Nepal Logo"
+                width="191px"
+                height="25px"
+                class="hidden sm:block cursor-pointer"
+              />
+            )}
           </Link>
 
           <svg

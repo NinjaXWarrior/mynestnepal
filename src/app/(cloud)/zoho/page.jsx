@@ -1,15 +1,14 @@
-import AfterHero from "@/components/layout/AfterHero";
 import Hero from "./components/Hero";
 import Plans from "./components/Plans";
 import Comparision from "./components/Comparision";
-import StandardOnAll from "./components/StandardOnAll";
-import WeLoveHelping from "./components/WeLoveHelping";
-import BuildIdeasWithEase from "./components/BuildIdeasWithEase";
-import BestNepaliHosting from "./components/BestNepaliHosting";
-import CoolColaboration from "./components/CoolColaboration";
-import RealTime from "./components/RealTime";
 import FAQS from "./components/FAQS";
 import Include from "./components/Include";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import DomainSearch from "@/components/home/DomainSearch";
+import WeLoveHelping from "@/components/reusables/WeLoveHelping";
+import LeftRight from "@/components/reusables/universal/LeftRight";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import CreateAWebsite from "./components/CreateAWebsite";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -33,18 +32,49 @@ export default async function page() {
   return (
     <>
       <Hero />
-      <AfterHero />
+      {/* <AfterHero /> */}
       <Plans />
       <Include />
+      <WeLoveHelping />
       {/* <Search /> */}
       <Comparision />
-      <StandardOnAll />
+      <RightLeft
+        subtitle="Easy Collaboration"
+        title="Seamless Collaboration with Zoho Meetings"
+        des="Experience the power of streamlined communication and collaboration with Zoho Meetings. With its comprehensive suite of business communication tools, Zoho Meetings allows you to effortlessly connect with colleagues, enabling smooth and productive conversations that drive your business forward."
+        link="df"
+        buttonName="Get Started"
+        image="/images/zoho/lr1.png"
+        alt="Your Online Store powered by Cloud."
+      />
+      <LeftRight
+        subtitle="Easy Collaboration with Connect"
+        title="Unleash the Power of Collaboration with Zoho Connect"
+        des="Experience the power of streamlined communication and collaboration with Zoho Meetings. With its comprehensive suite of business communication tools, Zoho Meetings allows you to effortlessly connect with colleagues, enabling smooth and productive conversations that drive your business forward."
+        link="df"
+        buttonName="Get Started"
+        image="/images/zoho/lr2.png"
+        alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
+      />
+      <RightLeft
+        subtitle="Secure Cloud"
+        title="Empower Your Team with Secure Cloud Storage and Collaboration"
+        des="Zoho Drive is a powerful cloud storage and file management platform that revolutionizes the way teams store, access, and collaborate on their important files and documents. With its robust features and intuitive interface, Zoho Drive empowers organizations to streamline their file management processes, enhance collaboration, and ensure secure data storage."
+        link="df"
+        buttonName="Get Started"
+        image="/images/zoho/lr3.png"
+        alt="Your Online Store powered by Cloud."
+      />
+      <CreateAWebsite />
+      {/* <StandardOnAll />
       <WeLoveHelping />
       <BestNepaliHosting />
       <BuildIdeasWithEase />
       <CoolColaboration />
-      <RealTime />
+      <RealTime /> */}
+      <DomainSearch />
       <FAQS />
+      <PeoplesChoice />
     </>
   );
 }

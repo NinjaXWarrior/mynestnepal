@@ -27,7 +27,7 @@ function DesktopNav({ children, setNavbarContentState }) {
                   <ul className="space-y-2">
                     <li className="text-sm menu-bold">
                       <NavigationMenuLink
-                        href="domains"
+                        href="/domains"
                         menuName="Search Your Domain"
                       >
                         <svg
