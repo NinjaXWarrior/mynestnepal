@@ -1,6 +1,7 @@
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 
 function LeftRight(props) {
@@ -32,9 +33,11 @@ function LeftRight(props) {
           </Link>
         </div>
         <div class="order-0 md:order-1 right-image">
-          <img
+          <Image
+            width={500}
+            height={500}
             src={props.image}
-            class="w-[500px] aspect-square"
+            class="aspect-square"
             alt={props.alt}
           />
         </div>

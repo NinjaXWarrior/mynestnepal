@@ -1,62 +1,36 @@
+import { ArrowRight } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 
 function CreateAWebsite() {
-	return (
-		<section class="lg:px-20 px-4 py-20 grid md:grid-cols-2 gap-x-16">
-			<div class="flex flex-col">
-				<div>
-					<img src="/images/other/microsoft.png" alt="" />
-				</div>
-				<div>
-					<p class="mt-4 uppercase tracking-wider">website builder</p>
-				</div>
-				<div>
-					<p class="mt-3 text-6xl font-bold font-['source_serif_pro'] text-[#1D2A3B]">
-						Create a website tailored to your industry.
-					</p>
-				</div>
-				<div>
-					<p class="my-5 leading-relaxed">
-						You don’t need to know how to code or design to build an amazing
-						website. With Website Builder, we’ve done all the technical stuff
-						for you. Just tell us your industry or idea and you’re halfway there
-						(seriously).
-					</p>
-				</div>
-				<div>
-					<button class="mt-5 px-8 py-3 border border-black hover:border-white hover:text-white hover:bg-black">
-						Start For Free
-					</button>
-				</div>
-			</div>
-			<div>
-				<div>
-					<img src="/images/other/googleworkspace.png" alt="" />
-				</div>
-				<div>
-					<p class="mt-4 uppercase tracking-wider">website builder</p>
-				</div>
-				<div>
-					<p class="mt-3 text-6xl font-bold font-['source_serif_pro'] text-[#1D2A3B]">
-						Create a website tailored to your industry.
-					</p>
-				</div>
-				<div>
-					<p class="my-5 leading-relaxed">
-						You don’t need to know how to code or design to build an amazing
-						website. With Website Builder, we’ve done all the technical stuff
-						for you. Just tell us your industry or idea and you’re halfway there
-						(seriously).
-					</p>
-				</div>
-				<div>
-					<button class="mt-5 px-8 py-3 border border-black hover:border-white hover:text-white hover:bg-black">
-						Start For Free
-					</button>
-				</div>
-			</div>
-		</section>
-	);
+  return (
+    <section class="lg:px-16 pt-16 pb-0 flex flex-col grow-0 justify-center items-center">
+      <div class="container mx-auto md:4/4">
+        <div class="mx-auto flex flex-col gap-4 items-center pb-12">
+          <p class="text-center font-bold text-4xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+            Conversations are just a click away
+          </p>
+          <p class="md:text-center text-xl text-[#2A2A2A] font-[500]">
+            Connect effortlessly with colleagues using the business
+            communication tools in Zoho Workplace. Share emails with your
+            coworkers to cut down on inbox clutter, follow up with them over
+            chat, or spark group-wide discussions via forums.
+          </p>
+        </div>
+
+        <div class="flex w-full justify-center mb-14">
+          <video
+            src="/video/zoho/zoho_video.mp4"
+            type="video/webm"
+            autoPlay
+            muted
+            auto
+          />
+        </div>
+      </div>
+    </section>
+  );
 }
 
 export default CreateAWebsite;
