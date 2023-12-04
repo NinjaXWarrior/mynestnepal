@@ -49,7 +49,7 @@ function CreateAWebsite() {
               </p>
             </div>
             <div>
-              <p class="my-5 leading-relaxed max-w-[500px]">
+              <p class="my-5 leading-relaxed max-w-[500px] text-[17px]">
                 The best tools. Your best team. The world at your fingertips.
                 Microsoft 365 empowers your employees to do their best work from
                 anywhere in the world, together in one place.
