@@ -30,7 +30,7 @@ function RightLeft(props) {
           >
             {props.title}
           </div>
-          <div class="des text-md lg:text-lg font-[500] lg:text-left text-center leading-[24px] max-w-[650px]">
+          <div class="des text-md lg:text-lg font-[400] lg:text-left text-center leading-[24px] max-w-[650px]">
             {props.des}
           </div>
           <Link href={props.link}>

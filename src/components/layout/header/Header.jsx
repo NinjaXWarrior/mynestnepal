@@ -8,6 +8,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
+import DesktopNavNew from "./DesktopNavNew";
 
 function Header() {
   const [navbarContentState, setNavbarContentState] = useState(false);
@@ -91,7 +92,8 @@ function Header() {
 
           {/* <NavOverlay /> */}
           <MobileNav isActive={isActive} handleClick={handleClick} />
-          <DesktopNav setNavbarContentState={setNavbarContentState} />
+          {/* <DesktopNav setNavbarContentState={setNavbarContentState} /> */}
+          <DesktopNavNew />
           <CommonLinks />
         </div>
       </header>
