@@ -85,7 +85,7 @@ function CreateAWebsite() {
               </p>
             </div>
             <div>
-              <p class="my-5 leading-relaxed max-w-[500px]">
+              <p class="my-5 leading-relaxed max-w-[500px] text-[17px]">
                 A unique and powerful software suite to transform the way you
                 work. Designed for businesses of all sizes, built by a company
                 that values your privacy.

@@ -8,7 +8,7 @@ const Secured = () => {
         subtitle="Security"
         title="Secured by Google"
         des="Google Workspace comes with multi-factor authentication and world-class encryption offering a highly secure, reliable and compliant environment. Google also has advanced algorithms that detect and alert you about suspicious incidents and ensure top-notch security for your data."
-        link="df"
+        link="#plans"
         buttonName="Get Started"
         image="/images/gsuite/4.png"
         alt="Google Workspace comes with multi-factor authentication and world-class encryption offering a highly secure, reliable and compliant environment."

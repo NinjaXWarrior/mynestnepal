@@ -9,36 +9,42 @@ function EachPlan({
   price,
   viewMoreLink,
   buyLink,
+  duration,
+  buttonName,
+  savings,
+  renews,
 }) {
   return (
     <>
       <div
-        className={`mb-8 mx-5 flex flex-col border border-blue-950 rounded-[24px] w-[90vw] lg:w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out`}
+        className={`md:mb-8 mx-3 md:mx-5 flex flex-col border border-blue-950 rounded-[24px] w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out`}
       >
-        <span className="px-10 pt-20 text-start font-extrabold text-[18px]">
+        <span className="px-5 md:px-10 pt-6 text-start font-extrabold text-[18px]">
           {productTitle}
         </span>
         <div
-          className={`px-10 ${bgColor} flex flex-col items-start w-full pt-4 h-full rounded-[24px]`}
+          className={`px-5 md:px-10 ${bgColor} flex flex-col items-start w-full pt-3 h-full rounded-[24px]`}
         >
-          <div className="">{productMoto}</div>
-          <div className="flex flex-col items-start mt-5">
+          <div className="hidden md:block">{productMoto}</div>
+          <div className="flex flex-col items-start mt-3">
             <p className="text-5xl font-bold font-['source_serif_pro'] gap-3">
               <span className="text-lg">रू.</span>
               {price}
 
-              <span className="text-xl font-[Poppins] font-normal"> /mo</span>
+              <span className="text-xl font-[Poppins] font-normal">
+                {" "}
+                /{duration}
+              </span>
             </p>
             <p
               className={
-                "mt-2 mb-2 text-red-500 text-sm w-fit font-[500] " +
-                poppinsfont
+                "mt-2 mb-2 text-red-500 text-sm w-fit font-[500] " + poppinsfont
               }
             >
-              with a 3-yr term (70% savings)
+              {savings ? savings : "with a 3-yr term (70% savings)"}
             </p>
-            <p className="text-xs mb-2 pb-5 font-normal text-gray-500">
-              Renews at same price
+            <p className="text-xs mb-2 pb-2 font-normal text-gray-500">
+              {renews ? renews : "Renews at same price"}
             </p>
           </div>
           <Link
@@ -48,10 +54,10 @@ function EachPlan({
               poppinsfont
             }
           >
-            Add to cart
+            {buttonName ? buttonName : "Add to cart"}
           </Link>
 
-          <div className="w-full mt-8 space-y-8 flex flex-col">
+          <div className="w-full mt-4 flex flex-col">
             <div>{children}</div>
           </div>
         </div>

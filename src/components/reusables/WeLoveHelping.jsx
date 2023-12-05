@@ -65,9 +65,11 @@ function WeLoveHelping() {
                 consultants are also support technicians so will be able to
                 understand your requirements and explain your options.
               </div>
-              <button className="w-[240px] h-[55px] text-center bg-[#000000] text-[#FFFFFF] mt-10 rounded-[4px] hover:scale-[1.03] duration-300 transition-all ease-in-out">
-                Contact Now
-              </button>
+              <Link href="/contact">
+                <div className="flex items-center justify-center w-[240px] h-[55px] text-center bg-[#000000] text-[#FFFFFF] mt-10 rounded-[4px] hover:scale-[1.03] duration-300 transition-all ease-in-out">
+                  Contact Now
+                </div>
+              </Link>
             </div>
           </div>
         </div>
