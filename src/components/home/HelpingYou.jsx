@@ -13,7 +13,7 @@ const HelpingYou = () => {
           </div>
           <div className="font-[500] mt-4 text-center md:text-start text-md md:text-lg">
             Put your money to work, with our affordable promised web hosting
-            features and pricing we make sure each people visit NEST NEPAL to
+            features and pricing we make sure each people visit Nest Nepal to
             start their website.
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 mt-8">

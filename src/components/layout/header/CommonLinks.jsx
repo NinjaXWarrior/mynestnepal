@@ -19,7 +19,7 @@ import { useEffect } from "react";
 import Link from "next/link";
 import { poppinsfont } from "@/components/font/poppins";
 
-function CommonLinks() {
+function CommonLinks({ handleNavbarContentState, sideLinksRef }) {
   // setInterval(() => {
   // 	updateSpanVisibility();
   // }, 600);
@@ -55,8 +55,14 @@ function CommonLinks() {
         <NavigationMenuList>
           <ul class="flex gap-4 sm:gap-8 items-center capitalize">
             <NavigationMenuItem>
-              <NavigationMenuTrigger>
-                <span className="hidden xl:block font-[400] text-black">
+              <div
+                onClick={() => {
+                  handleNavbarContentState("contact");
+                }}
+                ref={sideLinksRef}
+                class="cursor-pointer"
+              >
+                <span className={"hidden xl:block font-[400] text-black " + poppinsfont}>
                   Contact Us
                 </span>
                 <p class="cursor-pointer" id="menu-opener" data-name="phone">
@@ -74,60 +80,7 @@ function CommonLinks() {
                     ></path>
                   </svg>
                 </p>
-              </NavigationMenuTrigger>
-              <NavigationMenuContent>
-                <div class="grid sm:grid-cols-2 gap-16 container mx-auto">
-                  <div>
-                    <p class="text-lg font-medium">call us</p>
-                    <p class="mt-3 mb-4">Call Our Award Winning Support 24/7</p>
-
-                    <ul class="space-y-2">
-                      <li>
-                        <Link
-                          class="underline text-[#09757a]"
-                          href="tel:+9779815111199"
-                        >
-                          +977-9815111199
-                        </Link>
-                      </li>
-                      <li>
-                        <Link
-                          class="underline text-[#09757a]"
-                          href="tel:+9779815111199"
-                        >
-                          +977-9820102536
-                        </Link>
-                      </li>
-                      <li>
-                        <Link
-                          class="underline text-[#09757a]"
-                          href="tel:+977015917627"
-                        >
-                          +977-01-5917627
-                        </Link>{" "}
-                        &nbsp;(Sunday to Friday 11 AM to 6 PM NPT)
-                      </li>
-                      <li>
-                        <Link
-                          class="underline text-[#09757a]"
-                          href="tel:+977015917627"
-                        >
-                          +977-01-5917927
-                        </Link>{" "}
-                        &nbsp;(Sunday to Friday 11 AM to 6 PM NPT)
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <p class="text-3xl font-medium mb-4">chat now</p>
-                    <p>
-                      Chat with our sales & support team for quick answers on
-                      product features, pricing and more.
-                    </p>
-                    <p class="mt-4">Hours: 24x7 Chat</p>
-                  </div>
-                </div>
-              </NavigationMenuContent>
+              </div>
             </NavigationMenuItem>
             <li>
               <Link href="https://myaccount.nestwebhost.com/knowledgebase">

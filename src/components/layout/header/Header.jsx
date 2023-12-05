@@ -94,7 +94,7 @@ function Header() {
           <MobileNav isActive={isActive} handleClick={handleClick} />
           {/* <DesktopNav setNavbarContentState={setNavbarContentState} /> */}
           <DesktopNavNew />
-          <CommonLinks />
+          {/* <CommonLinks /> */}
         </div>
       </header>
     </div>

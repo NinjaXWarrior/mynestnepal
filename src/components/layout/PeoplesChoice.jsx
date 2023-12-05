@@ -88,7 +88,7 @@ function PeoplesChoice(children) {
               />
 
               <p class="text-2xl my-5">
-                They have good hosting service as well as very responsive
+                They have good hosting in Nepal as well as very responsive
                 customer service. They provide wide variety and range of hosting
                 plans curated according to customer requirement.
               </p>
@@ -108,7 +108,7 @@ function PeoplesChoice(children) {
               />
 
               <p class="text-2xl my-5">
-                I have been using Nest Nepal as my hosting seevice provider for
+                I have been using Nest Nepal as my hosting provider in Nepal for
                 quite a while now and to my surprise the support team is always
                 there even in the midnight to assist if anything goes out of
                 track.
@@ -131,7 +131,7 @@ function PeoplesChoice(children) {
               <p class="text-2xl my-5">
                 Nest Nepal is great at its work. Their hosting packages is ideal
                 for any type of works. I have been using their hosting for a
-                year and it's best. Customer Support is also great.
+                year and it's best web hosting in Nepal. Customer Support is also great.
               </p>
 
               <div>
@@ -149,8 +149,8 @@ function PeoplesChoice(children) {
               />
 
               <p class="text-2xl my-5">
-                NestNepal.com is one of the best webhosting service in Nepal.
-                They've been without fail being the cheapest and quickest
+                NestNepal.com is one of the best web hosting in Nepal.
+                They've been without fail being the affordable and quickest
                 webhosting company around.
               </p>
 
@@ -169,7 +169,7 @@ function PeoplesChoice(children) {
               />
 
               <p class="text-2xl my-5">
-                If you're looking for a top-notch hosting provider in Nepal,
+                If you're looking for a top-notch web hosting provider in Nepal,
                 then Nest Nepal is the right choice for you. They offer quality
                 services and have the best 24/7 support team in the industry.
               </p>

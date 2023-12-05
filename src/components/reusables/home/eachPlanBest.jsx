@@ -10,28 +10,34 @@ function EachPlanBest({
   price,
   viewMoreLink,
   buyLink,
+  duration,
+  savings,
+  renews,
 }) {
   return (
-    <div className="relative scale-[1.03] transition-all duration-500 ease-in-out">
+    <div className="relative hover:scale-[1.03] transition-all duration-500 ease-in-out">
       <div
-        class={`mb-8 mx-5 flex ${bgColor} flex-col rounded-[24px] text-white shadow-lg relative z-10`}
+        class={`md:mb-8 mx-3 md:mx-5 flex ${bgColor} flex-col rounded-[24px] text-white shadow-lg relative z-10`}
       >
         {/* <div class="w-full flex relative -mb-6 -top-[0.925rem] justify-center ">
           <img class="badge-element" src="/images/home/Badge.svg" alt="" />
         </div> */}
-        <span class="px-10 pt-20 relative text-start font-extrabold text-[18px]">
+        <span class="px-5 md:px-10 pt-6 relative text-start font-extrabold text-[18px]">
           {productTitle}
         </span>
         <div
-          class={`px-10 ${bgColor} rounded-[24px] flex flex-col items-start w-full pt-4 h-full`}
+          class={`px-5 md:px-10 ${bgColor} rounded-[24px] flex flex-col items-start w-full pt-3 h-full`}
         >
-          <div class="">{productMoto}</div>
-          <div class="flex flex-col items-start mt-5">
+          <div class="hidden md:block">{productMoto}</div>
+          <div class="flex flex-col items-start mt-3">
             <p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
               <span class="text-lg">रू.</span>
               {price}
 
-              <span class="text-xl font-[Poppins] font-normal"> /mo</span>
+              <span class="text-xl font-[Poppins] font-normal">
+                {" "}
+                /{duration}
+              </span>
             </p>
             <p
               class={
@@ -39,10 +45,10 @@ function EachPlanBest({
                 poppinsfont
               }
             >
-              with a 3-yr term (70% savings)
+              {savings ? savings : "with a 3-yr term (70% savings)"}
             </p>
-            <p class="text-xs mb-2 pb-5 font-normal text-white">
-              Renews at same price
+            <p class="text-xs mb-2 pb-2 font-normal text-white">
+              {renews ? renews : "Renews at same price"}
             </p>
           </div>
           <Link
@@ -55,7 +61,7 @@ function EachPlanBest({
             Add to cart
           </Link>
 
-          <div class="w-full px-5 mt-8 space-y-8 flex flex-col">
+          <div class="w-full mt-4 space-y-8 flex flex-col">
             <div>{children}</div>
           </div>
         </div>
@@ -87,12 +93,14 @@ function EachPlanBest({
           <div className="mt-8"></div>
         )}
       </div>
-      <div className="absolute right-7 top-[0.45rem] font-[600] text-[15px] z-30 text-white">Best Selling</div>
+      <div className="absolute right-7 top-[0.45rem] font-[600] text-[15px] z-30 text-white">
+        Best Selling
+      </div>
       <Image
         src="/images/home/plan1.png"
         width={125}
         height={125}
-        className="absolute right-3 -top-[0.05rem] z-20"
+        className="absolute right-3 top-0 z-20"
         alt="best selling"
       />
       <Image

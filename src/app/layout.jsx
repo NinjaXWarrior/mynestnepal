@@ -23,10 +23,7 @@ export default function RootLayout({ children }) {
         <meta name="copyright" content="Nest Nepal" />
         <meta property="og:type" content="product" />
       </head>
-      <body
-        style={{ fontFamily: "'Montserrat', sans-serif" }}
-        className="max-w-[100vw] overflow-x-hidden"
-      >
+      <body className="max-w-[100vw] overflow-x-hidden">
         <Header />
 
         <main>
