@@ -41,47 +41,47 @@ export default async function page() {
         subtitle="Scalability"
         title="Boost your Digital Business Potential With Nepal Based VPS Hosting"
         des="As a client-first company, we strive to keep the prices affordable for all and help them achieve state of the art services and eventually level up their digital presence. Now unlock all the benefits of VPS Hosting in Nepal without paying hefty price tags."
-        link="df"
+        link="#plans"
         buttonName="Get Started"
         image="/images/nepal-vps/1.png"
-        alt="Boost your Digital Business Potential With Nepal Based VPS Hosting"
+        alt="scalability"
       />
       <LeftRight
         subtitle="Feel secure with Nepal based Virtual Private Server"
         title="Boost your Digital Business Potential With Nepal Based VPS Hosting"
         des="As a client-first company, we strive to keep the prices affordable for all and help them achieve state of the art services and eventually level up their digital presence. Now unlock all the benefits of VPS Hosting in Nepal without paying hefty price tags."
-        link="df"
+        link="#plans"
         buttonName="Get Started"
         image="/images/nepal-vps/2.png"
-        alt="Boost your Digital Business Potential With Nepal Based VPS Hosting"
+        alt="scalability"
       />
       <Benefits />
       <RightLeft
         subtitle="Speed Your eCommerce Stores with us"
         title="Big or Small, We understand it's your Passion."
         des="For ecommerce stores, this flexibility & Speed is a must, as it allows you to cope with traffic spikes and increased pressure caused by payment processing and other sensitive actions."
-        link="df"
+        link="#plans"
         buttonName="Get Started"
         image="/images/nepal-vps/3.png"
-        alt="Big or Small, We understand it's your Passion."
+        alt="Speed your eCommerce Stores with us"
       />
       <LeftRight
         subtitle="System Administrators"
         title="It's Made perfectly for System admins like you."
         des="If you're a System administrator who is Managing your Business's Online Presence, Nepal Based VPS Hosting may be the Perfect Choice for you. As Your Business is in Nepal, What do you think about Keeping your Website Physically in Nepal ?"
-        link="df"
+        link="#plans"
         buttonName="Get Started"
         image="/images/nepal-vps/4.png"
-        alt="It's Made perfectly for System admins like you."
+        alt="system administrators"
       />
       <RightLeft
         subtitle="Gamers"
         title="Game Server with Lowest Latency isn't a Dream."
         des="If you're a Gamer Planning to Game in your Own Server then Nepal Based Server would be the Perfect Choice. We guarantee you the average latency of 5ms."
-        link="df"
+        link="#plans"
         buttonName="Get Started"
         image="/images/nepal-vps/5.png"
-        alt="Game Server with Lowest Latency isn't a Dream."
+        alt="gamers"
       />
       <WhyNest />
       <DomainSearch />
