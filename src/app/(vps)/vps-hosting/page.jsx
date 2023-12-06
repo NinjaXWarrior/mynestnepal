@@ -41,19 +41,19 @@ export default async function page() {
         subtitle="Dedicated Resources"
         title="Your Choice of Dedicated Resources"
         des="VPS hosting provides dedicated resources such as RAM (Random Access Memory), CPU, and storage specifically allocated to your virtual server, ensuring consistent performance and eliminating the risk of resource contention from other users."
-        link="df"
+        link="#plans"
         buttonName="Get Started"
         image="/images/vps/1.png"
-        alt="Boost your Digital Business Potential With VPS Hosting"
+        alt="get the dedicated resources for the vps you buy from nest nepal"
       />
       <LeftRight
         subtitle="Root Access"
         title="Your Server, Your Control"
         des="With VPS hosting, you have administrative access to the server, allowing you to have full control over your hosting environment and make customizations as needed."
-        link="df"
+        link="#plans"
         buttonName="Get Started"
         image="/images/vps/2.png"
-        alt="Boost your Digital Business Potential With Nepal Based VPS Hosting"
+        alt="Get the root control of the server"
       />
       <Benefits />
       <WhyNest />

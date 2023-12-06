@@ -45,7 +45,7 @@ export default async function page() {
         link="#plans"
         buttonName="Get Started"
         image="/images/gsuite/1.png"
-        alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
+        alt="ease and comfort"
       />
       <RightLeft
         subtitle="Collaborate"
@@ -54,7 +54,7 @@ export default async function page() {
         link="#plans"
         buttonName="Get Started"
         image="/images/gsuite/2.png"
-        alt="Your Online Store powered by Cloud."
+        alt="collaboration"
       />
       <LeftRight
         subtitle="The Flexibility You Deserve"
@@ -63,7 +63,7 @@ export default async function page() {
         link="#plans"
         buttonName="Get Started"
         image="/images/gsuite/3.png"
-        alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
+        alt="easy management"
       />
       <DomainSearch />
       <CreateAWebsite />

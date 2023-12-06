@@ -45,7 +45,7 @@ export default async function page() {
         link="#plans"
         buttonName="Get Started"
         image="/images/zoho/lr1.png"
-        alt="Your Online Store powered by Cloud."
+        alt="zoho reseller in Nepal"
       />
       <LeftRight
         subtitle="Easy Collaboration with Connect"
@@ -54,7 +54,7 @@ export default async function page() {
         link="#plans"
         buttonName="Get Started"
         image="/images/zoho/lr2.png"
-        alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
+        alt="zoho connect in Nepal"
       />
       <RightLeft
         subtitle="Secure Cloud"

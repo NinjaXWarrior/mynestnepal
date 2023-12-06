@@ -22,7 +22,7 @@ function HostingPlans() {
 					title="Cloud Hosting"
 					startPrice="150	/yr"
 					des="Host your web projects on a cloud that’s 10x faster, scalable and highly secured."
-					link="/wordpress-hosting-in-nepal"
+					link="/cloud-hosting"
 				/>
 				<Card
 					title="VPS Hosting"
@@ -40,7 +40,7 @@ function HostingPlans() {
 					title="eCommerce Hosting"
 					startPrice="1099/mo"
 					des="Run your eCommerce store with your preferred cloud providers like Digital Ocean, AWS, Linode & Vultr and enjoy best-in-class hosting experience."
-					link="/vps-hosting"
+					link="/ecommerce-hosting-in-nepal"
 				/>
 			</div>
 		</section>
