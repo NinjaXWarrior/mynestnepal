@@ -1,6 +1,7 @@
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 
 const NewHero = () => {
@@ -165,11 +166,11 @@ const NewHero = () => {
               <div className="font-['Yeseva_One'] font-[700] text-[32px] text-[#F58400] mt-1">
                 <span className="text-[24px]">Rs.</span> 2,499/yr
               </div>
-              <div className="mt-4 w-full">
+              <Link href="#plans" className="mt-4 w-full">
                 <button className="bg-[#3166C2] h-[38px] rounded-[10px] text-white text-[12px] w-full hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
                   Host website
                 </button>
-              </div>
+              </Link>
             </div>
           </div>
         </div>

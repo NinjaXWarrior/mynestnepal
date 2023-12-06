@@ -43,6 +43,11 @@ function PeoplesChoice(children) {
 
   const SliderWrap = styled.div`
     .slick-slider {
+      -webkit-user-select: text;
+      -khtml-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
       .slick-list {
         .slick-track {
           display: flex !important;
@@ -131,7 +136,8 @@ function PeoplesChoice(children) {
               <p class="text-2xl my-5">
                 Nest Nepal is great at its work. Their hosting packages is ideal
                 for any type of works. I have been using their hosting for a
-                year and it's best web hosting in Nepal. Customer Support is also great.
+                year and it's best web hosting in Nepal. Customer Support is
+                also great.
               </p>
 
               <div>
@@ -149,9 +155,9 @@ function PeoplesChoice(children) {
               />
 
               <p class="text-2xl my-5">
-                NestNepal.com is one of the best web hosting in Nepal.
-                They've been without fail being the affordable and quickest
-                webhosting company around.
+                NestNepal.com is one of the best web hosting in Nepal. They've
+                been without fail being the affordable and quickest webhosting
+                company around.
               </p>
 
               <div>

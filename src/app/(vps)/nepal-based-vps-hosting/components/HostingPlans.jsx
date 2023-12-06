@@ -40,6 +40,12 @@ function HostingPlans() {
   const SliderWrap = styled.div`
     .slick-slider {
       margin-top: 3.5rem;
+      -webkit-user-select: text;
+      -khtml-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
+      
       .slick-list {
         overflow: visible !important;
         .slick-track {
