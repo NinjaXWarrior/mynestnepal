@@ -173,7 +173,7 @@ const DesktopNavNew = () => {
                   }
                 >
                   <div className="grid grid-cols-4 container mx-auto w-full justify-between items-start">
-                    <div className="col-span-3">
+                    <div className="col-span-1">
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
                           <NavItem
@@ -289,6 +289,9 @@ const DesktopNavNew = () => {
                         </li>
                       </ul>
                     </div>
+
+                    <div></div>
+                    <div></div>
 
                     <div className="space-y-4">
                       <MenuBanner
@@ -710,7 +713,7 @@ const DesktopNavNew = () => {
                   }
                 >
                   <div className="grid grid-cols-4 items-start container justify-between mx-auto">
-                    <div className="w-4/4 col-span-3">
+                    <div className="w-4/4 col-span-1">
                       <p className="text-lg font-medium mb-4 px-5">
                         Email Solution With Productivity
                       </p>
@@ -867,6 +870,9 @@ const DesktopNavNew = () => {
                         </li>
                       </ul>
                     </div>
+
+                    <div></div>
+                    <div></div>
 
                     <div className="space-y-4">
                       <MenuBanner
