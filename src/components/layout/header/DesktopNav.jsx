@@ -23,7 +23,7 @@ function DesktopNav({ children, setNavbarContentState }) {
               setNavbarContentState={setNavbarContentState}
             >
               <div className="grid grid-cols-4 container mx-auto w-full justify-between items-start">
-                <div className="col-span-3">
+                <div className="col-span-1">
                   <ul className="space-y-2">
                     <li className="text-sm menu-bold">
                       <NavigationMenuLink
