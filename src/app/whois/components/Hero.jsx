@@ -2,14 +2,17 @@
 
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import React from "react";
+import ClipLoader from "react-spinners/ClipLoader";
 
 function Hero() {
   const [domain, setDomain] = React.useState("");
+  const [loading, setLoading] = React.useState(false);
   const [whoisData, setWhoisData] = React.useState(null);
 
   const getData = async () => {
     setWhoisData(null);
-    const data = await fetch(`http://localhost:3000/api/whois`, {
+    setLoading(true);
+    const data = await fetch(`/api/whois`, {
       method: "POST",
       credentials: "include",
       body: JSON.stringify({
@@ -19,8 +22,12 @@ function Hero() {
     if (data.ok) {
       const parsedData = await data.json();
       setWhoisData(parsedData);
+      setLoading(false);
     }
   };
+
+  // ok https://icann.org/epp#ok
+  // clientTransferProhibited https://icann.org/epp#clientTransferProhibited
 
   return (
     <>
@@ -49,21 +56,36 @@ function Hero() {
             <button
               onClick={() => getData()}
               type="submit"
-              class="bg-black py-3 px-8 md:px-20 min-w-max hover:bg-[#00838c] transition ease-in-out duration-300"
+              class="bg-black py-3 px-8 md:px-20 min-w-max hover:bg-[#00838c] transition ease-in-out duration-300 disabled:cursor-not-allowed flex items-center justify-center"
+              disabled={loading}
             >
-              Check WHOIS
+              {loading ? (
+                <ClipLoader color="#ffffff" size={22} />
+              ) : (
+                "Check WHOIS"
+              )}
             </button>
           </div>
         </div>
       </section>
-      <div>
+      <div className="container py-10">
+        {!whoisData && (
+          <>
+            <div className="font-[700] text-[20px]">
+              Please search for a domain.
+            </div>
+            <div className="mt-2">
+              {loading && <div>Loading details...</div>}
+            </div>
+          </>
+        )}
         {whoisData && (
-          <div className="container">
+          <div>
             {whoisData.error ? (
-              <div className="py-10">{whoisData.error.error_message}</div>
+              <div className="">{whoisData.error.error_message}</div>
             ) : (
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 py-10">
-                <div className="flex flex-col">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <div className="flex flex-col shadow-md p-5 rounded-lg gap-1 overflow-hidden">
                   <div className="font-[700] text-[20px] mb-2">
                     Domain Details
                   </div>
@@ -77,7 +99,17 @@ function Hero() {
                   </div>
                   <div className="flex">
                     <div className="font-[500] me-3">Status:</div>
-                    {whoisData.status}
+                    <div>{whoisData.status}</div>
+                  </div>
+                  <div className="flex">
+                    <div className="font-[500] me-3">Lock Status:</div>
+                    <div className="truncate">
+                      {whoisData.status.includes("ok") ? (
+                        <>Unlocked</>
+                      ) : (
+                        <>Locked</>
+                      )}
+                    </div>
                   </div>
                   <div className="flex">
                     <div className="font-[500] me-3">Created Date:</div>
@@ -97,11 +129,36 @@ function Hero() {
                   </div>
                   <div className="flex">
                     <div className="font-[500] me-3">WHOIS Server:</div>
-                    {whoisData.whois_server}
+                    nestnepal.com/whois
                   </div>
                 </div>
 
-                <div className="flex flex-col">
+                <div className="flex flex-col shadow-md p-5 rounded-lg gap-1">
+                  <div className="font-[700] text-[20px] mb-2">Nameservers</div>
+                  {whoisData.nameservers.map((nameserver) => (
+                    <div> {nameserver} </div>
+                  ))}
+                  <div className="font-[700] text-[20px] mt-10 mb-2">
+                    Registrar Details
+                  </div>
+                  <div className="flex">
+                    <div className="font-[500] me-3">ID:</div>
+
+                    {whoisData.registrar.iana_id}
+                  </div>
+                  <div className="flex">
+                    <div className="font-[500] me-3">Name:</div>
+
+                    {whoisData.registrar.name}
+                  </div>
+                  <div className="flex">
+                    <div className="font-[500] me-3">URL:</div>
+
+                    {whoisData.registrar.url}
+                  </div>
+                </div>
+
+                <div className="flex flex-col shadow-md p-5 rounded-lg gap-1">
                   <div className="font-[700] text-[20px] mb-2">
                     Registrant Details
                   </div>
@@ -147,7 +204,7 @@ function Hero() {
                   </div>
                 </div>
 
-                <div className="flex flex-col">
+                <div className="flex flex-col shadow-md p-5 rounded-lg gap-1">
                   <div className="font-[700] text-[20px] mb-2">
                     Admin Details
                   </div>
@@ -193,7 +250,7 @@ function Hero() {
                   </div>
                 </div>
 
-                <div className="flex flex-col">
+                <div className="flex flex-col shadow-md p-5 rounded-lg gap-1">
                   <div className="font-[700] text-[20px] mb-2">
                     Tech Details
                   </div>
@@ -239,7 +296,7 @@ function Hero() {
                   </div>
                 </div>
 
-                <div className="flex flex-col">
+                <div className="flex flex-col shadow-md p-5 rounded-lg gap-1">
                   <div className="font-[700] text-[20px] mb-2">
                     Billing Details
                   </div>
@@ -285,33 +342,6 @@ function Hero() {
                   </div>
                 </div>
 
-                <div className="flex flex-col">
-                  <div className="font-[700] text-[20px] mb-2">Nameservers</div>
-                  {whoisData.nameservers.map((nameserver) => (
-                    <div> {nameserver} </div>
-                  ))}
-                </div>
-
-                <div className="flex flex-col">
-                  <div className="font-[700] text-[20px] mb-2">
-                    Registrar Details
-                  </div>
-                  <div className="flex">
-                    <div className="font-[500] me-3">ID:</div>
-
-                    {whoisData.registrar.iana_id}
-                  </div>
-                  <div className="flex">
-                    <div className="font-[500] me-3">Name:</div>
-
-                    {whoisData.registrar.name}
-                  </div>
-                  <div className="flex">
-                    <div className="font-[500] me-3">URL:</div>
-
-                    {whoisData.registrar.url}
-                  </div>
-                </div>
               </div>
             )}
           </div>
