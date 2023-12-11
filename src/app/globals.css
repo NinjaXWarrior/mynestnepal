@@ -11,7 +11,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Yeseva+One&display=swap");
 
-body{ font-family: 'Montserrat', sans-serif; }
+body {
+  font-family: "Montserrat", sans-serif;
+}
 
 @layer base {
   :root {
@@ -346,4 +348,21 @@ body{ font-family: 'Montserrat', sans-serif; }
 
 .box-glow {
   filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.35));
+}
+
+.whois-data tr td {
+  border-color: #e5e5e5;
+  border-top-width: 1px;
+  border-bottom-width: 1px;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.whois-data tr:last-child td {
+  border: none;
+}
+
+.whois-data tr td div {
+  display: flex;
 }

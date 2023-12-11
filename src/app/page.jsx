@@ -14,6 +14,7 @@ import WhyNest from "@/components/home/WhyNest";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
+import TrustedBy from "@/components/home/TrustedBy";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -36,11 +37,12 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <CustomersHappy />
+      <TrustedBy />
       <HostingPlans />
       <Plans />
       <DomainSearch />
       <PeoplesChoice />
+      <CustomersHappy />
       <CMS />
       <WebHostingInNepal />
       <HelpingYou />
