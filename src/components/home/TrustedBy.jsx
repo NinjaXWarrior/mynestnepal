@@ -14,7 +14,7 @@ const TrustedBy = () => {
   var settings = {
     dots: false,
     infinite: true,
-    speed: 2000,
+    speed: 4000,
     slidesToShow: 5,
     slidesToScroll: 1,
     autoplay: true,
@@ -38,7 +38,7 @@ const TrustedBy = () => {
   const SliderWrap = styled.div`
     .slick-slider {
       .slick-list {
-        overflow: visible !important;
+        overflow: hidden !important;
         .slick-track {
           display: flex !important;
           .slick-slide {
@@ -64,7 +64,7 @@ const TrustedBy = () => {
     <div className="bg-[#F9F9F9]">
       <div className="container pt-56 lg:pt-36 pb-16">
         <div className="flex flex-row flex-wrap items-center justify-center">
-          <div className="basis-full md:basis-1/6 flex flex-row items-center justify-around pe-6">
+          <div className="basis-full md:basis-1/6 flex flex-row items-end justify-around pe-6">
             <di className="flex flex-col items-center justify-center font-[500] text-[20px]">
               Trusted by the Best Clientele List
             </di>
@@ -77,109 +77,109 @@ const TrustedBy = () => {
               />
             </div>
           </div>
-          <div className="basis-full md:basis-5/6 ps-8 mt-10 md:mt-0 md:w-5/6 w-full overflow-visible md:overflow-hidden h-[120px]">
+          <div className="basis-full md:basis-5/6 ps-8 mt-10 md:mt-0 md:w-5/6 w-full h-[120px]">
             <SliderWrap>
               <Slider {...settings}>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image
                     src="/images/trusted/10.png"
-                    height={150}
-                    width={150}
+                    height={120}
+                    width={120}
                   />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image
                     src="/images/trusted/11.png"
                     height={100}
                     width={100}
                   />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image
                     src="/images/trusted/12.png"
-                    height={150}
-                    width={150}
+                    height={120}
+                    width={120}
                   />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image
                     src="/images/trusted/13.png"
-                    height={150}
-                    width={150}
+                    height={120}
+                    width={120}
                   />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image
                     src="/images/trusted/14.png"
-                    height={150}
-                    width={150}
+                    height={120}
+                    width={120}
                   />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image
                     src="/images/trusted/15.png"
-                    height={150}
-                    width={150}
+                    height={120}
+                    width={120}
                   />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image
                     src="/images/trusted/16.png"
-                    height={150}
-                    width={150}
+                    height={120}
+                    width={120}
                   />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image
                     src="/images/trusted/17.png"
-                    height={150}
-                    width={150}
+                    height={120}
+                    width={120}
                   />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image
                     src="/images/trusted/18.png"
-                    height={150}
-                    width={150}
+                    height={120}
+                    width={120}
                   />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image
                     src="/images/trusted/19.png"
                     height={100}
                     width={100}
                   />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image
                     src="/images/trusted/20.png"
                     height={100}
                     width={100}
                   />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image src="/images/trusted/1.png" height={100} width={100} />
                 </div>
-                <div className="h-[150px]">
-                  <Image src="/images/trusted/2.png" height={150} width={150} />
+                <div className="h-[120px]">
+                  <Image src="/images/trusted/2.png" height={120} width={120} />
                 </div>
-                <div className="h-[150px]">
-                  <Image src="/images/trusted/3.png" height={150} width={150} />
+                <div className="h-[120px]">
+                  <Image src="/images/trusted/3.png" height={120} width={120} />
                 </div>
-                <div className="h-[150px]">
-                  <Image src="/images/trusted/4.png" height={150} width={150} />
+                <div className="h-[120px]">
+                  <Image src="/images/trusted/4.png" height={120} width={120} />
                 </div>
-                <div className="h-[150px]">
+                <div className="h-[120px]">
                   <Image src="/images/trusted/5.png" height={100} width={100} />
                 </div>
-                <div className="h-[150px]">
-                  <Image src="/images/trusted/7.png" height={150} width={150} />
+                <div className="h-[120px]">
+                  <Image src="/images/trusted/7.png" height={120} width={120} />
                 </div>
-                <div className="h-[150px]">
-                  <Image src="/images/trusted/8.png" height={150} width={150} />
+                <div className="h-[120px]">
+                  <Image src="/images/trusted/8.png" height={120} width={120} />
                 </div>
-                <div className="h-[150px]">
-                  <Image src="/images/trusted/9.png" height={150} width={150} />
+                <div className="h-[120px]">
+                  <Image src="/images/trusted/9.png" height={120} width={120} />
                 </div>
               </Slider>
             </SliderWrap>
