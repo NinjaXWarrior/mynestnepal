@@ -4,7 +4,7 @@ import React from "react";
 const CustomersHappy = () => {
   return (
     <div className="bg-[#F9F9F9]">
-      <div className="container pt-56 lg:pt-36 pb-16">
+      <div className="container py-16">
         <div className="flex flex-row flex-wrap items-center justify-center">
           <div className="basis-full md:basis-1/6 flex flex-row items-center justify-around">
             <di className="flex flex-col items-center justify-center">

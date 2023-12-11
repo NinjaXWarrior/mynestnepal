@@ -1,6 +1,4 @@
-import Hero from "./components/Hero";
-import RegistrationInNepal from "./components/RegistrationInNepal";
-import WhatIsWhois from "./components/WhatIsWhois";
+import Result from "./components/Result";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -23,9 +21,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <Hero />
-      <WhatIsWhois />
-      <RegistrationInNepal />
+      <Result />
     </>
   );
 }
