@@ -29,7 +29,7 @@ export default async function page() {
       <DeveloperSupport />
       <MeetOurExperts />
       <FAQS />
-      <NeedHelp />
+      {/* <NeedHelp /> */}
     </>
   );
 }

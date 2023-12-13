@@ -19,7 +19,7 @@ const TrustedBy = () => {
     slidesToScroll: 1,
     autoplay: true,
     autoplaySpeed: 0,
-    pauseOnHover: false,
+    pauseOnHover: true,
     adaptiveHeight: true,
     arrows: false,
     responsive: [
@@ -62,7 +62,7 @@ const TrustedBy = () => {
 
   return (
     <div className="bg-[#F9F9F9]">
-      <div className="container pt-56 lg:pt-36 pb-16">
+      <div className="container pt-56 lg:pt-36 pb-10">
         <div className="flex flex-row flex-wrap items-center justify-center">
           <div className="basis-full md:basis-1/6 flex flex-row items-end justify-around pe-6">
             <di className="flex flex-col items-center justify-center font-[500] text-[20px]">
@@ -80,105 +80,88 @@ const TrustedBy = () => {
           <div className="basis-full md:basis-5/6 ps-8 mt-10 md:mt-0 md:w-5/6 w-full h-[120px]">
             <SliderWrap>
               <Slider {...settings}>
-                <div className="h-[120px]">
-                  <Image
-                    src="/images/trusted/10.png"
-                    height={120}
-                    width={120}
-                  />
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                  <Image src="/images/trusted/2.png" height={120} width={120} />
                 </div>
-                <div className="h-[120px]">
-                  <Image
-                    src="/images/trusted/11.png"
-                    height={100}
-                    width={100}
-                  />
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                  <Image src="/images/trusted/3.png" height={120} width={120} />
                 </div>
-                <div className="h-[120px]">
-                  <Image
-                    src="/images/trusted/12.png"
-                    height={120}
-                    width={120}
-                  />
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                  <Image src="/images/trusted/1.png" height={100} width={100} />
                 </div>
-                <div className="h-[120px]">
-                  <Image
-                    src="/images/trusted/13.png"
-                    height={120}
-                    width={120}
-                  />
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                  <Image src="/images/trusted/4.png" height={120} width={120} />
                 </div>
-                <div className="h-[120px]">
-                  <Image
-                    src="/images/trusted/14.png"
-                    height={120}
-                    width={120}
-                  />
-                </div>
-                <div className="h-[120px]">
-                  <Image
-                    src="/images/trusted/15.png"
-                    height={120}
-                    width={120}
-                  />
-                </div>
-                <div className="h-[120px]">
-                  <Image
-                    src="/images/trusted/16.png"
-                    height={120}
-                    width={120}
-                  />
-                </div>
-                <div className="h-[120px]">
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
                     src="/images/trusted/17.png"
                     height={120}
                     width={120}
                   />
                 </div>
-                <div className="h-[120px]">
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                  <Image src="/images/trusted/8.png" height={120} width={120} />
+                </div>
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                  <Image src="/images/trusted/5.png" height={100} width={100} />
+                </div>
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                  <Image
+                    src="/images/trusted/14.png"
+                    height={120}
+                    width={120}
+                  />
+                </div>
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
                     src="/images/trusted/18.png"
                     height={120}
                     width={120}
                   />
                 </div>
-                <div className="h-[120px]">
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
-                    src="/images/trusted/19.png"
+                    src="/images/trusted/11.png"
                     height={100}
                     width={100}
                   />
                 </div>
-                <div className="h-[120px]">
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                  <Image
+                    src="/images/trusted/12.png"
+                    height={120}
+                    width={120}
+                  />
+                </div>
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                  <Image
+                    src="/images/trusted/13.png"
+                    height={120}
+                    width={120}
+                  />
+                </div>
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
                     src="/images/trusted/20.png"
                     height={100}
                     width={100}
                   />
                 </div>
-                <div className="h-[120px]">
-                  <Image src="/images/trusted/1.png" height={100} width={100} />
-                </div>
-                <div className="h-[120px]">
-                  <Image src="/images/trusted/2.png" height={120} width={120} />
-                </div>
-                <div className="h-[120px]">
-                  <Image src="/images/trusted/3.png" height={120} width={120} />
-                </div>
-                <div className="h-[120px]">
-                  <Image src="/images/trusted/4.png" height={120} width={120} />
-                </div>
-                <div className="h-[120px]">
-                  <Image src="/images/trusted/5.png" height={100} width={100} />
-                </div>
-                <div className="h-[120px]">
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image src="/images/trusted/7.png" height={120} width={120} />
                 </div>
-                <div className="h-[120px]">
-                  <Image src="/images/trusted/8.png" height={120} width={120} />
-                </div>
-                <div className="h-[120px]">
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image src="/images/trusted/9.png" height={120} width={120} />
                 </div>
               </Slider>
