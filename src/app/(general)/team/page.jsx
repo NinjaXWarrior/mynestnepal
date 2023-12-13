@@ -1,6 +1,5 @@
 import Employee from "./components/Employee";
 import Hero from "./components/Hero";
-import Team from "./components/Team";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -54,7 +53,7 @@ export default async function page() {
 
           <Employee
             Name="tirupati pandey"
-            Position="Operations Incharge Officer"
+            Position="Manager / HR"
             Picture="/images/team/tirupati.png"
           />
           <Employee
@@ -85,7 +84,7 @@ export default async function page() {
           <Employee
             Name="Himanshu Mahato"
             Position="Jr. Technical Support"
-            Picture="/images/team/nest-nepal-replacement.png"
+            Picture="/images/team/himanshu.jpg"
           />
           <Employee
             Name="Susheel Khadka"
@@ -95,27 +94,25 @@ export default async function page() {
           <Employee
             Name="Alex Chaudhary"
             Position="Backend Intern"
-            Picture="/images/team/susheel-khadka.jpg"
+            Picture="/images/team/alex.png"
           />
-          <Employee
+          {/* <Employee
             Name="Sandesh"
             Position="Frontend Intern"
             Picture="/images/team/susheel-khadka.jpg"
-          />
+          /> */}
           <Employee
             Name="Laxman Jonchhen"
             Position="Software Developer"
-            Picture="/images/team/susheel-khadka.jpg"
+            Picture="/images/team/laxman.jpg"
           />
           <Employee
             Name="Loonibha Tuladhar"
             Position="Business Development Officer"
-            Picture="/images/team/susheel-khadka.jpg"
+            Picture="/images/team/loonibha.jpeg"
           />
         </div>
       </section>
-      {/* <Hero />
-			<Team /> */}
     </>
   );
 }

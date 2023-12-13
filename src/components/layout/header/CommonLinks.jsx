@@ -62,7 +62,11 @@ function CommonLinks({ handleNavbarContentState, sideLinksRef }) {
                 ref={sideLinksRef}
                 class="cursor-pointer"
               >
-                <span className={"hidden xl:block font-[400] text-black " + poppinsfont}>
+                <span
+                  className={
+                    "hidden xl:block font-[400] text-black " + poppinsfont
+                  }
+                >
                   Contact Us
                 </span>
                 <p class="cursor-pointer" id="menu-opener" data-name="phone">
@@ -131,20 +135,32 @@ function CommonLinks({ handleNavbarContentState, sideLinksRef }) {
               </DropdownMenuTrigger>
               <DropdownMenuContent>
                 <DropdownMenuLabel>Registered Users</DropdownMenuLabel>
-                <p className="ml-2 text-sm">Have An Account? Sign In Now.</p>
-                <DropdownMenuItem>Sign In</DropdownMenuItem>
+                <p className="ml-2 text-[12px]">
+                  Have An Account? Sign In Now.
+                </p>
+                <Link href="https://myaccount.nestwebhost.com/clientarea.php">
+                  <DropdownMenuItem>Sign In</DropdownMenuItem>
+                </Link>
                 <DropdownMenuSeparator />
                 <DropdownMenuLabel>New Customer</DropdownMenuLabel>
-                <p className="ml-2 text-sm">
+                <p className="ml-2 text-[12px]">
                   New To Nest Nepal? Create An Account
                   <br /> To Get Started Today.
                 </p>
-                <DropdownMenuItem>Create An Account</DropdownMenuItem>
+                <Link href="https://myaccount.nestwebhost.com/register.php">
+                  <DropdownMenuItem>Create An Account</DropdownMenuItem>
+                </Link>
                 <DropdownMenuSeparator />
                 <DropdownMenuLabel>CONTROL PANEL LINKS</DropdownMenuLabel>
-                <DropdownMenuItem>Manage Hostings</DropdownMenuItem>
-                <DropdownMenuItem>Manage Domains</DropdownMenuItem>
-                <DropdownMenuItem>Manage Invoices</DropdownMenuItem>
+                <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=services">
+                  <DropdownMenuItem>Manage Hostings</DropdownMenuItem>
+                </Link>
+                <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=domains">
+                  <DropdownMenuItem>Manage Domains</DropdownMenuItem>
+                </Link>
+                <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=invoices">
+                  <DropdownMenuItem>Manage Invoices</DropdownMenuItem>
+                </Link>
               </DropdownMenuContent>
             </DropdownMenu>
 
