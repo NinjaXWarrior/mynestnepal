@@ -22,7 +22,7 @@ function Plans() {
             productMoto="Empower Your Business with our super fast Cloud Hosting."
             price="150"
             buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=triennially"
-            viewMoreLink="/cloud-hosting#comparison"
+            viewMoreLink="/cloud-hosting#plans"
             duration="mo"
           >
             <>
@@ -152,7 +152,7 @@ function Plans() {
             productMoto="Unleash Business Potential with the extreme cloud hosting."
             price="390"
             buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=triennially"
-            viewMoreLink="/cloud-hosting#comparison"
+            viewMoreLink="/cloud-hosting#plans"
             duration="mo"
           >
             <ul class="space-y-2 mt-4">
@@ -292,7 +292,7 @@ function Plans() {
             price="210"
             buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=triennially"
             duration="mo"
-            viewMoreLink="/cloud-hosting#comparison"
+            viewMoreLink="/cloud-hosting#plans"
           >
             <ul class="space-y-2 mt-4">
               <li class="flex items-center gap-3">

@@ -56,13 +56,13 @@ const Hero = () => {
               <div className="flex mt-8">
                 <Link
                   href="web-hosting"
-                  className="bg-[#1DFFFF] rounded-lg py-[12px] px-[24px] text-black hover:bg-[#4fe1e1] transition-all duration-200 ease-in-out font-[300]"
+                  className="bg-[#1DFFFF] rounded-lg py-[12px] px-[16px] md:px-[24px] text-black hover:bg-[#4fe1e1] transition-all duration-200 ease-in-out font-[300]"
                 >
                   Host Your Site
                 </Link>
                 <Link
                   href="hosting"
-                  className="ms-6 bg-transparent rounded-lg py-[12px] px-[24px] text-white border border-[#1DFFFF] transition-all duration-200 ease-in-out hover:bg-[#1DFFFF] hover:text-black font-[300]"
+                  className="ms-6 bg-transparent rounded-lg py-[12px] px-[16px] md:px-[24px] text-white border border-[#1DFFFF] transition-all duration-200 ease-in-out hover:bg-[#1DFFFF] hover:text-black font-[300]"
                 >
                   Learn More
                 </Link>
@@ -171,7 +171,7 @@ const Hero = () => {
             <div className="flex w-full">
               <form method="post" action={actionQuery} className="flex w-full">
                 <div className="flex relative w-full">
-                  <span className="absolute -top-[10px] left-6 bg-white px-2 text-[14px] text-[#1C3796]">
+                  <span className="absolute -top-[5px] md:-top-[10px] left-6 bg-white px-2 text-[10px] md:text-[14px] text-[#1C3796]">
                     search for your next brand
                   </span>
                   <input
