@@ -42,13 +42,13 @@ function Ticker({ reference }) {
         <div className="order-2 md:order-1 flex items-center justify-center md:gap-8">
           <div
             id="timer"
-            className="flex text-2xl text-white font-semibold bg-red-600 h-20 items-center w-44 justify-center"
+            className="flex text-2xl text-white font-semibold bg-red-600 h-10 md:h-20 items-center w-44 justify-center"
           >
-            <div className="border border-red-600 border-r-white w-12 pr-2 py-2">
+            <div className="border border-red-600 border-r-white w-12 pr-2">
               {hour < 10 && 0}
               {hour}
             </div>
-            <div className="border border-red-600 border-r-white w-12 pl-2 pr-4 py-2">
+            <div className="border border-red-600 border-r-white w-12 pl-2 pr-4">
               {minutes < 10 && 0}
               {minutes}
             </div>
@@ -58,7 +58,7 @@ function Ticker({ reference }) {
             </div>
           </div>
           <div className>
-            <p className="text-xl text-[#4F4F4F] text-center">
+            <p className="text-sm md:text-xl text-[#4F4F4F] text-center">
               Upto <span className="text-red-600 font-semibold">70% Off</span>{" "}
               In Web Hosting + Free Domain &amp; SSL!
             </p>
@@ -68,7 +68,7 @@ function Ticker({ reference }) {
         <div className="order-1 md:order-2 flex items-center ms-8 justify-center my-6 md:my-0">
           <div>
             <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=triennially">
-              <button className="h-12 border border-blue-500 rounded-lg text-blue-500 px-10 py-1">
+              <button className="h-12 border border-blue-500 rounded-lg text-blue-500 px-5 md:px-10 py-1">
                 BUY NOW
               </button>
             </Link>

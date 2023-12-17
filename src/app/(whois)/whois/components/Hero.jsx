@@ -36,7 +36,7 @@ function Hero() {
             <Link
               href={`/whois-result?domain=${domain}`}
               type="submit"
-              class="bg-black py-3 px-8 md:px-20 min-w-max hover:bg-[#00838c] transition ease-in-out duration-300 disabled:cursor-not-allowed flex items-center justify-center absolute right-[2px] rounded-full bottom-[1.75px]"
+              class="bg-black py-3 px-4 text-sm md:text-md md:px-20 min-w-max hover:bg-[#00838c] transition ease-in-out duration-300 disabled:cursor-not-allowed flex items-center justify-center absolute right-[4px] rounded-full bottom-[4px]"
             >
               Check WHOIS
             </Link>
