@@ -46,22 +46,22 @@ function Header() {
             {pathname === "/zoho/" ? (
               <Image
                 src="/images/other/zoho_logo.png"
-                width={192}
-                height={192}
+                width={256}
+                height={256}
                 class="hidden sm:block cursor-pointer"
               />
             ) : pathname === "/microsoft-office-365/" ? (
               <Image
                 src="/images/other/office_logo.png"
-                width={192}
-                height={192}
+                width={256}
+                height={256}
                 class="hidden sm:block cursor-pointer"
               />
             ) : pathname === "/g-suite/" ? (
               <Image
                 src="/images/other/gsuite_logo.png"
-                width={192}
-                height={192}
+                width={256}
+                height={256}
                 class="hidden sm:block cursor-pointer"
               />
             ) : (
