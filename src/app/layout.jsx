@@ -20,7 +20,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className={"max-w-[100vw] overflow-x-hidden " + montserratfont}>
         <NextTopLoader
-          color="#3366CC"
+          color="#F58400"
           initialPosition={0.08}
           crawlSpeed={200}
           height={3}
@@ -28,7 +28,7 @@ export default function RootLayout({ children }) {
           showSpinner={false}
           easing="ease"
           speed={200}
-          shadow="0 0 10px #3366CC,0 0 5px #3366CC"
+          shadow="0 0 10px #F58400,0 0 5px #F58400"
         />
         <Header />
 
