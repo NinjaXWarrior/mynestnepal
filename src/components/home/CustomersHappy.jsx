@@ -40,7 +40,7 @@ const CustomersHappy = () => {
                     height={50}
                     alt="google logo"
                   />
-                  <div className="flex flex-row items-center justify-between w-full mt-4">
+                  <div className="flex flex-col md:flex-row items-center justify-between w-full mt-4">
                     <div
                       style={{ fontFamily: "'Inter', sans-serif" }}
                       className="text-[10px] flex items-center"
@@ -71,7 +71,7 @@ const CustomersHappy = () => {
                     height={50}
                     alt="trustpilot logo"
                   />
-                  <div className="flex flex-row items-center justify-between w-full mt-4">
+                  <div className="flex flex-col md:flex-row items-center justify-between w-full mt-4">
                     <div
                       style={{ fontFamily: "'Inter', sans-serif" }}
                       className="text-[10px] flex items-center"
@@ -102,7 +102,7 @@ const CustomersHappy = () => {
                     height={50}
                     alt="facebook logo"
                   />
-                  <div className="flex flex-row items-center justify-between w-full mt-4">
+                  <div className="flex flex-col md:flex-row items-center justify-between w-full mt-4">
                     <div
                       style={{ fontFamily: "'Inter', sans-serif" }}
                       className="text-[10px] flex items-center"
@@ -133,7 +133,7 @@ const CustomersHappy = () => {
                     height={50}
                     alt="microsoft logo"
                   />
-                  <div className="flex flex-row items-center justify-center w-full mt-4">
+                  <div className="flex flex-col md:flex-row items-center justify-center w-full mt-4">
                     <div
                       style={{ fontFamily: "'Inter', sans-serif" }}
                       className="text-[10px] flex items-center font-[500]"
@@ -154,7 +154,7 @@ const CustomersHappy = () => {
                     height={50}
                     alt="google cloud logo"
                   />
-                  <div className="flex flex-row items-center justify-center w-full mt-4">
+                  <div className="flex flex-col md:flex-row items-center justify-center w-full mt-4">
                     <div
                       style={{ fontFamily: "'Inter', sans-serif" }}
                       className="text-[10px] flex items-center font-[500]"
@@ -175,7 +175,7 @@ const CustomersHappy = () => {
                     height={50}
                     alt="zoho logo"
                   />
-                  <div className="flex flex-row items-center justify-center w-full mt-4">
+                  <div className="flex flex-col md:flex-row items-center justify-center w-full mt-4">
                     <div
                       style={{ fontFamily: "'Inter', sans-serif" }}
                       className="text-[10px] flex items-center font-[500]"
