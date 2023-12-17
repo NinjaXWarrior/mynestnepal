@@ -81,6 +81,14 @@ const TrustedBy = () => {
             <SliderWrap>
               <Slider {...settings}>
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                  <Image
+                    src="/images/trusted/18.png"
+                    height={120}
+                    width={120}
+                  />
+                </div>
+
+                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image src="/images/trusted/2.png" height={120} width={120} />
                 </div>
 
@@ -115,14 +123,6 @@ const TrustedBy = () => {
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
                     src="/images/trusted/14.png"
-                    height={120}
-                    width={120}
-                  />
-                </div>
-
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
-                  <Image
-                    src="/images/trusted/18.png"
                     height={120}
                     width={120}
                   />

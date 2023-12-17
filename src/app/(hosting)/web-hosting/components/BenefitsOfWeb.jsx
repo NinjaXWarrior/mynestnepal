@@ -29,8 +29,8 @@ function BenefitsOfWeb() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Every Nest Nepal account comes with a free 24/7 chat and a phone
-              support.
+              Nest Nepal's easy upgrade option offers seamless, user-friendly
+              enhancements for a better living experience.
             </p>
           </div>
 
@@ -49,8 +49,8 @@ function BenefitsOfWeb() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Every Nest Nepal account comes with a free 24/7 chat and a phone
-              support.
+              Nest Nepal ensures 24/7 network security for robust protection and
+              uninterrupted connectivity in your home.
             </p>
           </div>
 
@@ -69,8 +69,8 @@ function BenefitsOfWeb() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Every Nest Nepal account comes with a free 24/7 chat and a phone
-              support.
+              Lightspeed Network Server delivers blazing-fast performance, with
+              seamless connectivity for users.
             </p>
           </div>
 
@@ -89,8 +89,8 @@ function BenefitsOfWeb() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Every Nest Nepal account comes with a free 24/7 chat and a phone
-              support.
+              Enjoy a secure online experience with Nest Nepal's free SSL
+              certificate for encrypted, trustworthy connections.
             </p>
           </div>
 
@@ -109,8 +109,8 @@ function BenefitsOfWeb() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Every Nest Nepal account comes with a free 24/7 chat and a phone
-              support.
+              Nest Nepal's daily automated backups guarantee data security,
+              providing peace of mind for seamless recovery.
             </p>
           </div>
 
@@ -129,8 +129,8 @@ function BenefitsOfWeb() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Every Nest Nepal account comes with a free 24/7 chat and a phone
-              support.
+              Nest Nepal simplifies with a 1-click install, offering over 150
+              free apps for instant functionality.
             </p>
           </div>
         </div>

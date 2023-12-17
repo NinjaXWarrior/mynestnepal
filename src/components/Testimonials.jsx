@@ -24,7 +24,7 @@ function Testimonials() {
   };
 
   return (
-    <section class="px-4 lg:px-16 py-20 bg-[#D7E9FD]">
+    <section class="px-4 lg:px-16 py-16 bg-[#D7E9FD]">
       <div class="container mx-auto">
         <div class="lg:flex gap-20 lg:gap-28 items-center">
           <div class="lg:w-1/2 mb-16 lg:mb-0">

@@ -14,6 +14,28 @@ function EachPlanBest({
   savings,
   renews,
 }) {
+  const currentDate = new Date();
+  const dateAfter3Years = new Date(
+    currentDate.getFullYear() + 3,
+    currentDate.getMonth(),
+    currentDate.getDate()
+  );
+
+  const months = [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+  ];
+
   return (
     <div className="relative hover:scale-[1.03] transition-all duration-500 ease-in-out">
       <div
@@ -22,20 +44,19 @@ function EachPlanBest({
         {/* <div class="w-full flex relative -mb-6 -top-[0.925rem] justify-center ">
           <img class="badge-element" src="/images/home/Badge.svg" alt="" />
         </div> */}
-        <span class="px-5 md:px-10 pt-6 relative text-start font-extrabold text-[18px]">
+        <span class="px-5 md:px-10 pt-6 relative text-start font-[700] text-[18px]">
           {productTitle}
         </span>
         <div
           class={`px-5 md:px-10 ${bgColor} rounded-[24px] flex flex-col items-start w-full pt-3 h-full`}
         >
-          <div class="hidden md:block">{productMoto}</div>
+          <div class="hidden md:block font-[300]">{productMoto}</div>
           <div class="flex flex-col items-start mt-3">
-            <p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
+            <p class="text-5xl font-bold gap-3">
               <span class="text-lg">रू.</span>
               {price}
 
-              <span class="text-xl font-[Poppins] font-normal">
-                {" "}
+              <span class={"text-lg font-[300] " + poppinsfont}>
                 /{duration}
               </span>
             </p>
@@ -48,13 +69,19 @@ function EachPlanBest({
               {savings ? savings : "with a 3-yr term (70% savings)"}
             </p>
             <p class="text-xs mb-2 pb-2 font-normal text-white">
-              {renews ? renews : "Renews at same price"}
+              {renews
+                ? renews
+                : `You pay Rs.${
+                    price * 36
+                  } today. Renews at same price on ${dateAfter3Years.getDay()} ${
+                    months[dateAfter3Years.getMonth()]
+                  }, ${dateAfter3Years.getFullYear()}.`}
             </p>
           </div>
           <Link
             href={buyLink}
             class={
-              "text-center hover:scale-105 transition duration-500 w-full rounded-lg py-3 bg-white text-black text-[14px] font-[500] " +
+              "text-center hover:scale-105 transition duration-500 w-full rounded-md py-3 bg-white text-black text-[14px] font-[500] " +
               poppinsfont
             }
           >
@@ -62,15 +89,17 @@ function EachPlanBest({
           </Link>
 
           <div class="w-full mt-4 space-y-8 flex flex-col">
-            <div>{children}</div>
+            <div className={"font-[300] " + poppinsfont}>{children}</div>
           </div>
         </div>
         {viewMoreLink ? (
           <Link href={viewMoreLink} class="mt-auto w-full">
             <div class="mt-8 lg:mt-15 flex justify-center py-5 px-10 text-black rounded-b-[24px] bg-[#D0DDFF]">
               <div class="flex gap-1 items-center">
-                <span class={"text-[13px] font-[500] " + poppinsfont}>
-                  View All Features
+                <span
+                  class={"text-[16px] text-[#1D4191] font-[500] " + poppinsfont}
+                >
+                  View all features
                 </span>
                 <svg
                   class="h-4 w-4"

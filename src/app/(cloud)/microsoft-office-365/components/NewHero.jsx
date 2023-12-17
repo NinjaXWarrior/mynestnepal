@@ -57,7 +57,7 @@ const NewHero = () => {
                 sourceserifprofont
               }
             >
-              Collaborate, Create & 
+              Collaborate, Create &
               <div className="flex items-center w-full justify-start">
                 <div>connect with</div>
                 <Image
@@ -68,7 +68,9 @@ const NewHero = () => {
                 />
               </div>
             </div>
-            <div className={"text-[#C6C6C6] grid grid-cols-2 text-[16px]"}>
+            <div
+              className={"text-[#C6C6C6] grid grid-cols-2 text-[16px] gap-x-4"}
+            >
               <div
                 className={
                   "text-[#747474] flex items-center justify-start mt-3 " +
@@ -81,7 +83,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                Get blazing fast performance
+                Get Real-time Collaboration
               </div>
               <div
                 className={
@@ -95,7 +97,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                Witness the power of web hosting
+                Witness the power of Cloud-Powered Storage
               </div>
               <div
                 className={
@@ -109,7 +111,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                99.99% uptime guarantee
+                Get Constantly Updated Apps
               </div>
               <div
                 className={
@@ -123,7 +125,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                100% support guarantee
+                Integrated Security and Compliance
               </div>
             </div>
             <div
@@ -203,7 +205,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Reduced Performance
+                  24x7 Support Guranteed
                 </div>
               </div>
             </div>

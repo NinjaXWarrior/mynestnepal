@@ -1,16 +1,11 @@
 import Header from "@/components/layout/header/Header";
 import "./globals.css";
-import { Poppins } from "next/font/google";
 import "bootstrap-icons/font/bootstrap-icons.css";
-import Search from "@/components/layout/header/Search";
 import Footer from "@/components/layout/footer";
 import StartJourney from "@/components/StartJourney";
 import Testimonials from "@/components/Testimonials";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
-});
+import { montserratfont } from "@/components/font/montserrat";
+import NextTopLoader from "nextjs-toploader";
 
 export default function RootLayout({ children }) {
   return (
@@ -23,7 +18,18 @@ export default function RootLayout({ children }) {
         <meta name="copyright" content="Nest Nepal" />
         <meta property="og:type" content="product" />
       </head>
-      <body className="max-w-[100vw] overflow-x-hidden">
+      <body className={"max-w-[100vw] overflow-x-hidden " + montserratfont}>
+        <NextTopLoader
+          color="#3366CC"
+          initialPosition={0.08}
+          crawlSpeed={200}
+          height={3}
+          crawl={true}
+          showSpinner={false}
+          easing="ease"
+          speed={200}
+          shadow="0 0 10px #3366CC,0 0 5px #3366CC"
+        />
         <Header />
 
         <main>
@@ -32,16 +38,6 @@ export default function RootLayout({ children }) {
           <Testimonials />
         </main>
         <Footer />
-        {/* <script src="../js/index.js"></script>
-				<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
-				<script
-					src="https://kit.fontawesome.com/d175ec5f92.js"
-					crossorigin="anonymous"
-				></script>
-				<script
-					is:inline
-					src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.6.5/flowbite.min.js"
-				></script> */}
       </body>
     </html>
   );

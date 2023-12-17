@@ -35,7 +35,9 @@ const NewHero = () => {
               </div>
               workspace today.
             </div>
-            <div className={"text-[#C6C6C6] grid grid-cols-2 text-[16px]"}>
+            <div
+              className={"text-[#C6C6C6] grid grid-cols-2 text-[16px] gap-x-4"}
+            >
               <div
                 className={
                   "text-[#747474] flex items-center justify-start mt-3 " +
@@ -48,7 +50,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                Recommended by WordPress.org
+                Get Integrated Collaboration
               </div>
               <div
                 className={
@@ -62,7 +64,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                Witness the power of wordpress cloud
+                Cloud-Powered Productivity
               </div>
               <div
                 className={
@@ -76,7 +78,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                99.99% uptime guarantee
+                Real-Time Co-authoring
               </div>
               <div
                 className={
@@ -90,7 +92,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                100% support guarantee
+                Advanced Security Measures
               </div>
             </div>
             <div
@@ -116,7 +118,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Peace of Mind
+                  Cloud Based Platform
                 </div>
               </div>
               <div
@@ -170,7 +172,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Reduced Performance
+                  24x7 Support Guranteed
                 </div>
               </div>
             </div>

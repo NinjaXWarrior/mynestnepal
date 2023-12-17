@@ -136,7 +136,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Accessibility
+                  24x7 Support
                 </div>
               </div>
             </div>

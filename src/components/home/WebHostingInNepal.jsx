@@ -9,11 +9,11 @@ function WebHostingInNepal() {
       <div class="container mx-auto md:4/4">
         <p
           class={
-            "text-center md:text-xl uppercase font-[500] " + poppinsfont
+            "text-center md:text-xl font-[500] " + poppinsfont
           }
         >
-          best web hosting company with a decade of &nbsp;
-          <span class="text-[#00b67a]">expertise.</span>
+          Best Hosting Company with a Decade of &nbsp;
+          <span class="text-[#00b67a]">Expertise.</span>
         </p>
 
         <p

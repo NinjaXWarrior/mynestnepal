@@ -15,7 +15,7 @@ function HostingPlans() {
         </div>
         <div
           className={
-            "mt-4 text-[#000000] font-[400] text-[18px] max-w-[800px] text-center " +
+            "mt-4 text-[#485C77] font-[400] text-[18px] max-w-[800px] text-center " +
             poppinsfont
           }
         >

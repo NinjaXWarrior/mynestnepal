@@ -68,7 +68,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                Witness the power of web hosting
+                Witness the power of nepal based VPS
               </div>
               <div
                 className={
@@ -134,7 +134,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Improved SEO
+                  Improved Security
                 </div>
               </div>
               <div
@@ -152,7 +152,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Better Support
+                  Enhanced Performance
                 </div>
               </div>
               <div
@@ -170,7 +170,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Enhanced Performance
+                  24x7 Support Guranteed
                 </div>
               </div>
             </div>

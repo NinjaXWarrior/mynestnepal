@@ -72,7 +72,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                Witness the power of web hosting
+                Witness the power of cloud hosting
               </div>
               <div
                 className={
@@ -174,7 +174,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Accessibility
+                  Quick Support
                 </div>
               </div>
             </div>

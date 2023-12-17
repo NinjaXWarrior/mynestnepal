@@ -365,7 +365,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Peace of Mind
+                  99.99% Uptime Guarantee
                 </div>
               </div>
               <div
@@ -419,7 +419,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Reduced Performance
+                  24x7 Support Guarantee
                 </div>
               </div>
             </div>

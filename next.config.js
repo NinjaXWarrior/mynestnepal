@@ -37,6 +37,7 @@ const nextConfig = {
   env: {
     WHOIS_API: process.env.WHOIS_API,
   },
+  optimizeFonts: false,
 };
 
 module.exports = nextConfig;
