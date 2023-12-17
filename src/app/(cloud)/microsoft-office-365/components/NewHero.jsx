@@ -151,7 +151,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Peace of Mind
+                  Productive Collaboration
                 </div>
               </div>
               <div

@@ -140,7 +140,7 @@ const Hero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Cloud Based Storage
+                  Productive Collaboration
                 </div>
               </div>
               <div
@@ -157,7 +157,9 @@ const Hero = () => {
                     className="px-3 pb-3"
                   />
                 </div>
-                <div className="text-center text-[14px] leading-5">Highly Secure Platform</div>
+                <div className="text-center text-[14px] leading-5">
+                  Highly Secure Platform
+                </div>
               </div>
               <div
                 className={
