@@ -11,21 +11,13 @@ import Link from "next/link";
 const Hero = () => {
   const [domain, setDomain] = React.useState("");
   const [actionQuery, setActionQuery] = React.useState("");
-  const [tdl, setTdl] = React.useState(".com");
 
   useEffect(() => {
-    if (tdl != "specify") {
-      return setActionQuery(
-        "https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query=" +
-          domain +
-          tdl
-      );
-    }
     return setActionQuery(
       "https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query=" +
         domain
     );
-  }, [domain, tdl]);
+  }, [domain]);
 
   const reference = useRef(null);
 
@@ -64,13 +56,13 @@ const Hero = () => {
               <div className="flex mt-8">
                 <Link
                   href="web-hosting"
-                  className="bg-[#1DFFFF] rounded-lg py-[12px] px-[24px] text-black hover:bg-[#4fe1e1] transition-all duration-200 ease-in-out"
+                  className="bg-[#1DFFFF] rounded-lg py-[12px] px-[24px] text-black hover:bg-[#4fe1e1] transition-all duration-200 ease-in-out font-[300]"
                 >
                   Host Your Site
                 </Link>
                 <Link
                   href="hosting"
-                  className="ms-6 bg-transparent rounded-lg py-[12px] px-[24px] text-white border border-[#1DFFFF] transition-all duration-200 ease-in-out hover:bg-[#1DFFFF] hover:text-black"
+                  className="ms-6 bg-transparent rounded-lg py-[12px] px-[24px] text-white border border-[#1DFFFF] transition-all duration-200 ease-in-out hover:bg-[#1DFFFF] hover:text-black font-[300]"
                 >
                   Learn More
                 </Link>
@@ -189,18 +181,6 @@ const Hero = () => {
                     className="border border-[#1C3796] w-full me-6 px-5 outline-none rounded-2xl focus-within:border-2 transition-all duration-200 ease-in-out"
                     required
                   />
-                  <select
-                    className="absolute right-10 top-4 border-none outline-none pe-1 me-2"
-                    onChange={(e) => {
-                      setTdl(e.target.value);
-                    }}
-                  >
-                    <option value=".com">.com</option>
-                    <option value=".net">.net</option>
-                    <option value=".org">.org</option>
-                    <option value=".xyz">.xyz</option>
-                    <option value="specify">specify</option>
-                  </select>
                 </div>
 
                 <button className="bg-[#1C3796] text-white rounded-[32px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-[#283872]">

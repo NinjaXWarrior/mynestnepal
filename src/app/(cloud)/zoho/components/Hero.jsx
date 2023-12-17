@@ -72,7 +72,7 @@ const Hero = () => {
                   width={20}
                   className="me-2"
                 />
-                Get blazing fast performance
+                Get Collaborative Email Platform
               </div>
               <div
                 className={
@@ -86,7 +86,7 @@ const Hero = () => {
                   width={20}
                   className="me-2"
                 />
-                Witness the power of web hosting
+                Secure Cloud Storage for Attachments
               </div>
               <div
                 className={
@@ -100,7 +100,7 @@ const Hero = () => {
                   width={20}
                   className="me-2"
                 />
-                99.99% uptime guarantee
+                Intuitive User Interface
               </div>
               <div
                 className={
@@ -114,7 +114,7 @@ const Hero = () => {
                   width={20}
                   className="me-2"
                 />
-                100% support guarantee
+                Get Advanced Security Measures
               </div>
             </div>
             <div
@@ -140,7 +140,7 @@ const Hero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Communication
+                  Cloud Based Storage
                 </div>
               </div>
               <div
@@ -157,9 +157,7 @@ const Hero = () => {
                     className="px-3 pb-3"
                   />
                 </div>
-                <div className="text-center text-[14px] leading-5">
-                  Task Management
-                </div>
+                <div className="text-center text-[14px] leading-5">Highly Secure Platform</div>
               </div>
               <div
                 className={
@@ -176,7 +174,7 @@ const Hero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Automate Workflow
+                  Collaborative Systems
                 </div>
               </div>
               <div
@@ -194,7 +192,7 @@ const Hero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Knowledge Base
+                  24x7 Support Guranteed
                 </div>
               </div>
             </div>

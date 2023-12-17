@@ -37,7 +37,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                Recommended by WordPress.org
+                Powerful computing capabilities
               </div>
               <div
                 className={
@@ -50,7 +50,7 @@ const NewHero = () => {
                   width={20}
                   className="me-2"
                 />
-                Witness the power of wordpress cloud
+                Exclusive CPU, RAM, and storage resources
               </div>
               <div
                 className={
@@ -98,7 +98,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Customization
+                  High Speed Storage SSDs
                 </div>
               </div>
               <div
@@ -116,7 +116,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Dedicated IP Address
+                  Enhanced Security
                 </div>
               </div>
               <div
@@ -133,7 +133,10 @@ const NewHero = () => {
                     className="px-3 pb-3"
                   />
                 </div>
-                <div className="text-center text-[14px] leading-5">Support</div>
+                <div className="text-center text-[14px] leading-5">
+                  {" "}
+                  Dedicated IP Address
+                </div>
               </div>
               <div
                 className={
@@ -150,7 +153,7 @@ const NewHero = () => {
                   />
                 </div>
                 <div className="text-center text-[14px] leading-5">
-                  Accessibility
+                  24x7 Support Guranteed
                 </div>
               </div>
             </div>

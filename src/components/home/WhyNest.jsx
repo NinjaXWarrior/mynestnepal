@@ -10,7 +10,7 @@ const WhyNest = () => {
         <div className={"text-4xl text-center lg:text-5xl font-bold " + sourceserifprofont}>
           Why <span className="text-[#1D4191]">Nest Nepal ?</span>
         </div>
-        <div className="mt-4 max-w-[800px] font-[500] text-center text-md md:text-lg">
+        <div className="mt-4 max-w-[800px] font-[400] text-center text-md md:text-lg">
           With over 5 years of hosting experience, we focus on successful sites
           for web designers, developers, bloggers an online businesses. Our
           community and support helps you create a website fast and easy!

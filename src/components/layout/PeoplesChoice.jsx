@@ -13,7 +13,7 @@ function PeoplesChoice(children) {
     dots: false,
     infinite: true,
     speed: 500,
-    slidesToShow: 3,
+    slidesToShow: 4,
     slidesToScroll: 1,
     autoplay: true,
     autoplaySpeed: 5000,
@@ -66,7 +66,7 @@ function PeoplesChoice(children) {
 
   return (
     <>
-      <section class="px-4 lg:px-16 my-10 container mx-auto">
+      <section class="px-4 my-10 container mx-auto">
         <p class="text-center text-xl text-[#1d2a3b] font-[500]">
           Tens of Five Star Ratings.{" "}
           <span class="text-[#00b67a]">Every Day.</span>
@@ -92,7 +92,7 @@ function PeoplesChoice(children) {
                 width="100px"
               />
 
-              <p class="text-2xl my-5">
+              <p class="text-lg my-5 font-[300]">
                 They have good hosting in Nepal as well as very responsive
                 customer service. They provide wide variety and range of hosting
                 plans curated according to customer requirement.
@@ -112,7 +112,7 @@ function PeoplesChoice(children) {
                 width="100px"
               />
 
-              <p class="text-2xl my-5">
+              <p class="text-lg my-5 font-[300]">
                 I have been using Nest Nepal as my hosting provider in Nepal for
                 quite a while now and to my surprise the support team is always
                 there even in the midnight to assist if anything goes out of
@@ -133,7 +133,7 @@ function PeoplesChoice(children) {
                 width="100px"
               />
 
-              <p class="text-2xl my-5">
+              <p class="text-lg my-5 font-[300]">
                 Nest Nepal is great at its work. Their hosting packages is ideal
                 for any type of works. I have been using their hosting for a
                 year and it's best web hosting in Nepal. Customer Support is
@@ -154,7 +154,7 @@ function PeoplesChoice(children) {
                 width="100px"
               />
 
-              <p class="text-2xl my-5">
+              <p class="text-lg my-5 font-[300]">
                 NestNepal.com is one of the best web hosting in Nepal. They've
                 been without fail being the affordable and quickest webhosting
                 company around.
@@ -174,7 +174,7 @@ function PeoplesChoice(children) {
                 width="100px"
               />
 
-              <p class="text-2xl my-5">
+              <p class="text-lg my-5 font-[300]">
                 If you're looking for a top-notch web hosting provider in Nepal,
                 then Nest Nepal is the right choice for you. They offer quality
                 services and have the best 24/7 support team in the industry.

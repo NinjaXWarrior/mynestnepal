@@ -1,3 +1,4 @@
+import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Showcase from "@/components/reusables/domains/Showcase";
 import Link from "next/link";
@@ -13,7 +14,7 @@ function Hero() {
         <h2 class={"text-5xl font-extrabold " + sourceserifprofont}>
           Choose a Best Name for your Business.
         </h2>
-        <span class="text-md font-['source_serif_pro']">
+        <span class={"text-lg " + poppinsfont}>
           Register your Domain at Nepal's No.1 Domain Registrar & Get your
           Business online Today with our Web Hosting Plans.
         </span>

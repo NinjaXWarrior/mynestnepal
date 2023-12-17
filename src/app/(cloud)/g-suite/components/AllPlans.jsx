@@ -26,10 +26,17 @@ const AllPlans = () => {
               />
             </div>
             <div className="basis-2/3 mt-4 md:mt-0">
-              <div className="font-bold text-center md:text-start">Google Drive</div>
-              <div className={"text-sm mt-2 leading-[26px] text-center md:text-start " + poppinsfont}>
-                With this PC only app, precisely layout and style pictures,
-                text, calendars, and border.
+              <div className="font-bold text-center md:text-start">
+                Google Drive
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
+                Cloud storage and collaboration hub for seamless file sharing
+                and organization.
               </div>
             </div>
           </div>
@@ -43,10 +50,17 @@ const AllPlans = () => {
               />
             </div>
             <div className="basis-2/3 mt-4 md:mt-0">
-              <div className="font-bold text-center md:text-start">Google Docs</div>
-              <div className={"text-sm mt-2 leading-[26px] text-center md:text-start " + poppinsfont}>
-                Create, Edit & Share Documents on the Go either Online or
-                Offline.
+              <div className="font-bold text-center md:text-start">
+                Google Docs
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
+                Real-time collaborative editing, creating, and sharing of
+                documents for efficient teamwork.
               </div>
             </div>
           </div>
@@ -60,9 +74,17 @@ const AllPlans = () => {
               />
             </div>
             <div className="basis-2/3 mt-4 md:mt-0">
-              <div className="font-bold text-center md:text-start">Google Calender</div>
-              <div className={"text-sm mt-2 leading-[26px] text-center md:text-start " + poppinsfont}>
-                Schedule your Meetings & Manage your time.
+              <div className="font-bold text-center md:text-start">
+                Google Calender
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
+                Plan, schedule, and coordinate events effortlessly with
+                intuitive time management and reminders.{" "}
               </div>
             </div>
           </div>
@@ -76,9 +98,17 @@ const AllPlans = () => {
               />
             </div>
             <div className="basis-2/3 mt-4 md:mt-0">
-              <div className="font-bold text-center md:text-start">Google Sheets</div>
-              <div className={"text-sm mt-2 leading-[26px] text-center md:text-start " + poppinsfont}>
-                Build, edit & Share Spreadsheets Online or Offline.
+              <div className="font-bold text-center md:text-start">
+                Google Sheets
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
+                Dynamic online spreadsheets facilitating collaborative data
+                analysis and organized project tracking.
               </div>
             </div>
           </div>
@@ -92,9 +122,17 @@ const AllPlans = () => {
               />
             </div>
             <div className="basis-2/3 mt-4 md:mt-0">
-              <div className="font-bold text-center md:text-start">Google Chat</div>
-              <div className={"text-sm mt-2 leading-[26px] text-center md:text-start " + poppinsfont}>
-                Real time, Real Conversation with Chat.
+              <div className="font-bold text-center md:text-start">
+                Google Chat
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
+                Design, collaborate, and deliver impactful presentations with
+                ease using intuitive and creative slide creation tools.
               </div>
             </div>
           </div>
@@ -108,10 +146,17 @@ const AllPlans = () => {
               />
             </div>
             <div className="basis-2/3 mt-4 md:mt-0">
-              <div className="font-bold text-center md:text-start">Google Slides</div>
-              <div className={"text-sm mt-2 leading-[26px] text-center md:text-start " + poppinsfont}>
-                Present your ideas with google slides and stay on top in
-                business
+              <div className="font-bold text-center md:text-start">
+                Google Slides
+              </div>
+              <div
+                className={
+                  "text-sm mt-2 leading-[26px] text-center md:text-start " +
+                  poppinsfont
+                }
+              >
+                Instant communication and collaboration within teams through
+                real-time messaging and file sharing.
               </div>
             </div>
           </div>
