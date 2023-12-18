@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     tools {
-        nodejs 'NodeJs for RMS'
+        nodejs 'Nodejs For NestNepal.com'
     }
 
     environment {
