@@ -24,49 +24,49 @@ function CMS() {
             loading="lazy"
             src="/images/home/cms1.png"
             alt="Nest Nepal provide the best drupal control panel"
-            className="max-w-[125px] max"
+            className="max-w-[100px] md:max-w-[125px] max"
           />
           <img
             loading="lazy"
             src="/images/cms/word.png"
             alt="Nest Nepal provide the wordpress for easy website building"
-            className="max-w-[125px]"
+            className="max-w-[100px] md:max-w-[125px]"
           />
           <img
             loading="lazy"
             src="/images/cms/gh.png"
             alt="neest nepal provides best ghost cms for easy website building"
-            className="max-w-[175px]"
+            className="max-w-[150px] md:max-w-[175px]"
           />
           <img
             loading="lazy"
             src="/images/home/cms4.png"
             alt="Nest Nepal provides the drupal cms services for faster site building"
-            className="max-w-[125px]"
+            className="max-w-[100px] md:max-w-[125px]"
           />
           <img
             loading="lazy"
             src="/images/cms/mag.png"
             alt="Nest Nepal provide the best cPanel control panel"
-            className="max-w-[125px] max"
+            className="max-w-[100px] md:max-w-[125px] max"
           />
           <img
             loading="lazy"
             src="/images/home/cms2.png"
             alt="Nest Nepal provides django cms for easy website building"
-            className="max-w-[125px]"
+            className="max-w-[100px] md:max-w-[125px]"
           />
           <img
             loading="lazy"
             src="/images/cms/node.png"
             alt="Nest Nepal provides nodejs cms for easy website building"
-            className="max-w-[175px]"
+            className="max-w-[150px] md:max-w-[175px]"
           />
           <img
             loading="lazy"
             src="/images/home/cms3.png"
             alt="Nest Nepal provides postgre cms for easy website building"
-            className="max-w-[125px]"
+            className="max-w-[100px] md:max-w-[125px]"
           />
         </div>
       </div>
