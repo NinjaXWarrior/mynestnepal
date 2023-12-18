@@ -6,7 +6,11 @@ import StartJourney from "@/components/StartJourney";
 import Testimonials from "@/components/Testimonials";
 import { montserratfont } from "@/components/font/montserrat";
 import NextTopLoader from "nextjs-toploader";
-import Chatwoot from "./Chatwoot";
+import dynamic from "next/dynamic";
+
+const Chatwoot = dynamic(() => import("./Chatwoot"), {
+  ssr: false,
+});
 
 export default function RootLayout({ children }) {
   return (
@@ -40,7 +44,7 @@ export default function RootLayout({ children }) {
         </main>
         <Footer />
 
-      <Chatwoot />
+        <Chatwoot />
       </body>
     </html>
   );
