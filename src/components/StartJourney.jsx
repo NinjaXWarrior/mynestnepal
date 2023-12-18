@@ -19,7 +19,7 @@ function StartJourney() {
         <div class="mx-auto flex justify-center items-center my-8 flex-row">
           <div class="mx-2">
             <Link
-              href="/hosting#plans"
+              href="https://wa.me/+9779815111199"
               class={
                 "px-0 md:px-16 py-3 text-[16px] border-2 border-transparent transition-colors duration-700 transform g-[#63C9FA] bg-[#D7E9FD] hover:bg-[#ffffff] text-black rounded-[4px] my-10 border-indigo-300 font-[500] " +
                 poppinsfont
