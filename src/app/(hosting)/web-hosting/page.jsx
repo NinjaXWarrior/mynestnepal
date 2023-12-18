@@ -5,11 +5,11 @@ import BestNepaliHosting from "./components/BestNepaliHosting";
 import Comparision from "./components/Comparision";
 import HostingPlans from "./components/HostingPlans";
 import StandardOnAll from "./components/StandardOnAll";
-import WeLoveHelping from "./components/WeLoveHelping";
 import NewHero from "./components/NewHero";
 import DomainSearch from "@/components/home/DomainSearch";
 import WhyNest from "./components/WhyNest";
 import Benefits from "./components/Benefits";
+import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
