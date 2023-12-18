@@ -200,8 +200,8 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                       </svg>
                     </MenuItem>
                   </li>
-                  <li class="text-sm menu-bold">
-                    <Link href="/hosting">
+                  <li class="text-md menu-bold">
+                    <Link href="/hosting" onClick={handleClick}>
                       <button
                         type="button"
                         class="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
@@ -402,8 +402,8 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                       </svg>
                     </MenuItem>
                   </li>
-                  <li class="text-sm menu-bold">
-                    <Link href="/hosting">
+                  <li class="text-md menu-bold">
+                    <Link href="/hosting" onClick={handleClick}>
                       <button
                         type="button"
                         class="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
@@ -508,8 +508,8 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                       </svg>
                     </MenuItem>
                   </li>
-                  <li class="text-sm menu-bold">
-                    <Link href="/hosting">
+                  <li class="text-md menu-bold">
+                    <Link href="/hosting" onClick={handleClick}>
                       <button
                         type="button"
                         class="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
@@ -566,8 +566,8 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                       </svg>
                     </MenuItem>
                   </li>
-                  <li class="text-sm menu-bold mb-20">
-                    <Link href="/hosting">
+                  <li class="text-md menu-bold mb-20">
+                    <Link href="/hosting" onClick={handleClick}>
                       <button
                         type="button"
                         class="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
@@ -798,8 +798,8 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                       </svg>
                     </MenuItem>
                   </li>
-                  <li class="text-sm menu-bold">
-                    <Link href="/hosting">
+                  <li class="text-md menu-bold">
+                    <Link href="/hosting" onClick={handleClick}>
                       <button
                         type="button"
                         class="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
