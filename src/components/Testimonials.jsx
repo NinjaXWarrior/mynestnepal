@@ -8,6 +8,7 @@ import { sourceserifprofont } from "./font/sourceserifpro";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
+import styled from "styled-components";
 
 function Testimonials() {
   var settings = {
@@ -22,6 +23,24 @@ function Testimonials() {
     adaptiveHeight: true,
     arrows: false,
   };
+
+  const SliderWrap = styled.div`
+    .slick-slider {
+      -webkit-user-select: text;
+      -khtml-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
+      .slick-list {
+        .slick-track {
+          display: flex !important;
+          .slick-slide {
+            height: inherit !important;
+          }
+        }
+      }
+    }
+  `;
 
   return (
     <section class="px-4 lg:px-16 py-16 bg-[#D7E9FD]">
@@ -68,38 +87,40 @@ function Testimonials() {
               </svg>
             </Link>
           </div>
-          <Slider {...settings} className="lg:w-1/2">
-            {TestimonialsData.map((data, index) => (
-              <div
-                className="p-3 md:p-5 overflow-hidden relative flex items-center content-center"
-                key={index}
-              >
-                <div class="space-y-5 lg:space-y-10">
-                  <p class="text-[18px] md:leading-8 leading-8 font-[400] text-black">
-                    {data.testimonial}
-                  </p>
+          <SliderWrap className="lg:w-1/2">
+            <Slider {...settings}>
+              {TestimonialsData.map((data, index) => (
+                <div
+                  className="p-3 md:p-5 overflow-hidden relative flex items-center content-center"
+                  key={index}
+                >
+                  <div class="space-y-5 lg:space-y-10">
+                    <p class="text-[18px] md:leading-8 leading-8 font-[400] text-black">
+                      {data.testimonial}
+                    </p>
 
-                  <div class="flex items-center gap-[12px]">
-                    <img
-                      loading="lazy"
-                      src={data.avatar}
-                      alt="reviewer"
-                      width="60px"
-                      height="60px"
-                      class="rounded-full"
-                    />
+                    <div class="flex items-center gap-[12px]">
+                      <img
+                        loading="lazy"
+                        src={data.avatar}
+                        alt="reviewer"
+                        width="60px"
+                        height="60px"
+                        class="rounded-full"
+                      />
 
-                    <div>
-                      <p class="font-semibold font-['source_serif_pro'] text-xl md:text-2xl">
-                        {data.name}
-                      </p>
-                      <p class="md:text-lg">{data.designation}</p>
+                      <div>
+                        <p class="font-semibold font-['source_serif_pro'] text-xl md:text-2xl">
+                          {data.name}
+                        </p>
+                        <p class="md:text-lg">{data.designation}</p>
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
-            ))}
-          </Slider>
+              ))}
+            </Slider>
+          </SliderWrap>
         </div>
       </div>
     </section>
