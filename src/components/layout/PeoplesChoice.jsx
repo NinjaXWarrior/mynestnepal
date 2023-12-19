@@ -221,7 +221,7 @@ function PeoplesChoice(children) {
           </div>
           <div className="flex">
             <button
-              className="flex items-center justify-center w-[55px] h-[55px] rounded-[50%] border-[2px] border-black"
+              className="flex items-center justify-center w-[55px] h-[55px] rounded-[50%] border-[2px] border-black hover:bg-black hover:text-white duration-300 transition-all ease-in-out"
               onClick={() => {
                 handlePrevSlide();
               }}
@@ -229,7 +229,7 @@ function PeoplesChoice(children) {
               <ArrowLeft />
             </button>
             <button
-              className="flex items-center justify-center w-[55px] h-[55px] rounded-[50%] border-[2px] border-black ms-6"
+              className="flex items-center justify-center w-[55px] h-[55px] rounded-[50%] border-[2px] border-black hover:bg-black hover:text-white duration-300 transition-all ease-in-out ms-6"
               onClick={() => {
                 handleNextSlide();
               }}
