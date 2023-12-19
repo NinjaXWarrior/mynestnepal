@@ -44,7 +44,7 @@ export default async function page() {
         des="The first class eCommerce Hosting in Nepal. Take the advantage of Global Cloud Platforms which comes with Load Balancers, Free DDoS Protection, White labelled Nameservers, Scalability and Priority support - Included in eCommerce Hosting by Nest Nepal"
         link="#plans"
         buttonName="Get Started"
-        image="/images/ecom/1.png"
+        image="/images/ecom/1.jpg"
         alt="Boost your Digital Business Potential With eCommerce Hosting"
       />
       <LeftRight
@@ -53,7 +53,7 @@ export default async function page() {
         des="Our Website Backup automatically backs up your data – every day. You can restore your data with a single click. Plus, we do run a Daily Malware scan to ensure Your WordPress."
         link="#plans"
         buttonName="Get Started"
-        image="/images/ecom/2.png"
+        image="/images/ecom/2.jpg"
         alt="Boost your Digital Business Potential With eCommerce Hosting"
       />
       <DomainSearch />
@@ -64,7 +64,7 @@ export default async function page() {
         des="The eCommerce Hosting in Nepal Plans are made in Such a way that they are highly scalable, Efficient and are Guaranteed with 100% Uptime. This means that your Hosting Server never goes down."
         link="#plans"
         buttonName="Get Started"
-        image="/images/ecom/3.png"
+        image="/images/ecom/3.jpg"
         alt="Boost your Digital Business Potential With eCommerce Hosting"
       />
       <LeftRight
@@ -73,7 +73,7 @@ export default async function page() {
         des="Ecommerce hosting prioritize maintaining a high level of uptime, ensuring that your online store remains accessible to customers at all times. Reliable hosting infrastructure and server optimization measures minimize the risk of downtime, keeping your store open for business."
         link="#plans"
         buttonName="Get Started"
-        image="/images/ecom/4.png"
+        image="/images/ecom/4.jpg"
         alt="Boost your Digital Business Potential With eCommerce Hosting"
       />
       <WhyNest />
