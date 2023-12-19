@@ -44,7 +44,7 @@ export default async function page() {
         des="Gain the trust of your customers by getting professional email address on your business domain name with Google mail for business. You can also create as many group addresses as per your requirement, like marketing@yourcompany.com, sales@yourcompany.com"
         link="#plans"
         buttonName="Get Started"
-        image="/images/gsuite/1.png"
+        image="/images/gsuite/1.jpg"
         alt="ease and comfort"
       />
       <RightLeft
@@ -53,7 +53,7 @@ export default async function page() {
         des="Host HD video conferences with Google Meet for up to 250 participants within or outside your team. Get great features like built-in screen-sharing, automatic focus on whoever is speaking, intelligent muting to prevent background noise."
         link="#plans"
         buttonName="Get Started"
-        image="/images/gsuite/2.png"
+        image="/images/gsuite/2.jpg"
         alt="collaboration"
       />
       <LeftRight
@@ -62,7 +62,7 @@ export default async function page() {
         des="Manage users, groups, permissions and migrate existing accounts to Google Workspace easily from the Admin Console."
         link="#plans"
         buttonName="Get Started"
-        image="/images/gsuite/3.png"
+        image="/images/gsuite/3.jpg"
         alt="easy management"
       />
       <DomainSearch />

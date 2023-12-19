@@ -8,7 +8,7 @@ function StartJourney() {
       <div class="container mx-auto flex flex-col justify-center items-center">
         <div
           class={
-            "text-center font-bold lg:text-4xl md:text-3xl text-3xl flex gap-4 flex-col justify-center items-center text-[#ffffff] " +
+            "text-center font-bold lg:text-4xl md:text-3xl text-3xl flex gap-4 flex-col justify-center items-center text-[#ffffff] max-w-[1200px] " +
             sourceserifprofont
           }
         >
