@@ -49,14 +49,14 @@ export default function Home() {
       <LeftRight
         title="Feel the Speed of WordPress, Its how it meant to be."
         des="Our LiteSpeed Servers provides Proper caching to your WordPress site to maintain the Performance & Speed while maintaining resource usage low."
-        image="/images/Nest/lr2.png"
+        image="/images/Nest/lr2.jpg"
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="/wordpress-hosting-in-nepal"
         buttonName="Get Started"
       />
       <RightLeft
         title="Switching from another host? Get free migration!"
-        image="/images/Nest/lr3.png"
+        image="/images/Nest/lr3.jpg"
         alt="get easily migrated to nest nepal"
         des="Our dedicated Server Migrations Team is standing by to transfer all your web content without dataloss and downtime."
         buttonName="WhatsApp Now"
@@ -67,7 +67,7 @@ export default function Home() {
       <BuildAndHost />
       <RightLeft
         title="Don't Get Mad, Get WordPress"
-        image="/images/Nest/lr1.png"
+        image="/images/Nest/lr1.jpg"
         alt="Get all the premium tools from Nest Nepal and get your business online in a matter of no time."
         des="Nothing works better than a light speed fast WordPress with all the premium WordPress tools and top notch security."
         buttonName="Get Started"

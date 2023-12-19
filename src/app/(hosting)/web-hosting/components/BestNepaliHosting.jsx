@@ -9,7 +9,7 @@ function BestNepaliHosting() {
       <RightLeft
         subtitle="Affordable and Beginner friendly."
         title="Anyone can get it, Anyone can use it."
-        image="/images/web-hosting/web-rl.png"
+        image="/images/web-hosting/web-rl.jpg"
         alt="Nest Nepal provides smooth experience to your online business increasing the site speed"
         des="Web Hosting allows multiple websites to share server resources, making it a cost-effective option for individuals and small businesses starting their online presence."
         buttonName="Get Started"

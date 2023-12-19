@@ -14,7 +14,7 @@ function StandardOnAll() {
         }
         link={"#plans"}
         buttonName={"Get Started"}
-        image={"/images/web-hosting/web-lr.png"}
+        image={"/images/web-hosting/web-lr.jpg"}
         alt={
           "Nest Nepal provides smooth experience to your online business increasing the site speed"
         }
