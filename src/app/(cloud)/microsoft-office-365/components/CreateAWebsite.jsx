@@ -22,7 +22,7 @@ function CreateAWebsite() {
 
         <div class="flex w-full justify-center">
           <Image
-            src="/images/microsoft/cb3.png"
+            src="/images/microsoft/cb3.jpg"
             width={1400}
             height={1400}
             alt="microsoft 365"
@@ -32,7 +32,7 @@ function CreateAWebsite() {
           <div class="flex flex-col flex-wrap">
             <div>
               <Image
-                src="/images/microsoft/cb1.png"
+                src="/images/microsoft/cb1.jpg"
                 width={800}
                 height={800}
                 alt=""
@@ -70,7 +70,7 @@ function CreateAWebsite() {
           <div class="flex flex-col flex-wrap">
             <div>
               <Image
-                src="/images/microsoft/cb2.png"
+                src="/images/microsoft/cb2.jpg"
                 width={800}
                 height={800}
                 alt=""

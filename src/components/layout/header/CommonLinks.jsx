@@ -71,7 +71,7 @@ function CommonLinks({ handleNavbarContentState, sideLinksRef }) {
                 </span>
                 <p class="cursor-pointer" id="menu-opener" data-name="phone">
                   <svg
-                    class="w-6 h-[31px] pt-2 xl:hidden"
+                    class="w-6 h-[31px] xl:hidden"
                     viewBox="0 0 24 24"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"

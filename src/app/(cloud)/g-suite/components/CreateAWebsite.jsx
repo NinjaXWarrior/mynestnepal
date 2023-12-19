@@ -32,7 +32,7 @@ function CreateAWebsite() {
           <div class="flex flex-col flex-wrap">
             <div>
               <Image
-                src="/images/other/microsoft.png"
+                src="/images/other/microsoft.jpg"
                 width={800}
                 height={800}
                 alt=""
@@ -68,7 +68,7 @@ function CreateAWebsite() {
           <div class="flex flex-col flex-wrap">
             <div>
               <Image
-                src="/images/other/zoho.png"
+                src="/images/other/zoho.jpg"
                 width={800}
                 height={800}
                 alt=""

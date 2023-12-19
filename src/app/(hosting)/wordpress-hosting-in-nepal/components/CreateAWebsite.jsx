@@ -26,7 +26,7 @@ function CreateAWebsite() {
         </div>
 
         <div class=" px-4 py-12 grid md:grid-cols-2 gap-x-5 gap-y-10">
-          <div class="flex flex-col flex-wrap px-10">
+          <div class="flex flex-col flex-wrap md:px-10">
             <div>
               <img src="/images/Nest/19.png" alt="cloud hosting" />
             </div>
@@ -58,7 +58,7 @@ function CreateAWebsite() {
             </div>
           </div>
 
-          <div class="flex flex-col flex-wrap px-10">
+          <div class="flex flex-col flex-wrap md:px-10">
             <div>
               <img src="/images/Nest/20.png" alt="" />
             </div>
