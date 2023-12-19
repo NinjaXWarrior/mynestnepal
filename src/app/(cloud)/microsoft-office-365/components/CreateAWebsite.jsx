@@ -28,23 +28,18 @@ function CreateAWebsite() {
             alt="microsoft 365"
           />
         </div>
-        <div class=" py-14 grid md:grid-cols-2 gap-x-16 gap-y-10">
+        <div class=" py-14 grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-10">
           <div class="flex flex-col flex-wrap">
             <div>
-              <Image
-                src="/images/microsoft/cb1.jpg"
-                width={800}
-                height={800}
-                alt=""
-              />
+              <Image src="/images/microsoft/cb1.jpg" width={800} height={800} />
             </div>
             <div>
               <p class="mt-4 uppercase tracking-wider text-[14px]">
                 Regular Updates
               </p>
             </div>
-            <div class="">
-              <p class="mt-3 text-6xl font-bold font-['source_serif_pro'] text-[#1D2A3B] max-w-[500px]">
+            <div>
+              <p class="mt-3 text-5xl md:text-6xl font-bold font-['source_serif_pro'] text-[#1D2A3B] max-w-[500px]">
                 Regular Updates and New Features{" "}
               </p>
             </div>
@@ -66,21 +61,15 @@ function CreateAWebsite() {
               </Link>
             </div>
           </div>
-
           <div class="flex flex-col flex-wrap">
             <div>
-              <Image
-                src="/images/microsoft/cb2.jpg"
-                width={800}
-                height={800}
-                alt=""
-              />
+              <Image src="/images/microsoft/cb2.jpg" width={800} height={800} />
             </div>
             <div>
               <p class="mt-4 uppercase tracking-wider text-[14px]">Real Time</p>
             </div>
             <div>
-              <p class="mt-3 text-6xl font-bold font-['source_serif_pro'] text-[#1D2A3B] max-w-[500px]">
+              <p class="mt-3 text-5xl md:text-6xl font-bold font-['source_serif_pro'] text-[#1D2A3B] max-w-[500px]">
                 Real-Time Collaboration
               </p>
             </div>
