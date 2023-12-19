@@ -43,7 +43,7 @@ export default async function page() {
         des="Looking for a reliable hosting solution to power your online store? Look no further than cloud hosting! With its flexible, scalable, and high-performance infrastructure, cloud hosting is the perfect choice for any online retailer."
         link="#plans"
         buttonName="Get Started"
-        image="/images/cloud-hosting/1.png"
+        image="/images/cloud-hosting/1.jpg"
         alt="Your Online Store powered by Cloud."
       />
       <LeftRight
@@ -52,7 +52,7 @@ export default async function page() {
         des="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease. Our migration process is designed to minimize any downtime or disruptions to your website or application."
         link="#plans"
         buttonName="Get Started"
-        image="/images/cloud-hosting/2.png"
+        image="/images/cloud-hosting/2.jpg"
         alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
       />
       <Benefits />
@@ -62,7 +62,7 @@ export default async function page() {
         des="Looking for a reliable hosting solution to power your online store? Look no further than cloud hosting! With its flexible, scalable, and high-performance infrastructure, cloud hosting is the perfect choice for any online retailer."
         link="#plans"
         buttonName="Get Started"
-        image="/images/cloud-hosting/3.png"
+        image="/images/cloud-hosting/3.jpg"
         alt="Your Online Store powered by Cloud."
       />
       <LeftRight
@@ -71,7 +71,7 @@ export default async function page() {
         des="By leveraging the power of cloud hosting, you can ensure that your website or application is always running smoothly, even during times of high traffic or unexpected spikes in demand. Plus, you'll have access to a range of tools and resources to help you manage your hosting, from automated backups and server scaling to comprehensive security features and round-the-clock support from our expert team."
         link="#plans"
         buttonName="Get Started"
-        image="/images/cloud-hosting/4.png"
+        image="/images/cloud-hosting/4.jpg"
         alt="By leveraging the power of cloud hosting, you can ensure that your website or application is always running smoothly, even during times of high traffic or unexpected spikes in demand."
       />
       <WhyNest />
