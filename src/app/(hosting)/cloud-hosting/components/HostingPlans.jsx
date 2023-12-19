@@ -125,6 +125,7 @@ function HostingPlans() {
                 productMoto="Empower Your Business with Cloud Hosting"
                 price="150"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=triennially"
+                savings="with a 3-yr term (70% savings)"
               >
                 <>
                   <ul class="space-y-1 mt-4">
@@ -272,6 +273,7 @@ function HostingPlans() {
                 productMoto="Transform Your Business with Cloud Power"
                 price="210"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=triennially"
+                savings="with a 3-yr term (70% savings)"
               >
                 <>
                   <ul class="space-y-1 mt-4">
@@ -418,6 +420,7 @@ function HostingPlans() {
                 productMoto="Unleash Business Potential with Cloud Hosting"
                 price="390"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=triennially"
+                savings="with a 3-yr term (70% savings)"
               >
                 <ul class="space-y-1 mt-4">
                   <li class="flex items-center gap-3">

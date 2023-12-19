@@ -65,13 +65,13 @@ function EachPlanBest({
                 poppinsfont
               }
             >
-              {savings ? savings : "with a 3-yr term (70% savings)"}
+              {savings ? savings : " "}
             </p>
             <p class="text-xs mb-2 pb-2 font-normal text-white">
               {renews
                 ? renews
                 : `You pay Rs.${
-                    price * 36
+                    parseInt(price.replaceAll(",", "")) * 36
                   } today. Renews at same price on ${dateAfter3Years.getDay()} ${
                     months[dateAfter3Years.getMonth()]
                   }, ${dateAfter3Years.getFullYear()}.`}
