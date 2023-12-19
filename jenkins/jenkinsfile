@@ -1,5 +1,7 @@
 pipeline {
-    agent any
+    agent {
+        label 'NestNepal'
+    }
 
     tools {
         nodejs 'Nodejs For NestNepal.com'
