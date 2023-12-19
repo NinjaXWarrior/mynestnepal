@@ -57,7 +57,7 @@ export default async function page() {
         des="Microsoft Office 365 provides a comprehensive suite of productivity applications, including Word, Excel, PowerPoint, Outlook, OneNote, and more. This allows you to have all the essential tools for creating, editing, and collaborating on various types of documents."
         link="#plans"
         buttonName="Get Started"
-        image="/images/microsoft/i1.png"
+        image="/images/microsoft/i1.jpg"
         alt="Your Online Store powered by Cloud."
       />{" "}
       <LeftRight
@@ -66,7 +66,7 @@ export default async function page() {
         des="Office 365 is cloud-based, meaning you can access your files and applications from anywhere, using any device with an internet connection. This flexibility enables you to work on your documents on the go, collaborate with teammates remotely, and access your files from multiple devices seamlessly."
         link="#plans"
         buttonName="Get Started"
-        image="/images/microsoft/i2.png"
+        image="/images/microsoft/i2.jpg"
         alt="Buy microsoft office 365 from nest nepal and enjoy the advantage of cloud based features"
       />
       <DomainSearch />

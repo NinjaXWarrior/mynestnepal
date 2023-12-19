@@ -30,38 +30,13 @@ function StartJourney() {
           </div>
           <div class="mx-2" target="_blank">
             <Link
-              href="contact"
-              class="px-0 md:px-16 py-3 text-[16px] border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#faf1f1] hover:text-black text-white rounded-[4px] transition-colors duration-700 transform my-10 font-[500]"
+              href="/contact"
+              class="px-0 md:px-16 py-3 text-[16px] border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#D7E9FD] hover:text-black text-white rounded-[4px] transition-colors duration-700 transform my-10 font-[500]"
             >
               Contact us
             </Link>
           </div>
         </div>
-        {/* <!-- <div class="journey-buttons-container mx-auto">
-            <div
-                class="flex md:flex-row w-full justify-center journey-buttons w-3/4"
-            >
-                <div class="mx-5 md:-my-3 flex items-center justify-center">
-                    <Link href="/hosting#plans" target="_blank">
-                        <button
-                            class="px-8 py-4 text-2xl transition-colors duration-700 transform g-[#63C9FA] bg-[#D7E9FD] hover:bg-[#ffffff] text-[#2F59AF] rounded-lg my-10 border-indigo-300"
-                            >View Plans</button
-                        >
-                    </Link>
-                </div>
-                <div class="mx-5 md:-my-3 flex items-center justify-center">
-                    <Link
-                        href="https://api.whatsapp.com/send?phone=9779815111199"
-                        target="_blank"
-                    >
-                        <button
-                            class="px-8 py-4 text-2xl border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#faf1f1] hover:text-[#2F59AF] text-[#63C9FA] rounded-lg transition-colors duration-700 transform my-10"
-                            >WhatsApp</button
-                        >
-                    </Link>
-                </div>
-            </div>
-        </div> --> */}
       </div>
     </section>
   );

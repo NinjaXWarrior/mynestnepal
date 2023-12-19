@@ -44,7 +44,7 @@ export default async function page() {
         des="Experience the power of streamlined communication and collaboration with Zoho Meetings. With its comprehensive suite of business communication tools, Zoho Meetings allows you to effortlessly connect with colleagues, enabling smooth and productive conversations that drive your business forward."
         link="#plans"
         buttonName="Get Started"
-        image="/images/zoho/lr1.png"
+        image="/images/zoho/lr1.jpg"
         alt="zoho reseller in Nepal"
       />
       <LeftRight
@@ -53,7 +53,7 @@ export default async function page() {
         des="Experience the power of streamlined communication and collaboration with Zoho Meetings. With its comprehensive suite of business communication tools, Zoho Meetings allows you to effortlessly connect with colleagues, enabling smooth and productive conversations that drive your business forward."
         link="#plans"
         buttonName="Get Started"
-        image="/images/zoho/lr2.png"
+        image="/images/zoho/lr2.jpg"
         alt="zoho connect in Nepal"
       />
       <RightLeft
@@ -62,7 +62,7 @@ export default async function page() {
         des="Zoho Drive is a powerful cloud storage and file management platform that revolutionizes the way teams store, access, and collaborate on their important files and documents. With its robust features and intuitive interface, Zoho Drive empowers organizations to streamline their file management processes, enhance collaboration, and ensure secure data storage."
         link="#plans"
         buttonName="Get Started"
-        image="/images/zoho/lr3.png"
+        image="/images/zoho/lr3.jpg"
         alt="Your Online Store powered by Cloud."
       />
       <CreateAWebsite />
