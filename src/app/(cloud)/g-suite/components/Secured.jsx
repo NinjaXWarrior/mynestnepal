@@ -10,7 +10,7 @@ const Secured = () => {
         des="Google Workspace comes with multi-factor authentication and world-class encryption offering a highly secure, reliable and compliant environment. Google also has advanced algorithms that detect and alert you about suspicious incidents and ensure top-notch security for your data."
         link="#plans"
         buttonName="Get Started"
-        image="/images/gsuite/4.png"
+        image="/images/gsuite/4.jpg"
         alt="Google Workspace comes with multi-factor authentication and world-class encryption offering a highly secure, reliable and compliant environment."
       />
     </div>
