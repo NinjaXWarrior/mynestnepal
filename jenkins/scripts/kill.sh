@@ -9,5 +9,4 @@ echo 'started from service daemon in case of server restart/reboot. and'
 echo 'terminated if exists for next deployment.'
 set -x
 kill $(cat .pidfile)
-[ -f ".servicepidfile" ] && kill $(cat .servicepidfile)
 set +x
