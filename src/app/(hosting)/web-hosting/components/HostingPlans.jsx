@@ -124,6 +124,7 @@ function HostingPlans() {
                 price="90"
                 buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-essential?billingcycle=triennially"
                 duration="mo"
+                savings="with a 3-yr term (70% savings)"
               >
                 <>
                   <ul class="space-y-1 mt-4">
@@ -255,6 +256,7 @@ function HostingPlans() {
                 price="150"
                 buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-plus?billingcycle=triennially"
                 duration="mo"
+                savings="with a 3-yr term (70% savings)"
               >
                 <>
                   <ul class="space-y-1 mt-4">
@@ -386,6 +388,7 @@ function HostingPlans() {
                 price="270"
                 buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-pro?billingcycle=triennially"
                 duration="mo"
+                savings="with a 3-yr term (70% savings)"
               >
                 <ul class="space-y-1 mt-4">
                   <li class="flex items-center gap-3">
@@ -517,6 +520,7 @@ function HostingPlans() {
                 price="360"
                 buyLink="https://myaccount.nestwebhost.com/store/web-hosting/web-ultimate?billingcycle=triennially"
                 duration="mo"
+                savings="with a 3-yr term (70% savings)"
               >
                 <>
                   <ul class="space-y-1 mt-4">
