@@ -1032,7 +1032,7 @@ const DesktopNavNew = () => {
                         <li>
                           <Link
                             class="underline text-[#09757a]"
-                            href="tel:+9779815111199"
+                            href="tel:+9779820102536"
                           >
                             +977-9820102536
                           </Link>
@@ -1049,7 +1049,7 @@ const DesktopNavNew = () => {
                         <li>
                           <Link
                             class="underline text-[#09757a]"
-                            href="tel:+977015917627"
+                            href="tel:+977015917927"
                           >
                             +977-01-5917927
                           </Link>{" "}
