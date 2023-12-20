@@ -19,7 +19,7 @@ echo 'This will keep the application running even after the Jenkins build comple
 echo 'Exporting BUILD_ID=dontKillMe'
 set -x
 export BUILD_ID=dontKillMe
-forever start -o out.log -e err.log -l forever.log pnpm start
+forever start -o out.log -e err.log -l forever.log /usr/bin/pnpm start
 echo $! > .pidfile
 set +x
 
