@@ -163,7 +163,7 @@ const NewHero = () => {
                 </button>
               </div>
             </div>
-            <div className="grid grid-cols-4 mt-10">
+            <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
               <div className="flex flex-col p-4 items-center justify-center text-center hero-tile-border">
                 <div>
                   <Image

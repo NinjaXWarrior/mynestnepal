@@ -391,8 +391,9 @@
     1 100%;
 }
 
-.hero-tile-border {
+.hero-tile-border:not(:first-child):not(:last-child) {
   border-right: 1px;
+  border-left: 1px;
   border-style: solid;
   border-image: linear-gradient(
       to bottom,
