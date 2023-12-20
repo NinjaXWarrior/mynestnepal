@@ -15,7 +15,7 @@ const DomainSearch = () => {
   }, [domain]);
 
   return (
-    <div className="bg-[#1D4191] text-white">
+    <div className="bg-[#1818B3] text-white">
       <div className="w-full flex items-center justify-center">
         <div className="container py-14 max-w-[1300px]">
           <div className="font-[500]">Domain Names</div>

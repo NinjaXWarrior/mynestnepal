@@ -163,7 +163,7 @@ function HostingPlans() {
                 </>
               </EachPlan>
               <EachPlanBest
-                bgColor="bg-[#3066C2]"
+                bgColor="bg-[#1818B3]"
                 productTitle="VPS-2"
                 productMoto="Robust VPS, expanded power, enhanced memory, adaptable storage."
                 price="1,199"

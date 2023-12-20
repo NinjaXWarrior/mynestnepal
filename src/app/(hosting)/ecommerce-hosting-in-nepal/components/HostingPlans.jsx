@@ -182,7 +182,7 @@ function HostingPlans() {
               </EachPlan>
               {/* <!-- web plus plan starts here --> */}
               <EachPlanBest
-                bgColor="bg-[#3066C2]"
+                bgColor="bg-[#1818B3]"
                 productTitle="Extreme"
                 productMoto="Designed for NGO's, INGO's or Governmental Sites"
                 price="2,099"

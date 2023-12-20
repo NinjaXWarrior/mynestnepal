@@ -415,7 +415,7 @@ function HostingPlans() {
               </EachPlan>
               {/* <!-- web pro plan starts here --> */}
               <EachPlanBest
-                bgColor="bg-[#3066C2]"
+                bgColor="bg-[#1818B3]"
                 productTitle="Cloud Babaal"
                 productMoto="Unleash Business Potential with Cloud Hosting"
                 price="390"

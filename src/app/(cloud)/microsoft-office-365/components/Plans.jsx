@@ -120,7 +120,7 @@ function Plans() {
         <SliderWrap>
           <Slider {...settings} ref={ref}>
             <EachPlanBest
-              bgColor="bg-[#3066C2]"
+              bgColor="bg-[#1818B3]"
               productTitle="Business Basic"
               productMoto="Get Started with Microsoft Office 365"
               price="499"
