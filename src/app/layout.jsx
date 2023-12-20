@@ -22,6 +22,7 @@ export default function RootLayout({ children }) {
         />
         <meta name="copyright" content="Nest Nepal" />
         <meta property="og:type" content="product" />
+        <meta http-equiv="Permissions-Policy" content="interest-cohort=()" />
       </head>
       <body className={"max-w-[100vw] overflow-x-hidden " + montserratfont}>
         <NextTopLoader

@@ -17,7 +17,7 @@ const NewHero = () => {
   });
 
   return (
-    <section class="bg-[#3166C2] text-[rgb(255,255,255)] bg-gradient-to-r from-[#2441A4] to-[#2441A4] relative">
+    <section class="bg-[#1818B3] text-[rgb(255,255,255)] relative">
       <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
         <div className="md:container flex flex-row w-full items-center">
           {/* no padding */}
