@@ -353,3 +353,53 @@
 .whois-data tr td div {
   display: flex;
 }
+
+.hero-image-shadow {
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(255, 255, 255, 0.5) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  height: 100%;
+  width: 100%;
+  max-width: 400px;
+  max-height: 400px;
+  transform: scale(1.5);
+}
+
+.hero-tile-border:first-child {
+  border-left: 1px;
+  border-style: solid;
+  border-image: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0),
+      rgba(255, 255, 255, 0.5),
+      rgba(0, 0, 0, 0)
+    )
+    1 100%;
+}
+
+.hero-tile-border:last-child {
+  border-right: 1px;
+  border-style: solid;
+  border-image: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0),
+      rgba(255, 255, 255, 0.5),
+      rgba(0, 0, 0, 0)
+    )
+    1 100%;
+}
+
+.hero-tile-border:not(:first-child):not(:last-child) {
+  border-right: 1px;
+  border-left: 1px;
+  border-style: solid;
+  border-image: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0),
+      rgba(255, 255, 255, 0.5),
+      rgba(0, 0, 0, 0)
+    )
+    1 100%;
+}

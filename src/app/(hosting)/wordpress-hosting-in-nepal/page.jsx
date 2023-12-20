@@ -44,7 +44,7 @@ export default async function page() {
         des="From payment and shipping to product screens and category names, you have complete freedom to customize virtually every aspect of your store. With Our Best Affordable WordPress Hosting in Nepal, You get a Blazing fast speed & improved number of customers."
         link="#plans"
         buttonName="Get Started"
-        image="/images/wordpress/1.png"
+        image="/images/wordpress/1.jpg"
         alt="From payment and shipping to product screens and category names, you have complete freedom to customize virtually every aspect of your store."
       />
       <LeftRight
@@ -53,7 +53,7 @@ export default async function page() {
         des="Our Website Backup automatically backs up your data – every day. You can restore your data with a single click. Plus, we do run a Daily Malware scan to ensure Your WordPress website is protected."
         link="#plans"
         buttonName="Get Started"
-        image="/images/wordpress/2.png"
+        image="/images/wordpress/2.jpg"
         alt="Our Website Backup automatically backs up your data – every day. You can restore your data with a single click."
       />
       <Benefits />
@@ -63,7 +63,7 @@ export default async function page() {
         des="It's a convenient one-click installation process, allowing users to quickly set up a WordPress website without the need for manual configuration."
         link="#plans"
         buttonName="Get Started"
-        image="/images/wordpress/3.png"
+        image="/images/wordpress/3.jpg"
         alt="It's a convenient one-click installation process, allowing users to quickly set up a WordPress website without the need for manual configuration."
       />
       <LeftRight
@@ -72,7 +72,7 @@ export default async function page() {
         des="We prioritize security measures tailored to WordPress websites. This may include malware scanning, firewalls, DDoS protection, and security audits to safeguard your site against potential threats."
         link="#plans"
         buttonName="Get Started"
-        image="/images/wordpress/4.png"
+        image="/images/wordpress/4.jpg"
         alt="We prioritize security measures tailored to WordPress websites. This may include malware scanning, firewalls, DDoS protection, and security audits to safeguard your site against potential threats."
       />
       <WhyNest />
