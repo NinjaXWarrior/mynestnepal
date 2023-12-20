@@ -38,6 +38,14 @@ const nextConfig = {
     WHOIS_API: process.env.WHOIS_API,
   },
   optimizeFonts: false,
+  async rewrites() {
+    return [
+      {
+        source: "/:path*",
+        destination: "/",
+      },
+    ];
+  },
 };
 
 module.exports = nextConfig;
