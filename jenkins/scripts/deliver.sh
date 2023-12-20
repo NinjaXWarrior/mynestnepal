@@ -7,8 +7,8 @@ set +x
 
 echo 'Stopping the previous "forever start pnpm start" process if it exists...'
 set -x
-forever stopall
-killall next-router-worker
+forever stopall || true
+killall next-router-worker || true
 set +x
 
 echo 'Starting the application with "forever start pnpm start"...'
