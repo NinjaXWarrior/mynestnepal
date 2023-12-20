@@ -2,7 +2,7 @@ import { sourceserifprofont } from "../font/sourceserifpro";
 
 function CMS() {
   return (
-    <section class="px-4 lg:px-16 py-20 bg-[#1D4191] text-white">
+    <section class="px-4 lg:px-16 py-20 bg-[#1818B3] text-white">
       <div class="container flex flex-col mx-auto items-center justify-center">
         <p
           class={

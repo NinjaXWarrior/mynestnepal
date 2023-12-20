@@ -382,7 +382,7 @@ function HostingPlans() {
               </EachPlan>
               {/* <!-- web pro plan starts here --> */}
               <EachPlanBest
-                bgColor="bg-[#3066C2]"
+                bgColor="bg-[#1818B3]"
                 productTitle="Web Pro"
                 productMoto="Advanced tools for ambitious entrepreneurs for their success."
                 price="270"

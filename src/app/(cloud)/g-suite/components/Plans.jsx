@@ -120,7 +120,7 @@ function Plans() {
           <Slider {...settings} ref={ref}>
             {/* <!-- web pro plan starts here --> */}
             <EachPlanBest
-              bgColor="bg-[#3066C2]"
+              bgColor="bg-[#1818B3]"
               productTitle="Business Starter"
               productMoto="Look professional with a personalised email"
               price="499"

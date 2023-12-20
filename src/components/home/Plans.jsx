@@ -147,7 +147,7 @@ function Plans() {
           </EachPlan>
 
           <EachPlanBest
-            bgColor="bg-[#1D4191]"
+            bgColor="bg-[#1818B3]"
             productTitle="Cloud Babaal"
             productMoto="Unleash Business Potential with the extreme cloud hosting."
             price="390"

@@ -26,7 +26,7 @@ const Hero = () => {
       {/* mb-28 md:mb-16 */}
       <section
         ref={reference}
-        class="bg-[#3166C2] text-[rgb(255,255,255)] bg-gradient-to-r from-[#1a2b84] to-[#283c98] relative"
+        class="bg-[#1818B3] text-[rgb(255,255,255)] bg-gradient-to-r from-[#1818B3] to-[#1818B3] relative"
       >
         <div className="px-8 lg:px-16 pt-14 pb-14 md:pb-28 lg:py-0">
           <div className="md:container grid grid-cols-1 xl:grid-cols-2 w-full items-center">
@@ -178,12 +178,12 @@ const Hero = () => {
                     onChange={(e) => setDomain(e.target.value)}
                     type="text"
                     placeholder="eg. yourbusinessname"
-                    className="border border-[#1C3796] w-full me-6 px-5 outline-none rounded-2xl focus-within:border-2 transition-all duration-200 ease-in-out"
+                    className="border border-[#1818B3] w-full me-6 px-5 outline-none rounded-2xl focus-within:border-2 transition-all duration-200 ease-in-out"
                     required
                   />
                 </div>
 
-                <button className="bg-[#1C3796] text-white rounded-[32px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-[#283872]">
+                <button className="bg-[#1818B3] text-white rounded-[32px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-[#2a2a8b]">
                   Search
                 </button>
               </form>

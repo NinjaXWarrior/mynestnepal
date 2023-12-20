@@ -34,7 +34,7 @@ function RightLeft(props) {
             {props.des}
           </div>
           <Link href={props.link}>
-            <button class="rounded-sm cta border-2 border-[#1D4191] bg-[#1D4191] text-white px-10 py-3 hover:scale-105 text-[16px] transition duration-500 flex w-fit">
+            <button class="rounded-sm cta border-2 border-[#1818B3] bg-[#1818B3] text-white px-10 py-3 hover:scale-105 text-[16px] transition duration-500 flex w-fit">
               <span>{props.buttonName}</span>
               <div className="ms-3">
                 <ArrowRight />

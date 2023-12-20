@@ -118,7 +118,7 @@ function Plans() {
             <Slider {...settings} ref={ref}>
               {/* <!-- web pro plan starts here --> */}
               <EachPlanBest
-                bgColor="bg-[#3066C2]"
+                bgColor="bg-[#1818B3]"
                 productTitle="Mail Lite"
                 productMoto="Look professional with a personalised email for your business and manage at minimal cost"
                 price="199"

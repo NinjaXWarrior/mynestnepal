@@ -54,7 +54,7 @@ function CreateAWebsite() {
             </div>
             <div>
               <Link href="/microsoft-office-365">
-                <button class="w-fit flex text-center py-3 px-8 bg-[#1D4191] text-white rounded-sm font-medium capitalize transition ease-in duration-200 hover:scale-105">
+                <button class="w-fit flex text-center py-3 px-8 bg-[#1818B3] text-white rounded-sm font-medium capitalize transition ease-in duration-200 hover:scale-105">
                   Get Office
                   <ArrowRight className="ms-3" />
                 </button>
@@ -84,7 +84,7 @@ function CreateAWebsite() {
             </div>
             <div>
               <Link href="/zoho">
-                <button class="w-fit flex text-center py-3 px-8 bg-[#1D4191] text-white rounded-sm font-medium capitalize transition ease-in duration-200 hover:scale-105">
+                <button class="w-fit flex text-center py-3 px-8 bg-[#1818B3] text-white rounded-sm font-medium capitalize transition ease-in duration-200 hover:scale-105">
                   Get Zoho
                   <ArrowRight className="ms-3" />
                 </button>

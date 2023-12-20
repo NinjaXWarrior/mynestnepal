@@ -10,7 +10,7 @@ function Hero() {
 
   return (
     <>
-      <section class="px-4 lg:px-16 py-28 bg-gradient-to-r from-[#132D85] to-[#132D85] text-white text-center">
+      <section class="px-4 lg:px-16 py-28 bg-gradient-to-r from-[#1818B3] to-[#1818B3] text-white text-center">
         <div class="container mx-auto flex flex-col items-center w-full">
           <p class={"uppercase font-[400] " + poppinsfont}>
             Find who owns the Domain Name.
