@@ -182,7 +182,7 @@ function CommonLinks({ handleNavbarContentState, sideLinksRef }) {
                   </svg>
                   <div class="hidden xl:flex items-top">
                     <div class="flex flex-col items-center">
-                      <span class="flex text-xl font-bold text-[#3366CC]">
+                      <span class="flex text-xl font-bold text-[#1818B3]">
                         <svg
                           class="w-6 h-[22px] mr-2 mt-1"
                           viewBox="0 0 24 24"
@@ -213,7 +213,7 @@ function CommonLinks({ handleNavbarContentState, sideLinksRef }) {
                           viewBox="-17.582 -4.664 71.571 87.246"
                         >
                           <use
-                            stroke="#003893"
+                            stroke="#1818B3"
                             strokeWidth="5.165"
                             xlinkHref="#a"
                           ></use>

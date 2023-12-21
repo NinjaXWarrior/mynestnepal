@@ -1,39 +1,25 @@
-"use client";
-
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import { AnimatePresence } from "framer-motion";
-import { motion } from "framer-motion";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
 const NewHero = () => {
-  const [isHovered, setIsHovered] = React.useState({
-    card1: false,
-    card2: false,
-    card3: false,
-    card4: false,
-  });
-
   return (
     <section class="bg-[#1818B3] text-[rgb(255,255,255)] relative">
       <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
         <div className="md:container flex flex-row w-full items-center">
-          {/* no padding */}
           <div className="xl:flex items-center justify-center hidden relative pe-16 basis-2/5">
             <div className="flex items-center justify-center relative">
               <Image
                 src="/images/web-hosting/main.png"
-                width={400}
-                height={400}
+                width={425}
+                height={425}
                 className="z-[1]"
               />
               <div className="hero-image-shadow absolute"></div>
             </div>
-
-            {/* last right 28 */}
             <div className="bg-white rounded-2xl text-black p-5 absolute right-20 bottom-20 box-glow z-[2]">
               <div className="font-[400] text-[#4D4D4D] text-[14px]">
                 Available Only at{" "}
@@ -42,7 +28,7 @@ const NewHero = () => {
                 <span className="text-[24px]">Rs.</span> 90/mo
               </div>
               <Link href="#plans" className="mt-4">
-                <button className="bg-[#3166C2] w-[144px] h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
+                <button className="bg-[#1818B3] w-[144px] h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
                   Host website
                 </button>
               </Link>
@@ -51,13 +37,13 @@ const NewHero = () => {
               src="/images/hero/hi1.png"
               width={85}
               height={85}
-              className="absolute top-20 left-0"
+              className="absolute top-20 left-0 z-[2]"
             />
             <Image
               src="/images/hero/hi2.png"
               width={75}
               height={75}
-              className="absolute top-4 right-20"
+              className="absolute top-4 right-20 z-[2]"
             />
           </div>
           <div className="flex flex-col items-start justify-center basis-full xl:basis-3/5">
@@ -77,60 +63,6 @@ const NewHero = () => {
             >
               Best Web Hosting Company in Nepal.
             </p>
-            {/* <div className={"text-[#C6C6C6] grid grid-cols-2 text-[16px]"}>
-              <div
-                className={
-                  "flex items-center justify-start mt-3 " + poppinsfont
-                }
-              >
-                <Image
-                  src="/images/other/tick.png"
-                  height={20}
-                  width={20}
-                  className="me-2"
-                />
-                Get blazing fast performance
-              </div>
-              <div
-                className={
-                  "flex items-center justify-start mt-3 " + poppinsfont
-                }
-              >
-                <Image
-                  src="/images/other/tick.png"
-                  height={20}
-                  width={20}
-                  className="me-2"
-                />
-                Witness the power of web hosting
-              </div>
-              <div
-                className={
-                  "flex items-center justify-start mt-3 " + poppinsfont
-                }
-              >
-                <Image
-                  src="/images/other/tick.png"
-                  height={20}
-                  width={20}
-                  className="me-2"
-                />
-                99.99% uptime guarantee
-              </div>
-              <div
-                className={
-                  "flex items-center justify-start mt-3 " + poppinsfont
-                }
-              >
-                <Image
-                  src="/images/other/tick.png"
-                  height={20}
-                  width={20}
-                  className="me-2"
-                />
-                100% support guarantee
-              </div>
-            </div> */}
             <div
               className={
                 "font-[400] text-[16px] max-w-[600px] mt-2 " + poppinsfont
@@ -140,16 +72,17 @@ const NewHero = () => {
               State-of-the-Art Hosting Solutions - Empowering Your Online
               Presence for Success 24/7.
             </div>
-            <div className="flex gap-5 mt-8">
+            <div className="flex gap-5 mt-8 items-center justify-center">
               <div>
-                <button
+                <Link
+                  href="#plans"
                   className={
-                    "bg-[#1DFFFF] hover:bg-[#45dbdb] text-[#183290] py-[12px] px-[24px] font-[400] transition-all ease-in-out duration-300 " +
+                    "bg-[#1DFFFF] hover:bg-[#45dbdb] text-[#183290] border border-[#45dbdb] py-[12px] px-[24px] font-[400] transition-all ease-in-out duration-300 " +
                     poppinsfont
                   }
                 >
                   Check Plans
-                </button>
+                </Link>
               </div>
               <div>
                 <button
