@@ -83,7 +83,7 @@ const CustomersHappy = () => {
                         className="me-[4px]"
                         alt="star"
                       />
-                      4.9/5
+                      4.6/5
                     </div>
                     <div
                       style={{ fontFamily: "'Inter', sans-serif" }}

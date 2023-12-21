@@ -7,6 +7,7 @@ import "slick-carousel/slick/slick-theme.css";
 import styled from "styled-components";
 import { useRef } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 function PeoplesChoice(children) {
   var settings = {
@@ -216,8 +217,14 @@ function PeoplesChoice(children) {
               alt="trustpilot"
               width="150px"
             />{" "}
-            with <span class="font-bold underline">Trustscore 4.8</span> out of
-            5
+            with{" "}
+            <Link
+              href="https://www.trustpilot.com/review/nestnepal.com"
+              class="font-bold underline"
+            >
+              Trustscore 4.6
+            </Link>{" "}
+            out of 5
           </div>
           <div className="flex">
             <button
