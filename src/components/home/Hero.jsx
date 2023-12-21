@@ -56,13 +56,13 @@ const Hero = () => {
               <div className="flex mt-8">
                 <Link
                   href="web-hosting"
-                  className="bg-[#1DFFFF] rounded-lg py-[12px] px-[16px] md:px-[24px] text-black hover:bg-[#4fe1e1] transition-all duration-200 ease-in-out font-[300]"
+                  className="bg-[#1DFFFF] rounded-lg py-[12px] px-[16px] md:px-[24px] hover:bg-[#4fe1e1] transition-all duration-200 ease-in-out font-[300] text-[#1818B3]"
                 >
                   Host Your Site
                 </Link>
                 <Link
                   href="hosting"
-                  className="ms-6 bg-transparent rounded-lg py-[12px] px-[16px] md:px-[24px] text-white border border-[#1DFFFF] transition-all duration-200 ease-in-out hover:bg-[#1DFFFF] hover:text-black font-[300]"
+                  className="ms-6 bg-transparent rounded-lg py-[12px] px-[16px] md:px-[24px] text-[#1DFFFF] border border-[#1DFFFF] transition-all duration-200 ease-in-out hover:bg-[#1DFFFF] hover:text-[#1818B3] font-[300]"
                 >
                   Learn More
                 </Link>
@@ -183,7 +183,7 @@ const Hero = () => {
                   />
                 </div>
 
-                <button className="bg-[#1818B3] text-white rounded-[32px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-[#2a2a8b]">
+                <button className="bg-[#1818B3] text-white rounded-[32px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-[#1d2a5b]">
                   Search
                 </button>
               </form>

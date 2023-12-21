@@ -48,7 +48,18 @@ const Result = () => {
       {whoisData && (
         <div>
           {whoisData.error ? (
-            <div className="">{whoisData.error.error_message}</div>
+            <div className="">
+              {whoisData.error.error_code === 10006 ? (
+                <div className="w-full text-center min-h-[25vh] flex items-center justify-center font-[500] text-2xl">
+                  No WHOIS data found for{" "}
+                  <span className="text-[#1818B3] font-bold">
+                    &nbsp;{domain}
+                  </span>
+                </div>
+              ) : (
+                <>{whoisData.error.error_message}</>
+              )}
+            </div>
           ) : (
             <>
               <div className={"font-[500] text-[20px] " + poppinsfont}>
