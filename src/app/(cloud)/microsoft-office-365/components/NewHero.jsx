@@ -1,27 +1,34 @@
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
 const NewHero = () => {
   return (
-    <section class="bg-[#3166C2] text-[rgb(255,255,255)] bg-gradient-to-r from-[#F3F3F3] to-[#F3F3F3] relative">
+    <section class="bg-[#F3F3F3] text-[rgb(255,255,255)] relative">
       <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
         <div className="md:container flex flex-row w-full items-center">
-          {/* no padding */}
           <div className="xl:flex items-center justify-center hidden relative pe-16 basis-2/5">
-            <Image src="/images/microsoft/main.png" width={400} height={400} />
-            {/* last right 28 */}
-            <div className="bg-white rounded-2xl text-black p-5 absolute right-20 bottom-6 box-glow flex flex-col">
+            <div className="flex items-center justify-center relative">
+              <Image
+                src="/images/microsoft/main.png"
+                width={425}
+                height={425}
+                className="z-[1]"
+              />
+            </div>
+
+            <div className="bg-white rounded-2xl text-black p-5 absolute right-10 bottom-6 box-glow flex flex-col z-[2]">
               <div
                 className={
                   "font-[600] text-[#4D4D4D] text-[10px] ps-1 " + poppinsfont
                 }
               >
-                Available Only at{" "}
+                Available Only at
               </div>
-              <div className="font-[600] text-[40px] text-[#407BFF] leading-10">
+              <div className="font-[600] text-[40px] text-[#183290] leading-10">
                 Rs. 499
               </div>
               <div
@@ -36,24 +43,24 @@ const NewHero = () => {
                 <s>Rs.999</s>
               </div>
               <Link href="#plans" className="mt-3 w-full">
-                <button className="bg-[#3166C2] h-[38px] rounded-[10px] text-white text-[12px] w-full hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
+                <button className="bg-[#183290] h-[38px] rounded-[10px] text-white text-[12px] w-full hover:bg-[#1d2a5b] transition-all duration-200 ease-in-out">
                   Get a quotation
                 </button>
               </Link>
             </div>
           </div>
-          <div className="flex flex-col items-start justify-center basis-full xl:basis-3/5 ps-0 xl:ps-10">
+          <div className="flex flex-col items-start justify-center basis-full xl:basis-3/5">
             <p
               class={
-                "text-[#808080] uppercase font-bold tracking-wider lg:text-left " +
+                "uppercase font-[600] tracking-wider lg:text-left z-[1] text-[#808080] " +
                 poppinsfont
               }
             >
-              Microsoft 365
+              MICROSOFT OFFICE 365
             </p>
             <div
               class={
-                "text-[#3686F7] w-full mt-3 mb-3 font-[700] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic " +
+                "text-[#183290] w-full mt-3 mb-3 font-[700] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic " +
                 sourceserifprofont
               }
             >
@@ -69,147 +76,109 @@ const NewHero = () => {
               </div>
             </div>
             <div
-              className={"text-[#C6C6C6] grid grid-cols-2 text-[16px] gap-x-4"}
-            >
-              <div
-                className={
-                  "text-[#747474] flex items-center justify-start mt-3 " +
-                  poppinsfont
-                }
-              >
-                <Image
-                  src="/images/other/tick.png"
-                  height={20}
-                  width={20}
-                  className="me-2"
-                />
-                Get Real-time Collaboration
-              </div>
-              <div
-                className={
-                  "text-[#747474] flex items-center justify-start mt-3 " +
-                  poppinsfont
-                }
-              >
-                <Image
-                  src="/images/other/tick.png"
-                  height={20}
-                  width={20}
-                  className="me-2"
-                />
-                Witness the power of Cloud-Powered Storage
-              </div>
-              <div
-                className={
-                  "text-[#747474] flex items-center justify-start mt-3 " +
-                  poppinsfont
-                }
-              >
-                <Image
-                  src="/images/other/tick.png"
-                  height={20}
-                  width={20}
-                  className="me-2"
-                />
-                Get Constantly Updated Apps
-              </div>
-              <div
-                className={
-                  "text-[#747474] flex items-center justify-start mt-3 " +
-                  poppinsfont
-                }
-              >
-                <Image
-                  src="/images/other/tick.png"
-                  height={20}
-                  width={20}
-                  className="me-2"
-                />
-                Integrated Security and Compliance
-              </div>
-            </div>
-            <div
               className={
-                "text-[#595959] mt-8 font-[600] text-[24px] " + poppinsfont
+                "font-[400] text-[16px] max-w-[600px] mt-2 text-[#2C2C2C] " +
+                poppinsfont
               }
             >
-              We Provide -
+              Seamless Integration, Robust Security, 24/7 Support: Elevate
+              Productivity with Tailored Microsoft 365 Hosting Solutions Today.
             </div>
-            <div className="mt-4 grid grid-cols-2 w-full md:w-auto md:grid-cols-4">
-              <div
-                className={
-                  "box-glow me-4 md:ms-0 w-auto md:me-8 h-[120px] md:w-[120px] rounded-[20px] bg-white text-[#3166C2] font-[500] flex flex-col items-center justify-center " +
-                  poppinsfont
-                }
-              >
-                <div>
-                  <Image
-                    src="/images/cloud-hosting/scalability.png"
-                    width={70}
-                    height={70}
-                    className="px-3 pb-3"
-                  />
-                </div>
-                <div className="text-center text-[14px] leading-5">
-                  Productive Collaboration
-                </div>
+            <div className="flex gap-5 mt-8 items-center justify-center">
+              <div>
+                <Link
+                  href="#plans"
+                  className={
+                    "bg-[#183290] hover:bg-[#1d2a5b] text-white border border-[#183290] py-[12px] px-[24px] font-[400] transition-all ease-in-out duration-300 " +
+                    poppinsfont
+                  }
+                >
+                  Check Plans
+                </Link>
               </div>
-              <div
-                className={
-                  "box-glow ms-4 md:ms-0 w-auto md:me-8 h-[120px] md:w-[120px] rounded-[20px] bg-white text-[#3166C2] font-[500] flex flex-col items-center justify-center " +
-                  poppinsfont
-                }
-              >
-                <div>
-                  <Image
-                    src="/images/cloud-hosting/cost.png"
-                    width={70}
-                    height={70}
-                    className="px-3 pb-3"
-                  />
-                </div>
-                <div className="text-center text-[14px] leading-5">
-                  Incresed Security
-                </div>
-              </div>
-              <div
-                className={
-                  "box-glow me-4 md:ms-0 w-auto mt-6 md:mt-0 md:me-8 h-[120px] md:w-[120px] rounded-[20px] bg-white text-[#3166C2] font-[500] flex flex-col items-center justify-center " +
-                  poppinsfont
-                }
-              >
-                <div>
-                  <Image
-                    src="/images/cloud-hosting/reliability.png"
-                    width={70}
-                    height={70}
-                    className="px-3 pb-3"
-                  />
-                </div>
-                <div className="text-center text-[14px] leading-5">
-                  Improved Performance
-                </div>
-              </div>
-              <div
-                className={
-                  "box-glow ms-4 md:ms-0 w-auto mt-6 md:mt-0 md:me-8 h-[120px] md:w-[120px] rounded-[20px] bg-white text-[#3166C2] font-[500] flex flex-col items-center justify-center " +
-                  poppinsfont
-                }
-              >
-                <div>
-                  <Image
-                    src="/images/cloud-hosting/accessibility.png"
-                    width={70}
-                    height={70}
-                    className="px-3 pb-3"
-                  />
-                </div>
-                <div className="text-center text-[14px] leading-5">
-                  24x7 Support Guranteed
-                </div>
+              <div>
+                <button
+                  className={
+                    "py-[12px] px-[24px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border " +
+                    poppinsfont
+                  }
+                >
+                  Get a quotation
+                  <MoveUpRight className="ms-3" size={18} />
+                </button>
               </div>
             </div>
+            <div className="grid grid-cols-2 md:grid-cols-4 mt-10 text-[#2C2C2C]">
+              <div className="flex flex-col p-4 items-center justify-center text-center hero-tile-border-dark">
+                <div>
+                  <Image
+                    src="/images/hero/hero-check.png"
+                    height={40}
+                    width={40}
+                  />
+                </div>
+                <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                  <span className="text-[20px]">🚀</span> Get blazing fast
+                  performance
+                </div>
+              </div>
+              <div className="flex flex-col p-4 items-center justify-center text-center hero-tile-border-dark">
+                <div>
+                  <Image
+                    src="/images/hero/hero-check.png"
+                    height={40}
+                    width={40}
+                  />
+                </div>
+                <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                  <span className="text-[20px]">⚡</span> Witness the power
+                  hosting
+                </div>
+              </div>
+              <div className="flex flex-col p-4 items-center justify-center text-center hero-tile-border-dark">
+                <div>
+                  <Image
+                    src="/images/hero/hero-check.png"
+                    height={40}
+                    width={40}
+                  />
+                </div>
+                <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                  <span className="text-[20px]">🥇</span> 99% Uptime guarantee
+                </div>
+              </div>
+              <div className="flex flex-col p-4 items-center justify-center text-center hero-tile-border-dark">
+                <div>
+                  <Image
+                    src="/images/hero/hero-check.png"
+                    height={40}
+                    width={40}
+                  />
+                </div>
+                <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                  <span className="text-[20px]">🧑‍💻</span> 100% Support guarntee
+                </div>
+              </div>
+            </div>
+            <Image
+              src="/images/hero/i1.png"
+              width={20}
+              height={20}
+              className="absolute right-[50rem] top-8"
+            />
+            <Image
+              src="/images/hero/i2.png"
+              width={20}
+              height={20}
+              className="absolute right-[25rem] top-10"
+            />
           </div>
+          <Image
+            src="/images/hero/i2.png"
+            width={20}
+            height={20}
+            className="absolute hidden md:block top-10"
+          />
         </div>
       </div>
     </section>
