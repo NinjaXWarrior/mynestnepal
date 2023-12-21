@@ -63,7 +63,7 @@ const NewHero = () => {
                 <Link
                   href="/"
                   className={
-                    "py-[12px] px-[24px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border " +
+                    "py-[12px] px-[24px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border hover:bg-[#3B3B3B] hover:text-[#F3F3F3] transition-all duration-300 ease-in-out " +
                     poppinsfont
                   }
                 >
