@@ -3,7 +3,7 @@ import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import Comparison from "./components/Comparison";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import FAQS from "./components/FAQS";
-import NewHero from "./components/NewHero";
+import Hero from "./components/Hero";
 import CMS from "@/components/home/CMS";
 import DomainSearch from "@/components/home/DomainSearch";
 import WhyNest from "./components/WhyNest";
@@ -33,7 +33,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <NewHero />
+      <Hero />
       <HostingPlans />
       <BenefitsOfEcom />
       <WeLoveHelping />
