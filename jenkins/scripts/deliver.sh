@@ -21,6 +21,8 @@ else
     pm2 reload NestNepal
 fi
 sleep 2
+echo 'Saving current pm2 process list...'
+pm2 save
 set +x
 
 echo 'Application is running.'
