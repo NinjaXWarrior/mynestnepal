@@ -2,11 +2,12 @@
 
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import Link from "next/link";
+import { useRouter } from "next/navigation";
 import React from "react";
 
 function Hero() {
   const [domain, setDomain] = React.useState("");
+  const router = useRouter();
 
   return (
     <>
@@ -25,7 +26,13 @@ function Hero() {
             WHOIS Lookup by Nest Nepal
           </p>
 
-          <div class="flex flex-col sm:flex-row gap-2 items-center sm:items-stretch relative max-w-[1100px] w-full">
+          <form
+            class="flex flex-col sm:flex-row gap-2 items-center sm:items-stretch relative max-w-[1100px] w-full"
+            onSubmit={(e) => {
+              e.preventDefault();
+              router.push(`/whois-result?domain=${domain}`);
+            }}
+          >
             <input
               type="text"
               placeholder="Enter a domain name e.g. nestnepal.com"
@@ -33,14 +40,12 @@ function Hero() {
               required
               onChange={(e) => setDomain(e.target.value)}
             />
-            <Link
-              href={`/whois-result?domain=${domain}`}
-              type="submit"
+            <button
               class="bg-black py-3 px-4 text-sm md:text-md md:px-20 min-w-max hover:bg-[#00838c] transition ease-in-out duration-300 disabled:cursor-not-allowed flex items-center justify-center absolute right-[4px] rounded-full bottom-[4px]"
             >
               Check WHOIS
-            </Link>
-          </div>
+            </button>
+          </form>
         </div>
       </section>
     </>
