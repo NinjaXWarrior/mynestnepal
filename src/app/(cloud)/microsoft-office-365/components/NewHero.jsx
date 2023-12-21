@@ -109,7 +109,7 @@ const NewHero = () => {
               </div>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 mt-10 text-[#2C2C2C]">
-              <div className="flex flex-col p-4 items-center justify-center text-center hero-tile-border-dark">
+              <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                 <div>
                   <Image
                     src="/images/hero/hero-check.png"
@@ -122,7 +122,7 @@ const NewHero = () => {
                   performance
                 </div>
               </div>
-              <div className="flex flex-col p-4 items-center justify-center text-center hero-tile-border-dark">
+              <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                 <div>
                   <Image
                     src="/images/hero/hero-check.png"
@@ -135,7 +135,7 @@ const NewHero = () => {
                   hosting
                 </div>
               </div>
-              <div className="flex flex-col p-4 items-center justify-center text-center hero-tile-border-dark">
+              <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                 <div>
                   <Image
                     src="/images/hero/hero-check.png"
@@ -147,7 +147,7 @@ const NewHero = () => {
                   <span className="text-[20px]">🥇</span> 99% Uptime guarantee
                 </div>
               </div>
-              <div className="flex flex-col p-4 items-center justify-center text-center hero-tile-border-dark">
+              <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                 <div>
                   <Image
                     src="/images/hero/hero-check.png"
