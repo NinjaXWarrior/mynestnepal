@@ -36,7 +36,7 @@ function Ticker({ reference }) {
   return (
     <div classname="lg:block relative flex" id="myDiv" ref={myDiv}>
       <div
-        className={`${show} flex flex-col md:flex-row fixed z-40 bottom-0 left-0 justify-center h-auto md:h-20 w-full backdrop-brightness-75 backdrop-blur-md bg-white shadow-lg shadow-black transition-all duration-700 ease-out px-2 md:px-0`}
+        className={`${show} hidden md:flex flex-col md:flex-row fixed z-40 bottom-0 left-0 justify-center h-auto md:h-20 w-full backdrop-brightness-75 backdrop-blur-md bg-white shadow-lg shadow-black transition-all duration-700 ease-out px-2 md:px-0`}
         id="ticker"
       >
         <div className="order-2 md:order-1 flex items-center justify-center md:gap-8">
