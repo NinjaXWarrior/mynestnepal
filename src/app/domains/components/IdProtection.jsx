@@ -35,7 +35,7 @@ function IdProtection() {
               fraudulent activities and theft.
             </p>
 
-            <Link href="https://lookup.icann.org/en">
+            <Link href="/whois">
               <button class="w-fit text-center py-3 px-8 border-2 border-black hover:rounded font-medium capitalize button-wcg transition ease-in duration-200 hover:scale-110">
                 WHOIS lookup
               </button>
