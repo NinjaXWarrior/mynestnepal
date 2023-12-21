@@ -12,26 +12,32 @@ pm2 startup || true
 set +x
 
 echo 'Checking current directory...'
-set -x
-pwd
-set +x
+current_dir=$(pwd)
+echo "$current_dir"
 
 echo 'Starting the application with "pm2 start pnpm --name NestNepal -- start"...'
 echo 'This will start the application if not started already and'
 echo 'Keep the application running even after the Jenkins build completes.'
-echo 'If the application is already running reload it using "pm2 reload NestNepal"...'
+echo 'If the application is already running, reload it using "pm2 reload NestNepal"...'
 
-# Check if the app is already running with PM2
-set -x
-if ! pm2 list | grep "NestNepal"; then
-    pm2 start pnpm --name "NestNepal" -- start
-else
+if [ "$(pm2 list | grep -c "NestNepal")" -eq 2 ]; then
+    set -x
     pm2 reload NestNepal
+    set +x
+elif [ "$(pm2 list | grep -c "NestNepal")" -lt 2 ]; then
+    set -x
+    cd "$current_dir" || true
+    pm2 start pnpm --name "NestNepal" -- start
+    set +x
+else
+    set -x
+    pm2 kill && pm2 startup && pm2 start pnpm --name "NestNepal" -- start
+    set +x
 fi
 set +x
 
-echo 'Saving current pm2 process list...'
 sleep 2
+echo 'Saving current pm2 process list...'
 set -x
 pm2 save
 set +x
