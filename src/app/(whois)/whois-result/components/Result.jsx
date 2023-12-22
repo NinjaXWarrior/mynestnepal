@@ -9,6 +9,7 @@ import { User } from "lucide-react";
 import { Lock } from "lucide-react";
 import { Settings } from "lucide-react";
 import ClipLoader from "react-spinners/ClipLoader";
+import Link from "next/link";
 
 const Result = () => {
   const searchParams = useSearchParams();
@@ -50,11 +51,25 @@ const Result = () => {
           {whoisData.error ? (
             <div className="">
               {whoisData.error.error_code === 10006 ? (
-                <div className="w-full text-center min-h-[25vh] flex items-center justify-center font-[500] text-2xl">
-                  No WHOIS data found for{" "}
-                  <span className="text-[#1818B3] font-bold">
-                    &nbsp;{domain}
-                  </span>
+                <div className="w-full text-center min-h-[25vh] flex flex-col items-center justify-center font-[500] text-2xl">
+                  <div>
+                    No WHOIS data found for{" "}
+                    <span className="text-[#1818B3] font-bold">
+                      &nbsp;{domain}
+                    </span>
+                  </div>
+                  <div className="p-5 shadow-md rounded-3xl mt-12 text-[20px] flex flex-col items-center justify-center">
+                    <div>
+                      <span className="text-[#1818B3] font-bold">{domain}</span>{" "}
+                      might be available for registration.
+                    </div>
+                    <Link
+                      href={`https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query=${domain}`}
+                      className="mt-4 py-1 px-3 text-[12px] text-white rounded-lg bg-[#1818B3] hover:bg-[#1d2a5b]"
+                    >
+                      Add to cart
+                    </Link>
+                  </div>
                 </div>
               ) : (
                 <>{whoisData.error.error_message}</>
