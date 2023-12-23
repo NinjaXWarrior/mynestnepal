@@ -1,5 +1,5 @@
+import { interfont } from "@/components/font/inter";
 import { poppinsfont } from "@/components/font/poppins";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -60,8 +60,8 @@ const Hero = () => {
             </p>
             <p
               class={
-                "w-full mt-3 mb-3 font-[700] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] text-[#1818B3] " +
-                sourceserifprofont
+                "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] text-[#3686F7] " +
+                interfont
               }
             >
               Get ZOHO Mail Today.
@@ -151,25 +151,7 @@ const Hero = () => {
                 </div>
               </div>
             </div>
-            <Image
-              src="/images/hero/i1.png"
-              width={20}
-              height={20}
-              className="absolute right-[50rem] top-8"
-            />
-            <Image
-              src="/images/hero/i2.png"
-              width={20}
-              height={20}
-              className="absolute right-[25rem] top-10"
-            />
           </div>
-          <Image
-            src="/images/hero/i2.png"
-            width={20}
-            height={20}
-            className="absolute hidden md:block top-10"
-          />
         </div>
       </div>
     </section>

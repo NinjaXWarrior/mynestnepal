@@ -1,3 +1,4 @@
+import { interfont } from "@/components/font/inter";
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { MoveUpRight } from "lucide-react";
@@ -7,7 +8,7 @@ import React from "react";
 
 const NewHero = () => {
   return (
-    <section class="bg-[#1818B3] text-[rgb(255,255,255)] relative">
+    <section class="bg-gradient-to-r from-[#1512B1] to-[#3166C2] text-[rgb(255,255,255)] relative">
       <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
         <div className="md:container flex flex-row w-full items-center">
           <div className="xl:flex items-center justify-center hidden relative pe-16 basis-2/5">
@@ -57,11 +58,12 @@ const NewHero = () => {
             </p>
             <p
               class={
-                "w-full mt-3 mb-3 font-[700] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
-                sourceserifprofont
+                "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
+                interfont
               }
             >
-              Unleash the power of Cloud hosting.
+              Unleash the <span className="text-[#1DFFFF]">power</span> of{" "}
+              <span className="text-[#1DFFFF]">Cloud</span> hosting.
             </p>
             <div
               className={
@@ -148,25 +150,7 @@ const NewHero = () => {
                 </div>
               </div>
             </div>
-            <Image
-              src="/images/hero/i1.png"
-              width={20}
-              height={20}
-              className="absolute right-[50rem] top-8"
-            />
-            <Image
-              src="/images/hero/i2.png"
-              width={20}
-              height={20}
-              className="absolute right-[25rem] top-10"
-            />
           </div>
-          <Image
-            src="/images/hero/i2.png"
-            width={20}
-            height={20}
-            className="absolute hidden md:block top-10"
-          />
         </div>
       </div>
     </section>

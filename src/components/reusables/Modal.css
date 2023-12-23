@@ -11,10 +11,12 @@
   height: 5px;
   /* default color of your track */
   background: #e6e6e6;
+  cursor: pointer;
 }
 
 .customSlider-track.customSlider-track-0 {
   /* color of the track before the thumb */
+  transition:all 0.5s ease-in-out;
   background: #4352eb;
 }
 
@@ -32,4 +34,5 @@
 
 .customSlider-thumb:hover {
   box-shadow: 0 0 0 8px rgba(67, 82, 235, 0.21);
+  transition:all 0.25s ease-in-out;
 }

@@ -4,10 +4,11 @@ import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import { MoveUpRight } from "lucide-react";
+import { interfont } from "@/components/font/inter";
 
 const Hero = () => {
   return (
-    <section class="bg-[#1818B3] text-[rgb(255,255,255)] bg-gradient-to-r from-[#1818B3] to-[#1818B3] relative">
+    <section class="text-[rgb(255,255,255)] bg-gradient-to-r from-[#1512B1] to-[#3166C2] relative">
       <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
         <div className="md:container flex flex-row w-full items-center">
           <div className="flex flex-col items-start justify-center xl:ms-16 basis-full xl:basis-3/5">
@@ -21,11 +22,13 @@ const Hero = () => {
             </p>
             <p
               class={
-                "w-full mt-3 mb-3 font-[700] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
-                sourceserifprofont
+                "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[600px] " +
+                interfont
               }
             >
-              Managed and optimized for your Online store.
+              <span className="text-[#1DFFFF]">Managed</span> and{" "}
+              <span className="text-[#1DFFFF]">optimized</span> for your Online
+              store.
             </p>
             <div
               className={
@@ -112,18 +115,6 @@ const Hero = () => {
                 </div>
               </div>
             </div>
-            <Image
-              src="/images/hero/i1.png"
-              width={20}
-              height={20}
-              className="absolute right-[40rem] top-16"
-            />
-            <Image
-              src="/images/hero/i2.png"
-              width={20}
-              height={20}
-              className="absolute right-[20rem] top-10"
-            />
           </div>
           <div className="xl:flex items-center justify-center hidden relative pe-16 basis-2/5">
             <div className="flex items-center justify-center relative">
@@ -161,12 +152,6 @@ const Hero = () => {
               className="absolute top-4 right-20 z-[2]"
             />
           </div>
-          <Image
-            src="/images/hero/i2.png"
-            width={20}
-            height={20}
-            className="absolute hidden md:block top-10 left-[12rem]"
-          />
         </div>
       </div>
     </section>
