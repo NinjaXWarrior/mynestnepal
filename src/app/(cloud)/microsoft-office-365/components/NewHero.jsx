@@ -96,7 +96,7 @@ const NewHero = () => {
                   Check Plans
                 </Link>
               </div>
-              <div>
+              {/* <div>
                 <button
                   className={
                     "py-[12px] px-[24px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border hover:bg-[#3B3B3B] hover:text-[#F3F3F3] transition-all duration-300 ease-in-out " +
@@ -106,7 +106,7 @@ const NewHero = () => {
                   Get a quotation
                   <MoveUpRight className="ms-3" size={18} />
                 </button>
-              </div>
+              </div> */}
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 mt-10 text-[#2C2C2C]">
               <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">

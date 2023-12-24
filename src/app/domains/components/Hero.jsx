@@ -7,7 +7,7 @@ import React from "react";
 function Hero() {
   return (
     <section
-      class="px-4 lg:px-12 bg-gradient-to-r from-[#1818B3] to-[#1818B3] text-white bg-contain bg-right bg-no-repeat"
+      class="px-4 lg:px-12 bg-gradient-to-r from-[#1512B1] to-[#3166C2] text-white bg-contain bg-right bg-no-repeat"
       id="hero"
     >
       <div class="container mx-auto flex flex-col items-center py-20 gap-5 text-center">

@@ -50,7 +50,7 @@ const Hero = () => {
                   Check Plans
                 </Link>
               </div>
-              <div>
+              {/* <div>
                 <Link
                   href="/"
                   className={
@@ -61,7 +61,7 @@ const Hero = () => {
                   Get a quotation
                   <MoveUpRight className="ms-3" size={18} />
                 </Link>
-              </div>
+              </div> */}
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
               <div className="flex flex-col p-4 items-start justify-center hero-tile-border">
@@ -139,7 +139,7 @@ const Hero = () => {
                 </button>
               </Link>
             </div>
-            <Image
+            {/* <Image
               src="/images/hero/hi1.png"
               width={85}
               height={85}
@@ -150,7 +150,7 @@ const Hero = () => {
               width={75}
               height={75}
               className="absolute top-4 right-20 z-[2]"
-            />
+            /> */}
           </div>
         </div>
       </div>

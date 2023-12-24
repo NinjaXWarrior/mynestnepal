@@ -34,7 +34,7 @@ const NewHero = () => {
                 </button>
               </Link>
             </div>
-            <Image
+            {/* <Image
               src="/images/hero/hi1.png"
               width={85}
               height={85}
@@ -45,7 +45,7 @@ const NewHero = () => {
               width={75}
               height={75}
               className="absolute top-4 right-20 z-[2]"
-            />
+            /> */}
           </div>
           <div className="flex flex-col items-start justify-center basis-full xl:basis-3/5">
             <p
@@ -86,7 +86,7 @@ const NewHero = () => {
                   Check Plans
                 </Link>
               </div>
-              <div>
+              {/* <div>
                 <button
                   className={
                     "py-[12px] px-[24px] font-[400] flex items-center justify-center border-white border hover:bg-white hover:text-[#183290] transition-all duration-300 ease-in-out " +
@@ -96,7 +96,7 @@ const NewHero = () => {
                   Get a quotation
                   <MoveUpRight className="ms-3" size={18} />
                 </button>
-              </div>
+              </div> */}
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
               <div className="flex flex-col p-4 items-start justify-center hero-tile-border">

@@ -9,7 +9,7 @@ import { AnimatePresence } from "framer-motion";
 import ReactSlider from "react-slider";
 import "./Modal.css";
 
-const Modal = ({ isModalOpen, setIsModalOpen }) => {
+const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
   const [sliderValue, setSliderValue] = React.useState(0);
 
   useEffect(() => {
@@ -72,22 +72,58 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                       poppinsfont
                     }
                   >
-                    <button className="text-[14px] w-full rounded-[24px] py-[10px] px-[12px]">
+                    <button
+                      className={
+                        activeTab === "gsuite"
+                          ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                          : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px]"
+                      }
+                    >
                       G Workspace
                     </button>
-                    <button className="text-[14px] w-full rounded-[24px] py-[10px] px-[12px]">
+                    <button
+                      className={
+                        activeTab === "zoho"
+                          ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                          : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px]"
+                      }
+                    >
                       Zoho Mail
                     </button>
-                    <button className="text-[14px] w-full bg-white rounded-[24px] py-[10px] px-[12px] border-[1px] border-[#1919B3]">
+                    <button
+                      className={
+                        activeTab === "microsoft"
+                          ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                          : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px]"
+                      }
+                    >
                       Microsoft 365
                     </button>
-                    <button className="text-[14px] w-full rounded-[24px] py-[10px] px-[12px]">
+                    <button
+                      className={
+                        activeTab === "web-hosting"
+                          ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                          : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px]"
+                      }
+                    >
                       Web Hosting
                     </button>
-                    <button className="text-[14px] w-full rounded-[24px] py-[10px] px-[12px]">
+                    <button
+                      className={
+                        activeTab === "reseller"
+                          ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                          : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px]"
+                      }
+                    >
                       Reseller
                     </button>
-                    <button className="text-[14px] w-full rounded-[24px] py-[10px] px-[12px]">
+                    <button
+                      className={
+                        activeTab === "nepal-vps"
+                          ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                          : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px]"
+                      }
+                    >
                       Nepal VPS
                     </button>
                   </div>
@@ -117,7 +153,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                       </span>
                       <input
                         type="text"
-                        className="border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[8px] px-[15px] rounded-[8px] mt-2"
+                        className="text-[14px] border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                       />
                     </div>
                     <div className="flex flex-col w-full mt-4">
@@ -130,7 +166,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                       </span>
                       <input
                         type="number"
-                        className="border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[8px] px-[15px] rounded-[8px] mt-2"
+                        className="text-[14px] border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                       />
                     </div>
                     <div className="flex flex-col w-full mt-4">
@@ -143,7 +179,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                       </span>
                       <input
                         type="email"
-                        className="border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[8px] px-[15px] rounded-[8px] mt-2"
+                        className="border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                       />
                     </div>
                     <div className="flex flex-col w-full mt-4">
@@ -156,7 +192,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                       </span>
                       <input
                         type="text"
-                        className="border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[8px] px-[15px] rounded-[8px] mt-2"
+                        className="text-[14px] border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                       />
                     </div>
                     <div className="flex flex-col w-full mt-4">
@@ -169,10 +205,10 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                       </span>
                       <input
                         type="text"
-                        className="border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[8px] px-[15px] rounded-[8px] mt-2"
+                        className="text-[14px] border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                       />
                     </div>
-                    <div className="flex flex-col w-full mt-6">
+                    <div className="flex flex-col w-full mt-8">
                       <span
                         className={
                           "font-[500] text-[13px] text-[#1A1A1A] " + poppinsfont
@@ -205,6 +241,30 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                       >
                         <div>0</div>
                         <div>300</div>
+                      </div>
+                    </div>
+                    <div className="flex flex-row gap-6 w-full mt-10">
+                      <div className="flex flex-col w-full">
+                        <span
+                          className={
+                            "font-[500] text-[13px] text-[#1A1A1A] " +
+                            poppinsfont
+                          }
+                        >
+                          Would you like to migrate email from any other
+                          Platform to Google Workspace?
+                        </span>
+                      </div>
+                      <div className="flex flex-col w-full">
+                        <span
+                          className={
+                            "font-[500] text-[13px] text-[#1A1A1A] " +
+                            poppinsfont
+                          }
+                        >
+                          Do you currently have the Google workspace
+                          subscription for the Domain ?
+                        </span>
                       </div>
                     </div>
                     <div className="flex flex-col w-full mt-10">

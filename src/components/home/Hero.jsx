@@ -26,7 +26,7 @@ const Hero = () => {
       {/* mb-28 md:mb-16 */}
       <section
         ref={reference}
-        class="bg-[#1818B3] text-[rgb(255,255,255)] bg-gradient-to-r from-[#1818B3] to-[#1818B3] relative"
+        class="text-[rgb(255,255,255)] bg-gradient-to-r from-[#1818B3] to-[#1818B3] relative"
       >
         <div className="px-8 lg:px-16 pt-14 pb-14 md:pb-28 lg:py-0">
           <div className="md:container grid grid-cols-1 xl:grid-cols-2 w-full items-center">

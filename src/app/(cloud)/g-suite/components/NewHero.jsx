@@ -59,7 +59,7 @@ const NewHero = () => {
                   Check Plans
                 </Link>
               </div>
-              <div>
+              {/* <div>
                 <Link
                   href="/"
                   className={
@@ -70,7 +70,7 @@ const NewHero = () => {
                   Get a quotation
                   <MoveUpRight className="ms-3" size={18} />
                 </Link>
-              </div>
+              </div> */}
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 mt-10 text-[#2C2C2C]">
               <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
