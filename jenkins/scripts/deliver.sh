@@ -20,13 +20,13 @@ echo 'If the application is already running, reload it using "pm2 reload NestNep
 echo 'If multiple instance of "NestNepal" pm2 processes are found delete them all'
 echo 'and start a new one with "pm2 start pnpm --name NestNepal -- start"...'
 
-if [ "$(pm2 list | grep -c "NestNepal")" -eq 2 ]; then
+if [ "$(pm2 list | grep -c "NestNepal")" -eq 1 ]; then
     echo 'Reloading "NestNepal"...'
     set -x
     export BUILD_ID=dontKillMe
     pm2 reload NestNepal
     set +x
-elif [ "$(pm2 list | grep -c "NestNepal")" -lt 2 ]; then
+elif [ "$(pm2 list | grep -c "NestNepal")" -lt 1 ]; then
     echo 'Starting "NestNepal"...'
     set -x
     export BUILD_ID=dontKillMe
