@@ -8,9 +8,108 @@ import { poppinsfont } from "../font/poppins";
 import { AnimatePresence } from "framer-motion";
 import ReactSlider from "react-slider";
 import "./Modal.css";
+import { montserratfont } from "../font/montserrat";
+import Image from "next/image";
+import Slider from "react-slick";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+import styled from "styled-components";
+import { useRef } from "react";
+import ModalCard from "./ModalCard";
 
 const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
+  var settings = {
+    dots: true,
+    dotsClass: "custom-dots",
+    infinite: false,
+    speed: 500,
+    slidesToShow: 3,
+    slidesToScroll: 1,
+    autoplay: false,
+    autoplaySpeed: 5000,
+    pauseOnHover: true,
+    adaptiveHeight: true,
+    arrows: false,
+    responsive: [
+      {
+        breakpoint: 768, // tablet breakpoint
+        settings: {
+          slidesToShow: 1,
+          slidesToScroll: 1,
+        },
+      },
+    ],
+  };
+
+  const ref = useRef(null);
+
+  const SliderWrap = styled.div`
+    .slick-slider {
+      margin-top: 3.5rem;
+      -webkit-user-select: text;
+      -khtml-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
+
+      .slick-list {
+        overflow: hidden !important;
+        .slick-track {
+          display: flex !important;
+          .slick-slide {
+            height: inherit !important;
+          }
+        }
+      }
+
+      .custom-dots {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin-top: 2.5rem !important;
+        position: absolute !important;
+        left: calc(43%);
+      }
+
+      @media only screen and (max-width: 768px) {
+        .custom-dots {
+          top: 0;
+          left: 0;
+          right: 0;
+          margin-top: -3.5rem !important;
+        }
+      }
+
+      .custom-dots li:not(.slick-active) {
+        width: 60px !important;
+      }
+
+      .custom-dots li {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+      }
+
+      .custom-dots li button {
+        width: 35px !important;
+        height: 7px !important;
+        padding: 0 !important;
+        background-color: black !important;
+        border-radius: 10px !important;
+        opacity: 0.25 !important;
+        text-indent: -9999px;
+      }
+
+      .custom-dots li.slick-active button {
+        width: 60px !important;
+        opacity: 1 !important;
+      }
+    }
+  `;
+
   const [sliderValue, setSliderValue] = React.useState(0);
+  const [checked, setChecked] = React.useState(true);
+  const [checked1, setChecked1] = React.useState(false);
 
   useEffect(() => {
     const body = document.querySelector("html");
@@ -37,14 +136,14 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
             transition={{ duration: 0.3 }}
             className="top-[50%] left-[50%] right-[auto] bottom-[auto] z-[99999] -translate-x-[50%] -translate-y-[50%] max-h-[85vh] shadow-md rounded-2xl overflow-hidden absolute bg-white max-w-[90%] md:max-w-[80%] p-8 md:px-20 md:py-10 w-full"
           >
-            <div className="overflow-scroll max-h-[76vh]">
-              <div className="flex items-center justify-center flex-col">
-                <div className="w-full flex items-end justify-end mb-10">
-                  <button onClick={() => setIsModalOpen(false)}>
-                    <X />
-                  </button>
-                </div>
-                <div>
+            <div className="absolute top-6 right-6 w-[30px] h-[30px] bg-[#1919B3] rounded-[50%] text-white flex items-center justify-center z-[99999]">
+              <button onClick={() => setIsModalOpen(false)}>
+                <X />
+              </button>
+            </div>
+            <div className="quote-scrollable overflow-scroll max-h-[80vh] md:max-h-[76vh]">
+              <div className="flex items-center justify-center flex-col relative">
+                <div className="mt-14">
                   <div
                     className={
                       "text-3xl md:text-5xl font-[600] text-[#1D2A3B] text-center " +
@@ -65,7 +164,7 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                     </span>
                   </div>
                 </div>
-                <div className="w-full">
+                <div className="w-full hidden">
                   <div
                     className={
                       "rounded-[24px] bg-[#F4F4F4] py-2 px-2 mt-6 w-full shadow-md flex items-center justify-between gap-4 " +
@@ -129,6 +228,18 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                   </div>
                 </div>
 
+                <div className="w-full mt-12 md:mb-12 md:mt-0">
+                  <SliderWrap>
+                    <Slider {...settings} ref={ref}>
+                      <ModalCard active={true} />
+                      <ModalCard />
+                      <ModalCard />
+                      <ModalCard />
+                      <ModalCard />
+                    </Slider>
+                  </SliderWrap>
+                </div>
+
                 <div className={"font-[500] text-2xl mt-10 " + poppinsfont}>
                   Lets Talk !
                 </div>
@@ -141,7 +252,7 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                   Let's Talk: Your voice matters. Share ideas, ask questions,
                   and build connections with us!"
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 mt-6 w-full">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mt-10 w-full">
                   <div className="w-full flex flex-col items-center justify-center md:ps-10">
                     <div className="flex flex-col w-full">
                       <span
@@ -227,12 +338,15 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                         renderThumb={(props, state) => (
                           <div {...props}>
                             {state.valueNow > 0 && state.valueNow < 300 && (
-                              <div className="absolute top-3 -left-1 text-[12px] text-[#4352eb] font-[500]">
-                                {state.valueNow}
+                              <div className="absolute top-4 -left-2 bg-[#1A1A1A] py-[2px] px-[6px] rounded-[4px]">
+                                <div className="text-[12px] text-white font-[500]">
+                                  {state.valueNow}
+                                </div>
                               </div>
                             )}
                           </div>
                         )}
+                        withTracks={true}
                       />
                       <div
                         className={
@@ -243,7 +357,7 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                         <div>300</div>
                       </div>
                     </div>
-                    <div className="flex flex-row gap-6 w-full mt-10">
+                    <div className="flex flex-row gap-4 md:gap-10 w-full mt-10">
                       <div className="flex flex-col w-full">
                         <span
                           className={
@@ -254,6 +368,25 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                           Would you like to migrate email from any other
                           Platform to Google Workspace?
                         </span>
+                        <div className="mt-4">
+                          <label class="switch">
+                            <input
+                              type="checkbox"
+                              checked={checked}
+                              onChange={() => {
+                                setChecked((prev) => !prev);
+                              }}
+                            />
+                            <span class="slider"></span>
+                            <span className="absolute top-2 right-4 text-[14px] font-[500] checked-text">
+                              Yes
+                            </span>
+                            <span className="absolute top-2 left-[1.1rem] text-[14px] font-[500]">
+                              No
+                            </span>
+                          </label>
+                        </div>
+                        {/* {checked ? "true" : "false"} */}
                       </div>
                       <div className="flex flex-col w-full">
                         <span
@@ -265,6 +398,24 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                           Do you currently have the Google workspace
                           subscription for the Domain ?
                         </span>
+                        <div className="mt-4">
+                          <label class="switch">
+                            <input
+                              type="checkbox"
+                              checked={checked1}
+                              onChange={() => {
+                                setChecked1((prev) => !prev);
+                              }}
+                            />
+                            <span class="slider"></span>
+                            <span className="absolute top-2 right-4 text-[14px] font-[500] checked-text">
+                              Yes
+                            </span>
+                            <span className="absolute top-2 left-[1.1rem] text-[14px] font-[500]">
+                              No
+                            </span>
+                          </label>
+                        </div>
                       </div>
                     </div>
                     <div className="flex flex-col w-full mt-10">
@@ -278,8 +429,121 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                       </button>
                     </div>
                   </div>
-                  <div className="w-full flex flex-col items-center justify-center">
-                    dg
+                  <div className="w-full flex flex-col items-center justify-start">
+                    <div
+                      className={
+                        "text-[#7A7A7A] font-[500] text-[18px] max-w-[170px] text-center " +
+                        montserratfont
+                      }
+                    >
+                      Trusted by the Best Clientele List
+                    </div>
+                    <div className="mt-6">
+                      <Image
+                        src="/images/quote/bar.png"
+                        width={300}
+                        height={300}
+                        className="w-[250px]"
+                      />
+                    </div>
+
+                    <div className="grid grid-cols-2 gap-8 mt-7 items-center">
+                      <Image
+                        src="/images/trusted/7.png"
+                        width={200}
+                        height={200}
+                      />
+                      <Image
+                        src="/images/trusted/4.png"
+                        width={200}
+                        height={200}
+                      />
+                      <Image
+                        src="/images/trusted/7.png"
+                        width={200}
+                        height={200}
+                      />
+                      <Image
+                        src="/images/trusted/4.png"
+                        width={200}
+                        height={200}
+                      />
+                      <div className="w-full flex items-end justify-end">
+                        <Image
+                          src="/images/trusted/1.png"
+                          width={100}
+                          height={100}
+                        />
+                      </div>
+                      <Image
+                        src="/images/trusted/3.png"
+                        width={200}
+                        height={200}
+                      />
+                    </div>
+
+                    <div className="mt-16">
+                      <div class="flex flex-col gap-4 w-full items-center justify-center">
+                        <img
+                          loading="lazy"
+                          src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
+                          alt="trustpilot"
+                          width="150px"
+                        />
+
+                        <img
+                          loading="lazy"
+                          src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
+                          alt="5 star rating"
+                          width="150px"
+                        />
+                      </div>
+                    </div>
+
+                    <div
+                      className={
+                        "text-[#7A7A7A] font-[500] text-[18px] max-w-[210px] text-center mt-10 " +
+                        montserratfont
+                      }
+                    >
+                      Award winning Web Hosting Company
+                    </div>
+                    <div className="mt-6">
+                      <Image
+                        src="/images/quote/bar.png"
+                        width={300}
+                        height={300}
+                        className="w-[250px]"
+                      />
+                    </div>
+                    <div className="mt-6">
+                      <ul className="flex flex-row justify-center self-center">
+                        <li>
+                          <img
+                            src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/13711a79-75df-431d-8188-518ac227fb00/coverimage"
+                            alt="awards"
+                          />
+                        </li>
+                        <li>
+                          <img
+                            src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8fdb7049-9cff-407f-9bcf-4e0614f47900/coverimage"
+                            alt="awards"
+                          />
+                        </li>
+                        <li>
+                          <img
+                            src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/242c7945-ae2e-4005-6549-8c0ec7d7bb00/coverimage"
+                            alt="awards"
+                          />
+                        </li>
+                        <li>
+                          <img
+                            src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/dc67d28b-e8f1-4836-243b-85e5a94b3900/coverimage"
+                            alt="awards"
+                          />
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
               </div>

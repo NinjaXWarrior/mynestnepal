@@ -21,7 +21,7 @@ function StartJourney() {
             <Link
               href="https://wa.me/+9779815111199"
               class={
-                "px-0 md:px-16 py-3 text-[16px] border-2 border-transparent transition-colors duration-700 transform g-[#63C9FA] bg-[#D7E9FD] hover:bg-[#ffffff] text-black rounded-[4px] my-10 border-indigo-300 font-[500] " +
+                "px-2 md:px-16 py-2 md:py-3 text-[14px] md:text-[16px] border-2 border-transparent transition-colors duration-700 transform g-[#63C9FA] bg-[#D7E9FD] hover:bg-[#ffffff] text-black rounded-[4px] my-10 border-indigo-300 font-[500] " +
                 poppinsfont
               }
             >
@@ -31,7 +31,7 @@ function StartJourney() {
           <div class="mx-2" target="_blank">
             <Link
               href="/contact"
-              class="px-0 md:px-16 py-3 text-[16px] border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#D7E9FD] hover:text-black text-white rounded-[4px] transition-colors duration-700 transform my-10 font-[500]"
+              class="px-2 md:px-16 py-[10px] md:py-3 text-[14px] md:text-[16px] border-2 bg-transparent g-[#2F59AF] bg-[#63C9FA] hover:bg-[#D7E9FD] hover:text-black text-white rounded-[4px] transition-colors duration-700 transform my-10 font-[500]"
             >
               Contact us
             </Link>
