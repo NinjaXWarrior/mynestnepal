@@ -1,3 +1,4 @@
+import { interfont } from "@/components/font/inter";
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { MoveUpRight } from "lucide-react";
@@ -7,7 +8,7 @@ import React from "react";
 
 const NewHero = () => {
   return (
-    <section class="bg-[#1818B3] text-[rgb(255,255,255)] relative">
+    <section class="bg-gradient-to-r from-[#1512B1] to-[#3166C2] text-[rgb(255,255,255)] relative">
       <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
         <div className="md:container flex flex-row w-full items-center">
           <div className="xl:flex items-center justify-center hidden relative pe-16 basis-2/5">
@@ -33,7 +34,7 @@ const NewHero = () => {
                 </button>
               </Link>
             </div>
-            <Image
+            {/* <Image
               src="/images/hero/hi1.png"
               width={85}
               height={85}
@@ -44,7 +45,7 @@ const NewHero = () => {
               width={75}
               height={75}
               className="absolute top-4 right-20 z-[2]"
-            />
+            /> */}
           </div>
           <div className="flex flex-col items-start justify-center basis-full xl:basis-3/5">
             <p
@@ -57,11 +58,12 @@ const NewHero = () => {
             </p>
             <p
               class={
-                "w-full mt-3 mb-3 font-[700] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
-                sourceserifprofont
+                "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
+                interfont
               }
             >
-              Nepal VPS: Elevate Your Digital Presence.
+              <span className="text-[#1DFFFF]">Nepal</span> VPS: Elevate Your{" "}
+              <span className="text-[#1DFFFF]">Digital</span> Presence.
             </p>
             <div
               className={
@@ -84,7 +86,7 @@ const NewHero = () => {
                   Check Plans
                 </Link>
               </div>
-              <div>
+              {/* <div>
                 <button
                   className={
                     "py-[12px] px-[24px] font-[400] flex items-center justify-center border-white border hover:bg-white hover:text-[#183290] transition-all duration-300 ease-in-out " +
@@ -94,7 +96,7 @@ const NewHero = () => {
                   Get a quotation
                   <MoveUpRight className="ms-3" size={18} />
                 </button>
-              </div>
+              </div> */}
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
               <div className="flex flex-col p-4 items-start justify-center hero-tile-border">
@@ -148,25 +150,7 @@ const NewHero = () => {
                 </div>
               </div>
             </div>
-            <Image
-              src="/images/hero/i1.png"
-              width={20}
-              height={20}
-              className="absolute right-[50rem] top-8"
-            />
-            <Image
-              src="/images/hero/i2.png"
-              width={20}
-              height={20}
-              className="absolute right-[25rem] top-10"
-            />
           </div>
-          <Image
-            src="/images/hero/i2.png"
-            width={20}
-            height={20}
-            className="absolute hidden md:block top-10"
-          />
         </div>
       </div>
     </section>

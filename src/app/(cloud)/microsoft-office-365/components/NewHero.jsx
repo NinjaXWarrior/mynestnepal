@@ -1,5 +1,5 @@
+import { interfont } from "@/components/font/inter";
 import { poppinsfont } from "@/components/font/poppins";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -60,8 +60,8 @@ const NewHero = () => {
             </p>
             <div
               class={
-                "text-[#183290] w-full mt-3 mb-3 font-[700] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic " +
-                sourceserifprofont
+                "text-[#3686F7] w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic " +
+                interfont
               }
             >
               Collaborate, Create &
@@ -96,7 +96,7 @@ const NewHero = () => {
                   Check Plans
                 </Link>
               </div>
-              <div>
+              {/* <div>
                 <button
                   className={
                     "py-[12px] px-[24px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border hover:bg-[#3B3B3B] hover:text-[#F3F3F3] transition-all duration-300 ease-in-out " +
@@ -106,7 +106,7 @@ const NewHero = () => {
                   Get a quotation
                   <MoveUpRight className="ms-3" size={18} />
                 </button>
-              </div>
+              </div> */}
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 mt-10 text-[#2C2C2C]">
               <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -160,25 +160,7 @@ const NewHero = () => {
                 </div>
               </div>
             </div>
-            <Image
-              src="/images/hero/i1.png"
-              width={20}
-              height={20}
-              className="absolute right-[50rem] top-8"
-            />
-            <Image
-              src="/images/hero/i2.png"
-              width={20}
-              height={20}
-              className="absolute right-[25rem] top-10"
-            />
           </div>
-          <Image
-            src="/images/hero/i2.png"
-            width={20}
-            height={20}
-            className="absolute hidden md:block top-10"
-          />
         </div>
       </div>
     </section>

@@ -109,7 +109,7 @@ function CommonLinks({ handleNavbarContentState, sideLinksRef }) {
               </Link>
             </li>
             <li class={"hidden xl:block font-[400] " + poppinsfont}>
-              <Link href="https://nestnepal.com/blog/">blog</Link>
+              <Link href="/blog">blog</Link>
             </li>
 
             <DropdownMenu>
