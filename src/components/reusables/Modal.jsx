@@ -20,7 +20,12 @@ import productData from "./ModalProductData.json";
 
 const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
   const [activeProduct, setActiveProduct] = React.useState(null);
-  const windowSize = useRef([window.innerWidth, window.innerHeight]);
+  const windowSize = useRef([]);
+
+  if (typeof window !== "undefined") {
+    windowSize.current[0] = window.innerWidth;
+    windowSize.current[1] = window.innerHeight;
+  }
 
   const [quoteData, setQuoteData] = React.useState({
     fullName: "",
