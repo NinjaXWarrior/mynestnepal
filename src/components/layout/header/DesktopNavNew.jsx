@@ -541,7 +541,8 @@ const DesktopNavNew = () => {
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
                               xmlnsXlink="http://www.w3.org/1999/xlink"
-                              height="20"
+                              height="24"
+                              width="24"
                               viewBox="-17.582 -4.664 71.571 87.246"
                             >
                               <use stroke="#003893" xlinkHref="#a"></use>
