@@ -2,23 +2,24 @@
 
 import { interfont } from "@/components/font/inter";
 import { poppinsfont } from "@/components/font/poppins";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Modal from "@/components/reusables/Modal";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
 const NewHero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
+  const [activeTab, setActiveTab] = React.useState("web-hosting");
 
   return (
     <>
       <Modal
         isModalOpen={isModalOpen}
         setIsModalOpen={setIsModalOpen}
-        activeTab="web-hosting"
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
       />
+
       <section class="bg-gradient-to-r from-[#1512B1] to-[#3166C2] text-[rgb(255,255,255)] relative">
         <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
           <div className="md:container flex flex-row w-full items-center">
