@@ -16,8 +16,24 @@ import "slick-carousel/slick/slick-theme.css";
 import styled from "styled-components";
 import { useRef } from "react";
 import ModalCard from "./ModalCard";
+import productData from "./ModalProductData.json";
 
-const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
+const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
+  const [activeProduct, setActiveProduct] = React.useState(null);
+  const windowSize = useRef([window.innerWidth, window.innerHeight]);
+
+  const [quoteData, setQuoteData] = React.useState({
+    fullName: "",
+    phoneNumber: 0,
+    email: "",
+    companyName: "",
+    countryRegion: "",
+    noUsers: 0,
+    wantMigrate: false,
+    currentWorkspace: false,
+    selectedProduct: {},
+  });
+
   var settings = {
     dots: true,
     dotsClass: "custom-dots",
@@ -30,12 +46,21 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
     pauseOnHover: true,
     adaptiveHeight: true,
     arrows: false,
+    initialSlide:
+      windowSize.current[0] > 768
+        ? activeProduct < 2
+          ? 0
+          : activeProduct - 2
+        : activeProduct
+        ? activeProduct
+        : 0,
     responsive: [
       {
-        breakpoint: 768, // tablet breakpoint
+        breakpoint: 768,
         settings: {
           slidesToShow: 1,
           slidesToScroll: 1,
+          initialSlide: 3,
         },
       },
     ],
@@ -58,6 +83,9 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
           display: flex !important;
           .slick-slide {
             height: inherit !important;
+            div {
+              height: 100% !important;
+            }
           }
         }
       }
@@ -107,10 +135,6 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
     }
   `;
 
-  const [sliderValue, setSliderValue] = React.useState(0);
-  const [checked, setChecked] = React.useState(true);
-  const [checked1, setChecked1] = React.useState(false);
-
   useEffect(() => {
     const body = document.querySelector("html");
 
@@ -120,6 +144,39 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
       body.classList.remove("overflow-hidden");
     }
   }, [isModalOpen]);
+
+  useEffect(() => {
+    productData.map((d, index) => {
+      if (d.category === activeTab) {
+        if (activeProduct != null) {
+          d.data.map((d, index) => {
+            if (d.productKey === activeProduct) {
+              return setQuoteData({
+                ...quoteData,
+                selectedProduct: {
+                  ...quoteData.selectedProduct,
+                  title: d.title,
+                  description: d.description,
+                  price: d.price,
+                },
+              });
+            }
+          });
+        } else {
+          return setQuoteData({
+            ...quoteData,
+            selectedProduct: {
+              category: d.category,
+            },
+          });
+        }
+      }
+    });
+  }, [activeProduct, activeTab]);
+
+  useEffect(() => {
+    console.log(quoteData);
+  }, [quoteData]);
 
   return (
     <AnimatePresence>
@@ -164,7 +221,7 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                     </span>
                   </div>
                 </div>
-                <div className="w-full hidden">
+                <div className="w-full">
                   <div
                     className={
                       "rounded-[24px] bg-[#F4F4F4] py-2 px-2 mt-6 w-full shadow-md flex items-center justify-between gap-4 " +
@@ -172,6 +229,10 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                     }
                   >
                     <button
+                      onClick={() => {
+                        setActiveTab("gsuite");
+                        setActiveProduct(null);
+                      }}
                       className={
                         activeTab === "gsuite"
                           ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
@@ -181,6 +242,10 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                       G Workspace
                     </button>
                     <button
+                      onClick={() => {
+                        setActiveTab("zoho");
+                        setActiveProduct(null);
+                      }}
                       className={
                         activeTab === "zoho"
                           ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
@@ -190,6 +255,10 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                       Zoho Mail
                     </button>
                     <button
+                      onClick={() => {
+                        setActiveTab("microsoft");
+                        setActiveProduct(null);
+                      }}
                       className={
                         activeTab === "microsoft"
                           ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
@@ -199,6 +268,10 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                       Microsoft 365
                     </button>
                     <button
+                      onClick={() => {
+                        setActiveTab("web-hosting");
+                        setActiveProduct(null);
+                      }}
                       className={
                         activeTab === "web-hosting"
                           ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
@@ -208,6 +281,10 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                       Web Hosting
                     </button>
                     <button
+                      onClick={() => {
+                        setActiveTab("reseller");
+                        setActiveProduct(null);
+                      }}
                       className={
                         activeTab === "reseller"
                           ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
@@ -217,6 +294,10 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                       Reseller
                     </button>
                     <button
+                      onClick={() => {
+                        setActiveTab("nepal-vps");
+                        setActiveProduct(null);
+                      }}
                       className={
                         activeTab === "nepal-vps"
                           ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
@@ -230,13 +311,104 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
 
                 <div className="w-full mt-12 md:mb-12 md:mt-0">
                   <SliderWrap>
-                    <Slider {...settings} ref={ref}>
-                      <ModalCard active={true} />
-                      <ModalCard />
-                      <ModalCard />
-                      <ModalCard />
-                      <ModalCard />
-                    </Slider>
+                    {productData.map((data, index) => (
+                      <>
+                        {activeTab === "gsuite" &&
+                          data.category === "gsuite" && (
+                            <Slider {...settings} ref={ref}>
+                              {data.data.map((data, index) => (
+                                <ModalCard
+                                  productKey={data.productKey}
+                                  title={data.title}
+                                  description={data.description}
+                                  price={data.price}
+                                  activeProduct={activeProduct}
+                                  setActiveProduct={setActiveProduct}
+                                />
+                              ))}
+                            </Slider>
+                          )}
+
+                        {activeTab === "zoho" && data.category === "zoho" && (
+                          <Slider {...settings} ref={ref}>
+                            {data.data.map((data, index) => (
+                              <ModalCard
+                                productKey={data.productKey}
+                                title={data.title}
+                                description={data.description}
+                                price={data.price}
+                                activeProduct={activeProduct}
+                                setActiveProduct={setActiveProduct}
+                              />
+                            ))}
+                          </Slider>
+                        )}
+
+                        {activeTab === "microsoft" &&
+                          data.category === "microsoft" && (
+                            <Slider {...settings} ref={ref}>
+                              {data.data.map((data, index) => (
+                                <ModalCard
+                                  productKey={data.productKey}
+                                  title={data.title}
+                                  description={data.description}
+                                  price={data.price}
+                                  activeProduct={activeProduct}
+                                  setActiveProduct={setActiveProduct}
+                                />
+                              ))}
+                            </Slider>
+                          )}
+
+                        {activeTab === "web-hosting" &&
+                          data.category === "web-hosting" && (
+                            <Slider {...settings} ref={ref}>
+                              {data.data.map((data, index) => (
+                                <ModalCard
+                                  productKey={data.productKey}
+                                  title={data.title}
+                                  description={data.description}
+                                  price={data.price}
+                                  activeProduct={activeProduct}
+                                  setActiveProduct={setActiveProduct}
+                                />
+                              ))}
+                            </Slider>
+                          )}
+
+                        {activeTab === "reseller" &&
+                          data.category === "reseller" && (
+                            <Slider {...settings} ref={ref}>
+                              {data.data.map((data, index) => (
+                                <ModalCard
+                                  productKey={data.productKey}
+                                  title={data.title}
+                                  description={data.description}
+                                  price={data.price}
+                                  activeProduct={activeProduct}
+                                  setActiveProduct={setActiveProduct}
+                                />
+                              ))}
+                            </Slider>
+                          )}
+
+                        {activeTab === "nepal-vps" &&
+                          data.category === "nepal-vps" && (
+                            <Slider {...settings} ref={ref}>
+                              {data.data.map((data, index) => (
+                                <ModalCard
+                                  productKey={data.productKey}
+                                  title={data.title}
+                                  description={data.description}
+                                  price={data.price}
+                                  activeProduct={activeProduct}
+                                  setActiveProduct={setActiveProduct}
+                                />
+                              ))}
+                            </Slider>
+                          )}
+                      </>
+                    ))}
                   </SliderWrap>
                 </div>
 
@@ -263,6 +435,12 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                         Full Name*
                       </span>
                       <input
+                        onChange={(e) =>
+                          setQuoteData({
+                            ...quoteData,
+                            fullName: e.target.value,
+                          })
+                        }
                         type="text"
                         className="text-[14px] border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                       />
@@ -276,6 +454,12 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                         Phone Number
                       </span>
                       <input
+                        onChange={(e) =>
+                          setQuoteData({
+                            ...quoteData,
+                            phoneNumber: e.target.value,
+                          })
+                        }
                         type="number"
                         className="text-[14px] border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                       />
@@ -289,6 +473,12 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                         Email*
                       </span>
                       <input
+                        onChange={(e) =>
+                          setQuoteData({
+                            ...quoteData,
+                            email: e.target.value,
+                          })
+                        }
                         type="email"
                         className="border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                       />
@@ -302,6 +492,12 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                         Company Name*
                       </span>
                       <input
+                        onChange={(e) =>
+                          setQuoteData({
+                            ...quoteData,
+                            companyName: e.target.value,
+                          })
+                        }
                         type="text"
                         className="text-[14px] border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                       />
@@ -315,6 +511,12 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                         Country / Region*
                       </span>
                       <input
+                        onChange={(e) =>
+                          setQuoteData({
+                            ...quoteData,
+                            countryRegion: e.target.value,
+                          })
+                        }
                         type="text"
                         className="text-[14px] border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                       />
@@ -334,7 +536,9 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                         thumbClassName="customSlider-thumb"
                         defaultValue={0}
                         max={300}
-                        onChange={(value) => setSliderValue(value)}
+                        onChange={(value) => {
+                          setQuoteData({ ...quoteData, noUsers: value });
+                        }}
                         renderThumb={(props, state) => (
                           <div {...props}>
                             {state.valueNow > 0 && state.valueNow < 300 && (
@@ -372,9 +576,12 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                           <label class="switch">
                             <input
                               type="checkbox"
-                              checked={checked}
+                              checked={quoteData.wantMigrate}
                               onChange={() => {
-                                setChecked((prev) => !prev);
+                                setQuoteData({
+                                  ...quoteData,
+                                  wantMigrate: !quoteData.wantMigrate,
+                                });
                               }}
                             />
                             <span class="slider"></span>
@@ -402,9 +609,12 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab }) => {
                           <label class="switch">
                             <input
                               type="checkbox"
-                              checked={checked1}
+                              checked={quoteData.currentWorkspace}
                               onChange={() => {
-                                setChecked1((prev) => !prev);
+                                setQuoteData({
+                                  ...quoteData,
+                                  currentWorkspace: !quoteData.currentWorkspace,
+                                });
                               }}
                             />
                             <span class="slider"></span>

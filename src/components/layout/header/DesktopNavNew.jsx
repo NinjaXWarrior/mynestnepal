@@ -564,16 +564,19 @@ const DesktopNavNew = () => {
                           >
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
-                              height="20"
-                              viewBox="0 0 48 48"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="black"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              class="lucide lucide-globe"
                             >
-                              <path d="M40.5 5.5h-33a2 2 0 00-2 2v33a2 2 0 002 2h33a2 2 0 002-2v-33a2 2 0 00-2-2z"></path>
-                              <path d="M20.373 11.5h16.502v5H20.373v-5z"></path>
-                              <path d="M20.373 21.5h16.502v5H20.373v-5z"></path>
-                              <path d="M20.373 31.5h16.502v5H20.373v-5z"></path>
-                              <path d="M11.125 11.501H16.125V16.500999999999998H11.125z"></path>
-                              <path d="M11.125 21.5H16.125V26.5H11.125z"></path>
-                              <path d="M11.125 31.5H16.125V36.5H11.125z"></path>
+                              <circle cx="12" cy="12" r="10" />
+                              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                              <path d="M2 12h20" />
                             </svg>
                           </NavItem>
                         </li>
@@ -784,7 +787,13 @@ const DesktopNavNew = () => {
                             href="/zoho/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
-                            <Image src="/images/header/zoho.png" alt="zoho" width={20} height={20} className="h-[20px] w-[20px]" /> 
+                            <Image
+                              src="/images/header/zoho.png"
+                              alt="zoho"
+                              width={20}
+                              height={20}
+                              className="h-[20px] w-[20px]"
+                            />
                           </NavItem>
                         </li>
                         <li className="text-sm menu-bold">
