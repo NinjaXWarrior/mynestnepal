@@ -3,6 +3,7 @@ import nodemailer from "nodemailer";
 export async function sendMail(mailData) {
   var transporter = nodemailer.createTransport({
     host: process.env.NODEMAILER_HOST,
+    port: process.env.NODEMAILER_PORT,
     auth: {
       user: process.env.NODEMAILER_EMAIL,
       pass: process.env.NODEMAILER_PW,
