@@ -2,7 +2,7 @@ import React from "react";
 
 const Benefits = () => {
   return (
-    <div className="container w-full my-12 max-w-[1300px]">
+    <div className="container w-full my-12 max-w-[1300px]" id="benefits">
       <div className="text-[20px] font-[400] bg-[#F2F2F2] text-center border-collapse">
         <div className="grid grid-cols-2 md:grid-cols-3 divide-x-2 divide-y-2">
           <div className="text-[48px] font-[700] col-span-2 md:col-span-3 bg-white pb-6">

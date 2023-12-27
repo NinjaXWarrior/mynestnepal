@@ -5,7 +5,7 @@ import React from "react";
 
 const AllPlans = () => {
   return (
-    <div className="bg-[#F5F5F5] w-full ">
+    <div className="bg-[#F5F5F5] w-full " id="benefits">
       <div className="container flex flex-col items-center justify-center py-12">
         <div className={"font-bold text-4xl " + sourceserifprofont}>
           Choose Your Best Microsoft Office 365 Plan{" "}

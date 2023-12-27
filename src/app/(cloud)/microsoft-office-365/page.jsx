@@ -1,12 +1,5 @@
-import AfterHero from "@/components/layout/AfterHero";
-import Hero from "./components/Hero";
 import Plans from "./components/Plans";
 import Comparision from "./components/Comparision";
-import StandardOnAll from "./components/StandardOnAll";
-import BestNepaliHosting from "./components/BestNepaliHosting";
-import BuildIdeasWithEase from "./components/BuildIdeasWithEase";
-import CoolColaboration from "./components/CoolColaboration";
-import RealTime from "./components/RealTime";
 import FAQS from "./components/FAQS";
 import NewHero from "./components/NewHero";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
@@ -16,6 +9,7 @@ import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import AllPlans from "./components/AllPlans";
+import AfterHero from "@/components/reusables/AfterHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,27 +33,22 @@ export default async function page() {
   return (
     <>
       <NewHero />
-      {/* <AfterHero /> */}
+      <AfterHero />
       <Plans />
       <AllPlans />
       <WeLoveHelping />
-      {/* <Search /> */}
       <Comparision />
-      {/* <StandardOnAll />
-      <WeLoveHelping />
-      <BestNepaliHosting />
-      <BuildIdeasWithEase />
-      <CoolColaboration />
-      <RealTime /> */}
-      <RightLeft
-        subtitle="Apps & Extensions"
-        title="Comprehensive Suite of Applications"
-        des="Microsoft Office 365 provides a comprehensive suite of productivity applications, including Word, Excel, PowerPoint, Outlook, OneNote, and more. This allows you to have all the essential tools for creating, editing, and collaborating on various types of documents."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/microsoft/i1.jpg"
-        alt="Your Online Store powered by Cloud."
-      />{" "}
+      <div id="whynest">
+        <RightLeft
+          subtitle="Apps & Extensions"
+          title="Comprehensive Suite of Applications"
+          des="Microsoft Office 365 provides a comprehensive suite of productivity applications, including Word, Excel, PowerPoint, Outlook, OneNote, and more. This allows you to have all the essential tools for creating, editing, and collaborating on various types of documents."
+          link="#plans"
+          buttonName="Get Started"
+          image="/images/microsoft/i1.jpg"
+          alt="Your Online Store powered by Cloud."
+        />
+      </div>
       <LeftRight
         subtitle="Cloud Based"
         title="Cloud-Based Accessibility"

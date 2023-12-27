@@ -7,6 +7,9 @@ import Testimonials from "@/components/Testimonials";
 import { montserratfont } from "@/components/font/montserrat";
 import NextTopLoader from "nextjs-toploader";
 import dynamic from "next/dynamic";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+import { poppinsfont } from "@/components/font/poppins";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
@@ -46,6 +49,18 @@ export default function RootLayout({ children }) {
         <Footer />
 
         <Chatwoot />
+        <ToastContainer
+          position="top-right"
+          autoClose={5000}
+          hideProgressBar={false}
+          newestOnTop
+          closeOnClick
+          rtl={false}
+          pauseOnFocusLoss
+          draggable
+          pauseOnHover
+          theme="light"
+        />
       </body>
     </html>
   );

@@ -10,6 +10,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import Secured from "./components/Secured";
 import AllPlans from "./components/AllPlans";
+import AfterHero from "@/components/reusables/AfterHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -33,6 +34,7 @@ export default async function page() {
   return (
     <>
       <NewHero />
+      <AfterHero />
       <Plans />
       <AllPlans />
       <WeLoveHelping />

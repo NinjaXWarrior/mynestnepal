@@ -9,6 +9,7 @@ import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import CreateAWebsite from "./components/CreateAWebsite";
+import AfterHero from "@/components/reusables/AfterHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -32,21 +33,23 @@ export default async function page() {
   return (
     <>
       <Hero />
-      {/* <AfterHero /> */}
+      <AfterHero />
       <Plans />
       <Include />
       <WeLoveHelping />
-      {/* <Search /> */}
       <Comparision />
-      <RightLeft
-        subtitle="Easy Collaboration"
-        title="Seamless Collaboration with Zoho Meetings"
-        des="Experience the power of streamlined communication and collaboration with Zoho Meetings. With its comprehensive suite of business communication tools, Zoho Meetings allows you to effortlessly connect with colleagues, enabling smooth and productive conversations that drive your business forward."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/zoho/lr1.jpg"
-        alt="zoho reseller in Nepal"
-      />
+      <div id="whynest">
+        <RightLeft
+          subtitle="Easy Collaboration"
+          title="Seamless Collaboration with Zoho Meetings"
+          des="Experience the power of streamlined communication and collaboration with Zoho Meetings. With its comprehensive suite of business communication tools, Zoho Meetings allows you to effortlessly connect with colleagues, enabling smooth and productive conversations that drive your business forward."
+          link="#plans"
+          buttonName="Get Started"
+          image="/images/zoho/lr1.jpg"
+          alt="zoho reseller in Nepal"
+        />
+      </div>
+
       <LeftRight
         subtitle="Easy Collaboration with Connect"
         title="Unleash the Power of Collaboration with Zoho Connect"
