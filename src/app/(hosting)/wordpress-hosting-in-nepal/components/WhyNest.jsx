@@ -5,7 +5,7 @@ import React from "react";
 
 const WhyNest = () => {
   return (
-    <div className="container w-full flex flex-col mb-24 mt-16">
+    <div className="container w-full flex flex-col mb-24 mt-16" id="whynest">
       <div className="flex flex-col items-center justify-center">
         <div
           className={

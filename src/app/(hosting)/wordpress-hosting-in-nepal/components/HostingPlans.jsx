@@ -228,7 +228,7 @@ function HostingPlans() {
                 productMoto="An economical, 3-Site plan with a Free Domain Registration."
                 price="4,999"
                 duration="yr"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=triennially"
+                buyLink="https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=annually"
               >
                 <>
                   <div class="mt-8 space-y-8">
@@ -335,7 +335,7 @@ function HostingPlans() {
                 productMoto="For the Optimal Performance of eCommerce Sites with High Loads."
                 price="9,999"
                 duration="yr"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=triennially"
+                buyLink="https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=annually"
               >
                 <div class="mt-8 space-y-8">
                   <ul class="space-y-4 mt-4">

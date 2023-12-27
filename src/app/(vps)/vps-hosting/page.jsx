@@ -10,6 +10,7 @@ import Benefits from "./components/Benefits";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import BenefitsOfVPS from "./components/BenefitsOfVPS";
+import AfterHero from "@/components/reusables/AfterHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -33,6 +34,7 @@ export default async function page() {
   return (
     <>
       <NewHero />
+      <AfterHero />
       <HostingPlans />
       <BenefitsOfVPS />
       <WeLoveHelping />

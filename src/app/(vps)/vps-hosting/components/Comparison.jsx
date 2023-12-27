@@ -16,7 +16,7 @@ function Comparison() {
   };
 
   return (
-    <section class="px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto">
+    <section class="px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto" id="comparision">
       <div onMouseEnter={() => scrollToElement()}>
         <p
           class={

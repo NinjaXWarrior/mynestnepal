@@ -3,6 +3,7 @@
 import { interfont } from "@/components/font/inter";
 import { poppinsfont } from "@/components/font/poppins";
 import Modal from "@/components/reusables/Modal";
+import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -92,17 +93,17 @@ const NewHero = () => {
                   <Link
                     href="#plans"
                     className={
-                      "bg-[#1DFFFF] hover:bg-[#45dbdb] text-[#183290] border border-[#45dbdb] py-[12px] px-[24px] font-[400] transition-all ease-in-out duration-300 " +
+                      "bg-[#1DFFFF] hover:bg-[#45dbdb] text-[#183290] border border-[#45dbdb] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
                       poppinsfont
                     }
                   >
                     Check Plans
                   </Link>
                 </div>
-                {/* <div>
+                <div>
                   <button
                     className={
-                      "py-[12px] px-[24px] font-[400] flex items-center justify-center border-white border hover:bg-white hover:text-[#183290] transition-all duration-300 ease-in-out " +
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center border-white border hover:bg-white hover:text-[#183290] transition-all duration-300 ease-in-out " +
                       poppinsfont
                     }
                     onClick={() => setIsModalOpen(true)}
@@ -110,7 +111,7 @@ const NewHero = () => {
                     Get a quotation
                     <MoveUpRight className="ms-3" size={18} />
                   </button>
-                </div> */}
+                </div>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border">

@@ -11,6 +11,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import Benefits from "./components/Benefits";
 import WhyNest from "./components/WhyNest";
+import AfterHero from "@/components/reusables/AfterHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -34,6 +35,7 @@ export default async function page() {
   return (
     <>
       <NewHero />
+      <AfterHero />
       <HostingPlans />
       <BenefitsOfWordpress />
       <WeLoveHelping />

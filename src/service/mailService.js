@@ -1,0 +1,27 @@
+import nodemailer from "nodemailer";
+
+export async function sendMail(mailData) {
+  var transporter = nodemailer.createTransport({
+    host: process.env.NODEMAILER_HOST,
+    auth: {
+      user: process.env.NODEMAILER_EMAIL,
+      pass: process.env.NODEMAILER_PW,
+    },
+  });
+
+  var mailOptions = {
+    from: process.env.NODEMAILER_EMAIL,
+    to: process.env.MAIL_TO,
+    subject: "Get a Quote Request",
+    html: mailData,
+  };
+
+  transporter.sendMail(mailOptions, function (error, info) {
+    if (error) {
+      throw new Error(error);
+    } else {
+      console.log("Email Sent");
+      return true;
+    }
+  });
+}

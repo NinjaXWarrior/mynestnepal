@@ -3,7 +3,7 @@ import React from "react";
 
 const Secured = () => {
   return (
-    <div className="bg-[#D7E9FD] w-full py-[2px] mt-14">
+    <div className="bg-[#D7E9FD] w-full py-[2px] mt-14" id="whynest">
       <RightLeft
         subtitle="Security"
         title="Secured by Google"

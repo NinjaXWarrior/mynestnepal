@@ -19,6 +19,7 @@ function Comparison() {
     <div
       onMouseEnter={() => scrollToElement()}
       class="px-4 lg:px-12 pt-16 pb-5 container  mx-auto"
+      id="comparision"
     >
       <div>
         <p

@@ -460,3 +460,11 @@ body {
     )
     1 100%;
 }
+
+.Toastify__toast {
+  z-index: 999999 !important;
+}
+
+.Toastify__toast-body {
+  font-size: 14px;
+}
