@@ -36,6 +36,10 @@ const nextConfig = {
   trailingSlash: true,
   env: {
     WHOIS_API: process.env.WHOIS_API,
+    MAIL_TO: process.env.MAIL_TO,
+    NODEMAILER_EMAIL: process.env.NODEMAILER_EMAIL,
+    NODEMAILER_PW: process.env.NODEMAILER_PW,
+    NODEMAILER_HOST: process.env.NODEMAILER_HOST,
   },
   optimizeFonts: false,
 };
