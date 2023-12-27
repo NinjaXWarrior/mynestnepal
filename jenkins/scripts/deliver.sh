@@ -24,20 +24,20 @@ if [ "$(pm2 list | grep -c "NestNepal")" -eq 1 ]; then
     echo 'Reloading "NestNepal"...'
     set -x
     export BUILD_ID=dontKillMe
-    pm2 reload NestNepal
+    pm2 reload NestNepal --update-env
     set +x
 elif [ "$(pm2 list | grep -c "NestNepal")" -lt 1 ]; then
     echo 'Starting "NestNepal"...'
     set -x
     export BUILD_ID=dontKillMe
-    pm2 start pnpm --name "NestNepal" -- start
+    pm2 start pnpm --name "NestNepal" -- start --update-env
     set +x
 else
     echo "Deleting all pm2 processes and Starting a new NestNepal process..."
     set -x
     pm2 delete all
     export BUILD_ID=dontKillMe
-    pm2 start pnpm --name "NestNepal" -- start
+    pm2 start pnpm --name "NestNepal" -- start --update-env
     set +x
 fi
 set +x
