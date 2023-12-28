@@ -11,7 +11,7 @@ import React from "react";
 
 const NewHero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
-  const [activeTab, setActiveTab] = React.useState("nepal-vps");
+  const [activeTab, setActiveTab] = React.useState("int-vps");
 
   return (
     <>

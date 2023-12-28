@@ -116,6 +116,75 @@
     ]
   },
   {
+    "category": "wordpress-hosting",
+    "data": [
+      {
+        "productKey": 0,
+        "title": "WordPress Basic",
+        "description": "A great way to get started for WordPress Newbies/Beginners",
+        "price": "90"
+      },
+      {
+        "productKey": 1,
+        "title": "WordPress Regular",
+        "description": "An economical, 3-Site plan with a Free Domain Registration",
+        "price": "150"
+      },
+      {
+        "productKey": 2,
+        "title": "WordPress Ideal",
+        "description": "For the Optimal Performance of eCommerce Sites with High Loads",
+        "price": "270"
+      }
+    ]
+  },
+  {
+    "category": "cloud-hosting",
+    "data": [
+      {
+        "productKey": 0,
+        "title": "Cloud Thikka",
+        "description": "Empower Your Business with Cloud Hosting",
+        "price": "150"
+      },
+      {
+        "productKey": 1,
+        "title": "Cloud Ramro",
+        "description": "Transform Your Business with Cloud Power",
+        "price": "210"
+      },
+      {
+        "productKey": 2,
+        "title": "Cloud Babaal",
+        "description": "Unleash Business Potential with Cloud Hosting",
+        "price": "390"
+      }
+    ]
+  },
+  {
+    "category": "ecommerce-hosting",
+    "data": [
+      {
+        "productKey": 0,
+        "title": "Starter",
+        "description": "For Multiple Websites & better SEO Optimizations",
+        "price": "1099"
+      },
+      {
+        "productKey": 1,
+        "title": "Extreme",
+        "description": "Designed for NGO's, INGO's or Governmental Sites",
+        "price": "2099"
+      },
+      {
+        "productKey": 2,
+        "title": "Powerful",
+        "description": "High performance SSDs for 3X the speed",
+        "price": "X,XXX"
+      }
+    ]
+  },
+  {
     "category": "reseller",
     "data": [
       {
@@ -182,6 +251,53 @@
         "title": "NP-6",
         "description": "Superior VPS, extensive cores, abundant memory, substantial storage",
         "price": "11,999"
+      }
+    ]
+  },
+  {
+    "category": "int-vps",
+    "data": [
+      {
+        "productKey": 0,
+        "title": "VPS-1",
+        "description": "Agile VPS, dedicated resources, ample storage, unlimited data access.",
+        "price": "999"
+      },
+      {
+        "productKey": 1,
+        "title": "VPS-2",
+        "description": "Robust VPS, expanded power, enhanced memory, adaptable storage.",
+        "price": "1,199"
+      },
+      {
+        "productKey": 2,
+        "title": "VPS-3",
+        "description": "Dynamic VPS, heightened efficiency, increased cores, substantial memory",
+        "price": "2,099"
+      },
+      {
+        "productKey": 3,
+        "title": "VPS-4",
+        "description": "Reliable VPS, substantial power, ample memory, significant storage.",
+        "price": "3,999"
+      },
+      {
+        "productKey": 4,
+        "title": "VPS-4+",
+        "description": "Productive VPS, high-performing cores, generous memory, flexible storage",
+        "price": "4,999"
+      },
+      {
+        "productKey": 5,
+        "title": "VPS-8",
+        "description": "Superior VPS, extensive cores, abundant memory, substantial storage.",
+        "price": "6,999"
+      },
+      {
+        "productKey": 6,
+        "title": "VPS-8+",
+        "description": "Superior VPS, extensive cores, abundant memory, substantial storage.",
+        "price": "8,999"
       }
     ]
   }

@@ -40,6 +40,7 @@ const nextConfig = {
     NODEMAILER_EMAIL: process.env.NODEMAILER_EMAIL,
     NODEMAILER_PW: process.env.NODEMAILER_PW,
     NODEMAILER_HOST: process.env.NODEMAILER_HOST,
+    RECAPTCHA_SECRET_KEY: process.env.RECAPTCHA_SECRET_KEY,
   },
   optimizeFonts: false,
 };

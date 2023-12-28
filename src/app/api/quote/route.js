@@ -5,7 +5,36 @@ export const POST = async (req, res) => {
   try {
     const dataBody = await req.json();
 
-    console.log(dataBody);
+    if (dataBody.recaptcha === null || dataBody.recaptcha === undefined) {
+      return NextResponse.json(
+        { error: "Captcha is required!" },
+        { status: 400 }
+      );
+    }
+
+    const secretKey = process.env.RECAPTCHA_SECRET_KEY;
+
+    try {
+      const verificationUrl = `https://www.google.com/recaptcha/api/siteverify?secret=${secretKey}&response=${dataBody.recaptcha}`;
+
+      const response = await fetch(verificationUrl, {
+        method: "POST",
+      });
+
+      const json = await response.json();
+
+      if (json.success !== true) {
+        return NextResponse.json(
+          { error: "Captcha verification failed!" },
+          { status: 400 }
+        );
+      }
+    } catch (error) {
+      return NextResponse.json(
+        { error: "Captcha verification failed!" },
+        { status: 400 }
+      );
+    }
 
     if (dataBody.agreeTerms) {
       if (
@@ -80,7 +109,9 @@ export const POST = async (req, res) => {
         <p><strong>Description:</strong> ${
           dataBody.selectedProduct.description
         }</p>
-        <p><strong>Price:</strong> ${dataBody.selectedProduct.price}</p>
+        <p><strong>Billing Cycle:</strong> ${
+          dataBody.selectedProduct.billingCycle
+        }</p>
       </div>
     
       <footer>
@@ -151,7 +182,7 @@ export const POST = async (req, res) => {
         <p><strong>Category:</strong> ${dataBody.selectedProduct.category}</p>
         <p><strong>Title:</strong> ${dataBody.selectedProduct.title}</p>
         <p><strong>Description:</strong> ${dataBody.selectedProduct.description}</p>
-        <p><strong>Price:</strong> ${dataBody.selectedProduct.price}</p>
+        <p><strong>Billing Cycle:</strong> ${dataBody.selectedProduct.billingCycle}</p>
       </div>
     
       <footer>

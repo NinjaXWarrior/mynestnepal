@@ -11,7 +11,7 @@ import React from "react";
 
 const NewHero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
-  const [activeTab, setActiveTab] = React.useState("web-hosting");
+  const [activeTab, setActiveTab] = React.useState("cloud-hosting");
 
   return (
     <>
