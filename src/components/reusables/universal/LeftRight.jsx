@@ -1,5 +1,6 @@
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { MoveUpRight } from "lucide-react";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -14,30 +15,35 @@ function LeftRight(props) {
           )}
           <div
             class={
-              "title text-4xl lg:text-5xl font-bold lg:text-left text-center " +
+              "title text-[40px] leading-[50px] font-bold lg:text-left text-center " +
               sourceserifprofont
             }
           >
             {props.title}
           </div>
-          <div class="des text-md lg:text-lg font-[400] lg:text-left text-center leading-[24px] max-w-[650px]">
+          <div class={"des text-md lg:text-lg font-[500] lg:text-left text-center leading-[24px] max-w-[650px] text-[#393939] " +poppinsfont}>
             {props.des}
           </div>
           <Link href={props.link}>
-            <button class="rounded-sm cta border-2 border-[#1818B3] bg-[#1818B3] text-white px-10 py-3 hover:scale-105 text-[16px] transition duration-500 flex w-fit">
+            <button
+              class={
+                "cta text-[#1818B3] hover:scale-105 text-[18px] transition duration-500 flex mt-6 font-[400] items-center justify-center " +
+                poppinsfont
+              }
+            >
               <span>{props.buttonName}</span>
               <div className="ms-3">
-                <ArrowRight />
+                <MoveUpRight />
               </div>
             </button>
           </Link>
         </div>
-        <div class="order-0 md:order-1 right-image">
+        <div class="order-0 md:order-1 right-image rounded-[12px]">
           <Image
             width={500}
             height={500}
             src={props.image}
-            class="aspect-square"
+            class="aspect-square rounded-[12px]"
             alt={props.alt}
           />
         </div>

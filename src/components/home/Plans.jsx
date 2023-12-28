@@ -1,4 +1,5 @@
 "use client";
+import { poppinsfont } from "../font/poppins";
 import { sourceserifprofont } from "../font/sourceserifpro";
 import EachPlan from "../reusables/home/eachPlan";
 import EachPlanBest from "../reusables/home/eachPlanBest";
@@ -6,15 +7,23 @@ import EachPlanBest from "../reusables/home/eachPlanBest";
 function Plans() {
   return (
     <>
-      <section class="" id="">
+      <section class="flex flex-col items-center justify-center w-full" id="">
         <h2
           class={
-            "my-16 px-8 text-center text-[#242424] font-bold text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
+            "mt-16 px-8 text-center text-[#242424] font-bold text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
             sourceserifprofont
           }
         >
-          Choose Your Cloud Hosting Plan
+          Choose Your <span className="text-[#1818B3]">Cloud Hosting</span> Plan
         </h2>
+        <div
+          className={
+            "mt-3 text-[#424B57] font-[400] text-[18px] max-w-[800px] text-center mb-16 w-full " +
+            poppinsfont
+          }
+        >
+          Crash free, steady hosting with 99% Uptime.
+        </div>
         <div class="container mx-auto grid gap-8 lg:gap-4 w-full p-0 lg:grid-cols-3 mb-5 justify-center	">
           <EachPlan
             bgColor="bg-white"

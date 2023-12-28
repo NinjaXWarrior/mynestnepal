@@ -41,19 +41,10 @@ export default function Home() {
       <HostingPlans />
       <Plans />
       <DomainSearch />
-      <PeoplesChoice />
-      <CustomersHappy />
-      <CMS />
+      {/* <CustomersHappy /> */}
+      {/* <CMS /> */}
       <WebHostingInNepal />
       <HelpingYou />
-      <LeftRight
-        title="Feel the Speed of WordPress, Its how it meant to be."
-        des="Our LiteSpeed Servers provides Proper caching to your WordPress site to maintain the Performance & Speed while maintaining resource usage low."
-        image="/images/Nest/lr2.jpg"
-        alt="wordpress based sites are very fast with nest nepal hosting"
-        link="/wordpress-hosting-in-nepal"
-        buttonName="Get Started"
-      />
       <RightLeft
         title="Switching from another host? Get free migration!"
         image="/images/Nest/lr3.jpg"
@@ -62,7 +53,15 @@ export default function Home() {
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
       />
-      <WhyNest />
+      <LeftRight
+        title="Feel the Speed of WordPress, Its how it meant to be."
+        des="Our LiteSpeed Servers provides Proper caching to your WordPress site to maintain the Performance & Speed while maintaining resource usage low."
+        image="/images/Nest/lr2.jpg"
+        alt="wordpress based sites are very fast with nest nepal hosting"
+        link="/wordpress-hosting-in-nepal"
+        buttonName="Get Started"
+      />
+      {/* <WhyNest /> */}
       <NestNepalHosting />
       <BuildAndHost />
       <RightLeft
@@ -74,6 +73,7 @@ export default function Home() {
         link="/wordpress-hosting-in-nepal"
       />
       <Clients />
+      <PeoplesChoice />
       <FAQS />
     </>
   );
