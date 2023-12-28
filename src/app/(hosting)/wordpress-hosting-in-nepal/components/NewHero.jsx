@@ -10,7 +10,7 @@ import Modal from "@/components/reusables/Modal";
 
 const NewHero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
-  const [activeTab, setActiveTab] = React.useState("web-hosting");
+  const [activeTab, setActiveTab] = React.useState("wordpress-hosting");
 
   return (
     <>

@@ -11,7 +11,7 @@ import Modal from "@/components/reusables/Modal";
 
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
-  const [activeTab, setActiveTab] = React.useState("web-hosting");
+  const [activeTab, setActiveTab] = React.useState("ecommerce-hosting");
 
   return (
     <>

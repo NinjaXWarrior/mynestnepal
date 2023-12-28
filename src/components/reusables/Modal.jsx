@@ -11,8 +11,9 @@ import Image from "next/image";
 import Slider from "react-slick";
 import styled from "styled-components";
 import { useRef } from "react";
-import { CheckCircle } from "lucide-react";
+import { CheckCircle, ChevronDown } from "lucide-react";
 import { toast } from "react-toastify";
+import ReCAPTCHA from "react-google-recaptcha";
 
 //fonts
 import { poppinsfont } from "../font/poppins";
@@ -39,6 +40,15 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
     windowSize.current[1] = window.innerHeight;
   }
 
+  const recaptcha = useRef(null);
+  const [reCaptchaToken, setReCaptchaToken] = React.useState(null);
+
+  const onCaptchaChange = (token) => {
+    if (token) {
+      setReCaptchaToken(token);
+    }
+  };
+
   const fullNameRef = useRef(null);
   const phoneNumberRef = useRef(null);
   const emailRef = useRef(null);
@@ -49,6 +59,7 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
   const wantMigrateRef = useRef(null);
   const currentWorkspaceRef = useRef(null);
   const [productDataObject, setProductDataObject] = React.useState({
+    billingCycle: "tri-annually",
     category: "",
     title: "",
     description: "",
@@ -186,6 +197,7 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
           });
         } else {
           setProductDataObject({
+            billingCycle: "tri-annually",
             category: d.category,
             title: "",
             description: "",
@@ -219,11 +231,12 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
           activeTab === "microsoft") &&
         currentWorkspaceRef.current.checked,
       agreeTerms: agreeTermsRef.current.checked,
+      recaptcha: reCaptchaToken,
       selectedProduct: {
+        billingCycle: productDataObject.billingCycle,
         category: productDataObject.category,
         title: productDataObject.title,
         description: productDataObject.description,
-        price: productDataObject.price,
       },
     };
     setSending(true);
@@ -249,7 +262,11 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
             animate={{ x: "-50%", y: "-50%" }}
             exit={{ x: 0, y: 0 }}
             transition={{ duration: 0.3 }}
-            className="top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] -translate-x-[50%] -translate-y-[50%] max-h-[85vh] shadow-md rounded-2xl overflow-hidden absolute bg-white max-w-[90%] w-full md:w-auto md:max-w-[80%] p-8 md:px-20 md:py-10"
+            className={
+              sending
+                ? "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] -translate-x-[50%] -translate-y-[50%] max-h-[85vh] shadow-md rounded-2xl overflow-hidden absolute bg-white max-w-[90%] w-full md:w-auto md:max-w-[80%] p-8 md:px-20 md:py-10"
+                : "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] -translate-x-[50%] -translate-y-[50%] max-h-[85vh] shadow-md rounded-2xl overflow-hidden absolute bg-white max-w-[90%] w-full md:w-[80%] md:max-w-[80%] p-8 md:px-20 md:py-10"
+            }
           >
             <div className="absolute top-6 right-6 w-[30px] h-[30px] bg-[#1919B3] rounded-[50%] text-white flex items-center justify-center z-[102]">
               <button
@@ -331,19 +348,79 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
                       >
                         Microsoft 365
                       </button>
-                      <button
-                        onClick={() => {
-                          setActiveTab("web-hosting");
-                          setActiveProduct(null);
-                        }}
-                        className={
-                          activeTab === "web-hosting"
-                            ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                            : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
-                        }
-                      >
-                        Web Hosting
-                      </button>
+                      <div className="group relative">
+                        <button
+                          className={
+                            activeTab === "web-hosting" ||
+                            activeTab === "wordpress-hosting" ||
+                            activeTab === "ecommerce-hosting" ||
+                            activeTab === "cloud-hosting"
+                              ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                              : "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                          }
+                        >
+                          Hosting <ChevronDown size={20} />
+                        </button>
+                        <div
+                          className={
+                            "hidden group-hover:flex flex-col absolute bg-white px-3 py-2 shadow-md rounded-lg z-[103] gap-2 text-[14px] left-1 " +
+                            poppinsfont
+                          }
+                        >
+                          <div
+                            className={
+                              activeTab === "web-hosting"
+                                ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                                : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                            }
+                            onClick={() => {
+                              setActiveTab("web-hosting");
+                              setActiveProduct(null);
+                            }}
+                          >
+                            Web Hosting
+                          </div>
+                          <div
+                            className={
+                              activeTab === "wordpress-hosting"
+                                ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                                : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                            }
+                            onClick={() => {
+                              setActiveTab("wordpress-hosting");
+                              setActiveProduct(null);
+                            }}
+                          >
+                            Wordpress Hosting
+                          </div>
+                          <div
+                            className={
+                              activeTab === "ecommerce-hosting"
+                                ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                                : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                            }
+                            onClick={() => {
+                              setActiveTab("ecommerce-hosting");
+                              setActiveProduct(null);
+                            }}
+                          >
+                            eCommerce Hosting
+                          </div>
+                          <div
+                            className={
+                              activeTab === "cloud-hosting"
+                                ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                                : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                            }
+                            onClick={() => {
+                              setActiveTab("cloud-hosting");
+                              setActiveProduct(null);
+                            }}
+                          >
+                            Cloud Hosting
+                          </div>
+                        </div>
+                      </div>
                       <button
                         onClick={() => {
                           setActiveTab("reseller");
@@ -357,19 +434,50 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
                       >
                         Reseller
                       </button>
-                      <button
-                        onClick={() => {
-                          setActiveTab("nepal-vps");
-                          setActiveProduct(null);
-                        }}
-                        className={
-                          activeTab === "nepal-vps"
-                            ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                            : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
-                        }
-                      >
-                        Nepal VPS
-                      </button>
+                      <div className="group relative">
+                        <button
+                          className={
+                            activeTab === "nepal-vps" || activeTab === "int-vps"
+                              ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                              : "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                          }
+                        >
+                          VPS <ChevronDown size={20} />
+                        </button>
+                        <div
+                          className={
+                            "hidden group-hover:flex flex-col absolute bg-white px-3 py-2 shadow-md rounded-lg z-[103] gap-2 text-[14px] left-1 " +
+                            poppinsfont
+                          }
+                        >
+                          <div
+                            className={
+                              activeTab === "nepal-vps"
+                                ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                                : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                            }
+                            onClick={() => {
+                              setActiveTab("nepal-vps");
+                              setActiveProduct(null);
+                            }}
+                          >
+                            Nepal VPS
+                          </div>
+                          <div
+                            className={
+                              activeTab === "int-vps"
+                                ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                                : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                            }
+                            onClick={() => {
+                              setActiveTab("int-vps");
+                              setActiveProduct(null);
+                            }}
+                          >
+                            International VPS
+                          </div>
+                        </div>
+                      </div>
                     </div>
                   </div>
 
@@ -444,6 +552,54 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
                               </Slider>
                             )}
 
+                          {activeTab === "wordpress-hosting" &&
+                            data.category === "wordpress-hosting" && (
+                              <Slider {...settings} ref={ref}>
+                                {data.data.map((data, index) => (
+                                  <ModalCard
+                                    productKey={data.productKey}
+                                    title={data.title}
+                                    description={data.description}
+                                    price={data.price}
+                                    activeProduct={activeProduct}
+                                    setActiveProduct={setActiveProduct}
+                                  />
+                                ))}
+                              </Slider>
+                            )}
+
+                          {activeTab === "ecommerce-hosting" &&
+                            data.category === "ecommerce-hosting" && (
+                              <Slider {...settings} ref={ref}>
+                                {data.data.map((data, index) => (
+                                  <ModalCard
+                                    productKey={data.productKey}
+                                    title={data.title}
+                                    description={data.description}
+                                    price={data.price}
+                                    activeProduct={activeProduct}
+                                    setActiveProduct={setActiveProduct}
+                                  />
+                                ))}
+                              </Slider>
+                            )}
+
+                          {activeTab === "cloud-hosting" &&
+                            data.category === "cloud-hosting" && (
+                              <Slider {...settings} ref={ref}>
+                                {data.data.map((data, index) => (
+                                  <ModalCard
+                                    productKey={data.productKey}
+                                    title={data.title}
+                                    description={data.description}
+                                    price={data.price}
+                                    activeProduct={activeProduct}
+                                    setActiveProduct={setActiveProduct}
+                                  />
+                                ))}
+                              </Slider>
+                            )}
+
                           {activeTab === "reseller" &&
                             data.category === "reseller" && (
                               <Slider {...settings} ref={ref}>
@@ -462,6 +618,22 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
 
                           {activeTab === "nepal-vps" &&
                             data.category === "nepal-vps" && (
+                              <Slider {...settings} ref={ref}>
+                                {data.data.map((data, index) => (
+                                  <ModalCard
+                                    productKey={data.productKey}
+                                    title={data.title}
+                                    description={data.description}
+                                    price={data.price}
+                                    activeProduct={activeProduct}
+                                    setActiveProduct={setActiveProduct}
+                                  />
+                                ))}
+                              </Slider>
+                            )}
+
+                          {activeTab === "int-vps" &&
+                            data.category === "int-vps" && (
                               <Slider {...settings} ref={ref}>
                                 {data.data.map((data, index) => (
                                   <ModalCard
@@ -563,13 +735,77 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
                             poppinsfont
                           }
                         >
-                          Country / Region*
+                          Country / Region
                         </span>
                         <input
                           ref={countryRegionRef}
                           type="text"
+                          defaultValue={"Nepal"}
                           className="text-[14px] border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                         />
+                      </div>
+                      <div className="flex flex-col w-full mt-8">
+                        <span
+                          className={
+                            "font-[500] text-[13px] text-[#1A1A1A] " +
+                            poppinsfont
+                          }
+                        >
+                          Billing Cycle*
+                        </span>
+                        <div className="flex flex-row gap-2 mt-2">
+                          <div
+                            className={
+                              productDataObject.billingCycle === "monthly"
+                                ? "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#4352eb] bg-[#4352eb] text-white transition-all ease-in-out duration-300 cursor-pointer " +
+                                  poppinsfont
+                                : "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#cdcdcd] hover:bg-[#4352eb] hover:text-white transition-all ease-in-out duration-300 cursor-pointer " +
+                                  poppinsfont
+                            }
+                            onClick={() =>
+                              setProductDataObject({
+                                ...productDataObject,
+                                billingCycle: "monthly",
+                              })
+                            }
+                          >
+                            Monthly
+                          </div>
+                          <div
+                            className={
+                              productDataObject.billingCycle === "annually"
+                                ? "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#4352eb] bg-[#4352eb] text-white transition-all ease-in-out duration-300 cursor-pointer " +
+                                  poppinsfont
+                                : "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#cdcdcd] hover:bg-[#4352eb] hover:text-white transition-all ease-in-out duration-300 cursor-pointer " +
+                                  poppinsfont
+                            }
+                            onClick={() =>
+                              setProductDataObject({
+                                ...productDataObject,
+                                billingCycle: "annually",
+                              })
+                            }
+                          >
+                            Annually
+                          </div>
+                          <div
+                            className={
+                              productDataObject.billingCycle === "tri-annually"
+                                ? "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#4352eb] bg-[#4352eb] text-white transition-all ease-in-out duration-300 cursor-pointer " +
+                                  poppinsfont
+                                : "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#cdcdcd] hover:bg-[#4352eb] hover:text-white transition-all ease-in-out duration-300 cursor-pointer " +
+                                  poppinsfont
+                            }
+                            onClick={() =>
+                              setProductDataObject({
+                                ...productDataObject,
+                                billingCycle: "tri-annually",
+                              })
+                            }
+                          >
+                            Tri-Annually
+                          </div>
+                        </div>
                       </div>
                       {(activeTab === "gsuite" ||
                         activeTab === "zoho" ||
@@ -673,7 +909,13 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
                       )}
 
                       <div className="flex flex-col w-full mt-10">
-                        <div className="text-[12px] text-[#676767] flex items-center justify-start ms-1">
+                        <ReCAPTCHA
+                          size="normal"
+                          sitekey="6LdOlz4pAAAAAJgRo2sQfZVEzxa9odgJuqTXGdtd"
+                          onChange={onCaptchaChange}
+                          ref={recaptcha}
+                        />
+                        <div className="text-[12px] text-[#676767] flex items-center justify-start ms-1 mt-8">
                           <input
                             type="checkbox"
                             className="me-1 accent-black"
@@ -692,16 +934,16 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
                             if (!emailRef.current.value)
                               return toast.error("Please enter your email !");
 
-                            if (!countryRegionRef.current.value)
-                              return toast.error(
-                                "Please enter your country/region !"
-                              );
-
                             if (!agreeTermsRef.current.checked) {
                               return toast.error(
                                 "Please agree to the terms and conditions !"
                               );
                             }
+
+                            if (!reCaptchaToken)
+                              return toast.error(
+                                "Please verify that you are not a robot !"
+                              );
 
                             if (agreeTermsRef.current.checked) {
                               handleGetQuote();
