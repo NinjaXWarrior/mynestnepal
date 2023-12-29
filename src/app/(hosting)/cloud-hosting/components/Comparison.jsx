@@ -17,15 +17,19 @@ function Comparison() {
 
   return (
     <>
-      <section class="px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto" id="comparision">
+      <section
+        class="flex flex-col items-center justify-center w-full px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto"
+        id="comparision"
+      >
         <div onMouseEnter={() => scrollToElement()}>
           <p
             class={
-              "font-bold text-4xl md:text-5xl mb-16 md:text-center leading-[42px] md:leading-[72px] " +
+              "font-bold text-4xl mb-16 md:mb-10 md:text-center leading-[42px] md:leading-[50px] text-[#242424] max-w-[800px] " +
               sourceserifprofont
             }
           >
-            The Resources Determined Perfectly for the Cloud Plan you Choose
+            The Resources Determined Perfectly for the{" "}
+            <span className="text-[#1818B3]">Hosting Plans</span> you Choose
           </p>
         </div>
 
@@ -392,7 +396,7 @@ function Comparison() {
 
         <div
           ref={divRef}
-          className="max-h-[900px] overflow-y-hidden overflow-x-scroll xl:overflow-x-hidden border border-blue-500 rounded-[24px] grid grid-rows-1"
+          className="max-h-[900px] overflow-y-hidden overflow-x-scroll xl:overflow-x-hidden border border-blue-500 rounded-[24px] grid grid-rows-1 w-full"
         >
           <div className="border border-b-blue-500">
             <table

@@ -107,12 +107,12 @@ function HostingPlans() {
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p
               class={
-                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
+                "text-center font-bold text-4xl md:text-5xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
                 sourceserifprofont
               }
               id="plans"
             >
-              Choose the Best Cloud Hosting Plan
+              Choose Your <span className="text-[#1818B3]">Cloud Hosting</span> Plan
             </p>
           </div>
 

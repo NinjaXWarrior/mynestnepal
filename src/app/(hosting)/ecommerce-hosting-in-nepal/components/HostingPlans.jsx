@@ -45,7 +45,7 @@ function HostingPlans() {
       -moz-user-select: text;
       -ms-user-select: text;
       user-select: text;
-      
+
       .slick-list {
         overflow: visible !important;
         .slick-track {
@@ -108,11 +108,12 @@ function HostingPlans() {
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p
               class={
-                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
+                "text-center font-bold text-4xl md:text-5xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
                 sourceserifprofont
               }
             >
-              Industry Standard easy to use cPanel &#9415; as Control Panel
+              Choose Your <span className="text-[#1818B3]">E-commerce Hosting</span>{" "}
+              Plan
             </p>
           </div>
 

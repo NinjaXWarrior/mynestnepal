@@ -21,7 +21,12 @@ function LeftRight(props) {
           >
             {props.title}
           </div>
-          <div class={"des text-md lg:text-lg font-[500] lg:text-left text-center leading-[24px] max-w-[650px] text-[#393939] " +poppinsfont}>
+          <div
+            class={
+              "des text-md lg:text-lg font-[500] lg:text-left text-center leading-[24px] max-w-[650px] text-[#393939] " +
+              poppinsfont
+            }
+          >
             {props.des}
           </div>
           <Link href={props.link}>
@@ -38,7 +43,7 @@ function LeftRight(props) {
             </button>
           </Link>
         </div>
-        <div class="order-0 md:order-1 right-image rounded-[12px]">
+        <div class="order-0 md:order-1 right-image rounded-[12px] relative">
           <Image
             width={500}
             height={500}
@@ -46,6 +51,12 @@ function LeftRight(props) {
             class="aspect-square rounded-[12px]"
             alt={props.alt}
           />
+          <div
+            className="absolute -left-2 md:-left-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-2 min-w-[160px] min-h-[160px] flex items-center justify-center"
+            style={{ boxShadow: "15px 17px 49px 0px #0000001A" }}
+          >
+            <Image width={90} height={90} src={props.iconsrc} alt={props.alt} />
+          </div>
         </div>
       </div>
     </section>

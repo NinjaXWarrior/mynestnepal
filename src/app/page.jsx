@@ -52,6 +52,7 @@ export default function Home() {
         des="Our dedicated Server Migrations Team is standing by to transfer all your web content without dataloss and downtime."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
+        iconsrc="/images/hero/rli2.png"
       />
       <LeftRight
         title="Feel the Speed of WordPress, Its how it meant to be."
@@ -60,6 +61,7 @@ export default function Home() {
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="/wordpress-hosting-in-nepal"
         buttonName="Get Started"
+        iconsrc="/images/hero/rli1.png"
       />
       {/* <WhyNest /> */}
       <NestNepalHosting />
@@ -71,6 +73,7 @@ export default function Home() {
         des="Nothing works better than a light speed fast WordPress with all the premium WordPress tools and top notch security."
         buttonName="Get Started"
         link="/wordpress-hosting-in-nepal"
+        iconsrc="/images/hero/rli2.png"
       />
       <Clients />
       <PeoplesChoice />

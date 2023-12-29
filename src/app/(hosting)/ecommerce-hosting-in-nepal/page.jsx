@@ -40,15 +40,18 @@ export default async function page() {
       <BenefitsOfEcom />
       <WeLoveHelping />
       <Comparison />
-      <RightLeft
-        subtitle="Balanced Loads"
-        title="Made for Loads & Traffic Spikes"
-        des="The first class eCommerce Hosting in Nepal. Take the advantage of Global Cloud Platforms which comes with Load Balancers, Free DDoS Protection, White labelled Nameservers, Scalability and Priority support - Included in eCommerce Hosting by Nest Nepal"
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/ecom/1.jpg"
-        alt="Boost your Digital Business Potential With eCommerce Hosting"
-      />
+      <div id="whynest">
+        <RightLeft
+          subtitle="Balanced Loads"
+          title="Made for Loads & Traffic Spikes"
+          des="The first class eCommerce Hosting in Nepal. Take the advantage of Global Cloud Platforms which comes with Load Balancers, Free DDoS Protection, White labelled Nameservers, Scalability and Priority support - Included in eCommerce Hosting by Nest Nepal"
+          link="#plans"
+          buttonName="Get Started"
+          image="/images/ecom/1.jpg"
+          alt="Boost your Digital Business Potential With eCommerce Hosting"
+          iconsrc="/images/ecom/rli1.png"
+        />
+      </div>
       <LeftRight
         subtitle="Robust Security"
         title="No Worry About Your Online Business"
@@ -57,8 +60,8 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/ecom/2.jpg"
         alt="Boost your Digital Business Potential With eCommerce Hosting"
+        iconsrc="/images/ecom/rli2.png"
       />
-      <DomainSearch />
       <Benefits />
       <RightLeft
         subtitle="Efficiency"
@@ -68,6 +71,7 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/ecom/3.jpg"
         alt="Boost your Digital Business Potential With eCommerce Hosting"
+        iconsrc="/images/ecom/rli3.png"
       />
       <LeftRight
         subtitle="High Uptime & Reliability"
@@ -77,11 +81,13 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/ecom/4.jpg"
         alt="Boost your Digital Business Potential With eCommerce Hosting"
+        iconsrc="/images/ecom/rli4.png"
       />
-      <WhyNest />
-      <CMS />
-      <FAQS />
+      {/* <WhyNest /> */}
+      {/* <CMS /> */}
+      <DomainSearch />
       <PeoplesChoice />
+      <FAQS />
     </>
   );
 }

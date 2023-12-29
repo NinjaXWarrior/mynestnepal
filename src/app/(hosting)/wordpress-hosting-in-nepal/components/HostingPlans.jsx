@@ -10,8 +10,12 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import styled from "styled-components";
 import { useRef } from "react";
+import { poppinsfont } from "@/components/font/poppins";
+import "./style.css";
 
 function HostingPlans() {
+  const [billingCycle, setBillingCycle] = React.useState(false);
+
   var settings = {
     dots: true,
     dotsClass: "custom-dots",
@@ -45,7 +49,7 @@ function HostingPlans() {
       -moz-user-select: text;
       -ms-user-select: text;
       user-select: text;
-      
+
       .slick-list {
         overflow: visible !important;
         .slick-track {
@@ -103,8 +107,11 @@ function HostingPlans() {
 
   return (
     <>
-      <section class="px-4 mt-16 flex justify-between items-start" id="plans">
-        <div class="container mx-auto">
+      <section
+        class="px-4 mt-16 flex justify-between items-start -wfull"
+        id="plans"
+      >
+        <div class="container mx-auto w-full">
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p
               class={
@@ -115,6 +122,38 @@ function HostingPlans() {
               Choose the Best WordPress Hosting Plan
             </p>
           </div>
+          <div
+            className={
+              "mt-3 text-[#424B57] font-[400] text-[18px] text-center w-full mb-6 flex items-center justify-center " +
+              poppinsfont
+            }
+          >
+            Whether you’re just starting your business or ready to level up,
+            there is a plan for you.
+          </div>
+
+          <div
+            className={
+              "flex items-center justify-center w-full gap-4 mb-24 md:mb-8 font-[500] text-[#393939] " +
+              poppinsfont
+            }
+          >
+            <div className={!billingCycle ? "font-[600]" : "font-[500]"}>
+              Monthly
+            </div>
+            <div>
+              <label class="plans-switch">
+                <input
+                  type="checkbox"
+                  onChange={() => setBillingCycle(!billingCycle)}
+                />
+                <span class="plans-slider round"></span>
+              </label>
+            </div>
+            <div className={billingCycle ? "font-[600]" : "font-[500]"}>
+              Annually
+            </div>
+          </div>
 
           <SliderWrap>
             <Slider {...settings} ref={ref}>
@@ -123,9 +162,13 @@ function HostingPlans() {
                 bgColor="bg-white"
                 productTitle="WordPress Basic"
                 productMoto="A great way to get started for WordPress Newbies/Beginners."
-                price="2,499"
-                duration="yr"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=triennially"
+                price={billingCycle ? "2,499" : "2,999"}
+                duration={billingCycle ? "yr" : "mo"}
+                buyLink={
+                  billingCycle
+                    ? "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=annually"
+                    : "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=annually"
+                }
               >
                 <>
                   <div class="mt-8 space-y-8">
@@ -226,9 +269,13 @@ function HostingPlans() {
                 bgColor="bg-white"
                 productTitle="WordPress Regular"
                 productMoto="An economical, 3-Site plan with a Free Domain Registration."
-                price="4,999"
-                duration="yr"
-                buyLink="https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=annually"
+                price={billingCycle ? "2,499" : "2,999"}
+                duration={billingCycle ? "yr" : "mo"}
+                buyLink={
+                  billingCycle
+                    ? "https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=annually"
+                    : "https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=annually"
+                }
               >
                 <>
                   <div class="mt-8 space-y-8">
@@ -333,9 +380,13 @@ function HostingPlans() {
                 bgColor="bg-[#1818B3]"
                 productTitle="WordPress Ideal"
                 productMoto="For the Optimal Performance of eCommerce Sites with High Loads."
-                price="9,999"
-                duration="yr"
-                buyLink="https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=annually"
+                price={billingCycle ? "2,499" : "2,999"}
+                duration={billingCycle ? "yr" : "mo"}
+                buyLink={
+                  billingCycle
+                    ? "https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=annually"
+                    : "https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=annually"
+                }
               >
                 <div class="mt-8 space-y-8">
                   <ul class="space-y-4 mt-4">
@@ -445,7 +496,6 @@ function HostingPlans() {
           </SliderWrap>
 
           <div class="grid md:grid-cols-3 mt-16"></div>
-
 
           {/* <div class="w-5/6 mx-auto grid md:grid-cols-3 border md:divide-x divide-y md:divide-y-0 mt-8">
             <div class="p-4 md:p-8">

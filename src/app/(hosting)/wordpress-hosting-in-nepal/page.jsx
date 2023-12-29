@@ -40,15 +40,18 @@ export default async function page() {
       <BenefitsOfWordpress />
       <WeLoveHelping />
       <Comparison />
-      <RightLeft
-        subtitle="wooCommerce"
-        title="Your Online Store powered by WooCommerce."
-        des="From payment and shipping to product screens and category names, you have complete freedom to customize virtually every aspect of your store. With Our Best Affordable WordPress Hosting in Nepal, You get a Blazing fast speed & improved number of customers."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/wordpress/1.jpg"
-        alt="From payment and shipping to product screens and category names, you have complete freedom to customize virtually every aspect of your store."
-      />
+      <div id="whynest">
+        <RightLeft
+          subtitle="wooCommerce"
+          title="Your Online Store powered by WooCommerce."
+          des="From payment and shipping to product screens and category names, you have complete freedom to customize virtually every aspect of your store. With Our Best Affordable WordPress Hosting in Nepal, You get a Blazing fast speed & improved number of customers."
+          link="#plans"
+          buttonName="Get Started"
+          image="/images/wordpress/1.jpg"
+          alt="From payment and shipping to product screens and category names, you have complete freedom to customize virtually every aspect of your store."
+          iconsrc="/images/wordpress/rli1.png"
+        />
+      </div>
       <LeftRight
         subtitle="Secure With Us"
         title="Your Website in our Hands, Safe and Secure."
@@ -57,6 +60,7 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/wordpress/2.jpg"
         alt="Our Website Backup automatically backs up your data – every day. You can restore your data with a single click."
+        iconsrc="/images/wordpress/rli2.png"
       />
       <Benefits />
       <RightLeft
@@ -67,6 +71,7 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/wordpress/3.jpg"
         alt="It's a convenient one-click installation process, allowing users to quickly set up a WordPress website without the need for manual configuration."
+        iconsrc="/images/wordpress/rli3.png"
       />
       <LeftRight
         subtitle="Enhanced Security"
@@ -76,12 +81,13 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/wordpress/4.jpg"
         alt="We prioritize security measures tailored to WordPress websites. This may include malware scanning, firewalls, DDoS protection, and security audits to safeguard your site against potential threats."
+        iconsrc="/images/wordpress/rli1.png"
       />
-      <WhyNest />
+      {/* <WhyNest /> */}
       <DomainSearch />
-      <CreateAWebsite />
-      <FAQS />
+      {/* <CreateAWebsite /> */}
       <PeoplesChoice />
+      <FAQS />
     </>
   );
 }

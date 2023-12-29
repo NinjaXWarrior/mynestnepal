@@ -21,14 +21,14 @@ function Comparison() {
       class="px-4 lg:px-12 pt-16 pb-5 container  mx-auto"
       id="comparision"
     >
-      <div>
+      <div className="w-full flex items-center justify-center">
         <p
           class={
-            "font-bold text-4xl md:text-5xl mb-16 md:text-center leading-[42px] md:leading-[72px] " +
+            "font-bold text-4xl md:text-5xl mb-16 md:text-center leading-[42px] md:leading-[72px] max-w-[1000px] " +
             sourceserifprofont
           }
         >
-          The Resources Determined Perfectly for the Hosting Plan you Choose
+          The Resources Determined Perfectly for the <span className="text-[#1818B3]">Hosting Plan</span> you Choose
         </p>
       </div>
 

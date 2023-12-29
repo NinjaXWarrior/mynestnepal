@@ -10,6 +10,7 @@ function BuildAndHost() {
 			alt="It's easy to bring the ideas online with nest nepal hosting"
 			link="/web-hosting"
 			buttonName="Learn More"
+			iconsrc="/images/hero/rli1.png"
 		/>
 	);
 }
