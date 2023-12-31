@@ -1,16 +1,7 @@
-import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import Comparision from "./components/Comparision";
-import ResHost from "./components/ResHost";
-import SupportAndAssitance from "./components/SupportAndAssitance";
-import EasySetup from "./components/EasySetup";
-import BestResellerHostingProvider from "./components/BestResellerHostingProvider";
-import Include from "./components/Include";
-import BenefitsOfReseller from "./components/BenefitsOfReseller";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import CMS from "./components/CMS";
-import CreateAWebsite from "./components/CreateAWebsite";
 import FAQS from "./components/FAQS";
 import NewHero from "./components/NewHero";
 import AfterHero from "@/components/reusables/AfterHero";
@@ -18,6 +9,7 @@ import DomainSearch from "@/components/home/DomainSearch";
 import Benefits from "./components/Benefits";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
+import BenefitsOfReseller from "./components/BenefitsOfReseller";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,8 +34,8 @@ export default async function page() {
     <>
       <NewHero />
       <AfterHero  />
-      {/* <AfterHero /> */}
       <HostingPlans />
+      <BenefitsOfReseller />
       <WeLoveHelping />
       <Comparision />
       <div id="whynest">
@@ -66,16 +58,6 @@ export default async function page() {
         alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
         iconsrc="/images/reseller-hosting/rli2.png"
       />
-      {/* <Search /> */}
-      {/* <ResHost /> */}
-      {/* <SupportAndAssitance /> */}
-      {/* <EasySetup /> */}
-      {/* <BestResellerHostingProvider /> */}
-      {/* <Include /> */}
-      {/* <BenefitsOfReseller /> */}
-      {/* <LeftRight /> */}
-      {/* <CMS /> */}
-      {/* <CreateAWebsite /> */}
       <DomainSearch />
       <Benefits />
       <PeoplesChoice />
