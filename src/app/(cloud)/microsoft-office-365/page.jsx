@@ -10,6 +10,7 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import AllPlans from "./components/AllPlans";
 import AfterHero from "@/components/reusables/AfterHero";
+import OtherSimilar from "./components/OtherSimilar";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,6 +48,7 @@ export default async function page() {
           buttonName="Get Started"
           image="/images/microsoft/i1.jpg"
           alt="Your Online Store powered by Cloud."
+          iconsrc="/images/microsoft/rli1.png"
         />
       </div>
       <LeftRight
@@ -57,11 +59,13 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/microsoft/i2.jpg"
         alt="Buy microsoft office 365 from nest nepal and enjoy the advantage of cloud based features"
+        iconsrc="/images/microsoft/rli2.png"
       />
+      <OtherSimilar />
       <DomainSearch />
-      <CreateAWebsite />
-      <FAQS />
       <PeoplesChoice />
+      {/* <CreateAWebsite /> */}
+      <FAQS />
     </>
   );
 }

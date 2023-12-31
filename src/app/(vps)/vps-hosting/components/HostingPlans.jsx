@@ -103,7 +103,7 @@ function HostingPlans() {
 
   return (
     <>
-      <section class="mt-16 px-4 lg:px-16">
+      <section class="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p

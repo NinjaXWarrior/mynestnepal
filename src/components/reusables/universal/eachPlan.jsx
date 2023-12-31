@@ -10,13 +10,15 @@ function EachPlan({
   viewMoreLink,
   buyLink,
   duration,
+  offerTenure,
+  offerDiscount,
   buttonName,
   savings,
   renews,
 }) {
   const currentDate = new Date();
   const dateAfter3Years = new Date(
-    currentDate.getFullYear() + 3,
+    currentDate.getFullYear() + (offerTenure / 12),
     currentDate.getMonth(),
     currentDate.getDate()
   );
@@ -67,8 +69,8 @@ function EachPlan({
               {renews
                 ? renews
                 : `You pay Rs.${
-                    parseInt(price.replaceAll(",", "")) * 36
-                  } today. Renews at same price on ${dateAfter3Years.getDay()} ${
+                    parseInt(price.replaceAll(",", "")) * offerTenure
+                  } today. Renews at same price on ${dateAfter3Years.getDate()} ${
                     months[dateAfter3Years.getMonth()]
                   }, ${dateAfter3Years.getFullYear()}.`}
             </p>

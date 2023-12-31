@@ -9,7 +9,7 @@ function LeftRight(props) {
   return (
     <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-20">
       <div class="flex flex-col lg:flex-row justify-around gap-6 items-center w-full">
-        <div class="order-1 md:order-0 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start">
+        <div class="order-1 md:order-0 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start lg:me-10 xl:me-0">
           {props.subtitle && (
             <div className={"font-[400] " + poppinsfont}>{props.subtitle}</div>
           )}
@@ -48,15 +48,22 @@ function LeftRight(props) {
             width={500}
             height={500}
             src={props.image}
-            class="aspect-square rounded-[12px]"
+            class="rounded-[12px]"
             alt={props.alt}
           />
-          <div
-            className="absolute -left-2 md:-left-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-2 min-w-[160px] min-h-[160px] flex items-center justify-center"
-            style={{ boxShadow: "15px 17px 49px 0px #0000001A" }}
-          >
-            <Image width={90} height={90} src={props.iconsrc} alt={props.alt} />
-          </div>
+          {props.iconsrc && (
+            <div
+              className="absolute -left-2 md:-left-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-2  xl:min-w-[160px] xl:min-h-[160px] lg:min-w-[140px] lg:min-h-[140px] flex items-center justify-center"
+              style={{ boxShadow: "15px 17px 49px 0px #0000001A" }}
+            >
+              <Image
+                width={90}
+                height={90}
+                src={props.iconsrc}
+                alt={props.alt}
+              />
+            </div>
+          )}
         </div>
       </div>
     </section>

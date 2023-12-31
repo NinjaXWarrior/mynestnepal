@@ -11,6 +11,7 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import Secured from "./components/Secured";
 import AllPlans from "./components/AllPlans";
 import AfterHero from "@/components/reusables/AfterHero";
+import OtherSimilar from "./components/OtherSimilar";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,7 +40,26 @@ export default async function page() {
       <AllPlans />
       <WeLoveHelping />
       <Comparision />
-      <Secured />
+      {/* <Secured /> */}
+      <RightLeft
+        subtitle="Collaborate"
+        title="Secured by Google"
+        des="Google Workspace comes with multi-factor authentication and world-class encryption offering a highly secure, reliable and compliant environment. Google also has advanced algorithms that detect and alert you about suspicious incidents and ensure top-notch security for your data."
+        link="#plans"
+        buttonName="Get Started"
+        image="/images/gsuite/4.png"
+        alt="collaboration"
+      />
+      <LeftRight
+        subtitle="Collaborate"
+        title="Make smart schedules for meetings"
+        des="Host HD video conferences with Google Meet for up to 250 participants within or outside your team. Get great features like built-in screen-sharing, automatic focus on whoever is speaking, intelligent muting to prevent background noise."
+        link="#plans"
+        buttonName="Get Started"
+        image="/images/gsuite/2.png"
+        alt="collaboration"
+      />
+      <OtherSimilar />
       <LeftRight
         subtitle="Ease & Comfortability"
         title="Email on your Domain"
@@ -49,16 +69,9 @@ export default async function page() {
         image="/images/gsuite/1.jpg"
         alt="ease and comfort"
       />
+      <DomainSearch />
+      <CreateAWebsite />
       <RightLeft
-        subtitle="Collaborate"
-        title="Make smart schedules for meetings"
-        des="Host HD video conferences with Google Meet for up to 250 participants within or outside your team. Get great features like built-in screen-sharing, automatic focus on whoever is speaking, intelligent muting to prevent background noise."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/gsuite/2.jpg"
-        alt="collaboration"
-      />
-      <LeftRight
         subtitle="The Flexibility You Deserve"
         title="Efficient control from a single place"
         des="Manage users, groups, permissions and migrate existing accounts to Google Workspace easily from the Admin Console."
@@ -67,10 +80,8 @@ export default async function page() {
         image="/images/gsuite/3.jpg"
         alt="easy management"
       />
-      <DomainSearch />
-      <CreateAWebsite />
-      <FAQS />
       <PeoplesChoice />
+      <FAQS />
     </>
   );
 }

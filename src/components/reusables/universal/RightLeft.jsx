@@ -15,19 +15,25 @@ function RightLeft(props) {
             width={500}
             height={500}
             src={props.image}
-            class="aspect-square rounded-[12px]"
+            class="rounded-[12px]"
             alt={props.alt}
           />
           {/* box-shadow: 15px 17px 49px 0px #0000001A; */}
-
-          <div
-            className="absolute -right-2 md:-right-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-2 min-w-[160px] min-h-[160px] flex items-center justify-center"
-            style={{ boxShadow: "15px 17px 49px 0px #0000001A" }}
-          >
-            <Image width={90} height={90} src={props.iconsrc} alt={props.alt} />
-          </div>
+          {props.iconsrc && (
+            <div
+              className="absolute -right-2 md:-right-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-2 xl:min-w-[160px] xl:min-h-[160px] lg:min-w-[140px] lg:min-h-[140px] flex items-center justify-center"
+              style={{ boxShadow: "15px 17px 49px 0px #0000001A" }}
+            >
+              <Image
+                width={90}
+                height={90}
+                src={props.iconsrc}
+                alt={props.alt}
+              />
+            </div>
+          )}
         </div>
-        <div class="mt-6 lg:mt-0 lg:ms-0 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start">
+        <div class="mt-6 lg:mt-0 lg:ms-10 xl:ms-0 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start">
           {props.subtitle && (
             <div className={"font-[400] " + poppinsfont}>{props.subtitle}</div>
           )}

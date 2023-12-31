@@ -23,6 +23,13 @@ function PeoplesChoice(children) {
     arrows: false,
     responsive: [
       {
+        breakpoint: 1280, // tablet breakpoint
+        settings: {
+          slidesToShow: 3,
+          slidesToScroll: 1,
+        },
+      },
+      {
         breakpoint: 768, // tablet breakpoint
         settings: {
           slidesToShow: 1,
