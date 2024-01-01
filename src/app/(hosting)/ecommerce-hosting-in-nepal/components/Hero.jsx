@@ -6,7 +6,6 @@ import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import { MoveUpRight } from "lucide-react";
-import { interfont } from "@/components/font/inter";
 import Modal from "@/components/reusables/Modal";
 
 const Hero = () => {
@@ -70,7 +69,7 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                Managed cloud HOSTING IN NEPAL
+                eCommerce HOSTING IN NEPAL
               </p>
               <p
                 class={

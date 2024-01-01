@@ -42,7 +42,7 @@ function EachPlan({
       <div
         className={`md:mb-8 mx-3 md:mx-5 flex flex-col border border-blue-950 rounded-[24px] w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out`}
       >
-        <span className="px-5 md:px-10 pt-6 text-start font-[700] text-[18px]">
+        <span className="px-5 md:px-10 pt-6 text-start font-[700] text-[18px] text-[#142D57]">
           {productTitle}
         </span>
         <div
@@ -50,7 +50,7 @@ function EachPlan({
         >
           <div className="hidden md:block font-[300]">{productMoto}</div>
           <div className="flex flex-col items-start mt-3">
-            <p className="text-5xl font-bold gap-3">
+            <p className="text-5xl font-bold gap-3 text-[#142D57]">
               <span className="text-lg">रू.</span>
               {price}
 

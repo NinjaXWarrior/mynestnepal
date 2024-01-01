@@ -42,7 +42,7 @@ function page() {
       <Benefits />
       <BestNepaliHosting />
       <StandardOnAll />
-      <WhyNest />
+      {/* <WhyNest /> */}
       <DomainSearch />
       <PeoplesChoice />
       <FAQS />

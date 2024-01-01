@@ -5,13 +5,12 @@ import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import { MoveUpRight } from "lucide-react";
-import { interfont } from "@/components/font/inter";
 import Modal from "@/components/reusables/Modal";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
 const NewHero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
-  const [activeTab, setActiveTab] = React.useState("wordpress-hosting");
+  const [activeTab, setActiveTab] = React.useState("reseller");
 
   return (
     <>
@@ -31,7 +30,7 @@ const NewHero = () => {
                   poppinsfont
                 }
               >
-                Managed cloud HOSTING IN NEPAL
+                RESELLER HOSTING
               </p>
               <p
                 class={
@@ -39,8 +38,7 @@ const NewHero = () => {
                   sourceserifprofont
                 }
               >
-                <span className="text-[#1818B3]">WordPress</span> Hosting for
-                Seamless <span className="text-[#1818B3]">Performance</span>
+                Your <span className="text-[#1818B3]">Brand</span>, Your Margin!
               </p>
               <div
                 className={
@@ -48,8 +46,9 @@ const NewHero = () => {
                   poppinsfont
                 }
               >
-                Fast, secure, and scalable hosting solutions tailored to elevate
-                your WordPress website's performance and reliability seamlessly.
+                Whether you're a designer, developer, agency owner or tech
+                entrepreneur – our reseller packages give you everything you
+                need to run your very own hosting biz from the ground up.
               </div>
               <div className="flex gap-5 mt-8 items-center justify-center">
                 <div>
@@ -144,11 +143,16 @@ const NewHero = () => {
                 className="bg-white rounded-2xl text-black p-5 absolute right-10 bottom-10 box-glow z-[2] flex flex-col items-start justify-center"
                 style={{ boxShadow: "-6px 3px 14px 0px #4AB5F71A" }}
               >
-                <div className={"font-[400] text-[#4D4D4D] text-[14px] " + poppinsfont}>
+                <div
+                  className={
+                    "font-[400] text-[#4D4D4D] text-[14px] " + poppinsfont
+                  }
+                >
                   Available Only at
                 </div>
                 <div className="font-['Yeseva_One'] font-[700] text-[24px] text-[#F58400] mt-1 leading-8">
-                  <span className="text-[24px]">Rs.</span> 2,499<span className="text-[32px]">/mo</span>
+                  <span className="text-[24px]">Rs.</span> 2,499
+                  <span className="text-[32px]">/mo</span>
                 </div>
                 <Link href="#plans" className="mt-6 w-full">
                   <button className="bg-[#1818B3] w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">

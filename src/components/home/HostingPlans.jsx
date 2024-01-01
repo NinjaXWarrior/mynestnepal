@@ -161,7 +161,7 @@ function HostingPlans() {
                 hosting in Nepal.
               </div>
               <Link
-                href="/cloud-hosting"
+                href="/g-suite"
                 className={
                   "text-[#1818B3] font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
                   poppinsfont
@@ -199,7 +199,7 @@ function HostingPlans() {
                 Supercharge your website with our high-performance VPS hosting .
               </div>
               <Link
-                href="/cloud-hosting"
+                href="/nepal-based-vps-hosting"
                 className={
                   "text-[#1818B3] font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
                   poppinsfont

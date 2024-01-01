@@ -52,9 +52,9 @@ function WebHostingInNepal() {
                   Priority Support
                 </div>
                 <div className="text-[#393939] font-[400] mt-3">
-                  Our Agents are always up for you. No Matter whether the issue
-                  is on our end or your end, We take it seriously and prioritize
-                  your issue.
+                  Nest Nepal's Priority Support ensures swift, personalized
+                  assistance for seamless hosting, prioritizing speedy
+                  resolutions for uninterrupted online presence.
                 </div>
               </div>
             </div>
@@ -74,9 +74,9 @@ function WebHostingInNepal() {
                   Light-Speed Web Server
                 </div>
                 <div className="text-[#393939] font-[400] mt-3">
-                  Our Agents are always up for you. No Matter whether the issue
-                  is on our end or your end, We take it seriously and prioritize
-                  your issue.
+                  Elevate your website speed with Nest Nepal's Light-Speed Web
+                  Server. Enjoy rapid performance and enhanced user experience
+                  for a seamless online presence.
                 </div>
               </div>
             </div>
@@ -96,9 +96,8 @@ function WebHostingInNepal() {
                   Free SSL Certificate
                 </div>
                 <div className="text-[#393939] font-[400] mt-3">
-                  Our Agents are always up for you. No Matter whether the issue
-                  is on our end or your end, We take it seriously and prioritize
-                  your issue.
+                  Secure your website with Nest Nepal's Free SSL Certificate.
+                  Enhance online security effortlessly, at no extra cost.
                 </div>
               </div>
             </div>
@@ -118,9 +117,9 @@ function WebHostingInNepal() {
                   Daily Backup
                 </div>
                 <div className="text-[#393939] font-[400] mt-3">
-                  Our Agents are always up for you. No Matter whether the issue
-                  is on our end or your end, We take it seriously and prioritize
-                  your issue
+                  Ensure peace of mind with Nest Nepal's Daily Backup. Safeguard
+                  your data effortlessly with our automatic daily backup
+                  service.
                 </div>
               </div>
             </div>

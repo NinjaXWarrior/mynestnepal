@@ -3,6 +3,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 
 const OtherSimilar = () => {
@@ -54,7 +55,8 @@ const OtherSimilar = () => {
               Microsoft 365 empowers your employees to do their best work from
               anywhere in the world, together in one place.
             </div>
-            <div
+            <Link
+              href="/microsoft-office-365"
               className={
                 "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont
@@ -62,7 +64,7 @@ const OtherSimilar = () => {
             >
               Get Started
               <MoveUpRight />
-            </div>
+            </Link>
           </div>
           <div className="basis-full md:basis-4/12">
             <div>
@@ -87,7 +89,8 @@ const OtherSimilar = () => {
               work. Designed for businesses of all sizes, built by a company
               that values your privacy.
             </div>
-            <div
+            <Link
+              href="/zoho"
               className={
                 "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont
@@ -95,7 +98,7 @@ const OtherSimilar = () => {
             >
               Get Started
               <MoveUpRight />
-            </div>
+            </Link>
           </div>
         </div>
       </div>

@@ -7,7 +7,7 @@ import EachPlanBest from "../reusables/home/eachPlanBest";
 function Plans() {
   return (
     <>
-      <section class="flex flex-col items-center justify-center w-full" id="plans">
+      <section class="flex flex-col items-center justify-center max-w-[100vw] overflow-hidden" id="plans">
         <h2
           class={
             "mt-16 px-8 text-center text-[#242424] font-bold text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +

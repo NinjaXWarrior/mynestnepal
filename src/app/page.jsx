@@ -1,7 +1,6 @@
 import BuildAndHost from "@/components/home/BuildAndHost";
 import CMS from "@/components/home/CMS";
 import Clients from "@/components/home/Clients";
-import CustomersHappy from "@/components/home/CustomersHappy";
 import DomainSearch from "@/components/home/DomainSearch";
 import FAQS from "@/components/home/FAQS";
 import HelpingYou from "@/components/home/HelpingYou";
@@ -10,7 +9,6 @@ import NestNepalHosting from "@/components/home/NestNepalHosting";
 import Hero from "@/components/home/Hero";
 import Plans from "@/components/home/Plans";
 import WebHostingInNepal from "@/components/home/WebHostingInNepal";
-import WhyNest from "@/components/home/WhyNest";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
@@ -40,9 +38,8 @@ export default function Home() {
       <TrustedBy />
       <HostingPlans />
       <Plans />
+      <CMS />
       <DomainSearch />
-      {/* <CustomersHappy /> */}
-      {/* <CMS /> */}
       <WebHostingInNepal />
       <HelpingYou />
       <RightLeft
@@ -63,7 +60,6 @@ export default function Home() {
         buttonName="Get Started"
         iconsrc="/images/hero/rli1.png"
       />
-      {/* <WhyNest /> */}
       <NestNepalHosting />
       <BuildAndHost />
       <RightLeft

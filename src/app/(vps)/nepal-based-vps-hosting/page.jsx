@@ -8,9 +8,9 @@ import BenefitsOfNepalVPS from "./components/BenefitsOfNepalVPS";
 import DomainSearch from "@/components/home/DomainSearch";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
-import WhyNest from "./components/WhyNest";
 import Benefits from "./components/Benefits";
 import AfterHero from "@/components/reusables/AfterHero";
+import OtherSimilar from "./components/OtherSimilar";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,6 +47,7 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/nepal-vps/1.png"
         alt="scalability"
+        iconsrc="/images/nepal-vps/rli1.png"
       />
       <LeftRight
         subtitle="Feel secure with Nepal based Virtual Private Server"
@@ -56,8 +57,8 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/nepal-vps/2.png"
         alt="scalability"
+        iconsrc="/images/nepal-vps/rli2.png"
       />
-      <Benefits />
       <RightLeft
         subtitle="Speed Your eCommerce Stores with us"
         title="Big or Small, We understand it's your Passion."
@@ -66,6 +67,7 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/nepal-vps/3.png"
         alt="Speed your eCommerce Stores with us"
+        iconsrc="/images/nepal-vps/rli1.png"
       />
       <LeftRight
         subtitle="System Administrators"
@@ -75,6 +77,7 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/nepal-vps/4.png"
         alt="system administrators"
+        iconsrc="/images/nepal-vps/rli2.png"
       />
       <RightLeft
         subtitle="Gamers"
@@ -84,11 +87,14 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/nepal-vps/5.png"
         alt="gamers"
+        iconsrc="/images/nepal-vps/rli1.png"
       />
-      <WhyNest />
+      {/* <WhyNest /> */}
       <DomainSearch />
-      <FAQS />
+      <OtherSimilar />
+      <Benefits />
       <PeoplesChoice />
+      <FAQS />
     </>
   );
 }
