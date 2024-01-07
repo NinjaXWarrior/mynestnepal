@@ -8,17 +8,29 @@ function EachPlan({
   productMoto,
   price,
   viewMoreLink,
+  billingCycle,
   buyLink,
   duration,
-  offerTenure,
-  offerDiscount,
   buttonName,
   savings,
   renews,
 }) {
   const currentDate = new Date();
+
+  const dateAfter1Month = new Date(
+    currentDate.getFullYear(),
+    currentDate.getMonth() + 1,
+    currentDate.getDate()
+  );
+
+  const dateAfter1Year = new Date(
+    currentDate.getFullYear() + 1,
+    currentDate.getMonth(),
+    currentDate.getDate()
+  );
+
   const dateAfter3Years = new Date(
-    currentDate.getFullYear() + (offerTenure / 12),
+    currentDate.getFullYear() + 3,
     currentDate.getMonth(),
     currentDate.getDate()
   );
@@ -52,7 +64,14 @@ function EachPlan({
           <div className="flex flex-col items-start mt-3">
             <p className="text-5xl font-bold gap-3 text-[#142D57]">
               <span className="text-lg">रू.</span>
-              {price}
+              {price &&
+                parseInt(
+                  billingCycle === "monthly"
+                    ? parseInt(price)
+                    : billingCycle === "annually"
+                    ? parseInt(price) / 12
+                    : parseInt(price) / 36
+                )}
 
               <span className={"text-lg font-[300] " + poppinsfont}>
                 /{duration}
@@ -69,10 +88,30 @@ function EachPlan({
               {renews
                 ? renews
                 : `You pay Rs.${
-                    parseInt(price.replaceAll(",", "")) * offerTenure
-                  } today. Renews at same price on ${dateAfter3Years.getDate()} ${
-                    months[dateAfter3Years.getMonth()]
-                  }, ${dateAfter3Years.getFullYear()}.`}
+                    billingCycle === "monthly"
+                      ? parseInt(price)
+                      : billingCycle === "annually"
+                      ? parseInt(price)
+                      : parseInt(price)
+                  } today. Renews at same price on ${
+                    billingCycle === "monthly"
+                      ? dateAfter1Month.getDate()
+                      : billingCycle === "annually"
+                      ? dateAfter1Year.getDate()
+                      : dateAfter3Years.getDate()
+                  } ${
+                    billingCycle === "monthly"
+                      ? months[dateAfter1Month.getMonth()]
+                      : billingCycle === "annually"
+                      ? months[dateAfter1Year.getMonth()]
+                      : months[dateAfter3Years.getMonth()]
+                  }, ${
+                    billingCycle === "monthly"
+                      ? dateAfter1Month.getFullYear()
+                      : billingCycle === "annually"
+                      ? dateAfter1Year.getFullYear()
+                      : dateAfter3Years.getFullYear()
+                  }.`}
             </p>
           </div>
           <Link
