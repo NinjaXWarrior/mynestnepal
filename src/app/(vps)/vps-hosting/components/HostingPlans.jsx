@@ -10,8 +10,19 @@ import "slick-carousel/slick/slick-theme.css";
 import styled from "styled-components";
 import EachPlan from "@/components/reusables/universal/eachPlan";
 import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
+import { poppinsfont } from "@/components/font/poppins";
+import { useState } from "react";
+import Image from "next/image";
+import { useEffect } from "react";
 
 function HostingPlans() {
+  const [billingCycle, setBillingCycle] = useState("triennially");
+  const [prices, setPrices] = useState({
+    monthly: [],
+    annually: [],
+    triennially: [],
+  });
+
   var settings = {
     dots: true,
     dotsClass: "custom-dots",
@@ -45,7 +56,7 @@ function HostingPlans() {
       -moz-user-select: text;
       -ms-user-select: text;
       user-select: text;
-      
+
       .slick-list {
         overflow: visible !important;
         .slick-track {
@@ -101,6 +112,68 @@ function HostingPlans() {
     }
   `;
 
+  useEffect(() => {
+    const getPrices = async () => {
+      const prices = await fetch(`/api/whcms`);
+
+      const data = await prices.json();
+
+      data.map((item) => {
+        if (item.slug === "vps-1") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "vps-2") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "vps-3") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "vps-4") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "vps-4-plus") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "vps-8") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "vps-8-plus") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        }
+      });
+    };
+    getPrices();
+  }, []);
+
   return (
     <>
       <section class="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
@@ -117,13 +190,74 @@ function HostingPlans() {
             </p>
           </div>
 
+          <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
+            <div
+              className={
+                "flex bg-[#F4F4F4] rounded-[4px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+                poppinsfont
+              }
+            >
+              <div
+                className={
+                  billingCycle === "monthly"
+                    ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                }
+                onClick={() => setBillingCycle("monthly")}
+              >
+                Monthly
+              </div>
+              <div
+                className={
+                  billingCycle === "annually"
+                    ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                }
+                onClick={() => setBillingCycle("annually")}
+              >
+                Annually
+              </div>
+              <div
+                className={
+                  billingCycle === "triennially"
+                    ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                }
+                onClick={() => setBillingCycle("triennially")}
+              >
+                Tri-annually
+              </div>
+              {/* <div>
+                <Image
+                  src="/images/other/bestdeal.png"
+                  width={100}
+                  height={20}
+                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
+                />
+                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
+                  70% off
+                </div>
+                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
+                  70% off
+                </div>
+              </div> */}
+            </div>
+          </div>
+
           <SliderWrap>
             <Slider {...settings} ref={ref}>
               <EachPlan
                 bgColor="bg-white"
                 productTitle="VPS-1"
                 productMoto="Agile VPS, dedicated resources, ample storage, unlimited data access."
-                price="999"
+                price={
+                  billingCycle === "monthly"
+                    ? prices.monthly[0]
+                    : billingCycle === "annually"
+                    ? prices.annually[0]
+                    : prices.triennially[0]
+                }
+                billingCycle={billingCycle}
                 duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-1"
               >
@@ -166,8 +300,14 @@ function HostingPlans() {
                 bgColor="bg-[#1818B3]"
                 productTitle="VPS-2"
                 productMoto="Robust VPS, expanded power, enhanced memory, adaptable storage."
-                price="1,199"
-                duration="mo"
+                price={
+                  billingCycle === "monthly"
+                    ? prices.monthly[1]
+                    : billingCycle === "annually"
+                    ? prices.annually[1]
+                    : prices.triennially[1]
+                }
+                billingCycle={billingCycle}                duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-2"
               >
                 <>
@@ -209,8 +349,14 @@ function HostingPlans() {
                 bgColor="bg-white"
                 productTitle="VPS-3"
                 productMoto="Dynamic VPS, heightened efficiency, increased cores, substantial memory."
-                price="2,099"
-                duration="mo"
+                price={
+                  billingCycle === "monthly"
+                    ? prices.monthly[2]
+                    : billingCycle === "annually"
+                    ? prices.annually[2]
+                    : prices.triennially[2]
+                }
+                billingCycle={billingCycle}                duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-3"
               >
                 <>
@@ -252,8 +398,14 @@ function HostingPlans() {
                 bgColor="bg-white"
                 productTitle="VPS-4"
                 productMoto="Reliable VPS, substantial power, ample memory, significant storage."
-                price="3,999"
-                duration="mo"
+                price={
+                  billingCycle === "monthly"
+                    ? prices.monthly[3]
+                    : billingCycle === "annually"
+                    ? prices.annually[3]
+                    : prices.triennially[3]
+                }
+                billingCycle={billingCycle}                duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4"
               >
                 <>
@@ -295,8 +447,14 @@ function HostingPlans() {
                 bgColor="bg-white"
                 productTitle="VPS-4+"
                 productMoto="Productive VPS, high-performing cores, generous memory, flexible storage."
-                price="4,999"
-                duration="mo"
+                price={
+                  billingCycle === "monthly"
+                    ? prices.monthly[4]
+                    : billingCycle === "annually"
+                    ? prices.annually[4]
+                    : prices.triennially[4]
+                }
+                billingCycle={billingCycle}                duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4-plus"
               >
                 <>
@@ -338,8 +496,14 @@ function HostingPlans() {
                 bgColor="bg-white"
                 productTitle="VPS-8"
                 productMoto="Superior VPS, extensive cores, abundant memory, substantial storage."
-                price="6,999"
-                duration="mo"
+                price={
+                  billingCycle === "monthly"
+                    ? prices.monthly[5]
+                    : billingCycle === "annually"
+                    ? prices.annually[5]
+                    : prices.triennially[5]
+                }
+                billingCycle={billingCycle}                duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8"
               >
                 <>
@@ -381,8 +545,14 @@ function HostingPlans() {
                 bgColor="bg-white"
                 productTitle="VPS-8+"
                 productMoto="Superior VPS, extensive cores, abundant memory, substantial storage."
-                price="8,999"
-                duration="mo"
+                price={
+                  billingCycle === "monthly"
+                    ? prices.monthly[6]
+                    : billingCycle === "annually"
+                    ? prices.annually[6]
+                    : prices.triennially[6]
+                }
+                billingCycle={billingCycle}                duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8-plus"
               >
                 <>

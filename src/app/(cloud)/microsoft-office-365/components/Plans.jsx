@@ -11,8 +11,18 @@ import { useRef } from "react";
 import EachPlan from "@/components/reusables/universal/eachPlan";
 import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 import Image from "next/image";
+import { useState } from "react";
+import { poppinsfont } from "@/components/font/poppins";
+import { useEffect } from "react";
 
 function Plans() {
+  const [billingCycle, setBillingCycle] = useState("triennially");
+  const [prices, setPrices] = useState({
+    monthly: [],
+    annually: [],
+    triennially: [],
+  });
+
   var settings = {
     dots: true,
     dotsClass: "custom-dots",
@@ -46,7 +56,7 @@ function Plans() {
       -moz-user-select: text;
       -ms-user-select: text;
       user-select: text;
-      
+
       .slick-list {
         overflow: visible !important;
         .slick-track {
@@ -102,6 +112,47 @@ function Plans() {
     }
   `;
 
+  useEffect(() => {
+    const getPrices = async () => {
+      const prices = await fetch(`/api/whcms`);
+
+      const data = await prices.json();
+
+      data.map((item) => {
+        if (item.slug === "mail-lite") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "mail-premium") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "workplace-standard") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "workplace-professional") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        }
+      });
+    };
+    getPrices();
+  }, []);
+
   return (
     <section class="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
       <div class="container mx-auto">
@@ -117,13 +168,60 @@ function Plans() {
           </p>
         </div>
 
+        <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
+          <div
+            className={
+              "flex bg-[#F4F4F4] rounded-[4px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+              poppinsfont
+            }
+          >
+            <div
+              className={
+                billingCycle === "monthly"
+                  ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                  : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+              }
+              onClick={() => setBillingCycle("monthly")}
+            >
+              Monthly
+            </div>
+            <div
+              className={
+                billingCycle === "annually"
+                  ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                  : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+              }
+              onClick={() => setBillingCycle("annually")}
+            >
+              Annually
+            </div>
+            <div
+              className={
+                billingCycle === "triennially"
+                  ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                  : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+              }
+              onClick={() => setBillingCycle("triennially")}
+            >
+              Tri-annually
+            </div>
+          </div>
+        </div>
+
         <SliderWrap>
           <Slider {...settings} ref={ref}>
             <EachPlanBest
               bgColor="bg-[#1818B3]"
               productTitle="Business Basic"
               productMoto="Get Started with Microsoft Office 365"
-              price="499"
+              price={
+                billingCycle === "monthly"
+                  ? prices.monthly[0]
+                  : billingCycle === "annually"
+                  ? prices.annually[0]
+                  : prices.triennially[0]
+              }
+              billingCycle={billingCycle}
               duration="user/mo"
               savings="Receive Quotation in Your Mail"
               renews=" "
@@ -170,7 +268,14 @@ function Plans() {
               bgColor="bg-white"
               productTitle="Business Standard"
               productMoto="Transform Your Business with Email Plus"
-              price="XXX"
+              price={
+                billingCycle === "monthly"
+                  ? prices.monthly[1]
+                  : billingCycle === "annually"
+                  ? prices.annually[1]
+                  : prices.triennially[1]
+              }
+              billingCycle={billingCycle}
               duration="user/mo"
               buttonName="Get A Quotation"
               savings="Receive Quotation in Your Mail"
@@ -205,7 +310,14 @@ function Plans() {
               bgColor="bg-white"
               productTitle="Business Premium"
               productMoto="Unleash Potential with Online Business Essentials."
-              price="XXX"
+              price={
+                billingCycle === "monthly"
+                  ? prices.monthly[2]
+                  : billingCycle === "annually"
+                  ? prices.annually[2]
+                  : prices.triennially[2]
+              }
+              billingCycle={billingCycle}
               buttonName="Get A Quotation"
               duration="user/mo"
               savings="Receive Quotation in Your Mail"
@@ -233,7 +345,14 @@ function Plans() {
               bgColor="bg-white"
               productTitle="Apps for business"
               productMoto="Unleash Potential with Online Business Essentials."
-              price="XXX"
+              price={
+                billingCycle === "monthly"
+                  ? prices.monthly[3]
+                  : billingCycle === "annually"
+                  ? prices.annually[3]
+                  : prices.triennially[3]
+              }
+              billingCycle={billingCycle}
               buttonName="Get A Quotation"
               duration="user/mo"
               savings="Receive Quotation in Your Mail"

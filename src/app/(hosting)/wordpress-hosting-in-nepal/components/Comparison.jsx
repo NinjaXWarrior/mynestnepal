@@ -34,7 +34,7 @@ function Comparison() {
 
       <div
         ref={divRef}
-        className="max-h-[900px] overflow-y-hidden overflow-x-scroll xl:overflow-x-hidden border border-blue-500 rounded-[24px] grid grid-rows-1"
+        className="max-h-[900px] overflow-y-hidden overflow-x-scroll xl:overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1"
       >
         <div className="border border-b-blue-500">
           <table

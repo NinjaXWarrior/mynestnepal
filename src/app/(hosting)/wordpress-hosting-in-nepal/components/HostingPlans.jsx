@@ -119,21 +119,21 @@ function HostingPlans() {
       const data = await prices.json();
 
       data.map((item) => {
-        if (item.pid === 161) {
+        if (item.slug === "wordpress-basic") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
             annually: [...prev.annually, item.pricing.NPR.annually],
             triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
-        } else if (item.pid === 162) {
+        } else if (item.slug === "wordpress-regular") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
             annually: [...prev.annually, item.pricing.NPR.annually],
             triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
-        } else if (item.pid === 163) {
+        } else if (item.slug === "wordpress-ideal") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
@@ -144,7 +144,6 @@ function HostingPlans() {
       });
     };
     getPrices();
-    // 161 162 163
   }, []);
 
   return (
@@ -207,8 +206,8 @@ function HostingPlans() {
               <div
                 className={
                   billingCycle === "monthly"
-                    ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
                 }
                 onClick={() => setBillingCycle("monthly")}
               >
@@ -227,8 +226,8 @@ function HostingPlans() {
               <div
                 className={
                   billingCycle === "triennially"
-                    ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
                 }
                 onClick={() => setBillingCycle("triennially")}
               >
@@ -239,12 +238,12 @@ function HostingPlans() {
                   src="/images/other/bestdeal.png"
                   width={100}
                   height={20}
-                  className="absolute md:-top-[26px] md:right-[28px] -top-[27px] right-[14px] h-[26px]"
+                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
                 />
-                <div className="absolute text-white md:-top-[23px] md:right-[54px] -top-[23px] right-[41px] font-[500] z-[1]">
+                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
                   70% off
                 </div>
-                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[54px] -top-[22px] right-[41px] font-[500] z-0">
+                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
                   70% off
                 </div>
               </div>
@@ -267,11 +266,13 @@ function HostingPlans() {
                 }
                 billingCycle={billingCycle}
                 duration="mo"
-                buyLink={
-                  billingCycle
-                    ? "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=annually"
-                    : "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=annually"
-                }
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                    ? "annually"
+                    : "triennially"
+                }`}
               >
                 <>
                   <div class="mt-8 space-y-8">
@@ -381,11 +382,13 @@ function HostingPlans() {
                 }
                 billingCycle={billingCycle}
                 duration="mo"
-                buyLink={
-                  billingCycle
-                    ? "https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=annually"
-                    : "https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=annually"
-                }
+                buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                    ? "annually"
+                    : "triennially"
+                }`}
               >
                 <>
                   <div class="mt-8 space-y-8">
@@ -499,11 +502,13 @@ function HostingPlans() {
                 }
                 billingCycle={billingCycle}
                 duration="mo"
-                buyLink={
-                  billingCycle
-                    ? "https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=annually"
-                    : "https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=annually"
-                }
+                buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                    ? "annually"
+                    : "triennially"
+                }`}
               >
                 <div class="mt-8 space-y-8">
                   <ul class="space-y-4 mt-4">
