@@ -11,6 +11,7 @@ import WhyNest from "./components/WhyNest";
 import Benefits from "./components/Benefits";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import AfterHero from "@/components/reusables/AfterHero";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -33,6 +34,7 @@ export const metadata = {
 function page() {
   return (
     <>
+      <SEOScript />
       <NewHero />
       <AfterHero />
       <HostingPlans />

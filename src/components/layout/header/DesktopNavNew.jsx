@@ -17,6 +17,8 @@ const DesktopNavNew = () => {
   const [isCloudOpen, setIsCloudOpen] = React.useState(false);
   const [isContactOpen, setIsContactOpen] = React.useState(false);
   const [visible, setVisible] = React.useState(false);
+  const [previousOrder, setPreviousOrder] = React.useState(0);
+  const [currentOrder, setCurrentOrder] = React.useState(0);
 
   const buttonRef = useRef(false);
 
@@ -117,6 +119,10 @@ const DesktopNavNew = () => {
     };
   }, []);
 
+  const updatePreviousOrder = () => {
+    setPreviousOrder(currentOrder);
+  };
+
   return (
     <div className="items-center justify-end lg:justify-between flex w-full">
       <div
@@ -128,7 +134,11 @@ const DesktopNavNew = () => {
             "w-max font-[500] text-[#6b7280] cursor-pointer hover:text-black " +
             poppinsfont
           }
-          onClick={() => handleNavbarContentState("domain")}
+          onClick={() => {
+            updatePreviousOrder();
+            handleNavbarContentState("domain");
+            setCurrentOrder(1);
+          }}
         >
           Domains
         </div>
@@ -137,7 +147,11 @@ const DesktopNavNew = () => {
             "w-max font-[500] text-[#6b7280] cursor-pointer hover:text-black " +
             poppinsfont
           }
-          onClick={() => handleNavbarContentState("hosting")}
+          onClick={() => {
+            updatePreviousOrder();
+            handleNavbarContentState("hosting");
+            setCurrentOrder(2);
+          }}
         >
           Hosting
         </div>
@@ -146,7 +160,11 @@ const DesktopNavNew = () => {
             "w-max font-[500] text-[#6b7280] cursor-pointer hover:text-black " +
             poppinsfont
           }
-          onClick={() => handleNavbarContentState("cloud")}
+          onClick={() => {
+            updatePreviousOrder();
+            handleNavbarContentState("cloud");
+            setCurrentOrder(3);
+          }}
         >
           Cloud Solutions
         </div>
@@ -164,7 +182,14 @@ const DesktopNavNew = () => {
               {isDomainOpen && (
                 <motion.div
                   key={"domain"}
-                  initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
+                  initial={
+                    buttonRef.current
+                      ? previousOrder > 1
+                        ? { x: "-100vw" }
+                        : { x: "100vw" }
+                      : { y: "-100vh" }
+                  }
+                  // initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
                   animate={buttonRef.current ? { x: 0 } : { y: 0 }}
                   // exit={buttonRef.current ? { x: "-100vw" } : { y: "-100vh" }}
                   transition={
@@ -370,7 +395,14 @@ const DesktopNavNew = () => {
               {isHostingOpen && (
                 <motion.div
                   key={"hosting"}
-                  initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
+                  initial={
+                    buttonRef.current
+                      ? previousOrder >= 2
+                        ? { x: "-100vw" }
+                        : { x: "100vw" }
+                      : { y: "-100vh" }
+                  }
+                  // initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
                   animate={buttonRef.current ? { x: 0 } : { y: 0 }}
                   // exit={buttonRef.current ? { x: "-100vw" } : { y: "-100vh" }}
                   transition={
@@ -708,7 +740,14 @@ const DesktopNavNew = () => {
               {isCloudOpen && (
                 <motion.div
                   key={"cloud"}
-                  initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
+                  initial={
+                    buttonRef.current
+                      ? previousOrder >= 3
+                        ? { x: "-100vw" }
+                        : { x: "100vw" }
+                      : { y: "-100vh" }
+                  }
+                  // initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
                   animate={buttonRef.current ? { x: 0 } : { y: 0 }}
                   // exit={buttonRef.current ? { x: "-100vw" } : { y: "-100vh" }}
                   transition={
@@ -1014,7 +1053,14 @@ const DesktopNavNew = () => {
               {isContactOpen && (
                 <motion.div
                   key={"contact"}
-                  initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
+                  initial={
+                    buttonRef.current
+                      ? previousOrder > 4
+                        ? { x: "-100vw" }
+                        : { x: "100vw" }
+                      : { y: "-100vh" }
+                  }
+                  // initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
                   animate={buttonRef.current ? { x: 0 } : { y: 0 }}
                   // exit={buttonRef.current ? { x: "-100vw" } : { y: "-100vh" }}
                   transition={
@@ -1086,6 +1132,8 @@ const DesktopNavNew = () => {
       <CommonLinks
         handleNavbarContentState={handleNavbarContentState}
         sideLinksRef={sideLinksRef}
+        updatePreviousOrder={updatePreviousOrder}
+        setCurrentOrder={setCurrentOrder}
       />
     </div>
   );

@@ -139,8 +139,9 @@ const NewHero = () => {
                 />
               </div>
 
+              {/* right-10 bottom-10 */}
               <div
-                className="bg-white rounded-2xl text-black p-5 absolute right-10 bottom-10 box-glow z-[2] flex flex-col items-start justify-center"
+                className="bg-white rounded-2xl text-black p-5 absolute right-0 bottom-0 box-glow z-[2] flex flex-col items-start justify-center"
                 style={{ boxShadow: "-6px 3px 14px 0px #4AB5F71A" }}
               >
                 <div

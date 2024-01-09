@@ -11,6 +11,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import Benefits from "./components/Benefits";
 import WhyNest from "./components/WhyNest";
 import AfterHero from "@/components/reusables/AfterHero";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -33,6 +34,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOScript />
       <NewHero />
       <AfterHero />
       <HostingPlans />

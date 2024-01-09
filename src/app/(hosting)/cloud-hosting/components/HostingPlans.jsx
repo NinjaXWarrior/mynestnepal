@@ -163,7 +163,61 @@ function HostingPlans() {
           </div>
 
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
-            <div
+            <table className="table-fixed w-full">
+              <tr className="bg-[#F4F4F4] rounded-[4px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative">
+                <td>
+                  <div
+                    className={
+                      billingCycle === "monthly"
+                        ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                        : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    }
+                    onClick={() => setBillingCycle("monthly")}
+                  >
+                    Monthly
+                  </div>
+                </td>
+                <td>
+                  <div
+                    className={
+                      billingCycle === "monthly"
+                        ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                        : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    }
+                    onClick={() => setBillingCycle("monthly")}
+                  >
+                    Annually
+                  </div>
+                </td>
+                <td>
+                  <div
+                    className={
+                      billingCycle === "monthly"
+                        ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                        : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    }
+                    onClick={() => setBillingCycle("monthly")}
+                  >
+                    Tri-Annually
+                  </div>
+                </td>
+                <div>
+                <Image
+                  src="/images/other/bestdeal.png"
+                  width={100}
+                  height={20}
+                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
+                />
+                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
+                  70% off
+                </div>
+                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
+                  70% off
+                </div>
+              </div>
+              </tr>
+            </table>
+            {/* <div
               className={
                 "flex bg-[#F4F4F4] rounded-[4px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
                 poppinsfont
@@ -213,7 +267,7 @@ function HostingPlans() {
                   70% off
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
 
           <SliderWrap>
@@ -245,6 +299,7 @@ function HostingPlans() {
                     ? "with a 1-yr term (50% savings)"
                     : "with a 3-yr term (70% savings)"
                 }
+                duration="mo"
               >
                 <>
                   <ul class="space-y-1 mt-4">
@@ -412,6 +467,7 @@ function HostingPlans() {
                     ? "with a 1-yr term (50% savings)"
                     : "with a 3-yr term (70% savings)"
                 }
+                duration="mo"
               >
                 <>
                   <ul class="space-y-1 mt-4">
@@ -578,6 +634,7 @@ function HostingPlans() {
                     ? "with a 1-yr term (50% savings)"
                     : "with a 3-yr term (70% savings)"
                 }
+                duration="mo"
               >
                 <ul class="space-y-1 mt-4">
                   <li class="flex items-center gap-3">

@@ -119,21 +119,21 @@ function Plans() {
       const data = await prices.json();
 
       data.map((item) => {
-        if (item.slug === "mail-lite") {
+        if (item.slug === "business-basic") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
             annually: [...prev.annually, item.pricing.NPR.annually],
             triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
-        } else if (item.slug === "mail-premium") {
+        } else if (item.slug === "business-standard") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
             annually: [...prev.annually, item.pricing.NPR.annually],
             triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
-        } else if (item.slug === "workplace-standard") {
+        } else if (item.slug === "business-premium") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
