@@ -19,7 +19,12 @@ import { useEffect } from "react";
 import Link from "next/link";
 import { poppinsfont } from "@/components/font/poppins";
 
-function CommonLinks({ handleNavbarContentState, sideLinksRef }) {
+function CommonLinks({
+  handleNavbarContentState,
+  sideLinksRef,
+  updatePreviousOrder,
+  setCurrentOrder,
+}) {
   // setInterval(() => {
   // 	updateSpanVisibility();
   // }, 600);
@@ -57,7 +62,9 @@ function CommonLinks({ handleNavbarContentState, sideLinksRef }) {
             <NavigationMenuItem>
               <div
                 onClick={() => {
+                  updatePreviousOrder();
                   handleNavbarContentState("contact");
+                  setCurrentOrder(4);
                 }}
                 ref={sideLinksRef}
                 class="cursor-pointer"

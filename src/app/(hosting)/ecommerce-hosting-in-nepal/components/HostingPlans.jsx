@@ -10,8 +10,19 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import styled from "styled-components";
 import { useRef } from "react";
+import { poppinsfont } from "@/components/font/poppins";
+import { useState } from "react";
+import Image from "next/image";
+import { useEffect } from "react";
 
 function HostingPlans() {
+  const [billingCycle, setBillingCycle] = useState("triennially");
+  const [prices, setPrices] = useState({
+    monthly: [],
+    annually: [],
+    triennially: [],
+  });
+
   var settings = {
     dots: true,
     dotsClass: "custom-dots",
@@ -45,7 +56,7 @@ function HostingPlans() {
       -moz-user-select: text;
       -ms-user-select: text;
       user-select: text;
-      
+
       .slick-list {
         overflow: visible !important;
         .slick-track {
@@ -101,6 +112,40 @@ function HostingPlans() {
     }
   `;
 
+  useEffect(() => {
+    const getPrices = async () => {
+      const prices = await fetch(`/api/whcms`);
+
+      const data = await prices.json();
+
+      data.map((item) => {
+        if (item.slug === "starter") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "extreme") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "powerful") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        }
+      });
+    };
+    getPrices();
+  }, []);
+
   return (
     <>
       <section class="px-6  mt-16 flex justify-between items-start" id="plans">
@@ -108,12 +153,67 @@ function HostingPlans() {
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p
               class={
-                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
+                "text-center font-bold text-4xl md:text-5xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
                 sourceserifprofont
               }
             >
-              Industry Standard easy to use cPanel &#9415; as Control Panel
+              Choose Your{" "}
+              <span className="text-[#1818B3]">E-commerce Hosting</span> Plan
             </p>
+          </div>
+
+          <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
+            <div
+              className={
+                "flex bg-[#F4F4F4] rounded-[4px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+                poppinsfont
+              }
+            >
+              <div
+                className={
+                  billingCycle === "monthly"
+                    ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                }
+                onClick={() => setBillingCycle("monthly")}
+              >
+                Monthly
+              </div>
+              <div
+                className={
+                  billingCycle === "annually"
+                    ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                }
+                onClick={() => setBillingCycle("annually")}
+              >
+                Annually
+              </div>
+              <div
+                className={
+                  billingCycle === "triennially"
+                    ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                }
+                onClick={() => setBillingCycle("triennially")}
+              >
+                Tri-annually
+              </div>
+              <div>
+                <Image
+                  src="/images/other/bestdeal.png"
+                  width={100}
+                  height={20}
+                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
+                />
+                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
+                  70% off
+                </div>
+                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
+                  70% off
+                </div>
+              </div>
+            </div>
           </div>
 
           <SliderWrap>
@@ -123,7 +223,14 @@ function HostingPlans() {
                 bgColor="bg-white"
                 productTitle="Starter"
                 productMoto="For Multiple Websites & better SEO Optimizations"
-                price="1,099"
+                price={
+                  billingCycle === "monthly"
+                    ? prices.monthly[0]
+                    : billingCycle === "annually"
+                    ? prices.annually[0]
+                    : prices.triennially[0]
+                }
+                billingCycle={billingCycle}
                 duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/starter"
               >
@@ -185,7 +292,14 @@ function HostingPlans() {
                 bgColor="bg-[#1818B3]"
                 productTitle="Extreme"
                 productMoto="Designed for NGO's, INGO's or Governmental Sites"
-                price="2,099"
+                price={
+                  billingCycle === "monthly"
+                    ? prices.monthly[1]
+                    : billingCycle === "annually"
+                    ? prices.annually[1]
+                    : prices.triennially[1]
+                }
+                billingCycle={billingCycle}
                 duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme"
               >
@@ -248,7 +362,14 @@ function HostingPlans() {
                 bgColor="bg-white"
                 productTitle="Powerful"
                 productMoto="High performance SSDs for 3X the speed"
-                price="X,XXX"
+                price={
+                  billingCycle === "monthly"
+                    ? prices.monthly[2]
+                    : billingCycle === "annually"
+                    ? prices.annually[2]
+                    : prices.triennially[2]
+                }
+                billingCycle={billingCycle}
                 buttonName="Get A Quotation"
                 duration="mo"
                 buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"

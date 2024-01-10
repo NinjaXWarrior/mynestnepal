@@ -1,19 +1,16 @@
-import AfterHero from "@/components/layout/AfterHero";
-import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import Comparision from "./components/Comparision";
-import ResHost from "./components/ResHost";
-import SupportAndAssitance from "./components/SupportAndAssitance";
-import EasySetup from "./components/EasySetup";
-import BestResellerHostingProvider from "./components/BestResellerHostingProvider";
-import Include from "./components/Include";
-import BenefitsOfReseller from "./components/BenefitsOfReseller";
-import LeftRight from "./components/LeftRight";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import CMS from "./components/CMS";
-import CreateAWebsite from "./components/CreateAWebsite";
 import FAQS from "./components/FAQS";
+import NewHero from "./components/NewHero";
+import AfterHero from "@/components/reusables/AfterHero";
+import DomainSearch from "@/components/home/DomainSearch";
+import Benefits from "./components/Benefits";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import LeftRight from "@/components/reusables/universal/LeftRight";
+import BenefitsOfReseller from "./components/BenefitsOfReseller";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -36,22 +33,36 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <Hero />
+      <SEOScript />
+      <NewHero />
       <AfterHero />
       <HostingPlans />
+      <BenefitsOfReseller />
       <WeLoveHelping />
       <Comparision />
-      {/* <Search /> */}
-      <ResHost />
-      <SupportAndAssitance />
-      <EasySetup />
-      <BestResellerHostingProvider />
-      <Include />
-      <BenefitsOfReseller />
-      <LeftRight />
+      <div id="whynest">
+        <RightLeft
+          title="Its Your Business, Charge your Amount."
+          des="While other reseller programs may talk about commission rates, ours stands out from the crowd. Here you can set your own margins."
+          link="#plans"
+          buttonName="Get Started"
+          image="/images/reseller-hosting/1.png"
+          alt="Your Online Store powered by Cloud."
+          iconsrc="/images/reseller-hosting/rli1.png"
+        />
+      </div>
+      <LeftRight
+        title="User-friendly interface for hassle-free operations."
+        des="Focus on growing your business while enjoying the seamless management capabilities provided by reseller hosting."
+        link="#plans"
+        buttonName="Get Started"
+        image="/images/reseller-hosting/2.png"
+        alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
+        iconsrc="/images/reseller-hosting/rli2.png"
+      />
+      <DomainSearch />
+      <Benefits />
       <PeoplesChoice />
-      <CMS />
-      <CreateAWebsite />
       <FAQS />
     </>
   );

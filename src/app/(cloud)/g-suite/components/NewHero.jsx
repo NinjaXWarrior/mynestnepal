@@ -7,6 +7,7 @@ import React from "react";
 import { MoveUpRight } from "lucide-react";
 import { interfont } from "@/components/font/inter";
 import Modal from "@/components/reusables/Modal";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
 const NewHero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
@@ -26,7 +27,7 @@ const NewHero = () => {
             <div className="flex flex-col items-start justify-center xl:ms-16 basis-full xl:basis-3/5">
               <p
                 class={
-                  "uppercase font-[600] tracking-wider lg:text-left z-[1] text-[#808080] " +
+                  "uppercase font-[400] tracking-wider lg:text-left z-[1] text-[#808080] text-[14px] " +
                   poppinsfont
                 }
               >
@@ -34,8 +35,8 @@ const NewHero = () => {
               </p>
               <div
                 class={
-                  "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] text-[#3686F7] flex flex-col items-start justify-center " +
-                  interfont
+                  "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] text-[#363636] flex flex-col items-start justify-center " +
+                  sourceserifprofont
                 }
               >
                 <div className="flex items-center justify-center">
@@ -52,7 +53,7 @@ const NewHero = () => {
 
               <div
                 className={
-                  "font-[400] text-[16px] max-w-[600px] mt-2 text-[#2C2C2C] " +
+                  "font-[400] text-[16px] max-w-[600px] mt-2 text-[#393939] " +
                   poppinsfont
                 }
               >
@@ -65,7 +66,7 @@ const NewHero = () => {
                   <Link
                     href="#plans"
                     className={
-                      "bg-[#183290] hover:bg-[#1d2a5b] text-white border border-[#183290] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
+                      "bg-[#1818B3] hover:bg-[#1d2a5b] text-white border border-[#1818B3] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
                       poppinsfont
                     }
                   >
@@ -89,7 +90,7 @@ const NewHero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -102,7 +103,7 @@ const NewHero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -115,7 +116,7 @@ const NewHero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -127,7 +128,7 @@ const NewHero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -156,7 +157,7 @@ const NewHero = () => {
                 >
                   Available Only at
                 </div>
-                <div className="font-[600] text-[40px] text-[#183290] leading-10">
+                <div className="font-[600] text-[40px] text-[#407BFF] leading-10">
                   Rs. 499
                 </div>
                 <div
@@ -171,7 +172,7 @@ const NewHero = () => {
                   <s>Rs.999</s>
                 </div>
                 <Link href="#plans" className="mt-3 w-full">
-                  <button className="bg-[#183290] h-[38px] rounded-[10px] text-white text-[12px] w-full hover:bg-[#1d2a5b] transition-all duration-200 ease-in-out">
+                  <button className="bg-[#3166C2] h-[38px] rounded-[10px] text-white text-[12px] w-full hover:bg-[#23457e] transition-all duration-200 ease-in-out">
                     Get a quotation
                   </button>
                 </Link>

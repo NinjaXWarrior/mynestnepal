@@ -2,6 +2,7 @@
 
 import { interfont } from "@/components/font/inter";
 import { poppinsfont } from "@/components/font/poppins";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
@@ -41,7 +42,7 @@ const Hero = () => {
                 >
                   Available Only at
                 </div>
-                <div className="font-[600] text-[40px] text-[#183290] leading-10">
+                <div className="font-[600] text-[40px] text-[#407BFF] leading-10">
                   Rs. 199
                 </div>
                 <div
@@ -56,7 +57,7 @@ const Hero = () => {
                   <s>Rs.999</s>
                 </div>
                 <Link href="#plans" className="mt-3 w-full">
-                  <button className="bg-[#183290] h-[38px] rounded-[10px] text-white text-[12px] w-full hover:bg-[#1d2a5b] transition-all duration-200 ease-in-out">
+                  <button className="bg-[#3166C2] h-[38px] rounded-[10px] text-white text-[12px] w-full hover:bg-[#1d2a5b] transition-all duration-200 ease-in-out">
                     Get a quotation
                   </button>
                 </Link>
@@ -73,11 +74,11 @@ const Hero = () => {
               </p>
               <p
                 class={
-                  "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] text-[#3686F7] " +
-                  interfont
+                  "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] text-[#363636] " +
+                  sourceserifprofont
                 }
               >
-                Get ZOHO Mail Today.
+                Get <span className="text-[#1818B3]">Zoho</span> Mail Today.
               </p>
               <div
                 className={
@@ -93,7 +94,7 @@ const Hero = () => {
                   <Link
                     href="#plans"
                     className={
-                      "bg-[#183290] hover:bg-[#1d2a5b] text-white border border-[#183290] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
+                      "bg-[#1818B3] hover:bg-[#1d2a5b] text-white border border-[#1818B3] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
                       poppinsfont
                     }
                   >
@@ -117,7 +118,7 @@ const Hero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -130,7 +131,7 @@ const Hero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -143,7 +144,7 @@ const Hero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -155,7 +156,7 @@ const Hero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />

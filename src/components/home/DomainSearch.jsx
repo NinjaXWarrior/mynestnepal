@@ -2,6 +2,7 @@
 
 import React, { useEffect } from "react";
 import { sourceserifprofont } from "../font/sourceserifpro";
+import { poppinsfont } from "../font/poppins";
 
 const DomainSearch = () => {
   const [domain, setDomain] = React.useState("");
@@ -18,11 +19,13 @@ const DomainSearch = () => {
     <div className="bg-[#1818B3] text-white">
       <div className="w-full flex items-center justify-center">
         <div className="container py-14 max-w-[1300px]">
-          <div className="font-[500]">Domain Names</div>
-          <div className={"font-[700] text-4xl mt-2 " + sourceserifprofont}>
+          <div className={"font-[500] text-[#FFFFFF] " + poppinsfont}>
+            Domain Names
+          </div>
+          <div className={"font-[700] text-5xl mt-2 " + sourceserifprofont}>
             Every Great Idea Starts with a Great Name.
           </div>
-          <div className="font-[500] mt-2">
+          <div className={"font-[500] mt-4 max-w-[700px] " + poppinsfont}>
             Your Domain Name is your Website Address. While .com Names are the
             most Popular, Explore .org, .tech, .co and more
           </div>

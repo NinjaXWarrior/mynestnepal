@@ -61,7 +61,7 @@ const TrustedBy = () => {
   `;
 
   return (
-    <div className="bg-[#F9F9F9]">
+    <div>
       <div className="container pt-56 lg:pt-36 pb-10">
         <div className="flex flex-row flex-wrap items-center justify-center">
           <div className="basis-full md:basis-1/6 flex flex-row items-end justify-around pe-6">

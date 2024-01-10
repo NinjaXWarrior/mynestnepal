@@ -10,6 +10,7 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import CreateAWebsite from "./components/CreateAWebsite";
 import AfterHero from "@/components/reusables/AfterHero";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -32,6 +33,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOScript />
       <Hero />
       <AfterHero />
       <Plans />
@@ -47,6 +49,7 @@ export default async function page() {
           buttonName="Get Started"
           image="/images/zoho/lr1.jpg"
           alt="zoho reseller in Nepal"
+          iconsrc="/images/zoho/rli1.png"
         />
       </div>
 
@@ -58,6 +61,7 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/zoho/lr2.jpg"
         alt="zoho connect in Nepal"
+        iconsrc="/images/zoho/rli2.png"
       />
       <RightLeft
         subtitle="Secure Cloud"
@@ -67,8 +71,8 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/zoho/lr3.jpg"
         alt="Your Online Store powered by Cloud."
+        iconsrc="/images/zoho/rli3.png"
       />
-      <CreateAWebsite />
       {/* <StandardOnAll />
       <WeLoveHelping />
       <BestNepaliHosting />
@@ -76,8 +80,9 @@ export default async function page() {
       <CoolColaboration />
       <RealTime /> */}
       <DomainSearch />
-      <FAQS />
+      <CreateAWebsite />
       <PeoplesChoice />
+      <FAQS />
     </>
   );
 }

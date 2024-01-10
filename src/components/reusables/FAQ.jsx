@@ -6,16 +6,20 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { sourceserifprofont } from "../font/sourceserifpro";
 
 function FAQ({ menuItem }) {
   return (
     <section class="px-4 lg:px-16 py-20 w-full md:w-2/3 mx-auto">
       <div class="container mx-auto md:4/4">
         <p
-          class="text-3xl md:text-5xl font-medium capitalize pb-12 border-b border-grey-300"
+          class={
+            "text-3xl md:text-4xl font-bold capitalize pb-12 border-b border-grey-300 text-center " +
+            sourceserifprofont
+          }
           id="faqs"
         >
-          frequently asked questions
+          frequently asked questions <span className="text-[#1818B3]">FAQ:</span>
         </p>
         <Accordion type="single" collapsible>
           {menuItem.map((item, index) => (

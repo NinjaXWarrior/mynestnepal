@@ -11,8 +11,18 @@ import { useRef } from "react";
 import EachPlan from "@/components/reusables/universal/eachPlan";
 import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 import Image from "next/image";
+import { useState } from "react";
+import { poppinsfont } from "@/components/font/poppins";
+import { useEffect } from "react";
 
 function Plans() {
+  const [billingCycle, setBillingCycle] = useState("triennially");
+  const [prices, setPrices] = useState({
+    monthly: [],
+    annually: [],
+    triennially: [],
+  });
+
   var settings = {
     dots: true,
     dotsClass: "custom-dots",
@@ -46,7 +56,7 @@ function Plans() {
       -moz-user-select: text;
       -ms-user-select: text;
       user-select: text;
-      
+
       .slick-list {
         overflow: visible !important;
         .slick-track {
@@ -102,8 +112,52 @@ function Plans() {
     }
   `;
 
+  useEffect(() => {
+    const getPrices = async () => {
+      const prices = await fetch(`/api/whcms`);
+
+      const data = await prices.json();
+
+      data.map((item) => {
+        if (item.slug === "rh-15") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "rh-30") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "rh-50") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        } else if (item.slug === "rh-100") {
+          setPrices((prev) => ({
+            ...prev,
+            monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            annually: [...prev.annually, item.pricing.NPR.annually],
+            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+          }));
+        }
+      });
+    };
+    getPrices();
+  }, []);
+
   return (
-    <section class="mt-16 px-4 lg:px-16" id="plans">
+    <section
+      class="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden"
+      id="plans"
+    >
       <div class="container mx-auto">
         <div class="mx-auto flex flex-col gap-4 items-center">
           <p
@@ -116,6 +170,46 @@ function Plans() {
           </p>
         </div>
 
+        <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
+          <div
+            className={
+              "flex bg-[#F4F4F4] rounded-[4px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+              poppinsfont
+            }
+          >
+            <div
+              className={
+                billingCycle === "monthly"
+                  ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                  : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+              }
+              onClick={() => setBillingCycle("monthly")}
+            >
+              Monthly
+            </div>
+            <div
+              className={
+                billingCycle === "annually"
+                  ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                  : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+              }
+              onClick={() => setBillingCycle("annually")}
+            >
+              Annually
+            </div>
+            <div
+              className={
+                billingCycle === "triennially"
+                  ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                  : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+              }
+              onClick={() => setBillingCycle("triennially")}
+            >
+              Tri-annually
+            </div>
+          </div>
+        </div>
+
         <SliderWrap>
           <Slider {...settings} ref={ref}>
             {/* <!-- web pro plan starts here --> */}
@@ -123,10 +217,22 @@ function Plans() {
               bgColor="bg-[#1818B3]"
               productTitle="Business Starter"
               productMoto="Look professional with a personalised email"
-              price="499"
+              price={
+                billingCycle === "monthly"
+                  ? prices.monthly[0]
+                  : billingCycle === "annually"
+                  ? prices.annually[0]
+                  : prices.triennially[0]
+              }
+              billingCycle={billingCycle}
               duration="user/mo"
-              savings="With a 1-yr term (25 % savings)"
-              renews="Renews or Migrate at Rs.549/user/mo (billed annually) or Rs.666/user/mo (billed monthly)"
+              savings={
+                billingCycle === "monthly"
+                  ? "with a 1-mo term (No Savings)"
+                  : billingCycle === "annually"
+                  ? "with a 1-yr term (25% savings)"
+                  : ""
+              }
               buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/business-starter&billingcycle=annually"
             >
               <div class="mt-8 space-y-4">
@@ -310,10 +416,22 @@ function Plans() {
               bgColor="bg-white"
               productTitle="Business Standard"
               productMoto="Get all the tools your team needs to collaborate"
-              price="1,799"
+              price={
+                billingCycle === "monthly"
+                  ? prices.monthly[1]
+                  : billingCycle === "annually"
+                  ? prices.annually[1]
+                  : prices.triennially[1]
+              }
+              billingCycle={billingCycle}
               duration="user/mo"
-              savings="With a 1-yr term (25 % savings)"
-              renews="Renews or Migrate at Rs.1,799/user/mo (billed annually) or Rs.2,399/user/mo (billed monthly)"
+              savings={
+                billingCycle === "monthly"
+                  ? "with a 1-mo term (No Savings)"
+                  : billingCycle === "annually"
+                  ? "with a 1-yr term (25% savings)"
+                  : ""
+              }
               buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/business-standard&billingcycle=annually"
             >
               <>
@@ -501,10 +619,22 @@ function Plans() {
               bgColor="bg-white"
               productTitle="Business Plus"
               productMoto="Get the right set of tools for your growing online business"
-              price="2,999"
+              price={
+                billingCycle === "monthly"
+                  ? prices.monthly[2]
+                  : billingCycle === "annually"
+                  ? prices.annually[2]
+                  : prices.triennially[2]
+              }
+              billingCycle={billingCycle}
               duration="user/mo"
-              savings="With a 1-yr term (25 % savings)"
-              renews="Renews or Migrate at Rs.2,999/user/mo (billed annually) or Rs.3,999/user/mo (billed monthly)"
+              savings={
+                billingCycle === "monthly"
+                  ? "with a 1-mo term (No Savings)"
+                  : billingCycle === "annually"
+                  ? "with a 1-yr term (25% savings)"
+                  : ""
+              }
               buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/business-plus&billingcycle=annually"
             >
               <>
@@ -693,11 +823,23 @@ function Plans() {
               bgColor="bg-white"
               productTitle="Enterprise"
               productMoto="Use intelligent, cloud-based apps to collaborate"
-              price="X,XXX"
+              price={
+                billingCycle === "monthly"
+                  ? prices.monthly[3]
+                  : billingCycle === "annually"
+                  ? prices.annually[3]
+                  : prices.triennially[3]
+              }
+              billingCycle={billingCycle}
               buttonName="Get A Quotation"
               duration="user/mo"
-              savings="With a 1-yr term (25 % savings)"
-              renews="Renews or Migrate at Rs.X,XXX /user/mo (billed annually) or Rs.X,XXX /user/mo (billed monthly)"
+              savings={
+                billingCycle === "monthly"
+                  ? "with a 1-mo term (No Savings)"
+                  : billingCycle === "annually"
+                  ? "with a 1-yr term (25% savings)"
+                  : ""
+              }
               buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
             >
               <>

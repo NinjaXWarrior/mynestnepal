@@ -28,7 +28,7 @@ function CreateAWebsite() {
           />
         </div>
 
-        <div class=" py-14 grid md:grid-cols-2 gap-x-16 gap-y-10">
+        {/* <div class=" py-14 grid md:grid-cols-2 gap-x-16 gap-y-10">
           <div class="flex flex-col flex-wrap">
             <div>
               <Image
@@ -100,7 +100,7 @@ function CreateAWebsite() {
               </Link>
             </div>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );

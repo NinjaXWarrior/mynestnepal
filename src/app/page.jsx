@@ -1,7 +1,6 @@
 import BuildAndHost from "@/components/home/BuildAndHost";
 import CMS from "@/components/home/CMS";
 import Clients from "@/components/home/Clients";
-import CustomersHappy from "@/components/home/CustomersHappy";
 import DomainSearch from "@/components/home/DomainSearch";
 import FAQS from "@/components/home/FAQS";
 import HelpingYou from "@/components/home/HelpingYou";
@@ -10,11 +9,11 @@ import NestNepalHosting from "@/components/home/NestNepalHosting";
 import Hero from "@/components/home/Hero";
 import Plans from "@/components/home/Plans";
 import WebHostingInNepal from "@/components/home/WebHostingInNepal";
-import WhyNest from "@/components/home/WhyNest";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import TrustedBy from "@/components/home/TrustedBy";
+import SEOScript from "@/components/home/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -36,24 +35,15 @@ export const metadata = {
 export default function Home() {
   return (
     <>
+      <SEOScript />
       <Hero />
       <TrustedBy />
       <HostingPlans />
       <Plans />
-      <DomainSearch />
-      <PeoplesChoice />
-      <CustomersHappy />
       <CMS />
+      <DomainSearch />
       <WebHostingInNepal />
       <HelpingYou />
-      <LeftRight
-        title="Feel the Speed of WordPress, Its how it meant to be."
-        des="Our LiteSpeed Servers provides Proper caching to your WordPress site to maintain the Performance & Speed while maintaining resource usage low."
-        image="/images/Nest/lr2.jpg"
-        alt="wordpress based sites are very fast with nest nepal hosting"
-        link="/wordpress-hosting-in-nepal"
-        buttonName="Get Started"
-      />
       <RightLeft
         title="Switching from another host? Get free migration!"
         image="/images/Nest/lr3.jpg"
@@ -61,8 +51,17 @@ export default function Home() {
         des="Our dedicated Server Migrations Team is standing by to transfer all your web content without dataloss and downtime."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
+        iconsrc="/images/hero/rli2.png"
       />
-      <WhyNest />
+      <LeftRight
+        title="Feel the Speed of WordPress, Its how it meant to be."
+        des="Our LiteSpeed Servers provides Proper caching to your WordPress site to maintain the Performance & Speed while maintaining resource usage low."
+        image="/images/Nest/lr2.jpg"
+        alt="wordpress based sites are very fast with nest nepal hosting"
+        link="/wordpress-hosting-in-nepal"
+        buttonName="Get Started"
+        iconsrc="/images/hero/rli1.png"
+      />
       <NestNepalHosting />
       <BuildAndHost />
       <RightLeft
@@ -72,8 +71,10 @@ export default function Home() {
         des="Nothing works better than a light speed fast WordPress with all the premium WordPress tools and top notch security."
         buttonName="Get Started"
         link="/wordpress-hosting-in-nepal"
+        iconsrc="/images/hero/rli2.png"
       />
       <Clients />
+      <PeoplesChoice />
       <FAQS />
     </>
   );

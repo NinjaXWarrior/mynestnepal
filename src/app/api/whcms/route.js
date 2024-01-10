@@ -1,0 +1,31 @@
+import { NextResponse } from "next/server";
+
+export const GET = async (req, res) => {
+  try {
+    const products = await fetch(
+      `https://myaccount.nestwebhost.com/includes/api.php?timestamp=${Date.now()}`,
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/x-www-form-urlencoded",
+        },
+        body: new URLSearchParams({
+          action: "GetProducts",
+          username: "1vorH96TRe1fW4KbTT6ABhgGYU3UMdXO",
+          password: "0E23uyyE5FqTyXIs7XHCnv8TuT19rJSu",
+          responsetype: "json",
+        }),
+      }
+    ).catch((error) => {
+      console.error("Error:", error);
+    });
+
+    const data = await products.json();
+
+    return NextResponse.json(data.products.product);
+    // return NextResponse.json(data);
+
+  } catch (err) {
+    return NextResponse.json(null, 500);
+  }
+};
