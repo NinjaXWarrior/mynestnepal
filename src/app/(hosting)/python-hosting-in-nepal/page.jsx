@@ -15,6 +15,7 @@ import LakhsOfPlugins from "./components/LakhsOfPlugins";
 import WeHelpYou from "./components/WeHelpYou";
 import FAQS from "./components/FAQS";
 import BenefitsOfPythonHosting from "./components/BenefitsOfPythonHosting";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -37,6 +38,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOScript />
       <Hero />
       <AfterHero />
       <HostingPlans />
