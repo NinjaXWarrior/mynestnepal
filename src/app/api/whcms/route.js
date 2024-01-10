@@ -22,9 +22,13 @@ export const GET = async (req, res) => {
 
     const data = await products.json();
 
+    if (data.result == "error") {
+      console.log(data.message);
+      return NextResponse.json(data.message);
+    }
+
     return NextResponse.json(data.products.product);
     // return NextResponse.json(data);
-
   } catch (err) {
     return NextResponse.json(null, 500);
   }
