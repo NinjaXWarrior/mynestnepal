@@ -160,16 +160,42 @@ function HostingPlans() {
                 Harness the cloud’s potential with our cutting-edge cloud
                 hosting in Nepal.
               </div>
-              <Link
-                href="/g-suite"
+              <div
                 className={
                   "text-[#1818B3] font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
                   poppinsfont
                 }
               >
-                <div>Learn More </div>
-                <MoveUpRight size={20} />
-              </Link>
+                <div className="group relative w-full flex gap-2 items-center justify-start">
+                  Learn More
+                  <MoveUpRight size={20} />
+                  <div
+                    className={
+                      "hidden group-hover:flex flex-col absolute bg-white px-3 py-3 shadow-md rounded-lg z-[103] gap-2 text-[14px] -left-1 top-7 w-fit " +
+                      poppinsfont
+                    }
+                  >
+                    <Link
+                      href="/g-suite"
+                      className="hover:bg-[#b2b2ff45] text-black hover:text-blue-900 p-2 rounded-lg cursor-pointer"
+                    >
+                      Google Workspace
+                    </Link>
+                    <Link
+                      href="/zoho"
+                      className="hover:bg-[#b2b2ff45] text-black hover:text-blue-900 p-2 rounded-lg cursor-pointer"
+                    >
+                      Zoho Workspace
+                    </Link>
+                    <Link
+                      href="/microsoft-office-365"
+                      className="hover:bg-[#b2b2ff45] text-black hover:text-blue-900 p-2 rounded-lg cursor-pointer"
+                    >
+                      Microsoft Office 365
+                    </Link>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
           <div>
