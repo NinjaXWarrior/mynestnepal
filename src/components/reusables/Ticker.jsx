@@ -9,7 +9,7 @@ function Ticker({ reference }) {
   const [hour, setHour] = useState(0);
   const [minutes, setMinutes] = useState(0);
   const [seconds, setSecond] = useState(0);
-  const [show, setShow] = useState("hidden");
+  const [show, setShow] = useState("md:hidden");
   useEffect(() => {
     let intersectionObserver = new IntersectionObserver(
       (entries, observe) => {

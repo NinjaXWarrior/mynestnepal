@@ -1,5 +1,6 @@
 import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
+import SEOScript from "./components/SEOScript";
 import WhatIsHosting from "./components/WhatIsHosting";
 import WhatMakesNestNepal from "./components/WhatMakesNestNepal";
 import WhichIsBestForYou from "./components/WhichIsBestForYou";
@@ -25,6 +26,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOScript />
       <Hero />
       <HostingPlans />
       <WhichIsBestForYou />

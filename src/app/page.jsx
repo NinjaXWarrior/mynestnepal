@@ -13,6 +13,7 @@ import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import TrustedBy from "@/components/home/TrustedBy";
+import SEOScript from "@/components/home/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -34,6 +35,7 @@ export const metadata = {
 export default function Home() {
   return (
     <>
+      <SEOScript />
       <Hero />
       <TrustedBy />
       <HostingPlans />

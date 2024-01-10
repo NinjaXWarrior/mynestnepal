@@ -17,11 +17,16 @@ const OtherSimilar = () => {
                 "text-[#1D2A3B] font-[600] text-[24px] " + sourceserifprofont
               }
             >
-              Sed ut perspiciatis unde omnis iste natus error sit
+              Effortless Collaboration: HD Video Conferencing with Google Meet
             </div>
-            <div className={"text-[14px] font-[400] mt-4 " + poppinsfont}>
+            <div
+              className={"text-[16px] leading-7 font-[400] mt-4 " + montserratfont}
+            >
               Host HD video conferences with Google Meet for up to 250
-              participants within or
+              participants seamlessly integrated into Nest Nepal Hosting's
+              Google Workspace. Enjoy crystal-clear communication, real-time
+              collaboration, and centralized cloud storage for a streamlined
+              virtual meeting experience, enhancing team efficiency.
             </div>
             <div
               className={
