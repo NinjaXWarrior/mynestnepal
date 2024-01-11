@@ -11,6 +11,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import CreateAWebsite from "./components/CreateAWebsite";
 import AfterHero from "@/components/reusables/AfterHero";
 import SEOScript from "./components/SEOScript";
+import BenefitsOfZoho from "./components/BenefitsOfZoho";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -37,7 +38,8 @@ export default async function page() {
       <Hero />
       <AfterHero />
       <Plans />
-      <Include />
+      <BenefitsOfZoho />
+      {/* <Include /> */}
       <WeLoveHelping />
       <Comparision />
       <div id="whynest">

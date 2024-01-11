@@ -21,7 +21,7 @@ const NewHero = () => {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <section class="bg-[#F3F3F3] text-[rgb(255,255,255)] bg-gradient-to-r from-[#F3F3F3] to-[#F3F3F3] relative">
+      <section class="bg-[#F3F3F3] text-[rgb(255,255,255)] bg-gradient-to-r from-[#F3F3F3] to-[#F3F3F3] relative overflow-hidden">
         <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
           <div className="md:container flex flex-row w-full items-center">
             <div className="flex flex-col items-start justify-center xl:ms-16 basis-full xl:basis-3/5">
@@ -140,16 +140,17 @@ const NewHero = () => {
                 </div>
               </div>
             </div>
-            <div className="xl:flex items-center justify-center hidden relative pe-16 basis-2/5">
-              <div className="flex items-center justify-center relative">
+            <div className="xl:flex items-center justify-center hidden relative basis-2/5">
+              <div className="relative">
                 <Image
                   src="/images/gsuite/main.png"
-                  width={425}
-                  height={425}
-                  className="z-[1]"
+                  width={1325}
+                  height={1325}
+                  className="relative z-[1]"
                 />
+                <div className="hero-image-shadow-secondary right-0 left-0 top-0 bottom-0 m-auto z-[0] absolute"></div>
               </div>
-              <div className="bg-white rounded-2xl text-black p-5 absolute right-8 bottom-6 box-glow flex flex-col z-[2]">
+              <div className="bg-white rounded-2xl text-black p-5 absolute -right-2 -bottom-6 box-glow flex flex-col z-[2]">
                 <div
                   className={
                     "font-[600] text-[#4D4D4D] text-[10px] ps-1 " + poppinsfont
