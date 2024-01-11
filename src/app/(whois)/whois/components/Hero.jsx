@@ -2,12 +2,40 @@
 
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { WhoisContexts } from "@/context/WhoisContext";
 import { useRouter } from "next/navigation";
 import React from "react";
+import ClipLoader from "react-spinners/ClipLoader";
 
 function Hero() {
   const [domain, setDomain] = React.useState("");
   const router = useRouter();
+  const { setWhois } = React.useContext(WhoisContexts);
+  const [loading, setLoading] = React.useState(false);
+
+  const handleGetWhoisData = async () => {
+    setLoading(true);
+    const data = await fetch(`/api/whois`, {
+      method: "POST",
+      credentials: "include",
+      body: JSON.stringify({
+        domain: domain,
+      }),
+    });
+    if (data.ok) {
+      const parsedData = await data.json();
+      setWhois(parsedData);
+      router.push(`/whois-result?domain=${domain}`);
+      setLoading(false);
+    }
+    // const res = await fetch(
+    //   `https://api.nestnepal.com/whois?domain=${domain}`
+    // ).then((res) => res.json());
+    // setWhois(res);
+    // setLoading(false);
+    // router.push(`/whois-result?domain=${domain}`);
+  };
+
 
   return (
     <>
@@ -30,7 +58,7 @@ function Hero() {
             class="flex flex-col sm:flex-row gap-2 items-center sm:items-stretch relative max-w-[1100px] w-full"
             onSubmit={(e) => {
               e.preventDefault();
-              router.push(`/whois-result?domain=${domain}`);
+              handleGetWhoisData();
             }}
           >
             <input
@@ -40,10 +68,8 @@ function Hero() {
               required
               onChange={(e) => setDomain(e.target.value)}
             />
-            <button
-              class="bg-black py-3 px-4 text-sm md:text-md md:px-20 min-w-max hover:bg-[#00838c] transition ease-in-out duration-300 disabled:cursor-not-allowed flex items-center justify-center absolute right-[4px] rounded-full bottom-[4px]"
-            >
-              Check WHOIS
+            <button class="bg-black py-3 px-4 text-sm md:text-md md:px-20 min-w-max hover:bg-[#00838c] transition ease-in-out duration-300 disabled:cursor-not-allowed flex items-center justify-center absolute right-[4px] rounded-full bottom-[4px]">
+              {loading ? <ClipLoader size={20} color="white" /> : "Check WHOIS"}
             </button>
           </form>
         </div>
