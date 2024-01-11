@@ -122,7 +122,7 @@ function BenefitsOfWeb() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              1 click install of over 150 free apps
+            Installation of 150+ apps
             </p>
             <p
               className={

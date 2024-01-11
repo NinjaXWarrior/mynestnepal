@@ -11,6 +11,7 @@ import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import { poppinsfont } from "@/components/font/poppins";
 import SendToTop from "@/components/layout/SendToTop";
+import WhoisContext from "@/context/WhoisContext";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
@@ -42,11 +43,13 @@ export default function RootLayout({ children }) {
         />
         <Header />
 
-        <main>
-          {children}
-          <StartJourney />
-          <Testimonials />
-        </main>
+        <WhoisContext>
+          <main>
+            {children}
+            <StartJourney />
+            <Testimonials />
+          </main>
+        </WhoisContext>
         <Footer />
 
         <SendToTop />

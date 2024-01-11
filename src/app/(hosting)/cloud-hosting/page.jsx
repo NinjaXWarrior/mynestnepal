@@ -65,9 +65,9 @@ export default async function page() {
       />
       <Benefits />
       <RightLeft
-        subtitle="eCommerce Business"
-        title="Your Online Store powered by Cloud."
-        des="Looking for a reliable hosting solution to power your online store? Look no further than cloud hosting! With its flexible, scalable, and high-performance infrastructure, cloud hosting is the perfect choice for any online retailer."
+        subtitle="Robust Disaster Recovery"
+        title="Cloud Security: Ensuring Data Protection and Business Continuity"
+        des="Benefit your online presence from the vital importance of cloud security in creating strong disaster recovery plans. It ensures comprehensive protection for data and the seamless continuity of business operations. The main objective is to guarantee that cloud-based systems can efficiently handle and bounce back from unexpected disruptions, strengthening overall business resilience."
         link="#plans"
         buttonName="Get Started"
         image="/images/cloud-hosting/3.jpg"

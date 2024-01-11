@@ -33,7 +33,7 @@ function RightLeft(props) {
             </div>
           )}
         </div>
-        <div class="mt-6 lg:mt-0 lg:ms-10 xl:ms-0 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start">
+        <div class="mt-6 lg:mt-0 lg:ms-10 xl:ms-10 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start">
           {props.subtitle && (
             <div className={"font-[400] " + poppinsfont}>{props.subtitle}</div>
           )}
