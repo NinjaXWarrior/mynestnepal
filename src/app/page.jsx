@@ -14,6 +14,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import TrustedBy from "@/components/home/TrustedBy";
 import SEOScript from "@/components/home/SEOScript";
+import OtherSimilar from "@/components/home/OtherSimilar";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -41,7 +42,6 @@ export default function Home() {
       <HostingPlans />
       <Plans />
       <CMS />
-      <DomainSearch />
       <WebHostingInNepal />
       <HelpingYou />
       <RightLeft
@@ -62,6 +62,8 @@ export default function Home() {
         buttonName="Get Started"
         iconsrc="/images/hero/rli1.png"
       />
+      <DomainSearch />
+      <OtherSimilar />
       <NestNepalHosting />
       <BuildAndHost />
       <RightLeft

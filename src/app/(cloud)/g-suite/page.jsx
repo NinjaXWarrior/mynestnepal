@@ -13,6 +13,7 @@ import AllPlans from "./components/AllPlans";
 import AfterHero from "@/components/reusables/AfterHero";
 import OtherSimilar from "./components/OtherSimilar";
 import SEOScript from "./components/SEOScript";
+import BenefitsOfGsuite from "./components/BenefitsOfGsuite";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,7 +40,8 @@ export default async function page() {
       <NewHero />
       <AfterHero />
       <Plans />
-      <AllPlans />
+      <BenefitsOfGsuite />
+      {/* <AllPlans /> */}
       <WeLoveHelping />
       <Comparision />
       {/* <Secured /> */}

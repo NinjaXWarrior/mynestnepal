@@ -387,6 +387,24 @@ body {
   transform: scale(1.5);
 }
 
+.hero-image-shadow-secondary {
+  background: radial-gradient(
+    48.4% 48.4% at 49.03% 50%,
+    rgba(24, 24, 179, 0.6) 0%,
+    rgba(24, 24, 179, 0.114) 58.4%,
+    rgba(24, 24, 179, 0.042) 74.9%,
+    rgba(24, 24, 179, 0) 90.4%,
+    rgba(24, 24, 179, 0) 99.99%
+  );
+  height: 100%;
+  width: 100%;
+  width: 500px;
+  height: 500px;
+  max-width: 1000px;
+  max-height: 1000px;
+  transform: scale(1.5);
+}
+
 .hero-tile-border:first-child {
   border-left: 1px;
   border-style: solid;
