@@ -78,7 +78,7 @@ export default async function page() {
       <RightLeft
         subtitle="The Flexibility You Deserve"
         title="Efficient control from a single place"
-        des="Manage users, groups, permissions and migrate existing accounts to Google Workspace easily from the Admin Console."
+        des="Effortlessly control user management, group configurations, permissions, and facilitate a smooth migration of current accounts to Google Workspace through the user-friendly Admin Console."
         link="#plans"
         buttonName="Get Started"
         image="/images/gsuite/3.jpg"

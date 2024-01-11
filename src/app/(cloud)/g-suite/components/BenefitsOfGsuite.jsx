@@ -29,8 +29,8 @@ function BenefitsOfGsuite() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              With this PC only app, precisely layout and style pictures, text,
-              calenders, and border.
+              Cloud-based storage service for storing, accessing, and sharing
+              files seamlessly across devices.
             </p>
           </div>
 
@@ -49,8 +49,8 @@ function BenefitsOfGsuite() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Every Nest Nepal account comes with a free 24/7 chat and a phone
-              support.
+              Collaborative document editor enabling real-time editing,
+              commenting, and version history tracking.
             </p>
           </div>
 
@@ -69,7 +69,8 @@ function BenefitsOfGsuite() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Schedule your Meetings & Manage your time.
+              Calendar application for scheduling events, appointments, and
+              sharing schedules with others.{" "}
             </p>
           </div>
 
@@ -88,7 +89,8 @@ function BenefitsOfGsuite() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Build, edit & Share Spreadsheets Online or Offline.
+              Online spreadsheet tool for creating, editing, and collaborating
+              on spreadsheets in real-time.{" "}
             </p>
           </div>
 
@@ -107,7 +109,8 @@ function BenefitsOfGsuite() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Real time, Real Conversation with Chat.
+              Messaging and collaboration platform integrated with Google
+              Workspace for real-time communication.
             </p>
           </div>
 
@@ -126,7 +129,8 @@ function BenefitsOfGsuite() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Present your ideas with google slides and stay on top in business
+              Presentation software facilitating collaborative creation and
+              editing of slideshows.
             </p>
           </div>
         </div>
