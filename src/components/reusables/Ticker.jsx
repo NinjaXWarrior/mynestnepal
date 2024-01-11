@@ -77,7 +77,7 @@ function Ticker({ reference }) {
             onClick={() => {
               myDiv.current.style.display = "none";
             }}
-            className="bg-blue-600 absolute right-6 -top-8"
+            className="bg-blue-600 absolute left-6 -top-8"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"

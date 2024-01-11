@@ -14,6 +14,7 @@ function BestNepaliHosting() {
         des="Web Hosting allows multiple websites to share server resources, making it a cost-effective option for individuals and small businesses starting their online presence."
         buttonName="Get Started"
         link="#plans"
+        iconsrc="/images/zoho/rli1.png"
       />
       {/* <section class="px-4 lg:px-16 py-20">
       <div class="flex flex-wrap container md:4/4 mx-auto">

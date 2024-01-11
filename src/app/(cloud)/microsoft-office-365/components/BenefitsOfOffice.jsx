@@ -22,15 +22,15 @@ function BenefitsOfOffice() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Create Visually Rich Publications
+              MS Word
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              With this PC only app, precisely layout and style pictures, text,
-              calendars, and border.
+              Word processing application for creating, editing, and formatting
+              documents.
             </p>
           </div>
 
@@ -42,15 +42,15 @@ function BenefitsOfOffice() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Flexible Subscription Model
+              MS Excel
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Office 365 offers various subscription plans, allowing you to
-              choose the most suitable option.
+              Spreadsheet software for data analysis, calculations, and
+              visualization.
             </p>
           </div>
 
@@ -62,15 +62,15 @@ function BenefitsOfOffice() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Always Up-to-Date
+              MS PowerPoint
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              With Office 365, you haveaccess to the latest versions of
-              Microsoft Office applications.
+              Presentation software for designing and delivering dynamic
+              slideshows.
             </p>
           </div>
 
@@ -82,15 +82,15 @@ function BenefitsOfOffice() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Video Conferencing
+              MS Teams
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Meet via virtual meetings, chats, video conferences that will help
-              you stay connected with your team.
+              Collaboration platform offering chat, video conferencing, file
+              sharing, and project management.
             </p>
           </div>
 
@@ -102,14 +102,15 @@ function BenefitsOfOffice() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Create Visually Rich Publications
+              MS Outlook
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Your email, calendar, contacts and tasks at one place.
+              Email client with calendar, task management, and contact
+              organization features.
             </p>
           </div>
 
@@ -121,15 +122,15 @@ function BenefitsOfOffice() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Create Visually Rich Publications
+              MS SharePoint
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              With SharePoint, share and manage content, knowledge, and
-              applications.
+              Web-based collaboration platform for document management, team
+              collaboration, and version control.
             </p>
           </div>
         </div>

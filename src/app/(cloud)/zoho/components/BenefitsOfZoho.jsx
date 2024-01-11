@@ -29,7 +29,8 @@ function BenefitsOfZoho() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Secure, feature rich email for your business.
+              Secure email and collaboration for businesses, ensuring
+              communication confidentiality.
             </p>
           </div>
 
@@ -48,7 +49,8 @@ function BenefitsOfZoho() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Instant messaging app for your team interaction.
+              Team chat, audio, and video conferencing for effective
+              collaboration.
             </p>
           </div>
 
@@ -67,7 +69,8 @@ function BenefitsOfZoho() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              File storage and content collaboration platform for teams
+              Cloud file storage, collaboration, and document management for
+              seamless workflow.
             </p>
           </div>
 
@@ -86,7 +89,8 @@ function BenefitsOfZoho() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Online word processing tool with real-time collaboration
+              Online document editor and file sharing tool for collaborative
+              work.
             </p>
           </div>
 
@@ -105,7 +109,8 @@ function BenefitsOfZoho() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Communicate and work together efficiently.
+              Social intranet connecting teams for enhanced communication and
+              collaboration.
             </p>
           </div>
 
@@ -124,7 +129,8 @@ function BenefitsOfZoho() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Web conferencing solution to host online meetings.
+              Online meeting and webinar platform with video conferencing
+              features.
             </p>
           </div>
         </div>

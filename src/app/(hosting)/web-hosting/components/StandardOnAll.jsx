@@ -18,6 +18,7 @@ function StandardOnAll() {
         alt={
           "Nest Nepal provides smooth experience to your online business increasing the site speed"
         }
+        iconsrc="/images/zoho/rli1.png"
       />
       {/* <section class="px-4 lg:px-16 py-20">
         <div class="flex flex-wrap container md:4/4 mx-auto">
