@@ -12,24 +12,24 @@ const Benefits = () => {
               sourceserifprofont
             }
           >
-            Benefits of <span className="text-[#1818B3]">VPS</span> Hosting
+            Benefits of <span className="text-[#1818B3]">Reseller</span> Hosting
           </div>
 
-          <div className="py-5 px-1">Scalable resources</div>
-          <div className="py-5 px-1">Improved performance & reliability</div>
-          <div className="py-5 px-1">Increased security measures</div>
+          <div className="py-5 px-1">Revenue Generation</div>
+          <div className="py-5 px-1">Brand Customization</div>
+          <div className="py-5 px-1">Resource Scalability</div>
 
-          <div className="py-5 px-1">Lower costs</div>
-          <div className="py-5 px-1">Access from anywhere</div>
-          <div className="py-5 px-1">High uptime</div>
+          <div className="py-5 px-1">Cost-Efficiency</div>
+          <div className="py-5 px-1">Technical Support</div>
+          <div className="py-5 px-1">Diverse Service Offerings</div>
 
-          <div className="py-5 px-1">Disaster recovery options</div>
-          <div className="py-5 px-1">Fully managed services</div>
-          <div className="py-5 px-1">24/7 support</div>
+          <div className="py-5 px-1">Flexibility</div>
+          <div className="py-5 px-1">Centralized Control Panel</div>
+          <div className="py-5 px-1">Infrastructure Reliability</div>
 
-          <div className="py-5 px-1">Focus on growing business</div>
-          <div className="py-5 px-1">Automated software updates</div>
-          <div className="py-5 px-1">Environmentally friendly solution</div>
+          <div className="py-5 px-1">Business Expansion</div>
+          <div className="py-5 px-1">Backup and Security Features</div>
+          <div className="py-5 px-1">Profit Margins</div>
         </div>
       </div>
     </div>

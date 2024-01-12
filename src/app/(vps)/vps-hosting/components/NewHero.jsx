@@ -47,8 +47,9 @@ const NewHero = () => {
                   poppinsfont
                 }
               >
-                Unleash unparalleled performance, scalability, and security –
-                Your journey to digital excellence starts with VPS Dynamo.
+                Experience unmatched performance, scalability, and security on
+                your journey to digital excellence with International VPS,
+                setting the stage for your online success and growth.
               </div>
               <div className="flex gap-5 mt-8 items-center justify-center">
                 <div>

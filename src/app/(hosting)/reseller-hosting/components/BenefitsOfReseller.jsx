@@ -29,7 +29,8 @@ function BenefitsOfReseller() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Get Unlimited SSD Storage in any Reseller Plan you choose.
+              Elevate speed using lightning-quick SSD storage solutions for
+              enhanced performance.
             </p>
           </div>
 
@@ -48,7 +49,8 @@ function BenefitsOfReseller() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Get Automatic Malware Scanner and stay protected.
+              Safeguard websites with advanced malware scanning for enhanced
+              security.
             </p>
           </div>
 
@@ -67,7 +69,8 @@ function BenefitsOfReseller() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Get Free and Unlimited SSL Certificates for all Customers.
+              Ensure secure transactions and data integrity with included SSL
+              certificates.
             </p>
           </div>
 
@@ -86,7 +89,8 @@ function BenefitsOfReseller() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Get Unlimited Email Accounts in each cPanel.
+              Create professional email accounts for seamless communication and
+              collaboration.
             </p>
           </div>
 
@@ -105,7 +109,8 @@ function BenefitsOfReseller() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Don't Worry about the Data Loss, We have Daily Off-Site Backup.
+              Safeguard data effortlessly with complimentary backup services for
+              added peace of mind.
             </p>
           </div>
 
@@ -124,8 +129,8 @@ function BenefitsOfReseller() {
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Want to transfer your data to our platform? Don't worry, we
-              provide Unlimited Free Migration.
+              Smoothly transition to our platform with expert-guided,
+              hassle-free migration support.
             </p>
           </div>
         </div>

@@ -56,12 +56,12 @@ export default async function page() {
       </div>
       <LeftRight
         subtitle="Robust Security"
-        title="No Worry About Your Online Business"
+        title="Boost Ecommerce Confidence with Robust Security Measures"
         des="Our Website Backup automatically backs up your data – every day. You can restore your data with a single click. Plus, we do run a Daily Malware scan to ensure Your WordPress."
         link="#plans"
         buttonName="Get Started"
         image="/images/ecom/2.jpg"
-        alt="Boost your Digital Business Potential With eCommerce Hosting"
+        alt="Benefit from our automated Website Backup that securely backs up your data daily, allowing for effortless restoration with a single click. Additionally, our Daily Malware scans provide extra security measures to safeguard your website."
         iconsrc="/images/ecom/rli2.png"
       />
       <Benefits />
@@ -77,7 +77,7 @@ export default async function page() {
       />
       <LeftRight
         subtitle="High Uptime & Reliability"
-        title="Don't worry about the downtime when the sale is up"
+        title="Sales in Full Swing? No Need to Stress About Downtime!"
         des="Ecommerce hosting prioritize maintaining a high level of uptime, ensuring that your online store remains accessible to customers at all times. Reliable hosting infrastructure and server optimization measures minimize the risk of downtime, keeping your store open for business."
         link="#plans"
         buttonName="Get Started"

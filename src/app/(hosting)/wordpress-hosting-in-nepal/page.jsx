@@ -67,12 +67,12 @@ export default async function page() {
       <Benefits />
       <RightLeft
         subtitle="One-Click WordPress Installation"
-        title="Just A Mouse Click & You're Online."
+        title="Get Online with a Simple Mouse Click"
         des="It's a convenient one-click installation process, allowing users to quickly set up a WordPress website without the need for manual configuration."
         link="#plans"
         buttonName="Get Started"
         image="/images/wordpress/3.jpg"
-        alt="It's a convenient one-click installation process, allowing users to quickly set up a WordPress website without the need for manual configuration."
+        alt="Facilitate swift and hassle-free WordPress website setup through a user-friendly one-click installation process. Say goodbye to manual configurations as you effortlessly launch your website with this convenient solution."
         iconsrc="/images/wordpress/rli3.png"
       />
       <LeftRight

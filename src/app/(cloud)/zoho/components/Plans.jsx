@@ -151,6 +151,10 @@ function Plans() {
     getPrices();
   }, []);
 
+  useEffect(() => {
+    console.log(prices);
+  }, [prices]);
+
   return (
     <>
       <section

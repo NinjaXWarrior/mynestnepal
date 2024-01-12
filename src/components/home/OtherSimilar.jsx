@@ -24,10 +24,12 @@ const OtherSimilar = () => {
                 "text-[16px] leading-7 font-[400] mt-4 " + montserratfont
               }
             >
-              Host HD video conferences with Google Meet for up to 250
-              participants within or
+              Businesses and individuals seeking optimal performance,
+              reliability, and security for their online ventures can benefit
+              from the best VPS in Nepal offered by Nest Nepal.
             </div>
-            <div
+            <Link
+              href="/nepal-based-vps-hosting"
               className={
                 "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont
@@ -35,7 +37,7 @@ const OtherSimilar = () => {
             >
               Learn More
               <MoveUpRight />
-            </div>
+            </Link>
           </div>
           <div className="basis-full md:basis-3/12">
             <div className="md:max-w-full md:max-h-[180px] overflow-hidden rounded-xl flex items-start justify-center">
@@ -52,8 +54,7 @@ const OtherSimilar = () => {
                 sourceserifprofont
               }
             >
-              We believe bringing your Business Online Mustn't Be Rocket Science
-              !
+              Making Your Online Business Launch Effortless
             </div>
             <div
               className={
@@ -94,8 +95,7 @@ const OtherSimilar = () => {
             </div>
             <div
               className={
-                "font-[400] text-[16px] text-[#393939] mt-2 " +
-                montserratfont
+                "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
               }
             >
               Put your money to work, with our affordable promised web hosting
@@ -103,7 +103,7 @@ const OtherSimilar = () => {
               Best WebHosting in Nepal.
             </div>
             <Link
-              href="/zoho"
+              href="/web-hosting"
               className={
                 "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont
@@ -135,11 +135,12 @@ const OtherSimilar = () => {
                 "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
               }
             >
-              Nothing works better than a light speed fast WordPress with all
-              the premium WordPress tools and top notch security.
+              A lightning-fast WordPress site, featuring premium tools and
+              top-notch security, stands as the ultimate choice for optimal
+              performance and robust protection.
             </div>
             <Link
-              href="/zoho"
+              href="/wordpress-hosting-in-nepal"
               className={
                 "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont

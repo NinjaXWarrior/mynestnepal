@@ -32,7 +32,7 @@ const SendToTop = () => {
           className={`text-black fixed bottom-24 right-7 z-[9999999]`}
         >
           <div
-            className="bg-black text-white w-[50px] h-[50px] rounded-[50%] flex items-center justify-center cursor-pointer"
+            className="bg-black text-white w-[50px] h-[50px] rounded-[50%] flex items-center justify-center cursor-pointer hover:scale-105 transition-all ease-in-out duration-300"
             onClick={() => {
               window.scrollTo({
                 top: 0,

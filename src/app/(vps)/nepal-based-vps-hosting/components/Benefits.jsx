@@ -1,29 +1,35 @@
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import React from "react";
 
 const Benefits = () => {
   return (
     <div className="container w-full my-12 max-w-[1300px]" id="benefits">
       <div className="text-[20px] font-[400] bg-[#F2F2F2] text-center border-collapse">
-      <div className="grid grid-cols-2 md:grid-cols-3 divide-x-2 divide-y-2">
-          <div className="text-[48px] font-[700] col-span-2 md:col-span-3 bg-white pb-6">
-            Benefits of Cloud Hosting
+        <div className="grid grid-cols-2 md:grid-cols-3 divide-x-2 divide-y-2">
+          <div
+            className={
+              "text-[48px] font-[700] col-span-2 md:col-span-3 bg-white pb-6 " +
+              sourceserifprofont
+            }
+          >
+            Benefits of <span className="text-[#1818B3]">VPS</span> Hosting
           </div>
 
-          <div className="py-5 px-1">Scalable resources</div>
-          <div className="py-5 px-1">Improved performance & reliability</div>
-          <div className="py-5 px-1">Increased security measures</div>
+          <div className="py-5 px-1">Enhanced Performance</div>
+          <div className="py-5 px-1">Scalability</div>
+          <div className="py-5 px-1">Reliability</div>
 
-          <div className="py-5 px-1">Lower costs</div>
-          <div className="py-5 px-1">Access from anywhere</div>
-          <div className="py-5 px-1">High uptime</div>
+          <div className="py-5 px-1">Customization</div>
+          <div className="py-5 px-1">Quick Deployment</div>
+          <div className="py-5 px-1">Cost-Effective</div>
 
-          <div className="py-5 px-1">Disaster recovery options</div>
-          <div className="py-5 px-1">Fully managed services</div>
-          <div className="py-5 px-1">24/7 support</div>
+          <div className="py-5 px-1">Security</div>
+          <div className="py-5 px-1">Dedicated IP Address</div>
+          <div className="py-5 px-1">Flexibility</div>
 
-          <div className="py-5 px-1">Focus on growing business</div>
-          <div className="py-5 px-1">Automated software updates</div>
-          <div className="py-5 px-1">Environmentally friendly solution</div>
+          <div className="py-5 px-1">Root Access</div>
+          <div className="py-5 px-1">Resource Allocation</div>
+          <div className="py-5 px-1">Ease of Management</div>
         </div>
       </div>
     </div>

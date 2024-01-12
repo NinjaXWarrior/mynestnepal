@@ -18,8 +18,14 @@ const OtherSimilar = () => {
             >
               Who needs Best VPS Hosting in Nepal ?
             </div>
-            <div className={"text-[14px] font-[400] mt-4 " + poppinsfont}>
-              HHost HD video conferences with Google Meet for up to 250 participants within or
+            <div
+              className={
+                "text-[16px] leading-7 font-[400] mt-4 " + montserratfont
+              }
+            >
+              Businesses and individuals seeking optimal performance,
+              reliability, and security for their online ventures can benefit
+              from the best VPS in Nepal offered by our hosting services.
             </div>
             <div
               className={
@@ -107,7 +113,7 @@ const OtherSimilar = () => {
             <div
               className={"font-[700] text-[16px] mt-4 " + sourceserifprofont}
             >
-              It's Made perfectly for System admins like you.
+              Experience Ultra-Low Latency with Our Game Servers.
             </div>
             <div
               className={

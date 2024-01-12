@@ -42,8 +42,8 @@ export default async function page() {
       <Comparision />
       <div id="whynest">
         <RightLeft
-          title="Its Your Business, Charge your Amount."
-          des="While other reseller programs may talk about commission rates, ours stands out from the crowd. Here you can set your own margins."
+          title="Take Control: Set Your Own Prices for Your Business"
+          des="While many reseller programs focus on commission rates, ours stands out from the crowd. Enjoy the flexibility to establish your own profit margins, setting you apart from the rest in the realm of reselling opportunities."
           link="#plans"
           buttonName="Get Started"
           image="/images/reseller-hosting/1.png"
@@ -57,7 +57,7 @@ export default async function page() {
         link="#plans"
         buttonName="Get Started"
         image="/images/reseller-hosting/2.png"
-        alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
+        alt="Concentrate on business growth with the effortless management features offered by reseller hosting. Streamline your operations and focus on expansion with our user-friendly hosting solutions."
         iconsrc="/images/reseller-hosting/rli2.png"
       />
       <DomainSearch />
