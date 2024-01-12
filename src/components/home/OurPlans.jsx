@@ -5,7 +5,7 @@ import { poppinsfont } from "../font/poppins";
 import Link from "next/link";
 import { MoveUpRight } from "lucide-react";
 
-function HostingPlans() {
+function OurPlans() {
   return (
     <div className="container">
       <div className="w-full flex flex-col items-center justify-center my-20">
@@ -242,4 +242,4 @@ function HostingPlans() {
   );
 }
 
-export default HostingPlans;
+export default OurPlans;

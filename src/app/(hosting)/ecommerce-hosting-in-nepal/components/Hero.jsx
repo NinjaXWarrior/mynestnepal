@@ -87,9 +87,9 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                Maximize Sales with High-Speed Hosting, Tailored Plans, and
-                Robust Security – Your Ecommerce Journey Starts Here,
-                Hassle-Free and Efficient.
+                Elevate your online business with optimized hosting solutions,
+                ensuring fast, secure, and scalable ecommerce platforms for
+                enduring success and continuous growth.
               </div>
               <div className="flex gap-5 mt-8 items-center justify-center">
                 <div>

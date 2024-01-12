@@ -53,7 +53,7 @@ function LeftRight(props) {
           />
           {props.iconsrc && (
             <div
-              className="absolute -left-2 md:-left-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-2  xl:min-w-[160px] xl:min-h-[160px] lg:min-w-[140px] lg:min-h-[140px] flex items-center justify-center"
+              className="absolute -left-2 md:-left-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-2  xl:min-w-[160px] xl:min-h-[160px] lg:min-w-[140px] lg:min-h-[140px] min-w-[120px] min-h-[120px] flex items-center justify-center"
               style={{ boxShadow: "15px 17px 49px 0px #0000001A" }}
             >
               <Image

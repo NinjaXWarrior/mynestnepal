@@ -52,13 +52,13 @@ export default async function page() {
         iconsrc="/images/nepal-vps/rli1.png"
       />
       <LeftRight
-        subtitle="Feel secure with Nepal based Virtual Private Server"
-        title="Boost your Digital Business Potential With Nepal Based VPS Hosting"
+        subtitle="Security"
+        title="Feel secure with Nepal based Virtual Private Server"
         des="As a client-first company, we strive to keep the prices affordable for all and help them achieve state of the art services and eventually level up their digital presence. Now unlock all the benefits of VPS Hosting in Nepal without paying hefty price tags."
         link="#plans"
         buttonName="Get Started"
         image="/images/nepal-vps/2.png"
-        alt="scalability"
+        alt="Experience peace of mind with our Nepal-based Virtual Private Server hosting. Your online security is our top priority. Benefit from reliable performance, local data protection, and a dedicated support team, ensuring your website stays secure and runs seamlessly in the heart of Nepal's hosting infrastructure."
         iconsrc="/images/nepal-vps/rli2.png"
       />
       <RightLeft
@@ -83,12 +83,12 @@ export default async function page() {
       />
       <RightLeft
         subtitle="Gamers"
-        title="Game Server with Lowest Latency isn't a Dream."
+        title="Experience Ultra-Low Latency with Our Game Servers."
         des="If you're a Gamer Planning to Game in your Own Server then Nepal Based Server would be the Perfect Choice. We guarantee you the average latency of 5ms."
         link="#plans"
         buttonName="Get Started"
         image="/images/nepal-vps/5.png"
-        alt="gamers"
+        alt="If you're a gamer looking to host your own server, consider our Nepal-based Virtual Private Server for the ultimate gaming experience. Experience a flawless gaming environment with an assured average latency of just 5ms, making it the ideal choice for gaming enthusiasts seeking top-notch performance and responsiveness."
         iconsrc="/images/nepal-vps/rli1.png"
       />
       {/* <WhyNest /> */}

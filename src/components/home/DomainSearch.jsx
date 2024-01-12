@@ -27,7 +27,7 @@ const DomainSearch = () => {
           </div>
           <div className={"font-[500] mt-4 max-w-[700px] " + poppinsfont}>
             Your Domain Name is your Website Address. While .com Names are the
-            most Popular, Explore .org, .tech, .co and more
+            most Popular, Explore .org, .tech, .co and more.
           </div>
           <div className="w-full mt-10 flex">
             <form method="post" action={actionQuery} className="flex w-full">

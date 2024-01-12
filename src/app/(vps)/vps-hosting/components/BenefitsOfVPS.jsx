@@ -11,7 +11,7 @@ function BenefitsOfVPS() {
             poppinsfont
           }
         >
-          All Unlimited Hosting Plans consists of
+          All Nepal VPS Hosting Plans consists of
         </div>
         <div className="basis-full md:basis-4/5 flex flex-row flex-wrap p-3 gap-y-6 mt-6">
           <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/6 p-3">
@@ -22,15 +22,15 @@ function BenefitsOfVPS() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Easy upgrade option
+              Swift Server
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Nest Nepal's easy upgrade option offers seamless, user-friendly
-              enhancements for a better living experience.
+              Lightspeed server that delivers blazing-fast performance with
+              seamless connectivity for users.
             </p>
           </div>
 
@@ -42,15 +42,15 @@ function BenefitsOfVPS() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              24/7 network security
+              IPv4 Address
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Nest Nepal ensures 24/7 network security for robust protection and
-              uninterrupted connectivity in your home.
+              VPS hosting offers a dedicated IPV4 address, crucial for hosting
+              and making your website accessible online.
             </p>
           </div>
 
@@ -62,15 +62,15 @@ function BenefitsOfVPS() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Lightspeed network server
+              Root Access
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Lightspeed Network Server delivers blazing-fast performance, with
-              seamless connectivity for users.
+              VPS hosting grants server control, letting you manage and
+              customize your hosting environment efficiently.
             </p>
           </div>
 
@@ -82,15 +82,15 @@ function BenefitsOfVPS() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Free SSL <br /> certificate
+              NvMe SSD
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Enjoy a secure online experience with Nest Nepal's free SSL
-              certificate for encrypted, trustworthy connections.
+              VPS hosting can employ NVMe SSD storage, providing faster data
+              access and enhanced performance than HDDs.
             </p>
           </div>
 
@@ -102,15 +102,15 @@ function BenefitsOfVPS() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Daily automated backups
+              vCores
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Nest Nepal's daily automated backups guarantee data security,
-              providing peace of mind for seamless recovery.
+              Allocate virtual CPU cores (vCores) with VPS hosting for efficient
+              application performance and resource handling.
             </p>
           </div>
 
@@ -122,15 +122,15 @@ function BenefitsOfVPS() {
               height={100}
             />
             <p className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              1 click install of over 150 free apps
+              Resources
             </p>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Nest Nepal simplifies with a 1-click install, offering over 150
-              free apps for instant functionality.
+              VPS hosting allocates exclusive resources like RAM, CPU, and
+              storage to your virtual server.
             </p>
           </div>
         </div>

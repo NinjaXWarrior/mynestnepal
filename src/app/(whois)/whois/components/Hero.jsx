@@ -6,6 +6,7 @@ import { WhoisContexts } from "@/context/WhoisContext";
 import { useRouter } from "next/navigation";
 import React from "react";
 import ClipLoader from "react-spinners/ClipLoader";
+import { toast } from "react-toastify";
 
 function Hero() {
   const [domain, setDomain] = React.useState("");
@@ -24,6 +25,12 @@ function Hero() {
     });
     if (data.ok) {
       const parsedData = await data.json();
+
+      if (parsedData.error && parsedData.error.error_code != 10006) {
+        setLoading(false);
+        return toast.error(parsedData.error.error_message);
+      }
+
       setWhois(parsedData);
       router.push(`/whois-result?domain=${domain}`);
       setLoading(false);
@@ -35,7 +42,6 @@ function Hero() {
     // setLoading(false);
     // router.push(`/whois-result?domain=${domain}`);
   };
-
 
   return (
     <>

@@ -4,7 +4,6 @@ import Clients from "@/components/home/Clients";
 import DomainSearch from "@/components/home/DomainSearch";
 import FAQS from "@/components/home/FAQS";
 import HelpingYou from "@/components/home/HelpingYou";
-import HostingPlans from "@/components/home/HostingPlans";
 import NestNepalHosting from "@/components/home/NestNepalHosting";
 import Hero from "@/components/home/Hero";
 import Plans from "@/components/home/Plans";
@@ -15,6 +14,7 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import TrustedBy from "@/components/home/TrustedBy";
 import SEOScript from "@/components/home/SEOScript";
 import OtherSimilar from "@/components/home/OtherSimilar";
+import OurPlans from "@/components/home/OurPlans";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,7 +39,7 @@ export default function Home() {
       <SEOScript />
       <Hero />
       <TrustedBy />
-      <HostingPlans />
+      <OurPlans />
       <Plans />
       <CMS />
       <WebHostingInNepal />
@@ -64,7 +64,7 @@ export default function Home() {
       />
       <DomainSearch />
       <OtherSimilar />
-      <NestNepalHosting />
+      {/* <NestNepalHosting />
       <BuildAndHost />
       <RightLeft
         title="Don't Get Mad, Get WordPress"
@@ -74,7 +74,7 @@ export default function Home() {
         buttonName="Get Started"
         link="/wordpress-hosting-in-nepal"
         iconsrc="/images/hero/rli2.png"
-      />
+      /> */}
       <Clients />
       <PeoplesChoice />
       <FAQS />

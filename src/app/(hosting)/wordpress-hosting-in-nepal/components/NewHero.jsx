@@ -31,7 +31,7 @@ const NewHero = () => {
                   poppinsfont
                 }
               >
-                Managed cloud HOSTING IN NEPAL
+                WORDPRESS HOSTING IN NEPAL
               </p>
               <p
                 class={
@@ -48,8 +48,10 @@ const NewHero = () => {
                   poppinsfont
                 }
               >
-                Fast, secure, and scalable hosting solutions tailored to elevate
-                your WordPress website's performance and reliability seamlessly.
+                Enhance your WordPress website's performance and reliability
+                effortlessly with our speed, secure, and scalable hosting
+                solutions, custom-designed to meet your needs for speed and
+                dependability.
               </div>
               <div className="flex gap-5 mt-8 items-center justify-center">
                 <div>
@@ -144,11 +146,16 @@ const NewHero = () => {
                 className="bg-white rounded-2xl text-black p-5 absolute right-10 bottom-10 box-glow z-[2] flex flex-col items-start justify-center"
                 style={{ boxShadow: "-6px 3px 14px 0px #4AB5F71A" }}
               >
-                <div className={"font-[400] text-[#4D4D4D] text-[14px] " + poppinsfont}>
+                <div
+                  className={
+                    "font-[400] text-[#4D4D4D] text-[14px] " + poppinsfont
+                  }
+                >
                   Available Only at
                 </div>
                 <div className="font-['Yeseva_One'] font-[700] text-[24px] text-[#F58400] mt-1 leading-8">
-                  <span className="text-[24px]">Rs.</span> 2,499<span className="text-[32px]">/mo</span>
+                  <span className="text-[24px]">Rs.</span> 2,499
+                  <span className="text-[32px]">/mo</span>
                 </div>
                 <Link href="#plans" className="mt-6 w-full">
                   <button className="bg-[#1818B3] w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
