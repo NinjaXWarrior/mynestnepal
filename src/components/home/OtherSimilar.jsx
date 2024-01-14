@@ -17,16 +17,17 @@ const OtherSimilar = () => {
                 "text-[#1D2A3B] font-[600] text-[24px] " + sourceserifprofont
               }
             >
-              Who needs Best VPS Hosting in Nepal ?
+              Nest Nepal: Unleashing Your Online Potential with WordPress
+              Brilliance
             </div>
             <div
               className={
                 "text-[16px] leading-7 font-[400] mt-4 " + montserratfont
               }
             >
-              Businesses and individuals seeking optimal performance,
-              reliability, and security for their online ventures can benefit
-              from the best VPS in Nepal offered by Nest Nepal.
+              Launch your business effortlessly with Nest Nepal's premium tools
+              and beginner-friendly support for free migration. Optimized
+              performance and security with a lightning-fast WordPress site.
             </div>
             <Link
               href="/nepal-based-vps-hosting"
@@ -42,7 +43,7 @@ const OtherSimilar = () => {
           <div className="basis-full md:basis-3/12">
             <div className="md:max-w-full md:max-h-[180px] overflow-hidden rounded-xl flex items-start justify-center">
               <Image
-                src="/images/Nest/2.jpg"
+                src="/images/Nest/lr3.jpg"
                 width={500}
                 height={500}
                 alt="microsoft-365"
@@ -54,16 +55,16 @@ const OtherSimilar = () => {
                 sourceserifprofont
               }
             >
-              Making Your Online Business Launch Effortless
+              Switching from another host? Get free migration!{" "}
             </div>
             <div
               className={
                 "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
               }
             >
-              Get all the premium tools from Nest Nepal and get your business
-              online in a matter of no time. We can also help beginners to
-              launch their first website without any burden.
+              Nest Nepal’s dedicated migration team is ready to seamlessly
+              transfer your web content, ensuring zero data loss and minimal
+              downtime during the process.
             </div>
             <Link
               href="/microsoft-office-365"
@@ -77,9 +78,9 @@ const OtherSimilar = () => {
             </Link>
           </div>
           <div className="basis-full md:basis-3/12">
-            <div className="md:max-w-full md:max-h-[180px] overflow-hidden rounded-xl flex items-center justify-center">
+            <div className="md:max-w-full md:max-h-[180px] overflow-hidden rounded-xl flex items-start justify-center">
               <Image
-                src="/images/Nest/16.jpg"
+                src="/images/Nest/lr2.jpg"
                 width={500}
                 height={500}
                 alt="zoho"
@@ -91,16 +92,16 @@ const OtherSimilar = () => {
                 sourceserifprofont
               }
             >
-              Nest Nepal believes in your right to put your ideas online.
+              Feel the speed of wordpress: Unleashing its True Power
             </div>
             <div
               className={
                 "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
               }
             >
-              Put your money to work, with our affordable promised web hosting
-              features and pricing. That is the Reason We claim ourselves the
-              Best WebHosting in Nepal.
+              Our servers incorporate effective caching for your WordPress site,
+              ensuring optimal performance and speed, all while efficiently
+              managing resources.
             </div>
             <Link
               href="/web-hosting"

@@ -8,7 +8,7 @@ import React from "react";
 
 function RightLeft(props) {
   return (
-    <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-20">
+    <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-32">
       <div class="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center w-full">
         <div class="right-image rounded-[12px] relative">
           <Image

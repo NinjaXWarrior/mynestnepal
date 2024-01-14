@@ -153,30 +153,23 @@ const NewHero = () => {
               <div className="bg-white rounded-2xl text-black p-5 absolute -right-2 -bottom-6 box-glow flex flex-col z-[2]">
                 <div
                   className={
-                    "font-[600] text-[#4D4D4D] text-[10px] ps-1 " + poppinsfont
+                    "font-[400] text-[#4D4D4D] text-[14px] " + poppinsfont
                   }
                 >
                   Available Only at
                 </div>
-                <div className="font-[600] text-[40px] text-[#407BFF] leading-10">
-                  Rs. 499
+                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-[#F58400] mt-1 leading-8">
+                  <span className="text-[24px]">Rs.</span> 499
+                  <span className="text-[32px]">/mo</span>
                 </div>
                 <div
-                  className={
-                    "w-full text-right font-[600] text-[10px] text-[#8E8E8E] " +
-                    poppinsfont
-                  }
+                  className="mt-6 w-full"
+                  onClick={() => setIsModalOpen(true)}
                 >
-                  per month
-                </div>
-                <div className="text-[#FFC46C] font-[400] text-[24px] text-center mt-1">
-                  <s>Rs.999</s>
-                </div>
-                <Link href="#plans" className="mt-3 w-full">
-                  <button className="bg-[#3166C2] h-[38px] rounded-[10px] text-white text-[12px] w-full hover:bg-[#23457e] transition-all duration-200 ease-in-out">
+                  <button className="bg-[#1818B3] w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
                     Get a quotation
                   </button>
-                </Link>
+                </div>
               </div>
             </div>
           </div>

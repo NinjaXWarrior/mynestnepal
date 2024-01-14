@@ -57,8 +57,8 @@ export default async function page() {
 
       <LeftRight
         subtitle="Easy Collaboration with Connect"
-        title="Unleash the Power of Collaboration with Zoho Connect"
-        des="Experience the power of streamlined communication and collaboration with Zoho Meetings. With its comprehensive suite of business communication tools, Zoho Meetings allows you to effortlessly connect with colleagues, enabling smooth and productive conversations that drive your business forward."
+        title="Unleash The Power of Zoho Connect"
+        des="Zoho Connect is a comprehensive collaboration platform that fosters seamless communication and engagement within teams. Featuring a unified workspace, it combines chat, file sharing, and task management. With customizable channels and real-time updates, Zoho Connect empowers teams to collaborate efficiently, enhancing productivity and fostering a collaborative work culture."
         link="#plans"
         buttonName="Get Started"
         image="/images/zoho/lr2.jpg"

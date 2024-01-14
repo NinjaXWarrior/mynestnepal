@@ -45,6 +45,26 @@ export default function Home() {
       <WebHostingInNepal />
       <HelpingYou />
       <RightLeft
+        title="Making Your Online Business Launch Effortless."
+        image="/images/Nest/2.jpg"
+        alt="get easily migrated to nest nepal"
+        des="Get all the premium tools from Nest Nepal and get your business
+        online in a matter of no time. We can also help beginners to
+        launch their first website without any burden."
+        buttonName="WhatsApp Now"
+        link="https://api.whatsapp.com/send?phone=9779815111199"
+        iconsrc="/images/hero/rli2.png"
+      />
+      <LeftRight
+        title="Nest Nepal believes in your right to put your ideas online."
+        des="Put your money to work, with our affordable promised web hosting features and pricing. That is the Reason We claim ourselves the Best WebHosting in Nepal."
+        image="/images/Nest/16.jpg"
+        alt="wordpress based sites are very fast with nest nepal hosting"
+        link="/wordpress-hosting-in-nepal"
+        buttonName="Get Started"
+        iconsrc="/images/hero/rli1.png"
+      />
+      {/* <RightLeft
         title="Switching from another host? Get free migration!"
         image="/images/Nest/lr3.jpg"
         alt="get easily migrated to nest nepal"
@@ -61,7 +81,7 @@ export default function Home() {
         link="/wordpress-hosting-in-nepal"
         buttonName="Get Started"
         iconsrc="/images/hero/rli1.png"
-      />
+      /> */}
       <DomainSearch />
       <OtherSimilar />
       {/* <NestNepalHosting />
