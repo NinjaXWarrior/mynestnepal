@@ -157,8 +157,8 @@ function OurPlans() {
                 </div>
               </div>
               <div className={"font-[400] mt-6 " + poppinsfont}>
-                Harness the cloud’s potential with our cutting-edge cloud
-                hosting in Nepal.
+                Scalable, efficient cloud solutions for seamless business
+                operations and growth.
               </div>
               <div
                 className={
