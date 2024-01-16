@@ -17,8 +17,7 @@ const OtherSimilar = () => {
                 "text-[#1D2A3B] font-[600] text-[24px] " + sourceserifprofont
               }
             >
-              Nest Nepal: Unleashing Your Online Potential with WordPress
-              Brilliance
+              Elevate Your Business: Nest Nepal Empowers Your Online Potential
             </div>
             <div
               className={
@@ -55,7 +54,7 @@ const OtherSimilar = () => {
                 sourceserifprofont
               }
             >
-              Switching from another host? Get free migration!{" "}
+              Switching from another host? Get free migration!
             </div>
             <div
               className={

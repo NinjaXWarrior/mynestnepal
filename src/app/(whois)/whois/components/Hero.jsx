@@ -75,7 +75,7 @@ function Hero() {
               onChange={(e) => setDomain(e.target.value)}
             />
             <button class="bg-black py-3 px-4 text-sm md:text-md md:px-20 min-w-max hover:bg-[#00838c] transition ease-in-out duration-300 disabled:cursor-not-allowed flex items-center justify-center absolute right-[4px] rounded-full bottom-[4px]">
-              {loading ? <ClipLoader size={20} color="white" /> : "Check WHOIS"}
+              {loading ? <div className="flex items-center justify-center">Loading <ClipLoader size={20} color="white" className="ms-3" /></div> : "Check WHOIS"}
             </button>
           </form>
         </div>

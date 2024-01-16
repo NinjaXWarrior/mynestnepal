@@ -16,18 +16,16 @@ const OtherSimilar = () => {
                 "text-[#1D2A3B] font-[600] text-[24px] " + sourceserifprofont
               }
             >
-              Effortless Collaboration: HD Video Conferencing with Google Meet.
+              Nest Nepal's Google Workspace & Zoho have you covered
             </div>
             <div
               className={
                 "text-[16px] leading-7 font-[400] mt-4 " + montserratfont
               }
             >
-              Host HD video conferences with Google Meet for up to 250
-              participants seamlessly integrated into Nest Nepal Hosting's
-              Google Workspace. Enjoy crystal-clear communication, real-time
-              collaboration, and centralized cloud storage for a streamlined
-              virtual meeting experience, enhancing team efficiency.
+              Cloud tools for efficient communication. Powerful suite
+              transforming work, prioritizing privacy, suitable for all
+              businesses.
             </div>
             <div
               className={
@@ -42,7 +40,7 @@ const OtherSimilar = () => {
           <div className="basis-full md:basis-4/12">
             <div>
               <Image
-                src="/images/gsuite/ot1.png"
+                src="/images/gsuite/ot3.png"
                 width={500}
                 height={500}
                 alt="microsoft-365"
@@ -51,15 +49,16 @@ const OtherSimilar = () => {
             <div
               className={"font-[700] text-[16px] mt-4 " + sourceserifprofont}
             >
-              Microsoft 365 has you covered.
+              Get Google Workspace Now
             </div>
             <div
               className={
                 "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
               }
             >
-              Microsoft 365 empowers your employees to do their best work from
-              anywhere in the world, together in one place.
+              Google Workspace, a set of cloud-based tools, is designed to
+              enhance communication and workflow efficiency for businesses and
+              organizations.
             </div>
             <div
               className={

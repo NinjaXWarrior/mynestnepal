@@ -12,6 +12,7 @@ import CreateAWebsite from "./components/CreateAWebsite";
 import AfterHero from "@/components/reusables/AfterHero";
 import SEOScript from "./components/SEOScript";
 import BenefitsOfZoho from "./components/BenefitsOfZoho";
+import OtherSimilar from "./components/OtherSimilar";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -75,6 +76,7 @@ export default async function page() {
         alt="Your Online Store powered by Cloud."
         iconsrc="/images/zoho/rli3.png"
       />
+      <OtherSimilar />
       {/* <StandardOnAll />
       <WeLoveHelping />
       <BestNepaliHosting />

@@ -17,16 +17,16 @@ const OtherSimilar = () => {
                 "text-[#1D2A3B] font-[600] text-[24px] " + sourceserifprofont
               }
             >
-              Effortless Collaboration: HD Video Conferencing with Google Meet
+              Nest Nepal’s Microsoft 365 and Zoho Workspace have you covered
             </div>
             <div
-              className={"text-[16px] leading-7 font-[400] mt-4 " + montserratfont}
+              className={
+                "text-[16px] leading-7 font-[400] mt-4 " + montserratfont
+              }
             >
-              Host HD video conferences with Google Meet for up to 250
-              participants seamlessly integrated into Nest Nepal Hosting's
-              Google Workspace. Enjoy crystal-clear communication, real-time
-              collaboration, and centralized cloud storage for a streamlined
-              virtual meeting experience, enhancing team efficiency.
+              Microsoft 365 enhances collaboration with apps like Word, Excel,
+              Teams, and many more. Zoho transforms work, prioritizing privacy
+              for businesses.
             </div>
             <div
               className={
@@ -50,15 +50,16 @@ const OtherSimilar = () => {
             <div
               className={"font-[700] text-[16px] mt-4 " + sourceserifprofont}
             >
-              Microsoft 365 has you covered.
+              Microsoft 365: Elevate your Business
             </div>
             <div
               className={
                 "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
               }
             >
-              Microsoft 365 empowers your employees to do their best work from
-              anywhere in the world, together in one place.
+              Microsoft 365 is a comprehensive productivity suite offering apps
+              like Word, Excel, Teams, and Outlook, enhancing collaboration and
+              efficiency.
             </div>
             <Link
               href="/microsoft-office-365"
