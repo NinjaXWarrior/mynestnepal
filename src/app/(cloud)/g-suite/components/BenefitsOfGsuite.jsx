@@ -11,7 +11,7 @@ function BenefitsOfGsuite() {
             poppinsfont
           }
         >
-          All G-Suite Plans consists of
+          All Plans consists of
         </div>
         <div className="basis-full md:basis-4/5 flex flex-row flex-wrap p-3 gap-y-6 mt-6">
           <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/6 p-3">
