@@ -14,11 +14,11 @@ import { useState } from "react";
 import { useEffect } from "react";
 
 function HostingPlans() {
-  const [billingCycle, setBillingCycle] = useState("triennially");
+  const [billingCycle, setBillingCycle] = useState("annually");
   const [prices, setPrices] = useState({
     monthly: [],
+    semiannually: [],
     annually: [],
-    triennially: [],
   });
 
   var settings = {
@@ -118,32 +118,33 @@ function HostingPlans() {
 
       data.map((item) => {
         if (item.slug === "rh-15") {
+          console.log(item);
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
             annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
         } else if (item.slug === "rh-30") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
             annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
         } else if (item.slug === "rh-50") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
             annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
         } else if (item.slug === "rh-100") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
             annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
         }
       });
@@ -198,23 +199,23 @@ function HostingPlans() {
               </div>
               <div
                 className={
-                  billingCycle === "annually"
+                  billingCycle === "semiannually"
                     ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
                     : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                }
+                onClick={() => setBillingCycle("semiannually")}
+              >
+                Semi-Annually
+              </div>
+              <div
+                className={
+                  billingCycle === "annually"
+                    ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
                 }
                 onClick={() => setBillingCycle("annually")}
               >
                 Annually
-              </div>
-              <div
-                className={
-                  billingCycle === "triennially"
-                    ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                }
-                onClick={() => setBillingCycle("triennially")}
-              >
-                Tri-annually
               </div>
             </div>
           </div>
@@ -228,17 +229,26 @@ function HostingPlans() {
                 price={
                   billingCycle === "monthly"
                     ? prices.monthly[0]
-                    : billingCycle === "annually"
-                    ? prices.annually[0]
-                    : prices.triennially[0]
+                    : billingCycle === "semiannually"
+                    ? prices.semiannually[0]
+                    : prices.annually[0]
+                }
+                savings={
+                  billingCycle === "monthly"
+                    ? "with a 1-mo term (No Savings)"
+                    : billingCycle === "semiannually"
+                    ? "with a 1-yr term (25% savings)"
+                    : "with a 3-yr term (50% savings)"
                 }
                 billingCycle={billingCycle}
                 duration="mo"
-                buyLink={
-                  billingCycle
-                    ? "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=annually"
-                    : "https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-15"
-                }
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-15&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-4 mt-4">
@@ -384,17 +394,26 @@ function HostingPlans() {
                 price={
                   billingCycle === "monthly"
                     ? prices.monthly[1]
-                    : billingCycle === "annually"
-                    ? prices.annually[1]
-                    : prices.triennially[1]
+                    : billingCycle === "semiannually"
+                    ? prices.semiannually[1]
+                    : prices.annually[1]
+                }
+                savings={
+                  billingCycle === "monthly"
+                    ? "with a 1-mo term (No Savings)"
+                    : billingCycle === "semiannually"
+                    ? "with a 1-yr term (25% savings)"
+                    : "with a 3-yr term (50% savings)"
                 }
                 billingCycle={billingCycle}
                 duration="mo"
-                buyLink={
-                  billingCycle
-                    ? "https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=annually"
-                    : "https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-30"
-                }
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-30&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-4 mt-4">
@@ -540,17 +559,26 @@ function HostingPlans() {
                 price={
                   billingCycle === "monthly"
                     ? prices.monthly[2]
-                    : billingCycle === "annually"
-                    ? prices.annually[2]
-                    : prices.triennially[2]
+                    : billingCycle === "semiannually"
+                    ? prices.semiannually[2]
+                    : prices.annually[2]
+                }
+                savings={
+                  billingCycle === "monthly"
+                    ? "with a 1-mo term (No Savings)"
+                    : billingCycle === "semiannually"
+                    ? "with a 1-yr term (25% savings)"
+                    : "with a 3-yr term (50% savings)"
                 }
                 billingCycle={billingCycle}
                 duration="mo"
-                buyLink={
-                  billingCycle
-                    ? "https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=annually"
-                    : "https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-50"
-                }
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-50&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-4 mt-4">
@@ -696,17 +724,26 @@ function HostingPlans() {
                 price={
                   billingCycle === "monthly"
                     ? prices.monthly[3]
-                    : billingCycle === "annually"
-                    ? prices.annually[3]
-                    : prices.triennially[3]
+                    : billingCycle === "semiannually"
+                    ? prices.semiannually[3]
+                    : prices.annually[3]
+                }
+                savings={
+                  billingCycle === "monthly"
+                    ? "with a 1-mo term (No Savings)"
+                    : billingCycle === "semiannually"
+                    ? "with a 1-yr term (25% savings)"
+                    : "with a 3-yr term (50% savings)"
                 }
                 billingCycle={billingCycle}
                 duration="mo"
-                buyLink={
-                  billingCycle
-                    ? "https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=annually"
-                    : "https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-100"
-                }
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-100&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-4 mt-4">

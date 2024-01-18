@@ -16,11 +16,11 @@ import Image from "next/image";
 import { useEffect } from "react";
 
 function HostingPlans() {
-  const [billingCycle, setBillingCycle] = useState("triennially");
+  const [billingCycle, setBillingCycle] = useState("annually");
   const [prices, setPrices] = useState({
     monthly: [],
+    semiannually: [],
     annually: [],
-    triennially: [],
   });
 
   var settings = {
@@ -119,54 +119,54 @@ function HostingPlans() {
       const data = await prices.json();
 
       data.map((item) => {
-        if (item.slug === "vps-1") {
+        if (item.slug === "vps-1c-2g") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
             annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
-        } else if (item.slug === "vps-2") {
+        } else if (item.slug === "vps-2c-2g") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
             annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
-        } else if (item.slug === "vps-3") {
+        } else if (item.slug === "vps-3c-4g") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
             annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
-        } else if (item.slug === "vps-4") {
+        } else if (item.slug === "vps-4c-8g") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
             annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
-        } else if (item.slug === "vps-4-plus") {
+        } else if (item.slug === "vps-4c-16g") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
             annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
-        } else if (item.slug === "vps-8") {
+        } else if (item.slug === "vps-8c-16g") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
             annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
-        } else if (item.slug === "vps-8-plus") {
+        } else if (item.slug === "vps-8c-32g") {
           setPrices((prev) => ({
             ...prev,
             monthly: [...prev.monthly, item.pricing.NPR.monthly],
+            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
             annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
         }
       });
@@ -209,23 +209,23 @@ function HostingPlans() {
               </div>
               <div
                 className={
-                  billingCycle === "annually"
+                  billingCycle === "semiannually"
                     ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
                     : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                }
+                onClick={() => setBillingCycle("semiannually")}
+              >
+                Semi-Annually
+              </div>
+              <div
+                className={
+                  billingCycle === "annually"
+                    ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
                 }
                 onClick={() => setBillingCycle("annually")}
               >
                 Annually
-              </div>
-              <div
-                className={
-                  billingCycle === "triennially"
-                    ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                }
-                onClick={() => setBillingCycle("triennially")}
-              >
-                Tri-annually
               </div>
               {/* <div>
                 <Image
@@ -253,13 +253,19 @@ function HostingPlans() {
                 price={
                   billingCycle === "monthly"
                     ? prices.monthly[0]
-                    : billingCycle === "annually"
-                    ? prices.annually[0]
-                    : prices.triennially[0]
+                    : billingCycle === "semiannually"
+                    ? prices.semiannually[0]
+                    : prices.annually[0]
                 }
                 billingCycle={billingCycle}
                 duration="mo"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-1"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-1&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-3 mt-4">
@@ -303,12 +309,19 @@ function HostingPlans() {
                 price={
                   billingCycle === "monthly"
                     ? prices.monthly[1]
-                    : billingCycle === "annually"
-                    ? prices.annually[1]
-                    : prices.triennially[1]
+                    : billingCycle === "semiannually"
+                    ? prices.semiannually[1]
+                    : prices.annually[1]
                 }
-                billingCycle={billingCycle}                duration="mo"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-2"
+                billingCycle={billingCycle}
+                duration="mo"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-2&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-3 mt-4">
@@ -352,12 +365,19 @@ function HostingPlans() {
                 price={
                   billingCycle === "monthly"
                     ? prices.monthly[2]
-                    : billingCycle === "annually"
-                    ? prices.annually[2]
-                    : prices.triennially[2]
+                    : billingCycle === "semiannually"
+                    ? prices.semiannually[2]
+                    : prices.annually[2]
                 }
-                billingCycle={billingCycle}                duration="mo"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-3"
+                billingCycle={billingCycle}
+                duration="mo"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-3&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-3 mt-4">
@@ -401,12 +421,19 @@ function HostingPlans() {
                 price={
                   billingCycle === "monthly"
                     ? prices.monthly[3]
-                    : billingCycle === "annually"
-                    ? prices.annually[3]
-                    : prices.triennially[3]
+                    : billingCycle === "semiannually"
+                    ? prices.semiannually[3]
+                    : prices.annually[3]
                 }
-                billingCycle={billingCycle}                duration="mo"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4"
+                billingCycle={billingCycle}
+                duration="mo"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-3 mt-4">
@@ -450,12 +477,19 @@ function HostingPlans() {
                 price={
                   billingCycle === "monthly"
                     ? prices.monthly[4]
-                    : billingCycle === "annually"
-                    ? prices.annually[4]
-                    : prices.triennially[4]
+                    : billingCycle === "semiannually"
+                    ? prices.semiannually[4]
+                    : prices.annually[4]
                 }
-                billingCycle={billingCycle}                duration="mo"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4-plus"
+                billingCycle={billingCycle}
+                duration="mo"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4-plus&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-3 mt-4">
@@ -499,12 +533,19 @@ function HostingPlans() {
                 price={
                   billingCycle === "monthly"
                     ? prices.monthly[5]
-                    : billingCycle === "annually"
-                    ? prices.annually[5]
-                    : prices.triennially[5]
+                    : billingCycle === "semiannually"
+                    ? prices.semiannually[5]
+                    : prices.annually[5]
                 }
-                billingCycle={billingCycle}                duration="mo"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8"
+                billingCycle={billingCycle}
+                duration="mo"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-3 mt-4">
@@ -548,12 +589,19 @@ function HostingPlans() {
                 price={
                   billingCycle === "monthly"
                     ? prices.monthly[6]
-                    : billingCycle === "annually"
-                    ? prices.annually[6]
-                    : prices.triennially[6]
+                    : billingCycle === "semiannually"
+                    ? prices.semiannually[6]
+                    : prices.annually[6]
                 }
-                billingCycle={billingCycle}                duration="mo"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8-plus"
+                billingCycle={billingCycle}
+                duration="mo"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8-plus&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-3 mt-4">

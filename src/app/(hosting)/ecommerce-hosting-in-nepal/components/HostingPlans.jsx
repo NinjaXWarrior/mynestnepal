@@ -18,8 +18,8 @@ import { useEffect } from "react";
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("triennially");
   const [prices, setPrices] = useState({
-    monthly: [],
     annually: [],
+    biennially: [],
     triennially: [],
   });
 
@@ -122,22 +122,22 @@ function HostingPlans() {
         if (item.slug === "starter") {
           setPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
             annually: [...prev.annually, item.pricing.NPR.annually],
+            biennially: [...prev.biennially, item.pricing.NPR.biennially],
             triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
         } else if (item.slug === "extreme") {
           setPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
             annually: [...prev.annually, item.pricing.NPR.annually],
+            biennially: [...prev.biennially, item.pricing.NPR.biennially],
             triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
         } else if (item.slug === "powerful") {
           setPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
             annually: [...prev.annually, item.pricing.NPR.annually],
+            biennially: [...prev.biennially, item.pricing.NPR.biennially],
             triennially: [...prev.triennially, item.pricing.NPR.triennially],
           }));
         }
@@ -171,23 +171,23 @@ function HostingPlans() {
             >
               <div
                 className={
-                  billingCycle === "monthly"
+                  billingCycle === "annually"
                     ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
                     : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                }
-                onClick={() => setBillingCycle("monthly")}
-              >
-                Monthly
-              </div>
-              <div
-                className={
-                  billingCycle === "annually"
-                    ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
                 }
                 onClick={() => setBillingCycle("annually")}
               >
                 Annually
+              </div>
+              <div
+                className={
+                  billingCycle === "biennially"
+                    ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                }
+                onClick={() => setBillingCycle("biennially")}
+              >
+                Bi-annually
               </div>
               <div
                 className={
@@ -224,15 +224,21 @@ function HostingPlans() {
                 productTitle="Starter"
                 productMoto="For Multiple Websites & better SEO Optimizations"
                 price={
-                  billingCycle === "monthly"
-                    ? prices.monthly[0]
-                    : billingCycle === "annually"
+                  billingCycle === "annually"
                     ? prices.annually[0]
+                    : billingCycle === "biennially"
+                    ? prices.biennially[0]
                     : prices.triennially[0]
                 }
                 billingCycle={billingCycle}
                 duration="mo"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/starter"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/starter&billingcycle=${
+                  billingCycle === "annually"
+                    ? "annually"
+                    : billingCycle === "biennially"
+                    ? "biennially"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-3 mt-4">
@@ -293,15 +299,21 @@ function HostingPlans() {
                 productTitle="Extreme"
                 productMoto="Designed for NGO's, INGO's or Governmental Sites"
                 price={
-                  billingCycle === "monthly"
-                    ? prices.monthly[1]
-                    : billingCycle === "annually"
+                  billingCycle === "annually"
                     ? prices.annually[1]
+                    : billingCycle === "biennially"
+                    ? prices.biennially[1]
                     : prices.triennially[1]
                 }
                 billingCycle={billingCycle}
                 duration="mo"
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme&billingcycle=${
+                  billingCycle === "annually"
+                    ? "annually"
+                    : billingCycle === "biennially"
+                    ? "biennially"
+                    : "annually"
+                }`}
               >
                 <>
                   <ul class="space-y-3 mt-4">
@@ -363,16 +375,22 @@ function HostingPlans() {
                 productTitle="Powerful"
                 productMoto="High performance SSDs for 3X the speed"
                 price={
-                  billingCycle === "monthly"
-                    ? prices.monthly[2]
-                    : billingCycle === "annually"
+                  billingCycle === "annually"
                     ? prices.annually[2]
+                    : billingCycle === "biennially"
+                    ? prices.biennially[2]
                     : prices.triennially[2]
                 }
                 billingCycle={billingCycle}
-                buttonName="Get A Quotation"
+                buttonName="Add to cart"
                 duration="mo"
-                buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/powerful&billingcycle=${
+                  billingCycle === "annually"
+                    ? "annually"
+                    : billingCycle === "biennially"
+                    ? "biennially"
+                    : "annually"
+                }`}
               >
                 <ul class="space-y-3 mt-4">
                   <li class="flex items-center gap-3">
