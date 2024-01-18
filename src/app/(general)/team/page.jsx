@@ -111,6 +111,11 @@ export default async function page() {
             Position="Business Development Officer"
             Picture="/images/team/loonibha.jpeg"
           />
+          <Employee
+            Name="Prajwol Gainju"
+            Position="SEO Executive"
+            Picture="/images/team/prajwol.jpg"
+          />
         </div>
       </section>
     </>
