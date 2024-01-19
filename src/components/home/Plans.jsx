@@ -1,7 +1,6 @@
 "use client";
 
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import Link from "next/link";
 import EachPlan from "@/components/reusables/universal/eachPlan";
 import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 import Slider from "react-slick";
@@ -16,10 +15,23 @@ import Image from "next/image";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("triennially");
-  const [prices, setPrices] = useState({
-    monthly: [],
-    annually: [],
-    triennially: [],
+
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "cloud-thikka": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
+    "cloud-ramro": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
+    "cloud-babaal": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
   });
 
   var settings = {
@@ -119,25 +131,31 @@ function Plans() {
 
       data.map((item) => {
         if (item.slug === "cloud-thikka") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "cloud-thikka": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "cloud-ramro") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "cloud-ramro": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "cloud-babaal") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "cloud-babaal": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         }
       });
@@ -226,17 +244,16 @@ function Plans() {
 
           <SliderWrap>
             <Slider {...settings} ref={ref}>
-              {/* <!-- web essential plan starts here --> */}
               <EachPlan
                 bgColor="bg-white"
                 productTitle="Cloud Thikka"
                 productMoto="Empower Your Business with Cloud Hosting"
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[0]
+                    ? updatedPrices["cloud-thikka"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[0]
-                    : prices.triennially[0]
+                    ? updatedPrices["cloud-thikka"].annually
+                    : updatedPrices["cloud-thikka"].triennially
                 }
                 billingCycle={billingCycle}
                 buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=${
@@ -395,17 +412,16 @@ function Plans() {
                   </ul>
                 </>
               </EachPlan>
-              {/* <!-- web pro plan starts here --> */}
               <EachPlanBest
                 bgColor="bg-[#1818B3]"
                 productTitle="Cloud Babaal"
                 productMoto="Unleash Business Potential with Cloud Hosting"
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[2]
+                    ? updatedPrices["cloud-babaal"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[2]
-                    : prices.triennially[2]
+                    ? updatedPrices["cloud-babaal"].annually
+                    : updatedPrices["cloud-babaal"].triennially
                 }
                 billingCycle={billingCycle}
                 buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=${
@@ -559,17 +575,16 @@ function Plans() {
                   </li>
                 </ul>
               </EachPlanBest>
-              {/* <!-- web plus plan starts here --> */}
               <EachPlan
                 bgColor="bg-white"
                 productTitle="Cloud Ramro"
                 productMoto="Transform Your Business with Cloud Power"
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[1]
+                    ? updatedPrices["cloud-ramro"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[1]
-                    : prices.triennially[1]
+                    ? updatedPrices["cloud-ramro"].annually
+                    : updatedPrices["cloud-ramro"].triennially
                 }
                 billingCycle={billingCycle}
                 buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=${

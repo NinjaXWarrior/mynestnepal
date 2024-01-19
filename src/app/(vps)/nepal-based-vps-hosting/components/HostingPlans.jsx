@@ -17,10 +17,38 @@ import { useEffect } from "react";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("triennially");
-  const [prices, setPrices] = useState({
-    monthly: [],
-    annually: [],
-    triennially: [],
+
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "np-1": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
+    "np-2": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
+    "np-3": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
+    "np-4": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
+    "np-5": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
+    "np-6": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
   });
 
   var settings = {
@@ -120,46 +148,58 @@ function HostingPlans() {
 
       data.map((item) => {
         if (item.slug === "np-1") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "np-1": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "np-2") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "np-2": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "np-3") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "np-3": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "np-4") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "np-4": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "np-5") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "np-5": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "np-6") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "np-6": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         }
       });
@@ -220,20 +260,6 @@ function HostingPlans() {
               >
                 Tri-annually
               </div>
-              {/* <div>
-                <Image
-                  src="/images/other/bestdeal.png"
-                  width={100}
-                  height={20}
-                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
-                />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
-                  70% off
-                </div>
-                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
-                  70% off
-                </div>
-              </div> */}
             </div>
           </div>
 
@@ -245,10 +271,10 @@ function HostingPlans() {
                 productMoto="Agile VPS, dedicated resources, ample storage, unlimited data access."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[0]
+                    ? updatedPrices["np-1"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[0]
-                    : prices.triennially[0]
+                    ? updatedPrices["np-1"].annually
+                    : updatedPrices["np-1"].triennially
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -302,10 +328,10 @@ function HostingPlans() {
                 productMoto="Robust VPS, expanded power, enhanced memory, adaptable storage."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[1]
+                    ? updatedPrices["np-2"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[1]
-                    : prices.triennially[1]
+                    ? updatedPrices["np-2"].annually
+                    : updatedPrices["np-2"].triennially
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -359,10 +385,10 @@ function HostingPlans() {
                 productMoto="Dynamic VPS, heightened efficiency, increased cores, substantial memory."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[2]
+                    ? updatedPrices["np-3"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[2]
-                    : prices.triennially[2]
+                    ? updatedPrices["np-3"].annually
+                    : updatedPrices["np-3"].triennially
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -416,10 +442,10 @@ function HostingPlans() {
                 productMoto="Reliable VPS, substantial power, ample memory, significant storage."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[3]
+                    ? updatedPrices["np-4"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[3]
-                    : prices.triennially[3]
+                    ? updatedPrices["np-4"].annually
+                    : updatedPrices["np-4"].triennially
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -473,10 +499,10 @@ function HostingPlans() {
                 productMoto="Productive VPS, high-performing cores, generous memory, flexible storage."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[4]
+                    ? updatedPrices["np-5"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[4]
-                    : prices.triennially[4]
+                    ? updatedPrices["np-5"].annually
+                    : updatedPrices["np-5"].triennially
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -530,10 +556,10 @@ function HostingPlans() {
                 productMoto="Superior VPS, extensive cores, abundant memory, substantial storage."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[5]
+                    ? updatedPrices["np-6"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[5]
-                    : prices.triennially[5]
+                    ? updatedPrices["np-6"].annually
+                    : updatedPrices["np-6"].triennially
                 }
                 billingCycle={billingCycle}
                 duration="mo"

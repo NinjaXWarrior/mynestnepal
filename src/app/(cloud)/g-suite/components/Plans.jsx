@@ -1,7 +1,6 @@
 "use client";
 
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import Link from "next/link";
 import React from "react";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
@@ -16,11 +15,21 @@ import { poppinsfont } from "@/components/font/poppins";
 import { useEffect } from "react";
 
 function Plans() {
-  const [billingCycle, setBillingCycle] = useState("triennially");
-  const [prices, setPrices] = useState({
-    monthly: [],
-    annually: [],
-    triennially: [],
+  const [billingCycle, setBillingCycle] = useState("annually");
+
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "business-starter": {
+      monthly: 0,
+      annually: 0,
+    },
+    "business-standard": {
+      monthly: 0,
+      annually: 0,
+    },
+    "business-plus": {
+      monthly: 0,
+      annually: 0,
+    },
   });
 
   var settings = {
@@ -119,33 +128,29 @@ function Plans() {
       const data = await prices.json();
 
       data.map((item) => {
-        if (item.slug === "rh-15") {
-          setPrices((prev) => ({
+        if (item.slug === "gsuite-business-starter") {
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "business-starter": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+            },
           }));
-        } else if (item.slug === "rh-30") {
-          setPrices((prev) => ({
+        } else if (item.slug === "gsuite-business-standard") {
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "business-standard": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+            },
           }));
-        } else if (item.slug === "rh-50") {
-          setPrices((prev) => ({
+        } else if (item.slug === "gsuite-business-plus") {
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
-          }));
-        } else if (item.slug === "rh-100") {
-          setPrices((prev) => ({
-            ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "business-plus": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         }
       });
@@ -197,32 +202,21 @@ function Plans() {
             >
               Annually
             </div>
-            <div
-              className={
-                billingCycle === "triennially"
-                  ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                  : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-              }
-              onClick={() => setBillingCycle("triennially")}
-            >
-              Tri-annually
-            </div>
           </div>
         </div>
 
         <SliderWrap>
           <Slider {...settings} ref={ref}>
-            {/* <!-- web pro plan starts here --> */}
             <EachPlanBest
               bgColor="bg-[#1818B3]"
               productTitle="Business Starter"
               productMoto="Look professional with a personalised email"
               price={
                 billingCycle === "monthly"
-                  ? prices.monthly[0]
+                  ? updatedPrices["business-starter"].monthly
                   : billingCycle === "annually"
-                  ? prices.annually[0]
-                  : prices.triennially[0]
+                  ? updatedPrices["business-starter"].annually
+                  : 0
               }
               billingCycle={billingCycle}
               duration="user/mo"
@@ -411,17 +405,16 @@ function Plans() {
                 </div>
               </div>
             </EachPlanBest>
-            {/* <!-- web essential plan starts here --> */}
             <EachPlan
               bgColor="bg-white"
               productTitle="Business Standard"
               productMoto="Get all the tools your team needs to collaborate"
               price={
                 billingCycle === "monthly"
-                  ? prices.monthly[1]
+                  ? updatedPrices["business-standard"].monthly
                   : billingCycle === "annually"
-                  ? prices.annually[1]
-                  : prices.triennially[1]
+                  ? updatedPrices["business-standard"].annually
+                  : 0
               }
               billingCycle={billingCycle}
               duration="user/mo"
@@ -614,17 +607,16 @@ function Plans() {
                 </div>
               </>
             </EachPlan>
-            {/* <!-- web plus plan starts here --> */}
             <EachPlan
               bgColor="bg-white"
               productTitle="Business Plus"
               productMoto="Get the right set of tools for your growing online business"
               price={
                 billingCycle === "monthly"
-                  ? prices.monthly[2]
+                  ? updatedPrices["business-plus"].monthly
                   : billingCycle === "annually"
-                  ? prices.annually[2]
-                  : prices.triennially[2]
+                  ? updatedPrices["business-plus"].annually
+                  : 0
               }
               billingCycle={billingCycle}
               duration="user/mo"
@@ -817,29 +809,15 @@ function Plans() {
                 </div>
               </>
             </EachPlan>
-
-            {/* <!-- web ultimate plan starts here --> */}
             <EachPlan
               bgColor="bg-white"
               productTitle="Enterprise"
               productMoto="Use intelligent, cloud-based apps to collaborate"
-              price={
-                billingCycle === "monthly"
-                  ? prices.monthly[3]
-                  : billingCycle === "annually"
-                  ? prices.annually[3]
-                  : prices.triennially[3]
-              }
-              billingCycle={billingCycle}
+              price="X,XXX"
+              renews="Our team will contact you with a custom quote as per your requirements."
               buttonName="Get A Quotation"
               duration="user/mo"
-              savings={
-                billingCycle === "monthly"
-                  ? "with a 1-mo term (No Savings)"
-                  : billingCycle === "annually"
-                  ? "with a 1-yr term (25% savings)"
-                  : ""
-              }
+              savings="contact us for a custom quote"
               buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
             >
               <>
@@ -1024,7 +1002,6 @@ function Plans() {
             </EachPlan>
           </Slider>
         </SliderWrap>
-
         <div class="grid md:grid-cols-3 mt-16"></div>
       </div>
     </section>

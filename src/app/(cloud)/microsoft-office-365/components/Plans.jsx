@@ -17,9 +17,16 @@ import { useEffect } from "react";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("annually");
-  const [prices, setPrices] = useState({
-    annually: [],
+
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "business-basic": {
+      annually: 0,
+    },
   });
+
+  useEffect(() => {
+    console.log(updatedPrices);
+  }, [updatedPrices]);
 
   var settings = {
     dots: true,
@@ -117,25 +124,12 @@ function Plans() {
       const data = await prices.json();
 
       data.map((item) => {
-        if (item.slug === "business-basic") {
-          setPrices((prev) => ({
+        if (item.slug === "office365-business-basic") {
+          setUpdatedPrices((prev) => ({
             ...prev,
-            annually: [...prev.annually, item.pricing.NPR.annually],
-          }));
-        } else if (item.slug === "business-standard") {
-          setPrices((prev) => ({
-            ...prev,
-            annually: [...prev.annually, item.pricing.NPR.annually],
-          }));
-        } else if (item.slug === "business-premium") {
-          setPrices((prev) => ({
-            ...prev,
-            annually: [...prev.annually, item.pricing.NPR.annually],
-          }));
-        } else if (item.slug === "workplace-professional") {
-          setPrices((prev) => ({
-            ...prev,
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "business-basic": {
+              annually: item.pricing.NPR.annually,
+            },
           }));
         }
       });
@@ -158,53 +152,13 @@ function Plans() {
           </p>
         </div>
 
-        {/* <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
-          <div
-            className={
-              "flex bg-[#F4F4F4] rounded-[4px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-              poppinsfont
-            }
-          >
-            <div
-              className={
-                billingCycle === "monthly"
-                  ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                  : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-              }
-              onClick={() => setBillingCycle("monthly")}
-            >
-              Monthly
-            </div>
-            <div
-              className={
-                billingCycle === "annually"
-                  ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                  : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-              }
-              onClick={() => setBillingCycle("annually")}
-            >
-              Annually
-            </div>
-            <div
-              className={
-                billingCycle === "triennially"
-                  ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                  : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-              }
-              onClick={() => setBillingCycle("triennially")}
-            >
-              Tri-annually
-            </div>
-          </div>
-        </div> */}
-
         <SliderWrap>
           <Slider {...settings} ref={ref}>
             <EachPlanBest
               bgColor="bg-[#1818B3]"
               productTitle="Business Basic"
               productMoto="Get Started with Microsoft Office 365"
-              price={prices.annually[0]}
+              price={updatedPrices["business-basic"].annually}
               billingCycle={billingCycle}
               duration="user/mo"
               savings="Receive Quotation in Your Mail"
@@ -252,7 +206,7 @@ function Plans() {
               bgColor="bg-white"
               productTitle="Business Standard"
               productMoto="Transform Your Business with Email Plus"
-              price={prices.annually[1]}
+              price="X,XXX"
               billingCycle={billingCycle}
               duration="user/mo"
               buttonName="Get A Quotation"
@@ -288,7 +242,7 @@ function Plans() {
               bgColor="bg-white"
               productTitle="Business Premium"
               productMoto="Unleash Potential with Online Business Essentials."
-              price={prices.annually[2]}
+              price="X,XXX"
               billingCycle={billingCycle}
               buttonName="Get A Quotation"
               duration="user/mo"
@@ -317,7 +271,7 @@ function Plans() {
               bgColor="bg-white"
               productTitle="Apps for business"
               productMoto="Unleash Potential with Online Business Essentials."
-              price={prices.annually[3]}
+              price="X,XXX"
               billingCycle={billingCycle}
               buttonName="Get A Quotation"
               duration="user/mo"

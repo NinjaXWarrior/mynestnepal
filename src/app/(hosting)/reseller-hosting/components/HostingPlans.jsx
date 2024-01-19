@@ -15,10 +15,28 @@ import { useEffect } from "react";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");
-  const [prices, setPrices] = useState({
-    monthly: [],
-    semiannually: [],
-    annually: [],
+
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "rh-15": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "rh-30": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "rh-50": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "rh-100": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
   });
 
   var settings = {
@@ -118,33 +136,40 @@ function HostingPlans() {
 
       data.map((item) => {
         if (item.slug === "rh-15") {
-          console.log(item);
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "rh-15": {
+              monthly: item.pricing.NPR.monthly,
+              semiannually: item.pricing.NPR.semiannually,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         } else if (item.slug === "rh-30") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "rh-30": {
+              monthly: item.pricing.NPR.monthly,
+              semiannually: item.pricing.NPR.semiannually,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         } else if (item.slug === "rh-50") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "rh-50": {
+              monthly: item.pricing.NPR.monthly,
+              semiannually: item.pricing.NPR.semiannually,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         } else if (item.slug === "rh-100") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "rh-100": {
+              monthly: item.pricing.NPR.monthly,
+              semiannually: item.pricing.NPR.semiannually,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         }
       });
@@ -228,10 +253,10 @@ function HostingPlans() {
                 productMoto="Power up your reselling journey effortlessly."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[0]
+                    ? updatedPrices["rh-15"].monthly
                     : billingCycle === "semiannually"
-                    ? prices.semiannually[0]
-                    : prices.annually[0]
+                    ? updatedPrices["rh-15"].semiannually
+                    : updatedPrices["rh-15"].annually
                 }
                 savings={
                   billingCycle === "monthly"
@@ -393,10 +418,10 @@ function HostingPlans() {
                 productMoto="Unlock the next level of reseller success."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[1]
+                    ? updatedPrices["rh-30"].monthly
                     : billingCycle === "semiannually"
-                    ? prices.semiannually[1]
-                    : prices.annually[1]
+                    ? updatedPrices["rh-30"].semiannually
+                    : updatedPrices["rh-30"].annually
                 }
                 savings={
                   billingCycle === "monthly"
@@ -558,10 +583,10 @@ function HostingPlans() {
                 productMoto="Dominate reseller market with unparalled performance."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[2]
+                    ? updatedPrices["rh-50"].monthly
                     : billingCycle === "semiannually"
-                    ? prices.semiannually[2]
-                    : prices.annually[2]
+                    ? updatedPrices["rh-50"].semiannually
+                    : updatedPrices["rh-50"].annually
                 }
                 savings={
                   billingCycle === "monthly"
@@ -723,10 +748,10 @@ function HostingPlans() {
                 productMoto="Unlimited possibilities for unstoppable reseller growth."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[3]
+                    ? updatedPrices["rh-100"].monthly
                     : billingCycle === "semiannually"
-                    ? prices.semiannually[3]
-                    : prices.annually[3]
+                    ? updatedPrices["rh-100"].semiannually
+                    : updatedPrices["rh-100"].annually
                 }
                 savings={
                   billingCycle === "monthly"

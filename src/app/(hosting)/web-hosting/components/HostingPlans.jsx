@@ -3,7 +3,6 @@
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import EachPlan from "@/components/reusables/universal/eachPlan";
 import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
-import Link from "next/link";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -16,10 +15,28 @@ import Image from "next/image";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = React.useState("triennially");
-  const [prices, setPrices] = React.useState({
-    monthly: [],
-    annually: [],
-    triennially: [],
+
+  const [updatedPrices, setUpdatedPrices] = React.useState({
+    "web-essential": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
+    "web-plus": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
+    "web-pro": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
+    "web-ultimate": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
   });
 
   var settings = {
@@ -119,32 +136,40 @@ function HostingPlans() {
 
       data.map((item) => {
         if (item.slug === "web-essential") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "web-essential": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "web-plus") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "web-plus": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "web-pro") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "web-pro": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "web-ultimate") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            "web-ultimate": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         }
       });
@@ -229,10 +254,10 @@ function HostingPlans() {
                 productMoto="Affordable web hosting for individuals and small businesses."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[0]
+                    ? updatedPrices["web-essential"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[0]
-                    : prices.triennially[0]
+                    ? updatedPrices["web-essential"].annually
+                    : updatedPrices["web-essential"].triennially
                 }
                 billingCycle={billingCycle}
                 buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-essential?billingcycle=${
@@ -379,10 +404,10 @@ function HostingPlans() {
                 productMoto="Enhanced rich-features for growing businesses and organizations."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[1]
+                    ? updatedPrices["web-plus"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[1]
-                    : prices.triennially[1]
+                    ? updatedPrices["web-plus"].annually
+                    : updatedPrices["web-plus"].triennially
                 }
                 billingCycle={billingCycle}
                 buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-plus?billingcycle=${
@@ -529,10 +554,10 @@ function HostingPlans() {
                 productMoto="Advanced tools for ambitious entrepreneurs for their success."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[2]
+                    ? updatedPrices["web-pro"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[2]
-                    : prices.triennially[2]
+                    ? updatedPrices["web-pro"].annually
+                    : updatedPrices["web-pro"].triennially
                 }
                 billingCycle={billingCycle}
                 buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-pro?billingcycle=${
@@ -679,10 +704,10 @@ function HostingPlans() {
               users."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[3]
+                    ? updatedPrices["web-ultimate"].monthly
                     : billingCycle === "annually"
-                    ? prices.annually[3]
-                    : prices.triennially[3]
+                    ? updatedPrices["web-ultimate"].annually
+                    : updatedPrices["web-ultimate"].triennially
                 }
                 billingCycle={billingCycle}
                 buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-ultimate?billingcycle=${

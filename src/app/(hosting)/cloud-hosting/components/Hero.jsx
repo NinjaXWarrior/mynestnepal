@@ -33,7 +33,7 @@ function Hero() {
                 <li>Get blazing fast performance</li>
                 <li>Witness the power of cloud</li>
                 <li>99.99% uptime guarantee</li>
-                <li>100% support guarantee</li>
+                <li>100% support assured</li>
               </ul>
             </div>
             <div class="hidden lg:block mb-auto">

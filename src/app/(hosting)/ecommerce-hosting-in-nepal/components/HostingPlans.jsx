@@ -17,10 +17,23 @@ import { useEffect } from "react";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("triennially");
-  const [prices, setPrices] = useState({
-    annually: [],
-    biennially: [],
-    triennially: [],
+
+  const [updatedPrices, setUpdatedPrices] = useState({
+    starter: {
+      annually: 0,
+      biennially: 0,
+      triennially: 0,
+    },
+    extreme: {
+      annually: 0,
+      biennially: 0,
+      triennially: 0,
+    },
+    powerful: {
+      annually: 0,
+      biennially: 0,
+      triennially: 0,
+    },
   });
 
   var settings = {
@@ -120,25 +133,31 @@ function HostingPlans() {
 
       data.map((item) => {
         if (item.slug === "starter") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            biennially: [...prev.biennially, item.pricing.NPR.biennially],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            starter: {
+              annually: item.pricing.NPR.annually,
+              biennially: item.pricing.NPR.biennially,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "extreme") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            biennially: [...prev.biennially, item.pricing.NPR.biennially],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            extreme: {
+              annually: item.pricing.NPR.annually,
+              biennially: item.pricing.NPR.biennially,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         } else if (item.slug === "powerful") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            annually: [...prev.annually, item.pricing.NPR.annually],
-            biennially: [...prev.biennially, item.pricing.NPR.biennially],
-            triennially: [...prev.triennially, item.pricing.NPR.triennially],
+            powerful: {
+              annually: item.pricing.NPR.annually,
+              biennially: item.pricing.NPR.biennially,
+              triennially: item.pricing.NPR.triennially,
+            },
           }));
         }
       });
@@ -225,10 +244,10 @@ function HostingPlans() {
                 productMoto="For Multiple Websites & better SEO Optimizations"
                 price={
                   billingCycle === "annually"
-                    ? prices.annually[0]
+                    ? updatedPrices.starter.annually
                     : billingCycle === "biennially"
-                    ? prices.biennially[0]
-                    : prices.triennially[0]
+                    ? updatedPrices.starter.biennially
+                    : updatedPrices.starter.triennially
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -300,10 +319,10 @@ function HostingPlans() {
                 productMoto="Designed for NGO's, INGO's or Governmental Sites"
                 price={
                   billingCycle === "annually"
-                    ? prices.annually[1]
+                    ? updatedPrices.extreme.annually
                     : billingCycle === "biennially"
-                    ? prices.biennially[1]
-                    : prices.triennially[1]
+                    ? updatedPrices.extreme.biennially
+                    : updatedPrices.extreme.triennially
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -376,10 +395,10 @@ function HostingPlans() {
                 productMoto="High performance SSDs for 3X the speed"
                 price={
                   billingCycle === "annually"
-                    ? prices.annually[2]
+                    ? updatedPrices.powerful.annually
                     : billingCycle === "biennially"
-                    ? prices.biennially[2]
-                    : prices.triennially[2]
+                    ? updatedPrices.powerful.biennially
+                    : updatedPrices.powerful.triennially
                 }
                 billingCycle={billingCycle}
                 buttonName="Add to cart"

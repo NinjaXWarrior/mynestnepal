@@ -76,18 +76,21 @@ function EachPlan({
           <div className="flex flex-col items-start mt-3">
             <p className="text-5xl font-bold gap-3 text-[#142D57]">
               <span className="text-lg">रू.</span>
-              {price &&
-                parseInt(
-                  billingCycle === "monthly"
-                    ? parseInt(price)
-                    : billingCycle === "semiannually"
-                    ? parseInt(price) / 6
-                    : billingCycle === "annually"
-                    ? parseInt(price) / 12
-                    : billingCycle === "biennially"
-                    ? parseInt(price) / 24
-                    : parseInt(price) / 36
-                )}
+              {price && !isNaN(price)
+                ? parseInt(
+                    billingCycle === "monthly"
+                      ? parseInt(price)
+                      : billingCycle === "semiannually"
+                      ? parseInt(price) / 6
+                      : billingCycle === "annually"
+                      ? parseInt(price) / 12
+                      : billingCycle === "biennially"
+                      ? parseInt(price) / 24
+                      : billingCycle === "triennially"
+                      ? parseInt(price) / 36
+                      : parseInt(price)
+                  )
+                : price}
 
               <span className={"text-lg font-[300] " + poppinsfont}>
                 /{duration}

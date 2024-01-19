@@ -144,7 +144,7 @@ const Hero = () => {
                   />
                 </div>
                 <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                  <span className="text-[20px]">🧑‍💻</span> 100% Support guarntee
+                  <span className="text-[20px]">🧑‍💻</span> 100% Support assured
                 </div>
               </div>
             </div>
