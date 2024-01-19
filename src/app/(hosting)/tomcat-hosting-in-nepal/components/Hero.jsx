@@ -32,7 +32,7 @@ function Hero() {
               <li>Experience incredible speed with Tomcat</li>
               <li>Discover the robustness of Tomcat hosting</li>
               <li>Enjoy the reliability of a 99.99% uptime guarantee</li>
-              <li>Rest easy with our 100% support guarantee</li>
+              <li>Rest easy with our 100% support assured</li>
             </ul>
           </div>
           <div class="hidden lg:block"></div>

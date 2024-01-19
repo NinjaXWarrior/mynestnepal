@@ -1,7 +1,6 @@
 "use client";
 
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import Link from "next/link";
 import React from "react";
 import { useRef } from "react";
 import Slider from "react-slick";
@@ -12,15 +11,47 @@ import EachPlan from "@/components/reusables/universal/eachPlan";
 import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 import { poppinsfont } from "@/components/font/poppins";
 import { useState } from "react";
-import Image from "next/image";
 import { useEffect } from "react";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");
-  const [prices, setPrices] = useState({
-    monthly: [],
-    semiannually: [],
-    annually: [],
+
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "vps-1c-2g": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "vps-2c-2g": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "vps-3c-4g": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "vps-4c-8g": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "vps-4c-16g": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "vps-8c-16g": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "vps-8c-32g": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
   });
 
   var settings = {
@@ -120,53 +151,67 @@ function HostingPlans() {
 
       data.map((item) => {
         if (item.slug === "vps-1c-2g") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "vps-1c-2g": {
+              monthly: item.pricing.NPR.monthly,
+              semiannually: item.pricing.NPR.semiannually,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         } else if (item.slug === "vps-2c-2g") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "vps-2c-2g": {
+              monthly: item.pricing.NPR.monthly,
+              semiannually: item.pricing.NPR.semiannually,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         } else if (item.slug === "vps-3c-4g") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "vps-3c-4g": {
+              monthly: item.pricing.NPR.monthly,
+              semiannually: item.pricing.NPR.semiannually,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         } else if (item.slug === "vps-4c-8g") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "vps-4c-8g": {
+              monthly: item.pricing.NPR.monthly,
+              semiannually: item.pricing.NPR.semiannually,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         } else if (item.slug === "vps-4c-16g") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "vps-4c-16g": {
+              monthly: item.pricing.NPR.monthly,
+              semiannually: item.pricing.NPR.semiannually,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         } else if (item.slug === "vps-8c-16g") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "vps-8c-16g": {
+              monthly: item.pricing.NPR.monthly,
+              semiannually: item.pricing.NPR.semiannually,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         } else if (item.slug === "vps-8c-32g") {
-          setPrices((prev) => ({
+          setUpdatedPrices((prev) => ({
             ...prev,
-            monthly: [...prev.monthly, item.pricing.NPR.monthly],
-            semiannually: [...prev.semiannually, item.pricing.NPR.semiannually],
-            annually: [...prev.annually, item.pricing.NPR.annually],
+            "vps-8c-32g": {
+              monthly: item.pricing.NPR.monthly,
+              semiannually: item.pricing.NPR.semiannually,
+              annually: item.pricing.NPR.annually,
+            },
           }));
         }
       });
@@ -227,20 +272,6 @@ function HostingPlans() {
               >
                 Annually
               </div>
-              {/* <div>
-                <Image
-                  src="/images/other/bestdeal.png"
-                  width={100}
-                  height={20}
-                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
-                />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
-                  70% off
-                </div>
-                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
-                  70% off
-                </div>
-              </div> */}
             </div>
           </div>
 
@@ -252,10 +283,10 @@ function HostingPlans() {
                 productMoto="Agile VPS, dedicated resources, ample storage, unlimited data access."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[0]
+                    ? updatedPrices["vps-1c-2g"].monthly
                     : billingCycle === "semiannually"
-                    ? prices.semiannually[0]
-                    : prices.annually[0]
+                    ? updatedPrices["vps-1c-2g"].semiannually
+                    : updatedPrices["vps-1c-2g"].annually
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -308,10 +339,10 @@ function HostingPlans() {
                 productMoto="Robust VPS, expanded power, enhanced memory, adaptable storage."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[1]
+                    ? updatedPrices["vps-2c-2g"].monthly
                     : billingCycle === "semiannually"
-                    ? prices.semiannually[1]
-                    : prices.annually[1]
+                    ? updatedPrices["vps-2c-2g"].semiannually
+                    : updatedPrices["vps-2c-2g"].annually
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -364,10 +395,10 @@ function HostingPlans() {
                 productMoto="Dynamic VPS, heightened efficiency, increased cores, substantial memory."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[2]
+                    ? updatedPrices["vps-3c-4g"].monthly
                     : billingCycle === "semiannually"
-                    ? prices.semiannually[2]
-                    : prices.annually[2]
+                    ? updatedPrices["vps-3c-4g"].semiannually
+                    : updatedPrices["vps-3c-4g"].annually
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -420,10 +451,10 @@ function HostingPlans() {
                 productMoto="Reliable VPS, substantial power, ample memory, significant storage."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[3]
+                    ? updatedPrices["vps-4c-8g"].monthly
                     : billingCycle === "semiannually"
-                    ? prices.semiannually[3]
-                    : prices.annually[3]
+                    ? updatedPrices["vps-4c-8g"].semiannually
+                    : updatedPrices["vps-4c-8g"].annually
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -476,10 +507,10 @@ function HostingPlans() {
                 productMoto="Productive VPS, high-performing cores, generous memory, flexible storage."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[4]
+                    ? updatedPrices["vps-4c-16g"].monthly
                     : billingCycle === "semiannually"
-                    ? prices.semiannually[4]
-                    : prices.annually[4]
+                    ? updatedPrices["vps-4c-16g"].semiannually
+                    : updatedPrices["vps-4c-16g"].annually
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -532,10 +563,10 @@ function HostingPlans() {
                 productMoto="Superior VPS, extensive cores, abundant memory, substantial storage."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[5]
+                    ? updatedPrices["vps-8c-16g"].monthly
                     : billingCycle === "semiannually"
-                    ? prices.semiannually[5]
-                    : prices.annually[5]
+                    ? updatedPrices["vps-8c-16g"].semiannually
+                    : updatedPrices["vps-8c-16g"].annually
                 }
                 billingCycle={billingCycle}
                 duration="mo"
@@ -588,10 +619,10 @@ function HostingPlans() {
                 productMoto="Superior VPS, extensive cores, abundant memory, substantial storage."
                 price={
                   billingCycle === "monthly"
-                    ? prices.monthly[6]
+                    ? updatedPrices["vps-8c-32g"].monthly
                     : billingCycle === "semiannually"
-                    ? prices.semiannually[6]
-                    : prices.annually[6]
+                    ? updatedPrices["vps-8c-32g"].semiannually
+                    : updatedPrices["vps-8c-32g"].annually
                 }
                 billingCycle={billingCycle}
                 duration="mo"

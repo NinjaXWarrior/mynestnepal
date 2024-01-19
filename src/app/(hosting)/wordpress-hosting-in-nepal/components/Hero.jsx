@@ -37,7 +37,7 @@ function Hero() {
               <li>Recommended by WordPress.org</li>
               <li>Witness the power of WordPress Cloud</li>
               <li>99.99% uptime guarantee</li>
-              <li>100% support guarantee</li>
+              <li>100% support assured</li>
             </ul>
           </div>
           <div class="hidden lg:block mb-auto">

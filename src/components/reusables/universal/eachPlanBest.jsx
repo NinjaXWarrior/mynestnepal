@@ -79,7 +79,7 @@ function EachPlanBest({
           <div class="flex flex-col items-start mt-3">
             <p class="text-5xl font-bold gap-3">
               <span class="text-lg">रू.</span>
-              {price &&
+              {price && !isNaN(price) &&
                 parseInt(
                   billingCycle === "monthly"
                     ? parseInt(price)
@@ -89,7 +89,9 @@ function EachPlanBest({
                     ? parseInt(price) / 12
                     : billingCycle === "biennially"
                     ? parseInt(price) / 24
-                    : parseInt(price) / 36
+                    : billingCycle === "triennially"
+                    ? parseInt(price) / 36
+                    : parseInt(price)
                 )}
 
               <span class={"text-lg font-[300] " + poppinsfont}>
