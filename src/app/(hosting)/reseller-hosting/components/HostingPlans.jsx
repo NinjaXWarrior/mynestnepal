@@ -12,6 +12,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import "./style.css";
 import { useState } from "react";
 import { useEffect } from "react";
+import onWheelSlider from "@/lib/plansScroll";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -245,670 +246,698 @@ function HostingPlans() {
             </div>
           </div>
 
-          <SliderWrap>
-            <Slider {...settings} ref={ref}>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="Rh-15"
-                productMoto="Power up your reselling journey effortlessly."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["rh-15"].monthly
-                    : billingCycle === "semiannually"
-                    ? updatedPrices["rh-15"].semiannually
-                    : updatedPrices["rh-15"].annually
-                }
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "semiannually"
-                    ? "with a 1-yr term (25% savings)"
-                    : "with a 3-yr term (50% savings)"
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-15&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "semiannually"
-                    ? "semiannually"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-4 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">15</span>&nbsp;cPanel
-                        Accounts
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited GB</span>&nbsp;SSD
-                        Space
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>
-                        &nbsp;Websites
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>
-                        &nbsp;Bandwidth
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Automatic</span>
-                        &nbsp;malware scans
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">LiteSpeed</span>&nbsp;Web
-                        Server
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>&nbsp;SSL
-                        Certificate
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Private</span>
-                        &nbsp;Nameservers
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Immunify360</span>
-                        &nbsp;Protection
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free SSL</span>
-                        &nbsp;Certificate
-                      </p>
-                    </li>
+          <div
+            onMouseOver={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "none";
 
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>&nbsp;Email
-                        Accounts
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">No</span>&nbsp;Innode Limit
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Daily</span>&nbsp;Off-Site
-                        Backup
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free</span>&nbsp;WHM and
-                        cPanel
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free</span>&nbsp;Unlimited
-                        Migrations*
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">100% Whitelabeled</span>
-                        &nbsp;Hosting
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">CloudLinux</span>&nbsp;OS
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">CageFS Hack</span>
-                        &nbsp;Protection
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Hassle</span>&nbsp;Free
-                        Upgrade
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlan>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="Rh-30"
-                productMoto="Unlock the next level of reseller success."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["rh-30"].monthly
-                    : billingCycle === "semiannually"
-                    ? updatedPrices["rh-30"].semiannually
-                    : updatedPrices["rh-30"].annually
-                }
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "semiannually"
-                    ? "with a 1-yr term (25% savings)"
-                    : "with a 3-yr term (50% savings)"
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-30&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "semiannually"
-                    ? "semiannually"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-4 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">30</span>&nbsp;cPanel
-                        Accounts
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited GB</span>&nbsp;SSD
-                        Space
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>
-                        &nbsp;Websites
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>
-                        &nbsp;Bandwidth
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Automatic</span>
-                        &nbsp;malware scans
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">LiteSpeed</span>&nbsp;Web
-                        Server
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>&nbsp;SSL
-                        Certificate
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Private</span>
-                        &nbsp;Nameservers
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Immunify360</span>
-                        &nbsp;Protection
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free SSL</span>
-                        &nbsp;Certificate
-                      </p>
-                    </li>
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "none";
 
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>&nbsp;Email
-                        Accounts
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">No</span>&nbsp;Innode Limit
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Daily</span>&nbsp;Off-Site
-                        Backup
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free</span>&nbsp;WHM and
-                        cPanel
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free</span>&nbsp;Unlimited
-                        Migrations*
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">100% Whitelabeled</span>
-                        &nbsp;Hosting
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">CloudLinux</span>&nbsp;OS
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">CageFS Hack</span>
-                        &nbsp;Protection
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Hassle</span>&nbsp;Free
-                        Upgrade
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlan>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="Rh-50"
-                productMoto="Dominate reseller market with unparalled performance."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["rh-50"].monthly
-                    : billingCycle === "semiannually"
-                    ? updatedPrices["rh-50"].semiannually
-                    : updatedPrices["rh-50"].annually
-                }
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "semiannually"
-                    ? "with a 1-yr term (25% savings)"
-                    : "with a 3-yr term (50% savings)"
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-50&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "semiannually"
-                    ? "semiannually"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-4 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">50</span>&nbsp;cPanel
-                        Accounts
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited GB</span>&nbsp;SSD
-                        Space
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>
-                        &nbsp;Websites
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>
-                        &nbsp;Bandwidth
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Automatic</span>
-                        &nbsp;malware scans
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">LiteSpeed</span>&nbsp;Web
-                        Server
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>&nbsp;SSL
-                        Certificate
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Private</span>
-                        &nbsp;Nameservers
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Immunify360</span>
-                        &nbsp;Protection
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free SSL</span>
-                        &nbsp;Certificate
-                      </p>
-                    </li>
+              if (window?.safari) {
+                history.pushState(null, null, location.href);
+                window.onpopstate = function () {
+                  history.go(1);
+                };
+              }
+            }}
+            onMouseOut={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "auto";
 
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>&nbsp;Email
-                        Accounts
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">No</span>&nbsp;Innode Limit
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Daily</span>&nbsp;Off-Site
-                        Backup
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free</span>&nbsp;WHM and
-                        cPanel
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free</span>&nbsp;Unlimited
-                        Migrations*
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">100% Whitelabeled</span>
-                        &nbsp;Hosting
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">CloudLinux</span>&nbsp;OS
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">CageFS Hack</span>
-                        &nbsp;Protection
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Hassle</span>&nbsp;Free
-                        Upgrade
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlan>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="Rh-100"
-                productMoto="Unlimited possibilities for unstoppable reseller growth."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["rh-100"].monthly
-                    : billingCycle === "semiannually"
-                    ? updatedPrices["rh-100"].semiannually
-                    : updatedPrices["rh-100"].annually
-                }
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "semiannually"
-                    ? "with a 1-yr term (25% savings)"
-                    : "with a 3-yr term (50% savings)"
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-100&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "semiannually"
-                    ? "semiannually"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-4 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">100</span>&nbsp;cPanel
-                        Accounts
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited GB</span>&nbsp;SSD
-                        Space
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited </span>
-                        &nbsp;Websites
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited </span>
-                        &nbsp;Bandwidth
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Automatic </span>
-                        &nbsp;malware scans
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">LiteSpeed </span>&nbsp;Web
-                        Server
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited </span>&nbsp;SSL
-                        Certificate
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Private </span>
-                        &nbsp;Nameservers
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Immunify360 </span>
-                        &nbsp;Protection
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free SSL </span>
-                        &nbsp;Certificate + Plugin
-                      </p>
-                    </li>
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "auto";
+            }}
+          >
+            <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
+              <Slider {...settings} ref={ref}>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="Rh-15"
+                  productMoto="Power up your reselling journey effortlessly."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["rh-15"].monthly
+                      : billingCycle === "semiannually"
+                      ? updatedPrices["rh-15"].semiannually
+                      : updatedPrices["rh-15"].annually
+                  }
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "semiannually"
+                      ? "with a 1-yr term (25% savings)"
+                      : "with a 3-yr term (50% savings)"
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-15&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "semiannually"
+                      ? "semiannually"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-4 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">15</span>&nbsp;cPanel
+                          Accounts
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited GB</span>
+                          &nbsp;SSD Space
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>
+                          &nbsp;Websites
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>
+                          &nbsp;Bandwidth
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Automatic</span>
+                          &nbsp;malware scans
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">LiteSpeed</span>&nbsp;Web
+                          Server
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>&nbsp;SSL
+                          Certificate
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Private</span>
+                          &nbsp;Nameservers
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Immunify360</span>
+                          &nbsp;Protection
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free SSL</span>
+                          &nbsp;Certificate
+                        </p>
+                      </li>
 
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited </span>&nbsp;Email
-                        Accounts
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">No </span>&nbsp;Innode Limit
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Daily </span>&nbsp;Off-Site
-                        Backup
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free </span>&nbsp;WHM and
-                        cPanel
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free </span>&nbsp;Unlimited
-                        Migrations*
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">100% Whitelabeled</span>
-                        &nbsp;Hosting
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">CloudLinux</span>&nbsp;OS
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">CageFS Hack</span>
-                        &nbsp;Protection
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Hassle </span>&nbsp;Free
-                        Upgrade
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlan>
-            </Slider>
-          </SliderWrap>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>
+                          &nbsp;Email Accounts
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">No</span>&nbsp;Innode
+                          Limit
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Daily</span>&nbsp;Off-Site
+                          Backup
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free</span>&nbsp;WHM and
+                          cPanel
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free</span>&nbsp;Unlimited
+                          Migrations*
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">100% Whitelabeled</span>
+                          &nbsp;Hosting
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">CloudLinux</span>&nbsp;OS
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">CageFS Hack</span>
+                          &nbsp;Protection
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Hassle</span>&nbsp;Free
+                          Upgrade
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="Rh-30"
+                  productMoto="Unlock the next level of reseller success."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["rh-30"].monthly
+                      : billingCycle === "semiannually"
+                      ? updatedPrices["rh-30"].semiannually
+                      : updatedPrices["rh-30"].annually
+                  }
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "semiannually"
+                      ? "with a 1-yr term (25% savings)"
+                      : "with a 3-yr term (50% savings)"
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-30&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "semiannually"
+                      ? "semiannually"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-4 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">30</span>&nbsp;cPanel
+                          Accounts
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited GB</span>
+                          &nbsp;SSD Space
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>
+                          &nbsp;Websites
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>
+                          &nbsp;Bandwidth
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Automatic</span>
+                          &nbsp;malware scans
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">LiteSpeed</span>&nbsp;Web
+                          Server
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>&nbsp;SSL
+                          Certificate
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Private</span>
+                          &nbsp;Nameservers
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Immunify360</span>
+                          &nbsp;Protection
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free SSL</span>
+                          &nbsp;Certificate
+                        </p>
+                      </li>
+
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>
+                          &nbsp;Email Accounts
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">No</span>&nbsp;Innode
+                          Limit
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Daily</span>&nbsp;Off-Site
+                          Backup
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free</span>&nbsp;WHM and
+                          cPanel
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free</span>&nbsp;Unlimited
+                          Migrations*
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">100% Whitelabeled</span>
+                          &nbsp;Hosting
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">CloudLinux</span>&nbsp;OS
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">CageFS Hack</span>
+                          &nbsp;Protection
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Hassle</span>&nbsp;Free
+                          Upgrade
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="Rh-50"
+                  productMoto="Dominate reseller market with unparalled performance."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["rh-50"].monthly
+                      : billingCycle === "semiannually"
+                      ? updatedPrices["rh-50"].semiannually
+                      : updatedPrices["rh-50"].annually
+                  }
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "semiannually"
+                      ? "with a 1-yr term (25% savings)"
+                      : "with a 3-yr term (50% savings)"
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-50&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "semiannually"
+                      ? "semiannually"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-4 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">50</span>&nbsp;cPanel
+                          Accounts
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited GB</span>
+                          &nbsp;SSD Space
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>
+                          &nbsp;Websites
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>
+                          &nbsp;Bandwidth
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Automatic</span>
+                          &nbsp;malware scans
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">LiteSpeed</span>&nbsp;Web
+                          Server
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>&nbsp;SSL
+                          Certificate
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Private</span>
+                          &nbsp;Nameservers
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Immunify360</span>
+                          &nbsp;Protection
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free SSL</span>
+                          &nbsp;Certificate
+                        </p>
+                      </li>
+
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited</span>
+                          &nbsp;Email Accounts
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">No</span>&nbsp;Innode
+                          Limit
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Daily</span>&nbsp;Off-Site
+                          Backup
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free</span>&nbsp;WHM and
+                          cPanel
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free</span>&nbsp;Unlimited
+                          Migrations*
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">100% Whitelabeled</span>
+                          &nbsp;Hosting
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">CloudLinux</span>&nbsp;OS
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">CageFS Hack</span>
+                          &nbsp;Protection
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Hassle</span>&nbsp;Free
+                          Upgrade
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="Rh-100"
+                  productMoto="Unlimited possibilities for unstoppable reseller growth."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["rh-100"].monthly
+                      : billingCycle === "semiannually"
+                      ? updatedPrices["rh-100"].semiannually
+                      : updatedPrices["rh-100"].annually
+                  }
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "semiannually"
+                      ? "with a 1-yr term (25% savings)"
+                      : "with a 3-yr term (50% savings)"
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-100&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "semiannually"
+                      ? "semiannually"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-4 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">100</span>&nbsp;cPanel
+                          Accounts
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited GB</span>
+                          &nbsp;SSD Space
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited </span>
+                          &nbsp;Websites
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited </span>
+                          &nbsp;Bandwidth
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Automatic </span>
+                          &nbsp;malware scans
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">LiteSpeed </span>&nbsp;Web
+                          Server
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited </span>&nbsp;SSL
+                          Certificate
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Private </span>
+                          &nbsp;Nameservers
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Immunify360 </span>
+                          &nbsp;Protection
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free SSL </span>
+                          &nbsp;Certificate + Plugin
+                        </p>
+                      </li>
+
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Unlimited </span>
+                          &nbsp;Email Accounts
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">No </span>&nbsp;Innode
+                          Limit
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Daily </span>
+                          &nbsp;Off-Site Backup
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free </span>&nbsp;WHM and
+                          cPanel
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free </span>
+                          &nbsp;Unlimited Migrations*
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">100% Whitelabeled</span>
+                          &nbsp;Hosting
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">CloudLinux</span>&nbsp;OS
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">CageFS Hack</span>
+                          &nbsp;Protection
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Hassle </span>&nbsp;Free
+                          Upgrade
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+              </Slider>
+            </SliderWrap>
+          </div>
 
           <div class="grid md:grid-cols-3 mt-16"></div>
         </div>

@@ -14,6 +14,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { useState } from "react";
 import Image from "next/image";
 import { useEffect } from "react";
+import onWheelSlider from "@/lib/plansScroll";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("triennially");
@@ -235,51 +236,228 @@ function HostingPlans() {
             </div>
           </div>
 
-          <SliderWrap>
-            <Slider {...settings} ref={ref}>
-              {/* <!-- web essential plan starts here --> */}
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="Starter"
-                productMoto="For Multiple Websites & better SEO Optimizations"
-                price={
-                  billingCycle === "annually"
-                    ? updatedPrices.starter.annually
-                    : billingCycle === "biennially"
-                    ? updatedPrices.starter.biennially
-                    : updatedPrices.starter.triennially
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/starter&billingcycle=${
-                  billingCycle === "annually"
-                    ? "annually"
-                    : billingCycle === "biennially"
-                    ? "biennially"
-                    : "annually"
-                }`}
-              >
-                <>
+          <div
+            onMouseOver={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "none";
+
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "none";
+
+              if (window?.safari) {
+                history.pushState(null, null, location.href);
+                window.onpopstate = function () {
+                  history.go(1);
+                };
+              }
+            }}
+            onMouseOut={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "auto";
+
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "auto";
+            }}
+          >
+            <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
+              <Slider {...settings} ref={ref}>
+                {/* <!-- web essential plan starts here --> */}
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="Starter"
+                  productMoto="For Multiple Websites & better SEO Optimizations"
+                  price={
+                    billingCycle === "annually"
+                      ? updatedPrices.starter.annually
+                      : billingCycle === "biennially"
+                      ? updatedPrices.starter.biennially
+                      : updatedPrices.starter.triennially
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/starter&billingcycle=${
+                    billingCycle === "annually"
+                      ? "annually"
+                      : billingCycle === "biennially"
+                      ? "biennially"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-3 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free .com</span>
+                          &nbsp;Domain
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">2GB Dedicated LVE RAM</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          Unmetered Bandwidth, nvme SSD, & Databases
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">1 Sites</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">Free (or Paid)* SSL Certificate</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">2 Cloud Backups Per Day</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">Softaculous Installer</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">Free Website Migration</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">WordPress Cache Optimization</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="bg-[#FFEEA9] font-medium">
+                            Dedicated vCPU : 2 Cores
+                          </span>
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+                {/* <!-- web plus plan starts here --> */}
+                <EachPlanBest
+                  bgColor="bg-[#1818B3]"
+                  productTitle="Extreme"
+                  productMoto="Designed for NGO's, INGO's or Governmental Sites"
+                  price={
+                    billingCycle === "annually"
+                      ? updatedPrices.extreme.annually
+                      : billingCycle === "biennially"
+                      ? updatedPrices.extreme.biennially
+                      : updatedPrices.extreme.triennially
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme&billingcycle=${
+                    billingCycle === "annually"
+                      ? "annually"
+                      : billingCycle === "biennially"
+                      ? "biennially"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-3 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">
+                            Free .COM, .NET/.ORG{" "}
+                          </span>
+                          &nbsp;Domain
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">4GB Dedicated LVE RAM</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          Unmetered Bandwidth, nvme SSD & Databases
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">5 Sites</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">Free (or Paid)* SSL Certificate</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">4 Cloud Backups Per Day</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">Softaculous Installer</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">Free Website Migration</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">WordPress Cache Optimization</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="bg-[#FFEEA9] font-medium text-black">
+                            Dedicated vCPU : 2 Cores
+                          </span>
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlanBest>
+                {/* <!-- web pro plan starts here --> */}
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="Powerful"
+                  productMoto="High performance SSDs for 3X the speed"
+                  price={
+                    billingCycle === "annually"
+                      ? updatedPrices.powerful.annually
+                      : billingCycle === "biennially"
+                      ? updatedPrices.powerful.biennially
+                      : updatedPrices.powerful.triennially
+                  }
+                  billingCycle={billingCycle}
+                  buttonName="Add to cart"
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/powerful&billingcycle=${
+                    billingCycle === "annually"
+                      ? "annually"
+                      : billingCycle === "biennially"
+                      ? "biennially"
+                      : "annually"
+                  }`}
+                >
                   <ul class="space-y-3 mt-4">
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
                       <p class="text-sm">
-                        <span class="font-semibold">Free .com</span>&nbsp;Domain
+                        <span class="font-semibold">Free Domains</span>
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
-                      <p class="text-sm">2GB Dedicated LVE RAM</p>
+                      <p class="text-sm">8GB Dedicated LVE RAM</p>
                     </li>
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
                       <p class="text-sm">
-                        Unmetered Bandwidth, nvme SSD, & Databases
+                        Unmetered Bandwidth, nvme SSD & Databases
                       </p>
                     </li>
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
-                      <p class="text-sm">1 Sites</p>
+                      <p class="text-sm">Unlimited Sites</p>
                     </li>
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
@@ -287,8 +465,9 @@ function HostingPlans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
-                      <p class="text-sm">2 Cloud Backups Per Day</p>
+                      <p class="text-sm">8 Cloud Backups Per Day</p>
                     </li>
+
                     <li class="flex items-center gap-3">
                       <i class="bi bi-check2"></i>
                       <p class="text-sm">Softaculous Installer</p>
@@ -305,166 +484,15 @@ function HostingPlans() {
                       <i class="bi bi-check2"></i>
                       <p class="text-sm">
                         <span class="bg-[#FFEEA9] font-medium">
-                          Dedicated vCPU : 2 Cores
+                          Dedicated vCPU : 4 Cores
                         </span>
                       </p>
                     </li>
                   </ul>
-                </>
-              </EachPlan>
-              {/* <!-- web plus plan starts here --> */}
-              <EachPlanBest
-                bgColor="bg-[#1818B3]"
-                productTitle="Extreme"
-                productMoto="Designed for NGO's, INGO's or Governmental Sites"
-                price={
-                  billingCycle === "annually"
-                    ? updatedPrices.extreme.annually
-                    : billingCycle === "biennially"
-                    ? updatedPrices.extreme.biennially
-                    : updatedPrices.extreme.triennially
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme&billingcycle=${
-                  billingCycle === "annually"
-                    ? "annually"
-                    : billingCycle === "biennially"
-                    ? "biennially"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-3 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free .COM, .NET/.ORG </span>
-                        &nbsp;Domain
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">4GB Dedicated LVE RAM</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        Unmetered Bandwidth, nvme SSD & Databases
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">5 Sites</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">Free (or Paid)* SSL Certificate</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">4 Cloud Backups Per Day</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">Softaculous Installer</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">Free Website Migration</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">WordPress Cache Optimization</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="bg-[#FFEEA9] font-medium text-black">
-                          Dedicated vCPU : 2 Cores
-                        </span>
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlanBest>
-              {/* <!-- web pro plan starts here --> */}
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="Powerful"
-                productMoto="High performance SSDs for 3X the speed"
-                price={
-                  billingCycle === "annually"
-                    ? updatedPrices.powerful.annually
-                    : billingCycle === "biennially"
-                    ? updatedPrices.powerful.biennially
-                    : updatedPrices.powerful.triennially
-                }
-                billingCycle={billingCycle}
-                buttonName="Add to cart"
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/powerful&billingcycle=${
-                  billingCycle === "annually"
-                    ? "annually"
-                    : billingCycle === "biennially"
-                    ? "biennially"
-                    : "annually"
-                }`}
-              >
-                <ul class="space-y-3 mt-4">
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">
-                      <span class="font-semibold">Free Domains</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">8GB Dedicated LVE RAM</p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">
-                      Unmetered Bandwidth, nvme SSD & Databases
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">Unlimited Sites</p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">Free (or Paid)* SSL Certificate</p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">8 Cloud Backups Per Day</p>
-                  </li>
-
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">Softaculous Installer</p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">Free Website Migration</p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">WordPress Cache Optimization</p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">
-                      <span class="bg-[#FFEEA9] font-medium">
-                        Dedicated vCPU : 4 Cores
-                      </span>
-                    </p>
-                  </li>
-                </ul>
-              </EachPlan>
-            </Slider>
-          </SliderWrap>
+                </EachPlan>
+              </Slider>
+            </SliderWrap>
+          </div>
           <div class="grid md:grid-cols-3 mt-16"></div>
         </div>
       </section>

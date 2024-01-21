@@ -12,6 +12,7 @@ import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 import { poppinsfont } from "@/components/font/poppins";
 import { useState } from "react";
 import { useEffect } from "react";
+import onWheelSlider from "@/lib/plansScroll";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -275,402 +276,435 @@ function HostingPlans() {
             </div>
           </div>
 
-          <SliderWrap>
-            <Slider {...settings} ref={ref}>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="VPS-1"
-                productMoto="Agile VPS, dedicated resources, ample storage, unlimited data access."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["vps-1c-2g"].monthly
-                    : billingCycle === "semiannually"
-                    ? updatedPrices["vps-1c-2g"].semiannually
-                    : updatedPrices["vps-1c-2g"].annually
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-1&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "semiannually"
-                    ? "semiannually"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-3 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">1 </span>&nbsp;vCPU
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">2 GB</span>&nbsp;RAM
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">20 GB</span>&nbsp;nvme-SSD
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">20 TB</span>&nbsp;Traffic
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">1 IPv4 </span>&nbsp; Address
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlan>
-              <EachPlanBest
-                bgColor="bg-[#1818B3]"
-                productTitle="VPS-2"
-                productMoto="Robust VPS, expanded power, enhanced memory, adaptable storage."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["vps-2c-2g"].monthly
-                    : billingCycle === "semiannually"
-                    ? updatedPrices["vps-2c-2g"].semiannually
-                    : updatedPrices["vps-2c-2g"].annually
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-2&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "semiannually"
-                    ? "semiannually"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-3 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">2 </span>&nbsp;vCPU
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">2 GB</span>&nbsp;RAM
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">40 GB</span>&nbsp;nvme-SSD
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">20 TB</span>&nbsp;Traffic
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">1 IPv4</span>&nbsp; Address
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlanBest>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="VPS-3"
-                productMoto="Dynamic VPS, heightened efficiency, increased cores, substantial memory."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["vps-3c-4g"].monthly
-                    : billingCycle === "semiannually"
-                    ? updatedPrices["vps-3c-4g"].semiannually
-                    : updatedPrices["vps-3c-4g"].annually
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-3&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "semiannually"
-                    ? "semiannually"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-3 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">3 </span>&nbsp;vCPU
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">4 GB</span>&nbsp;RAM
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">80 GB</span>&nbsp;nvme-SSD
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">20 TB</span>&nbsp; Traffic
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">1 IPv4</span>&nbsp;Address
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlan>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="VPS-4"
-                productMoto="Reliable VPS, substantial power, ample memory, significant storage."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["vps-4c-8g"].monthly
-                    : billingCycle === "semiannually"
-                    ? updatedPrices["vps-4c-8g"].semiannually
-                    : updatedPrices["vps-4c-8g"].annually
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "semiannually"
-                    ? "semiannually"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-3 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">4 </span>&nbsp;vCPU
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">8 GB</span>&nbsp;RAM
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">160 GB</span>&nbsp;nvme-SSD
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">20 TB</span>&nbsp;Traffic
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">1 IPv4</span>&nbsp; Address
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlan>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="VPS-4+"
-                productMoto="Productive VPS, high-performing cores, generous memory, flexible storage."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["vps-4c-16g"].monthly
-                    : billingCycle === "semiannually"
-                    ? updatedPrices["vps-4c-16g"].semiannually
-                    : updatedPrices["vps-4c-16g"].annually
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4-plus&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "semiannually"
-                    ? "semiannually"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-3 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">4 </span>&nbsp;vCPU
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">16 GB</span>&nbsp;RAM
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">160 GB</span>&nbsp;nvme-SSD
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">20 TB</span>&nbsp;Traffic
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">1 IPV4</span>&nbsp;Address
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlan>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="VPS-8"
-                productMoto="Superior VPS, extensive cores, abundant memory, substantial storage."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["vps-8c-16g"].monthly
-                    : billingCycle === "semiannually"
-                    ? updatedPrices["vps-8c-16g"].semiannually
-                    : updatedPrices["vps-8c-16g"].annually
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "semiannually"
-                    ? "semiannually"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-3 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">8 </span>&nbsp;vCPU
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">16 GB</span>&nbsp;RAM
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">240 GB</span>&nbsp;nvme-SSD
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">20 TB</span>&nbsp;Traffic
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">1 IPv4</span>&nbsp; Address
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlan>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="VPS-8+"
-                productMoto="Superior VPS, extensive cores, abundant memory, substantial storage."
-                price={
-                  billingCycle === "monthly"
-                    ? updatedPrices["vps-8c-32g"].monthly
-                    : billingCycle === "semiannually"
-                    ? updatedPrices["vps-8c-32g"].semiannually
-                    : updatedPrices["vps-8c-32g"].annually
-                }
-                billingCycle={billingCycle}
-                duration="mo"
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8-plus&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "semiannually"
-                    ? "semiannually"
-                    : "annually"
-                }`}
-              >
-                <>
-                  <ul class="space-y-3 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">8 </span>&nbsp;vCPU
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">32 GB</span>&nbsp;RAM
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">240 GB</span>&nbsp;nvme-SSD
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">20 TB</span>&nbsp;Traffic
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">1 IPv4</span>&nbsp; Address
-                      </p>
-                    </li>
-                  </ul>
-                </>
-              </EachPlan>
-            </Slider>
-          </SliderWrap>
+          <div
+            onMouseOver={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "none";
+
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "none";
+
+              if (window?.safari) {
+                history.pushState(null, null, location.href);
+                window.onpopstate = function () {
+                  history.go(1);
+                };
+              }
+            }}
+            onMouseOut={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "auto";
+
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "auto";
+            }}
+          >
+            <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
+              <Slider {...settings} ref={ref}>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="VPS-1"
+                  productMoto="Agile VPS, dedicated resources, ample storage, unlimited data access."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["vps-1c-2g"].monthly
+                      : billingCycle === "semiannually"
+                      ? updatedPrices["vps-1c-2g"].semiannually
+                      : updatedPrices["vps-1c-2g"].annually
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-1&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "semiannually"
+                      ? "semiannually"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-3 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">1 </span>&nbsp;vCPU
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">2 GB</span>&nbsp;RAM
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">20 GB</span>&nbsp;nvme-SSD
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">20 TB</span>&nbsp;Traffic
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">1 IPv4 </span>&nbsp;
+                          Address
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+                <EachPlanBest
+                  bgColor="bg-[#1818B3]"
+                  productTitle="VPS-2"
+                  productMoto="Robust VPS, expanded power, enhanced memory, adaptable storage."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["vps-2c-2g"].monthly
+                      : billingCycle === "semiannually"
+                      ? updatedPrices["vps-2c-2g"].semiannually
+                      : updatedPrices["vps-2c-2g"].annually
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-2&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "semiannually"
+                      ? "semiannually"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-3 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">2 </span>&nbsp;vCPU
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">2 GB</span>&nbsp;RAM
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">40 GB</span>&nbsp;nvme-SSD
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">20 TB</span>&nbsp;Traffic
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">1 IPv4</span>&nbsp;
+                          Address
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlanBest>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="VPS-3"
+                  productMoto="Dynamic VPS, heightened efficiency, increased cores, substantial memory."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["vps-3c-4g"].monthly
+                      : billingCycle === "semiannually"
+                      ? updatedPrices["vps-3c-4g"].semiannually
+                      : updatedPrices["vps-3c-4g"].annually
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-3&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "semiannually"
+                      ? "semiannually"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-3 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">3 </span>&nbsp;vCPU
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">4 GB</span>&nbsp;RAM
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">80 GB</span>&nbsp;nvme-SSD
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">20 TB</span>&nbsp; Traffic
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">1 IPv4</span>&nbsp;Address
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="VPS-4"
+                  productMoto="Reliable VPS, substantial power, ample memory, significant storage."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["vps-4c-8g"].monthly
+                      : billingCycle === "semiannually"
+                      ? updatedPrices["vps-4c-8g"].semiannually
+                      : updatedPrices["vps-4c-8g"].annually
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "semiannually"
+                      ? "semiannually"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-3 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">4 </span>&nbsp;vCPU
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">8 GB</span>&nbsp;RAM
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">160 GB</span>
+                          &nbsp;nvme-SSD
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">20 TB</span>&nbsp;Traffic
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">1 IPv4</span>&nbsp;
+                          Address
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="VPS-4+"
+                  productMoto="Productive VPS, high-performing cores, generous memory, flexible storage."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["vps-4c-16g"].monthly
+                      : billingCycle === "semiannually"
+                      ? updatedPrices["vps-4c-16g"].semiannually
+                      : updatedPrices["vps-4c-16g"].annually
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4-plus&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "semiannually"
+                      ? "semiannually"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-3 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">4 </span>&nbsp;vCPU
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">16 GB</span>&nbsp;RAM
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">160 GB</span>
+                          &nbsp;nvme-SSD
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">20 TB</span>&nbsp;Traffic
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">1 IPV4</span>&nbsp;Address
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="VPS-8"
+                  productMoto="Superior VPS, extensive cores, abundant memory, substantial storage."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["vps-8c-16g"].monthly
+                      : billingCycle === "semiannually"
+                      ? updatedPrices["vps-8c-16g"].semiannually
+                      : updatedPrices["vps-8c-16g"].annually
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "semiannually"
+                      ? "semiannually"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-3 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">8 </span>&nbsp;vCPU
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">16 GB</span>&nbsp;RAM
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">240 GB</span>
+                          &nbsp;nvme-SSD
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">20 TB</span>&nbsp;Traffic
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">1 IPv4</span>&nbsp;
+                          Address
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="VPS-8+"
+                  productMoto="Superior VPS, extensive cores, abundant memory, substantial storage."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["vps-8c-32g"].monthly
+                      : billingCycle === "semiannually"
+                      ? updatedPrices["vps-8c-32g"].semiannually
+                      : updatedPrices["vps-8c-32g"].annually
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8-plus&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "semiannually"
+                      ? "semiannually"
+                      : "annually"
+                  }`}
+                >
+                  <>
+                    <ul class="space-y-3 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">8 </span>&nbsp;vCPU
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">32 GB</span>&nbsp;RAM
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">240 GB</span>
+                          &nbsp;nvme-SSD
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">20 TB</span>&nbsp;Traffic
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">1 IPv4</span>&nbsp;
+                          Address
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+              </Slider>
+            </SliderWrap>
+          </div>
           <div class="grid md:grid-cols-3 mt-16"></div>
         </div>
       </section>
