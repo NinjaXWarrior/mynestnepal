@@ -1,3 +1,4 @@
+import { ShieldCheck } from "lucide-react";
 import Link from "next/link";
 
 function Footer() {
@@ -290,7 +291,8 @@ function Footer() {
             <i className="fas fa-shield-alt"></i>
           </div>
           <div className="my-auto">
-            <p className="text-xs">
+            <p className="text-xs flex items-center justify-start gap-2">
+              <ShieldCheck />
               Your IP is Being Monitored for Security Purposes.
             </p>
           </div>

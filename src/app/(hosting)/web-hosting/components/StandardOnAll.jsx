@@ -7,8 +7,7 @@ function StandardOnAll() {
     <>
       <LeftRight
         subtitle={"Easy to manage."}
-        title="Everything at One Place
-        So Manage"
+        title="All-in-One Solutions for Your Needs"
         des={
           "Web Hosting offers several advantages, including affordability and simplicity in managing your website. It allows multiple websites to share server resources, reducing individual costs and eliminating the need for technical expertise."
         }
@@ -18,6 +17,7 @@ function StandardOnAll() {
         alt={
           "Nest Nepal provides smooth experience to your online business increasing the site speed"
         }
+        iconsrc="/images/zoho/rli1.png"
       />
       {/* <section class="px-4 lg:px-16 py-20">
         <div class="flex flex-wrap container md:4/4 mx-auto">

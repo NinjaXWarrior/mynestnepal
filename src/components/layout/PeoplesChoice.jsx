@@ -23,6 +23,13 @@ function PeoplesChoice(children) {
     arrows: false,
     responsive: [
       {
+        breakpoint: 1280, // tablet breakpoint
+        settings: {
+          slidesToShow: 3,
+          slidesToScroll: 1,
+        },
+      },
+      {
         breakpoint: 768, // tablet breakpoint
         settings: {
           slidesToShow: 1,
@@ -79,7 +86,7 @@ function PeoplesChoice(children) {
             sourceserifprofont
           }
         >
-          The Reason Behind People's Choice...
+          The Reason Behind <span className="text-[#1818B3]">People's Choice...</span>
         </p>
 
         <SliderWrap>

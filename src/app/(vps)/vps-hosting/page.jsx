@@ -11,6 +11,8 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import BenefitsOfVPS from "./components/BenefitsOfVPS";
 import AfterHero from "@/components/reusables/AfterHero";
+import OtherSimilar from "./components/OtherSimilar";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -33,21 +35,25 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOScript />
       <NewHero />
       <AfterHero />
       <HostingPlans />
       <BenefitsOfVPS />
       <WeLoveHelping />
       <Comparison />
-      <RightLeft
-        subtitle="Dedicated Resources"
-        title="Your Choice of Dedicated Resources"
-        des="VPS hosting provides dedicated resources such as RAM (Random Access Memory), CPU, and storage specifically allocated to your virtual server, ensuring consistent performance and eliminating the risk of resource contention from other users."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/vps/1.png"
-        alt="get the dedicated resources for the vps you buy from nest nepal"
-      />
+      <div id="whynest">
+        <RightLeft
+          subtitle="Dedicated Resources"
+          title="Your Choice of Dedicated Resources"
+          des="VPS hosting provides dedicated resources such as RAM (Random Access Memory), CPU, and storage specifically allocated to your virtual server, ensuring consistent performance and eliminating the risk of resource contention from other users."
+          link="#plans"
+          buttonName="Get Started"
+          image="/images/vps/1.png"
+          alt="get the dedicated resources for the vps you buy from nest nepal"
+          iconsrc="/images/vps/rli1.png"
+        />
+      </div>
       <LeftRight
         subtitle="Root Access"
         title="Your Server, Your Control"
@@ -56,12 +62,14 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/vps/2.png"
         alt="Get the root control of the server"
+        iconsrc="/images/vps/rli2.png"
       />
-      <Benefits />
-      <WhyNest />
+      {/* <WhyNest /> */}
       <DomainSearch />
-      <FAQS />
+      <OtherSimilar />
+      <Benefits />
       <PeoplesChoice />
+      <FAQS />
     </>
   );
 }

@@ -1,56 +1,36 @@
 "use client";
 
 import React from "react";
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import { Globe } from "lucide-react";
 import { User } from "lucide-react";
 import { Lock } from "lucide-react";
 import { Settings } from "lucide-react";
-import ClipLoader from "react-spinners/ClipLoader";
 import Link from "next/link";
+import { WhoisContexts } from "@/context/WhoisContext";
 
 const Result = () => {
   const searchParams = useSearchParams();
+  const { whois } = React.useContext(WhoisContexts);
+  const router = useRouter();
 
   const domain = searchParams.get("domain");
 
-  const [loading, setLoading] = React.useState(true);
-  const [whoisData, setWhoisData] = React.useState(null);
-
   useEffect(() => {
-    const getData = async () => {
-      setWhoisData(null);
-      setLoading(true);
-      const data = await fetch(`/api/whois`, {
-        method: "POST",
-        credentials: "include",
-        body: JSON.stringify({
-          domain: domain,
-        }),
-      });
-      if (data.ok) {
-        const parsedData = await data.json();
-        setWhoisData(parsedData);
-        setLoading(false);
-      }
-    };
-    getData();
-  }, [domain]);
+    if (!whois) {
+      router.push(`/whois`);
+    }
+  }, []);
 
   return (
     <div className="container py-10">
-      {loading && (
-        <div className="min-h-[85vh] flex items-center justify-center">
-          <ClipLoader />
-        </div>
-      )}
-      {whoisData && (
+      {whois && (
         <div>
-          {whoisData.error ? (
+          {whois.error ? (
             <div className="">
-              {whoisData.error.error_code === 10006 ? (
+              {whois.error.error_code === 10006 ? (
                 <div className="w-full text-center min-h-[25vh] flex flex-col items-center justify-center font-[500] text-2xl">
                   <div>
                     No WHOIS data found for{" "}
@@ -72,7 +52,7 @@ const Result = () => {
                   </div>
                 </div>
               ) : (
-                <>{whoisData.error.error_message}</>
+                <>{whois.error.error_message}</>
               )}
             </div>
           ) : (
@@ -99,7 +79,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.domain ? whoisData.domain : domain}</td>
+                      <td>{whois.domain ? whois.domain : domain}</td>
                     </tr>
                     <tr>
                       <td>
@@ -109,7 +89,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.registrar.name}</td>
+                      <td>{whois.registrar.name}</td>
                     </tr>
                     <tr>
                       <td>
@@ -119,7 +99,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.status}</td>
+                      <td>{whois.status}</td>
                     </tr>
                     <tr>
                       <td>
@@ -130,7 +110,7 @@ const Result = () => {
                         </div>
                       </td>
                       <td>
-                        {whoisData.status.includes("clientTransferProhibited")
+                        {whois.status.includes("clientTransferProhibited")
                           ? "Not Allowed"
                           : "Allowed"}
                       </td>
@@ -144,9 +124,7 @@ const Result = () => {
                         </div>
                       </td>
                       <td>
-                        {new Date(whoisData.create_date).toLocaleString(
-                          "ne-NP"
-                        )}
+                        {new Date(whois.create_date).toLocaleString("ne-NP")}
                       </td>
                     </tr>
                     <tr>
@@ -158,9 +136,7 @@ const Result = () => {
                         </div>
                       </td>
                       <td>
-                        {new Date(whoisData.update_date).toLocaleString(
-                          "ne-NP"
-                        )}
+                        {new Date(whois.update_date).toLocaleString("ne-NP")}
                       </td>
                     </tr>
                     <tr>
@@ -172,9 +148,7 @@ const Result = () => {
                         </div>
                       </td>
                       <td>
-                        {new Date(whoisData.expire_date).toLocaleString(
-                          "ne-NP"
-                        )}
+                        {new Date(whois.expire_date).toLocaleString("ne-NP")}
                       </td>
                     </tr>
                     <tr>
@@ -187,7 +161,7 @@ const Result = () => {
                       </td>
                       <td>
                         <div className="flex flex-col">
-                          {whoisData.nameservers.map((nameserver) => (
+                          {whois.nameservers.map((nameserver) => (
                             <div>{nameserver}</div>
                           ))}
                         </div>
@@ -213,7 +187,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.registrant.name}</td>
+                      <td>{whois.registrant.name}</td>
                     </tr>
                     <tr>
                       <td>
@@ -223,7 +197,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.registrant.organization}</td>
+                      <td>{whois.registrant.organization}</td>
                     </tr>
                     <tr>
                       <td>
@@ -233,7 +207,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.registrant.street_address}</td>
+                      <td>{whois.registrant.street_address}</td>
                     </tr>
                     <tr>
                       <td>
@@ -243,7 +217,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.registrant.city}</td>
+                      <td>{whois.registrant.city}</td>
                     </tr>
                     <tr>
                       <td>
@@ -253,7 +227,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.registrant.region}</td>
+                      <td>{whois.registrant.region}</td>
                     </tr>
                     <tr>
                       <td>
@@ -263,7 +237,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.registrant.zip_code}</td>
+                      <td>{whois.registrant.zip_code}</td>
                     </tr>
                     <tr>
                       <td>
@@ -273,7 +247,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.registrant.country}</td>
+                      <td>{whois.registrant.country}</td>
                     </tr>
                     <tr>
                       <td>
@@ -283,7 +257,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.registrant.phone}</td>
+                      <td>{whois.registrant.phone}</td>
                     </tr>
                     <tr>
                       <td>
@@ -293,7 +267,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.registrant.fax}</td>
+                      <td>{whois.registrant.fax}</td>
                     </tr>
                     <tr>
                       <td>
@@ -303,7 +277,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.registrant.email}</td>
+                      <td>{whois.registrant.email}</td>
                     </tr>
                   </table>
                 </div>
@@ -325,7 +299,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.admin.name}</td>
+                      <td>{whois.admin.name}</td>
                     </tr>
                     <tr>
                       <td>
@@ -335,7 +309,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.admin.organization}</td>
+                      <td>{whois.admin.organization}</td>
                     </tr>
                     <tr>
                       <td>
@@ -345,7 +319,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.admin.street_address}</td>
+                      <td>{whois.admin.street_address}</td>
                     </tr>
                     <tr>
                       <td>
@@ -355,7 +329,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.admin.city}</td>
+                      <td>{whois.admin.city}</td>
                     </tr>
                     <tr>
                       <td>
@@ -365,7 +339,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.admin.region}</td>
+                      <td>{whois.admin.region}</td>
                     </tr>
                     <tr>
                       <td>
@@ -375,7 +349,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.admin.zip_code}</td>
+                      <td>{whois.admin.zip_code}</td>
                     </tr>
                     <tr>
                       <td>
@@ -385,7 +359,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.admin.country}</td>
+                      <td>{whois.admin.country}</td>
                     </tr>
                     <tr>
                       <td>
@@ -395,7 +369,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.admin.phone}</td>
+                      <td>{whois.admin.phone}</td>
                     </tr>
                     <tr>
                       <td>
@@ -405,7 +379,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.admin.fax}</td>
+                      <td>{whois.admin.fax}</td>
                     </tr>
                     <tr>
                       <td>
@@ -415,7 +389,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.admin.email}</td>
+                      <td>{whois.admin.email}</td>
                     </tr>
                   </table>
                 </div>
@@ -437,7 +411,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.tech.name}</td>
+                      <td>{whois.tech.name}</td>
                     </tr>
                     <tr>
                       <td>
@@ -447,7 +421,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.tech.organization}</td>
+                      <td>{whois.tech.organization}</td>
                     </tr>
                     <tr>
                       <td>
@@ -457,7 +431,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.tech.street_address}</td>
+                      <td>{whois.tech.street_address}</td>
                     </tr>
                     <tr>
                       <td>
@@ -467,7 +441,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.tech.city}</td>
+                      <td>{whois.tech.city}</td>
                     </tr>
                     <tr>
                       <td>
@@ -477,7 +451,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.tech.region}</td>
+                      <td>{whois.tech.region}</td>
                     </tr>
                     <tr>
                       <td>
@@ -487,7 +461,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.tech.zip_code}</td>
+                      <td>{whois.tech.zip_code}</td>
                     </tr>
                     <tr>
                       <td>
@@ -497,7 +471,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.tech.country}</td>
+                      <td>{whois.tech.country}</td>
                     </tr>
                     <tr>
                       <td>
@@ -507,7 +481,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.tech.phone}</td>
+                      <td>{whois.tech.phone}</td>
                     </tr>
                     <tr>
                       <td>
@@ -517,7 +491,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.tech.fax}</td>
+                      <td>{whois.tech.fax}</td>
                     </tr>
                     <tr>
                       <td>
@@ -527,7 +501,7 @@ const Result = () => {
                           </div>
                         </div>
                       </td>
-                      <td>{whoisData.tech.email}</td>
+                      <td>{whois.tech.email}</td>
                     </tr>
                   </table>
                 </div>
@@ -550,7 +524,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.domain ? whoisData.domain : domain}</td>
+                    <td>{whois.domain ? whois.domain : domain}</td>
                   </tr>
                   <tr>
                     <td>
@@ -560,7 +534,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.domain_id}</td>
+                    <td>{whois.domain_id}</td>
                   </tr>
                   <tr>
                     <td>
@@ -570,7 +544,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.registrar.name}</td>
+                    <td>{whois.registrar.name}</td>
                   </tr>
                   <tr>
                     <td>
@@ -580,7 +554,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.status}</td>
+                    <td>{whois.status}</td>
                   </tr>
                   <tr>
                     <td>
@@ -590,7 +564,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.create_date}</td>
+                    <td>{whois.create_date}</td>
                   </tr>
                   <tr>
                     <td>
@@ -600,7 +574,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.update_date}</td>
+                    <td>{whois.update_date}</td>
                   </tr>
                   <tr>
                     <td>
@@ -610,7 +584,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.expire_date}</td>
+                    <td>{whois.expire_date}</td>
                   </tr>
                   <tr>
                     <td>
@@ -620,7 +594,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.domain_age}</td>
+                    <td>{whois.domain_age}</td>
                   </tr>
                   <tr>
                     <td>
@@ -630,7 +604,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.whois_server}</td>
+                    <td>{whois.whois_server}</td>
                   </tr>
                   <tr>
                     <td>
@@ -642,7 +616,7 @@ const Result = () => {
                     </td>
                     <td>
                       <div className="flex flex-col">
-                        {whoisData.nameservers.map((nameserver) => (
+                        {whois.nameservers.map((nameserver) => (
                           <div>{nameserver}</div>
                         ))}
                       </div>
@@ -656,7 +630,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.registrant.name}</td>
+                    <td>{whois.registrant.name}</td>
                   </tr>
                   <tr>
                     <td>
@@ -666,7 +640,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.registrant.organization}</td>
+                    <td>{whois.registrant.organization}</td>
                   </tr>
                   <tr>
                     <td>
@@ -676,7 +650,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.registrant.street_address}</td>
+                    <td>{whois.registrant.street_address}</td>
                   </tr>
                   <tr>
                     <td>
@@ -686,7 +660,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.registrant.city}</td>
+                    <td>{whois.registrant.city}</td>
                   </tr>
                   <tr>
                     <td>
@@ -696,7 +670,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.registrant.region}</td>
+                    <td>{whois.registrant.region}</td>
                   </tr>
                   <tr>
                     <td>
@@ -706,7 +680,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.registrant.zip_code}</td>
+                    <td>{whois.registrant.zip_code}</td>
                   </tr>
                   <tr>
                     <td>
@@ -716,7 +690,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.registrant.country}</td>
+                    <td>{whois.registrant.country}</td>
                   </tr>
                   <tr>
                     <td>
@@ -726,7 +700,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.registrant.phone}</td>
+                    <td>{whois.registrant.phone}</td>
                   </tr>
                   <tr>
                     <td>
@@ -736,7 +710,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.registrant.fax}</td>
+                    <td>{whois.registrant.fax}</td>
                   </tr>
                   <tr>
                     <td>
@@ -746,7 +720,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.registrant.email}</td>
+                    <td>{whois.registrant.email}</td>
                   </tr>
                   <tr>
                     <td>
@@ -756,7 +730,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.admin.name}</td>
+                    <td>{whois.admin.name}</td>
                   </tr>
                   <tr>
                     <td>
@@ -766,7 +740,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.admin.organization}</td>
+                    <td>{whois.admin.organization}</td>
                   </tr>
                   <tr>
                     <td>
@@ -776,7 +750,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.admin.street_address}</td>
+                    <td>{whois.admin.street_address}</td>
                   </tr>
                   <tr>
                     <td>
@@ -786,7 +760,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.admin.city}</td>
+                    <td>{whois.admin.city}</td>
                   </tr>
                   <tr>
                     <td>
@@ -796,7 +770,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.admin.region}</td>
+                    <td>{whois.admin.region}</td>
                   </tr>
                   <tr>
                     <td>
@@ -806,7 +780,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.admin.zip_code}</td>
+                    <td>{whois.admin.zip_code}</td>
                   </tr>
                   <tr>
                     <td>
@@ -816,7 +790,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.admin.country}</td>
+                    <td>{whois.admin.country}</td>
                   </tr>
                   <tr>
                     <td>
@@ -826,7 +800,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.admin.phone}</td>
+                    <td>{whois.admin.phone}</td>
                   </tr>
                   <tr>
                     <td>
@@ -836,7 +810,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.admin.fax}</td>
+                    <td>{whois.admin.fax}</td>
                   </tr>
                   <tr>
                     <td>
@@ -846,7 +820,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.admin.email}</td>
+                    <td>{whois.admin.email}</td>
                   </tr>
                   <tr>
                     <td>
@@ -856,7 +830,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.tech.name}</td>
+                    <td>{whois.tech.name}</td>
                   </tr>
                   <tr>
                     <td>
@@ -866,7 +840,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.tech.organization}</td>
+                    <td>{whois.tech.organization}</td>
                   </tr>
                   <tr>
                     <td>
@@ -876,7 +850,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.tech.street_address}</td>
+                    <td>{whois.tech.street_address}</td>
                   </tr>
                   <tr>
                     <td>
@@ -886,7 +860,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.tech.city}</td>
+                    <td>{whois.tech.city}</td>
                   </tr>
                   <tr>
                     <td>
@@ -896,7 +870,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.tech.region}</td>
+                    <td>{whois.tech.region}</td>
                   </tr>
                   <tr>
                     <td>
@@ -906,7 +880,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.tech.zip_code}</td>
+                    <td>{whois.tech.zip_code}</td>
                   </tr>
                   <tr>
                     <td>
@@ -916,7 +890,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.tech.country}</td>
+                    <td>{whois.tech.country}</td>
                   </tr>
                   <tr>
                     <td>
@@ -926,7 +900,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.tech.phone}</td>
+                    <td>{whois.tech.phone}</td>
                   </tr>
                   <tr>
                     <td>
@@ -936,7 +910,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.tech.fax}</td>
+                    <td>{whois.tech.fax}</td>
                   </tr>
                   <tr>
                     <td>
@@ -946,7 +920,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.tech.email}</td>
+                    <td>{whois.tech.email}</td>
                   </tr>
                   <tr>
                     <td>
@@ -956,7 +930,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.billing.name}</td>
+                    <td>{whois.billing.name}</td>
                   </tr>
                   <tr>
                     <td>
@@ -966,7 +940,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.billing.organization}</td>
+                    <td>{whois.billing.organization}</td>
                   </tr>
                   <tr>
                     <td>
@@ -976,7 +950,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.billing.street_address}</td>
+                    <td>{whois.billing.street_address}</td>
                   </tr>
                   <tr>
                     <td>
@@ -986,7 +960,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.billing.city}</td>
+                    <td>{whois.billing.city}</td>
                   </tr>
                   <tr>
                     <td>
@@ -996,7 +970,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.billing.region}</td>
+                    <td>{whois.billing.region}</td>
                   </tr>
                   <tr>
                     <td>
@@ -1006,7 +980,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.billing.zip_code}</td>
+                    <td>{whois.billing.zip_code}</td>
                   </tr>
                   <tr>
                     <td>
@@ -1016,7 +990,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.billing.country}</td>
+                    <td>{whois.billing.country}</td>
                   </tr>
                   <tr>
                     <td>
@@ -1026,7 +1000,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.billing.phone}</td>
+                    <td>{whois.billing.phone}</td>
                   </tr>
                   <tr>
                     <td>
@@ -1036,7 +1010,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.billing.fax}</td>
+                    <td>{whois.billing.fax}</td>
                   </tr>
                   <tr>
                     <td>
@@ -1046,7 +1020,7 @@ const Result = () => {
                         </div>
                       </div>
                     </td>
-                    <td>{whoisData.billing.email}</td>
+                    <td>{whois.billing.email}</td>
                   </tr>
                 </table>
               </div>

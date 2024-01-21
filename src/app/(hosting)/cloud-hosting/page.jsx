@@ -11,6 +11,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import Benefits from "./components/Benefits";
 import WhyNest from "./components/WhyNest";
 import AfterHero from "@/components/reusables/AfterHero";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -33,21 +34,25 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOScript />
       <NewHero />
       <AfterHero />
       <HostingPlans />
       <BenefitsOfWeb />
       <WeLoveHelping />
       <Comparison />
-      <RightLeft
-        subtitle="eCommerce Business"
-        title="Your Online Store powered by Cloud."
-        des="Looking for a reliable hosting solution to power your online store? Look no further than cloud hosting! With its flexible, scalable, and high-performance infrastructure, cloud hosting is the perfect choice for any online retailer."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/cloud-hosting/1.jpg"
-        alt="Your Online Store powered by Cloud."
-      />
+      <div id="whynest">
+        <RightLeft
+          subtitle="eCommerce Business"
+          title="Your Online Store powered by Cloud."
+          des="Looking for a reliable hosting solution to power your online store? Look no further than cloud hosting! With its flexible, scalable, and high-performance infrastructure, cloud hosting is the perfect choice for any online retailer."
+          link="#plans"
+          buttonName="Get Started"
+          image="/images/cloud-hosting/1.jpg"
+          alt="Your Online Store powered by Cloud."
+          iconsrc="/images/cloud-hosting/rli1.png"
+        />
+      </div>
       <LeftRight
         subtitle="Transfer to us"
         title="Free Migration"
@@ -56,16 +61,18 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/cloud-hosting/2.jpg"
         alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
+        iconsrc="/images/cloud-hosting/rli2.png"
       />
       <Benefits />
       <RightLeft
-        subtitle="eCommerce Business"
-        title="Your Online Store powered by Cloud."
-        des="Looking for a reliable hosting solution to power your online store? Look no further than cloud hosting! With its flexible, scalable, and high-performance infrastructure, cloud hosting is the perfect choice for any online retailer."
+        subtitle="Robust Disaster Recovery"
+        title="Cloud Security: Ensuring Data Protection and Business Continuity"
+        des="Benefit your online presence from the vital importance of cloud security in creating strong disaster recovery plans. It ensures comprehensive protection for data and the seamless continuity of business operations. The main objective is to guarantee that cloud-based systems can efficiently handle and bounce back from unexpected disruptions, strengthening overall business resilience."
         link="#plans"
         buttonName="Get Started"
         image="/images/cloud-hosting/3.jpg"
         alt="Your Online Store powered by Cloud."
+        iconsrc="/images/cloud-hosting/rli3.png"
       />
       <LeftRight
         subtitle="Super power Cloud"
@@ -75,11 +82,12 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/cloud-hosting/4.jpg"
         alt="By leveraging the power of cloud hosting, you can ensure that your website or application is always running smoothly, even during times of high traffic or unexpected spikes in demand."
+        iconsrc="/images/cloud-hosting/rli1.png"
       />
-      <WhyNest />
+      {/* <WhyNest /> */}
       <DomainSearch />
-      <FAQS />
       <PeoplesChoice />
+      <FAQS />
     </>
   );
 }

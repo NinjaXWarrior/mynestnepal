@@ -11,8 +11,24 @@ import { useRef } from "react";
 import EachPlan from "@/components/reusables/universal/eachPlan";
 import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 import Image from "next/image";
+import { useState } from "react";
+import { poppinsfont } from "@/components/font/poppins";
+import { useEffect } from "react";
+import onWheelSlider from "@/lib/plansScroll";
 
 function Plans() {
+  const [billingCycle, setBillingCycle] = useState("annually");
+
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "business-basic": {
+      annually: 0,
+    },
+  });
+
+  useEffect(() => {
+    console.log(updatedPrices);
+  }, [updatedPrices]);
+
   var settings = {
     dots: true,
     dotsClass: "custom-dots",
@@ -46,7 +62,7 @@ function Plans() {
       -moz-user-select: text;
       -ms-user-select: text;
       user-select: text;
-      
+
       .slick-list {
         overflow: visible !important;
         .slick-track {
@@ -102,8 +118,28 @@ function Plans() {
     }
   `;
 
+  useEffect(() => {
+    const getPrices = async () => {
+      const prices = await fetch(`/api/whcms`);
+
+      const data = await prices.json();
+
+      data.map((item) => {
+        if (item.slug === "office365-business-basic") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "business-basic": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        }
+      });
+    };
+    getPrices();
+  }, []);
+
   return (
-    <section class="mt-16 px-4 lg:px-16">
+    <section class="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
       <div class="container mx-auto">
         <div className="mx-auto flex flex-col gap-4 items-center">
           <p
@@ -117,152 +153,182 @@ function Plans() {
           </p>
         </div>
 
-        <SliderWrap>
-          <Slider {...settings} ref={ref}>
-            <EachPlanBest
-              bgColor="bg-[#1818B3]"
-              productTitle="Business Basic"
-              productMoto="Get Started with Microsoft Office 365"
-              price="499"
-              duration="user/mo"
-              savings="Receive Quotation in Your Mail"
-              renews=" "
-              buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-basic"
-            >
-              <ul class="space-y-3 mt-4">
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">
-                    <span class="font-semibold">Web and mobile </span>versions
-                    of Microsoft 365 apps only
-                  </p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">
-                    Chat, call, meet up to{" "}
-                    <span class="font-semibold">300 attendees</span>
-                  </p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">
-                    <span class="font-semibold">1 TB </span>of cloud storage per
-                    user
-                  </p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">Business-class email</p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">Standard security</p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">Anytime phone and web support</p>
-                </li>
-              </ul>
-            </EachPlanBest>
-            {/* <!-- web essential plan starts here --> */}
-            <EachPlan
-              bgColor="bg-white"
-              productTitle="Business Standard"
-              productMoto="Transform Your Business with Email Plus"
-              price="XXX"
-              duration="user/mo"
-              buttonName="Get A Quotation"
-              savings="Receive Quotation in Your Mail"
-              renews=" "
-              buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
-            >
-              <ul class="space-y-3 mt-4">
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">
-                    Desktop versions of Microsoft 365 apps with premium features
-                  </p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">Easily host webinars</p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">
-                    Attendee registration and reporting tools
-                  </p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">Manage customer appointments</p>
-                </li>
-              </ul>
-            </EachPlan>
-            {/* <!-- web plus plan starts here --> */}
-            <EachPlan
-              bgColor="bg-white"
-              productTitle="Business Premium"
-              productMoto="Unleash Potential with Online Business Essentials."
-              price="XXX"
-              buttonName="Get A Quotation"
-              duration="user/mo"
-              savings="Receive Quotation in Your Mail"
-              renews=" "
-              buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
-            >
-              <ul class="space-y-3 mt-4">
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">Advanced security</p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">Access and data control</p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">Cyberthreat protection</p>
-                </li>
-              </ul>
-            </EachPlan>
+        <div
+          onMouseOver={() => {
+            const html = document.querySelector("html");
+            html.style.overscrollBehaviorX = "none";
 
-            {/* <!-- web ultimate plan starts here --> */}
-            <EachPlan
-              bgColor="bg-white"
-              productTitle="Apps for business"
-              productMoto="Unleash Potential with Online Business Essentials."
-              price="XXX"
-              buttonName="Get A Quotation"
-              duration="user/mo"
-              savings="Receive Quotation in Your Mail"
-              renews=" "
-              buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
-            >
-              <ul class="space-y-3 mt-4">
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">
-                    Desktop versions of Microsoft 365 apps with premium features
-                  </p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">1 TB of cloud storage per user</p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">Standard security</p>
-                </li>
-                <li class="flex items-center gap-3">
-                  <i class="bi bi-check2"></i>
-                  <p class="text-sm">Anytime phone and web support</p>
-                </li>
-              </ul>
-            </EachPlan>
-          </Slider>
-        </SliderWrap>
+            const body = document.querySelector("body");
+            body.style.overscrollBehaviorX = "none";
+
+            if (window?.safari) {
+              history.pushState(null, null, location.href);
+              window.onpopstate = function () {
+                history.go(1);
+              };
+            }
+          }}
+          onMouseOut={() => {
+            const html = document.querySelector("html");
+            html.style.overscrollBehaviorX = "auto";
+
+            const body = document.querySelector("body");
+            body.style.overscrollBehaviorX = "auto";
+          }}
+        >
+          <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
+            <Slider {...settings} ref={ref}>
+              <EachPlanBest
+                bgColor="bg-[#1818B3]"
+                productTitle="Business Basic"
+                productMoto="Get Started with Microsoft Office 365"
+                price={updatedPrices["business-basic"].annually}
+                billingCycle={billingCycle}
+                duration="user/mo"
+                savings="Receive Quotation in Your Mail"
+                renews=" "
+                buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/office365-business-basic"
+              >
+                <ul class="space-y-3 mt-4">
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold">Web and mobile </span>versions
+                      of Microsoft 365 apps only
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">
+                      Chat, call, meet up to{" "}
+                      <span class="font-semibold">300 attendees</span>
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">
+                      <span class="font-semibold">1 TB </span>of cloud storage
+                      per user
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">Business-class email</p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">Standard security</p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">Anytime phone and web support</p>
+                  </li>
+                </ul>
+              </EachPlanBest>
+              {/* <!-- web essential plan starts here --> */}
+              <EachPlan
+                bgColor="bg-white"
+                productTitle="Business Standard"
+                productMoto="Transform Your Business with Email Plus"
+                price="X,XXX"
+                billingCycle={billingCycle}
+                duration="user/mo"
+                buttonName="Get A Quotation"
+                savings="Receive Quotation in Your Mail"
+                renews=" "
+                buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
+              >
+                <ul class="space-y-3 mt-4">
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">
+                      Desktop versions of Microsoft 365 apps with premium
+                      features
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">Easily host webinars</p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">
+                      Attendee registration and reporting tools
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">Manage customer appointments</p>
+                  </li>
+                </ul>
+              </EachPlan>
+              {/* <!-- web plus plan starts here --> */}
+              <EachPlan
+                bgColor="bg-white"
+                productTitle="Business Premium"
+                productMoto="Unleash Potential with Online Business Essentials."
+                price="X,XXX"
+                billingCycle={billingCycle}
+                buttonName="Get A Quotation"
+                duration="user/mo"
+                savings="Receive Quotation in Your Mail"
+                renews=" "
+                buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
+              >
+                <ul class="space-y-3 mt-4">
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">Advanced security</p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">Access and data control</p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">Cyberthreat protection</p>
+                  </li>
+                </ul>
+              </EachPlan>
+
+              {/* <!-- web ultimate plan starts here --> */}
+              <EachPlan
+                bgColor="bg-white"
+                productTitle="Apps for business"
+                productMoto="Unleash Potential with Online Business Essentials."
+                price="X,XXX"
+                billingCycle={billingCycle}
+                buttonName="Get A Quotation"
+                duration="user/mo"
+                savings="Receive Quotation in Your Mail"
+                renews=" "
+                buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
+              >
+                <ul class="space-y-3 mt-4">
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">
+                      Desktop versions of Microsoft 365 apps with premium
+                      features
+                    </p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">1 TB of cloud storage per user</p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">Standard security</p>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <i class="bi bi-check2"></i>
+                    <p class="text-sm">Anytime phone and web support</p>
+                  </li>
+                </ul>
+              </EachPlan>
+            </Slider>
+          </SliderWrap>
+        </div>
 
         <div class="grid md:grid-cols-3 mt-16"></div>
       </div>

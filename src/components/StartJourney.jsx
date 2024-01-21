@@ -4,11 +4,11 @@ import { poppinsfont } from "./font/poppins";
 
 function StartJourney() {
   return (
-    <section class="px-4 lg:px-16 pt-16 pb-8  flex flex-col grow-0 justify-center items-center bg-[#1818B3]">
+    <section class="px-4 lg:px-16 pt-16 pb-8  flex flex-col grow-0 justify-center items-center bg-[#1818B3] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain">
       <div class="container mx-auto flex flex-col justify-center items-center">
         <div
           class={
-            "text-center font-bold lg:text-4xl md:text-3xl text-3xl flex gap-4 flex-col justify-center items-center text-[#ffffff] max-w-[1200px] " +
+            "text-center font-bold lg:text-4xl lg:leading-[48px] md:text-3xl text-3xl flex gap-4 flex-col justify-center items-center text-[#ffffff] max-w-[1000px] " +
             sourceserifprofont
           }
         >
@@ -16,7 +16,7 @@ function StartJourney() {
           in Nepal!
         </div>
 
-        <div class="mx-auto flex justify-center items-center my-8 flex-row">
+        <div class="mx-auto flex justify-center items-center mt-16 mb-8 flex-row">
           <div class="mx-2">
             <Link
               href="https://wa.me/+9779815111199"

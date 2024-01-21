@@ -7,6 +7,7 @@ import React from "react";
 import { MoveUpRight } from "lucide-react";
 import { interfont } from "@/components/font/inter";
 import Modal from "@/components/reusables/Modal";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
 const NewHero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
@@ -20,41 +21,44 @@ const NewHero = () => {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <section class="text-[rgb(255,255,255)] bg-gradient-to-r from-[#1512B1] to-[#3166C2] relative">
+      <section class="text-[#363636] bg-gradient-to-r from-[#F1F8FF] to-[#F1F8FF] relative">
         <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
           <div className="md:container flex flex-row w-full items-center">
             <div className="flex flex-col items-start justify-center xl:ms-16 basis-full xl:basis-3/5">
               <p
                 class={
-                  "uppercase font-[600] tracking-wider lg:text-left z-[1] " +
+                  "uppercase font-[400] tracking-wider text-[14px] lg:text-left z-[1] " +
                   poppinsfont
                 }
               >
-                Managed cloud HOSTING IN NEPAL
+                WORDPRESS HOSTING IN NEPAL
               </p>
               <p
                 class={
                   "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[600px] " +
-                  interfont
+                  sourceserifprofont
                 }
               >
-                <span className="text-[#1DFFFF]">WordPress</span> Hosting for
-                Seamless <span className="text-[#1DFFFF]">Performance</span>
+                <span className="text-[#1818B3]">WordPress</span> Hosting for
+                Seamless <span className="text-[#1818B3]">Performance</span>
               </p>
               <div
                 className={
-                  "font-[400] text-[16px] max-w-[600px] mt-2 " + poppinsfont
+                  "font-[400] text-[16px] leading-6 max-w-[500px] mt-2 text-[#393939] " +
+                  poppinsfont
                 }
               >
-                Fast, secure, and scalable hosting solutions tailored to elevate
-                your WordPress website's performance and reliability seamlessly.
+                Enhance your WordPress website's performance and reliability
+                effortlessly with our speed, secure, and scalable hosting
+                solutions, custom-designed to meet your needs for speed and
+                dependability.
               </div>
               <div className="flex gap-5 mt-8 items-center justify-center">
                 <div>
                   <Link
                     href="#plans"
                     className={
-                      "bg-[#1DFFFF] hover:bg-[#45dbdb] text-[#183290] border border-[#45dbdb] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
+                      "bg-[#1818B3] hover:bg-[#1d2a5b] rounded-[2px] text-white border border-[#1818B3] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
                       poppinsfont
                     }
                   >
@@ -65,7 +69,7 @@ const NewHero = () => {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center border-white border hover:bg-white hover:text-[#183290] transition-all duration-300 ease-in-out " +
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#424B57] hover:text-[#1818B3] transition-all duration-300 ease-in-out " +
                       poppinsfont
                     }
                   >
@@ -75,10 +79,10 @@ const NewHero = () => {
                 </div>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border">
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -88,10 +92,10 @@ const NewHero = () => {
                     performance
                   </div>
                 </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border">
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -101,10 +105,10 @@ const NewHero = () => {
                     hosting
                   </div>
                 </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border">
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -113,10 +117,10 @@ const NewHero = () => {
                     <span className="text-[20px]">🥇</span> 99% Uptime guarantee
                   </div>
                 </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border">
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -128,25 +132,33 @@ const NewHero = () => {
                 </div>
               </div>
             </div>
-            <div className="xl:flex items-center justify-center hidden relative pe-16 basis-2/5">
+            <div className="xl:flex items-center justify-center hidden relative">
               <div className="flex items-center justify-center relative">
                 <Image
                   src="/images/wordpress/main.png"
-                  width={425}
-                  height={425}
+                  width={550}
+                  height={550}
                   className="z-[1]"
                 />
-                <div className="hero-image-shadow absolute"></div>
               </div>
-              <div className="bg-white rounded-2xl text-black p-5 absolute right-20 bottom-20 box-glow z-[2]">
-                <div className="font-[400] text-[#4D4D4D] text-[14px]">
-                  Available Only at{" "}
+
+              <div
+                className="bg-white rounded-2xl text-black p-5 absolute right-10 bottom-10 box-glow z-[2] flex flex-col items-start justify-center"
+                style={{ boxShadow: "-6px 3px 14px 0px #4AB5F71A" }}
+              >
+                <div
+                  className={
+                    "font-[400] text-[#4D4D4D] text-[14px] " + poppinsfont
+                  }
+                >
+                  Available Only at
                 </div>
-                <div className="font-['Yeseva_One'] font-[700] text-[32px] text-[#F58400] mt-1">
-                  <span className="text-[24px]">Rs.</span> 2,499/mo
+                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-[#F58400] mt-1 leading-8">
+                  <span className="text-[24px]">Rs.</span> 2,499
+                  <span className="text-[32px]">/mo</span>
                 </div>
-                <Link href="#plans" className="mt-4">
-                  <button className="bg-[#1818B3] w-[144px] h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
+                <Link href="#plans" className="mt-6 w-full">
+                  <button className="bg-[#1818B3] w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
                     Host website
                   </button>
                 </Link>

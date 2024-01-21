@@ -2,6 +2,7 @@
 
 import { interfont } from "@/components/font/inter";
 import { poppinsfont } from "@/components/font/poppins";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
@@ -36,36 +37,29 @@ const NewHero = () => {
               <div className="bg-white rounded-2xl text-black p-5 absolute right-10 bottom-6 box-glow flex flex-col z-[2]">
                 <div
                   className={
-                    "font-[600] text-[#4D4D4D] text-[10px] ps-1 " + poppinsfont
+                    "font-[400] text-[#4D4D4D] text-[14px] " + poppinsfont
                   }
                 >
                   Available Only at
                 </div>
-                <div className="font-[600] text-[40px] text-[#183290] leading-10">
-                  Rs. 499
+                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-[#F58400] mt-1 leading-8">
+                  <span className="text-[24px]">Rs.</span> 499
+                  <span className="text-[32px]">/mo</span>
                 </div>
                 <div
-                  className={
-                    "w-full text-right font-[600] text-[10px] text-[#8E8E8E] " +
-                    poppinsfont
-                  }
+                  className="mt-6 w-full"
+                  onClick={() => setIsModalOpen(true)}
                 >
-                  per month
-                </div>
-                <div className="text-[#FFC46C] font-[400] text-[24px] text-center mt-1">
-                  <s>Rs.999</s>
-                </div>
-                <Link href="#plans" className="mt-3 w-full">
-                  <button className="bg-[#183290] h-[38px] rounded-[10px] text-white text-[12px] w-full hover:bg-[#1d2a5b] transition-all duration-200 ease-in-out">
+                  <button className="bg-[#1818B3] w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
                     Get a quotation
                   </button>
-                </Link>
+                </div>
               </div>
             </div>
             <div className="flex flex-col items-start justify-center basis-full xl:basis-3/5">
               <p
                 class={
-                  "uppercase font-[600] tracking-wider lg:text-left z-[1] text-[#808080] " +
+                  "uppercase font-[400] tracking-wider lg:text-left z-[1] text-[#808080] text-[14px] " +
                   poppinsfont
                 }
               >
@@ -73,8 +67,8 @@ const NewHero = () => {
               </p>
               <div
                 class={
-                  "text-[#3686F7] w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic " +
-                  interfont
+                  "text-[#363636] w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic " +
+                  sourceserifprofont
                 }
               >
                 Collaborate, Create &
@@ -103,7 +97,7 @@ const NewHero = () => {
                   <Link
                     href="#plans"
                     className={
-                      "bg-[#183290] hover:bg-[#1d2a5b] text-white border border-[#183290] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
+                      "bg-[#1818B3] hover:bg-[#1d2a5b] text-white border border-[#1818B3] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
                       poppinsfont
                     }
                   >
@@ -127,7 +121,7 @@ const NewHero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -140,7 +134,7 @@ const NewHero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -153,7 +147,7 @@ const NewHero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />
@@ -165,7 +159,7 @@ const NewHero = () => {
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
-                      src="/images/hero/hero-check.png"
+                      src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
                     />

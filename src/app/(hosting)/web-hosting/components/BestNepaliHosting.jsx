@@ -8,12 +8,13 @@ function BestNepaliHosting() {
     <>
       <RightLeft
         subtitle="Affordable and Beginner friendly."
-        title="Anyone can get it, Anyone can use it."
+        title="Convenient and User-Friendly"
         image="/images/web-hosting/web-rl.jpg"
         alt="Nest Nepal provides smooth experience to your online business increasing the site speed"
-        des="Web Hosting allows multiple websites to share server resources, making it a cost-effective option for individuals and small businesses starting their online presence."
+        des="Explore user-friendly Web Hosting, where multiple websites can efficiently share server resources. It is a cost-effective option for individuals and small businesses starting their online presence ensuring an accessible and efficient start to their digital journey."
         buttonName="Get Started"
         link="#plans"
+        iconsrc="/images/zoho/rli1.png"
       />
       {/* <section class="px-4 lg:px-16 py-20">
       <div class="flex flex-wrap container md:4/4 mx-auto">

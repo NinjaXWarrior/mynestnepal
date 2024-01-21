@@ -10,6 +10,7 @@ import PoweredByTomcat from "./components/PoweredByTomcat";
 import InOurHands from "./components/InOurHands";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import FAQS from "./components/FAQS";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -32,6 +33,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOScript />
       <Hero />
       <Features />
       <HostingPlans />

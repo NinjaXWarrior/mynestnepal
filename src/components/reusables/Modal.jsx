@@ -759,7 +759,7 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
                               productDataObject.billingCycle === "monthly"
                                 ? "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#4352eb] bg-[#4352eb] text-white transition-all ease-in-out duration-300 cursor-pointer " +
                                   poppinsfont
-                                : "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#cdcdcd] hover:bg-[#4352eb] hover:text-white transition-all ease-in-out duration-300 cursor-pointer " +
+                                : "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#cdcdcd] hover:bg-[#4352eb] hover:border-[#4352eb] hover:text-white transition-all ease-in-out duration-300 cursor-pointer " +
                                   poppinsfont
                             }
                             onClick={() =>
@@ -776,7 +776,7 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
                               productDataObject.billingCycle === "annually"
                                 ? "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#4352eb] bg-[#4352eb] text-white transition-all ease-in-out duration-300 cursor-pointer " +
                                   poppinsfont
-                                : "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#cdcdcd] hover:bg-[#4352eb] hover:text-white transition-all ease-in-out duration-300 cursor-pointer " +
+                                : "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#cdcdcd] hover:bg-[#4352eb] hover:border-[#4352eb] hover:text-white transition-all ease-in-out duration-300 cursor-pointer " +
                                   poppinsfont
                             }
                             onClick={() =>
@@ -793,7 +793,7 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
                               productDataObject.billingCycle === "tri-annually"
                                 ? "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#4352eb] bg-[#4352eb] text-white transition-all ease-in-out duration-300 cursor-pointer " +
                                   poppinsfont
-                                : "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#cdcdcd] hover:bg-[#4352eb] hover:text-white transition-all ease-in-out duration-300 cursor-pointer " +
+                                : "text-[13px] px-[10px] py-[6px] rounded-lg border border-[#cdcdcd] hover:bg-[#4352eb] hover:border-[#4352eb] hover:text-white transition-all ease-in-out duration-300 cursor-pointer " +
                                   poppinsfont
                             }
                             onClick={() =>

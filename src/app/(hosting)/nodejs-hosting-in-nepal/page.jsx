@@ -14,6 +14,7 @@ import AndMore from "./components/AndMore";
 import LakhsOfPlugins from "./components/LakhsOfPlugins";
 import FAQS from "./components/FAQS";
 import BenefitsOfNodejsHosting from "./components/BenefitsOfNodejsHosting";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -36,6 +37,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOScript />
       <Hero />
       <AfterHero />
       <HostingPlans />

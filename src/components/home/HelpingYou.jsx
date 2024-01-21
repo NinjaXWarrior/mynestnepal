@@ -8,7 +8,12 @@ const HelpingYou = () => {
     <div className="container w-full my-24">
       <div className="flex flex-row flex-wrap w-full items-center justify-center">
         <div className="basis-full md:basis-1/2">
-          <div className={"font-[700] text-[40px] text-center md:text-start " + sourceserifprofont}>
+          <div
+            className={
+              "font-[700] text-[40px] text-center md:text-start " +
+              sourceserifprofont
+            }
+          >
             Expert help for Beginners, pros and just about anyone.
           </div>
           <div className="font-[500] mt-4 text-center md:text-start text-md md:text-lg">
@@ -49,8 +54,8 @@ const HelpingYou = () => {
                   "text-[14px] text-center font-[400] mt-4 " + poppinsfont
                 }
               >
-                Every Nest Nepal account comes with a free 24/7 chat and a phone
-                support.
+                Launch your business effortlessly with Nest Nepal's
+                beginner-friendly support
               </div>
             </div>
             <div className="bg-[#F5F5F5] rounded-[12px] p-5 me-4 flex flex-col items-center justify-center mt-6 md:mt-0">
