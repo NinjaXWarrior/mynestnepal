@@ -11,6 +11,7 @@ import EachPlan from "@/components/reusables/universal/eachPlan";
 import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 import { useState } from "react";
 import { useEffect } from "react";
+import onWheelSlider from "@/lib/plansScroll";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -177,1090 +178,1114 @@ function Plans() {
               Get Zoho Mail & Workplace with Nest Nepal
             </p>
           </div>
+          <div
+            onMouseOver={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "none";
 
-          <SliderWrap>
-            <Slider {...settings} ref={ref}>
-              <EachPlanBest
-                bgColor="bg-[#1818B3]"
-                productTitle="Mail Lite"
-                productMoto="Look professional with a personalised email for your business and manage at minimal cost"
-                price={updatedPrices["mail-lite"].annually}
-                billingCycle={billingCycle}
-                duration="user/mo"
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                    ? "with a 1-yr term (25% savings)"
-                    : ""
-                }
-                renews=" "
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/mail-lite"
-              >
-                <ul class="space-y-4 mt-4">
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">5 GB</span> Mail Storage per
-                      user
-                    </p>
-                  </li>
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "none";
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Migration</span>
-                      Tool
-                    </p>
-                  </li>
+              if (window?.safari) {
+                history.pushState(null, null, location.href);
+                window.onpopstate = function () {
+                  history.go(1);
+                };
+              }
+            }}
+            onMouseOut={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "auto";
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Web Based</span> Mail
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Email</span>
-                      Groups
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Email</span>
-                      Sharing
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Folder Sharing with{" "}
-                      <span class="font-semibold">Delegation</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Recall</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Forwarding</span>
-                    </p>
-                  </li>
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "auto";
+            }}
+          >
+            <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
+              <Slider {...settings} ref={ref}>
+                <EachPlanBest
+                  bgColor="bg-[#1818B3]"
+                  productTitle="Mail Lite"
+                  productMoto="Look professional with a personalised email for your business and manage at minimal cost"
+                  price={updatedPrices["mail-lite"].annually}
+                  billingCycle={billingCycle}
+                  duration="user/mo"
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "annually"
+                      ? "with a 1-yr term (25% savings)"
+                      : ""
+                  }
+                  renews=" "
+                  buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/zoho-mail-lite"
+                >
+                  <ul class="space-y-4 mt-4">
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">5 GB</span> Mail Storage per
+                        user
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Active <span class="font-semibold">Sync</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Migration</span>
+                        Tool
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Aliases</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Web Based</span> Mail
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Email</span>
+                        Groups
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Email</span>
+                        Sharing
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Folder Sharing with{" "}
+                        <span class="font-semibold">Delegation</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Recall</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Forwarding</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Domain <span class="font-semibold">Aliases</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Active <span class="font-semibold">Sync</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Custom</span> Login
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Aliases</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">SAML</span> based
-                      <span class="font-semibold">SSO Integration</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Domain <span class="font-semibold">Aliases</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">TLS</span> Encryption
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho Mail app</span> for iOS &
-                      Android
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho Mail Admin</span> Mobile
-                      App
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Custom</span> Login
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Streams Mobile app for{" "}
-                      <span class="font-semibold">Team collaboration</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">SAML</span> based
+                        <span class="font-semibold">SSO Integration</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Integrated <span class="font-semibold">Calendar</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">TLS</span> Encryption
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho Mail app</span> for iOS
+                        & Android
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho Mail Admin</span>{" "}
+                        Mobile App
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Tasks</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Notes</span>
-                    </p>
-                  </li>
-                </ul>
-              </EachPlanBest>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="Mail Premium"
-                productMoto="Get all the tools your team needs to collaborate in real time and get things done immediately"
-                price={updatedPrices["mail-premium"].annually}
-                billingCycle={billingCycle}
-                duration="user/mo"
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                    ? "with a 1-yr term (25% savings)"
-                    : ""
-                }
-                renews=" "
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/mail-premium"
-              >
-                <ul class="space-y-4 mt-4">
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">50 GB</span>
-                      Mail Storage per user
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">30 MB</span>
-                      Email Attachment Limit
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Upto 1 GB Huge</span> Email
-                      Attachment Limit
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Streams Mobile app for{" "}
+                        <span class="font-semibold">Team collaboration</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Migration</span>
-                      Tool
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Integrated <span class="font-semibold">Calendar</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Web Based</span> Mail
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Email</span>
-                      Groups
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Email</span>
-                      Sharing
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Folder Sharing with{" "}
-                      <span class="font-semibold">Delegation</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Recall</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Forwarding</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Tasks</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Notes</span>
+                      </p>
+                    </li>
+                  </ul>
+                </EachPlanBest>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="Mail Premium"
+                  productMoto="Get all the tools your team needs to collaborate in real time and get things done immediately"
+                  price={updatedPrices["mail-premium"].annually}
+                  billingCycle={billingCycle}
+                  duration="user/mo"
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "annually"
+                      ? "with a 1-yr term (25% savings)"
+                      : ""
+                  }
+                  renews=" "
+                  buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/zoho-mail-premium"
+                >
+                  <ul class="space-y-4 mt-4">
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">50 GB</span>
+                        Mail Storage per user
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">30 MB</span>
+                        Email Attachment Limit
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Upto 1 GB Huge</span> Email
+                        Attachment Limit
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Active <span class="font-semibold">Sync</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Migration</span>
+                        Tool
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Aliases</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Web Based</span> Mail
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Email</span>
+                        Groups
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Email</span>
+                        Sharing
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Folder Sharing with{" "}
+                        <span class="font-semibold">Delegation</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Recall</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Forwarding</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Domain <span class="font-semibold">Aliases</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Active <span class="font-semibold">Sync</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Custom</span> Login
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Aliases</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">White</span>
-                      Labeling
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Domain <span class="font-semibold">Aliases</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">SAML</span> based
-                      <span class="font-semibold">SSO Integration</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Custom</span> Login
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">TLS</span> Encryption
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho Mail app</span> for iOS &
-                      Android
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">S/MIME</span> Encryption
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Email</span>
-                      Retention
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">eDiscovery</span> (Mail)
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho Mail Admin</span> Mobile
-                      App
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">White</span>
+                        Labeling
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Streams Mobile app for{" "}
-                      <span class="font-semibold">Team collaboration</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">SAML</span> based
+                        <span class="font-semibold">SSO Integration</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Integrated <span class="font-semibold">Calendar</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Resource <span class="font-semibold">Booking</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">TLS</span> Encryption
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho Mail app</span> for iOS
+                        & Android
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">S/MIME</span> Encryption
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Email</span>
+                        Retention
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">eDiscovery</span> (Mail)
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho Mail Admin</span>{" "}
+                        Mobile App
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Tasks</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Notes</span>
-                    </p>
-                  </li>
-                </ul>
-              </EachPlan>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="Workplace Standard"
-                productMoto="Get the right set of tools for your growing online business for increased productivity & performance"
-                price={updatedPrices["workplace-standard"].annually}
-                billingCycle={billingCycle}
-                duration="user/mo"
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                    ? "with a 1-yr term (25% savings)"
-                    : ""
-                }
-                renews=" "
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/workplace-standard"
-              >
-                <ul class="space-y-4 mt-4">
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">30 GB</span>
-                      Mail Storage per user
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Streams Mobile app for{" "}
+                        <span class="font-semibold">Team collaboration</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">10 GB</span>
-                      WorkDrive Team storage per user
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Integrated <span class="font-semibold">Calendar</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Resource <span class="font-semibold">Booking</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Migration</span>
-                      Tool
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Tasks</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Notes</span>
+                      </p>
+                    </li>
+                  </ul>
+                </EachPlan>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="Workplace Standard"
+                  productMoto="Get the right set of tools for your growing online business for increased productivity & performance"
+                  price={updatedPrices["workplace-standard"].annually}
+                  billingCycle={billingCycle}
+                  duration="user/mo"
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "annually"
+                      ? "with a 1-yr term (25% savings)"
+                      : ""
+                  }
+                  renews=" "
+                  buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/zoho-workplace-standard"
+                >
+                  <ul class="space-y-4 mt-4">
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">30 GB</span>
+                        Mail Storage per user
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Web Based</span> Mail
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">10 GB</span>
+                        WorkDrive Team storage per user
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">30 MB</span>
-                      Mail Attachment Limit
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Upto 500 MB</span> Huge Mail
-                      Attachment Limit
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Email</span>
-                      Groups
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Email</span>
-                      Sharing
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Folder Sharing with{" "}
-                      <span class="font-semibold">Delegation</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Recall</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Forwarding</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Migration</span>
+                        Tool
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Active <span class="font-semibold">Sync</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Web Based</span> Mail
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Aliases</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">30 MB</span>
+                        Mail Attachment Limit
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Upto 500 MB</span> Huge Mail
+                        Attachment Limit
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Email</span>
+                        Groups
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Email</span>
+                        Sharing
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Folder Sharing with{" "}
+                        <span class="font-semibold">Delegation</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Recall</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Forwarding</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Domain <span class="font-semibold">Aliases</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Active <span class="font-semibold">Sync</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Custom</span> Login
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Aliases</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">SAML</span> based
-                      <span class="font-semibold">SSO Integration</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Domain <span class="font-semibold">Aliases</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">TLS</span> Encryption
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho Mail app</span> for iOS &
-                      Android
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho Mail Admin</span> Mobile
-                      App
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Custom</span> Login
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Streams Mobile app for{" "}
-                      <span class="font-semibold">Team collaboration</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">SAML</span> based
+                        <span class="font-semibold">SSO Integration</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      1 GB{" "}
-                      <span class="font-semibold">Online File Storage</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      File & Folder <span class="font-semibold">Sharing</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">TLS</span> Encryption
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho Mail app</span> for iOS
+                        & Android
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho Mail Admin</span>{" "}
+                        Mobile App
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Online <span class="font-semibold">Document Editor</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Zoho Sheet App{" "}
-                      <span class="font-semibold">for IOS & Android</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Streams Mobile app for{" "}
+                        <span class="font-semibold">Team collaboration</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Zoho Show App{" "}
-                      <span class="font-semibold">for IOS & Android</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        1 GB{" "}
+                        <span class="font-semibold">Online File Storage</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        File & Folder <span class="font-semibold">Sharing</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Tasks</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Notes</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Online{" "}
+                        <span class="font-semibold">Document Editor</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Zoho Sheet App{" "}
+                        <span class="font-semibold">for IOS & Android</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho Cliq</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Cloud Storage</span> For upto
-                      10 recordings
-                    </p>
-                  </li>
-                </ul>
-              </EachPlan>
-              <EachPlan
-                bgColor="bg-white"
-                productTitle="Workplace Professional"
-                productMoto="Use intelligent, cloud-based apps to collaborate and manage your team for boosted productivity"
-                price={updatedPrices["workplace-professional"].annually}
-                billingCycle={billingCycle}
-                buttonName="Get A Quotation"
-                duration="user/mo"
-                savings={
-                  billingCycle === "monthly"
-                    ? "with a 1-mo term (No Savings)"
-                    : billingCycle === "annually"
-                    ? "with a 1-yr term (25% savings)"
-                    : ""
-                }
-                renews=" "
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/workplace-professional"
-              >
-                <ul class="space-y-4 mt-4">
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">100 GB</span> Mail Storage per
-                      user
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Zoho Show App{" "}
+                        <span class="font-semibold">for IOS & Android</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">100 GB</span> Workdrive Team
-                      storage per user
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">40 MB</span>
-                      Mail Attachment Limit
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Upto 1 GB</span>
-                      Huge Mail Attachment Limit
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Tasks</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Notes</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Migration</span>
-                      Tool
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho Cliq</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Cloud Storage</span> For
+                        upto 10 recordings
+                      </p>
+                    </li>
+                  </ul>
+                </EachPlan>
+                <EachPlan
+                  bgColor="bg-white"
+                  productTitle="Workplace Professional"
+                  productMoto="Use intelligent, cloud-based apps to collaborate and manage your team for boosted productivity"
+                  price={updatedPrices["workplace-professional"].annually}
+                  billingCycle={billingCycle}
+                  buttonName="Get A Quotation"
+                  duration="user/mo"
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "annually"
+                      ? "with a 1-yr term (25% savings)"
+                      : ""
+                  }
+                  renews=" "
+                  buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/zoho-workplace-professional"
+                >
+                  <ul class="space-y-4 mt-4">
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">100 GB</span> Mail Storage
+                        per user
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Web Based</span> Mail
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Email</span>
-                      Groups
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Email</span>
-                      Sharing
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Folder Sharing with{" "}
-                      <span class="font-semibold">Delegation</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Recall</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Forwarding</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">100 GB</span> Workdrive Team
+                        storage per user
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">40 MB</span>
+                        Mail Attachment Limit
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Upto 1 GB</span>
+                        Huge Mail Attachment Limit
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Active <span class="font-semibold">Sync</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Migration</span>
+                        Tool
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Email <span class="font-semibold">Aliases</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Web Based</span> Mail
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Email</span>
+                        Groups
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Email</span>
+                        Sharing
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Folder Sharing with{" "}
+                        <span class="font-semibold">Delegation</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Recall</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Forwarding</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Domain <span class="font-semibold">Aliases</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Active <span class="font-semibold">Sync</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Custom</span> Login
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">White</span>
-                      Labeling
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Email <span class="font-semibold">Aliases</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">SAML</span> based
-                      <span class="font-semibold">SSO Integration</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">S/MIME</span> Integration
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Domain <span class="font-semibold">Aliases</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">TLS</span> Encryption
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Custom</span> Login
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">White</span>
+                        Labeling
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Email</span> Retention
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">SAML</span> based
+                        <span class="font-semibold">SSO Integration</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">S/MIME</span> Integration
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">eDiscovery</span> (Mail)
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho Mail app</span>
-                      for iOS & Android
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho Mail Admin</span> Mobile
-                      App
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">TLS</span> Encryption
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Streams Mobile app for{" "}
-                      <span class="font-semibold">Team collaboration</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Email</span> Retention
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      1 GB{" "}
-                      <span class="font-semibold">Online File Storage</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Admin <span class="font-semibold">Dashboard</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">eDiscovery</span> (Mail)
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho Mail app</span>
+                        for iOS & Android
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho Mail Admin</span>{" "}
+                        Mobile App
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Desktop <span class="font-semibold">Sync</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Streams Mobile app for{" "}
+                        <span class="font-semibold">Team collaboration</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Integrated <span class="font-semibold">Calendar</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      Resource <span class="font-semibold">Booking</span>
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        1 GB{" "}
+                        <span class="font-semibold">Online File Storage</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Admin <span class="font-semibold">Dashboard</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Tasks</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Notes</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho Cliq</span>
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho Meeting</span> Upto 100
-                      Participants
-                    </p>
-                  </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Desktop <span class="font-semibold">Sync</span>
+                      </p>
+                    </li>
 
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Cloud Storage</span>
-                      for Upto 10 Recordings
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <span>
-                      <i className="bi bi-check2"></i>
-                    </span>
-                    <p>
-                      <span class="font-semibold">Zoho</span> Connect
-                    </p>
-                  </li>
-                </ul>
-              </EachPlan>
-            </Slider>
-          </SliderWrap>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Integrated <span class="font-semibold">Calendar</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        Resource <span class="font-semibold">Booking</span>
+                      </p>
+                    </li>
+
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Tasks</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Notes</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho Cliq</span>
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho Meeting</span> Upto 100
+                        Participants
+                      </p>
+                    </li>
+
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Cloud Storage</span>
+                        for Upto 10 Recordings
+                      </p>
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span>
+                        <i className="bi bi-check2"></i>
+                      </span>
+                      <p>
+                        <span class="font-semibold">Zoho</span> Connect
+                      </p>
+                    </li>
+                  </ul>
+                </EachPlan>
+              </Slider>
+            </SliderWrap>
+          </div>
 
           <div class="grid md:grid-cols-3 mt-16"></div>
         </div>
