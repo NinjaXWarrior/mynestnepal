@@ -15,6 +15,7 @@ const TrustedBy = () => {
     dots: false,
     infinite: true,
     speed: 4000,
+    cssEase:'linear',
     slidesToShow: 5,
     slidesToScroll: 1,
     autoplay: true,

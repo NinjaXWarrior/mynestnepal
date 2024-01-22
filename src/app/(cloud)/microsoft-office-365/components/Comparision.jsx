@@ -3,38 +3,81 @@
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
-import { useRef } from "react";
 import { useState, useEffect } from "react";
 
 function Comparision() {
-  const divRef = useRef(null);
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "business-basic": 0,
+  });
 
-  const scrollToElement = () => {
-    if (divRef.current !== null) {
-      divRef.current.scrollIntoView({ behavior: "smooth" });
-      console.log("scrolling");
+  useEffect(() => {
+    const getPrices = async () => {
+      const prices = await fetch(`/api/whcms`);
+
+      const data = await prices.json();
+
+      data.map((item) => {
+        if (item.slug === "office365-business-basic") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "business-basic": item.pricing.NPR.annually,
+          }));
+        }
+      });
+    };
+    getPrices();
+  }, []);
+
+  useEffect(() => {
+    const handleIntersection = (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          window.scrollTo({
+            left: 0,
+            top: document.getElementById("comparisionTable").offsetTop + 125,
+            behavior: "smooth",
+          });
+        }
+      });
+    };
+
+    const options = {
+      root: null,
+      rootMargin: "0px",
+      threshold: 0.4,
+    };
+
+    const observer = new IntersectionObserver(handleIntersection, options);
+    const targetElement = document.getElementById("comparision");
+
+    if (targetElement) {
+      observer.observe(targetElement);
     }
-  };
+
+    return () => {
+      observer.disconnect();
+    };
+  }, []);
 
   return (
     <div
-      onMouseEnter={() => scrollToElement()}
-      class="px-4 lg:px-12 pt-20 pb-5 container md:4/4 mx-auto"
-      id="comparision"
-    >
+    class="flex flex-col items-center justify-center w-full px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto"
+    id="comparision"
+  >
+    <div>
       <p
+        id="comparisionTable"
         class={
-          "font-bold text-4xl md:text-5xl mb-16 md:text-center leading-[42px] md:leading-[72px] " +
+          "font-bold text-4xl mb-16 md:mb-10 md:text-center leading-[42px] md:leading-[50px] text-[#242424] max-w-[800px] " +
           sourceserifprofont
         }
       >
-        Microsoft Office 365 - Plan Comparison
+        The Best Features Determined Perfectly for the {" "}
+        <span className="text-[#1818B3]">Microsoft Office Plan</span> you Choose
       </p>
+    </div>
 
-      <div
-        ref={divRef}
-        className="max-h-[900px] overflow-y-hidden overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1"
-      >
+      <div className="max-h-[900px] overflow-y-hidden overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1 w-full">
         <div className="border border-b-blue-500">
           <table
             class="border-separate border-none comparision-table table-auto w-full px-8 pt-2 pb-2 text-center min-w-max"
@@ -49,7 +92,7 @@ function Comparision() {
                   <p class="mb-2">Microsoft 365 Business Basic</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    XXX
+                    {updatedPrices["business-basic"] / 12}
                     <span class="text-xl font-[Poppins] font-normal">
                       /user/mo
                     </span>
@@ -65,7 +108,7 @@ function Comparision() {
                   <p class="mb-2">Microsoft 365 Business Standard</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    XXX
+                    X,XXX
                     <span class="text-xl font-[Poppins] font-normal">
                       /user/mo
                     </span>
@@ -81,7 +124,7 @@ function Comparision() {
                   <p class="mb-2">Microsoft 365 Business Premium</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    XXX
+                    X,XXX
                     <span class="text-xl font-[Poppins] font-normal">
                       /user/mo
                     </span>
@@ -97,7 +140,7 @@ function Comparision() {
                   <p class="mb-2">Microsoft 365 Apps for business</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    XXXX
+                    X,XXX
                     <span class="text-xl font-[Poppins] font-normal">
                       /user/mo
                     </span>

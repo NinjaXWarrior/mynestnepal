@@ -65,7 +65,10 @@ const NewHero = () => {
                 </div>
                 <div>
                   <button
-                    onClick={() => setIsModalOpen(true)}
+                    onClick={() => {
+                      window.scrollTo(0, 0);
+                      setIsModalOpen(true);
+                    }}
                     className={
                       "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#424B57] hover:text-[#1818B3] transition-all duration-300 ease-in-out " +
                       poppinsfont
