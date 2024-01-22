@@ -92,7 +92,7 @@ function Comparision() {
               sourceserifprofont
             }
           >
-            The Best Features Determined Perfectly for the {" "}
+            The Best Features Determined Perfectly for the{" "}
             <span className="text-[#1818B3]">Zoho Plan</span> you Choose
           </p>
         </div>
