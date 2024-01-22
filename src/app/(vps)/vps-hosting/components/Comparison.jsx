@@ -3,35 +3,118 @@
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
-import { useRef } from "react";
+import { useEffect } from "react";
+import { useState } from "react";
 
 function Comparison() {
-  const divRef = useRef(null);
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "vps-1c-2g": 0,
+    "vps-2c-2g": 0,
+    "vps-3c-4g": 0,
+    "vps-4c-8g": 0,
+    "vps-4c-16g": 0,
+    "vps-8c-16g": 0,
+    "vps-8c-32g": 0,
+  });
 
-  const scrollToElement = () => {
-    if (divRef.current !== null) {
-      divRef.current.scrollIntoView({ behavior: "smooth" });
-      console.log("scrolling");
+  useEffect(() => {
+    const getPrices = async () => {
+      const prices = await fetch(`/api/whcms`);
+
+      const data = await prices.json();
+
+      data.map((item) => {
+        if (item.slug === "vps-1c-2g") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-1c-2g": item.pricing.NPR.annually,
+          }));
+        } else if (item.slug === "vps-2c-2g") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-2c-2g": item.pricing.NPR.annually,
+          }));
+        } else if (item.slug === "vps-3c-4g") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-3c-4g": item.pricing.NPR.annually,
+          }));
+        } else if (item.slug === "vps-4c-8g") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-4c-8g": item.pricing.NPR.annually,
+          }));
+        } else if (item.slug === "vps-4c-16g") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-4c-16g": item.pricing.NPR.annually,
+          }));
+        } else if (item.slug === "vps-8c-16g") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-8c-16g": item.pricing.NPR.annually,
+          }));
+        } else if (item.slug === "vps-8c-32g") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-8c-32g": item.pricing.NPR.annually,
+          }));
+        }
+      });
+    };
+    getPrices();
+  }, []);
+
+  useEffect(() => {
+    const handleIntersection = (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          window.scrollTo({
+            left: 0,
+            top: document.getElementById("comparisionTable").offsetTop + 125,
+            behavior: "smooth",
+          });
+        }
+      });
+    };
+
+    const options = {
+      root: null,
+      rootMargin: "0px",
+      threshold: 0.4,
+    };
+
+    const observer = new IntersectionObserver(handleIntersection, options);
+    const targetElement = document.getElementById("comparision");
+
+    if (targetElement) {
+      observer.observe(targetElement);
     }
-  };
+
+    return () => {
+      observer.disconnect();
+    };
+  }, []);
 
   return (
-    <section class="px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto" id="comparision">
-      <div onMouseEnter={() => scrollToElement()}>
+    <section
+      class="flex flex-col items-center justify-center w-full px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto"
+      id="comparision"
+    >
+      <div>
         <p
+          id="comparisionTable"
           class={
-            "font-bold text-4xl md:text-5xl mb-16 md:text-center leading-[42px] md:leading-[72px] " +
+            "font-bold text-4xl mb-16 md:mb-10 md:text-center leading-[42px] md:leading-[50px] text-[#242424] max-w-[800px] " +
             sourceserifprofont
           }
         >
-          Compare All VPS Hosting Packages, Price & Features
+          Compare All VPS Hosting Packages{" "}
+          <span className="text-[#1818B3]">Price &</span> Features
         </p>
       </div>
-
-      <div
-        ref={divRef}
-        className="max-h-[900px] overflow-y-hidden overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1"
-      >
+      
+      <div className="max-h-[900px] overflow-y-hidden overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1 w-full">
         <div className="border border-b-blue-500">
           <table
             class="border-separate border-none comparision-table table-auto w-full px-8 pt-2 pb-2 text-center min-w-max"
@@ -46,7 +129,7 @@ function Comparison() {
                   <p class="mb-2">VPS-1</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    999
+                    {updatedPrices["vps-1c-2g"] / 12}
                     <span class="text-xl font-[Poppins] font-normal"> /mo</span>
                   </p>
                   <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
@@ -60,7 +143,7 @@ function Comparison() {
                   <p class="mb-2">VPS-2</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    1,199
+                    {updatedPrices["vps-2c-2g"] / 12}
                     <span class="text-xl font-[Poppins] font-normal"> /mo</span>
                   </p>
                   <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
@@ -74,7 +157,7 @@ function Comparison() {
                   <p class="mb-2">VPS-3</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    2,099
+                    {updatedPrices["vps-3c-4g"] / 12}
                     <span class="text-xl font-[Poppins] font-normal"> /mo</span>
                   </p>
                   <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
@@ -88,7 +171,7 @@ function Comparison() {
                   <p class="mb-2">VPS-4</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    3,999
+                    {updatedPrices["vps-4c-8g"] / 12}
                     <span class="text-xl font-[Poppins] font-normal"> /mo</span>
                   </p>
                   <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
@@ -102,7 +185,7 @@ function Comparison() {
                   <p class="mb-2">VPS-4+</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    4,999
+                    {updatedPrices["vps-4c-16g"] / 12}
                     <span class="text-xl font-[Poppins] font-normal"> /mo</span>
                   </p>
                   <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
@@ -116,7 +199,7 @@ function Comparison() {
                   <p class="mb-2">VPS-8</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    6,999
+                    {updatedPrices["vps-8c-16g"] / 12}
                     <span class="text-xl font-[Poppins] font-normal"> /mo</span>
                   </p>
                   <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
@@ -130,7 +213,7 @@ function Comparison() {
                   <p class="mb-2">VPS-8+</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    8,999
+                    {updatedPrices["vps-8c-32g"] / 12}
                     <span class="text-xl font-[Poppins] font-normal"> /mo</span>
                   </p>
                   <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
@@ -273,7 +356,6 @@ function Comparison() {
           </table>
         </div>
       </div>
-
       {/* <div class="overflow-auto" id="comparison">
         <table
           class="comparision-table table-auto w-full mx-auto p-10 border border-collapse text-center min-w-max"

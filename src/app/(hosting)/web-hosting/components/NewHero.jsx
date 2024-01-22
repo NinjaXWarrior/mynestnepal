@@ -12,7 +12,7 @@ import React from "react";
 const NewHero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
   const [activeTab, setActiveTab] = React.useState("web-hosting");
-  
+
   return (
     <>
       <Modal
@@ -105,7 +105,10 @@ const NewHero = () => {
                 </div>
                 <div>
                   <button
-                    onClick={() => setIsModalOpen(true)}
+                    onClick={() => {
+                      window.scrollTo(0, 0);
+                      setIsModalOpen(true);
+                    }}
                     className={
                       "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center hover:text-[#183290] transition-all duration-300 ease-in-out " +
                       poppinsfont
