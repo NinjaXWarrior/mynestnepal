@@ -321,14 +321,14 @@ function Comparision() {
                 <tr>
                   <th></th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-1">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-1&billingcycle=triennially">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Select Plan
                       </button>{" "}
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-2">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-2&billingcycle=triennially">
                       <button
                         class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300"
                         id="addToCart"
@@ -338,21 +338,21 @@ function Comparision() {
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-3">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-3&billingcycle=triennially">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Select Plan
                       </button>
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-4">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-4&billingcycle=triennially">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Select Plan
                       </button>{" "}
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-5">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-5&billingcycle=triennially">
                       <button
                         class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300"
                         id="addToCart"
@@ -362,7 +362,7 @@ function Comparision() {
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-6">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-6&billingcycle=triennially">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Select Plan
                       </button>
