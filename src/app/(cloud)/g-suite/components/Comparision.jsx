@@ -379,14 +379,14 @@ function Comparision() {
                 <tr>
                   <th></th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/business-starter&billingcycle=annually">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-starter&billingcycle=annually">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Select Plan
                       </button>{" "}
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/business-standard&billingcycle=annually">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-standard&billingcycle=annually">
                       <button
                         class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300"
                         id="addToCart"
@@ -396,7 +396,7 @@ function Comparision() {
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/business-plus&billingcycle=annually">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-plus&billingcycle=annually">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Select Plan
                       </button>
