@@ -425,14 +425,14 @@ function Comparison() {
                 <tr>
                   <th></th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-15">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-15&billingcycle=annually">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Add to cart
                       </button>
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-30">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-30&billingcycle=annually">
                       <button
                         class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300"
                         id="addToCart"
@@ -442,14 +442,14 @@ function Comparison() {
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-50">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-50&billingcycle=annually">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Add to cart
                       </button>
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-100">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-100&billingcycle=annually">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Add to cart
                       </button>

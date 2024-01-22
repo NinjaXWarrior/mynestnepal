@@ -291,14 +291,14 @@ function Comparison() {
                 <tr>
                   <th></th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/starter">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/starter&billingcycle=annually">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Select Plan
                       </button>{" "}
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme&billingcycle=annually">
                       <button
                         class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300"
                         id="addToCart"
@@ -308,9 +308,9 @@ function Comparison() {
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2">
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/powerful&billingcycle=annually">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
-                        Get A Quotation
+                        Select Plan
                       </button>
                     </Link>
                   </th>

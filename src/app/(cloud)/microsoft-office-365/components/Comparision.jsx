@@ -1216,9 +1216,9 @@ function Comparision() {
               <tr>
                 <th></th>
                 <th>
-                  <Link href="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2">
+                  <Link href="https://myaccount.nestwebhost.com/store/microsoft-office-365/office365-business-basic">
                     <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
-                      Get A Quotation
+                      Select Plan
                     </button>
                   </Link>
                 </th>
