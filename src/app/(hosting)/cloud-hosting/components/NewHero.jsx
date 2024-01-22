@@ -41,7 +41,8 @@ const NewHero = () => {
                   Available Only at
                 </div>
                 <div className="font-['Yeseva_One'] font-[700] text-[24px] text-[#F58400] mt-1 leading-8">
-                  <span className="text-[24px]">Rs.</span> 150<span className="text-[32px]">/mo</span>
+                  <span className="text-[24px]">Rs.</span> 150
+                  <span className="text-[32px]">/mo</span>
                 </div>
                 <Link href="#plans" className="mt-6 w-full">
                   <button className="bg-[#1818B3] w-[144px] h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
@@ -104,7 +105,10 @@ const NewHero = () => {
                 </div>
                 <div>
                   <button
-                    onClick={() => setIsModalOpen(true)}
+                    onClick={() => {
+                      window.scrollTo(0, 0);
+                      setIsModalOpen(true);
+                    }}
                     className={
                       "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center hover:text-[#183290] transition-all duration-300 ease-in-out " +
                       poppinsfont

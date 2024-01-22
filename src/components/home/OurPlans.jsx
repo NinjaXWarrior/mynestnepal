@@ -26,72 +26,6 @@ function OurPlans() {
           accounts.
         </div>
       </div>
-      {/* <div>
-        <div className="box-group">
-          <div className="box box1">
-            <div className="box-content">
-              <div className="image-logo">
-                <Image
-                  src="/vps.png"
-                  alt="Wordpress logo"
-                  height={100}
-                  width={100}
-                />
-              </div>
-
-              <div className="box-title">VPS Hosting</div>
-
-              <div className="box-text">
-                Supercharge your website with our high-performance VPS hosting
-                solutions.
-                <button className="learn-more">Learn more</button>
-              </div>
-            </div>
-          </div>
-
-          <div className="box box2">
-            <div className="box-content">
-              <div className="image-logo">
-                <Image
-                  src="/group.png"
-                  alt="Wordpress logo"
-                  height={100}
-                  width={100}
-                />
-              </div>
-
-              <div className="box-title">Cloud Hosting</div>
-
-              <div className="box-text">
-                Harness the cloud’s potential with our cutting-edge cloud
-                hosting in Nepal.
-                <button className="learn-more learn-more2">Learn more</button>
-              </div>
-            </div>
-          </div>
-
-          <div className="box box3">
-            <div className="box-content">
-              <div className="image-logo">
-                <Image
-                  src="/wordpress.png"
-                  alt="Wordpress logo"
-                  height={100}
-                  width={100}
-                />
-              </div>
-
-              <div className="box-title">VPS Hosting</div>
-
-              <div className="box-text">
-                Harness the cloud’s potential with our cutting-edge cloud
-                hosting in Nepal.
-                <button className="learn-more learn-more2">Learn more</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div> */}
       <div className="flex w-full items-center justify-center">
         <div className="grid grid-cols-1 md:grid-cols-3 auto-rows-fr gap-10 max-w-[1300px]">
           <div>
@@ -162,7 +96,7 @@ function OurPlans() {
               </div>
               <div
                 className={
-                  "text-[#1818B3] font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
+                  "text-[#1818B3] font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-between " +
                   poppinsfont
                 }
               >
@@ -193,6 +127,17 @@ function OurPlans() {
                     >
                       Microsoft Office 365
                     </Link>
+                  </div>
+                </div>
+                <div className="flex gap-2">
+                  <div className="bg-[#F2F2F2] rounded-[50%] h-[31px] w-[31px] flex items-center justify-center">
+                    <Image src="/images/home/op1.png" width={20} height={20} />
+                  </div>
+                  <div className="bg-[#F2F2F2] rounded-[50%] h-[31px] w-[31px] flex items-center justify-center">
+                    <Image src="/images/home/op2.png" width={20} height={20} />
+                  </div>
+                  <div className="bg-[#F2F2F2] rounded-[15px] h-[31px] w-[66px] flex items-center justify-center">
+                    <Image src="/images/home/op3.png" width={43} height={43} />
                   </div>
                 </div>
               </div>

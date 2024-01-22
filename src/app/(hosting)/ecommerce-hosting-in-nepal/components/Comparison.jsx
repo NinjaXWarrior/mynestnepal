@@ -3,39 +3,95 @@
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
-import { useRef } from "react";
+import { useEffect } from "react";
+import { useState } from "react";
 
 function Comparison() {
-  const divRef = useRef(null);
+  const [updatedPrices, setUpdatedPrices] = useState({
+    starter: 0,
+    extreme: 0,
+    powerful: 0,
+  });
 
-  const scrollToElement = () => {
-    if (divRef.current !== null) {
-      divRef.current.scrollIntoView({ behavior: "smooth" });
-      console.log("scrolling");
+  useEffect(() => {
+    const getPrices = async () => {
+      const prices = await fetch(`/api/whcms`);
+
+      const data = await prices.json();
+
+      data.map((item) => {
+        if (item.slug === "starter") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            starter: item.pricing.NPR.triennially,
+          }));
+        } else if (item.slug === "extreme") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            extreme: item.pricing.NPR.triennially,
+          }));
+        } else if (item.slug === "powerful") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            powerful: item.pricing.NPR.triennially,
+          }));
+        }
+      });
+    };
+    getPrices();
+  }, []);
+
+  useEffect(() => {
+    const handleIntersection = (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          window.scrollTo({
+            left: 0,
+            top: document.getElementById("comparisionTable").offsetTop + 125,
+            behavior: "smooth",
+          });
+        }
+      });
+    };
+
+    const options = {
+      root: null,
+      rootMargin: "0px",
+      threshold: 0.4,
+    };
+
+    const observer = new IntersectionObserver(handleIntersection, options);
+    const targetElement = document.getElementById("comparision");
+
+    if (targetElement) {
+      observer.observe(targetElement);
     }
-  };
+
+    return () => {
+      observer.disconnect();
+    };
+  }, []);
 
   return (
     <>
       <section
-        class="px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto flex flex-col items-center justify-center w-full"
+        class="flex flex-col items-center justify-center w-full px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto"
         id="comparision"
       >
-        <div onMouseEnter={() => scrollToElement()}>
+        <div>
           <p
+            id="comparisionTable"
             class={
-              "font-bold text-4xl md:text-5xl mb-16 md:text-center leading-[42px] md:leading-[72px] max-w-[1000px] " +
+              "font-bold text-4xl mb-16 md:mb-10 md:text-center leading-[42px] md:leading-[50px] text-[#242424] max-w-[800px] " +
               sourceserifprofont
             }
           >
-            The Resources Determined Perfectly for the <span className="text-[#1818B3]">Hosting Plans</span> you Choose
+            The Resources Determined Perfectly for the{" "}
+            <span className="text-[#1818B3]">Hosting Plans</span> you Choose
           </p>
         </div>
 
-        <div
-          ref={divRef}
-          className="max-h-[900px] w-full overflow-y-hidden overflow-x-scroll xl:overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1"
-        >
+        <div className="max-h-[900px] w-full overflow-y-hidden overflow-x-scroll xl:overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1">
           <div className="border border-b-blue-500">
             <table
               class="border-separate border-none comparision-table table-auto w-full px-8 pt-2 pb-2 text-center min-w-max"
@@ -50,7 +106,7 @@ function Comparison() {
                     <p class="mb-2">Starter</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      1,099
+                      {updatedPrices.starter / 36}
                       <span class="text-xl font-[Poppins] font-normal">
                         {" "}
                         /mo
@@ -67,7 +123,7 @@ function Comparison() {
                     <p class="mb-2">Extreme</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      2,099
+                      {updatedPrices.extreme / 36}
                       <span class="text-xl font-[Poppins] font-normal">
                         {" "}
                         /mo
@@ -84,7 +140,7 @@ function Comparison() {
                     <p class="mb-2">Powerful</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      X,XXX
+                      {updatedPrices.powerful / 36}
                       <span class="text-xl font-[Poppins] font-normal">
                         {" "}
                         /mo
