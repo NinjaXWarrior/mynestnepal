@@ -61,21 +61,22 @@ function Comparision() {
 
   return (
     <div
-    class="flex flex-col items-center justify-center w-full px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto"
-    id="comparision"
-  >
-    <div>
-      <p
-        id="comparisionTable"
-        class={
-          "font-bold text-4xl mb-16 md:mb-10 md:text-center leading-[42px] md:leading-[50px] text-[#242424] max-w-[800px] " +
-          sourceserifprofont
-        }
-      >
-        The Best Features Determined Perfectly for the {" "}
-        <span className="text-[#1818B3]">Microsoft Office Plan</span> you Choose
-      </p>
-    </div>
+      class="flex flex-col items-center justify-center w-full px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto"
+      id="comparision"
+    >
+      <div>
+        <p
+          id="comparisionTable"
+          class={
+            "font-bold text-4xl mb-16 md:mb-10 md:text-center leading-[42px] md:leading-[50px] text-[#242424] max-w-[800px] " +
+            sourceserifprofont
+          }
+        >
+          The Best Features Determined Perfectly for the{" "}
+          <span className="text-[#1818B3]">Microsoft Office Plan</span> you
+          Choose
+        </p>
+      </div>
 
       <div className="max-h-[900px] overflow-y-hidden overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1 w-full">
         <div className="border border-b-blue-500">
