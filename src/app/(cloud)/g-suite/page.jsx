@@ -14,6 +14,7 @@ import AfterHero from "@/components/reusables/AfterHero";
 import OtherSimilar from "./components/OtherSimilar";
 import SEOScript from "./components/SEOScript";
 import BenefitsOfGsuite from "./components/BenefitsOfGsuite";
+import SEOSchema from "./components/SEOSchema";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -37,6 +38,7 @@ export default async function page() {
   return (
     <>
       <SEOScript />
+      <SEOSchema />
       <NewHero />
       <AfterHero />
       <Plans />

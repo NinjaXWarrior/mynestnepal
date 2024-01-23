@@ -6,6 +6,7 @@ import IdProtection from "./components/IdProtection";
 import Pricing from "./components/Pricing";
 import RegisterAndMakePresence from "./components/RegisterAndMakePresence";
 import RegistrationInNepal from "./components/RegistrationInNepal";
+import SEOSchema from "./components/SEOSchema";
 import WhatAreAvilable from "./components/WhatAreAvilable";
 import WhatDoYoutGet from "./components/WhatDoYoutGet";
 
@@ -30,6 +31,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOSchema />
       <Hero />
       <Pricing />
       <ChooseAnyName />
