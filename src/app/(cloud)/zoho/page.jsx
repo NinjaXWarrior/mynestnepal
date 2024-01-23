@@ -13,6 +13,7 @@ import AfterHero from "@/components/reusables/AfterHero";
 import SEOScript from "./components/SEOScript";
 import BenefitsOfZoho from "./components/BenefitsOfZoho";
 import OtherSimilar from "./components/OtherSimilar";
+import SEOSchema from "./components/SEOSchema";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -36,6 +37,7 @@ export default async function page() {
   return (
     <>
       <SEOScript />
+      <SEOSchema />
       <Hero />
       <AfterHero />
       <Plans />

@@ -1,6 +1,7 @@
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 import RegistrationInNepal from "./components/RegistrationInNepal";
+import SEOSchema from "./components/SEOSchema";
 import WhatIsWhois from "./components/WhatIsWhois";
 
 export const metadata = {
@@ -24,6 +25,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOSchema />
       <Hero />
       <FAQS />
       <WhatIsWhois />

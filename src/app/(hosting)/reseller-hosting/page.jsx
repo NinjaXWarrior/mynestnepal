@@ -11,6 +11,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import BenefitsOfReseller from "./components/BenefitsOfReseller";
 import SEOScript from "./components/SEOScript";
+import SEOSchema from "./components/SEOSchema";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -34,6 +35,7 @@ export default async function page() {
   return (
     <>
       <SEOScript />
+      <SEOSchema />
       <NewHero />
       <AfterHero />
       <HostingPlans />
