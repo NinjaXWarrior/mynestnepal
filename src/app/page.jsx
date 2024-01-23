@@ -16,6 +16,7 @@ import SEOScript from "@/components/home/SEOScript";
 import OtherSimilar from "@/components/home/OtherSimilar";
 import OurPlans from "@/components/home/OurPlans";
 import TrustedByNew from "@/components/home/TrustedByNew";
+import SEOSchema from "@/components/home/SEOSchema";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,6 +39,7 @@ export default function Home() {
   return (
     <>
       <SEOScript />
+      <SEOSchema />
       <Hero />
       {/* <TrustedByNew /> */}
       <TrustedBy />

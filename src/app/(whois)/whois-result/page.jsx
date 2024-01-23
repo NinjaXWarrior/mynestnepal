@@ -1,3 +1,4 @@
+import SEOSchema from "../whois/components/SEOSchema";
 import Result from "./components/Result";
 
 export const metadata = {
@@ -21,6 +22,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOSchema />
       <Result />
     </>
   );
