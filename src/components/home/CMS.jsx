@@ -93,39 +93,39 @@ function CMS() {
           you love.
         </div>
 
-        <div className="grid grid-cols-6 gap-8 mt-10 items-center justify-center">
+        <div className="grid grid-cols-3 md:grid-cols-6 gap-8 mt-10 items-center justify-center">
           <div
-            className="p-5 rounded-[16px] h-full flex items-center justify-center"
+            className="p-5 rounded-[16px] h-[140px] flex items-center justify-center"
             style={{ boxShadow: "0px 32px 80px 0px #00000014" }}
           >
             <Image src="/images/home/cms1.png" width={100} height={100} />
           </div>
           <div
-            className="p-5 rounded-[16px] h-full flex items-center justify-center"
+            className="p-5 rounded-[16px] h-[140px] flex items-center justify-center"
             style={{ boxShadow: "0px 32px 80px 0px #00000014" }}
           >
             <Image src="/images/cms/word.png" width={90} height={90} />
           </div>
           <div
-            className="p-5 rounded-[16px] h-full flex items-center justify-center"
+            className="p-5 rounded-[16px] h-[140px] flex items-center justify-center"
             style={{ boxShadow: "0px 32px 80px 0px #00000014" }}
           >
             <Image src="/images/home/cms4.png" width={80} height={80} />
           </div>
           <div
-            className="p-5 rounded-[16px] h-full flex items-center justify-center"
+            className="p-5 rounded-[16px] h-[140px] flex items-center justify-center"
             style={{ boxShadow: "0px 32px 80px 0px #00000014" }}
           >
             <Image src="/images/cms/mag.png" width={80} height={80} />
           </div>
           <div
-            className="p-5 rounded-[16px] h-full flex items-center justify-center"
+            className="p-5 rounded-[16px] h-[140px] flex items-center justify-center"
             style={{ boxShadow: "0px 32px 80px 0px #00000014" }}
           >
             <Image src="/images/home/cms2.png" width={90} height={90} />
           </div>
           <div
-            className="p-5 rounded-[16px] h-full flex items-center justify-center"
+            className="p-5 rounded-[16px] h-[140px] flex items-center justify-center"
             style={{ boxShadow: "0px 32px 80px 0px #00000014" }}
           >
             <Image src="/images/cms/node.png" width={100} height={100} />
