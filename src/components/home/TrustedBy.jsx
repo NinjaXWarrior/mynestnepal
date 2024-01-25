@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import React from "react";
-import "./styles.css";
 
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";

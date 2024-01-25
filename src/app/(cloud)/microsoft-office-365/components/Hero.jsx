@@ -1,73 +1,184 @@
+"use client";
+
+import { interfont } from "@/components/font/inter";
+import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import Modal from "@/components/reusables/Modal";
+import { MoveUpRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
-function Hero() {
+const Hero = () => {
+  const [isModalOpen, setIsModalOpen] = React.useState(false);
+  const [activeTab, setActiveTab] = React.useState("microsoft");
+
   return (
-    <section class="px-4 lg:px-20 pt-16 pb-20 lg:pb-0 bg-[#3166C2] text-[#ffffff]">
-      <div class="container mx-auto">
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-20 relative pb-9">
-          <div>
-            <h1 class="uppercase font-bold text-[15] tracking-wider">
-              MICROSOFT® 365 IN NEPAL
-            </h1>
-            <p
-              class={
-                "mt-4 mb-5 font-black text-3xl md:text-[40px] leading-[36px] md:leading-[48px] " +
-                sourceserifprofont
-              }
-            >
-              Collaborate, create and connect with Microsoft 365.
-            </p>
-            <p class="font-bold text-2xl font-['source_serif_pro']">
-              As Low as <br />
-              <span class="text-4xl">Rs. XXX/</span>mo
-            </p>
-            <Link href="#plans">
-              <button class="px-8 py-4 text-lg capitalize font-medium g-[#63C9FA] bg-[#63C9FA] hover:bg-[#ffffff] text-[#2F59AF] transition ease-in-out duration-300 my-5">
-                Get a Quotation
-              </button>
-            </Link>
-            <ul class="list-disc pl-4">
-              <li>Cloud-Based</li>
-              <li>Flexible Subscription Model</li>
-              <li>Always Up-to-Date</li>
-              <li>Collaboration and Co-Authoring</li>
-            </ul>
-          </div>
-          <div class="hidden lg:block mb-auto mt-auto">
-            <img
-              src="/images/microsoft/hero_bg.png"
-              alt="Buy Microsoft 365 in Nepal"
-            />
-          </div>
-          <div class="text-black mt-auto mb-auto">
-            <div class="hidden lg:block"></div>
-            <div class="bg-white rounded p-4 md:p-8">
-              <p class="text-lg font-medium">
-                Pros of Microsoft Office 365 from Nest Nepal:
+    <>
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
+      <section class="bg-[#F3F3F3] text-[rgb(255,255,255)] relative">
+        <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
+          <div className="md:container flex flex-row w-full items-center">
+            <div className="xl:flex items-center justify-center hidden relative pe-16 basis-2/5">
+              <div className="flex items-center justify-center relative">
+                <Image
+                  src="/images/microsoft/main.png"
+                  width={425}
+                  height={425}
+                  className="z-[1]"
+                />
+              </div>
+
+              <div className="bg-white rounded-2xl text-black p-5 absolute right-10 bottom-6 box-glow flex flex-col z-[2]">
+                <div
+                  className={
+                    "font-[400] text-[#4D4D4D] text-[14px] " + poppinsfont
+                  }
+                >
+                  Available Only at
+                </div>
+                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-[#F58400] mt-1 leading-8">
+                  <span className="text-[24px]">Rs.</span> 499
+                  <span className="text-[32px]">/mo</span>
+                </div>
+                <div
+                  className="mt-6 w-full"
+                  onClick={() => setIsModalOpen(true)}
+                >
+                  <button className="bg-[#1818B3] w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
+                    Get a quotation
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div className="flex flex-col items-start justify-center basis-full xl:basis-3/5">
+              <p
+                class={
+                  "uppercase font-[400] tracking-wider lg:text-left z-[1] text-[#808080] text-[14px] " +
+                  poppinsfont
+                }
+              >
+                MICROSOFT OFFICE 365
               </p>
-              <ul class="list-disc pl-8 mt-4 space-y-3">
-                <li>
-                  <span class="underline">Seamless Integration</span>: Office
-                  365 integrates smoothly with other Microsoft services.
-                </li>
-                <li>
-                  <span class="underline">Increased Storage</span>: Office 365
-                  provides generous cloud storage space.
-                </li>
-                <li>
-                  <span class="underline">Enhanced Communication</span>:
-                  Efficient communication and collaboration through email,
-                  calendars, and instant messaging.
-                </li>
-              </ul>
+              <div
+                class={
+                  "text-[#363636] w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic " +
+                  sourceserifprofont
+                }
+              >
+                Collaborate, Create &
+                <div className="flex items-center w-full justify-start">
+                  <div>connect with</div>
+                  <Image
+                    src="/images/microsoft/logo.png"
+                    width={125}
+                    height={125}
+                    className="ms-5"
+                  />
+                </div>
+              </div>
+              <div
+                className={
+                  "font-[400] text-[16px] max-w-[600px] mt-2 text-[#2C2C2C] " +
+                  poppinsfont
+                }
+              >
+                Seamless Integration, Robust Security, 24/7 Support: Elevate
+                Productivity with Tailored Microsoft 365 Hosting Solutions
+                Today.
+              </div>
+              <div className="flex gap-5 mt-8 items-center justify-center">
+                <div>
+                  <Link
+                    href="#plans"
+                    className={
+                      "bg-[#1818B3] hover:bg-[#1d2a5b] text-white border border-[#1818B3] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
+                      poppinsfont
+                    }
+                  >
+                    Check Plans
+                  </Link>
+                </div>
+                <div>
+                  <button
+                    onClick={() => {
+                      window.scrollTo(0, 0);
+                      setIsModalOpen(true);
+                    }}
+                    className={
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border hover:bg-[#3B3B3B] hover:text-[#F3F3F3] transition-all duration-300 ease-in-out " +
+                      poppinsfont
+                    }
+                  >
+                    Get a quotation
+                    <MoveUpRight className="ms-3" size={18} />
+                  </button>
+                </div>
+              </div>
+              <div className="grid grid-cols-2 md:grid-cols-4 mt-10 text-[#2C2C2C]">
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">🚀</span> Get blazing fast
+                    performance
+                  </div>
+                </div>
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">⚡</span> Witness the power
+                    hosting
+                  </div>
+                </div>
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">🥇</span> 99% Uptime guarantee
+                  </div>
+                </div>
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">🧑‍💻</span> 100% Support
+                    guarntee
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
-}
+};
 
 export default Hero;

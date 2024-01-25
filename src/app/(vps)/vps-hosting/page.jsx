@@ -1,19 +1,19 @@
-import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import HostingPlans from "./components/HostingPlans";
-import Comparison from "./components/Comparison";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import FAQS from "./components/FAQS";
-import NewHero from "./components/NewHero";
-import DomainSearch from "@/components/home/DomainSearch";
-import WhyNest from "./components/WhyNest";
 import Benefits from "./components/Benefits";
-import RightLeft from "@/components/reusables/universal/RightLeft";
-import LeftRight from "@/components/reusables/universal/LeftRight";
 import BenefitsOfVPS from "./components/BenefitsOfVPS";
-import AfterHero from "@/components/reusables/AfterHero";
+import Comparison from "./components/Comparison";
+import FAQS from "./components/FAQS";
+import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
 import OtherSimilar from "./components/OtherSimilar";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
+
+import WeLoveHelping from "@/components/reusables/WeLoveHelping";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import DomainSearch from "@/components/home/DomainSearch";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import LeftRight from "@/components/reusables/universal/LeftRight";
+import AfterHero from "@/components/reusables/AfterHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,7 +38,7 @@ export default async function page() {
     <>
       <SEOScript />
       <SEOSchema />
-      <NewHero />
+      <Hero />
       <AfterHero />
       <HostingPlans />
       <BenefitsOfVPS />
@@ -66,7 +66,6 @@ export default async function page() {
         alt="Get the root control of the server"
         iconsrc="/images/vps/rli2.png"
       />
-      {/* <WhyNest /> */}
       <DomainSearch />
       <OtherSimilar />
       <Benefits />

@@ -1,17 +1,18 @@
-import HostingPlans from "./components/HostingPlans";
-import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import Comparision from "./components/Comparision";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import FAQS from "./components/FAQS";
-import NewHero from "./components/NewHero";
-import AfterHero from "@/components/reusables/AfterHero";
-import DomainSearch from "@/components/home/DomainSearch";
 import Benefits from "./components/Benefits";
-import RightLeft from "@/components/reusables/universal/RightLeft";
-import LeftRight from "@/components/reusables/universal/LeftRight";
 import BenefitsOfReseller from "./components/BenefitsOfReseller";
+import Comparision from "./components/Comparision";
+import FAQS from "./components/FAQS";
+import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
+
+import WeLoveHelping from "@/components/reusables/WeLoveHelping";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import AfterHero from "@/components/reusables/AfterHero";
+import DomainSearch from "@/components/home/DomainSearch";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import LeftRight from "@/components/reusables/universal/LeftRight";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -36,7 +37,7 @@ export default async function page() {
     <>
       <SEOScript />
       <SEOSchema />
-      <NewHero />
+      <Hero />
       <AfterHero />
       <HostingPlans />
       <BenefitsOfReseller />

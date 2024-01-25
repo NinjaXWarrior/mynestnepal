@@ -1,19 +1,18 @@
-import HostingPlans from "./components/HostingPlans";
-import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import Comparison from "./components/Comparison";
+import Benefits from "./components/Benefits";
 import BenefitsOfWordpress from "./components/BenefitsOfWordpress";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import CreateAWebsite from "./components/CreateAWebsite";
+import Comparison from "./components/Comparison";
 import FAQS from "./components/FAQ";
-import NewHero from "./components/NewHero";
+import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
+import SEOScript from "./components/SEOScript";
+import SEOSchema from "./components/SEOSchema";
+
+import WeLoveHelping from "@/components/reusables/WeLoveHelping";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import DomainSearch from "@/components/home/DomainSearch";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
-import Benefits from "./components/Benefits";
-import WhyNest from "./components/WhyNest";
 import AfterHero from "@/components/reusables/AfterHero";
-import SEOScript from "./components/SEOScript";
-import SEOSchema from "./components/SEOSchema";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,7 +37,7 @@ export default async function page() {
     <>
       <SEOScript />
       <SEOSchema />
-      <NewHero />
+      <Hero />
       <AfterHero />
       <HostingPlans />
       <BenefitsOfWordpress />
@@ -87,9 +86,7 @@ export default async function page() {
         alt="We prioritize security measures tailored to WordPress websites. This may include malware scanning, firewalls, DDoS protection, and security audits to safeguard your site against potential threats."
         iconsrc="/images/wordpress/rli1.png"
       />
-      {/* <WhyNest /> */}
       <DomainSearch />
-      {/* <CreateAWebsite /> */}
       <PeoplesChoice />
       <FAQS />
     </>
