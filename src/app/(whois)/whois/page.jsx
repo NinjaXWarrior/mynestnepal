@@ -1,6 +1,5 @@
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
-import RegistrationInNepal from "./components/RegistrationInNepal";
 import SEOSchema from "./components/SEOSchema";
 import WhatIsWhois from "./components/WhatIsWhois";
 
@@ -29,7 +28,6 @@ export default async function page() {
       <Hero />
       <FAQS />
       <WhatIsWhois />
-      {/* <RegistrationInNepal /> */}
     </>
   );
 }

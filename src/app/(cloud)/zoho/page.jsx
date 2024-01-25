@@ -1,18 +1,18 @@
-import Hero from "./components/Hero";
-import Plans from "./components/Plans";
+import BenefitsOfZoho from "./components/BenefitsOfZoho";
 import Comparision from "./components/Comparision";
+import CreateAWebsite from "./components/CreateAWebsite";
 import FAQS from "./components/FAQS";
-import Include from "./components/Include";
+import Hero from "./components/Hero";
+import OtherSimilar from "./components/OtherSimilar";
+import Plans from "./components/Plans";
+
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import DomainSearch from "@/components/home/DomainSearch";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
-import CreateAWebsite from "./components/CreateAWebsite";
 import AfterHero from "@/components/reusables/AfterHero";
 import SEOScript from "./components/SEOScript";
-import BenefitsOfZoho from "./components/BenefitsOfZoho";
-import OtherSimilar from "./components/OtherSimilar";
 import SEOSchema from "./components/SEOSchema";
 
 export const metadata = {
@@ -42,7 +42,6 @@ export default async function page() {
       <AfterHero />
       <Plans />
       <BenefitsOfZoho />
-      {/* <Include /> */}
       <WeLoveHelping />
       <Comparision />
       <div id="whynest">
@@ -79,12 +78,6 @@ export default async function page() {
         iconsrc="/images/zoho/rli3.png"
       />
       <OtherSimilar />
-      {/* <StandardOnAll />
-      <WeLoveHelping />
-      <BestNepaliHosting />
-      <BuildIdeasWithEase />
-      <CoolColaboration />
-      <RealTime /> */}
       <DomainSearch />
       <CreateAWebsite />
       <PeoplesChoice />

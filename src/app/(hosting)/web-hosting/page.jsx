@@ -1,17 +1,16 @@
-import FAQS from "@/components/home/FAQS";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import Benefits from "./components/Benefits";
 import BenefitsOfWeb from "./components/BenefitsOfWeb";
 import BestNepaliHosting from "./components/BestNepaliHosting";
 import Comparision from "./components/Comparision";
 import HostingPlans from "./components/HostingPlans";
+import FAQS from "@/components/home/FAQS";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import StandardOnAll from "./components/StandardOnAll";
-import NewHero from "./components/NewHero";
 import DomainSearch from "@/components/home/DomainSearch";
-import WhyNest from "./components/WhyNest";
-import Benefits from "./components/Benefits";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import AfterHero from "@/components/reusables/AfterHero";
 import SEOScript from "./components/SEOScript";
+import Hero from "./components/Hero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -35,7 +34,7 @@ function page() {
   return (
     <>
       <SEOScript />
-      <NewHero />
+      <Hero />
       <AfterHero />
       <HostingPlans />
       <BenefitsOfWeb />
@@ -44,7 +43,6 @@ function page() {
       <Benefits />
       <BestNepaliHosting />
       <StandardOnAll />
-      {/* <WhyNest /> */}
       <DomainSearch />
       <PeoplesChoice />
       <FAQS />

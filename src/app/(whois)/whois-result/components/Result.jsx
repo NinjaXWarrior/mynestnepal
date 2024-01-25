@@ -61,7 +61,7 @@ const Result = () => {
                 {domain} - Domain Details
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 pt-8">
-                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll">
+                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
                   <div
                     className={
                       "flex items-center justify-start gap-3 px-8 font-[500] text-[20px] mb-6 " +
@@ -169,7 +169,7 @@ const Result = () => {
                     </tr>
                   </table>
                 </div>
-                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll">
+                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
                   <div
                     className={
                       "flex items-center justify-start gap-3 px-8 font-[500] text-[20px] mb-6 " +
@@ -281,7 +281,7 @@ const Result = () => {
                     </tr>
                   </table>
                 </div>
-                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll">
+                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
                   <div
                     className={
                       "flex items-center justify-start gap-3 px-8 font-[500] text-[20px] mb-6 " +
@@ -393,7 +393,7 @@ const Result = () => {
                     </tr>
                   </table>
                 </div>
-                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll">
+                <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
                   <div
                     className={
                       "flex items-center justify-start gap-3 px-8 font-[500] text-[20px] mb-6 " +
@@ -506,7 +506,7 @@ const Result = () => {
                   </table>
                 </div>
               </div>
-              <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] mt-10 py-6">
+              <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] mt-10 py-6 overflow-scroll no-scrollbar">
                 <div
                   className={
                     "flex items-center justify-start gap-3 px-8 font-[500] text-[20px] mb-6 " +

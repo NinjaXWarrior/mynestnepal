@@ -1,22 +1,18 @@
-import BuildAndHost from "@/components/home/BuildAndHost";
 import CMS from "@/components/home/CMS";
-import Clients from "@/components/home/Clients";
 import DomainSearch from "@/components/home/DomainSearch";
 import FAQS from "@/components/home/FAQS";
 import HelpingYou from "@/components/home/HelpingYou";
-import NestNepalHosting from "@/components/home/NestNepalHosting";
 import Hero from "@/components/home/Hero";
+import OtherSimilar from "@/components/home/OtherSimilar";
 import Plans from "@/components/home/Plans";
+import SEOSchema from "@/components/home/SEOSchema";
+import SEOScript from "@/components/home/SEOScript";
+import TrustedBy from "@/components/home/TrustedBy";
 import WebHostingInNepal from "@/components/home/WebHostingInNepal";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
-import TrustedBy from "@/components/home/TrustedBy";
-import SEOScript from "@/components/home/SEOScript";
-import OtherSimilar from "@/components/home/OtherSimilar";
 import OurPlans from "@/components/home/OurPlans";
-import TrustedByNew from "@/components/home/TrustedByNew";
-import SEOSchema from "@/components/home/SEOSchema";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -41,7 +37,6 @@ export default function Home() {
       <SEOScript />
       <SEOSchema />
       <Hero />
-      {/* <TrustedByNew /> */}
       <TrustedBy />
       <OurPlans />
       <Plans />
@@ -68,38 +63,8 @@ export default function Home() {
         buttonName="Get Started"
         iconsrc="/images/hero/rli1.png"
       />
-      {/* <RightLeft
-        title="Switching from another host? Get free migration!"
-        image="/images/Nest/lr3.jpg"
-        alt="get easily migrated to nest nepal"
-        des="Our dedicated Server Migrations Team is standing by to transfer all your web content without dataloss and downtime."
-        buttonName="WhatsApp Now"
-        link="https://api.whatsapp.com/send?phone=9779815111199"
-        iconsrc="/images/hero/rli2.png"
-      />
-      <LeftRight
-        title="Feel the Speed of WordPress, Its how it meant to be."
-        des="Our LiteSpeed Servers provides Proper caching to your WordPress site to maintain the Performance & Speed while maintaining resource usage low."
-        image="/images/Nest/lr2.jpg"
-        alt="wordpress based sites are very fast with nest nepal hosting"
-        link="/wordpress-hosting-in-nepal"
-        buttonName="Get Started"
-        iconsrc="/images/hero/rli1.png"
-      /> */}
       <DomainSearch />
       <OtherSimilar />
-      {/* <NestNepalHosting />
-      <BuildAndHost />
-      <RightLeft
-        title="Don't Get Mad, Get WordPress"
-        image="/images/Nest/lr1.jpg"
-        alt="Get all the premium tools from Nest Nepal and get your business online in a matter of no time."
-        des="Nothing works better than a light speed fast WordPress with all the premium WordPress tools and top notch security."
-        buttonName="Get Started"
-        link="/wordpress-hosting-in-nepal"
-        iconsrc="/images/hero/rli2.png"
-      /> */}
-      <Clients />
       <PeoplesChoice />
       <FAQS />
     </>

@@ -7,7 +7,6 @@ export default function NotFound() {
   const router = useRouter();
 
   useEffect(() => {
-    // Redirect to "/" for all paths
     const handleRouteChange = () => {
       router.push("/");
     };
