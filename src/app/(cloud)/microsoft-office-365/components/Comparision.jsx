@@ -68,7 +68,7 @@ function Comparision() {
         <p
           id="comparisionTable"
           class={
-            "font-bold text-4xl mb-16 md:mb-10 md:text-center leading-[42px] md:leading-[50px] text-[#242424] max-w-[800px] " +
+            "font-bold text-4xl mb-16 md:mb-10 text-center leading-[42px] md:leading-[50px] text-[#242424] max-w-[800px] " +
             sourceserifprofont
           }
         >

@@ -1,74 +1,176 @@
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import Link from "next/link";
+"use client";
 
-function Hero() {
+import { interfont } from "@/components/font/inter";
+import { poppinsfont } from "@/components/font/poppins";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import Modal from "@/components/reusables/Modal";
+import { MoveUpRight } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import React from "react";
+
+const Hero = () => {
+  const [isModalOpen, setIsModalOpen] = React.useState(false);
+  const [activeTab, setActiveTab] = React.useState("cloud-hosting");
+
   return (
     <>
-      <section class="px-4 lg:px-16 pt-16 pb-16 lg:pb-0 bg-[#3166C2] text-[#ffffff]">
-        <div class="container mx-auto">
-          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-20 relative pb-9">
-            <div>
-              <div class="uppercase font-bold text-[15] tracking-wider">
-                <h1 style={{ margin: "0;" }}>Cloud Hosting in Nepal</h1>|
-                Managed Cloud Host - Nest Nepal
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
+      <section class="bg-gradient-to-r from-[#F1F8FF] to-[#F1F8FF] text-[#363636] relative">
+        <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
+          <div className="md:container flex flex-row w-full items-center">
+            <div className="xl:flex items-center justify-center hidden relative basis-2/5">
+              <div className="flex items-center justify-center relative">
+                <Image
+                  src="/images/cloud-hosting/main.png"
+                  width={550}
+                  height={550}
+                  className="z-[1]"
+                />
               </div>
+              <div
+                className="bg-white rounded-2xl text-black p-5 absolute right-0 bottom-12 box-glow z-[2] flex flex-col items-start justify-center"
+                style={{ boxShadow: "-6px 3px 14px 0px #4AB5F71A" }}
+              >
+                <div className="font-[400] text-[#4D4D4D] text-[14px]">
+                  Available Only at
+                </div>
+                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-[#F58400] mt-1 leading-8">
+                  <span className="text-[24px]">Rs.</span> 150
+                  <span className="text-[32px]">/mo</span>
+                </div>
+                <Link href="#plans" className="mt-6 w-full">
+                  <button className="bg-[#1818B3] w-[144px] h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
+                    Host website
+                  </button>
+                </Link>
+              </div>
+              {/* <Image
+              src="/images/hero/hi1.png"
+              width={85}
+              height={85}
+              className="absolute top-20 left-0 z-[2]"
+            />
+            <Image
+              src="/images/hero/hi2.png"
+              width={75}
+              height={75}
+              className="absolute top-4 right-20 z-[2]"
+            /> */}
+            </div>
+            <div className="flex flex-col items-start justify-center basis-full md:ps-16 xl:basis-3/5">
               <p
                 class={
-                  "mt-4 mb-5 font-black text-3xl md:text-[40px] leading-[36px] md:leading-[48px] " +
+                  "uppercase font-[400] tracking-wider lg:text-left z-[1] text-[14px] " +
+                  poppinsfont
+                }
+              >
+                Managed cloud HOSTING IN NEPAL
+              </p>
+              <p
+                class={
+                  "w-full mt-3 mb-3 font-[900] md:text-[40px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
                   sourceserifprofont
                 }
               >
-                Unleash the Power of Cloud Hosting for Your Business
+                Unleash the <span className="text-[#1818B3]">power</span> of{" "}
+                <span className="text-[#1818B3]">Cloud</span> hosting.
               </p>
-              <p class="font-bold text-2xl font-['source_serif_pro']">
-                As Low as <br />
-                <span class="text-4xl">Rs. 150/</span>mo
-              </p>
-              <Link href="#plans">
-                <button class="px-8 py-4 text-lg capitalize font-medium g-[#63C9FA] bg-[#63C9FA] hover:bg-[#ffffff] text-[#2F59AF] transition ease-in-out duration-300 my-5">
-                  host your site
-                </button>
-              </Link>
-              <ul class="list-disc pl-4">
-                <li>Get blazing fast performance</li>
-                <li>Witness the power of cloud</li>
-                <li>99.99% uptime guarantee</li>
-                <li>100% support assured</li>
-              </ul>
-            </div>
-            <div class="hidden lg:block mb-auto">
-              <img
-                src="/images/hero/2.png"
-                alt="Buy the cloud hosting in nepal from nepal's best cloud hosting provider which is Nest Nepal"
-                width="380px"
-                class="absolute bottom-0"
-              />
-            </div>
-            <div class="text-black">
-              <div class="hidden lg:block"></div>
-              <div class="bg-white rounded p-4 md:p-8">
-                <p class="text-lg font-medium">
-                  Pros of Cloud Hosting from Nest Nepal:
-                </p>
-                <ul class="list-disc pl-8 mt-4 space-y-3">
-                  <li>
-                    <span class="underline">Scalability</span>: Easily adjust to
-                    changing business needs with on-demand resources.
-                  </li>
-                  <li>
-                    <span class="underline">Cost-efficiency</span>: Lower costs
-                    compared to traditional on-premise hosting solutions.
-                  </li>
-                  <li>
-                    <span class="underline">Reliability</span>: High uptime and
-                    improved disaster recovery options.
-                  </li>
-                  <li>
-                    <span class="underline">Accessibility</span>: Access your
-                    data and applications from anywhere with an internet
-                    connection.
-                  </li>
-                </ul>
+              <div
+                className={
+                  "font-[400] text-[16px] leading-6 max-w-[550px] mt-2 text-[#393939] " +
+                  poppinsfont
+                }
+              >
+                Effortless Scalability for Growing Enterprises: Seamlessly
+                Expand Your Resources on Demand, Ensuring Unmatched Performance
+                and Flexibility.
+              </div>
+              <div className="flex gap-5 mt-8 items-center justify-center">
+                <div>
+                  <Link
+                    href="#plans"
+                    className={
+                      "bg-[#1818B3] hover:bg-[#1d2a5b] text-white border border-[#1818B3] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
+                      poppinsfont
+                    }
+                  >
+                    Check Plans
+                  </Link>
+                </div>
+                <div>
+                  <button
+                    onClick={() => {
+                      window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
+                      setIsModalOpen(true);
+                    }}
+                    className={
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center hover:text-[#183290] transition-all duration-300 ease-in-out " +
+                      poppinsfont
+                    }
+                  >
+                    Get a quotation
+                    <MoveUpRight className="ms-3" size={18} />
+                  </button>
+                </div>
+              </div>
+              <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">🚀</span> Get blazing fast
+                    performance
+                  </div>
+                </div>
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">⚡</span> Witness the power
+                    hosting
+                  </div>
+                </div>
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">🥇</span> 99% Uptime guarantee
+                  </div>
+                </div>
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">🧑‍💻</span> 100% Support
+                    guarntee
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -76,6 +178,6 @@ function Hero() {
       </section>
     </>
   );
-}
+};
 
 export default Hero;

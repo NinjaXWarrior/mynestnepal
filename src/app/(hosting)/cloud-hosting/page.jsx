@@ -1,18 +1,18 @@
+import Benefits from "./components/Benefits";
+import Comparison from "./components/Comparison";
 import FAQS from "./components/FAQS";
+import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
+import SEOScript from "./components/SEOScript";
+import SEOSchema from "./components/SEOSchema";
+
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping.jsx";
-import Comparison from "./components/Comparison";
-import HostingPlans from "./components/HostingPlans";
-import NewHero from "./components/NewHero";
 import BenefitsOfWeb from "../web-hosting/components/BenefitsOfWeb";
 import DomainSearch from "@/components/home/DomainSearch";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
-import Benefits from "./components/Benefits";
-import WhyNest from "./components/WhyNest";
 import AfterHero from "@/components/reusables/AfterHero";
-import SEOScript from "./components/SEOScript";
-import SEOSchema from "./components/SEOSchema";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -37,7 +37,7 @@ export default async function page() {
     <>
       <SEOScript />
       <SEOSchema />
-      <NewHero />
+      <Hero />
       <AfterHero />
       <HostingPlans />
       <BenefitsOfWeb />
@@ -86,7 +86,6 @@ export default async function page() {
         alt="By leveraging the power of cloud hosting, you can ensure that your website or application is always running smoothly, even during times of high traffic or unexpected spikes in demand."
         iconsrc="/images/cloud-hosting/rli1.png"
       />
-      {/* <WhyNest /> */}
       <DomainSearch />
       <PeoplesChoice />
       <FAQS />

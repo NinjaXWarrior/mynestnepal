@@ -1,81 +1,187 @@
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
+"use client";
+
+import { poppinsfont } from "@/components/font/poppins";
+import Image from "next/image";
 import Link from "next/link";
 import React from "react";
+import { MoveUpRight } from "lucide-react";
+import Modal from "@/components/reusables/Modal";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
-function Hero() {
+const Hero = () => {
+  const [isModalOpen, setIsModalOpen] = React.useState(false);
+  const [activeTab, setActiveTab] = React.useState("int-vps");
+
   return (
-    <section class="px-4 py-12 lg:px-16 pb-8 items-center bg-[#3166C2] text-[#ffffff] relative">
-      <div class="container mx-auto">
-        <div class="grid md:grid-cols-3 gap-10">
-          <div>
-            <div class="uppercase font-bold text-[15] tracking-wider">
-              Best Affordable{" "}
-              <h1 style={{ margin: "0" }}>VPS Hosting in Nepal</h1>
-            </div>
-            <p
-              class={
-                "mt-4 mb-5 font-black text-3xl md:text-[40px] leading-[36px] md:leading-[48px] " +
-                sourceserifprofont
-              }
-            >
-              The Performance you've ever Wanted & The Price you'll never get
-            </p>
-            <p class="font-bold text-2xl font-['source_serif_pro']">
-              As Low as <br />
-              <span class="text-4xl">Rs.999/</span>mo
-            </p>
-            <Link href="#plans">
-              <button class=" py-2 px-5 text-lg capitalize font-medium g-[#63C9FA] bg-[#63C9FA] hover:bg-[#ffffff] text-[#2F59AF] transition ease-in-out duration-300 my-5">
-                Get VPS Now
-              </button>
-            </Link>
-            <ul class="list-disc pl-4">
-              <li>Cost Effective</li>
-              <li>Scalability</li>
-              <li>Increased Performance</li>
-              <li>Enhanced Security</li>
-            </ul>
-          </div>
-          <div class="hidden lg:block mb-auto">
-            <img
-              src="/images/other/vps-hero-bg.png"
-              alt="Nest Nepal brings the best VPS Hosting in Nepal"
-              width="600px"
-              class="absolute bottom-0 hero-img"
-            />
-          </div>
-          <div class="text-black my-auto">
-            <div class="hidden lg:block"></div>
-            <div class="bg-white rounded px-3 py-3">
-              <p class="text-lg font-medium">
-                Pros of VPS Hosting from Nest Nepal:
+    <>
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
+      <section class="text-[#363636] bg-gradient-to-r from-[#F1F8FF] to-[#F1F8FF] relative">
+        <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
+          <div className="md:container flex flex-row w-full items-center">
+            <div className="flex flex-col items-start justify-center xl:ms-16 basis-full xl:basis-3/5">
+              <p
+                class={
+                  "uppercase font-[400] tracking-wider text-[14px] lg:text-left z-[1] " +
+                  poppinsfont
+                }
+              >
+                BEST VPS HOSTING
               </p>
-              <ul class="list-disc pl-8 mt-4 space-y-3">
-                <li>
-                  <span class="underline">Customization</span>: VPS hosting
-                  allows for greater customization options, giving you the
-                  flexibility to install and configure software, scripts, and
-                  applications that are specific to your needs.
-                </li>
-                <li>
-                  <span class="underline">Dedicated IP Address</span>: VPS
-                  hosting typically includes a dedicated IP address, which can
-                  be beneficial for certain applications such as running an
-                  eCommerce store, setting up an SSL certificate, or improving
-                  email deliverability.
-                </li>
-                <li>
-                  <span class="underline">Support </span>: VPS hosting providers
-                  often offer technical support to assist you with any
-                  server-related issues or questions you may have.
-                </li>
-              </ul>
+              <p
+                class={
+                  "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[600px] " +
+                  sourceserifprofont
+                }
+              >
+                Digital Growth with Superior
+                <span className="text-[#1818B3]"> Hosting</span> Solutions
+              </p>
+              <div
+                className={
+                  "font-[400] text-[16px] leading-6 max-w-[500px] mt-2 text-[#393939] " +
+                  poppinsfont
+                }
+              >
+                Experience unmatched performance, scalability, and security on
+                your journey to digital excellence with International VPS,
+                setting the stage for your online success and growth.
+              </div>
+              <div className="flex gap-5 mt-8 items-center justify-center">
+                <div>
+                  <Link
+                    href="#plans"
+                    className={
+                      "bg-[#1818B3] hover:bg-[#1d2a5b] rounded-[2px] text-white border border-[#1818B3] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
+                      poppinsfont
+                    }
+                  >
+                    Check Plans
+                  </Link>
+                </div>
+                <div>
+                  <button
+                    onClick={() => {
+                      window.scrollTo(0, 0);
+                      setIsModalOpen(true);
+                    }}
+                    className={
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#424B57] hover:text-[#1818B3] transition-all duration-300 ease-in-out " +
+                      poppinsfont
+                    }
+                  >
+                    Get a quotation
+                    <MoveUpRight className="ms-3" size={18} />
+                  </button>
+                </div>
+              </div>
+              <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">🚀</span> Get blazing fast
+                    performance
+                  </div>
+                </div>
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">⚡</span> Witness the power
+                    hosting
+                  </div>
+                </div>
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">🥇</span> 99% Uptime guarantee
+                  </div>
+                </div>
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                  <div>
+                    <Image
+                      src="/images/hero/hero-check-dark.png"
+                      height={40}
+                      width={40}
+                    />
+                  </div>
+                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
+                    <span className="text-[20px]">🧑‍💻</span> 100% Support
+                    guarntee
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="xl:flex items-center justify-center hidden relative">
+              <div className="flex items-center justify-center relative">
+                <Image
+                  src="/images/vps/main.png"
+                  width={550}
+                  height={550}
+                  className="z-[1]"
+                />
+              </div>
+
+              <div
+                className="bg-white rounded-2xl text-black p-5 absolute right-10 bottom-10 box-glow z-[2] flex flex-col items-start justify-center"
+                style={{ boxShadow: "-6px 3px 14px 0px #4AB5F71A" }}
+              >
+                <div
+                  className={
+                    "font-[400] text-[#4D4D4D] text-[14px] " + poppinsfont
+                  }
+                >
+                  Available Only at
+                </div>
+                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-[#F58400] mt-1 leading-8">
+                  <span className="text-[24px]">Rs.</span> 150
+                  <span className="text-[32px]">/mo</span>
+                </div>
+                <Link href="#plans" className="mt-6 w-full">
+                  <button className="bg-[#1818B3] w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
+                    Host website
+                  </button>
+                </Link>
+              </div>
+              {/* <Image
+              src="/images/hero/hi1.png"
+              width={85}
+              height={85}
+              className="absolute top-20 left-0 z-[2]"
+            />
+            <Image
+              src="/images/hero/hi2.png"
+              width={75}
+              height={75}
+              className="absolute top-4 right-20 z-[2]"
+            /> */}
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
-}
+};
 
 export default Hero;

@@ -1,19 +1,19 @@
-import HostingPlans from "./components/HostingPlans";
-import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import Comparison from "./components/Comparison";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import FAQS from "./components/FAQS";
-import Hero from "./components/Hero";
-import CMS from "@/components/home/CMS";
-import DomainSearch from "@/components/home/DomainSearch";
-import WhyNest from "./components/WhyNest";
-import RightLeft from "@/components/reusables/universal/RightLeft";
-import LeftRight from "@/components/reusables/universal/LeftRight";
 import Benefits from "./components/Benefits";
 import BenefitsOfEcom from "./components/BenefitsOfEcom";
-import AfterHero from "@/components/reusables/AfterHero";
+import Comparison from "./components/Comparison";
+import FAQS from "./components/FAQS";
+import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
 import SEOScript from "./components/SEOScript";
-import SEOSchema from "./components/SEOSchema";
+import SEOSchema from "./components/SEOSchema"
+
+import WeLoveHelping from "@/components/reusables/WeLoveHelping";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import DomainSearch from "@/components/home/DomainSearch";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import LeftRight from "@/components/reusables/universal/LeftRight";
+import AfterHero from "@/components/reusables/AfterHero";
+
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -87,8 +87,6 @@ export default async function page() {
         alt="Boost your Digital Business Potential With eCommerce Hosting"
         iconsrc="/images/ecom/rli4.png"
       />
-      {/* <WhyNest /> */}
-      {/* <CMS /> */}
       <DomainSearch />
       <PeoplesChoice />
       <FAQS />
