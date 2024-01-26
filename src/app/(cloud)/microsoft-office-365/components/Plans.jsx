@@ -15,6 +15,8 @@ import { useState } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import { useEffect } from "react";
 import onWheelSlider from "@/lib/plansScroll";
+import whmcsData from "@/data/whmcs.json";
+import { useMemo } from "react";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -118,11 +120,9 @@ function Plans() {
     }
   `;
 
-  useEffect(() => {
+  useMemo(() => {
     const getPrices = async () => {
-      const prices = await fetch(`/api/whcms`);
-
-      const data = await prices.json();
+      const data = whmcsData.products.product;
 
       data.map((item) => {
         if (item.slug === "office365-business-basic") {
