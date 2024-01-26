@@ -5,6 +5,8 @@ import Link from "next/link";
 import React from "react";
 import { useState } from "react";
 import { useEffect } from "react";
+import whmcsData from "@/data/whmcs.json";
+import { useMemo } from "react";
 
 function Comparison() {
   const [updatedPrices, setUpdatedPrices] = useState({
@@ -13,11 +15,9 @@ function Comparison() {
     "wordpress-ideal": 0,
   });
 
-  useEffect(() => {
+  useMemo(() => {
     const getPrices = async () => {
-      const prices = await fetch(`/api/whcms`);
-
-      const data = await prices.json();
+      const data = whmcsData.products.product;
 
       data.map((item) => {
         if (item.slug === "wordpress-basic") {
