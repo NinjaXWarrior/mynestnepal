@@ -27,8 +27,8 @@ export const GET = async (req, res) => {
       return NextResponse.json(data.message);
     }
 
-    return NextResponse.json(data.products.product);
-    // return NextResponse.json(data);
+    // return NextResponse.json(data.products.product);
+    return NextResponse.json(data);
   } catch (err) {
     return NextResponse.json(null, 500);
   }
