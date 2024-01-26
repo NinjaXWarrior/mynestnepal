@@ -14,6 +14,7 @@ import { useEffect } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
+import whmcsData from "@/data/whmcs.json";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("triennially");
