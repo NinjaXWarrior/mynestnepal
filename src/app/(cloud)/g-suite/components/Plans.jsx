@@ -12,8 +12,9 @@ import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 import Image from "next/image";
 import { useState } from "react";
 import { poppinsfont } from "@/components/font/poppins";
-import { useEffect } from "react";
 import onWheelSlider from "@/lib/plansScroll";
+import { useMemo } from "react";
+import whmcsData from "@/data/whmcs.json";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -122,11 +123,9 @@ function Plans() {
     }
   `;
 
-  useEffect(() => {
+  useMemo(() => {
     const getPrices = async () => {
-      const prices = await fetch(`/api/whcms`);
-
-      const data = await prices.json();
+      const data = whmcsData.products.product;
 
       data.map((item) => {
         if (item.slug === "gsuite-business-starter") {

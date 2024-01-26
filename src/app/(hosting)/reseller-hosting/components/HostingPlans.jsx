@@ -11,8 +11,9 @@ import { useRef } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import "./style.css";
 import { useState } from "react";
-import { useEffect } from "react";
 import onWheelSlider from "@/lib/plansScroll";
+import { useMemo } from "react";
+import whmcsData from "@/data/whmcs.json";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -129,11 +130,9 @@ function HostingPlans() {
     }
   `;
 
-  useEffect(() => {
+  useMemo(() => {
     const getPrices = async () => {
-      const prices = await fetch(`/api/whcms`);
-
-      const data = await prices.json();
+      const data = whmcsData.products.product;
 
       data.map((item) => {
         if (item.slug === "rh-15") {

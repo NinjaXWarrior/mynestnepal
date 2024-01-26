@@ -11,9 +11,10 @@ import styled from "styled-components";
 import { useRef } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import "./style.css";
-import { useEffect } from "react";
 import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
+import whmcsData from "@/data/whmcs.json";
+import { useMemo } from "react";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = React.useState("triennially");
@@ -125,11 +126,9 @@ function HostingPlans() {
     }
   `;
 
-  useEffect(() => {
+  useMemo(() => {
     const getPrices = async () => {
-      const prices = await fetch(`/api/whcms`);
-
-      const data = await prices.json();
+      const data = whmcsData.products.product;
 
       data.map((item) => {
         if (item.slug === "wordpress-basic") {

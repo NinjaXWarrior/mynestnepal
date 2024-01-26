@@ -3,8 +3,10 @@
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
+import { useMemo } from "react";
 import { useEffect } from "react";
 import { useState } from "react";
+import whmcsData from "@/data/whmcs.json";
 
 function Comparison() {
   const [updatedPrices, setUpdatedPrices] = useState({
@@ -17,11 +19,9 @@ function Comparison() {
     "vps-8c-32g": 0,
   });
 
-  useEffect(() => {
+  useMemo(() => {
     const getPrices = async () => {
-      const prices = await fetch(`/api/whcms`);
-
-      const data = await prices.json();
+      const data = whmcsData.products.product;
 
       data.map((item) => {
         if (item.slug === "vps-1c-2g") {
@@ -113,7 +113,7 @@ function Comparison() {
           <span className="text-[#1818B3]">Price &</span> Features
         </p>
       </div>
-      
+
       <div className="max-h-[900px] overflow-y-hidden overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1 w-full">
         <div className="border border-b-blue-500">
           <table

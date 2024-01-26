@@ -1,7 +1,6 @@
 "use client";
 
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import Link from "next/link";
 import React from "react";
 import EachPlan from "@/components/reusables/universal/eachPlan";
 import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
@@ -13,8 +12,9 @@ import { useRef } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import { useState } from "react";
 import Image from "next/image";
-import { useEffect } from "react";
 import onWheelSlider from "@/lib/plansScroll";
+import { useMemo } from "react";
+import whmcsData from "@/data/whmcs.json";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("triennially");
@@ -126,11 +126,9 @@ function HostingPlans() {
     }
   `;
 
-  useEffect(() => {
+  useMemo(() => {
     const getPrices = async () => {
-      const prices = await fetch(`/api/whcms`);
-
-      const data = await prices.json();
+      const data = whmcsData.products.product;
 
       data.map((item) => {
         if (item.slug === "starter") {

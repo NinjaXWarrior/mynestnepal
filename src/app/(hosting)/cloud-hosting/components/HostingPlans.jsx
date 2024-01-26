@@ -1,7 +1,6 @@
 "use client";
 
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import Link from "next/link";
 import EachPlan from "@/components/reusables/universal/eachPlan";
 import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 import Slider from "react-slick";
@@ -10,7 +9,6 @@ import "slick-carousel/slick/slick-theme.css";
 import styled from "styled-components";
 import { useRef } from "react";
 import { useState } from "react";
-import { useEffect } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
@@ -129,11 +127,7 @@ function HostingPlans() {
 
   useMemo(() => {
     const getPrices = async () => {
-      const prices = await fetch(`/api/whcms`);
-
-      const data = await prices.json();
-
-      // const data = whmcsData;
+      const data = whmcsData.products.product;
 
       data.map((item) => {
         if (item.slug === "cloud-thikka") {

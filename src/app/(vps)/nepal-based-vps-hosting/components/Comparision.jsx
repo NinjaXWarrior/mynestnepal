@@ -3,8 +3,10 @@
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
+import { useMemo } from "react";
 import { useEffect } from "react";
 import { useState } from "react";
+import whmcsData from "@/data/whmcs.json";
 
 function Comparision() {
   const [updatedPrices, setUpdatedPrices] = useState({
@@ -16,11 +18,9 @@ function Comparision() {
     "np-6": 0,
   });
 
-  useEffect(() => {
+  useMemo(() => {
     const getPrices = async () => {
-      const prices = await fetch(`/api/whcms`);
-
-      const data = await prices.json();
+      const data = whmcsData.products.product;
 
       data.map((item) => {
         if (item.slug === "np-1") {

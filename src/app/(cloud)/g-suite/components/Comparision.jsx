@@ -3,7 +3,9 @@
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
+import { useMemo } from "react";
 import { useState, useEffect } from "react";
+import whmcsData from "@/data/whmcs.json";
 
 function Comparision() {
   const [updatedPrices, setUpdatedPrices] = useState({
@@ -12,11 +14,9 @@ function Comparision() {
     "business-plus": 0,
   });
 
-  useEffect(() => {
+  useMemo(() => {
     const getPrices = async () => {
-      const prices = await fetch(`/api/whcms`);
-
-      const data = await prices.json();
+      const data = whmcsData.products.product;
 
       data.map((item) => {
         if (item.slug === "gsuite-business-starter") {
@@ -85,11 +85,11 @@ function Comparision() {
               sourceserifprofont
             }
           >
-            The Best Features Determined Perfectly for the {" "}
+            The Best Features Determined Perfectly for the{" "}
             <span className="text-[#1818B3]">G-Suite Plan</span> you Choose
           </p>
         </div>
-        
+
         <div className="max-h-[900px] overflow-y-hidden overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1 w-full">
           <div className="border border-b-blue-500">
             <table
