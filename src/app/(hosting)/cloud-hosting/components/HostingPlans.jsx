@@ -15,6 +15,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
 import whmcsData from "@/data/whmcs.json";
+import { useMemo } from "react";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("triennially");
@@ -126,11 +127,13 @@ function HostingPlans() {
     }
   `;
 
-  useEffect(() => {
+  useMemo(() => {
     const getPrices = async () => {
       const prices = await fetch(`/api/whcms`);
 
       const data = await prices.json();
+
+      // const data = whmcsData;
 
       data.map((item) => {
         if (item.slug === "cloud-thikka") {
