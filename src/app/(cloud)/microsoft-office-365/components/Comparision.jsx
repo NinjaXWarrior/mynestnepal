@@ -1,11 +1,13 @@
 "use client";
 
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import Link from "next/link";
+//Packages
 import React from "react";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useMemo } from "react";
+import Link from "next/link";
+
+//Global components
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import whmcsData from "@/data/whmcs.json";
-import { useMemo } from "react";
 
 function Comparision() {
   const [updatedPrices, setUpdatedPrices] = useState({
