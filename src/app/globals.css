@@ -3,16 +3,16 @@
 @tailwind utilities;
 
 @layer utilities {
-      /* Hide scrollbar for Chrome, Safari and Opera */
-      .no-scrollbar::-webkit-scrollbar {
-          display: none;
-      }
-     /* Hide scrollbar for IE, Edge and Firefox */
-      .no-scrollbar {
-          -ms-overflow-style: none;  /* IE and Edge */
-          scrollbar-width: none;  /* Firefox */
-    }
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
   }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
 
 /* Hide scrollbar for Chrome, Safari and Opera */
 body::-webkit-scrollbar {
@@ -417,6 +417,24 @@ body {
   transform: scale(1.5);
 }
 
+.hero-image-shadow-business {
+  background: radial-gradient(
+    48.4% 48.4% at 49.03% 50%,
+    rgba(24, 24, 179, 0.32) 0%,
+    rgba(24, 24, 179, 0.0608) 58.4%,
+    rgba(24, 24, 179, 0.0224) 74.9%,
+    rgba(24, 24, 179, 0) 90.4%,
+    rgba(24, 24, 179, 0) 99.99%
+  );
+  height: 100%;
+  width: 100%;
+  width: 750px;
+  height: 400px;
+  max-width: 1000px;
+  max-height: 1000px;
+  transform: scale(2.5);
+}
+
 .hero-tile-border:first-child {
   border-left: 1px;
   border-style: solid;
@@ -497,4 +515,8 @@ body {
 
 .Toastify__toast-body {
   font-size: 14px;
+}
+
+.business-card:hover {
+  box-shadow: 0px 32px 80px 0px #00000014;
 }
