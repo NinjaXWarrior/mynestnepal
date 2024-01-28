@@ -5,6 +5,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { AnimatePresence } from "framer-motion";
 import { motion } from "framer-motion";
+import { ChevronDown } from "lucide-react";
 import Image from "next/image";
 import React from "react";
 
@@ -19,7 +20,7 @@ const BestPlan = () => {
   };
 
   return (
-    <div className="bg-[#F1F1FF] py-10 h-full xl:h-[760px] flex items-start justify-center">
+    <div className="bg-[#F1F1FF] py-10 h-full xl:h-[760px] flex items-start justify-center overflow-hidden">
       <div className="container">
         <div className="w-full flex md:items-center md:justify-center items-start justify-center flex-col">
           <div
@@ -39,7 +40,7 @@ const BestPlan = () => {
             Whether you’re just starting your business or ready to level up,
             there is a plan for you.
           </div>
-          <div className="max-w-[85%] w-full mt-4">
+          <div className="md:max-w-[85%] w-full mt-4">
             <div
               className={
                 "rounded-[24px] bg-[#F7F7F7] py-2 px-2 mt-6 w-full shadow-md grid grid-col-1 md:grid-cols-6 items-center justify-between gap-4 " +
@@ -91,22 +92,86 @@ const BestPlan = () => {
               >
                 Microsoft 365
               </button>
-              <div className="relative">
+              <div className="group relative">
                 <button
                   className={
-                    activeTab === "web-hosting"
+                    activeTab === "web-hosting" ||
+                    activeTab === "wordpress-hosting" ||
+                    activeTab === "ecommerce-hosting" ||
+                    activeTab === "cloud-hosting"
                       ? "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
                       : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
                   }
-                  onClick={() => {
-                    updatePreviousOrder();
-                    setActiveTab("web-hosting");
-                    setActiveProduct(null);
-                    setCurrentOrder(4);
-                  }}
                 >
-                  Web Hosting
+                  Hosting <ChevronDown size={20} />
                 </button>
+                <div
+                  className={
+                    "hidden group-hover:flex flex-col absolute bg-white px-3 py-2 shadow-md rounded-lg z-[103] gap-2 text-[14px] left-1 " +
+                    poppinsfont
+                  }
+                >
+                  <div
+                    className={
+                      activeTab === "web-hosting"
+                        ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                        : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                    }
+                    onClick={() => {
+                      updatePreviousOrder();
+                      setActiveTab("web-hosting");
+                      setActiveProduct(null);
+                      setCurrentOrder(4);
+                    }}
+                  >
+                    Web Hosting
+                  </div>
+                  <div
+                    className={
+                      activeTab === "wordpress-hosting"
+                        ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                        : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                    }
+                    onClick={() => {
+                      updatePreviousOrder();
+                      setActiveTab("wordpress-hosting");
+                      setActiveProduct(null);
+                      setCurrentOrder(4);
+                    }}
+                  >
+                    Wordpress Hosting
+                  </div>
+                  <div
+                    className={
+                      activeTab === "ecommerce-hosting"
+                        ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                        : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                    }
+                    onClick={() => {
+                      updatePreviousOrder();
+                      setActiveTab("ecommerce-hosting");
+                      setActiveProduct(null);
+                      setCurrentOrder(4);
+                    }}
+                  >
+                    eCommerce Hosting
+                  </div>
+                  <div
+                    className={
+                      activeTab === "cloud-hosting"
+                        ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                        : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                    }
+                    onClick={() => {
+                      updatePreviousOrder();
+                      setActiveTab("cloud-hosting");
+                      setActiveProduct(null);
+                      setCurrentOrder(4);
+                    }}
+                  >
+                    Cloud Hosting
+                  </div>
+                </div>
               </div>
               <button
                 onClick={() => {
@@ -126,19 +191,50 @@ const BestPlan = () => {
               <div className="group relative">
                 <button
                   className={
-                    activeTab === "ecommerce-hosting"
+                    activeTab === "nepal-vps" || activeTab === "int-vps"
                       ? "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
                       : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
                   }
-                  onClick={() => {
-                    updatePreviousOrder();
-                    setActiveTab("ecommerce-hosting");
-                    setActiveProduct(null);
-                    setCurrentOrder(6);
-                  }}
                 >
-                  Ecommerce Hosting
+                  VPS <ChevronDown size={20} />
                 </button>
+                <div
+                  className={
+                    "hidden group-hover:flex flex-col absolute bg-white px-3 py-2 shadow-md rounded-lg z-[103] gap-2 text-[14px] left-1 " +
+                    poppinsfont
+                  }
+                >
+                  <div
+                    className={
+                      activeTab === "nepal-vps"
+                        ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                        : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                    }
+                    onClick={() => {
+                      updatePreviousOrder();
+                      setActiveTab("nepal-vps");
+                      setActiveProduct(null);
+                      setCurrentOrder(6);
+                    }}
+                  >
+                    Nepal VPS
+                  </div>
+                  <div
+                    className={
+                      activeTab === "int-vps"
+                        ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                        : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                    }
+                    onClick={() => {
+                      updatePreviousOrder();
+                      setActiveTab("int-vps");
+                      setActiveProduct(null);
+                      setCurrentOrder(6);
+                    }}
+                  >
+                    International VPS
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -148,7 +244,7 @@ const BestPlan = () => {
                 key={"gsuite"}
                 initial={previousOrder > 1 ? { x: "-100vw" } : { x: "100vw" }}
                 animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-16 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -299,7 +395,7 @@ const BestPlan = () => {
                 key={"zoho"}
                 initial={previousOrder >= 2 ? { x: "-100vw" } : { x: "100vw" }}
                 animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -450,7 +546,7 @@ const BestPlan = () => {
                 key={"microsoft"}
                 initial={previousOrder >= 3 ? { x: "-100vw" } : { x: "100vw" }}
                 animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -600,9 +696,15 @@ const BestPlan = () => {
             {activeTab === "web-hosting" && (
               <motion.div
                 key={"web-hosting"}
-                initial={previousOrder >= 4 ? { x: "-100vw" } : { x: "100vw" }}
-                animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                initial={
+                  previousOrder === 4
+                    ? { y: "100vh" }
+                    : previousOrder > 4
+                    ? { x: "-100vw" }
+                    : { x: "100vw" }
+                }
+                animate={{ x: 0, y: 0 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -754,7 +856,7 @@ const BestPlan = () => {
                 key={"reseller-hosting"}
                 initial={previousOrder >= 5 ? { x: "-100vw" } : { x: "100vw" }}
                 animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -903,9 +1005,15 @@ const BestPlan = () => {
             {activeTab === "ecommerce-hosting" && (
               <motion.div
                 key={"ecommerce-hosting"}
-                initial={previousOrder >= 6 ? { x: "-100vw" } : { x: "100vw" }}
-                animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                initial={
+                  previousOrder === 4
+                    ? { y: "100vh" }
+                    : previousOrder > 4
+                    ? { x: "-100vw" }
+                    : { x: "100vw" }
+                }
+                animate={{ x: 0, y: 0 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -1055,9 +1163,15 @@ const BestPlan = () => {
             {activeTab === "wordpress-hosting" && (
               <motion.div
                 key={"wordpress-hosting"}
-                initial={previousOrder >= 6 ? { x: "-100vw" } : { x: "100vw" }}
-                animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                initial={
+                  previousOrder === 4
+                    ? { y: "100vh" }
+                    : previousOrder > 4
+                    ? { x: "-100vw" }
+                    : { x: "100vw" }
+                }
+                animate={{ x: 0, y: 0 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -1206,9 +1320,15 @@ const BestPlan = () => {
             {activeTab === "cloud-hosting" && (
               <motion.div
                 key={"cloud-hosting"}
-                initial={previousOrder >= 6 ? { x: "-100vw" } : { x: "100vw" }}
-                animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                initial={
+                  previousOrder === 4
+                    ? { y: "100vh" }
+                    : previousOrder > 4
+                    ? { x: "-100vw" }
+                    : { x: "100vw" }
+                }
+                animate={{ x: 0, y: 0 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
