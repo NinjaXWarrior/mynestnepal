@@ -44,15 +44,17 @@ export default async function page() {
       <BenefitsOfGsuite />
       <WeLoveHelping />
       <Comparision />
-      <RightLeft
-        subtitle="Collaborate"
-        title="Secured by Google"
-        des="Google Workspace comes with multi-factor authentication and world-class encryption offering a highly secure, reliable and compliant environment. Google also has advanced algorithms that detect and alert you about suspicious incidents and ensure top-notch security for your data."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/gsuite/4.png"
-        alt="collaboration"
-      />
+      <div id="whynest">
+        <RightLeft
+          subtitle="Collaborate"
+          title="Secured by Google"
+          des="Google Workspace comes with multi-factor authentication and world-class encryption offering a highly secure, reliable and compliant environment. Google also has advanced algorithms that detect and alert you about suspicious incidents and ensure top-notch security for your data."
+          link="#plans"
+          buttonName="Get Started"
+          image="/images/gsuite/4.png"
+          alt="collaboration"
+        />
+      </div>
       <LeftRight
         subtitle="Collaborate"
         title="Make smart schedules for meetings"

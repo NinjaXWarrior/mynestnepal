@@ -25,6 +25,10 @@ body {
   scrollbar-width: none; /* Firefox */
 }
 
+/* html{
+  scroll-behavior : smooth;
+}  */
+
 .quote-scrollable::-webkit-scrollbar {
   display: none;
 }

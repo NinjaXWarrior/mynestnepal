@@ -12,6 +12,7 @@ import "react-toastify/dist/ReactToastify.css";
 import { poppinsfont } from "@/components/font/poppins";
 import SendToTop from "@/components/layout/SendToTop";
 import WhoisContext from "@/context/WhoisContext";
+import AdContext from "@/context/AdContext";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
@@ -44,11 +45,13 @@ export default function RootLayout({ children }) {
         <Header />
 
         <WhoisContext>
-          <main>
-            {children}
-            <StartJourney />
-            <Testimonials />
-          </main>
+          <AdContext>
+            <main>
+              {children}
+              <StartJourney />
+              <Testimonials />
+            </main>
+          </AdContext>
         </WhoisContext>
         <Footer />
 
