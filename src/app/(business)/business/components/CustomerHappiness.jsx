@@ -25,7 +25,7 @@ const CustomerHappiness = () => {
             />
           </div>
           <div className="col-span-12 lg:col-span-10 md:ps-8 flex items-center justify-center mt-8 lg:mt-0">
-            <div className="w-full grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8 items-center justify-center">
+            <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8 items-center justify-center">
               <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
                 <Image
                   src="/images/business/google.png"
@@ -48,7 +48,7 @@ const CustomerHappiness = () => {
                         interfont
                       }
                     >
-                      4.9/5
+                      4.5/5
                     </div>
                   </div>
                   <div
@@ -56,18 +56,18 @@ const CustomerHappiness = () => {
                       "font-[400] text-[10px] text-[#4A4A4A] " + interfont
                     }
                   >
-                    7680 reviews
+                    123 reviews
                   </div>
                 </div>
               </div>
               <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
                 <Image
-                  src="/images/business/google.png"
+                  src="/images/business/trustpilot.png"
                   width={40}
                   height={40}
                 />
                 <div className={"font-[500] text-[16px] mt-1 " + poppinsfont}>
-                  Google
+                  Trustpilot
                 </div>
                 <div className="w-full mt-3 flex items-center justify-between">
                   <div className="flex items-center justify-center gap-1">
@@ -82,7 +82,7 @@ const CustomerHappiness = () => {
                         interfont
                       }
                     >
-                      4.9/5
+                      4.7/5
                     </div>
                   </div>
                   <div
@@ -90,18 +90,18 @@ const CustomerHappiness = () => {
                       "font-[400] text-[10px] text-[#4A4A4A] " + interfont
                     }
                   >
-                    7680 reviews
+                    100 reviews
                   </div>
                 </div>
               </div>
               <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
                 <Image
-                  src="/images/business/google.png"
+                  src="/images/business/facebook.png"
                   width={40}
                   height={40}
                 />
                 <div className={"font-[500] text-[16px] mt-1 " + poppinsfont}>
-                  Google
+                  Facebook
                 </div>
                 <div className="w-full mt-3 flex items-center justify-between">
                   <div className="flex items-center justify-center gap-1">
@@ -116,7 +116,7 @@ const CustomerHappiness = () => {
                         interfont
                       }
                     >
-                      4.9/5
+                      4.5/5
                     </div>
                   </div>
                   <div
@@ -124,18 +124,18 @@ const CustomerHappiness = () => {
                       "font-[400] text-[10px] text-[#4A4A4A] " + interfont
                     }
                   >
-                    7680 reviews
+                    51 reviews
                   </div>
                 </div>
               </div>
               <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
                 <Image
-                  src="/images/business/google.png"
+                  src="/images/business/linkedin.png"
                   width={40}
                   height={40}
                 />
                 <div className={"font-[500] text-[16px] mt-1 " + poppinsfont}>
-                  Google
+                  LinkedIn
                 </div>
                 <div className="w-full mt-3 flex items-center justify-between">
                   <div className="flex items-center justify-center gap-1">
@@ -150,7 +150,7 @@ const CustomerHappiness = () => {
                         interfont
                       }
                     >
-                      4.9/5
+                      4.6/5
                     </div>
                   </div>
                   <div
@@ -158,20 +158,28 @@ const CustomerHappiness = () => {
                       "font-[400] text-[10px] text-[#4A4A4A] " + interfont
                     }
                   >
-                    7680 reviews
+                    162 reviews
                   </div>
                 </div>
               </div>
               <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
                 <Image
-                  src="/images/business/google.png"
+                  src="/images/business/zoho.webp"
                   width={40}
                   height={40}
                 />
                 <div className={"font-[500] text-[16px] mt-1 " + poppinsfont}>
-                  Google
+                  Zoho
                 </div>
-                <div className="w-full mt-3 flex items-center justify-between">
+                <div
+                  className={
+                    "w-ful mt-3 font-[400] text-[12px] text-black leading-0 " +
+                    interfont
+                  }
+                >
+                  <b className="text-[#00b77a]">authorized</b> reseller
+                </div>
+                {/* <div className="w-full mt-3 flex items-center justify-between">
                   <div className="flex items-center justify-center gap-1">
                     <Image
                       src="/images/business/star.png"
@@ -194,7 +202,7 @@ const CustomerHappiness = () => {
                   >
                     7680 reviews
                   </div>
-                </div>
+                </div> */}
               </div>
             </div>
           </div>

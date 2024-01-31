@@ -3,6 +3,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 
 const OtherSimilar = () => {
@@ -28,7 +29,8 @@ const OtherSimilar = () => {
               agencies, and startups benefit from Nest Nepal's business hosting,
               ensuring scalable, reliable solutions for online success.
             </div>
-            <div
+            <Link
+              href="#plans"
               className={
                 "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont
@@ -36,7 +38,7 @@ const OtherSimilar = () => {
             >
               Learn More
               <MoveUpRight />
-            </div>
+            </Link>
           </div>
           <div className="basis-full md:basis-3/12">
             <div>
@@ -61,7 +63,7 @@ const OtherSimilar = () => {
               infrastructure, flexibility, and scalability for innovative online
               products and services.
             </div>
-            <div
+            {/* <div
               className={
                 "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont
@@ -69,7 +71,7 @@ const OtherSimilar = () => {
             >
               Get Started
               <MoveUpRight />
-            </div>
+            </div> */}
           </div>
           <div className="basis-full md:basis-3/12">
             <div>
@@ -94,7 +96,7 @@ const OtherSimilar = () => {
               for businesses and enterprises featuring cPanel, DDoS protection,
               and NVMe SSD storage.
             </div>
-            <div
+            {/* <div
               className={
                 "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont
@@ -102,7 +104,7 @@ const OtherSimilar = () => {
             >
               Get Started
               <MoveUpRight />
-            </div>
+            </div> */}
           </div>
           <div className="basis-full md:basis-3/12">
             <div>
@@ -127,7 +129,7 @@ const OtherSimilar = () => {
               stable platform and reliable business specific hosting services
               provided by Nest Nepal.
             </div>
-            <div
+            {/* <div
               className={
                 "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont
@@ -135,7 +137,7 @@ const OtherSimilar = () => {
             >
               Get Started
               <MoveUpRight />
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

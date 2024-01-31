@@ -2,6 +2,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 
 const WhatWeDo = () => {
@@ -23,9 +24,9 @@ const WhatWeDo = () => {
             The Best <span className="text-[#1818B3]">Solution</span> for Your{" "}
             <span className="text-[#1818B3]">Business</span>.
           </div>
-          <div className="mt-6 flex items-center justify-start">
+          <Link href="#plans" className="mt-6 flex items-center justify-start">
             Explore All <MoveUpRight size={15} className="ms-2" />
-          </div>
+          </Link>
         </div>
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
@@ -50,11 +51,50 @@ const WhatWeDo = () => {
           </div>
           <div
             className={
-              "font-[400] leading-[24px] text-[#1818B3] text-[18px] mt-6 flex items-center justify-start " +
+              "text-[#1818B3] font-[400] text-[18px] mt-6 flex items-center w-full justify-between " +
               poppinsfont
             }
           >
-            Learn More <MoveUpRight className="ms-3" />
+            <div className="group relative w-full flex items-center justify-start">
+              Learn More
+              <MoveUpRight size={20} className="ms-3" />
+              <div
+                className={
+                  "hidden group-hover:flex flex-col absolute bg-white px-3 py-3 shadow-md rounded-lg z-[103] gap-2 text-[14px] -left-1 top-7 w-fit " +
+                  poppinsfont
+                }
+              >
+                <Link
+                  href="/g-suite"
+                  className="hover:bg-[#b2b2ff45] text-black hover:text-blue-900 p-2 rounded-lg cursor-pointer"
+                >
+                  Google Workspace
+                </Link>
+                <Link
+                  href="/zoho"
+                  className="hover:bg-[#b2b2ff45] text-black hover:text-blue-900 p-2 rounded-lg cursor-pointer"
+                >
+                  Zoho Workspace
+                </Link>
+                <Link
+                  href="/microsoft-office-365"
+                  className="hover:bg-[#b2b2ff45] text-black hover:text-blue-900 p-2 rounded-lg cursor-pointer"
+                >
+                  Microsoft Office 365
+                </Link>
+              </div>
+            </div>
+            <div className="flex gap-2">
+              <div className="bg-[#F2F2F2] rounded-[50%] h-[31px] w-[31px] flex items-center justify-center">
+                <Image src="/images/home/op1.png" width={20} height={20} />
+              </div>
+              <div className="bg-[#F2F2F2] rounded-[50%] h-[31px] w-[31px] flex items-center justify-center">
+                <Image src="/images/home/op2.png" width={20} height={20} />
+              </div>
+              <div className="bg-[#F2F2F2] rounded-[15px] h-[31px] w-[66px] flex items-center justify-center">
+                <Image src="/images/home/op3.png" width={43} height={43} />
+              </div>
+            </div>
           </div>
         </div>
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
@@ -79,14 +119,15 @@ const WhatWeDo = () => {
             Harnessing the cloud’s potential with our cutting-edge cloud hosting
             in Nepal.
           </div>
-          <div
+          <Link
+            href="/cloud-hosting"
             className={
               "font-[400] leading-[24px] text-[#1818B3] text-[18px] mt-6 flex items-center justify-start " +
               poppinsfont
             }
           >
             Learn More <MoveUpRight className="ms-3" />
-          </div>
+          </Link>
         </div>
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
@@ -109,14 +150,15 @@ const WhatWeDo = () => {
           >
             Online storage for websites, tailored for local performance needs.
           </div>
-          <div
+          <Link
+            href="/web-hosting"
             className={
               "font-[400] leading-[24px] text-[#1818B3] text-[18px] mt-6 flex items-center justify-start " +
               poppinsfont
             }
           >
             Learn More <MoveUpRight className="ms-3" />
-          </div>
+          </Link>
         </div>
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
@@ -139,14 +181,15 @@ const WhatWeDo = () => {
           >
             Secure and efficient hosting for online businesses in Nepal.
           </div>
-          <div
+          <Link
+            href="/ecommerce-hosting-in-nepal"
             className={
               "font-[400] leading-[24px] text-[#1818B3] text-[18px] mt-6 flex items-center justify-start " +
               poppinsfont
             }
           >
             Learn More <MoveUpRight className="ms-3" />
-          </div>
+          </Link>
         </div>
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
@@ -170,14 +213,15 @@ const WhatWeDo = () => {
             Empowering entrepreneurs with customizable hosting solutions in
             Nepal.
           </div>
-          <div
+          <Link
+            href="/reseller-hosting"
             className={
               "font-[400] leading-[24px] text-[#1818B3] text-[18px] mt-6 flex items-center justify-start " +
               poppinsfont
             }
           >
             Learn More <MoveUpRight className="ms-3" />
-          </div>
+          </Link>
         </div>
       </div>
     </div>

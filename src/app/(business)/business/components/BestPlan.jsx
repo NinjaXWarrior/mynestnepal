@@ -6,10 +6,11 @@ import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { AnimatePresence } from "framer-motion";
 import { motion } from "framer-motion";
 import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 
 const BestPlan = () => {
-  const [activeTab, setActiveTab] = React.useState("cloud-hosting");
+  const [activeTab, setActiveTab] = React.useState("gsuite");
   const [activeProduct, setActiveProduct] = React.useState(null);
   const [currentOrder, setCurrentOrder] = React.useState(0);
   const [previousOrder, setPreviousOrder] = React.useState(0);
@@ -19,7 +20,10 @@ const BestPlan = () => {
   };
 
   return (
-    <div className="bg-[#F1F1FF] py-10 h-full xl:h-[760px] flex items-start justify-center">
+    <div
+      id="plans"
+      className="bg-[#F1F1FF] py-10 h-full xl:h-[760px] flex items-start justify-center overflow-hidden"
+    >
       <div className="container">
         <div className="w-full flex md:items-center md:justify-center items-start justify-center flex-col">
           <div
@@ -27,9 +31,8 @@ const BestPlan = () => {
               "font-[700] text-[40px] text-[#242424] " + sourceserifprofont
             }
           >
-            Find the Best <span className="text-[#1818B3]">Hosting Plan</span>{" "}
-            that suitable for your{" "}
-            <span className="text-[#1818B3]">Business</span>.
+            Find the Best <span className="text-[#1818B3]">Plans</span> that
+            suits your <span className="text-[#1818B3]">business</span>.
           </div>
           <div
             className={
@@ -39,10 +42,10 @@ const BestPlan = () => {
             Whether you’re just starting your business or ready to level up,
             there is a plan for you.
           </div>
-          <div className="max-w-[85%] w-full mt-4">
+          <div className="md:max-w-[100%] w-full mt-4">
             <div
               className={
-                "rounded-[24px] bg-[#F7F7F7] py-2 px-2 mt-6 w-full shadow-md grid grid-col-1 md:grid-cols-6 items-center justify-between gap-4 " +
+                "rounded-[24px] bg-[#F7F7F7] py-2 px-2 mt-6 w-full shadow-md grid grid-col-1 md:grid-cols-7 items-center justify-between gap-4 " +
                 poppinsfont
               }
             >
@@ -55,8 +58,8 @@ const BestPlan = () => {
                 }}
                 className={
                   activeTab === "gsuite"
-                    ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                    : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                    ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                    : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
                 }
               >
                 Google Workspace
@@ -70,11 +73,11 @@ const BestPlan = () => {
                 }}
                 className={
                   activeTab === "zoho"
-                    ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                    : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                    ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                    : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
                 }
               >
-                Zoho Mail
+                Zoho Workspace
               </button>
               <button
                 onClick={() => {
@@ -85,61 +88,87 @@ const BestPlan = () => {
                 }}
                 className={
                   activeTab === "microsoft"
-                    ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                    : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                    ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                    : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
                 }
               >
-                Microsoft 365
+                MS Office 365
               </button>
-              <div className="relative">
-                <button
-                  className={
-                    activeTab === "web-hosting"
-                      ? "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
-                  }
-                  onClick={() => {
-                    updatePreviousOrder();
-                    setActiveTab("web-hosting");
-                    setActiveProduct(null);
-                    setCurrentOrder(4);
-                  }}
-                >
-                  Web Hosting
-                </button>
-              </div>
               <button
+                className={
+                  activeTab === "web-hosting"
+                    ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                    : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                }
                 onClick={() => {
                   updatePreviousOrder();
-                  setActiveTab("reseller-hosting");
+                  setActiveTab("web-hosting");
+                  setActiveProduct(null);
+                  setCurrentOrder(4);
+                }}
+              >
+                Web Hosting
+              </button>
+              <button
+                className={
+                  activeTab === "ecommerce-hosting"
+                    ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                    : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                }
+                onClick={() => {
+                  updatePreviousOrder();
+                  setActiveTab("ecommerce-hosting");
                   setActiveProduct(null);
                   setCurrentOrder(5);
                 }}
-                className={
-                  activeTab === "reseller-hosting"
-                    ? "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                    : "text-[14px] w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
-                }
               >
-                Reseller Hosting
+                Ecommerce Hosting
               </button>
-              <div className="group relative">
-                <button
-                  className={
-                    activeTab === "ecommerce-hosting"
-                      ? "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
-                  }
-                  onClick={() => {
-                    updatePreviousOrder();
-                    setActiveTab("ecommerce-hosting");
-                    setActiveProduct(null);
-                    setCurrentOrder(6);
-                  }}
-                >
-                  Ecommerce Hosting
-                </button>
-              </div>
+              {/* <button
+                className={
+                  activeTab === "wordpress-hosting"
+                    ? "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                    : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                }
+                onClick={() => {
+                  updatePreviousOrder();
+                  setActiveTab("wordpress-hosting");
+                  setActiveProduct(null);
+                  setCurrentOrder(4);
+                }}
+              >
+                Wordpress Hosting
+              </button> */}
+              <button
+                className={
+                  activeTab === "cloud-hosting"
+                    ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                    : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                }
+                onClick={() => {
+                  updatePreviousOrder();
+                  setActiveTab("cloud-hosting");
+                  setActiveProduct(null);
+                  setCurrentOrder(6);
+                }}
+              >
+                Cloud Hosting
+              </button>
+              <button
+                className={
+                  activeTab === "vps-hosting"
+                    ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                    : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                }
+                onClick={() => {
+                  updatePreviousOrder();
+                  setActiveTab("vps-hosting");
+                  setActiveProduct(null);
+                  setCurrentOrder(7);
+                }}
+              >
+                VPS Hosting
+              </button>
             </div>
           </div>
           <AnimatePresence>
@@ -148,7 +177,7 @@ const BestPlan = () => {
                 key={"gsuite"}
                 initial={previousOrder > 1 ? { x: "-100vw" } : { x: "100vw" }}
                 animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-16 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -213,15 +242,16 @@ const BestPlan = () => {
                         </div>
                       </div>
                     </div>
-                    <div className="mt-8">
-                      <div
+                    <div className="mt-12">
+                      <Link
+                        href="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-starter&billingcycle=annually"
                         className={
                           "py-[12px] px-[40px] bg-[#1818B3] text-white font-[500] " +
                           poppinsfont
                         }
                       >
                         Buy Now
-                      </div>
+                      </Link>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -297,9 +327,15 @@ const BestPlan = () => {
             {activeTab === "zoho" && (
               <motion.div
                 key={"zoho"}
-                initial={previousOrder >= 2 ? { x: "-100vw" } : { x: "100vw" }}
-                animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                initial={
+                  previousOrder === 2
+                    ? { y: "100vh" }
+                    : previousOrder > 2
+                    ? { x: "-100vw" }
+                    : { x: "100vw" }
+                }
+                animate={{ x: 0, y: 0 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -364,15 +400,16 @@ const BestPlan = () => {
                         </div>
                       </div>
                     </div>
-                    <div className="mt-8">
-                      <div
+                    <div className="mt-12">
+                      <Link
+                        href="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/zoho-mail-lite"
                         className={
                           "py-[12px] px-[40px] bg-[#1818B3] text-white font-[500] " +
                           poppinsfont
                         }
                       >
                         Buy Now
-                      </div>
+                      </Link>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -428,7 +465,7 @@ const BestPlan = () => {
                           }
                         >
                           <span className="text-[30px] font-[400]">रू. </span>
-                          499
+                          199
                           <span className="text-[16px] font-[400]">/mo</span>
                         </span>
                         <span
@@ -448,9 +485,15 @@ const BestPlan = () => {
             {activeTab === "microsoft" && (
               <motion.div
                 key={"microsoft"}
-                initial={previousOrder >= 3 ? { x: "-100vw" } : { x: "100vw" }}
-                animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                initial={
+                  previousOrder === 3
+                    ? { y: "100vh" }
+                    : previousOrder > 3
+                    ? { x: "-100vw" }
+                    : { x: "100vw" }
+                }
+                animate={{ x: 0, y: 0 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -516,15 +559,16 @@ const BestPlan = () => {
                         </div>
                       </div>
                     </div>
-                    <div className="mt-8">
-                      <div
+                    <div className="mt-12">
+                      <Link
+                        href="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
                         className={
                           "py-[12px] px-[40px] bg-[#1818B3] text-white font-[500] " +
                           poppinsfont
                         }
                       >
-                        Buy Now
-                      </div>
+                        Get A Quote
+                      </Link>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -580,7 +624,7 @@ const BestPlan = () => {
                           }
                         >
                           <span className="text-[30px] font-[400]">रू. </span>
-                          4999
+                          X,XXX
                           <span className="text-[16px] font-[400]">/mo</span>
                         </span>
                         <span
@@ -589,7 +633,7 @@ const BestPlan = () => {
                             poppinsfont
                           }
                         >
-                          with a 3 year term(70% Saving)
+                          Receive Quotation in Your Mail
                         </span>
                       </div>
                     </div>
@@ -600,9 +644,15 @@ const BestPlan = () => {
             {activeTab === "web-hosting" && (
               <motion.div
                 key={"web-hosting"}
-                initial={previousOrder >= 4 ? { x: "-100vw" } : { x: "100vw" }}
-                animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                initial={
+                  previousOrder === 4
+                    ? { y: "100vh" }
+                    : previousOrder > 4
+                    ? { x: "-100vw" }
+                    : { x: "100vw" }
+                }
+                animate={{ x: 0, y: 0 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -668,15 +718,16 @@ const BestPlan = () => {
                         </div>
                       </div>
                     </div>
-                    <div className="mt-8">
-                      <div
+                    <div className="mt-12">
+                      <Link
+                        href="https://myaccount.nestwebhost.com/store/web-hosting/web-pro?billingcycle=triennially"
                         className={
                           "py-[12px] px-[40px] bg-[#1818B3] text-white font-[500] " +
                           poppinsfont
                         }
                       >
                         Buy Now
-                      </div>
+                      </Link>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -732,7 +783,7 @@ const BestPlan = () => {
                           }
                         >
                           <span className="text-[30px] font-[400]">रू. </span>
-                          2,099
+                          270
                           <span className="text-[16px] font-[400]">/mo</span>
                         </span>
                         <span
@@ -741,7 +792,7 @@ const BestPlan = () => {
                             poppinsfont
                           }
                         >
-                          with a 1 year term(25% Saving)
+                          with a 3 year term(70% Saving)
                         </span>
                       </div>
                     </div>
@@ -749,12 +800,12 @@ const BestPlan = () => {
                 </div>
               </motion.div>
             )}
-            {activeTab === "reseller-hosting" && (
+            {/* {activeTab === "reseller-hosting" && (
               <motion.div
                 key={"reseller-hosting"}
                 initial={previousOrder >= 5 ? { x: "-100vw" } : { x: "100vw" }}
                 animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -899,13 +950,19 @@ const BestPlan = () => {
                   </div>
                 </div>
               </motion.div>
-            )}
+            )} */}
             {activeTab === "ecommerce-hosting" && (
               <motion.div
                 key={"ecommerce-hosting"}
-                initial={previousOrder >= 6 ? { x: "-100vw" } : { x: "100vw" }}
-                animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                initial={
+                  previousOrder === 5
+                    ? { y: "100vh" }
+                    : previousOrder > 5
+                    ? { x: "-100vw" }
+                    : { x: "100vw" }
+                }
+                animate={{ x: 0, y: 0 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -971,15 +1028,16 @@ const BestPlan = () => {
                         </div>
                       </div>
                     </div>
-                    <div className="mt-8">
-                      <div
+                    <div className="mt-12">
+                      <Link
+                        href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme&billingcycle=annually"
                         className={
                           "py-[12px] px-[40px] bg-[#1818B3] text-white font-[500] " +
                           poppinsfont
                         }
                       >
                         Buy Now
-                      </div>
+                      </Link>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -1044,7 +1102,7 @@ const BestPlan = () => {
                             poppinsfont
                           }
                         >
-                          with a 1 year term(25% Saving)
+                          best value for the price available
                         </span>
                       </div>
                     </div>
@@ -1052,12 +1110,18 @@ const BestPlan = () => {
                 </div>
               </motion.div>
             )}
-            {activeTab === "wordpress-hosting" && (
+            {/* {activeTab === "wordpress-hosting" && (
               <motion.div
                 key={"wordpress-hosting"}
-                initial={previousOrder >= 6 ? { x: "-100vw" } : { x: "100vw" }}
-                animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                initial={
+                  previousOrder === 6
+                    ? { y: "100vh" }
+                    : previousOrder > 6
+                    ? { x: "-100vw" }
+                    : { x: "100vw" }
+                }
+                animate={{ x: 0, y: 0 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -1122,15 +1186,16 @@ const BestPlan = () => {
                         </div>
                       </div>
                     </div>
-                    <div className="mt-8">
-                      <div
+                    <div className="mt-12">
+                      <Link
+                        href="https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=triennially"
                         className={
                           "py-[12px] px-[40px] bg-[#1818B3] text-white font-[500] " +
                           poppinsfont
                         }
                       >
                         Buy Now
-                      </div>
+                      </Link>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -1202,13 +1267,19 @@ const BestPlan = () => {
                   </div>
                 </div>
               </motion.div>
-            )}
+            )} */}
             {activeTab === "cloud-hosting" && (
               <motion.div
                 key={"cloud-hosting"}
-                initial={previousOrder >= 6 ? { x: "-100vw" } : { x: "100vw" }}
-                animate={{ x: 0 }}
-                transition={{ duration: 0.5, origin: 1 }}
+                initial={
+                  previousOrder === 6
+                    ? { y: "100vh" }
+                    : previousOrder > 6
+                    ? { x: "-100vw" }
+                    : { x: "100vw" }
+                }
+                animate={{ x: 0, y: 0 }}
+                transition={{ duration: 0.25, origin: 1 }}
                 className="mt-12 w-full"
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 w-full">
@@ -1273,15 +1344,16 @@ const BestPlan = () => {
                         </div>
                       </div>
                     </div>
-                    <div className="mt-8">
-                      <div
+                    <div className="mt-12">
+                      <Link
+                        href="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=triennially"
                         className={
                           "py-[12px] px-[40px] bg-[#1818B3] text-white font-[500] " +
                           poppinsfont
                         }
                       >
                         Buy Now
-                      </div>
+                      </Link>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -1346,7 +1418,165 @@ const BestPlan = () => {
                             poppinsfont
                           }
                         >
-                          with a 1 year term(25% Saving)
+                          with a 3 year term(70% Saving)
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            )}
+            {activeTab === "vps-hosting" && (
+              <motion.div
+                key={"vps-hosting"}
+                initial={
+                  previousOrder === 7
+                    ? { y: "100vh" }
+                    : previousOrder > 7
+                    ? { x: "-100vw" }
+                    : { x: "100vw" }
+                }
+                animate={{ x: 0, y: 0 }}
+                transition={{ duration: 0.25, origin: 1 }}
+                className="mt-12 w-full"
+              >
+                <div className="grid grid-cols-1 md:grid-cols-2 w-full">
+                  <div className="w-full flex flex-col items-start justify-center md:ps-12 md:mt-0 mt-12 order-3 md:order-1">
+                    <div
+                      className={
+                        "text-[40px] font-[700] text-[#1818B3] " +
+                        sourceserifprofont
+                      }
+                    >
+                      NP-4 Hosting.
+                    </div>
+                    <div className="mt-8 flex flex-col items-start justify-center gap-4">
+                      <div className="flex items-center justify-start gap-3">
+                        <Image
+                          src="/images/nepal-vps/ic1.png"
+                          width={24}
+                          height={24}
+                        />
+                        <div className={"font-[400] " + poppinsfont}>
+                          <b>16 GB</b> RAM
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-start gap-3">
+                        <Image
+                          src="/images/nepal-vps/ic2.png"
+                          width={24}
+                          height={24}
+                        />
+                        <div className={"font-[400] " + poppinsfont}>
+                          <b>240 GB</b> NvME SSD Storage
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-start gap-3">
+                        <Image
+                          src="/images/nepal-vps/ic3.png"
+                          width={24}
+                          height={24}
+                        />
+                        <div className={"font-[400] " + poppinsfont}>
+                          <b>8 vCPU</b>
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-start gap-3">
+                        <Image
+                          src="/images/nepal-vps/ic4.png"
+                          width={24}
+                          height={24}
+                        />
+                        <div className={"font-[400] " + poppinsfont}>
+                          <b>20TB</b> Traffic
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-start gap-3">
+                        <Image
+                          src="/images/nepal-vps/ic5.png"
+                          width={24}
+                          height={24}
+                        />
+                        <div className={"font-[400] " + poppinsfont}>
+                          <b>1 IPv4</b> Address
+                        </div>
+                      </div>
+                    </div>
+                    <div className="mt-12">
+                      <Link
+                        href="https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-4"
+                        className={
+                          "py-[12px] px-[40px] bg-[#1818B3] text-white font-[500] " +
+                          poppinsfont
+                        }
+                      >
+                        Buy Now
+                      </Link>
+                    </div>
+                  </div>
+                  <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
+                    <div className="relative">
+                      <Image
+                        src="/images/business/bp9.png"
+                        width={520}
+                        height={420}
+                      />
+                      <div className="bg-white absolute bottom-28 -left-32 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
+                        <Image
+                          src="/images/nepal-vps/ic6.png"
+                          width={30}
+                          height={30}
+                        />
+                        <div className="flex flex-col items-start justify-center">
+                          <div
+                            className={"font-[500] text-[12px] " + poppinsfont}
+                          >
+                            Unmetered
+                          </div>
+                          <div
+                            className={"font-[300] text-[10px] " + poppinsfont}
+                          >
+                            Bandwidth and Traffic
+                          </div>
+                        </div>
+                      </div>
+                      <div className="bg-white absolute bottom-10 -left-28 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
+                        <Image
+                          src="/images/nepal-vps/ic7.png"
+                          width={30}
+                          height={30}
+                        />
+                        <div className="flex flex-col items-start justify-center">
+                          <div
+                            className={"font-[500] text-[12px] " + poppinsfont}
+                          >
+                            Firewall and
+                          </div>
+                          <div
+                            className={"font-[300] text-[10px] " + poppinsfont}
+                          >
+                            DDos Protection
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <span
+                          className={
+                            "font-[700] text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
+                            montserratfont
+                          }
+                        >
+                          <span className="text-[30px] font-[400]">रू. </span>
+                          5,999
+                          <span className="text-[16px] font-[400]">/mo</span>
+                        </span>
+                        <span
+                          className={
+                            "font-[500] text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
+                            poppinsfont
+                          }
+                        >
+                          best value for the price available
                         </span>
                       </div>
                     </div>
