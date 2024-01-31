@@ -355,8 +355,8 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
                             activeTab === "wordpress-hosting" ||
                             activeTab === "ecommerce-hosting" ||
                             activeTab === "cloud-hosting"
-                              ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                              : "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                              ? "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                              : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
                           }
                         >
                           Hosting <ChevronDown size={20} />
@@ -438,8 +438,8 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
                         <button
                           className={
                             activeTab === "nepal-vps" || activeTab === "int-vps"
-                              ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                              : "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                              ? "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                              : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
                           }
                         >
                           VPS <ChevronDown size={20} />

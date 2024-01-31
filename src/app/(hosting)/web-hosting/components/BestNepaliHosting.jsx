@@ -5,7 +5,7 @@ import React from "react";
 
 function BestNepaliHosting() {
   return (
-    <>
+    <div id="whynest">
       <RightLeft
         subtitle="Affordable and Beginner friendly."
         title="Convenient and User-Friendly"
@@ -54,7 +54,7 @@ function BestNepaliHosting() {
         </div>
       </div>
     </section> */}
-    </>
+    </div>
   );
 }
 

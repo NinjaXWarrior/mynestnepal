@@ -3,7 +3,7 @@ import Image from "next/image";
 
 function BenefitsOfZoho() {
   return (
-    <div className="container mb-12">
+    <div id="benefits" className="container mb-12">
       <div className="bg-[#F5F5F5] rounded-[24px] grid grid-cols-12 items-center justify-center px-2 md:px-6 py-10 md:py-12">
         <div
           className={

@@ -44,7 +44,7 @@ export default async function page() {
       <BenefitsOfNepalVPS />
       <WeLoveHelping />
       <Comparision />
-      <>
+      <div id="whynest">
         <RightLeft
           subtitle="Scalability"
           title="Boost your Digital Business Potential With Nepal Based VPS Hosting"
@@ -95,7 +95,7 @@ export default async function page() {
           alt="If you're a gamer looking to host your own server, consider our Nepal-based Virtual Private Server for the ultimate gaming experience. Experience a flawless gaming environment with an assured average latency of just 5ms, making it the ideal choice for gaming enthusiasts seeking top-notch performance and responsiveness."
           iconsrc="/images/nepal-vps/rli1.png"
         />
-      </>
+      </div>
       <DomainSearch />
       <OtherSimilar />
       <Benefits />
