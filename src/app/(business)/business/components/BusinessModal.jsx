@@ -25,7 +25,7 @@ const BusinessModal = () => {
     if (!modelRef.current) {
       modelRef.current = true;
 
-      if (!opened) {
+      if (!opened.business_modal) {
         window.scrollTo(0, 0);
         setIsModalOpen(true);
 
@@ -33,7 +33,7 @@ const BusinessModal = () => {
           setClosable(true);
         }, 3500);
 
-        return setOpened(true);
+        return setOpened({ ...opened, business_modal: true });
       } else {
         setIsModalOpen(false);
       }
