@@ -82,7 +82,7 @@ const BusinessModal = () => {
                 </button>
               </div>
             </div>
-            <div className="flex flex-col gap-4">
+            <div className="flex flex-col gap-4 max-h-[75vh] overflow-y-scroll quote-scrollable">
               <div className="grid w-full grid-cols-12">
                 <div className="col-span-12 md:col-span-6 py-4 overflow-x-hidden">
                   <div
