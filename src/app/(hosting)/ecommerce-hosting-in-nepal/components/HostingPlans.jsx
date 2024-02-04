@@ -176,7 +176,7 @@ function HostingPlans() {
               }
             >
               Choose Your{" "}
-              <span className="text-[#1818B3]">E-commerce Hosting</span> Plan
+              <span className="text-primaryBlue">E-commerce Hosting</span> Plan
             </p>
           </div>
 
@@ -337,7 +337,7 @@ function HostingPlans() {
                 </EachPlan>
                 {/* <!-- web plus plan starts here --> */}
                 <EachPlanBest
-                  bgColor="bg-[#1818B3]"
+                  bgColor="bg-primaryBlue"
                   productTitle="Extreme"
                   productMoto="Designed for NGO's, INGO's or Governmental Sites"
                   price={

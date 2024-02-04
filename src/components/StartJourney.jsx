@@ -4,7 +4,7 @@ import { poppinsfont } from "./font/poppins";
 
 function StartJourney() {
   return (
-    <section class="px-4 lg:px-16 pt-16 pb-8  flex flex-col grow-0 justify-center items-center bg-[#1818B3] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain">
+    <section class="px-4 lg:px-16 pt-16 pb-8  flex flex-col grow-0 justify-center items-center bg-primaryBlue bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain">
       <div class="container mx-auto flex flex-col justify-center items-center">
         <div
           class={

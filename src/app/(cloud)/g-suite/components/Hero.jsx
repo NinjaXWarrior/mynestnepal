@@ -66,7 +66,7 @@ const Hero = () => {
                   <Link
                     href="#plans"
                     className={
-                      "bg-[#1818B3] hover:bg-[#1d2a5b] text-white border border-[#1818B3] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
+                      "bg-primaryBlue hover:bg-secondaryBlue text-white border border-primaryBlue md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
                       poppinsfont
                     }
                   >
@@ -76,7 +76,6 @@ const Hero = () => {
                 <div>
                   <button
                     onClick={() => {
-                      window.scrollTo(0, 0);
                       setIsModalOpen(true);
                     }}
                     className={
@@ -161,7 +160,7 @@ const Hero = () => {
                 >
                   Available Only at
                 </div>
-                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-[#F58400] mt-1 leading-8">
+                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-primaryOrange mt-1 leading-8">
                   <span className="text-[24px]">Rs.</span> 499
                   <span className="text-[32px]">/mo</span>
                 </div>
@@ -169,7 +168,7 @@ const Hero = () => {
                   className="mt-6 w-full"
                   onClick={() => setIsModalOpen(true)}
                 >
-                  <button className="bg-[#1818B3] w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
+                  <button className="bg-primaryBlue w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out">
                     Get a quotation
                   </button>
                 </div>

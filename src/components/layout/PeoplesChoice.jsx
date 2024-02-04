@@ -86,7 +86,7 @@ function PeoplesChoice(children) {
             sourceserifprofont
           }
         >
-          The Reason Behind <span className="text-[#1818B3]">People's Choice...</span>
+          The Reason Behind <span className="text-primaryBlue">People's Choice...</span>
         </p>
 
         <SliderWrap>

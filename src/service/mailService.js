@@ -2,6 +2,10 @@ import nodemailer from "nodemailer";
 
 export async function sendMail(mailData) {
   var transporter = nodemailer.createTransport({
+    sendmail: true,
+    newline: "unix",
+    path: "/usr/sbin/sendmail",
+
     host: process.env.NODEMAILER_HOST,
     port: process.env.NODEMAILER_PORT,
     auth: {

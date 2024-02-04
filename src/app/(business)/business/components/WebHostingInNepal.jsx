@@ -14,8 +14,8 @@ function WebHostingInNepal() {
             }
           >
             How will Nest Nepal Help you{" "}
-            <span className="text-[#1818B3]">Grow</span> your{" "}
-            <span className="text-[#1818B3]">Business ?</span>
+            <span className="text-primaryBlue">Grow</span> your{" "}
+            <span className="text-primaryBlue">Business ?</span>
           </p>
           <Image
             src={"/images/business/stroke.png"}

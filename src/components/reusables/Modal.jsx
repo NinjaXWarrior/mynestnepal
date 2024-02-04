@@ -30,7 +30,13 @@ import ModalCard from "./ModalCard";
 //data
 import productData from "./ModalProductData.json";
 
-const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
+const Modal = ({
+  isModalOpen,
+  setIsModalOpen,
+  activeTab,
+  setActiveTab,
+  customProduct,
+}) => {
   const [activeProduct, setActiveProduct] = React.useState(null);
   const [sending, setSending] = React.useState(false);
   const windowSize = useRef([]);
@@ -172,6 +178,9 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
 
     if (isModalOpen) {
       body.classList.add("overflow-hidden");
+      if (customProduct >= 0) {
+        setActiveProduct(customProduct);
+      }
     } else {
       body.classList.remove("overflow-hidden");
     }
@@ -239,11 +248,18 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
         description: productDataObject.description,
       },
     };
-    setSending(true);
-    await fetch("/api/quote", {
+    const response = await fetch("/api/quote", {
       method: "POST",
       body: JSON.stringify(data),
     });
+
+    const responseJson = await response.json();
+
+    if (response.ok) {
+      setSending(true);
+    } else {
+      toast.error(responseJson.error || responseJson.message);
+    }
   };
 
   return (
@@ -264,8 +280,8 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
             transition={{ duration: 0.3 }}
             className={
               sending
-                ? "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] -translate-x-[50%] -translate-y-[50%] max-h-[85vh] shadow-md rounded-2xl overflow-hidden absolute bg-white max-w-[90%] w-full md:w-auto md:max-w-[80%] p-8 md:px-20 md:py-10"
-                : "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] -translate-x-[50%] -translate-y-[50%] max-h-[85vh] shadow-md rounded-2xl overflow-hidden absolute bg-white max-w-[90%] w-full md:w-[80%] md:max-w-[80%] p-8 md:px-20 md:py-10"
+                ? "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow-hidden fixed bg-white max-w-[90%] w-full md:w-auto md:max-w-[80%] p-8 md:px-20 md:py-10"
+                : "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow-hidden fixed bg-white max-w-[90%] w-full md:w-[80%] md:max-w-[80%] p-8 md:px-20 md:py-10"
             }
           >
             <div className="absolute top-6 right-6 w-[30px] h-[30px] bg-[#1919B3] rounded-[50%] text-white flex items-center justify-center z-[102]">

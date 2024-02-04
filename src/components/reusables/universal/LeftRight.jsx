@@ -32,7 +32,7 @@ function LeftRight(props) {
           <Link href={props.link}>
             <button
               class={
-                "cta text-[#1818B3] hover:scale-105 text-[18px] transition duration-500 flex mt-6 font-[400] items-center justify-center " +
+                "cta text-primaryBlue hover:scale-105 text-[18px] transition duration-500 flex mt-6 font-[400] items-center justify-center " +
                 poppinsfont
               }
             >

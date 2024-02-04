@@ -12,7 +12,7 @@ function OurPlans() {
         <div
           className={"font-[700] text-5xl text-center " + sourceserifprofont}
         >
-          Nest Nepal: <span className="text-[#1818B3]">Best Web Hosting</span>{" "}
+          Nest Nepal: <span className="text-primaryBlue">Best Web Hosting</span>{" "}
           in Nepal to Ever Exist.
         </div>
         <div
@@ -58,7 +58,7 @@ function OurPlans() {
               <Link
                 href="/cloud-hosting"
                 className={
-                  "text-[#1818B3] font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
+                  "text-primaryBlue font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
                   poppinsfont
                 }
               >
@@ -96,7 +96,7 @@ function OurPlans() {
               </div>
               <div
                 className={
-                  "text-[#1818B3] font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-between " +
+                  "text-primaryBlue font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-between " +
                   poppinsfont
                 }
               >
@@ -172,7 +172,7 @@ function OurPlans() {
               <Link
                 href="/nepal-based-vps-hosting"
                 className={
-                  "text-[#1818B3] font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
+                  "text-primaryBlue font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
                   poppinsfont
                 }
               >

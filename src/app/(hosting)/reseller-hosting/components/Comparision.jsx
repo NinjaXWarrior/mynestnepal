@@ -93,7 +93,7 @@ function Comparison() {
             }
           >
             The Resources Determined Perfectly for the{" "}
-            <span className="text-[#1818B3]">Reseller Plans</span> you Choose
+            <span className="text-primaryBlue">Reseller Plans</span> you Choose
           </p>
         </div>
 

@@ -1,6 +1,6 @@
 function Search() {
 	return (
-		<section class="px-4 lg:px-16 py-20 bg-[#1818B3]">
+		<section class="px-4 lg:px-16 py-20 bg-primaryBlue">
 			<div class="flex flex-wrap flex-col container md:4/4 mx-auto">
 				<p class="text-[20px] uppercase text-white" id="domains">
 					domain names

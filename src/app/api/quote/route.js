@@ -197,6 +197,6 @@ export const POST = async (req, res) => {
       }
     }
   } catch (err) {
-    return NextResponse.json(null, 500);
+    return NextResponse.json({ error: err.message }, { status: 500 });
   }
 };

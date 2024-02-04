@@ -189,7 +189,7 @@ function CommonLinks({
                   </svg>
                   <div class="hidden xl:flex items-top">
                     <div class="flex flex-col items-center">
-                      <span class="flex text-xl font-bold text-[#1818B3]">
+                      <span class="flex text-xl font-bold text-primaryBlue">
                         <svg
                           class="w-6 h-[22px] mr-2 mt-1"
                           viewBox="0 0 24 24"

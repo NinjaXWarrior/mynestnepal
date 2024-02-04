@@ -39,7 +39,7 @@ const Hero = () => {
                 }
               >
                 Digital Growth with Superior
-                <span className="text-[#1818B3]"> Hosting</span> Solutions
+                <span className="text-primaryBlue"> Hosting</span> Solutions
               </p>
               <div
                 className={
@@ -56,7 +56,7 @@ const Hero = () => {
                   <Link
                     href="#plans"
                     className={
-                      "bg-[#1818B3] hover:bg-[#1d2a5b] rounded-[2px] text-white border border-[#1818B3] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
+                      "bg-primaryBlue hover:bg-secondaryBlue rounded-[2px] text-white border border-primaryBlue md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
                       poppinsfont
                     }
                   >
@@ -66,11 +66,10 @@ const Hero = () => {
                 <div>
                   <button
                     onClick={() => {
-                      window.scrollTo(0, 0);
                       setIsModalOpen(true);
                     }}
                     className={
-                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#424B57] hover:text-[#1818B3] transition-all duration-300 ease-in-out " +
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#424B57] hover:text-primaryBlue transition-all duration-300 ease-in-out " +
                       poppinsfont
                     }
                   >
@@ -154,12 +153,12 @@ const Hero = () => {
                 >
                   Available Only at
                 </div>
-                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-[#F58400] mt-1 leading-8">
+                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-primaryOrange mt-1 leading-8">
                   <span className="text-[24px]">Rs.</span> 150
                   <span className="text-[32px]">/mo</span>
                 </div>
                 <Link href="#plans" className="mt-6 w-full">
-                  <button className="bg-[#1818B3] w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-[#2a487b] transition-all duration-200 ease-in-out">
+                  <button className="bg-primaryBlue w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out">
                     Host website
                   </button>
                 </Link>

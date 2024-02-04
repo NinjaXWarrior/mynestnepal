@@ -93,7 +93,7 @@ function Comparision() {
             }
           >
             The Best Features Determined Perfectly for the{" "}
-            <span className="text-[#1818B3]">Zoho Plan</span> you Choose
+            <span className="text-primaryBlue">Zoho Plan</span> you Choose
           </p>
         </div>
 
