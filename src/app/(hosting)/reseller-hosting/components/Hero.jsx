@@ -65,7 +65,6 @@ const Hero = () => {
                 <div>
                   <button
                     onClick={() => {
-                      window.scrollTo(0, 0);
                       setIsModalOpen(true);
                     }}
                     className={

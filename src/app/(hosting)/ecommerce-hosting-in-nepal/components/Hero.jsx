@@ -49,18 +49,6 @@ const Hero = () => {
                   </button>
                 </Link>
               </div>
-              {/* <Image
-              src="/images/hero/hi1.png"
-              width={85}
-              height={85}
-              className="absolute top-20 left-0 z-[2]"
-            />
-            <Image
-              src="/images/hero/hi2.png"
-              width={75}
-              height={75}
-              className="absolute top-4 right-20 z-[2]"
-            /> */}
             </div>
             <div className="flex flex-col items-start justify-center basis-full md:ps-16 xl:basis-3/5">
               <p
@@ -106,7 +94,6 @@ const Hero = () => {
                 <div>
                   <button
                     onClick={() => {
-                      window.scrollTo(0, 0);
                       setIsModalOpen(true);
                     }}
                     className={
