@@ -75,7 +75,7 @@ function Comparision() {
           }
         >
           The Best Features Determined Perfectly for the{" "}
-          <span className="text-[#1818B3]">Microsoft Office Plan</span> you
+          <span className="text-primaryBlue">Microsoft Office Plan</span> you
           Choose
         </p>
       </div>

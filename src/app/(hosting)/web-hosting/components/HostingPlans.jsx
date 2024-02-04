@@ -572,7 +572,7 @@ function HostingPlans() {
                   </>
                 </EachPlan>
                 <EachPlanBest
-                  bgColor="bg-[#1818B3]"
+                  bgColor="bg-primaryBlue"
                   productTitle="Web Pro"
                   productMoto="Advanced tools for ambitious entrepreneurs for their success."
                   price={

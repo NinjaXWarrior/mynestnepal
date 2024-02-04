@@ -13,13 +13,13 @@ const AfterHero = () => {
               poppinsfont
             }
           >
-            <Link href="#benefits" className="md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] hover:bg-[#1818B3] text-black hover:text-white rounded-[16px] transition-all ease-in-out duration-300">
+            <Link href="#benefits" className="md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] hover:bg-primaryBlue text-black hover:text-white rounded-[16px] transition-all ease-in-out duration-300">
               Benefits
             </Link>
-            <Link href="#whynest" className="md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] hover:bg-[#1818B3] text-black hover:text-white rounded-[16px] transition-all ease-in-out duration-300">
+            <Link href="#whynest" className="md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] hover:bg-primaryBlue text-black hover:text-white rounded-[16px] transition-all ease-in-out duration-300">
               Why Nest Nepal?
             </Link>
-            <Link href="#faqs" className="md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] hover:bg-[#1818B3] text-black hover:text-white rounded-[16px] transition-all ease-in-out duration-300">
+            <Link href="#faqs" className="md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] hover:bg-primaryBlue text-black hover:text-white rounded-[16px] transition-all ease-in-out duration-300">
               FAQ
             </Link>
           </div>
@@ -28,10 +28,10 @@ const AfterHero = () => {
               "flex items-center justify-center gap-4 font-[400] " + poppinsfont
             }
           >
-            <Link href="#plans" className="bg-[#1818B3] hover:bg-[#1b2a5a] border border-[#1818B3] md:py-[16px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] rounded-[8px] text-white transition-all duration-300 ease-in-out">
+            <Link href="#plans" className="bg-primaryBlue hover:bg-secondaryBlue border border-primaryBlue md:py-[16px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] rounded-[8px] text-white transition-all duration-300 ease-in-out">
               Plans and Pricing
             </Link>
-            <Link href="#comparision" className="bg-white border hover:bg-[#1818B3] hover:text-white border-[#1818B3] md:py-[16px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] rounded-[8px] text-[#1818B3] transition-all duration-300 ease-in-out">
+            <Link href="#comparision" className="bg-white border hover:bg-primaryBlue hover:text-white border-primaryBlue md:py-[16px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] rounded-[8px] text-primaryBlue transition-all duration-300 ease-in-out">
               Compare Plans
             </Link>
           </div>

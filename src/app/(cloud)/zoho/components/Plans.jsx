@@ -204,7 +204,7 @@ function Plans() {
             <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
               <Slider {...settings} ref={ref}>
                 <EachPlanBest
-                  bgColor="bg-[#1818B3]"
+                  bgColor="bg-primaryBlue"
                   productTitle="Mail Lite"
                   productMoto="Look professional with a personalised email for your business and manage at minimal cost"
                   price={updatedPrices["mail-lite"].annually}

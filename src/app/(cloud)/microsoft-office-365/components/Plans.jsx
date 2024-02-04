@@ -179,7 +179,7 @@ function Plans() {
           <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
             <Slider {...settings} ref={ref}>
               <EachPlanBest
-                bgColor="bg-[#1818B3]"
+                bgColor="bg-primaryBlue"
                 productTitle="Business Basic"
                 productMoto="Get Started with Microsoft Office 365"
                 price={updatedPrices["business-basic"].annually}

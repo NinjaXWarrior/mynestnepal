@@ -105,7 +105,7 @@ function Comparision() {
             }
           >
             Compare All Nepal Based VPS Hosting Packages{" "}
-            <span className="text-[#1818B3]">Price &</span> Features
+            <span className="text-primaryBlue">Price &</span> Features
           </p>
         </div>
 

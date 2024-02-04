@@ -21,6 +21,10 @@ module.exports = {
     },
     extend: {
       colors: {
+        primaryBlue: "#1818B3",
+        secondaryBlue: "#242472",
+        lightBlue: "#3166C2",
+        primaryOrange: "#F58400",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

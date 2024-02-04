@@ -86,7 +86,7 @@ function Comparision() {
             }
           >
             The Best Features Determined Perfectly for the{" "}
-            <span className="text-[#1818B3]">G-Suite Plan</span> you Choose
+            <span className="text-primaryBlue">G-Suite Plan</span> you Choose
           </p>
         </div>
 

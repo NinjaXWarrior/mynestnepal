@@ -15,7 +15,7 @@ const CustomerHappiness = () => {
                 poppinsfont
               }
             >
-              <span className="text-[#1818B3]">Customer</span> Happiness
+              <span className="text-primaryBlue">Customer</span> Happiness
             </div>
             <Image
               src="/images/business/bar.png"

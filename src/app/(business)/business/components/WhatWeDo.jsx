@@ -21,8 +21,8 @@ const WhatWeDo = () => {
               sourceserifprofont
             }
           >
-            The Best <span className="text-[#1818B3]">Solution</span> for Your{" "}
-            <span className="text-[#1818B3]">Business</span>.
+            The Best <span className="text-primaryBlue">Solution</span> for Your{" "}
+            <span className="text-primaryBlue">Business</span>.
           </div>
           <Link href="#plans" className="mt-6 flex items-center justify-start">
             Explore All <MoveUpRight size={15} className="ms-2" />
@@ -51,7 +51,7 @@ const WhatWeDo = () => {
           </div>
           <div
             className={
-              "text-[#1818B3] font-[400] text-[18px] mt-6 flex items-center w-full justify-between " +
+              "text-primaryBlue font-[400] text-[18px] mt-6 flex items-center w-full justify-between " +
               poppinsfont
             }
           >
@@ -122,7 +122,7 @@ const WhatWeDo = () => {
           <Link
             href="/cloud-hosting"
             className={
-              "font-[400] leading-[24px] text-[#1818B3] text-[18px] mt-6 flex items-center justify-start " +
+              "font-[400] leading-[24px] text-primaryBlue text-[18px] mt-6 flex items-center justify-start " +
               poppinsfont
             }
           >
@@ -153,7 +153,7 @@ const WhatWeDo = () => {
           <Link
             href="/web-hosting"
             className={
-              "font-[400] leading-[24px] text-[#1818B3] text-[18px] mt-6 flex items-center justify-start " +
+              "font-[400] leading-[24px] text-primaryBlue text-[18px] mt-6 flex items-center justify-start " +
               poppinsfont
             }
           >
@@ -184,7 +184,7 @@ const WhatWeDo = () => {
           <Link
             href="/ecommerce-hosting-in-nepal"
             className={
-              "font-[400] leading-[24px] text-[#1818B3] text-[18px] mt-6 flex items-center justify-start " +
+              "font-[400] leading-[24px] text-primaryBlue text-[18px] mt-6 flex items-center justify-start " +
               poppinsfont
             }
           >
@@ -216,7 +216,7 @@ const WhatWeDo = () => {
           <Link
             href="/reseller-hosting"
             className={
-              "font-[400] leading-[24px] text-[#1818B3] text-[18px] mt-6 flex items-center justify-start " +
+              "font-[400] leading-[24px] text-primaryBlue text-[18px] mt-6 flex items-center justify-start " +
               poppinsfont
             }
           >
