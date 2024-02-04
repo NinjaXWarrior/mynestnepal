@@ -280,8 +280,8 @@ const Modal = ({
             transition={{ duration: 0.3 }}
             className={
               sending
-                ? "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] -translate-x-[50%] -translate-y-[50%] max-h-[85vh] shadow-md rounded-2xl overflow-hidden absolute bg-white max-w-[90%] w-full md:w-auto md:max-w-[80%] p-8 md:px-20 md:py-10"
-                : "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] -translate-x-[50%] -translate-y-[50%] max-h-[85vh] shadow-md rounded-2xl overflow-hidden absolute bg-white max-w-[90%] w-full md:w-[80%] md:max-w-[80%] p-8 md:px-20 md:py-10"
+                ? "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow-hidden fixed bg-white max-w-[90%] w-full md:w-auto md:max-w-[80%] p-8 md:px-20 md:py-10"
+                : "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow-hidden fixed bg-white max-w-[90%] w-full md:w-[80%] md:max-w-[80%] p-8 md:px-20 md:py-10"
             }
           >
             <div className="absolute top-6 right-6 w-[30px] h-[30px] bg-[#1919B3] rounded-[50%] text-white flex items-center justify-center z-[102]">

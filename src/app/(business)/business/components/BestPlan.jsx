@@ -242,7 +242,6 @@ const BestPlan = () => {
                       <div className="mt-12">
                         <div
                           onClick={() => {
-                            window.scrollTo(0, 0);
                             setActiveProduct(0);
                             setIsModalOpen(true);
                           }}
@@ -413,7 +412,6 @@ const BestPlan = () => {
                       <div className="mt-12">
                         <div
                           onClick={() => {
-                            window.scrollTo(0, 0);
                             setActiveProduct(0);
                             setIsModalOpen(true);
                           }}
@@ -584,7 +582,6 @@ const BestPlan = () => {
                       <div className="mt-12">
                         <div
                           onClick={() => {
-                            window.scrollTo(0, 0);
                             setActiveProduct(2);
                             setIsModalOpen(true);
                           }}
@@ -755,7 +752,6 @@ const BestPlan = () => {
                       <div className="mt-12">
                         <div
                           onClick={() => {
-                            window.scrollTo(0, 0);
                             setActiveProduct(2);
                             setIsModalOpen(true);
                           }}
@@ -1077,7 +1073,6 @@ const BestPlan = () => {
                       <div className="mt-12">
                         <div
                           onClick={() => {
-                            window.scrollTo(0, 0);
                             setActiveProduct(1);
                             setIsModalOpen(true);
                           }}
@@ -1405,7 +1400,6 @@ const BestPlan = () => {
                       <div className="mt-12">
                         <div
                           onClick={() => {
-                            window.scrollTo(0, 0);
                             setActiveProduct(2);
                             setIsModalOpen(true);
                           }}
@@ -1575,7 +1569,6 @@ const BestPlan = () => {
                       <div className="mt-12">
                         <div
                           onClick={() => {
-                            window.scrollTo(0, 0);
                             setActiveProduct(3);
                             setIsModalOpen(true);
                           }}

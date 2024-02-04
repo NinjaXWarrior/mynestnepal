@@ -1,6 +1,5 @@
 "use client";
 
-import { interfont } from "@/components/font/inter";
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Modal from "@/components/reusables/Modal";
@@ -107,7 +106,6 @@ const Hero = () => {
                 <div>
                   <button
                     onClick={() => {
-                      window.scrollTo(0, 0);
                       setIsModalOpen(true);
                     }}
                     className={
