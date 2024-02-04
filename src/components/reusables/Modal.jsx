@@ -30,7 +30,13 @@ import ModalCard from "./ModalCard";
 //data
 import productData from "./ModalProductData.json";
 
-const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
+const Modal = ({
+  isModalOpen,
+  setIsModalOpen,
+  activeTab,
+  setActiveTab,
+  customProduct,
+}) => {
   const [activeProduct, setActiveProduct] = React.useState(null);
   const [sending, setSending] = React.useState(false);
   const windowSize = useRef([]);
@@ -172,6 +178,9 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
 
     if (isModalOpen) {
       body.classList.add("overflow-hidden");
+      if (customProduct >= 0) {
+        setActiveProduct(customProduct);
+      }
     } else {
       body.classList.remove("overflow-hidden");
     }
@@ -239,11 +248,18 @@ const Modal = ({ isModalOpen, setIsModalOpen, activeTab, setActiveTab }) => {
         description: productDataObject.description,
       },
     };
-    setSending(true);
-    await fetch("/api/quote", {
+    const response = await fetch("/api/quote", {
       method: "POST",
       body: JSON.stringify(data),
     });
+
+    const responseJson = await response.json();
+
+    if (response.ok) {
+      setSending(true);
+    } else {
+      toast.error(responseJson.error || responseJson.message);
+    }
   };
 
   return (

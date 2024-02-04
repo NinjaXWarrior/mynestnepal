@@ -192,7 +192,7 @@ function HostingPlans() {
               }
             >
               Resell our product with your own{" "}
-              <span className="text-[#1818B3]">Brand.</span>
+              <span className="text-primaryBlue">Brand.</span>
             </p>
           </div>
           <div

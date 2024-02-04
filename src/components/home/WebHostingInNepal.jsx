@@ -23,7 +23,7 @@ function WebHostingInNepal() {
           }
         >
           Best Hosting Company with a Decade of{" "}
-          <span className="text-[#1818B3]">Expertise.</span>
+          <span className="text-primaryBlue">Expertise.</span>
         </p>
 
         <div

@@ -175,7 +175,7 @@ function Plans() {
               }
               id="plans"
             >
-              Choose Your <span className="text-[#1818B3]">Cloud Hosting</span>{" "}
+              Choose Your <span className="text-primaryBlue">Cloud Hosting</span>{" "}
               Plan
             </p>
             <div
@@ -437,7 +437,7 @@ function Plans() {
                   </>
                 </EachPlan>
                 <EachPlanBest
-                  bgColor="bg-[#1818B3]"
+                  bgColor="bg-primaryBlue"
                   productTitle="Cloud Babaal"
                   productMoto="Unleash Business Potential with Cloud Hosting"
                   price={

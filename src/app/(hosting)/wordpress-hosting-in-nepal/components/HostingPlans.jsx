@@ -509,7 +509,7 @@ function HostingPlans() {
                   </>
                 </EachPlan>
                 <EachPlanBest
-                  bgColor="bg-[#1818B3]"
+                  bgColor="bg-primaryBlue"
                   productTitle="WordPress Ideal"
                   productMoto="For the Optimal Performance of eCommerce Sites with High Loads."
                   price={

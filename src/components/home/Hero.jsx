@@ -45,7 +45,7 @@ const Hero = () => {
                   sourceserifprofont
                 }
               >
-                <span className="text-[#1818B3]">
+                <span className="text-primaryBlue">
                   Faster, Secure & Powerful
                 </span>{" "}
                 Web Hosting Services
@@ -146,7 +146,7 @@ const Hero = () => {
                 <Link
                   href="web-hosting"
                   className={
-                    "bg-[#1818B3] rounded-lg py-[12px] px-[16px] md:px-[24px] hover:bg-[#242472] transition-all duration-200 ease-in-out font-[500] text-white flex items-center justify-center " +
+                    "bg-primaryBlue rounded-lg py-[12px] px-[16px] md:px-[24px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out font-[500] text-white flex items-center justify-center " +
                     poppinsfont
                   }
                 >
@@ -194,12 +194,12 @@ const Hero = () => {
                     onChange={(e) => setDomain(e.target.value)}
                     type="text"
                     placeholder="eg. yourbusinessname"
-                    className="border border-[#1818B3] w-full me-6 px-5 outline-none rounded-2xl focus-within:border-2 transition-all duration-200 ease-in-out"
+                    className="border border-primaryBlue w-full me-6 px-5 outline-none rounded-2xl focus-within:border-2 transition-all duration-200 ease-in-out"
                     required
                   />
                 </div>
 
-                <button className="bg-[#1818B3] text-white rounded-[32px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-[#1d2a5b]">
+                <button className="bg-primaryBlue text-white rounded-[32px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-secondaryBlue">
                   Search
                 </button>
               </form>

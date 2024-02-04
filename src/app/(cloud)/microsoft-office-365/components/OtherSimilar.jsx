@@ -29,7 +29,7 @@ const OtherSimilar = () => {
             </div>
             <div
               className={
-                "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
+                "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont
               }
             >
@@ -62,7 +62,7 @@ const OtherSimilar = () => {
             </div>
             <div
               className={
-                "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
+                "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont
               }
             >
@@ -95,7 +95,7 @@ const OtherSimilar = () => {
             </div>
             <div
               className={
-                "text-[#1818B3] text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
+                "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
                 poppinsfont
               }
             >

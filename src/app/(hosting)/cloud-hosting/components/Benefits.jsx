@@ -12,7 +12,7 @@ const Benefits = () => {
               sourceserifprofont
             }
           >
-            Benefits of <span className="text-[#1818B3]">Cloud</span> Hosting
+            Benefits of <span className="text-primaryBlue">Cloud</span> Hosting
           </div>
 
           <div className="py-5 px-1">Scalable resources</div>

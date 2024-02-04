@@ -16,7 +16,7 @@ const DomainSearch = () => {
   }, [domain]);
 
   return (
-    <div className="bg-[#1818B3] text-white bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain">
+    <div className="bg-primaryBlue text-white bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain">
       <div className="w-full flex items-center justify-center">
         <div className="container py-14 max-w-[1300px]">
           <div className={"font-[500] text-[#FFFFFF] " + poppinsfont}>

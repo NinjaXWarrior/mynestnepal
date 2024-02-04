@@ -99,7 +99,7 @@ const BusinessModal = () => {
                     }
                   >
                     Scalable Hosting Solutions for{" "}
-                    <span className="bg-[#1818b314] text-[#1818B3] px-2">
+                    <span className="bg-[#1818b314] text-primaryBlue px-2">
                       Business
                     </span>{" "}
                     Expansion.
@@ -125,7 +125,7 @@ const BusinessModal = () => {
                     <Link
                       href="/business"
                       className={
-                        "py-[12px] px-[40px] bg-[#1818B3] text-white font-[500] " +
+                        "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] " +
                         poppinsfont
                       }
                     >

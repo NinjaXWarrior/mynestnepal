@@ -31,8 +31,8 @@ const Hero = () => {
                   sourceserifprofont
                 }
               >
-                <span className="text-[#1818B3]">Grow</span> your{" "}
-                <span className="text-[#1818B3]">Business</span> with Nest
+                <span className="text-primaryBlue">Grow</span> your{" "}
+                <span className="text-primaryBlue">Business</span> with Nest
                 Nepal.
               </div>
 
@@ -51,7 +51,7 @@ const Hero = () => {
                   <Link
                     href="#plans"
                     className={
-                      "bg-[#1818B3] hover:bg-[#1d2a5b] text-white border border-[#1818B3] md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
+                      "bg-primaryBlue hover:bg-secondaryBlue text-white border border-primaryBlue md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
                       poppinsfont
                     }
                   >
