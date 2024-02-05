@@ -29,15 +29,16 @@ function WebHostingInNepal() {
         <div className="grid grid-cols-1 md:grid-cols-2 w-full gap-8 mt-16">
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
-            <div className=" basis-2/12 flex items-center justify-start">
+            <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image src="/images/hero/wh1.png" alt="" height={52} width={52} />
             </div>
-            <div className="basis-10/12">
-              <div className="w-full flex flex-col items-start justify-center">
+            <div className="basis-full md:basis-10/12">
+              <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
                 <div className="font-[600] text-[18px] text-[#242424]">
                   Priority Support
                 </div>
@@ -51,15 +52,16 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
-            <div className=" basis-2/12 flex items-center justify-start">
+            <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image src="/images/hero/wh2.png" alt="" height={52} width={52} />
             </div>
-            <div className="basis-10/12">
-              <div className="w-full flex flex-col items-start justify-center">
+            <div className="basis-full md:basis-10/12">
+              <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
                 <div className="font-[600] text-[18px] text-[#242424]">
                   Light-Speed Web Server
                 </div>
@@ -73,15 +75,16 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
-            <div className=" basis-2/12 flex items-center justify-start">
+            <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image src="/images/hero/wh3.png" alt="" height={52} width={52} />
             </div>
-            <div className="basis-10/12">
-              <div className="w-full flex flex-col items-start justify-center">
+            <div className="basis-full md:basis-10/12">
+              <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
                 <div className="font-[600] text-[18px] text-[#242424]">
                   Free SSL Certificate
                 </div>
@@ -94,15 +97,16 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
-            <div className=" basis-2/12 flex items-center justify-start">
+            <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image src="/images/hero/wh6.png" alt="" height={52} width={52} />
             </div>
-            <div className="basis-10/12">
-              <div className="w-full flex flex-col items-start justify-center">
+            <div className="basis-full md:basis-10/12">
+              <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
                 <div className="font-[600] text-[18px] text-[#242424]">
                   Scalable Solutions
                 </div>
@@ -116,15 +120,16 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
-            <div className=" basis-2/12 flex items-center justify-start">
+            <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image src="/images/hero/wh5.png" alt="" height={52} width={52} />
             </div>
-            <div className="basis-10/12">
-              <div className="w-full flex flex-col items-start justify-center">
+            <div className="basis-full md:basis-10/12">
+              <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
                 <div className="font-[600] text-[18px] text-[#242424]">
                   Competitive Pricing
                 </div>
@@ -137,15 +142,16 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
-            <div className=" basis-2/12 flex items-center justify-start">
+            <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image src="/images/hero/wh4.png" alt="" height={52} width={52} />
             </div>
-            <div className="basis-10/12">
-              <div className="w-full flex flex-col items-start justify-center">
+            <div className="basis-full md:basis-10/12">
+              <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
                 <div className="font-[600] text-[18px] text-[#242424]">
                   Daily Backup
                 </div>
