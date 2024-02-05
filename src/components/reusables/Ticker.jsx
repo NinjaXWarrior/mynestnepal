@@ -14,7 +14,6 @@ function Ticker({ reference }) {
     let intersectionObserver = new IntersectionObserver(
       (entries, observe) => {
         entries.forEach((entry) => {
-          console.log(entry.isIntersecting);
           if (entry.isIntersecting) return setShow("translate-y-96");
           else return setShow("translate-y-0");
         });
