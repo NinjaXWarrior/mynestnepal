@@ -219,7 +219,8 @@ const Modal = ({
   }, [activeProduct, activeTab]);
 
   const handleGetQuote = async () => {
-    setSending(true);
+    setLoading(true);
+    
     const data = {
       fullName: fullNameRef.current.value,
       phoneNumber: phoneNumberRef.current.value,
