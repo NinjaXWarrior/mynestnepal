@@ -39,6 +39,7 @@ const Modal = ({
 }) => {
   const [activeProduct, setActiveProduct] = React.useState(null);
   const [sending, setSending] = React.useState(false);
+  const [loading, setLoading] = React.useState(false);
   const windowSize = useRef([]);
 
   if (typeof window !== "undefined") {
@@ -218,6 +219,7 @@ const Modal = ({
   }, [activeProduct, activeTab]);
 
   const handleGetQuote = async () => {
+    setSending(true);
     const data = {
       fullName: fullNameRef.current.value,
       phoneNumber: phoneNumberRef.current.value,
@@ -260,6 +262,8 @@ const Modal = ({
     } else {
       toast.error(responseJson.error || responseJson.message);
     }
+
+    setLoading(false);
   };
 
   return (
@@ -969,6 +973,7 @@ const Modal = ({
                             "bg-[#1A1A1A] text-white font-[500] text-[13px] py-[14px] px-[15px] rounded-[8px] mt-4 disabled:bg-[#595959] " +
                             poppinsfont
                           }
+                          disabled={loading}
                         >
                           Submit
                         </button>

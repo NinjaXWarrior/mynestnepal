@@ -6,21 +6,18 @@ function MobileNav({ ref, children, isActive, handleClick }) {
   const [isDomainActive, setIsDomainActive] = useState(false);
 
   const handleDomainClick = (event) => {
-    // 👇️ toggle isActive state on click
     setIsDomainActive((current) => !current);
   };
 
   const [isHostingActive, setIsHostingActive] = useState(false);
 
   const handleHostingClick = (event) => {
-    // 👇️ toggle isActive state on click
     setIsHostingActive((current) => !current);
   };
 
   const [isCloudActive, setIsCloudActive] = useState(false);
 
   const handleCloudClick = (event) => {
-    // 👇️ toggle isActive state on click
     setIsCloudActive((current) => !current);
   };
 
