@@ -1,11 +1,8 @@
-import nodemailer from "nodemailer";
+import * as nodemailer from "nodemailer";
+import { logger } from "@/utils/logger.util";
 
 export async function sendMail(mailData) {
   var transporter = nodemailer.createTransport({
-    sendmail: true,
-    newline: "unix",
-    path: "/usr/sbin/sendmail",
-
     host: process.env.NODEMAILER_HOST,
     port: process.env.NODEMAILER_PORT,
     auth: {
@@ -21,12 +18,12 @@ export async function sendMail(mailData) {
     html: mailData,
   };
 
-  transporter.sendMail(mailOptions, function (error, info) {
-    if (error) {
+  try{
+    await transporter.sendMail(mailOptions)
+    console.log("Success")
+  }
+  catch(error){
+      logger.emailLogger(error,mailOptions.from,mailOptions.to)
       throw new Error(error);
-    } else {
-      console.log("Email Sent");
-      return true;
     }
-  });
-}
+  }
