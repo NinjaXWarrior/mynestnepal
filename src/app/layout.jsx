@@ -1,3 +1,5 @@
+"use client";
+
 import Header from "@/components/layout/header/Header";
 import "./globals.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
@@ -13,12 +15,15 @@ import { poppinsfont } from "@/components/font/poppins";
 import SendToTop from "@/components/layout/SendToTop";
 import WhoisContext from "@/context/WhoisContext";
 import AdContext from "@/context/AdContext";
+import { usePathname } from "next/navigation";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
 });
 
 export default function RootLayout({ children }) {
+  const pathname = usePathname();
+
   return (
     <html lang="en">
       <head>
@@ -42,7 +47,7 @@ export default function RootLayout({ children }) {
           speed={200}
           shadow="0 0 10px #F58400,0 0 5px #F58400"
         />
-        <Header />
+        {pathname != "/terms-of-service/" && pathname != "/privacy-policy/" && <Header />}
 
         <WhoisContext>
           <AdContext>

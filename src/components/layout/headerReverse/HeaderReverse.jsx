@@ -1,0 +1,70 @@
+"use client";
+
+import MobileNavReverse from "./MobileNavReverse";
+import { useState } from "react";
+import Link from "next/link";
+import { useEffect } from "react";
+import { usePathname } from "next/navigation";
+import Image from "next/image";
+import DesktopNavReverse from "./DesktopNavReverse";
+
+function HeaderReverse() {
+  const [navbarContentState, setNavbarContentState] = useState(false);
+
+  const [isActive, setIsActive] = useState(false);
+
+  const handleClick = (event) => {
+    setIsActive((current) => !current);
+  };
+
+  useEffect(() => {
+    const navBox = document.getElementById("nav-menu-content");
+    const body = document.querySelector("body");
+
+    if (navbarContentState) {
+      body.classList.add("overflow-hidden");
+    } else {
+      body.classList.remove("overflow-hidden");
+    }
+  }, [navbarContentState]);
+
+  const pathname = usePathname();
+
+  return (
+    <div className="w-full z-[999] py-6 bg-[#1818B3] text-white top-0 shadow-md header">
+      <header class="container">
+        <div class="flex items-center gap-4 sm:gap-12 mx-auto">
+          <Link href="/">
+            <img
+              src="/images/other/nest-white.png"
+              alt="Nest Nepal Logo"
+              width="191px"
+              height="25px"
+              class="hidden sm:block cursor-pointer"
+            />
+          </Link>
+
+          <svg
+            onClick={handleClick}
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            class="w-8 h-8 lg:hidden mr-auto"
+            id="nav-open-btn"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zm0 5.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z"
+              clip-rule="evenodd"
+            ></path>
+          </svg>
+
+          <MobileNavReverse isActive={isActive} handleClick={handleClick} />
+          <DesktopNavReverse />
+        </div>
+      </header>
+    </div>
+  );
+}
+
+export default HeaderReverse;

@@ -1,14 +1,12 @@
 "use client";
 
-import CommonLinks from "./CommonLinks";
-import DesktopNav from "./DesktopNav";
 import MobileNav from "./MobileNav";
-import { useRef, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
-import DesktopNavNew from "./DesktopNavNew";
+import DesktopNav from "./DesktopNav";
 
 function Header() {
   const [navbarContentState, setNavbarContentState] = useState(false);
@@ -90,11 +88,8 @@ function Header() {
             ></path>
           </svg>
 
-          {/* <NavOverlay /> */}
           <MobileNav isActive={isActive} handleClick={handleClick} />
-          {/* <DesktopNav setNavbarContentState={setNavbarContentState} /> */}
-          <DesktopNavNew />
-          {/* <CommonLinks /> */}
+          <DesktopNav />
         </div>
       </header>
     </div>

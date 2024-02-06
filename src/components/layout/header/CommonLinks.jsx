@@ -25,12 +25,8 @@ function CommonLinks({
   updatePreviousOrder,
   setCurrentOrder,
 }) {
-  // setInterval(() => {
-  // 	updateSpanVisibility();
-  // }, 600);
-
   function updateSpanVisibility() {
-    var currentDay = new Date().getDay(); // 0 = Sunday, 1 = Monday, ..., 6 = Saturday
+    var currentDay = new Date().getDay();
     var currentHour = new Date().getHours();
 
     var firstSpan = document.getElementById("firstSpan");
@@ -42,11 +38,11 @@ function CommonLinks({
       currentHour >= 11 &&
       currentHour < 18
     ) {
-      firstSpan.style.display = "inline"; // Display the first span
-      secondSpan.style.display = "none"; // Hide the second span
+      firstSpan.style.display = "inline";
+      secondSpan.style.display = "none";
     } else {
-      firstSpan.style.display = "none"; // Hide the first span
-      secondSpan.style.display = "inline"; // Display the second span
+      firstSpan.style.display = "none";
+      secondSpan.style.display = "inline";
     }
   }
 
