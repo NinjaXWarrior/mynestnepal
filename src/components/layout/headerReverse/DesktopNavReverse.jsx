@@ -7,11 +7,11 @@ import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import MenuBanner from "@/components/reusables/header/MenuBanner";
 import { useRef } from "react";
-import NavItem from "./NavItem";
-import CommonLinks from "./CommonLinks";
+import NavItemReverse from "./NavItemReverse";
+import CommonLinksReverse from "./CommonLinksReverse";
 import Image from "next/image";
 
-const DesktopNavNew = () => {
+const DesktopNavReverse = () => {
   const [isDomainOpen, setIsDomainOpen] = React.useState(false);
   const [isHostingOpen, setIsHostingOpen] = React.useState(false);
   const [isCloudOpen, setIsCloudOpen] = React.useState(false);
@@ -131,8 +131,7 @@ const DesktopNavNew = () => {
       >
         <div
           className={
-            "w-max font-[500] text-[#6b7280] cursor-pointer hover:text-black " +
-            poppinsfont
+            "w-max font-[500] text-white cursor-pointer " + poppinsfont
           }
           onClick={() => {
             updatePreviousOrder();
@@ -144,8 +143,7 @@ const DesktopNavNew = () => {
         </div>
         <div
           className={
-            "w-max font-[500] text-[#6b7280] cursor-pointer hover:text-black " +
-            poppinsfont
+            "w-max font-[500] text-white cursor-pointer " + poppinsfont
           }
           onClick={() => {
             updatePreviousOrder();
@@ -157,8 +155,7 @@ const DesktopNavNew = () => {
         </div>
         <div
           className={
-            "w-max font-[500] text-[#6b7280] cursor-pointer hover:text-black " +
-            poppinsfont
+            "w-max font-[500] text-white cursor-pointer " + poppinsfont
           }
           onClick={() => {
             updatePreviousOrder();
@@ -177,7 +174,7 @@ const DesktopNavNew = () => {
               animate={{ y: 0 }}
               exit={{ y: "-100vh" }}
               transition={{ duration: 0.5, origin: 1 }}
-              className="absolute top-[81px] border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-10 bg-white z-10 overflow-hidden"
+              className="absolute top-[81px] border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-10 bg-white text-black z-10 overflow-hidden"
             >
               {isDomainOpen && (
                 <motion.div
@@ -202,7 +199,7 @@ const DesktopNavNew = () => {
                     <div className="col-span-1">
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
                             href="/domains"
                             menuName="Search Your Domain"
@@ -230,10 +227,10 @@ const DesktopNavNew = () => {
                                 strokeLinejoin="round"
                               ></path>
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="Transfer Your Domain"
                             href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer"
@@ -260,10 +257,10 @@ const DesktopNavNew = () => {
                                 </g>
                               </g>
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="WHOIS Lookup"
                             href="/whois"
@@ -276,7 +273,7 @@ const DesktopNavNew = () => {
                               <path d="M20.501 6.028V6h-.02A10.28 10.28 0 0 0 4.519 6H4.5v.028a10.262 10.262 0 0 0 0 12.944V19h.02a10.28 10.28 0 0 0 15.962 0h.021v-.028a10.262 10.262 0 0 0 0-12.944zM13 6V3.272A4.533 4.533 0 0 1 15.54 6zm2.935 1a16.827 16.827 0 0 1 .853 5H13V7zM12 3.272V6H9.46A4.533 4.533 0 0 1 12 3.272zM12 7v5H8.212a16.827 16.827 0 0 1 .853-5zm-4.787 5H3.226a9.234 9.234 0 0 1 1.792-5h2.984a17.952 17.952 0 0 0-.79 5zm0 1a17.952 17.952 0 0 0 .789 5H5.018a9.234 9.234 0 0 1-1.792-5zm1 0H12v5H9.065a16.827 16.827 0 0 1-.853-5zM12 19v2.728A4.533 4.533 0 0 1 9.46 19zm1 2.728V19h2.54A4.533 4.533 0 0 1 13 21.728zM13 18v-5h3.788a16.827 16.827 0 0 1-.853 5zm4.787-5h3.987a9.234 9.234 0 0 1-1.792 5h-2.984a17.952 17.952 0 0 0 .79-5zm0-1a17.952 17.952 0 0 0-.789-5h2.984a9.234 9.234 0 0 1 1.792 5zm1.352-6h-2.501a8.524 8.524 0 0 0-1.441-2.398A9.306 9.306 0 0 1 19.139 6zM9.803 3.602A8.524 8.524 0 0 0 8.363 6H5.86a9.306 9.306 0 0 1 3.942-2.398zM5.861 19h2.501a8.524 8.524 0 0 0 1.441 2.398A9.306 9.306 0 0 1 5.861 19zm9.336 2.398A8.524 8.524 0 0 0 16.637 19h2.502a9.306 9.306 0 0 1-3.942 2.398z"></path>
                               <path fill="none" d="M0 0h24v24H0z"></path>
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
                           <Link
@@ -419,7 +416,7 @@ const DesktopNavNew = () => {
 
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             menuName="Web Hosting"
                             href="/web-hosting"
                             handleNavbarContentState={handleNavbarContentState}
@@ -463,10 +460,10 @@ const DesktopNavNew = () => {
                               <path d="M48 49H50V55H48z"></path>
                               <path d="M53 49H55V55H53z"></path>
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             menuName="Cloud Hosting"
                             href="/cloud-hosting"
                             handleNavbarContentState={handleNavbarContentState}
@@ -487,10 +484,10 @@ const DesktopNavNew = () => {
                                 </g>
                               </g>
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="WordPress Hosting"
                             href="/wordpress-hosting-in-nepal"
@@ -502,10 +499,10 @@ const DesktopNavNew = () => {
                             >
                               <path d="M16 1.004C7.718 1.004 1.004 7.718 1.004 16S7.718 30.996 16 30.996 30.996 24.282 30.996 16c-.011-8.277-6.718-14.984-14.995-14.996H16zM2.518 16v-.011c0-1.983.43-3.865 1.203-5.559l-.034.084 6.428 17.619C5.582 25.895 2.519 21.306 2.518 16zM16 29.476h-.009a13.5 13.5 0 01-3.895-.571l.096.025 4.045-11.754 4.143 11.355c.035.075.067.136.103.195l-.005-.009a13.235 13.235 0 01-4.467.761h-.01zm1.859-19.813c.809-.037 1.54-.131 1.54-.131a.563.563 0 00-.058-1.123l-.027.001h.001s-2.193.169-3.599.169c-1.33 0-3.561-.187-3.561-.187a.555.555 0 00-.096 1.106h.002s.675.076 1.406.112l2.099 5.755-2.962 8.847-4.91-14.583c.811-.037 1.542-.125 1.542-.125a.562.562 0 00-.053-1.12l-.029.001h.001s-2.182.172-3.591.172c-.25 0-.547-.01-.862-.019 2.488-3.641 6.616-6.003 11.296-6.013h.023c3.508 0 6.701 1.346 9.093 3.549l-.009-.009c-.057-.004-.114-.011-.176-.011a2.334 2.334 0 00-2.264 2.395v-.003a6.29 6.29 0 001.334 3.175l-.01-.012a7.027 7.027 0 011.112 3.715v.005a16.209 16.209 0 01-1.064 4.457l.038-.11-1.343 4.48-4.874-14.508zm9.974-.13c1.037 1.866 1.647 4.092 1.647 6.46 0 4.95-2.665 9.277-6.639 11.625l-.063.034 4.118-11.905a12.525 12.525 0 001.025-4.819v-.01-.029c0-.479-.032-.95-.093-1.412l.006.054z"></path>
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="eCommerce Hosting"
                             href="/ecommerce-hosting-in-nepal"
@@ -521,7 +518,7 @@ const DesktopNavNew = () => {
                                 <path d="M56.21 9.91a1 1 0 01-.01 1.41.96.96 0 01-.7.29.976.976 0 01-.71-.3l-.79-.8-.79.8a.976.976 0 01-.71.3.96.96 0 01-.7-.29 1 1 0 01-.01-1.41l.81-.83-.81-.82a1.008 1.008 0 01.01-1.42 1 1 0 011.41.01l.79.81.79-.81a1 1 0 011.41-.01 1.008 1.008 0 01.01 1.42l-.81.82zM49.5 9.08a1 1 0 01-1 1h-4a1 1 0 010-2h4a1 1 0 011 1zM20.15 42.89l3.63-2.09h17.67A2.889 2.889 0 0044 39.24l5.67-10.71a3.089 3.089 0 00-.22-3.22l-.72-1.02a2.906 2.906 0 00-2.34-1.22h-.01l-23.57.06-.15-1.54a3.084 3.084 0 00-3.03-2.81h-5.65a1 1 0 000 2h5.65a1.09 1.09 0 011.04 1.02l1.78 17.46-3.37 1.95a3.158 3.158 0 00-1.34 2.6v.28a3.113 3.113 0 002.83 3.13 4.653 4.653 0 00-.78 2.59 4.408 4.408 0 108.81 0 4.684 4.684 0 00-.77-2.57h9.07a4.6 4.6 0 00-.77 2.57 4.408 4.408 0 108.81 0 4.684 4.684 0 00-.77-2.57h1.81a1 1 0 000-2H20.79a1.107 1.107 0 01-1.05-1.15v-.28a1.211 1.211 0 01.41-.92zm22.09-4.59a.915.915 0 01-.79.5H24.41l-1.03-10.14 23.96-.01zm4.14-13.23h.01a.87.87 0 01.71.38l.73 1.02c.03.05.06.11.09.17l-24.75.02-.15-1.53zm-5.85 22.17a2.581 2.581 0 11-2.4 2.57 2.494 2.494 0 012.4-2.57zm-16.34 0a2.581 2.581 0 11-2.4 2.57 2.494 2.494 0 012.4-2.57z"></path>
                               </g>
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
                           <Link
@@ -565,7 +562,7 @@ const DesktopNavNew = () => {
 
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="Nepal VPS"
                             href="/nepal-based-vps-hosting/"
@@ -587,10 +584,10 @@ const DesktopNavNew = () => {
                                 <path d="M0 35.43c6.6 0 11.95-5.35 11.95-11.95a12.802 12.802 0 01-5.37 6.32l-1.02-.76 2-1.5-2.42-.62 1.28-2.17-2.5.36.37-2.48-2.17 1.3-.62-2.45-1.5 2-1.5-2-.63 2.44-2.16-1.28.37 2.5-2.5-.37 1.3 2.17-2.44.62 2 1.5-1 .77c-2.37-1.4-4.3-3.56-5.38-6.32 0 6.6 5.35 11.95 11.95 11.95zM-5.76 53.03l-5.36-.66 3.25 4.3-4.97 2.12 4.97 2.1-3.25 4.3 5.36-.66-.66 5.37 4.3-3.25L0 71.63l2.1-4.98 4.32 3.26-.66-5.36 5.36.67-3.25-4.3 4.97-2.1-4.97-2.12 3.25-4.3-5.36.65.66-5.36-4.3 3.25L0 45.95l-2.1 4.97-4.32-3.25.66 5.36z"></path>
                               </g>
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="International VPS"
                             href="/vps-hosting/"
@@ -611,7 +608,7 @@ const DesktopNavNew = () => {
                               <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
                               <path d="M2 12h20" />
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
                           <Link
@@ -655,7 +652,7 @@ const DesktopNavNew = () => {
 
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="Reseller Hosting"
                             href="/reseller-hosting/"
@@ -670,7 +667,7 @@ const DesktopNavNew = () => {
                             >
                               <path d="M373.509 51.66H352.76V33.114c0-7.312-5.932-13.246-13.246-13.246H60.485c-7.314 0-13.246 5.935-13.246 13.246v68.875c0 7.316 5.932 13.245 13.246 13.245h279.029c7.314 0 13.246-5.929 13.246-13.245V78.146h20.749v243.711H352.76v-23.842c0-7.316-5.932-13.246-13.246-13.246H60.485c-7.314 0-13.246 5.93-13.246 13.246v23.842H26.491v-108.61H47.24v21.19c0 7.313 5.932 13.244 13.246 13.244h279.029c7.314 0 13.246-5.931 13.246-13.244v-68.872c0-7.315-5.932-13.245-13.246-13.245H60.485c-7.314 0-13.246 5.93-13.246 13.245v21.19H26.491C11.885 186.756 0 198.64 0 213.246v108.609c0 14.606 11.884 26.486 26.491 26.486H47.24v18.546c0 7.313 5.932 13.246 13.246 13.246h279.029c7.314 0 13.246-5.935 13.246-13.246v-18.546h20.749c14.606 0 26.491-11.88 26.491-26.486V78.148C400 63.54 388.115 51.66 373.509 51.66zM109.052 88.304c-11.462 0-20.751-9.293-20.751-20.75 0-11.462 9.29-20.751 20.751-20.751 11.459 0 20.749 9.289 20.749 20.751 0 11.457-9.29 20.75-20.749 20.75zm110.815-7.506c0 5.483-4.448 9.931-9.937 9.931-5.485 0-9.933-4.447-9.933-9.931V54.31c0-5.488 4.446-9.936 9.933-9.936s9.937 4.447 9.937 9.936v26.488zm44.149 0c0 5.483-4.445 9.931-9.933 9.931-5.485 0-9.933-4.447-9.933-9.931V54.31c0-5.488 4.446-9.936 9.933-9.936s9.933 4.447 9.933 9.936v26.488zm44.151 0c0 5.483-4.446 9.931-9.935 9.931-5.486 0-9.934-4.447-9.934-9.931V54.31c0-5.488 4.446-9.936 9.934-9.936 5.486 0 9.935 4.447 9.935 9.936v26.488zM288.3 186.759c0-5.486 4.446-9.936 9.934-9.936 5.486 0 9.935 4.449 9.935 9.936v26.488c0 5.486-4.446 9.937-9.935 9.937-5.486 0-9.934-4.449-9.934-9.937v-26.488zm-44.15 0c0-5.486 4.446-9.936 9.933-9.936s9.933 4.449 9.933 9.936v26.488c0 5.486-4.445 9.937-9.933 9.937-5.485 0-9.933-4.449-9.933-9.937v-26.488zm-44.15 0c0-5.486 4.447-9.936 9.934-9.936 5.485 0 9.936 4.449 9.936 9.936v26.488c0 5.486-4.448 9.937-9.936 9.937-5.486 0-9.934-4.45-9.934-9.937v-26.488zm-90.948-7.509c11.459 0 20.749 9.29 20.749 20.752s-9.29 20.752-20.749 20.752c-11.462 0-20.751-9.29-20.751-20.752s9.289-20.752 20.751-20.752zm0 173.953c-11.462 0-20.751-9.289-20.751-20.751 0-11.457 9.29-20.75 20.751-20.75 11.459 0 20.749 9.293 20.749 20.75 0 11.462-9.29 20.751-20.749 20.751zm110.815-7.507c0 5.487-4.448 9.936-9.937 9.936-5.485 0-9.933-4.446-9.933-9.936v-26.488c0-5.481 4.446-9.93 9.933-9.93s9.937 4.445 9.937 9.93v26.488zm44.149 0c0 5.487-4.445 9.936-9.933 9.936-5.485 0-9.933-4.446-9.933-9.936v-26.488c0-5.481 4.446-9.93 9.933-9.93s9.933 4.445 9.933 9.93v26.488zm44.151 0c0 5.487-4.446 9.936-9.935 9.936-5.486 0-9.934-4.446-9.934-9.936v-26.488c0-5.481 4.446-9.93 9.934-9.93 5.486 0 9.935 4.445 9.935 9.93v26.488z"></path>
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
                           <Link
@@ -764,7 +761,7 @@ const DesktopNavNew = () => {
 
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             menuName="Google Workspace"
                             href="/g-suite"
                             handleNavbarContentState={handleNavbarContentState}
@@ -792,10 +789,10 @@ const DesktopNavNew = () => {
                                 d="M8.14 3.77a3.837 3.837 0 012.7 1.05l2.01-1.999a6.786 6.786 0 00-4.71-1.82 7.042 7.042 0 00-6.29 3.858L4.186 6.66c.556-1.658 2.116-2.89 3.952-2.89z"
                               ></path>
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         {/* <li className="text-sm menu-bold">
-                      <NavItem
+                      <NavItemReverse
                         href="/ox-app-suite"
                         menuName="OX Mail Suite"
                       >
@@ -819,10 +816,10 @@ const DesktopNavNew = () => {
                             transform="matrix(.1 0 0 -.1 0 170)"
                           ></path>
                         </svg>
-                      </NavItem>
+                      </NavItemReverse>
                     </li> */}
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             menuName="Zoho Workplace"
                             href="/zoho/"
                             handleNavbarContentState={handleNavbarContentState}
@@ -834,10 +831,10 @@ const DesktopNavNew = () => {
                               height={20}
                               className="h-[20px] w-[20px]"
                             />
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="Microsoft Office 365"
                             href="/microsoft-office-365"
@@ -862,7 +859,7 @@ const DesktopNavNew = () => {
                                 d="M8.5 8.5H15V15H8.5V8.5z"
                               ></path>
                             </svg>
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
                           <Link
@@ -1129,7 +1126,7 @@ const DesktopNavNew = () => {
         </AnimatePresence>
       </div>
 
-      <CommonLinks
+      <CommonLinksReverse
         handleNavbarContentState={handleNavbarContentState}
         sideLinksRef={sideLinksRef}
         updatePreviousOrder={updatePreviousOrder}
@@ -1139,4 +1136,4 @@ const DesktopNavNew = () => {
   );
 };
 
-export default DesktopNavNew;
+export default DesktopNavReverse;
