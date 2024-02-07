@@ -44,7 +44,9 @@ export const POST = async (req, res) => {
       ) {
         const html = `
         New Quote Request
+        <br />
         Customer Details:
+        <br />
         Full Name: ${dataBody.fullName}
         Email: ${dataBody.email}
         Phone Number: ${dataBody.phoneNumber}
@@ -55,7 +57,10 @@ export const POST = async (req, res) => {
         Already has workspace in domain: ${
           dataBody.currentWorkspace ? "yes" : "no"
         }
+        <br />
+        <br />
         Product Details:
+        <br />
         Category: ${dataBody.selectedProduct.category}
         Title: ${dataBody.selectedProduct.title}
         Description: ${dataBody.selectedProduct.description}
@@ -66,13 +71,18 @@ export const POST = async (req, res) => {
       } else {
         const html = `
         New Quote Request
+        <br />
         Customer Details:
+        <br />
         Full Name: ${dataBody.fullName}
         Email: ${dataBody.email}
         Phone Number: ${dataBody.phoneNumber}
         Company Name: ${dataBody.companyName}
         Country / Region: ${dataBody.countryRegion}
+        <br />
+        <br />
         Product Details:
+        <br />
         Category: ${dataBody.selectedProduct.category}
         Title: ${dataBody.selectedProduct.title}
         Description: ${dataBody.selectedProduct.description}

@@ -220,7 +220,7 @@ const Modal = ({
 
   const handleGetQuote = async () => {
     setLoading(true);
-    
+
     const data = {
       fullName: fullNameRef.current.value,
       phoneNumber: phoneNumberRef.current.value,
@@ -266,6 +266,16 @@ const Modal = ({
 
     setLoading(false);
   };
+
+  function validatePhoneNumber(phoneNumber) {
+    const regex = /^\d{10}$/;
+    return regex.test(phoneNumber);
+  }
+
+  function validateEmail(email) {
+    const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return regex.test(email);
+  }
 
   return (
     <AnimatePresence>
@@ -711,7 +721,7 @@ const Modal = ({
                             poppinsfont
                           }
                         >
-                          Phone Number
+                          Phone Number*
                         </span>
                         <input
                           ref={phoneNumberRef}
@@ -947,13 +957,41 @@ const Modal = ({
                         </div>
                         <button
                           onClick={() => {
+                            if (
+                              !(
+                                productDataObject.billingCycle &&
+                                productDataObject.title &&
+                                productDataObject.category &&
+                                productDataObject.title &&
+                                productDataObject.category
+                              )
+                            )
+                              return toast.error("Please select a product !");
+
                             if (!fullNameRef.current.value)
                               return toast.error(
                                 "Please enter your full name !"
                               );
 
+                            if (!phoneNumberRef.current.value)
+                              return toast.error(
+                                "Please enter your phone number !"
+                              );
+
+                            if (
+                              !validatePhoneNumber(phoneNumberRef.current.value)
+                            )
+                              return toast.error(
+                                "Please enter a valid phone number !"
+                              );
+
                             if (!emailRef.current.value)
                               return toast.error("Please enter your email !");
+
+                            if (!validateEmail(emailRef.current.value))
+                              return toast.error(
+                                "Please enter a valid email address !"
+                              );
 
                             if (!agreeTermsRef.current.checked) {
                               return toast.error(
