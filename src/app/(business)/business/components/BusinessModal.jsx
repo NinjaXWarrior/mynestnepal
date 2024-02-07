@@ -11,8 +11,9 @@ import React from "react";
 import { useContext } from "react";
 import { useEffect } from "react";
 import { useState } from "react";
+import { useRef } from "react";
 
-const BusinessModal = () => {
+const BusinessModal = ({ reference }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [closable, setClosable] = useState(false);
   const modelRef = React.useRef(false);
@@ -21,22 +22,27 @@ const BusinessModal = () => {
 
   const { opened, setOpened } = useContext(AdContexts);
 
+  const intersectionObserverRef = useRef(null);
+
   useEffect(() => {
     if (!modelRef.current) {
       modelRef.current = true;
-
       if (!opened.business_modal) {
-        setTimeout(() => {
-          setIsModalOpen(true);
+        intersectionObserverRef.current = new IntersectionObserver(
+          (entries, observe) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                setIsModalOpen(true);
 
-          setTimeout(() => {
-            setClosable(true);
-          }, 3500);
-
-          return setOpened({ ...opened, business_modal: true });
-        }, 3000);
-      } else {
-        setIsModalOpen(false);
+                setTimeout(() => {
+                  setClosable(true);
+                }, 3500);
+              }
+            });
+          },
+          { threshold: 0.1, rootMargin: "" }
+        );
+        intersectionObserverRef.current.observe(reference.current);
       }
     }
   }, []);
@@ -45,6 +51,8 @@ const BusinessModal = () => {
     const body = document.querySelector("html");
 
     if (isModalOpen) {
+      setOpened((prev) => ({ ...prev, business_modal: true }));
+      intersectionObserverRef.current.unobserve(reference.current);
       body.classList.add("overflow-hidden");
     } else {
       body.classList.remove("overflow-hidden");
@@ -65,11 +73,11 @@ const BusinessModal = () => {
             }}
           ></div>
           <motion.div
-            initial={{ x: 0, y: 0 }}
-            animate={{ x: "-50%", y: "-50%" }}
-            exit={{ x: 0, y: 0 }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-xl fixed overflow-hidden md:overflow-visible bg-white max-w-[90%] w-full md:w-[50%] md:max-w-[50%] p-8 md:py-10"
+            className="top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-xl fixed overflow-hidden md:overflow-visible bg-white max-w-[90%] w-full md:w-[50%] md:max-w-[50%] p-8 md:py-10"
           >
             <div className="relative">
               <div className="absolute top-0 md:-top-[60px] right-0 md:-right-[60px] w-[30px] h-[30px] text-black md:text-white flex items-center justify-center z-[102]">
