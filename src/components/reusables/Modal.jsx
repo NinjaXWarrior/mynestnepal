@@ -62,6 +62,7 @@ const Modal = ({
   const emailRef = useRef(null);
   const companyNameRef = useRef(null);
   const countryRegionRef = useRef(null);
+  const additionalInfoRef = useRef(null);
   const agreeTermsRef = useRef(false);
   const noUsersRef = useRef(null);
   const wantMigrateRef = useRef(null);
@@ -228,6 +229,7 @@ const Modal = ({
       email: emailRef.current.value,
       companyName: companyNameRef.current.value,
       countryRegion: countryRegionRef.current.value,
+      additionalInfo: additionalInfoRef.current.value,
       noUsers:
         (activeTab === "gsuite" ||
           activeTab === "zoho" ||
@@ -776,6 +778,23 @@ const Modal = ({
                           className="text-[14px] border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
                         />
                       </div>
+                      <div className="flex flex-col w-full mt-4">
+                        <span
+                          className={
+                            "font-[500] text-[13px] text-[#1A1A1A] " +
+                            poppinsfont
+                          }
+                        >
+                          Additional Notes
+                        </span>
+                        <textarea
+                          rows={8}
+                          ref={additionalInfoRef}
+                          type="text"
+                          placeholder={"I wanted to request for..."}
+                          className="text-[14px] border border-[#E6E6E6] focus-within:border-[#676767] focus-within:outline-none duration-300 transition-all ease-in-out py-[10px] px-[15px] rounded-[8px] mt-2"
+                        />
+                      </div>
                       <div className="flex flex-col w-full mt-8">
                         <span
                           className={
@@ -1015,7 +1034,11 @@ const Modal = ({
                           }
                           disabled={loading}
                         >
-                          {loading ? <ClipLoader size={13} /> : "Submit"}
+                          {loading ? (
+                            <ClipLoader size={13} color="white" />
+                          ) : (
+                            "Submit"
+                          )}
                         </button>
                       </div>
                     </div>

@@ -52,6 +52,9 @@ export const POST = async (req, res) => {
         Phone Number: ${dataBody.phoneNumber}
         Company Name: ${dataBody.companyName}
         Country / Region: ${dataBody.countryRegion}
+        <br />
+        Additional Info: ${dataBody.additionalInfo}
+        <br />
         Number of Users: ${dataBody.noUsers}
         Want to migrate: ${dataBody.wantMigrate ? "yes" : "no"}
         Already has workspace in domain: ${
@@ -79,6 +82,8 @@ export const POST = async (req, res) => {
         Phone Number: ${dataBody.phoneNumber}
         Company Name: ${dataBody.companyName}
         Country / Region: ${dataBody.countryRegion}
+        <br />
+        Additional Info: ${dataBody.additionalInfo}
         <br />
         <br />
         Product Details:
