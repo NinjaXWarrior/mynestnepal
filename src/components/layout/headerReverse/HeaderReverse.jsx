@@ -7,6 +7,8 @@ import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
 import DesktopNavReverse from "./DesktopNavReverse";
+import { useContext } from "react";
+import { NavbarMenuContexts } from "@/context/NavbarMenuContext";
 
 function HeaderReverse() {
   const [navbarContentState, setNavbarContentState] = useState(false);
@@ -16,6 +18,8 @@ function HeaderReverse() {
   const handleClick = (event) => {
     setIsActive((current) => !current);
   };
+
+  const { opened } = useContext(NavbarMenuContexts);
 
   useEffect(() => {
     const navBox = document.getElementById("nav-menu-content");
@@ -31,12 +35,32 @@ function HeaderReverse() {
   const pathname = usePathname();
 
   return (
-    <div className="w-full z-[999] py-6 bg-[#1818B3] text-white top-0 shadow-md header">
+    <div
+      className={
+        opened
+          ? "w-full z-[999] py-6 bg-white text-black top-0 shadow-md header"
+          : "w-full z-[999] py-6 bg-[#1818B3] text-white top-0 shadow-md header"
+      }
+    >
       <header class="container">
         <div class="flex items-center gap-4 sm:gap-12 mx-auto">
           <Link href="/">
             <img
-              src="/images/other/nest-white.png"
+              src={
+                opened
+                  ? "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/4c2f68d4-02fc-4d38-3a34-e48555ecbb00/public"
+                  : "/images/other/nest-white-small.png"
+              }
+              width="50px"
+              alt="Nest Nepal Logo sm"
+              class="sm:hidden cursor-pointer"
+            />
+            <img
+              src={
+                opened
+                  ? "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public"
+                  : "/images/other/nest-white.png"
+              }
               alt="Nest Nepal Logo"
               width="191px"
               height="25px"

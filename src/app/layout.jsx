@@ -16,6 +16,7 @@ import SendToTop from "@/components/layout/SendToTop";
 import WhoisContext from "@/context/WhoisContext";
 import AdContext from "@/context/AdContext";
 import { usePathname } from "next/navigation";
+import NavbarMenuContext from "@/context/NavbarMenuContext";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
@@ -47,15 +48,19 @@ export default function RootLayout({ children }) {
           speed={200}
           shadow="0 0 10px #F58400,0 0 5px #F58400"
         />
-        {pathname != "/terms-of-service/" && pathname != "/privacy-policy/" && <Header />}
+        {pathname != "/terms-of-service/" && pathname != "/privacy-policy/" && (
+          <Header />
+        )}
 
         <WhoisContext>
           <AdContext>
-            <main>
-              {children}
-              <StartJourney />
-              <Testimonials />
-            </main>
+            <NavbarMenuContext>
+              <main>
+                {children}
+                <StartJourney />
+                <Testimonials />
+              </main>
+            </NavbarMenuContext>
           </AdContext>
         </WhoisContext>
         <Footer />

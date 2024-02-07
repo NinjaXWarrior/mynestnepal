@@ -10,6 +10,8 @@ import { useRef } from "react";
 import NavItemReverse from "./NavItemReverse";
 import CommonLinksReverse from "./CommonLinksReverse";
 import Image from "next/image";
+import { useContext } from "react";
+import { NavbarMenuContexts } from "@/context/NavbarMenuContext";
 
 const DesktopNavReverse = () => {
   const [isDomainOpen, setIsDomainOpen] = React.useState(false);
@@ -19,6 +21,8 @@ const DesktopNavReverse = () => {
   const [visible, setVisible] = React.useState(false);
   const [previousOrder, setPreviousOrder] = React.useState(0);
   const [currentOrder, setCurrentOrder] = React.useState(0);
+
+  const { opened, setOpened } = useContext(NavbarMenuContexts);
 
   const buttonRef = useRef(false);
 
@@ -105,8 +109,10 @@ const DesktopNavReverse = () => {
     const body = document.querySelector("body");
 
     if (isCloudOpen || isDomainOpen || isHostingOpen || isContactOpen) {
+      setOpened(true);
       body.classList.add("overflow-hidden");
     } else {
+      setOpened(false);
       body.classList.remove("overflow-hidden");
     }
   }, [isCloudOpen, isDomainOpen, isHostingOpen, isContactOpen]);
@@ -131,7 +137,10 @@ const DesktopNavReverse = () => {
       >
         <div
           className={
-            "w-max font-[500] text-white cursor-pointer " + poppinsfont
+            opened
+              ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " +
+                poppinsfont
+              : "w-max font-[500] text-white cursor-pointer " + poppinsfont
           }
           onClick={() => {
             updatePreviousOrder();
@@ -143,7 +152,10 @@ const DesktopNavReverse = () => {
         </div>
         <div
           className={
-            "w-max font-[500] text-white cursor-pointer " + poppinsfont
+            opened
+              ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " +
+                poppinsfont
+              : "w-max font-[500] text-white cursor-pointer " + poppinsfont
           }
           onClick={() => {
             updatePreviousOrder();
@@ -155,7 +167,10 @@ const DesktopNavReverse = () => {
         </div>
         <div
           className={
-            "w-max font-[500] text-white cursor-pointer " + poppinsfont
+            opened
+              ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " +
+                poppinsfont
+              : "w-max font-[500] text-white cursor-pointer " + poppinsfont
           }
           onClick={() => {
             updatePreviousOrder();

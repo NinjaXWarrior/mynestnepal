@@ -7,6 +7,7 @@ import { sourceserifprofont } from "../font/sourceserifpro";
 import { poppinsfont } from "../font/poppins";
 import Ticker from "../reusables/Ticker";
 import Link from "next/link";
+import BusinessModal from "@/app/(business)/business/components/BusinessModal";
 
 const Hero = () => {
   const [domain, setDomain] = React.useState("");
