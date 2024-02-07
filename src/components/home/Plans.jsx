@@ -14,9 +14,12 @@ import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
 import whmcsData from "@/data/whmcs.json";
 import { useMemo } from "react";
+import BusinessModal from "@/app/(business)/business/components/BusinessModal";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("triennially");
+
+  const reference = useRef(null);
 
   const [updatedPrices, setUpdatedPrices] = useState({
     "cloud-thikka": {
@@ -165,7 +168,10 @@ function Plans() {
 
   return (
     <>
-      <section class="px-6  mt-16 flex justify-between items-start">
+      <section
+        ref={reference}
+        class="px-6  mt-16 flex justify-between items-start"
+      >
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
             <p
@@ -175,8 +181,8 @@ function Plans() {
               }
               id="plans"
             >
-              Choose Your <span className="text-primaryBlue">Cloud Hosting</span>{" "}
-              Plan
+              Choose Your{" "}
+              <span className="text-primaryBlue">Cloud Hosting</span> Plan
             </p>
             <div
               class={
@@ -776,6 +782,7 @@ function Plans() {
           <div class="grid md:grid-cols-3 mt-16"></div>
         </div>
       </section>
+      {reference && <BusinessModal reference={reference} />}
     </>
   );
 }
