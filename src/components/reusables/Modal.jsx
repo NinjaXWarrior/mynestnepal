@@ -14,7 +14,7 @@ import { useRef } from "react";
 import { CheckCircle, ChevronDown } from "lucide-react";
 import { toast } from "react-toastify";
 import ReCAPTCHA from "react-google-recaptcha";
-import ClipLoader from "react-spinners/ClipLoader";
+import PulseLoader from "react-spinners/PulseLoader";
 
 //fonts
 import { poppinsfont } from "../font/poppins";
@@ -1035,7 +1035,7 @@ const Modal = ({
                           disabled={loading}
                         >
                           {loading ? (
-                            <ClipLoader size={13} color="white" />
+                            <PulseLoader size={13} color="white" />
                           ) : (
                             "Submit"
                           )}
