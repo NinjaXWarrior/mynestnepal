@@ -1,0 +1,129 @@
+import { poppinsfont } from "@/components/font/poppins";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import Image from "next/image";
+import React from "react";
+
+const WhatAreAWS = () => {
+  return (
+    <div className="container my-20">
+      <div className="w-full grid grid-cols-12 gap-4 lg:gap-0 items-center justify-center">
+        <div className="col-span-12 lg:col-span-3">
+          <div
+            className={
+              "font-[700] text-4xl text-center lg:text-start " +
+              sourceserifprofont
+            }
+          >
+            What are <span className="text-[#F68536]">AWS</span> Managed{" "}
+            <span className="text-[#F68536]">Services</span> ?
+          </div>
+        </div>
+        <div className="col-span-12 lg:col-span-2"></div>
+        <div
+          className={
+            "col-span-12 lg:col-span-7 font-[400] text-[16px] text-[#424B57] leading-[28px] text-center lg:text-start " +
+            poppinsfont
+          }
+        >
+          AWS Managed Services is a collection of tools and services related to
+          Amazon Web Services, or AWS. The entire point of AWS Managed Services
+          is to ensure that businesses large and small are able to make use of
+          the features and capabilities offered by AWS in the first place.
+        </div>
+      </div>
+      <div className="mt-20 w-full hidden lg:grid grid-cols-4 gap-8 items-center justify-center relative">
+        <div
+          className={
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            poppinsfont
+          }
+        >
+          01
+          <div className="absolute w-[14px] h-[14px] bg-[#F68536] rounded-[50%] z-[2]"></div>
+        </div>
+        <div
+          className={
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            poppinsfont
+          }
+        >
+          02
+          <div className="absolute w-[14px] h-[14px] bg-[#F68536] rounded-[50%] z-[2]"></div>
+        </div>
+        <div
+          className={
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            poppinsfont
+          }
+        >
+          03
+          <div className="absolute w-[14px] h-[14px] bg-[#F68536] rounded-[50%] z-[2]"></div>
+        </div>
+        <div
+          className={
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            poppinsfont
+          }
+        >
+          04
+          <div className="absolute w-[14px] h-[14px] bg-[#F68536] rounded-[50%] z-[2]"></div>
+        </div>
+        <div className="absolute w-[77%] left-[50%] -translate-x-[50%] h-[1px] bg-[#C1C7D0] z-[1]"></div>
+      </div>
+      <div className="mt-16 lg:mt-8 w-full grid grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 items-center justify-center">
+        <div className="w-full flex flex-col items-center justify-center gap-4">
+          <div>
+            <Image src="/images/aws/i7.png" width={40} height={40} />
+          </div>
+          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+            Assessment & Planning
+          </div>
+          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+            Engage with teams or clients to understand their current processes
+            and challenges. Set clear objectives based on their DevOps maturity.
+          </div>
+        </div>
+        <div className="w-full flex flex-col items-center justify-center gap-4">
+          <div>
+            <Image src="/images/aws/i8.png" width={40} height={40} />
+          </div>
+          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+            Toolchain & Automation
+          </div>
+          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+            Integrate and configure tools for CI/CD, infrastructure automation,
+            and monitoring, ensuring a seamless & automated workflow from code
+            to deployment.
+          </div>
+        </div>
+        <div className="w-full flex flex-col items-center justify-center gap-4">
+          <div>
+            <Image src="/images/aws/i9.png" width={40} height={40} />
+          </div>
+          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+            Security & Monitoring
+          </div>
+          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+            Engage with teams or clients to understand their current processes
+            and challenges. Set clear objectivesbased on their DevOps maturity.
+          </div>
+        </div>
+        <div className="w-full flex flex-col items-center justify-center gap-4">
+          <div>
+            <Image src="/images/aws/i7.png" width={40} height={40} />
+          </div>
+          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+            Training & Support
+          </div>
+          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+            Integrate a variety of resources ranging from documentation and
+            certifications to community support, professional training programs,
+            and support plans.
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default WhatAreAWS;

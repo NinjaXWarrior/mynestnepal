@@ -97,7 +97,7 @@ function Comparison() {
           </p>
         </div>
 
-        <div className="max-h-[900px] overflow-y-hidden overflow-x-scroll xl:overflow-x-hidden border border-blue-500 rounded-[24px] grid grid-rows-1 w-full">
+        <div className="max-h-[900px] overflow-y-hidden overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1 w-full">
           <div className="border border-b-blue-500">
             <table
               class="border-separate border-none comparision-table table-auto w-full px-8 pt-2 pb-2 text-center min-w-max"

@@ -285,8 +285,8 @@ function HostingPlans() {
                     billingCycle === "monthly"
                       ? "with a 1-mo term (No Savings)"
                       : billingCycle === "semiannually"
-                      ? "with a 1-yr term (25% savings)"
-                      : "with a 3-yr term (50% savings)"
+                      ? "with a 6-mo term (25% savings)"
+                      : "with a 1-yr term (50% savings)"
                   }
                   billingCycle={billingCycle}
                   duration="mo"
@@ -451,8 +451,8 @@ function HostingPlans() {
                     billingCycle === "monthly"
                       ? "with a 1-mo term (No Savings)"
                       : billingCycle === "semiannually"
-                      ? "with a 1-yr term (25% savings)"
-                      : "with a 3-yr term (50% savings)"
+                      ? "with a 6-mo term (25% savings)"
+                      : "with a 1-yr term (50% savings)"
                   }
                   billingCycle={billingCycle}
                   duration="mo"
@@ -617,8 +617,8 @@ function HostingPlans() {
                     billingCycle === "monthly"
                       ? "with a 1-mo term (No Savings)"
                       : billingCycle === "semiannually"
-                      ? "with a 1-yr term (25% savings)"
-                      : "with a 3-yr term (50% savings)"
+                      ? "with a 6-mo term (25% savings)"
+                      : "with a 1-yr term (50% savings)"
                   }
                   billingCycle={billingCycle}
                   duration="mo"
@@ -783,8 +783,8 @@ function HostingPlans() {
                     billingCycle === "monthly"
                       ? "with a 1-mo term (No Savings)"
                       : billingCycle === "semiannually"
-                      ? "with a 1-yr term (25% savings)"
-                      : "with a 3-yr term (50% savings)"
+                      ? "with a 6-mo term (25% savings)"
+                      : "with a 1-yr term (50% savings)"
                   }
                   billingCycle={billingCycle}
                   duration="mo"

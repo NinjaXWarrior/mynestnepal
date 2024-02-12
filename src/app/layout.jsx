@@ -11,7 +11,6 @@ import NextTopLoader from "nextjs-toploader";
 import dynamic from "next/dynamic";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import { poppinsfont } from "@/components/font/poppins";
 import SendToTop from "@/components/layout/SendToTop";
 import WhoisContext from "@/context/WhoisContext";
 import AdContext from "@/context/AdContext";

@@ -17,6 +17,7 @@
     "clsx": "^2.0.0",
     "framer-motion": "^10.16.5",
     "fs": "0.0.1-security",
+    "gsap": "^3.12.5",
     "lucide-react": "^0.279.0",
     "morgan": "^1.10.0",
     "next": "latest",

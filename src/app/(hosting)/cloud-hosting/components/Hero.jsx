@@ -60,7 +60,7 @@ const Hero = () => {
               >
                 Managed cloud HOSTING IN NEPAL
               </p>
-              <p
+              <h1
                 class={
                   "w-full mt-3 mb-3 font-[900] md:text-[40px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
                   sourceserifprofont
@@ -68,7 +68,7 @@ const Hero = () => {
               >
                 Unleash the <span className="text-primaryBlue">power</span> of{" "}
                 <span className="text-primaryBlue">Cloud</span> hosting.
-              </p>
+              </h1>
               <div
                 className={
                   "font-[400] text-[16px] leading-6 max-w-[550px] mt-2 text-[#393939] " +
