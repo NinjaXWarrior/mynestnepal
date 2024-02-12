@@ -32,34 +32,6 @@ const Hero = () => {
                   className="z-[1]"
                 />
               </div>
-              {/* <div
-                className="bg-white rounded-2xl text-black p-5 absolute right-0 bottom-12 box-glow z-[2] flex flex-col items-start justify-center"
-                style={{ boxShadow: "-6px 3px 14px 0px #4AB5F71A" }}
-              >
-                <div className="font-[400] text-[#4D4D4D] text-[14px]">
-                  Available Only at
-                </div>
-                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-primaryOrange mt-1 leading-8">
-                  <span className="text-[24px]">Rs.</span> 150<span className="text-[32px]">/mo</span>
-                </div>
-                <Link href="#plans" className="mt-6 w-full">
-                  <button className="bg-primaryBlue w-[144px] h-[38px] rounded-[10px] text-white text-[12px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out">
-                    Host website
-                  </button>
-                </Link>
-              </div> */}
-              {/* <Image
-              src="/images/hero/hi1.png"
-              width={85}
-              height={85}
-              className="absolute top-20 left-0 z-[2]"
-            />
-            <Image
-              src="/images/hero/hi2.png"
-              width={75}
-              height={75}
-              className="absolute top-4 right-20 z-[2]"
-            /> */}
             </div>
             <div className="flex flex-col items-start justify-center basis-full md:ps-16 xl:basis-3/5">
               <p
@@ -70,7 +42,7 @@ const Hero = () => {
               >
                 WEB HOSTING IN NEPAL
               </p>
-              <p
+              <h1
                 class={
                   "w-full mt-3 mb-3 font-[900] md:text-[40px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
                   sourceserifprofont
@@ -79,7 +51,7 @@ const Hero = () => {
                 <span className="text-primaryBlue">Best</span> Web{" "}
                 <span className="text-primaryBlue">Hosting</span> Company in
                 Nepal.
-              </p>
+              </h1>
               <div
                 className={
                   "font-[400] text-[16px] leading-6 max-w-[550px] mt-2 text-[#393939] " +
