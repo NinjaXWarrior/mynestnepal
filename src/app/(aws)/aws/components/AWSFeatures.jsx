@@ -189,7 +189,7 @@ const AWSFeatures = () => {
               </div>
             </div>
           </div>
-          <div className="w-1/2 right-0 pt-[6rem]">
+          <div className="w-1/2 right-0 pt-[16rem]">
             <div className="h-[75vh] flex items-center justify-center">
               <div ref={op1}>
                 <div
