@@ -66,12 +66,9 @@ function EachPlanBest({
       <div
         class={`md:mb-8 mx-3 md:mx-5 flex ${bgColor} flex-col rounded-[24px] text-white shadow-lg relative z-10`}
       >
-        {/* <div class="w-full flex relative -mb-6 -top-[0.925rem] justify-center ">
-          <img class="badge-element" src="/images/home/Badge.svg" alt="" />
-        </div> */}
-        <span class="px-5 md:px-10 pt-6 relative text-start font-[700] text-[18px]">
+        <h4 class="px-5 md:px-10 pt-6 relative text-start font-[700] text-[18px]">
           {productTitle}
-        </span>
+        </h4>
         <div
           class={`px-5 md:px-10 ${bgColor} rounded-[24px] flex flex-col items-start w-full pt-3 h-full`}
         >
@@ -79,7 +76,8 @@ function EachPlanBest({
           <div class="flex flex-col items-start mt-3">
             <p class="text-5xl font-bold gap-3">
               <span class="text-lg">रू.</span>
-              {price && !isNaN(price) &&
+              {price &&
+                !isNaN(price) &&
                 parseInt(
                   billingCycle === "monthly"
                     ? parseInt(price)

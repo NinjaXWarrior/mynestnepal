@@ -28,6 +28,7 @@ const Hero = () => {
               <div className="flex items-center justify-center relative">
                 <Image
                   src="/images/zoho/main.png"
+                  alt="Zoho mail"
                   width={425}
                   height={425}
                   className="z-[1]"
@@ -54,22 +55,22 @@ const Hero = () => {
               </div>
             </div>
             <div className="flex flex-col items-start justify-center basis-full xl:basis-3/5">
-              <p
+              <h1
                 class={
                   "uppercase font-[600] tracking-wider lg:text-left z-[1] text-[#808080] " +
                   poppinsfont
                 }
               >
                 ZOHO Workplace
-              </p>
-              <p
+              </h1>
+              <h2
                 class={
                   "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] text-[#363636] " +
                   sourceserifprofont
                 }
               >
                 Get <span className="text-primaryBlue">Zoho</span> Mail Today.
-              </p>
+              </h2>
               <div
                 className={
                   "font-[400] text-[16px] max-w-[600px] mt-2 text-[#2C2C2C] " +

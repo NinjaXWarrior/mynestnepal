@@ -25,15 +25,15 @@ const Hero = () => {
         <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
           <div className="md:container flex flex-row w-full items-center">
             <div className="flex flex-col items-start justify-center xl:ms-16 basis-full xl:basis-3/5">
-              <p
+              <h1
                 class={
                   "uppercase font-[400] tracking-wider text-[14px] lg:text-left z-[1] " +
                   poppinsfont
                 }
               >
                 WORDPRESS HOSTING IN NEPAL
-              </p>
-              <p
+              </h1>
+              <h2
                 class={
                   "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[600px] " +
                   sourceserifprofont
@@ -41,7 +41,7 @@ const Hero = () => {
               >
                 <span className="text-primaryBlue">WordPress</span> Hosting for
                 Seamless <span className="text-primaryBlue">Performance</span>
-              </p>
+              </h2>
               <div
                 className={
                   "font-[400] text-[16px] leading-6 max-w-[500px] mt-2 text-[#393939] " +
@@ -138,6 +138,7 @@ const Hero = () => {
               <div className="flex items-center justify-center relative">
                 <Image
                   src="/images/wordpress/main.png"
+                  alt="wordpress hosting in nepal"
                   width={550}
                   height={550}
                   className="z-[1]"
@@ -165,18 +166,6 @@ const Hero = () => {
                   </button>
                 </Link>
               </div>
-              {/* <Image
-              src="/images/hero/hi1.png"
-              width={85}
-              height={85}
-              className="absolute top-20 left-0 z-[2]"
-            />
-            <Image
-              src="/images/hero/hi2.png"
-              width={75}
-              height={75}
-              className="absolute top-4 right-20 z-[2]"
-            /> */}
             </div>
           </div>
         </div>

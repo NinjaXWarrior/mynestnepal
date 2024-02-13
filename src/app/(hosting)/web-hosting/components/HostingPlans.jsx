@@ -232,6 +232,7 @@ function HostingPlans() {
               <div>
                 <Image
                   src="/images/other/bestdeal.png"
+                  alt="70% off"
                   width={100}
                   height={20}
                   className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"

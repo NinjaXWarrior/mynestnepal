@@ -41,7 +41,6 @@ export default async function page() {
       <AfterHero />
       <Plans />
       <BenefitsOfOffice />
-      {/* <AllPlans /> */}
       <WeLoveHelping />
       <Comparision />
       <div id="whynest">

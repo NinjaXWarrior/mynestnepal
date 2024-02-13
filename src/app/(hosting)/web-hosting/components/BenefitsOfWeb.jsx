@@ -18,12 +18,13 @@ function BenefitsOfWeb() {
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/web-hosting/b1.png"
+              alt="easy upgrade plan"
               width={100}
               height={100}
             />
-            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Easy upgrade option
-            </h3>
+            </h4>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -38,12 +39,13 @@ function BenefitsOfWeb() {
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/web-hosting/b2.png"
+              alt="24/7 network security"
               width={100}
               height={100}
             />
-            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               24/7 network security
-            </h3>
+            </h4>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -58,12 +60,13 @@ function BenefitsOfWeb() {
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/web-hosting/b3.png"
+              alt="lightspeed network server"
               width={100}
               height={100}
             />
-            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Lightspeed network server
-            </h3>
+            </h4>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -78,12 +81,13 @@ function BenefitsOfWeb() {
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/web-hosting/b4.png"
+              alt="free ssl certificate"
               width={100}
               height={100}
             />
-            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Free SSL <br /> certificate
-            </h3>
+            </h4>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -98,12 +102,13 @@ function BenefitsOfWeb() {
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/web-hosting/b5.png"
+              alt="daily backups"
               width={100}
               height={100}
             />
-            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Daily automated backups
-            </h3>
+            </h4>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -118,12 +123,13 @@ function BenefitsOfWeb() {
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/web-hosting/b6.png"
+              alt="resources"
               width={100}
               height={100}
             />
-            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Installation of 150+ apps
-            </h3>
+            </h4>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont

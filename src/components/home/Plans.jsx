@@ -174,7 +174,7 @@ function Plans() {
       >
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <p
+            <h2
               class={
                 "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
                 sourceserifprofont
@@ -183,7 +183,7 @@ function Plans() {
             >
               Choose Your{" "}
               <span className="text-primaryBlue">Cloud Hosting</span> Plan
-            </p>
+            </h2>
             <div
               class={
                 "text-center text-[#424B57] font-normal text-lg max-w-[600px] " +

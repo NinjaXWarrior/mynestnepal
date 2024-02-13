@@ -37,14 +37,14 @@ function RightLeft(props) {
           {props.subtitle && (
             <div className={"font-[400] " + poppinsfont}>{props.subtitle}</div>
           )}
-          <div
+          <h3
             class={
               "title text-4xl lg:text-[40px] leading-[50px] font-bold lg:text-left text-center " +
               sourceserifprofont
             }
           >
             {props.title}
-          </div>
+          </h3>
           <div
             class={
               "des text-md lg:text-lg font-[500] lg:text-left text-center leading-[24px] max-w-[650px] text-[#424B57] " +

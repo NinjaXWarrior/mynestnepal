@@ -12,13 +12,13 @@ const OtherSimilar = () => {
       <div className="container">
         <div className="bg-[#F5F5F5] rounded-[24px] p-10 md:mx-8 flex flex-row flex-wrap md:flex-nowrap gap-8">
           <div className="basis-full md:basis-3/12">
-            <div
+            <h3
               className={
                 "text-[#1D2A3B] font-[600] text-[24px] " + sourceserifprofont
               }
             >
               Elevate Your Business: Nest Nepal Empowers Your Online Potential
-            </div>
+            </h3>
             <div
               className={
                 "text-[16px] leading-7 font-[400] mt-4 " + montserratfont
@@ -48,14 +48,14 @@ const OtherSimilar = () => {
                 alt="microsoft-365"
               />
             </div>
-            <div
+            <h4
               className={
                 "font-[700] text-[16px] mt-4 leading-[26px] " +
                 sourceserifprofont
               }
             >
               Switching from another host? Get free migration!
-            </div>
+            </h4>
             <div
               className={
                 "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
@@ -85,14 +85,14 @@ const OtherSimilar = () => {
                 alt="zoho"
               />
             </div>
-            <div
+            <h4
               className={
                 "font-[700] text-[16px] leading-[26px] mt-4 md:max-w-[225px] " +
                 sourceserifprofont
               }
             >
               Feel the speed of wordpress: Unleashing its True Power
-            </div>
+            </h4>
             <div
               className={
                 "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
@@ -122,14 +122,14 @@ const OtherSimilar = () => {
                 alt="zoho"
               />
             </div>
-            <div
+            <h4
               className={
                 "font-[700] text-[16px] mt-4 md:max-w-[200px] leading-[26px] " +
                 sourceserifprofont
               }
             >
               Don't Get Mad, Get WordPress.
-            </div>
+            </h4>
             <div
               className={
                 "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont

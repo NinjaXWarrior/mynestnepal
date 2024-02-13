@@ -210,7 +210,7 @@ function HostingPlans() {
       <section class="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <p
+            <h2
               class={
                 "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
                 sourceserifprofont
@@ -218,7 +218,7 @@ function HostingPlans() {
               id="plans"
             >
               Best Nepal Based VPS Hosting
-            </p>
+            </h2>
           </div>
 
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">

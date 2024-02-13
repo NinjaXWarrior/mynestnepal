@@ -12,13 +12,13 @@ const OtherSimilar = () => {
       <div className="container">
         <div className="bg-[#F5F5F5] rounded-[24px] p-10 md:mx-8 flex flex-row flex-wrap md:flex-nowrap gap-8">
           <div className="basis-full md:basis-4/12">
-            <div
+            <h3
               className={
                 "text-[#1D2A3B] font-[600] text-[24px] " + sourceserifprofont
               }
             >
               Nest Nepal’s Microsoft 365 and Zoho Workspace have you covered
-            </div>
+            </h3>
             <div
               className={
                 "text-[16px] leading-7 font-[400] mt-4 " + montserratfont
@@ -47,11 +47,11 @@ const OtherSimilar = () => {
                 alt="microsoft-365"
               />
             </div>
-            <div
+            <h4
               className={"font-[700] text-[16px] mt-4 " + sourceserifprofont}
             >
               Microsoft 365: Elevate your Business
-            </div>
+            </h4>
             <div
               className={
                 "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
@@ -81,11 +81,11 @@ const OtherSimilar = () => {
                 alt="zoho"
               />
             </div>
-            <div
+            <h4
               className={"font-[700] text-[16px] mt-4 " + sourceserifprofont}
             >
               Your life covered by ZOHO.
-            </div>
+            </h4>
             <div
               className={
                 "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
