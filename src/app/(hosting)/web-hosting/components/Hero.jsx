@@ -81,7 +81,7 @@ const Hero = () => {
                       setIsModalOpen(true);
                     }}
                     className={
-                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center hover:text-secondaryBlue transition-all duration-300 ease-in-out " +
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border hover:bg-[#3B3B3B] hover:text-[#F3F3F3] transition-all duration-300 ease-in-out " +
                       poppinsfont
                     }
                   >
