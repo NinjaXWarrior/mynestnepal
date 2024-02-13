@@ -185,7 +185,7 @@ function HostingPlans() {
       >
         <div class="container mx-auto w-full">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <p
+            <h2
               class={
                 "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
                 sourceserifprofont
@@ -193,7 +193,7 @@ function HostingPlans() {
             >
               Resell our product with your own{" "}
               <span className="text-primaryBlue">Brand.</span>
-            </p>
+            </h2>
           </div>
           <div
             className={

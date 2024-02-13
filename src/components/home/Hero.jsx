@@ -32,15 +32,15 @@ const Hero = () => {
         <div className="px-8 lg:px-16 pt-14 pb-14 md:pb-28 lg:py-0">
           <div className="md:container grid grid-cols-1 xl:grid-cols-2 w-full items-center">
             <div className="flex flex-col items-start justify-center lg:pt-16 lg:pb-28 md:px-6">
-              <p
+              <h1
                 class={
                   "uppercase text-[15] tracking-wider lg:text-left font-[500] " +
                   poppinsfont
                 }
               >
                 web hosting
-              </p>
-              <p
+              </h1>
+              <h2
                 class={
                   "w-full mt-3 mb-3 font-[600] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic text-[#242424] " +
                   sourceserifprofont
@@ -50,7 +50,7 @@ const Hero = () => {
                   Faster, Secure & Powerful
                 </span>{" "}
                 Web Hosting Services
-              </p>
+              </h2>
               <p
                 class={
                   "mt-2 text-sm w-full lg:w-4/5 lg:text-left md:text-left leading-6 text-[#393939] " +

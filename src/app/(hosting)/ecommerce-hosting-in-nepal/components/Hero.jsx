@@ -27,6 +27,7 @@ const Hero = () => {
               <div className="flex items-center justify-center relative">
                 <Image
                   src="/images/ecom/main.png"
+                  alt="ecommerce hosting in nepal"
                   width={550}
                   height={550}
                   className="z-[1]"
@@ -51,15 +52,15 @@ const Hero = () => {
               </div>
             </div>
             <div className="flex flex-col items-start justify-center basis-full md:ps-16 xl:basis-3/5">
-              <p
+              <h1
                 class={
                   "uppercase font-[400] tracking-wider lg:text-left z-[1] text-[14px] " +
                   poppinsfont
                 }
               >
                 eCommerce HOSTING IN NEPAL
-              </p>
-              <p
+              </h1>
+              <h2
                 class={
                   "w-full mt-3 mb-3 font-[900] md:text-[40px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
                   sourceserifprofont
@@ -68,7 +69,7 @@ const Hero = () => {
                 <span className="text-primaryBlue">Managed</span> &&nbsp;
                 <span className="text-primaryBlue">optimized&nbsp;</span>
                 for your Online store.
-              </p>
+              </h2>
               <div
                 className={
                   "font-[400] text-[16px] leading-6 max-w-[550px] mt-2 text-[#393939] " +

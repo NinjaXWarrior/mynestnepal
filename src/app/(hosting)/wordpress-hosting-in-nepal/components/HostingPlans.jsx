@@ -172,14 +172,14 @@ function HostingPlans() {
       >
         <div class="container mx-auto w-full">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <p
+            <h2
               class={
                 "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
                 sourceserifprofont
               }
             >
               Choose the Best WordPress Hosting Plan
-            </p>
+            </h2>
           </div>
           <div
             className={
@@ -231,6 +231,7 @@ function HostingPlans() {
               <div>
                 <Image
                   src="/images/other/bestdeal.png"
+                  alt="70% off"
                   width={100}
                   height={20}
                   className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"

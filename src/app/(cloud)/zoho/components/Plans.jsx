@@ -169,14 +169,14 @@ function Plans() {
       >
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <p
+            <h2
               class={
                 "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
                 sourceserifprofont
               }
             >
               Get Zoho Mail & Workplace with Nest Nepal
-            </p>
+            </h2>
           </div>
           <div
             onMouseOver={() => {

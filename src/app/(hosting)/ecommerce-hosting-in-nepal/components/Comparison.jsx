@@ -79,7 +79,7 @@ function Comparison() {
         id="comparision"
       >
         <div>
-          <p
+          <h3
             id="comparisionTable"
             class={
               "font-bold text-4xl mb-16 md:mb-10 md:text-center leading-[42px] md:leading-[50px] text-[#242424] max-w-[800px] " +
@@ -88,7 +88,7 @@ function Comparison() {
           >
             The Resources Determined Perfectly for the{" "}
             <span className="text-primaryBlue">Hosting Plans</span> you Choose
-          </p>
+          </h3>
         </div>
 
         <div className="max-h-[900px] w-full overflow-y-hidden overflow-x-scroll xl:overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1">

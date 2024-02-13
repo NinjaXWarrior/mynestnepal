@@ -1,4 +1,3 @@
-
 import React from "react";
 
 function CreateAWebsite() {
@@ -6,9 +5,9 @@ function CreateAWebsite() {
     <section class="lg:px-16 pt-16 pb-0 flex flex-col grow-0 justify-center items-center">
       <div class="container mx-auto md:4/4">
         <div class="mx-auto flex flex-col gap-4 items-center pb-12">
-          <p class="text-center font-bold text-4xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
+          <h3 class="text-center font-bold text-4xl font-['source_serif_pro'] flex gap-4 flex-col sm:flex-row sm:items-center">
             Conversations are just a click away
-          </p>
+          </h3>
           <p class="md:text-center text-xl text-[#2A2A2A] font-[500]">
             Connect effortlessly with colleagues using the business
             communication tools in Zoho Workplace. Share emails with your

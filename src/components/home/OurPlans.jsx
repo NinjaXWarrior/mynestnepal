@@ -9,12 +9,10 @@ function OurPlans() {
   return (
     <div className="container">
       <div className="w-full flex flex-col items-center justify-center my-20">
-        <div
-          className={"font-[700] text-5xl text-center " + sourceserifprofont}
-        >
+        <h2 className={"font-[700] text-5xl text-center " + sourceserifprofont}>
           Nest Nepal: <span className="text-primaryBlue">Best Web Hosting</span>{" "}
           in Nepal to Ever Exist.
-        </div>
+        </h2>
         <div
           className={
             "mt-4 text-[#424B57] font-[400] text-[18px] max-w-[800px] text-center " +
@@ -42,14 +40,14 @@ function OurPlans() {
                     alt="cloud hosting logo"
                   />
                 </div>
-                <div
+                <h3
                   className={
                     "text-[#393939] font-[600] text-[28px] max-w-[100px] leading-[28px] " +
                     poppinsfont
                   }
                 >
                   Cloud Hosting
-                </div>
+                </h3>
               </div>
               <div className={"font-[400] mt-6 " + poppinsfont}>
                 Harness the cloud’s potential with our cutting-edge cloud
@@ -81,14 +79,14 @@ function OurPlans() {
                     alt="cloud hosting logo"
                   />
                 </div>
-                <div
+                <h3
                   className={
                     "text-[#393939] font-[600] text-[28px] max-w-[100px] leading-[28px] " +
                     poppinsfont
                   }
                 >
                   Cloud Solutions
-                </div>
+                </h3>
               </div>
               <div className={"font-[400] mt-6 " + poppinsfont}>
                 Scalable, efficient cloud solutions for seamless business
@@ -131,13 +129,28 @@ function OurPlans() {
                 </div>
                 <div className="flex gap-2">
                   <div className="bg-[#F2F2F2] rounded-[50%] h-[31px] w-[31px] flex items-center justify-center">
-                    <Image src="/images/home/op1.png" width={20} height={20} />
+                    <Image
+                      src="/images/home/op1.png"
+                      alt="Google Workspace"
+                      width={20}
+                      height={20}
+                    />
                   </div>
                   <div className="bg-[#F2F2F2] rounded-[50%] h-[31px] w-[31px] flex items-center justify-center">
-                    <Image src="/images/home/op2.png" width={20} height={20} />
+                    <Image
+                      src="/images/home/op2.png"
+                      alt="Microsoft 365"
+                      width={20}
+                      height={20}
+                    />
                   </div>
                   <div className="bg-[#F2F2F2] rounded-[15px] h-[31px] w-[66px] flex items-center justify-center">
-                    <Image src="/images/home/op3.png" width={43} height={43} />
+                    <Image
+                      src="/images/home/op3.png"
+                      alt="Zoho Mail"
+                      width={43}
+                      height={43}
+                    />
                   </div>
                 </div>
               </div>
@@ -157,14 +170,14 @@ function OurPlans() {
                     alt="cloud hosting logo"
                   />
                 </div>
-                <div
+                <h3
                   className={
                     "text-[#393939] font-[600] text-[28px] max-w-[100px] leading-[28px] " +
                     poppinsfont
                   }
                 >
                   VPS Hosting
-                </div>
+                </h3>
               </div>
               <div className={"font-[400] mt-6 " + poppinsfont}>
                 Supercharge your website with our high-performance VPS hosting .
