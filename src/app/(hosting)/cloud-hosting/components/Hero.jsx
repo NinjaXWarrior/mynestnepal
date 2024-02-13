@@ -28,6 +28,7 @@ const Hero = () => {
               <div className="flex items-center justify-center relative">
                 <Image
                   src="/images/cloud-hosting/main.png"
+                  alt="cloud hosting in  nepal"
                   width={550}
                   height={550}
                   className="z-[1]"
@@ -52,15 +53,15 @@ const Hero = () => {
               </div>
             </div>
             <div className="flex flex-col items-start justify-center basis-full md:ps-16 xl:basis-3/5">
-              <p
+              <h1
                 class={
                   "uppercase font-[400] tracking-wider lg:text-left z-[1] text-[14px] " +
                   poppinsfont
                 }
               >
                 Managed cloud HOSTING IN NEPAL
-              </p>
-              <p
+              </h1>
+              <h2
                 class={
                   "w-full mt-3 mb-3 font-[900] md:text-[40px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
                   sourceserifprofont
@@ -68,7 +69,7 @@ const Hero = () => {
               >
                 Unleash the <span className="text-primaryBlue">power</span> of{" "}
                 <span className="text-primaryBlue">Cloud</span> hosting.
-              </p>
+              </h2>
               <div
                 className={
                   "font-[400] text-[16px] leading-6 max-w-[550px] mt-2 text-[#393939] " +
@@ -97,7 +98,7 @@ const Hero = () => {
                       setIsModalOpen(true);
                     }}
                     className={
-                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center hover:text-secondaryBlue transition-all duration-300 ease-in-out " +
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border hover:bg-[#3B3B3B] hover:text-[#F3F3F3] transition-all duration-300 ease-in-out " +
                       poppinsfont
                     }
                   >

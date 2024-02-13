@@ -145,6 +145,7 @@ const BusinessModal = ({ reference }) => {
                 <div className="hidden md:block col-span-6">
                   <Image
                     src="/images/business/mi1.png"
+                    alt="Business Hosting with Nest Nepal"
                     width={800}
                     height={800}
                   />

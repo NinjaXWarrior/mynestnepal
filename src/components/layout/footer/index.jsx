@@ -44,9 +44,14 @@ function Footer() {
                 Django Hosting in Nepal
               </Link>
             </li>
-            <li className="text-sm">
+            <li className="mb-3 text-sm">
               <Link href="/tomcat-hosting-in-nepal">
                 Tomcat Hosting in Nepal
+              </Link>
+            </li>
+            <li className="text-sm">
+              <Link href="/business">
+                Business Hosting in Nepal
               </Link>
             </li>
           </ul>

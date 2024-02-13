@@ -80,14 +80,14 @@ function PeoplesChoice(children) {
           <span class="text-[#00b67a]">Every Day.</span>
         </p>
 
-        <p
+        <h2
           class={
             "text-center text-[#1D2A3B] font-bold text-4xl md:text-6xl mt-5 mb-12 " +
             sourceserifprofont
           }
         >
           The Reason Behind <span className="text-primaryBlue">People's Choice...</span>
-        </p>
+        </h2>
 
         <SliderWrap>
           <Slider {...settings} ref={ref}>

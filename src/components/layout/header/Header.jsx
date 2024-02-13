@@ -44,6 +44,7 @@ function Header() {
             {pathname === "/zoho/" ? (
               <Image
                 src="/images/other/zoho_logo.png"
+                alt="Zoho authorized partner Nest Nepal"
                 width={256}
                 height={256}
                 class="hidden sm:block cursor-pointer"
@@ -51,6 +52,7 @@ function Header() {
             ) : pathname === "/microsoft-office-365/" ? (
               <Image
                 src="/images/other/office_logo.png"
+                alt="microsoft 365 official partner Nest Nepal"
                 width={256}
                 height={256}
                 class="hidden sm:block cursor-pointer"
@@ -58,6 +60,7 @@ function Header() {
             ) : pathname === "/g-suite/" ? (
               <Image
                 src="/images/other/gsuite_logo.png"
+                alt="Google Workspace with nest nepal"
                 width={256}
                 height={256}
                 class="hidden sm:block cursor-pointer"

@@ -24,22 +24,23 @@ const Hero = () => {
         <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
           <div className="md:container flex flex-row w-full items-center">
             <div className="flex flex-col items-start justify-center xl:ms-16 basis-full xl:basis-3/5">
-              <p
+              <h1
                 class={
                   "uppercase font-[400] tracking-wider text-[14px] lg:text-left z-[1] " +
                   poppinsfont
                 }
               >
                 RESELLER HOSTING
-              </p>
-              <p
+              </h1>
+              <h2
                 class={
                   "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[600px] " +
                   sourceserifprofont
                 }
               >
-                Your <span className="text-primaryBlue">Brand</span>, Your Margin!
-              </p>
+                Your <span className="text-primaryBlue">Brand</span>, Your
+                Margin!
+              </h2>
               <div
                 className={
                   "font-[400] text-[16px] leading-6 max-w-[500px] mt-2 text-[#393939] " +
@@ -68,7 +69,7 @@ const Hero = () => {
                       setIsModalOpen(true);
                     }}
                     className={
-                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#424B57] hover:text-primaryBlue transition-all duration-300 ease-in-out " +
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border hover:bg-[#3B3B3B] hover:text-[#F3F3F3] transition-all duration-300 ease-in-out " +
                       poppinsfont
                     }
                   >
@@ -135,13 +136,12 @@ const Hero = () => {
               <div className="flex items-center justify-center relative">
                 <Image
                   src="/images/reseller-hosting/main.png"
+                  alt="reseller hosting in nepal"
                   width={550}
                   height={550}
                   className="z-[1]"
                 />
               </div>
-
-              {/* right-10 bottom-10 */}
               <div
                 className="bg-white rounded-2xl text-black p-5 absolute right-0 bottom-0 box-glow z-[2] flex flex-col items-start justify-center"
                 style={{ boxShadow: "-6px 3px 14px 0px #4AB5F71A" }}
@@ -163,18 +163,6 @@ const Hero = () => {
                   </button>
                 </Link>
               </div>
-              {/* <Image
-              src="/images/hero/hi1.png"
-              width={85}
-              height={85}
-              className="absolute top-20 left-0 z-[2]"
-            />
-            <Image
-              src="/images/hero/hi2.png"
-              width={75}
-              height={75}
-              className="absolute top-4 right-20 z-[2]"
-            /> */}
             </div>
           </div>
         </div>

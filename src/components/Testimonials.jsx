@@ -54,14 +54,14 @@ function Testimonials() {
               testimonials and reviews
             </p>
 
-            <p
+            <h2
               class={
                 "mb-5 font-[700] text-[#1D2A3B] text-4xl md:text-6xl leading-[42px] md:leading-[72px] " +
                 sourceserifprofont
               }
             >
               What Clients are Saying about us
-            </p>
+            </h2>
 
             <p class="font-[500] mb-5 text-[18px]">
               Don't just take our word for it, here is what some of our

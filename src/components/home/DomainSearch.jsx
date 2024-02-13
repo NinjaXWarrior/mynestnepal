@@ -22,9 +22,9 @@ const DomainSearch = () => {
           <div className={"font-[500] text-[#FFFFFF] " + poppinsfont}>
             Domain Names
           </div>
-          <div className={"font-[700] text-5xl mt-2 " + sourceserifprofont}>
+          <h2 className={"font-[700] text-5xl mt-2 " + sourceserifprofont}>
             Every Great Idea Starts with a Great Name.
-          </div>
+          </h2>
           <div className={"font-[500] mt-4 max-w-[700px] " + poppinsfont}>
             Your Domain Name is your Website Address. While .com Names are the
             most Popular, Explore .org, .tech, .co and more.

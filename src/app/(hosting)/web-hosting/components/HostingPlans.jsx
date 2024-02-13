@@ -182,14 +182,14 @@ function HostingPlans() {
       <section class="mt-16 px-4 lg:px-16" id="plans">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <p
+            <h2
               class={
                 "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
                 sourceserifprofont
               }
             >
               Choose the Best Web Hosting Plan
-            </p>
+            </h2>
           </div>
 
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
@@ -232,6 +232,7 @@ function HostingPlans() {
               <div>
                 <Image
                   src="/images/other/bestdeal.png"
+                  alt="70% off"
                   width={100}
                   height={20}
                   className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"

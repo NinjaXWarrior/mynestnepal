@@ -27,6 +27,7 @@ const Hero = () => {
               <div className="flex items-center justify-center relative">
                 <Image
                   src="/images/microsoft/main.png"
+                  alt="microsoft 365 in nepal"
                   width={425}
                   height={425}
                   className="z-[1]"
@@ -56,15 +57,15 @@ const Hero = () => {
               </div>
             </div>
             <div className="flex flex-col items-start justify-center basis-full xl:basis-3/5">
-              <p
+              <h1
                 class={
                   "uppercase font-[400] tracking-wider lg:text-left z-[1] text-[#808080] text-[14px] " +
                   poppinsfont
                 }
               >
                 MICROSOFT OFFICE 365
-              </p>
-              <div
+              </h1>
+              <h2
                 class={
                   "text-[#363636] w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic " +
                   sourceserifprofont
@@ -75,12 +76,13 @@ const Hero = () => {
                   <div>connect with</div>
                   <Image
                     src="/images/microsoft/logo.png"
+                    alt="microsoft 365"
                     width={125}
                     height={125}
                     className="ms-5"
                   />
                 </div>
-              </div>
+              </h2>
               <div
                 className={
                   "font-[400] text-[16px] max-w-[600px] mt-2 text-[#2C2C2C] " +

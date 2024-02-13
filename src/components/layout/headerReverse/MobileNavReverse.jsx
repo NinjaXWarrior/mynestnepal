@@ -685,7 +685,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       </svg>
                     </MenuItem>
                   </li>
-                  <li>
+                  {/* <li>
                     <MenuItem
                       handleClick={handleClick}
                       href="/ox-app-suite"
@@ -729,7 +729,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                         </g>
                       </svg>
                     </MenuItem>
-                  </li>
+                  </li> */}
                   <li>
                     <MenuItem
                       handleClick={handleClick}

@@ -142,7 +142,7 @@ function Plans() {
     <section class="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
       <div class="container mx-auto">
         <div className="mx-auto flex flex-col gap-4 items-center">
-          <p
+          <h2
             class={
               "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
               sourceserifprofont
@@ -150,7 +150,7 @@ function Plans() {
             id="plans"
           >
             Choose the Best Microsoft Office 365 Plan
-          </p>
+          </h2>
         </div>
 
         <div

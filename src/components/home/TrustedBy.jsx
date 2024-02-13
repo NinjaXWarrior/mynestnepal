@@ -84,46 +84,79 @@ const TrustedBy = () => {
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
                     src="/images/trusted/18.png"
+                    alt="Internsathi logo"
                     height={120}
                     width={120}
                   />
                 </div>
 
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
-                  <Image src="/images/trusted/2.png" height={120} width={120} />
+                  <Image
+                    src="/images/trusted/2.png"
+                    alt="Nagarik logo"
+                    height={120}
+                    width={120}
+                  />
                 </div>
 
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
-                  <Image src="/images/trusted/3.png" height={120} width={120} />
+                  <Image
+                    src="/images/trusted/3.png"
+                    alt="IMS Group logo"
+                    height={120}
+                    width={120}
+                  />
                 </div>
 
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
-                  <Image src="/images/trusted/1.png" height={100} width={100} />
+                  <Image
+                    src="/images/trusted/1.png"
+                    alt="ing logo"
+                    height={100}
+                    width={100}
+                  />
                 </div>
 
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
-                  <Image src="/images/trusted/4.png" height={120} width={120} />
+                  <Image
+                    src="/images/trusted/4.png"
+                    alt="Dish home logo"
+                    height={120}
+                    width={120}
+                  />
                 </div>
 
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
                     src="/images/trusted/17.png"
+                    alt="Fantech logo"
                     height={120}
                     width={120}
                   />
                 </div>
 
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
-                  <Image src="/images/trusted/8.png" height={120} width={120} />
+                  <Image
+                    src="/images/trusted/8.png"
+                    alt="Association of craft producers logo"
+                    height={120}
+                    width={120}
+                  />
                 </div>
 
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
-                  <Image src="/images/trusted/5.png" height={100} width={100} />
+                  <Image
+                    src="/images/trusted/5.png"
+                    alt="tapaiko gharko doctor logo"
+                    height={100}
+                    width={100}
+                  />
                 </div>
 
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
                     src="/images/trusted/14.png"
+                    alt="Nimbus logo"
                     height={120}
                     width={120}
                   />
@@ -132,6 +165,7 @@ const TrustedBy = () => {
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
                     src="/images/trusted/11.png"
+                    alt="gham power logo"
                     height={100}
                     width={100}
                   />
@@ -139,6 +173,7 @@ const TrustedBy = () => {
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
                     src="/images/trusted/12.png"
+                    alt="Cloudtech logo"
                     height={120}
                     width={120}
                   />
@@ -146,6 +181,7 @@ const TrustedBy = () => {
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
                     src="/images/trusted/13.png"
+                    alt="Bhojmandu logo"
                     height={120}
                     width={120}
                   />
@@ -153,17 +189,28 @@ const TrustedBy = () => {
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
                   <Image
                     src="/images/trusted/20.png"
+                    alt="Lavie logo"
                     height={100}
                     width={100}
                   />
                 </div>
 
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
-                  <Image src="/images/trusted/7.png" height={120} width={120} />
+                  <Image
+                    src="/images/trusted/7.png"
+                    alt="Rajdhani logo"
+                    height={120}
+                    width={120}
+                  />
                 </div>
 
                 <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
-                  <Image src="/images/trusted/9.png" height={120} width={120} />
+                  <Image
+                    src="/images/trusted/9.png"
+                    alt="Act 360 logo"
+                    height={120}
+                    width={120}
+                  />
                 </div>
               </Slider>
             </SliderWrap>
