@@ -1,14 +1,12 @@
 "use client";
 
-import { poppinsfont } from "@/components/font/poppins";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import React from "react";
-import { useEffect } from "react";
-import { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { useInView } from "framer-motion";
-import { useRef } from "react";
 import { ReactLenis } from "@studio-freight/react-lenis";
+
+import { poppinsfont } from "@/components/font/poppins";
 
 const GCCFeatures = () => {
   const lenisRef = useRef(null);
