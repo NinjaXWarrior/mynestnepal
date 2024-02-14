@@ -9,8 +9,11 @@ import { useState } from "react";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { useLayoutEffect } from "react";
+import { ReactLenis } from "@studio-freight/react-lenis";
 
 const AWSFeatures = () => {
+  const lenisRef = useRef(null);
+
   const useEffectTriggered = React.useRef(false);
 
   const op1 = useRef(null);
@@ -67,6 +70,20 @@ const AWSFeatures = () => {
         pin: ".aws-features-heading",
         pinSpacing: false,
         markers: false,
+        onEnter: () => {
+          console.log(lenisRef.current.lenis.options.lerp);
+          lenisRef.current = {
+            ...lenisRef.current,
+            lenis: { options: { lerp: 0 } },
+          };
+          console.log(lenisRef.current.lenis.options.lerp);
+        },
+        onLeave: () => {
+          lenisRef.current = {
+            ...lenisRef.current,
+            lenis: { options: { lerp: 1 } },
+          };
+        },
       });
 
       useEffectTriggered.current = true;
@@ -189,118 +206,126 @@ const AWSFeatures = () => {
               </div>
             </div>
           </div>
-          <div className="w-1/2 right-0 pt-[16rem]">
-            <div className="h-[75vh] flex items-center justify-center">
-              <div ref={op1}>
-                <div
-                  className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
-                  }
-                >
-                  Innovative AWS Solutions for Your Business{" "}
+          <ReactLenis
+            root
+            ref={lenisRef}
+            options={{
+              lerp: 1,
+            }}
+          >
+            <div className="w-1/2 right-0 pt-[16rem]">
+              <div className="h-[75vh] flex items-center justify-center">
+                <div ref={op1}>
+                  <div
+                    className={
+                      "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                      poppinsfont
+                    }
+                  >
+                    Innovative AWS Solutions for Your Business{" "}
+                  </div>
+                  <div
+                    className={
+                      "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
+                      poppinsfont
+                    }
+                  >
+                    Discover unique AWS solutions tailored to your business
+                    needs. Our innovation-driven approach ensures you stay ahead
+                    in a rapidly evolving digital landscape.
+                  </div>
                 </div>
-                <div
-                  className={
-                    "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
-                  }
-                >
-                  Discover unique AWS solutions tailored to your business needs.
-                  Our innovation-driven approach ensures you stay ahead in a
-                  rapidly evolving digital landscape.
+              </div>
+              <div className="h-[75vh] flex items-center justify-center">
+                <div ref={op2}>
+                  <div
+                    className={
+                      "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                      poppinsfont
+                    }
+                  >
+                    Expert AWS-Certified Professionals at Your Service
+                  </div>
+                  <div
+                    className={
+                      "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
+                      poppinsfont
+                    }
+                  >
+                    Trust our team of AWS-certified experts to deliver
+                    excellence in every aspect of cloud service. Benefit from
+                    unmatched expertise to drive your business forward.
+                  </div>
+                </div>
+              </div>
+              <div className="h-[75vh] flex items-center justify-center">
+                <div ref={op3}>
+                  <div
+                    className={
+                      "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                      poppinsfont
+                    }
+                  >
+                    Tailored Solutions for Scalability and Efficiency
+                  </div>
+                  <div
+                    className={
+                      "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
+                      poppinsfont
+                    }
+                  >
+                    Our services are not one-size-fits-all. We tailor solutions
+                    to fuel your business's scalability, ensuring efficiency
+                    without compromise.
+                  </div>
+                </div>
+              </div>
+              <div className="h-[75vh] flex items-center justify-center">
+                <div ref={op4}>
+                  <div
+                    className={
+                      "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                      poppinsfont
+                    }
+                  >
+                    Strategic Collaboration with AWS
+                  </div>
+                  <div
+                    className={
+                      "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
+                      poppinsfont
+                    }
+                  >
+                    Gain exclusive benefits through our strategic collaboration
+                    with AWS. Enjoy a competitive edge with insights and
+                    solutions that drive your success.
+                  </div>
+                </div>
+              </div>
+              <div className="h-[75vh] flex items-center justify-center">
+                <div ref={op5}>
+                  <div
+                    className={
+                      "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                      poppinsfont
+                    }
+                  >
+                    Client-Centric Approach for Mutual Success
+                  </div>
+                  <div
+                    className={
+                      "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
+                      poppinsfont
+                    }
+                  >
+                    Your success is our priority. Our client-centric approach
+                    aligns our services with your business goals, driving mutual
+                    success.
+                  </div>
                 </div>
               </div>
             </div>
-            <div className="h-[75vh] flex items-center justify-center">
-              <div ref={op2}>
-                <div
-                  className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
-                  }
-                >
-                  Expert AWS-Certified Professionals at Your Service
-                </div>
-                <div
-                  className={
-                    "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
-                  }
-                >
-                  Trust our team of AWS-certified experts to deliver excellence
-                  in every aspect of cloud service. Benefit from unmatched
-                  expertise to drive your business forward.
-                </div>
-              </div>
-            </div>
-            <div className="h-[75vh] flex items-center justify-center">
-              <div ref={op3}>
-                <div
-                  className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
-                  }
-                >
-                  Tailored Solutions for Scalability and Efficiency
-                </div>
-                <div
-                  className={
-                    "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
-                  }
-                >
-                  Our services are not one-size-fits-all. We tailor solutions to
-                  fuel your business's scalability, ensuring efficiency without
-                  compromise.
-                </div>
-              </div>
-            </div>
-            <div className="h-[75vh] flex items-center justify-center">
-              <div ref={op4}>
-                <div
-                  className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
-                  }
-                >
-                  Strategic Collaboration with AWS
-                </div>
-                <div
-                  className={
-                    "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
-                  }
-                >
-                  Gain exclusive benefits through our strategic collaboration
-                  with AWS. Enjoy a competitive edge with insights and solutions
-                  that drive your success.
-                </div>
-              </div>
-            </div>
-            <div className="h-[75vh] flex items-center justify-center">
-              <div ref={op5}>
-                <div
-                  className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
-                  }
-                >
-                  Client-Centric Approach for Mutual Success
-                </div>
-                <div
-                  className={
-                    "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
-                  }
-                >
-                  Your success is our priority. Our client-centric approach
-                  aligns our services with your business goals, driving mutual
-                  success.
-                </div>
-              </div>
-            </div>
-          </div>
+          </ReactLenis>
         </div>
       </div>
     </div>
