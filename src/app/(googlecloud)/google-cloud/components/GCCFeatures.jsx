@@ -1,15 +1,16 @@
 "use client";
 
-import { poppinsfont } from "@/components/font/poppins";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import React from "react";
-import { useEffect } from "react";
-import { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { useInView } from "framer-motion";
-import { useRef } from "react";
+import { ReactLenis } from "@studio-freight/react-lenis";
+
+import { poppinsfont } from "@/components/font/poppins";
 
 const GCCFeatures = () => {
+  const lenisRef = useRef(null);
+
   const useEffectTriggered = React.useRef(false);
 
   const op1 = useRef(null);
@@ -66,6 +67,18 @@ const GCCFeatures = () => {
         pin: ".aws-features-heading",
         pinSpacing: false,
         markers: false,
+        onEnter: () => {
+          lenisRef.current = {
+            ...lenisRef.current,
+            lenis: { options: { lerp: 0 } },
+          };
+        },
+        onLeave: () => {
+          lenisRef.current = {
+            ...lenisRef.current,
+            lenis: { options: { lerp: 1 } },
+          };
+        },
       });
 
       useEffectTriggered.current = true;
@@ -191,119 +204,128 @@ const GCCFeatures = () => {
               </div>
             </div>
           </div>
-          <div className="w-1/2 right-0 pt-[16rem]">
-            <div className="h-[75vh] flex items-center justify-center">
-              <div ref={op1}>
-                <div
-                  className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
-                  }
-                >
-                  Innovation Accelerated with AI and Machine Learning
+          <ReactLenis
+            root
+            ref={lenisRef}
+            options={{
+              lerp: 1,
+            }}
+          >
+            <div className="w-1/2 right-0 pt-[16rem]">
+              <div className="h-[75vh] flex items-center justify-center">
+                <div ref={op1}>
+                  <div
+                    className={
+                      "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                      poppinsfont
+                    }
+                  >
+                    Innovation Accelerated with AI and Machine Learning
+                  </div>
+                  <div
+                    className={
+                      "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
+                      poppinsfont
+                    }
+                  >
+                    Stay ahead of the competition by integrating machine
+                    learning and AI into business processes, unlocking
+                    innovation and efficiency.
+                  </div>
                 </div>
-                <div
-                  className={
-                    "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
-                  }
-                >
-                  Stay ahead of the competition by integrating machine learning
-                  and AI into business processes, unlocking innovation and
-                  efficiency.
+              </div>
+              <div className="h-[75vh] flex items-center justify-center">
+                <div ref={op2}>
+                  <div
+                    className={
+                      "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                      poppinsfont
+                    }
+                  >
+                    Strategic Analytics for Informed Startup Decisions
+                  </div>
+                  <div
+                    className={
+                      "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
+                      poppinsfont
+                    }
+                  >
+                    Gain actionable insights with powerful analytics tools,
+                    empowering startups with data-driven decisions for strategic
+                    business moves.
+                  </div>
+                </div>
+              </div>
+              <div className="h-[75vh] flex items-center justify-center">
+                <div ref={op3}>
+                  <div
+                    className={
+                      "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                      poppinsfont
+                    }
+                  >
+                    Optimized Costs for Startup Budgets and Enterprise
+                    Scalability
+                  </div>
+                  <div
+                    className={
+                      "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
+                      poppinsfont
+                    }
+                  >
+                    Maximize budget efficiency with proven strategies for
+                    optimizing cloud resources, ensuring cost-effectiveness for
+                    startups and scalability for enterprises.
+                  </div>
+                </div>
+              </div>
+              <div className="h-[75vh] flex items-center justify-center">
+                <div ref={op4}>
+                  <div
+                    className={
+                      "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                      poppinsfont
+                    }
+                  >
+                    Transparent Processes and Proactive Support for Business
+                    Resilience
+                  </div>
+                  <div
+                    className={
+                      "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
+                      poppinsfont
+                    }
+                  >
+                    Benefit from open communication, collaborative processes,
+                    and proactive support services, ensuring resilience and
+                    agility in your business operations.
+                  </div>
+                </div>
+              </div>
+              <div className="h-[75vh] flex items-center justify-center">
+                <div ref={op5}>
+                  <div
+                    className={
+                      "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                      poppinsfont
+                    }
+                  >
+                    Enterprise-Grade Security for Robust Data Protection
+                  </div>
+                  <div
+                    className={
+                      "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
+                      poppinsfont
+                    }
+                  >
+                    Ensure the highest level of data protection with robust
+                    security measures, meeting compliance standards crucial for
+                    enterprise operations.
+                  </div>
                 </div>
               </div>
             </div>
-            <div className="h-[75vh] flex items-center justify-center">
-              <div ref={op2}>
-                <div
-                  className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
-                  }
-                >
-                  Strategic Analytics for Informed Startup Decisions
-                </div>
-                <div
-                  className={
-                    "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
-                  }
-                >
-                  Gain actionable insights with powerful analytics tools,
-                  empowering startups with data-driven decisions for strategic
-                  business moves.
-                </div>
-              </div>
-            </div>
-            <div className="h-[75vh] flex items-center justify-center">
-              <div ref={op3}>
-                <div
-                  className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
-                  }
-                >
-                  Optimized Costs for Startup Budgets and Enterprise Scalability
-                </div>
-                <div
-                  className={
-                    "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
-                  }
-                >
-                  Maximize budget efficiency with proven strategies for
-                  optimizing cloud resources, ensuring cost-effectiveness for
-                  startups and scalability for enterprises.
-                </div>
-              </div>
-            </div>
-            <div className="h-[75vh] flex items-center justify-center">
-              <div ref={op4}>
-                <div
-                  className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
-                  }
-                >
-                  Transparent Processes and Proactive Support for Business
-                  Resilience
-                </div>
-                <div
-                  className={
-                    "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
-                  }
-                >
-                  Benefit from open communication, collaborative processes, and
-                  proactive support services, ensuring resilience and agility in
-                  your business operations.
-                </div>
-              </div>
-            </div>
-            <div className="h-[75vh] flex items-center justify-center">
-              <div ref={op5}>
-                <div
-                  className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
-                  }
-                >
-                  Enterprise-Grade Security for Robust Data Protection
-                </div>
-                <div
-                  className={
-                    "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
-                  }
-                >
-                  Ensure the highest level of data protection with robust
-                  security measures, meeting compliance standards crucial for
-                  enterprise operations.
-                </div>
-              </div>
-            </div>
-          </div>
+          </ReactLenis>
         </div>
       </div>
     </div>
