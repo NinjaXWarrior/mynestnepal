@@ -1,26 +1,29 @@
-import DomainSearch from "@/components/home/DomainSearch";
 import AfterHero from "./components/AfterHero";
 import Hero from "./components/Hero";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import FAQS from "./components/FAQS";
 import ImageCards from "./components/ImageCards";
 import WhatWeDo from "./components/WhatWeDo";
 import WhatAreAWS from "./components/WhatAreAWS";
 import AWSFeatures from "./components/AWSFeatures";
 
+import DomainSearch from "@/components/home/DomainSearch";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
+
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Best Hosting for Business in Nepal | Business Hosting - Nest Nepal",
+  title: "Managed AWS Services  in Nepal | AWS Cloud Hosting - Nest Nepal",
   keywords:
-    "hosting in nepal, nepal web hosting, web host nepal, web hosting in nepal, Web Hosting Nepal, free domain, nepal domain, best hosting in nepal,  best web hosting in nepal, web hosting services in nepal, reseller hosting, SSL security, reseller hosting, free hosting linux, web hosting company, litespeed hosting, best web hosting company in nepal, google workspace in nepal, g-suite in nepal, google workspace, Microsoft office 365, ms 365 in nepal, ms 365, microsoft 365 in nepal, zoho, zoho mail in nepal, zoho workplace, zoho workplace in nepal, wordpress hosting in nepal, cloud hosting in nepal, business hosting, cloud solutions, best hosting provider in nepal, hosting company in nepal, ecommerce hosting, email hosting, businesss solutions",
+    "AWS hosting, AWS web hosting,AWS unlimited  web host,AWS unlimited shared hosting, Amazon web service hosting nepal, aws hosting in nepal, Amazon cloud hosting nepal, aws services in nepal, aws cloud infrastructure service, aws database migration service, managed aws services, aws website hosting, aws service provider in nepal, aws nepal, amazon web service nepal, Amazon vps hosting, Amazon vps hosting pricing, Aws web hosting cost, Amazon server hosting price, Aws web hosting pricing, Amazon aws cloud hosting, host a website on aws, host static website on aws, Aws hosting plans, Aws vps hosting price, Aws web hosting plans, aws dedicated hosts, Amazon cloud web hosting cost, Aws hosting package, Amazon cloud hosting plans, Web hosting aws cost, Amazon web services hosting plans, Nepal amazon, Amazon vps plan, Is amazon available in nepal, amazon ec2, aws lambda, amazon s3 bucket, amazon rds, amazon dynamodb, elastic beanstalk, IAM",
   description:
-    "Explore top-tier hosting solutions for businesses and enterprises at Nest Nepal. Enhance your online presence with premium hosting customized for your business needs.",
+    "Explore top-notch Managed AWS Services in Nepal with Nest Nepal. Elevate your online presence with reliable AWS Cloud Hosting solutions customized to meet your business needs.",
 
   openGraph: {
-    title: "Best Hosting for Business in Nepal | Business Hosting - Nest Nepal",
+    title: "Managed AWS Services  in Nepal | AWS Cloud Hosting - Nest Nepal",
     description:
-      "Explore top-tier hosting solutions for businesses and enterprises at Nest Nepal. Enhance your online presence with premium hosting customized for your business needs. Join Nest Nepal and enjoy reliable, secure, and personalized hosting services, where your success is our mission.",
+      "Explore top-notch Managed AWS Services in Nepal with Nest Nepal. Elevate your online presence with reliable AWS Cloud Hosting solutions tailored to meet your business needs. Experience seamless performance and unmatched support for your digital journey.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
   },
@@ -29,6 +32,8 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <SEOSchema />
+      <SEOScript />
       <Hero />
       <AfterHero />
       <WhatAreAWS />

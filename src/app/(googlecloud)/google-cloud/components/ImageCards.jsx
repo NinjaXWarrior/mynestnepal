@@ -1,21 +1,22 @@
+import React from "react";
+
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
-import React from "react";
 
 const ImageCards = () => {
   return (
     <div>
       <RightLeft
-        title="Embark on a journey of simplified and effective cloud resource management."
-        des="Enterprises benefit from global infrastructure with a local touch. Our services provide the global reach enterprises need, complemented by personalized, localized expertise."
+        title="Start an easy, effective cloud resource management journey."
+        des="Enterprises benefit from Google Cloud Console with a local touch. Our services provide the global reach enterprises need, complemented by personalized and localized expertise."
         link="#plans"
         buttonName="Get Started"
         image="/images/gcc/lr1.png"
         alt="Your Online Store powered by Cloud."
       />
       <LeftRight
-        title="The most unified data and AI solution provider."
-        des="Google offers the ability to manage each and every stage of the data life cycle from running operational transactions to managing analytical applications across data warehouses and data lakes to rich data-driven experiences that break down silos."
+        title="Unified data and AI solution provider."
+        des="Google Cloud Console offers tools to manage data throughout its life cycle, supporting operational transactions, analytical applications, and  data-driven experiences across various platforms."
         link="#plans"
         buttonName="Get Started"
         image="/images/gcc/lr2.png"

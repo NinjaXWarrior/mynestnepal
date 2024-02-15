@@ -4,6 +4,8 @@ import { MoveUpIcon } from "lucide-react";
 import React from "react";
 import { motion } from "framer-motion";
 import { AnimatePresence } from "framer-motion";
+import gsap from "gsap";
+import { ScrollToPlugin } from "gsap/all";
 
 const SendToTop = () => {
   const [isVisible, setIsVisible] = React.useState(false);
@@ -17,6 +19,8 @@ const SendToTop = () => {
   };
 
   React.useEffect(() => {
+    gsap.registerPlugin(ScrollToPlugin);
+
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -33,12 +37,13 @@ const SendToTop = () => {
         >
           <div
             className="bg-black text-white w-[50px] h-[50px] rounded-[50%] flex items-center justify-center cursor-pointer hover:scale-105 transition-all ease-in-out duration-300"
-            onClick={() => {
-              window.scrollTo({
-                top: 0,
-                behavior: "smooth",
-              });
-            }}
+            // onClick={() => {
+            //   window.scrollTo({
+            //     top: 0,
+            //     behavior: "smooth",
+            //   });
+            // }}
+            onClick={() => gsap.to(window, { scrollTo: 0 })}
           >
             <MoveUpIcon />
           </div>

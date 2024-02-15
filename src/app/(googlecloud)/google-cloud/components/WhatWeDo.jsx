@@ -1,9 +1,8 @@
+import Image from "next/image";
+import React from "react";
+
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import { MoveUpRight } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
-import React from "react";
 
 const WhatWeDo = () => {
   return (
@@ -51,8 +50,8 @@ const WhatWeDo = () => {
               "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
             }
           >
-            Access cutting-edge technologies and innovations through our
-            exclusive partnership with Google Cloud Console.
+            Access advanced technology and innovations through our Google Cloud
+            Console partnership.
           </div>
         </div>
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
@@ -67,7 +66,7 @@ const WhatWeDo = () => {
                   poppinsfont
                 }
               >
-                Tailored Solutions
+                Customized Solutions
               </div>
             </div>
           </div>
@@ -88,7 +87,7 @@ const WhatWeDo = () => {
             <div className="flex flex-col items-start justify-center">
               <div
                 className={
-                  "text-[#393939] font-[500] text-[22px] leading-[24px] max-w-[50px] " +
+                  "text-[#393939] font-[500] text-[22px] leading-[24px] max-w-[150px] " +
                   poppinsfont
                 }
               >
@@ -101,8 +100,8 @@ const WhatWeDo = () => {
               "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
             }
           >
-            Leverage advanced analytics tools for actionable insights,
-            facilitating informed and strategic decision-making.
+            Utilize cutting-edge analytics for actionable insights, enabling
+            informed and strategic decisions.
           </div>
         </div>
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
@@ -113,7 +112,7 @@ const WhatWeDo = () => {
             <div className="flex flex-col items-start justify-center">
               <div
                 className={
-                  "text-[#393939] font-[500] text-[22px] leading-[24px] max-w-[50px] " +
+                  "text-[#393939] font-[500] text-[22px] leading-[24px] max-w-[100px] " +
                   poppinsfont
                 }
               >
@@ -142,7 +141,7 @@ const WhatWeDo = () => {
                   poppinsfont
                 }
               >
-                Global Reach & Scalability
+                Global Infrastructure
               </div>
             </div>
           </div>
@@ -151,8 +150,8 @@ const WhatWeDo = () => {
               "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
             }
           >
-            Benefit from a global infrastructure that scales with your business,
-            providing low-latency access to services worldwide.
+            Benefit your business from scalable global infrastructure, offering
+            easy access to services worldwide.
           </div>
         </div>
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">

@@ -1,17 +1,17 @@
 "use client";
 
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import { MoveUpRight } from "lucide-react";
-import { interfont } from "@/components/font/inter";
+
+import { poppinsfont } from "@/components/font/poppins";
 import Modal from "@/components/reusables/Modal";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
-  const [activeTab, setActiveTab] = React.useState("wordpress-hosting");
+  const [activeTab, setActiveTab] = React.useState("google-cloud-platform");
 
   return (
     <>
@@ -52,8 +52,9 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                Build with generative AI, deploy apps fast, and analyze data in
-                seconds—all with Google-grade security.
+                Optimize your cloud operations with Google Cloud Console,
+                enhanced by Nest Nepal for superior performance and effortless
+                cloud management.
               </div>
               <div className="flex gap-5 mt-8 items-center justify-center">
                 <div>

@@ -1,6 +1,7 @@
+import React from "react";
+
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
-import React from "react";
 
 const ImageCards = () => {
   return (
