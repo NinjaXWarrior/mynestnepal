@@ -1,6 +1,7 @@
-import { poppinsfont } from "@/components/font/poppins";
 import Link from "next/link";
 import React from "react";
+
+import { poppinsfont } from "@/components/font/poppins";
 
 const AfterHero = () => {
   return (

@@ -1,17 +1,17 @@
 "use client";
 
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import { MoveUpRight } from "lucide-react";
-import { interfont } from "@/components/font/inter";
+
+import { poppinsfont } from "@/components/font/poppins";
 import Modal from "@/components/reusables/Modal";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
-  const [activeTab, setActiveTab] = React.useState("wordpress-hosting");
+  const [activeTab, setActiveTab] = React.useState("amazon-web-services");
 
   return (
     <>
@@ -70,7 +70,7 @@ const Hero = () => {
                       setIsModalOpen(true);
                     }}
                     className={
-                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#424B57] hover:text-[#F68536] transition-all duration-300 ease-in-out " +
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border hover:bg-[#3B3B3B] hover:text-[#F3F3F3] transition-all duration-300 ease-in-out " +
                       poppinsfont
                     }
                   >
@@ -184,18 +184,6 @@ const Hero = () => {
                   </button>
                 </Link>
               </div>
-              {/* <Image
-              src="/images/hero/hi1.png"
-              width={85}
-              height={85}
-              className="absolute top-20 left-0 z-[2]"
-            />
-            <Image
-              src="/images/hero/hi2.png"
-              width={75}
-              height={75}
-              className="absolute top-4 right-20 z-[2]"
-            /> */}
             </div>
           </div>
         </div>
