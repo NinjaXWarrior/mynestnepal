@@ -81,9 +81,6 @@ function Footer() {
                 <Link href="/g-suite">Google Workspace</Link>
               </li>
               <li className="mb-3 text-sm">
-                <Link href="/ox-app-suite">Ox App Suite</Link>
-              </li>
-              <li className="mb-3 text-sm">
                 <Link href="/zoho">Zoho Workplace</Link>
               </li>
               <li className="mb-3 text-sm">
