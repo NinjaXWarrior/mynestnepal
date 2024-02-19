@@ -185,9 +185,9 @@ function CommonLinks({
                   </svg>
                   <div class="hidden xl:flex items-top">
                     <div class="flex flex-col items-center">
-                      <span class="flex text-xl font-bold text-primaryBlue">
+                      <span class="flex text-xl font-bold text-primaryBlue items-center justify-center">
                         <svg
-                          class="w-6 h-[22px] mr-2 mt-1"
+                          class="w-6 h-[22px] mr-1 mt-1"
                           viewBox="0 0 24 24"
                           fill="none"
                           xmlns="http://www.w3.org/2000/svg"
@@ -199,7 +199,7 @@ function CommonLinks({
                             strokeMiterlimit="10"
                           ></path>
                         </svg>
-
+                        <div className="bg-[#24FF00] h-[10px] w-[10px] rounded-[50%] me-2"></div>
                         <span id="firstSpan" style={{ display: "none" }}>
                           {" "}
                           981-511-1199
@@ -231,7 +231,7 @@ function CommonLinks({
                         </svg>
                       </span>
                       <span class="text-xs ml-2 -m-[0.2rem]">
-                        (01-5917627 & 01-5917927)
+                        (24x7 Sales & Support)
                       </span>
                     </div>
                   </div>

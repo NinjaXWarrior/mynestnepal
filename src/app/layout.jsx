@@ -16,6 +16,7 @@ import WhoisContext from "@/context/WhoisContext";
 import AdContext from "@/context/AdContext";
 import { usePathname } from "next/navigation";
 import NavbarMenuContext from "@/context/NavbarMenuContext";
+import GoogleTag from "./GoogleTag";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
@@ -27,6 +28,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        <GoogleTag />
         <link
           rel="icon"
           href="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9b06f7ef-f8a7-4341-aad6-88fdb2896f00/public"
@@ -36,6 +38,14 @@ export default function RootLayout({ children }) {
         <meta http-equiv="Permissions-Policy" content="interest-cohort=()" />
       </head>
       <body className={"max-w-[100vw] overflow-x-hidden " + montserratfont}>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-559CB4BC"
+            height="0"
+            width="0"
+            style="display:none;visibility:hidden"
+          ></iframe>
+        </noscript>
         <NextTopLoader
           color="#F58400"
           initialPosition={0.08}
