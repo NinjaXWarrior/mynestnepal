@@ -16,9 +16,12 @@ import WhoisContext from "@/context/WhoisContext";
 import AdContext from "@/context/AdContext";
 import { usePathname } from "next/navigation";
 import NavbarMenuContext from "@/context/NavbarMenuContext";
-import GoogleTag from "./GoogleTag";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
+  ssr: false,
+});
+
+const GoogleTag = dynamic(() => import("./GoogleTag"), {
   ssr: false,
 });
 
@@ -43,7 +46,7 @@ export default function RootLayout({ children }) {
             src="https://www.googletagmanager.com/ns.html?id=GTM-559CB4BC"
             height="0"
             width="0"
-            style="display:none;visibility:hidden"
+            style={{ display: "none", visibility: "hidden" }}
           ></iframe>
         </noscript>
         <NextTopLoader
