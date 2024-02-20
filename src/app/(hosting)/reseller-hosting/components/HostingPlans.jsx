@@ -381,7 +381,7 @@ function HostingPlans() {
                       <li class="flex items-center gap-3">
                         <i class="bi bi-check2 text-green-600 text-xl"></i>
                         <p class="text-sm">
-                          <span class="font-semibold">No</span>&nbsp;Innode
+                          <span class="font-semibold">250000</span>&nbsp;Innode
                           Limit
                         </p>
                       </li>
@@ -547,7 +547,7 @@ function HostingPlans() {
                       <li class="flex items-center gap-3">
                         <i class="bi bi-check2 text-green-600 text-xl"></i>
                         <p class="text-sm">
-                          <span class="font-semibold">No</span>&nbsp;Innode
+                          <span class="font-semibold">250000</span>&nbsp;Innode
                           Limit
                         </p>
                       </li>
@@ -713,7 +713,7 @@ function HostingPlans() {
                       <li class="flex items-center gap-3">
                         <i class="bi bi-check2 text-green-600 text-xl"></i>
                         <p class="text-sm">
-                          <span class="font-semibold">No</span>&nbsp;Innode
+                          <span class="font-semibold">250000</span>&nbsp;Innode
                           Limit
                         </p>
                       </li>
@@ -879,7 +879,7 @@ function HostingPlans() {
                       <li class="flex items-center gap-3">
                         <i class="bi bi-check2 text-green-600 text-xl"></i>
                         <p class="text-sm">
-                          <span class="font-semibold">No </span>&nbsp;Innode
+                          <span class="font-semibold">250000 </span>&nbsp;Innode
                           Limit
                         </p>
                       </li>
