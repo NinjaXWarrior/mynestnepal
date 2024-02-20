@@ -9,8 +9,12 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import styled from "styled-components";
+import onWheelSlider from "@/lib/plansScroll";
+import { useRef } from "react";
 
 function Testimonials() {
+  const sliderRef = useRef(null);
+
   var settings = {
     dots: false,
     infinite: true,
@@ -90,40 +94,68 @@ function Testimonials() {
               </svg>
             </Link>
           </div>
-          <SliderWrap className="lg:w-1/2">
-            <Slider {...settings}>
-              {TestimonialsData.map((data, index) => (
-                <div
-                  className="p-3 md:p-5 overflow-hidden relative flex items-center content-center"
-                  key={index}
-                >
-                  <div class="space-y-5 lg:space-y-10">
-                    <p class="text-[18px] md:leading-8 leading-8 font-[400] text-black">
-                      {data.testimonial}
-                    </p>
+          <div
+            className="lg:w-1/2"
+            onMouseOver={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "none";
 
-                    <div class="flex items-center gap-[12px]">
-                      <img
-                        loading="lazy"
-                        src={data.avatar}
-                        alt="reviewer"
-                        width="60px"
-                        height="60px"
-                        class="rounded-full"
-                      />
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "none";
 
-                      <div>
-                        <p class="font-semibold font-['source_serif_pro'] text-xl md:text-2xl">
-                          {data.name}
-                        </p>
-                        <p class="md:text-lg">{data.designation}</p>
+              if (window?.safari) {
+                history.pushState(null, null, location.href);
+                window.onpopstate = function () {
+                  history.go(1);
+                };
+              }
+            }}
+            onMouseOut={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "auto";
+
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "auto";
+            }}
+          >
+            <SliderWrap
+              className="w-full"
+              onWheel={(e) => onWheelSlider(e, sliderRef)}
+            >
+              <Slider {...settings} ref={sliderRef}>
+                {TestimonialsData.map((data, index) => (
+                  <div
+                    className="p-3 md:p-5 overflow-hidden relative flex items-center content-center"
+                    key={index}
+                  >
+                    <div class="space-y-5 lg:space-y-10">
+                      <p class="text-[18px] md:leading-8 leading-8 font-[400] text-black">
+                        {data.testimonial}
+                      </p>
+
+                      <div class="flex items-center gap-[12px]">
+                        <img
+                          loading="lazy"
+                          src={data.avatar}
+                          alt="reviewer"
+                          width="60px"
+                          height="60px"
+                          class="rounded-full"
+                        />
+
+                        <div>
+                          <p class="font-semibold font-['source_serif_pro'] text-xl md:text-2xl">
+                            {data.name}
+                          </p>
+                          <p class="md:text-lg">{data.designation}</p>
+                        </div>
                       </div>
                     </div>
                   </div>
-                </div>
-              ))}
-            </Slider>
-          </SliderWrap>
+                ))}
+              </Slider>
+            </SliderWrap>
+          </div>
         </div>
       </div>
     </section>

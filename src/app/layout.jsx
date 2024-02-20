@@ -25,6 +25,10 @@ const GoogleTag = dynamic(() => import("./GoogleTag"), {
   ssr: false,
 });
 
+const BingAnalytics = dynamic(() => import("./BingAnalytics"), {
+  ssr: false,
+});
+
 export default function RootLayout({ children }) {
   const pathname = usePathname();
 
@@ -32,6 +36,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <head>
         <GoogleTag />
+        <BingAnalytics />
         <link
           rel="icon"
           href="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9b06f7ef-f8a7-4341-aad6-88fdb2896f00/public"
@@ -60,9 +65,9 @@ export default function RootLayout({ children }) {
           speed={200}
           shadow="0 0 10px #F58400,0 0 5px #F58400"
         />
-        {pathname != "/terms-of-service/" && pathname != "/privacy-policy/" && (
-          <Header />
-        )}
+        {pathname != "/terms-of-service/" &&
+          pathname != "/privacy-policy/" &&
+          pathname != "/contact/" && <Header />}
 
         <WhoisContext>
           <AdContext>

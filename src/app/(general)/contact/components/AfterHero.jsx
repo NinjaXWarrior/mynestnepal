@@ -1,72 +1,244 @@
+"use client";
+
+import { poppinsfont } from "@/components/font/poppins";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
 function AfterHero() {
   return (
-    <div className="bg-[#f0faff]">
-      <section class="container px-4 lg:px-16 py-20 ">
+    <div>
+      <section class="container pt-20 ">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full mb-16">
+          <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out flex flex-col items-start justify-between">
+            <div>
+              <div className="flex items-center justify-start gap-4">
+                <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
+                  <Image src="/images/contact/i4.png" width={60} height={60} />
+                </div>
+                <div className="flex flex-col items-start justify-center">
+                  <div
+                    className={
+                      "text-[#393939] font-[600] text-[24px] leading-[24px] " +
+                      poppinsfont
+                    }
+                  >
+                    Call Us
+                  </div>
+                </div>
+              </div>
+              <div
+                className={
+                  "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
+                }
+              >
+                Our Team is Ready to Assist You - Dial Our Number for Instant
+                Support and Solutions.
+              </div>
+            </div>
+            <Link
+              href="tel:+977015917627"
+              className={
+                "mt-6 bg-[#242424] text-white rounded-[4px] w-full py-2 flex items-center justify-center text-[14px] font-[400] transition-all ease-in-out duration-300 hover:scale-105 " +
+                poppinsfont
+              }
+            >
+              Call : 01-5917627
+            </Link>
+          </div>
+          <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out flex flex-col items-start justify-between">
+            <div>
+              <div className="flex items-center justify-start gap-4">
+                <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
+                  <Image src="/images/contact/i5.png" width={50} height={50} />
+                </div>
+                <div className="flex flex-col items-start justify-center">
+                  <div
+                    className={
+                      "text-[#393939] font-[600] text-[24px] leading-[24px] " +
+                      poppinsfont
+                    }
+                  >
+                    Live Chat
+                  </div>
+                </div>
+              </div>
+              <div
+                className={
+                  "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
+                }
+              >
+                Instant Assistance: Engage with Us Through Live Chat Support for
+                Real-Time Solutions and Support.
+              </div>
+            </div>
+            <div
+              onClick={() => {
+                window?.$chatwoot.toggle();
+              }}
+              className={
+                "mt-6 bg-[#242424] text-white rounded-[4px] w-full py-2 flex items-center justify-center text-[14px] font-[400] transition-all ease-in-out duration-300 cursor-pointer hover:scale-105 " +
+                poppinsfont
+              }
+            >
+              Chat Now
+            </div>
+          </div>
+          <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out flex flex-col items-start justify-between">
+            <div>
+              <div className="flex items-center justify-start gap-4">
+                <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
+                  <Image src="/images/contact/i6.png" width={50} height={50} />
+                </div>
+                <div className="flex flex-col items-start justify-center">
+                  <div
+                    className={
+                      "text-[#393939] font-[600] text-[24px] leading-[24px] " +
+                      poppinsfont
+                    }
+                  >
+                    Email Us
+                  </div>
+                </div>
+              </div>
+              <div
+                className={
+                  "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
+                }
+              >
+                Reach Out via Email for Quick Assistance and Reliable Support
+                from Our Team
+              </div>
+            </div>
+            <Link
+              href="mailto: support@nestnepal.com"
+              className={
+                "mt-6 bg-[#242424] text-white rounded-[4px] w-full py-2 flex items-center justify-center text-[14px] font-[400] transition-all ease-in-out duration-300 hover:scale-105 " +
+                poppinsfont
+              }
+            >
+              Email : support@nestnepal.com
+            </Link>
+          </div>
+        </div>
         <div>
-          <h1 class="font-light tracking-wider block text-center text-xl">
+          <h1
+            className={
+              "font-[400] tracking-wider block text-center text-[16px] text-[#393939] " +
+              poppinsfont
+            }
+          >
             CONTACT PRESS, MEDIA AND LEGAL
           </h1>
-          <p class="md:text-center text-[#242424] font-black text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px] my-10 tracking-wider">
-            Email specific programs & offices
+          <p
+            class={
+              "md:text-center font-[700] text-4xl md:text-6xl leading-[42px] md:leading-[72px] mt-2 mb-10 text-[#393939] " +
+              sourceserifprofont
+            }
+          >
+            Email specific programs & offices.
           </p>
         </div>
-        <div class="grid lg:grid-cols-3 gap-16 lg:gap-28 first-custom">
-          <div>
-            <img
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/3b6dc82e-036a-424f-8f92-84ad84d47d00/public"
-              alt="ico-team"
-            />
-            <h2 class="text-2xl font-semibold my-3">Press & Media</h2>
-            <p>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full mt-12">
+          <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+            <div className="flex items-center justify-start gap-3">
+              <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
+                <Image src="/images/contact/i1.png" width={60} height={60} />
+              </div>
+              <div className="flex flex-col items-start justify-center">
+                <div
+                  className={
+                    "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[100px] " +
+                    poppinsfont
+                  }
+                >
+                  Press & Media
+                </div>
+              </div>
+            </div>
+            <div
+              className={
+                "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
+              }
+            >
               If you’re a member of the press or have press and media questions,
               please email:{" "}
-              <span class="text-blue-500">
-                <Link href="mailto:press@nestnepal.com">
-                  press@nestnepal.com
-                </Link>
-              </span>
-            </p>
+              <Link
+                href="mailto:press@nestnepal.com"
+                className="text-[#1818B3]"
+              >
+                press@nestnepal.com
+              </Link>
+            </div>
           </div>
-          <div>
-            <img
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/43b7dacc-c2d2-4598-88b3-d33c1ba73700/public"
-              alt="ico-handshake"
-            />
-            <h2 class="text-2xl font-semibold my-3">Affiliate Program</h2>
-            <p>
+          <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+            <div className="flex items-center justify-start gap-3">
+              <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
+                <Image src="/images/contact/i2.png" width={60} height={60} />
+              </div>
+              <div className="flex flex-col items-start justify-center">
+                <div
+                  className={
+                    "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[100px] " +
+                    poppinsfont
+                  }
+                >
+                  Affiliate Program
+                </div>
+              </div>
+            </div>
+            <div
+              className={
+                "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
+              }
+            >
               For any questions about our affiliate program, please email:{" "}
-              <span class="text-blue-500">
-                <Link href="mailto:affiliates@nestnepal.com">
-                  affiliates@nestnepal.com
-                </Link>
-              </span>
-            </p>
+              <Link
+                href="mailto:press@nestnepal.com"
+                className="text-[#1818B3]"
+              >
+                affiliates@nestnepal.com
+              </Link>
+            </div>
           </div>
-          <div>
-            <img
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/07164acb-f11e-4c54-f40c-fbf8bbf2e100/public"
-              alt="ico-contract"
-            />
-            <h2 class="text-2xl font-semibold my-3">Legal</h2>
-            <p>
+          <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+            <div className="flex items-center justify-start gap-3">
+              <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
+                <Image src="/images/contact/i3.png" width={50} height={50} />
+              </div>
+              <div className="flex flex-col items-start justify-center">
+                <div
+                  className={
+                    "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[100px] " +
+                    poppinsfont
+                  }
+                >
+                  Legal Acts
+                </div>
+              </div>
+            </div>
+            <div
+              className={
+                "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
+              }
+            >
               Please review our{" "}
-              <span class="text-blue-500">
-                <Link href="/terms-of-service">terms of service</Link>
-              </span>{" "}
+              <Link href="/terms-of-service" className="text-[#1818B3]">
+                terms of service
+              </Link>{" "}
               and{" "}
-              <span class="text-blue-500">
-                <Link href="/privacy-policy">privacy notice</Link>
-              </span>
+              <Link href="/privacy-policy" className="text-[#1818B3]">
+                privacy policy
+              </Link>
               . For all other legal questions email:{" "}
-              <span class="text-blue-500">
-                <Link href="mailto:legal@nestnepal.com">
-                  legal@nestnepal.com
-                </Link>
-              </span>
-            </p>
+              <Link
+                href="mailto:press@nestnepal.com"
+                className="text-[#1818B3]"
+              >
+                legal@nestnepal.com
+              </Link>
+            </div>
           </div>
         </div>
       </section>
