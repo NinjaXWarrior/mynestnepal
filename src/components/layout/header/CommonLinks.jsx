@@ -231,7 +231,7 @@ function CommonLinks({
                         </svg>
                       </span>
                       <span class="text-xs ml-2 -m-[0.2rem]">
-                        (24x7 Sales & Support)
+                        (01-5917627 & 01-5917927)
                       </span>
                     </div>
                   </div>

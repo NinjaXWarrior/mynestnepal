@@ -107,7 +107,7 @@ const BusinessModal = ({ reference }) => {
                       poppinsfont
                     }
                   >
-                    Scalable Hosting Solutions for{" "}
+                    Nest Nepal: Your Partner in{" "}
                     <span className="bg-[#1818b314] text-primaryBlue px-2">
                       Business
                     </span>{" "}
@@ -119,8 +119,8 @@ const BusinessModal = ({ reference }) => {
                       poppinsfont
                     }
                   >
-                    Unlock Your Business Potential: Seamless Scalability and
-                    Robust Infrastructure Support for Sustainable Growth.
+                    Explore the potential of customized solutions to meet your
+                    business needs, now with an exclusive 70% discount.
                   </div>
                   <BusinessTimer timerRef={timerRef} />
                   <div
@@ -128,7 +128,7 @@ const BusinessModal = ({ reference }) => {
                       "font-[400] text-[12px] text-[#F00] mt-4 " + poppinsfont
                     }
                   >
-                    Exclusive 30% off.
+                    Exclusive 70% off.
                   </div>
                   <div className="mt-10">
                     <Link
