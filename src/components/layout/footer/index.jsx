@@ -192,7 +192,7 @@ function Footer() {
                 <Link
                   href="https://www.facebook.com/nestnepalofficial"
                   target="_blank"
-                  className="px-2 py-1 rounded bg-gray-600"
+                  className="px-2 py-1 rounded bg-gray-600 hover:bg-white transition-all ease-in-out duration-300"
                 >
                   <i className="bi bi-facebook text-black"></i>
                 </Link>
@@ -201,7 +201,7 @@ function Footer() {
                 <Link
                   href="https://twitter.com/nestnepal"
                   target="_blank"
-                  className="px-2 py-1 rounded bg-gray-600"
+                  className="px-2 py-1 rounded bg-gray-600 hover:bg-white transition-all ease-in-out duration-300"
                 >
                   <i className="bi bi-twitter text-black"></i>
                 </Link>
@@ -210,7 +210,7 @@ function Footer() {
                 <Link
                   href="https://www.linkedin.com/company/nestnepalofficial"
                   target="_blank"
-                  className="px-2 py-1 rounded bg-gray-600"
+                  className="px-2 py-1 rounded bg-gray-600 hover:bg-white transition-all ease-in-out duration-300"
                 >
                   <i className="bi bi-linkedin text-black"></i>
                 </Link>
@@ -219,7 +219,7 @@ function Footer() {
                 <Link
                   href="https://www.instagram.com/nestnepalofficial/"
                   target="_blank"
-                  className="px-2 py-1 rounded bg-gray-600"
+                  className="px-2 py-1 rounded bg-gray-600 hover:bg-white transition-all ease-in-out duration-300"
                 >
                   <i className="bi bi-instagram text-black"></i>
                 </Link>
@@ -228,7 +228,7 @@ function Footer() {
                 <Link
                   href="https://www.youtube.com/@nestnepal5404"
                   target="_blank"
-                  className="px-2 py-1 rounded bg-gray-600"
+                  className="px-2 py-1 rounded bg-gray-600 hover:bg-white transition-all ease-in-out duration-300"
                 >
                   <i className="bi bi-youtube text-black"></i>
                 </Link>

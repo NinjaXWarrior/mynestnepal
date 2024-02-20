@@ -1,5 +1,6 @@
 "use client";
 
+import React, { useContext, useEffect, useState, useRef } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import { AdContexts } from "@/context/AdContext";
 import { AnimatePresence, motion } from "framer-motion";
@@ -7,22 +8,16 @@ import { X } from "lucide-react";
 import Image from "next/image";
 import BusinessTimer from "./BusinessTimer";
 import Link from "next/link";
-import React from "react";
-import { useContext } from "react";
-import { useEffect } from "react";
-import { useState } from "react";
-import { useRef } from "react";
 
 const BusinessModal = ({ reference }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [closable, setClosable] = useState(false);
-  const modelRef = React.useRef(false);
 
-  const timerRef = React.useRef(null);
+  const modelRef = useRef(false);
+  const timerRef = useRef(null);
+  const intersectionObserverRef = useRef(null);
 
   const { opened, setOpened } = useContext(AdContexts);
-
-  const intersectionObserverRef = useRef(null);
 
   useEffect(() => {
     if (!modelRef.current) {
