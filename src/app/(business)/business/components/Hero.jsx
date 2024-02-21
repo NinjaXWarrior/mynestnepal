@@ -25,7 +25,7 @@ const Hero = () => {
         <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
           <div className="md:container flex flex-row w-full items-center">
             <div className="flex flex-col items-start justify-center xl:ms-16 basis-full xl:basis-3/5 z-[1]">
-              <div
+              <h1
                 class={
                   "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] text-[#363636] " +
                   sourceserifprofont
@@ -34,7 +34,7 @@ const Hero = () => {
                 <span className="text-primaryBlue">Grow</span> your{" "}
                 <span className="text-primaryBlue">Business</span> with Nest
                 Nepal.
-              </div>
+              </h1>
 
               <div
                 className={
