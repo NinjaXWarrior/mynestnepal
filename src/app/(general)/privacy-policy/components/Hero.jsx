@@ -9,6 +9,7 @@ import { useRef } from "react";
 import { useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { ArrowLeft } from "lucide-react";
+import ClipLoader from "react-spinners/ClipLoader";
 
 const Hero = () => {
   const [currentIndex, setCurrentIndex] = useState(null);
@@ -130,7 +131,9 @@ const Hero = () => {
                   ))}
               </div>
             ) : (
-              <>Loading</>
+              <div className="w-full min-h-[40vh] md:min-h-[50vh] flex items-center justify-center">
+              <ClipLoader size={32} />
+            </div>
             )}
           </div>
         </div>
