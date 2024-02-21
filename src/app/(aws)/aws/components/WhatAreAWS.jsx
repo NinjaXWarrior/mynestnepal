@@ -1,7 +1,8 @@
-import { poppinsfont } from "@/components/font/poppins";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Image from "next/image";
 import React from "react";
+
+import { poppinsfont } from "@/components/font/poppins";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
 const WhatAreAWS = () => {
   return (

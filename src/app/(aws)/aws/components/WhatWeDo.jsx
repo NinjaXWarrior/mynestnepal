@@ -1,13 +1,15 @@
+import Image from "next/image";
+import React from "react";
+
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import { MoveUpRight } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
-import React from "react";
 
 const WhatWeDo = () => {
   return (
-    <div id="benefits" className="container mt-24 flex flex-col items-center justify-center">
+    <div
+      id="benefits"
+      className="container mt-24 flex flex-col items-center justify-center"
+    >
       <div className={"font-[700] text-4xl text-center " + sourceserifprofont}>
         Elevate Your Infrastructure with Key{" "}
         <span className="text-[#F68536]">AWS</span> Products.

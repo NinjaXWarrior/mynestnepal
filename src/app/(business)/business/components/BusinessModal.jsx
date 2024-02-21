@@ -1,5 +1,6 @@
 "use client";
 
+import React, { useContext, useEffect, useState, useRef } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import { AdContexts } from "@/context/AdContext";
 import { AnimatePresence, motion } from "framer-motion";
@@ -7,22 +8,16 @@ import { X } from "lucide-react";
 import Image from "next/image";
 import BusinessTimer from "./BusinessTimer";
 import Link from "next/link";
-import React from "react";
-import { useContext } from "react";
-import { useEffect } from "react";
-import { useState } from "react";
-import { useRef } from "react";
 
 const BusinessModal = ({ reference }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [closable, setClosable] = useState(false);
-  const modelRef = React.useRef(false);
 
-  const timerRef = React.useRef(null);
+  const modelRef = useRef(false);
+  const timerRef = useRef(null);
+  const intersectionObserverRef = useRef(null);
 
   const { opened, setOpened } = useContext(AdContexts);
-
-  const intersectionObserverRef = useRef(null);
 
   useEffect(() => {
     if (!modelRef.current) {
@@ -107,7 +102,7 @@ const BusinessModal = ({ reference }) => {
                       poppinsfont
                     }
                   >
-                    Scalable Hosting Solutions for{" "}
+                    Nest Nepal: Your Partner in{" "}
                     <span className="bg-[#1818b314] text-primaryBlue px-2">
                       Business
                     </span>{" "}
@@ -119,8 +114,8 @@ const BusinessModal = ({ reference }) => {
                       poppinsfont
                     }
                   >
-                    Unlock Your Business Potential: Seamless Scalability and
-                    Robust Infrastructure Support for Sustainable Growth.
+                    Explore the potential of customized solutions to meet your
+                    business needs, now with an exclusive 70% discount.
                   </div>
                   <BusinessTimer timerRef={timerRef} />
                   <div
@@ -128,7 +123,7 @@ const BusinessModal = ({ reference }) => {
                       "font-[400] text-[12px] text-[#F00] mt-4 " + poppinsfont
                     }
                   >
-                    Exclusive 30% off.
+                    Exclusive 70% off.
                   </div>
                   <div className="mt-10">
                     <Link

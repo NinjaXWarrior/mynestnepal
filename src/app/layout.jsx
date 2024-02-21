@@ -21,12 +21,22 @@ const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
 });
 
+const GoogleTag = dynamic(() => import("./GoogleTag"), {
+  ssr: false,
+});
+
+const BingAnalytics = dynamic(() => import("./BingAnalytics"), {
+  ssr: false,
+});
+
 export default function RootLayout({ children }) {
   const pathname = usePathname();
 
   return (
     <html lang="en">
       <head>
+        <GoogleTag />
+        <BingAnalytics />
         <link
           rel="icon"
           href="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9b06f7ef-f8a7-4341-aad6-88fdb2896f00/public"
@@ -36,6 +46,14 @@ export default function RootLayout({ children }) {
         <meta http-equiv="Permissions-Policy" content="interest-cohort=()" />
       </head>
       <body className={"max-w-[100vw] overflow-x-hidden " + montserratfont}>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-559CB4BC"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          ></iframe>
+        </noscript>
         <NextTopLoader
           color="#F58400"
           initialPosition={0.08}
@@ -47,9 +65,9 @@ export default function RootLayout({ children }) {
           speed={200}
           shadow="0 0 10px #F58400,0 0 5px #F58400"
         />
-        {pathname != "/terms-of-service/" && pathname != "/privacy-policy/" && (
-          <Header />
-        )}
+        {pathname != "/terms-of-service/" &&
+          pathname != "/privacy-policy/" &&
+          pathname != "/contact/" && <Header />}
 
         <WhoisContext>
           <AdContext>

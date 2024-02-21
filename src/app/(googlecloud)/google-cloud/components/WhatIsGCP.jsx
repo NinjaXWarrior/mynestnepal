@@ -1,0 +1,136 @@
+import Image from "next/image";
+import React from "react";
+
+import { poppinsfont } from "@/components/font/poppins";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
+
+const WhatIsGCP = () => {
+  return (
+    <div className="container my-20">
+      <div className="w-full grid grid-cols-12 gap-4 lg:gap-0 items-center justify-center">
+        <div className="col-span-12 lg:col-span-3">
+          <div
+            className={
+              "font-[700] text-4xl text-center lg:text-start " +
+              sourceserifprofont
+            }
+          >
+            <div className="flex items-center justify-center lg:justify-start gap-3">
+              What is
+              <Image src="/images/gcc/glogo.png" width={120} height={120} />
+            </div>
+            <span className="text-[#1A73E8]">Cloud</span> Console ?
+          </div>
+        </div>
+        <div className="col-span-12 lg:col-span-2"></div>
+        <div
+          className={
+            "col-span-12 lg:col-span-7 font-[400] text-[16px] text-[#424B57] leading-[28px] text-center lg:text-start " +
+            poppinsfont
+          }
+        >
+          Google Cloud Console provides the robust capabilities that streamline
+          operations, enhance collaboration, and provide actionable insights for
+          data-driven decision-making. Join us as we guide you through the
+          intricacies of Google Cloud Console, making cloud management a
+          seamless and accessible experience for all users visiting our website.
+        </div>
+      </div>
+      <div className="mt-20 w-full hidden lg:grid grid-cols-4 gap-8 items-center justify-center relative">
+        <div
+          className={
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            poppinsfont
+          }
+        >
+          01
+          <div className="absolute w-[14px] h-[14px] bg-[#1A73E8] rounded-[50%] z-[2]"></div>
+        </div>
+        <div
+          className={
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            poppinsfont
+          }
+        >
+          02
+          <div className="absolute w-[14px] h-[14px] bg-[#1A73E8] rounded-[50%] z-[2]"></div>
+        </div>
+        <div
+          className={
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            poppinsfont
+          }
+        >
+          03
+          <div className="absolute w-[14px] h-[14px] bg-[#1A73E8] rounded-[50%] z-[2]"></div>
+        </div>
+        <div
+          className={
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            poppinsfont
+          }
+        >
+          04
+          <div className="absolute w-[14px] h-[14px] bg-[#1A73E8] rounded-[50%] z-[2]"></div>
+        </div>
+        <div className="absolute w-[77%] left-[50%] -translate-x-[50%] h-[1px] bg-[#C1C7D0] z-[1]"></div>
+      </div>
+      <div className="mt-16 lg:mt-8 w-full grid grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 items-center justify-center">
+        <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
+          <div>
+            <Image src="/images/gcc/i1.png" width={40} height={40} />
+          </div>
+          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+            Manage Resources
+          </div>
+          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+            Users have the ability to create, edit, and delete various cloud
+            resources like virtual machines, storage containers, databases, and
+            similar items.
+          </div>
+        </div>
+        <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
+          <div>
+            <Image src="/images/gcc/i2.png" width={40} height={40} />
+          </div>
+          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+            Analyze Data
+          </div>
+          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+            Utilize Google Cloud's analytics and machine learning tools,
+            including BigQuery for large datasets and AI/ML APIs for integrating
+            machine learning.
+          </div>
+        </div>
+        <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
+          <div>
+            <Image src="/images/gcc/i3.png" width={40} height={40} />
+          </div>
+          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+            Monitor Services
+          </div>
+          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+            It provides tools for monitoring the performance and health of
+            deployed services, including logs, metrics, and other diagnostic
+            information.
+          </div>
+        </div>
+        <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
+          <div>
+            <Image src="/images/gcc/i4.png" width={40} height={40} />
+          </div>
+          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+            Deploy Applications
+          </div>
+          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+            Users deploy and manage applications on Google Cloud, utilizing
+            services such as Google App Engine, Kubernetes Engine, and other
+            resources.
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default WhatIsGCP;

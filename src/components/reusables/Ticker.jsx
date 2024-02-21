@@ -67,7 +67,7 @@ function Ticker({ reference }) {
         <div className="order-1 md:order-2 flex items-center ms-8 justify-center my-6 md:my-0">
           <div>
             <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=triennially">
-              <button className="h-12 border border-blue-500 rounded-lg text-blue-500 px-5 md:px-10 py-1">
+              <button className="h-10 border border-blue-500 hover:bg-blue-500 hover:text-white transition-all ease-in-out duration-300 rounded-lg text-blue-500 px-5 md:px-8 py-1">
                 BUY NOW
               </button>
             </Link>

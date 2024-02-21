@@ -339,7 +339,7 @@ const Modal = ({
                   <div className="w-full">
                     <div
                       className={
-                        "rounded-[24px] bg-[#F4F4F4] py-2 px-2 mt-6 w-full shadow-md grid grid-col-1 md:grid-cols-6 items-center justify-between gap-4 " +
+                        "rounded-[24px] bg-[#F4F4F4] py-2 px-2 mt-6 w-full shadow-md grid grid-col-1 md:grid-cols-7 items-center justify-between gap-0 " +
                         poppinsfont
                       }
                     >
@@ -509,6 +509,51 @@ const Modal = ({
                             }}
                           >
                             International VPS
+                          </div>
+                        </div>
+                      </div>
+                      <div className="group relative">
+                        <button
+                          className={
+                            activeTab === "google-cloud-platform" ||
+                            activeTab === "amazon-web-services"
+                              ? "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                              : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                          }
+                        >
+                          Cloud Services <ChevronDown size={20} />
+                        </button>
+                        <div
+                          className={
+                            "hidden group-hover:flex flex-col absolute bg-white px-3 py-2 shadow-md rounded-lg z-[103] gap-2 text-[14px] left-1 " +
+                            poppinsfont
+                          }
+                        >
+                          <div
+                            className={
+                              activeTab === "google-cloud-platform"
+                                ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                                : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                            }
+                            onClick={() => {
+                              setActiveTab("google-cloud-platform");
+                              setActiveProduct(null);
+                            }}
+                          >
+                            Google Cloud Platform
+                          </div>
+                          <div
+                            className={
+                              activeTab === "amazon-web-services"
+                                ? "bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                                : "hover:bg-[#b2b2ff45] p-2 rounded-lg cursor-pointer"
+                            }
+                            onClick={() => {
+                              setActiveTab("amazon-web-services");
+                              setActiveProduct(null);
+                            }}
+                          >
+                            Amazon Web Services
                           </div>
                         </div>
                       </div>
