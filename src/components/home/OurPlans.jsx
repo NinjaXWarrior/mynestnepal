@@ -28,8 +28,7 @@ function OurPlans() {
         <div className="grid grid-cols-1 md:grid-cols-3 auto-rows-fr gap-10 max-w-[1300px]">
           <div>
             <div
-              className="bg-[#FBFBFB] border-2 border-[#F2F2F2] rounded-[16px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300"
-              style={{ boxShadow: "0px 32px 80px 0px #00000014" }}
+              className="bg-white border-2 border-[#F2F2F2] rounded-[16px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card"
             >
               <div className="w-full flex items-center justify-start gap-6">
                 <div>
@@ -67,8 +66,7 @@ function OurPlans() {
           </div>
           <div>
             <div
-              className="bg-[#FBFBFB] border-2 border-[#F2F2F2] rounded-[16px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300"
-              style={{ boxShadow: "0px 32px 80px 0px #00000014" }}
+              className="bg-white border-2 border-[#F2F2F2] rounded-[16px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card"
             >
               <div className="w-full flex items-center justify-start gap-6">
                 <div>
@@ -158,8 +156,7 @@ function OurPlans() {
           </div>
           <div>
             <div
-              className="bg-[#FBFBFB] border-2 border-[#F2F2F2] rounded-[16px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300"
-              style={{ boxShadow: "0px 32px 80px 0px #00000014" }}
+              className="bg-white border-2 border-[#F2F2F2] rounded-[16px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card"
             >
               <div className="w-full flex items-center justify-start gap-6">
                 <div>
