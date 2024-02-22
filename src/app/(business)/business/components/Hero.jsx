@@ -82,10 +82,30 @@ const Hero = () => {
                   Trusted By:
                 </div>
                 <div className="grid grid-cols-3 md:grid-cols-4 gap-8 mt-4">
-                  <Image src="/images/trusted/2.png" height={120} width={120} />
-                  <Image src="/images/trusted/3.png" height={120} width={120} />
-                  <Image src="/images/trusted/7.png" height={120} width={120} />
-                  <Image src="/images/trusted/4.png" height={120} width={120} />
+                  <Image
+                    src="/images/trusted/2.png"
+                    alt="Nagarik Logo"
+                    height={120}
+                    width={120}
+                  />
+                  <Image
+                    src="/images/trusted/3.png"
+                    alt="IMS Group Logo"
+                    height={120}
+                    width={120}
+                  />
+                  <Image
+                    src="/images/trusted/7.png"
+                    alt="Rajdhani Logo"
+                    height={120}
+                    width={120}
+                  />
+                  <Image
+                    src="/images/trusted/4.png"
+                    alt="DHI Happier Home Logo"
+                    height={120}
+                    width={120}
+                  />
                 </div>
               </div>
             </div>
@@ -96,6 +116,7 @@ const Hero = () => {
                   width={450}
                   height={450}
                   className="relative z-[1]"
+                  alt="Business Hosting in Nepal"
                 />
               </div>
               <div
@@ -105,7 +126,12 @@ const Hero = () => {
                     "0px 12.587090492248535px 58.35832977294922px 0px rgba(19, 19, 19, 0.05)",
                 }}
               >
-                <Image src={"/images/business/i1.png"} width={62} height={62} />
+                <Image
+                  src={"/images/business/i1.png"}
+                  alt="Increase Productivity"
+                  width={62}
+                  height={62}
+                />
                 <div
                   className={
                     "font-[500] text-center max-w-[100px] mt-3 leading-[18px] " +
@@ -129,6 +155,7 @@ const Hero = () => {
                         src={"/images/business/trend.png"}
                         width={20}
                         height={20}
+                        alt="Website Traffic"
                       />
                     </div>
                     <div

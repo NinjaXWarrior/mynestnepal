@@ -191,6 +191,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/gsuite/i1.png"
+                            alt="Google Drive"
                             width={24}
                             height={24}
                           />
@@ -201,6 +202,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/gsuite/i2.png"
+                            alt="Gmail"
                             width={24}
                             height={24}
                           />
@@ -211,6 +213,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/gsuite/i10.png"
+                            alt="Enhanced Security"
                             width={24}
                             height={24}
                           />
@@ -221,6 +224,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/gsuite/i6.png"
+                            alt="Google Docs"
                             width={24}
                             height={24}
                           />
@@ -231,6 +235,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/gsuite/i4.png"
+                            alt="Google Meet"
                             width={24}
                             height={24}
                           />
@@ -258,12 +263,14 @@ const BestPlan = () => {
                       <div className="relative">
                         <Image
                           src="/images/business/bp1.png"
+                          alt="Google Workspace for Business"
                           width={520}
                           height={420}
                         />
                         <div className="bg-white absolute bottom-28 -left-32 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/gsuite/i10.png"
+                            alt="Enhanced Security & Control"
                             width={30}
                             height={30}
                           />
@@ -287,6 +294,7 @@ const BestPlan = () => {
                         <div className="bg-white absolute bottom-10 -left-28 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/gsuite/i11.png"
+                            alt="Standard Endpoint Management"
                             width={30}
                             height={30}
                           />
@@ -360,6 +368,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/zoho/i1.png"
+                            alt="Zoho Mail"
                             width={24}
                             height={24}
                           />
@@ -370,6 +379,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/zoho/i2.png"
+                            alt="IOS & Android"
                             width={24}
                             height={24}
                           />
@@ -380,6 +390,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/zoho/i3.png"
+                            alt="Team Collaboration"
                             width={24}
                             height={24}
                           />
@@ -391,6 +402,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/zoho/i4.png"
+                            alt="Web mail"
                             width={24}
                             height={24}
                           />
@@ -401,6 +413,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/zoho/i5.png"
+                            alt="Free Migration Tool"
                             width={24}
                             height={24}
                           />
@@ -428,12 +441,14 @@ const BestPlan = () => {
                       <div className="relative">
                         <Image
                           src="/images/business/bp2.png"
+                          alt="Zoho Workplace"
                           width={520}
                           height={420}
                         />
                         <div className="bg-white absolute bottom-28 -left-32 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/gsuite/i10.png"
+                            alt="Enhanced Security"
                             width={30}
                             height={30}
                           />
@@ -457,6 +472,7 @@ const BestPlan = () => {
                         <div className="bg-white absolute bottom-10 -left-28 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/gsuite/i11.png"
+                            alt="Standard Endpoint Management"
                             width={30}
                             height={30}
                           />
@@ -530,6 +546,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/microsoft/ic1.png"
+                            alt="Cloud Storage"
                             width={24}
                             height={24}
                           />
@@ -540,6 +557,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/microsoft/ic2.png"
+                            alt="Web and Mobile"
                             width={24}
                             height={24}
                           />
@@ -551,6 +569,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/microsoft/ic3.png"
+                            alt="Standard Security"
                             width={24}
                             height={24}
                           />
@@ -561,6 +580,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/microsoft/ic4.png"
+                            alt="24/7 Support"
                             width={24}
                             height={24}
                           />
@@ -571,6 +591,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/microsoft/ic5.png"
+                            alt="Chat, call & meet"
                             width={24}
                             height={24}
                           />
@@ -598,12 +619,14 @@ const BestPlan = () => {
                       <div className="relative">
                         <Image
                           src="/images/business/bp3.png"
+                          alt="Microsoft 365 for Business"
                           width={520}
                           height={420}
                         />
                         <div className="bg-white absolute bottom-28 -left-32 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/microsoft/ic6.png"
+                            alt="Data Control"
                             width={30}
                             height={30}
                           />
@@ -627,6 +650,7 @@ const BestPlan = () => {
                         <div className="bg-white absolute bottom-10 -left-28 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/microsoft/ic7.png"
+                            alt="Standard Security"
                             width={30}
                             height={30}
                           />
@@ -700,6 +724,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/web-hosting/i1.png"
+                            alt="Free Domain"
                             width={24}
                             height={24}
                           />
@@ -710,6 +735,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/web-hosting/i2.png"
+                            alt="Unlimited Emails"
                             width={24}
                             height={24}
                           />
@@ -720,6 +746,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/web-hosting/i3.png"
+                            alt="Unlimited SSD Storage"
                             width={24}
                             height={24}
                           />
@@ -730,6 +757,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/web-hosting/i4.png"
+                            alt="SSL Certificate"
                             width={24}
                             height={24}
                           />
@@ -741,6 +769,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/web-hosting/i5.png"
+                            alt="Unlimited Hosting"
                             width={24}
                             height={24}
                           />
@@ -768,12 +797,14 @@ const BestPlan = () => {
                       <div className="relative">
                         <Image
                           src="/images/business/bp4.png"
+                          alt="Business Web Hosting"
                           width={520}
                           height={420}
                         />
                         <div className="bg-white absolute bottom-28 -left-32 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/web-hosting/i6.png"
+                            alt="Free Migration Support"
                             width={30}
                             height={30}
                           />
@@ -797,6 +828,7 @@ const BestPlan = () => {
                         <div className="bg-white absolute bottom-10 -left-28 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/web-hosting/i7.png"
+                            alt="24/7 Support"
                             width={30}
                             height={30}
                           />
@@ -870,6 +902,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/web-hosting/i1.png"
+                            alt="Free Domain"
                             width={24}
                             height={24}
                           />
@@ -880,6 +913,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/reseller-hosting/ic2.png"
+                            alt="Free Website Migration"
                             width={24}
                             height={24}
                           />
@@ -890,6 +924,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/web-hosting/i3.png"
+                            alt="Dedicated Ram"
                             width={24}
                             height={24}
                           />
@@ -900,6 +935,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/web-hosting/i4.png"
+                            alt="SSL Certificate"
                             width={24}
                             height={24}
                           />
@@ -911,6 +947,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/ecom/i1.png"
+                            alt="Unmetered Bandwidth"
                             width={24}
                             height={24}
                           />
@@ -938,12 +975,14 @@ const BestPlan = () => {
                       <div className="relative">
                         <Image
                           src="/images/business/bp6.png"
+                          alt="Ecommerce Hosting"
                           width={520}
                           height={420}
                         />
                         <div className="bg-white absolute bottom-28 -left-32 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/web-hosting/i6.png"
+                            alt="Free Migration"
                             width={30}
                             height={30}
                           />
@@ -967,6 +1006,7 @@ const BestPlan = () => {
                         <div className="bg-white absolute bottom-10 -left-28 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/web-hosting/i7.png"
+                            alt="24/7 Support"
                             width={30}
                             height={30}
                           />
@@ -1040,6 +1080,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/web-hosting/i1.png"
+                            alt="Free Domain"
                             width={24}
                             height={24}
                           />
@@ -1050,6 +1091,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/wordpress/i1.png"
+                            alt="Unlimited Email Accounts"
                             width={24}
                             height={24}
                           />
@@ -1060,6 +1102,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/cloud-hosting/ic1.png"
+                            alt="Unimited SSD Storage"
                             width={24}
                             height={24}
                           />
@@ -1070,6 +1113,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/reseller-hosting/ic2.png"
+                            alt="Unlimited Website"
                             width={24}
                             height={24}
                           />
@@ -1080,6 +1124,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/cloud-hosting/ic2.png"
+                            alt="Unlimited MySQL Databases"
                             width={24}
                             height={24}
                           />
@@ -1107,12 +1152,14 @@ const BestPlan = () => {
                       <div className="relative">
                         <Image
                           src="/images/business/bp8.png"
+                          alt="Cloud Hosting for Business"
                           width={520}
                           height={420}
                         />
                         <div className="bg-white absolute bottom-28 -left-32 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/wordpress/i3.png"
+                            alt="99.99% Uptime Guarantee"
                             width={30}
                             height={30}
                           />
@@ -1136,6 +1183,7 @@ const BestPlan = () => {
                         <div className="bg-white absolute bottom-10 -left-28 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/web-hosting/i7.png"
+                            alt="24/7 Support"
                             width={30}
                             height={30}
                           />
@@ -1209,6 +1257,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/nepal-vps/ic1.png"
+                            alt="16 GB RAM"
                             width={24}
                             height={24}
                           />
@@ -1219,6 +1268,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/nepal-vps/ic2.png"
+                            alt="240 GB NvME SSD Storage"
                             width={24}
                             height={24}
                           />
@@ -1229,6 +1279,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/nepal-vps/ic3.png"
+                            alt="8 vCPU"
                             width={24}
                             height={24}
                           />
@@ -1239,6 +1290,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/nepal-vps/ic4.png"
+                            alt="20TB Traffic"
                             width={24}
                             height={24}
                           />
@@ -1249,6 +1301,7 @@ const BestPlan = () => {
                         <div className="flex items-center justify-start gap-3">
                           <Image
                             src="/images/nepal-vps/ic5.png"
+                            alt="IPv4 Address"
                             width={24}
                             height={24}
                           />
@@ -1276,12 +1329,14 @@ const BestPlan = () => {
                       <div className="relative">
                         <Image
                           src="/images/business/bp9.png"
+                          alt="VPS Hosting"
                           width={520}
                           height={420}
                         />
                         <div className="bg-white absolute bottom-28 -left-32 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/nepal-vps/ic6.png"
+                            alt="Unmetered Bandwidth"
                             width={30}
                             height={30}
                           />
@@ -1305,6 +1360,7 @@ const BestPlan = () => {
                         <div className="bg-white absolute bottom-10 -left-28 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                           <Image
                             src="/images/nepal-vps/ic7.png"
+                            alt="Firewall and DDos Protection"
                             width={30}
                             height={30}
                           />
