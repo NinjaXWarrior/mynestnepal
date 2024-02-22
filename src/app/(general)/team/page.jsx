@@ -89,7 +89,7 @@ export default async function page() {
           <Employee
             Name="Alex Chaudhary"
             Position="Backend Intern"
-            Picture="/images/team/alex.png"
+            Picture="/images/team/alex.jpg"
           />
           {/* <Employee
             Name="Sandesh"
