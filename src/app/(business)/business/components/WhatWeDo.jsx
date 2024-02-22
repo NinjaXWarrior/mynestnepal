@@ -31,7 +31,7 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
-              <Image src="/images/business/i2.png" width={40} height={40} />
+              <Image src="/images/business/i2.png" alt="Cloud Solutions" width={40} height={40} />
             </div>
             <h3
               className={
@@ -86,13 +86,13 @@ const WhatWeDo = () => {
             </div>
             <div className="flex gap-2">
               <div className="bg-[#F2F2F2] rounded-[50%] h-[31px] w-[31px] flex items-center justify-center">
-                <Image src="/images/home/op1.png" width={20} height={20} />
+                <Image src="/images/home/op1.png" alt="Google Workspace" width={20} height={20} />
               </div>
               <div className="bg-[#F2F2F2] rounded-[50%] h-[31px] w-[31px] flex items-center justify-center">
-                <Image src="/images/home/op2.png" width={20} height={20} />
+                <Image src="/images/home/op2.png" alt="Microsoft 365" width={20} height={20} />
               </div>
               <div className="bg-[#F2F2F2] rounded-[15px] h-[31px] w-[66px] flex items-center justify-center">
-                <Image src="/images/home/op3.png" width={43} height={43} />
+                <Image src="/images/home/op3.png" alt="Zoho Mail" width={43} height={43} />
               </div>
             </div>
           </div>

@@ -11,14 +11,14 @@ function Pricing() {
             old="1899"
             imageURL="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/671cec5a-7be2-4283-9039-973e51a82d00/public"
             altText=".com domain"
-            price="1500"
-            renewPrice="1500"
+            price="1499"
+            renewPrice="1499"
           />
           <DomainProfile
             old="1899"
             save="400"
-            price="1499"
-            renewPrice="1499"
+            price="1799"
+            renewPrice="1799"
             imageURL="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/21421138-1b8d-40ec-c203-ae1a509c3300/public"
             altText=".net domain"
           />
@@ -26,15 +26,15 @@ function Pricing() {
           <DomainProfile
             old="2000"
             save="350"
-            price="1650"
-            renewPrice="1650"
+            price="1799"
+            renewPrice="1799"
             imageURL="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9a1cd11d-764a-4c0d-a0c9-18b82d819f00/public"
             altText=".org domain"
           />
           <DomainProfile
             old="400"
             save="151"
-            price="249"
+            price="300"
             renewPrice="1999"
             imageURL="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/59e223d2-c0dd-4588-fdda-ab115aacf900/public"
             altText=".xyz domain"
