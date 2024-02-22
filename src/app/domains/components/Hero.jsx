@@ -40,9 +40,9 @@ function Hero() {
         </form>
         <div class="domain-showcase grid grid-cols-3 lg:grid-cols-6 gap-5">
           <Showcase name=".com" oldPrice="1899" price="1499" />
-          <Showcase name=".net" oldPrice="1899" price="1499" />
-          <Showcase name=".org" oldPrice="2000" price="1650" />
-          <Showcase name=".xyz" oldPrice="400" price="249" />
+          <Showcase name=".net" oldPrice="1899" price="1799" />
+          <Showcase name=".org" oldPrice="2000" price="1799" />
+          <Showcase name=".xyz" oldPrice="400" price="300" />
           <Showcase name=".biz" oldPrice="999" price="799" />
           <Showcase name=".info" oldPrice="999" price="799" />
         </div>

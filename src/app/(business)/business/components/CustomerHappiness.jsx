@@ -29,6 +29,7 @@ const CustomerHappiness = () => {
               <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
                 <Image
                   src="/images/business/google.png"
+                  alt="Google Logo"
                   width={40}
                   height={40}
                 />
@@ -39,6 +40,7 @@ const CustomerHappiness = () => {
                   <div className="flex items-center justify-center gap-1">
                     <Image
                       src="/images/business/star.png"
+                      alt="Star review"
                       width={16}
                       height={16}
                     />
@@ -63,6 +65,7 @@ const CustomerHappiness = () => {
               <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
                 <Image
                   src="/images/business/trustpilot.png"
+                  alt="Trustpilot Logo"
                   width={40}
                   height={40}
                 />
@@ -73,6 +76,7 @@ const CustomerHappiness = () => {
                   <div className="flex items-center justify-center gap-1">
                     <Image
                       src="/images/business/star.png"
+                      alt="Star review"
                       width={16}
                       height={16}
                     />
@@ -97,6 +101,7 @@ const CustomerHappiness = () => {
               <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
                 <Image
                   src="/images/business/facebook.png"
+                  alt="Facebook Logo"
                   width={40}
                   height={40}
                 />
@@ -107,6 +112,7 @@ const CustomerHappiness = () => {
                   <div className="flex items-center justify-center gap-1">
                     <Image
                       src="/images/business/star.png"
+                      alt="Star review"
                       width={16}
                       height={16}
                     />
@@ -131,6 +137,7 @@ const CustomerHappiness = () => {
               <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
                 <Image
                   src="/images/business/linkedin.png"
+                  alt="Linkedin Logo"
                   width={40}
                   height={40}
                 />
@@ -141,6 +148,7 @@ const CustomerHappiness = () => {
                   <div className="flex items-center justify-center gap-1">
                     <Image
                       src="/images/business/star.png"
+                      alt="Star review"
                       width={16}
                       height={16}
                     />
@@ -165,6 +173,7 @@ const CustomerHappiness = () => {
               <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
                 <Image
                   src="/images/business/zoho.webp"
+                  alt="Zoho Mail Logo"
                   width={40}
                   height={40}
                 />
