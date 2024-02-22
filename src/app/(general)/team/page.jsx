@@ -57,11 +57,6 @@ export default async function page() {
             Picture="/images/team/tirupati.png"
           />
           <Employee
-            Name="yogesh lamichhane"
-            Position="technical Support"
-            Picture="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/d9de3201-f87d-4e79-25cd-a7d2b233c600/public"
-          />
-          <Employee
             Name="Nimesh K. Pokhrel"
             Position="Software Developer"
             Picture="/images/team/nimesh-pokhrel.png"
@@ -115,6 +110,31 @@ export default async function page() {
             Name="Prajwol Gainju"
             Position="SEO Executive"
             Picture="/images/team/prajwol.jpg"
+          />
+          <Employee
+            Name="Smriti Waiba"
+            Position="Business Development Officer"
+            Picture="/images/team/smriti.jpg"
+          />
+          <Employee
+            Name="Nabil Tiwari"
+            Position="Tech Support"
+            Picture="/images/team/nabin.jpeg"
+          />
+          <Employee
+            Name="Anisha Rai"
+            Position="Business Development Officer"
+            Picture="/images/team/anisha.jpg"
+          />
+          <Employee
+            Name="Pranav Tamrakar"
+            Position="Business Development Officer"
+            Picture="/images/team/pranav.jpg"
+          />
+          <Employee
+            Name="Nishant Bohora"
+            Position="Business Development Officer"
+            Picture="/images/team/nishant.jpg"
           />
         </div>
       </section>
