@@ -1,0 +1,19 @@
+[
+  {
+    "updatedDate": "Wed Feb 25 2024 13:31:06 GMT+0545 (Nepal Time)",
+    "data": [
+      {
+        "title": "Cancellation and refund",
+        "description": "Cancellation notices qualifying for refunds for all services for general hosting plans or domains can be provided anytime before the service expiry, with the exception of dedicated servers for which we require a cancellation notice a minimum 15 days before the next billing date.<br /><br /> No cash refunds will be granted unless a payment has been taken in error. A breach of any of our terms and conditions will result in immediate termination with no refund. Any disputes should be expressed in writing via a valid written contact method as listed on our contact page."
+      },
+      {
+        "title": "30-day moneyback guarantee",
+        "description": "Money-back policy for the services will be as detailed in our page as here: <span class='text-primaryBlue font-[500]'>https://nestnepal.com/moneyback</span>"
+      },
+      {
+        "title": "Additional services and refunds",
+        "description": "If additional free/paid services are taken in addition to the purchase service like free migration with web hosting packages - the applicable charges for the migration would be deducted at the time of refund processing. The fee would be 25% at minimum and 75% at maximum of the package's annual cost, which would be the amount deducated for migration services.<br /><br /> This is charged if the migration request was placed and the request completed at the time of cancellation order placement. For any other paid addon taken, the refund would not be processed for any such addon services."
+      }
+    ]
+  }
+]

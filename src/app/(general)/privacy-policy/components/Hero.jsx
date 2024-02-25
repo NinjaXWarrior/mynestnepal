@@ -54,7 +54,7 @@ const Hero = () => {
         <div className="container flex flex-row flex-wrap my-10">
           <div
             className={
-              "basis-full md:basis-3/12 w-full rounded-[8px] border-[1px] border-[#1818B3] h-fit p-5 flex flex-col items-start justify-center gap-3 text-[16px] text-[#393939] " +
+              "basis-full md:basis-3/12 w-full rounded-[8px] border-[1px] border-[#1818B3] h-fit p-5 flex flex-col items-start justify-center gap-4 text-[16px] text-[#393939] " +
               poppinsfont
             }
           >
@@ -62,6 +62,9 @@ const Hero = () => {
             <Link href="/privacy-policy" className="font-[600] text-[#1818B3]">
               Privacy Policy
             </Link>
+            <Link href="/refund-policy">Refund Policy</Link>
+            <Link href="/moneyback">MoneyBack Policy</Link>
+            <Link href="/affiliate-terms">Affiliate Terms</Link>
           </div>
           <div className="hidden md:block basis-1/12"></div>
           <div className="basis-full md:basis-8/12 mt-8 md:mt-0">
@@ -132,8 +135,8 @@ const Hero = () => {
               </div>
             ) : (
               <div className="w-full min-h-[40vh] md:min-h-[50vh] flex items-center justify-center">
-              <ClipLoader size={32} />
-            </div>
+                <ClipLoader size={32} />
+              </div>
             )}
           </div>
         </div>

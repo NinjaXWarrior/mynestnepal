@@ -21,6 +21,10 @@ const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
 });
 
+const Survicate = dynamic(() => import("./Survicate"), {
+  ssr: false,
+});
+
 const GoogleTag = dynamic(() => import("./GoogleTag"), {
   ssr: false,
 });
@@ -44,6 +48,7 @@ export default function RootLayout({ children }) {
         <meta name="copyright" content="Nest Nepal" />
         <meta property="og:type" content="product" />
         <meta http-equiv="Permissions-Policy" content="interest-cohort=()" />
+        <Survicate />
       </head>
       <body className={"max-w-[100vw] overflow-x-hidden " + montserratfont}>
         <noscript>
@@ -67,6 +72,9 @@ export default function RootLayout({ children }) {
         />
         {pathname != "/terms-of-service/" &&
           pathname != "/privacy-policy/" &&
+          pathname != "/refund-policy/" &&
+          pathname != "/moneyback/" &&
+          pathname != "/affiliate-terms/" &&
           pathname != "/contact/" && <Header />}
 
         <WhoisContext>
