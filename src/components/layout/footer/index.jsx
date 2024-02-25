@@ -188,7 +188,7 @@ function Footer() {
                 <Link href="/refund-policy">Refund Policy</Link>
               </li>
               <li className="mb-3 text-sm">
-                <Link href="/moneyback">Moneback Policy</Link>
+                <Link href="/moneyback">Moneyback Policy</Link>
               </li>
               <li className="mb-3 text-sm">
                 <Link href="/affiliate-terms">Affiliate Terms</Link>
