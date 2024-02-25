@@ -39,7 +39,7 @@ const Hero = () => {
           }
         >
           <div className="container">
-            <h1>Moneback Policy</h1>
+            <h1>Moneyback Policy</h1>
             <div
               className={
                 "font-[400] text-[16px] mt-8 pb-4 leading-6 " + poppinsfont
