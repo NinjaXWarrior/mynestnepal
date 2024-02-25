@@ -184,6 +184,15 @@ function Footer() {
               <li className="mb-3 text-sm">
                 <Link href="/privacy-policy">Privacy Policy</Link>
               </li>
+              <li className="mb-3 text-sm">
+                <Link href="/refund-policy">Refund Policy</Link>
+              </li>
+              <li className="mb-3 text-sm">
+                <Link href="/moneyback">Moneback Policy</Link>
+              </li>
+              <li className="mb-3 text-sm">
+                <Link href="/affiliate-terms">Affiliate Terms</Link>
+              </li>
             </ul>
           </article>
           <article className="mt-9">
