@@ -50,7 +50,6 @@ export default async function page() {
             Position="chief operating officer"
             Picture="/images/team/subas-kadel.jpeg"
           />
-
           <Employee
             Name="tirupati pandey"
             Position="Manager / HR"
@@ -91,11 +90,6 @@ export default async function page() {
             Position="Backend Intern"
             Picture="/images/team/alex.jpg"
           />
-          {/* <Employee
-            Name="Sandesh"
-            Position="Frontend Intern"
-            Picture="/images/team/susheel-khadka.jpg"
-          /> */}
           <Employee
             Name="Laxman Jonchhen"
             Position="Software Developer"
@@ -117,7 +111,7 @@ export default async function page() {
             Picture="/images/team/smriti.jpg"
           />
           <Employee
-            Name="Nabil Tiwari"
+            Name="Nabin Tiwari"
             Position="Tech Support"
             Picture="/images/team/nabin.jpeg"
           />
@@ -135,6 +129,11 @@ export default async function page() {
             Name="Nishant Bohora"
             Position="Business Development Officer"
             Picture="/images/team/nishant.jpg"
+          />
+          <Employee
+            Name="Bishnu Nakarmi"
+            Position="Digital Marketing"
+            Picture="/images/team/bishnu.jpg"
           />
         </div>
       </section>
