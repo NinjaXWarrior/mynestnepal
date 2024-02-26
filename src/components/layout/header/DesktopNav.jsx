@@ -1100,7 +1100,7 @@ const DesktopNav = () => {
                           >
                             +977-01-5917627
                           </Link>{" "}
-                          &nbsp;(Sunday to Friday 11 AM to 6 PM NPT)
+                          &nbsp;(Sunday to Friday 7 AM to 6 PM NPT)
                         </li>
                         <li>
                           <Link
@@ -1109,7 +1109,7 @@ const DesktopNav = () => {
                           >
                             +977-01-5917927
                           </Link>{" "}
-                          &nbsp;(Sunday to Friday 11 AM to 6 PM NPT)
+                          &nbsp;(Sunday to Friday 7 AM to 6 PM NPT)
                         </li>
                       </ul>
                     </div>
