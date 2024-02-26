@@ -60,7 +60,7 @@ function Plans() {
 
   const SliderWrap = styled.div`
     .slick-slider {
-      margin-top: 3.5rem;
+      margin-top: 5rem !important;
       -webkit-user-select: text;
       -khtml-user-select: text;
       -moz-user-select: text;
@@ -81,16 +81,15 @@ function Plans() {
         display: flex !important;
         align-items: center !important;
         justify-content: center !important;
-        margin-top: 1rem !important;
         position: absolute !important;
-        left: calc(50%);
+        top: 0;
+        left: 0;
+        right: 0;
+        margin-top: -2.5rem !important;
       }
 
       @media only screen and (max-width: 768px) {
         .custom-dots {
-          top: 0;
-          left: 0;
-          right: 0;
           margin-top: -3.5rem !important;
         }
       }
@@ -118,6 +117,11 @@ function Plans() {
       .custom-dots li.slick-active button {
         width: 60px !important;
         opacity: 1 !important;
+      }
+    }
+    @media only screen and (max-width: 768px) {
+      .slick-slider {
+        margin-top: 3.5rem !important;
       }
     }
   `;
