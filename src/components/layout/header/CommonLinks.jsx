@@ -35,7 +35,7 @@ function CommonLinks({
     const dayTime =
       currentDay >= 0 &&
       currentDay <= 5 &&
-      currentHour >= 11 &&
+      currentHour >= 7 &&
       currentHour < 18
         ? true
         : false;
