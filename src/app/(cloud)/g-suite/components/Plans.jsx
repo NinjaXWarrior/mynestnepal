@@ -254,7 +254,7 @@ function Plans() {
                     ? "with a 1-yr term (25% savings)"
                     : ""
                 }
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-starter&billingcycle=annually"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-starter&billingcycle=annually&promocode=GOOGLENEW"
               >
                 <div class="mt-8 space-y-4">
                   <div>
@@ -454,7 +454,7 @@ function Plans() {
                     ? "with a 1-yr term (25% savings)"
                     : ""
                 }
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-standard&billingcycle=annually"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-standard&billingcycle=annually&promocode=GOOGLENEW"
               >
                 <>
                   <div class="mt-8 space-y-4">
@@ -658,7 +658,7 @@ function Plans() {
                     ? "with a 1-yr term (25% savings)"
                     : ""
                 }
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-plus&billingcycle=annually"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-plus&billingcycle=annually&promocode=GOOGLENEW"
               >
                 <>
                   <div class="mt-8 space-y-4">
