@@ -2,7 +2,7 @@
 
 echo 'Building the application...'
 set -x
-# command whmcsapi.sh
+command whmcsapi.sh
 pnpm run build
 set +x
 
@@ -54,7 +54,7 @@ set +x
 echo '#####################'
 echo 'Only for Debugging...'
 echo '#####################'
-echo 'Checking is application is runing?'
+echo 'Checking if application is runing?'
 echo 'pm2 list'
 pm2 list
 echo 'checking process for pm2 with ps -aux | grep pm2'
