@@ -2,6 +2,7 @@
 
 echo 'Building the application...'
 set -x
+command whmcsapi.sh
 pnpm run build
 set +x
 
