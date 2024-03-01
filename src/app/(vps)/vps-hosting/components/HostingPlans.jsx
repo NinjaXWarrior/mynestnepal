@@ -14,7 +14,6 @@ import { useState } from "react";
 import onWheelSlider from "@/lib/plansScroll";
 import { useMemo } from "react";
 import whmcsData from "@/data/whmcs.json";
-import { useEffect } from "react";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -150,7 +149,7 @@ function HostingPlans() {
     }
   `;
 
-  useEffect(() => {
+  useMemo(() => {
     const getPrices = async () => {
       const data = whmcsData.products.product;
 
@@ -222,7 +221,7 @@ function HostingPlans() {
       });
     };
     getPrices();
-  }, []);
+  }, [whmcsData]);
 
   return (
     <>
