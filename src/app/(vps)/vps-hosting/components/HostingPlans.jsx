@@ -221,7 +221,7 @@ function HostingPlans() {
       });
     };
     getPrices();
-  }, [whmcsData]);
+  }, []);
 
   return (
     <>
