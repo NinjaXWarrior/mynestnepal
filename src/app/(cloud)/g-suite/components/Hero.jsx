@@ -8,6 +8,7 @@ import { MoveUpRight } from "lucide-react";
 import { interfont } from "@/components/font/inter";
 import Modal from "@/components/reusables/Modal";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { montserratfont } from "@/components/font/montserrat";
 
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
@@ -154,22 +155,39 @@ const Hero = () => {
                 />
                 <div className="hero-image-shadow-secondary right-0 left-0 top-0 bottom-0 m-auto z-[0] absolute"></div>
               </div>
-              <div className="bg-white rounded-2xl text-black p-5 absolute -right-2 -bottom-6 box-glow flex flex-col z-[2]">
+              <div className="bg-white rounded-2xl text-black p-5 absolute -right-2 -bottom-6 box-glow flex flex-col z-[2] shadow-xl min-w-[175px]">
                 <div
                   className={
-                    "font-[400] text-[#4D4D4D] text-[14px] " + poppinsfont
+                    "font-[600] text-[#4D4D4D] text-[10px] " + poppinsfont
                   }
                 >
                   Available Only at
                 </div>
-                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-primaryOrange mt-1 leading-8">
-                  <span className="text-[24px]">Rs.</span> 499
-                  <span className="text-[32px]">/mo</span>
+                <div
+                  className={
+                    "font-[600] text-[40px] text-[#407BFF] mt-3 leading-6 text-end pe-3 " +
+                    montserratfont
+                  }
+                >
+                  <span className="text-[24px]">Rs.</span>499
                 </div>
                 <div
-                  className="mt-6 w-full"
-                  onClick={() => setIsModalOpen(true)}
+                  className={
+                    "font-[600] text-[10px] text-[#8E8E8E] w-full text-end pe-3 " +
+                    poppinsfont
+                  }
                 >
+                  per month
+                </div>
+                <s
+                  className={
+                    "text-[#FFC46C] font-[400] text-[24px] w-full text-center mb-2 " +
+                    montserratfont
+                  }
+                >
+                  Rs.999
+                </s>
+                <div className="w-full" onClick={() => setIsModalOpen(true)}>
                   <button className="bg-primaryBlue w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out">
                     Get a quotation
                   </button>
