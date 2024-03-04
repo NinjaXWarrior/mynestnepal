@@ -10,6 +10,8 @@ import { useRef } from "react";
 import NavItem from "./NavItem";
 import CommonLinks from "./CommonLinks";
 import Image from "next/image";
+import { useContext } from "react";
+import { OfferContexts } from "@/context/OfferContext";
 
 const DesktopNav = () => {
   const [isDomainOpen, setIsDomainOpen] = React.useState(false);
@@ -27,6 +29,8 @@ const DesktopNav = () => {
   const mainLinksRef = useRef(null);
 
   const sideLinksRef = useRef(null);
+
+  const { offerBarHeight } = useContext(OfferContexts);
 
   const handleNavbarContentState = (item) => {
     if (!isDomainOpen && !isCloudOpen && !isHostingOpen && !isContactOpen) {
@@ -177,7 +181,10 @@ const DesktopNav = () => {
               animate={{ y: 0 }}
               exit={{ y: "-100vh" }}
               transition={{ duration: 0.5, origin: 1 }}
-              className="absolute top-[81px] border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-10 bg-white z-10 overflow-hidden"
+              style={{ top: `${81 + offerBarHeight}px` }}
+              className={
+                "absolute border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-10 bg-white z-10 overflow-hidden"
+              }
             >
               {isDomainOpen && (
                 <motion.div
