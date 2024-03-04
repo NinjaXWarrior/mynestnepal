@@ -17,7 +17,7 @@ const OfferBar = () => {
   const useEffectRef = useRef(false);
 
   useEffect(() => {
-    const endDate = new Date("Wed Mar 13 2024 23:59:59 GMT+0545 (Nepal Time)");
+    const endDate = new Date("Fri Mar 8 2024 23:59:59 GMT+0545 (Nepal Time)");
     const now = new Date();
 
     const timeLeft = endDate.getTime() - now.getTime();
