@@ -67,7 +67,7 @@ const OfferBar = () => {
             </span>
           </div>
         </div>
-        <div className="flex md:flex-row flex-col gap-3 md:gap-0 items-center md:items-start justify-between md:justify-end w-full md:w-max">
+        <div className="flex md:flex-row flex-col gap-3 md:gap-0 md:items-center items-start justify-between md:justify-end w-full md:w-max">
           <div className="flex items-center justify-center gap-2">
             <div className="bg-white text-[#D10000] px-2 py-1 text-[13px] font-[500] rounded-md">
               {days}
