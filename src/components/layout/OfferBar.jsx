@@ -61,7 +61,7 @@ const OfferBar = () => {
             }
           >
             <span className="font-[600]">Happy SHIVARATRI everyone :</span> Up
-            to 50% off on cloud Hosting, web Hosting and more with promo code:{" "}
+            to 50% off on Cloud Hosting, Web Hosting and more with promo code:{" "}
             <span className="font-[700] bg-white text-[#D10000] px-2 py-[2px] ms-1 tracking-wider">
               "SHIVARATRI"{" "}
             </span>
