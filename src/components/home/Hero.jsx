@@ -166,7 +166,7 @@ const Hero = () => {
             </div>
             <div className="xl:flex items-start justify-center hidden relative">
               <Image
-                src="/images/hero/main-2.png"
+                src="/images/hero/main-2-shiv.png"
                 width={2000}
                 height={2000}
                 className="z-[1]"

@@ -16,6 +16,9 @@ import WhoisContext from "@/context/WhoisContext";
 import AdContext from "@/context/AdContext";
 import { usePathname } from "next/navigation";
 import NavbarMenuContext from "@/context/NavbarMenuContext";
+import OfferBar from "@/components/layout/OfferBar";
+import SendToTopOffer from "@/components/layout/SendToTopOffer";
+import OfferContext from "@/context/OfferContext";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
@@ -70,27 +73,30 @@ export default function RootLayout({ children }) {
           speed={200}
           shadow="0 0 10px #F58400,0 0 5px #F58400"
         />
-        {pathname != "/terms-of-service/" &&
-          pathname != "/privacy-policy/" &&
-          pathname != "/refund-policy/" &&
-          pathname != "/moneyback/" &&
-          pathname != "/affiliate-terms/" &&
-          pathname != "/contact/" && <Header />}
+        <OfferContext>
+          <OfferBar />
+          {pathname != "/terms-of-service/" &&
+            pathname != "/privacy-policy/" &&
+            pathname != "/refund-policy/" &&
+            pathname != "/moneyback/" &&
+            pathname != "/affiliate-terms/" &&
+            pathname != "/contact/" && <Header />}
 
-        <WhoisContext>
-          <AdContext>
-            <NavbarMenuContext>
-              <main>
-                {children}
-                <StartJourney />
-                <Testimonials />
-              </main>
-            </NavbarMenuContext>
-          </AdContext>
-        </WhoisContext>
-        <Footer />
+          <WhoisContext>
+            <AdContext>
+              <NavbarMenuContext>
+                <main>
+                  {children}
+                  <StartJourney />
+                  <Testimonials />
+                </main>
+              </NavbarMenuContext>
+            </AdContext>
+          </WhoisContext>
+          <Footer />
+        </OfferContext>
 
-        <SendToTop />
+        <SendToTopOffer />
         <Chatwoot />
         <ToastContainer
           position="top-right"
