@@ -1,6 +1,3 @@
-import { ArrowRight } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
 import React from "react";
 
 function CreateAWebsite() {
@@ -19,7 +16,7 @@ function CreateAWebsite() {
           </p>
         </div>
 
-		<div class="flex w-full justify-center">
+        <div class="flex w-full justify-center">
           <video
             src="/video/gsuite/gsuite_video.webm"
             type="video/webm"
@@ -27,80 +24,6 @@ function CreateAWebsite() {
             loop
           />
         </div>
-
-        {/* <div class=" py-14 grid md:grid-cols-2 gap-x-16 gap-y-10">
-          <div class="flex flex-col flex-wrap">
-            <div>
-              <Image
-                src="/images/other/microsoft.jpg"
-                width={800}
-                height={800}
-                alt=""
-              />
-            </div>
-            <div>
-              <p class="mt-4 uppercase tracking-wider text-[14px]">
-                office 365
-              </p>
-            </div>
-            <div class="">
-              <p class="mt-3 text-6xl font-bold font-['source_serif_pro'] text-[#1D2A3B] max-w-[500px]">
-                Microsoft 365 has you covered
-              </p>
-            </div>
-            <div>
-              <p class="my-5 leading-relaxed max-w-[500px] text-[17px]">
-                The best tools. Your best team. The world at your fingertips.
-                Microsoft 365 empowers your employees to do their best work from
-                anywhere in the world, together in one place.
-              </p>
-            </div>
-            <div>
-              <Link href="/microsoft-office-365">
-                <button class="w-fit flex text-center py-3 px-8 bg-primaryBlue text-white rounded-sm font-medium capitalize transition ease-in duration-200 hover:scale-105">
-                  Get Office
-                  <ArrowRight className="ms-3" />
-                </button>
-              </Link>
-            </div>
-          </div>
-
-          <div class="flex flex-col flex-wrap">
-            <div>
-              <Image
-                src="/images/other/zoho.jpg"
-                width={800}
-                height={800}
-                alt=""
-              />
-            </div>
-            <div>
-              <p class="mt-4 uppercase tracking-wider text-[14px]">
-                zoho Workplace
-              </p>
-            </div>
-            <div>
-              <p class="mt-3 text-6xl font-bold font-['source_serif_pro'] text-[#1D2A3B] max-w-[500px]">
-                Your life's work powered by Zoho
-              </p>
-            </div>
-            <div>
-              <p class="my-5 leading-relaxed max-w-[500px] text-[17px]">
-                A unique and powerful software suite to transform the way you
-                work. Designed for businesses of all sizes, built by a company
-                that values your privacy.
-              </p>
-            </div>
-            <div>
-              <Link href="/zoho">
-                <button class="w-fit flex text-center py-3 px-8 bg-primaryBlue text-white rounded-sm font-medium capitalize transition ease-in duration-200 hover:scale-105">
-                  Get Zoho
-                  <ArrowRight className="ms-3" />
-                </button>
-              </Link>
-            </div>
-          </div>
-        </div> */}
       </div>
     </section>
   );

@@ -1,7 +1,8 @@
+import React from "react";
+import Image from "next/image";
+
 import { interfont } from "@/components/font/inter";
 import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
-import React from "react";
 
 const CustomerHappiness = () => {
   return (
@@ -188,30 +189,6 @@ const CustomerHappiness = () => {
                 >
                   <b className="text-[#00b77a]">authorized</b> reseller
                 </div>
-                {/* <div className="w-full mt-3 flex items-center justify-between">
-                  <div className="flex items-center justify-center gap-1">
-                    <Image
-                      src="/images/business/star.png"
-                      width={16}
-                      height={16}
-                    />
-                    <div
-                      className={
-                        "font-[400] text-[12px] text-black leading-0 " +
-                        interfont
-                      }
-                    >
-                      4.9/5
-                    </div>
-                  </div>
-                  <div
-                    className={
-                      "font-[400] text-[10px] text-[#4A4A4A] " + interfont
-                    }
-                  >
-                    7680 reviews
-                  </div>
-                </div> */}
               </div>
             </div>
           </div>

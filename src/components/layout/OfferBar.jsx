@@ -1,12 +1,10 @@
 "use client";
 
-import React from "react";
-import { useRef } from "react";
-import { useEffect } from "react";
-import { poppinsfont } from "../font/poppins";
-import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { useContext } from "react";
+import { ArrowRight } from "lucide-react";
+import React, { useRef, useEffect, useContext } from "react";
+
+import { poppinsfont } from "../font/poppins";
 import { OfferContexts } from "@/context/OfferContext";
 
 const OfferBar = () => {

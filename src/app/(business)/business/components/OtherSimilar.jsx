@@ -1,10 +1,11 @@
+import React from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { MoveUpRight } from "lucide-react";
+
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import { MoveUpRight } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
-import React from "react";
 
 const OtherSimilar = () => {
   return (
@@ -61,15 +62,6 @@ const OtherSimilar = () => {
               infrastructure, flexibility, and scalability for innovative online
               products and services.
             </div>
-            {/* <div
-              className={
-                "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
-                poppinsfont
-              }
-            >
-              Get Started
-              <MoveUpRight />
-            </div> */}
           </div>
           <div className="basis-full md:basis-3/12">
             <div>
@@ -92,15 +84,6 @@ const OtherSimilar = () => {
               for businesses and enterprises featuring cPanel, DDoS protection,
               and NVMe SSD storage.
             </div>
-            {/* <div
-              className={
-                "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
-                poppinsfont
-              }
-            >
-              Get Started
-              <MoveUpRight />
-            </div> */}
           </div>
           <div className="basis-full md:basis-3/12">
             <div>
@@ -123,15 +106,6 @@ const OtherSimilar = () => {
               stable platform and reliable business specific hosting services
               provided by Nest Nepal.
             </div>
-            {/* <div
-              className={
-                "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
-                poppinsfont
-              }
-            >
-              Get Started
-              <MoveUpRight />
-            </div> */}
           </div>
         </div>
       </div>

@@ -1,13 +1,15 @@
 "use client";
 
+import Link from "next/link";
+import Image from "next/image";
+import { X } from "lucide-react";
+import { AnimatePresence, motion } from "framer-motion";
 import React, { useContext, useEffect, useState, useRef } from "react";
+
+import BusinessTimer from "./BusinessTimer";
+
 import { poppinsfont } from "@/components/font/poppins";
 import { AdContexts } from "@/context/AdContext";
-import { AnimatePresence, motion } from "framer-motion";
-import { X } from "lucide-react";
-import Image from "next/image";
-import BusinessTimer from "./BusinessTimer";
-import Link from "next/link";
 
 const BusinessModal = ({ reference }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);

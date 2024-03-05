@@ -1,5 +1,6 @@
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
+
+import { poppinsfont } from "@/components/font/poppins";
 
 function BenefitsOfGsuite() {
   return (
