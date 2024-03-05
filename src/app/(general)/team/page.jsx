@@ -45,22 +45,9 @@ export default async function page() {
             Position="Chief Technology Officer"
             Picture="/images/team/abi-lamsal.jpeg"
           />
-          <Employee
-            Name="subas kandel"
-            Position="chief operating officer"
-            Picture="/images/team/subas-kadel.jpeg"
-          />
+        
 
-          <Employee
-            Name="tirupati pandey"
-            Position="Manager / HR"
-            Picture="/images/team/tirupati.png"
-          />
-          <Employee
-            Name="yogesh lamichhane"
-            Position="technical Support"
-            Picture="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/d9de3201-f87d-4e79-25cd-a7d2b233c600/public"
-          />
+         
           <Employee
             Name="Nimesh K. Pokhrel"
             Position="Software Developer"
