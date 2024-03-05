@@ -1,12 +1,11 @@
 "use client";
 
-import { MoveUpIcon } from "lucide-react";
 import React from "react";
+import gsap from "gsap";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { AnimatePresence } from "framer-motion";
-import gsap from "gsap";
 import { ScrollToPlugin } from "gsap/all";
-import Image from "next/image";
 
 const SendToTopOffer = () => {
   const [isVisible, setIsVisible] = React.useState(false);
@@ -38,12 +37,6 @@ const SendToTopOffer = () => {
         >
           <div
             className="bg-transparent text-white w-[60px] md:w-[80px] h-[60px] md:h-[80px] rounded-[50%] flex items-center justify-center cursor-pointer hover:scale-105 transition-all ease-in-out duration-300 relative"
-            // onClick={() => {
-            //   window.scrollTo({
-            //     top: 0,
-            //     behavior: "smooth",
-            //   });
-            // }}
             onClick={() => gsap.to(window, { scrollTo: 0 })}
           >
             <Image

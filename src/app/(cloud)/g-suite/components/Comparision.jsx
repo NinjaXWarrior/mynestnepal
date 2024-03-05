@@ -1,10 +1,9 @@
 "use client";
 
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
-import React from "react";
-import { useMemo } from "react";
-import { useState, useEffect } from "react";
+import React, { useState, useEffect, useMemo } from "react";
+
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import whmcsData from "@/data/whmcs.json";
 
 function Comparision() {

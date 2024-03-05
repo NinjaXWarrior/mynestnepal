@@ -1,8 +1,6 @@
 "use client";
 
-import React from "react";
-import { useState } from "react";
-import { useEffect } from "react";
+import React, { useState, useEffect } from "react";
 
 const BusinessTimer = ({ timerRef }) => {
   const [timer, setTimer] = useState(null);

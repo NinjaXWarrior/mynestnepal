@@ -1,15 +1,15 @@
-import AfterHero from "./components/AfterHero";
 import Hero from "./components/Hero";
 import FAQS from "./components/FAQS";
-import ImageCards from "./components/ImageCards";
 import WhatWeDo from "./components/WhatWeDo";
+import SEOSchema from "./components/SEOSchema";
+import AfterHero from "./components/AfterHero";
+import SEOScript from "./components/SEOScript";
+import ImageCards from "./components/ImageCards";
 import WhatAreAWS from "./components/WhatAreAWS";
 import AWSFeatures from "./components/AWSFeatures";
 
 import DomainSearch from "@/components/home/DomainSearch";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import SEOSchema from "./components/SEOSchema";
-import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
