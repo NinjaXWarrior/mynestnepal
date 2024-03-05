@@ -34,10 +34,10 @@ const SendToTopOffer = () => {
           animate={{ x: 0, opacity: 1 }}
           exit={{ x: 100, opacity: 0 }}
           transition={{ duration: 0.5 }}
-          className={`text-black fixed bottom-[6.5rem] right-4 z-[9999999]`}
+          className={`text-black fixed bottom-[6.5rem] right-6 md:right-4 z-[9999999]`}
         >
           <div
-            className="bg-transparent text-white w-[80px] h-[80px] rounded-[50%] flex items-center justify-center cursor-pointer hover:scale-105 transition-all ease-in-out duration-300 relative"
+            className="bg-transparent text-white w-[60px] md:w-[80px] h-[60px] md:h-[80px] rounded-[50%] flex items-center justify-center cursor-pointer hover:scale-105 transition-all ease-in-out duration-300 relative"
             // onClick={() => {
             //   window.scrollTo({
             //     top: 0,
