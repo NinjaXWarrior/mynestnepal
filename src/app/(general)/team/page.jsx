@@ -45,7 +45,7 @@ export default async function page() {
             Position="Chief Technology Officer"
             Picture="/images/team/abi-lamsal.jpeg"
           />
-          <Employee
+          {/* <Employee
             Name="subas kandel"
             Position="chief operating officer"
             Picture="/images/team/subas-kadel.jpeg"
@@ -54,7 +54,7 @@ export default async function page() {
             Name="tirupati pandey"
             Position="Manager / HR"
             Picture="/images/team/tirupati.png"
-          />
+          /> */}
           <Employee
             Name="Nimesh K. Pokhrel"
             Position="Software Developer"
