@@ -1,14 +1,14 @@
 "use client";
 
-import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
-import Link from "next/link";
 import React from "react";
+import Link from "next/link";
+import Image from "next/image";
 import { MoveUpRight } from "lucide-react";
-import { interfont } from "@/components/font/inter";
+
 import Modal from "@/components/reusables/Modal";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);

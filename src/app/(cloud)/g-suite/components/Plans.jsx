@@ -1,20 +1,18 @@
 "use client";
 
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import React from "react";
+import Image from "next/image";
 import Slider from "react-slick";
+import styled from "styled-components";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import styled from "styled-components";
-import { useRef } from "react";
-import EachPlan from "@/components/reusables/universal/eachPlan";
-import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
-import Image from "next/image";
-import { useState } from "react";
-import { poppinsfont } from "@/components/font/poppins";
-import onWheelSlider from "@/lib/plansScroll";
-import { useMemo } from "react";
+import React, { useRef, useState, useMemo } from "react";
+
 import whmcsData from "@/data/whmcs.json";
+import onWheelSlider from "@/lib/plansScroll";
+import { poppinsfont } from "@/components/font/poppins";
+import EachPlan from "@/components/reusables/universal/eachPlan";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -48,7 +46,7 @@ function Plans() {
     arrows: false,
     responsive: [
       {
-        breakpoint: 768, // tablet breakpoint
+        breakpoint: 768,
         settings: {
           slidesToShow: 1,
           slidesToScroll: 1,

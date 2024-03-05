@@ -1,10 +1,11 @@
+import React from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { MoveUpRight } from "lucide-react";
+
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import { MoveUpRight } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
-import React from "react";
 
 const OtherSimilar = () => {
   return (

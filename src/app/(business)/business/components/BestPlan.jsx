@@ -1,14 +1,13 @@
 "use client";
 
+import React from "react";
+import Image from "next/image";
+import { motion, AnimatePresence } from "framer-motion";
+
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Modal from "@/components/reusables/Modal";
-import { AnimatePresence } from "framer-motion";
-import { motion } from "framer-motion";
-import Image from "next/image";
-import Link from "next/link";
-import React from "react";
 
 const BestPlan = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
