@@ -1,13 +1,14 @@
 "use client";
 
-import { interfont } from "@/components/font/inter";
-import { poppinsfont } from "@/components/font/poppins";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import Modal from "@/components/reusables/Modal";
-import { MoveUpRight } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
 import React from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { MoveUpRight } from "lucide-react";
+
+import Modal from "@/components/reusables/Modal";
+import { poppinsfont } from "@/components/font/poppins";
+import { montserratfont } from "@/components/font/montserrat";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
@@ -35,23 +36,43 @@ const Hero = () => {
                 />
               </div>
 
-              <div className="bg-white rounded-2xl text-black p-5 absolute right-10 bottom-6 box-glow flex flex-col z-[2]">
+              <div className="bg-white rounded-2xl text-black p-5 absolute right-10 bottom-6 box-glow flex flex-col z-[2] shadow-xl min-w-[175px]">
                 <div
                   className={
-                    "font-[400] text-[#4D4D4D] text-[14px] " + poppinsfont
+                    "font-[600] text-[#4D4D4D] text-[10px] " + poppinsfont
                   }
                 >
                   Available Only at
                 </div>
-                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-primaryOrange mt-1 leading-8">
-                  <span className="text-[24px]">Rs.</span> 199
-                  <span className="text-[32px]">/mo</span>
+                <div
+                  className={
+                    "font-[600] text-[40px] text-[#407BFF] mt-3 leading-6 text-end pe-3 " +
+                    montserratfont
+                  }
+                >
+                  <span className="text-[24px]">Rs.</span>199
                 </div>
-                <Link href="#plans" className="mt-6 w-full">
+                <div
+                  className={
+                    "font-[600] text-[10px] text-[#8E8E8E] w-full text-end pe-3 " +
+                    poppinsfont
+                  }
+                >
+                  per month
+                </div>
+                <s
+                  className={
+                    "text-[#FFC46C] font-[400] text-[24px] w-full text-center mb-2 " +
+                    montserratfont
+                  }
+                >
+                  Rs.499
+                </s>
+                <div className="w-full" onClick={() => setIsModalOpen(true)}>
                   <button className="bg-primaryBlue w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out">
-                    Host website
+                    Get a Quote
                   </button>
-                </Link>
+                </div>
               </div>
             </div>
             <div className="flex flex-col items-start justify-center basis-full xl:basis-3/5">

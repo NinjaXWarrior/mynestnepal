@@ -5,7 +5,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 
 const ImageCards = () => {
   return (
-    <div>
+    <div id="whynest">
       <RightLeft
         title="Global Reach, Local Expertise For Enterprises."
         des="Enterprises benefit from global infrastructure with a local touch. Our services provide the global reach enterprises need, complemented by personalized, localized expertise."

@@ -1,18 +1,18 @@
-import BenefitsOfOffice from "./components/BenefitsOfOffice";
-import Comparision from "./components/Comparision";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
-import OtherSimilar from "./components/OtherSimilar";
 import Plans from "./components/Plans";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
+import Comparision from "./components/Comparision";
+import OtherSimilar from "./components/OtherSimilar";
+import BenefitsOfOffice from "./components/BenefitsOfOffice";
 
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import AfterHero from "@/components/reusables/AfterHero";
 import DomainSearch from "@/components/home/DomainSearch";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
-import AfterHero from "@/components/reusables/AfterHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -68,7 +68,6 @@ export default async function page() {
       <OtherSimilar />
       <DomainSearch />
       <PeoplesChoice />
-      {/* <CreateAWebsite /> */}
       <FAQS />
     </>
   );

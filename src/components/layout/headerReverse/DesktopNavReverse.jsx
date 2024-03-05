@@ -12,6 +12,7 @@ import CommonLinksReverse from "./CommonLinksReverse";
 import Image from "next/image";
 import { useContext } from "react";
 import { NavbarMenuContexts } from "@/context/NavbarMenuContext";
+import { OfferContexts } from "@/context/OfferContext";
 
 const DesktopNavReverse = () => {
   const [isDomainOpen, setIsDomainOpen] = React.useState(false);
@@ -31,6 +32,8 @@ const DesktopNavReverse = () => {
   const mainLinksRef = useRef(null);
 
   const sideLinksRef = useRef(null);
+
+  const { offerBarHeight } = useContext(OfferContexts);
 
   const handleNavbarContentState = (item) => {
     if (!isDomainOpen && !isCloudOpen && !isHostingOpen && !isContactOpen) {
@@ -189,7 +192,8 @@ const DesktopNavReverse = () => {
               animate={{ y: 0 }}
               exit={{ y: "-100vh" }}
               transition={{ duration: 0.5, origin: 1 }}
-              className="absolute top-[81px] border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-10 bg-white text-black z-10 overflow-hidden"
+              style={{ top: `${80 + offerBarHeight}px` }}
+              className="absolute border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-10 bg-white text-black z-10 overflow-hidden"
             >
               {isDomainOpen && (
                 <motion.div
@@ -1112,7 +1116,7 @@ const DesktopNavReverse = () => {
                           >
                             +977-01-5917627
                           </Link>{" "}
-                          &nbsp;(Sunday to Friday 11 AM to 6 PM NPT)
+                          &nbsp;(Sunday to Friday 7 AM to 6 PM NPT)
                         </li>
                         <li>
                           <Link
@@ -1121,7 +1125,7 @@ const DesktopNavReverse = () => {
                           >
                             +977-01-5917927
                           </Link>{" "}
-                          &nbsp;(Sunday to Friday 11 AM to 6 PM NPT)
+                          &nbsp;(Sunday to Friday 7 AM to 6 PM NPT)
                         </li>
                       </ul>
                     </div>

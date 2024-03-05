@@ -24,14 +24,14 @@ const Hero = () => {
         <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
           <div className="md:container flex flex-row w-full items-center">
             <div className="flex flex-col items-start justify-center xl:ms-16 basis-full xl:basis-3/5">
-              <h2
+              <h1
                 class={
                   "uppercase font-[400] tracking-wider text-[14px] lg:text-left z-[1] " +
                   poppinsfont
                 }
               >
                 BEST VPS HOSTING
-              </h2>
+              </h1>
               <h2
                 class={
                   "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[600px] " +

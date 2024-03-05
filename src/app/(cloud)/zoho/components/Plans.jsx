@@ -1,19 +1,16 @@
 "use client";
 
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import React from "react";
 import Slider from "react-slick";
+import styled from "styled-components";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import styled from "styled-components";
-import { useRef } from "react";
-import EachPlan from "@/components/reusables/universal/eachPlan";
-import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
-import { useState } from "react";
-import { useEffect } from "react";
-import onWheelSlider from "@/lib/plansScroll";
+import React, { useState, useRef, useMemo } from "react";
+
 import whmcsData from "@/data/whmcs.json";
-import { useMemo } from "react";
+import onWheelSlider from "@/lib/plansScroll";
+import EachPlan from "@/components/reusables/universal/eachPlan";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -47,7 +44,7 @@ function Plans() {
     arrows: false,
     responsive: [
       {
-        breakpoint: 768, // tablet breakpoint
+        breakpoint: 768,
         settings: {
           slidesToShow: 1,
           slidesToScroll: 1,
@@ -60,7 +57,7 @@ function Plans() {
 
   const SliderWrap = styled.div`
     .slick-slider {
-      margin-top: 3.5rem;
+      margin-top: 5rem !important;
       -webkit-user-select: text;
       -khtml-user-select: text;
       -moz-user-select: text;
@@ -81,16 +78,15 @@ function Plans() {
         display: flex !important;
         align-items: center !important;
         justify-content: center !important;
-        margin-top: 1rem !important;
         position: absolute !important;
-        left: calc(50%);
+        top: 0;
+        left: 0;
+        right: 0;
+        margin-top: -2.5rem !important;
       }
 
       @media only screen and (max-width: 768px) {
         .custom-dots {
-          top: 0;
-          left: 0;
-          right: 0;
           margin-top: -3.5rem !important;
         }
       }
@@ -118,6 +114,11 @@ function Plans() {
       .custom-dots li.slick-active button {
         width: 60px !important;
         opacity: 1 !important;
+      }
+    }
+    @media only screen and (max-width: 768px) {
+      .slick-slider {
+        margin-top: 3.5rem !important;
       }
     }
   `;

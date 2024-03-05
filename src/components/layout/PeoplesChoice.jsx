@@ -23,14 +23,14 @@ function PeoplesChoice(children) {
     arrows: false,
     responsive: [
       {
-        breakpoint: 1280, // tablet breakpoint
+        breakpoint: 1280,
         settings: {
           slidesToShow: 3,
           slidesToScroll: 1,
         },
       },
       {
-        breakpoint: 768, // tablet breakpoint
+        breakpoint: 768,
         settings: {
           slidesToShow: 1,
           slidesToScroll: 1,
@@ -86,7 +86,8 @@ function PeoplesChoice(children) {
             sourceserifprofont
           }
         >
-          The Reason Behind <span className="text-primaryBlue">People's Choice...</span>
+          The Reason Behind{" "}
+          <span className="text-primaryBlue">People's Choice...</span>
         </h2>
 
         <SliderWrap>
@@ -252,120 +253,6 @@ function PeoplesChoice(children) {
             </button>
           </div>
         </div>
-        {/* 
-        <button
-          onClick={() => {
-            handleNextSlide();
-          }}
-        >
-          next
-        </button>
-        <button
-          onClick={() => {
-            handlePrevSlide();
-          }}
-        >
-          prev
-        </button> */}
-
-        {/* <div class="swiper">
-          <div class="swiper-wrapper">
-            <div class="text-center sm:text-left grid sm:grid-cols-2 lg:grid-cols-4 gap-4 2xl:gap-8 swiper-slide">
-              <div class="bg-[#f5f7f8] p-8 rounded">
-                <img
-                  class="mx-auto sm:mx-0"
-                  loading="lazy"
-                  src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-                  alt="5-star-rating"
-                  width="100px"
-                />
-
-                <p class="text-2xl my-5">
-                  Really love the service and the customer service. The best web
-                  hosting in Nepal.
-                </p>
-
-                <div>
-                  <p class="font-medium">Shanti Thapa</p>
-                  <p>Nest Nepal Customer</p>
-                </div>
-              </div>
-
-              <div class="bg-[#f5f7f8] p-8 rounded swiper-slide">
-                <img
-                  class="mx-auto sm:mx-0"
-                  loading="lazy"
-                  src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-                  alt="5-star-rating"
-                  width="100px"
-                />
-
-                <p class="text-2xl my-5">
-                  The Nest Nepal team is responsive and proactive for support.
-                </p>
-
-                <div>
-                  <p class="font-medium">Kshitiz Rai</p>
-                  <p>Nest Nepal Customer</p>
-                </div>
-              </div>
-              <div class="bg-[#f5f7f8] p-8 rounded">
-                <img
-                  class="mx-auto sm:mx-0"
-                  loading="lazy"
-                  src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-                  alt="5-star-rating"
-                  width="100px"
-                />
-
-                <p class="text-2xl my-5">
-                  Best Web hosting in Nepal, I am using this for few months and
-                  I am satisfied.
-                </p>
-
-                <div>
-                  <p class="font-medium">Subas Kandel</p>
-                  <p>Nest Nepal Customer</p>
-                </div>
-              </div>
-              <div class="bg-[#f5f7f8] p-8 rounded">
-                <img
-                  class="mx-auto sm:mx-0"
-                  loading="lazy"
-                  src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-                  alt="5-star-rating"
-                  width="100px"
-                />
-
-                <p class="text-2xl my-5">
-                  Their support team is awesome. I have got a swift support.
-                </p>
-
-                <div>
-                  <p class="font-medium">Milan Maharjan</p>
-                  <p>Nest Nepal Customer</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div> */}
-        {/* <div class="flex my-16 w-full">
-          <div class="flex flex-col gap-4 w-full items-center justify-center">
-            <img
-              loading="lazy"
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
-              alt="trustpilot"
-              width="150px"
-            />
-
-            <img
-              loading="lazy"
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-              alt="5 star rating"
-              width="150px"
-            />
-          </div>
-        </div> */}
       </section>
     </>
   );

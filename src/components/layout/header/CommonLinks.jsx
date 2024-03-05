@@ -32,12 +32,15 @@ function CommonLinks({
     var firstSpan = document.getElementById("firstSpan");
     var secondSpan = document.getElementById("secondSpan");
 
-    if (
+    const dayTime =
       currentDay >= 0 &&
       currentDay <= 5 &&
-      currentHour >= 11 &&
+      currentHour >= 7 &&
       currentHour < 18
-    ) {
+        ? true
+        : false;
+
+    if (dayTime) {
       firstSpan.style.display = "inline";
       secondSpan.style.display = "none";
     } else {
@@ -185,9 +188,10 @@ function CommonLinks({
                   </svg>
                   <div class="hidden xl:flex items-top">
                     <div class="flex flex-col items-center">
-                      <span class="flex text-xl font-bold text-primaryBlue">
+                      <span class="flex text-xl font-bold text-primaryBlue items-center justify-center">
                         <svg
-                          class="w-6 h-[22px] mr-2 mt-1"
+                          id="firstSpan"
+                          class="w-6 h-[22px] mr-2 mt-1 hidden"
                           viewBox="0 0 24 24"
                           fill="none"
                           xmlns="http://www.w3.org/2000/svg"
@@ -199,15 +203,29 @@ function CommonLinks({
                             strokeMiterlimit="10"
                           ></path>
                         </svg>
-
-                        <span id="firstSpan" style={{ display: "none" }}>
-                          {" "}
-                          981-511-1199
-                        </span>
-                        <span id="secondSpan" style={{ display: "none" }}>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          class="w-6 h-[28px] mr-2 mt-1 hidden"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          id="secondSpan"
+                          stroke={"#000000"}
+                          stroke-width="1.5"
+                          strokeMiterlimit="10"
+                        >
+                          <path d="M0 0h24v24H0z" stroke="none" />
+                          <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+                          <path d="M9 10a0.5 .5 0 0 0 1 0v-1a0.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a0.5 .5 0 0 0 0 -1h-1a0.5 .5 0 0 0 0 1" />
+                        </svg>
+                        <div className="relative h-[16px] w-[16px] me-[4px]">
+                          <div className="bg-[#24FF00] h-[10px] w-[10px] rounded-[50%] me-2 absolute top-[2px]"></div>
+                          <div className="bg-[rgba(34,255,0,0.25)] h-[18px] w-[18px] rounded-[50%] me-2 absolute -top-[2px] -right-[6px]"></div>
+                        </div>
+                        <span> 981-511-1199</span>
+                        {/* <span id="secondSpan" style={{ display: "none" }}>
                           {" "}
                           982-010-2536
-                        </span>
+                        </span> */}
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           xmlnsXlink="http://www.w3.org/1999/xlink"

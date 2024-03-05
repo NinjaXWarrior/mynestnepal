@@ -1,3 +1,5 @@
+import Hero from "./components/Hero";
+
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -19,9 +21,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <section class="p-4 pb-8 lg:px-16">
-
-      </section>
+      <Hero />
     </>
   );
 }

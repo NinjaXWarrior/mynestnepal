@@ -1,9 +1,10 @@
+import React from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { MoveUpRight } from "lucide-react";
+
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import { MoveUpRight } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
-import React from "react";
 
 const WhatWeDo = () => {
   return (
@@ -15,7 +16,7 @@ const WhatWeDo = () => {
           >
             What we Do
           </div>
-          <div
+          <h2
             className={
               "font-[900] text-[40px] text-[#393939] leading-[45px] mt-6 max-w-[350px] " +
               sourceserifprofont
@@ -23,7 +24,7 @@ const WhatWeDo = () => {
           >
             The Best <span className="text-primaryBlue">Solution</span> for Your{" "}
             <span className="text-primaryBlue">Business</span>.
-          </div>
+          </h2>
           <Link href="#plans" className="mt-6 flex items-center justify-start">
             Explore All <MoveUpRight size={15} className="ms-2" />
           </Link>
@@ -31,16 +32,16 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
-              <Image src="/images/business/i2.png" width={40} height={40} />
+              <Image src="/images/business/i2.png" alt="Cloud Solutions" width={40} height={40} />
             </div>
-            <div
+            <h3
               className={
                 "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
               Cloud Solutions
-            </div>
+            </h3>
           </div>
           <div
             className={
@@ -86,13 +87,13 @@ const WhatWeDo = () => {
             </div>
             <div className="flex gap-2">
               <div className="bg-[#F2F2F2] rounded-[50%] h-[31px] w-[31px] flex items-center justify-center">
-                <Image src="/images/home/op1.png" width={20} height={20} />
+                <Image src="/images/home/op1.png" alt="Google Workspace" width={20} height={20} />
               </div>
               <div className="bg-[#F2F2F2] rounded-[50%] h-[31px] w-[31px] flex items-center justify-center">
-                <Image src="/images/home/op2.png" width={20} height={20} />
+                <Image src="/images/home/op2.png" alt="Microsoft 365" width={20} height={20} />
               </div>
               <div className="bg-[#F2F2F2] rounded-[15px] h-[31px] w-[66px] flex items-center justify-center">
-                <Image src="/images/home/op3.png" width={43} height={43} />
+                <Image src="/images/home/op3.png" alt="Zoho Mail" width={43} height={43} />
               </div>
             </div>
           </div>
@@ -102,14 +103,14 @@ const WhatWeDo = () => {
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image src="/images/business/i2.png" width={40} height={40} />
             </div>
-            <div
+            <h3
               className={
                 "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
               Cloud Hosting
-            </div>
+            </h3>
           </div>
           <div
             className={
@@ -134,14 +135,14 @@ const WhatWeDo = () => {
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image src="/images/business/i2.png" width={40} height={40} />
             </div>
-            <div
+            <h3
               className={
                 "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
               Web Hosting
-            </div>
+            </h3>
           </div>
           <div
             className={
@@ -165,14 +166,14 @@ const WhatWeDo = () => {
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image src="/images/business/i2.png" width={40} height={40} />
             </div>
-            <div
+            <h3
               className={
                 "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
               Ecommerce Hosting
-            </div>
+            </h3>
           </div>
           <div
             className={
@@ -196,14 +197,14 @@ const WhatWeDo = () => {
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image src="/images/business/i2.png" width={40} height={40} />
             </div>
-            <div
+            <h3
               className={
                 "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
               Reseller Hosting
-            </div>
+            </h3>
           </div>
           <div
             className={

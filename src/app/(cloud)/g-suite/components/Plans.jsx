@@ -1,20 +1,18 @@
 "use client";
 
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import React from "react";
+import Image from "next/image";
 import Slider from "react-slick";
+import styled from "styled-components";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import styled from "styled-components";
-import { useRef } from "react";
-import EachPlan from "@/components/reusables/universal/eachPlan";
-import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
-import Image from "next/image";
-import { useState } from "react";
-import { poppinsfont } from "@/components/font/poppins";
-import onWheelSlider from "@/lib/plansScroll";
-import { useMemo } from "react";
+import React, { useRef, useState, useMemo } from "react";
+
 import whmcsData from "@/data/whmcs.json";
+import onWheelSlider from "@/lib/plansScroll";
+import { poppinsfont } from "@/components/font/poppins";
+import EachPlan from "@/components/reusables/universal/eachPlan";
+import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -48,7 +46,7 @@ function Plans() {
     arrows: false,
     responsive: [
       {
-        breakpoint: 768, // tablet breakpoint
+        breakpoint: 768,
         settings: {
           slidesToShow: 1,
           slidesToScroll: 1,
@@ -61,7 +59,7 @@ function Plans() {
 
   const SliderWrap = styled.div`
     .slick-slider {
-      margin-top: 3.5rem;
+      margin-top: 5rem !important;
       -webkit-user-select: text;
       -khtml-user-select: text;
       -moz-user-select: text;
@@ -82,16 +80,15 @@ function Plans() {
         display: flex !important;
         align-items: center !important;
         justify-content: center !important;
-        margin-top: 1rem !important;
         position: absolute !important;
-        left: calc(50%);
+        top: 0;
+        left: 0;
+        right: 0;
+        margin-top: -2.5rem !important;
       }
 
       @media only screen and (max-width: 768px) {
         .custom-dots {
-          top: 0;
-          left: 0;
-          right: 0;
           margin-top: -3.5rem !important;
         }
       }
@@ -119,6 +116,11 @@ function Plans() {
       .custom-dots li.slick-active button {
         width: 60px !important;
         opacity: 1 !important;
+      }
+    }
+    @media only screen and (max-width: 768px) {
+      .slick-slider {
+        margin-top: 3.5rem !important;
       }
     }
   `;
@@ -250,7 +252,7 @@ function Plans() {
                     ? "with a 1-yr term (25% savings)"
                     : ""
                 }
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-starter&billingcycle=annually"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-starter&billingcycle=annually&promocode=GOOGLENEW"
               >
                 <div class="mt-8 space-y-4">
                   <div>
@@ -450,7 +452,7 @@ function Plans() {
                     ? "with a 1-yr term (25% savings)"
                     : ""
                 }
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-standard&billingcycle=annually"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-standard&billingcycle=annually&promocode=GOOGLENEW"
               >
                 <>
                   <div class="mt-8 space-y-4">
@@ -654,7 +656,7 @@ function Plans() {
                     ? "with a 1-yr term (25% savings)"
                     : ""
                 }
-                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-plus&billingcycle=annually"
+                buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-plus&billingcycle=annually&promocode=GOOGLENEW"
               >
                 <>
                   <div class="mt-8 space-y-4">

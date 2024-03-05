@@ -88,6 +88,9 @@ module.exports = {
         marquee: "marquee 20s infinite",
         marquee2: "marquee2 20s linear infinite",
       },
+      boxShadow: {
+        'custom-card': '0px 32px 80px 0px #00000014',
+      }
     },
   },
   plugins: [require("tailwindcss-animate")],

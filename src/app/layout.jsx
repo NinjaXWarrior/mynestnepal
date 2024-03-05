@@ -16,8 +16,23 @@ import WhoisContext from "@/context/WhoisContext";
 import AdContext from "@/context/AdContext";
 import { usePathname } from "next/navigation";
 import NavbarMenuContext from "@/context/NavbarMenuContext";
+import OfferBar from "@/components/layout/OfferBar";
+import SendToTopOffer from "@/components/layout/SendToTopOffer";
+import OfferContext from "@/context/OfferContext";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
+  ssr: false,
+});
+
+const Survicate = dynamic(() => import("./Survicate"), {
+  ssr: false,
+});
+
+const GoogleTag = dynamic(() => import("./GoogleTag"), {
+  ssr: false,
+});
+
+const BingAnalytics = dynamic(() => import("./BingAnalytics"), {
   ssr: false,
 });
 
@@ -27,6 +42,8 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        <GoogleTag />
+        <BingAnalytics />
         <link
           rel="icon"
           href="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9b06f7ef-f8a7-4341-aad6-88fdb2896f00/public"
@@ -34,8 +51,17 @@ export default function RootLayout({ children }) {
         <meta name="copyright" content="Nest Nepal" />
         <meta property="og:type" content="product" />
         <meta http-equiv="Permissions-Policy" content="interest-cohort=()" />
+        <Survicate />
       </head>
       <body className={"max-w-[100vw] overflow-x-hidden " + montserratfont}>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-559CB4BC"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          ></iframe>
+        </noscript>
         <NextTopLoader
           color="#F58400"
           initialPosition={0.08}
@@ -47,24 +73,30 @@ export default function RootLayout({ children }) {
           speed={200}
           shadow="0 0 10px #F58400,0 0 5px #F58400"
         />
-        {pathname != "/terms-of-service/" && pathname != "/privacy-policy/" && (
-          <Header />
-        )}
+        <OfferContext>
+          <OfferBar />
+          {pathname != "/terms-of-service/" &&
+            pathname != "/privacy-policy/" &&
+            pathname != "/refund-policy/" &&
+            pathname != "/moneyback/" &&
+            pathname != "/affiliate-terms/" &&
+            pathname != "/contact/" && <Header />}
 
-        <WhoisContext>
-          <AdContext>
-            <NavbarMenuContext>
-              <main>
-                {children}
-                <StartJourney />
-                <Testimonials />
-              </main>
-            </NavbarMenuContext>
-          </AdContext>
-        </WhoisContext>
-        <Footer />
+          <WhoisContext>
+            <AdContext>
+              <NavbarMenuContext>
+                <main>
+                  {children}
+                  <StartJourney />
+                  <Testimonials />
+                </main>
+              </NavbarMenuContext>
+            </AdContext>
+          </WhoisContext>
+          <Footer />
+        </OfferContext>
 
-        <SendToTop />
+        <SendToTopOffer />
         <Chatwoot />
         <ToastContainer
           position="top-right"
