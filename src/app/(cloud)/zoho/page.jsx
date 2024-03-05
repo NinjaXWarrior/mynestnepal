@@ -1,19 +1,19 @@
-import BenefitsOfZoho from "./components/BenefitsOfZoho";
-import Comparision from "./components/Comparision";
-import CreateAWebsite from "./components/CreateAWebsite";
-import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
-import OtherSimilar from "./components/OtherSimilar";
+import FAQS from "./components/FAQS";
 import Plans from "./components/Plans";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
+import Comparision from "./components/Comparision";
+import OtherSimilar from "./components/OtherSimilar";
+import BenefitsOfZoho from "./components/BenefitsOfZoho";
+import CreateAWebsite from "./components/CreateAWebsite";
 
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import AfterHero from "@/components/reusables/AfterHero";
 import DomainSearch from "@/components/home/DomainSearch";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
-import AfterHero from "@/components/reusables/AfterHero";
-import SEOScript from "./components/SEOScript";
-import SEOSchema from "./components/SEOSchema";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
