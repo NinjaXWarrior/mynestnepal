@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 function EachPlanBest({
+  offer,
   children,
   bgColor,
   productTitle,
@@ -76,22 +77,64 @@ function EachPlanBest({
           <div class="flex flex-col items-start mt-3">
             <p class="text-5xl font-bold gap-3">
               <span class="text-lg">रू.</span>
-              {price &&
-                !isNaN(price) &&
-                parseInt(
-                  billingCycle === "monthly"
-                    ? parseInt(price)
-                    : billingCycle === "semiannually"
-                    ? parseInt(price) / 6
-                    : billingCycle === "annually"
-                    ? parseInt(price) / 12
-                    : billingCycle === "biennially"
-                    ? parseInt(price) / 24
-                    : billingCycle === "triennially"
-                    ? parseInt(price) / 36
-                    : parseInt(price)
+              {offer && offer === "active" ? (
+                <>
+                  {price && !isNaN(price)
+                    ? parseInt(
+                        billingCycle === "monthly"
+                          ? parseInt(price) - parseInt(price) * 0.1
+                          : billingCycle === "semiannually"
+                          ? (parseInt(price) - parseInt(price) * 0.1) / 6
+                          : billingCycle === "annually"
+                          ? (parseInt(price) - parseInt(price) * 0.1) / 12
+                          : billingCycle === "biennially"
+                          ? (parseInt(price) - parseInt(price) * 0.1) / 24
+                          : billingCycle === "triennially"
+                          ? (parseInt(price) - parseInt(price) * 0.1) / 36
+                          : parseInt(price) - parseInt(price) * 0.1
+                      )
+                    : price}
+                </>
+              ) : (
+                <>
+                  {price && !isNaN(price)
+                    ? parseInt(
+                        billingCycle === "monthly"
+                          ? parseInt(price)
+                          : billingCycle === "semiannually"
+                          ? parseInt(price) / 6
+                          : billingCycle === "annually"
+                          ? parseInt(price) / 12
+                          : billingCycle === "biennially"
+                          ? parseInt(price) / 24
+                          : billingCycle === "triennially"
+                          ? parseInt(price) / 36
+                          : parseInt(price)
+                      )
+                    : price}
+                </>
+              )}
+              <s className="ps-1 text-2xl">
+                {offer && offer === "active" && (
+                  <>
+                    {price && !isNaN(price)
+                      ? parseInt(
+                          billingCycle === "monthly"
+                            ? parseInt(price)
+                            : billingCycle === "semiannually"
+                            ? parseInt(price) / 6
+                            : billingCycle === "annually"
+                            ? parseInt(price) / 12
+                            : billingCycle === "biennially"
+                            ? parseInt(price) / 24
+                            : billingCycle === "triennially"
+                            ? parseInt(price) / 36
+                            : parseInt(price)
+                        )
+                      : price}
+                  </>
                 )}
-
+              </s>
               <span class={"text-lg font-[300] " + poppinsfont}>
                 /{duration}
               </span>
@@ -109,11 +152,19 @@ function EachPlanBest({
                 ? renews
                 : `You pay Rs.${
                     billingCycle === "monthly"
-                      ? parseInt(price)
+                      ? offer && offer === "active"
+                        ? parseInt(price) - parseInt(price) * 0.1
+                        : parseInt(price)
                       : billingCycle === "annually"
-                      ? parseInt(price)
+                      ? offer && offer === "active"
+                        ? parseInt(price) - parseInt(price) * 0.1
+                        : parseInt(price)
+                      : offer && offer === "active"
+                      ? parseInt(price) - parseInt(price) * 0.1
                       : parseInt(price)
-                  } today. Renews at same price on ${
+                  } today. Renews at ${
+                    offer && offer === "active" ? "different" : "same"
+                  } price on ${
                     billingCycle === "monthly"
                       ? dateAfter1Month.getDate()
                       : billingCycle === "semiannually"
