@@ -240,7 +240,7 @@ function Plans() {
                   billingCycle === "monthly"
                     ? updatedPrices["business-starter"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["business-starter"].annually
+                    ? 5988
                     : 0
                 }
                 billingCycle={billingCycle}
