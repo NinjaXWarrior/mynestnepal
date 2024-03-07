@@ -312,10 +312,10 @@ function HostingPlans() {
                       : billingCycle === "annually"
                       ? refFrom === "shivaratri"
                         ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
                       : refFrom === "shivaratri"
                       ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                   }
                 >
                   <>
@@ -469,10 +469,10 @@ function HostingPlans() {
                       : billingCycle === "annually"
                       ? refFrom === "shivaratri"
                         ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
                       : refFrom === "shivaratri"
                       ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                   }
                 >
                   <>
@@ -626,10 +626,10 @@ function HostingPlans() {
                       : billingCycle === "annually"
                       ? refFrom === "shivaratri"
                         ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
                       : refFrom === "shivaratri"
                       ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                   }
                 >
                   <ul class="space-y-1 mt-4">
@@ -783,10 +783,10 @@ function HostingPlans() {
                       : billingCycle === "annually"
                       ? refFrom === "shivaratri"
                         ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
                       : refFrom === "shivaratri"
                       ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                   }
                 >
                   <>
