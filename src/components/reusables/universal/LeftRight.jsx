@@ -7,11 +7,18 @@ import Link from "next/link";
 
 function LeftRight(props) {
   return (
-    <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-32">
+    <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-32" style={props.style ? props.style : null}>
       <div class="flex flex-col lg:flex-row justify-around gap-6 items-center w-full">
         <div class="order-1 md:order-0 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start lg:me-10 xl:me-0">
           {props.subtitle && (
-            <div className={"font-[400] " + poppinsfont}>{props.subtitle}</div>
+            <div
+              className={
+                "font-[700] text-[rgba(24,24,179,0.24)] text-[20px] " +
+                poppinsfont
+              }
+            >
+              {props.subtitle}
+            </div>
           )}
           <h3
             class={
