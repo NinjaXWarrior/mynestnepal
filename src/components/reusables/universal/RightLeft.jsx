@@ -8,7 +8,7 @@ import React from "react";
 
 function RightLeft(props) {
   return (
-    <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-32">
+    <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-32" style={props.style ? props.style : null}>
       <div class="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center w-full">
         <div class="right-image rounded-[12px] relative">
           <Image
@@ -34,7 +34,7 @@ function RightLeft(props) {
         </div>
         <div class="mt-6 lg:mt-0 lg:ms-10 xl:ms-10 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start">
           {props.subtitle && (
-            <div className={"font-[400] " + poppinsfont}>{props.subtitle}</div>
+            <div className={"font-[700] text-[rgba(24,24,179,0.24)] text-[20px] " + poppinsfont}>{props.subtitle}</div>
           )}
           <h3
             class={
