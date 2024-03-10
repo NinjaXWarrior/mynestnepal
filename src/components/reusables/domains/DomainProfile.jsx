@@ -1,37 +1,39 @@
+import { poppinsfont } from "@/components/font/poppins";
 import Link from "next/link";
 import React from "react";
 
 function DomainProfile(props) {
   return (
-    <div class="border-[3px] rounded-md px-5 pt-10 pb-5 flex flex-col hover:scale-[103%] hover:shadow-xl transition duration-500">
-      <div class="domain-icon mb-5 h-[80px]">
+    <div class="border-[0.6px] rounded-[12px]  p-6 flex flex-col hover:scale-[102%] hover:shadow transition duration-500 border-[#1818B3] overflow-hidden">
+      <div class="domain-icon mb-2 h-[80px]">
         <img class="max-h-[80px]" src={props.imageURL} alt={props.altText} />
       </div>
-      <span class="text-md text-[#717070]">Get the highly reputed name</span>
-      <div class="flex flex-col my-5">
-        <div class="mb-3 flex items-center gap-3">
-          <span class="text-sm text-[#373737] line-through flex items-center h-full">
-            Rs.{props.old}
-          </span>
-          <span class="text-[#1660A9] text-[0.7rem] rounded-xl py-1 px-2 bg-[#EBE4FF]">
-            Save Rs. {props.save}
-          </span>
-        </div>
-        <span class="flex justify-center">
-          <span class="text-3xl lg:text-5xl flex justify-center font-extrabold font-['source_sans_serif']">
-            Rs. {props.price}
-          </span>
-          <span class="text-lg font-[500]">/yr*</span>
-        </span>
+      <span class={"text-md text-[#393939] " + poppinsfont}>
+        Get the highly reputed name
+      </span>
+      <div className="pt-5 pb-3">
+        <p className="text-5xl font-bold gap-3 text-[#393939]">
+          <span className="text-lg">रू.</span>
+          {props.price}
+          <span className={"text-lg font-[300] " + poppinsfont}>/ yr</span>
+        </p>
+        <s className={"font-[500] text-[12px] text-[#707070] " + poppinsfont}>
+          was Rs. {props.old}/ yr
+        </s>
       </div>
       <Link href="#hero">
         <div class="add-to-cart w-full flex justify-center my-3">
-          <button class="w-full text-black border-[2px] border-black rounded bg-[#ffffff] py-3 hover:bg-[#111111] transition-all duration-200 hover:text-white">
+          <button
+            class={
+              "w-full text-[#242424] border-[0.6px] border-primaryBlue rounded bg-[#ffffff] py-[10px] hover:bg-[#1818B3] transition-all duration-200 hover:text-white text-[14px] " +
+              poppinsfont
+            }
+          >
             Check Availability
           </button>
         </div>
       </Link>
-      <span class="renew-price text-xs my-3">
+      <span class={"text-center w-full text-xs text-[#707070] " + poppinsfont}>
         *Renews at Rs. {props.renewPrice}/year
       </span>
     </div>

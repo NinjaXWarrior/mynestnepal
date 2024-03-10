@@ -1,15 +1,45 @@
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Showcase from "@/components/reusables/domains/Showcase";
+import { Globe } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
 function Hero() {
   return (
     <section
-      class="px-4 lg:px-12 bg-gradient-to-r from-primaryBlue to-lightBlue text-white bg-contain bg-right bg-no-repeat"
+      class="px-4 lg:px-12 bg-gradient-to-r from-primaryBlue to-primaryBlue text-white bg-contain bg-right bg-no-repeat relative"
       id="hero"
     >
+      <Image
+        src="/images/domains/hi1.png"
+        alt="hero"
+        width={100}
+        height={100}
+        className="absolute hidden md:block left-20 top-20"
+      />
+      <Image
+        src="/images/domains/hi2.png"
+        alt="hero"
+        width={75}
+        height={75}
+        className="absolute hidden md:block right-20 top-20"
+      />
+      <Image
+        src="/images/domains/hi3.png"
+        alt="hero"
+        width={75}
+        height={75}
+        className="absolute hidden md:block left-40 bottom-20"
+      />
+      <Image
+        src="/images/domains/hi4.png"
+        alt="hero"
+        width={75}
+        height={75}
+        className="absolute hidden md:block right-40 bottom-20 opacity-20"
+      />
       <div class="container mx-auto flex flex-col items-center py-20 gap-5 text-center">
         <h2 class={"text-5xl font-extrabold " + sourceserifprofont}>
           Choose a Best Name for your Business.
@@ -22,7 +52,7 @@ function Hero() {
           id="check"
           method="post"
           action="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query"
-          class="flex gap-4 md:w-[50%]"
+          class="flex gap-4 w-full md:w-[75%]"
         >
           <input
             type="text"
@@ -46,8 +76,8 @@ function Hero() {
           <Showcase name=".biz" oldPrice="999" price="799" />
           <Showcase name=".info" oldPrice="999" price="799" />
         </div>
-        <div class="flex gap-10">
-          <div class="icon opacity-60">
+        <div class="flex gap-10 mt-2">
+          {/* <div class="icon opacity-60">
             <svg
               width="60"
               height="60"
@@ -87,8 +117,8 @@ function Hero() {
                 </clipPath>
               </defs>
             </svg>
-          </div>
-          <div class="right flex justify-between py-3 flex-col items-center text-md gap-">
+          </div> */}
+          {/* <div class="right flex justify-between py-3 flex-col items-center text-md gap-">
             <span class="font-semibold">Domain Registration in Nepal</span>
             <span class="flex gap-2 text-xs">
               <span>Already bought a domain?</span>
@@ -96,6 +126,21 @@ function Hero() {
                 <span class="underline">Transfer it</span>
               </Link>
             </span>
+          </div> */}
+          <div
+            className={
+              "font-[400] text-[16px] flex items-center justify-center gap-3 " +
+              poppinsfont
+            }
+          >
+            <Globe size={24} className="inline-block" />
+            Already have an Domain?{" "}
+            <Link
+              href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer"
+              className="underline"
+            >
+              Transfer it
+            </Link>
           </div>
         </div>
       </div>
