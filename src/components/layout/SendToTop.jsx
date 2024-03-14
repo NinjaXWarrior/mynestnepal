@@ -33,10 +33,10 @@ const SendToTop = () => {
           animate={{ x: 0, opacity: 1 }}
           exit={{ x: 100, opacity: 0 }}
           transition={{ duration: 0.5 }}
-          className={`text-black fixed bottom-24 right-7 z-[9999999]`}
+          className={`text-black fixed bottom-24 right-[24px] z-[9999999]`}
         >
           <div
-            className="bg-black text-white w-[50px] h-[50px] rounded-[50%] flex items-center justify-center cursor-pointer hover:scale-105 transition-all ease-in-out duration-300"
+            className="bg-black text-white w-[60px] h-[60px] rounded-[50%] flex items-center justify-center cursor-pointer hover:scale-105 transition-all ease-in-out duration-300"
             onClick={() => gsap.to(window, { scrollTo: 0 })}
           >
             <MoveUpIcon />

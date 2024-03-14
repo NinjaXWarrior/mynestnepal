@@ -19,7 +19,9 @@ import { useEffect } from "react";
 
 function HostingPlans() {
   const searchParams = useSearchParams();
-  const refFrom = searchParams.get("offer");
+  // const refFrom = searchParams.get("offer");
+
+  const refFrom = "none";
 
   // offer=shivaratri
 

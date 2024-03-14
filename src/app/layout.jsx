@@ -17,7 +17,7 @@ import AdContext from "@/context/AdContext";
 import { usePathname } from "next/navigation";
 import NavbarMenuContext from "@/context/NavbarMenuContext";
 import OfferBar from "@/components/layout/OfferBar";
-import SendToTopOffer from "@/components/layout/SendToTopOffer";
+// import SendToTopOffer from "@/components/layout/SendToTopOffer";
 import OfferContext from "@/context/OfferContext";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
@@ -96,7 +96,8 @@ export default function RootLayout({ children }) {
           <Footer />
         </OfferContext>
 
-        <SendToTopOffer />
+        {/* <SendToTopOffer /> */}
+        <SendToTop />
         <Chatwoot />
         <ToastContainer
           position="top-right"
