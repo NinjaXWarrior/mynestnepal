@@ -10,36 +10,36 @@ import BusinessTimer from "./BusinessTimer";
 
 import { poppinsfont } from "@/components/font/poppins";
 import { AdContexts } from "@/context/AdContext";
+import { useCallback } from "react";
 
-const BusinessModal = ({ reference }) => {
+const BusinessModal = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [closable, setClosable] = useState(false);
 
   const modelRef = useRef(false);
   const timerRef = useRef(null);
-  const intersectionObserverRef = useRef(null);
+  const eventListenerRef = useRef(null);
 
   const { opened, setOpened } = useContext(AdContexts);
+
+  const handleMouseLeft = useCallback(() => {
+    setIsModalOpen(true);
+
+    setTimeout(() => {
+      setClosable(true);
+    }, 3500);
+  }, [setIsModalOpen]);
 
   useEffect(() => {
     if (!modelRef.current) {
       modelRef.current = true;
       if (!opened.business_modal) {
-        intersectionObserverRef.current = new IntersectionObserver(
-          (entries, observe) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                setIsModalOpen(true);
+        eventListenerRef.current = document.querySelector("html");
 
-                setTimeout(() => {
-                  setClosable(true);
-                }, 3500);
-              }
-            });
-          },
-          { threshold: 0.1, rootMargin: "" }
+        eventListenerRef.current.addEventListener(
+          "mouseleave",
+          handleMouseLeft
         );
-        intersectionObserverRef.current.observe(reference.current);
       }
     }
   }, []);
@@ -49,7 +49,10 @@ const BusinessModal = ({ reference }) => {
 
     if (isModalOpen) {
       setOpened((prev) => ({ ...prev, business_modal: true }));
-      intersectionObserverRef.current.unobserve(reference.current);
+      eventListenerRef.current.removeEventListener(
+        "mouseleave",
+        handleMouseLeft
+      );
       body.classList.add("overflow-hidden");
     } else {
       body.classList.remove("overflow-hidden");
