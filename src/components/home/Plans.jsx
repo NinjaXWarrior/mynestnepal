@@ -14,7 +14,6 @@ import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
 import whmcsData from "@/data/whmcs.json";
 import { useMemo } from "react";
-import BusinessModal from "@/app/(business)/business/components/BusinessModal";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("triennially");
@@ -782,7 +781,6 @@ function Plans() {
           <div class="grid md:grid-cols-3 mt-16"></div>
         </div>
       </section>
-      {reference && <BusinessModal reference={reference} />}
     </>
   );
 }
