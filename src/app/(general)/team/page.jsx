@@ -45,30 +45,20 @@ export default async function page() {
             Position="Chief Technology Officer"
             Picture="/images/team/abi-lamsal.jpeg"
           />
-          {/* <Employee
-            Name="subas kandel"
-            Position="chief operating officer"
-            Picture="/images/team/subas-kadel.jpeg"
-          />
-          <Employee
-            Name="tirupati pandey"
-            Position="Manager / HR"
-            Picture="/images/team/tirupati.png"
-          /> */}
           <Employee
             Name="Nimesh K. Pokhrel"
             Position="Software Developer"
             Picture="/images/team/nimesh-pokhrel.png"
           />
-          <Employee
+          {/* <Employee
             Name="Nikesh Singh"
             Position="Chartered Accountant"
             Picture="/images/team/nikesh-singh.jpeg"
-          />
+          /> */}
           <Employee
             Name="Abishek Ghorashini"
             Position="Finance Head"
-            Picture="/images/team/abishek.jpg"
+            Picture="/images/team/abishek.jpeg"
           />
           <Employee
             Name="Saugat pyakurel"

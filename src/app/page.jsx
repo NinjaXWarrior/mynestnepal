@@ -37,6 +37,7 @@ export default function Home() {
     <>
       <SEOScript />
       <SEOSchema />
+      <BusinessModal />
       <Hero />
       <TrustedBy />
       <OurPlans />
