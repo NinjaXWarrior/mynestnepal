@@ -20,6 +20,7 @@ function BenefitsOfVPS() {
               src="/images/web-hosting/b1.png"
               width={100}
               height={100}
+              alt="swift server"
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Swift Server
@@ -40,6 +41,7 @@ function BenefitsOfVPS() {
               src="/images/web-hosting/b2.png"
               width={100}
               height={100}
+              alt="ipv4 Addresses"
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               IPv4 Address
@@ -60,6 +62,7 @@ function BenefitsOfVPS() {
               src="/images/web-hosting/b3.png"
               width={100}
               height={100}
+              alt="Root Access"
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Root Access
@@ -80,6 +83,7 @@ function BenefitsOfVPS() {
               src="/images/web-hosting/b4.png"
               width={100}
               height={100}
+              alt="NvMe SSD"
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               NvMe SSD
@@ -100,6 +104,7 @@ function BenefitsOfVPS() {
               src="/images/web-hosting/b5.png"
               width={100}
               height={100}
+              alt="vCores"
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               vCores
@@ -120,6 +125,7 @@ function BenefitsOfVPS() {
               src="/images/web-hosting/b6.png"
               width={100}
               height={100}
+              alt="resources"
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Resources

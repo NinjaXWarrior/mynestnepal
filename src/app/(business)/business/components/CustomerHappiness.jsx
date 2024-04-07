@@ -23,6 +23,7 @@ const CustomerHappiness = () => {
               width={8}
               height={140}
               className="lg:block hidden"
+              alt="line"
             />
           </div>
           <div className="col-span-12 lg:col-span-10 md:ps-8 flex items-center justify-center mt-8 lg:mt-0">

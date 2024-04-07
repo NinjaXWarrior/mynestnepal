@@ -236,6 +236,7 @@ function Plans() {
                   width={100}
                   height={20}
                   className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
+                  alt="70% off"
                 />
                 <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
                   70% off

@@ -17,7 +17,7 @@ const WhatIsGCP = () => {
           >
             <div className="flex items-center justify-center lg:justify-start gap-3">
               What is
-              <Image src="/images/gcc/glogo.png" width={120} height={120} />
+              <Image src="/images/gcc/glogo.png" width={120} height={120} alt="Google Cloud" />
             </div>
             <span className="text-[#1A73E8]">Cloud</span> Console ?
           </div>
@@ -78,7 +78,7 @@ const WhatIsGCP = () => {
       <div className="mt-16 lg:mt-8 w-full grid grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 items-center justify-center">
         <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
           <div>
-            <Image src="/images/gcc/i1.png" width={40} height={40} />
+            <Image src="/images/gcc/i1.png" width={40} height={40} alt="Manage Resources" />
           </div>
           <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
             Manage Resources
@@ -91,7 +91,7 @@ const WhatIsGCP = () => {
         </div>
         <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
           <div>
-            <Image src="/images/gcc/i2.png" width={40} height={40} />
+            <Image src="/images/gcc/i2.png" width={40} height={40} alt="Analyze Data" />
           </div>
           <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
             Analyze Data
@@ -104,7 +104,7 @@ const WhatIsGCP = () => {
         </div>
         <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
           <div>
-            <Image src="/images/gcc/i3.png" width={40} height={40} />
+            <Image src="/images/gcc/i3.png" width={40} height={40} alt="Monitor Services" />
           </div>
           <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
             Monitor Services
@@ -117,7 +117,7 @@ const WhatIsGCP = () => {
         </div>
         <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
           <div>
-            <Image src="/images/gcc/i4.png" width={40} height={40} />
+            <Image src="/images/gcc/i4.png" width={40} height={40} alt="Deploy Applications" />
           </div>
           <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
             Deploy Applications

@@ -15,7 +15,7 @@ function AfterHero() {
             <div>
               <div className="flex items-center justify-start gap-4">
                 <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-                  <Image src="/images/contact/i4.png" width={60} height={60} />
+                  <Image src="/images/contact/i4.png" width={60} height={60} alt="Call us" />
                 </div>
                 <div className="flex flex-col items-start justify-center">
                   <div
@@ -51,7 +51,7 @@ function AfterHero() {
             <div>
               <div className="flex items-center justify-start gap-4">
                 <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-                  <Image src="/images/contact/i5.png" width={50} height={50} />
+                  <Image src="/images/contact/i5.png" width={50} height={50} alt="Live Chat" />
                 </div>
                 <div className="flex flex-col items-start justify-center">
                   <div
@@ -89,7 +89,7 @@ function AfterHero() {
             <div>
               <div className="flex items-center justify-start gap-4">
                 <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-                  <Image src="/images/contact/i6.png" width={50} height={50} />
+                  <Image src="/images/contact/i6.png" width={50} height={50} alt="Email Us" />
                 </div>
                 <div className="flex flex-col items-start justify-center">
                   <div
@@ -144,7 +144,7 @@ function AfterHero() {
           <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
             <div className="flex items-center justify-start gap-3">
               <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-                <Image src="/images/contact/i1.png" width={60} height={60} />
+                <Image src="/images/contact/i1.png" width={60} height={60} alt="Press & Media" />
               </div>
               <div className="flex flex-col items-start justify-center">
                 <div
@@ -175,7 +175,7 @@ function AfterHero() {
           <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
             <div className="flex items-center justify-start gap-3">
               <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-                <Image src="/images/contact/i2.png" width={60} height={60} />
+                <Image src="/images/contact/i2.png" width={60} height={60} alt="Affiliate Program" />
               </div>
               <div className="flex flex-col items-start justify-center">
                 <div
@@ -205,7 +205,7 @@ function AfterHero() {
           <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
             <div className="flex items-center justify-start gap-3">
               <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-                <Image src="/images/contact/i3.png" width={50} height={50} />
+                <Image src="/images/contact/i3.png" width={50} height={50} alt="Legal Acts" />
               </div>
               <div className="flex flex-col items-start justify-center">
                 <div

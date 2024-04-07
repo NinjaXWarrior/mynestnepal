@@ -85,6 +85,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="get fast performance"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
@@ -98,6 +99,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="witness the power hosting"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
@@ -111,6 +113,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="99.99% uptime guarantee"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
@@ -123,6 +126,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="100% support guarantee"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
@@ -139,6 +143,7 @@ const Hero = () => {
                   width={550}
                   height={550}
                   className="z-[1]"
+                  alt="VPS hosting in Nepal"
                 />
               </div>
 
