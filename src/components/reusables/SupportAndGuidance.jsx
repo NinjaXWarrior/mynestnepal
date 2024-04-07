@@ -30,6 +30,7 @@ function SupportAndGuidance() {
                     <img
                       class="h-4 md:h-5 pr-2 md:pr-3"
                       src="https://images.ctfassets.net/5lv3g04vvf0c/3wLksAxNyi31FhKlitpZRo/5232fe63689b36798c4e3a59b97cc9ab/calliconpng_3x.png"
+                      alt="Phone"
                     />
                     <span class="text-xl lg:text-2xl font-bold">
                       01-591-7627
@@ -46,6 +47,7 @@ function SupportAndGuidance() {
                     <img
                       class="h-4 md:h-5 pr-2 md:pr-3"
                       src="https://images.ctfassets.net/5lv3g04vvf0c/4S6HW5B16cROmzaHC3RhBc/1ae281f187513bbcff93919bc082df82/chatbubbleiconpng_3x.png"
+                      alt="Chat"
                     />
                     <span class="text-xl lg:text-2xl font-bold">Chat</span>
                   </div>

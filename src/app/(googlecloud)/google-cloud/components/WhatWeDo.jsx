@@ -17,7 +17,12 @@ const WhatWeDo = () => {
         }
       >
         Benefits of
-        <Image src="/images/gcc/glogo.png" width={120} height={120} />
+        <Image
+          src="/images/gcc/glogo.png"
+          width={120}
+          height={120}
+          alt="Google Cloud"
+        />
         <span className="text-[#1A73E8]">Cloud</span> Console Services.
       </div>
       <div
@@ -32,7 +37,12 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/gcc/i5.png" width={60} height={60} />
+              <Image
+                src="/images/gcc/i5.png"
+                width={60}
+                height={60}
+                alt="Innovation Hub"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
               <div
@@ -57,7 +67,12 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/gcc/i6.png" width={60} height={60} />
+              <Image
+                src="/images/gcc/i6.png"
+                width={60}
+                height={60}
+                alt="Customized Solutions"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
               <div
@@ -82,7 +97,12 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/gcc/i7.png" width={60} height={60} />
+              <Image
+                src="/images/gcc/i7.png"
+                width={60}
+                height={60}
+                alt="Data-Driven Decisions"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
               <div
@@ -107,7 +127,12 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/gcc/i8.png" width={60} height={60} />
+              <Image
+                src="/images/gcc/i8.png"
+                width={60}
+                height={60}
+                alt="AI & ML Integration"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
               <div
@@ -132,7 +157,12 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/gcc/i9.png" width={60} height={60} />
+              <Image
+                src="/images/gcc/i9.png"
+                width={60}
+                height={60}
+                alt="Global Infrastructure"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
               <div
@@ -157,7 +187,12 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/gcc/i10.png" width={60} height={60} />
+              <Image
+                src="/images/gcc/i10.png"
+                width={60}
+                height={60}
+                alt="Robust Security"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
               <div

@@ -9,7 +9,7 @@ const WhatAreAWS = () => {
     <div className="container my-20">
       <div className="w-full grid grid-cols-12 gap-4 lg:gap-0 items-center justify-center">
         <div className="col-span-12 lg:col-span-3">
-          <div
+          <h2
             className={
               "font-[700] text-4xl text-center lg:text-start " +
               sourceserifprofont
@@ -17,7 +17,7 @@ const WhatAreAWS = () => {
           >
             What are <span className="text-[#F68536]">AWS</span> Managed{" "}
             <span className="text-[#F68536]">Services</span> ?
-          </div>
+          </h2>
         </div>
         <div className="col-span-12 lg:col-span-2"></div>
         <div
@@ -74,11 +74,16 @@ const WhatAreAWS = () => {
       <div className="mt-16 lg:mt-8 w-full grid grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 items-center justify-center">
         <div className="w-full flex flex-col items-center justify-center gap-4">
           <div>
-            <Image src="/images/aws/i7.png" width={40} height={40} />
+            <Image
+              src="/images/aws/i7.png"
+              width={40}
+              height={40}
+              alt="Assessment & Planning"
+            />
           </div>
-          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>
             Assessment & Planning
-          </div>
+          </h3>
           <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
             Engage with teams or clients to understand their current processes
             and challenges. Set clear objectives based on their DevOps maturity.
@@ -86,11 +91,16 @@ const WhatAreAWS = () => {
         </div>
         <div className="w-full flex flex-col items-center justify-center gap-4">
           <div>
-            <Image src="/images/aws/i8.png" width={40} height={40} />
+            <Image
+              src="/images/aws/i8.png"
+              width={40}
+              height={40}
+              alt="Toolchain & Automation"
+            />
           </div>
-          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>
             Toolchain & Automation
-          </div>
+          </h3>
           <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
             Integrate and configure tools for CI/CD, infrastructure automation,
             and monitoring, ensuring a seamless & automated workflow from code
@@ -99,11 +109,16 @@ const WhatAreAWS = () => {
         </div>
         <div className="w-full flex flex-col items-center justify-center gap-4">
           <div>
-            <Image src="/images/aws/i9.png" width={40} height={40} />
+            <Image
+              src="/images/aws/i9.png"
+              width={40}
+              height={40}
+              alt="Security & Monitoring"
+            />
           </div>
-          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>
             Security & Monitoring
-          </div>
+          </h3>
           <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
             Engage with teams or clients to understand their current processes
             and challenges. Set clear objectivesbased on their DevOps maturity.
@@ -111,11 +126,16 @@ const WhatAreAWS = () => {
         </div>
         <div className="w-full flex flex-col items-center justify-center gap-4">
           <div>
-            <Image src="/images/aws/i7.png" width={40} height={40} />
+            <Image
+              src="/images/aws/i7.png"
+              width={40}
+              height={40}
+              alt="Training & Support"
+            />
           </div>
-          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>
             Training & Support
-          </div>
+          </h3>
           <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
             Integrate a variety of resources ranging from documentation and
             certifications to community support, professional training programs,

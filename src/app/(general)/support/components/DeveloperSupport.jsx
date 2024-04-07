@@ -5,14 +5,14 @@ import React from "react";
 function DeveloperSupport() {
   return (
     <section class="container px-4 lg:px-16 py-20" id="plans">
-      <p
+      <h1
         class={
           "md:text-center text-[#242424] font-[700] text-4xl md:text-5xl leading-[42px] md:leading-[72px] text-center " +
           sourceserifprofont
         }
       >
         Developer Support
-      </p>
+      </h1>
 
       <p class="md:text-center md:text-xl text-[#485c77] mt-5 mb-16 text-center md:text-left">
         Our expert representatives are available to assist you 12/7/365. No

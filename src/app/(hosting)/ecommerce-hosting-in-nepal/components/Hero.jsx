@@ -114,6 +114,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="Get blazing fast performance"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
@@ -127,6 +128,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="Witness the power hosting"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
@@ -140,6 +142,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="99% Uptime guarantee"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
@@ -152,6 +155,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="100% Support Guarantee"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>

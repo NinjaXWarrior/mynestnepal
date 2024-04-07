@@ -101,7 +101,7 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
-              <Image src="/images/business/i2.png" width={40} height={40} />
+              <Image src="/images/business/i2.png" width={40} height={40} alt="Cloud Hosting" />
             </div>
             <h3
               className={
@@ -133,7 +133,7 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
-              <Image src="/images/business/i2.png" width={40} height={40} />
+              <Image src="/images/business/i2.png" width={40} height={40} alt="Web Hosting" />
             </div>
             <h3
               className={
@@ -164,7 +164,7 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
-              <Image src="/images/business/i2.png" width={40} height={40} />
+              <Image src="/images/business/i2.png" width={40} height={40} alt="Ecommerce Hosting" />
             </div>
             <h3
               className={
@@ -195,7 +195,7 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
-              <Image src="/images/business/i2.png" width={40} height={40} />
+              <Image src="/images/business/i2.png" width={40} height={40} alt="Reseller Hosting" />
             </div>
             <h3
               className={

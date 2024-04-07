@@ -181,6 +181,7 @@ const Hero = () => {
                       src={"/images/business/graph.png"}
                       width={100}
                       height={72}
+                      alt="business growth"
                     />
                   </div>
                 </div>

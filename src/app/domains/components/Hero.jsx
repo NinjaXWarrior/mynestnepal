@@ -41,9 +41,9 @@ function Hero() {
         className="absolute hidden md:block right-40 bottom-20 opacity-20"
       />
       <div class="container mx-auto flex flex-col items-center py-20 gap-5 text-center">
-        <h2 class={"text-5xl font-extrabold " + sourceserifprofont}>
+        <h1 class={"text-5xl font-extrabold " + sourceserifprofont}>
           Choose a Best Name for your Business.
-        </h2>
+        </h1>
         <span class={"text-lg " + poppinsfont}>
           Register your Domain at Nepal's No.1 Domain Registrar & Get your
           Business online Today with our Web Hosting Plans.
