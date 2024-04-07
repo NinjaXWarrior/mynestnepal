@@ -19,6 +19,7 @@ import NavbarMenuContext from "@/context/NavbarMenuContext";
 import OfferBar from "@/components/layout/OfferBar";
 // import SendToTopOffer from "@/components/layout/SendToTopOffer";
 import OfferContext from "@/context/OfferContext";
+import OfferModal from "@/components/reusables/OfferModal";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
@@ -86,6 +87,7 @@ export default function RootLayout({ children }) {
             <AdContext>
               <NavbarMenuContext>
                 <main>
+                  <OfferModal />
                   {children}
                   <StartJourney />
                   <Testimonials />
