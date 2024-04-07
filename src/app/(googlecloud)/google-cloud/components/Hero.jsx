@@ -42,7 +42,7 @@ const Hero = () => {
                 Effortless Cloud Management
                 <div className="flex items-center flex-wrap gap-3">
                   with
-                  <Image src="/images/gcc/glogo.png" width={120} height={120} />
+                  <Image src="/images/gcc/glogo.png" width={120} height={120} alt="Google Cloud" />
                   <span className="text-[#1A73E8]">Cloud</span> Console.
                 </div>
               </h2>
@@ -90,6 +90,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="Get blazing fast performance"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
@@ -103,6 +104,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="Witness the power hosting"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
@@ -116,6 +118,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="99% Uptime Guarantee"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
@@ -128,6 +131,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="100% Support Guarantee"
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
@@ -144,9 +148,9 @@ const Hero = () => {
                   width={550}
                   height={550}
                   className="z-[1]"
+                  alt="Google Cloud in Nepal"
                 />
               </div>
-
               <div className="absolute bottom-4 left-12 bg-white p-5 rounded-[4.6px] z-[2] flex flex-col items-center justify-center gap-3 min-w-[140px]">
                 <Image src={"/images/gcc/h1.png"} width={40} height={85} />
                 <div

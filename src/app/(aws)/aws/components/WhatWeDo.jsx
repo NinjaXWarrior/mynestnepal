@@ -10,10 +10,10 @@ const WhatWeDo = () => {
       id="benefits"
       className="container mt-24 flex flex-col items-center justify-center"
     >
-      <div className={"font-[700] text-4xl text-center " + sourceserifprofont}>
+      <h2 className={"font-[700] text-4xl text-center " + sourceserifprofont}>
         Elevate Your Infrastructure with Key{" "}
         <span className="text-[#F68536]">AWS</span> Products.
-      </div>
+      </h2>
       <div
         className={
           "mt-4 text-center max-w-[1000px] text-[#424B57] " + poppinsfont
@@ -27,17 +27,22 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/aws/i1.png" width={40} height={40} />
+              <Image
+                src="/images/aws/i1.png"
+                width={40}
+                height={40}
+                alt="Amazon EC2"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
-              <div
+              <h3
                 className={
                   "text-[#393939] font-[500] text-[22px] leading-[24px] " +
                   poppinsfont
                 }
               >
                 Amazon EC2
-              </div>
+              </h3>
               <div
                 className={
                   "text-[#393939] font-[500] text-[13px] leading-[24px] " +
@@ -61,17 +66,22 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/aws/i2.png" width={40} height={40} />
+              <Image
+                src="/images/aws/i2.png"
+                width={40}
+                height={40}
+                alt="Amazon S3"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
-              <div
+              <h3
                 className={
                   "text-[#393939] font-[500] text-[22px] leading-[24px] " +
                   poppinsfont
                 }
               >
                 Amazon S3
-              </div>
+              </h3>
               <div
                 className={
                   "text-[#393939] font-[500] text-[13px] leading-[24px] " +
@@ -95,17 +105,22 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/aws/i3.png" width={40} height={40} />
+              <Image
+                src="/images/aws/i3.png"
+                width={40}
+                height={40}
+                alt="Amazon RDS"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
-              <div
+              <h3
                 className={
                   "text-[#393939] font-[500] text-[22px] leading-[24px] " +
                   poppinsfont
                 }
               >
                 Amazon RDS
-              </div>
+              </h3>
               <div
                 className={
                   "text-[#393939] font-[500] text-[13px] leading-[24px] " +
@@ -129,17 +144,22 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/aws/i4.png" width={40} height={40} />
+              <Image
+                src="/images/aws/i4.png"
+                width={40}
+                height={40}
+                alt="Elastic Beanstalk"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
-              <div
+              <h3
                 className={
                   "text-[#393939] font-[500] text-[22px] leading-[24px] max-w-[50px] " +
                   poppinsfont
                 }
               >
                 Elastic Beanstalk
-              </div>
+              </h3>
             </div>
           </div>
           <div
@@ -156,17 +176,22 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/aws/i5.png" width={40} height={40} />
+              <Image
+                src="/images/aws/i5.png"
+                width={40}
+                height={40}
+                alt="AWS Lambda"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
-              <div
+              <h3
                 className={
                   "text-[#393939] font-[500] text-[22px] leading-[24px] max-w-[50px] " +
                   poppinsfont
                 }
               >
                 AWS Lambda
-              </div>
+              </h3>
             </div>
           </div>
           <div
@@ -182,17 +207,22 @@ const WhatWeDo = () => {
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-transparent flex items-center justify-center">
-              <Image src="/images/aws/i6.png" width={40} height={40} />
+              <Image
+                src="/images/aws/i6.png"
+                width={40}
+                height={40}
+                alt="Amazon VPC"
+              />
             </div>
             <div className="flex flex-col items-start justify-center">
-              <div
+              <h3
                 className={
                   "text-[#393939] font-[500] text-[22px] leading-[24px] " +
                   poppinsfont
                 }
               >
                 Amazon VPC
-              </div>
+              </h3>
               <div
                 className={
                   "text-[#393939] font-[500] text-[13px] leading-[24px] " +
