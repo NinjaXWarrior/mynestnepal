@@ -11,6 +11,7 @@ import OfferTimer from "./OfferTimer";
 import { poppinsfont } from "@/components/font/poppins";
 import { AdContexts } from "@/context/AdContext";
 import { useCallback } from "react";
+import { bebasnunefont } from "../font/bebasnune";
 
 const OfferModal = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -23,14 +24,12 @@ const OfferModal = () => {
   const { opened, setOpened } = useContext(AdContexts);
 
   const handleMouseLeft = useCallback(() => {
-    const endDate = new Date(
-      "Sun Apr 14 2024 23:59:59 GMT+0545 (Nepal Time)"
-    );
+    const endDate = new Date("Sun Apr 14 2024 23:59:59 GMT+0545 (Nepal Time)");
     const now = new Date();
 
     const timeLeft = endDate.getTime() - now.getTime();
     if (timeLeft < 0) return;
-    
+
     setIsModalOpen(true);
 
     setTimeout(() => {
@@ -38,19 +37,19 @@ const OfferModal = () => {
     }, 3500);
   }, [setIsModalOpen]);
 
-  useEffect(() => { 
-    if (!modelRef.current) {
-      modelRef.current = true;
-      if (!opened.business_modal) {
-        eventListenerRef.current = document.querySelector("html");
+  // useEffect(() => {
+  //   if (!modelRef.current) {
+  //     modelRef.current = true;
+  //     if (!opened.business_modal) {
+  //       eventListenerRef.current = document.querySelector("html");
 
-        eventListenerRef.current.addEventListener(
-          "mouseleave",
-          handleMouseLeft
-        );
-      }
-    }
-  }, []);
+  //       eventListenerRef.current.addEventListener(
+  //         "mouseleave",
+  //         handleMouseLeft
+  //       );
+  //     }
+  //   }
+  // }, []);
 
   useEffect(() => {
     const body = document.querySelector("html");
@@ -102,26 +101,26 @@ const OfferModal = () => {
             <div className="flex flex-col gap-4 max-h-[75vh] overflow-y-scroll quote-scrollable">
               <div className="grid w-full grid-cols-12">
                 <div className="col-span-12 md:col-span-6 py-4 overflow-x-hidden">
-                  <div
+                  {/* <div
                     className={
                       "font-[400] text-[14px] text-[#1D2A3B] " + poppinsfont
                     }
                   >
                     Fueling Business Growth
-                  </div>
+                  </div> */}
+                  <Image src="/images/offer/mi2.png" width={200} height={100} />
                   <div
                     className={
-                      "text-[24px] text-[#1D2A3B] font-[600] leading-[32px] max-w-[350px] mt-2 " +
+                      "text-[24px] text-[#1D2A3B] font-[600] leading-[32px] max-w-[350px] mt-4 " +
                       poppinsfont
                     }
                   >
-                    Nest Nepal: Your Partner in{" "}
+                    Celebrate Nepali New Year with Incredible{" "}
                     <span className="bg-[#1818b314] text-primaryBlue px-2">
-                      Business
-                    </span>{" "}
-                    Expansion.
+                      Hosting Offers!
+                    </span>
                   </div>
-                  <div
+                  {/* <div
                     className={
                       "text-[15px] text-[#707070] font-[400] leading-[24px] max-w-[350px] mt-6 " +
                       poppinsfont
@@ -129,30 +128,59 @@ const OfferModal = () => {
                   >
                     Explore the potential of customized solutions to meet your
                     business needs, now with an exclusive 70% discount.
+                  </div> */}
+                  <div className="flex items-center justify-start pt-5 pb-2 gap-3">
+                    <div
+                      className={
+                        "text-[#D11E00] font-[400] text-[17px] uppercase tracking-wide " +
+                        bebasnunefont
+                      }
+                    >
+                      USe Promo COde :
+                    </div>
+                    <div className="flex items-center justify-start relative">
+                      <Image
+                        src="/images/offer/mi3.png"
+                        width={125}
+                        height={125}
+                      />
+                      <div className="absolute font-bold text-white right-5">
+                        NEWYEAR
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    className={
+                      "text-[#616161] font-[400] text-[17px] uppercase tracking-wider mt-3 " +
+                      bebasnunefont
+                    }
+                  >
+                    Enjoy UP to 70% discount on our premium Business solutions!
                   </div>
                   <OfferTimer timerRef={timerRef} />
                   <div
                     className={
-                      "font-[400] text-[12px] text-[#F00] mt-4 " + poppinsfont
+                      "font-[400] text-[12px] text-[#393939] mt-4 uppercase " +
+                      poppinsfont
                     }
                   >
-                    Exclusive 70% off.
+                    Offer Ends soon...
                   </div>
                   <div className="mt-10">
                     <Link
                       href="/business"
                       className={
-                        "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] " +
+                        "py-[12px] px-[40px] bg-[#242424] text-white font-[500] " +
                         poppinsfont
                       }
                     >
-                      Visit Now
+                      Grab the Offer
                     </Link>
                   </div>
                 </div>
                 <div className="hidden md:block col-span-6">
                   <Image
-                    src="/images/business/mi1.png"
+                    src="/images/offer/mi1.png"
                     alt="Business Hosting with Nest Nepal"
                     width={800}
                     height={800}
