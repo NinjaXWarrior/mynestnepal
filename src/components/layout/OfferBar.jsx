@@ -15,7 +15,7 @@ const OfferBar = () => {
   const useEffectRef = useRef(false);
 
   useEffect(() => {
-    const endDate = new Date("Mon Mar 13 2024 23:59:59 GMT+0545 (Nepal Time)");
+    const endDate = new Date("Tue Apr 14 2024 23:59:59 GMT+0545 (Nepal Time)");
     const now = new Date();
 
     const timeLeft = endDate.getTime() - now.getTime();
@@ -48,25 +48,25 @@ const OfferBar = () => {
   return (
     <div
       id="offer-bar"
-      className={`bg-[#EF6B24] w-full ${offerVisible} transition-all ease-in-out duration-500`}
+      className={`w-full ${offerVisible} transition-all ease-in-out duration-500 offer-bar`}
     >
-      <div className="container py-[10px] flex flex-col gap-3 md:gap-0 md:flex-row w-full items-center justify-between">
-        <div className="flex flex-col items-center justify-center w-full gap-1">
+      <div className="container py-[10px] flex gap-3 md:gap-0 flex-row w-full items-center justify-between">
+        <div className="flex flex-col items-center justify-center w-full gap-1 basis-[90%]">
           <div
             className={
               "text-[14px] text-white font-[400] w-full leading-6 " +
               poppinsfont
             }
           >
-            <span className="font-[600]">Happy Shivaratri Everyone :</span> Get
-            upto 80% off on Cloud Hosting, Web Hosting and more with promo code:{" "}
+            <span className="font-[600]">Happy New Year 2081 :</span> <span className="hidden md:inline">Get upto
+            80% off on Cloud Hosting, Web Hosting and more with promo code: Use promo:</span>{" "}
             <span className="font-[700] bg-white text-[#D10000] px-2 py-[2px] ms-1 tracking-wider">
-              "SHIVARATRI"{" "}
+              "NESTNEW81"{" "}
             </span>
           </div>
         </div>
-        <div className="flex md:flex-row flex-col gap-3 md:gap-0 md:items-center items-start justify-between md:justify-end w-full md:w-max">
-          <div className="flex items-center justify-center gap-2">
+        <div className="flex md:flex-row flex-col gap-3 md:gap-0 md:items-center items-end justify-between md:justify-end w-full md:w-max basis-[10%]">
+          <div className="hidden md:flex items-center justify-center gap-2">
             <div className="bg-white text-[#D10000] px-2 py-1 text-[13px] font-[500] rounded-md">
               {days}
               <span className="text-[12px] ps-1 font-[600]">d</span>
@@ -88,7 +88,7 @@ const OfferBar = () => {
             </div>
           </div>
           <Link
-            href="/web-hosting/?offer=shivaratri"
+            href="/web-hosting/?offer=nestnew81"
             className={
               "md:ms-12 text-[12px] font-[400] text-white rounded-[8px] py-[6px] px-4 bg-primaryBlue hover:scale-105 transition-all ease-in-out duration-300 flex items-center justify-center whitespace-nowrap " +
               poppinsfont

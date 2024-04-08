@@ -10,7 +10,7 @@ function OurPlans() {
     <div className="container">
       <div className="w-full flex flex-col items-center justify-center my-20">
         <h2 className={"font-[700] text-5xl text-center " + sourceserifprofont}>
-          Nest Nepal: <span className="text-primaryBlue">Best Web Hosting</span>{" "}
+          Nest Nepal: <span className="gradient-text text-primaryBlue">Best Web Hosting</span>{" "}
           in Nepal to Ever Exist.
         </h2>
         <div

@@ -1,18 +1,66 @@
+"use client";
+
 import React from "react";
+import { poppinsfont } from "@/components/font/poppins";
+import vacancyData from "./CurrentVacancy.json";
+import { MoveUpRight } from "lucide-react";
+import Link from "next/link";
 
-function Hero() {
-	return (
-		<section class="px-4 lg:px-16 py-20">
-			<p class="md:text-center text-[#242424] font-black text-4xl md:text-6xl font-['source_serif_pro'] leading-[42px] md:leading-[72px]">
-				Join at Nest Nepal
-			</p>
-
-			<p class="md:text-center md:text-xl text-[#485c77] mt-5 max-w-prose mx-auto">
-				By Joining our Team, Help us Transform Presence of Nepali Business and
-				Individuals to Online.
-			</p>
-		</section>
-	);
-}
+const Hero = () => {
+  return (
+    <div>
+      <section>
+        <div
+          class={
+            "text-3xl md:text-5xl font-[600] text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center pt-10 pb-16 md:pt-[84px] md:pb-[84px] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain " +
+            poppinsfont
+          }
+        >
+          <div className="container">
+            <div className="flex w-full items-center justify-center">
+              <h1 className="max-w-[800px] leading-[4rem]">
+                Shaping the Future of Web Hosting Solutions.
+              </h1>
+            </div>
+            <div className="flex w-full items-center justify-center">
+              <div
+                className={
+                  "font-[400] text-[16px] mt-8 pb-4 leading-6 max-w-[900px] " +
+                  poppinsfont
+                }
+              >
+                Discover exciting career paths with Nest Nepal, where innovation
+                meets excellence in the ever-evolving world of web hosting
+                solutions.
+              </div>
+            </div>
+            <div className="flex items-center justify-center gap-8 mt-4">
+              {vacancyData.length > 0 && (
+                <div
+                  className={
+                    "bg-[#242424] text-white py-[8px] md:py-[16px] px-[24px] text-[16px] font-[500] " +
+                    poppinsfont
+                  }
+                >
+                  👋 We are Hiring
+                </div>
+              )}
+              <Link
+                href="#currentvacancy"
+                className={
+                  "font-[400] text-[16px] flex items-center justify-center gap-3 hover:scale-105 transition-all ease-in-out duration-300 " +
+                  poppinsfont
+                }
+              >
+                View open Positions
+                <MoveUpRight size={18} />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
 
 export default Hero;
