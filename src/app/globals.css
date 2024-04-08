@@ -569,3 +569,26 @@ body {
   -o-animation: rotating-img 7s linear infinite;
   animation: rotating-img 7s linear infinite;
 }
+
+.gradient-text {
+  background: -webkit-linear-gradient(left, #033898, #cd1127);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-btn {
+  background-image: linear-gradient(to right, #033898, #cd1127);
+  transition: 0.5s;
+  background-size: 125% auto;
+}
+
+.gradient-btn:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+.offer-bar {
+  background: linear-gradient(90deg, #033898, #cd1127);
+  background-size: 125% 125%;
+}

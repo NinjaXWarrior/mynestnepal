@@ -132,7 +132,7 @@ const OfferModal = () => {
                   <div className="flex items-center justify-start pt-5 pb-2 gap-3">
                     <div
                       className={
-                        "text-[#D11E00] font-[400] text-[17px] uppercase tracking-wide " +
+                        "text-[#D11E00] font-[400] text-[18px] uppercase tracking-wide " +
                         bebasnunefont
                       }
                     >
@@ -141,11 +141,11 @@ const OfferModal = () => {
                     <div className="flex items-center justify-start relative">
                       <Image
                         src="/images/offer/mi3.png"
-                        width={125}
-                        height={125}
+                        width={150}
+                        height={150}
                       />
-                      <div className="absolute font-bold text-white right-5">
-                        NEWYEAR
+                      <div className="absolute font-bold text-white right-6">
+                        NESTNEW81
                       </div>
                     </div>
                   </div>
@@ -155,7 +155,7 @@ const OfferModal = () => {
                       bebasnunefont
                     }
                   >
-                    Enjoy UP to 70% discount on our premium Business solutions!
+                    Enjoy UP to 80% discount on our premium Business solutions!
                   </div>
                   <OfferTimer timerRef={timerRef} />
                   <div
@@ -168,7 +168,11 @@ const OfferModal = () => {
                   </div>
                   <div className="mt-10">
                     <Link
-                      href="/business"
+                      href="/web-hosting/?offer=nestnew81"
+                      onClick={() => {
+                        setIsModalOpen(false);
+                        clearInterval(timerRef.current);
+                      }}
                       className={
                         "py-[12px] px-[40px] bg-[#242424] text-white font-[500] " +
                         poppinsfont

@@ -87,7 +87,7 @@ function PeoplesChoice(children) {
           }
         >
           The Reason Behind{" "}
-          <span className="text-primaryBlue">People's Choice...</span>
+          <span className="gradient-text text-primaryBlue">People's Choice...</span>
         </h2>
 
         <SliderWrap>
