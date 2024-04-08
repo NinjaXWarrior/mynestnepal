@@ -14,8 +14,17 @@ import { useState } from "react";
 import onWheelSlider from "@/lib/plansScroll";
 import { useMemo } from "react";
 import whmcsData from "@/data/whmcs.json";
+import { useSearchParams } from "next/navigation";
+import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 
 function HostingPlans() {
+  const searchParams = useSearchParams();
+  const refFrom = searchParams.get("offer");
+
+  // const refFrom = "none";
+
+  const activeOffer = "nestnew81";
+
   const [billingCycle, setBillingCycle] = useState("annually");
 
   const [updatedPrices, setUpdatedPrices] = useState({
@@ -289,6 +298,7 @@ function HostingPlans() {
             <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
               <Slider {...settings} ref={ref}>
                 <EachPlan
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Rh-10"
                   productMoto="Start your reseller journey with starter pack."
@@ -301,9 +311,15 @@ function HostingPlans() {
                   }
                   savings={
                     billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
                       : billingCycle === "semiannually"
-                      ? "with a 6-mo term (25% savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 6-mo term (35% Savings)"
+                        : "with a 6-mo term (25% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 1-yr term (60% savings)"
                       : "with a 1-yr term (50% savings)"
                   }
                   billingCycle={billingCycle}
@@ -314,7 +330,7 @@ function HostingPlans() {
                       : billingCycle === "semiannually"
                       ? "semiannually"
                       : "annually"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 >
                   <>
                     <ul class="space-y-4 mt-4">
@@ -454,8 +470,13 @@ function HostingPlans() {
                     </ul>
                   </>
                 </EachPlan>
-                <EachPlan
-                  bgColor="bg-white"
+                <EachPlanBest
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
+                  bgColor={
+                    refFrom === activeOffer
+                      ? "bg-gradient-to-r from-[#033898] to-[#CD1127]"
+                      : "bg-primaryBlue"
+                  }
                   productTitle="Rh-15"
                   productMoto="Power up your reselling journey effortlessly."
                   price={
@@ -467,9 +488,15 @@ function HostingPlans() {
                   }
                   savings={
                     billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
                       : billingCycle === "semiannually"
-                      ? "with a 6-mo term (25% savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 6-mo term (35% Savings)"
+                        : "with a 6-mo term (25% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 1-yr term (60% savings)"
                       : "with a 1-yr term (50% savings)"
                   }
                   billingCycle={billingCycle}
@@ -480,7 +507,7 @@ function HostingPlans() {
                       : billingCycle === "semiannually"
                       ? "semiannually"
                       : "annually"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 >
                   <>
                     <ul class="space-y-4 mt-4">
@@ -619,8 +646,9 @@ function HostingPlans() {
                       </li>
                     </ul>
                   </>
-                </EachPlan>
+                </EachPlanBest>
                 <EachPlan
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Rh-30"
                   productMoto="Unlock the next level of reseller success."
@@ -633,9 +661,15 @@ function HostingPlans() {
                   }
                   savings={
                     billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
                       : billingCycle === "semiannually"
-                      ? "with a 6-mo term (25% savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 6-mo term (35% Savings)"
+                        : "with a 6-mo term (25% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 1-yr term (60% savings)"
                       : "with a 1-yr term (50% savings)"
                   }
                   billingCycle={billingCycle}
@@ -646,7 +680,7 @@ function HostingPlans() {
                       : billingCycle === "semiannually"
                       ? "semiannually"
                       : "annually"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 >
                   <>
                     <ul class="space-y-4 mt-4">
@@ -787,6 +821,7 @@ function HostingPlans() {
                   </>
                 </EachPlan>
                 <EachPlan
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Rh-50"
                   productMoto="Dominate reseller market with unparalled performance."
@@ -799,9 +834,15 @@ function HostingPlans() {
                   }
                   savings={
                     billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
                       : billingCycle === "semiannually"
-                      ? "with a 6-mo term (25% savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 6-mo term (35% Savings)"
+                        : "with a 6-mo term (25% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 1-yr term (60% savings)"
                       : "with a 1-yr term (50% savings)"
                   }
                   billingCycle={billingCycle}
@@ -812,7 +853,7 @@ function HostingPlans() {
                       : billingCycle === "semiannually"
                       ? "semiannually"
                       : "annually"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 >
                   <>
                     <ul class="space-y-4 mt-4">
@@ -953,6 +994,7 @@ function HostingPlans() {
                   </>
                 </EachPlan>
                 <EachPlan
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Rh-100"
                   productMoto="Unlimited possibilities for unstoppable reseller growth."
@@ -965,9 +1007,15 @@ function HostingPlans() {
                   }
                   savings={
                     billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
                       : billingCycle === "semiannually"
-                      ? "with a 6-mo term (25% savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 6-mo term (35% Savings)"
+                        : "with a 6-mo term (25% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 1-yr term (60% savings)"
                       : "with a 1-yr term (50% savings)"
                   }
                   billingCycle={billingCycle}
@@ -978,7 +1026,7 @@ function HostingPlans() {
                       : billingCycle === "semiannually"
                       ? "semiannually"
                       : "annually"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 >
                   <>
                     <ul class="space-y-4 mt-4">

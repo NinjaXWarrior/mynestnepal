@@ -13,7 +13,7 @@ function CMS() {
           }
         >
           Your Best Web-Hosting CMS is just{" "}
-          <u className="text-primaryBlue">One Click</u> away from you.
+          <span className="gradient-text text-primaryBlue">One Click</span> away from you.
         </h2>
         <div
           className={

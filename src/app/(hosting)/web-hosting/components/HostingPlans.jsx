@@ -15,15 +15,14 @@ import onWheelSlider from "@/lib/plansScroll";
 import whmcsData from "@/data/whmcs.json";
 import { useMemo } from "react";
 import { useSearchParams } from "next/navigation";
-import { useEffect } from "react";
 
 function HostingPlans() {
   const searchParams = useSearchParams();
-  // const refFrom = searchParams.get("offer");
+  const refFrom = searchParams.get("offer");
 
-  const refFrom = "none";
+  // const refFrom = "none";
 
-  // offer=shivaratri
+  const activeOffer = "nestnew81";
 
   const [billingCycle, setBillingCycle] = React.useState("triennially");
 
@@ -251,10 +250,10 @@ function HostingPlans() {
                   className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
                 />
                 <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
-                  {refFrom && refFrom === "shivaratri" ? "80% off" : "70% off"}
+                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
                 <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
-                  {refFrom && refFrom === "shivaratri" ? "80% off" : "70% off"}
+                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
               </div>
             </div>
@@ -286,7 +285,7 @@ function HostingPlans() {
             <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
               <Slider {...settings} ref={ref}>
                 <EachPlan
-                  offer={refFrom === "shivaratri" ? "active" : "inactive"}
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Web Essential"
                   productMoto="Affordable web hosting for individuals and small businesses."
@@ -308,14 +307,14 @@ function HostingPlans() {
                   duration="mo"
                   savings={
                     billingCycle === "monthly"
-                      ? refFrom === "shivaratri"
+                      ? refFrom === activeOffer
                         ? "with a 1-mo term (10% Savings)"
                         : "with a 1-mo term (No Savings)"
                       : billingCycle === "annually"
-                      ? refFrom === "shivaratri"
+                      ? refFrom === activeOffer
                         ? "with a 1-yr term (60% Savings)"
                         : "with a 1-yr term (50% Savings)"
-                      : refFrom === "shivaratri"
+                      : refFrom === activeOffer
                       ? "with a 3-yr term (80% Savings)"
                       : "with a 3-yr term (70% Savings)"
                   }
@@ -443,7 +442,7 @@ function HostingPlans() {
                   </>
                 </EachPlan>
                 <EachPlan
-                  offer={refFrom === "shivaratri" ? "active" : "inactive"}
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Web Plus"
                   productMoto="Enhanced rich-features for growing businesses and organizations."
@@ -465,14 +464,14 @@ function HostingPlans() {
                   duration="mo"
                   savings={
                     billingCycle === "monthly"
-                      ? refFrom === "shivaratri"
+                      ? refFrom === activeOffer
                         ? "with a 1-mo term (10% Savings)"
                         : "with a 1-mo term (No Savings)"
                       : billingCycle === "annually"
-                      ? refFrom === "shivaratri"
+                      ? refFrom === activeOffer
                         ? "with a 1-yr term (60% Savings)"
                         : "with a 1-yr term (50% Savings)"
-                      : refFrom === "shivaratri"
+                      : refFrom === activeOffer
                       ? "with a 3-yr term (80% Savings)"
                       : "with a 3-yr term (70% Savings)"
                   }
@@ -600,8 +599,12 @@ function HostingPlans() {
                   </>
                 </EachPlan>
                 <EachPlanBest
-                  offer={refFrom === "shivaratri" ? "active" : "inactive"}
-                  bgColor="bg-primaryBlue"
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
+                  bgColor={
+                    refFrom === activeOffer
+                      ? "bg-gradient-to-r from-[#033898] to-[#CD1127]"
+                      : "bg-primaryBlue"
+                  }
                   productTitle="Web Pro"
                   productMoto="Advanced tools for ambitious entrepreneurs for their success."
                   price={
@@ -622,14 +625,14 @@ function HostingPlans() {
                   duration="mo"
                   savings={
                     billingCycle === "monthly"
-                      ? refFrom === "shivaratri"
+                      ? refFrom === activeOffer
                         ? "with a 1-mo term (10% Savings)"
                         : "with a 1-mo term (No Savings)"
                       : billingCycle === "annually"
-                      ? refFrom === "shivaratri"
+                      ? refFrom === activeOffer
                         ? "with a 1-yr term (60% Savings)"
                         : "with a 1-yr term (50% Savings)"
-                      : refFrom === "shivaratri"
+                      : refFrom === activeOffer
                       ? "with a 3-yr term (80% Savings)"
                       : "with a 3-yr term (70% Savings)"
                   }
@@ -756,7 +759,7 @@ function HostingPlans() {
                   </ul>
                 </EachPlanBest>
                 <EachPlan
-                  offer={refFrom === "shivaratri" ? "active" : "inactive"}
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Web Ultimate"
                   productMoto="Unparalleled performance and unlimited resources for power
@@ -779,14 +782,14 @@ function HostingPlans() {
                   duration="mo"
                   savings={
                     billingCycle === "monthly"
-                      ? refFrom === "shivaratri"
+                      ? refFrom === activeOffer
                         ? "with a 1-mo term (10% Savings)"
                         : "with a 1-mo term (No Savings)"
                       : billingCycle === "annually"
-                      ? refFrom === "shivaratri"
+                      ? refFrom === activeOffer
                         ? "with a 1-yr term (60% Savings)"
                         : "with a 1-yr term (50% Savings)"
-                      : refFrom === "shivaratri"
+                      : refFrom === activeOffer
                       ? "with a 3-yr term (80% Savings)"
                       : "with a 3-yr term (70% Savings)"
                   }

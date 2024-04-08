@@ -82,6 +82,7 @@ export default function RootLayout({ children }) {
             pathname != "/refund-policy/" &&
             pathname != "/moneyback/" &&
             pathname != "/affiliate-terms/" &&
+            pathname != "/career/" &&
             pathname != "/contact/" && <Header />}
 
           <WhoisContext>
@@ -89,7 +90,7 @@ export default function RootLayout({ children }) {
               <NavbarMenuContext>
                 <main>
                   {/* <BusinessModal /> */}
-                  {/* <OfferModal /> */}
+                  <OfferModal />
                   {children}
                   <StartJourney />
                   <Testimonials />

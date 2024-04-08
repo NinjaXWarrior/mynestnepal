@@ -14,8 +14,16 @@ import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
 import whmcsData from "@/data/whmcs.json";
 import { useMemo } from "react";
+import { useSearchParams } from "next/navigation";
 
 function HostingPlans() {
+  const searchParams = useSearchParams();
+  const refFrom = searchParams.get("offer");
+
+  // const refFrom = "none";
+
+  const activeOffer = "nestnew81";
+
   const [billingCycle, setBillingCycle] = useState("triennially");
 
   const [updatedPrices, setUpdatedPrices] = useState({
@@ -179,8 +187,8 @@ function HostingPlans() {
               }
               id="plans"
             >
-              Choose Your <span className="text-primaryBlue">Cloud Hosting</span>{" "}
-              Plan
+              Choose Your{" "}
+              <span className="text-primaryBlue">Cloud Hosting</span> Plan
             </h2>
           </div>
 
@@ -230,10 +238,10 @@ function HostingPlans() {
                   className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
                 />
                 <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
-                  70% off
+                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
                 <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
-                  70% off
+                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
               </div>
             </div>
@@ -267,6 +275,7 @@ function HostingPlans() {
               <Slider {...settings} ref={ref}>
                 {/* <!-- web essential plan starts here --> */}
                 <EachPlan
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Cloud Thikka"
                   productMoto="Empower Your Business with Cloud Hosting"
@@ -284,13 +293,19 @@ function HostingPlans() {
                       : billingCycle === "annually"
                       ? "annually"
                       : "triennially"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                   savings={
                     billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
                       : billingCycle === "annually"
-                      ? "with a 1-yr term (50% savings)"
-                      : "with a 3-yr term (70% savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                   }
                   duration="mo"
                 >
@@ -436,6 +451,7 @@ function HostingPlans() {
                 </EachPlan>
                 {/* <!-- web plus plan starts here --> */}
                 <EachPlan
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Cloud Ramro"
                   productMoto="Transform Your Business with Cloud Power"
@@ -453,13 +469,19 @@ function HostingPlans() {
                       : billingCycle === "annually"
                       ? "annually"
                       : "triennially"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                   savings={
                     billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
                       : billingCycle === "annually"
-                      ? "with a 1-yr term (50% savings)"
-                      : "with a 3-yr term (70% savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                   }
                   duration="mo"
                 >
@@ -605,7 +627,12 @@ function HostingPlans() {
                 </EachPlan>
                 {/* <!-- web pro plan starts here --> */}
                 <EachPlanBest
-                  bgColor="bg-primaryBlue"
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
+                  bgColor={
+                    refFrom === activeOffer
+                      ? "bg-gradient-to-r from-[#033898] to-[#CD1127]"
+                      : "bg-primaryBlue"
+                  }
                   productTitle="Cloud Babaal"
                   productMoto="Unleash Business Potential with Cloud Hosting"
                   price={
@@ -622,13 +649,19 @@ function HostingPlans() {
                       : billingCycle === "annually"
                       ? "annually"
                       : "triennially"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                   savings={
                     billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
                       : billingCycle === "annually"
-                      ? "with a 1-yr term (50% savings)"
-                      : "with a 3-yr term (70% savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                   }
                   duration="mo"
                 >

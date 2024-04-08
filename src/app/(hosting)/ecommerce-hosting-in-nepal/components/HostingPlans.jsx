@@ -15,8 +15,16 @@ import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
 import { useMemo } from "react";
 import whmcsData from "@/data/whmcs.json";
+import { useSearchParams } from "next/navigation";
 
 function HostingPlans() {
+  const searchParams = useSearchParams();
+  const refFrom = searchParams.get("offer");
+
+  // const refFrom = "none";
+
+  const activeOffer = "nestnew81";
+
   const [billingCycle, setBillingCycle] = useState("triennially");
 
   const [updatedPrices, setUpdatedPrices] = useState({
@@ -221,7 +229,7 @@ function HostingPlans() {
               >
                 Tri-annually
               </div>
-              <div>
+              {/* <div>
                 <Image
                   src="/images/other/bestdeal.png"
                   alt="70% off"
@@ -230,12 +238,12 @@ function HostingPlans() {
                   className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
                 />
                 <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
-                  70% off
+                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
                 <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
-                  70% off
+                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
 
@@ -266,6 +274,7 @@ function HostingPlans() {
               <Slider {...settings} ref={ref}>
                 {/* <!-- web essential plan starts here --> */}
                 <EachPlan
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Starter"
                   productMoto="For Multiple Websites & better SEO Optimizations"
@@ -284,7 +293,7 @@ function HostingPlans() {
                       : billingCycle === "biennially"
                       ? "biennially"
                       : "annually"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 >
                   <>
                     <ul class="space-y-3 mt-4">
@@ -342,7 +351,12 @@ function HostingPlans() {
                 </EachPlan>
                 {/* <!-- web plus plan starts here --> */}
                 <EachPlanBest
-                  bgColor="bg-primaryBlue"
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
+                  bgColor={
+                    refFrom === activeOffer
+                      ? "bg-gradient-to-r from-[#033898] to-[#CD1127]"
+                      : "bg-primaryBlue"
+                  }
                   productTitle="Extreme"
                   productMoto="Designed for NGO's, INGO's or Governmental Sites"
                   price={
@@ -360,7 +374,7 @@ function HostingPlans() {
                       : billingCycle === "biennially"
                       ? "biennially"
                       : "annually"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 >
                   <>
                     <ul class="space-y-3 mt-4">
@@ -420,6 +434,7 @@ function HostingPlans() {
                 </EachPlanBest>
                 {/* <!-- web pro plan starts here --> */}
                 <EachPlan
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Powerful"
                   productMoto="High performance SSDs for 3X the speed"
@@ -439,7 +454,7 @@ function HostingPlans() {
                       : billingCycle === "biennially"
                       ? "biennially"
                       : "annually"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 >
                   <ul class="space-y-3 mt-4">
                     <li class="flex items-center gap-3">

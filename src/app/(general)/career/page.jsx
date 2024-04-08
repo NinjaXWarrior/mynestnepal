@@ -1,6 +1,8 @@
-import Banner from "./components/Banner";
+import CurrentVacancy from "./components/CurrentVacancy";
+import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
-import JobOpenings from "./components/JobOpenings";
+import WhyNest from "./components/WhyNest";
+
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -24,8 +26,9 @@ export default async function page() {
   return (
     <>
       <Hero />
-      <Banner />
-      <JobOpenings />
+      <WhyNest /> 
+      <CurrentVacancy />
+      <FAQS />
     </>
   );
 }
