@@ -25,6 +25,10 @@ const Hero = () => {
     <>
       {/* mb-28 md:mb-16 */}
       {/* bg-gradient-to-r from-[#F0F0F0] to-[#F0F0F0] */}
+      <div class="firework"></div>
+      <div class="firework-left"></div>
+      <div class="firework-right"></div>
+
       <section
         ref={reference}
         class="text-[#424B57] bg-[url(/images/offer/h1.png)] bg-no-repeat bg-cover relative"
@@ -137,7 +141,7 @@ const Hero = () => {
                   <div class="flex-col pl-4">
                     <p class="font-semibold">Rs. 90/mo</p>
                     <p className="text-[14px] max-w-[125px]">
-                      Web Hosting , SSL, Email & Backups
+                      Web Hosting, SSL, Email & Backups
                     </p>
                   </div>
                 </div>

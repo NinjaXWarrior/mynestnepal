@@ -14,8 +14,16 @@ import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
 import whmcsData from "@/data/whmcs.json";
 import { useMemo } from "react";
+import { useSearchParams } from "next/navigation";
 
 function Plans() {
+  const searchParams = useSearchParams();
+  const refFrom = searchParams.get("offer");
+
+  // const refFrom = "none";
+
+  const activeOffer = "nestnew81";
+
   const [billingCycle, setBillingCycle] = useState("triennially");
 
   const reference = useRef(null);
@@ -181,7 +189,10 @@ function Plans() {
               id="plans"
             >
               Choose Your{" "}
-              <span className="gradient-text text-primaryBlue">Cloud Hosting</span> Plan
+              <span className="gradient-text text-primaryBlue">
+                Cloud Hosting
+              </span>{" "}
+              Plan
             </h2>
             <div
               class={
@@ -239,10 +250,10 @@ function Plans() {
                   alt="70% off"
                 />
                 <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
-                  70% off
+                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
                 <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
-                  70% off
+                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
               </div>
             </div>
@@ -274,6 +285,7 @@ function Plans() {
             <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
               <Slider {...settings} ref={ref}>
                 <EachPlan
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Cloud Thikka"
                   productMoto="Empower Your Business with Cloud Hosting"
@@ -291,13 +303,19 @@ function Plans() {
                       : billingCycle === "annually"
                       ? "annually"
                       : "triennially"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                   savings={
                     billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
                       : billingCycle === "annually"
-                      ? "with a 1-yr term (50% savings)"
-                      : "with a 3-yr term (70% savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                   }
                   duration="mo"
                   viewMoreLink="/cloud-hosting#plans"
@@ -443,7 +461,12 @@ function Plans() {
                   </>
                 </EachPlan>
                 <EachPlanBest
-                  bgColor="bg-gradient-to-r from-[#033898] to-[#CD1127]"
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
+                  bgColor={
+                    refFrom === activeOffer
+                      ? "bg-gradient-to-r from-[#033898] to-[#CD1127]"
+                      : "bg-primaryBlue"
+                  }
                   productTitle="Cloud Babaal"
                   productMoto="Unleash Business Potential with Cloud Hosting"
                   price={
@@ -460,13 +483,19 @@ function Plans() {
                       : billingCycle === "annually"
                       ? "annually"
                       : "triennially"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                   savings={
                     billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
                       : billingCycle === "annually"
-                      ? "with a 1-yr term (50% savings)"
-                      : "with a 3-yr term (70% savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                   }
                   duration="mo"
                   viewMoreLink="/cloud-hosting#plans"
@@ -608,6 +637,7 @@ function Plans() {
                   </ul>
                 </EachPlanBest>
                 <EachPlan
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Cloud Ramro"
                   productMoto="Transform Your Business with Cloud Power"
@@ -625,13 +655,19 @@ function Plans() {
                       : billingCycle === "annually"
                       ? "annually"
                       : "triennially"
-                  }`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                   savings={
                     billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
                       : billingCycle === "annually"
-                      ? "with a 1-yr term (50% savings)"
-                      : "with a 3-yr term (70% savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                   }
                   duration="mo"
                   viewMoreLink="/cloud-hosting#plans"

@@ -88,7 +88,7 @@ const OfferBar = () => {
             </div>
           </div>
           <Link
-            href="/web-hosting/?offer=nestnew81"
+            href="/web-hosting/?offer=nestnew81#plans"
             className={
               "md:ms-12 text-[12px] font-[400] text-white rounded-[8px] py-[6px] px-4 bg-primaryBlue hover:scale-105 transition-all ease-in-out duration-300 flex items-center justify-center whitespace-nowrap " +
               poppinsfont
