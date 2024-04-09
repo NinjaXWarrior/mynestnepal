@@ -9,9 +9,9 @@ const CurrentVacancy = () => {
   return (
     <div id="currentvacancy" className="container mt-20">
       <div className="flex flex-col w-full items-center justify-center">
-        <h1 className={"font-[700] text-4xl " + sourceserifprofont}>
+        <h2 className={"font-[700] text-4xl " + sourceserifprofont}>
           <span className="text-primaryBlue">Current</span> Vacancies.
-        </h1>
+        </h2>
         <div
           className={
             "text-[#707070] font-[400] text-[16px] mt-3 text-center " +
