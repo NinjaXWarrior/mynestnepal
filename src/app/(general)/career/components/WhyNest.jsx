@@ -37,7 +37,7 @@ const WhyNest = () => {
                 src="/images/career/i1.png"
                 width={40}
                 height={40}
-                alt="Cloud Hosting"
+                alt="Work-Life Balance"
               />
             </div>
             <h3
@@ -65,7 +65,7 @@ const WhyNest = () => {
                 src="/images/career/i2.png"
                 width={40}
                 height={40}
-                alt="Cloud Hosting"
+                alt="Personal Growth"
               />
             </div>
             <h3
@@ -93,7 +93,7 @@ const WhyNest = () => {
                 src="/images/career/i3.png"
                 width={40}
                 height={40}
-                alt="Cloud Hosting"
+                alt="Meaningful Work"
               />
             </div>
             <h3
@@ -121,7 +121,7 @@ const WhyNest = () => {
                 src="/images/career/i4.png"
                 width={40}
                 height={40}
-                alt="Cloud Hosting"
+                alt="Community Engagement"
               />
             </div>
             <h3
@@ -149,7 +149,7 @@ const WhyNest = () => {
                 src="/images/career/i5.png"
                 width={40}
                 height={40}
-                alt="Cloud Hosting"
+                alt="Innovating Creatively"
               />
             </div>
             <h3

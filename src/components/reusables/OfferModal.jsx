@@ -168,7 +168,7 @@ const OfferModal = () => {
                   </div>
                   <div className="mt-10">
                     <Link
-                      href="/web-hosting/?offer=nestnew81"
+                      href="/web-hosting/?offer=nestnew81#plans"
                       onClick={() => {
                         setIsModalOpen(false);
                         clearInterval(timerRef.current);
