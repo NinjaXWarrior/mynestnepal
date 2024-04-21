@@ -20,7 +20,7 @@ function FAQ({ menuItem }) {
           id="faqs"
         >
           frequently asked questions{" "}
-          <span className="gradient-text text-primaryBlue">FAQ:</span>
+          <span className="text-primaryBlue">FAQ:</span>
         </h3>
         <Accordion type="single" collapsible>
           {menuItem.map((item, index) => (
