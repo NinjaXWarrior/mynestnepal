@@ -45,11 +45,6 @@ export default async function page() {
             Position="Chief Technology Officer"
             Picture="/images/team/abi-lamsal.jpeg"
           />
-          <Employee
-            Name="Nimesh K. Pokhrel"
-            Position="Software Developer"
-            Picture="/images/team/nimesh-pokhrel.png"
-          />
           {/* <Employee
             Name="Nikesh Singh"
             Position="Chartered Accountant"
@@ -61,6 +56,16 @@ export default async function page() {
             Picture="/images/team/abishek.jpeg"
           />
           <Employee
+            Name="Deepika Tuladhar"
+            Position="Human Resource Manager"
+            Picture="/images/team/deepika.jpg"
+          />
+          <Employee
+            Name="Nimesh K. Pokhrel"
+            Position="Software Developer"
+            Picture="/images/team/nimesh-pokhrel.png"
+          />
+          <Employee
             Name="Saugat pyakurel"
             Position="Business Development Officer"
             Picture="/images/team/saugat.jpeg"
@@ -69,6 +74,11 @@ export default async function page() {
             Name="Himanshu Mahato"
             Position="Jr. Technical Support"
             Picture="/images/team/himanshu.jpg"
+          />
+          <Employee
+            Name="Subash Neupane"
+            Position="Technical Support"
+            Picture="/images/team/subash.jpeg"
           />
           <Employee
             Name="Susheel Khadka"
@@ -86,9 +96,19 @@ export default async function page() {
             Picture="/images/team/laxman.jpg"
           />
           <Employee
+            Name="Shree Krishna Timilsina"
+            Position="Graphics Designer"
+            Picture="/images/team/shree.jpg"
+          />
+          {/* <Employee
             Name="Loonibha Tuladhar"
             Position="Business Development Officer"
             Picture="/images/team/loonibha.jpeg"
+          /> */}
+          <Employee
+            Name="Pranav Tamrakar"
+            Position="Business Development Officer"
+            Picture="/images/team/pranav.jpg"
           />
           <Employee
             Name="Prajwol Gainju"
@@ -110,11 +130,7 @@ export default async function page() {
             Position="Business Development Officer"
             Picture="/images/team/anisha.jpg"
           />
-          <Employee
-            Name="Pranav Tamrakar"
-            Position="Business Development Officer"
-            Picture="/images/team/pranav.jpg"
-          />
+
           <Employee
             Name="Nishant Bohora"
             Position="Business Development Officer"

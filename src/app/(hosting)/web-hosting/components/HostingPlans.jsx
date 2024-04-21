@@ -336,10 +336,10 @@ function HostingPlans() {
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                      <i class="bi bi-x text-red-600 text-xl"></i>
                         <p class="text-sm">
                           <span class="font-semibold">Unlimited </span>
-                          &nbsp;Website
+                          &nbsp;Website (max 1)
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
@@ -493,10 +493,10 @@ function HostingPlans() {
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                      <i class="bi bi-x text-red-600 text-xl"></i>
                         <p class="text-sm">
                           <span class="font-semibold">Unlimited </span>
-                          &nbsp;Website
+                          &nbsp;Website (max 5)
                         </p>
                       </li>
                       <li class="flex items-center gap-3">

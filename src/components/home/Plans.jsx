@@ -189,7 +189,7 @@ function Plans() {
               id="plans"
             >
               Choose Your{" "}
-              <span className="gradient-text text-primaryBlue">
+              <span className="text-primaryBlue">
                 Cloud Hosting
               </span>{" "}
               Plan
