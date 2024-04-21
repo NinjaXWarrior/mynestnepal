@@ -17,6 +17,9 @@ export const metadata = {
     "register a domain, domain registration in nepal, domain registration, domain register, cheap domain registrar, domain in nepal",
   description:
     "Domain Registration in Nepal now becomes easy at Nepal's best web hosting and Domain Registration Company. Get your Domain registration service today at Nest Nepal.",
+  alternates: {
+    canonical: "domains/",
+  },
 
   openGraph: {
     title: "Domain Registration in Nepal | Buy Domains | Nest Nepal",
@@ -24,6 +27,7 @@ export const metadata = {
       "Domain Registration in Nepal now becomes easy at Nepal's best web hosting and Domain Registration Company. Get your Domain registration service today at Nest Nepal.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "domains/",
   },
 };
 

@@ -10,6 +10,9 @@ export const metadata = {
     "Contact our support team, we're here 24/7 for your service. Reach out with your questions, concerns and challenges. Or just to say hi. We’ll be happy to chat and help.",
   keywords:
     "Contact Nest Nepal, web hosting support, inquiry, customer service, Nepal hosting company, contact information",
+  alternates: {
+    canonical: "contact/",
+  },
 
   openGraph: {
     title: "Contact Us - Nest Nepal | Best Hosting in Nepal",
@@ -17,6 +20,7 @@ export const metadata = {
       "Contact our support team, we're here 24/7 for your service. Reach out with your questions, concerns and challenges. Or just to say hi. We’ll be happy to chat and help.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "contact/",
   },
 };
 

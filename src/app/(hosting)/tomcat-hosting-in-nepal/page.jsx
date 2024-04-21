@@ -20,6 +20,9 @@ export const metadata = {
     "tomcat hosting in nepal, java hosting in nepal, apache hosting in nepal, tomcat apache hosting in nepal",
   description:
     "Buy Tomcat Hosting in Nepal from Nest Nepal and enjoy high-performance server capabilities. Get affordable prices and reliable service for your web applications.",
+  alternates: {
+    canonical: "tomcat-hosting-in-nepal/",
+  },
 
   openGraph: {
     title: "Tomcat Hosting in Nepal | Best Tomcat Hosting - Nest Nepal",
@@ -27,6 +30,7 @@ export const metadata = {
       "Buy Tomcat Hosting in Nepal from Nest Nepal and enjoy high-performance server capabilities. Get affordable prices and reliable service for your web applications.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "tomcat-hosting-in-nepal/",
   },
 };
 

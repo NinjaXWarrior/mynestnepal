@@ -22,6 +22,9 @@ export const metadata = {
     "reseller hosting nepal, whm cpanel, reseller hosting in nepal, cloud reseller hosting, reseller web hosting",
   description:
     "Get best reseller hosting in Nepal with free and unlimited cPanel/WHM. Nest Nepal provides unlimited Reseller hosting Services in Nepal with super fast nvme-SSD & a free Domain name.",
+  alternates: {
+    canonical: "reseller-hosting/",
+  },
 
   openGraph: {
     title: "Buy Reseller Hosting in Nepal | cPanel Reseller | Nest Nepal",
@@ -29,6 +32,7 @@ export const metadata = {
       "Get best reseller hosting in Nepal with free and unlimited cPanel/WHM. Nest Nepal provides unlimited Reseller hosting Services in Nepal with super fast nvme-SSD & a free Domain name.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "reseller-hosting/",
   },
 };
 

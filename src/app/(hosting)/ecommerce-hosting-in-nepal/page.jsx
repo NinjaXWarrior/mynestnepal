@@ -5,7 +5,7 @@ import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import SEOScript from "./components/SEOScript";
-import SEOSchema from "./components/SEOSchema"
+import SEOSchema from "./components/SEOSchema";
 
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
@@ -14,22 +14,25 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import AfterHero from "@/components/reusables/AfterHero";
 
-
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy #1 Cloud Based eCommerce Hosting in Nepal | Nest Nepal",
+  title: "Buy Ecommerce Hosting in Nepal - Nest Nepal",
   keywords:
     "ecommerce hosting in nepal, enterprise hosting in nepal, high load hosting, cloud hosting nepal, scalabale hosting in nepal",
   description:
     "Get eCommerce Hosting in Nepal starting from Rs. 1099/mo with dedicated resources meant for enterprises, free domain name, scalable cloud servers & a cPanel Account.",
+  alternates: {
+    canonical: "ecommerce-hosting-in-nepal/",
+  },
 
   openGraph: {
-    title: "Buy #1 Cloud Based eCommerce Hosting in Nepal | Nest Nepal",
+    title: "Buy Ecommerce Hosting in Nepal - Nest Nepal",
     description:
       "Get eCommerce Hosting in Nepal starting from Rs. 1099/mo with dedicated resources meant for enterprises, free domain name, scalable cloud servers & a cPanel Account.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "ecommerce-hosting-in-nepal/",
   },
 };
 
