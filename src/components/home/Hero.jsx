@@ -25,13 +25,10 @@ const Hero = () => {
     <>
       {/* mb-28 md:mb-16 */}
       {/* bg-gradient-to-r from-[#F0F0F0] to-[#F0F0F0] */}
-      <div class="firework"></div>
-      <div class="firework-left"></div>
-      <div class="firework-right"></div>
 
       <section
         ref={reference}
-        class="text-[#424B57] bg-[url(/images/offer/h1.png)] bg-no-repeat bg-cover relative"
+        class="text-[#424B57] bg-gradient-to-r from-[#F0F0F0] to-[#F0F0F0] relative"
       >
         <div className="px-8 lg:px-16 pt-14 pb-14 md:pb-28 lg:py-0">
           <div className="md:container grid grid-cols-1 xl:grid-cols-2 w-full items-center">
@@ -50,7 +47,7 @@ const Hero = () => {
                   sourceserifprofont
                 }
               >
-                <span className="gradient-text text-primaryBlue">
+                <span className="text-primaryBlue">
                   Faster, Secure & Powerful
                 </span>{" "}
                 Web Hosting Services
@@ -151,7 +148,7 @@ const Hero = () => {
                 <Link
                   href="web-hosting"
                   className={
-                    "gradient-btn bg-primaryBlue rounded-lg py-[12px] px-[16px] md:px-[24px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out font-[500] text-white flex items-center justify-center " +
+                    "bg-primaryBlue rounded-lg py-[12px] px-[16px] md:px-[24px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out font-[500] text-white flex items-center justify-center " +
                     poppinsfont
                   }
                 >
@@ -204,7 +201,7 @@ const Hero = () => {
                   />
                 </div>
 
-                <button className="gradient-btn bg-primaryBlue text-white rounded-[32px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-secondaryBlue">
+                <button className="bg-primaryBlue text-white rounded-[32px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-secondaryBlue">
                   Search
                 </button>
               </form>
