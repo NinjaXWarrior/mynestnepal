@@ -19,9 +19,9 @@ import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 
 function HostingPlans() {
   const searchParams = useSearchParams();
-  const refFrom = searchParams.get("offer");
+  // const refFrom = searchParams.get("offer");
 
-  // const refFrom = "none";
+  const refFrom = "none";
 
   const activeOffer = "nestnew81";
 
