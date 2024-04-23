@@ -1,94 +1,169 @@
+"use client";
+
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
 import React from "react";
+import { useEffect } from "react";
+import { useState } from "react";
+import whmcsData from "@/data/whmcs.json";
+import { useMemo } from "react";
 
 function Comparison() {
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "cloud-thikka": 0,
+    "cloud-ramro": 0,
+    "cloud-babaal": 0,
+  });
+
+  useMemo(() => {
+    const getPrices = async () => {
+      const data = whmcsData.products.product;
+
+      data.map((item) => {
+        if (item.slug === "cloud-thikka") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "cloud-thikka": item.pricing.NPR.triennially,
+          }));
+        } else if (item.slug === "cloud-ramro") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "cloud-ramro": item.pricing.NPR.triennially,
+          }));
+        } else if (item.slug === "cloud-babaal") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "cloud-babaal": item.pricing.NPR.triennially,
+          }));
+        }
+      });
+    };
+    getPrices();
+  }, []);
+
+  useEffect(() => {
+    const handleIntersection = (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          window.scrollTo({
+            left: 0,
+            top: document.getElementById("comparisionTable").offsetTop + 125,
+            behavior: "smooth",
+          });
+        }
+      });
+    };
+
+    const options = {
+      root: null,
+      rootMargin: "0px",
+      threshold: 0.4,
+    };
+
+    const observer = new IntersectionObserver(handleIntersection, options);
+    const targetElement = document.getElementById("comparision");
+
+    if (targetElement) {
+      observer.observe(targetElement);
+    }
+
+    return () => {
+      observer.disconnect();
+    };
+  }, []);
+
   return (
     <>
-      <section class="px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container  mx-auto">
+      <section
+        class="flex flex-col items-center justify-center w-full px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto"
+        id="comparision"
+      >
         <div>
-          <p
+          <h3
+            id="comparisionTable"
             class={
-              "font-bold text-4xl md:text-6xl mb-16 md:text-center leading-[42px] md:leading-[72px] " +
+              "font-bold text-4xl mb-16 md:mb-10 md:text-center leading-[42px] md:leading-[50px] text-[#242424] max-w-[800px] " +
               sourceserifprofont
             }
           >
-            The Resources Determined Perfectly for the Python Hosting Plan you
-            Choose
-          </p>
+            The Resources Determined Perfectly for the{" "}
+            <span className="text-primaryBlue">Hosting Plans</span> you Choose
+          </h3>
         </div>
 
-        <div class="overflow-auto" id="comparison">
-          <table
-            class="comparision-table table-auto w-full mx-auto p-10 border border-collapse text-center min-w-max"
-            cellpadding="20px"
-          >
-            <thead>
-              <tr>
-                <th class="divide-y"></th>
-                <th>
-                  <p class="mb-5">Python Basic</p>
-                  <p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
-                    <span class="text-lg">रू.</span>
-                    150
-                    <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-                  </p>
-                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                    With a 3-yr term (70% savings)
-                  </p>
-                  <p class="text-xs mb-2 font-normal text-gray-500">
-                    Renews at same price
-                  </p>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=triennially">
-                    <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                      Add to cart
-                    </button>{" "}
-                  </Link>
-                </th>
-                <th>
-                  <p class="mb-5">Python Standard</p>
-                  <p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
-                    <span class="text-lg">रू.</span>
-                    210
-                    <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-                  </p>
-                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                    With a 3-yr term (30% savings)
-                  </p>
-                  <p class="text-xs mb-2 font-normal text-gray-500">
-                    Renews at same price
-                  </p>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=triennially">
-                    <button
-                      class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300"
-                      id="addToCart"
-                    >
-                      Add to cart
-                    </button>
-                  </Link>
-                </th>
-                <th>
-                  <p class="mb-5">Python Advanced</p>
-                  <p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
-                    <span class="text-lg">रू.</span>
-                    390
-                    <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-                  </p>
-                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                    With a 3-yr term (70% savings)
-                  </p>
-                  <p class="text-xs mb-2 font-normal text-gray-500">
-                    Renews at same price
-                  </p>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=triennially">
-                    <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                      Add to cart
-                    </button>
-                  </Link>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
+        <div className="max-h-[900px] overflow-y-hidden overflow-x-scroll xl:overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1 w-full">
+          <div className="border border-b-blue-500">
+            <table
+              class="border-separate border-none comparision-table table-auto w-full px-8 pt-2 pb-2 text-center min-w-max"
+              cellpadding="20px"
+            >
+              <thead>
+                <tr>
+                  <th class="divide-y font-[600] text-[25px]">
+                    Plans & Features
+                  </th>
+                  <th>
+                    <p class="mb-2">Python Basic</p>
+                    <p class="text-4xl font-bold gap-3">
+                      <span class="text-lg">रू.</span>
+                      {updatedPrices["cloud-thikka"] / 36}
+                      <span class="text-xl font-[Poppins] font-normal">
+                        {" "}
+                        /mo
+                      </span>
+                    </p>
+                    <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
+                      With a 3-yr term (70% savings)
+                    </p>
+                    <p class="text-xs mb-2 font-normal text-gray-500">
+                      Renews at same price
+                    </p>
+                  </th>
+                  <th>
+                    <p class="mb-2">Python Standard</p>
+                    <p class="text-4xl font-bold gap-3">
+                      <span class="text-lg">रू.</span>
+                      {updatedPrices["cloud-ramro"] / 36}
+
+                      <span class="text-xl font-[Poppins] font-normal">
+                        {" "}
+                        /mo
+                      </span>
+                    </p>
+                    <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
+                      With a 3-yr term (70% savings)
+                    </p>
+                    <p class="text-xs mb-2 font-normal text-gray-500">
+                      Renews at same price
+                    </p>
+                  </th>
+                  <th>
+                    <p class="mb-2">Python Advanced</p>
+                    <p class="text-4xl font-bold gap-3">
+                      <span class="text-lg">रू.</span>
+                      {updatedPrices["cloud-babaal"] / 36}
+                      <span class="text-xl font-[Poppins] font-normal">
+                        {" "}
+                        /mo
+                      </span>
+                    </p>
+                    <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
+                      With a 3-yr term (70% savings)
+                    </p>
+                    <p class="text-xs mb-2 font-normal text-gray-500">
+                      Renews at same price
+                    </p>
+                  </th>
+                </tr>
+              </thead>
+            </table>
+          </div>
+          <div className="max-h-[600px] overflow-scroll">
+            <table
+              class="border-separate border-none comparision-table table-auto w-full px-8 text-center min-w-max"
+              cellpadding="20px"
+            >
+            <tbody className="w-full">
               <tr>
                 <td class="text-right text-sm font-medium">Host Website</td>
                 <td>1</td>
@@ -282,7 +357,44 @@ function Comparison() {
                 </td>
               </tr>
             </tbody>
-          </table>
+            </table>
+          </div>
+          <div className="border border-t-blue-500">
+            <table
+              class="border-separate border-none comparision-table table-auto w-full px-8 pb-2 pt-2 text-center min-w-max"
+              cellpadding="20px"
+            >
+              <tfoot>
+                <tr>
+                  <th></th>
+                  <th>
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=triennially">
+                      <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
+                        Select Plan
+                      </button>{" "}
+                    </Link>
+                  </th>
+                  <th>
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=triennially">
+                      <button
+                        class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300"
+                        id="addToCart"
+                      >
+                        Select Plan
+                      </button>
+                    </Link>
+                  </th>
+                  <th>
+                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=triennially">
+                      <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
+                        Select Plan
+                      </button>
+                    </Link>
+                  </th>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
         </div>
       </section>
     </>

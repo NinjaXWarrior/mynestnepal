@@ -18,6 +18,9 @@ export const metadata = {
     "referral program nest nepal, web hosting nepal, hosting in nepal, nepal hosting, nest nepal refer, referral program in nepal",
   description:
     "Refer visitors to Nest Nepal and earn up to रु.7,250 for each qualified sign-up. The Affiliate Program helps Nepali Creator to make an easy income.",
+  alternates: {
+    canonical: "affiliates/",
+  },
 
   openGraph: {
     title: "#1 Best Affiliate Program in Nepal | Nest Nepal Affiliates",
@@ -25,6 +28,7 @@ export const metadata = {
       "Refer visitors to Nest Nepal and earn up to रु.7,250 for each qualified sign-up. The Affiliate Program helps Nepali Creator to make an easy income.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "affiliates/",
   },
 };
 
