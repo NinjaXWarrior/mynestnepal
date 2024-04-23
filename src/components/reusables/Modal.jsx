@@ -313,7 +313,7 @@ const Modal = ({
               </button>
             </div>
             {!sending && (
-              <div className="quote-scrollable overflow-scroll max-h-[80vh] md:max-h-[76vh]">
+              <div className="custom-scrollbar overflow-y-scroll overflow-x-hidden max-h-[80vh] md:max-h-[76vh]">
                 <div className="flex items-center justify-center flex-col relative">
                   <div className="mt-14">
                     <div

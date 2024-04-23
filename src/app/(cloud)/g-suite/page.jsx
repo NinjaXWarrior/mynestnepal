@@ -23,6 +23,9 @@ export const metadata = {
     "google workspace in nepal, gsuite in nepal, buy google workspace in nepal, buy gsuite in nepal, google workspace reseller in nepal, gsuite reseller in nepal, cheap google workspace in nepal, cheap gsuite in nepal, authorized gsuite reseller in nepal, authorized google workspace reseller in nepal",
   description:
     "Buy G-Suite in Nepal at Rs. 499 per month from Nest Nepal. Get your Google WorkSpace from Nepal's Best Reseller at an affordable price with 24/7 Support.",
+  alternates: {
+    canonical: "g-suite/",
+  },
 
   openGraph: {
     title: "Buy Google WorkSpace (G-Suite) in Nepal - Best Reseller",
@@ -30,6 +33,7 @@ export const metadata = {
       "Buy G-Suite in Nepal at Rs. 499 per month from Nest Nepal. Get your Google WorkSpace from Nepal's Best Reseller at an affordable price with 24/7 Support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "g-suite/",
   },
 };
 

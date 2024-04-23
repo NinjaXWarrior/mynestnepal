@@ -11,6 +11,9 @@ export const metadata = {
     "whois lookup tool nepal, nepal domain whois, whois lookup nepal, whois lookup nest nepal",
   description:
     "With our Whois lookup tool, you can find out who is the owner of a domain and whether the one you want is available.",
+  alternates: {
+    canonical: "whois/",
+  },
 
   openGraph: {
     title: "WHOIS Lookup - Nest Nepal",
@@ -18,6 +21,7 @@ export const metadata = {
       "With our Whois lookup tool, you can find out who is the owner of a domain and whether the one you want is available.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "whois/",
   },
 };
 

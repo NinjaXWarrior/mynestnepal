@@ -23,6 +23,9 @@ export const metadata = {
     "local server in nepal, local server, nepal based vps, vps in nepal, nepal based vps hosting, vps located in nepal",
   description:
     "Get High-Performance Nepal based VPS Hosting with all the scalability, power, and security. Get started in just Rs. 999 with local VPS hosting in Nepal.",
+  alternates: {
+    canonical: "nepal-based-vps-hosting/",
+  },
 
   openGraph: {
     title: "#1 High Performance Nepal Based VPS Hosting - Nest Nepal",
@@ -30,6 +33,7 @@ export const metadata = {
       "Get High-Performance Nepal based VPS Hosting with all the scalability, power, and security. Get started in just Rs. 999 with local VPS hosting in Nepal.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "nepal-based-vps-hosting/",
   },
 };
 
