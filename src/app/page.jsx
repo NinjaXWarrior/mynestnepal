@@ -13,6 +13,8 @@ import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import OurPlans from "@/components/home/OurPlans";
+import WorldMap from "@/components/home/WorldMap";
+import Benefits from "@/components/home/Benefits";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,8 +47,10 @@ export default function Home() {
       <OurPlans />
       <Plans />
       <CMS />
+      <WorldMap />
       <WebHostingInNepal />
       <HelpingYou />
+      <Benefits />
       <RightLeft
         title="Making Your Online Business Launch Effortless."
         image="/images/Nest/2.jpg"
@@ -57,6 +61,7 @@ export default function Home() {
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         iconsrc="/images/hero/rli2.png"
+        subtitle="#01"
       />
       <LeftRight
         title="Nest Nepal believes in your right to put your ideas online."
@@ -66,6 +71,7 @@ export default function Home() {
         link="/wordpress-hosting-in-nepal"
         buttonName="Get Started"
         iconsrc="/images/hero/rli1.png"
+        subtitle="#02"
       />
       <DomainSearch />
       <OtherSimilar />
