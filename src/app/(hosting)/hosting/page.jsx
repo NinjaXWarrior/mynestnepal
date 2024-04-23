@@ -1,9 +1,12 @@
+import CustomerHappiness from "@/app/(business)/business/components/CustomerHappiness";
 import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import SEOScript from "./components/SEOScript";
-import WhatIsHosting from "./components/WhatIsHosting";
-import WhatMakesNestNepal from "./components/WhatMakesNestNepal";
-import WhichIsBestForYou from "./components/WhichIsBestForYou";
+import WhyNest from "./components/WhyNest";
+import DomainSearch from "@/components/home/DomainSearch";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import FAQS from "./components/FAQS";
+import OtherSimilar from "./components/OtherSimilar";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -28,10 +31,13 @@ export default async function page() {
     <>
       <SEOScript />
       <Hero />
+      <CustomerHappiness />
       <HostingPlans />
-      <WhichIsBestForYou />
-      <WhatMakesNestNepal />
-      <WhatIsHosting />
+      <WhyNest />
+      <DomainSearch />
+      <OtherSimilar />
+      <PeoplesChoice />
+      <FAQS />
     </>
   );
 }
