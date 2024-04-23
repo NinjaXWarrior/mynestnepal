@@ -278,7 +278,7 @@ function HostingPlans() {
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Python Basic"
-                  productMoto="Empower Your Business with Python Hosting"
+                  productMoto="Empower Your Business with Python Hosting."
                   price={
                     billingCycle === "monthly"
                       ? updatedPrices["cloud-thikka"].monthly
@@ -420,7 +420,7 @@ function HostingPlans() {
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Python Standard"
-                  productMoto="Transform Your Business with Python"
+                  productMoto="Transform Your Business with Python Hosting."
                   price={
                     billingCycle === "monthly"
                       ? updatedPrices["cloud-ramro"].monthly
