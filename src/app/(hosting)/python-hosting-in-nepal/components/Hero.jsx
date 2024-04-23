@@ -28,7 +28,7 @@ function Hero() {
               sourceserifprofont
             }
           >
-            Power Your Java Applications with Reliable and Scalable{" "}
+            Power Your Python Applications with Reliable and Scalable{" "}
             <span className="text-primaryBlue">Django Hosting</span>
           </h1>
           <div className="flex flex-col items-center justify-center pb-4 md:pb-0">
