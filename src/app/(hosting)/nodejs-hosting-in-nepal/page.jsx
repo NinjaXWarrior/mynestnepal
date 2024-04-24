@@ -1,20 +1,17 @@
-import AfterHero from "@/components/layout/AfterHero";
 import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import Comparison from "./components/Comparison";
-import Panel from "./components/Panel";
-import SupportAndGuidance from "@/components/reusables/SupportAndGuidance";
-import PoweredByCloud from "./components/PoweredByCloud";
-import Migrate from "./components/Migrate";
-import Features from "./components/Features";
-import LeftRight from "./components/LeftRight";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import AndMore from "./components/AndMore";
-import LakhsOfPlugins from "./components/LakhsOfPlugins";
 import FAQS from "./components/FAQS";
-import BenefitsOfNodejsHosting from "./components/BenefitsOfNodejsHosting";
 import SEOScript from "./components/SEOScript";
+import AfterHero from "@/components/reusables/AfterHero";
+import BenefitsOfNodejs from "./components/BenefitsOfNodejs";
+import DomainSearch from "@/components/home/DomainSearch";
+import MajorBenefits from "./components/MajorBenefits";
+import Benefits from "./components/Benefits";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import LeftRight from "@/components/reusables/universal/LeftRight";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,19 +42,54 @@ export default async function page() {
       <Hero />
       <AfterHero />
       <HostingPlans />
+      <BenefitsOfNodejs />
       <WeLoveHelping />
       <Comparison />
+      <Benefits />
+      <RightLeft
+        subtitle="#1"
+        title="Load Balancing and Auto-Scaling"
+        image="/images/python/lr1.png"
+        alt="get easily migrated to nest nepal"
+        des="Implement load balancing and auto-scaling capabilities to distribute traffic evenly across multiple servers and automatically scale resources up or down based on demand, ensuring optimal performance and availability under varying workloads."
+        buttonName="Get Started"
+        link="#plans"
+        iconsrc="/images/python/lrs1.png"
+      />
+      <LeftRight
+        subtitle="#2"
+        title="Advanced Monitoring and Analytics."
+        des="Utilize advanced monitoring and analytics tools to track server performance, monitor resource utilization, identify bottlenecks, and optimize application performance in real-time."
+        image="/images/python/lr2.png"
+        alt="wordpress based sites are very fast with nest nepal hosting"
+        link="#plans"
+        buttonName="Get Started"
+        iconsrc="/images/python/lrs2.png"
+      />
+      <RightLeft
+        subtitle="#3"
+        title="Developer-Friendly Tools & Services."
+        image="/images/python/lr3.png"
+        alt="get easily migrated to nest nepal"
+        des="Access developer-friendly tools and utilities such as SSH (Secure Shell) access, Git integration, and remote debugging support, empowering developers to streamline development workflows and optimize application performance."
+        buttonName="Get Started"
+        link="#plans"
+        iconsrc="/images/python/lrs1.png"
+      />
       {/* <Search /> */}
-      <Panel />
-      <SupportAndGuidance />
-      <PoweredByCloud />
-      <Migrate />
-      <Features />
-      <BenefitsOfNodejsHosting />
-      <LeftRight />
+      {/* <Panel /> */}
+      {/* <SupportAndGuidance /> */}
+      {/* <PoweredByCloud /> */}
+      {/* <Migrate /> */}
+      {/* <Features /> */}
+      {/* <BenefitsOfNodejsHosting /> */}
+      {/* <LeftRight /> */}
+      {/* <PeoplesChoice /> */}
+      {/* <AndMore /> */}
+      {/* <LakhsOfPlugins /> */}
+      <DomainSearch />
+      <MajorBenefits />
       <PeoplesChoice />
-      <AndMore />
-      <LakhsOfPlugins />
       <FAQS />
     </>
   );
