@@ -160,7 +160,7 @@ function Footer() {
             </header>
             <ul className="mb-4 text-white">
               <li className="mb-3 text-sm">
-                <Link href="/team/">Our Team</Link>
+                <Link href="/about/">About Us</Link>
               </li>
               <li className="mb-3 text-sm">
                 <Link href="/career">Careers</Link>
