@@ -30,19 +30,19 @@ const BusinessModal = () => {
     }, 3500);
   }, [setIsModalOpen]);
 
-  useEffect(() => {
-    if (!modelRef.current) {
-      modelRef.current = true;
-      if (!opened.business_modal) {
-        eventListenerRef.current = document.querySelector("html");
+  // useEffect(() => {
+  //   if (!modelRef.current) {
+  //     modelRef.current = true;
+  //     if (!opened.business_modal) {
+  //       eventListenerRef.current = document.querySelector("html");
 
-        eventListenerRef.current.addEventListener(
-          "mouseleave",
-          handleMouseLeft
-        );
-      }
-    }
-  }, []);
+  //       eventListenerRef.current.addEventListener(
+  //         "mouseleave",
+  //         handleMouseLeft
+  //       );
+  //     }
+  //   }
+  // }, []);
 
   useEffect(() => {
     const body = document.querySelector("html");
