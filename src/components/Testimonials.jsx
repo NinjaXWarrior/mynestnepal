@@ -75,7 +75,7 @@ function Testimonials() {
             <Link
               href="https://www.trustpilot.com/review/nestnepal.com"
               target="_blank"
-              class="text-[16px] text-[#1D4191] font-[500] capitalize underline underline-offset-4 flex items-center gap-2 mt-5"
+              class="text-[16px] text-[#1D4191] font-[500] capitalize underline underline-offset-4 flex items-center gap-2 mt-5 w-fit"
             >
               check trustpilot{" "}
               <svg
