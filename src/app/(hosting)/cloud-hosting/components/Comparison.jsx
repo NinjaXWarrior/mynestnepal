@@ -349,10 +349,10 @@ function Comparison() {
                 <tr>
                   <td class="text-right text-sm font-medium">PostGreSQL</td>
                   <td>
-                    <i className="bi bi-check-lg"></i>
+                    <i className="bi bi-dash"></i>
                   </td>
                   <td>
-                    <i className="bi bi-check-lg"></i>
+                    <i className="bi bi-dash"></i>
                   </td>
                   <td>
                     <i className="bi bi-check-lg"></i>
