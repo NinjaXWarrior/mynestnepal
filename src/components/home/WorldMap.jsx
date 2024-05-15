@@ -6,11 +6,21 @@ import { poppinsfont } from "../font/poppins";
 const WorldMap = () => {
   return (
     <div className="w-full">
-      <div className="container py-10 md:pt-20 md:pb-14 flex items-center justify-center w-full flex-col">
+      <div className="container py-12 flex items-center justify-center w-full flex-col">
         <div>
+          <div className="flex w-full items-center justify-center">
+            <div
+              className={
+                "text-[#1818B3] px-2 py-1 mt-5 rounded-lg border border-[#1818b3] w-fit " +
+                poppinsfont
+              }
+            >
+              Global Reach, Nest Reliability
+            </div>
+          </div>
           <h2
             className={
-              "font-[700] text-[#393939] text-[36px] text-center " +
+              "font-[700] text-[#393939] text-[36px] text-center mt-3 " +
               sourceserifprofont
             }
           >
@@ -19,10 +29,13 @@ const WorldMap = () => {
           </h2>
           <div
             className={
-              "font-[500] text-[#424B57] text-center mt-2 max-w-[1000px] " + poppinsfont
+              "font-[500] text-[#424B57] text-center mt-2 max-w-[1000px] " +
+              poppinsfont
             }
           >
-            Experience superior performance and reliability worldwide with our strategically located data centers in key global hubs, ensuring optimal service delivery and resilience for your hosting needs.
+            Experience superior performance and reliability worldwide with our
+            strategically located data centers in key global hubs, ensuring
+            optimal service delivery and resilience for your hosting needs.
           </div>
         </div>
         <div className="mt-14">

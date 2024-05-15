@@ -8,7 +8,7 @@ import { MoveUpRight } from "lucide-react";
 function OurPlans() {
   return (
     <div className="container">
-      <div className="w-full flex flex-col items-center justify-center my-20">
+      <div className="w-full flex flex-col items-center justify-center my-20 pt-40">
         <h2 className={"font-[700] text-5xl text-center " + sourceserifprofont}>
           Nest Nepal: <span className="text-primaryBlue">Best Web Hosting</span>{" "}
           in Nepal to Ever Exist.
@@ -28,7 +28,7 @@ function OurPlans() {
         <div className="grid grid-cols-1 md:grid-cols-3 auto-rows-fr gap-10 max-w-[1300px]">
           <div>
             <div
-              className="bg-white border-2 border-[#F2F2F2] rounded-[16px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card"
+              className="bg-white border-2 border-[#F2F2F2] rounded-[8px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card"
             >
               <div className="w-full flex items-center justify-start gap-6">
                 <div>
@@ -66,7 +66,7 @@ function OurPlans() {
           </div>
           <div>
             <div
-              className="bg-white border-2 border-[#F2F2F2] rounded-[16px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card"
+              className="bg-white border-2 border-[#F2F2F2] rounded-[8px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card"
             >
               <div className="w-full flex items-center justify-start gap-6">
                 <div>
@@ -156,7 +156,7 @@ function OurPlans() {
           </div>
           <div>
             <div
-              className="bg-white border-2 border-[#F2F2F2] rounded-[16px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card"
+              className="bg-white border-2 border-[#F2F2F2] rounded-[8px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card"
             >
               <div className="w-full flex items-center justify-start gap-6">
                 <div>

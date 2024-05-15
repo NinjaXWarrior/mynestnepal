@@ -33,7 +33,7 @@ export const metadata = {
       "Nest Nepal is #1 best web hosting in Nepal, featuring unlimited nvme-SSD disk space and bandwidth along with free Domain, SSL, email accounts & 24/7 support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
-      url: "/",
+    url: "/",
   },
 };
 
@@ -43,38 +43,36 @@ export default function Home() {
       <SEOScript />
       <SEOSchema />
       <Hero />
-      <TrustedBy />
+      {/* <TrustedBy /> */}
       <OurPlans />
       <Plans />
-      <CMS />
-      <WorldMap />
+      {/* <CMS /> */}
       <WebHostingInNepal />
-      <HelpingYou />
+      {/* <HelpingYou /> */}
       <Benefits />
       <RightLeft
-        title="Making Your Online Business Launch Effortless."
-        image="/images/Nest/2.jpg"
+        title="Ensuring Your Digital Platform is Always Online & Accessible."
+        image="/images/hero/rli2.png"
         alt="get easily migrated to nest nepal"
-        des="Get all the premium tools from Nest Nepal and get your business
-        online in a matter of no time. We can also help beginners to
-        launch their first website without any burden."
+        des="Discover the power of our cloud hosting services, designed to provide your website with unbeatable uptime and seamless access, ensuring it remains available and responsive around the clock."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        iconsrc="/images/hero/rli2.png"
+        // iconsrc="/images/hero/rli2.png"
         subtitle="#01"
       />
       <LeftRight
-        title="Nest Nepal believes in your right to put your ideas online."
-        des="Put your money to work, with our affordable promised web hosting features and pricing. That is the Reason We claim ourselves the Best WebHosting in Nepal."
-        image="/images/Nest/16.jpg"
+        title="Advanced Security Measures to Protect Your Cloud-Hosted Data."
+        des="Benefit from our advanced security features designed to protect your online assets. With us, rest assured that your data and transactions are safely managed on highly secure cloud platforms, providing robust protection against threats."
+        image="/images/hero/rli1.png"
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="/wordpress-hosting-in-nepal"
         buttonName="Get Started"
-        iconsrc="/images/hero/rli1.png"
+        // iconsrc="/images/hero/rli1.png"
         subtitle="#02"
       />
       <DomainSearch />
       <OtherSimilar />
+      <WorldMap />
       <PeoplesChoice />
       <FAQS />
     </>

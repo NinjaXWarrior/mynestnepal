@@ -13,6 +13,7 @@ import DomainSearch from "@/components/home/DomainSearch";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import AfterHero from "@/components/reusables/AfterHero";
+import BenefitsHeader from "./components/BenefitsHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,39 +49,39 @@ export default async function page() {
       <WeLoveHelping />
       <Comparison />
       <div id="whynest">
+        <BenefitsHeader />
         <RightLeft
-          subtitle="eCommerce Business"
+          subtitle="#1"
           title="Your Online Store powered by Cloud."
           des="Looking for a reliable hosting solution to power your online store? Look no further than cloud hosting! With its flexible, scalable, and high-performance infrastructure, cloud hosting is the perfect choice for any online retailer."
           link="#plans"
           buttonName="Get Started"
-          image="/images/cloud-hosting/1.jpg"
+          image="/images/cloud-hosting/1.png"
           alt="Your Online Store powered by Cloud."
-          iconsrc="/images/cloud-hosting/rli1.png"
+          // iconsrc="/images/cloud-hosting/rli1.png"
         />
       </div>
       <LeftRight
-        subtitle="Transfer to us"
+        subtitle="#2"
         title="Free Migration"
         des="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease. Our migration process is designed to minimize any downtime or disruptions to your website or application."
         link="#plans"
         buttonName="Get Started"
-        image="/images/cloud-hosting/2.jpg"
+        image="/images/cloud-hosting/2.png"
         alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
-        iconsrc="/images/cloud-hosting/rli2.png"
+        // iconsrc="/images/cloud-hosting/rli2.png"
       />
-      <Benefits />
       <RightLeft
-        subtitle="Robust Disaster Recovery"
-        title="Cloud Security: Ensuring Data Protection and Business Continuity"
-        des="Benefit your online presence from the vital importance of cloud security in creating strong disaster recovery plans. It ensures comprehensive protection for data and the seamless continuity of business operations. The main objective is to guarantee that cloud-based systems can efficiently handle and bounce back from unexpected disruptions, strengthening overall business resilience."
+        subtitle="#3"
+        title="Get Online with a Simple Mouse Click !"
+        des="It's a convenient one-click installation process, allowing users to quickly set up a WordPress website without the need for manual configuration."
         link="#plans"
         buttonName="Get Started"
-        image="/images/cloud-hosting/3.jpg"
+        image="/images/cloud-hosting/3.png"
         alt="Your Online Store powered by Cloud."
-        iconsrc="/images/cloud-hosting/rli3.png"
+        // iconsrc="/images/cloud-hosting/rli3.png"
       />
-      <LeftRight
+      {/* <LeftRight
         subtitle="Super power Cloud"
         title="Leverage the power of cloud hosting"
         des="By leveraging the power of cloud hosting, you can ensure that your website or application is always running smoothly, even during times of high traffic or unexpected spikes in demand. Plus, you'll have access to a range of tools and resources to help you manage your hosting, from automated backups and server scaling to comprehensive security features and round-the-clock support from our expert team."
@@ -89,8 +90,9 @@ export default async function page() {
         image="/images/cloud-hosting/4.jpg"
         alt="By leveraging the power of cloud hosting, you can ensure that your website or application is always running smoothly, even during times of high traffic or unexpected spikes in demand."
         iconsrc="/images/cloud-hosting/rli1.png"
-      />
+      /> */}
       <DomainSearch />
+      <Benefits />
       <PeoplesChoice />
       <FAQS />
     </>

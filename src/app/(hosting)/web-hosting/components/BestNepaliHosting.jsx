@@ -7,14 +7,14 @@ function BestNepaliHosting() {
   return (
     <div id="whynest">
       <RightLeft
-        subtitle="Affordable and Beginner friendly."
-        title="Convenient and User-Friendly"
-        image="/images/web-hosting/web-rl.jpg"
+        subtitle="#1"
+        title="A Smooth Experience to your Clients."
+        image="/images/web-hosting/web-rl.png"
         alt="Nest Nepal provides smooth experience to your online business increasing the site speed"
-        des="Explore user-friendly Web Hosting, where multiple websites can efficiently share server resources. It is a cost-effective option for individuals and small businesses starting their online presence ensuring an accessible and efficient start to their digital journey."
+        des="Get hosting from Best Web Hosting Company in Nepal. Now Forget about Clients Complaining you about Your Site Being Slow."
         buttonName="Get Started"
         link="#plans"
-        iconsrc="/images/zoho/rli1.png"
+        // iconsrc="/images/zoho/rli1.png"
       />
       {/* <section class="px-4 lg:px-16 py-20">
       <div class="flex flex-wrap container md:4/4 mx-auto">
