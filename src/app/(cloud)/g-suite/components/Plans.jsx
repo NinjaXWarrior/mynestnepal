@@ -233,6 +233,7 @@ function Plans() {
           <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
             <Slider {...settings} ref={ref}>
               <EachPlanBest
+                renewOption={"different"}
                 bgColor="bg-primaryBlue"
                 productTitle="Business Starter"
                 productMoto="Look professional with a personalised email"
