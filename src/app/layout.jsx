@@ -93,7 +93,7 @@ export default function RootLayout({ children }) {
                   <OfferModal />
                   {children}
                   <StartJourney />
-                  <Testimonials />
+                  {/* <Testimonials /> */}
                 </main>
               </NavbarMenuContext>
             </AdContext>
