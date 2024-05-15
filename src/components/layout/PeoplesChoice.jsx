@@ -82,7 +82,7 @@ function PeoplesChoice(children) {
 
         <h2
           class={
-            "text-center text-[#1D2A3B] font-bold text-4xl md:text-6xl mt-5 mb-12 " +
+            "text-center text-[#1D2A3B] font-bold text-4xl md:text-5xl mt-5 mb-12 " +
             sourceserifprofont
           }
         >
