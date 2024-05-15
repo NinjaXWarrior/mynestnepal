@@ -28,18 +28,18 @@ const Hero = () => {
 
       <section
         ref={reference}
-        class="text-[#424B57] bg-gradient-to-r from-[#F0F0F0] to-[#F0F0F0] relative"
+        class="text-[#424B57] bg-gradient-to-r from-[#FFFFFF] to-[#FFFFFF] relative"
       >
         <div className="px-8 lg:px-16 pt-14 pb-14 md:pb-28 lg:py-0">
           <div className="md:container grid grid-cols-1 xl:grid-cols-2 w-full items-center">
             <div className="flex flex-col items-start justify-center lg:pt-16 lg:pb-28 md:px-6">
               <h1
                 class={
-                  "uppercase text-[15] tracking-wider lg:text-left font-[500] " +
+                  "uppercase text-[15] tracking-wider lg:text-left font-[500] border-[rgba(24,24,179,0.15)] border w-fit px-1 py-1 " +
                   poppinsfont
                 }
               >
-                web hosting
+                HOSTING IN NEPAL
               </h1>
               <h2
                 class={
@@ -47,10 +47,11 @@ const Hero = () => {
                   sourceserifprofont
                 }
               >
-                <span className="text-primaryBlue">
-                  Faster, Secure & Powerful
-                </span>{" "}
-                Web Hosting Services
+                Scale the Summit of{" "}
+                <div className="text-primaryBlue border-[rgba(24,24,179,0.15)] border w-fit px-1 py-1 my-2">
+                  Hosting Excellence
+                </div>{" "}
+                with Nest Nepal.
               </h2>
               <p
                 class={
@@ -58,11 +59,10 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                Experience lightning-fast page load times, rock-solid security,
-                and round-the-clock friendly support. Join 10,000+ satisfied
-                customers with Best Web Hosting in Nepal, Nest Nepal.
+                Join thousands of satisfied clients who have trusted us to power
+                their online success.
               </p>
-
+              {/* 
               <div
                 className={
                   "mt-8 flex flex-col lg:flex-row text-[#000000] " + poppinsfont
@@ -142,9 +142,9 @@ const Hero = () => {
                     </p>
                   </div>
                 </div>
-              </div>
+              </div> */}
 
-              <div className="flex mt-8">
+              <div className="flex mt-4">
                 <Link
                   href="web-hosting"
                   className={
@@ -152,7 +152,7 @@ const Hero = () => {
                     poppinsfont
                   }
                 >
-                  Host Your Site
+                  Get Started
                 </Link>
                 <Link
                   href="hosting"
@@ -161,8 +161,30 @@ const Hero = () => {
                     poppinsfont
                   }
                 >
-                  Learn More
+                  Explore Our Arsenal
                 </Link>
+              </div>
+              <div className="mt-8 flex items-center justify-center">
+                <div className="pe-5 flex flex-col gap-1 items-center justify-center">
+                  <div className={`text-[#707070] text-[22px] font-[500]`}>10,000 +</div>
+                  <div
+                    className={
+                      "text-[#242424] text-[13px] font-[400] " + poppinsfont
+                    }
+                  >
+                    Websites Hosted
+                  </div>
+                </div>
+                <div className="ps-5 border-l flex flex-col gap-1 items-center justify-center">
+                  <div className={`text-[#707070] text-[22px] font-[500]`}>Rs. 90/mo</div>
+                  <div
+                    className={
+                      "text-[#242424] text-[13px] font-[400] " + poppinsfont
+                    }
+                  >
+                    Starting Only at
+                  </div>
+                </div>
               </div>
             </div>
             <div className="xl:flex items-start justify-center hidden relative">
@@ -184,8 +206,8 @@ const Hero = () => {
           </div>
         </div>
 
-        <div className="absolute -bottom-[200px] md:-bottom-[100px] flex items-center justify-center w-full z-[2]">
-          <div className="bg-white text-black rounded-2xl px-[24px] md:px-[56px] py-[40px] shadow flex flex-col items-center w-full md:w-[75%] xl:w-[60%] max-w-[1000px]">
+        <div className="absolute -bottom-[175px] flex items-center justify-center w-full z-[2]">
+          <div className="bg-white text-black rounded-xl px-[24px] md:px-[56px] py-[40px] shadow border-[rgba(0,168,112,0.1)] border flex flex-col items-center w-full md:w-[75%] xl:w-[60%] max-w-[1000px]">
             <div className="flex w-full">
               <form method="post" action={actionQuery} className="flex w-full">
                 <div className="flex relative w-full">
@@ -196,12 +218,12 @@ const Hero = () => {
                     onChange={(e) => setDomain(e.target.value)}
                     type="text"
                     placeholder="eg. yourbusinessname"
-                    className="border border-primaryBlue w-full me-6 px-5 outline-none rounded-2xl focus-within:border-2 transition-all duration-200 ease-in-out"
+                    className="border border-primaryBlue w-full me-6 px-5 outline-none rounded-xl focus-within:border-2 transition-all duration-200 ease-in-out"
                     required
                   />
                 </div>
 
-                <button className="bg-primaryBlue text-white rounded-[32px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-secondaryBlue">
+                <button className="bg-primaryBlue text-white rounded-[16px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-secondaryBlue">
                   Search
                 </button>
               </form>

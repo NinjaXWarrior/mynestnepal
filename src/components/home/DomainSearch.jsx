@@ -16,33 +16,49 @@ const DomainSearch = () => {
   }, [domain]);
 
   return (
-    <div className="bg-primaryBlue text-white bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain">
-      <div className="w-full flex items-center justify-center">
-        <div className="container py-14 max-w-[1300px]">
-          <div className={"font-[500] text-[#FFFFFF] " + poppinsfont}>
-            Domain Names
-          </div>
-          <h2 className={"font-[700] text-5xl mt-2 " + sourceserifprofont}>
-            Every Great Idea Starts with a Great Name.
-          </h2>
-          <div className={"font-[500] mt-4 max-w-[700px] " + poppinsfont}>
+    <div className="px-8">
+      <div className="bg-primaryBlue text-white bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain container rounded-lg">
+        <div className="w-full flex items-center justify-center">
+          <div className="w-full py-14 max-w-[1300px] flex flex-col items-center justify-center">
+            <div
+              className={
+                "font-[500] text-[#FFFFFF] border rounded-lg px-2 py-1 " +
+                poppinsfont
+              }
+            >
+              Secure Your Domain
+            </div>
+            <h2
+              className={
+                "font-[700] text-5xl mt-4 w-full text-center " +
+                sourceserifprofont
+              }
+            >
+              Start Building Your Online Nest Today !
+            </h2>
+            {/* <div className={"font-[500] mt-4 max-w-[700px] " + poppinsfont}>
             Your Domain Name is your Website Address. While .com Names are the
             most Popular, Explore .org, .tech, .co and more.
-          </div>
-          <div className="w-full mt-10 flex">
-            <form method="post" action={actionQuery} className="flex w-full">
-              <div className="relative w-full">
-                <input
-                  className="w-full p-3 border-none outline-none text-black bg-white hover:scale-105 transition duration-500"
-                  placeholder="Enter your name here"
-                  type="text"
-                  onChange={(e) => setDomain(e.target.value)}
-                />
-              </div>
-              <button className="ms-4 bg-black text-white px-10 md:px-20 hover:scale-[1.04] transition-all duration-300 ease-in-out">
-                Search
-              </button>
-            </form>
+          </div> */}
+            <div className="w-full mt-5 flex items-center justify-center">
+              <form
+                method="post"
+                action={actionQuery}
+                className="flex w-full max-w-[1000px] relative"
+              >
+                <div className="relative w-full">
+                  <input
+                    className="w-full px-3 py-[14px] border-none outline-none text-black bg-white transition duration-500 rounded-lg"
+                    placeholder="Find Your Dream Domain"
+                    type="text"
+                    onChange={(e) => setDomain(e.target.value)}
+                  />
+                </div>
+                <button className="ms-4 bg-black text-white px-10 md:px-20 py-2 rounded-lg transition-all duration-300 ease-in-out absolute right-2 top-[50%] -translate-y-[50%]">
+                  Search
+                </button>
+              </form>
+            </div>
           </div>
         </div>
       </div>

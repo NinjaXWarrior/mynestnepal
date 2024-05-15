@@ -11,6 +11,7 @@ import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import AfterHero from "@/components/reusables/AfterHero";
 import SEOScript from "./components/SEOScript";
 import Hero from "./components/Hero";
+import BenefitsHeader from "./components/BenefitsHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -44,10 +45,11 @@ function page() {
       <BenefitsOfWeb />
       <WeLoveHelping />
       <Comparision />
-      <Benefits />
+      <BenefitsHeader />
       <BestNepaliHosting />
       <StandardOnAll />
       <DomainSearch />
+      <Benefits />
       <PeoplesChoice />
       <FAQS />
     </>

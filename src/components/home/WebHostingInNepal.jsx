@@ -5,7 +5,7 @@ import Image from "next/image";
 
 function WebHostingInNepal() {
   return (
-    <section class="px-4 lg:px-16 my-10">
+    <section class="px-4 lg:px-16 mb-10">
       <div class="container flex flex-col items-center justify-center">
         {/* <p
           class={
@@ -22,8 +22,8 @@ function WebHostingInNepal() {
             sourceserifprofont
           }
         >
-          Best Hosting Company with a Decade of{" "}
-          <span className="text-primaryBlue">Expertise.</span>
+          <span className="text-primaryBlue">Expertise </span>
+          in Crafting Digital Nests
         </h2>
 
         <div
@@ -32,14 +32,15 @@ function WebHostingInNepal() {
             poppinsfont
           }
         >
-          The most loved Domain and Hosting choice for over 2 thousands Websites
-          in Nepal.
+          Experience unparalleled reliability and support with Nest Nepal, where
+          we tailor secure, high-performance hosting solutions specifically
+          designed to fit your unique digital needs & Digital Presence.
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 w-full gap-8 mt-8">
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[8px] flex flex-row flex-wrap " + poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -61,7 +62,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[8px] flex flex-row flex-wrap " + poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -83,7 +84,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[8px] flex flex-row flex-wrap " + poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -104,7 +105,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[8px] flex flex-row flex-wrap " + poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
