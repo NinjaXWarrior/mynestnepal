@@ -1104,19 +1104,11 @@ const DesktopNavReverse = () => {
                         <li>
                           <Link
                             class="underline text-[#09757a]"
-                            href="tel:+9779820102536"
-                          >
-                            +977-9820102536
-                          </Link>
-                        </li>
-                        <li>
-                          <Link
-                            class="underline text-[#09757a]"
                             href="tel:+977015917627"
                           >
                             +977-01-5917627
                           </Link>{" "}
-                          &nbsp;(Sunday to Friday 7 AM to 6 PM NPT)
+                          &nbsp;(Sunday to Friday 7 AM to 5 PM NPT)
                         </li>
                         <li>
                           <Link
