@@ -35,7 +35,7 @@ const Hero = () => {
             <div className="flex flex-col items-start justify-center lg:pt-16 lg:pb-28 md:px-6">
               <h1
                 class={
-                  "uppercase text-[15] tracking-wider lg:text-left font-[500] border-[rgba(24,24,179,0.15)] border w-fit px-1 py-1 " +
+                  "uppercase text-[15] tracking-wider lg:text-left font-[500] border-[rgba(24,24,179,0.15)] border w-fit px-1 py-1 italic " +
                   poppinsfont
                 }
               >
@@ -48,7 +48,7 @@ const Hero = () => {
                 }
               >
                 Scale the Summit of{" "}
-                <div className="text-primaryBlue border-[rgba(24,24,179,0.15)] border w-fit px-1 py-1 my-2">
+                <div className="text-primaryBlue border-[rgba(24,24,179,0.15)] border w-fit px-1 py-1 my-2 italic">
                   Hosting Excellence
                 </div>{" "}
                 with Nest Nepal.
