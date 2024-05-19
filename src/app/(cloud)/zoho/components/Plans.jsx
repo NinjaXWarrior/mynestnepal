@@ -176,7 +176,7 @@ function Plans() {
                 sourceserifprofont
               }
             >
-              Get Zoho Mail & Workplace with Nest Nepal
+              Get Zoho Workplace with Nest Nepal
             </h2>
           </div>
           <div
@@ -204,7 +204,7 @@ function Plans() {
           >
             <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
               <Slider {...settings} ref={ref}>
-                <EachPlanBest
+                {/* <EachPlanBest
                   bgColor="bg-primaryBlue"
                   productTitle="Mail Lite"
                   productMoto="Look professional with a personalised email for your business and manage at minimal cost"
@@ -224,7 +224,7 @@ function Plans() {
                   <ul class="space-y-4 mt-4">
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">5 GB</span> Mail Storage per
@@ -234,7 +234,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Migration</span>
@@ -244,7 +244,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Web Based</span> Mail
@@ -252,7 +252,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Email</span>
@@ -261,7 +261,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Email</span>
@@ -270,7 +270,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Folder Sharing with{" "}
@@ -279,7 +279,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Recall</span>
@@ -287,7 +287,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Forwarding</span>
@@ -296,7 +296,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Active <span class="font-semibold">Sync</span>
@@ -305,7 +305,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Aliases</span>
@@ -314,7 +314,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Domain <span class="font-semibold">Aliases</span>
@@ -323,7 +323,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Custom</span> Login
@@ -332,7 +332,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">SAML</span> based
@@ -342,7 +342,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">TLS</span> Encryption
@@ -350,7 +350,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho Mail app</span> for iOS
@@ -359,7 +359,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho Mail Admin</span>{" "}
@@ -369,7 +369,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Streams Mobile app for{" "}
@@ -379,7 +379,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Integrated <span class="font-semibold">Calendar</span>
@@ -388,7 +388,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Tasks</span>
@@ -396,7 +396,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Notes</span>
@@ -424,7 +424,7 @@ function Plans() {
                   <ul class="space-y-4 mt-4">
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">50 GB</span>
@@ -433,7 +433,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">30 MB</span>
@@ -442,7 +442,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Upto 1 GB Huge</span> Email
@@ -452,7 +452,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Migration</span>
@@ -462,7 +462,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Web Based</span> Mail
@@ -470,7 +470,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Email</span>
@@ -479,7 +479,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Email</span>
@@ -488,7 +488,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Folder Sharing with{" "}
@@ -497,7 +497,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Recall</span>
@@ -505,7 +505,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Forwarding</span>
@@ -514,7 +514,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Active <span class="font-semibold">Sync</span>
@@ -523,7 +523,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Aliases</span>
@@ -532,7 +532,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Domain <span class="font-semibold">Aliases</span>
@@ -541,7 +541,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Custom</span> Login
@@ -550,7 +550,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">White</span>
@@ -560,7 +560,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">SAML</span> based
@@ -570,7 +570,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">TLS</span> Encryption
@@ -578,7 +578,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho Mail app</span> for iOS
@@ -587,7 +587,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">S/MIME</span> Encryption
@@ -595,7 +595,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Email</span>
@@ -604,7 +604,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">eDiscovery</span> (Mail)
@@ -612,7 +612,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho Mail Admin</span>{" "}
@@ -622,7 +622,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Streams Mobile app for{" "}
@@ -632,7 +632,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Integrated <span class="font-semibold">Calendar</span>
@@ -640,7 +640,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Resource <span class="font-semibold">Booking</span>
@@ -649,7 +649,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Tasks</span>
@@ -657,14 +657,14 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Notes</span>
                       </p>
                     </li>
                   </ul>
-                </EachPlan>
+                </EachPlan> */}
                 <EachPlan
                   bgColor="bg-white"
                   productTitle="Workplace Standard"
@@ -685,7 +685,7 @@ function Plans() {
                   <ul class="space-y-4 mt-4">
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">30 GB</span>
@@ -695,7 +695,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">10 GB</span>
@@ -705,7 +705,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Migration</span>
@@ -715,7 +715,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Web Based</span> Mail
@@ -724,7 +724,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">30 MB</span>
@@ -733,7 +733,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Upto 500 MB</span> Huge Mail
@@ -742,7 +742,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Email</span>
@@ -751,7 +751,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Email</span>
@@ -760,7 +760,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Folder Sharing with{" "}
@@ -769,7 +769,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Recall</span>
@@ -777,7 +777,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Forwarding</span>
@@ -786,7 +786,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Active <span class="font-semibold">Sync</span>
@@ -795,7 +795,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Aliases</span>
@@ -804,7 +804,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Domain <span class="font-semibold">Aliases</span>
@@ -813,7 +813,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Custom</span> Login
@@ -822,7 +822,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">SAML</span> based
@@ -832,7 +832,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">TLS</span> Encryption
@@ -840,7 +840,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho Mail app</span> for iOS
@@ -849,7 +849,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho Mail Admin</span>{" "}
@@ -859,7 +859,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Streams Mobile app for{" "}
@@ -869,7 +869,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         1 GB{" "}
@@ -878,7 +878,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         File & Folder <span class="font-semibold">Sharing</span>
@@ -887,7 +887,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Online{" "}
@@ -896,7 +896,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Zoho Sheet App{" "}
@@ -906,7 +906,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Zoho Show App{" "}
@@ -916,7 +916,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Tasks</span>
@@ -924,7 +924,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Notes</span>
@@ -933,7 +933,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho Cliq</span>
@@ -941,7 +941,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Cloud Storage</span> For
@@ -956,7 +956,7 @@ function Plans() {
                   productMoto="Use intelligent, cloud-based apps to collaborate and manage your team for boosted productivity"
                   price={updatedPrices["workplace-professional"].annually}
                   billingCycle={billingCycle}
-                  buttonName="Get A Quotation"
+                  buttonName="Add to cart"
                   duration="user/mo"
                   savings={
                     billingCycle === "monthly"
@@ -971,7 +971,7 @@ function Plans() {
                   <ul class="space-y-4 mt-4">
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">100 GB</span> Mail Storage
@@ -981,7 +981,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">100 GB</span> Workdrive Team
@@ -990,7 +990,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">40 MB</span>
@@ -999,7 +999,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Upto 1 GB</span>
@@ -1009,7 +1009,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Migration</span>
@@ -1019,7 +1019,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Web Based</span> Mail
@@ -1027,7 +1027,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Email</span>
@@ -1036,7 +1036,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Email</span>
@@ -1045,7 +1045,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Folder Sharing with{" "}
@@ -1054,7 +1054,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Recall</span>
@@ -1062,7 +1062,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Forwarding</span>
@@ -1071,7 +1071,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Active <span class="font-semibold">Sync</span>
@@ -1080,7 +1080,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Email <span class="font-semibold">Aliases</span>
@@ -1089,7 +1089,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Domain <span class="font-semibold">Aliases</span>
@@ -1098,7 +1098,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Custom</span> Login
@@ -1106,7 +1106,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">White</span>
@@ -1116,7 +1116,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">SAML</span> based
@@ -1125,7 +1125,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">S/MIME</span> Integration
@@ -1134,7 +1134,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">TLS</span> Encryption
@@ -1143,7 +1143,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Email</span> Retention
@@ -1152,7 +1152,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">eDiscovery</span> (Mail)
@@ -1160,7 +1160,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho Mail app</span>
@@ -1169,7 +1169,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho Mail Admin</span>{" "}
@@ -1179,7 +1179,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Streams Mobile app for{" "}
@@ -1189,7 +1189,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         1 GB{" "}
@@ -1198,7 +1198,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Admin <span class="font-semibold">Dashboard</span>
@@ -1207,7 +1207,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Desktop <span class="font-semibold">Sync</span>
@@ -1216,7 +1216,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Integrated <span class="font-semibold">Calendar</span>
@@ -1224,7 +1224,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         Resource <span class="font-semibold">Booking</span>
@@ -1233,7 +1233,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Tasks</span>
@@ -1241,7 +1241,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Notes</span>
@@ -1249,7 +1249,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho Cliq</span>
@@ -1257,7 +1257,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho Meeting</span> Upto 100
@@ -1267,7 +1267,7 @@ function Plans() {
 
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Cloud Storage</span>
@@ -1276,7 +1276,7 @@ function Plans() {
                     </li>
                     <li class="flex items-center gap-3">
                       <span>
-                        <i className="bi bi-check2"></i>
+                        <i class="bi bi-check2 text-green-600 text-xl"></i>
                       </span>
                       <p>
                         <span class="font-semibold">Zoho</span> Connect

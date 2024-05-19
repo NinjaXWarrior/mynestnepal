@@ -33,14 +33,22 @@ const Hero = () => {
         <div className="px-8 lg:px-16 pt-14 pb-14 md:pb-28 lg:py-0">
           <div className="md:container grid grid-cols-1 xl:grid-cols-2 w-full items-center">
             <div className="flex flex-col items-start justify-center lg:pt-16 lg:pb-28 md:px-6">
-              <h1
-                class={
-                  "uppercase text-[15] tracking-wider lg:text-left font-[500] border-[rgba(24,24,179,0.15)] border w-fit px-1 py-1 italic " +
-                  poppinsfont
-                }
-              >
-                HOSTING IN NEPAL
-              </h1>
+              <div className="relative w-fit">
+                <Image
+                  src={"/images/home/slant-bord.png"}
+                  width={175}
+                  height={175}
+                />
+                <h1
+                  class={
+                    "absolute top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] whitespace-nowrap text-[#4F13CF] font-[500] italic tracking-wider text-[14px] " +
+                    poppinsfont
+                  }
+                >
+                  HOSTING IN NEPAL
+                </h1>
+              </div>
+
               <h2
                 class={
                   "w-full mt-3 mb-3 font-[600] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic text-[#242424] " +
@@ -166,7 +174,9 @@ const Hero = () => {
               </div>
               <div className="mt-8 flex items-center justify-center">
                 <div className="pe-5 flex flex-col gap-1 items-center justify-center">
-                  <div className={`text-[#707070] text-[22px] font-[500]`}>10,000 +</div>
+                  <div className={`text-[#707070] text-[22px] font-[500]`}>
+                    10,000 +
+                  </div>
                   <div
                     className={
                       "text-[#242424] text-[13px] font-[400] " + poppinsfont
@@ -176,7 +186,9 @@ const Hero = () => {
                   </div>
                 </div>
                 <div className="ps-5 border-l flex flex-col gap-1 items-center justify-center">
-                  <div className={`text-[#707070] text-[22px] font-[500]`}>Rs. 90/mo</div>
+                  <div className={`text-[#707070] text-[22px] font-[500]`}>
+                    Rs. 90/mo
+                  </div>
                   <div
                     className={
                       "text-[#242424] text-[13px] font-[400] " + poppinsfont

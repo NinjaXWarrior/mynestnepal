@@ -84,6 +84,9 @@ function Footer() {
                 <Link href="/zoho">Zoho Workplace</Link>
               </li>
               <li className="mb-3 text-sm">
+                <Link href="/zoho-mail">Zoho Mail</Link>
+              </li>
+              <li className="mb-3 text-sm">
                 <Link href="/microsoft-office-365">Microsoft Office 365</Link>
               </li>
             </ul>

@@ -12,10 +12,10 @@ function BenefitsOfZoho() {
             poppinsfont
           }
         >
-          All Zoho Plans consists of
+          All Zoho Workplace Plans consists of
         </h2>
         <div className="flex col-span-12 md:col-span-9 flex-row flex-wrap p-3 gap-y-6 mt-6">
-          <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/6 p-3">
+          {/* <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/6 p-3">
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/zoho/p1.png"
@@ -34,9 +34,9 @@ function BenefitsOfZoho() {
               Secure email and collaboration for businesses, ensuring
               communication confidentiality.
             </p>
-          </div>
+          </div> */}
 
-          <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/6 p-3">
+          <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/5 p-3">
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/zoho/p2.png"
@@ -57,7 +57,7 @@ function BenefitsOfZoho() {
             </p>
           </div>
 
-          <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/6 p-3">
+          <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/5 p-3">
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/zoho/p3.png"
@@ -78,7 +78,7 @@ function BenefitsOfZoho() {
             </p>
           </div>
 
-          <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/6 p-3">
+          <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/5 p-3">
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/zoho/p4.png"
@@ -99,7 +99,7 @@ function BenefitsOfZoho() {
             </p>
           </div>
 
-          <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/6 p-3">
+          <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/5 p-3">
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/zoho/p5.png"
@@ -120,7 +120,7 @@ function BenefitsOfZoho() {
             </p>
           </div>
 
-          <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/6 p-3 items-center">
+          <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/5 p-3 items-center">
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/zoho/p6.png"

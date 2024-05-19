@@ -775,7 +775,7 @@ const DesktopNavReverse = () => {
                   <div className="grid grid-cols-4 items-start container justify-between mx-auto">
                     <div className="w-4/4 col-span-1">
                       <p className="text-lg font-medium mb-4 px-5">
-                        Email Solution With Productivity
+                        Email Solution
                       </p>
 
                       <ul className="space-y-2">
@@ -841,6 +841,21 @@ const DesktopNavReverse = () => {
                           <NavItemReverse
                             menuName="Zoho Workplace"
                             href="/zoho/"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src="/images/zoho/work.png"
+                              alt="zoho"
+                              width={20}
+                              height={20}
+                              className="h-[20px] w-[20px]"
+                            />
+                          </NavItemReverse>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItemReverse
+                            menuName="Zoho Mail"
+                            href="/zoho-mail/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image

@@ -766,7 +766,7 @@ const DesktopNav = () => {
                   <div className="grid grid-cols-4 items-start container justify-between mx-auto">
                     <div className="w-4/4 col-span-1">
                       <p className="text-lg font-medium mb-4 px-5">
-                        Email Solution With Productivity
+                        Email Solution
                       </p>
 
                       <ul className="space-y-2">
@@ -832,6 +832,21 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Zoho Workplace"
                             href="/zoho/"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src="/images/zoho/work.png"
+                              alt="zoho"
+                              width={20}
+                              height={20}
+                              className="h-[20px] w-[20px]"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Zoho Mail"
+                            href="/zoho-mail/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
