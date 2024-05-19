@@ -1,0 +1,95 @@
+import Hero from "./components/Hero";
+import FAQS from "./components/FAQS";
+import Plans from "./components/Plans";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
+import Comparision from "./components/Comparision";
+import OtherSimilar from "./components/OtherSimilar";
+import BenefitsOfZoho from "./components/BenefitsOfZoho";
+import CreateAWebsite from "./components/CreateAWebsite";
+
+import AfterHero from "@/components/reusables/AfterHero";
+import DomainSearch from "@/components/home/DomainSearch";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import WeLoveHelping from "@/components/reusables/WeLoveHelping";
+import LeftRight from "@/components/reusables/universal/LeftRight";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import BenefitsHeader from "./components/BenefitsHeader";
+import StartJourney from "@/components/StartJourney";
+
+export const metadata = {
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "Buy Zoho Mail in Nepal | Authorized Reseller - Nest Nepal",
+  description:
+    "Buy Zoho Mail in Nepal at Rs. 199 per month from Nest Nepal. Get your Zoho Mail from Zoho Authorized Reseller in Nepal at an affordable price with 24/7 support.",
+  keywords:
+    "Zoho mail, zoho email, zoho mail nepal, zoho mail in nepal, zoho email nepal, zoho email in nepal, secure zoho email, email and collaboration, secure zoho mail and collaboration, zoho mail premium",
+  alternates: {
+    canonical: "zoho-mail/",
+  },
+
+  openGraph: {
+    title: "Buy Zoho Mail in Nepal | Authorized Reseller - Nest Nepal",
+    description:
+      "Buy Zoho Mail in Nepal at Rs. 199 per month from Nest Nepal. Get your Zoho Mail from Zoho Authorized Reseller in Nepal at an affordable price with 24/7 support.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "zoho-mail/",
+  },
+};
+
+export default async function page() {
+  return (
+    <>
+      <SEOScript />
+      <SEOSchema />
+      <Hero />
+      <AfterHero />
+      <Plans />
+      {/* <BenefitsOfZoho /> */}
+      <WeLoveHelping />
+      <Comparision />
+      <div id="whynest">
+        <BenefitsHeader />
+        <RightLeft
+          subtitle="#1"
+          title="Seamless Workflows with Zoho Mail Hosting."
+          des="Experience unparalleled teamwork enhancement through our integrated collaboration tools. Elevate productivity levels while maintaining impeccable organization across your projects and communications with our comprehensive suite of features."
+          link="#plans"
+          buttonName="Get Started"
+          image="/images/zoho_mail/lr1.png"
+          alt="zoho reseller in Nepal"
+          // iconsrc="/images/zoho/rli1.png"
+        />
+      </div>
+
+      <LeftRight
+        subtitle="#2"
+        title="Empowering Your Business with Comprehensive Solutions."
+        des="Transform your business with our holistic solutions, meticulously crafted to address every aspect of your hosting needs. From email and web hosting to domain registration, we provide comprehensive services tailored to your success."
+        link="#plans"
+        buttonName="Get Started"
+        image="/images/zoho_mail/lr2.png"
+        alt="zoho connect in Nepal"
+        // iconsrc="/images/zoho/rli2.png"
+      />
+      {/* <RightLeft
+        subtitle="#3"
+        title="Empower Your Team with Secure Cloud Storage and Collaboration"
+        des="Zoho Drive is a powerful cloud storage and file management platform that revolutionizes the way teams store, access, and collaborate on their important files and documents. With its robust features and intuitive interface, Zoho Drive empowers organizations to streamline their file management processes, enhance collaboration, and ensure secure data storage."
+        link="#plans"
+        buttonName="Get Started"
+        image="/images/zoho/lr3.png"
+        alt="Your Online Store powered by Cloud."
+        iconsrc="/images/zoho/rli3.png"
+      /> */}
+      <DomainSearch />
+      <OtherSimilar />
+      {/* <CreateAWebsite /> */}
+      <PeoplesChoice />
+      <StartJourney />
+      <FAQS />
+    </>
+  );
+}

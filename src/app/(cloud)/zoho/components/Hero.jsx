@@ -50,7 +50,7 @@ const Hero = () => {
                     montserratfont
                   }
                 >
-                  <span className="text-[24px]">Rs.</span>199
+                  <span className="text-[24px]">Rs.</span>599
                 </div>
                 <div
                   className={
@@ -66,7 +66,7 @@ const Hero = () => {
                     montserratfont
                   }
                 >
-                  Rs.499
+                  Rs.799
                 </s>
                 <div className="w-full" onClick={() => setIsModalOpen(true)}>
                   <button className="bg-primaryBlue w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out">
@@ -90,7 +90,8 @@ const Hero = () => {
                   sourceserifprofont
                 }
               >
-                Get <span className="text-primaryBlue">Zoho</span> Mail Today.
+                Efficiency & Collaboration With{" "}
+                <span className="text-primaryBlue">Zoho Workplace.</span>
               </h2>
               <div
                 className={

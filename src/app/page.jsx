@@ -15,6 +15,7 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import OurPlans from "@/components/home/OurPlans";
 import WorldMap from "@/components/home/WorldMap";
 import Benefits from "@/components/home/Benefits";
+import StartJourney from "@/components/StartJourney";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -74,6 +75,7 @@ export default function Home() {
       <OtherSimilar />
       <WorldMap />
       <PeoplesChoice />
+      <StartJourney />
       <FAQS />
     </>
   );

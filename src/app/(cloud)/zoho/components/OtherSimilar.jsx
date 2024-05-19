@@ -8,99 +8,93 @@ import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
 const OtherSimilar = () => {
   return (
-    <div className="mb-12">
-      <div className="container">
-        <div className="bg-[#F5F5F5] rounded-[24px] p-10 md:mx-8 flex flex-row flex-wrap md:flex-nowrap gap-8">
-          <div className="basis-full md:basis-4/12">
-            <h3
-              className={
-                "text-[#1D2A3B] font-[600] text-[24px] " + sourceserifprofont
-              }
-            >
-              Nest Nepal’s Microsoft 365 and Google Workspace have you covered.
-            </h3>
-            <div
-              className={
-                "text-[16px] leading-7 font-[400] mt-4 " + montserratfont
-              }
-            >
-              Microsoft 365 offers Word, Excel, Teams, and Outlook for enhanced
-              collaboration. Google Workspace boosts communication and workflow
-              efficiency.
-            </div>
-            <div
-              className={
-                "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
-                poppinsfont
-              }
-            >
-              Learn More
-              <MoveUpRight />
-            </div>
+    <div className="container md:mt-24 my-12 md:p-0">
+      <div className="bg-[#F5F5F5] rounded-[24px] p-10 md:mx-8 flex flex-row flex-wrap md:flex-nowrap gap-8">
+        <div className="basis-full md:basis-4/12">
+          <h3
+            className={
+              "text-[#1D2A3B] font-[600] text-[24px] " + sourceserifprofont
+            }
+          >
+            Nest Nepal’s Microsoft 365 and Google Workspace have you covered.
+          </h3>
+          <div
+            className={
+              "text-[16px] leading-7 font-[400] mt-4 " + montserratfont
+            }
+          >
+            Microsoft 365 offers Word, Excel, Teams, and Outlook for enhanced
+            collaboration. Google Workspace boosts communication and workflow
+            efficiency.
           </div>
-          <div className="basis-full md:basis-4/12">
-            <div>
-              <Image
-                src="/images/gsuite/ot1.png"
-                width={500}
-                height={500}
-                alt="microsoft-365"
-              />
-            </div>
-            <h4
-              className={"font-[700] text-[16px] mt-4 " + sourceserifprofont}
-            >
-              Microsoft 365: Elevate your Business
-            </h4>
-            <div
-              className={
-                "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
-              }
-            >
-              Microsoft 365 is a comprehensive productivity suite offering apps
-              like Word, Excel, Teams, and Outlook, enhancing collaboration and
-              efficiency.
-            </div>
-            <div
-              className={
-                "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
-                poppinsfont
-              }
-            >
-              Get Started
-              <MoveUpRight />
-            </div>
+          <div
+            className={
+              "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
+              poppinsfont
+            }
+          >
+            Learn More
+            <MoveUpRight />
           </div>
-          <div className="basis-full md:basis-4/12">
-            <div>
-              <Image
-                src="/images/gsuite/ot3.png"
-                width={500}
-                height={500}
-                alt="zoho"
-              />
-            </div>
-            <h4
-              className={"font-[700] text-[16px] mt-4 " + sourceserifprofont}
-            >
-              Get Google Workspace Now
-            </h4>
-            <div
-              className={
-                "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
-              }
-            >
-              Get Google Workspace Now
-            </div>
-            <div
-              className={
-                "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
-                poppinsfont
-              }
-            >
-              Get Started
-              <MoveUpRight />
-            </div>
+        </div>
+        <div className="basis-full md:basis-4/12">
+          <div>
+            <Image
+              src="/images/gsuite/ot1.png"
+              width={500}
+              height={500}
+              alt="microsoft-365"
+            />
+          </div>
+          <h4 className={"font-[700] text-[16px] mt-4 " + sourceserifprofont}>
+            Microsoft 365: Elevate your Business
+          </h4>
+          <div
+            className={
+              "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
+            }
+          >
+            Microsoft 365 is a comprehensive productivity suite offering apps
+            like Word, Excel, Teams, and Outlook, enhancing collaboration and
+            efficiency.
+          </div>
+          <div
+            className={
+              "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
+              poppinsfont
+            }
+          >
+            Get Started
+            <MoveUpRight />
+          </div>
+        </div>
+        <div className="basis-full md:basis-4/12">
+          <div>
+            <Image
+              src="/images/gsuite/ot3.png"
+              width={500}
+              height={500}
+              alt="zoho"
+            />
+          </div>
+          <h4 className={"font-[700] text-[16px] mt-4 " + sourceserifprofont}>
+            Get Google Workspace Now
+          </h4>
+          <div
+            className={
+              "font-[400] text-[16px] text-[#393939] mt-2 " + montserratfont
+            }
+          >
+            Get Google Workspace Now
+          </div>
+          <div
+            className={
+              "text-primaryBlue text-[18px] font-[400] mt-8 flex items-center justify-start gap-3 " +
+              poppinsfont
+            }
+          >
+            Get Started
+            <MoveUpRight />
           </div>
         </div>
       </div>
