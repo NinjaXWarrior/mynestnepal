@@ -433,7 +433,7 @@ function HostingPlans() {
                   </>
                 </EachPlanBest>
                 {/* <!-- web pro plan starts here --> */}
-                <EachPlan
+                {/* <EachPlan
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Powerful"
@@ -507,7 +507,7 @@ function HostingPlans() {
                       </p>
                     </li>
                   </ul>
-                </EachPlan>
+                </EachPlan> */}
               </Slider>
             </SliderWrap>
           </div>

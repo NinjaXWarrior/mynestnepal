@@ -136,7 +136,7 @@ function Comparison() {
                       Renews at same price
                     </p>
                   </th>
-                  <th>
+                  {/* <th>
                     <p class="mb-2">Powerful</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
@@ -152,7 +152,7 @@ function Comparison() {
                     <p class="text-xs mb-2 font-normal text-gray-500">
                       Renews at same price
                     </p>
-                  </th>
+                  </th> */}
                 </tr>
               </thead>
             </table>
@@ -171,9 +171,9 @@ function Comparison() {
                   <td>
                     <i className="bi bi-check-lg"></i>
                   </td>
-                  <td>
+                  {/* <td>
                     <i className="bi bi-check-lg"></i>
-                  </td>
+                  </td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">
@@ -181,7 +181,7 @@ function Comparison() {
                   </td>
                   <td class="text-sm">2GB</td>
                   <td class="text-sm">4GB</td>
-                  <td class="text-sm">8GB</td>
+                  {/* <td class="text-sm">8GB</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">
@@ -189,13 +189,13 @@ function Comparison() {
                   </td>
                   <td class="text-sm">Unlimited</td>
                   <td class="text-sm">Unlimited</td>
-                  <td class="text-sm">Unlimited</td>
+                  {/* <td class="text-sm">Unlimited</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">Bandwidth</td>
                   <td class="text-sm">Unmetered</td>
                   <td class="text-sm">Unmetered</td>
-                  <td class="text-sm">Unmetered</td>
+                  {/* <td class="text-sm">Unmetered</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">
@@ -203,25 +203,25 @@ function Comparison() {
                   </td>
                   <td class="text-sm">Unmetered</td>
                   <td class="text-sm">Unmetered</td>
-                  <td class="text-sm">Unmetered</td>
+                  {/* <td class="text-sm">Unmetered</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">Databases</td>
                   <td class="text-sm">Unmetered</td>
                   <td class="text-sm">Unmetered</td>
-                  <td class="text-sm">Unmetered</td>
+                  {/* <td class="text-sm">Unmetered</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">Websites</td>
                   <td class="text-sm">1</td>
                   <td class="text-sm">5</td>
-                  <td class="text-sm">Unlimited</td>
+                  {/* <td class="text-sm">Unlimited</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">SSL</td>
                   <td class="text-sm">Free/Paid</td>
                   <td class="text-sm">Free/Paid</td>
-                  <td class="text-sm">Free/Paid</td>
+                  {/* <td class="text-sm">Free/Paid</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">
@@ -229,7 +229,7 @@ function Comparison() {
                   </td>
                   <td class="text-sm">2</td>
                   <td class="text-sm">4</td>
-                  <td class="text-sm">8</td>
+                  {/* <td class="text-sm">8</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">
@@ -241,9 +241,9 @@ function Comparison() {
                   <td class="text-sm">
                     <i className="bi bi-check-lg"></i>
                   </td>
-                  <td class="text-sm">
+                  {/* <td class="text-sm">
                     <i className="bi bi-check-lg"></i>
-                  </td>
+                  </td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">
@@ -255,9 +255,9 @@ function Comparison() {
                   <td class="text-sm">
                     <i className="bi bi-check-lg"></i>
                   </td>
-                  <td class="text-sm">
+                  {/* <td class="text-sm">
                     <i className="bi bi-check-lg"></i>
-                  </td>
+                  </td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">
@@ -269,15 +269,15 @@ function Comparison() {
                   <td class="text-sm">
                     <i className="bi bi-check-lg"></i>
                   </td>
-                  <td class="text-sm">
+                  {/* <td class="text-sm">
                     <i className="bi bi-check-lg"></i>
-                  </td>
+                  </td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">Dedicated vCPU</td>
                   <td class="text-sm">2 Cores </td>
                   <td class="text-sm">2 Cores </td>
-                  <td class="text-sm">4 Cores </td>
+                  {/* <td class="text-sm">4 Cores </td> */}
                 </tr>
               </tbody>
             </table>
@@ -307,13 +307,13 @@ function Comparison() {
                       </button>
                     </Link>
                   </th>
-                  <th>
+                  {/* <th>
                     <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/powerful&billingcycle=annually">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Select Plan
                       </button>
                     </Link>
-                  </th>
+                  </th> */}
                 </tr>
               </tfoot>
             </table>

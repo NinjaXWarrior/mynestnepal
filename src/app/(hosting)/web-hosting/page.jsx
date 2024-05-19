@@ -12,6 +12,7 @@ import AfterHero from "@/components/reusables/AfterHero";
 import SEOScript from "./components/SEOScript";
 import Hero from "./components/Hero";
 import BenefitsHeader from "./components/BenefitsHeader";
+import StartJourney from "@/components/StartJourney";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -51,6 +52,7 @@ function page() {
       <DomainSearch />
       <Benefits />
       <PeoplesChoice />
+      <StartJourney />
       <FAQS />
     </>
   );
