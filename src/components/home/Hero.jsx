@@ -30,7 +30,7 @@ const Hero = () => {
         ref={reference}
         class="text-[#424B57] bg-gradient-to-r from-[#FFFFFF] to-[#FFFFFF] relative"
       >
-        <div className="px-8 lg:px-16 pt-14 pb-14 md:pb-28 lg:py-0">
+        <div className="px-8 lg:px-16 pt-14 pb-24 md:pb-28 lg:py-0">
           <div className="md:container grid grid-cols-1 xl:grid-cols-2 w-full items-center">
             <div className="flex flex-col items-start justify-center lg:pt-16 lg:pb-28 md:px-6">
               <div className="relative w-fit">
