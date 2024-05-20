@@ -51,12 +51,12 @@ const Hero = () => {
 
               <h2
                 class={
-                  "w-full mt-3 mb-3 font-[600] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic text-[#242424] " +
+                  "w-full mt-3 mb-3 font-[600] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[32px] md:text-left lg:text-left relative leading-[48px] non-italic text-[#242424] " +
                   sourceserifprofont
                 }
               >
                 Scale the Summit of{" "}
-                <div className="text-primaryBlue border-[rgba(24,24,179,0.15)] border w-fit px-1 py-1 my-2 italic">
+                <div className="text-primaryBlue border-[rgba(24,24,179,0.15)] border w-fit px-1 py-1 my-2 italic whitespace-nowrap">
                   Hosting Excellence
                 </div>{" "}
                 with Nest Nepal.
@@ -156,7 +156,7 @@ const Hero = () => {
                 <Link
                   href="web-hosting"
                   className={
-                    "bg-primaryBlue rounded-lg py-[12px] px-[16px] md:px-[24px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out font-[500] text-white flex items-center justify-center " +
+                    "bg-primaryBlue whitespace-nowrap text-[14px] md:text-base rounded-lg py-[10px] md:py-[12px] px-[12px] md:px-[24px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out font-[500] text-white flex items-center justify-center " +
                     poppinsfont
                   }
                 >
@@ -165,7 +165,7 @@ const Hero = () => {
                 <Link
                   href="hosting"
                   className={
-                    "ms-6 bg-transparent rounded-lg py-[12px] px-[16px] md:px-[24px] text-[#424B57] border-2 border-[#424B57] transition-all duration-200 ease-in-out hover:bg-[#424B57] hover:text-white font-[500] flex items-center justify-center " +
+                    "ms-4 md:ms-6 bg-transparent whitespace-nowrap text-[14px] md:text-base rounded-lg py-[10px] md:py-[12px] px-[12px] md:px-[24px] text-[#424B57] border-2 border-[#424B57] transition-all duration-200 ease-in-out hover:bg-[#424B57] hover:text-white font-[500] flex items-center justify-center " +
                     poppinsfont
                   }
                 >
