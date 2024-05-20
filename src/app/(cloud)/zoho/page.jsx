@@ -20,19 +20,19 @@ import StartJourney from "@/components/StartJourney";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Zoho Mail in Nepal | Authorized Reseller | Zoho Workplace",
+  title: "Buy Zoho Workplace | Zoho Authorized Reseller - Nest Nepal",
   description:
-    "Buy Zoho Workplace or Mail in Nepal at Rs. 199 per month from Nest Nepal. Get your Zoho Mail or Workspace from Best Reseller in Nepal at an affordable with 24/7 support",
+    "Buy Zoho Workplace in Nepal at Rs. 449 per month from Nest Nepal. Get your Zoho Workplace from an Authorized Reseller in Nepal at an affordable price with 24/7 support.",
   keywords:
-    "Zoho workplace, zoho mail, zoho mail price, Email marketing, Email hosting, cloud storage, zoho mail pricing, zoho workplace pricing, Zoho email marketing, Zoho workplace in Nepal, Zoho Workplace pricing in Nepal, Zoho mail Nepal, Zoho providers in Nepal, Zoho hosting, Zoho hosting in Nepal",
+    "Zoho workplace, zoho workplace in nepal, zoho workplace nepal, zoho workspace, zoho mail, zoho email in nepal, zoho drive, zoho workdrve, zoho connect, zoho cliq, Zoho docs, Zoho meetings, Zoho workdrive in nepal, zoho hosting, zoho hosting in nepal, zoho hosting nepal",
   alternates: {
     canonical: "zoho/",
   },
 
   openGraph: {
-    title: "Buy Zoho Mail in Nepal | Authorized Reseller | Zoho Workplace",
+    title: "Buy Zoho Workplace | Zoho Authorized Reseller - Nest Nepal",
     description:
-      "Buy Zoho Workplace or Mail in Nepal at Rs. 199 per month from Nest Nepal. Get your Zoho Mail or Workspace from Best Reseller in Nepal at an affordable with 24/7 support",
+      "Buy Zoho Workplace in Nepal at Rs. 449 per month from Nest Nepal. Get your Zoho Workplace from an Authorized Reseller in Nepal at an affordable price with 24/7 support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "zoho/",
