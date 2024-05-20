@@ -22,9 +22,9 @@ export const metadata = {
 
   title: "Buy Zoho Mail in Nepal | Authorized Reseller - Nest Nepal",
   description:
-    "Buy Zoho Mail in Nepal at Rs. 199 per month from Nest Nepal. Get your Zoho Mail from Zoho Authorized Reseller in Nepal at an affordable price with 24/7 support.",
+    "Buy Zoho Mail in Nepal at Rs. 149 per month from Nest Nepal. Get your Zoho Mail from Zoho Authorized Reseller in Nepal at an affordable price with 24/7 support.",
   keywords:
-    "Zoho mail, zoho email, zoho mail nepal, zoho mail in nepal, zoho email nepal, zoho email in nepal, secure zoho email, email and collaboration, secure zoho mail and collaboration, zoho mail premium",
+    "Zoho mail, zoho email, zoho mail nepal, zoho mail in nepal, zoho email nepal, zoho email in nepal, secure zoho email, email and collaboration, secure zoho mail and collaboration, zoho mail premium in nepal, zoho mail lite, zoho mail premium",
   alternates: {
     canonical: "zoho-mail/",
   },
@@ -32,7 +32,7 @@ export const metadata = {
   openGraph: {
     title: "Buy Zoho Mail in Nepal | Authorized Reseller - Nest Nepal",
     description:
-      "Buy Zoho Mail in Nepal at Rs. 199 per month from Nest Nepal. Get your Zoho Mail from Zoho Authorized Reseller in Nepal at an affordable price with 24/7 support.",
+      "Buy Zoho Mail in Nepal at Rs. 149 per month from Nest Nepal. Get your Zoho Mail from Zoho Authorized Reseller in Nepal at an affordable price with 24/7 support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "zoho-mail/",

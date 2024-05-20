@@ -8,7 +8,7 @@ const SEOScript = () => {
         "@context": "http://schema.org/",
         "@type": "Product","name": "Zoho Mail",
         "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
-        "description": "Buy Zoho Mail in Nepal at Rs. 199 per month from Nest Nepal. Get your Zoho Mail from Zoho Authorized Reseller in Nepal at an affordable price with 24/7 support.",
+        "description": "Buy Zoho Mail in Nepal at Rs. 149 per month from Nest Nepal. Get your Zoho Mail from Zoho Authorized Reseller in Nepal at an affordable price with 24/7 support.",
         "sku": "zoho mail",
         "brand": { "@type": "Brand", "name": "Nest Nepal" },
                      
@@ -16,8 +16,8 @@ const SEOScript = () => {
         "offers": {
             "@type": "AggregateOffer",
             "priceCurrency": "NPR",
-            "lowprice": "199",
-            "highprice": "799",
+            "lowprice": "149",
+            "highprice": "649",
 "offercount": "5"
         }
     }

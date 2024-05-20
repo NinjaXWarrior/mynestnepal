@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-function MenuItem({ href, menuName, handleClick, children }) {
+function MenuItem({ href, menuName, menuDesc, handleClick, children }) {
   return (
     <Link href={href} onClick={handleClick}>
       <button
@@ -9,11 +9,14 @@ function MenuItem({ href, menuName, handleClick, children }) {
       >
         <div
           type="button"
-          class="mr-5 inline-flex items-center rounded-lg bg-[#D7E9FD] p-2.5 text-sm font-medium text-white"
+          class="mr-4 pt-1 inline-flex items-center rounded-lg text-sm font-medium text-white"
         >
           {children}
         </div>
-        <div class="text-left">{menuName}</div>
+        <div className="flex flex-col items-start justify-start gap-[2px]">
+          <div class="text-left">{menuName}</div>
+          <div class="text-left text-[12px] text-gray-500">{menuDesc}</div>
+        </div>
       </button>
     </Link>
   );
