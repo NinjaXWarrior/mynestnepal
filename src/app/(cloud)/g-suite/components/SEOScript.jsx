@@ -16,9 +16,9 @@ const SEOScript = () => {
              "address" : {
                  "@type": "PostalAddress",
                  "addressCountry": "NP",
-                 "addressLocality": "Kathmandu",
+                 "addressLocality": "Lalitpur",
                  "postalCode": "44600",
-                 "streetAddress": "Birendrachowk, Kathmandu",
+                 "streetAddress": "Bhanimandal, Lalitpur",
                  "addressRegion": "NP "
              },
              "contactPoint" : {
@@ -36,31 +36,25 @@ const SEOScript = () => {
            {
                "@type": "WebSite",
                "name": "Nest Nepal | Best Web Hosting in Nepal",
-               "url": "https://www.nestnepal.com/"
+               "url": "https://nestnepal.com/"
            },
          {
          "@type": "Product","name": "Google Workspace",
                        "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
-                       "description": "Buy G-Suite in Nepal at Rs. 499 per month from Nest Nepal. Get your Google WorkSpace from Nepal's Best Reseller at an affordable price with 24/7 Support.",
+                       "description": "Buy G-Suite in Nepal at Rs. 420 per month from Nest Nepal. Get your Google WorkSpace from Nepal's Best Reseller at an affordable price with 24/7 Support.",
                        "sku": "g-suite",
                        "brand": { "@type": "Brand", "name": "Nest Nepal" },
-                       "review": {
-                           "@type": "Review",
-                           "reviewRating": { "@type": "Rating", "ratingValue": "4.6", "bestRating": "5" },
-                           "author": { "@type": "Organization", "name": "Nest Nepal" }
-                       },
-                            
-                       "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "7860" },
-                       "offers": {
-                           "@type": "AggregateOffer",
-                           "priceCurrency": "NPR",
-                           "lowprice": "499",
-                           "highprice": "2999",
-             "offercount": "5"
-                       }
+                      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "7860" },
+        "offers": {
+            "@type": "AggregateOffer",
+            "priceCurrency": "NPR",
+            "lowprice": "420",
+            "highprice": "2999",
+"offercount": "5"
+        }
        }
         ]
-       },
+       }
       `,
     };
   };
