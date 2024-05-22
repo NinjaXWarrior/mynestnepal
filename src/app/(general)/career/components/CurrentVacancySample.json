@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "post": "Customer Service Representative",
+    "post_desc" : "We're seeking a talented UI/UX Designer who can blend creativity with functionality, craft intuitive user experiences, and elevate our digital platforms to new heights.",
+    "type": "Full Time",
+    "salary": "NPR. 20000 - 30000",
+    "start_date": "Feb 24",
+    "location": "Bhanimandal, Lalitpur",
+    "job_desc": "As a Senior Machine Learning Engineer at Leapfrog Technology, you will be at the forefront of shaping the future of data-driven solutions. You'll contribute significantly to the development of innovative ML projects, lead and mentor a talented team, and work collaboratively across functions to turn complex business.",
+    "job_requirement": ["Bachelor's Degree in any field", "Good communication skills in English and Nepali", "Basic computer skills", "Good interpersonal skills"],
+    "buttonName": "Apply Now",
+    "applyLink": "http://localhost:3000/apply-now/1/"
+  },
+  {
+    "post": "Didn't find a suitable job for you?",
+    "location": "Apply now and we will record your cv now for future openings !",
+    "buttonName": "Send Now",
+    "applyLink": "mailto:hr@nestnepal.com.np"
+  }
+]

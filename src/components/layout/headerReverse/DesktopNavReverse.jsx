@@ -237,6 +237,21 @@ const DesktopNavReverse = () => {
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItemReverse
+                            menuName="Free Website Migration"
+                            menuDesc="Effortlessly Transfer Your Website Without Any Cost Involved"
+                            href="/migrate-to-nest-nepal"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src="/images/navbar/migrate.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
+                            />
+                          </NavItemReverse>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItemReverse
                             menuName="Transfer Your Domain"
                             menuDesc="Seamlessly Move to Enjoy Enhanced Features and Support"
                             href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer"
@@ -618,6 +633,21 @@ const DesktopNavReverse = () => {
                               alt="Django Hosting"
                             />
                           </NavItemReverse>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            handleNavbarContentState={handleNavbarContentState}
+                            menuName="Nepal Windows VPS Hosting"
+                            menuDesc="Reliable, Scalable, and Secure Windows VPS Hosting Solutions"
+                            href="/window-vps/"
+                          >
+                            <Image
+                              src="/images/navbar/win.png"
+                              width={40}
+                              height={40}
+                              alt="Django Hosting"
+                            />
+                          </NavItem>
                         </li>
                       </ul>
                     </div>

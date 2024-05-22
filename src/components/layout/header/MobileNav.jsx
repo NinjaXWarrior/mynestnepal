@@ -134,6 +134,21 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                   <li className="text-sm menu-bold">
                     <MenuItem
+                      menuName="Free Website Migration"
+                      menuDesc="Effortlessly Transfer Your Website Without Any Cost Involved"
+                      href="/migrate-to-nest-nepal"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src="/images/navbar/migrate.png"
+                        width={40}
+                        height={40}
+                        alt="Web Hosting"
+                      />
+                    </MenuItem>
+                  </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
                       menuName="Transfer Your Domain"
                       menuDesc="Seamlessly Move to Enjoy Enhanced Features and Support"
                       href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer"
@@ -460,6 +475,21 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                     >
                       <Image
                         src="/images/navbar/int.png"
+                        width={40}
+                        height={40}
+                        alt="Django Hosting"
+                      />
+                    </MenuItem>
+                  </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      handleClick={handleClick}
+                      menuName="Nepal Windows VPS Hosting"
+                      menuDesc="Reliable, Scalable, and Secure Windows VPS Hosting Solutions"
+                      href="/window-vps/"
+                    >
+                      <Image
+                        src="/images/navbar/win.png"
                         width={40}
                         height={40}
                         alt="Django Hosting"

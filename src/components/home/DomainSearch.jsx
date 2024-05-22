@@ -3,10 +3,21 @@
 import React, { useEffect } from "react";
 import { sourceserifprofont } from "../font/sourceserifpro";
 import { poppinsfont } from "../font/poppins";
+import { Search } from "lucide-react";
 
 const DomainSearch = () => {
   const [domain, setDomain] = React.useState("");
   const [actionQuery, setActionQuery] = React.useState("");
+
+  const [isMobile, setIsMobile] = React.useState(false);
+
+  useEffect(() => {
+    if (window?.innerWidth < 768) {
+      setIsMobile(true);
+    } else {
+      setIsMobile(false);
+    }
+  }, []);
 
   useEffect(() => {
     return setActionQuery(
@@ -30,7 +41,7 @@ const DomainSearch = () => {
             </div>
             <h2
               className={
-                "font-[700] text-5xl mt-4 w-full text-center " +
+                "font-[700] text-4xl md:text-5xl mt-4 w-full text-center " +
                 sourceserifprofont
               }
             >
@@ -54,8 +65,14 @@ const DomainSearch = () => {
                     onChange={(e) => setDomain(e.target.value)}
                   />
                 </div>
-                <button className="ms-4 bg-black text-white px-10 md:px-20 py-2 rounded-lg transition-all duration-300 ease-in-out absolute right-2 top-[50%] -translate-y-[50%]">
-                  Search
+                <button className={`ms-4 bg-black text-white ${isMobile && "!px-2"} px-10 md:px-20 py-2 rounded-lg transition-all duration-300 ease-in-out absolute right-2 top-[50%] -translate-y-[50%]`}>
+                  {isMobile ? (
+                    <>
+                      <Search size={20} />
+                    </>
+                  ) : (
+                    "Search"
+                  )}
                 </button>
               </form>
             </div>

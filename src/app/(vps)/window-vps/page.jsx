@@ -15,6 +15,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import AfterHero from "@/components/reusables/AfterHero";
 import StartJourney from "@/components/StartJourney";
+import WorldMap from "@/components/home/WorldMap";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,7 +49,8 @@ export default async function page() {
       <HostingPlans />
       <BenefitsOfNepalVPS />
       <WeLoveHelping />
-      <Comparision />
+      {/* <Comparision /> */}
+      <WorldMap />
       <div id="whynest">
         <BenefitsHeader />
         <RightLeft

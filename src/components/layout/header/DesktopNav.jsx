@@ -208,7 +208,7 @@ const DesktopNav = () => {
                   <div className="grid grid-cols-4 container mx-auto w-full justify-between items-start">
                     <div>
                       <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
-                      Domain Information
+                        Domain Information
                       </p>
 
                       <ul className="space-y-2">
@@ -221,6 +221,21 @@ const DesktopNav = () => {
                           >
                             <Image
                               src="/images/navbar/search.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Free Website Migration"
+                            menuDesc="Effortlessly Transfer Your Website Without Any Cost Involved"
+                            href="/migrate-to-nest-nepal"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src="/images/navbar/migrate.png"
                               width={40}
                               height={40}
                               alt="Web Hosting"
@@ -605,6 +620,21 @@ const DesktopNav = () => {
                           >
                             <Image
                               src="/images/navbar/int.png"
+                              width={40}
+                              height={40}
+                              alt="Django Hosting"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            handleNavbarContentState={handleNavbarContentState}
+                            menuName="Nepal Windows VPS Hosting"
+                            menuDesc="Reliable, Scalable, and Secure Windows VPS Hosting Solutions"
+                            href="/window-vps/"
+                          >
+                            <Image
+                              src="/images/navbar/win.png"
                               width={40}
                               height={40}
                               alt="Django Hosting"
