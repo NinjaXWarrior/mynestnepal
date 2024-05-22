@@ -12,7 +12,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import Link from "next/link";
 
 function HostingPlans() {
-  const [billingCycle, setBillingCycle] = useState("anually");
+  const [billingCycle, setBillingCycle] = useState("annually");
 
   const [selectedPlan, setSelectedPlan] = useState("np-2");
 
