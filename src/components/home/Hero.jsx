@@ -67,8 +67,9 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                Join thousands of satisfied clients who have trusted us to power
-                their online success.
+                Enjoy faster page load times, bulletproof security and 24/7
+                friendly support. Join over 50,000+ customers who rely on us for
+                a robust online foundation.
               </p>
               {/* 
               <div
