@@ -12,7 +12,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import Link from "next/link";
 
 function HostingPlans() {
-  const [billingCycle, setBillingCycle] = useState("triennially");
+  const [billingCycle, setBillingCycle] = useState("anually");
 
   const [selectedPlan, setSelectedPlan] = useState("np-2");
 
@@ -117,6 +117,8 @@ function HostingPlans() {
       ipv4: 1,
       bandwidth: "Unmetered",
       rootAccess: true,
+      buyLink:
+        "https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-6",
     },
   });
 
