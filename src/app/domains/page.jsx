@@ -8,6 +8,8 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import Benefits from "./components/Benefits";
 import SEOScript from "./components/SEOScript";
+import DomainSearch from "@/components/home/DomainSearch";
+import StartJourney from "@/components/StartJourney";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -53,7 +55,6 @@ export default async function page() {
         and transfer your domain name away without your permission."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        iconsrc="/images/domains/lrs1.png"
       />
       <LeftRight
         subtitle="#2 ID Protection"
@@ -66,7 +67,6 @@ export default async function page() {
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="/whois"
         buttonName="WHOIS Lookup"
-        iconsrc="/images/domains/lrs2.png"
       />
       <RightLeft
         subtitle="#3 Local Identity"
@@ -76,9 +76,10 @@ export default async function page() {
         des="Your domain name is your digital identity, crucial for standing out online. With domain registration, infuse local flavor into your brand's online presence, connecting authentically with local audiences."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        iconsrc="/images/domains/lrs3.png"
       />
+      <DomainSearch />
       <PeoplesChoice />
+      <StartJourney />
       <FAQS />
     </>
   );

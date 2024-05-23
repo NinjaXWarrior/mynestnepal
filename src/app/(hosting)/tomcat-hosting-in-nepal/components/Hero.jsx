@@ -93,8 +93,8 @@ function Hero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <section className="bg-[url('/images/tomcat/main.png')] bg-cover md:bg-contain bg-center bg-no-repeat px-4 lg:px-16 py-8 md:my-8 bg-[4F3F3F3]">
-        <div className="flex flex-col items-center justify-start min-h-[50vh] md:min-h-[60vh]">
+      <section className="md:bg-[url('/images/tomcat/main.png')] bg-cover md:bg-contain bg-center bg-no-repeat px-4 lg:px-16 py-8 md:my-8 bg-[4F3F3F3]">
+        <div className="flex flex-col items-center justify-start md:min-h-[60vh]">
           <h1
             class={
               "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[32px] relative leading-[48px] non-italic text-[#363636] text-center max-w-[900px] " +
