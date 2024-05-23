@@ -104,7 +104,7 @@ function Comparision() {
                     <p class="mb-2">Business Starter</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      {updatedPrices["business-starter"] / 12}
+                      420
                       <span class="text-xl font-[Poppins] font-normal">
                         /user/mo
                       </span>
