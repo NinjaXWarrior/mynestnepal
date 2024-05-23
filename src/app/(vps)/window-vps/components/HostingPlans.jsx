@@ -222,7 +222,7 @@ function HostingPlans() {
             </div>
           </div>
 
-          <div className="flex items-center justify-center gap-8 w-full mt-12 pb-10 md:pb-0 relative">
+          <div className="flex items-center justify-center gap-8 w-full mt-12 pb-10 md:pb-0 relative flex-wrap">
             {/* <div className="flex flex-col items-center justify-center">
               <div className={`mb-2 text-[#393939] font-[500] ${poppinsfont}`}>
                 Base-Level VPS
@@ -343,9 +343,9 @@ function HostingPlans() {
             </div>
           </div>
 
-          <div className="grid grid-cols-6 mt-12 gap-10">
-            <div className="col-span-4 border border-[#E3E3E3] rounded-lg p-5 flex flex-col items-center justify-center">
-              <div className="grid grid-cols-3 w-full divide-x-[1px] pb-8">
+          <div className="grid grid-cols-1 md:grid-cols-6 mt-12 gap-10">
+            <div className="col-span-1 md:col-span-4 border border-[#E3E3E3] rounded-lg p-5 flex flex-col items-center justify-center">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-0 w-full md:divide-x-[1px] pb-8">
                 <div className="flex flex-col items-center justify-center">
                   <div
                     className={`text-[#393939] font-[500] text-[24px] ${poppinsfont}`}
@@ -526,7 +526,7 @@ function HostingPlans() {
                 >
                   All VPS Plan Includes :
                 </div>
-                <div className="grid grid-cols-2 w-full mt-4">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-0 w-full mt-4">
                   <div className="flex flex-col items-start justify-start gap-2">
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
@@ -594,7 +594,7 @@ function HostingPlans() {
                 </div>
               </div>
             </div>
-            <div className="col-span-2 bg-[#F8F8F8] p-5 rounded-lg flex flex-col items-start justify-start">
+            <div className="col-span-1 md:col-span-2 bg-[#F8F8F8] p-5 rounded-lg flex flex-col items-start justify-start">
               <div
                 className={`text-[#393939] font-[600] text-[20px] ${montserratfont}`}
               >
