@@ -44,12 +44,12 @@ export default async function page() {
       <SEOScript />
       <Hero />
       <TrustedBy />
+      {/* <AWSFeatures /> */}
       {/* <AfterHero /> */}
-      {/* <WhatWeDo /> */}
+      <WhatWeDo />
       <ImageCards />
       <WhatAreAWS />
       <WhyNest /> 
-      {/* <AWSFeatures /> */}
       <DomainSearch />
       <OtherSimilar />
       <FAQS />

@@ -1,12 +1,25 @@
+"use client";
+
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Showcase from "@/components/reusables/domains/Showcase";
+import { Search } from "lucide-react";
 import { Globe } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
 function Hero() {
+  const [isMobile, setIsMobile] = React.useState(false);
+
+  React.useEffect(() => {
+    if (window.innerWidth < 768) {
+      setIsMobile(true);
+    } else {
+      setIsMobile(false);
+    }
+  }, []);
+
   return (
     <section
       class="px-4 lg:px-12 bg-gradient-to-r from-primaryBlue to-primaryBlue text-white bg-contain bg-right bg-no-repeat relative"
@@ -41,10 +54,10 @@ function Hero() {
         className="absolute hidden md:block right-40 bottom-20 opacity-20"
       />
       <div class="container mx-auto flex flex-col items-center py-20 gap-5 text-center">
-        <h1 class={"text-5xl font-extrabold " + sourceserifprofont}>
+        <h1 class={"text-4xl md:text-5xl font-extrabold " + sourceserifprofont}>
           Choose a Best Name for your Business.
         </h1>
-        <span class={"text-lg " + poppinsfont}>
+        <span class={"text-[16px] md:text-lg " + poppinsfont}>
           Register your Domain at Nepal's No.1 Domain Registrar & Get your
           Business online Today with our Web Hosting Plans.
         </span>
@@ -65,7 +78,7 @@ function Hero() {
             type="submit"
             class="rounded-md px-5 md:px-12 uppercase font-medium bg-[#111111] text-white w-fit"
           >
-            search
+            {isMobile ? <Search size={20} /> : "Search"}
           </button>
         </form>
         <div class="domain-showcase grid grid-cols-3 lg:grid-cols-6 gap-5">
