@@ -26,7 +26,7 @@ export const metadata = {
   description:
     "Buy Windows VPS hosting in Nepal at Rs. 3475 per month from Nest Nepal. Get the best Windows VPS Server with dedicated CPU, RAM & storage with 24/7 Support.",
   alternates: {
-    canonical: "windows-vps/",
+    canonical: "window-vps/",
   },
 
   openGraph: {
@@ -35,7 +35,7 @@ export const metadata = {
       "Buy Windows VPS hosting in Nepal at Rs. 3475 per month from Nest Nepal. Get the best Windows VPS Server with dedicated CPU, RAM & storage with 24/7 Support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
-    url: "windows-vps/",
+    url: "window-vps/",
   },
 };
 
