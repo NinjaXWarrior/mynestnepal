@@ -16,6 +16,7 @@ import OurPlans from "@/components/home/OurPlans";
 import WorldMap from "@/components/home/WorldMap";
 import Benefits from "@/components/home/Benefits";
 import StartJourney from "@/components/StartJourney";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,7 +41,7 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <>
+    <Suspense>
       <SEOScript />
       <SEOSchema />
       <Hero />
@@ -77,6 +78,6 @@ export default function Home() {
       <PeoplesChoice />
       <StartJourney />
       <FAQS />
-    </>
+    </Suspense>
   );
 }
