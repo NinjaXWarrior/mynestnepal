@@ -20,22 +20,22 @@ import WorldMap from "@/components/home/WorldMap";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "#1 High Performance Nepal Based VPS Hosting - Nest Nepal",
+  title: "Buy Windows VPS Hosting | Windows VPS Server - Nest Nepal",
   keywords:
-    "local server in nepal, local server, nepal based vps, vps in nepal, nepal based vps hosting, vps located in nepal",
+    "windows vps, windows vps server, windows vps in nepal, windows vps nepal, windows vps server in nepal, windows vps hosting in  nepal, windows vps hosting nepal, windows vps provider, vps os windows, cheap windows vps, cheap windows vps hosting, cheap windows vps server, windows 10 vps hosting",
   description:
-    "Get High-Performance Nepal based VPS Hosting with all the scalability, power, and security. Get started in just Rs. 999 with local VPS hosting in Nepal.",
+    "Buy Windows VPS hosting in Nepal at Rs. 3475 per month from Nest Nepal. Get the best Windows VPS Server with dedicated CPU, RAM & storage with 24/7 Support.",
   alternates: {
-    canonical: "nepal-based-vps-hosting/",
+    canonical: "windows-vps/",
   },
 
   openGraph: {
-    title: "#1 High Performance Nepal Based VPS Hosting - Nest Nepal",
+    title: "Buy Windows VPS Hosting | Windows VPS Server - Nest Nepal",
     description:
-      "Get High-Performance Nepal based VPS Hosting with all the scalability, power, and security. Get started in just Rs. 999 with local VPS hosting in Nepal.",
+      "Buy Windows VPS hosting in Nepal at Rs. 3475 per month from Nest Nepal. Get the best Windows VPS Server with dedicated CPU, RAM & storage with 24/7 Support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
-    url: "nepal-based-vps-hosting/",
+    url: "windows-vps/",
   },
 };
 
