@@ -135,7 +135,7 @@ const Hero = () => {
               <div className="flex items-center justify-center relative border-b-[1px] border-b-[#1818b3]">
                 <Image
                   src="/images/windows/main.png"
-                  alt="vps hosting"
+                  alt="Windows VPS hosting in Nepal"
                   width={750}
                   height={750}
                   className="z-[1]"
@@ -154,7 +154,7 @@ const Hero = () => {
                   Available Only at
                 </div>
                 <div className="font-['Yeseva_One'] font-[700] text-[24px] text-primaryOrange mt-1 leading-8">
-                  <span className="text-[24px]">Rs.</span> 150
+                  <span className="text-[24px]">Rs.</span> 3475
                   <span className="text-[32px]">/mo</span>
                 </div>
                 <Link href="#plans" className="mt-6 w-full">

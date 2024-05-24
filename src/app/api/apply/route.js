@@ -19,11 +19,11 @@ export const POST = async (req, res) => {
     const attachment = [
       {
         filename: "cv_" + file.name,
-        content: file.data,
+        content: Buffer.from(await file.arrayBuffer()),
       },
       {
         filename: "cover_" + cover.name,
-        content: cover.data,
+        content: Buffer.from(await cover.arrayBuffer()),
       },
     ];
 
@@ -42,7 +42,7 @@ export const POST = async (req, res) => {
     `;
 
     try {
-      await sendMail(mailData, attachment, "New Job Application");
+      await sendMail(mailData, attachment, "New Job Application", "hr@nestnepal.com.np");
       return NextResponse.json({ message: "Job applied successfully !" });
     } catch (error) {
       return NextResponse.json(

@@ -10,6 +10,7 @@ import AWSFeatures from "./components/AWSFeatures";
 
 import DomainSearch from "@/components/home/DomainSearch";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import StartJourney from "@/components/StartJourney";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -46,6 +47,7 @@ export default async function page() {
       <AWSFeatures />
       <DomainSearch />
       <PeoplesChoice />
+      <StartJourney />
       <FAQS />
     </>
   );
