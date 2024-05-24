@@ -212,7 +212,7 @@ function HostingPlans() {
               id="plans"
             >
               Customize Your{" "}
-              <span className="text-primaryBlue">VPS Hosting</span> Plan
+              <span className="text-primaryBlue">VPS </span> Plan
             </h2>
             <div
               className={`text-[#707070] font-[500] text-[18px] ${poppinsfont}`}

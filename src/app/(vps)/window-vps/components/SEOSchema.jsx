@@ -8,66 +8,80 @@ const SEOSchema = () => {
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "What is Nepal Based VPS Hosting ? Is the VPS Present Physically in Nepal ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Nepal Based VPS Hosting is one of our Most Selling VPS Hosting Plans where We have your Virtual Private Server directly provided From Our own Nepal based Datacenters & Architecture. Yes, The VPS is Physically present in Nepal at Kathmandu. This ensures that you have the highest speed possible and minimal latency for your Online Applications."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Do I get the Root Access for the VPS ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, We do Provide Root access for the Nepal based VPS, You’re free to Provision the Web App of your choice without any Permission Limitations. That’s What Nepal Based VPS Hosting is meant for."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "How much is an Average Latency if Pinged ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The Average Latency is Around 5-10ms if pinged even at peak hours."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "Can you Provide us any Example of Site Hosted at Nepal Based VPS?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                  "text": "Yes, Our main Website “nestnepal.com” and our client portal “myaccount.nestnepal.com” are hosted on Nepal Based VPS. This is done to ensure transparency among our clients, That’s how it works at Nest Nepal."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "Do you provide Control Panel along with the VPS ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "We do provide Control Panel with the VPS and a facility of installing it too."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "Can I Put cPanel on it and Resell it to Other Clients ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "We at Nest Nepal are transparent about any restrictions we have. Thus, we have no restriction regarding usage and consumption."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "Can I add storage immediately if my website traffic exceeds the storage limit?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, For a very minimal amount, you can add additional storage of your requirements."
-                }
+          {
+            "@type": "Question",
+            "name": "What is Windows VPS Hosting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Windows VPS Hosting is a type of web hosting where a virtual private server runs on a Windows operating system, offering dedicated resources and greater control compared to shared hosting."
             }
-
-                ]
-    }
-
+          },
+          {
+            "@type": "Question",
+            "name": "How does Nest Nepal ensure the security of Windows VPS Hosting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nest Nepal ensures security through advanced firewalls, regular security updates, malware scanning, and DDoS protection to safeguard your VPS environment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I upgrade my Windows VPS plan later?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can easily upgrade your Windows VPS plan at any time to accommodate increased resource needs or traffic growth."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I manage my Windows VPS Hosting account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can manage your Windows VPS Hosting account through our user-friendly control panel, which allows you to monitor performance, manage resources, and install applications."
+            }
+          },
+       {
+            "@type": "Question",
+            "name": "What are the benefits of using Windows VPS Hosting over shared hosting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Windows VPS Hosting provides dedicated resources, improved performance, enhanced security, and greater customization options compared to shared hosting."
+            }
+          },
+       {
+            "@type": "Question",
+            "name": "Can I install custom software on my Windows VPS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you have full administrative access to install and configure any software that is compatible with your Windows VPS."
+            }
+          },
+       {
+            "@type": "Question",
+            "name": "What versions of Windows Server are supported by Nest Nepal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nest Nepal supports various versions of Windows Server, including Windows Server 2016, 2019, and the latest 2022 edition."
+            }
+          },
+       {
+            "@type": "Question",
+            "name": "Can I host multiple websites on a single Windows VPS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can host multiple websites on a single Windows VPS, depending on the resources and capacity of your chosen plan."
+            }
+          },
+      {
+            "@type": "Question",
+            "name": "How does Nest Nepal handle backups for Windows VPS Hosting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nest Nepal provides regular automated backups to ensure your data is safe and can be restored quickly in case of any issues."
+            }
+          }
+        ]
+      }      
       `,
     };
   };

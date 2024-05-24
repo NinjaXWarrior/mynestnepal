@@ -10,6 +10,7 @@ import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import DomainSearch from "@/components/home/DomainSearch";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import StartJourney from "@/components/StartJourney";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -46,6 +47,7 @@ export default async function page() {
       <GCPFeatures />
       <DomainSearch />
       <PeoplesChoice />
+      <StartJourney />
       <FAQS />
     </>
   );

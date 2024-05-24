@@ -1,7 +1,7 @@
 import * as nodemailer from "nodemailer";
 import { logger } from "@/utils/logger.util";
 
-export async function sendMail(mailData, attachments, subject) {
+export async function sendMail(mailData, attachments, subject, mailTo) {
   var transporter = nodemailer.createTransport({
     host: process.env.NODEMAILER_HOST,
     port: process.env.NODEMAILER_PORT,
@@ -13,7 +13,7 @@ export async function sendMail(mailData, attachments, subject) {
 
   var mailOptions = {
     from: process.env.NODEMAILER_EMAIL,
-    to: process.env.MAIL_TO,
+    to: mailTo || process.env.MAIL_TO,
     subject: subject || "Get a Quote Request",
     html: mailData,
     attachments: attachments || [],
