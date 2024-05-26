@@ -635,7 +635,7 @@ const DesktopNavReverse = () => {
                           </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
-                          <NavItem
+                          <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="Nepal Windows VPS Hosting"
                             menuDesc="Reliable, Scalable, and Secure Windows VPS Hosting Solutions"
@@ -647,7 +647,7 @@ const DesktopNavReverse = () => {
                               height={40}
                               alt="Django Hosting"
                             />
-                          </NavItem>
+                          </NavItemReverse>
                         </li>
                       </ul>
                     </div>

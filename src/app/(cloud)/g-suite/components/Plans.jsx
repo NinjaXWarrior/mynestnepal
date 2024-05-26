@@ -712,7 +712,7 @@ function Plans() {
                           />
                           <p class="text-sm">
                             HD Video Calls{" "}
-                            <span class="font-semibold">(250 Users)</span>
+                            <span class="font-semibold">(500 Users)</span>
                           </p>
                         </li>
                         <li class="flex items-center gap-3">
@@ -903,10 +903,7 @@ function Plans() {
                             height={30}
                             alt="google meet"
                           />
-                          <p class="text-sm">
-                            HD Video Calls{" "}
-                            <span class="font-semibold">(250 Users)</span>
-                          </p>
+                          <p class="text-sm">HD Video Calls</p>
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
