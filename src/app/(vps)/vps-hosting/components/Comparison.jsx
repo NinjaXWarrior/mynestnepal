@@ -10,13 +10,10 @@ import whmcsData from "@/data/whmcs.json";
 
 function Comparison() {
   const [updatedPrices, setUpdatedPrices] = useState({
-    "vps-1c-2g": 0,
-    "vps-2c-2g": 0,
-    "vps-3c-4g": 0,
-    "vps-4c-8g": 0,
-    "vps-4c-16g": 0,
-    "vps-8c-16g": 0,
-    "vps-8c-32g": 0,
+    "vps-essential": 0,
+    "vps-plus": 0,
+    "vps-pro": 0,
+    "vps-ultimate": 0,
   });
 
   useMemo(() => {
@@ -24,40 +21,25 @@ function Comparison() {
       const data = whmcsData.products.product;
 
       data.map((item) => {
-        if (item.slug === "vps-1c-2g") {
+        if (item.slug === "vps-essential") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "vps-1c-2g": item.pricing.NPR.annually,
+            "vps-essential": item.pricing.NPR.annually,
           }));
-        } else if (item.slug === "vps-2c-2g") {
+        } else if (item.slug === "vps-plus") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "vps-2c-2g": item.pricing.NPR.annually,
+            "vps-plus": item.pricing.NPR.annually,
           }));
-        } else if (item.slug === "vps-3c-4g") {
+        } else if (item.slug === "vps-pro") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "vps-3c-4g": item.pricing.NPR.annually,
+            "vps-pro": item.pricing.NPR.annually,
           }));
-        } else if (item.slug === "vps-4c-8g") {
+        } else if (item.slug === "vps-ultimate") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "vps-4c-8g": item.pricing.NPR.annually,
-          }));
-        } else if (item.slug === "vps-4c-16g") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "vps-4c-16g": item.pricing.NPR.annually,
-          }));
-        } else if (item.slug === "vps-8c-16g") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "vps-8c-16g": item.pricing.NPR.annually,
-          }));
-        } else if (item.slug === "vps-8c-32g") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "vps-8c-32g": item.pricing.NPR.annually,
+            "vps-ultimate": item.pricing.NPR.annually,
           }));
         }
       });
@@ -126,10 +108,10 @@ function Comparison() {
                   Plans & Features
                 </th>
                 <th>
-                  <p class="mb-2">VPS-1</p>
+                  <p class="mb-2">VPS-Essential</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    {updatedPrices["vps-1c-2g"] / 12}
+                    {updatedPrices["vps-essential"] / 12}
                     <span class="text-xl font-[Poppins] font-normal"> /mo</span>
                   </p>
                   <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
@@ -140,10 +122,10 @@ function Comparison() {
                   </p>
                 </th>
                 <th>
-                  <p class="mb-2">VPS-2</p>
+                  <p class="mb-2">VPS-Plus</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    {updatedPrices["vps-2c-2g"] / 12}
+                    {updatedPrices["vps-plus"] / 12}
                     <span class="text-xl font-[Poppins] font-normal"> /mo</span>
                   </p>
                   <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
@@ -154,10 +136,10 @@ function Comparison() {
                   </p>
                 </th>
                 <th>
-                  <p class="mb-2">VPS-3</p>
+                  <p class="mb-2">VPS-Pro</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    {updatedPrices["vps-3c-4g"] / 12}
+                    {updatedPrices["vps-pro"] / 12}
                     <span class="text-xl font-[Poppins] font-normal"> /mo</span>
                   </p>
                   <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
@@ -168,52 +150,10 @@ function Comparison() {
                   </p>
                 </th>
                 <th>
-                  <p class="mb-2">VPS-4</p>
+                  <p class="mb-2">VPS-Ultimate</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    {updatedPrices["vps-4c-8g"] / 12}
-                    <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-                  </p>
-                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                    With a 3-yr term (70% savings)
-                  </p>
-                  <p class="text-xs mb-2 font-normal text-gray-500">
-                    Renews at same price
-                  </p>
-                </th>
-                <th>
-                  <p class="mb-2">VPS-4+</p>
-                  <p class="text-4xl font-bold gap-3">
-                    <span class="text-lg">रू.</span>
-                    {updatedPrices["vps-4c-16g"] / 12}
-                    <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-                  </p>
-                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                    With a 3-yr term (70% savings)
-                  </p>
-                  <p class="text-xs mb-2 font-normal text-gray-500">
-                    Renews at same price
-                  </p>
-                </th>
-                <th>
-                  <p class="mb-2">VPS-8</p>
-                  <p class="text-4xl font-bold gap-3">
-                    <span class="text-lg">रू.</span>
-                    {updatedPrices["vps-8c-16g"] / 12}
-                    <span class="text-xl font-[Poppins] font-normal"> /mo</span>
-                  </p>
-                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                    With a 3-yr term (70% savings)
-                  </p>
-                  <p class="text-xs mb-2 font-normal text-gray-500">
-                    Renews at same price
-                  </p>
-                </th>
-                <th>
-                  <p class="mb-2">VPS-8+</p>
-                  <p class="text-4xl font-bold gap-3">
-                    <span class="text-lg">रू.</span>
-                    {updatedPrices["vps-8c-32g"] / 12}
+                    {updatedPrices["vps-ultimate"] / 12}
                     <span class="text-xl font-[Poppins] font-normal"> /mo</span>
                   </p>
                   <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
@@ -237,21 +177,15 @@ function Comparison() {
                 <td class="text-right text-sm font-medium">vCPU</td>
                 <td>1</td>
                 <td>2</td>
-                <td>3</td>
                 <td>4</td>
-                <td>4</td>
-                <td>8</td>
                 <td>8</td>
               </tr>
               <tr>
                 <td class="text-right text-sm font-medium"> RAM </td>
                 <td>2 GB </td>
-                <td>2 GB </td>
-                <td>4 GB</td>
+                <td>4 GB </td>
                 <td>8 GB</td>
                 <td>16 GB</td>
-                <td>16 GB</td>
-                <td>32 GB</td>
               </tr>
               <tr>
                 <td class="text-right text-sm font-medium">
@@ -259,10 +193,7 @@ function Comparison() {
                 </td>
                 <td>20 GB </td>
                 <td>40 GB </td>
-                <td>80 GB</td>
                 <td>160 GB</td>
-                <td>160 GB</td>
-                <td>240 GB</td>
                 <td>240 GB</td>
               </tr>
               <tr>
@@ -271,15 +202,9 @@ function Comparison() {
                 <td>20 TB</td>
                 <td>20 TB</td>
                 <td>20 TB</td>
-                <td>20 TB</td>
-                <td>20 TB</td>
-                <td>20 TB</td>
               </tr>
               <tr>
                 <td class="text-right text-sm font-medium">IPv4 Address </td>
-                <td>1</td>
-                <td>1</td>
-                <td>1</td>
                 <td>1</td>
                 <td>1</td>
                 <td>1</td>
@@ -297,14 +222,14 @@ function Comparison() {
               <tr>
                 <th></th>
                 <th>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-1&billingcycle=annually">
+                  <Link href="https://myaccount.nestwebhost.com/store/vps-servers/vps-essential">
                     <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                       Select Plan
                     </button>{" "}
                   </Link>
                 </th>
                 <th>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-2&billingcycle=annually">
+                  <Link href="https://myaccount.nestwebhost.com/store/vps-servers/vps-plus">
                     <button
                       class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300"
                       id="addToCart"
@@ -314,41 +239,17 @@ function Comparison() {
                   </Link>
                 </th>
                 <th>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-3&billingcycle=annually">
+                  <Link href="https://myaccount.nestwebhost.com/store/vps-servers/vps-pro">
                     <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                       Select Plan
                     </button>
                   </Link>
                 </th>
                 <th>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4&billingcycle=annually">
+                  <Link href="https://myaccount.nestwebhost.com/store/vps-servers/vps-ultimate">
                     <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                       Select Plan
                     </button>{" "}
-                  </Link>
-                </th>
-                <th>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-4-plus&billingcycle=annually">
-                    <button
-                      class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300"
-                      id="addToCart"
-                    >
-                      Select Plan
-                    </button>
-                  </Link>
-                </th>
-                <th>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8&billingcycle=annually">
-                    <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
-                      Select Plan
-                    </button>
-                  </Link>
-                </th>
-                <th>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/vps-servers/vps-8-plus&billingcycle=annually">
-                    <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
-                      Select Plan
-                    </button>
                   </Link>
                 </th>
               </tr>
