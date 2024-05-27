@@ -57,7 +57,8 @@ function HostingPlans() {
       ipv4: 1,
       bandwidth: "Unmetered",
       rootAccess: true,
-      buyLink: "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-plus",
+      buyLink:
+        "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-plus",
     },
     "np-pro": {
       cpu: 4,
@@ -66,7 +67,8 @@ function HostingPlans() {
       ipv4: 1,
       bandwidth: "Unmetered",
       rootAccess: true,
-      buyLink: "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-pro",
+      buyLink:
+        "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-pro",
     },
     "np-ultimate": {
       cpu: 8,
@@ -161,7 +163,8 @@ function HostingPlans() {
               }
               id="plans"
             >
-              Customize Your <span className="text-primaryBlue">VPS </span> Plan
+              Choose Your <span className="text-primaryBlue">Nepal VPS </span>{" "}
+              Plan
             </h2>
             <div
               className={`text-[#707070] font-[500] text-[18px] ${poppinsfont}`}

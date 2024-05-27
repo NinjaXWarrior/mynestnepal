@@ -13,6 +13,19 @@
     "applyLink": "https://nestnepal.com/apply-now/1/"
   },
   {
+    "id": 2,
+    "post": "Business Development Officer",
+    "post_desc" : "We’re seeking a talented Business Development Officer who can blend strategic thinking with hands-on execution to drive growth and expand our market presence.",
+    "type": "Full Time (On-Site)",
+    "salary": "Negotiable",
+    "start_date": "May 27",
+    "location": "Bhanimandal, Lalitpur",
+    "job_desc": "As a Business Development Officer at Nest Nepal, you will be shaping advanced market analysis techniques, strategic planning, and relationship management skills to effectively identify and seize new business opportunities.",
+    "job_requirement": ["Communicate with customers via phone, email and chat", "Communicate with client via phone and chat", "Ensure high levels of customer satisfaction through excellent sales service", "Proactive and approachable in building relationships with clients and customers", "Take self lead and follow ups" ,"Remain knowledgeable on products offered" ,"Team up with co-workers to ensure proper customer service", "Handling calls frequently", "CRM tools (software used is a plus point)", "Bachelor running or passed in IT or similar field", "On- Site from 10:00 AM - 5:00 PM", "IT Consulting", "Fluent in nepali and english", "Basic computer knowledge, including domain and hosting usage" ,"Two wheeler with valid driving license", "Self Laptop required", "Probation : 3 months"],
+    "buttonName": "Apply Now",
+    "applyLink": "https://nestnepal.com/apply-now/2/"
+  },
+  {
     "post": "Didn't find a suitable job for you?",
     "location": "Apply now and we will record your cv now for future openings !",
     "buttonName": "Send Now",
