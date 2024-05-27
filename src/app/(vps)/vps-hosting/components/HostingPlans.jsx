@@ -632,8 +632,8 @@ function HostingPlans() {
                     className="bg-white text-[14px] border-[1px] border-[#1818B3] outline-none rounded-[6px] py-[8px] px-[6px]"
                   >
                     <option value="monthly">Monthly</option>
+                    <option value="semiannually">Semi-Annually</option>
                     <option value="annually">Annually</option>
-                    <option value="triennially">Tri-annually</option>
                   </select>
                 </div>
               </div>

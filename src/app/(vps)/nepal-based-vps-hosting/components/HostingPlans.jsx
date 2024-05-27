@@ -648,6 +648,8 @@ function HostingPlans() {
                     >
                       {billingCycle === "triennially"
                         ? updatedPrices[selectedPlan][billingCycle] / 36
+                        : billingCycle === "semiannually"
+                        ? updatedPrices[selectedPlan][billingCycle] / 6
                         : billingCycle === "annually"
                         ? updatedPrices[selectedPlan][billingCycle] / 12
                         : updatedPrices[selectedPlan][billingCycle]}
