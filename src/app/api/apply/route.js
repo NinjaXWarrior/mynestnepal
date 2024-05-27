@@ -42,7 +42,12 @@ export const POST = async (req, res) => {
     `;
 
     try {
-      await sendMail(mailData, attachment, "New Job Application", "hr@nestnepal.com.np");
+      await sendMail(
+        mailData,
+        attachment,
+        `New Job Application - ${formData.get("job")}`,
+        "hr@nestnepal.com.np"
+      );
       return NextResponse.json({ message: "Job applied successfully !" });
     } catch (error) {
       return NextResponse.json(
