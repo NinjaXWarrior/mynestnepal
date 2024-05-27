@@ -13,12 +13,12 @@ function RightLeft(props) {
       style={props.style ? props.style : null}
     >
       <div class="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center w-full">
-        <div class="right-image rounded-[12px] relative">
+        <div class="right-image rounded-[2px] relative">
           <Image
             width={500}
             height={500}
             src={props.image}
-            class="rounded-[12px]"
+            class="rounded-[2px]"
             alt={props.alt}
           />
           {props.iconsrc && (

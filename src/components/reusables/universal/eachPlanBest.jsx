@@ -66,13 +66,13 @@ function EachPlanBest({
   return (
     <div className="relative hover:scale-[1.03] transition-all duration-500 ease-in-out">
       <div
-        class={`md:mb-8 mx-3 md:mx-5 flex ${bgColor} flex-col rounded-[16px] text-white shadow-lg relative z-10`}
+        class={`md:mb-8 mx-3 md:mx-5 flex ${bgColor} flex-col rounded-[4px] text-white shadow-lg relative z-10`}
       >
         <h4 class="px-5 md:px-10 pt-6 relative text-start font-[700] text-[18px]">
           {productTitle}
         </h4>
         <div
-          class={`px-5 md:px-10 ${bgColor} rounded-[16px] flex flex-col items-start w-full pt-3 h-full`}
+          class={`px-5 md:px-10 ${bgColor} rounded-[4px] flex flex-col items-start w-full pt-3 h-full`}
         >
           <div class="hidden md:block font-[300]">{productMoto}</div>
           <div class="flex flex-col items-start mt-3">
@@ -205,7 +205,7 @@ function EachPlanBest({
           <Link
             href={buyLink}
             class={
-              "text-center hover:scale-105 transition duration-500 w-full rounded-md py-3 bg-white text-black text-[14px] font-[500] " +
+              "text-center hover:scale-105 transition duration-500 w-full rounded-[2px] py-3 bg-white text-black text-[14px] font-[500] " +
               poppinsfont
             }
           >
@@ -218,7 +218,7 @@ function EachPlanBest({
         </div>
         {viewMoreLink ? (
           <Link href={viewMoreLink} class="mt-auto w-full">
-            <div class="mt-8 lg:mt-15 flex justify-center py-5 px-10 text-black rounded-b-[16px] bg-[#D0DDFF]">
+            <div class="mt-8 lg:mt-15 flex justify-center py-5 px-10 text-black rounded-b-[4px] bg-[#D0DDFF]">
               <div class="flex gap-1 items-center">
                 <span class={"text-[13px] font-[500] " + poppinsfont}>
                   View All Features
