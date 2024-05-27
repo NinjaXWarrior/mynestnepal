@@ -211,6 +211,7 @@ const Hero = ({ job_id }) => {
     formData.append("email", applicantDetails.email);
     formData.append("phoneNumber", applicantDetails.phoneNumber);
     formData.append("countryRegion", applicantDetails.countryRegion);
+    formData.append("job", jobData[jobIndex].post);
 
     try {
       setLoadingApply(true);
