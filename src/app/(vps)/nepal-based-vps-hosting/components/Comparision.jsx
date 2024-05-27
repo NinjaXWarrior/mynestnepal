@@ -24,22 +24,22 @@ function Comparision() {
         if (item.slug === "np-essential") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "np-essential": item.pricing.NPR.triennially,
+            "np-essential": item.pricing.NPR.annually,
           }));
         } else if (item.slug === "np-plus") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "np-plus": item.pricing.NPR.triennially,
+            "np-plus": item.pricing.NPR.annually,
           }));
         } else if (item.slug === "np-pro") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "np-pro": item.pricing.NPR.triennially,
+            "np-pro": item.pricing.NPR.annually,
           }));
         } else if (item.slug === "np-ultimate") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "np-ultimate": item.pricing.NPR.triennially,
+            "np-ultimate": item.pricing.NPR.annually,
           }));
         }
       });
