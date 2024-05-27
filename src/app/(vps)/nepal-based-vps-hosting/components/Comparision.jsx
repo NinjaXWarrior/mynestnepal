@@ -112,7 +112,7 @@ function Comparision() {
                     <p class="mb-2">NP-Essential</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      {updatedPrices["np-essential"] / 36}
+                      {updatedPrices["np-essential"] / 12}
                       <span class="text-xl font-[Poppins] font-normal">
                         /mo
                       </span>
@@ -128,7 +128,7 @@ function Comparision() {
                     <p class="mb-2">NP-Plus</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      {updatedPrices["np-plus"] / 36}
+                      {updatedPrices["np-plus"] / 12}
                       <span class="text-xl font-[Poppins] font-normal">
                         {" "}
                         /mo
@@ -145,7 +145,7 @@ function Comparision() {
                     <p class="mb-2">NP-Pro</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      {updatedPrices["np-pro"] / 36}
+                      {updatedPrices["np-pro"] / 12}
                       <span class="text-xl font-[Poppins] font-normal">
                         /mo
                       </span>
@@ -161,7 +161,7 @@ function Comparision() {
                     <p class="mb-2">NP-Ultimate</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      {updatedPrices["np-ultimate"] / 36}
+                      {updatedPrices["np-ultimate"] / 12}
                       <span class="text-xl font-[Poppins] font-normal">
                         /mo
                       </span>
