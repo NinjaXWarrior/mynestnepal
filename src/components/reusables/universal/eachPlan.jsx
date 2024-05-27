@@ -65,13 +65,13 @@ function EachPlan({
   return (
     <>
       <div
-        className={`md:mb-8 mx-3 md:mx-5 flex flex-col border border-blue-950 rounded-[16px] w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out`}
+        className={`md:mb-8 mx-3 md:mx-5 flex flex-col border border-blue-950 rounded-[4px] w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out`}
       >
         <h4 className="px-5 md:px-10 pt-6 text-start font-[700] text-[18px] text-[#142D57]">
           {productTitle}
         </h4>
         <div
-          className={`px-5 md:px-10 ${bgColor} flex flex-col items-start w-full pt-3 h-full rounded-[16px]`}
+          className={`px-5 md:px-10 ${bgColor} flex flex-col items-start w-full pt-3 h-full rounded-[4px]`}
         >
           <div className="hidden md:block font-[300]">{productMoto}</div>
           <div className="flex flex-col items-start mt-3">
@@ -199,7 +199,7 @@ function EachPlan({
           <Link
             href={buyLink}
             className={
-              "text-center hover:scale-105 transition duration-500 w-full rounded-md py-3 bg-[#212121] text-white font-[500] text-[14px] " +
+              "text-center hover:scale-105 transition duration-500 w-full rounded-[2px] py-3 bg-[#212121] text-white font-[500] text-[14px] " +
               poppinsfont
             }
           >
@@ -212,7 +212,7 @@ function EachPlan({
         </div>
         {viewMoreLink ? (
           <Link href={viewMoreLink} className="mt-auto w-full">
-            <div className="mt-8 lg:mt-15 flex justify-center py-5 px-10 rounded-b-[16px] bg-[#D0DDFF]">
+            <div className="mt-8 lg:mt-15 flex justify-center py-5 px-10 rounded-b-[4px] bg-[#D0DDFF]">
               <div className="flex gap-1 items-center">
                 <span className={"text-[13px] font-[500] " + poppinsfont}>
                   View all features
