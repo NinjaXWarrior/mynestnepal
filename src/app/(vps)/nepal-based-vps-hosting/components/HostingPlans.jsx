@@ -476,7 +476,7 @@ function HostingPlans() {
                 <div
                   className={`text-[#393939] font-[600] text-[20px] ${montserratfont}`}
                 >
-                  All VPS Plan Includes :
+                  All Nepal Based VPS Plan Includes:
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-0 w-full mt-4">
                   <div className="flex flex-col items-start justify-start gap-2">
@@ -484,31 +484,31 @@ function HostingPlans() {
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Standard</b> Performance
+                      <b>Nepal Based</b> Data Centers
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Direct</b> Admin Panel
+                      <b>SSD</b> Storage
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Unlimited</b> Website
+                      <b>Full Root</b> Access
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>10 Mails</b>
+                      <b>DDoS</b> Protection
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Unlimited</b> SSD Storage
+                      <b>24/7</b> Customer Support
                     </div>
                   </div>
                   <div className="flex flex-col items-start justify-start gap-2">
@@ -516,31 +516,31 @@ function HostingPlans() {
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>5</b> MySQL Databases
+                      <b>Daily</b> Backups
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      Unmetered Bandwidth
+                      High-Speed Connectivity
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Weekly</b> Backup
+                      <b>IPv4 and IPv6</b> Support
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Free 1 click</b> WordPress install
+                      <b>99.99%</b> Uptime Gurantee
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Unlimited</b> SSD Storage
+                      <b>Direct</b> Admin Panel
                     </div>
                   </div>
                 </div>

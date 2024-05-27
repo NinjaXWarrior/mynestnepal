@@ -118,7 +118,7 @@ function Comparision() {
                       </span>
                     </p>
                     <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                      With a 3-yr term (70% savings)
+                      With a 3-yr term (50% savings)
                     </p>
                     <p class="text-xs mb-2 font-normal text-gray-500">
                       Renews at same price
@@ -135,7 +135,7 @@ function Comparision() {
                       </span>
                     </p>
                     <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                      With a 3-yr term (70% savings)
+                      With a 3-yr term (50% savings)
                     </p>
                     <p class="text-xs mb-2 font-normal text-gray-500">
                       Renews at same price
@@ -151,7 +151,7 @@ function Comparision() {
                       </span>
                     </p>
                     <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                      With a 3-yr term (70% savings)
+                      With a 3-yr term (50% savings)
                     </p>
                     <p class="text-xs mb-2 font-normal text-gray-500">
                       Renews at same price
@@ -167,7 +167,7 @@ function Comparision() {
                       </span>
                     </p>
                     <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                      With a 3-yr term (70% savings)
+                      With a 3-yr term (50% savings)
                     </p>
                     <p class="text-xs mb-2 font-normal text-gray-500">
                       Renews at same price
@@ -187,24 +187,24 @@ function Comparision() {
                   <td class="text-right text-sm font-medium">vCore(s)</td>
                   <td>1</td>
                   <td>2</td>
-                  <td>3</td>
                   <td>4</td>
+                  <td>8</td>
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium"> RAM </td>
                   <td>2 GB </td>
                   <td>4 GB </td>
-                  <td>6 GB</td>
                   <td>8 GB</td>
+                  <td>16 GB</td>
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">
                     nvme-SSD Disk Space
                   </td>
-                  <td>25 GB </td>
-                  <td>50 GB </td>
-                  <td>80 GB</td>
-                  <td>100 GB</td>
+                  <td>20 GB </td>
+                  <td>40 GB </td>
+                  <td>160 GB</td>
+                  <td>240 GB</td>
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">IPv4 Address </td>
@@ -212,8 +212,6 @@ function Comparision() {
                   <td>1</td>
                   <td>1</td>
                   <td>1</td>
-                  {/* <td>1</td> */}
-                  {/* <td>1</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">
