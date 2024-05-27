@@ -20,22 +20,22 @@ function HostingPlans() {
     "vps-essential": {
       monthly: 0,
       annually: 0,
-      triennially: 0,
+      semiannually: 0,
     },
     "vps-plus": {
       monthly: 0,
       annually: 0,
-      triennially: 0,
+      semiannually: 0,
     },
     "vps-pro": {
       monthly: 0,
       annually: 0,
-      triennially: 0,
+      semiannually: 0,
     },
     "vps-ultimate": {
       monthly: 0,
       annually: 0,
-      triennially: 0,
+      semiannually: 0,
     },
   });
 
@@ -101,7 +101,7 @@ function HostingPlans() {
             "vps-essential": {
               monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
+              semiannually: item.pricing.NPR.semiannually,
             },
           }));
         } else if (item.slug === "vps-plus") {
@@ -110,7 +110,7 @@ function HostingPlans() {
             "vps-plus": {
               monthly: parseInt(item.pricing.NPR.monthly),
               annually: parseInt(item.pricing.NPR.annually),
-              triennially: parseInt(item.pricing.NPR.triennially),
+              semiannually: parseInt(item.pricing.NPR.semiannually),
             },
           }));
         } else if (item.slug === "vps-pro") {
@@ -119,7 +119,7 @@ function HostingPlans() {
             "vps-pro": {
               monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
+              semiannually: item.pricing.NPR.semiannually,
             },
           }));
         } else if (item.slug === "vps-ultimate") {
@@ -128,7 +128,7 @@ function HostingPlans() {
             "vps-ultimate": {
               monthly: parseInt(item.pricing.NPR.monthly),
               annually: parseInt(item.pricing.NPR.annually),
-              triennially: parseInt(item.pricing.NPR.triennially),
+              semiannually: parseInt(item.pricing.NPR.semiannually),
             },
           }));
         }
