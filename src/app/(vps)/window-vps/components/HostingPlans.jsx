@@ -14,101 +14,56 @@ import Link from "next/link";
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");
 
-  const [selectedPlan, setSelectedPlan] = useState("np-2");
+  const [selectedPlan, setSelectedPlan] = useState("np-plus");
 
   const [updatedPrices, setUpdatedPrices] = useState({
-    "np-1": {
+    "np-plus": {
       monthly: 0,
+      semiannually: 0,
       annually: 0,
-      triennially: 0,
     },
-    "np-2": {
+    "np-pro": {
       monthly: 0,
+      semiannually: 0,
       annually: 0,
-      triennially: 0,
     },
-    "np-3": {
+    "np-ultimate": {
       monthly: 0,
+      semiannually: 0,
       annually: 0,
-      triennially: 0,
-    },
-    "np-4": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "np-5": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
-    },
-    "np-6": {
-      monthly: 0,
-      annually: 0,
-      triennially: 0,
     },
   });
 
   const [vpsData, setVpsData] = useState({
-    "np-1": {
-      cpu: 1,
-      ram: 2,
-      storage: 25,
-      ipv4: 1,
-      bandwidth: "Unmetered",
-      rootAccess: true,
-      buyLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-1",
-    },
-    "np-2": {
+    "np-plus": {
       cpu: 2,
       ram: 4,
-      storage: 50,
+      storage: 40,
       ipv4: 1,
       bandwidth: "Unmetered",
       rootAccess: true,
       buyLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-2",
+        "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-plus",
     },
-    "np-3": {
-      cpu: 3,
-      ram: 6,
-      storage: 80,
-      ipv4: 1,
-      bandwidth: "Unmetered",
-      rootAccess: true,
-      buyLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-3",
-    },
-    "np-4": {
+    "np-pro": {
       cpu: 4,
       ram: 8,
-      storage: 100,
+      storage: 160,
       ipv4: 1,
       bandwidth: "Unmetered",
       rootAccess: true,
       buyLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-4",
+        "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-pro",
     },
-    "np-5": {
-      cpu: 6,
-      ram: 12,
-      storage: 150,
-      ipv4: 1,
-      bandwidth: "Unmetered",
-      rootAccess: true,
-      buyLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-5",
-    },
-    "np-6": {
+    "np-ultimate": {
       cpu: 8,
       ram: 16,
-      storage: 300,
+      storage: 240,
       ipv4: 1,
       bandwidth: "Unmetered",
       rootAccess: true,
       buyLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-6",
+        "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-ultimate",
     },
     custom: {
       cpu: 2,
@@ -118,7 +73,7 @@ function HostingPlans() {
       bandwidth: "Unmetered",
       rootAccess: true,
       buyLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-6",
+        "https://myaccount.nestwebhost.com/store/nepal-based-vps-hosting/np-ultimate",
     },
   });
 
@@ -127,58 +82,31 @@ function HostingPlans() {
       const data = whmcsData.products.product;
 
       data.map((item) => {
-        if (item.slug === "np-1") {
+        if (item.slug === "np-plus") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "np-1": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
-            },
-          }));
-        } else if (item.slug === "np-2") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "np-2": {
+            "np-plus": {
               monthly: parseInt(item.pricing.NPR.monthly) + 1400,
               annually: parseInt(item.pricing.NPR.annually) + 1400 * 12,
-              triennially: parseInt(item.pricing.NPR.triennially) + 1400 * 36,
+              semiannually: parseInt(item.pricing.NPR.semiannually) + 1400 * 36,
             },
           }));
-        } else if (item.slug === "np-3") {
+        } else if (item.slug === "np-pro") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "np-3": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
+            "np-pro": {
+              monthly: item.pricing.NPR.monthly + 2800,
+              annually: item.pricing.NPR.annually + 2800 * 12,
+              semiannually: item.pricing.NPR.semiannually + 2800 * 36,
             },
           }));
-        } else if (item.slug === "np-4") {
+        } else if (item.slug === "np-ultimate") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "np-4": {
-              monthly: parseInt(item.pricing.NPR.monthly) + 2800,
-              annually: parseInt(item.pricing.NPR.annually) + 2800 * 12,
-              triennially: parseInt(item.pricing.NPR.triennially) + 2800 * 36,
-            },
-          }));
-        } else if (item.slug === "np-5") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "np-5": {
-              monthly: parseInt(item.pricing.NPR.monthly) + 4200,
-              annually: parseInt(item.pricing.NPR.annually) + 4200 * 12,
-              triennially: parseInt(item.pricing.NPR.triennially) + 4200 * 36,
-            },
-          }));
-        } else if (item.slug === "np-6") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "np-6": {
+            "np-ultimate": {
               monthly: parseInt(item.pricing.NPR.monthly) + 5600,
               annually: parseInt(item.pricing.NPR.annually) + 5600 * 12,
-              triennially: parseInt(item.pricing.NPR.triennially) + 5600 * 36,
+              semiannually: parseInt(item.pricing.NPR.semiannually) + 5600 * 36,
             },
           }));
         }
@@ -211,8 +139,7 @@ function HostingPlans() {
               }
               id="plans"
             >
-              Customize Your{" "}
-              <span className="text-primaryBlue">VPS </span> Plan
+              Customize Your <span className="text-primaryBlue">VPS </span> Plan
             </h2>
             <div
               className={`text-[#707070] font-[500] text-[18px] ${poppinsfont}`}
@@ -267,23 +194,23 @@ function HostingPlans() {
               >
                 <div
                   className={
-                    selectedPlan === "np-2"
+                    selectedPlan === "np-plus"
                       ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
                       : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
                   }
-                  onClick={() => setSelectedPlan("np-2")}
+                  onClick={() => setSelectedPlan("np-plus")}
                 >
-                  VPS-2
+                  VPS-Plus
                 </div>
                 <div
                   className={
-                    selectedPlan === "np-4"
+                    selectedPlan === "np-pro"
                       ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
                       : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
                   }
-                  onClick={() => setSelectedPlan("np-4")}
+                  onClick={() => setSelectedPlan("np-pro")}
                 >
-                  VPS-4
+                  VPS-Pro
                 </div>
               </div>
             </div>
@@ -299,15 +226,15 @@ function HostingPlans() {
               >
                 <div
                   className={
-                    selectedPlan === "np-5"
+                    selectedPlan === "np-ultimate"
                       ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
                       : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
                   }
-                  onClick={() => setSelectedPlan("np-5")}
+                  onClick={() => setSelectedPlan("np-ultimate")}
                 >
-                  VPS-6
+                  VPS-Ultimate
                 </div>
-                <div
+                {/* <div
                   className={
                     selectedPlan === "np-6"
                       ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
@@ -316,7 +243,7 @@ function HostingPlans() {
                   onClick={() => setSelectedPlan("np-6")}
                 >
                   VPS-8
-                </div>
+                </div> */}
               </div>
             </div>
             <div className="flex flex-col items-center justify-center">
