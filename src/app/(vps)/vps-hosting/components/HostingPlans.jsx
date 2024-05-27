@@ -473,7 +473,7 @@ function HostingPlans() {
                 <div
                   className={`text-[#393939] font-[600] text-[20px] ${montserratfont}`}
                 >
-                  All VPS Plan Includes :
+                  All International VPS Plan Includes:
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-0 w-full mt-4">
                   <div className="flex flex-col items-start justify-start gap-2">
@@ -481,7 +481,45 @@ function HostingPlans() {
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Standard</b> Performance
+                      <b>Global</b> Data Centers
+                    </div>
+                    <div
+                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
+                    >
+                      <i class="bi bi-check2 text-green-600 text-xl"></i>
+                      <b>SSD</b> Storage
+                    </div>
+                    <div
+                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
+                    >
+                      <i class="bi bi-check2 text-green-600 text-xl"></i>
+                      <b>Full Root</b> Access
+                    </div>
+                    <div
+                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
+                    >
+                      <i class="bi bi-check2 text-green-600 text-xl"></i>
+                      <b>DDoS</b> Protection
+                    </div>
+                    <div
+                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
+                    >
+                      <i class="bi bi-check2 text-green-600 text-xl"></i>
+                      <b>24/7</b> Customer Support
+                    </div>
+                  </div>
+                  <div className="flex flex-col items-start justify-start gap-2">
+                    <div
+                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
+                    >
+                      <i class="bi bi-check2 text-green-600 text-xl"></i>
+                      <b>Daily</b> Backups
+                    </div>
+                    <div
+                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
+                    >
+                      <i class="bi bi-check2 text-green-600 text-xl"></i>
+                      Free Website Migration
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
@@ -493,51 +531,13 @@ function HostingPlans() {
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Unlimited</b> Website
+                      <b>IPv4 & IPv6</b> Support
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>10 Mails</b>
-                    </div>
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Unlimited</b> SSD Storage
-                    </div>
-                  </div>
-                  <div className="flex flex-col items-start justify-start gap-2">
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>5</b> MySQL Databases
-                    </div>
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      Unmetered Bandwidth
-                    </div>
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Weekly</b> Backup
-                    </div>
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Free 1 click</b> WordPress install
-                    </div>
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Unlimited</b> SSD Storage
+                      <b>99.99%</b> Uptime Guarantee
                     </div>
                   </div>
                 </div>
