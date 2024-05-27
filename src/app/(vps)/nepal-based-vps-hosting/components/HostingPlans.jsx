@@ -225,7 +225,7 @@ function HostingPlans() {
                   }
                   onClick={() => setSelectedPlan("np-essential")}
                 >
-                  VPS Essential
+                  NP Essential
                 </div>
                 <div
                   className={
@@ -235,7 +235,7 @@ function HostingPlans() {
                   }
                   onClick={() => setSelectedPlan("np-plus")}
                 >
-                  VPS Plus
+                  NP Plus
                 </div>
               </div>
             </div>
@@ -257,7 +257,7 @@ function HostingPlans() {
                   }
                   onClick={() => setSelectedPlan("np-pro")}
                 >
-                  VPS Pro
+                  NP Pro
                 </div>
                 <div
                   className={
@@ -267,7 +267,7 @@ function HostingPlans() {
                   }
                   onClick={() => setSelectedPlan("np-ultimate")}
                 >
-                  VPS Ultimate
+                  NP Ultimate
                 </div>
               </div>
             </div>
