@@ -50,12 +50,12 @@ function LeftRight(props) {
             </button>
           </Link>
         </div>
-        <div class="order-0 md:order-1 right-image rounded-[12px] relative">
+        <div class="order-0 md:order-1 right-image rounded-[2px] relative">
           <Image
             width={500}
             height={500}
             src={props.image}
-            class="rounded-[12px]"
+            class="rounded-[2px]"
             alt={props.alt}
           />
           {props.iconsrc && (

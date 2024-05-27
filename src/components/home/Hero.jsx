@@ -56,6 +56,16 @@ const Hero = () => {
                 }
               >
                 Scale the Summit of{" "}
+                {/* <div className="relative w-fit my-2 ms-[-8px]">
+                  <Image
+                    src={"/images/home/slant-bord-2.png"}
+                    width={425}
+                    height={425}
+                  />
+                  <span className="text-primaryBlue w-fit italic whitespace-nowrap absolute top-[50%] left-4 -translate-y-[50%]">
+                    Hosting Excellence
+                  </span>
+                </div>{" "} */}
                 <div className="text-primaryBlue border-[rgba(24,24,179,0.15)] border w-fit px-1 py-1 my-2 italic whitespace-nowrap">
                   Hosting Excellence
                 </div>{" "}
@@ -63,7 +73,7 @@ const Hero = () => {
               </h2>
               <p
                 class={
-                  "mt-2 text-sm w-full lg:w-4/5 lg:text-left md:text-left leading-6 text-[#393939] " +
+                  "mt-2 w-full lg:w-4/5 lg:text-left md:text-left leading-6 text-[#393939] " +
                   poppinsfont
                 }
               >
@@ -157,20 +167,20 @@ const Hero = () => {
                 <Link
                   href="web-hosting"
                   className={
-                    "bg-primaryBlue whitespace-nowrap text-[14px] md:text-base rounded-lg py-[10px] md:py-[12px] px-[12px] md:px-[24px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out font-[500] text-white flex items-center justify-center " +
+                    "bg-primaryBlue whitespace-nowrap text-[14px] md:text-base rounded-[2px] py-[10px] md:py-[12px] px-[12px] md:px-[24px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out font-[500] text-white flex items-center justify-center " +
                     poppinsfont
                   }
                 >
-                  Get Started
+                  Buy Now
                 </Link>
                 <Link
                   href="hosting"
                   className={
-                    "ms-4 md:ms-6 bg-transparent whitespace-nowrap text-[14px] md:text-base rounded-lg py-[10px] md:py-[12px] px-[12px] md:px-[24px] text-[#424B57] border-2 border-[#424B57] transition-all duration-200 ease-in-out hover:bg-[#424B57] hover:text-white font-[500] flex items-center justify-center " +
+                    "ms-4 md:ms-6 bg-transparent whitespace-nowrap text-[14px] md:text-base rounded-[2px] py-[10px] md:py-[12px] px-[12px] md:px-[24px] text-[#424B57] border-2 border-[#E3E3E3] transition-all duration-200 ease-in-out hover:border-[#424B57] font-[500] flex items-center justify-center " +
                     poppinsfont
                   }
                 >
-                  Explore Our Arsenal
+                  Explore Our Services
                 </Link>
               </div>
               <div className="mt-8 flex items-center justify-center">
