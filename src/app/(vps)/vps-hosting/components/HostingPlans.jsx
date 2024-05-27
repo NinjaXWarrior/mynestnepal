@@ -108,9 +108,9 @@ function HostingPlans() {
           setUpdatedPrices((prev) => ({
             ...prev,
             "vps-plus": {
-              monthly: parseInt(item.pricing.NPR.monthly) + 1400,
-              annually: parseInt(item.pricing.NPR.annually) + 1400 * 12,
-              triennially: parseInt(item.pricing.NPR.triennially) + 1400 * 36,
+              monthly: parseInt(item.pricing.NPR.monthly),
+              annually: parseInt(item.pricing.NPR.annually),
+              triennially: parseInt(item.pricing.NPR.triennially),
             },
           }));
         } else if (item.slug === "vps-pro") {
@@ -126,9 +126,9 @@ function HostingPlans() {
           setUpdatedPrices((prev) => ({
             ...prev,
             "vps-ultimate": {
-              monthly: parseInt(item.pricing.NPR.monthly) + 2800,
-              annually: parseInt(item.pricing.NPR.annually) + 2800 * 12,
-              triennially: parseInt(item.pricing.NPR.triennially) + 2800 * 36,
+              monthly: parseInt(item.pricing.NPR.monthly),
+              annually: parseInt(item.pricing.NPR.annually),
+              triennially: parseInt(item.pricing.NPR.triennially),
             },
           }));
         }
