@@ -29,7 +29,7 @@ const CurrentVacancy = () => {
                 key={index}
                 className={
                   vacancyData.length > 1
-                    ? "w-full flex flex-col md:flex-row items-start gap-8 md:gap-0 md:items-center justify-between first:pb-8 [&:not(:first-child)]:pt-8"
+                    ? "w-full flex flex-col md:flex-row items-start gap-8 md:gap-0 md:items-center justify-between pb-8 last:pb-0 [&:not(:first-child)]:pt-8"
                     : "w-full flex flex-col md:flex-row items-start gap-8 md:gap-0 md:items-center justify-between py-4"
                 }
               >
