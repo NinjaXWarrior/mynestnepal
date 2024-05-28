@@ -28,7 +28,7 @@ const DomainSearch = () => {
 
   return (
     <div className="px-8">
-      <div className="bg-primaryBlue text-white bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain container rounded-lg">
+      <div className="bg-primaryBlue text-white bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain container rounded-[2px]">
         <div className="w-full flex items-center justify-center">
           <div className="w-full py-14 max-w-[1300px] flex flex-col items-center justify-center">
             <div
@@ -59,13 +59,13 @@ const DomainSearch = () => {
               >
                 <div className="relative w-full">
                   <input
-                    className="w-full px-3 py-[14px] border-none outline-none text-black bg-white transition duration-500 rounded-lg"
+                    className="w-full px-3 py-[14px] border-none outline-none text-black bg-white transition duration-500 rounded-[2px]"
                     placeholder="Find Your Dream Domain"
                     type="text"
                     onChange={(e) => setDomain(e.target.value)}
                   />
                 </div>
-                <button className={`ms-4 bg-black text-white ${isMobile && "!px-2"} px-10 md:px-20 py-2 rounded-lg transition-all duration-300 ease-in-out absolute right-2 top-[50%] -translate-y-[50%]`}>
+                <button className={`ms-4 bg-black text-white ${isMobile && "!px-2"} px-10 md:px-20 py-2 rounded-[2px] transition-all duration-300 ease-in-out absolute right-2 top-[50%] -translate-y-[50%]`}>
                   {isMobile ? (
                     <>
                       <Search size={20} />
