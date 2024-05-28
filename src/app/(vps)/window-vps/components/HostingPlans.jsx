@@ -459,31 +459,31 @@ function HostingPlans() {
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Standard</b> Performance
+                      <b>Nepal Based</b> Data Centers
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Direct</b> Admin Panel
+                      <b>SSD</b> Storage
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Unlimited</b> Website
+                      <b>Full</b> Root Access
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>10 Mails</b>
+                      <b>DDoS</b> Protection
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Unlimited</b> SSD Storage
+                      <b>24/7 Customer</b> Support
                     </div>
                   </div>
                   <div className="flex flex-col items-start justify-start gap-2">
@@ -491,21 +491,21 @@ function HostingPlans() {
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>5</b> MySQL Databases
+                      <b>High-Speed</b> Connectivity
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      Unmetered Bandwidth
+                      IPv4 and IPv6 Support
                     </div>
                     <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Weekly</b> Backup
+                      <b>99.99 %</b> Uptime Guarantee
                     </div>
-                    <div
+                    {/* <div
                       className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
@@ -516,7 +516,7 @@ function HostingPlans() {
                     >
                       <i class="bi bi-check2 text-green-600 text-xl"></i>
                       <b>Unlimited</b> SSD Storage
-                    </div>
+                    </div> */}
                   </div>
                 </div>
               </div>
