@@ -20,6 +20,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import BenefitsOfTomcat from "./components/BenefitsOfTomcat";
 import Comparison from "./components/Comparison";
+import StartJourney from "@/components/StartJourney";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -65,37 +66,38 @@ export default async function page() {
       <Benefits />
       <RightLeft
         subtitle="#1"
+        title="Comprehensive Monitoring and Analytics Solutions."
+        image="/images/tomcat/lr1.png"
+        alt="get easily migrated to nest nepal"
+        des="Gain insights into the performance and health of your Python applications with built-in monitoring and analytics tools, allowing you to identify and address issues proactively."
+        buttonName="Get Started"
+        link="#plans"
+        // iconsrc="/images/python/lrs1.png"
+      />
+      <LeftRight
+        subtitle="#2"
+        title="Developer-Friendly Tools & Services."
+        des="Access developer-friendly tools and utilities such as SSH (Secure Shell) access, Git integration, and remote debugging support, empowering developers to streamline development workflows and optimize application performance."
+        image="/images/tomcat/lr2.png"
+        alt="wordpress based sites are very fast with nest nepal hosting"
+        link="#plans"
+        buttonName="Get Started"
+        // iconsrc="/images/python/lrs2.png"
+      />
+      <RightLeft
+        subtitle="#3"
         title="Load Balancing and Auto-Scaling"
-        image="/images/python/lr1.png"
+        image="/images/tomcat/lr3.png"
         alt="get easily migrated to nest nepal"
         des="Implement load balancing and auto-scaling capabilities to distribute traffic evenly across multiple servers and automatically scale resources up or down based on demand, ensuring optimal performance and availability under varying workloads."
         buttonName="Get Started"
         link="#plans"
-        iconsrc="/images/python/lrs1.png"
-      />
-      <LeftRight
-        subtitle="#2"
-        title="Advanced Monitoring and Analytics."
-        des="Utilize advanced monitoring and analytics tools to track server performance, monitor resource utilization, identify bottlenecks, and optimize application performance in real-time."
-        image="/images/python/lr2.png"
-        alt="wordpress based sites are very fast with nest nepal hosting"
-        link="#plans"
-        buttonName="Get Started"
-        iconsrc="/images/python/lrs2.png"
-      />
-      <RightLeft
-        subtitle="#3"
-        title="Developer-Friendly Tools & Services."
-        image="/images/python/lr3.png"
-        alt="get easily migrated to nest nepal"
-        des="Access developer-friendly tools and utilities such as SSH (Secure Shell) access, Git integration, and remote debugging support, empowering developers to streamline development workflows and optimize application performance."
-        buttonName="Get Started"
-        link="#plans"
-        iconsrc="/images/python/lrs1.png"
+        // iconsrc="/images/python/lrs1.png"
       />
       <DomainSearch />
       <MajorBenefits />
       <PeoplesChoice />
+      <StartJourney />
       <FAQS />
     </>
   );

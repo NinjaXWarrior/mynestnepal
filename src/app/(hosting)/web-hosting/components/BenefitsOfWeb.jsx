@@ -4,7 +4,7 @@ import Image from "next/image";
 function BenefitsOfWeb() {
   return (
     <div className="container mb-12">
-      <div className="bg-[#F5F5F5] rounded-[24px] grid grid-cols-12 items-center justify-center px-2 md:px-6 py-10 md:py-12">
+      <div className="bg-[#F5F5F5] rounded-[2px] grid grid-cols-12 items-center justify-center px-2 md:px-6 py-10 md:py-12">
         <h2
           className={
             "px-3 col-span-12 md:col-span-3 text-center md:text-start text-[40px] font-[500] leading-[48px] " +
