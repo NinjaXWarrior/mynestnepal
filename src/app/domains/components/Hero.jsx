@@ -69,14 +69,14 @@ function Hero() {
         >
           <input
             type="text"
-            class="rounded-md flex-1 bg-gray-100 px-5 py-3 outline-none border-gray-50 border-2 text-black"
+            class="rounded-[2px] flex-1 bg-gray-100 px-5 py-3 outline-none border-gray-50 border-2 text-black"
             placeholder="Example: mynewventure.com"
             name="query"
             required
           />
           <button
             type="submit"
-            class="rounded-md px-5 md:px-12 uppercase font-medium bg-[#111111] text-white w-fit"
+            class="rounded-[2px] px-5 md:px-12 uppercase font-medium bg-[#111111] text-white w-fit"
           >
             {isMobile ? <Search size={20} /> : "Search"}
           </button>

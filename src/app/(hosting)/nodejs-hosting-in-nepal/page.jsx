@@ -12,6 +12,7 @@ import MajorBenefits from "./components/MajorBenefits";
 import Benefits from "./components/Benefits";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
+import StartJourney from "@/components/StartJourney";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,33 +49,33 @@ export default async function page() {
       <Benefits />
       <RightLeft
         subtitle="#1"
-        title="Load Balancing and Auto-Scaling"
-        image="/images/python/lr1.png"
+        title="Customizable Hosting Solutions for Developers."
+        image="/images/nodejs/lr1.png"
         alt="get easily migrated to nest nepal"
-        des="Implement load balancing and auto-scaling capabilities to distribute traffic evenly across multiple servers and automatically scale resources up or down based on demand, ensuring optimal performance and availability under varying workloads."
+        des="Find flexible hosting solutions made just for developers. Enjoy full control, easy scalability, and all the tools you need to bring your projects to life."
         buttonName="Get Started"
         link="#plans"
-        iconsrc="/images/python/lrs1.png"
+        // iconsrc="/images/python/lrs1.png"
       />
       <LeftRight
         subtitle="#2"
-        title="Advanced Monitoring and Analytics."
-        des="Utilize advanced monitoring and analytics tools to track server performance, monitor resource utilization, identify bottlenecks, and optimize application performance in real-time."
-        image="/images/python/lr2.png"
+        title="Robust Security Protocols to Safeguard Your Data."
+        des="Safeguard your data with confidence using our strong and user-friendly security protocols, crafted to keep your information safe and sound."
+        image="/images/nodejs/lr2.png"
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="#plans"
         buttonName="Get Started"
-        iconsrc="/images/python/lrs2.png"
+        // iconsrc="/images/python/lrs2.png"
       />
       <RightLeft
         subtitle="#3"
-        title="Developer-Friendly Tools & Services."
-        image="/images/python/lr3.png"
+        title="Lightning-Fast Network Speeds for Instant Gratification."
+        image="/images/nodejs/lr3.png"
         alt="get easily migrated to nest nepal"
-        des="Access developer-friendly tools and utilities such as SSH (Secure Shell) access, Git integration, and remote debugging support, empowering developers to streamline development workflows and optimize application performance."
+        des="Get what you need, when you need it. Enjoy lightning-fast network speeds for instant access, seamless streaming, and frustration-free browsing experiences."
         buttonName="Get Started"
         link="#plans"
-        iconsrc="/images/python/lrs1.png"
+        // iconsrc="/images/python/lrs1.png"
       />
       {/* <Search /> */}
       {/* <Panel /> */}
@@ -90,6 +91,7 @@ export default async function page() {
       <DomainSearch />
       <MajorBenefits />
       <PeoplesChoice />
+      <StartJourney />
       <FAQS />
     </>
   );
