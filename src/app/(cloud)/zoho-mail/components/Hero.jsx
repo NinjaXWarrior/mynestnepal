@@ -36,11 +36,11 @@ const Hero = () => {
               </h1> */}
               <h2
                 class={
-                  "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] text-[#363636] flex flex-col items-start justify-center " +
+                  "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[550px] text-[#363636] " +
                   sourceserifprofont
                 }
               >
-                Effortless Email Handling for Business Success.
+                Effortless Email Handling for <span className="text-primaryBlue">Business Success.</span>
               </h2>
 
               <div
@@ -88,9 +88,18 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🚀</span> Get blazing fast
-                    performance
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/zoho_mail/hi1.png"
+                      height={20}
+                      width={20}
+                    />
+                    Email retention & e-Discovery
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -101,9 +110,19 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">⚡</span> Witness the power
-                    hosting
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/zoho_mail/hi2.png"
+                      height={20}
+                      width={20}
+                      className="pt-1"
+                    />
+                    Unparalleled Security & Privacy
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -114,8 +133,19 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🥇</span> 99% Uptime guarantee
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/zoho_mail/hi3.png"
+                      height={20}
+                      width={20}
+                      className="pt-1"
+                    />
+                    Simplified Migration
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -126,9 +156,19 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🧑‍💻</span> 100% Support
-                    guarntee
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/zoho_mail/hi4.png"
+                      height={20}
+                      width={20}
+                      className="pt-1"
+                    />
+                    Custom Domain Email Address
                   </div>
                 </div>
               </div>

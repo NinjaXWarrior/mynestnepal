@@ -40,17 +40,18 @@ const Hero = () => {
                   sourceserifprofont
                 }
               >
+                Boost Productivity With
                 <div className="flex items-center justify-center">
-                  Get
+                  our
                   <Image
                     src="/images/gsuite/glogo.webp"
                     alt="Google workspace in nepal"
                     width={125}
                     height={50}
-                    className="ms-5"
+                    className="mx-5"
                   />
+                  <div>Workspace.</div>
                 </div>
-                <div>Workspace Today.</div>
               </h2>
 
               <div
@@ -99,9 +100,19 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🚀</span> Get blazing fast
-                    performance
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    {/* <span className="text-[20px]">🚀</span> */}
+                    <Image
+                      src="/images/gsuite/hi1.png"
+                      height={20}
+                      width={20}
+                    />
+                    Seamless Collaboration
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -112,9 +123,19 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">⚡</span> Witness the power
-                    hosting
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    {/* <span className="text-[20px]">⚡</span>  */}
+                    <Image
+                      src="/images/gsuite/hi2.png"
+                      height={20}
+                      width={20}
+                    />
+                    User-Friendly Management
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -125,8 +146,19 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🥇</span> 99% Uptime guarantee
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    {/* <span className="text-[20px]">🥇</span> */}
+                    <Image
+                      src="/images/gsuite/hi3.png"
+                      height={20}
+                      width={20}
+                    />
+                    Enhanced Data Protection
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -137,9 +169,19 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🧑‍💻</span> 100% Support
-                    guarntee
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    {/* <span className="text-[20px]">🧑‍💻</span> */}
+                    <Image
+                      src="/images/gsuite/hi4.png"
+                      height={20}
+                      width={20}
+                    />
+                    24/7 Expert Support
                   </div>
                 </div>
               </div>

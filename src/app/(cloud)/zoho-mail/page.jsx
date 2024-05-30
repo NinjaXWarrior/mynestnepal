@@ -85,7 +85,7 @@ export default async function page() {
         iconsrc="/images/zoho/rli3.png"
       /> */}
       <DomainSearch />
-      <OtherSimilar />
+      {/* <OtherSimilar /> */}
       {/* <CreateAWebsite /> */}
       <PeoplesChoice />
       <StartJourney />
