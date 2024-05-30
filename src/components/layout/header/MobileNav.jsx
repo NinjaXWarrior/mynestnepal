@@ -113,7 +113,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               </svg>
               <div>
                 <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
-                  Domain Information
+                  Registration & Lookup
                 </p>
 
                 <ul class="space-y-2">
@@ -132,6 +132,24 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                       />
                     </MenuItem>
                   </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      menuName="WHOIS lookup"
+                      menuDesc="Instantly Access Domain Ownership and Registration Details"
+                      href="/whois"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src="/images/navbar/whois.png"
+                        width={40}
+                        height={40}
+                        alt="Web Hosting"
+                      />
+                    </MenuItem>
+                  </li>
+                  <p className="text-[14px] text-gray-600 font-medium pt-4 mb-4 px-5">
+                    Transfer & Migration
+                  </p>
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Free Website Migration"
@@ -161,55 +179,6 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                         alt="Web Hosting"
                       />
                     </MenuItem>
-                  </li>
-                  <li className="text-sm menu-bold">
-                    <MenuItem
-                      menuName="WHOIS lookup"
-                      menuDesc="Instantly Access Domain Ownership and Registration Details"
-                      href="/whois"
-                      handleClick={handleClick}
-                    >
-                      <Image
-                        src="/images/navbar/whois.png"
-                        width={40}
-                        height={40}
-                        alt="Web Hosting"
-                      />
-                    </MenuItem>
-                  </li>
-                  <li class="text-md menu-bold">
-                    <Link href="/hosting" onClick={handleClick}>
-                      <button
-                        type="button"
-                        class="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
-                      >
-                        <div
-                          type="button"
-                          class="mr-5 inline-flex items-center rounded-lg py-2.5 text-sm font-medium"
-                        >
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            fill="none"
-                            viewBox="0 0 24 24"
-                            stroke-width="1.5"
-                            stroke="currentColor"
-                            class="w-6 h-6"
-                          >
-                            <path
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                              d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
-                              class="view-all-options"
-                            ></path>
-                          </svg>
-
-                          {children}
-                        </div>
-                        <div class="text-left">
-                          <p>All Domain Options</p>
-                        </div>
-                      </button>
-                    </Link>
                   </li>
                 </ul>
               </div>
@@ -436,7 +405,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               </div>
               <div>
                 <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
-                  VPS
+                  International VPS
                 </p>
 
                 <ul class="space-y-2">
@@ -466,6 +435,9 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                       </svg>
                     </MenuItem>
                   </li>
+                  <p className="text-[14px] text-gray-600 font-medium pt-4 mb-4 px-5">
+                    Nepal Based VPS
+                  </p>
                   <li className="text-sm menu-bold">
                     <MenuItem
                       handleClick={handleClick}
@@ -695,6 +667,28 @@ function MobileNav({ ref, children, isActive, handleClick }) {
               </div>
               <div>
                 <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                  Email Solutions
+                </p>
+                <ul class="space-y-2">
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      menuName="Zoho Mail hosting"
+                      menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                      href="/zoho-mail"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src="/images/navbar/zoho.png"
+                        alt="zoho"
+                        width={40}
+                        height={40}
+                      />
+                    </MenuItem>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
                   Cloud Services
                 </p>
 
@@ -748,29 +742,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                 </ul>
               </div>
-              <div>
-                <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
-                  Email Solutions
-                </p>
 
-                <ul class="space-y-2">
-                  <li className="text-sm menu-bold">
-                    <MenuItem
-                      menuName="Zoho Mail hosting"
-                      menuDesc="Optimize Your Business with Zoho Mail Hosting"
-                      href="/zoho-mail"
-                      handleClick={handleClick}
-                    >
-                      <Image
-                        src="/images/navbar/zoho.png"
-                        alt="zoho"
-                        width={40}
-                        height={40}
-                      />
-                    </MenuItem>
-                  </li>
-                </ul>
-              </div>
             </div>
           </li>
         </ul>

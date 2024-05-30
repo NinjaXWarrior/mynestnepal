@@ -256,7 +256,7 @@ const Hero = () => {
                 <p class="font-bold leading-loose">
                   .com
                   <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    Rs.1,499
+                    Rs.1,599
                     <Script
                       strategy="afterInteractive"
                       type="text/javascript"

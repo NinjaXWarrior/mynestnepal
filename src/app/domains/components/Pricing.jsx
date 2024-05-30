@@ -32,8 +32,8 @@ function Pricing() {
             old="1899"
             imageURL="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/671cec5a-7be2-4283-9039-973e51a82d00/public"
             altText=".com domain"
-            price="1499"
-            renewPrice="1499"
+            price="1599"
+            renewPrice="1599"
           />
           <DomainProfile
             old="1899"
