@@ -838,7 +838,7 @@ const DesktopNavReverse = () => {
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
                           <NavItemReverse
-                            menuName="Zoho Mail hosting"
+                            menuName="Zoho Mail Hosting"
                             menuDesc="Optimize Your Business with Zoho Mail Hosting"
                             href="/zoho-mail"
                             handleNavbarContentState={handleNavbarContentState}

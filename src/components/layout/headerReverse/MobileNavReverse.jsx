@@ -672,7 +672,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                 <ul class="space-y-2">
                   <li className="text-sm menu-bold">
                     <MenuItem
-                      menuName="Zoho Mail hosting"
+                      menuName="Zoho Mail Hosting"
                       menuDesc="Optimize Your Business with Zoho Mail Hosting"
                       href="/zoho-mail"
                       handleClick={handleClick}
