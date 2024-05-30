@@ -20,7 +20,7 @@ const NavItem = ({
       >
         <div
           type="button"
-          class="mr-4 inline-flex items-center rounded-lg text-sm font-medium text-white pt-1"
+          class="mr-4 inline-flex items-center rounded-lg text-sm font-medium text-white"
         >
           {children}
         </div>
