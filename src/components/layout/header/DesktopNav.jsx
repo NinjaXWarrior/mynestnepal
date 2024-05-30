@@ -807,7 +807,7 @@ const DesktopNav = () => {
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
                           <NavItem
-                            menuName="Zoho Mail hosting"
+                            menuName="Zoho Mail Hosting"
                             menuDesc="Optimize Your Business with Zoho Mail Hosting"
                             href="/zoho-mail"
                             handleNavbarContentState={handleNavbarContentState}
