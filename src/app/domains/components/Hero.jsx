@@ -82,7 +82,7 @@ function Hero() {
           </button>
         </form>
         <div class="domain-showcase grid grid-cols-3 lg:grid-cols-6 gap-5">
-          <Showcase name=".com" oldPrice="1899" price="1499" />
+          <Showcase name=".com" oldPrice="1899" price="1599" />
           <Showcase name=".net" oldPrice="1899" price="1799" />
           <Showcase name=".org" oldPrice="2000" price="1799" />
           <Showcase name=".xyz" oldPrice="400" price="300" />

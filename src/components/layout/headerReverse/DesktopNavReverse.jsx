@@ -217,7 +217,7 @@ const DesktopNavReverse = () => {
                   <div className="grid grid-cols-4 container mx-auto w-full justify-between items-start">
                     <div className="col-span-1">
                       <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
-                        Domain Information
+                        Registration & Lookup
                       </p>
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
@@ -235,6 +235,29 @@ const DesktopNavReverse = () => {
                             />
                           </NavItemReverse>
                         </li>
+                        <li className="text-sm menu-bold">
+                          <NavItemReverse
+                            menuName="WHOIS lookup"
+                            menuDesc="Instantly Access Domain Ownership and Registration Details"
+                            href="/whois"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src="/images/navbar/whois.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
+                            />
+                          </NavItemReverse>
+                        </li>
+                      </ul>
+                    </div>
+
+                    <div className="col-span-1">
+                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                        Transfer & Migration
+                      </p>
+                      <ul className="space-y-2">
                         <li className="text-sm menu-bold">
                           <NavItemReverse
                             menuName="Free Website Migration"
@@ -265,60 +288,8 @@ const DesktopNavReverse = () => {
                             />
                           </NavItemReverse>
                         </li>
-                        <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="WHOIS lookup"
-                            menuDesc="Instantly Access Domain Ownership and Registration Details"
-                            href="/whois"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src="/images/navbar/whois.png"
-                              width={40}
-                              height={40}
-                              alt="Web Hosting"
-                            />
-                          </NavItemReverse>
-                        </li>
-                        <li className="text-sm menu-bold">
-                          <Link
-                            href="/domains"
-                            onClick={() => handleNavbarContentState("child")}
-                          >
-                            <button
-                              type="button"
-                              className="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
-                            >
-                              <div
-                                type="button"
-                                className="mr-5 inline-flex items-center rounded-lg py-2.5 text-sm font-medium"
-                              >
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  fill="none"
-                                  viewBox="0 0 24 24"
-                                  strokeWidth="1.5"
-                                  stroke="currentColor"
-                                  className="w-6 h-6"
-                                >
-                                  <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
-                                    className="view-all-options"
-                                  ></path>
-                                </svg>
-                              </div>
-                              <div className="text-left">
-                                <p>All Domain Options</p>
-                              </div>
-                            </button>
-                          </Link>
-                        </li>
                       </ul>
                     </div>
-
-                    <div></div>
                     <div></div>
 
                     <div className="space-y-4">
@@ -589,7 +560,7 @@ const DesktopNavReverse = () => {
                     </div>
                     <div>
                       <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
-                        VPS
+                        International VPS
                       </p>
 
                       <ul className="space-y-2">
@@ -619,6 +590,9 @@ const DesktopNavReverse = () => {
                             </svg>
                           </NavItemReverse>
                         </li>
+                        <p className="text-[14px] text-gray-600 font-medium pt-4 mb-4 px-5">
+                          Nepal Based VPS
+                        </p>
                         <li className="text-sm menu-bold">
                           <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
@@ -777,21 +751,6 @@ const DesktopNavReverse = () => {
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItemReverse
-                            menuName="Zoho Workplace"
-                            menuDesc="Integrated Zoho Workspace Solutions for Productive Teamwork"
-                            href="/zoho/"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src="/images/zoho/work.png"
-                              alt="zoho"
-                              width={40}
-                              height={40}
-                            />
-                          </NavItemReverse>
-                        </li>
-                        <li className="text-sm menu-bold">
-                          <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="Microsoft Office 365"
                             menuDesc="Enjoy Microsoft Office 365 Solutions for Seamless Productivity"
@@ -817,6 +776,21 @@ const DesktopNavReverse = () => {
                                 d="M8.5 8.5H15V15H8.5V8.5z"
                               ></path>
                             </svg>
+                          </NavItemReverse>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItemReverse
+                            menuName="Zoho Workplace"
+                            menuDesc="Integrated Zoho Workspace Solutions for Productive Teamwork"
+                            href="/zoho/"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src="/images/zoho/work.png"
+                              alt="zoho"
+                              width={40}
+                              height={40}
+                            />
                           </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
@@ -853,6 +827,29 @@ const DesktopNavReverse = () => {
                               </div>
                             </button>
                           </Link>
+                        </li>
+                      </ul>
+                    </div>
+                    <div className="w-4/4 col-span-1">
+                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                        Email Solutions
+                      </p>
+
+                      <ul className="space-y-2">
+                        <li className="text-sm menu-bold">
+                          <NavItemReverse
+                            menuName="Zoho Mail hosting"
+                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                            href="/zoho-mail"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src="/images/navbar/zoho.png"
+                              alt="zoho"
+                              width={40}
+                              height={40}
+                            />
+                          </NavItemReverse>
                         </li>
                       </ul>
                     </div>
@@ -907,29 +904,6 @@ const DesktopNavReverse = () => {
                                 d="M8.14 3.77a3.837 3.837 0 012.7 1.05l2.01-1.999a6.786 6.786 0 00-4.71-1.82 7.042 7.042 0 00-6.29 3.858L4.186 6.66c.556-1.658 2.116-2.89 3.952-2.89z"
                               ></path>
                             </svg>
-                          </NavItemReverse>
-                        </li>
-                      </ul>
-                    </div>
-                    <div className="w-4/4 col-span-1">
-                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
-                        Email Solutions
-                      </p>
-
-                      <ul className="space-y-2">
-                        <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="Zoho Mail hosting"
-                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
-                            href="/zoho-mail"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src="/images/navbar/zoho.png"
-                              alt="zoho"
-                              width={40}
-                              height={40}
-                            />
                           </NavItemReverse>
                         </li>
                       </ul>
