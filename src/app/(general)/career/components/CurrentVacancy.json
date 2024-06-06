@@ -1,31 +1,5 @@
 [
   {
-    "id": 1,
-    "post": "Front End Developer",
-    "post_desc" : "We’re seeking a talented Front-end Developer who can blend well into creativity with functionality.",
-    "type": "Full Time (On-Site)",
-    "salary": "Negotiable",
-    "start_date": "May 24",
-    "location": "Bhanimandal, Lalitpur",
-    "job_desc": "As a Front- End Developer at Nest Nepal Business Solutions. You'll contribute Significantly to create and maintain user interfaces for responsive, high-performing web applications, ensuring seamless user experiences across various devices and platforms.",
-    "job_requirement": ["Developed comprehensive web applications and products using React.js and Next.js, ensuring responsive and high-performance user interfaces.", "Translated UX/UI design prototypes into high-quality code, collaborating closely with designers for optimal user experience.", "Implemented efficient, reusable, and scalable front-end components to maintain a high standard of code quality.", "Optimised applications for maximum speed and scalability, ensuring technical feasibility of UI/UX designs.", "Conducted regular code reviews and provided constructive feedback to maintain coding standards and improve team performance.", "On- Site from 10:00 AM - 5:00 PM", "Bachelor Passed in IT or in a similar field." ,"Must have profound knowledge on Next Js, React, and Node.", "Basic computer knowledge.", "Two wheeler with valid driving licence.", "Self Laptop required.","Salary: Negotiable"],
-    "buttonName": "Apply Now",
-    "applyLink": "https://nestnepal.com/apply-now/1/"
-  },
-  {
-    "id": 2,
-    "post": "Business Development Officer",
-    "post_desc" : "We’re seeking a talented Business Development Officer who can blend strategic thinking with hands-on execution to drive growth and expand our market presence.",
-    "type": "Full Time (On-Site)",
-    "salary": "Negotiable",
-    "start_date": "May 27",
-    "location": "Bhanimandal, Lalitpur",
-    "job_desc": "As a Business Development Officer at Nest Nepal, you will be shaping advanced market analysis techniques, strategic planning, and relationship management skills to effectively identify and seize new business opportunities.",
-    "job_requirement": ["Communicate with customers via phone, email and chat", "Communicate with client via phone and chat", "Ensure high levels of customer satisfaction through excellent sales service", "Proactive and approachable in building relationships with clients and customers", "Take self lead and follow ups" ,"Remain knowledgeable on products offered" ,"Team up with co-workers to ensure proper customer service", "Handling calls frequently", "CRM tools (software used is a plus point)", "Bachelor running or passed in IT or similar field", "On- Site from 10:00 AM - 5:00 PM", "IT Consulting", "Fluent in nepali and english", "Basic computer knowledge, including domain and hosting usage" ,"Two wheeler with valid driving license", "Self Laptop required", "Probation : 3 months"],
-    "buttonName": "Apply Now",
-    "applyLink": "https://nestnepal.com/apply-now/2/"
-  },
-  {
     "post": "Didn't find a suitable job for you?",
     "location": "Apply now and we will record your cv now for future openings !",
     "buttonName": "Send Now",
