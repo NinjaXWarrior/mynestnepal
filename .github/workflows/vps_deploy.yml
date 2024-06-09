@@ -26,8 +26,6 @@ jobs:
 
       - name: Build the project
         run: |
-             mkdir -p src/data/
-             cp .github/whmcs.json src/data/
              pnpm run build
 
   deploy:
