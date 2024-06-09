@@ -13,8 +13,8 @@ password="wL3SJpcfbUtLQzgygS73dXjTdNGx4byR"
 
 responsetype='json'
 
-outputfile='/var/lib/jenkins/workspace/NestNepal.com/src/data/whmcs.json'
-errorlog='/var/lib/jenkins/workspace/NestNepal.com/src/data/error_log.txt'
+outputfile='/home/ubuntu/nest-nepal/data/whmcs.json'
+errorlog='/home/ubuntu/nest-nepal/data/error_log.txt'
 
 echo "------------------------------------------------------------------------------------------------"
 echo "OUTPUT_FILE: $outputfile"
