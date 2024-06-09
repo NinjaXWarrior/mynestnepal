@@ -13,19 +13,25 @@ password="wL3SJpcfbUtLQzgygS73dXjTdNGx4byR"
 
 responsetype='json'
 
-outputfile='/home/ubuntu/nest-nepal/data/whmcs.json'
-errorlog='/home/ubuntu/nest-nepal/data/error_log.txt'
+# Define output and error log directories and files
+output_dir='/home/ubuntu/nest-nepal/data'
+outputfile="$output_dir/whmcs.json"
+errorlog="$output_dir/error_log.txt"
 
 echo "------------------------------------------------------------------------------------------------"
 echo "OUTPUT_FILE: $outputfile"
 echo "ERROR_LOG: $errorlog"
 echo "------------------------------------------------------------------------------------------------"
 
+# Create necessary directories if they do not exist
+if [ ! -d "$output_dir" ]; then
+  echo "Creating directory $output_dir"
+  mkdir -p "$output_dir"
+fi
 
 # Create a backup of the existing output file
 if [ -e "$outputfile" ]; then
-  echo "A backup json file already exist, moving as  backup"
-  echo
+  echo "A backup json file already exists, moving as backup"
   echo "------------------------------------------------------------------------------------------------"
   cp "$outputfile" "$outputfile.bak"
 fi
@@ -38,9 +44,13 @@ response=$(curl -X POST \
 # Check if the response contains "success"
 if echo "$response" | grep -q '"result": *"success"'; then
   echo "$response" > "$outputfile"
+  echo "Request was successful. Output saved to $outputfile"
 else
   echo "$(date +"%Y-%m-%d %H:%M:%S"): $response" >> "$errorlog"
   echo "Request was not successful. Error logged to $errorlog"
-  echo "Copying backup to original file"
-  cp "$outputfile.bak" "$outputfile" && echo "copy succeed" || echo "copy failed"
+  if [ -e "$outputfile.bak" ]; then
+    echo "Copying backup to original file"
+    cp "$outputfile.bak" "$outputfile" && echo "Copy succeeded" || echo "Copy failed"
+  fi
 fi
+
