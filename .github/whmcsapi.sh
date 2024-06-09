@@ -14,9 +14,10 @@ password="wL3SJpcfbUtLQzgygS73dXjTdNGx4byR"
 responsetype='json'
 
 # Define output and error log directories and files
-output_dir='/home/ubuntu/nest-nepal/data'
+output_dir='/home/ubuntu/nest-nepal/src/data'
 outputfile="$output_dir/whmcs.json"
 errorlog="$output_dir/error_log.txt"
+log_dir="$output_dir/../../log"
 
 echo "------------------------------------------------------------------------------------------------"
 echo "OUTPUT_FILE: $outputfile"
@@ -27,6 +28,11 @@ echo "--------------------------------------------------------------------------
 if [ ! -d "$output_dir" ]; then
   echo "Creating directory $output_dir"
   mkdir -p "$output_dir"
+fi
+
+if [  -d "$log_dir" ]; then
+  echo "removing log dir $log_dir"
+  rm -rf  "$log_dir"
 fi
 
 # Create a backup of the existing output file
