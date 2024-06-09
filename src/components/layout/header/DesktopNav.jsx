@@ -559,7 +559,25 @@ const DesktopNav = () => {
 
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
-                          <NavItem
+                        <NavItem
+                            handleNavbarContentState={handleNavbarContentState}
+                            menuName="International VPS Hosting"
+                            menuDesc="Global Reach with Dependable Speed and Security"
+                            href="/vps-hosting/"
+                          >
+                            <Image
+                              src="/images/navbar/int.png"
+                              width={40}
+                              height={40}
+                              alt="Django Hosting"
+                            />
+                          </NavItem>
+                        </li>
+                        <p className="text-[14px] text-gray-600 font-medium pt-4 mb-4 px-5">
+                          Nepal Based VPS
+                        </p>
+                        <li className="text-sm menu-bold">
+                        <NavItem
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="Nepal VPS Hosting"
                             menuDesc="Optimal Performance and Reliability for Local Businesses"
@@ -583,24 +601,7 @@ const DesktopNav = () => {
                               </g>
                             </svg>
                           </NavItem>
-                        </li>
-                        <p className="text-[14px] text-gray-600 font-medium pt-4 mb-4 px-5">
-                          Nepal Based VPS
-                        </p>
-                        <li className="text-sm menu-bold">
-                          <NavItem
-                            handleNavbarContentState={handleNavbarContentState}
-                            menuName="International VPS Hosting"
-                            menuDesc="Global Reach with Dependable Speed and Security"
-                            href="/vps-hosting/"
-                          >
-                            <Image
-                              src="/images/navbar/int.png"
-                              width={40}
-                              height={40}
-                              alt="Django Hosting"
-                            />
-                          </NavItem>
+                         
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItem
