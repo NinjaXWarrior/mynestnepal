@@ -42,5 +42,5 @@ jobs:
             ping -c 2 nestnepal.com && echo "Host is up" || echo "Host is down"
             cd ~/nest-nepal/
             chmod +x ./.github/*.sh
-            bash ./.github/whmciapi.sh
+            bash ./.github/whmcsapi.sh
             bash ./.github/deployer.sh
