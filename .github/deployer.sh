@@ -1,21 +1,19 @@
-#!/bin/sh
+#!/usr/bin/env bash
 
-# Written by @pwnwriter
-# This script builds the Nest Nepal website. If the build fails, it attempts to build from the previous commit.
-
-### Variables
-REPO_DIR="/home/ubuntu/nest-nepal"
-INFO_DIR="/home/ubuntu/nest-nepal-log"
-LOG_FILE="$INFO_DIR/build.log"
-SERVER_LOG="$INFO_DIR/server.log"
+# Variables
+USER="ubuntu"
+REPO_DIR="/home/${USER}/nest-nepal"
+INFO_DIR="/home/${USER}/nest-nepal-log"
+LOG_FILE="${INFO_DIR}/build.log"
+SERVER_LOG="${INFO_DIR}/server.log"
 
 # Color codes
-RED='[0;31m'
-GREEN='[0;32m'
-YELLOW='[1;33m'
-NC='[0m' # No Color
+RED='\033[0;31m'
+GREEN='\033[0;32m'
+YELLOW='\033[1;33m'
+NC='\033[0m' # No Color
 
-# -------------------- Helper functions ---------
+# Helper functions
 
 # Appends log messages
 append_log() {
@@ -43,8 +41,7 @@ print_error() {
     append_log "[ERROR] $message"
 }
 
-
-# center align text
+# Center align text
 center_text() {
     local text="$1"
     local text_length=${#text}
@@ -52,14 +49,12 @@ center_text() {
     printf "%*s%s%*s\n" $padding "" "$text" $padding ""
 }
 
-
 print_app_info() {
     local npm_version=$(npm --version)
     local pnpm_version=$(pnpm --version)
     local node_version=$(node --version)
 
     local max_length=40
-
 
     printf "##########################################\n"
     printf "#                                        #\n"
@@ -93,7 +88,6 @@ print_git_info() {
     printf "#                                        #\n"
     printf "##########################################\n\n"
 }
-
 
 # Creates log directories
 create_log_dirs() {
@@ -149,7 +143,8 @@ main() {
     }
 
     print_info "Pulling latest changes from the main branch"
-    git pull --no-edit origin production || {
+    git pull --rebase --no-edit origin production || {
+
         print_error "Failed to pull latest changes from main branch"
         exit 1
     }
