@@ -22,11 +22,8 @@ jobs:
           nix profile install nixpkgs#nodePackages_latest.pnpm
 
       - name: Install dependencies
-        run: pnpm install
-
-      - name: Build the project
         run: |
-             pnpm run build
+             nix develop -L
 
   deploy:
     runs-on: ubuntu-latest
