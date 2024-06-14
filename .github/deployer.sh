@@ -111,7 +111,7 @@ main() {
 
     print_info "Pulling latest changes from the production branch"
     git status
-    git pull production --rebase --autostash || {
+    git pull origin production --rebase --autostash || {
         print_error "Failed to pull latest changes from production branch"
         exit 1
     }
