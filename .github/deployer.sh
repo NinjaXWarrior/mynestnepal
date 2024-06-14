@@ -49,45 +49,7 @@ center_text() {
     printf "%*s%s%*s\n" $padding "" "$text" $padding ""
 }
 
-print_app_info() {
-    local npm_version=$(npm --version)
-    local pnpm_version=$(pnpm --version)
-    local node_version=$(node --version)
 
-    local max_length=40
-
-    printf "##########################################\n"
-    printf "#                                        #\n"
-    center_text "Version Info"
-    printf "#                                        #\n"
-    printf "##########################################\n"
-    printf "#                                        #\n"
-    center_text "Node.js version: ${node_version}"
-    center_text "npm version: ${npm_version}"
-    center_text "pnpm version: ${pnpm_version}"
-    printf "#                                        #\n"
-    printf "##########################################\n"
-}
-
-# Prints Git branch, commit hash, and committer info
-print_git_info() {
-    local branch commit_hash committer_info
-    branch=$(git rev-parse --abbrev-ref HEAD)
-    commit_hash=$(git rev-parse --short HEAD)
-    committer_info=$(git log -1 --pretty=format:'%cn <%ce> committed %h (%s)' HEAD)
-
-    printf "##########################################\n"
-    printf "#                                        #\n"
-    center_text "Git Information"
-    printf "#                                        #\n"
-    printf "##########################################\n"
-    printf "#                                        #\n"
-    center_text "Branch: $branch"
-    center_text "Commit Hash: $commit_hash"
-    center_text "Committer Info: $committer_info"
-    printf "#                                        #\n"
-    printf "##########################################\n\n"
-}
 
 # Creates log directories
 create_log_dirs() {
@@ -141,14 +103,13 @@ main() {
         print_error "Unable to change directory to $REPO_DIR"
     }
 
-    print_info "Pulling latest changes from the main branch"
-    git pull origin production || {
+    print_info "Pulling latest changes from the production branch"
+    git pull origin production --force || {
         print_error "Failed to pull latest changes from production branch"
     }
 
     print_app_info
     create_log_dirs
-    print_git_info
     website_build
 
     if [ $? -ne 0 ]; then
