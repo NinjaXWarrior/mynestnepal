@@ -85,7 +85,7 @@ website_build() {
     }
 
     print_info "Building website"
-    npm run build 2>&1 | tee "$LOG_FILE" && {
+    npm run build | tee "$LOG_FILE" && {
         print_success "Build successful, starting website"
         kill_existing
         nohup pnpm start >>"$SERVER_LOG" 2>&1 &
@@ -105,11 +105,11 @@ main() {
     }
 
     print_info "Pulling latest changes from the production branch"
-    git status
-    git pull origin production --rebase --autostash || {
-        print_error "Failed to pull latest changes from production branch"
-        exit 1
-    }
+    git status | teee "$INFO_DIR"/git-status.log
+    #git pull origin production --rebase --autostash || {
+    #    print_error "Failed to pull latest changes from production branch"
+    #    exit 1
+    #}
 
     print_app_info
     create_log_dirs
