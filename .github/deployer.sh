@@ -105,7 +105,7 @@ main() {
     }
 
     print_info "Pulling latest changes from the production branch"
-    git status | teee "$INFO_DIR"/git-status.log
+    git status | tee "$INFO_DIR"/git-status.log
     #git pull origin production --rebase --autostash || {
     #    print_error "Failed to pull latest changes from production branch"
     #    exit 1
