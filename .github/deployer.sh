@@ -106,12 +106,11 @@ main() {
 
     print_info "Pulling latest changes from the production branch"
     git status | tee "$INFO_DIR"/git-status.log
-    #git pull origin production --rebase --autostash || {
-    #    print_error "Failed to pull latest changes from production branch"
-    #    exit 1
-    #}
+    git pull origin production --rebase --autostash || {
+        print_error "Failed to pull latest changes from production branch"
+        exit 1
+    }
 
-    print_app_info
     create_log_dirs
     website_build || {
         print_info "Build failed, attempting to build from previous commit"
