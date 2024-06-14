@@ -15,41 +15,42 @@ NC='\033[0m' # No Color
 
 # Helper functions
 
-# Appends log messages
+# Appends log messages to both console and file
 append_log() {
-    printf '%s - %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$1" | tee -a "$LOG_FILE"
+    local log_message="$1"
+    local log_level="$2"
+    printf '%s - [%s] %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$log_level" "$log_message" | tee -a "$LOG_FILE"
 }
 
 # Prints informational messages
 print_info() {
     local message="${1}"
     printf "${YELLOW}[INFO]${NC} %s\n" "$message"
-    append_log "[INFO] $message"
+    append_log "$message" "INFO"
 }
 
 # Prints success messages
 print_success() {
     local message="${1}"
     printf "${GREEN}[SUCCESS]${NC} %s\n" "$message"
-    append_log "[SUCCESS] $message"
+    append_log "$message" "SUCCESS"
 }
 
 # Prints error messages
 print_error() {
     local message="${1}"
     printf "${RED}[ERROR]${NC} %s\n" "$message"
-    append_log "[ERROR] $message"
+    append_log "$message" "ERROR"
 }
 
 # Center align text
 center_text() {
     local text="$1"
     local text_length=${#text}
-    local padding=$(( (max_length - text_length) / 2 ))
+    local terminal_width=$(tput cols)
+    local padding=$(( (terminal_width - text_length) / 2 ))
     printf "%*s%s%*s\n" $padding "" "$text" $padding ""
 }
-
-
 
 # Creates log directories
 create_log_dirs() {
@@ -60,7 +61,7 @@ create_log_dirs() {
     }
 }
 
-# Kills the current running process on port 3001
+# Kills the current running process on port 3002
 kill_existing() {
     local pid
     pid=$(ss -lptn 'sport = 3002' | grep -oP '(?<=pid=)\d+')
@@ -84,48 +85,52 @@ website_build() {
     }
 
     print_info "Building website"
-    npm run build 2>&1 | tee -a "$LOG_FILE"
-    if [ $? -eq 0 ]; then
+    npm run build 2>&1 | tee -a "$LOG_FILE" && {
         print_success "Build successful, starting website"
         kill_existing
         nohup pnpm start >>"$SERVER_LOG" 2>&1 &
         print_success "Website is live and running"
-    else
+    } || {
         print_error "Build failed"
         return 1
-    fi
+    }
+}
+
+# Print application info
+print_app_info() {
+    print_info "Application information:"
+    # Add any additional information you want to log about the application here
 }
 
 # Main function
 main() {
-
     cd "$REPO_DIR" || {
         print_error "Unable to change directory to $REPO_DIR"
+        exit 1
     }
 
     print_info "Pulling latest changes from the production branch"
     git status
     git pull production --rebase --autostash || {
         print_error "Failed to pull latest changes from production branch"
+        exit 1
     }
 
     print_app_info
     create_log_dirs
-    website_build
-
-    if [ $? -ne 0 ]; then
+    website_build || {
         print_info "Build failed, attempting to build from previous commit"
         print_info "Reverting to previous commit"
-        git checkout HEAD~ || {
+        if ! git checkout HEAD~; then
             print_error "Failed to revert to previous commit"
             exit 1
-        }
-        website_build || {
+        fi
+        if ! website_build; then
             print_error "Build from previous commit failed"
             exit 1
-        }
-    fi
+        fi
+    }
 }
 
-# Execute
+# Execute main function
 main
