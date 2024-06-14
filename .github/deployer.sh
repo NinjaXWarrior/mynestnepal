@@ -139,14 +139,11 @@ main() {
 
     cd "$REPO_DIR" || {
         print_error "Unable to change directory to $REPO_DIR"
-        exit 1
     }
 
     print_info "Pulling latest changes from the main branch"
-    git pull --rebase origin production || {
-
-        print_error "Failed to pull latest changes from main branch"
-        exit 1
+    git pull origin production || {
+        print_error "Failed to pull latest changes from production branch"
     }
 
     print_app_info
