@@ -143,7 +143,7 @@ main() {
     }
 
     print_info "Pulling latest changes from the main branch"
-    git pull --rebase --no-edit origin production || {
+    git pull --rebase origin production || {
 
         print_error "Failed to pull latest changes from main branch"
         exit 1
