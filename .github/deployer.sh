@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # Variables
-USER="ubuntu"
+USER="wolf"
 REPO_DIR="/home/${USER}/nest-nepal"
 INFO_DIR="/home/${USER}/nest-nepal-log"
 LOG_FILE="${INFO_DIR}/build.log"
