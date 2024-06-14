@@ -19,7 +19,7 @@ NC='\033[0m' # No Color
 append_log() {
     local log_message="$1"
     local log_level="$2"
-    printf '%s - [%s] %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$log_level" "$log_message" | tee -a "$LOG_FILE"
+    printf '%s - [%s] %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$log_level" "$log_message" | tee "$LOG_FILE"
 }
 
 # Prints informational messages
@@ -79,13 +79,13 @@ kill_existing() {
 # Builds the website
 website_build() {
     print_info "Installing required modules"
-    pnpm install 2>&1 | tee -a "$LOG_FILE" || {
+    pnpm install 2>&1 | tee "$LOG_FILE" || {
         print_error "Failed to install modules"
         return 1
     }
 
     print_info "Building website"
-    npm run build 2>&1 | tee -a "$LOG_FILE" && {
+    npm run build 2>&1 | tee "$LOG_FILE" && {
         print_success "Build successful, starting website"
         kill_existing
         nohup pnpm start >>"$SERVER_LOG" 2>&1 &
@@ -96,11 +96,6 @@ website_build() {
     }
 }
 
-# Print application info
-print_app_info() {
-    print_info "Application information:"
-    # Add any additional information you want to log about the application here
-}
 
 # Main function
 main() {
