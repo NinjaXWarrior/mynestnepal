@@ -104,7 +104,8 @@ main() {
     }
 
     print_info "Pulling latest changes from the production branch"
-    git pull origin production --force || {
+    git status
+    git pull production --rebase --autostash || {
         print_error "Failed to pull latest changes from production branch"
     }
 
