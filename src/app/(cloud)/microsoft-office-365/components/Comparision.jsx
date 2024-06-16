@@ -7,7 +7,7 @@ import Link from "next/link";
 
 //Global components
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import whmcsData from "@/data/whmcs.json";
+import whmcsData from "../../../../data/whmcs.json";
 
 function Comparision() {
   const [updatedPrices, setUpdatedPrices] = useState({

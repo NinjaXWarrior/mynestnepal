@@ -601,7 +601,6 @@ const DesktopNav = () => {
                               </g>
                             </svg>
                           </NavItem>
-                         
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItem
