@@ -106,11 +106,6 @@ main() {
         exit 1
     }
 
-    if [ -f "$WHMCS_JSON" ]; then
-        mv "$WHMCS_JSON" "$WHMCS_JSON_BACKUP"
-        print_info "Backed up whmcs.json to whmcs.json.bak"
-    fi
-
     print_info "Pulling latest changes from the production branch"
     git status | tee "$INFO_DIR"/git-status.log
     git pull origin production --rebase --autostash || {
