@@ -14,7 +14,7 @@ password="wL3SJpcfbUtLQzgygS73dXjTdNGx4byR"
 responsetype='json'
 
 # Define output and error log directories and files
-output_dir='/home/ubuntu/nest-nepal/src/data'
+output_dir='/home/ubuntu/nest-nepal/data'
 outputfile="$output_dir/whmcs.json"
 errorlog="$output_dir/error_log.txt"
 log_dir="$output_dir/../../log"
