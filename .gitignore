@@ -37,6 +37,4 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-src/data/whmcs.json.bak
-
-/data/
+/data/whmcs.json.bak
