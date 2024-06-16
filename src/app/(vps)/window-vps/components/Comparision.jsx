@@ -6,7 +6,7 @@ import React from "react";
 import { useMemo } from "react";
 import { useEffect } from "react";
 import { useState } from "react";
-import whmcsData from "../../../../data/whmcs.json";
+import whmcsData from "../../../../../data/whmcs.json";
 
 function Comparision() {
   const [updatedPrices, setUpdatedPrices] = useState({

@@ -13,7 +13,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import "./style.css";
 import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
-import whmcsData from "../../../../data/whmcs.json";
+import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
 
 function HostingPlans() {
