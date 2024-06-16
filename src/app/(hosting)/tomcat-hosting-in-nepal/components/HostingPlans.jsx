@@ -307,7 +307,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { useState } from "react";
 import onWheelSlider from "@/lib/plansScroll";
 import { useMemo } from "react";
-import whmcsData from "@/data/whmcs.json";
+import whmcsData from "../../../../data/whmcs.json";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");

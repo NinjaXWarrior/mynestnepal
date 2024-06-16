@@ -13,7 +13,7 @@ import "./style.css";
 import { useState } from "react";
 import onWheelSlider from "@/lib/plansScroll";
 import { useMemo } from "react";
-import whmcsData from "@/data/whmcs.json";
+import whmcsData from "../../../../data/whmcs.json";
 import { useSearchParams } from "next/navigation";
 import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 
