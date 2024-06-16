@@ -559,7 +559,25 @@ const DesktopNav = () => {
 
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
-                          <NavItem
+                        <NavItem
+                            handleNavbarContentState={handleNavbarContentState}
+                            menuName="International VPS Hosting"
+                            menuDesc="Global Reach with Dependable Speed and Security"
+                            href="/vps-hosting/"
+                          >
+                            <Image
+                              src="/images/navbar/int.png"
+                              width={40}
+                              height={40}
+                              alt="Django Hosting"
+                            />
+                          </NavItem>
+                        </li>
+                        <p className="text-[14px] text-gray-600 font-medium pt-4 mb-4 px-5">
+                          Nepal Based VPS
+                        </p>
+                        <li className="text-sm menu-bold">
+                        <NavItem
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="Nepal VPS Hosting"
                             menuDesc="Optimal Performance and Reliability for Local Businesses"
@@ -582,24 +600,6 @@ const DesktopNav = () => {
                                 <path d="M0 35.43c6.6 0 11.95-5.35 11.95-11.95a12.802 12.802 0 01-5.37 6.32l-1.02-.76 2-1.5-2.42-.62 1.28-2.17-2.5.36.37-2.48-2.17 1.3-.62-2.45-1.5 2-1.5-2-.63 2.44-2.16-1.28.37 2.5-2.5-.37 1.3 2.17-2.44.62 2 1.5-1 .77c-2.37-1.4-4.3-3.56-5.38-6.32 0 6.6 5.35 11.95 11.95 11.95zM-5.76 53.03l-5.36-.66 3.25 4.3-4.97 2.12 4.97 2.1-3.25 4.3 5.36-.66-.66 5.37 4.3-3.25L0 71.63l2.1-4.98 4.32 3.26-.66-5.36 5.36.67-3.25-4.3 4.97-2.1-4.97-2.12 3.25-4.3-5.36.65.66-5.36-4.3 3.25L0 45.95l-2.1 4.97-4.32-3.25.66 5.36z"></path>
                               </g>
                             </svg>
-                          </NavItem>
-                        </li>
-                        <p className="text-[14px] text-gray-600 font-medium pt-4 mb-4 px-5">
-                          Nepal Based VPS
-                        </p>
-                        <li className="text-sm menu-bold">
-                          <NavItem
-                            handleNavbarContentState={handleNavbarContentState}
-                            menuName="International VPS Hosting"
-                            menuDesc="Global Reach with Dependable Speed and Security"
-                            href="/vps-hosting/"
-                          >
-                            <Image
-                              src="/images/navbar/int.png"
-                              width={40}
-                              height={40}
-                              alt="Django Hosting"
-                            />
                           </NavItem>
                         </li>
                         <li className="text-sm menu-bold">

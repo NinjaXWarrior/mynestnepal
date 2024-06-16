@@ -19,6 +19,7 @@ import { useSearchParams } from "next/navigation";
 function HostingPlans() {
   const searchParams = useSearchParams();
   // const refFrom = searchParams.get("offer");
+  const plans = searchParams.get("plans");
 
   const refFrom = "none";
 
@@ -274,533 +275,547 @@ function HostingPlans() {
               {" "}
               <Slider {...settings} ref={ref}>
                 {/* <!-- web essential plan starts here --> */}
-                <EachPlan
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  bgColor="bg-white"
-                  productTitle="Cloud Thikka"
-                  productMoto="Empower Your Business with Cloud Hosting"
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["cloud-thikka"].monthly
-                      : billingCycle === "annually"
-                      ? updatedPrices["cloud-thikka"].annually
-                      : updatedPrices["cloud-thikka"].triennially
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (50% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                  }
-                  duration="mo"
-                >
-                  <>
-                    <ul class="space-y-1 mt-4">
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Unlimited </span>
-                          &nbsp;Websites (max. 1)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Unlimited </span>
-                          &nbsp;nvme-SSD Storage (5GB)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Unlimited</span>
-                          &nbsp;Email Accounts (max. 10)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Unlimited</span>
-                          &nbsp;Bandwidth
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">10 MySQL</span>
-                          &nbsp;Databases
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">No</span>&nbsp;Free Domain
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">Free SSL</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Anycast </span>Nameservers
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Daily </span>Backups
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span className="font-semibold">Website</span> Builder
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Free </span>Migration
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span className="font-semibold">Multiple</span> Data
-                          Centers{" "}
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">cPanel + </span>1 Click
-                          Installer
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Managed </span>WordPress
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">WordPress </span>
-                          Acceleration
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">WordPress </span>Staging
-                          Tool
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">GIT </span>Access
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">SSH </span>Access
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Multiple </span>PHP
-                          Versions
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">24/7 </span>Support
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">99.99% </span>Uptime
-                          Guarantee
-                        </p>
-                      </li>
-                    </ul>
-                  </>
-                </EachPlan>
+                {plans == "cloud_thikka" || plans == null ? (
+                  <EachPlan
+                    offer={refFrom === activeOffer ? "active" : "inactive"}
+                    bgColor="bg-white"
+                    productTitle="Cloud Thikka"
+                    productMoto="Empower Your Business with Cloud Hosting"
+                    price={
+                      billingCycle === "monthly"
+                        ? updatedPrices["cloud-thikka"].monthly
+                        : billingCycle === "annually"
+                        ? updatedPrices["cloud-thikka"].annually
+                        : updatedPrices["cloud-thikka"].triennially
+                    }
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=${
+                      billingCycle === "monthly"
+                        ? "monthly"
+                        : billingCycle === "annually"
+                        ? "annually"
+                        : "triennially"
+                    }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                    savings={
+                      billingCycle === "monthly"
+                        ? refFrom === activeOffer
+                          ? "with a 1-mo term (10% Savings)"
+                          : "with a 1-mo term (No Savings)"
+                        : billingCycle === "annually"
+                        ? refFrom === activeOffer
+                          ? "with a 1-yr term (60% Savings)"
+                          : "with a 1-yr term (50% Savings)"
+                        : refFrom === activeOffer
+                        ? "with a 3-yr term (80% Savings)"
+                        : "with a 3-yr term (70% Savings)"
+                    }
+                    duration="mo"
+                  >
+                    <>
+                      <ul class="space-y-1 mt-4">
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-x text-red-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Unlimited </span>
+                            &nbsp;Websites (max. 1)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-x text-red-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Unlimited </span>
+                            &nbsp;nvme-SSD Storage (5GB)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-x text-red-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Unlimited</span>
+                            &nbsp;Email Accounts (max. 10)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Unlimited</span>
+                            &nbsp;Bandwidth
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">10 MySQL</span>
+                            &nbsp;Databases
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-x text-red-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">No</span>&nbsp;Free
+                            Domain
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">Free SSL</p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Anycast </span>
+                            Nameservers
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Daily </span>Backups
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-x text-red-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span className="font-semibold">Website</span>{" "}
+                            Builder
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Free </span>Migration
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-x text-red-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span className="font-semibold">Multiple</span> Data
+                            Centers{" "}
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">cPanel + </span>1 Click
+                            Installer
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Managed </span>WordPress
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">WordPress </span>
+                            Acceleration
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">WordPress </span>Staging
+                            Tool
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">GIT </span>Access
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">SSH </span>Access
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Multiple </span>PHP
+                            Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">24/7 </span>Support
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">99.99% </span>Uptime
+                            Guarantee
+                          </p>
+                        </li>
+                      </ul>
+                    </>
+                  </EachPlan>
+                ) : null}
                 {/* <!-- web plus plan starts here --> */}
-                <EachPlan
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  bgColor="bg-white"
-                  productTitle="Cloud Ramro"
-                  productMoto="Transform Your Business with Cloud Power"
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["cloud-ramro"].monthly
-                      : billingCycle === "annually"
-                      ? updatedPrices["cloud-ramro"].annually
-                      : updatedPrices["cloud-ramro"].triennially
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (50% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                  }
-                  duration="mo"
-                >
-                  <>
+                {plans == "cloud_ramro" || plans == null ? (
+                  <EachPlan
+                    offer={refFrom === activeOffer ? "active" : "inactive"}
+                    bgColor="bg-white"
+                    productTitle="Cloud Ramro"
+                    productMoto="Transform Your Business with Cloud Power"
+                    price={
+                      billingCycle === "monthly"
+                        ? updatedPrices["cloud-ramro"].monthly
+                        : billingCycle === "annually"
+                        ? updatedPrices["cloud-ramro"].annually
+                        : updatedPrices["cloud-ramro"].triennially
+                    }
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=${
+                      billingCycle === "monthly"
+                        ? "monthly"
+                        : billingCycle === "annually"
+                        ? "annually"
+                        : "triennially"
+                    }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                    savings={
+                      billingCycle === "monthly"
+                        ? refFrom === activeOffer
+                          ? "with a 1-mo term (10% Savings)"
+                          : "with a 1-mo term (No Savings)"
+                        : billingCycle === "annually"
+                        ? refFrom === activeOffer
+                          ? "with a 1-yr term (60% Savings)"
+                          : "with a 1-yr term (50% Savings)"
+                        : refFrom === activeOffer
+                        ? "with a 3-yr term (80% Savings)"
+                        : "with a 3-yr term (70% Savings)"
+                    }
+                    duration="mo"
+                  >
+                    <>
+                      <ul class="space-y-1 mt-4">
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-x text-red-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Unlimited </span>{" "}
+                            Websites (max. 5)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Unlimited</span>
+                            &nbsp;nvme-SSD Storage
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">50</span>&nbsp;Email
+                            Accounts
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Unlimited</span>
+                            &nbsp;Bandwidth
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">30 MySQL</span>
+                            &nbsp;Databases
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-x text-red-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">No</span>&nbsp;Free
+                            Domain
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">Free SSL</p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Anycast </span>
+                            Nameservers
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Website </span>Builder
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Multiple </span>Data
+                            Centers
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Daily </span>Backups
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Free </span>Migration
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">cPanel + </span>1 Click
+                            Installer
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Managed </span>WordPress
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">WordPress </span>
+                            Acceleration
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">WordPress </span>Staging
+                            Tool
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">GIT </span>Access
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">SSH </span>Access
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">Multiple </span>PHP
+                            Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">24/7 </span>Support
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <i class="bi bi-check2 text-green-600 text-xl"></i>
+                          <p class="text-sm">
+                            <span class="font-semibold">99.99% </span>Uptime
+                            Guarantee
+                          </p>
+                        </li>
+                      </ul>
+                    </>
+                  </EachPlan>
+                ) : null}
+                {/* <!-- web pro plan starts here --> */}
+                {plans == "cloud_babaal" || plans == null ? (
+                  <EachPlanBest
+                    offer={refFrom === activeOffer ? "active" : "inactive"}
+                    bgColor={
+                      refFrom === activeOffer
+                        ? "bg-gradient-to-r from-[#033898] to-[#CD1127]"
+                        : "bg-primaryBlue"
+                    }
+                    productTitle="Cloud Babaal"
+                    productMoto="Unleash Business Potential with Cloud Hosting"
+                    price={
+                      billingCycle === "monthly"
+                        ? updatedPrices["cloud-babaal"].monthly
+                        : billingCycle === "annually"
+                        ? updatedPrices["cloud-babaal"].annually
+                        : updatedPrices["cloud-babaal"].triennially
+                    }
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=${
+                      billingCycle === "monthly"
+                        ? "monthly"
+                        : billingCycle === "annually"
+                        ? "annually"
+                        : "triennially"
+                    }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                    savings={
+                      billingCycle === "monthly"
+                        ? refFrom === activeOffer
+                          ? "with a 1-mo term (10% Savings)"
+                          : "with a 1-mo term (No Savings)"
+                        : billingCycle === "annually"
+                        ? refFrom === activeOffer
+                          ? "with a 1-yr term (60% Savings)"
+                          : "with a 1-yr term (50% Savings)"
+                        : refFrom === activeOffer
+                        ? "with a 3-yr term (80% Savings)"
+                        : "with a 3-yr term (70% Savings)"
+                    }
+                    duration="mo"
+                  >
                     <ul class="space-y-1 mt-4">
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
-                          <span class="font-semibold">Unlimited </span> Websites
-                          (max. 5)
+                          <span class="font-semibold">Unlimited </span> Website
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">Unlimited</span>
                           &nbsp;nvme-SSD Storage
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
-                          <span class="font-semibold">50</span>&nbsp;Email
-                          Accounts
+                          <span class="font-semibold">Unlimited</span>
+                          &nbsp;Email Accounts
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">Unlimited</span>
                           &nbsp;Bandwidth
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
-                          <span class="font-semibold">30 MySQL</span>
+                          <span class="font-semibold">Unlimited MySQL</span>
                           &nbsp;Databases
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
-                          <span class="font-semibold">No</span>&nbsp;Free Domain
+                          <span class="font-semibold">Free</span>
+                          &nbsp;.COM/.NET.ORG{" "}
+                          <span class="semibold">Domain</span>
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">Free SSL</p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">Anycast </span>Nameservers
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">Website </span>Builder
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">Multiple </span>Data
                           Centers
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">Daily </span>Backups
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">Free </span>Migration
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">cPanel + </span>1 Click
                           Installer
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">Managed </span>WordPress
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">WordPress </span>
                           Acceleration
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">WordPress </span>Staging
                           Tool
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">GIT </span>Access
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">SSH </span>Access
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">Multiple </span>PHP
                           Versions
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">24/7 </span>Support
                         </p>
                       </li>
                       <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
+                        <i class="bi bi-check2 text-white text-lg"></i>
                         <p class="text-sm">
                           <span class="font-semibold">99.99% </span>Uptime
                           Guarantee
                         </p>
                       </li>
                     </ul>
-                  </>
-                </EachPlan>
-                {/* <!-- web pro plan starts here --> */}
-                <EachPlanBest
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  bgColor={
-                    refFrom === activeOffer
-                      ? "bg-gradient-to-r from-[#033898] to-[#CD1127]"
-                      : "bg-primaryBlue"
-                  }
-                  productTitle="Cloud Babaal"
-                  productMoto="Unleash Business Potential with Cloud Hosting"
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["cloud-babaal"].monthly
-                      : billingCycle === "annually"
-                      ? updatedPrices["cloud-babaal"].annually
-                      : updatedPrices["cloud-babaal"].triennially
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (50% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                  }
-                  duration="mo"
-                >
-                  <ul class="space-y-1 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited </span> Website
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>
-                        &nbsp;nvme-SSD Storage
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>&nbsp;Email
-                        Accounts
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>
-                        &nbsp;Bandwidth
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited MySQL</span>
-                        &nbsp;Databases
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free</span>
-                        &nbsp;.COM/.NET.ORG <span class="semibold">Domain</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">Free SSL</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Anycast </span>Nameservers
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Website </span>Builder
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Multiple </span>Data Centers
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Daily </span>Backups
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free </span>Migration
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">cPanel + </span>1 Click
-                        Installer
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Managed </span>WordPress
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">WordPress </span>
-                        Acceleration
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">WordPress </span>Staging
-                        Tool
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">GIT </span>Access
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">SSH </span>Access
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Multiple </span>PHP Versions
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">24/7 </span>Support
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">99.99% </span>Uptime
-                        Guarantee
-                      </p>
-                    </li>
-                  </ul>
-                </EachPlanBest>
+                  </EachPlanBest>
+                ) : null}
               </Slider>
             </SliderWrap>
           </div>
