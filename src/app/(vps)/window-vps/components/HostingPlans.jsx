@@ -4,7 +4,7 @@ import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import React from "react";
 import { useState } from "react";
 import { poppinsfont } from "@/components/font/poppins";
-import whmcsData from "../../../../data/whmcs.json";
+import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
 import { Minus } from "lucide-react";
 import { Plus } from "lucide-react";

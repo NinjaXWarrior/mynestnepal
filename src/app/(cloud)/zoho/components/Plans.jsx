@@ -6,7 +6,7 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import React, { useState, useRef, useMemo } from "react";
 
-import whmcsData from "../../../../data/whmcs.json";
+import whmcsData from "../../../../../data/whmcs.json";
 import onWheelSlider from "@/lib/plansScroll";
 import EachPlan from "@/components/reusables/universal/eachPlan";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";

@@ -5,7 +5,7 @@ import Link from "next/link";
 import React from "react";
 import { useState } from "react";
 import { useEffect } from "react";
-import whmcsData from "../../../../data/whmcs.json";
+import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
 
 function Comparison() {

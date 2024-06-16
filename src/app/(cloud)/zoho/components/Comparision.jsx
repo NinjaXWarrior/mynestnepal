@@ -3,7 +3,7 @@
 import Link from "next/link";
 import React, { useMemo, useEffect, useState } from "react";
 
-import whmcsData from "../../../../data/whmcs.json";
+import whmcsData from "../../../../../data/whmcs.json";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
 function Comparision() {
