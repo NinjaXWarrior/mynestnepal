@@ -177,7 +177,7 @@ function Plans() {
     <>
       <section
         ref={reference}
-        class="px-6  mt-16 flex justify-between items-start"
+        class="mt-16 flex justify-between items-start"
       >
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">

@@ -593,7 +593,6 @@ body {
   background-size: 125% 125%;
 }
 
-
 /* .custom-scrollbar
 {
 	margin-left: 30px;
@@ -604,3 +603,17 @@ body {
 	overflow-y: scroll;
 	margin-bottom: 25px;
 } */
+
+.hero-migrate-gradient-box {
+  background: linear-gradient(to top, #130f20, #033424) padding-box,
+    linear-gradient(to bottom, #00000000, #666666) border-box;
+  border-radius: 4px;
+  border: 1px solid transparent;
+}
+
+.hero-migrate-datacenters-box {
+  background: linear-gradient(to top, #130F20, #130F20) padding-box,
+    linear-gradient(to bottom, #00000000, #666666) border-box;
+  border-radius: 4px;
+  border: 1px solid transparent;
+}

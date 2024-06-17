@@ -20,7 +20,7 @@ const WorldMap = () => {
           </div>
           <h2
             className={
-              "font-[700] text-[#393939] text-[36px] text-center mt-3 " +
+              "font-[700] text-[#393939] text-4xl md:text-5xl text-center mt-3 " +
               sourceserifprofont
             }
           >
@@ -29,7 +29,7 @@ const WorldMap = () => {
           </h2>
           <div
             className={
-              "font-[500] text-[#424B57] text-center mt-2 max-w-[1000px] " +
+              "font-[500] text-[#424B57] text-center mt-4 max-w-[1000px] " +
               poppinsfont
             }
           >
