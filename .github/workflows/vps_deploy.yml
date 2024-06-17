@@ -21,6 +21,11 @@ jobs:
           nix profile install nixpkgs#nodejs_22
           nix profile install nixpkgs#nodePackages_latest.pnpm
 
+      - name: Fetch dummy json data
+        run: |
+          mkdir -p nest-nepal/data  && echo "Data dir created" || echo "Unable to create data dir"
+          curl -s -o nest-nepal/data/whmcs.json https://myaccount.nestwebhost.com/emailassets/whmcs.json && echo "Dummy data fetched" || echo "unable to fetch json file, test might fail"
+
       - name: Install dependencies
         run: |
              pnpm install

@@ -1,62 +1,78 @@
 #!/usr/bin/env bash
 
-# Define variables
-url='https://myaccount.nestwebhost.com/includes/api.php?timestamp=$(date +%s)'
+# Variables
+URL="https://myaccount.nestwebhost.com/includes/api.php?timestamp=$(date +%s)"
+ACTION="GetProducts"
+USERNAME="SJXNo1uNrTj0AIO4wwNyBISTROsstVy5"
+PASSWORD="wL3SJpcfbUtLQzgygS73dXjTdNGx4byR"
+RESPONSE_TYPE="json"
 
-action='GetProducts'
+OUTPUT_DIR="/home/ubuntu/nest-nepal/data"
+OUTPUT_FILE="$OUTPUT_DIR/whmcs.json"
+ERROR_LOG="$OUTPUT_DIR/error_log.txt"
 
-# IDENTIFIER_OR_ADMIN_USERNAME
-username="SJXNo1uNrTj0AIO4wwNyBISTROsstVy5"
+# Functions
+create_dir() {
+    local dir="$1"
+    if [ ! -d "$dir" ]; then
+        echo "Creating directory $dir"
+        mkdir -p "$dir"
+    fi
+}
 
-# SECRET_OR_HASHED_PASSWORD
-password="wL3SJpcfbUtLQzgygS73dXjTdNGx4byR"
+remove_dir() {
+    local dir="$1"
+    if [ -d "$dir" ]; then
+        echo "Removing directory $dir"
+        rm -rf "$dir"
+    fi
+}
 
-responsetype='json'
+backup_file() {
+    local file="$1"
+    if [ -e "$file" ]; then
+        echo "A backup json file already exists, moving as backup"
+        mv "$file" "$file.bak"
+    fi
+}
 
-# Define output and error log directories and files
-output_dir='/home/ubuntu/nest-nepal/data'
-outputfile="$output_dir/whmcs.json"
-errorlog="$output_dir/error_log.txt"
-log_dir="$output_dir/../../log"
+log_error() {
+    local message="$1"
+    echo "$(date +"%Y-%m-%d %H:%M:%S"): $message" >> "$ERROR_LOG"
+    echo "Request was not successful. Error logged to $ERROR_LOG"
+}
 
-echo "------------------------------------------------------------------------------------------------"
-echo "OUTPUT_FILE: $outputfile"
-echo "ERROR_LOG: $errorlog"
-echo "------------------------------------------------------------------------------------------------"
+restore_backup() {
+    local file="$1"
+    if [ -e "$file.bak" ]; then
+        echo "Restoring backup to $file"
+        mv "$file.bak" "$file"
+    fi
+}
 
-# Create necessary directories if they do not exist
-if [ ! -d "$output_dir" ]; then
-  echo "Creating directory $output_dir"
-  mkdir -p "$output_dir"
-fi
+send_request() {
+    curl -s -X POST "$URL" \
+        -d "action=$ACTION&username=$USERNAME&password=$PASSWORD&responsetype=$RESPONSE_TYPE"
+}
 
-if [  -d "$log_dir" ]; then
-  echo "removing log dir $log_dir"
-  rm -rf  "$log_dir"
-fi
 
-# Create a backup of the existing output file
-if [ -e "$outputfile" ]; then
-  echo "A backup json file already exists, moving as backup"
-  echo "------------------------------------------------------------------------------------------------"
-  cp "$outputfile" "$outputfile.bak"
-fi
+main() {
+        create_dir "$OUTPUT_DIR"
+        backup_file "$OUTPUT_FILE"
 
-# Make curl request, check for success, and save the output to the file
-response=$(curl -X POST \
-  "$url" \
-  -d "action=$action&username=$username&password=$password&responsetype=$responsetype")
+        response=$(send_request)
 
-# Check if the response contains "success"
-if echo "$response" | grep -q '"result": *"success"'; then
-  echo "$response" > "$outputfile"
-  echo "Request was successful. Output saved to $outputfile"
-else
-  echo "$(date +"%Y-%m-%d %H:%M:%S"): $response" >> "$errorlog"
-  echo "Request was not successful. Error logged to $errorlog"
-  if [ -e "$outputfile.bak" ]; then
-    echo "Copying backup to original file"
-    cp "$outputfile.bak" "$outputfile" && echo "Copy succeeded" || echo "Copy failed"
-  fi
-fi
+        if echo "$response" | grep -q '"result": *"success"'; then
+                echo "$response" > "$OUTPUT_FILE"
+                echo "Request was successful. Output saved to $OUTPUT_FILE"
+        else
+                log_error "$response"
+                restore_backup "$OUTPUT_FILE"
+        fi
+
+}
+
+
+#execute
+main
 
