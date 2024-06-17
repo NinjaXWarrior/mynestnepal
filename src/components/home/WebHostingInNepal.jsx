@@ -5,7 +5,7 @@ import Image from "next/image";
 
 function WebHostingInNepal() {
   return (
-    <section class="px-4 lg:px-16 mb-10">
+    <section class="px-0 lg:px-16 mb-10">
       <div class="container flex flex-col items-center justify-center">
         {/* <p
           class={

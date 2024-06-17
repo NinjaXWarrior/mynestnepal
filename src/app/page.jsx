@@ -17,6 +17,7 @@ import WorldMap from "@/components/home/WorldMap";
 import Benefits from "@/components/home/Benefits";
 import StartJourney from "@/components/StartJourney";
 import { Suspense } from "react";
+import TailoredSolutions from "@/components/home/TailoredSolutions";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -51,6 +52,7 @@ export default function Home() {
       {/* <CMS /> */}
       <WebHostingInNepal />
       {/* <HelpingYou /> */}
+      <TailoredSolutions />
       <Benefits />
       <RightLeft
         title="Ensuring Your Digital Platform is Always Online & Accessible."

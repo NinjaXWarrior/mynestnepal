@@ -22,7 +22,7 @@ function LeftRight(props) {
           )}
           <h3
             class={
-              "title text-[40px] leading-[50px] font-bold lg:text-left text-center " +
+              "title text-4xl md:text-5xl leading-[50px] font-bold lg:text-left text-center " +
               sourceserifprofont
             }
           >
