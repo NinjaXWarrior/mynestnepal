@@ -1007,7 +1007,7 @@ const Modal = ({
                       <div className="flex flex-col w-full mt-10">
                         <ReCAPTCHA
                           size="normal"
-                          sitekey="6LdOlz4pAAAAAJgRo2sQfZVEzxa9odgJuqTXGdtd"
+                          sitekey="6LdztvopAAAAAHaFoLAZA9_HVBysK9wmJYee6yol"
                           onChange={onCaptchaChange}
                           ref={recaptcha}
                         />
