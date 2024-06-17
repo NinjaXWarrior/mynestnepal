@@ -20,6 +20,7 @@ export async function sendMail(mailData, attachments, subject, mailTo) {
   };
 
   try {
+    console.log("Sending email");
     await transporter.sendMail(mailOptions);
     console.log("Success");
   } catch (error) {
