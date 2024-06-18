@@ -154,7 +154,7 @@ const Hero = () => {
                   Available Only at
                 </div>
                 <div className="font-['Yeseva_One'] font-[700] text-[24px] text-primaryOrange mt-1 leading-8">
-                  <span className="text-[24px]">Rs.</span> 2,499
+                  <span className="text-[24px]">Rs.</span> 849
                   <span className="text-[32px]">/mo</span>
                 </div>
                 <Link href="#plans" className="mt-6 w-full">
