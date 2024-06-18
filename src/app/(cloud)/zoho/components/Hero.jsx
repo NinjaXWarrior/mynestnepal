@@ -50,7 +50,7 @@ const Hero = () => {
                     montserratfont
                   }
                 >
-                  <span className="text-[24px]">Rs.</span>599
+                  <span className="text-[24px]">Rs.</span>449
                 </div>
                 <div
                   className={

@@ -11,10 +11,11 @@ function Employee(props) {
       >
         <div class="group-hover:opacity-0 w-full h-full bg-gradient-to-t from-[#1818B3] via-[75%] via-[#ffffff00] to-[#ffffff00] transition-all duration-1000 ease-in-out flex flex-col justify-end p-4">
           <h2 class={"font-[500] text-[18px] text-white " + poppinsfont}>
-            {props.Name}
+            {/* {props.Name} */}
+            {props.Position}
           </h2>
           <p class={"text-[#E3E3E3] font-[400] text-[14px] " + poppinsfont}>
-            {props.Position}
+            {/* {props.Position} */}
           </p>
         </div>
       </div>

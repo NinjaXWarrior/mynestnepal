@@ -33,6 +33,23 @@ const Hero = () => {
                   className="z-[1]"
                 />
               </div>
+              <div
+                className="bg-white rounded-2xl text-black p-5 absolute -left-12 bottom-12 box-glow z-[2] flex flex-col items-start justify-center"
+                style={{ boxShadow: "-6px 3px 14px 0px #4AB5F71A" }}
+              >
+                <div className="font-[400] text-[#4D4D4D] text-[14px]">
+                  Available Only at
+                </div>
+                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-primaryOrange mt-1 leading-8">
+                  <span className="text-[24px]">Rs.</span> 90
+                  <span className="text-[32px]">/mo</span>
+                </div>
+                <Link href="#plans" className="mt-6 w-full">
+                  <button className="bg-primaryBlue w-[144px] h-[38px] rounded-[10px] text-white text-[12px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out">
+                    Host website
+                  </button>
+                </Link>
+              </div>
             </div>
             <div className="flex flex-col items-start justify-center basis-full md:ps-16 xl:basis-3/5">
               <h1

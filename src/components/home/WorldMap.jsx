@@ -27,7 +27,7 @@ const WorldMap = () => {
             Explore Our Global Network of{" "}
             <span className="text-primaryBlue">Data</span> Centers.
           </h2>
-          <div
+          {/* <div
             className={
               "font-[500] text-[#424B57] text-center mt-4 max-w-[1000px] " +
               poppinsfont
@@ -36,11 +36,11 @@ const WorldMap = () => {
             Experience superior performance and reliability worldwide with our
             strategically located data centers in key global hubs, ensuring
             optimal service delivery and resilience for your hosting needs.
-          </div>
+          </div> */}
         </div>
         <div className="mt-14">
           <Image
-            src="/images/home/world.png"
+            src="/images/home/world.svg"
             width={1000}
             height={1000}
             alt="World Map"

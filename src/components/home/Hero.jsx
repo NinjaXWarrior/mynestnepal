@@ -66,7 +66,7 @@ const Hero = () => {
                     Hosting Excellence
                   </span>
                 </div>{" "} */}
-                <div className="text-primaryBlue border-[rgba(24,24,179,0.15)] border w-fit px-1 py-1 my-2 italic whitespace-nowrap">
+                <div className="text-primaryBlue w-fit py-1 my-2 italic whitespace-nowrap">
                   Hosting Excellence
                 </div>{" "}
                 with Nest Nepal.
@@ -241,7 +241,7 @@ const Hero = () => {
                     onChange={(e) => setDomain(e.target.value)}
                     type="text"
                     placeholder="eg. yourbusinessname"
-                    className="border border-primaryBlue w-full me-6 px-5 outline-none rounded-xl focus-within:border-2 transition-all duration-200 ease-in-out"
+                    className="border border-[#E3E3E3] w-full me-6 px-5 outline-none rounded-xl focus-within:border-2 transition-all duration-200 ease-in-out"
                     required
                   />
                 </div>
