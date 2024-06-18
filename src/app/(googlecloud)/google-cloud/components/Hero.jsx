@@ -151,7 +151,7 @@ const Hero = () => {
                   alt="Google Cloud in Nepal"
                 />
               </div>
-              <div className="absolute bottom-4 left-12 bg-white p-5 rounded-[4.6px] z-[2] flex flex-col items-center justify-center gap-3 min-w-[140px]">
+              <div className="absolute bottom-4 right-12 bg-white p-5 rounded-[4.6px] z-[2] flex flex-col items-center justify-center gap-3 min-w-[140px]">
                 <Image src={"/images/gcc/h1.png"} width={40} height={85} />
                 <div
                   className={
@@ -161,7 +161,7 @@ const Hero = () => {
                   99.99 %<br /> Performance
                 </div>
               </div>
-              <div className="absolute bottom-[13px] left-[51px] bg-[#3B82F6] p-5 rounded-[6px] z-[1] flex flex-col items-center justify-center gap-3 min-w-[140px]">
+              <div className="absolute bottom-[13px] right-[51px] bg-[#3B82F6] p-5 rounded-[6px] z-[1] flex flex-col items-center justify-center gap-3 min-w-[140px]">
                 <Image src={"/images/gcc/h1.png"} width={40} height={85} />
                 <div
                   className={
@@ -171,7 +171,7 @@ const Hero = () => {
                   99.99 %<br /> Performance
                 </div>
               </div>
-              <div
+              {/* <div
                 className="bg-white rounded-2xl text-black p-5 absolute right-10 bottom-10 box-glow z-[2] flex flex-col items-start justify-center"
                 style={{ boxShadow: "-6px 3px 14px 0px #4AB5F71A" }}
               >
@@ -191,7 +191,7 @@ const Hero = () => {
                     Host website
                   </button>
                 </Link>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>

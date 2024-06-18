@@ -501,7 +501,7 @@ const Hero = ({ job_id }) => {
             </div>
           </div>
           <div
-            className={`mt-1 ps-1 text-[#474747] font-[500] text-[12px] flex items-center justify-center gap-1 ${poppinsfont}`}
+            className={`mt-3 ps-1 text-[#474747] font-[500] text-[12px] flex items-center justify-center gap-1 ${poppinsfont}`}
           >
             <input
               checked={applicantDetails.agreeTerms}
@@ -515,7 +515,17 @@ const Hero = ({ job_id }) => {
               name=""
               id=""
             />
-            I’ve read and agree with Terms of Service and privacy policy.
+            I’ve read and agree with{" "}
+            <Link
+              href={"/terms-of-service"}
+              className="text-[#4352EB] underline"
+            >
+              Terms of Service
+            </Link>{" "}
+            and{" "}
+            <Link href={"/privacy-policy"} className="text-[#4352EB] underline">
+              Privacy Policy.
+            </Link>
           </div>
           <button
             onClick={() => handleSubmit()}
