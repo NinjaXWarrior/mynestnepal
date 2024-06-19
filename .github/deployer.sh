@@ -79,7 +79,7 @@ website_build() {
     }
 
     print_info "Building website"
-    npm run build 2>&1 | tee -a "$LOG_FILE"
+    pnpm run build 2>&1 | tee -a "$LOG_FILE"
     if [ $? -eq 0 ]; then
         print_success "Build successful, starting website"
         kill_existing
