@@ -50,7 +50,12 @@ const TailoredSolutions = () => {
               <div className="bg-[#171717] rounded-[4px] border border-[#666666] p-3 mt-5 grid grid-cols-7">
                 <div className="col-span-2 flex items-center justify-center">
                   <div className="h-[60px] w-[60px] rounded-[50%] flex items-center justify-center border-2 border-[#666666]">
-                    <Image src="/images/home/wpd.png" width={40} height={40} />
+                    <Image
+                      src="/images/home/wpd.png"
+                      width={40}
+                      height={40}
+                      alt="Wordpress Hosting"
+                    />
                   </div>
                 </div>
                 <div className="col-span-5">
@@ -68,7 +73,12 @@ const TailoredSolutions = () => {
               <div className="bg-[#171717] rounded-[4px] border border-[#666666] p-3 mt-5 grid grid-cols-7">
                 <div className="col-span-2 flex items-center justify-center">
                   <div className="h-[60px] w-[60px] rounded-[50%] flex items-center justify-center border-2 border-[#666666]">
-                    <Image src="/images/home/seod.png" width={40} height={40} />
+                    <Image
+                      src="/images/home/seod.png"
+                      width={40}
+                      height={40}
+                      alt="SEO"
+                    />
                   </div>
                 </div>
                 <div className="col-span-5">
@@ -229,7 +239,7 @@ const TailoredSolutions = () => {
                 Guaranteeing a Seamless and Efficient Migration
               </div>
               <Link
-              href={"/migrate-to-nest-nepal"}
+                href={"/migrate-to-nest-nepal"}
                 className={`flex items-center justify-start gap-1 mt-3 font-[400] text-[12px] border-b-[1.5px] border-b-[#00A871] w-fit hover:scale-105 transition-all ease-in-out duration-300 ${poppinsfont}`}
               >
                 Migrate Now

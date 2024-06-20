@@ -87,7 +87,7 @@ function HostingPlans() {
           duration="mo"
           previousPrice="was Rs. 10800/ yr"
           des="Nest Nepal provides unlimited Reseller hosting Services in Nepal with super fast nvme-SSD & a free Domain name."
-          link="/reseller-hosting-in-nepal/"
+          link="/reseller-hosting/"
           renewsAt="*Renews at Rs.10188/year"
         />
 

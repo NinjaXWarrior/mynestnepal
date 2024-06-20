@@ -38,6 +38,7 @@ const Hero = () => {
                   src={"/images/home/slant-bord.png"}
                   width={175}
                   height={175}
+                  alt="hosting in nepal"
                 />
                 <h1
                   class={
