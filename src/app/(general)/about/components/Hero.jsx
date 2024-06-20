@@ -41,7 +41,7 @@ const Hero = () => {
 
               <div className="flex mt-8">
                 <Link
-                  href="hosting"
+                  href="#about"
                   className={
                     "bg-transparent rounded-lg py-[12px] px-[16px] md:px-[24px] text-[#424B57] border-2 border-[#424B57] transition-all duration-200 ease-in-out hover:bg-[#424B57] hover:text-white font-[500] flex items-center justify-center " +
                     poppinsfont

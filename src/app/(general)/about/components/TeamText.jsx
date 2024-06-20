@@ -4,7 +4,7 @@ import React from "react";
 
 const TeamText = () => {
   return (
-    <div className="container py-10 flex flex-col w-full items-start justify-center">
+    <div id="#about" className="container py-10 flex flex-col w-full items-start justify-center">
       <div
         className={
           `text-[#242424] font-[700] text-[36px] ` + sourceserifprofont
