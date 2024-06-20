@@ -7,7 +7,7 @@ import CompanyStats from "./CompanyStats";
 
 const AboutCompany = () => {
   return (
-    <div>
+    <div id="#about">
       <CompanyText />
       <CompanyStats />
       <CompanyVision />
