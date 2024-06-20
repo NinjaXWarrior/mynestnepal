@@ -57,7 +57,12 @@ function WhyNest() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
-              <Image src="/images/hero/wh1.png" alt="" height={52} width={52} />
+              <Image
+                src="/images/hero/wh1.png"
+                alt="Priority Support"
+                height={52}
+                width={52}
+              />
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
@@ -79,7 +84,12 @@ function WhyNest() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
-              <Image src="/images/hero/wh2.png" alt="" height={52} width={52} />
+              <Image
+                src="/images/hero/wh2.png"
+                alt="Light-speed web server"
+                height={52}
+                width={52}
+              />
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
@@ -101,7 +111,12 @@ function WhyNest() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
-              <Image src="/images/hero/wh3.png" alt="" height={52} width={52} />
+              <Image
+                src="/images/hero/wh3.png"
+                alt="Free ssl Certificate"
+                height={52}
+                width={52}
+              />
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
@@ -124,7 +139,7 @@ function WhyNest() {
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
                 src="/images/migrate/i1.png"
-                alt=""
+                alt="Scalable Solutions"
                 height={72}
                 width={72}
               />
@@ -151,7 +166,7 @@ function WhyNest() {
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
                 src="/images/migrate/i2.png"
-                alt=""
+                alt="Competitive Pricing"
                 height={52}
                 width={52}
               />
@@ -175,7 +190,12 @@ function WhyNest() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
-              <Image src="/images/hero/wh4.png" alt="" height={52} width={52} />
+              <Image
+                src="/images/hero/wh4.png"
+                alt="Daily Backup"
+                height={52}
+                width={52}
+              />
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">

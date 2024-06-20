@@ -35,7 +35,7 @@ function EasyRegistration() {
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
                 src="/images/domains/i1.png"
-                alt=""
+                alt="Diverse Domain Extensions"
                 height={60}
                 width={60}
               />
@@ -62,7 +62,7 @@ function EasyRegistration() {
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
                 src="/images/domains/i2.png"
-                alt=""
+                alt="Easy Registration Process"
                 height={52}
                 width={52}
               />
@@ -88,7 +88,7 @@ function EasyRegistration() {
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
                 src="/images/domains/i3.png"
-                alt=""
+                alt="DNS Management Tools"
                 height={52}
                 width={52}
               />
@@ -114,7 +114,7 @@ function EasyRegistration() {
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
                 src="/images/domains/i4.png"
-                alt=""
+                alt="Privacy Protection"
                 height={60}
                 width={60}
               />
@@ -141,7 +141,7 @@ function EasyRegistration() {
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
                 src="/images/domains/i5.png"
-                alt=""
+                alt="Renewal Reminders"
                 height={52}
                 width={52}
               />
@@ -166,7 +166,12 @@ function EasyRegistration() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
-              <Image src="/images/hero/wh1.png" alt="" height={52} width={52} />
+              <Image
+                src="/images/hero/wh1.png"
+                alt="24/7 Support"
+                height={52}
+                width={52}
+              />
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">

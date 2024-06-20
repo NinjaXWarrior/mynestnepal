@@ -98,6 +98,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="Seamless Collaboration"
                     />
                   </div>
                   <div
@@ -111,6 +112,7 @@ const Hero = () => {
                       src="/images/gsuite/hi1.png"
                       height={20}
                       width={20}
+                      alt="Seamless Collaboration"
                     />
                     Seamless Collaboration
                   </div>
@@ -121,6 +123,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="User-friendly Management"
                     />
                   </div>
                   <div
@@ -134,6 +137,7 @@ const Hero = () => {
                       src="/images/gsuite/hi2.png"
                       height={20}
                       width={20}
+                      alt="User-friendly Management"
                     />
                     User-Friendly Management
                   </div>
@@ -144,6 +148,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="Enhanced Data Protection"
                     />
                   </div>
                   <div
@@ -157,6 +162,7 @@ const Hero = () => {
                       src="/images/gsuite/hi3.png"
                       height={20}
                       width={20}
+                      alt="Enhanced Data Protection"
                     />
                     Enhanced Data Protection
                   </div>
@@ -167,6 +173,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="24/7 Expert Support"
                     />
                   </div>
                   <div
@@ -180,6 +187,7 @@ const Hero = () => {
                       src="/images/gsuite/hi4.png"
                       height={20}
                       width={20}
+                      alt="24/7 Expert Support"
                     />
                     24/7 Expert Support
                   </div>

@@ -64,7 +64,7 @@ const WhatAreAWS = () => {
               src="/images/migrate/p1.png"
               width={40}
               height={40}
-              alt="Assessment & Planning"
+              alt="Contact Us"
             />
           </div>
           <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>
@@ -82,7 +82,7 @@ const WhatAreAWS = () => {
               src="/images/migrate/p2.png"
               width={40}
               height={40}
-              alt="Toolchain & Automation"
+              alt="Migration Planning"
             />
           </div>
           <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>
@@ -100,7 +100,7 @@ const WhatAreAWS = () => {
               src="/images/migrate/p3.png"
               width={40}
               height={40}
-              alt="Security & Monitoring"
+              alt="Migration Process"
             />
           </div>
           <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>
@@ -119,7 +119,7 @@ const WhatAreAWS = () => {
               src="/images/migrate/p4.png"
               width={40}
               height={40}
-              alt="Training & Support"
+              alt="Post-Migration Support"
             />
           </div>
           <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>

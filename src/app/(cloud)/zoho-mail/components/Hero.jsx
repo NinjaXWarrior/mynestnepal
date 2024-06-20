@@ -86,6 +86,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="Email retention"
                     />
                   </div>
                   <div
@@ -98,6 +99,7 @@ const Hero = () => {
                       src="/images/zoho_mail/hi1.png"
                       height={20}
                       width={20}
+                      alt="Email retention"
                     />
                     Email retention & e-Discovery
                   </div>
@@ -108,6 +110,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="Privacy & security"
                     />
                   </div>
                   <div
@@ -120,6 +123,7 @@ const Hero = () => {
                       src="/images/zoho_mail/hi2.png"
                       height={20}
                       width={20}
+                      alt="Privacy & security"
                       className="pt-1"
                     />
                     Unparalleled Security & Privacy
@@ -131,6 +135,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="Simplified Migration"
                     />
                   </div>
                   <div
@@ -143,6 +148,7 @@ const Hero = () => {
                       src="/images/zoho_mail/hi3.png"
                       height={20}
                       width={20}
+                      alt="Simplified Migration"
                       className="pt-1"
                     />
                     Simplified Migration
@@ -154,6 +160,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="Custom Domain email address"
                     />
                   </div>
                   <div
@@ -166,6 +173,7 @@ const Hero = () => {
                       src="/images/zoho_mail/hi4.png"
                       height={20}
                       width={20}
+                      alt="Custom Domain email address"
                       className="pt-1"
                     />
                     Custom Domain Email Address

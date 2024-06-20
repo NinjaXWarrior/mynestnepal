@@ -47,7 +47,7 @@ const WhatWeDo = () => {
                 src="/images/migrate/w1.png"
                 width={25}
                 height={25}
-                alt="Reseller Hosting"
+                alt="Server Migration"
               />
             </div>
             <h3
@@ -75,7 +75,7 @@ const WhatWeDo = () => {
                 src="/images/migrate/w2.png"
                 width={30}
                 height={30}
-                alt="Reseller Hosting"
+                alt="Database Migration"
               />
             </div>
             <h3
@@ -103,7 +103,7 @@ const WhatWeDo = () => {
                 src="/images/migrate/w3.png"
                 width={40}
                 height={40}
-                alt="Reseller Hosting"
+                alt="cPanel Migration"
               />
             </div>
             <h3
@@ -132,7 +132,7 @@ const WhatWeDo = () => {
                 src="/images/migrate/w4.png"
                 width={30}
                 height={30}
-                alt="Reseller Hosting"
+                alt="VPS Migration"
               />
             </div>
             <h3
@@ -160,7 +160,7 @@ const WhatWeDo = () => {
                 src="/images/migrate/w5.png"
                 width={30}
                 height={30}
-                alt="Reseller Hosting"
+                alt="CMS Migration"
               />
             </div>
             <h3
@@ -190,7 +190,7 @@ const WhatWeDo = () => {
                     src="/images/migrate/w6.png"
                     width={30}
                     height={30}
-                    alt="Reseller Hosting"
+                    alt="Platform Migration"
                   />
                 </div>
                 <h3
@@ -219,7 +219,7 @@ const WhatWeDo = () => {
                     src="/images/migrate/w7.png"
                     width={30}
                     height={30}
-                    alt="Reseller Hosting"
+                    alt="Domain Migration"
                   />
                 </div>
                 <h3
@@ -247,7 +247,7 @@ const WhatWeDo = () => {
                     src="/images/migrate/w8.png"
                     width={30}
                     height={30}
-                    alt="Reseller Hosting"
+                    alt="Wordpress Migration"
                   />
                 </div>
                 <h3
