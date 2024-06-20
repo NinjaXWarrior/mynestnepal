@@ -19,6 +19,15 @@ function Plans() {
     "business-basic": {
       annually: 0,
     },
+    "business-standard": {
+      annually: 0,
+    },
+    "business-premium": {
+      annually: 0,
+    },
+    "apps-for-business": {
+      annually: 0,
+    },
   });
 
   useEffect(() => {
@@ -130,6 +139,27 @@ function Plans() {
               annually: item.pricing.NPR.annually,
             },
           }));
+        } else if (item.slug === "business-standard-1") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "business-standard": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "business-premium") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "business-premium": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "apps-for-business") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "apps-for-business": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
         }
       });
     };
@@ -184,7 +214,6 @@ function Plans() {
                 billingCycle={billingCycle}
                 duration="user/mo"
                 savings="Receive Quotation in Your Mail"
-                renews=" "
                 buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/office365-business-basic"
               >
                 <ul class="space-y-3 mt-4">
@@ -227,13 +256,12 @@ function Plans() {
                 bgColor="bg-white"
                 productTitle="Business Standard"
                 productMoto="Transform Your Business with Email Plus"
-                price="X,XXX"
+                price={updatedPrices["business-standard"].annually}
                 billingCycle={billingCycle}
                 duration="user/mo"
-                buttonName="Get A Quotation"
+                buttonName="Add to Cart"
                 savings="Receive Quotation in Your Mail"
-                renews=" "
-                buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
+                buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-standard-1"
               >
                 <ul class="space-y-3 mt-4">
                   <li class="flex items-center gap-3">
@@ -263,13 +291,12 @@ function Plans() {
                 bgColor="bg-white"
                 productTitle="Business Premium"
                 productMoto="Unleash Potential with Online Business Essentials."
-                price="X,XXX"
+                price={updatedPrices["business-premium"].annually}
                 billingCycle={billingCycle}
-                buttonName="Get A Quotation"
+                buttonName="Add to Cart"
                 duration="user/mo"
                 savings="Receive Quotation in Your Mail"
-                renews=" "
-                buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
+                buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-premium"
               >
                 <ul class="space-y-3 mt-4">
                   <li class="flex items-center gap-3">
@@ -290,13 +317,12 @@ function Plans() {
                 bgColor="bg-white"
                 productTitle="Apps for business"
                 productMoto="Unleash Potential with Online Business Essentials."
-                price="X,XXX"
+                price={updatedPrices["apps-for-business"].annually}
                 billingCycle={billingCycle}
-                buttonName="Get A Quotation"
+                buttonName="Add to Cart"
                 duration="user/mo"
                 savings="Receive Quotation in Your Mail"
-                renews=" "
-                buyLink="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2"
+                buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/apps-for-business"
               >
                 <ul class="space-y-3 mt-4">
                   <li class="flex items-center gap-3">

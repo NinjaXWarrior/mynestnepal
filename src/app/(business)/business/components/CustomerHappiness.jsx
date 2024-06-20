@@ -136,7 +136,7 @@ const CustomerHappiness = () => {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
+              {/* <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
                 <Image
                   src="/images/business/linkedin.png"
                   alt="Linkedin Logo"
@@ -170,6 +170,25 @@ const CustomerHappiness = () => {
                   >
                     162 reviews
                   </div>
+                </div>
+              </div> */}
+              <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
+                <Image
+                  src="/images/business/ms365.png"
+                  alt="Zoho Mail Logo"
+                  width={35}
+                  height={35}
+                />
+                <div className={"font-[500] text-[16px] mt-1 " + poppinsfont}>
+                  Microsoft 365
+                </div>
+                <div
+                  className={
+                    "w-ful mt-3 font-[400] text-[12px] text-black leading-0 " +
+                    interfont
+                  }
+                >
+                  <b className="text-[#00b77a]">authorized</b> reseller
                 </div>
               </div>
               <div className="bg-white rounded-[16px] flex flex-col items-center justify-center py-4 px-4">
