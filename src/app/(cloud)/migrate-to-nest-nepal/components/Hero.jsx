@@ -144,7 +144,7 @@ const Hero = () => {
                   width={650}
                   height={650}
                   className="z-[1]"
-                  alt="Managed AWS Services in Nepal"
+                  alt="Free Website Migration"
                 />
               </div>
 

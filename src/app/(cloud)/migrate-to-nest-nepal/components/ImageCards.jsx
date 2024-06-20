@@ -24,7 +24,7 @@ const ImageCards = () => {
         link="#plans"
         buttonName="Get Started"
         image="/images/migrate/lr2.png"
-        alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
+        alt="SSL Security"
       />
     </div>
   );

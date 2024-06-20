@@ -37,7 +37,7 @@ function Card(props) {
       >
         <span> Get Shared</span>
         <div class="go-icon">
-          <img src="/images/hosting/RightChevron.svg" alt="" />
+          <img src="/images/hosting/RightChevron.svg" alt="Get Hosting" />
         </div>
       </Link>
       <div
