@@ -25,7 +25,7 @@ function HostingPlans() {
 
   const activeOffer = "nestnew81";
 
-  const [billingCycle, setBillingCycle] = useState("triennially");
+  const [billingCycle, setBillingCycle] = useState("annually");
 
   const [updatedPrices, setUpdatedPrices] = useState({
     basic: {
@@ -192,60 +192,6 @@ function HostingPlans() {
             </h2>
           </div>
 
-          <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
-            <div
-              className={
-                "flex bg-[#F4F4F4] rounded-[2px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-                poppinsfont
-              }
-            >
-              <div
-                className={
-                  billingCycle === "annually"
-                    ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                }
-                onClick={() => setBillingCycle("annually")}
-              >
-                Annually
-              </div>
-              <div
-                className={
-                  billingCycle === "biennially"
-                    ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                }
-                onClick={() => setBillingCycle("biennially")}
-              >
-                Bi-annually
-              </div>
-              <div
-                className={
-                  billingCycle === "triennially"
-                    ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                }
-                onClick={() => setBillingCycle("triennially")}
-              >
-                Tri-annually
-              </div>
-              {/* <div>
-                <Image
-                  src="/images/other/bestdeal.png"
-                  alt="70% off"
-                  width={100}
-                  height={20}
-                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
-                />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
-                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
-                </div>
-                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
-                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
-                </div>
-              </div> */}
-            </div>
-          </div>
 
           <div
             onMouseOver={() => {
@@ -287,13 +233,7 @@ function HostingPlans() {
                   }
                   billingCycle={billingCycle}
                   duration="mo"
-                  buyLink={`https://myaccount.nestwebhost.com/store/dedicated-hosting/basic&billingcycle=${
-                    billingCycle === "annually"
-                      ? "annually"
-                      : billingCycle === "biennially"
-                      ? "biennially"
-                      : "annually"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  buyLink={`https://myaccount.nestwebhost.com/store/dedicated-hosting/basic${refFrom ? "?promocode=" + refFrom.toUpperCase() : ""}`}
                 >
                   <>
                     <ul class="space-y-3 mt-4">
@@ -363,13 +303,7 @@ function HostingPlans() {
                   }
                   billingCycle={billingCycle}
                   duration="mo"
-                  buyLink={`https://myaccount.nestwebhost.com/store/dedicated-hosting/starter&billingcycle=${
-                    billingCycle === "annually"
-                      ? "annually"
-                      : billingCycle === "biennially"
-                      ? "biennially"
-                      : "annually"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  buyLink={`https://myaccount.nestwebhost.com/store/dedicated-hosting/starter${refFrom ? "?promocode=" + refFrom.toUpperCase() : ""}`}
                 >
                   <>
                     <ul class="space-y-3 mt-4">
@@ -444,13 +378,7 @@ function HostingPlans() {
                   }
                   billingCycle={billingCycle}
                   duration="mo"
-                  buyLink={`https://myaccount.nestwebhost.com/store/dedicated-hosting/extreme&billingcycle=${
-                    billingCycle === "annually"
-                      ? "annually"
-                      : billingCycle === "biennially"
-                      ? "biennially"
-                      : "annually"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  buyLink={`https://myaccount.nestwebhost.com/store/dedicated-hosting/extreme${refFrom ? "?promocode=" + refFrom.toUpperCase() : ""}`}
                 >
                   <>
                     <ul class="space-y-3 mt-4">
