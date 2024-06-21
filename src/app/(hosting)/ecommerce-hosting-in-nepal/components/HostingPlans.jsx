@@ -28,17 +28,17 @@ function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("triennially");
 
   const [updatedPrices, setUpdatedPrices] = useState({
+    basic: {
+      annually: 0,
+      biennially: 0,
+      triennially: 0,
+    },
     starter: {
       annually: 0,
       biennially: 0,
       triennially: 0,
     },
     extreme: {
-      annually: 0,
-      biennially: 0,
-      triennially: 0,
-    },
-    powerful: {
       annually: 0,
       biennially: 0,
       triennially: 0,
@@ -143,7 +143,7 @@ function HostingPlans() {
       const data = whmcsData.products.product;
 
       data.map((item) => {
-        if (item.slug === "starter") {
+        if (item.slug === "basic") {
           setUpdatedPrices((prev) => ({
             ...prev,
             starter: {
@@ -152,7 +152,7 @@ function HostingPlans() {
               triennially: item.pricing.NPR.triennially,
             },
           }));
-        } else if (item.slug === "extreme") {
+        } else if (item.slug === "starter") {
           setUpdatedPrices((prev) => ({
             ...prev,
             extreme: {
@@ -161,7 +161,7 @@ function HostingPlans() {
               triennially: item.pricing.NPR.triennially,
             },
           }));
-        } else if (item.slug === "powerful") {
+        } else if (item.slug === "extreme") {
           setUpdatedPrices((prev) => ({
             ...prev,
             powerful: {
@@ -276,6 +276,82 @@ function HostingPlans() {
                 <EachPlan
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
+                  productTitle="Basic"
+                  productMoto="For Multiple Websites & better SEO Optimizations"
+                  price={
+                    billingCycle === "annually"
+                      ? updatedPrices.basic.annually
+                      : billingCycle === "biennially"
+                      ? updatedPrices.basic.biennially
+                      : updatedPrices.basic.triennially
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/store/dedicated-hosting/basic&billingcycle=${
+                    billingCycle === "annually"
+                      ? "annually"
+                      : billingCycle === "biennially"
+                      ? "biennially"
+                      : "annually"
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                >
+                  <>
+                    <ul class="space-y-3 mt-4">
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="font-semibold">Free .com</span>
+                          &nbsp;Domain
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">2GB Dedicated LVE RAM</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          Unmetered Bandwidth, nvme SSD, & Databases
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">1 Sites</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">Free (or Paid)* SSL Certificate</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">2 Cloud Backups Per Day</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">Softaculous Installer</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">Free Website Migration</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">WordPress Cache Optimization</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <i class="bi bi-check2"></i>
+                        <p class="text-sm">
+                          <span class="bg-[#FFEEA9] font-medium">
+                            Dedicated vCPU : 2 Cores
+                          </span>
+                        </p>
+                      </li>
+                    </ul>
+                  </>
+                </EachPlan>
+                <EachPlan
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
+                  bgColor="bg-white"
                   productTitle="Starter"
                   productMoto="For Multiple Websites & better SEO Optimizations"
                   price={
@@ -287,7 +363,7 @@ function HostingPlans() {
                   }
                   billingCycle={billingCycle}
                   duration="mo"
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/starter&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/dedicated-hosting/starter&billingcycle=${
                     billingCycle === "annually"
                       ? "annually"
                       : billingCycle === "biennially"
@@ -368,7 +444,7 @@ function HostingPlans() {
                   }
                   billingCycle={billingCycle}
                   duration="mo"
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/dedicated-hosting/extreme&billingcycle=${
                     billingCycle === "annually"
                       ? "annually"
                       : billingCycle === "biennially"
