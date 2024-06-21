@@ -146,7 +146,7 @@ function HostingPlans() {
         if (item.slug === "basic") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            starter: {
+            basic: {
               annually: item.pricing.NPR.annually,
               biennially: item.pricing.NPR.biennially,
               triennially: item.pricing.NPR.triennially,
@@ -155,7 +155,7 @@ function HostingPlans() {
         } else if (item.slug === "starter") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            extreme: {
+            starter: {
               annually: item.pricing.NPR.annually,
               biennially: item.pricing.NPR.biennially,
               triennially: item.pricing.NPR.triennially,
@@ -164,7 +164,7 @@ function HostingPlans() {
         } else if (item.slug === "extreme") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            powerful: {
+            extreme: {
               annually: item.pricing.NPR.annually,
               biennially: item.pricing.NPR.biennially,
               triennially: item.pricing.NPR.triennially,
