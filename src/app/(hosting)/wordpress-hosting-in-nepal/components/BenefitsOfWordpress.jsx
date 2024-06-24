@@ -11,7 +11,7 @@ function BenefitsOfWordpress() {
             poppinsfont
           }
         >
-          All Unlimited Hosting Plans consists of
+          All Wordpress Hosting Plans consists of
         </h2>
         <div className="flex col-span-12 md:col-span-9 flex-row flex-wrap p-3 gap-y-6 mt-6">
           <div className="basis-1/2 md:basis-1/3 lg:basis-1/4 xl:basis-1/6 p-3">

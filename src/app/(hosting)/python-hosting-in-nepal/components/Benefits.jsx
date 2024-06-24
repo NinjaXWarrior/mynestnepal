@@ -32,9 +32,8 @@ const Benefits = () => {
           poppinsfont
         }
       >
-        Enjoy powerful and flexible Node JS hosting with Nest Nepal. Our service
-        ensures high performance, easy scalability, and top-notch support,
-        making it perfect for all your application needs.
+        Experience robust and versatile Python hosting/Django Hosting with Nest Nepal. Our service guarantees high performance, effortless scalability, and exceptional support, ideal for diverse application requirements.
+
       </div>
     </div>
   );

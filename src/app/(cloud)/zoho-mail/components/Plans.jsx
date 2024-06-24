@@ -600,7 +600,7 @@ function Plans() {
                 </EachPlan>
                 <EachPlan
                   bgColor="bg-white"
-                  productTitle="Mail Premium - 15 GB"
+                  productTitle="Mail Premium - 50 GB"
                   productMoto="Unlock next-level teamwork with Zoho and collaborate in real-time, automate tasks, and boost productivity – all within the Zoho suite."
                   price={updatedPrices["mail-premium"].annually}
                   billingCycle={billingCycle}

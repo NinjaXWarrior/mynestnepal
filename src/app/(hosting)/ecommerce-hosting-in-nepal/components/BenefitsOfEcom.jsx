@@ -22,15 +22,15 @@ function BenefitsOfEcom() {
               height={100}
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Easy upgrade option
+              Scalable Storage & Bandwidth
             </h4>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Nest Nepal's easy upgrade option offers seamless, user-friendly
-              enhancements for a better living experience.
+              Easily handle traffic spikes and grow your business without
+              downtime or performance issues.
             </p>
           </div>
 
@@ -42,15 +42,15 @@ function BenefitsOfEcom() {
               height={100}
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              24/7 network security
+              24/7 Customer Support
             </h4>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Nest Nepal ensures 24/7 network security for robust protection and
-              uninterrupted connectivity in your home.
+              Round-the-clock customer support to address any technical issues
+              or concerns promptly.
             </p>
           </div>
 
@@ -62,15 +62,15 @@ function BenefitsOfEcom() {
               height={100}
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Lightspeed network server
+              Fast Loading speeds
             </h4>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Lightspeed Network Server delivers blazing-fast performance, with
-              seamless connectivity for users.
+              Optimized server performance for quick page load times, enhancing
+              user experience and boosting SEO rankings.
             </p>
           </div>
 
@@ -82,15 +82,15 @@ function BenefitsOfEcom() {
               height={100}
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Free SSL <br /> certificate
+              Advanced Security
             </h4>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Enjoy a secure online experience with Nest Nepal's free SSL
-              certificate for encrypted, trustworthy connections.
+              Security measures including SSL certificates, firewalls, and
+              backups to protect sensitive customer data.
             </p>
           </div>
 
@@ -102,7 +102,7 @@ function BenefitsOfEcom() {
               height={100}
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Daily automated backups
+              Daily Automated backups
             </h4>
             <p
               className={
@@ -122,15 +122,15 @@ function BenefitsOfEcom() {
               height={100}
             />
             <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
-              Installation of 150+ apps
+              99.9% Uptime Guaranteed
             </h4>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
               }
             >
-              Nest Nepal simplifies with a 1-click install, offering over 150
-              free apps for instant functionality.
+              Reliable hosting infrastructure with a high uptime guarantee to
+              ensure your store is always accessible.
             </p>
           </div>
         </div>

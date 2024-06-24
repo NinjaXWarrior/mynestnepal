@@ -129,7 +129,7 @@ function Comparision() {
                   <p class="mb-2">Microsoft 365 Business Basic</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    {updatedPrices["business-basic"] / 12}
+                    {updatedPrices["business-basic"].annually / 12}
                     <span class="text-xl font-[Poppins] font-normal">
                       /user/mo
                     </span>
@@ -145,7 +145,7 @@ function Comparision() {
                   <p class="mb-2">Microsoft 365 Business Standard</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    {updatedPrices["business-standard"] / 12}
+                    {updatedPrices["business-standard"].annually / 12}
                     <span class="text-xl font-[Poppins] font-normal">
                       /user/mo
                     </span>
@@ -161,7 +161,7 @@ function Comparision() {
                   <p class="mb-2">Microsoft 365 Business Premium</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    {updatedPrices["business-premium"] / 12}
+                    {updatedPrices["business-premium"].annually / 12}
                     <span class="text-xl font-[Poppins] font-normal">
                       /user/mo
                     </span>
@@ -177,7 +177,7 @@ function Comparision() {
                   <p class="mb-2">Microsoft 365 Apps for business</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    {updatedPrices["apps-for-business"] / 12}
+                    {updatedPrices["apps-for-business"].annually / 12}
                     <span class="text-xl font-[Poppins] font-normal">
                       /user/mo
                     </span>

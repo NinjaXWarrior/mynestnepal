@@ -42,7 +42,12 @@ const Hero = () => {
                 Effortless Cloud Management
                 <div className="flex items-center flex-wrap gap-3">
                   with
-                  <Image src="/images/gcc/glogo.png" width={120} height={120} alt="Google Cloud" />
+                  <Image
+                    src="/images/gcc/glogo.png"
+                    width={120}
+                    height={120}
+                    alt="Google Cloud"
+                  />
                   <span className="text-[#1A73E8]">Cloud</span> Console.
                 </div>
               </h2>
@@ -94,8 +99,8 @@ const Hero = () => {
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🚀</span> Get blazing fast
-                    performance
+                    <span className="text-[20px]">🚀</span> Scalable cloud
+                    infrastructure
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -108,8 +113,8 @@ const Hero = () => {
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">⚡</span> Witness the power
-                    hosting
+                    <span className="text-[20px]">⚡</span> Serverless computing
+                    services
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -122,7 +127,8 @@ const Hero = () => {
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🥇</span> 99% Uptime guarantee
+                    <span className="text-[20px]">🥇</span> Global network
+                    presence
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -135,8 +141,8 @@ const Hero = () => {
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🧑‍💻</span> 100% Support
-                    guarntee
+                    <span className="text-[20px]">🧑‍💻</span> Robust security
+                    measures
                   </div>
                 </div>
               </div>

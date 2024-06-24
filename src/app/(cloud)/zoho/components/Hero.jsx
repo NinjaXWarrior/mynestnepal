@@ -139,8 +139,8 @@ const Hero = () => {
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🚀</span> Get blazing fast
-                    performance
+                    <span className="text-[20px]">🚀</span> Built-in
+                    productivity apps
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -152,7 +152,7 @@ const Hero = () => {
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">⚡</span> Witness the power
+                    <span className="text-[20px]">⚡</span> Integrated email
                     hosting
                   </div>
                 </div>
@@ -165,7 +165,8 @@ const Hero = () => {
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🥇</span> 99% Uptime guarantee
+                    <span className="text-[20px]">🥇</span> Custom domain
+                    support
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -177,8 +178,7 @@ const Hero = () => {
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🧑‍💻</span> 100% Support
-                    guarntee
+                    <span className="text-[20px]">🧑‍💻</span> Secure File Storage
                   </div>
                 </div>
               </div>
