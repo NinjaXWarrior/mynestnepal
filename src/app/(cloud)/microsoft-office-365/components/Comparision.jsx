@@ -11,7 +11,18 @@ import whmcsData from "../../../../../data/whmcs.json";
 
 function Comparision() {
   const [updatedPrices, setUpdatedPrices] = useState({
-    "business-basic": 0,
+    "business-basic": {
+      annually: 0,
+    },
+    "business-standard": {
+      annually: 0,
+    },
+    "business-premium": {
+      annually: 0,
+    },
+    "apps-for-business": {
+      annually: 0,
+    },
   });
 
   useMemo(() => {
@@ -22,7 +33,30 @@ function Comparision() {
         if (item.slug === "office365-business-basic") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "business-basic": item.pricing.NPR.annually,
+            "business-basic": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "business-standard-1") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "business-standard": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "business-premium") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "business-premium": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "apps-for-business") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "apps-for-business": {
+              annually: item.pricing.NPR.annually,
+            },
           }));
         }
       });
@@ -111,7 +145,7 @@ function Comparision() {
                   <p class="mb-2">Microsoft 365 Business Standard</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    X,XXX
+                    {updatedPrices["business-standard"] / 12}
                     <span class="text-xl font-[Poppins] font-normal">
                       /user/mo
                     </span>
@@ -127,7 +161,7 @@ function Comparision() {
                   <p class="mb-2">Microsoft 365 Business Premium</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    X,XXX
+                    {updatedPrices["business-premium"] / 12}
                     <span class="text-xl font-[Poppins] font-normal">
                       /user/mo
                     </span>
@@ -143,7 +177,7 @@ function Comparision() {
                   <p class="mb-2">Microsoft 365 Apps for business</p>
                   <p class="text-4xl font-bold gap-3">
                     <span class="text-lg">रू.</span>
-                    X,XXX
+                    {updatedPrices["apps-for-business"] / 12}
                     <span class="text-xl font-[Poppins] font-normal">
                       /user/mo
                     </span>
@@ -1225,21 +1259,21 @@ function Comparision() {
                   </Link>
                 </th>
                 <th>
-                  <Link href="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2">
+                  <Link href="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-standard-1">
                     <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                       Get A Quotation
                     </button>
                   </Link>
                 </th>
                 <th>
-                  <Link href="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2">
+                  <Link href="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-premium">
                     <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                       Get A Quotation
                     </button>
                   </Link>
                 </th>
                 <th>
-                  <Link href="https://myaccount.nestwebhost.com/submitticket.php?step=2&deptid=2">
+                  <Link href="https://myaccount.nestwebhost.com/store/microsoft-office-365/apps-for-business">
                     <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                       Get A Quotation
                     </button>

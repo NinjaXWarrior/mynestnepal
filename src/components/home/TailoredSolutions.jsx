@@ -60,13 +60,13 @@ const TailoredSolutions = () => {
                 </div>
                 <div className="col-span-5">
                   <div className={`text-[16px] font-[400] ${poppinsfont}`}>
-                    Staging Environments
+                    WordPress Management
                   </div>
                   <div
                     className={`text-[#707070] text-[12px] font-[400] mt-1 leading-5 ${poppinsfont}`}
                   >
-                    Test your changes in a staging environment before going
-                    live.
+                    Manage your WordPress site with specialized tools and
+                    features.
                   </div>
                 </div>
               </div>
@@ -83,13 +83,13 @@ const TailoredSolutions = () => {
                 </div>
                 <div className="col-span-5">
                   <div className={`text-[16px] font-[400] ${poppinsfont}`}>
-                    Staging Environments
+                    SEO Optimization Tools
                   </div>
                   <div
                     className={`text-[#707070] text-[12px] font-[400] mt-1 leading-5 ${poppinsfont}`}
                   >
-                    Test your changes in a staging environment before going
-                    live.
+                    Manage your WordPress site with specialized tools and
+                    features.
                   </div>
                 </div>
               </div>
