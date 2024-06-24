@@ -10,9 +10,9 @@ import whmcsData from "../../../../../data/whmcs.json";
 
 function Comparison() {
   const [updatedPrices, setUpdatedPrices] = useState({
+    basic: 0,
     starter: 0,
     extreme: 0,
-    powerful: 0,
   });
 
   useMemo(() => {
@@ -20,7 +20,12 @@ function Comparison() {
       const data = whmcsData.products.product;
 
       data.map((item) => {
-        if (item.slug === "starter") {
+        if (item.slug === "basic") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            basic: item.pricing.NPR.triennially,
+          }));
+        } else if (item.slug === "starter") {
           setUpdatedPrices((prev) => ({
             ...prev,
             starter: item.pricing.NPR.triennially,
@@ -29,11 +34,6 @@ function Comparison() {
           setUpdatedPrices((prev) => ({
             ...prev,
             extreme: item.pricing.NPR.triennially,
-          }));
-        } else if (item.slug === "powerful") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            powerful: item.pricing.NPR.triennially,
           }));
         }
       });
@@ -101,6 +101,23 @@ function Comparison() {
                 <tr>
                   <th class="divide-y font-[600] text-[25px]">
                     Plans & Features
+                  </th>
+                  <th>
+                    <p class="mb-2">Basic</p>
+                    <p class="text-4xl font-bold gap-3">
+                      <span class="text-lg">रू.</span>
+                      {updatedPrices.basic / 36}
+                      <span class="text-xl font-[Poppins] font-normal">
+                        {" "}
+                        /mo
+                      </span>
+                    </p>
+                    <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
+                      With a 3-yr term (70% savings)
+                    </p>
+                    <p class="text-xs mb-2 font-normal text-gray-500">
+                      Renews at same price
+                    </p>
                   </th>
                   <th>
                     <p class="mb-2">Starter</p>
@@ -171,6 +188,9 @@ function Comparison() {
                   <td>
                     <i className="bi bi-check-lg"></i>
                   </td>
+                  <td>
+                    <i className="bi bi-check-lg"></i>
+                  </td>
                   {/* <td>
                     <i className="bi bi-check-lg"></i>
                   </td> */}
@@ -179,6 +199,7 @@ function Comparison() {
                   <td class="text-right text-sm font-medium">
                     Dedicated LVE RAM
                   </td>
+                  <td class="text-sm">2GB</td>
                   <td class="text-sm">2GB</td>
                   <td class="text-sm">4GB</td>
                   {/* <td class="text-sm">8GB</td> */}
@@ -189,10 +210,12 @@ function Comparison() {
                   </td>
                   <td class="text-sm">Unlimited</td>
                   <td class="text-sm">Unlimited</td>
+                  <td class="text-sm">Unlimited</td>
                   {/* <td class="text-sm">Unlimited</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">Bandwidth</td>
+                  <td class="text-sm">Unmetered</td>
                   <td class="text-sm">Unmetered</td>
                   <td class="text-sm">Unmetered</td>
                   {/* <td class="text-sm">Unmetered</td> */}
@@ -203,10 +226,12 @@ function Comparison() {
                   </td>
                   <td class="text-sm">Unmetered</td>
                   <td class="text-sm">Unmetered</td>
+                  <td class="text-sm">Unmetered</td>
                   {/* <td class="text-sm">Unmetered</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">Databases</td>
+                  <td class="text-sm">Unmetered</td>
                   <td class="text-sm">Unmetered</td>
                   <td class="text-sm">Unmetered</td>
                   {/* <td class="text-sm">Unmetered</td> */}
@@ -214,11 +239,13 @@ function Comparison() {
                 <tr>
                   <td class="text-right text-sm font-medium">Websites</td>
                   <td class="text-sm">1</td>
+                  <td class="text-sm">1</td>
                   <td class="text-sm">5</td>
                   {/* <td class="text-sm">Unlimited</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">SSL</td>
+                  <td class="text-sm">Free/Paid</td>
                   <td class="text-sm">Free/Paid</td>
                   <td class="text-sm">Free/Paid</td>
                   {/* <td class="text-sm">Free/Paid</td> */}
@@ -228,12 +255,16 @@ function Comparison() {
                     Cloud Backups <br /> Per Day
                   </td>
                   <td class="text-sm">2</td>
+                  <td class="text-sm">2</td>
                   <td class="text-sm">4</td>
                   {/* <td class="text-sm">8</td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">
                     Softaculous Installer
+                  </td>
+                  <td class="text-sm">
+                    <i className="bi bi-check-lg"></i>
                   </td>
                   <td class="text-sm">
                     <i className="bi bi-check-lg"></i>
@@ -255,6 +286,9 @@ function Comparison() {
                   <td class="text-sm">
                     <i className="bi bi-check-lg"></i>
                   </td>
+                  <td class="text-sm">
+                    <i className="bi bi-check-lg"></i>
+                  </td>
                   {/* <td class="text-sm">
                     <i className="bi bi-check-lg"></i>
                   </td> */}
@@ -269,12 +303,16 @@ function Comparison() {
                   <td class="text-sm">
                     <i className="bi bi-check-lg"></i>
                   </td>
+                  <td class="text-sm">
+                    <i className="bi bi-check-lg"></i>
+                  </td>
                   {/* <td class="text-sm">
                     <i className="bi bi-check-lg"></i>
                   </td> */}
                 </tr>
                 <tr>
                   <td class="text-right text-sm font-medium">Dedicated vCPU</td>
+                  <td class="text-sm">2 Cores </td>
                   <td class="text-sm">2 Cores </td>
                   <td class="text-sm">2 Cores </td>
                   {/* <td class="text-sm">4 Cores </td> */}
@@ -291,14 +329,21 @@ function Comparison() {
                 <tr>
                   <th></th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/starter&billingcycle=annually">
+                    <Link href="https://myaccount.nestwebhost.com/store/dedicated-hosting/basic">
                       <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
                         Select Plan
                       </button>{" "}
                     </Link>
                   </th>
                   <th>
-                    <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/dedicated-hosting/extreme&billingcycle=annually">
+                    <Link href="https://myaccount.nestwebhost.com/store/dedicated-hosting/starter">
+                      <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
+                        Select Plan
+                      </button>{" "}
+                    </Link>
+                  </th>
+                  <th>
+                    <Link href="https://myaccount.nestwebhost.com/store/dedicated-hosting/extreme">
                       <button
                         class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300"
                         id="addToCart"

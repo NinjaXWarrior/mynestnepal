@@ -33,7 +33,7 @@ const menuItem = [
 	},
 	{
 		question:
-			"We at Nest Nepal are transparent about any restrictions we have. Thus, We have no restriction regarding usage and consumption",
+			"Can I add Additional Storage to the Nepal Based VPS Hosting ?",
 		answer:
 			"Yes, For a Very Minimal Amount, You can add Additional Storage of your requirements.",
 	},
