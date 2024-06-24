@@ -32,9 +32,9 @@ const BenefitsHeader = () => {
           poppinsfont
         }
       >
-        Experience Enhanced Digital Presence and Superior Performance with Nest
-        Nepal's WordPress Hosting: Offering Unmatched Reliability, Blazing Fast
-        Speeds, and Robust Security to Power Your Online Success.
+        Discover Zoho Workplace with Nest Nepal: an all-in-one cloud
+        collaboration suite offering secure email, file storage, real-time
+        editing, and team communication tools for enhanced productivity.
       </div>
     </div>
   );

@@ -31,9 +31,9 @@ const BenefitsHeader = () => {
           poppinsfont
         }
       >
-        Experience Enhanced Digital Presence and Superior Performance with Nest
-        Nepal's WordPress Hosting: Offering Unmatched Reliability, Blazing Fast
-        Speeds, and Robust Security to Power Your Online Success.
+        Transform Your Online Presence with Nest Nepal's Cloud Hosting: Enjoy
+        Unrivaled Reliability, Exceptional Speed, and Robust Security for
+        Optimal Performance and Success.
       </div>
     </div>
   );

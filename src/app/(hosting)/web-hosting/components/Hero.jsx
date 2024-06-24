@@ -143,7 +143,7 @@ const Hero = () => {
                     />
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🥇</span> 99% Uptime guarantee
+                    <span className="text-[20px]">🥇</span> 99% Uptime guaranteed
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -156,7 +156,7 @@ const Hero = () => {
                   </div>
                   <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
                     <span className="text-[20px]">🧑‍💻</span> 100% Support
-                    guarntee
+                    guarnteed
                   </div>
                 </div>
               </div>
