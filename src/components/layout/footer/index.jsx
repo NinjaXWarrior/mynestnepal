@@ -229,7 +229,7 @@ function Footer() {
               </li>
               <li>
                 <Link
-                  href="https://www.instagram.com/nestnepalofficial/"
+                  href="https://www.instagram.com/nestnepal/"
                   target="_blank"
                   className="px-2 py-1 rounded bg-gray-600 hover:bg-white transition-all ease-in-out duration-300"
                 >
