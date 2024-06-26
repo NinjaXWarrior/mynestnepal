@@ -19,25 +19,24 @@ function Comparison() {
     const getPrices = async () => {
       const data = whmcsData.products.product;
 
+      console.log(data);
+
       data.map((item) => {
         if (item.slug === "basic") {
           setUpdatedPrices((prev) => ({
             ...prev,
             basic: item.pricing.NPR.triennially,
           }));
-          console.log(item.pricing.NPR.triennially);
         } else if (item.slug === "starter") {
           setUpdatedPrices((prev) => ({
             ...prev,
             starter: item.pricing.NPR.triennially,
           }));
-          console.log(item.pricing.NPR.triennially);
         } else if (item.slug === "extreme") {
           setUpdatedPrices((prev) => ({
             ...prev,
             extreme: item.pricing.NPR.triennially,
           }));
-          console.log(item.pricing.NPR.triennially);
         }
       });
     };
