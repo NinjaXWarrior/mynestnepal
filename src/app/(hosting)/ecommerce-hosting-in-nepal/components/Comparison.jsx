@@ -25,16 +25,19 @@ function Comparison() {
             ...prev,
             basic: item.pricing.NPR.triennially,
           }));
+          console.log(item.pricing.NPR.triennially);
         } else if (item.slug === "starter") {
           setUpdatedPrices((prev) => ({
             ...prev,
             starter: item.pricing.NPR.triennially,
           }));
+          console.log(item.pricing.NPR.triennially);
         } else if (item.slug === "extreme") {
           setUpdatedPrices((prev) => ({
             ...prev,
             extreme: item.pricing.NPR.triennially,
           }));
+          console.log(item.pricing.NPR.triennially);
         }
       });
     };
