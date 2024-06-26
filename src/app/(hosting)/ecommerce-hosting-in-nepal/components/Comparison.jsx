@@ -19,23 +19,21 @@ function Comparison() {
     const getPrices = async () => {
       const data = whmcsData.products.product;
 
-      console.log(data);
-
       data.map((item) => {
         if (item.slug === "basic") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            basic: item.pricing.NPR.triennially,
+            basic: item.pricing.NPR.annually,
           }));
         } else if (item.slug === "starter") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            starter: item.pricing.NPR.triennially,
+            starter: item.pricing.NPR.annually,
           }));
         } else if (item.slug === "extreme") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            extreme: item.pricing.NPR.triennially,
+            extreme: item.pricing.NPR.annually,
           }));
         }
       });
@@ -108,14 +106,14 @@ function Comparison() {
                     <p class="mb-2">Basic</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      {updatedPrices.basic}
+                      {updatedPrices.basic / 12}
                       <span class="text-xl font-[Poppins] font-normal">
                         {" "}
                         /mo
                       </span>
                     </p>
                     <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                      With a 3-yr term (70% savings)
+                      With a 1-yr term
                     </p>
                     <p class="text-xs mb-2 font-normal text-gray-500">
                       Renews at same price
@@ -125,14 +123,14 @@ function Comparison() {
                     <p class="mb-2">Starter</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      {updatedPrices.starter / 36}
+                      {updatedPrices.starter / 12}
                       <span class="text-xl font-[Poppins] font-normal">
                         {" "}
                         /mo
                       </span>
                     </p>
                     <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                      With a 3-yr term (70% savings)
+                      With a 1-yr term
                     </p>
                     <p class="text-xs mb-2 font-normal text-gray-500">
                       Renews at same price
@@ -142,14 +140,14 @@ function Comparison() {
                     <p class="mb-2">Extreme</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      {updatedPrices.extreme / 36}
+                      {updatedPrices.extreme / 12}
                       <span class="text-xl font-[Poppins] font-normal">
                         {" "}
                         /mo
                       </span>
                     </p>
                     <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                      With a 3-yr term (70% savings)
+                      With a 1-yr term
                     </p>
                     <p class="text-xs mb-2 font-normal text-gray-500">
                       Renews at same price
