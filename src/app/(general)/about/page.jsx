@@ -4,6 +4,7 @@ import TrustedBy from "./components/TrustedBy";
 import Toggler from "./components/Toggler";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
+import { Suspense } from "react";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -29,13 +30,13 @@ export const metadata = {
 
 const About = () => {
   return (
-    <div>
+    <Suspense>
       <SEOScript />
       <SEOSchema />
       <Hero />
       <TrustedBy />
       <Toggler />
-    </div>
+    </Suspense>
   );
 };
 
