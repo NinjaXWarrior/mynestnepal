@@ -5,9 +5,13 @@ import { poppinsfont } from "@/components/font/poppins";
 import TeamText from "./TeamText";
 import AboutCompany from "./AboutCompany";
 import Teams from "./Teams";
+import { useSearchParams } from "next/navigation";
 
 const Toggler = () => {
-  const [activeTab, setActiveTab] = React.useState("about");
+  const searchParams = useSearchParams();
+  let side = searchParams.get("side");
+
+  const [activeTab, setActiveTab] = React.useState(side || "about");
 
   return (
     <div className="pt-8 w-full">
