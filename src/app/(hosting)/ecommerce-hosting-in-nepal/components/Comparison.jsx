@@ -106,7 +106,7 @@ function Comparison() {
                     <p class="mb-2">Basic</p>
                     <p class="text-4xl font-bold gap-3">
                       <span class="text-lg">रू.</span>
-                      {updatedPrices.basic / 36}
+                      {updatedPrices.basic}
                       <span class="text-xl font-[Poppins] font-normal">
                         {" "}
                         /mo
