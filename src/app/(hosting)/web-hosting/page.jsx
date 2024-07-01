@@ -1,7 +1,7 @@
 import Benefits from "./components/Benefits";
 import BenefitsOfWeb from "./components/BenefitsOfWeb";
 import BestNepaliHosting from "./components/BestNepaliHosting";
-import Comparision from "./components/Comparision";
+import Comparison from "./components/Comparison";
 import HostingPlans from "./components/HostingPlans";
 import FAQS from "@/components/home/FAQS";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
@@ -45,7 +45,7 @@ function page() {
       <HostingPlans />
       <BenefitsOfWeb />
       <WeLoveHelping />
-      <Comparision />
+      <Comparison />
       <BenefitsHeader />
       <BestNepaliHosting />
       <StandardOnAll />
