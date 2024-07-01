@@ -1,19 +1,138 @@
 "use client";
 
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Link from "next/link";
-import React from "react";
-import { useState } from "react";
-import { useEffect } from "react";
-import whmcsData from "../../../../../data/whmcs.json";
-import { useMemo } from "react";
+import Image from "next/image";
+import { useMemo, useEffect, useState } from "react";
+import { ArrowRight, ArrowLeft } from "lucide-react";
 
-function Comparison() {
-  const [updatedPrices, setUpdatedPrices] = useState({
-    "wordpress-basic": 0,
-    "wordpress-regular": 0,
-    "wordpress-ideal": 0,
+import whmcsData from "../../../../../data/whmcs.json";
+
+import { poppinsfont } from "@/components/font/poppins";
+import { montserratfont } from "@/components/font/montserrat";
+import {
+  dateAfter1Month,
+  dateAfter1Year,
+  dateAfter2Years,
+  dateAfter3Years,
+  dateAfter6Months,
+  months,
+} from "@/utils/date.util";
+
+import ComparisonHeader from "./ComparisonHeader";
+
+function Comparision() {
+  const [planData, setPlanData] = useState([
+    {
+      planName: "WordPress Basic",
+      price: {
+        monthly: 0,
+        annually: 0,
+        triennially: 0,
+      },
+      planLink:
+        "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic",
+      feaures: [
+        "London",
+        "2 GB",
+        "2 vCPU",
+        "Unlimited",
+        "1",
+        "Unlimited",
+        "Unlimited",
+        "Unlimited",
+        "Unlimited",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+      ],
+    },
+    {
+      planName: "WordPress Regular",
+      price: {
+        monthly: 0,
+        annually: 0,
+        triennially: 0,
+      },
+      planLink:
+        "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-regular",
+      feaures: [
+        "London",
+        "4 GB",
+        "3 vCPU",
+        "Unlimited",
+        "3",
+        "Unlimited",
+        "Unlimited",
+        "Unlimited",
+        "Unlimited",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+      ],
+    },
+    {
+      planName: "WordPress Ideal",
+      price: {
+        monthly: 0,
+        annually: 0,
+        triennially: 0,
+      },
+      planLink:
+        "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-ideal",
+      feaures: [
+        "London",
+        "6 GB",
+        "4 vCPU",
+        "Unlimited",
+        "Unlimited",
+        "Unlimited",
+        "Unlimited",
+        "Unlimited",
+        "Unlimited",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+      ],
+    },
+  ]);
+  const [billingCycle, setBillingCycle] = useState("triennially");
+
+  const [indexState, setIndexState] = useState({
+    initialIndex: 0,
+    finalIndex: 3,
   });
+
+  const features = [
+    "Data Center",
+    "Physical RAM",
+    "CPU Cores",
+    "SSD Storage",
+    "Number of Websites",
+    "Bandwidth",
+    "Database",
+    "Email Account",
+    "Quota Per Email Account",
+    "Free SSL",
+    "Litespeed Webserver",
+    "Free Migration",
+    "WP Cache Optimization",
+    "Daily Automated Backups",
+  ];
+
+  useEffect(() => {
+    if (window?.innerWidth <= 768) {
+      setIndexState({
+        initialIndex: 0,
+        finalIndex: 1,
+      });
+    }
+  }, []);
 
   useMemo(() => {
     const getPrices = async () => {
@@ -21,503 +140,284 @@ function Comparison() {
 
       data.map((item) => {
         if (item.slug === "wordpress-basic") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "wordpress-basic": item.pricing.NPR.triennially,
-          }));
+          setPlanData((prev) => [
+            {
+              ...prev[0],
+              price: {
+                monthly: item.pricing.NPR.monthly,
+                annually: item.pricing.NPR.annually,
+                triennially: item.pricing.NPR.triennially,
+              },
+            },
+            prev[1],
+            prev[2],
+          ]);
         } else if (item.slug === "wordpress-regular") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "wordpress-regular": item.pricing.NPR.triennially,
-          }));
+          setPlanData((prev) => [
+            prev[0],
+            {
+              ...prev[1],
+              price: {
+                monthly: item.pricing.NPR.monthly,
+                annually: item.pricing.NPR.annually,
+                triennially: item.pricing.NPR.triennially,
+              },
+            },
+            prev[2],
+          ]);
         } else if (item.slug === "wordpress-ideal") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "wordpress-ideal": item.pricing.NPR.triennially,
-          }));
+          setPlanData((prev) => [
+            prev[0],
+            prev[1],
+            {
+              ...prev[2],
+              price: {
+                monthly: item.pricing.NPR.monthly,
+                annually: item.pricing.NPR.annually,
+                triennially: item.pricing.NPR.triennially,
+              },
+            },
+          ]);
         }
       });
     };
     getPrices();
   }, []);
 
-  useEffect(() => {
-    const handleIntersection = (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          window.scrollTo({
-            left: 0,
-            top: document.getElementById("comparisionTable").offsetTop + 125,
-            behavior: "smooth",
-          });
-        }
-      });
-    };
-
-    const options = {
-      root: null,
-      rootMargin: "0px",
-      threshold: 0.4,
-    };
-
-    const observer = new IntersectionObserver(handleIntersection, options);
-    const targetElement = document.getElementById("comparision");
-
-    if (targetElement) {
-      observer.observe(targetElement);
-    }
-
-    return () => {
-      observer.disconnect();
-    };
-  }, []);
-
   return (
-    <div
-      class="flex flex-col items-center justify-center w-full px-4 lg:px-12 pt-2 pb-5 mt-16 mb-10 container mx-auto"
-      id="comparision"
-    >
-      <div>
-        <h3
-          id="comparisionTable"
-          class={
-            "font-bold text-4xl mb-16 md:mb-10 md:text-center leading-[42px] md:leading-[50px] text-[#242424] max-w-[800px] " +
-            sourceserifprofont
+    <div className="container pb-10">
+      <ComparisonHeader />
+      <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
+        <div
+          className={
+            "flex bg-[#F4F4F4] rounded-[2px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+            poppinsfont
           }
         >
-          The Resources Determined Perfectly for the{" "}
-          <span className="text-primaryBlue">Hosting Plans</span> you Choose
-        </h3>
-      </div>
-
-      <div className="max-h-[900px] overflow-y-hidden overflow-x-scroll xl:overflow-x-scroll border border-blue-500 rounded-[24px] grid grid-rows-1 w-full">
-        <div className="border border-b-blue-500">
-          <table
-            class="border-separate border-none comparision-table table-auto w-full px-8 pt-2 pb-2 text-center min-w-max"
-            cellpadding="20px"
+          <div
+            className={
+              billingCycle === "monthly"
+                ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+            }
+            onClick={() => setBillingCycle("monthly")}
           >
-            <thead>
-              <tr>
-                <th class="divide-y font-[600] text-[25px]">
-                  Plans & Features
-                </th>
-                <th>
-                  <p class="mb-2">WordPress Basic</p>
-                  <p class="text-4xl font-bold gap-3">
-                    <span class="text-lg">रू.</span>
-                    {updatedPrices["wordpress-basic"] / 36}
-                    <span class="text-xl font-[Poppins] font-normal"> /yr</span>
-                  </p>
-                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                    With a 3-yr term (70% savings)
-                  </p>
-                  <p class="text-xs mb-2 font-normal text-gray-500">
-                    Renews at same price
-                  </p>
-                </th>
-                <th>
-                  <p class="mb-2">WordPress Regular</p>
-                  <p class="text-4xl font-bold gap-3">
-                    <span class="text-lg">रू.</span>
-                    {updatedPrices["wordpress-regular"] / 36}
-                    <span class="text-xl font-[Poppins] font-normal"> /yr</span>
-                  </p>
-                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                    With a 3-yr term (70% savings)
-                  </p>
-                  <p class="text-xs mb-2 font-normal text-gray-500">
-                    Renews at same price
-                  </p>
-                </th>
-                <th>
-                  <p class="mb-2">WordPress Ideal</p>
-                  <p class="text-4xl font-bold gap-3">
-                    <span class="text-lg">रू.</span>
-                    {updatedPrices["wordpress-ideal"] / 36}
-                    <span class="text-xl font-[Poppins] font-normal"> /yr</span>
-                  </p>
-                  <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                    With a 3-yr term (70% savings)
-                  </p>
-                  <p class="text-xs mb-2 font-normal text-gray-500">
-                    Renews at same price
-                  </p>
-                </th>
-              </tr>
-            </thead>
-          </table>
-        </div>
-        <div className="max-h-[600px] overflow-scroll">
-          <table
-            class="border-separate border-none comparision-table table-auto w-full px-8 text-center min-w-max"
-            cellpadding="20px"
+            Monthly
+          </div>
+          <div
+            className={
+              billingCycle === "annually"
+                ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+            }
+            onClick={() => setBillingCycle("annually")}
           >
-            <tbody className="w-full">
-              <tr>
-                <td class="text-right text-sm font-medium">Data Center</td>
-                <td>London</td>
-                <td>London</td>
-                <td>London</td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">Physical RAM </td>
-                <td>2 GB </td>
-                <td>4 GB </td>
-                <td>6 GB</td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">CPU Cores </td>
-                <td>2 vCPU </td>
-                <td>3 vCPU </td>
-                <td>4 vCPU</td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">SSD Storage </td>
-                <td>Unlimited</td>
-                <td>Unlimited</td>
-                <td>Unlimited</td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">
-                  Number of Websites{" "}
-                </td>
-                <td>1</td>
-                <td>3</td>
-                <td>Unlimited</td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">Bandwidth</td>
-                <td>Unlimited</td>
-                <td>Unlimited</td>
-                <td>Unlimited</td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">Database</td>
-                <td>Unlimited</td>
-                <td>Unlimited</td>
-                <td>Unlimited</td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">Email Account</td>
-                <td>Unlimited</td>
-                <td>Unlimited</td>
-                <td>Unlimited</td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">
-                  Quota Per Email Account
-                </td>
-                <td>Unlimited</td>
-                <td>Unlimited</td>
-                <td>Unlimited</td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">Free SSL</td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">
-                  Litespeed Webserver{" "}
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">Free Migration </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">
-                  WP Cache Optimization{" "}
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-              </tr>
-              <tr>
-                <td class="text-right text-sm font-medium">
-                  Daily Automated Backups{" "}
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-                <td>
-                  <i className="bi bi-check-lg"></i>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <div className="border border-t-blue-500">
-          <table
-            class="border-separate border-none comparision-table table-auto w-full px-8 pb-2 pt-2 text-center min-w-max"
-            cellpadding="20px"
+            Annually
+          </div>
+          <div
+            className={
+              billingCycle === "triennially"
+                ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+            }
+            onClick={() => setBillingCycle("triennially")}
           >
-            <tfoot>
-              <tr>
-                <th></th>
-                <th>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=triennially">
-                    <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
-                      Select Plan
-                    </button>{" "}
-                  </Link>
-                </th>
-                <th>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-regular&billingcycle=triennially">
-                    <button
-                      class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300"
-                      id="addToCart"
-                    >
-                      Select Plan
-                    </button>
-                  </Link>
-                </th>
-                <th>
-                  <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-ideal&billingcycle=triennially">
-                    <button class="w-[75%] text-center p-2 border-2 border-black bg-black text-white hover:bg-white hover:text-black transition ease-in-out duration-300">
-                      Select Plan
-                    </button>
-                  </Link>
-                </th>
-              </tr>
-            </tfoot>
-          </table>
+            Tri-annually
+          </div>
+          <div>
+            <Image
+              src="/images/other/bestdeal.png"
+              alt="70% off"
+              width={100}
+              height={20}
+              className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
+            />
+            <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
+              70% off
+            </div>
+            <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
+              70% off
+            </div>
+          </div>
         </div>
       </div>
-
-      {/* <div class="overflow-auto" id="comparison">
-        <table
-          class="comparision-table table-auto w-full mx-auto p-10 border border-collapse text-center min-w-max"
-          cellpadding="20px"
-        >
-          <thead>
-            <tr>
-              <th class="divide-y"></th>
-              <th>
-                <p class="mb-5">WordPress Basic</p>
-                <p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
-                  <span class="text-lg">रू.</span>
-                  2,499
-                  <span class="text-xl font-[Poppins] font-normal"> /yr</span>
-                </p>
-                <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                  With a 3-yr term (30% savings)
-                </p>
-                <p class="text-xs mb-2 font-normal text-gray-500">
-                  Renews at same price
-                </p>
-                <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=triennially">
-                  <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                    Add to cart
-                  </button>{" "}
-                </Link>
-              </th>
-              <th>
-                <p class="mb-5">WordPress Regular</p>
-                <p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
-                  <span class="text-lg">रू.</span>
-                  4,999
-                  <span class="text-xl font-[Poppins] font-normal"> /yr</span>
-                </p>
-                <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                  With a 3-yr term (30% savings)
-                </p>
-                <p class="text-xs mb-2 font-normal text-gray-500">
-                  Renews at same price
-                </p>
-                <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-regular&billingcycle=triennially">
-                  <button
-                    class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300"
-                    id="addToCart"
+      <div className="mt-16 flex flex-col">
+        <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
+          <div className="flex flex-col">
+            <span className={`text-[#707070] text-[18px] ${poppinsfont}`}>
+              Plan
+            </span>
+            <div className="flex items-center justify-start gap-4 mt-3">
+              <button
+                onClick={() => {
+                  setIndexState({
+                    initialIndex: indexState.initialIndex - 1,
+                    finalIndex: indexState.finalIndex - 1,
+                  });
+                }}
+                disabled={indexState.initialIndex === 0}
+                className="px-2 py-2 border-[#242424] disabled:border-[#888888] border-[2.5px] disabled:border-2 rounded-md w-fit"
+              >
+                <ArrowLeft
+                  size={24}
+                  strokeWidth={indexState.initialIndex === 0 ? 2 : 2.5}
+                  color={indexState.initialIndex === 0 ? "#888888" : "#242424"}
+                />
+              </button>
+              <button
+                onClick={() => {
+                  setIndexState({
+                    initialIndex: indexState.initialIndex + 1,
+                    finalIndex: indexState.finalIndex + 1,
+                  });
+                }}
+                disabled={indexState.finalIndex === planData.length}
+                className="px-2 py-2 border-[#242424] disabled:border-[#888888] border-[2.5px] disabled:border-2 rounded-md w-fit"
+              >
+                <ArrowRight
+                  size={24}
+                  strokeWidth={
+                    indexState.finalIndex === planData.length ? 2 : 2.5
+                  }
+                  color={
+                    indexState.finalIndex === planData.length
+                      ? "#888888"
+                      : "#242424"
+                  }
+                />
+              </button>
+            </div>
+          </div>
+          {planData
+            .slice(indexState.initialIndex, indexState.finalIndex)
+            .map((plan, index) => (
+              <div
+                key={index}
+                className="flex flex-col items-center justify-start"
+              >
+                <div className="flex flex-col items-start justify-center">
+                  <span
+                    className={`text-[#707070] text-[18px] font-[400] ${poppinsfont}`}
                   >
-                    Add to cart
-                  </button>
+                    {plan.planName}
+                  </span>
+                  <div className="mt-2">
+                    <p className="text-5xl font-bold gap-3 text-[#242424]">
+                      <span className="text-lg">रू.</span>
+                      {plan.price[billingCycle] /
+                        (billingCycle === "monthly"
+                          ? 1
+                          : billingCycle === "annually"
+                          ? 12
+                          : 36)}
+                      <span className={"text-lg font-[300] " + poppinsfont}>
+                        /mo
+                      </span>
+                    </p>
+                  </div>
+                  <div className="mt-4 bg-[#BBFFAA] px-2 py-1">
+                    <span
+                      className={`text-[#00A871] font-[500] text-[14px] ${poppinsfont}`}
+                    >
+                      save{" "}
+                      {billingCycle === "monthly"
+                        ? "nothing"
+                        : billingCycle === "annually"
+                        ? "50%"
+                        : "70%"}{" "}
+                      with{" "}
+                      {billingCycle === "monthly"
+                        ? "monthly"
+                        : billingCycle === "annually"
+                        ? "1 Year"
+                        : "3 Year"}{" "}
+                      Term
+                    </span>
+                  </div>
+                  <p
+                    className={`text-[14px] font-[400] text-[#707070] mt-4 ${montserratfont}`}
+                  >
+                    {`You pay Rs. ${
+                      plan.price[billingCycle]
+                    } today. Renews at same price on ${
+                      billingCycle === "monthly"
+                        ? dateAfter1Month.getDate()
+                        : billingCycle === "semiannually"
+                        ? dateAfter6Months.getDate()
+                        : billingCycle === "annually"
+                        ? dateAfter1Year.getDate()
+                        : billingCycle === "biennially"
+                        ? dateAfter2Years.getDate()
+                        : dateAfter3Years.getDate()
+                    } ${
+                      billingCycle === "monthly"
+                        ? months[dateAfter1Month.getMonth()]
+                        : billingCycle === "semiannually"
+                        ? months[dateAfter6Months.getMonth()]
+                        : billingCycle === "annually"
+                        ? months[dateAfter1Year.getMonth()]
+                        : billingCycle === "biennially"
+                        ? months[dateAfter2Years.getMonth()]
+                        : months[dateAfter3Years.getMonth()]
+                    }, ${
+                      billingCycle === "monthly"
+                        ? dateAfter1Month.getFullYear()
+                        : billingCycle === "semiannually"
+                        ? dateAfter6Months.getFullYear()
+                        : billingCycle === "annually"
+                        ? dateAfter1Year.getFullYear()
+                        : billingCycle === "biennially"
+                        ? dateAfter2Years.getFullYear()
+                        : dateAfter3Years.getFullYear()
+                    }.`}
+                  </p>
+                  <Link
+                    href={plan.planLink}
+                    className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded font-[500] py-2.5 ${poppinsfont} hover:scale-105 transition-all ease-in-out duration-300`}
+                  >
+                    Select Plan
+                  </Link>
+                </div>
+              </div>
+            ))}
+        </div>
+        <div className="w-full bg-[#FAFAFA] py-3 px-4 mt-6">
+          <span className={`text-[#707070] text-[18px] ${poppinsfont}`}>
+            Features
+          </span>
+        </div>
+        <div
+          className={`w-full gap-5 divide-y text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
+        >
+          {features.map((feature, feature_index) => (
+            <div className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3.5 ">
+              <div>{features[feature_index]}</div>
+              {planData
+                .slice(indexState.initialIndex, indexState.finalIndex)
+                .map((plan, plan_index) => (
+                  <div className="w-full text-center font-medium">
+                    {plan.feaures[feature_index]}
+                  </div>
+                ))}
+            </div>
+          ))}
+        </div>
+        {/* <div className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3 lg:gap-10">
+            <div></div>
+            {planData
+              .slice(indexState.initialIndex, indexState.finalIndex)
+              .map((plan, index) => (
+                <Link
+                  href={plan.planLink + `?billingcycle=${billingCycle}`}
+                  className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded font-[500] py-2.5 ${poppinsfont}`}
+                >
+                  Select Plan
                 </Link>
-              </th>
-              <th>
-                <p class="mb-5">WordPress Ideal</p>
-                <p class="text-5xl font-bold font-['source_serif_pro'] gap-3">
-                  <span class="text-lg">रू.</span>
-                  9,999
-                  <span class="text-xl font-[Poppins] font-normal"> /yr</span>
-                </p>
-                <p class="mt-2 mb-2 font-medium bg-[#FFEEA9] text-xs px-1 w-fit">
-                  With a 3-yr term (30% savings)
-                </p>
-                <p class="text-xs mb-2 font-normal text-gray-500">
-                  Renews at same price
-                </p>
-                <Link href="https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-ideal&billingcycle=triennially">
-                  <button class="w-full text-center p-2 border-2 border-black hover:bg-black hover:text-white transition ease-in-out duration-300">
-                    Add to cart
-                  </button>
-                </Link>
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="text-right text-sm font-medium">Data Center</td>
-              <td>London</td>
-              <td>London</td>
-              <td>London</td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">Physical RAM </td>
-              <td>2 GB </td>
-              <td>4 GB </td>
-              <td>6 GB</td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">CPU Cores </td>
-              <td>2 vCPU </td>
-              <td>3 vCPU </td>
-              <td>4 vCPU</td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">SSD Storage </td>
-              <td>Unlimited</td>
-              <td>Unlimited</td>
-              <td>Unlimited</td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">
-                Number of Websites{" "}
-              </td>
-              <td>1</td>
-              <td>3</td>
-              <td>Unlimited</td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">Bandwidth</td>
-              <td>Unlimited</td>
-              <td>Unlimited</td>
-              <td>Unlimited</td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">Database</td>
-              <td>Unlimited</td>
-              <td>Unlimited</td>
-              <td>Unlimited</td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">Email Account</td>
-              <td>Unlimited</td>
-              <td>Unlimited</td>
-              <td>Unlimited</td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">
-                Quota Per Email Account
-              </td>
-              <td>Unlimited</td>
-              <td>Unlimited</td>
-              <td>Unlimited</td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">Free SSL</td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">
-                Litespeed Webserver{" "}
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">Free Migration </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">
-                WP Cache Optimization{" "}
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-            </tr>
-            <tr>
-              <td class="text-right text-sm font-medium">
-                Daily Automated Backups{" "}
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-              <td>
-                <i className="bi bi-check-lg"></i>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div> */}
+              ))}
+          </div> */}
+      </div>
     </div>
   );
 }
 
-export default Comparison;
+export default Comparision;
