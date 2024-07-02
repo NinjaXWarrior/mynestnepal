@@ -106,10 +106,10 @@ function Comparison() {
             {
               ...prev[1],
               price: {
-                monthly: parseInt(item.pricing.NPR.monthly) + 1400,
-                annually: parseInt(item.pricing.NPR.annually) + 1400 * 12,
+                monthly: parseInt(item.pricing.NPR.monthly) + 2800,
+                annually: parseInt(item.pricing.NPR.annually) + 2800 * 12,
                 semiannually:
-                  parseInt(item.pricing.NPR.semiannually) + 1400 * 6,
+                  parseInt(item.pricing.NPR.semiannually) + 2800 * 6,
               },
             },
             prev[2],
@@ -121,10 +121,10 @@ function Comparison() {
             {
               ...prev[2],
               price: {
-                monthly: parseInt(item.pricing.NPR.monthly) + 1400,
-                annually: parseInt(item.pricing.NPR.annually) + 1400 * 12,
+                monthly: parseInt(item.pricing.NPR.monthly) + 5600,
+                annually: parseInt(item.pricing.NPR.annually) + 5600 * 12,
                 semiannually:
-                  parseInt(item.pricing.NPR.semiannually) + 1400 * 6,
+                  parseInt(item.pricing.NPR.semiannually) + 5600 * 6,
               },
             },
           ]);
