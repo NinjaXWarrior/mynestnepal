@@ -1,6 +1,5 @@
 import Benefits from "./components/Benefits";
 import BenefitsOfNepalVPS from "./components/BenefitsOfNepalVPS";
-import Comparision from "./components/Comparision";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
@@ -16,6 +15,7 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import AfterHero from "@/components/reusables/AfterHero";
 import StartJourney from "@/components/StartJourney";
 import WorldMap from "@/components/home/WorldMap";
+import Comparison from "./components/Comparison";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,7 +49,7 @@ export default async function page() {
       <HostingPlans />
       <BenefitsOfNepalVPS />
       <WeLoveHelping />
-      {/* <Comparision /> */}
+      <Comparison />
       <WorldMap />
       <div id="whynest">
         <BenefitsHeader />
