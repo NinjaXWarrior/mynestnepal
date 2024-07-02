@@ -265,6 +265,8 @@ function Comparison() {
                           ? 1
                           : billingCycle === "annually"
                           ? 12
+                          : billingCycle === "semiannually"
+                          ? 6
                           : 36)}
                       <span className={"text-lg font-[300] " + poppinsfont}>
                         /mo
