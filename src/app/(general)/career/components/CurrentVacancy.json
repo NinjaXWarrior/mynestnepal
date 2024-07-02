@@ -1,5 +1,38 @@
 [
   {
+    "id": 3,
+    "post": "Accountant",
+    "post_desc": "We’re seeking a talented Accountant who can blend well into numbers, creativity with functionality.",
+    "type": "Full Time",
+    "salary": "Negotiable",
+    "start_date": "Jul 2",
+    "location": "Bhanimandal, Lalitpur",
+    "job_desc": "As an Accountant at Nest Nepal Business Solutions. You'll contribute Significantly to managing both financial operations within an organisation. Their financial responsibilities include maintaining records, budgeting, generating reports, managing accounts, preparation of VAT bills and ensuring compliance with regulations.",
+    "job_requirement": [
+      "Maintaining accurate financial records, including accounts payable and receivable, invoices, and financial statements.",
+      "Ensuring compliance with tax regulations, preparing tax returns, and handling any tax-related inquiries.",
+      "Preparing and filing VAT returns on a regular basis.",
+      "Recording all financial transactions accurately.",
+      "Assisting with internal and external audits, ensuring the accuracy of financial records.",
+      "Analysing costs and suggesting cost-saving measures to enhance profitability.",
+      "Prepare and present financial statements, including balance sheets, income statements, and cash flow statements.",
+      "Develop and manage budgets, forecast future financial performance, and analyse variances between actual and budgeted figures.",
+      "Work with internal and external auditors to facilitate audit processes.",
+      "Monitor and control costs to improve profitability and efficiency.",
+      "Stay updated on financial regulations.",
+      "Manage and maintain financial systems and software to ensure accuracy and efficiency in financial operations.",
+      "Maintain accurate and organised financial records for easy reference",
+      "On- Site from 10:30 AM - 5:00 PM.",
+      "BBA specialisation in Finance/Accounts Passed.",
+      "Must have profound knowledge on accounts.",
+      "Computer knowledge.",
+      "Two wheeler with valid driving license.",
+      "Self Laptop required."
+    ],
+    "buttonName": "Apply Now",
+    "applyLink": "https://nestnepal.com/apply-now/3/"
+  },
+  {
     "id": 2,
     "post": "Client Acquisition Intern",
     "post_desc": "We’re seeking a client acquisition intern who can blend well into creativity with functionality.",
