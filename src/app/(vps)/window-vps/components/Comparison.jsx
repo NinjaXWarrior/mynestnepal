@@ -94,7 +94,7 @@ function Comparison() {
                 monthly: parseInt(item.pricing.NPR.monthly) + 1400,
                 annually: parseInt(item.pricing.NPR.annually) + 1400 * 12,
                 semiannually:
-                  parseInt(item.pricing.NPR.semiannually) + 1400 * 36,
+                  parseInt(item.pricing.NPR.semiannually) + 1400 * 6,
               },
             },
             prev[1],
@@ -109,7 +109,7 @@ function Comparison() {
                 monthly: parseInt(item.pricing.NPR.monthly) + 1400,
                 annually: parseInt(item.pricing.NPR.annually) + 1400 * 12,
                 semiannually:
-                  parseInt(item.pricing.NPR.semiannually) + 1400 * 36,
+                  parseInt(item.pricing.NPR.semiannually) + 1400 * 6,
               },
             },
             prev[2],
@@ -124,7 +124,7 @@ function Comparison() {
                 monthly: parseInt(item.pricing.NPR.monthly) + 1400,
                 annually: parseInt(item.pricing.NPR.annually) + 1400 * 12,
                 semiannually:
-                  parseInt(item.pricing.NPR.semiannually) + 1400 * 36,
+                  parseInt(item.pricing.NPR.semiannually) + 1400 * 6,
               },
             },
           ]);
