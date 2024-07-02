@@ -26,6 +26,31 @@
     "applyLink": "https://nestnepal.com/apply-now/2/"
   },
   {
+    "id": 1,
+    "post": "Frontend Developer - Associate",
+    "post_desc": "We’re seeking a talented Front-end Developer who can blend well into creativity with functionality.",
+    "type": "Full Time",
+    "salary": "Negotiable",
+    "start_date": "Jul 2",
+    "location": "Bhanimandal, Lalitpur",
+    "job_desc": "As a Front- End Developer at Nest Nepal Business Solutions. You&#39;ll contribute significantly to create and maintain user interfaces for responsive, high-performing web applications, ensuring seamless user experiences across various devices and platforms.",
+    "job_requirement": [
+      "Developed comprehensive web applications and products using React.js and Next.js, ensuring responsive and high-performance user interfaces.",
+      "Translated UX/UI design prototypes into high-quality code, collaborating closely with designers for optimal user experience.",
+      "Implemented efficient, reusable, and scalable front-end components to maintain a high standard of code quality.",
+      "Optimised applications for maximum speed and scalability, ensuring technical feasibility of UI/UX designs.",
+      "Conducted regular code reviews and provided constructive feedback to maintain coding standards and improve team performance.",
+      "On- Site from 10:00 AM - 5:00 PM",
+      "Bachelor Passed in IT or in a similar field.",
+      "Must have profound knowledge on Next Js, React, and Node.",
+      "Basic computer knowledge.",
+      "Two wheeler with valid driving license.",
+      "Self Laptop required."
+    ],
+    "buttonName": "Apply Now",
+    "applyLink": "https://nestnepal.com/apply-now/1/"
+  },
+  {
     "post": "Didn't find a suitable job for you?",
     "location": "Apply now and we will record your cv now for future openings !",
     "buttonName": "Send Now",
