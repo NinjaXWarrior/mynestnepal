@@ -1,6 +1,5 @@
 import Benefits from "./components/Benefits";
 import BenefitsOfReseller from "./components/BenefitsOfReseller";
-import Comparision from "./components/Comparision";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
@@ -15,6 +14,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import StartJourney from "@/components/StartJourney";
 import BenefitsHeader from "./components/BenefitsHeader";
+import Comparision from "./components/Comparison";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
