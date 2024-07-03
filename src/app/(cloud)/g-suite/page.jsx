@@ -3,7 +3,6 @@ import Hero from "./components/Hero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import Comparision from "./components/Comparision";
 import OtherSimilar from "./components/OtherSimilar";
 import CreateAWebsite from "./components/CreateAWebsite";
 import BenefitsOfGsuite from "./components/BenefitsOfGsuite";
@@ -14,6 +13,7 @@ import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
+import Comparison from "./components/Comparison";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,7 +47,7 @@ export default async function page() {
       <Plans />
       <BenefitsOfGsuite />
       <WeLoveHelping />
-      <Comparision />
+      <Comparison />
       <div id="whynest">
         <RightLeft
           subtitle="Collaborate"
