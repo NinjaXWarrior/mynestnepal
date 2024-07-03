@@ -3,7 +3,6 @@ import FAQS from "./components/FAQS";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import Comparision from "./components/Comparision";
 import OtherSimilar from "./components/OtherSimilar";
 import BenefitsOfZoho from "./components/BenefitsOfZoho";
 import CreateAWebsite from "./components/CreateAWebsite";
@@ -16,6 +15,7 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import BenefitsHeader from "./components/BenefitsHeader";
 import StartJourney from "@/components/StartJourney";
+import Comparison from "./components/Comparison";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,7 +49,7 @@ export default async function page() {
       <Plans />
       {/* <BenefitsOfZoho /> */}
       <WeLoveHelping />
-      <Comparision />
+      <Comparison />
       <div id="whynest">
         <BenefitsHeader />
         <RightLeft
