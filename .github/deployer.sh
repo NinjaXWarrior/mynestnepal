@@ -73,12 +73,14 @@ kill_existing() {
 # Builds the website
 website_build() {
     print_info "Installing required modules"
+    set -x
     pnpm install 2>&1 | tee -a "$LOG_FILE" || {
         print_error "Failed to install modules"
         return 1
     }
-
+    set +x
     print_info "Building website"
+    set -x
     pnpm run build 2>&1 | tee -a "$LOG_FILE"
     if [ $? -eq 0 ]; then
         print_success "Build successful, starting website"
@@ -89,6 +91,7 @@ website_build() {
         print_error "Build failed"
         return 1
     fi
+    set +x
 }
 
 # Main function

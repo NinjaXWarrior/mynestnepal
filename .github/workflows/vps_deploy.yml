@@ -18,18 +18,24 @@ jobs:
 
       - name: Install Node.js and pnpm
         run: |
+          set -x
           nix profile install nixpkgs#nodejs_22
           nix profile install nixpkgs#nodePackages_latest.pnpm
+          set +x
 
       - name: Fetch dummy json data
         run: |
+          set -x
           mkdir -p data  && echo "Data dir created" || echo "Unable to create data dir"
           curl -s -o data/whmcs.json https://myaccount.nestwebhost.com/emailassets/whmcs.json && echo "Dummy data fetched" || echo "unable to fetch json file, test might fail"
+          set +x
 
       - name: Install dependencies
         run: |
-             pnpm install
-             pnpm run build
+          set -x
+          pnpm install
+          pnpm run build
+          set +x
 
   deploy:
     runs-on: ubuntu-latest
