@@ -82,6 +82,7 @@ website_build() {
     print_info "Building website"
     set -x
     pnpm run build 2>&1 | tee -a "$LOG_FILE"
+    set +x
     if [ $? -eq 0 ]; then
         print_success "Build successful, starting website"
         kill_existing
@@ -91,7 +92,6 @@ website_build() {
         print_error "Build failed"
         return 1
     fi
-    set +x
 }
 
 # Main function
