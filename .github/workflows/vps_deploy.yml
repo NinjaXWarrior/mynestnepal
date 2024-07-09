@@ -49,8 +49,10 @@ jobs:
           key: ${{ secrets.PRIVATE_KEY }}
           port: 22
           script: |
+            set -x
             ping -c 2 nestnepal.com && echo "Host is up" || echo "Host is down"
             cd ~/nest-nepal/
             chmod +x ./.github/*.sh
-            bash ./.github/whmcsapi.sh
-            bash ./.github/deployer.sh
+            ./.github/whmcsapi.sh
+            ./.github/deployer.sh
+            set +x
