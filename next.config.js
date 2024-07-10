@@ -20,6 +20,10 @@ const nextConfig = {
       },
     ];
   },
+  webpack: function (config, options) {
+    config.optimization.splitChunks.minSize = 75000;
+    return config;
+  },
   images: {
     remotePatterns: [
       {
