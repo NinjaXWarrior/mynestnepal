@@ -1,5 +1,7 @@
 import React from "react";
 import Hero from "./components/Hero";
+import Header from "@/components/layout/header/Header";
+import Footer from "@/components/layout/footer";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -24,7 +26,13 @@ export const metadata = {
 };
 
 const ApplyNow = ({ params }) => {
-  return <Hero job_id={params.job_id} />;
+  return (
+    <>
+      <Header />
+      <Hero job_id={params.job_id} />
+      <Footer />
+    </>
+  );
 };
 
 export default ApplyNow;

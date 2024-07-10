@@ -14,6 +14,8 @@ import StartJourney from "@/components/StartJourney";
 import TrustedBy from "@/app/(general)/about/components/TrustedBy";
 import WhyNest from "./components/WhyNest";
 import OtherSimilar from "./components/OtherSimilar";
+import Header from "@/components/layout/header/Header";
+import Footer from "@/components/layout/footer";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,6 +42,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <Header />
       <SEOSchema />
       <SEOScript />
       <Hero />
@@ -49,10 +52,11 @@ export default async function page() {
       <WhatWeDo />
       <ImageCards />
       <WhatAreAWS />
-      <WhyNest /> 
+      <WhyNest />
       <DomainSearch />
       <OtherSimilar />
       <FAQS />
+      <Footer />
     </>
   );
 }

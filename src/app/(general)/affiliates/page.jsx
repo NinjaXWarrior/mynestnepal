@@ -9,6 +9,8 @@ import FreeTemplates from "./components/FreeTemplates";
 import NoLimits from "./components/NoLimits";
 import WeNeverCompromise from "./components/WeNeverCompromise";
 import FAQS from "./components/FAQS";
+import Header from "@/components/layout/header/Header";
+import Footer from "@/components/layout/footer";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -35,6 +37,7 @@ export const metadata = {
 function page() {
   return (
     <>
+      <Header />
       <Hero />
       <WhyIsItBest />
       <PaidToAfiliates />
@@ -45,6 +48,7 @@ function page() {
       <NoLimits />
       <WeNeverCompromise />
       <FAQS />
+      <Footer />
     </>
   );
 }

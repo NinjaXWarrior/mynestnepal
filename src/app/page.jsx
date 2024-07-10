@@ -18,6 +18,8 @@ import Benefits from "@/components/home/Benefits";
 import StartJourney from "@/components/StartJourney";
 import { Suspense } from "react";
 import TailoredSolutions from "@/components/home/TailoredSolutions";
+import Header from "@/components/layout/header/Header";
+import Footer from "@/components/layout/footer";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -43,6 +45,7 @@ export const metadata = {
 export default function Home() {
   return (
     <Suspense>
+      <Header />
       <SEOScript />
       <SEOSchema />
       <Hero />
@@ -80,6 +83,7 @@ export default function Home() {
       <PeoplesChoice />
       <StartJourney />
       <FAQS />
+      <Footer />
     </Suspense>
   );
 }

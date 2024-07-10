@@ -14,6 +14,8 @@ import DomainSearch from "@/components/home/DomainSearch";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import AfterHero from "@/components/reusables/AfterHero";
+import Header from "@/components/layout/header/Header";
+import Footer from "@/components/layout/footer";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,6 +42,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <Header />
       <SEOScript />
       <SEOSchema />
       <Hero />
@@ -75,6 +78,7 @@ export default async function page() {
       <Benefits />
       <PeoplesChoice />
       <FAQS />
+      <Footer />
     </>
   );
 }
