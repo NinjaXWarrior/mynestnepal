@@ -77,13 +77,13 @@ export default function RootLayout({ children }) {
         />
         <OfferContext>
           <OfferBar />
-          {pathname != "/terms-of-service/" &&
+          {/* {pathname != "/terms-of-service/" &&
             pathname != "/privacy-policy/" &&
             pathname != "/refund-policy/" &&
             pathname != "/moneyback/" &&
             pathname != "/affiliate-terms/" &&
             pathname != "/career/" &&
-            pathname != "/contact/" && <Header />}
+            pathname != "/contact/" && <Header />} */}
 
           <WhoisContext>
             <AdContext>
@@ -98,7 +98,7 @@ export default function RootLayout({ children }) {
               </NavbarMenuContext>
             </AdContext>
           </WhoisContext>
-          <Footer />
+          {/* <Footer /> */}
         </OfferContext>
 
         {/* <SendToTopOffer /> */}

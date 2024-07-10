@@ -1,5 +1,7 @@
 import SEOSchema from "../whois/components/SEOSchema";
 import Result from "./components/Result";
+import Header from "@/components/layout/header/Header";
+import Footer from "@/components/layout/footer";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -26,8 +28,10 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <Header />
       <SEOSchema />
       <Result />
+      <Footer />
     </>
   );
 }

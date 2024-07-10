@@ -13,6 +13,8 @@ import SEOScript from "./components/SEOScript";
 import Hero from "./components/Hero";
 import BenefitsHeader from "./components/BenefitsHeader";
 import StartJourney from "@/components/StartJourney";
+import Header from "@/components/layout/header/Header";
+import Footer from "@/components/layout/footer";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,6 +41,7 @@ export const metadata = {
 function page() {
   return (
     <>
+      <Header />
       <SEOScript />
       <Hero />
       <AfterHero />
@@ -54,6 +57,7 @@ function page() {
       <PeoplesChoice />
       <StartJourney />
       <FAQS />
+      <Footer />
     </>
   );
 }

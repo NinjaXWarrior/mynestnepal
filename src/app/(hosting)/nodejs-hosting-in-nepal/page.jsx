@@ -13,6 +13,8 @@ import Benefits from "./components/Benefits";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import StartJourney from "@/components/StartJourney";
+import Header from "@/components/layout/header/Header";
+import Footer from "@/components/layout/footer";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,6 +41,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <Header />
       <SEOScript />
       <Hero />
       <AfterHero />
@@ -93,6 +96,7 @@ export default async function page() {
       <PeoplesChoice />
       <StartJourney />
       <FAQS />
+      <Footer />
     </>
   );
 }
