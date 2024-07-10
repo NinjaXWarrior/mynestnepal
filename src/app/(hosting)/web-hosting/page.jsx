@@ -1,20 +1,21 @@
-import Benefits from "./components/Benefits";
-import BenefitsOfWeb from "./components/BenefitsOfWeb";
-import BestNepaliHosting from "./components/BestNepaliHosting";
-import Comparison from "./components/Comparison";
-import HostingPlans from "./components/HostingPlans";
-import FAQS from "@/components/home/FAQS";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import StandardOnAll from "./components/StandardOnAll";
-import DomainSearch from "@/components/home/DomainSearch";
-import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import AfterHero from "@/components/reusables/AfterHero";
-import SEOScript from "./components/SEOScript";
 import Hero from "./components/Hero";
+import Benefits from "./components/Benefits";
+import Comparison from "./components/Comparison";
+import BenefitsOfWeb from "./components/BenefitsOfWeb";
+import StandardOnAll from "./components/StandardOnAll";
+import HostingPlans from "./components/HostingPlans";
+import BestNepaliHosting from "./components/BestNepaliHosting";
+import SEOScript from "./components/SEOScript";
 import BenefitsHeader from "./components/BenefitsHeader";
+
+import FAQS from "@/components/home/FAQS";
+import Footer from "@/components/layout/footer";
 import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
-import Footer from "@/components/layout/footer";
+import AfterHero from "@/components/reusables/AfterHero";
+import DomainSearch from "@/components/home/DomainSearch";
+import PeoplesChoice from "@/components/layout/PeoplesChoice";
+import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

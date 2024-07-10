@@ -21,9 +21,9 @@ function BenefitsOfEcom() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Scalable Storage & Bandwidth
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -41,9 +41,9 @@ function BenefitsOfEcom() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               24/7 Customer Support
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -61,9 +61,9 @@ function BenefitsOfEcom() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Fast Loading speeds
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -81,9 +81,9 @@ function BenefitsOfEcom() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Advanced Security
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -101,9 +101,9 @@ function BenefitsOfEcom() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Daily Automated backups
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -121,9 +121,9 @@ function BenefitsOfEcom() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               99.9% Uptime Guaranteed
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont

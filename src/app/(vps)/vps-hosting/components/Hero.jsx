@@ -30,7 +30,7 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                BEST VPS HOSTING
+                BEST INTERNATIONAL VPS HOSTING
               </h1>
               <h2
                 class={

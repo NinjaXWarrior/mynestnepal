@@ -32,7 +32,7 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                GOOGLE WORKSPACE
+                GOOGLE WORKSPACE IN NEPAL
               </h1>
               <h2
                 class={

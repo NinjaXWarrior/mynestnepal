@@ -68,9 +68,9 @@ function EachPlanBest({
       <div
         class={`md:mb-8 mx-3 md:mx-5 flex ${bgColor} flex-col rounded-[4px] text-white shadow-lg relative z-10`}
       >
-        <h4 class="px-5 md:px-10 pt-6 relative text-start font-[700] text-[18px]">
+        <h3 class="px-5 md:px-10 pt-6 relative text-start font-[700] text-[18px]">
           {productTitle}
-        </h4>
+        </h3>
         <div
           class={`px-5 md:px-10 ${bgColor} rounded-[4px] flex flex-col items-start w-full pt-3 h-full`}
         >

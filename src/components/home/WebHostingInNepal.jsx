@@ -49,9 +49,9 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h4 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] text-[18px] text-[#242424]">
                   Priority Support
-                </h4>
+                </h3>
                 <div className="text-[#393939] font-[400] mt-3">
                   Nest Nepal's Priority Support ensures swift, personalized
                   assistance for seamless hosting, prioritizing speedy
@@ -71,9 +71,9 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h4 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] text-[18px] text-[#242424]">
                   Light-Speed Web Server
-                </h4>
+                </h3>
                 <div className="text-[#393939] font-[400] mt-3">
                   Elevate your website speed with Nest Nepal's Light-Speed Web
                   Server. Enjoy rapid performance and enhanced user experience
@@ -93,9 +93,9 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h4 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] text-[18px] text-[#242424]">
                   Free SSL Certificate
-                </h4>
+                </h3>
                 <div className="text-[#393939] font-[400] mt-3">
                   Secure your website with Nest Nepal's Free SSL Certificate.
                   Enhance online security effortlessly, at no extra cost.
@@ -114,9 +114,9 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h4 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] text-[18px] text-[#242424]">
                   Daily Backup
-                </h4>
+                </h3>
                 <div className="text-[#393939] font-[400] mt-3">
                   Ensure peace of mind with Nest Nepal's Daily Backup. Safeguard
                   your data effortlessly with our automatic daily backup
