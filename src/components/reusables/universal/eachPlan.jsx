@@ -67,9 +67,9 @@ function EachPlan({
       <div
         className={`md:mb-8 mx-3 md:mx-5 flex flex-col border border-blue-950 rounded-[4px] w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out`}
       >
-        <h4 className="px-5 md:px-10 pt-6 text-start font-[700] text-[18px] text-[#142D57]">
+        <h3 className="px-5 md:px-10 pt-6 text-start font-[700] text-[18px] text-[#142D57]">
           {productTitle}
-        </h4>
+        </h3>
         <div
           className={`px-5 md:px-10 ${bgColor} flex flex-col items-start w-full pt-3 h-full rounded-[4px]`}
         >

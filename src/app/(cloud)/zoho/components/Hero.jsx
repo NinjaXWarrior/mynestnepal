@@ -82,7 +82,7 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                ZOHO Workplace
+                ZOHO Workplace in nepal 
               </h1>
               <h2
                 class={

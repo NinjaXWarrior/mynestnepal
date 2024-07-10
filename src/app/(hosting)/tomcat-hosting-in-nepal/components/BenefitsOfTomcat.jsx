@@ -22,9 +22,9 @@ function BenefitsOfTomcat() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Tomcat Version Support
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -43,9 +43,9 @@ function BenefitsOfTomcat() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Dedicated Tomcat Environment
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -64,9 +64,9 @@ function BenefitsOfTomcat() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Servlet and JSP Support
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -85,9 +85,9 @@ function BenefitsOfTomcat() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Scalability and Flexibility
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -106,9 +106,9 @@ function BenefitsOfTomcat() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Resource Management
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -127,9 +127,9 @@ function BenefitsOfTomcat() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               24/7 Expert Support
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont

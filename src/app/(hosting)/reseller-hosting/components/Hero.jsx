@@ -30,7 +30,7 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                RESELLER HOSTING
+                BEST RESELLER HOSTING IN NEPAL
               </h1>
               <h2
                 class={

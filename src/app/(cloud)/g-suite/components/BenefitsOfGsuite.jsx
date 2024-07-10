@@ -23,9 +23,9 @@ function BenefitsOfGsuite() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Google Drive
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -44,9 +44,9 @@ function BenefitsOfGsuite() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Google Docs
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -65,9 +65,9 @@ function BenefitsOfGsuite() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Google Calender
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -86,9 +86,9 @@ function BenefitsOfGsuite() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Google Sheets
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -107,9 +107,9 @@ function BenefitsOfGsuite() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Google Chat
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont
@@ -128,9 +128,9 @@ function BenefitsOfGsuite() {
               width={100}
               height={100}
             />
-            <h4 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
+            <h3 className={"font-[500] text-[14px] mb-1 " + poppinsfont}>
               Google Slides
-            </h4>
+            </h3>
             <p
               className={
                 "pt-4 text-[14px] font-[400] leading-[18px] " + poppinsfont

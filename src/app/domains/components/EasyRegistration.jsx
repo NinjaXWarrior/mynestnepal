@@ -42,9 +42,9 @@ function EasyRegistration() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h4 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] text-[18px] text-[#242424]">
                   Diverse Domain Extensions
-                </h4>
+                </h3>
                 <div className="text-[#393939] font-[400] mt-3">
                   Gain access to a wide array of domain extensions, like .edu,
                   .com, and .net, offering versatility for your website's
@@ -69,9 +69,9 @@ function EasyRegistration() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h4 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] text-[18px] text-[#242424]">
                   Easy Registration Process
-                </h4>
+                </h3>
                 <div className="text-[#393939] font-[400] mt-3">
                   Streamlined registration process for hassle-free acquisition
                   of domain names, ensuring quick setup for your website.
@@ -95,9 +95,9 @@ function EasyRegistration() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h4 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] text-[18px] text-[#242424]">
                   DNS Management Tools
-                </h4>
+                </h3>
                 <div className="text-[#393939] font-[400] mt-3">
                   Robust DNS management tools to configure domain settings, like
                   MX records and CNAMEs, ensuring smooth website operation.
@@ -121,9 +121,9 @@ function EasyRegistration() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h4 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] text-[18px] text-[#242424]">
                   Privacy Protection
-                </h4>
+                </h3>
                 <div className="text-[#393939] font-[400] mt-3">
                   Protect personal information with WHOIS privacy features,
                   shielding domain owner details from public view to enhance
@@ -148,9 +148,9 @@ function EasyRegistration() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h4 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] text-[18px] text-[#242424]">
                   Renewal Reminders
-                </h4>
+                </h3>
                 <div className="text-[#393939] font-[400] mt-3">
                   Automated renewal reminders to ensure uninterrupted domain
                   ownership, preventing accidental expiration and potential loss
@@ -175,9 +175,9 @@ function EasyRegistration() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h4 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] text-[18px] text-[#242424]">
                   24/7 Support
-                </h4>
+                </h3>
                 <div className="text-[#393939] font-[400] mt-3">
                   24/7 customer support to address any domain-related queries or
                   issues, ensuring continuous assistance for smooth online
