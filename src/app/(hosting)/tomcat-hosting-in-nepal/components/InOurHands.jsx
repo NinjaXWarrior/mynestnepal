@@ -37,7 +37,7 @@ function InOurHands() {
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/cfc746ad-231b-406e-394f-d004e9638400/public"
               alt="best nepali hosting"
               class="mx-auto"
-              loading="lazy"
+              
             />
           </div>
         </div>

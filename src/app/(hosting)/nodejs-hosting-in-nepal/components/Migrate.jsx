@@ -37,7 +37,7 @@ function Migrate() {
               src="/images/Nest/12.png"
               alt="Nest Nepal do free migration when you transfer to us"
               class="mx-auto"
-              loading="lazy"
+              
             />
           </div>
         </div>

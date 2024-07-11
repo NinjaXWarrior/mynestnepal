@@ -8,7 +8,7 @@ function ItConverts() {
 					<img
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/f8c7a92f-db81-497b-1e92-b47641ec9200/public"
 						alt="ease and comfort"
-						loading="lazy"
+						
 					/>
 				</div>
 

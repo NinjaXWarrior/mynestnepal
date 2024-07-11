@@ -8,7 +8,7 @@ function HowWorks() {
 					<img
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/7cd96c6e-8618-47ac-727a-8fe3eff37400/public"
 						alt="ease and comfort"
-						loading="lazy"
+						
 					/>
 				</div>
 

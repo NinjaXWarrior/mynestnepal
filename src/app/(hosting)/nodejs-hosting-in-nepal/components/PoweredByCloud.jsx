@@ -12,7 +12,7 @@ function PoweredByCloud() {
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/255343ee-62a5-41fa-d2bf-c772bf988400/public"
               alt="Your Online Store powered by Cloud"
               class="mx-auto"
-              loading="lazy"
+              
             />
           </div>
 

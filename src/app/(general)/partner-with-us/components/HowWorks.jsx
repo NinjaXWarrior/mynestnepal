@@ -13,7 +13,7 @@ function HowWorks() {
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/0d4a37cf-71c6-40fc-96d7-56e55d2d8a00/public"
 						width="100px"
 						height="100px"
-						loading="lazy"
+						
 						alt="step 1"
 					/>
 					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
@@ -29,7 +29,7 @@ function HowWorks() {
 						alt="step 2"
 						width="100px"
 						height="100px"
-						loading="lazy"
+						
 					/>
 					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						Client orders
@@ -44,7 +44,7 @@ function HowWorks() {
 						alt="step 3"
 						width="100px"
 						height="100px"
-						loading="lazy"
+						
 					/>
 					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						We connect
@@ -60,7 +60,7 @@ function HowWorks() {
 						alt="setp 4"
 						width="100px"
 						height="100px"
-						loading="lazy"
+						
 					/>
 					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						Done

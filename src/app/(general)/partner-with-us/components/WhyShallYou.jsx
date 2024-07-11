@@ -8,7 +8,7 @@ function WhyShallYou() {
 					<img
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/d5cf95a4-c1cd-4844-a907-5bc374573f00/public"
 						alt="Why shall you Partner ?"
-						loading="lazy"
+						
 					/>
 				</div>
 

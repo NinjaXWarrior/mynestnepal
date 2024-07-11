@@ -135,7 +135,7 @@ function Testimonials() {
 
                       <div class="flex items-center gap-[12px]">
                         <img
-                          loading="lazy"
+                          
                           src={data.avatar}
                           alt="reviewer"
                           width="60px"

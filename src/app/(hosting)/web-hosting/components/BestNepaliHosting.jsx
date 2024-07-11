@@ -24,7 +24,7 @@ function BestNepaliHosting() {
               src="/images/web-hosting/5.png"
               alt="Nest Nepal provides smooth experience to your online business increasing the site speed"
               class="mx-auto"
-              loading="lazy"
+              
             />
           </div>
 

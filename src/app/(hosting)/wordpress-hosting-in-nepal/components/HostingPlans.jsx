@@ -302,7 +302,7 @@ function HostingPlans() {
                         <li class="flex items-center gap-3">
                           <img
                             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c77a4fd-550b-4f9c-79a8-b2fbc57dd500/public"
-                            loading="lazy"
+                            
                             width="20px"
                             alt="London Data Center"
                           />
@@ -314,7 +314,7 @@ function HostingPlans() {
                         <li class="flex items-center gap-3">
                           <img
                             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/19908e6a-fc74-4332-3bdb-72e46a212400/public"
-                            loading="lazy"
+                            
                             width="20px"
                             alt="DA Control Panel"
                           />
@@ -325,7 +325,7 @@ function HostingPlans() {
                         <li class="flex items-center gap-3">
                           <img
                             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea151a49-dfdd-4ddb-581f-f216f1af5d00/public"
-                            loading="lazy"
+                            
                             width="20px"
                             alt="Cloud based"
                           />
@@ -419,7 +419,7 @@ function HostingPlans() {
                         <li class="flex items-center gap-3">
                           <img
                             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c77a4fd-550b-4f9c-79a8-b2fbc57dd500/public"
-                            loading="lazy"
+                            
                             width="20px"
                             alt="London Data Center"
                           />
@@ -431,7 +431,7 @@ function HostingPlans() {
                         <li class="flex items-center gap-3">
                           <img
                             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/19908e6a-fc74-4332-3bdb-72e46a212400/public"
-                            loading="lazy"
+                            
                             width="20px"
                             alt="DA Control Panel"
                           />
@@ -442,7 +442,7 @@ function HostingPlans() {
                         <li class="flex items-center gap-3">
                           <img
                             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea151a49-dfdd-4ddb-581f-f216f1af5d00/public"
-                            loading="lazy"
+                            
                             width="20px"
                             alt="Cloud based"
                           />
@@ -539,7 +539,7 @@ function HostingPlans() {
                       <li class="flex items-center gap-3">
                         <img
                           src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c77a4fd-550b-4f9c-79a8-b2fbc57dd500/public"
-                          loading="lazy"
+                          
                           width="20px"
                           alt="London Data Center"
                         />
@@ -550,7 +550,7 @@ function HostingPlans() {
                       <li class="flex items-center gap-3">
                         <img
                           src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/19908e6a-fc74-4332-3bdb-72e46a212400/public"
-                          loading="lazy"
+                          
                           width="20px"
                           alt="DA Control Panel"
                         />
@@ -561,7 +561,7 @@ function HostingPlans() {
                       <li class="flex items-center gap-3">
                         <img
                           src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea151a49-dfdd-4ddb-581f-f216f1af5d00/public"
-                          loading="lazy"
+                          
                           width="20px"
                           alt="Cloud based"
                         />

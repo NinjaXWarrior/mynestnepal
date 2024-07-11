@@ -13,7 +13,7 @@ function LeftRight() {
                 src="/images/cloud-hosting/20.png"
                 alt="Nest Nepal provide highly scalable architecture"
                 class="mx-auto"
-                loading="lazy"
+                
               />
             </div>
 
@@ -91,7 +91,7 @@ function LeftRight() {
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/b7e6aec0-2241-4826-92ad-d290815e8700/public"
                 alt="leverage the power of cloud hosting"
                 class="mx-auto"
-                loading="lazy"
+                
               />
             </div>
           </div>

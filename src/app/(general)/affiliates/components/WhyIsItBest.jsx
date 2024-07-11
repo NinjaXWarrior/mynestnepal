@@ -15,7 +15,7 @@ function WhyIsItBest() {
 						alt="free to join"
 						width="72px"
 						height="72px"
-						loading="lazy"
+						
 					/>
 					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						Free to Join
@@ -30,7 +30,7 @@ function WhyIsItBest() {
 						alt="90 days tracking"
 						width="72px"
 						height="72px"
-						loading="lazy"
+						
 					/>
 					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						90 Days Tracking
@@ -45,7 +45,7 @@ function WhyIsItBest() {
 						alt="free usable resources"
 						width="72px"
 						height="72px"
-						loading="lazy"
+						
 					/>
 					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						Free Usable Resources
@@ -60,7 +60,7 @@ function WhyIsItBest() {
 						alt="14 days maturation"
 						width="72px"
 						height="72px"
-						loading="lazy"
+						
 					/>
 					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						14 Days Maturation
@@ -75,7 +75,7 @@ function WhyIsItBest() {
 						alt="real time analytics"
 						width="72px"
 						height="72px"
-						loading="lazy"
+						
 					/>
 					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						Real Time Analytics

@@ -28,7 +28,7 @@ function WhatIsWhois() {
           <img
             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8fe030ab-6a7c-440e-77cd-67921e632f00/public"
             alt="what is WHOIS ?"
-            loading="lazy"
+            
             width="280px"
           />
         </div>

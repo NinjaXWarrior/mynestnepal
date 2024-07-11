@@ -13,7 +13,7 @@ function LeftRight() {
                 src="/images/reseller-hosting/13.png"
                 alt="best nepali hosting"
                 class="mx-auto"
-                loading="lazy"
+                
               />
             </div>
 
@@ -83,7 +83,7 @@ function LeftRight() {
                 src="/images/reseller-hosting/14.png"
                 alt="best nepali hosting"
                 class="mx-auto"
-                loading="lazy"
+                
               />
             </div>
           </div>
