@@ -191,7 +191,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
               id="mobile-menu-opener"
               onClick={handleHostingClick}
             >
-              hosting
+              Servers & Hosting
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
@@ -517,7 +517,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
               id="mobile-menu-opener"
               onClick={handleCloudClick}
             >
-              Cloud Solutions
+              Email & Cloud
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
