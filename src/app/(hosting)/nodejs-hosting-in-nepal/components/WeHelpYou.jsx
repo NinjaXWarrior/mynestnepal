@@ -33,7 +33,7 @@ function WeHelpYou() {
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/b52d5193-cc98-467e-7307-16806e209500/public"
               alt="Our support team is responsible and always ready to assist."
               class="ml-auto mb-auto pt-3"
-              loading="lazy"
+              
             />
           </div>
         </div>

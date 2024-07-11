@@ -42,7 +42,7 @@ function Migrate() {
               src="/images/Nest/12.png"
               alt="woocommerce"
               class="mx-auto"
-              loading="lazy"
+              
             />
           </div>
         </div>

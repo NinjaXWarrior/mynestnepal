@@ -26,32 +26,32 @@ function CMS() {
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9fde12dc-ecc8-4716-f096-68c54c953200/public"
               alt="cpanel"
-              loading="lazy"
+              
             />
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/b68f71a0-6236-43c8-cde8-f0511146a500/public"
               alt="litespeed"
-              loading="lazy"
+              
             />
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/5ac8ea0b-eea9-40ed-bf95-97a457e2b500/public"
               alt="wordpress"
-              loading="lazy"
+              
             />
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/69f2bd54-59e7-47dd-f3f1-7536f971f500/public"
               alt="drupal"
-              loading="lazy"
+              
             />
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ce218c1a-4742-4c65-4e2e-1b0856fbdf00/public"
               alt="mysql"
-              loading="lazy"
+              
             />
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/20e8f2d6-0515-47f8-7bd7-e0ab2e370500/public"
               alt="joomla"
-              loading="lazy"
+              
             />
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/a41fcef9-aaa1-4578-9a5e-0d3514576e00/public"
@@ -60,7 +60,7 @@ function CMS() {
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/476bac98-7f5a-41b5-bce1-d40796a90c00/public"
               alt="python"
-              loading="lazy"
+              
             />
           </div>
         </div>
@@ -74,7 +74,7 @@ function CMS() {
               width="150px"
               height="150px"
               alt="cpanel"
-              loading="lazy"
+              
             />
 
             <h2 class="uppercase tracking-wider my-4">

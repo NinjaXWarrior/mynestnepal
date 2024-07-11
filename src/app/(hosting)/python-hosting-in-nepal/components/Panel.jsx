@@ -36,7 +36,7 @@ function Panel() {
               src="/images/web-hosting/cpanel.png"
               alt="cpanel control panel"
               class="mx-auto"
-              loading="lazy"
+              
               width="500px"
             />
           </div>

@@ -27,7 +27,7 @@ function SupportAndAssitance() {
           <div>
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/116ef302-a738-4155-452a-d4d44a0d6600/public"
-              loading="lazy"
+              
               alt="support and assistance"
               class="mx-auto"
             />

@@ -1143,14 +1143,14 @@ const Modal = ({
                       <div className="mt-16">
                         <div class="flex flex-col gap-4 w-full items-center justify-center">
                           <img
-                            loading="lazy"
+                            
                             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
                             alt="trustpilot"
                             width="150px"
                           />
 
                           <img
-                            loading="lazy"
+                            
                             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                             alt="5 star rating"
                             width="150px"

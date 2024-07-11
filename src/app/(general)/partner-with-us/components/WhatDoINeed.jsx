@@ -9,7 +9,7 @@ function WhatDoINeed() {
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/79ba83d8-7416-48fe-3f5b-1a9b8fe27c00/public"
 						alt="What do I need ?
 "
-						loading="lazy"
+						
 					/>
 				</div>
 

@@ -8,7 +8,7 @@ function NoLimits() {
 					<img
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ff6a32bd-5543-4874-e2b5-d33a202dad00/public"
 						alt="no limit"
-						loading="lazy"
+						
 					/>
 				</div>
 

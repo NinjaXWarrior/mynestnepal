@@ -257,7 +257,7 @@ function WhyNest() {
           src="/images/professional-services/kathmandu.png"
           alt="Nest Nepal"
           class="mx-auto pt-10"
-          loading="lazy"
+          
         /> */}
       </div>
     </section>

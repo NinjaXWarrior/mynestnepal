@@ -11,7 +11,7 @@ function StandardOnAll() {
             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/aaacfac7-6016-4914-3630-c7f25aae8800/public"
             alt="best nepali hosting"
             class="mx-auto"
-            loading="lazy"
+            
           />
         </div>
 

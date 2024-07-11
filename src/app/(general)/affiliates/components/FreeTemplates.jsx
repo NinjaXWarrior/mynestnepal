@@ -21,7 +21,7 @@ function FreeTemplates() {
 					<img
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/801afae5-4f29-4f8c-4c48-f214186cd200/public"
 						alt="ease and comfort"
-						loading="lazy"
+						
 					/>
 				</div>
 			</div>

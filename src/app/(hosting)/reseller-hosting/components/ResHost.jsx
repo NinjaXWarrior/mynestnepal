@@ -34,7 +34,7 @@ function ResHost() {
             <img
               src="/images/Nest/13.png"
               alt="Reseller Hosting"
-              loading="lazy"
+              
               class="mx-auto"
             />
           </div>

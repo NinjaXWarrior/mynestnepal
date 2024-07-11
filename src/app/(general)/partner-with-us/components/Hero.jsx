@@ -30,7 +30,7 @@ function Hero() {
 					<img
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9aad9205-dba7-4bec-4bac-1d8e29da2400/public"
 						alt="become our partner"
-						loading="lazy"
+						
 					/>
 				</div>
 			</div>

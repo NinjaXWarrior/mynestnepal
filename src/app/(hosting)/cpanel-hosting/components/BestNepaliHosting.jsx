@@ -11,7 +11,7 @@ function BestNepaliHosting() {
             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/a398bafc-c2f5-40bf-dd4d-5d2ffb96be00/public"
             alt="best nepali hosting"
             class="mx-auto"
-            loading="lazy"
+            
           />
         </div>
 

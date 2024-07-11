@@ -45,7 +45,7 @@ function ABitMore() {
 					<img
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/a4992bb8-6f34-4cd3-8b27-28b783d1a000/public"
 						alt="what is it ?"
-						loading="lazy"
+						
 					/>
 				</div>
 			</div>

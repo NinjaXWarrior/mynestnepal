@@ -12,7 +12,7 @@ function WeTakeCare() {
 			<img
 				src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/353bcc61-7720-4c38-e4d6-78351a4f6f00/public"
 				alt="we take care of your efforts"
-				loading="lazy"
+				
 				class="mx-auto"
 			/>
 		</section>

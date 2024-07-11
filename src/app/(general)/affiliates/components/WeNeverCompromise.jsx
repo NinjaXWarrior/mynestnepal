@@ -20,7 +20,7 @@ function WeNeverCompromise() {
 					<img
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ed2bb489-6c7e-4315-0022-38d6294a4900/public"
 						alt="quality"
-						loading="lazy"
+						
 					/>
 				</div>
 			</div>

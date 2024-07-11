@@ -50,7 +50,7 @@ function Modal() {
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/b479f801-cd6f-4bba-1222-1a33ff784100/public"
               alt="individual"
-              loading="lazy"
+              
               class="rounded-2xl mb-8 mx-auto"
             />
             <Link
@@ -65,7 +65,7 @@ function Modal() {
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/5f3bf732-8b98-4f14-26f5-91e58fd66e00/public"
               alt="company"
-              loading="lazy"
+              
               class="rounded-2xl mb-8 mx-auto"
             />
             <Link
