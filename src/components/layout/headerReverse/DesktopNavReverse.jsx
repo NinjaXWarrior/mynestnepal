@@ -166,7 +166,7 @@ const DesktopNavReverse = () => {
             setCurrentOrder(2);
           }}
         >
-          Hosting
+          Servers & Hosting
         </div>
         <div
           className={
@@ -181,7 +181,7 @@ const DesktopNavReverse = () => {
             setCurrentOrder(3);
           }}
         >
-          Cloud Solutions
+          Email & Cloud
         </div>
       </div>
       <div ref={focusRef}>

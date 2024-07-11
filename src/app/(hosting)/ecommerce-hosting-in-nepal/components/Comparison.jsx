@@ -118,7 +118,7 @@ function Comparision() {
     "Softaculous Installer",
     "Free Website Migration",
     "WordPress Cache Optimization",
-    "Dedicated vCPU"
+    "Dedicated vCPU",
   ];
 
   useEffect(() => {
@@ -246,12 +246,16 @@ function Comparision() {
                   <div className="mt-2">
                     <p className="text-5xl font-bold gap-3 text-[#242424]">
                       <span className="text-lg">रू.</span>
-                      {plan.price[billingCycle] /
-                        (billingCycle === "monthly"
-                          ? 1
-                          : billingCycle === "annually"
-                          ? 12
-                          : 36)}
+                      {Math.floor(
+                        parseInt(
+                          plan.price[billingCycle] /
+                            (billingCycle === "monthly"
+                              ? 1
+                              : billingCycle === "annually"
+                              ? 12
+                              : 36)
+                        )
+                      )}
                       <span className={"text-lg font-[300] " + poppinsfont}>
                         /mo
                       </span>
