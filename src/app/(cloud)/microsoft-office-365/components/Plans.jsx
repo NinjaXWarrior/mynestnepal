@@ -224,7 +224,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi1.svg"
-                          
                           width={30}
                           height={30}
                           alt="Google drive"
@@ -242,7 +241,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi2.webp"
-                          
                           width={30}
                           height={30}
                           alt="gmail"
@@ -254,7 +252,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi3.png"
-                          
                           width={30}
                           height={30}
                           alt="google calendar"
@@ -266,7 +263,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi4.svg"
-                          
                           width={30}
                           height={30}
                           alt="google meet"
@@ -281,7 +277,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi5.png"
-                          
                           width={30}
                           height={30}
                           alt="google docs"
@@ -291,7 +286,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi6.png"
-                          
                           width={30}
                           height={30}
                           alt="google sheets"
@@ -301,7 +295,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi7.png"
-                          
                           width={30}
                           height={30}
                           alt="google slides"
@@ -311,7 +304,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi8.png"
-                          
                           width={30}
                           height={30}
                           alt="google surveys"
@@ -327,7 +319,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi9.png"
-                          
                           width={30}
                           height={30}
                           alt="google admin console"
@@ -340,7 +331,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi10.png"
-                          
                           width={30}
                           height={30}
                           alt="google endpoint"
@@ -353,7 +343,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi11.png"
-                          
                           width={30}
                           height={30}
                           alt="smart search"
@@ -384,7 +373,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi1.svg"
-                          
                           width={30}
                           height={30}
                           alt="Google drive"
@@ -402,7 +390,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi2.webp"
-                          
                           width={30}
                           height={30}
                           alt="gmail"
@@ -414,7 +401,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi3.png"
-                          
                           width={30}
                           height={30}
                           alt="google calendar"
@@ -426,7 +412,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi4.svg"
-                          
                           width={30}
                           height={30}
                           alt="google meet"
@@ -441,7 +426,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi5.png"
-                          
                           width={30}
                           height={30}
                           alt="google docs"
@@ -451,7 +435,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi6.png"
-                          
                           width={30}
                           height={30}
                           alt="google sheets"
@@ -461,7 +444,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi7.png"
-                          
                           width={30}
                           height={30}
                           alt="google slides"
@@ -471,7 +453,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi8.png"
-                          
                           width={30}
                           height={30}
                           alt="google surveys"
@@ -481,22 +462,24 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi12.png"
-                          
                           width={30}
                           height={30}
                           alt="google surveys"
                         />
-                        <p class="text-sm">Advanced Database Management (PC Only)</p>
+                        <p class="text-sm">
+                          Advanced Database Management (PC Only)
+                        </p>
                       </li>
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi13.png"
-                          
                           width={30}
                           height={30}
                           alt="google surveys"
                         />
-                        <p class="text-sm">Professional Publications (PC Only)</p>
+                        <p class="text-sm">
+                          Professional Publications (PC Only)
+                        </p>
                       </li>
                     </ul>
                   </div>
@@ -507,7 +490,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi9.png"
-                          
                           width={30}
                           height={30}
                           alt="google admin console"
@@ -520,7 +502,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi10.png"
-                          
                           width={30}
                           height={30}
                           alt="google endpoint"
@@ -533,7 +514,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi11.png"
-                          
                           width={30}
                           height={30}
                           alt="smart search"
@@ -545,14 +525,11 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi14.png"
-                          
                           width={30}
                           height={30}
                           alt="smart search"
                         />
-                        <p class="text-sm">
-                          Appointment Scheduling
-                        </p>
+                        <p class="text-sm">Appointment Scheduling</p>
                       </li>
                     </ul>
                   </div>
@@ -576,7 +553,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi1.svg"
-                          
                           width={30}
                           height={30}
                           alt="Google drive"
@@ -594,7 +570,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi2.webp"
-                          
                           width={30}
                           height={30}
                           alt="gmail"
@@ -606,7 +581,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi3.png"
-                          
                           width={30}
                           height={30}
                           alt="google calendar"
@@ -618,7 +592,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi4.svg"
-                          
                           width={30}
                           height={30}
                           alt="google meet"
@@ -633,7 +606,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi5.png"
-                          
                           width={30}
                           height={30}
                           alt="google docs"
@@ -643,7 +615,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi6.png"
-                          
                           width={30}
                           height={30}
                           alt="google sheets"
@@ -653,7 +624,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi7.png"
-                          
                           width={30}
                           height={30}
                           alt="google slides"
@@ -663,7 +633,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi8.png"
-                          
                           width={30}
                           height={30}
                           alt="google surveys"
@@ -673,22 +642,24 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi12.png"
-                          
                           width={30}
                           height={30}
                           alt="google surveys"
                         />
-                        <p class="text-sm">Advanced Database Management (PC Only)</p>
+                        <p class="text-sm">
+                          Advanced Database Management (PC Only)
+                        </p>
                       </li>
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi13.png"
-                          
                           width={30}
                           height={30}
                           alt="google surveys"
                         />
-                        <p class="text-sm">Professional Publications (PC Only)</p>
+                        <p class="text-sm">
+                          Professional Publications (PC Only)
+                        </p>
                       </li>
                     </ul>
                   </div>
@@ -699,7 +670,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi9.png"
-                          
                           width={30}
                           height={30}
                           alt="google admin console"
@@ -712,7 +682,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi10.png"
-                          
                           width={30}
                           height={30}
                           alt="google endpoint"
@@ -725,7 +694,6 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi15.png"
-                          
                           width={30}
                           height={30}
                           alt="google endpoint"
@@ -738,38 +706,29 @@ function Plans() {
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi11.png"
-                          
                           width={30}
                           height={30}
                           alt="smart search"
                         />
-                        <p class="text-sm">
-                          Advanced Threat Protection
-                        </p>
+                        <p class="text-sm">Advanced Threat Protection</p>
                       </li>
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi16.png"
-                          
                           width={30}
                           height={30}
                           alt="smart search"
                         />
-                        <p class="text-sm">
-                          Identity and Access Management
-                        </p>
+                        <p class="text-sm">Identity and Access Management</p>
                       </li>
                       <li class="flex items-center gap-3">
                         <Image
                           src="/images/microsoft/pi17.svg"
-                          
                           width={30}
                           height={30}
                           alt="smart search"
                         />
-                        <p class="text-sm">
-                          Intelligent Security Management
-                        </p>
+                        <p class="text-sm">Intelligent Security Management</p>
                       </li>
                     </ul>
                   </div>
@@ -786,27 +745,176 @@ function Plans() {
                 savings="Receive Quotation in Your Mail"
                 buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/apps-for-business"
               >
-                <ul class="space-y-3 mt-4">
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">
-                      Desktop versions of Microsoft 365 apps with premium
-                      features
-                    </p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">1 TB of cloud storage per user</p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">Standard security</p>
-                  </li>
-                  <li class="flex items-center gap-3">
-                    <i class="bi bi-check2"></i>
-                    <p class="text-sm">Anytime phone and web support</p>
-                  </li>
-                </ul>
+                <div class="mt-8 space-y-4">
+                  <div>
+                    <h3 class="font-semibold">Storage</h3>
+                    <ul class="space-y-2 mt-2">
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi1.svg"
+                          width={30}
+                          height={30}
+                          alt="Google drive"
+                        />
+                        <p class="text-sm">
+                          <span class="font-semibold">1 TB&nbsp;</span>
+                          Cloud Storage
+                        </p>
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold">Communicate</h3>
+                    <ul class="space-y-2 mt-2">
+                      <li class="flex items-center gap-3">
+                        <p class="text-sm">
+                          (No dedicated email or calendar services included)
+                        </p>
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold">Collaborate</h3>
+                    <ul class="space-y-2 mt-2">
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi5.png"
+                          width={30}
+                          height={30}
+                          alt="google docs"
+                        />
+                        <p class="text-sm">Full Desktop and Online Versions</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi6.png"
+                          width={30}
+                          height={30}
+                          alt="google sheets"
+                        />
+                        <p class="text-sm">Full Desktop and Online Versions</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi7.png"
+                          width={30}
+                          height={30}
+                          alt="google slides"
+                        />
+                        <p class="text-sm">Full Desktop and Online Versions</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi18.png"
+                          width={30}
+                          height={30}
+                          alt="google slides"
+                        />
+                        <p class="text-sm">Full Desktop and Online Versions</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi8.png"
+                          width={30}
+                          height={30}
+                          alt="google surveys"
+                        />
+                        <p class="text-sm">Team Sites and Document Libraries</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi12.png"
+                          width={30}
+                          height={30}
+                          alt="google surveys"
+                        />
+                        <p class="text-sm">
+                          Advanced Database Management (PC Only)
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi13.png"
+                          width={30}
+                          height={30}
+                          alt="google surveys"
+                        />
+                        <p class="text-sm">
+                          Professional Publications (PC Only)
+                        </p>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div>
+                    <h3 class="font-semibold">Control</h3>
+                    <ul class="space-y-2 mt-2">
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi9.png"
+                          width={30}
+                          height={30}
+                          alt="google admin console"
+                        />
+                        <p class="text-sm">
+                          <span class="font-semibold">Basic </span>
+                          Admin Control
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi10.png"
+                          width={30}
+                          height={30}
+                          alt="google endpoint"
+                        />
+                        <p class="text-sm">
+                          <span class="font-semibold">Advanced </span>
+                          Device Management (Optional Addon)
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi15.png"
+                          width={30}
+                          height={30}
+                          alt="google endpoint"
+                        />
+                        <p class="text-sm">
+                          <span class="font-semibold">Advanced </span>
+                          Data Encryption (Optional Addon)
+                        </p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi11.png"
+                          width={30}
+                          height={30}
+                          alt="smart search"
+                        />
+                        <p class="text-sm">Advanced Threat Protection (Optional Addon)</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi16.png"
+                          width={30}
+                          height={30}
+                          alt="smart search"
+                        />
+                        <p class="text-sm">Identity and Access Management (Optional Addon)</p>
+                      </li>
+                      <li class="flex items-center gap-3">
+                        <Image
+                          src="/images/microsoft/pi17.svg"
+                          width={30}
+                          height={30}
+                          alt="smart search"
+                        />
+                        <p class="text-sm">Intelligent Security Management</p>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
               </EachPlan>
             </Slider>
           </SliderWrap>
