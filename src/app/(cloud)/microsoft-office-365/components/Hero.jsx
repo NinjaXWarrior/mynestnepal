@@ -113,7 +113,7 @@ const Hero = () => {
                 Productivity with Tailored Microsoft 365 Hosting Solutions
                 Today.
               </div>
-              <div className="flex gap-5 mt-8 items-center justify-center">
+              <div className="flex gap-5 mt-8 items-center justify-center z-[10]">
                 <div>
                   <Link
                     href="#plans"
