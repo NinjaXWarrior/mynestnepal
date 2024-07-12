@@ -16,13 +16,6 @@ jobs:
       - name: Install Nix package manager
         uses: DeterminateSystems/nix-installer-action@main
 
-      - name: Install Node.js and pnpm
-        run: |
-          set -x
-          nix profile install nixpkgs#nodejs_22
-          nix profile install nixpkgs#nodePackages_latest.pnpm
-          set +x
-
       - name: Fetch dummy json data
         run: |
           set -x
@@ -30,11 +23,16 @@ jobs:
           curl -s -o data/whmcs.json https://myaccount.nestwebhost.com/emailassets/whmcs.json && echo "Dummy data fetched" || echo "unable to fetch json file, test might fail"
           set +x
 
-      - name: Install dependencies
+      - name: Install pnpm deps
         run: |
           set -x
-          pnpm install
-          pnpm run build
+          nix develop --command pnpm install
+          set +x
+
+      - name: Build the website
+        run: |
+          set -x
+          nix develop --command pnpm run build
           set +x
 
   deploy:

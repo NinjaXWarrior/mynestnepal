@@ -17,11 +17,6 @@
           nodejs_22
           ];
 
-          shellHook = ''
-          pnpm install
-          pnpm run build
-          '';
-
         };
       });
 }
