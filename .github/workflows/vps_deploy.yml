@@ -6,7 +6,7 @@ on:
       - production
 
 jobs:
-  build:
+  test:
     runs-on: ubuntu-latest
 
     steps:
@@ -18,8 +18,8 @@ jobs:
 
       - name: Fetch dummy json data
         run: |
-          set -x
           mkdir -p data  && echo "Data dir created" || echo "Unable to create data dir"
+          set -x
           curl -s -o data/whmcs.json https://myaccount.nestwebhost.com/emailassets/whmcs.json && echo "Dummy data fetched" || echo "unable to fetch json file, test might fail"
           set +x
 
@@ -37,7 +37,7 @@ jobs:
 
   deploy:
     runs-on: ubuntu-latest
-    needs: build
+    needs: test
     steps:
       - name: Deploy over the vps
         uses: appleboy/ssh-action@v1.0.3
@@ -47,10 +47,8 @@ jobs:
           key: ${{ secrets.PRIVATE_KEY }}
           port: 22
           script: |
-            set -x
-            ping -c 2 nestnepal.com && echo "Host is up" || echo "Host is down"
+            ping -c 2 nestnepal.com > /dev/null 2>&1 && echo "Host is up" || echo "Host is down"
             cd ~/nest-nepal/
             chmod +x ./.github/*.sh
             ./.github/whmcsapi.sh
             ./.github/deployer.sh
-            set +x
