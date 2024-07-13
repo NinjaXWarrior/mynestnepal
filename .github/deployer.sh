@@ -11,6 +11,7 @@ INFO_DIR="/home/${USER}/nest-nepal-log"
 LOG_FILE="$INFO_DIR/build.log"
 SERVER_LOG="$INFO_DIR/server.log"
 PORT=3002
+BRANCH="production"
 
 # Color codes
 RED='\033[0;31m'
@@ -101,9 +102,9 @@ main() {
         exit 1
     }
 
-    print_info "Pulling latest changes from the production branch"
-    git pull origin production --rebase || {
-        print_error "Failed to pull latest changes from production branch"
+    print_info "Pulling latest changes from the $BRANCH branch"
+    git pull origin $BRANCH --rebase || {
+        print_error "Failed to pull latest changes from $BRANCH branch"
         exit 1
     }
 
