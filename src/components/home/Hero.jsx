@@ -7,6 +7,7 @@ import { sourceserifprofont } from "../font/sourceserifpro";
 import { poppinsfont } from "../font/poppins";
 import Ticker from "../reusables/Ticker";
 import Link from "next/link";
+import TrustedBy from "./TrustedBy";
 
 const Hero = () => {
   const [domain, setDomain] = React.useState("");
@@ -30,7 +31,7 @@ const Hero = () => {
         ref={reference}
         class="text-[#424B57] bg-gradient-to-r from-[#FFFFFF] to-[#FFFFFF] relative"
       >
-        <div className="px-8 lg:px-16 pt-14 pb-24 md:pb-28 lg:py-0">
+        <div className="px-8 lg:px-16 pt-14 lg:py-0">
           <div className="md:container grid grid-cols-1 xl:grid-cols-2 w-full items-center">
             <div className="flex flex-col items-start justify-center lg:pt-16 lg:pb-28 md:px-6">
               <div className="relative w-fit">
@@ -229,6 +230,8 @@ const Hero = () => {
             </div>
           </div>
         </div>
+
+        <TrustedBy />
 
         <div className="absolute -bottom-[175px] flex items-center justify-center w-full z-[2]">
           <div className="bg-white text-black rounded-xl px-[24px] md:px-[56px] py-[40px] shadow border-[rgba(0,168,112,0.1)] border flex flex-col items-center w-full md:w-[75%] xl:w-[60%] max-w-[1000px]">
