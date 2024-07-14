@@ -7,9 +7,13 @@ import { MoveUpRight } from "lucide-react";
 
 function OurPlans() {
   return (
-    <div className="container">
+    <div className="container pt-40 xl:pt-56">
       <div className="w-full flex flex-col items-center justify-center my-20">
-        <h2 className={"font-[700] text-4xl md:text-5xl text-center " + sourceserifprofont}>
+        <h2
+          className={
+            "font-[700] text-4xl md:text-5xl text-center " + sourceserifprofont
+          }
+        >
           Building Nests, Fostering{" "}
           <span className="text-primaryBlue">Growth !</span>
         </h2>

@@ -49,7 +49,7 @@ export default function Home() {
       <SEOScript />
       <SEOSchema />
       <Hero />
-      <TrustedBy />
+      {/* <TrustedBy /> */}
       <OurPlans />
       <Plans />
       {/* <CMS /> */}
