@@ -65,11 +65,11 @@ const Teams = () => {
           Position="Software Developer"
           Picture="/images/team/laxman.jpg"
         />
-        <Employee
+        {/* <Employee
           Name="Thinley Lama"
           Position="Frontend Developer Intern"
           Picture="/images/team/thinley.jpg"
-        />
+        /> */}
         <Employee
           Name="Shree Krishna Timilsina"
           Position="Graphics Designer"
