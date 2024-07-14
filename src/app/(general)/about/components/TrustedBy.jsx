@@ -1,74 +1,15 @@
-"use client";
-
 import Image from "next/image";
 import React from "react";
 
-import Slider from "react-slick";
-import "slick-carousel/slick/slick.css";
-import "slick-carousel/slick/slick-theme.css";
-import styled from "styled-components";
-import { useRef } from "react";
-
 const TrustedBy = () => {
-  var settings = {
-    dots: false,
-    infinite: true,
-    speed: 4000,
-    cssEase: "linear",
-    slidesToShow: 5,
-    slidesToScroll: 1,
-    autoplay: true,
-    autoplaySpeed: 0,
-    pauseOnHover: true,
-    pauseOnFocus: true,
-    adaptiveHeight: true,
-    arrows: false,
-    responsive: [
-      {
-        breakpoint: 768, // tablet breakpoint
-        settings: {
-          slidesToShow: 2,
-          slidesToScroll: 1,
-        },
-      },
-    ],
-  };
-
-  const ref = useRef(null);
-
-  const SliderWrap = styled.div`
-    .slick-slider {
-      .slick-list {
-        overflow: hidden !important;
-        .slick-track {
-          display: flex !important;
-          .slick-slide {
-            height: inherit !important;
-            display: flex !important;
-            align-items: center !important;
-            justify-content: center !important;
-
-            div {
-              div {
-                display: flex !important;
-                align-items: center !important;
-                justify-content: center !important;
-              }
-            }
-          }
-        }
-      }
-    }
-  `;
-
   return (
     <div className="border-t-[1px] border-b-[1px]">
       <div className="container py-2">
         <div className="flex flex-row flex-wrap items-center justify-center">
           <div className="basis-full md:basis-1/6 flex flex-row items-end justify-around pe-6">
-            <di className="flex flex-col items-center justify-center font-[500] text-[20px]">
+            <div className="flex flex-col items-center justify-center font-[500] text-[20px]">
               Trusted by the Best Clientele List
-            </di>
+            </div>
             <div className="hidden md:block">
               <Image
                 src="/images/home/trust-line.png"
@@ -79,141 +20,553 @@ const TrustedBy = () => {
             </div>
           </div>
           <div className="basis-full md:basis-5/6 ps-8 mt-10 md:mt-0 md:w-5/6 w-full h-[120px]">
-            <SliderWrap>
-              <Slider {...settings}>
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+            <div className="flex overflow-hidden w-full group space-x-28">
+              <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll space-x-28">
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/18.png"
+                    src="/images/trusted/tl1.png"
                     alt="Internsathi logo"
-                    height={120}
-                    width={120}
+                    height={130}
+                    width={130}
                   />
                 </div>
 
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/2.png"
+                    src="/images/trusted/tl2.png"
                     alt="Nagarik logo"
-                    height={120}
-                    width={120}
+                    height={130}
+                    width={130}
                   />
                 </div>
 
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[70px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/3.png"
+                    src="/images/trusted/tl3.png"
                     alt="IMS Group logo"
-                    height={120}
-                    width={120}
+                    height={70}
+                    width={70}
                   />
                 </div>
 
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/1.png"
+                    src="/images/trusted/tl4.png"
                     alt="ing logo"
-                    height={100}
-                    width={100}
+                    height={130}
+                    width={130}
                   />
                 </div>
 
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/4.png"
+                    src="/images/trusted/tl5.png"
                     alt="Dish home logo"
-                    height={120}
-                    width={120}
+                    height={130}
+                    width={130}
                   />
                 </div>
 
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/17.png"
+                    src="/images/trusted/tl6.png"
                     alt="Fantech logo"
-                    height={120}
-                    width={120}
+                    height={90}
+                    width={90}
                   />
                 </div>
 
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/8.png"
+                    src="/images/trusted/tl7.png"
                     alt="Association of craft producers logo"
-                    height={120}
-                    width={120}
+                    height={130}
+                    width={130}
                   />
                 </div>
 
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/5.png"
+                    src="/images/trusted/tl8.png"
                     alt="tapaiko gharko doctor logo"
-                    height={100}
-                    width={100}
+                    height={130}
+                    width={130}
                   />
                 </div>
 
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/14.png"
+                    src="/images/trusted/tl9.png"
                     alt="Nimbus logo"
-                    height={120}
-                    width={120}
+                    height={130}
+                    width={130}
                   />
                 </div>
 
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[100px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/11.png"
+                    src="/images/trusted/tl10.png"
                     alt="gham power logo"
                     height={100}
                     width={100}
                   />
                 </div>
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/12.png"
+                    src="/images/trusted/tl11.png"
                     alt="Cloudtech logo"
-                    height={120}
-                    width={120}
+                    height={130}
+                    width={130}
                   />
                 </div>
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/13.png"
+                    src="/images/trusted/tl12.png"
                     alt="Bhojmandu logo"
-                    height={120}
-                    width={120}
+                    height={130}
+                    width={130}
                   />
                 </div>
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[110px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/20.png"
+                    src="/images/trusted/tl13.png"
                     alt="Lavie logo"
+                    height={110}
+                    width={110}
+                  />
+                </div>
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl14.png"
+                    alt="Rajdhani logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl15.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl16.png"
+                    alt="Act 360 logo"
+                    height={90}
+                    width={90}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl17.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl18.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[110px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl19.png"
+                    alt="Act 360 logo"
+                    height={110}
+                    width={110}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl20.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl21.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl22.png"
+                    alt="Act 360 logo"
+                    height={90}
+                    width={90}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl23.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl24.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl25.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[320px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl26.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl27.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl28.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl29.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl30.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl31.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl32.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+              </div>
+              <div
+                className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll space-x-28"
+                aria-hidden="true"
+              >
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl1.png"
+                    alt="Internsathi logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl2.png"
+                    alt="Nagarik logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+
+                <div className="max-h-[70px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl3.png"
+                    alt="IMS Group logo"
+                    height={70}
+                    width={70}
+                  />
+                </div>
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl4.png"
+                    alt="ing logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl5.png"
+                    alt="Dish home logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+
+                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl6.png"
+                    alt="Fantech logo"
+                    height={90}
+                    width={90}
+                  />
+                </div>
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl7.png"
+                    alt="Association of craft producers logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl8.png"
+                    alt="tapaiko gharko doctor logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl9.png"
+                    alt="Nimbus logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+
+                <div className="max-h-[100px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl10.png"
+                    alt="gham power logo"
                     height={100}
                     width={100}
                   />
                 </div>
 
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/7.png"
-                    alt="Rajdhani logo"
-                    height={120}
-                    width={120}
+                    src="/images/trusted/tl11.png"
+                    alt="Cloudtech logo"
+                    height={130}
+                    width={130}
                   />
                 </div>
 
-                <div className="max-h-[120px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out">
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/9.png"
-                    alt="Act 360 logo"
-                    height={120}
-                    width={120}
+                    src="/images/trusted/tl12.png"
+                    alt="Bhojmandu logo"
+                    height={130}
+                    width={130}
                   />
                 </div>
-              </Slider>
-            </SliderWrap>
+                <div className="max-h-[110px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl13.png"
+                    alt="Lavie logo"
+                    height={110}
+                    width={110}
+                  />
+                </div>
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl14.png"
+                    alt="Rajdhani logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl15.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl16.png"
+                    alt="Act 360 logo"
+                    height={90}
+                    width={90}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl17.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl18.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[110px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl19.png"
+                    alt="Act 360 logo"
+                    height={110}
+                    width={110}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl20.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl21.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl22.png"
+                    alt="Act 360 logo"
+                    height={90}
+                    width={90}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl23.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl24.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl25.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[320px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl26.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl27.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl28.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl29.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl30.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl31.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                  <Image
+                    src="/images/trusted/tl32.png"
+                    alt="Act 360 logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
