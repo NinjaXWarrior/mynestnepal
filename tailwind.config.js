@@ -91,7 +91,7 @@ module.exports = {
         "accordion-up": "accordion-up 0.2s ease-out",
         marquee: "marquee 20s infinite",
         marquee2: "marquee2 20s linear infinite",
-        "loop-scroll": "loop-scroll 50s linear infinite",
+        "loop-scroll": "loop-scroll 200s linear infinite",
       },
       boxShadow: {
         'custom-card': '0px 32px 80px 0px #00000014',
