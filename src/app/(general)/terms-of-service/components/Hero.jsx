@@ -98,9 +98,9 @@ const Hero = () => {
                         poppinsfont
                       }
                     >
-                      Updated on:{" "}
+                      Effective from:{" "}
                       {new Date(
-                        tosData[currentIndex].updatedDate
+                        tosData[currentIndex].updatedDate 
                       ).toDateString()}
                     </div>
                   )}
