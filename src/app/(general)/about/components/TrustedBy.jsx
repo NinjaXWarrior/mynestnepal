@@ -24,8 +24,8 @@ const TrustedBy = () => {
               <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll space-x-28">
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/tl1.png"
-                    alt="Internsathi logo"
+                    src="/images/trusted/tl8.png"
+                    alt="tapaiko gharko doctor logo"
                     height={130}
                     width={130}
                   />
@@ -60,8 +60,8 @@ const TrustedBy = () => {
 
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/tl5.png"
-                    alt="Dish home logo"
+                    src="/images/trusted/tl1.png"
+                    alt="Internsathi logo"
                     height={130}
                     width={130}
                   />
@@ -87,8 +87,8 @@ const TrustedBy = () => {
 
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/tl8.png"
-                    alt="tapaiko gharko doctor logo"
+                    src="/images/trusted/tl5.png"
+                    alt="Dish home logo"
                     height={130}
                     width={130}
                   />
@@ -298,8 +298,8 @@ const TrustedBy = () => {
               >
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/tl1.png"
-                    alt="Internsathi logo"
+                    src="/images/trusted/tl8.png"
+                    alt="tapaiko gharko doctor logo"
                     height={130}
                     width={130}
                   />
@@ -334,8 +334,8 @@ const TrustedBy = () => {
 
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/tl5.png"
-                    alt="Dish home logo"
+                    src="/images/trusted/tl1.png"
+                    alt="Internsathi logo"
                     height={130}
                     width={130}
                   />
@@ -361,8 +361,8 @@ const TrustedBy = () => {
 
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
-                    src="/images/trusted/tl8.png"
-                    alt="tapaiko gharko doctor logo"
+                    src="/images/trusted/tl5.png"
+                    alt="Dish home logo"
                     height={130}
                     width={130}
                   />
