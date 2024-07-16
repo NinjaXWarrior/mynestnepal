@@ -280,6 +280,8 @@ const Modal = ({
     return regex.test(email);
   }
 
+  const [scrollArrowVisible, setScrollArrowVisible] = React.useState(true);
+
   return (
     <AnimatePresence>
       {isModalOpen && (
@@ -312,8 +314,31 @@ const Modal = ({
                 <X />
               </button>
             </div>
+            {scrollArrowVisible && (
+              <div
+                onClick={() => {
+                  document.getElementById("get_quote_scroll_area").scrollTo({
+                    top: 300,
+                    behavior: "smooth",
+                  });
+                }}
+                className={`absolute bottom-6 left-[50%] -translate-x-[50%] h-[50px] w-[50px] rounded-[50%] bg-[rgba(24,24,179,0.2)] backdrop-blur-sm flex items-center justify-center z-[105] cursor-pointer`}
+              >
+                <ChevronDown size={20} />
+              </div>
+            )}
             {!sending && (
-              <div className="custom-scrollbar overflow-y-scroll overflow-x-hidden max-h-[80vh] md:max-h-[76vh]">
+              <div
+                id="get_quote_scroll_area"
+                className="custom-scrollbar overflow-y-scroll overflow-x-hidden max-h-[80vh] md:max-h-[76vh]"
+                onScroll={(e) => {
+                  if (e.target.scrollTop > 300) {
+                    setScrollArrowVisible(false);
+                  } else {
+                    setScrollArrowVisible(true);
+                  }
+                }}
+              >
                 <div className="flex items-center justify-center flex-col relative">
                   <div className="mt-14">
                     <div
@@ -1107,34 +1132,34 @@ const Modal = ({
 
                       <div className="grid grid-cols-2 gap-8 mt-7 items-center">
                         <Image
-                          src="/images/trusted/2.png"
+                          src="/images/trusted/tl1.png"
                           width={200}
                           height={200}
                         />
                         <Image
-                          src="/images/trusted/7.png"
+                          src="/images/trusted/tl2.png"
                           width={200}
                           height={200}
                         />
                         <Image
-                          src="/images/trusted/18.png"
+                          src="/images/trusted/tl4.png"
                           width={200}
                           height={200}
                         />
                         <Image
-                          src="/images/trusted/4.png"
+                          src="/images/trusted/tl5.png"
                           width={200}
                           height={200}
                         />
                         <div className="w-full flex items-end justify-end">
                           <Image
-                            src="/images/trusted/1.png"
-                            width={100}
-                            height={100}
+                            src="/images/trusted/tl6.png"
+                            width={125}
+                            height={125}
                           />
                         </div>
                         <Image
-                          src="/images/trusted/3.png"
+                          src="/images/trusted/tl7.png"
                           width={200}
                           height={200}
                         />
@@ -1143,14 +1168,12 @@ const Modal = ({
                       <div className="mt-16">
                         <div class="flex flex-col gap-4 w-full items-center justify-center">
                           <img
-                            
                             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
                             alt="trustpilot"
                             width="150px"
                           />
 
                           <img
-                            
                             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                             alt="5 star rating"
                             width="150px"
