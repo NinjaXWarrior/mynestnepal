@@ -322,7 +322,7 @@ const BestPlan = () => {
                             }
                           >
                             <span className="text-[30px] font-[400]">रू. </span>
-                            499
+                            420
                             <span className="text-[16px] font-[400]">/mo</span>
                           </span>
                           <span
@@ -1034,7 +1034,7 @@ const BestPlan = () => {
                             }
                           >
                             <span className="text-[30px] font-[400]">रू. </span>
-                            2,099
+                            3,333
                             <span className="text-[16px] font-[400]">/mo</span>
                           </span>
                           <span
@@ -1250,7 +1250,7 @@ const BestPlan = () => {
                           sourceserifprofont
                         }
                       >
-                        NP-4 Hosting.
+                        NP Ultimate Hosting.
                       </h3>
                       <div className="mt-8 flex flex-col items-start justify-center gap-4">
                         <div className="flex items-center justify-start gap-3">
@@ -1388,7 +1388,7 @@ const BestPlan = () => {
                             }
                           >
                             <span className="text-[30px] font-[400]">रू. </span>
-                            5,999
+                            16,800
                             <span className="text-[16px] font-[400]">/mo</span>
                           </span>
                           <span

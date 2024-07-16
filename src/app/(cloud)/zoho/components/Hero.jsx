@@ -130,7 +130,7 @@ const Hero = () => {
                 </div>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 mt-10 text-[#2C2C2C]">
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+              <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
@@ -138,9 +138,18 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🚀</span> Built-in
-                    productivity apps
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/zoho/hfi1.png"
+                      width={20}
+                      height={20}
+                    />
+                    Integrated Email Platform
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -151,9 +160,18 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">⚡</span> Integrated email
-                    hosting
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/zoho/hfi2.png"
+                      width={20}
+                      height={20}
+                    />{" "}
+                    Video Conferencing Tool
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -164,9 +182,18 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🥇</span> Custom domain
-                    support
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/zoho/hfi3.png"
+                      width={20}
+                      height={20}
+                    />{" "}
+                    Collaborative Document Editing
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -177,8 +204,18 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🧑‍💻</span> Secure File Storage
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/zoho/hfi4.png"
+                      width={20}
+                      height={20}
+                    />{" "}
+                    Secure File Storage
                   </div>
                 </div>
               </div>

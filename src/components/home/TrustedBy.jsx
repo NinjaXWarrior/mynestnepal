@@ -13,7 +13,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl8.png"
-                    alt="tapaiko gharko doctor logo"
+                    alt="Code Himalaya logo"
                     height={130}
                     width={130}
                     title="Code Himalaya"
@@ -23,7 +23,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl2.png"
-                    alt="Nagarik logo"
+                    alt="Nagarik Dainik logo"
                     height={130}
                     width={130}
                     title="Nagarik Dainik"
@@ -33,7 +33,7 @@ const TrustedBy = () => {
                 <div className="max-h-[70px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl3.png"
-                    alt="IMS Group logo"
+                    alt="Lumbini Province logo"
                     height={70}
                     width={70}
                     title="Lumbini Province"
@@ -43,7 +43,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl4.png"
-                    alt="ing logo"
+                    alt="DHI Home Appliances logo"
                     height={130}
                     width={130}
                     title="DHI Home Appliances"
@@ -53,7 +53,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl1.png"
-                    alt="Internsathi logo"
+                    alt="Ministry of Health (NHRC) logo"
                     height={130}
                     width={130}
                     title="Ministry of Health (NHRC)"
@@ -63,7 +63,7 @@ const TrustedBy = () => {
                 <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl6.png"
-                    alt="Fantech logo"
+                    alt="Cricket Association of Nepal (CAN) logo"
                     height={90}
                     width={90}
                     title="Cricket Association of Nepal (CAN)"
@@ -73,7 +73,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl7.png"
-                    alt="Association of craft producers logo"
+                    alt="AP1 HD logo"
                     height={130}
                     width={130}
                     title="AP1 HD"
@@ -83,7 +83,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl5.png"
-                    alt="Dish home logo"
+                    alt="Rajdhani National Daily logo"
                     height={130}
                     width={130}
                     title="Rajdhani National Daily"
@@ -93,19 +93,19 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl9.png"
-                    alt="Nimbus logo"
+                    alt="Bhojmandu logo"
                     height={130}
                     width={130}
                     title="Bhojmandu"
                   />
                 </div>
 
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                <div className="max-h-[100px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl10.png"
-                    alt="gham power logo"
-                    height={130}
-                    width={130}
+                    alt="SkillSewa logo"
+                    height={100}
+                    width={100}
                     title="SkillSewa"
                   />
                 </div>
@@ -113,7 +113,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl11.png"
-                    alt="Cloudtech logo"
+                    alt="D.A.V College logo"
                     height={130}
                     width={130}
                     title="D.A.V College"
@@ -123,18 +123,18 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl12.png"
-                    alt="Bhojmandu logo"
+                    alt="IMS Group logo"
                     height={130}
                     width={130}
                     title="IMS Group"
                   />
                 </div>
-                <div className="max-h-[110px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                <div className="max-h-[100px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl13.png"
-                    alt="Lavie logo"
-                    height={110}
-                    width={110}
+                    alt="ING Group logo"
+                    height={100}
+                    width={100}
                     title="ING Group"
                   />
                 </div>
@@ -142,7 +142,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl14.png"
-                    alt="Rajdhani logo"
+                    alt="Nimbus Holdings logo"
                     height={130}
                     width={130}
                     title="Nimbus Holdings"
@@ -152,7 +152,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl15.png"
-                    alt="Act 360 logo"
+                    alt="Tundi Group logo"
                     height={130}
                     width={130}
                     title="Tundi Group"
@@ -161,7 +161,7 @@ const TrustedBy = () => {
                 <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl16.png"
-                    alt="Act 360 logo"
+                    alt="Center for Entrepreneurship & Innovation logo"
                     height={90}
                     width={90}
                     title="Center for Entrepreneurship & Innovation"
@@ -170,7 +170,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl17.png"
-                    alt="Act 360 logo"
+                    alt="RealHRSoft (AayuLogic) logo"
                     height={130}
                     width={130}
                     title="RealHRSoft (AayuLogic)"
@@ -179,7 +179,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl18.png"
-                    alt="Act 360 logo"
+                    alt="CloudTech Services logo"
                     height={130}
                     width={130}
                     title="CloudTech Services"
@@ -188,7 +188,7 @@ const TrustedBy = () => {
                 <div className="max-h-[110px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl19.png"
-                    alt="Act 360 logo"
+                    alt="Lavie Hospitality Group logo"
                     height={110}
                     width={110}
                     title="Lavie Hospitality Group"
@@ -197,7 +197,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl20.png"
-                    alt="Act 360 logo"
+                    alt="Association for Craft Producers logo"
                     height={130}
                     width={130}
                     title="Association for Craft Producers"
@@ -206,7 +206,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl21.png"
-                    alt="Act 360 logo"
+                    alt="Natraj Tours & Travels logo"
                     height={130}
                     width={130}
                     title="Natraj Tours & Travels"
@@ -215,7 +215,7 @@ const TrustedBy = () => {
                 <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl22.png"
-                    alt="Act 360 logo"
+                    alt="KIST College logo"
                     height={90}
                     width={90}
                     title="KIST College"
@@ -224,7 +224,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl23.png"
-                    alt="Act 360 logo"
+                    alt="Twisting Scoops (ft. Shark Tank India) logo"
                     height={130}
                     width={130}
                     title="Twisting Scoops (ft. Shark Tank India)"
@@ -233,7 +233,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl24.png"
-                    alt="Act 360 logo"
+                    alt="ICTByte logo"
                     height={130}
                     width={130}
                     title="ICTByte"
@@ -242,7 +242,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl25.png"
-                    alt="Act 360 logo"
+                    alt="Theme Nepal logo"
                     height={130}
                     width={130}
                     title="Theme Nepal"
@@ -251,7 +251,7 @@ const TrustedBy = () => {
                 <div className="max-h-[320px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl26.png"
-                    alt="Act 360 logo"
+                    alt="Keystone Global Network logo"
                     height={130}
                     width={130}
                     title="Keystone Global Network"
@@ -260,7 +260,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl27.png"
-                    alt="Act 360 logo"
+                    alt="Tech Minds Network logo"
                     height={130}
                     width={130}
                     title="Tech Minds Network"
@@ -269,7 +269,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl28.png"
-                    alt="Act 360 logo"
+                    alt="CREHPA logo"
                     height={130}
                     width={130}
                     title="CREHPA"
@@ -278,7 +278,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl29.png"
-                    alt="Act 360 logo"
+                    alt="Sharecast Initiative Nepal logo"
                     height={130}
                     width={130}
                     title="Sharecast Initiative Nepal"
@@ -287,7 +287,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl30.png"
-                    alt="Act 360 logo"
+                    alt="Artus Systems logo"
                     height={130}
                     width={130}
                     title="Artus Systems"
@@ -296,7 +296,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl31.png"
-                    alt="Act 360 logo"
+                    alt="InternSathi logo"
                     height={130}
                     width={130}
                     title="InternSathi"
@@ -305,7 +305,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl32.png"
-                    alt="Act 360 logo"
+                    alt="Intern Nepal | Recruit Nepal logo"
                     height={130}
                     width={130}
                     title="Intern Nepal | Recruit Nepal"
@@ -321,7 +321,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl8.png"
-                    alt="tapaiko gharko doctor logo"
+                    alt="Code Himalaya logo"
                     height={130}
                     width={130}
                     title="Code Himalaya"
@@ -331,7 +331,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl2.png"
-                    alt="Nagarik logo"
+                    alt="Nagarik Dainik logo"
                     height={130}
                     width={130}
                     title="Nagarik Dainik"
@@ -341,7 +341,7 @@ const TrustedBy = () => {
                 <div className="max-h-[70px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl3.png"
-                    alt="IMS Group logo"
+                    alt="Lumbini Province logo"
                     height={70}
                     width={70}
                     title="Lumbini Province"
@@ -351,7 +351,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl4.png"
-                    alt="ing logo"
+                    alt="DHI Home Appliances logo"
                     height={130}
                     width={130}
                     title="DHI Home Appliances"
@@ -361,7 +361,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl1.png"
-                    alt="Internsathi logo"
+                    alt="Ministry of Health (NHRC) logo"
                     height={130}
                     width={130}
                     title="Ministry of Health (NHRC)"
@@ -371,7 +371,7 @@ const TrustedBy = () => {
                 <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl6.png"
-                    alt="Fantech logo"
+                    alt="Cricket Association of Nepal (CAN) logo"
                     height={90}
                     width={90}
                     title="Cricket Association of Nepal (CAN)"
@@ -381,7 +381,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl7.png"
-                    alt="Association of craft producers logo"
+                    alt="AP1 HD logo"
                     height={130}
                     width={130}
                     title="AP1 HD"
@@ -391,7 +391,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl5.png"
-                    alt="Dish home logo"
+                    alt="Rajdhani National Daily logo"
                     height={130}
                     width={130}
                     title="Rajdhani National Daily"
@@ -401,19 +401,19 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl9.png"
-                    alt="Nimbus logo"
+                    alt="Bhojmandu logo"
                     height={130}
                     width={130}
                     title="Bhojmandu"
                   />
                 </div>
 
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                <div className="max-h-[100px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl10.png"
-                    alt="gham power logo"
-                    height={130}
-                    width={130}
+                    alt="SkillSewa logo"
+                    height={100}
+                    width={100}
                     title="SkillSewa"
                   />
                 </div>
@@ -421,7 +421,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl11.png"
-                    alt="Cloudtech logo"
+                    alt="D.A.V College logo"
                     height={130}
                     width={130}
                     title="D.A.V College"
@@ -431,18 +431,18 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl12.png"
-                    alt="Bhojmandu logo"
+                    alt="IMS Group logo"
                     height={130}
                     width={130}
                     title="IMS Group"
                   />
                 </div>
-                <div className="max-h-[110px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
+                <div className="max-h-[100px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl13.png"
-                    alt="Lavie logo"
-                    height={110}
-                    width={110}
+                    alt="ING Group logo"
+                    height={100}
+                    width={100}
                     title="ING Group"
                   />
                 </div>
@@ -450,7 +450,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl14.png"
-                    alt="Rajdhani logo"
+                    alt="Nimbus Holdings logo"
                     height={130}
                     width={130}
                     title="Nimbus Holdings"
@@ -460,7 +460,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl15.png"
-                    alt="Act 360 logo"
+                    alt="Tundi Group logo"
                     height={130}
                     width={130}
                     title="Tundi Group"
@@ -469,7 +469,7 @@ const TrustedBy = () => {
                 <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl16.png"
-                    alt="Act 360 logo"
+                    alt="Center for Entrepreneurship & Innovation logo"
                     height={90}
                     width={90}
                     title="Center for Entrepreneurship & Innovation"
@@ -478,7 +478,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl17.png"
-                    alt="Act 360 logo"
+                    alt="RealHRSoft (AayuLogic) logo"
                     height={130}
                     width={130}
                     title="RealHRSoft (AayuLogic)"
@@ -487,7 +487,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl18.png"
-                    alt="Act 360 logo"
+                    alt="CloudTech Services logo"
                     height={130}
                     width={130}
                     title="CloudTech Services"
@@ -496,7 +496,7 @@ const TrustedBy = () => {
                 <div className="max-h-[110px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl19.png"
-                    alt="Act 360 logo"
+                    alt="Lavie Hospitality Group logo"
                     height={110}
                     width={110}
                     title="Lavie Hospitality Group"
@@ -505,7 +505,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl20.png"
-                    alt="Act 360 logo"
+                    alt="Association for Craft Producers logo"
                     height={130}
                     width={130}
                     title="Association for Craft Producers"
@@ -514,7 +514,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl21.png"
-                    alt="Act 360 logo"
+                    alt="Natraj Tours & Travels logo"
                     height={130}
                     width={130}
                     title="Natraj Tours & Travels"
@@ -523,7 +523,7 @@ const TrustedBy = () => {
                 <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl22.png"
-                    alt="Act 360 logo"
+                    alt="KIST College logo"
                     height={90}
                     width={90}
                     title="KIST College"
@@ -532,7 +532,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl23.png"
-                    alt="Act 360 logo"
+                    alt="Twisting Scoops (ft. Shark Tank India) logo"
                     height={130}
                     width={130}
                     title="Twisting Scoops (ft. Shark Tank India)"
@@ -541,7 +541,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl24.png"
-                    alt="Act 360 logo"
+                    alt="ICTByte logo"
                     height={130}
                     width={130}
                     title="ICTByte"
@@ -550,7 +550,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl25.png"
-                    alt="Act 360 logo"
+                    alt="Theme Nepal logo"
                     height={130}
                     width={130}
                     title="Theme Nepal"
@@ -559,7 +559,7 @@ const TrustedBy = () => {
                 <div className="max-h-[320px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl26.png"
-                    alt="Act 360 logo"
+                    alt="Keystone Global Network logo"
                     height={130}
                     width={130}
                     title="Keystone Global Network"
@@ -568,7 +568,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl27.png"
-                    alt="Act 360 logo"
+                    alt="Tech Minds Network logo"
                     height={130}
                     width={130}
                     title="Tech Minds Network"
@@ -577,7 +577,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl28.png"
-                    alt="Act 360 logo"
+                    alt="CREHPA logo"
                     height={130}
                     width={130}
                     title="CREHPA"
@@ -586,7 +586,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl29.png"
-                    alt="Act 360 logo"
+                    alt="Sharecast Initiative Nepal logo"
                     height={130}
                     width={130}
                     title="Sharecast Initiative Nepal"
@@ -595,7 +595,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl30.png"
-                    alt="Act 360 logo"
+                    alt="Artus Systems logo"
                     height={130}
                     width={130}
                     title="Artus Systems"
@@ -604,7 +604,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl31.png"
-                    alt="Act 360 logo"
+                    alt="InternSathi logo"
                     height={130}
                     width={130}
                     title="InternSathi"
@@ -613,7 +613,7 @@ const TrustedBy = () => {
                 <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
                   <Image
                     src="/images/trusted/tl32.png"
-                    alt="Act 360 logo"
+                    alt="Intern Nepal | Recruit Nepal logo"
                     height={130}
                     width={130}
                     title="Intern Nepal | Recruit Nepal"
