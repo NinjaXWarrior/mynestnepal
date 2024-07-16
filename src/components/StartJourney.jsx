@@ -12,7 +12,7 @@ function StartJourney() {
             poppinsfont
           }
         >
-          Global Reach, Nest Reliability
+          Safeguarding Your Nest
         </div>
         <h2
           class={

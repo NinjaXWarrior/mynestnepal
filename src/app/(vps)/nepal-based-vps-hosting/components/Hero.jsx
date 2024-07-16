@@ -79,7 +79,7 @@ const Hero = () => {
                 </div>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+              <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
@@ -87,9 +87,18 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🚀</span> Get blazing fast
-                    performance
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/web-hosting/hfi1.png"
+                      width={15}
+                      height={15}
+                    />
+                    Get Blazing Fast Performance
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -100,9 +109,18 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">⚡</span> Witness the power
-                    hosting
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/microsoft/hfi2.png"
+                      width={20}
+                      height={20}
+                    />{" "}
+                    Witness the power of Hosting
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -113,8 +131,18 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🥇</span> 99% Uptime guaranteed
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/microsoft/hfi3.png"
+                      width={20}
+                      height={20}
+                    />{" "}
+                    99% Uptime Guarantee
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -125,9 +153,18 @@ const Hero = () => {
                       width={40}
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🧑‍💻</span> 100% Support
-                    guarnteed
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/microsoft/hfi4.png"
+                      width={20}
+                      height={20}
+                    />{" "}
+                    24/7 Expert Support
                   </div>
                 </div>
               </div>
