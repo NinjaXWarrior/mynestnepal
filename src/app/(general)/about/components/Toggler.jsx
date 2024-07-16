@@ -6,6 +6,8 @@ import TeamText from "./TeamText";
 import AboutCompany from "./AboutCompany";
 import Teams from "./Teams";
 import { useSearchParams } from "next/navigation";
+import Clients from "./Clients";
+import ClientsText from "./ClientsText";
 
 const Toggler = () => {
   const searchParams = useSearchParams();
@@ -43,6 +45,19 @@ const Toggler = () => {
           >
             Our Team
           </div>
+          <div
+            onClick={() => setActiveTab("clients")}
+            className={
+              `${
+                activeTab === "clients"
+                  ? "!border-b-primaryBlue !text-primaryBlue"
+                  : ""
+              } cursor-pointer font-[500] text-[18px] text-[#707070] border-b-2 border-b-transparent hover:border-b-primaryBlue hover:text-primaryBlue transition-all ease-in-out duration-300 ` +
+              poppinsfont
+            }
+          >
+            Our Clients
+          </div>
         </div>
       </div>
 
@@ -56,6 +71,13 @@ const Toggler = () => {
         <>
           <TeamText />
           <Teams />
+        </>
+      )}
+
+      {activeTab === "clients" && (
+        <>
+        <ClientsText />
+          <Clients />
         </>
       )}
     </div>
