@@ -78,7 +78,7 @@ const Teams = () => {
         <Employee
           Name="Prajwol Gainju"
           Position="SEO Executive"
-          Picture="/images/team/prajwol.jpg"
+          Picture="/images/team/aarya.jpg"
         />
         <Employee
           Name="Smriti Waiba"
@@ -86,15 +86,20 @@ const Teams = () => {
           Picture="/images/team/smriti.jpg"
         />
         <Employee
+          Name="Smriti Waiba"
+          Position="Business Development Officer"
+          Picture="/images/team/sadikshya.jpg"
+        />
+        <Employee
           Name="Nabin Tiwari"
           Position="Tech Support"
           Picture="/images/team/nabin.jpeg"
         />
-        {/* <Employee
+        <Employee
           Name="Anisha Rai"
           Position="Business Development Officer"
           Picture="/images/team/anisha.jpg"
-        /> */}
+        />
         <Employee
           Name="Nishant Bohora"
           Position="Business Development Officer"

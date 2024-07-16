@@ -12,7 +12,7 @@ function FAQ({ menuItem }) {
   return (
     <section class="px-4 lg:px-16 py-20 w-full md:w-2/3 mx-auto">
       <div class="container mx-auto md:4/4">
-        <h1
+        <h2
           class={
             "text-3xl md:text-4xl font-bold capitalize pb-12 border-b border-grey-300 text-center " +
             sourceserifprofont
@@ -21,7 +21,7 @@ function FAQ({ menuItem }) {
         >
           frequently asked questions{" "}
           <span className="text-primaryBlue">FAQ:</span>
-        </h1>
+        </h2>
         <Accordion type="single" collapsible>
           {menuItem.map((item, index) => (
             <AccordionItem value={item.question} className="text-start">
