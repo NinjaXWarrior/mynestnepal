@@ -27,8 +27,8 @@ const ClientsText = () => {
           delivering exceptional service to our clients.
         </div>
         <div>
-          Get to know the faces behind the services and discover the expertise
-          that drives our company forward.
+          Get to know the remarkable clients who inspire us and discover how
+          their collaboration and trust drive our company forward.
         </div>
       </div>
     </div>
