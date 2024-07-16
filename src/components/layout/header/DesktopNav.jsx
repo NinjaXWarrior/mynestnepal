@@ -1085,6 +1085,7 @@ const DesktopNav = () => {
                         product features, pricing and more.
                       </p>
                       <p class="mt-4">Hours: 24x7 Chat</p>
+                      <p class="mt-4">For further queries, mail us at: <Link href={"sales@nestnepal.com.np"} className="text-primaryBlue font-[500]">sales@nestnepal.com.np</Link></p>
                     </div>
                   </div>
                 </motion.div>
