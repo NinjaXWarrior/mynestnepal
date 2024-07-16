@@ -5,7 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import { MoveUpRight } from "lucide-react";
-import { interfont } from "@/components/font/inter";
 import Modal from "@/components/reusables/Modal";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 

@@ -70,19 +70,19 @@
         "productKey": 1,
         "title": "Business Standard",
         "description": "Transform Your Business with Email Plus",
-        "price": "XXX"
+        "price": "1799"
       },
       {
         "productKey": 2,
         "title": "Business Premium",
         "description": "Unleash Potential with Online Business Essentials",
-        "price": "XXX"
+        "price": "2999"
       },
       {
         "productKey": 3,
         "title": "Apps for business",
         "description": "Unleash Potential with Online Business Essentials",
-        "price": "XXX"
+        "price": "1199"
       }
     ]
   },

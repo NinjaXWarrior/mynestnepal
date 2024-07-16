@@ -38,8 +38,8 @@ const Hero = () => {
                   sourceserifprofont
                 }
               >
-                Your <span className="text-primaryBlue">Brand</span>, Your
-                Margin!
+                Your <span className="text-primaryBlue">Brand</span>, Your{" "}
+                <span className="text-primaryBlue">Margin!</span>
               </h2>
               <div
                 className={
@@ -159,11 +159,7 @@ const Hero = () => {
                       poppinsfont
                     }
                   >
-                    <Image
-                      src="/images/ecom/hfi4.png"
-                      width={20}
-                      height={20}
-                    />{" "}
+                    <Image src="/images/ecom/hfi4.png" width={20} height={20} />{" "}
                     100% Support Guarantee
                   </div>
                 </div>
