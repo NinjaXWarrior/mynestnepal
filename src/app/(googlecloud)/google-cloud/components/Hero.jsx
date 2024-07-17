@@ -57,9 +57,8 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                Optimize your cloud operations with Google Cloud Console,
-                enhanced by Nest Nepal for superior performance and effortless
-                cloud management.
+                Build with generative AI, deploy apps fast, and analyze data in
+                seconds—all with Google-grade security.
               </div>
               <div className="flex gap-5 mt-8 items-center justify-center">
                 <div>
@@ -95,12 +94,16 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
-                      alt="Get blazing fast performance"
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🚀</span> Scalable cloud
-                    infrastructure
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image src="/images/gcc/hfi1.png" width={15} height={15} />
+                    Easy Website Control
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -109,12 +112,20 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
-                      alt="Witness the power hosting"
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">⚡</span> Serverless computing
-                    services
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/microsoft/hfi2.png"
+                      width={20}
+                      height={20}
+                    />{" "}
+                    Clear Cost Tracking
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -123,12 +134,16 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
-                      alt="99% Uptime Guarantee"
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🥇</span> Global network
-                    presence
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image src="/images/gcc/hfi3.png" width={20} height={20} />{" "}
+                    Secure Access
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -137,12 +152,16 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
-                      alt="100% Support Guarantee"
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🧑‍💻</span> Robust security
-                    measures
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image src="/images/gcc/hfi4.png" width={20} height={20} />{" "}
+                    Dynamic Scaling
                   </div>
                 </div>
               </div>

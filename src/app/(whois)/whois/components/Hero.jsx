@@ -3,6 +3,7 @@
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { WhoisContexts } from "@/context/WhoisContext";
+import Image from "next/image";
 import { useRouter } from "next/navigation";
 import React from "react";
 import ClipLoader from "react-spinners/ClipLoader";
@@ -35,17 +36,39 @@ function Hero() {
       router.push(`/whois-result?domain=${domain}`);
       setLoading(false);
     }
-    // const res = await fetch(
-    //   `https://api.nestnepal.com/whois?domain=${domain}`
-    // ).then((res) => res.json());
-    // setWhois(res);
-    // setLoading(false);
-    // router.push(`/whois-result?domain=${domain}`);
   };
 
   return (
     <>
-      <section class="px-4 lg:px-16 py-28 bg-gradient-to-r from-primaryBlue to-lightBlue text-white text-center">
+      <section class="px-4 lg:px-16 pt-20 pb-28 bg-gradient-to-r from-primaryBlue to-primaryBlue text-white text-center relative">
+        <Image
+          src="/images/domains/hi1.png"
+          alt="hero"
+          width={100}
+          height={100}
+          className="absolute hidden md:block left-20 top-20"
+        />
+        <Image
+          src="/images/domains/hi2.png"
+          alt="hero"
+          width={75}
+          height={75}
+          className="absolute hidden md:block right-20 top-20"
+        />
+        <Image
+          src="/images/domains/hi3.png"
+          alt="hero"
+          width={75}
+          height={75}
+          className="absolute hidden md:block left-40 bottom-20"
+        />
+        <Image
+          src="/images/domains/hi4.png"
+          alt="hero"
+          width={75}
+          height={75}
+          className="absolute hidden md:block right-40 bottom-20 opacity-20"
+        />
         <div class="container mx-auto flex flex-col items-center w-full">
           <p class={"uppercase font-[400] " + poppinsfont}>
             Find who owns the Domain Name.
@@ -75,7 +98,14 @@ function Hero() {
               onChange={(e) => setDomain(e.target.value)}
             />
             <button class="bg-black py-3 px-4 text-sm md:text-md md:px-20 min-w-max hover:bg-[#00838c] transition ease-in-out duration-300 disabled:cursor-not-allowed flex items-center justify-center absolute right-[4px] rounded-full bottom-[4px]">
-              {loading ? <div className="flex items-center justify-center">Loading <ClipLoader size={20} color="white" className="ms-3" /></div> : "Check WHOIS"}
+              {loading ? (
+                <div className="flex items-center justify-center">
+                  Loading{" "}
+                  <ClipLoader size={20} color="white" className="ms-3" />
+                </div>
+              ) : (
+                "Check WHOIS"
+              )}
             </button>
           </form>
         </div>

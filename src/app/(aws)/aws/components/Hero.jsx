@@ -80,18 +80,26 @@ const Hero = () => {
                 </div>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+              <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
-                      alt="get fast performance"
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🚀</span> Scalable cloud
-                    computing
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/gcc/hfi4.png"
+                      width={15}
+                      height={15}
+                    />
+                    Easy Website Scaling
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -100,12 +108,20 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
-                      alt="witness the power hosting"
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">⚡</span> Global content
-                    delivery
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/gcc/hfi1.png"
+                      width={20}
+                      height={20}
+                    />{" "}
+                    Effortless Website Operations
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -114,12 +130,20 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
-                      alt="99.99% uptime guarantee"
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🥇</span> Advanced security
-                    features
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/aws/hfi3.png"
+                      width={20}
+                      height={20}
+                    />{" "}
+                    Flexible Storage for Growth
                   </div>
                 </div>
                 <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
@@ -128,12 +152,20 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
-                      alt="100% support guarantee"
                     />
                   </div>
-                  <div className={"font-[500] text-[15px] mt-4 " + poppinsfont}>
-                    <span className="text-[20px]">🧑‍💻</span> Managed database
-                    services
+                  <div
+                    className={
+                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
+                      poppinsfont
+                    }
+                  >
+                    <Image
+                      src="/images/microsoft/hfi2.png"
+                      width={20}
+                      height={20}
+                    />{" "}
+                    Blazing Fast Content Delivery
                   </div>
                 </div>
               </div>
