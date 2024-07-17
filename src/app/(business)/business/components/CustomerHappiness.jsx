@@ -7,7 +7,7 @@ import { poppinsfont } from "@/components/font/poppins";
 const CustomerHappiness = () => {
   return (
     <div className="container">
-      <div className="my-8 rounded-[24px] bg-[#F5F5F5] w-full">
+      <div className="my-8 bg-[#F5F5F5] w-full">
         <div className="w-full grid grid-cols-12 py-8 px-8">
           <div className="col-span-12 lg:col-span-2 flex items-center justify-center gap-4">
             <h2

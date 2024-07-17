@@ -4,6 +4,8 @@ import WhyNest from "@/app/(hosting)/hosting/components/WhyNest";
 import CompanyText from "./CompanyText";
 import CompanyVision from "./CompanyVision";
 import CompanyStats from "./CompanyStats";
+import CompanyObjectives from "./CompanyObjectives";
+import DomainSearch from "@/components/home/DomainSearch";
 
 const AboutCompany = () => {
   return (
@@ -11,7 +13,9 @@ const AboutCompany = () => {
       <CompanyText />
       <CompanyStats />
       <CompanyVision />
+      <CompanyObjectives />
       <WhyNest />
+      <DomainSearch />
       <FAQS />
     </div>
   );

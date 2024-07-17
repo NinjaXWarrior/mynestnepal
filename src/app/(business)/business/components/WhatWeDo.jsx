@@ -29,7 +29,7 @@ const WhatWeDo = () => {
             Explore All <MoveUpRight size={15} className="ms-2" />
           </Link>
         </div>
-        <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+        <div className="border-[#F4F4F4] border-2 p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image src="/images/business/i2.png" alt="Cloud Solutions" width={40} height={40} />
@@ -98,7 +98,7 @@ const WhatWeDo = () => {
             </div>
           </div>
         </div>
-        <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+        <div className="border-[#F4F4F4] border-2 p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image src="/images/business/i2.png" width={40} height={40} alt="Cloud Hosting" />
@@ -130,7 +130,7 @@ const WhatWeDo = () => {
             Learn More <MoveUpRight className="ms-3" />
           </Link>
         </div>
-        <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+        <div className="border-[#F4F4F4] border-2 p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image src="/images/business/i2.png" width={40} height={40} alt="Web Hosting" />
@@ -161,7 +161,7 @@ const WhatWeDo = () => {
             Learn More <MoveUpRight className="ms-3" />
           </Link>
         </div>
-        <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+        <div className="border-[#F4F4F4] border-2 p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image src="/images/business/i2.png" width={40} height={40} alt="Ecommerce Hosting" />
@@ -192,7 +192,7 @@ const WhatWeDo = () => {
             Learn More <MoveUpRight className="ms-3" />
           </Link>
         </div>
-        <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+        <div className="border-[#F4F4F4] border-2 p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image src="/images/business/i2.png" width={40} height={40} alt="Reseller Hosting" />

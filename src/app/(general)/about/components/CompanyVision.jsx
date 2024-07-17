@@ -19,19 +19,16 @@ const CompanyVision = () => {
         }
       >
         <div>
-          Our vision at Nest Nepal is to be more than just a hosting service
-          provider; we aim to be the catalyst for growth and success in the
-          digital landscape. We envision a world where every idea, no matter how
-          big or small, can thrive online. Through our innovative hosting
-          solutions and unwavering commitment to customer satisfaction, we
-          strive to make this vision a reality.
+          At Nest Nepal, our vision is to be the foremost provider of web
+          hosting solutions, recognized not only for our technical expertise but
+          also for our unwavering commitment to customer satisfaction. We
+          envision a digital landscape where every individual and business has
+          the resources they need to succeed online, and we are dedicated to
+          playing a pivotal role in making that vision a reality.
         </div>
         <div>
-          We aspire to redefine the hosting experience, setting new standards of
-          excellence and driving positive change in the industry. With a focus
-          on continuous improvement and adaptation, we aim to anticipate and
-          meet the evolving needs of our clients, enabling them to achieve their
-          goals and realize their full potential online.
+          We aspire to be more than just a service provider; we aim to be a
+          catalyst for growth and innovation in the online world.
         </div>
       </div>
     </div>

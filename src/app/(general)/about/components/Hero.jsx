@@ -23,11 +23,12 @@ const Hero = () => {
               </h1>
               <h2
                 class={
-                  "w-full mt-3 mb-3 font-[600] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic text-[#242424] " +
+                  "w-full mt-3 mb-3 font-[600] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic text-[#242424] max-w-[500px] " +
                   sourceserifprofont
                 }
               >
-                Nest Nepal: Discover Our Story
+                Shaping the Future of{" "}
+                <span className="text-primaryBlue">Web Hosting</span> Solutions.
               </h2>
               <p
                 class={
@@ -35,8 +36,9 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                Nest Nepal is the #1 best web hosting company in Nepal. We aim to exceed expectations and ensure that our customers stay ahead in the digital landscape with cutting-edge hosting services.
-
+                We aim to exceed expectations and ensure that our customers stay
+                ahead in the digital landscape with cutting-edge hosting
+                services.
               </p>
 
               <div className="flex mt-8">
@@ -56,7 +58,7 @@ const Hero = () => {
                 src="/images/about/main.png"
                 width={2000}
                 height={2000}
-                className="z-[1] absolute -bottom-10" 
+                className="z-[1] absolute -bottom-10"
                 alt="guy showing best hosting"
               />
             </div>

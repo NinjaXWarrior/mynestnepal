@@ -56,7 +56,7 @@ const BestPlan = () => {
             <div className="md:max-w-[100%] w-full mt-4">
               <div
                 className={
-                  "rounded-[24px] bg-[#F7F7F7] py-2 px-2 mt-6 w-full shadow-md grid grid-col-1 md:grid-cols-7 items-center justify-between gap-4 " +
+                  "bg-[#F7F7F7] py-2 px-2 mt-6 w-full shadow-md grid grid-col-1 md:grid-cols-7 items-center justify-between gap-4 " +
                   poppinsfont
                 }
               >
@@ -69,8 +69,8 @@ const BestPlan = () => {
                   }}
                   className={
                     activeTab === "gsuite"
-                      ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                      ? "text-[14px] flex items-center justify-center gap-2 w-full py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full py-[10px] px-[12px] text-start md:text-center"
                   }
                 >
                   Google Workspace
@@ -84,8 +84,8 @@ const BestPlan = () => {
                   }}
                   className={
                     activeTab === "zoho"
-                      ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                      ? "text-[14px] flex items-center justify-center gap-2 w-full py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full py-[10px] px-[12px] text-start md:text-center"
                   }
                 >
                   Zoho Workspace
@@ -99,8 +99,8 @@ const BestPlan = () => {
                   }}
                   className={
                     activeTab === "microsoft"
-                      ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                      ? "text-[14px] flex items-center justify-center gap-2 w-full py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full py-[10px] px-[12px] text-start md:text-center"
                   }
                 >
                   MS Office 365
@@ -108,8 +108,8 @@ const BestPlan = () => {
                 <button
                   className={
                     activeTab === "web-hosting"
-                      ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                      ? "text-[14px] flex items-center justify-center gap-2 w-full py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full py-[10px] px-[12px] text-start md:text-center"
                   }
                   onClick={() => {
                     updatePreviousOrder();
@@ -123,8 +123,8 @@ const BestPlan = () => {
                 <button
                   className={
                     activeTab === "ecommerce-hosting"
-                      ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                      ? "text-[14px] flex items-center justify-center gap-2 w-full py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full py-[10px] px-[12px] text-start md:text-center"
                   }
                   onClick={() => {
                     updatePreviousOrder();
@@ -138,8 +138,8 @@ const BestPlan = () => {
                 <button
                   className={
                     activeTab === "cloud-hosting"
-                      ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                      ? "text-[14px] flex items-center justify-center gap-2 w-full py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full py-[10px] px-[12px] text-start md:text-center"
                   }
                   onClick={() => {
                     updatePreviousOrder();
@@ -153,8 +153,8 @@ const BestPlan = () => {
                 <button
                   className={
                     activeTab === "nepal-vps"
-                      ? "text-[14px] flex items-center justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
-                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full rounded-[24px] py-[10px] px-[12px] text-start md:text-center"
+                      ? "text-[14px] flex items-center justify-center gap-2 w-full py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3]"
+                      : "text-[14px] flex items-center justify-start md:justify-center gap-2 w-full py-[10px] px-[12px] text-start md:text-center"
                   }
                   onClick={() => {
                     updatePreviousOrder();

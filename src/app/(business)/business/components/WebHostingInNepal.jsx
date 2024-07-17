@@ -30,7 +30,7 @@ function WebHostingInNepal() {
         <div className="grid grid-cols-1 md:grid-cols-2 w-full gap-8 mt-16">
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
               poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
@@ -53,7 +53,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
               poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
@@ -76,7 +76,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
               poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
@@ -98,7 +98,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
               poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
@@ -121,7 +121,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
               poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
@@ -143,7 +143,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 rounded-[16px] flex flex-row flex-wrap gap-4 md:gap-0 " +
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
               poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
