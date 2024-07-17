@@ -25,11 +25,11 @@ function DomainProfile(props) {
         <div class="add-to-cart w-full flex justify-center my-3">
           <button
             class={
-              "w-full text-[#242424] border-[0.6px] border-primaryBlue rounded bg-[#ffffff] py-[10px] hover:bg-[#1818B3] transition-all duration-200 hover:text-white text-[14px] " +
+              "w-full text-white border-[0.6px] border-primaryBlue rounded bg-primaryBlue py-[10px] hover:scale-[1.03] transition-all duration-200 hover:text-white text-[14px] " +
               poppinsfont
             }
           >
-            Check Availability
+            Add to Cart
           </button>
         </div>
       </Link>
