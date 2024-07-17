@@ -100,13 +100,21 @@ const Hero = () => {
                       setIsModalOpen(true);
                     }}
                     className={
-                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border hover:bg-[#3B3B3B] hover:text-[#F3F3F3] transition-all duration-300 ease-in-out " +
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#3B3B3B] hover:border-[#3B3B3B] border border-transparent transition-all duration-300 ease-in-out " +
                       poppinsfont
                     }
                   >
                     Get a quotation
                     <MoveUpRight className="ms-3" size={18} />
                   </button>
+                </div>
+                <div className="hidden md:block relative pb-6">
+                  <Image src="/images/hero/hfr.png" width={200} height={200} />
+                  <div
+                    className={`${poppinsfont} font-[500] text-[12px] text-[#1818B3] absolute text-center max-w-[100px] top-2 right-5`}
+                  >
+                    Tailored to your specific needs and budget.
+                  </div>
                 </div>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 mt-10">

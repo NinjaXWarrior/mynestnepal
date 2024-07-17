@@ -16,6 +16,8 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import AfterHero from "@/components/reusables/AfterHero";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import WorldMap from "@/components/home/WorldMap";
+import BenefitsHeader from "./components/BenefitsHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -51,7 +53,9 @@ export default async function page() {
       <BenefitsOfVPS />
       <WeLoveHelping />
       <Comparison />
+      <WorldMap />
       <div id="whynest">
+        <BenefitsHeader />
         <RightLeft
           subtitle="Dedicated Resources"
           title="Your Choice of Dedicated Resources"

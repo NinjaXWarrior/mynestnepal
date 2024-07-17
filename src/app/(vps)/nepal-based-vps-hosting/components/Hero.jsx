@@ -38,8 +38,8 @@ const Hero = () => {
                   sourceserifprofont
                 }
               >
-                <span className="text-primaryBlue">Nepal</span> VPS: Elevate
-                Your <span className="text-primaryBlue">Digital</span> Presence
+                Get <span className="text-primaryBlue">VPS</span> whose hardware
+                is located in <span className="text-primaryBlue">Nepal.</span>
               </h2>
               <div
                 className={
@@ -47,9 +47,8 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-                Experience high-performance VPS hosting in Nepal, delivering
-                speed, reliability, and personalized support for your online
-                success journey.
+                Fast, secure, and scalable hosting solutions tailored to elevate
+                your WordPress website's performance and reliability seamlessly.
               </div>
               <div className="flex gap-5 mt-8 items-center justify-center">
                 <div>
@@ -79,7 +78,7 @@ const Hero = () => {
                 </div>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
-              <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
