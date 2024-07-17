@@ -31,16 +31,16 @@ const Hero = () => {
                   poppinsfont
                 }
               >
-               Free Website Migration
+                Fly the Coop
               </h1>
               <h2
                 class={
-                  "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[600px] " +
+                  "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
                   sourceserifprofont
                 }
               >
-                <span className="text-primaryBlue">Make the Move to Nest</span>{" "}
-                Nepal for Top-Notch Hosting!
+                <span className="text-primaryBlue">Migrate to Nest:</span> Your
+                New Digital Home Awaits!
               </h2>
               <div
                 className={
