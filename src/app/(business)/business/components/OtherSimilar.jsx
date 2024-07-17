@@ -11,7 +11,7 @@ const OtherSimilar = () => {
   return (
     <div className="my-12">
       <div className="container">
-        <div className="bg-[#F5F5F5] rounded-[24px] p-10 md:mx-8 flex flex-row flex-wrap md:flex-nowrap gap-8">
+        <div className="bg-[#F5F5F5] p-10 md:mx-8 flex flex-row flex-wrap md:flex-nowrap gap-8">
           <div className="basis-full md:basis-3/12">
             <h3
               className={

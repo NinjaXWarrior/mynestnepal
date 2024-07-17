@@ -29,9 +29,6 @@ const CompanyText = () => {
         <div>
           Our commitment to excellence drives us to continuously improve and
           innovate, ensuring that we remain at the forefront of the industry.
-          With a customer-centric approach inherent in everything we do, we aim
-          to build lasting relationships and become the preferred choice for web
-          hosting solutions.
         </div>
       </div>
     </div>
