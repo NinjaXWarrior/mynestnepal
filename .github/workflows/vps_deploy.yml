@@ -26,13 +26,13 @@ jobs:
       - name: Install pnpm deps
         run: |
           set -x
-          nix develop --command pnpm install
+          nix develop --command pnpm install --frozen-lockfile
           set +x
 
       - name: Build the website
         run: |
           set -x
-          nix develop --command pnpm run build
+          nix develop --command pnpm run build 
           set +x
 
   deploy:
