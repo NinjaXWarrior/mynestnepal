@@ -39,9 +39,9 @@ const OtherSimilar = () => {
           </Link>
         </div>
         <div className="basis-full md:basis-3/12">
-          <div className="md:max-w-full md:max-h-[180px] overflow-hidden rounded-xl flex items-start justify-center">
+          <div className="md:max-w-full md:max-h-[240px] overflow-hidden rounded-xl flex items-start justify-center">
             <Image
-              src="/images/Nest/lr3.jpg"
+              src="/images/Nest/lr1.png"
               width={500}
               height={500}
               alt="microsoft-365"
@@ -52,7 +52,7 @@ const OtherSimilar = () => {
               "font-[700] text-[16px] mt-4 leading-[26px] " + sourceserifprofont
             }
           >
-            Switching from another host? Get free migration!
+            Feel the Speed of WordPress, Its how it meant to be.
           </h4>
           <div
             className={
@@ -75,9 +75,9 @@ const OtherSimilar = () => {
           </Link>
         </div>
         <div className="basis-full md:basis-3/12">
-          <div className="md:max-w-full md:max-h-[180px] overflow-hidden rounded-xl flex items-start justify-center">
+          <div className="md:max-w-full md:max-h-[240px] overflow-hidden rounded-xl flex items-start justify-center">
             <Image
-              src="/images/Nest/lr2.jpg"
+              src="/images/Nest/lr2.png"
               width={500}
               height={500}
               alt="zoho"
@@ -89,7 +89,7 @@ const OtherSimilar = () => {
               sourceserifprofont
             }
           >
-            Feel the speed of wordpress: Unleashing its True Power
+            Switching from another host? Get free migration!
           </h4>
           <div
             className={
@@ -112,9 +112,9 @@ const OtherSimilar = () => {
           </Link>
         </div>
         <div className="basis-full md:basis-3/12">
-          <div className="md:max-w-full md:max-h-[180px] overflow-hidden rounded-xl flex items-start justify-start">
+          <div className="md:max-w-full md:max-h-[240px] overflow-hidden rounded-xl flex items-start justify-start">
             <Image
-              src="/images/Nest/lr1.jpg"
+              src="/images/Nest/lr3.png"
               width={500}
               height={500}
               alt="zoho"
@@ -135,7 +135,7 @@ const OtherSimilar = () => {
           >
             A lightning-fast WordPress site, featuring premium tools and
             top-notch security, stands as the ultimate choice for optimal
-            performance and robust protection.
+            performance and robust.
           </div>
           <Link
             href="/wordpress-hosting-in-nepal"
