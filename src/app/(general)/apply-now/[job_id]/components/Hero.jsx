@@ -556,6 +556,28 @@ const Hero = ({ job_id }) => {
           ))}
         </ul>
       </div>
+      {jobData[jobIndex].other_requirement && (
+        <div className="mt-10">
+          <div
+            className={`mt-6 text-[#242424] font-[500] text-[16px] ${poppinsfont}`}
+          >
+            Other Requirements
+          </div>
+          <ul
+            className={`mt-4 leading-7 text-[#707070] font-[500] ${poppinsfont}`}
+          >
+            {jobData[jobIndex].other_requirement.map((req, index) => (
+              <li
+                key={index}
+                style={{ listStyleType: "circle", listStyle: "inside" }}
+                className="mt-2"
+              >
+                {req}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </div>
   );
 };

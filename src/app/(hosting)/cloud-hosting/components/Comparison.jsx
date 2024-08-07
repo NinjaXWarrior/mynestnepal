@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useMemo, useEffect, useState } from "react";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 
-import whmcsData from "../../../../../data/whmcs.json";
+import whmcsData from "../../../../../data/whmcs.json"
 
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
