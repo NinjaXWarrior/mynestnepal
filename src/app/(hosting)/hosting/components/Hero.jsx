@@ -83,25 +83,25 @@ const Hero = () => {
                 </div>
                 <div className="grid grid-cols-3 md:grid-cols-4 gap-8 mt-4">
                   <Image
-                    src="/images/trusted/2.png"
+                    src="/images/trusted/tl2.png"
                     alt="Nagarik Logo"
                     height={120}
                     width={120}
                   />
                   <Image
-                    src="/images/trusted/3.png"
+                    src="/images/trusted/tl12.png"
                     alt="IMS Group Logo"
                     height={120}
                     width={120}
                   />
                   <Image
-                    src="/images/trusted/7.png"
+                    src="/images/trusted/tl5.png"
                     alt="Rajdhani Logo"
                     height={120}
                     width={120}
                   />
                   <Image
-                    src="/images/trusted/4.png"
+                    src="/images/trusted/tl4.png"
                     alt="DHI Happier Home Logo"
                     height={120}
                     width={120}
