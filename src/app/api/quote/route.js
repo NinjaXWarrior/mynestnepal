@@ -42,7 +42,7 @@ export const POST = async (req, res) => {
         dataBody.selectedProduct.category === "zoho" ||
         dataBody.selectedProduct.category === "microsoft"
       ) {
-        const html = `
+        const mailData = `
         New Quote Request
         <br />
         Customer Details:
@@ -69,10 +69,10 @@ export const POST = async (req, res) => {
         Description: ${dataBody.selectedProduct.description}
         Billing Cycle: ${dataBody.selectedProduct.billingCycle}
     `;
-        await sendMail(html);
+        await sendMail(mailData);
         return NextResponse.json(dataBody);
       } else {
-        const html = `
+        const mailData = `
         New Quote Request
         <br />
         Customer Details:
@@ -93,7 +93,7 @@ export const POST = async (req, res) => {
         Description: ${dataBody.selectedProduct.description}
         Billing Cycle: ${dataBody.selectedProduct.billingCycle}
     `;
-        await sendMail(html);
+        await sendMail(mailData);
         return NextResponse.json(dataBody);
       }
     }
