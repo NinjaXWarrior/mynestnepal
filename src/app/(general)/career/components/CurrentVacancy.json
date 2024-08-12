@@ -1,5 +1,74 @@
 [
   {
+    "id": 1,
+    "post": "Junior Business Development Officer",
+    "post_desc": "We’re seeking a talented Business Development Officer who can blend well into numbers, creativity with functionality.",
+    "type": "Full Time",
+    "salary": "Negotiable",
+    "start_date": "Aug 7",
+    "location": "Bhanimandal, Lalitpur",
+    "job_desc": "Identifying new business opportunities, maintains client relationships, and develops strategies for growth, collaborating across departments to achieve the company's strategic goals.",
+    "job_requirement": [
+      "Communicate with customers via phone, email and chat.",
+      "Communicate with client via phone and chat.",
+      "Proactive and approachable in building relationships with clients and customers.",
+      "Take self lead and follow ups.",
+      "Remain knowledgeable on products offered.",
+      "Team up with co-workers to ensure proper customer service.",
+      "Handling calls and moreover delegating tasks frequently.",
+      "CRM tools (software used is a plus point).",
+      "Identify and develop new business opportunities.",
+      "Build and maintain relationships with clients and partners.",
+      "Conduct market research to identify trends and opportunities.",
+      "Develop and implement sales strategies and plans.",
+      "Prepare and deliver presentations to potential clients.",
+      "Collaborate with marketing and sales teams to achieve targets.",
+      "Monitor and report on business development activities.",
+      "Negotiate contracts and agreements with clients.",
+      "Provide regular updates to senior management on progress and results."
+    ],
+    "other_requirement": [
+      "Education: Bachelors passed",
+      "On- Site from 9:30 AM - 5:00 PM",
+      "IT Consulting",
+      "Fluent in nepali and english",
+      "Basic computer knowledge, including domain and hosting usage",
+      "Two wheeler with valid driving license",
+      "Self Laptop required",
+      "Probation : 3 months"   
+    ],
+    "buttonName": "Apply Now",
+    "applyLink": "https://nestnepal.com/apply-now/1/"
+  },
+  {
+    "id": 2,
+    "post": "Associate UI/UX Designer",
+    "post_desc": "We’re seeking a talented UI/UX Designer who can blend well into numbers, creativity with functionality.",
+    "type": "Full Time",
+    "salary": "Negotiable",
+    "start_date": "Aug 7",
+    "location": "Bhanimandal, Lalitpur",
+    "job_desc": "As an UI/UX Designer at Nest Nepal Business Solutions. You'll contribute Significantly to creating the user interface and user experience of digital products, such as websites, applications, and software.",
+    "job_requirement": [
+      "Create high-fidelity designs for digital products (websites, apps).",
+      "Keep abreast of the latest UI/UX design trends and tools.",
+      "Work closely with product managers, developers.",
+      "Use tools like Figma, adobe Photoshop, illustrator, lightroom",
+      "Knowledge on Responsive design.",
+      "Develop an interactive prototype."
+    ],
+    "other_requirement": [
+      "On- Site from 11:00 AM - 5:00 PM",
+      "Must have 1 years of experience as a UI/UX Designer.",
+      "Bachelor in relevant field",
+      "Must have profound knowledge on figma and Photoshop",
+      "Two wheeler with valid driving license",
+      "Self Laptop required"
+    ],
+    "buttonName": "Apply Now",
+    "applyLink": "https://nestnepal.com/apply-now/2/"
+  },
+  {
     "id": 3,
     "post": "Associate Accountant (Female Only Preferred)",
     "post_desc": "We’re seeking a talented Accountant who can blend well into numbers, creativity with functionality.",
@@ -32,57 +101,6 @@
     ],
     "buttonName": "Apply Now",
     "applyLink": "https://nestnepal.com/apply-now/3/"
-  },
-  {
-    "id": 2,
-    "post": "Client Acquisition Intern",
-    "post_desc": "We’re seeking a client acquisition intern who can blend well into creativity with functionality.",
-    "type": "Full Time",
-    "salary": "Negotiable",
-    "start_date": "Jun 20",
-    "location": "Bhanimandal, Lalitpur",
-    "job_desc": "As a client acquisition intern at Nest Nepal Business Solutions. You'll contribute Significantly to expanding the customer base, improving client engagement, and supporting the sales team in generating new business opportunities.",
-    "job_requirement": [
-      "Identifying potential clients.",
-      "Conducting market research.",
-      "Develop and execute strategies to acquire high-quality backlinks.",
-      "Assisting and supporting the sales team in lead generation activities.",
-      "Maintaining client databases to ensure up-to-date and accurate information.",
-      "Update all the deals, activities and reminders in CRM.",
-      "Bachelor Passed or running.",
-      "Must have profound knowledge on Client Acquisition.",
-      "Basic computer knowledge.",
-      "Two wheeler with valid driving license.",
-      "Self Laptop required.",
-      "On- Site from 10:00 AM - 5:00 PM."
-    ],
-    "buttonName": "Apply Now",
-    "applyLink": "https://nestnepal.com/apply-now/2/"
-  },
-  {
-    "id": 1,
-    "post": "Frontend Developer - Associate",
-    "post_desc": "We’re seeking a talented Front-end Developer who can blend well into creativity with functionality.",
-    "type": "Full Time",
-    "salary": "Negotiable",
-    "start_date": "Jul 2",
-    "location": "Bhanimandal, Lalitpur",
-    "job_desc": "As a Front- End Developer at Nest Nepal Business Solutions. You&#39;ll contribute significantly to create and maintain user interfaces for responsive, high-performing web applications, ensuring seamless user experiences across various devices and platforms.",
-    "job_requirement": [
-      "Developed comprehensive web applications and products using React.js and Next.js, ensuring responsive and high-performance user interfaces.",
-      "Translated UX/UI design prototypes into high-quality code, collaborating closely with designers for optimal user experience.",
-      "Implemented efficient, reusable, and scalable front-end components to maintain a high standard of code quality.",
-      "Optimised applications for maximum speed and scalability, ensuring technical feasibility of UI/UX designs.",
-      "Conducted regular code reviews and provided constructive feedback to maintain coding standards and improve team performance.",
-      "On- Site from 10:00 AM - 5:00 PM",
-      "Bachelor Passed in IT or in a similar field.",
-      "Must have profound knowledge on Next Js, React, and Node.",
-      "Basic computer knowledge.",
-      "Two wheeler with valid driving license.",
-      "Self Laptop required."
-    ],
-    "buttonName": "Apply Now",
-    "applyLink": "https://nestnepal.com/apply-now/1/"
   },
   {
     "post": "Didn't find a suitable job for you?",
