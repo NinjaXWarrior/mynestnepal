@@ -7,7 +7,7 @@
     "salary": "Negotiable",
     "start_date": "Aug 7",
     "location": "Bhanimandal, Lalitpur",
-    "job_desc": "Identifying new business opportunities, maintains client relationships, and develops strategies for growth, collaborating across departments to achieve the company's strategic goals.",
+    "job_desc": "As a Junior Business Development Officer at Nest Nepal Business Solutions. You'll contribute Significantly to help company grow its business by identifying new opportunities, maintaining client relationships, and supporting senior business development staff.",
     "job_requirement": [
       "Communicate with customers via phone, email and chat.",
       "Communicate with client via phone and chat.",
@@ -28,14 +28,14 @@
       "Provide regular updates to senior management on progress and results."
     ],
     "other_requirement": [
-      "Education: Bachelors passed",
+      "Education: Bachelors passed/running in similar field",
       "On- Site from 9:30 AM - 5:00 PM",
       "IT Consulting",
       "Fluent in nepali and english",
-      "Basic computer knowledge, including domain and hosting usage",
+      "Basic computer knowledge, including domain and hosting usage (if possible)",
       "Two wheeler with valid driving license",
       "Self Laptop required",
-      "Probation : 3 months"   
+      "Probation : 3 months"
     ],
     "buttonName": "Apply Now",
     "applyLink": "https://nestnepal.com/apply-now/1/"
@@ -59,7 +59,7 @@
     ],
     "other_requirement": [
       "On- Site from 11:00 AM - 5:00 PM",
-      "Must have 1 years of experience as a UI/UX Designer.",
+      "Must have at least 6 months to 1 year of experience as a UI/UX Designer only.",
       "Bachelor in relevant field",
       "Must have profound knowledge on figma and Photoshop",
       "Two wheeler with valid driving license",
@@ -101,6 +101,66 @@
     ],
     "buttonName": "Apply Now",
     "applyLink": "https://nestnepal.com/apply-now/3/"
+  },
+  {
+    "id": 4,
+    "post": "Customer Success Representative",
+    "post_desc": "We’re seeking a talented Customer Success Representative who can blend well into numbers, creativity with functionality.",
+    "type": "Full Time",
+    "salary": "Negotiable",
+    "start_date": "Aug 15",
+    "location": "Bhanimandal, Lalitpur",
+    "job_desc": "As a  Customer Success Representative at Nest Nepal Business Solutions. You'll contribute Significantly to ensures customers achieve their desired outcomes with a company's products or services, fostering satisfaction and long-term relationships.",
+    "job_requirement": [
+      "Guide new customers through setup and initial training.",
+      "Regularly check in with customers to ensure satisfaction and identify upsell opportunities.",
+      "Address customer inquiries and problems promptly.",
+      "Conduct tutorials to enhance customer knowledge.",
+      "Serve as the main point of contact for customer accounts.",
+      "Work with sales, marketing, and product teams to ensure customer needs are met.",
+      "Gather and Analyze feedback to drive product improvements.",
+      "Monitor customer usage to prevent issues before they arise."
+    ],
+    "other_requirement": [
+      "Education: Bachelors passed/running in similar field",
+      "On- Site from 9:30 AM - 5:00 PM",
+      "Fluent in Nepali and English",
+      "Basic computer knowledge, including domain and hosting usage (if possible)",
+      "Two wheeler with valid driving license",
+      "Self Laptop required"
+    ],
+    "buttonName": "Apply Now",
+    "applyLink": "https://nestnepal.com/apply-now/4/"
+  },
+  {
+    "id": 5,
+    "post": "Customer Success Intern",
+    "post_desc": "We’re seeking a talented Customer Success Intern who can blend well into numbers, creativity with functionality.",
+    "type": "Full Time",
+    "salary": "Negotiable",
+    "start_date": "Aug 15",
+    "location": "Bhanimandal, Lalitpur",
+    "job_desc": "As a  Customer Success Intern at Nest Nepal Business Solutions. You'll contribute Significantly to ensures customers achieve their desired outcomes with a company's products or services, fostering satisfaction and long-term relationships.",
+    "job_requirement": [
+      "Assist in guiding new customers through the onboarding process, ensuring they understand the product features and setup.",
+      "Address customer inquiries and issues via email, chat, or phone, escalating complex issues to senior team members.",
+      "Help maintain and update customer profiles in CRM tools, tracking interactions.",
+      "Monitor customer usage data to identify trends, potential churn risks, and opportunities for upselling or engagement.",
+      "Gather and document customer feedback to provide insights into product improvements and customer needs.",
+      "Assist in creating and delivering training materials, webinars, or tutorials to help customers use the product effectively.",
+      "Work with sales teams to ensure customer needs are communicated and addressed."
+    ],
+    "other_requirement": [
+      "Education: Bachelors passed/running in similar field",
+      "On- Site from 9:30 AM - 5:00 PM",
+      "Fluent in Nepali and English",
+      "Basic computer knowledge, including domain and hosting usage (if possible)",
+      "Two wheeler with valid driving license",
+      "Self Laptop required",
+      " Probation : 6 months"
+    ],
+    "buttonName": "Apply Now",
+    "applyLink": "https://nestnepal.com/apply-now/5/"
   },
   {
     "post": "Didn't find a suitable job for you?",

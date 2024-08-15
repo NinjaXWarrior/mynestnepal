@@ -578,6 +578,11 @@ const Hero = ({ job_id }) => {
           </ul>
         </div>
       )}
+       {/* <a href={`mailto:${email}`} className="2xl:text-lg"></a> */}
+      <h1 className={`mt-4 leading-7 text-[#707070] font-[500] ${poppinsfont}`}>
+        Or Apply via email hr@nestnepal.com.np with subject line{" "}&#x201C;
+        {jobData[jobIndex]?.post} &#x201D;
+      </h1>
     </div>
   );
 };
