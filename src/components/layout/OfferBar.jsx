@@ -61,7 +61,7 @@ const OfferBar = () => {
             <span className="font-[600]">Happy New Year 2081 :</span> <span className="hidden md:inline">Get upto
             80% off on Cloud Hosting, Web Hosting and more with promo code: Use promo:</span>{" "}
             <span className="font-[700] bg-white text-[#D10000] px-2 py-[2px] ms-1 tracking-wider">
-              "NESTNEW81"{" "}
+              "NESTRAKSHA"{" "}
             </span>
           </div>
         </div>
@@ -88,7 +88,7 @@ const OfferBar = () => {
             </div>
           </div>
           <Link
-            href="/web-hosting/?offer=nestnew81#plans"
+            href="/web-hosting/?offer=nestraksha#plans"
             className={
               "md:ms-12 text-[12px] font-[400] text-white rounded-[8px] py-[6px] px-4 bg-primaryBlue hover:scale-105 transition-all ease-in-out duration-300 flex items-center justify-center whitespace-nowrap " +
               poppinsfont

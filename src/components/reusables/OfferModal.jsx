@@ -145,7 +145,7 @@ const OfferModal = () => {
                         height={150}
                       />
                       <div className="absolute font-bold text-white right-6">
-                        NESTNEW81
+                      NESTRAKSHA
                       </div>
                     </div>
                   </div>
@@ -168,7 +168,7 @@ const OfferModal = () => {
                   </div>
                   <div className="mt-10">
                     <Link
-                      href="/web-hosting/?offer=nestnew81#plans"
+                      href="/web-hosting/?offer=nestraksha#plans"
                       onClick={() => {
                         setIsModalOpen(false);
                         clearInterval(timerRef.current);
