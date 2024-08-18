@@ -19,7 +19,7 @@ import { useSearchParams } from "next/navigation";
 function HostingPlans() {
   const searchParams = useSearchParams();
   let plans = searchParams.get("plans");
-  const refFrom = "none";
+  const refFrom = searchParams.get("offer");
 
   const activeOffer = "nestraksha";
 
