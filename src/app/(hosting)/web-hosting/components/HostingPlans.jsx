@@ -21,7 +21,7 @@ function HostingPlans() {
   let plans = searchParams.get("plans");
   const refFrom = "none";
 
-  const activeOffer = "nestnew81";
+  const activeOffer = "nestraksha";
 
   const [billingCycle, setBillingCycle] = React.useState("triennially");
 

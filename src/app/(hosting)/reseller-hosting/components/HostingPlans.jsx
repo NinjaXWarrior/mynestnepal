@@ -23,7 +23,7 @@ function HostingPlans() {
 
   const refFrom = "none";
 
-  const activeOffer = "nestnew81";
+  const activeOffer = "nestraksha";
 
   const [billingCycle, setBillingCycle] = useState("annually");
 
