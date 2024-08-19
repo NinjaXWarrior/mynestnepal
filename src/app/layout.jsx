@@ -21,6 +21,7 @@ import OfferBar from "@/components/layout/OfferBar";
 import OfferContext from "@/context/OfferContext";
 import OfferModal from "@/components/reusables/OfferModal";
 import BusinessModal from "./(business)/business/components/BusinessModal";
+import Notice from "@/components/reusables/Notice";
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
@@ -76,6 +77,7 @@ export default function RootLayout({ children }) {
           shadow="0 0 10px #F58400,0 0 5px #F58400"
         />
         <OfferContext>
+          <Notice />
           <OfferBar />
           {/* {pathname != "/terms-of-service/" &&
             pathname != "/privacy-policy/" &&
