@@ -15,7 +15,7 @@ export default function Notice() {
   if (!isVisible) return null;
 
   return (
-    <div className="bg-[#F4A933]">
+    <div className="hidden bg-[#F4A933]">
       <div className="container  flex justify-between items-center py-2 gap-4 text-white w-full">
         <div
           className={"flex justify-center items-center w-full font-semibold" + poppinsfont}

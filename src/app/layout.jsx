@@ -77,7 +77,6 @@ export default function RootLayout({ children }) {
           shadow="0 0 10px #F58400,0 0 5px #F58400"
         />
         <OfferContext>
-          <Notice />
           <OfferBar />
           {/* {pathname != "/terms-of-service/" &&
             pathname != "/privacy-policy/" &&
