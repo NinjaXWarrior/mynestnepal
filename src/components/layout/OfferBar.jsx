@@ -6,6 +6,7 @@ import React, { useRef, useEffect, useContext } from "react";
 
 import { poppinsfont } from "../font/poppins";
 import { OfferContexts } from "@/context/OfferContext";
+import Notice from "../reusables/Notice";
 
 const OfferBar = () => {
   const [remainingTime, setRemainingTime] = React.useState(0);
@@ -50,7 +51,7 @@ const OfferBar = () => {
       id="offer-bar"
       className={`w-full ${offerVisible} transition-all ease-in-out duration-500 offer-bar`}
     >
-      <div className="container py-[10px] flex gap-3 md:gap-0 flex-row w-full items-center justify-between">
+      {/* <div className=" container py-[10px] flex gap-3 md:gap-0 flex-row w-full items-center justify-between">
         <div className="flex flex-col items-center justify-center w-full gap-1 basis-[90%]">
           <div
             className={
@@ -98,7 +99,8 @@ const OfferBar = () => {
             <ArrowRight size={14} className="ms-[6px]" />
           </Link>
         </div>
-      </div>
+      </div> */}
+      <Notice/>
     </div>
   );
 };

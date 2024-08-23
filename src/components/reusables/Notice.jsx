@@ -15,13 +15,17 @@ export default function Notice() {
   if (!isVisible) return null;
 
   return (
-    <div className="hidden bg-[#F4A933]">
-      <div className="container  flex justify-between items-center py-2 gap-4 text-white w-full">
+    <div className="bg-[#F4A933] py-[10px] ">
+      <div className="container  flex justify-between items-center gap-4 text-white w-full">
         <div
-          className={"flex justify-center items-center w-full font-semibold" + poppinsfont}
+          className={
+            "flex justify-center items-center w-full font-semibold" +
+            poppinsfont
+          }
         >
-          Our Telephone Support is not available due to Raksha Bandhan on 19th
-          August. We apologize for the inconvenience.
+          Our call support will be unavailable from 2 PM today until Sunday
+          due to office relocation. Please use email or live chat for
+          assistance.
         </div>
         <div className="flex justify-end">
           <button onClick={handleClose} aria-label="Close notice">
