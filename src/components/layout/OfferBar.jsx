@@ -22,7 +22,7 @@ const OfferBar = () => {
     const timeLeft = endDate.getTime() - now.getTime();
     if (timeLeft < 0) return;
 
-    setOfferVisible("block");
+    setOfferVisible("hidden");
     setRemainingTime(Math.trunc(timeLeft / 1000));
 
     if (useEffectRef.current != true) {
