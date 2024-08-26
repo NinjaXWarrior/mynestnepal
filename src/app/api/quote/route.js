@@ -48,15 +48,21 @@ export const POST = async (req, res) => {
         Customer Details:
         <br />
         Full Name: ${dataBody.fullName}
+        <br/>
         Email: ${dataBody.email}
+        <br/>
         Phone Number: ${dataBody.phoneNumber}
+        <br/>
         Company Name: ${dataBody.companyName}
+        <br/>
         Country / Region: ${dataBody.countryRegion}
         <br />
         Additional Info: ${dataBody.additionalInfo}
         <br />
         Number of Users: ${dataBody.noUsers}
+        <br/>
         Want to migrate: ${dataBody.wantMigrate ? "yes" : "no"}
+        <br/>
         Already has workspace in domain: ${
           dataBody.currentWorkspace ? "yes" : "no"
         }
@@ -65,8 +71,11 @@ export const POST = async (req, res) => {
         Product Details:
         <br />
         Category: ${dataBody.selectedProduct.category}
+        <br/>
         Title: ${dataBody.selectedProduct.title}
+        <br/>
         Description: ${dataBody.selectedProduct.description}
+        <br/>
         Billing Cycle: ${dataBody.selectedProduct.billingCycle}
     `;
         await sendMail(mailData);
