@@ -24,14 +24,14 @@ const PixelAnalytics = () => {
     "script",
     "https://connect.facebook.net/en_US/fbevents.js"
   );
-  fbq("init", "848616647210949");
+  fbq("init", "880961277237465");
   fbq("track", "PageView");
   <noscript>
     <img
       height="1"
       width="1"
       style="display:none"
-      src="https://www.facebook.com/tr?id=848616647210949&ev=PageView&noscript=1"
+      src="https://www.facebook.com/tr?id=880961277237465&ev=PageView&noscript=1"
     />
   </noscript>;
   return <></>;
