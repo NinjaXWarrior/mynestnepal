@@ -327,7 +327,7 @@ function Comparison() {
                   >
                     {`You pay Rs. ${
                       plan.price[billingCycle]
-                    } today. Renews at same price on ${
+                    } today. Renews at different price on ${
                       billingCycle === "monthly"
                         ? dateAfter1Month.getDate()
                         : billingCycle === "semiannually"

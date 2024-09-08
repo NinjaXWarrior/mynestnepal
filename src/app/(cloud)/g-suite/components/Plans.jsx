@@ -434,6 +434,7 @@ function Plans() {
                 </div>
               </EachPlanBest>
               <EachPlan
+              renewOption={"different"}
                 bgColor="bg-white"
                 productTitle="Business Standard"
                 productMoto="Get all the tools your team needs to collaborate"
@@ -638,6 +639,7 @@ function Plans() {
                 </>
               </EachPlan>
               <EachPlan
+              renewOption={"different"}
                 bgColor="bg-white"
                 productTitle="Business Plus"
                 productMoto="Get the right set of tools for your growing online business"
@@ -842,6 +844,7 @@ function Plans() {
                 </>
               </EachPlan>
               <EachPlan
+              renewOption={"different"}
                 bgColor="bg-white"
                 productTitle="Enterprise"
                 productMoto="Use intelligent, cloud-based apps to collaborate"

@@ -3,6 +3,7 @@ import Link from "next/link";
 
 function EachPlan({
   offer,
+  renewOption,
   children,
   bgColor,
   productTitle,
@@ -162,7 +163,11 @@ function EachPlan({
                       ? parseInt(price) - parseInt(price) * 0.1
                       : parseInt(price)
                   } today. Renews at ${
-                    offer && offer === "active" ? "different" : "same"
+                    offer && offer === "active"
+                    ? "different"
+                    : renewOption
+                    ? renewOption
+                    : "same"
                   } price on ${
                     billingCycle === "monthly"
                       ? dateAfter1Month.getDate()
