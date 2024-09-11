@@ -8,10 +8,14 @@ import { poppinsfont } from "../font/poppins";
 import Ticker from "../reusables/Ticker";
 import Link from "next/link";
 import TrustedBy from "./TrustedBy";
+import Modal from "@/components/reusables/Modal";
+import { MoveUpRight } from "lucide-react";
 
 const Hero = () => {
   const [domain, setDomain] = React.useState("");
   const [actionQuery, setActionQuery] = React.useState("");
+  const [isModalOpen, setIsModalOpen] = React.useState(false);
+  const [activeTab, setActiveTab] = React.useState("web-hosting");
 
   useEffect(() => {
     return setActionQuery(
@@ -24,9 +28,12 @@ const Hero = () => {
 
   return (
     <>
-      {/* mb-28 md:mb-16 */}
-      {/* bg-gradient-to-r from-[#F0F0F0] to-[#F0F0F0] */}
-
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
       <section
         ref={reference}
         class="text-[#424B57] bg-gradient-to-r from-[#FFFFFF] to-[#FFFFFF] relative"
@@ -35,7 +42,7 @@ const Hero = () => {
           <div className="md:container grid grid-cols-1 xl:grid-cols-2 w-full items-center">
             <div className="flex flex-col items-start justify-center lg:pt-16 lg:pb-28 md:px-6">
               <div className="relative w-fit">
-                <Image
+                {/* <Image
                   src={"/images/home/slant-bord.png"}
                   width={175}
                   height={175}
@@ -44,6 +51,14 @@ const Hero = () => {
                 <h1
                   class={
                     "absolute top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] whitespace-nowrap text-[#4F13CF] font-[500] italic tracking-wider text-[14px] " +
+                    poppinsfont
+                  }
+                >
+                  
+                </h1> */}
+                <h1
+                  className={
+                    "whitespace-nowrap bg-gradient-to-r from-[#1818B3]/20 to-[#FFFFFF] font-[500]  leading-[21px] text-[14px] text-[#1818B3] px-6 py-2 w-fit  " +
                     poppinsfont
                   }
                 >
@@ -70,8 +85,17 @@ const Hero = () => {
                 </div>{" "} */}
                 <div className="text-primaryBlue w-fit py-1 my-2 italic whitespace-nowrap">
                   Hosting Excellence
-                </div>{" "}
-                with Nest Nepal.
+                </div>
+                <div className="flex">
+                  with (
+                  <Image
+                    src="/images/svgicons/AvatarGroup.svg"
+                    alt="Hosting Excellence"
+                    width={104}
+                    height={40}
+                  />{" "}
+                  ) Nest Nepal.
+                </div>
               </h2>
               <p
                 class={
@@ -165,7 +189,35 @@ const Hero = () => {
                 </div>
               </div> */}
 
-              <div className="flex mt-4">
+              <div className="my-[32px] flex items-center justify-center">
+                <div className="flex flex-col gap-1 items-center justify-center">
+                  <div className={`text-[#242424] text-[24px] font-bold`}>
+                    10,000 +
+                  </div>
+                  <div
+                    className={
+                      "text-[#242424] text-[14px] font-[400] " + poppinsfont
+                    }
+                  >
+                    Websites Hosted
+                  </div>
+                </div>
+                <div className=" bg-[#9E9E9E] w-[2px] h-[71px] mx-6 "></div>
+                <div className="flex flex-col gap-1 items-center justify-center">
+                  <div className={`text-[#242424] text-[24px] font-bold`}>
+                    Rs. 90/mo
+                  </div>
+                  <div
+                    className={
+                      "text-[#242424] text-[14px] font-[400] " + poppinsfont
+                    }
+                  >
+                    Starting Only at
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex gap-6">
                 <Link
                   href="web-hosting"
                   className={
@@ -175,71 +227,100 @@ const Hero = () => {
                 >
                   Buy Now
                 </Link>
-                <Link
-                  href="hosting"
-                  className={
-                    "ms-4 md:ms-6 bg-transparent whitespace-nowrap text-[14px] md:text-base rounded-[2px] py-[10px] md:py-[12px] px-[12px] md:px-[24px] text-[#424B57] border-2 border-[#E3E3E3] transition-all duration-200 ease-in-out hover:border-[#424B57] font-[500] flex items-center justify-center " +
-                    poppinsfont
-                  }
-                >
-                  Explore Our Services
-                </Link>
-              </div>
-              <div className="mt-8 flex items-center justify-center">
-                <div className="pe-5 flex flex-col gap-1 items-center justify-center">
-                  <div className={`text-[#707070] text-[22px] font-[500]`}>
-                    10,000 +
-                  </div>
-                  <div
+
+                <div>
+                  <button
+                    onClick={() => {
+                      setIsModalOpen(true);
+                    }}
                     className={
-                      "text-[#242424] text-[13px] font-[400] " + poppinsfont
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#3B3B3B] hover:border-[#3B3B3B] border border-transparent transition-all duration-300 ease-in-out " +
+                      poppinsfont
                     }
                   >
-                    Websites Hosted
-                  </div>
-                </div>
-                <div className="ps-5 border-l flex flex-col gap-1 items-center justify-center">
-                  <div className={`text-[#707070] text-[22px] font-[500]`}>
-                    Rs. 90/mo
-                  </div>
-                  <div
-                    className={
-                      "text-[#242424] text-[13px] font-[400] " + poppinsfont
-                    }
-                  >
-                    Starting Only at
-                  </div>
+                    Get a quotation
+                    <MoveUpRight className="ms-3" size={18} />
+                  </button>
                 </div>
               </div>
             </div>
-            <div className="xl:flex items-start justify-center hidden relative">
-              <Image
-                src="/images/hero/main-2.png"
-                width={2000}
-                height={2000}
-                className="z-[1]"
-                alt="guy showing best hosting"
-              />
-              <Image
-                src="/images/hero/sphere.png"
-                width={850}
-                height={850}
-                className="mix-blend-color-burn absolute top-16 left-7"
-                alt="sphere"
-              />
+            <div>
+              <div className="xl:flex items-start justify-center hidden relative group">
+                <Image
+                  src="/images/hero/home-main.png"
+                  width={2000}
+                  height={2000}
+                  className="z-[1] "
+                  alt="guy showing best hosting"
+                />
+                <Link
+                  href="cloud-hosting"
+                  className={
+                    " absolute hidden group-hover:flex top-7 left-7 hover:bg-white/20 transition-all duration-300 text-white px-4 py-1 rounded-3xl border z-[2] gap-2 " +
+                    poppinsfont
+                  }
+                >
+                  Buy Now
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-circle-arrow-right"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M8 12h8" />
+                    <path d="m12 16 4-4-4-4" />
+                  </svg>
+                </Link>
+                <div
+                  className={
+                    "absolute flex flex-col gap-3 bottom-7 left-7 z-[2] " +
+                    poppinsfont
+                  }
+                >
+                  <h1 className="text-white font-semibold text-[24px] leading-[132%] ">
+                    Get Premium Cloud Hosting <br /> for Just{" "}
+                    <span className="text-[#00D790]"> Rs. 449/Month</span>
+                  </h1>
+                  <div className={" flex gap-[10px] text-xs " + poppinsfont}>
+                    <div className="bg-[#404040] transition-all duration-500 cursor-pointer text-white rounded-3xl px-6 py-2">
+                      Limitless Scalability
+                    </div>
+                    <div className="bg-[#404040] transition-all duration-500 cursor-pointer text-white rounded-3xl px-6 py-2">
+                      Ironclad Security
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="xl:flex items-start justify-center hidden relative">
+                <Image
+                  src="/images/hero/hero-main1.svg"
+                  width={2000}
+                  height={2000}
+                  className="z-[1]"
+                  alt="guy showing best hosting"
+                />
+              </div>
             </div>
           </div>
         </div>
 
         <TrustedBy />
 
-        <div className="absolute -bottom-[175px] flex items-center justify-center w-full z-[2]">
-          <div className="bg-white text-black rounded-xl px-[24px] md:px-[56px] py-[40px] shadow border-[rgba(0,168,112,0.1)] border flex flex-col items-center w-full md:w-[75%] xl:w-[60%] max-w-[1000px]">
+        <div className="relative mt-[60px] flex items-center justify-center w-full z-[2]">
+          <div className="absolute h-[2px] w-full bg-[#E3E3E3] z-[1]"></div>
+          <div className="z-[2] bg-white text-black rounded-xl px-[24px] md:px-[56px] py-[40px] shadow border-[rgba(0,168,112,0.1)] border flex flex-col items-center w-full md:w-[75%] xl:w-[60%] max-w-[1000px]">
             <div className="flex w-full">
               <form method="post" action={actionQuery} className="flex w-full">
                 <div className="flex relative w-full">
                   <span className="absolute -top-[5px] md:-top-[10px] left-6 bg-white px-2 text-[10px] md:text-[14px] text-[#1C3796]">
-                    search for your next brand
+                    Search for your next Brand
                   </span>
                   <input
                     onChange={(e) => setDomain(e.target.value)}

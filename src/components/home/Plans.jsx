@@ -1,8 +1,7 @@
 "use client";
 
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import EachPlan from "@/components/reusables/universal/eachPlan";
-import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
+import EachPlans from "@/components/reusables/universal/EachPlans";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -12,17 +11,18 @@ import { useState } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
-import whmcsData from "../../../data/whmcs.json"
+import whmcsData from "../../../data/whmcs.json";
 import { useMemo } from "react";
 import { useSearchParams } from "next/navigation";
+import { schoolbellFont } from "@/components/font/schoolbell";
 
 function Plans() {
   const searchParams = useSearchParams();
-  const refFrom = searchParams.get("offer");
+  // const refFrom = searchParams.get("offer");
 
-  // const refFrom = "none";
+  const refFrom = "none";
 
-  const activeOffer = "nestraksha";
+  const activeOffer = "nestnew81";
 
   const [billingCycle, setBillingCycle] = useState("triennially");
 
@@ -60,7 +60,14 @@ function Plans() {
     arrows: false,
     responsive: [
       {
-        breakpoint: 768, // tablet breakpoint
+        breakpoint: 1024,
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll: 1,
+        },
+      },
+      {
+        breakpoint: 768,
         settings: {
           slidesToShow: 1,
           slidesToScroll: 1,
@@ -175,10 +182,7 @@ function Plans() {
 
   return (
     <>
-      <section
-        ref={reference}
-        class="mt-16 flex justify-between items-start"
-      >
+      <section ref={reference} class="mt-16 flex justify-between items-start">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
             <h2
@@ -189,10 +193,7 @@ function Plans() {
               id="plans"
             >
               Choose Your{" "}
-              <span className="text-primaryBlue">
-                Cloud Hosting
-              </span>{" "}
-              Plan
+              <span className="text-primaryBlue">Cloud Hosting</span> Plan
             </h2>
             <div
               class={
@@ -207,15 +208,15 @@ function Plans() {
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
             <div
               className={
-                "flex bg-[#F4F4F4] rounded-[2px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+                "flex bg-[#F4F4F4] rounded-[2px] sm:rounded-[110px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
                 poppinsfont
               }
             >
               <div
                 className={
                   billingCycle === "monthly"
-                    ? "py-2 whitespace-nowrap md:py-3 px-2 md:px-4 me-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-2 whitespace-nowrap md:py-3 px-2 md:px-4 me-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    ? "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
                 }
                 onClick={() => setBillingCycle("monthly")}
               >
@@ -224,8 +225,8 @@ function Plans() {
               <div
                 className={
                   billingCycle === "annually"
-                    ? "py-2 whitespace-nowrap md:py-3 px-2 md:px-4 mx-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-2 whitespace-nowrap md:py-3 px-2 md:px-4 mx-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    ? "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
                 }
                 onClick={() => setBillingCycle("annually")}
               >
@@ -234,8 +235,8 @@ function Plans() {
               <div
                 className={
                   billingCycle === "triennially"
-                    ? "py-2 whitespace-nowrap md:py-3 px-2 md:px-4 ms-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-2 whitespace-nowrap md:py-3 px-2 md:px-4 ms-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    ? "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    : "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
                 }
                 onClick={() => setBillingCycle("triennially")}
               >
@@ -246,14 +247,30 @@ function Plans() {
                   src="/images/other/bestdeal.png"
                   width={100}
                   height={20}
-                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
+                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px] sm:hidden"
                   alt="70% off"
                 />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
+                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1] sm:hidden">
                   {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
-                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
+                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0 sm:hidden">
                   {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
+                </div>
+
+                <Image
+                  src="/images/other/arrow.png"
+                  width={70}
+                  height={40}
+                  className="hidden sm:block absolute top-[10px] -right-[60px] sm:-right-[65px] h-[30px] sm:h-[40px] object-contain"
+                  alt="70% off"
+                />
+                <div
+                  className={
+                    `hidden sm:block  absolute top-0 -right-[140px] sm:-right-[175px] h-[40px] object-contain text-[#707070] sm:text-[18px] ` +
+                    schoolbellFont
+                  }
+                >
+                  Flat 70% off on <br /> Tri-annually Plan
                 </div>
               </div>
             </div>
@@ -284,7 +301,11 @@ function Plans() {
           >
             <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
               <Slider {...settings} ref={ref}>
-                <EachPlan
+                <EachPlans
+                  planTitle="Basic Plan"
+                  planBg="bg-gradient-to-l from-[#363698] to-[#6262B5]"
+                  priceColor="text-[#212121]"
+                  border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Cloud Thikka"
@@ -321,152 +342,34 @@ function Plans() {
                   viewMoreLink="/cloud-hosting#plans"
                 >
                   <>
-                    <ul class="space-y-1 mt-4">
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Unlimited </span>
-                          &nbsp;Websites (max. 1)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Unlimited </span>
-                          &nbsp;nvme-SSD Storage (5GB)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Unlimited</span>
-                          &nbsp;Email Accounts (max. 10)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Unlimited</span>
-                          &nbsp;Bandwidth
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">10 MySQL</span>
-                          &nbsp;Databases
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">No</span>&nbsp;Free Domain
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">Free SSL</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Anycast </span>Nameservers
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Daily </span>Backups
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span className="font-semibold">Website</span> Builder
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Free </span>Migration
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span className="font-semibold">Multiple</span> Data
-                          Centers{" "}
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">cPanel + </span>1 Click
-                          Installer
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Managed </span>WordPress
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">WordPress </span>
-                          Acceleration
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">WordPress </span>Staging
-                          Tool
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">GIT </span>Access
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">SSH </span>Access
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Multiple </span>PHP
-                          Versions
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">24/7 </span>Support
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">99.99% </span>Uptime
-                          Guarantee
-                        </p>
-                      </li>
-                    </ul>
+                    {cloudThikka.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        <h1 className="font-semibold">{item?.title}</h1>
+                        {item.description.map((desc, descIndex) => (
+                          <li
+                            key={descIndex}
+                            className="flex items-center gap-3 px-2"
+                          >
+                            <img src={desc.icon} alt="icons" />
+                            <p className="text-sm">
+                              <span className="font-semibold">
+                                {desc.title}
+                              </span>
+                              &nbsp;{desc.subtitle}
+                            </p>
+                          </li>
+                        ))}
+                      </ul>
+                    ))}
                   </>
-                </EachPlan>
-                <EachPlanBest
+                </EachPlans>
+                <EachPlans
+                  planTitle="Best Selling"
+                  planBg="bg-gradient-to-l from-[#4545D6] to-[#3B3BD0]"
+                  priceColor="text-primaryBlue"
+                  border=" shadow-[0_3px_10px_rgb(0,0,0,0.2)] border-[#1818B3] "
                   offer={refFrom === activeOffer ? "active" : "inactive"}
-                  bgColor={
-                    refFrom === activeOffer
-                      ? "bg-gradient-to-r from-[#033898] to-[#CD1127]"
-                      : "bg-primaryBlue"
-                  }
+                  bgColor="bg-white"
                   productTitle="Cloud Babaal"
                   productMoto="Unleash Business Potential with Cloud Hosting"
                   price={
@@ -500,143 +403,29 @@ function Plans() {
                   duration="mo"
                   viewMoreLink="/cloud-hosting#plans"
                 >
-                  <ul class="space-y-1 mt-4">
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited </span> Website
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>
-                        &nbsp;nvme-SSD Storage
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>&nbsp;Email
-                        Accounts
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited</span>
-                        &nbsp;Bandwidth
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Unlimited MySQL</span>
-                        &nbsp;Databases
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free</span>
-                        &nbsp;.COM/.NET.ORG <span class="semibold">Domain</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">Free SSL</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Anycast </span>Nameservers
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Website </span>Builder
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Multiple </span>Data Centers
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Daily </span>Backups
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Free </span>Migration
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">cPanel + </span>1 Click
-                        Installer
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Managed </span>WordPress
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">WordPress </span>
-                        Acceleration
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">WordPress </span>Staging
-                        Tool
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">GIT </span>Access
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">SSH </span>Access
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">Multiple </span>PHP Versions
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">24/7 </span>Support
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <i class="bi bi-check2 text-white text-lg"></i>
-                      <p class="text-sm">
-                        <span class="font-semibold">99.99% </span>Uptime
-                        Guarantee
-                      </p>
-                    </li>
-                  </ul>
-                </EachPlanBest>
-                <EachPlan
+                  {cloudBabaal.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      <h1 className="font-semibold">{item?.title}</h1>
+                      {item.description.map((desc, descIndex) => (
+                        <li
+                          key={descIndex}
+                          className="flex items-center gap-3 px-2"
+                        >
+                          <img src={desc.icon} alt="icons" />
+                          <p className="text-sm">
+                            <span className="font-semibold">{desc.title}</span>
+                            &nbsp;{desc.subtitle}
+                          </p>
+                        </li>
+                      ))}
+                    </ul>
+                  ))}
+                </EachPlans>
+                <EachPlans
+                  planTitle="Basic Standard"
+                  planBg="bg-gradient-to-r from-[#499636] to-[#1E9001]"
+                  priceColor="text-[#212121]"
+                  border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Cloud Ramro"
@@ -673,145 +462,27 @@ function Plans() {
                   viewMoreLink="/cloud-hosting#plans"
                 >
                   <>
-                    <ul class="space-y-1 mt-4">
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Unlimited </span> Websites
-                          (max. 5)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Unlimited</span>
-                          &nbsp;nvme-SSD Storage
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">50</span>&nbsp;Email
-                          Accounts
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Unlimited</span>
-                          &nbsp;Bandwidth
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">30 MySQL</span>
-                          &nbsp;Databases
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-x text-red-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">No</span>&nbsp;Free Domain
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">Free SSL</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Anycast </span>Nameservers
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Website </span>Builder
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Multiple </span>Data
-                          Centers
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Daily </span>Backups
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Free </span>Migration
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">cPanel + </span>1 Click
-                          Installer
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Managed </span>WordPress
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">WordPress </span>
-                          Acceleration
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">WordPress </span>Staging
-                          Tool
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">GIT </span>Access
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">SSH </span>Access
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">Multiple </span>PHP
-                          Versions
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">24/7 </span>Support
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                        <p class="text-sm">
-                          <span class="font-semibold">99.99% </span>Uptime
-                          Guarantee
-                        </p>
-                      </li>
-                    </ul>
+                    {cloudRamro.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        <h1 className="font-semibold">{item?.title}</h1>
+                        {item.description.map((desc, descIndex) => (
+                          <li
+                            key={descIndex}
+                            className="flex items-center gap-3 px-2"
+                          >
+                            <img src={desc.icon} alt="icons" />
+                            <p className="text-sm">
+                              <span className="font-semibold">
+                                {desc.title}
+                              </span>
+                              &nbsp;{desc.subtitle}
+                            </p>
+                          </li>
+                        ))}
+                      </ul>
+                    ))}
                   </>
-                </EachPlan>
+                </EachPlans>
               </Slider>
             </SliderWrap>
           </div>
@@ -823,3 +494,487 @@ function Plans() {
 }
 
 export default Plans;
+
+// array
+const cloudThikka = [
+  {
+    title: "Backups & Storage",
+    description: [
+      {
+        title: "5GB",
+        subtitle: "nvme-SSD Storage",
+        icon: "/images/svgicons/i17.svg",
+      },
+      {
+        title: "Unlimited",
+        subtitle: "Bandwidth",
+        icon: "/images/svgicons/i5.svg",
+      },
+      {
+        title: "Daily",
+        subtitle: "Backups",
+        icon: "/images/svgicons/i4.svg",
+      },
+    ],
+  },
+  {
+    title: "Database Support",
+    description: [
+      {
+        title: "10 MySQL",
+        subtitle: "Databases",
+        icon: "/images/svgicons/i18.svg",
+      },
+      // {
+      //   title: "Unlimited PostgreSQL",
+      //   subtitle: "Databases",
+      //   icon: "/images/svgicons/i19.svg",
+      // },
+    ],
+  },
+  {
+    title: "Security",
+    description: [
+      {
+        title: "Immunify",
+        subtitle: "360",
+        icon: "/images/svgicons/i11.svg",
+      },
+      {
+        title: "",
+        subtitle: "Free SSL",
+        icon: "/images/svgicons/i2.svg",
+      },
+      {
+        title: "",
+        subtitle: "IP Blocker",
+        icon: "/images/svgicons/i20.svg",
+      },
+    ],
+  },
+  {
+    title: "Emails",
+    description: [
+      {
+        title: "10",
+        subtitle: "E-mail Accounts",
+        icon: "/images/svgicons/i21.svg",
+      },
+    ],
+  },
+  {
+    title: "Tools",
+    description: [
+      {
+        title: "GIT",
+        subtitle: "Access",
+        icon: "/images/svgicons/Git.svg",
+      },
+      {
+        title: "cPanel",
+        subtitle: "+ 1 Click Installe",
+        icon: "/images/svgicons/cPanel.svg",
+      },
+      {
+        title: "SSH",
+        subtitle: "Access",
+        icon: "/images/svgicons/i22.svg",
+      },
+      {
+        title: "Managed",
+        subtitle: "WordPress",
+        icon: "/images/svgicons/i3.svg",
+      },
+      {
+        title: "Multiple",
+        subtitle: "PHP Versions",
+        icon: "/images/svgicons/php.svg",
+      },
+    ],
+  },
+  {
+    title: "Language Support",
+    description: [
+      {
+        title: "PHP",
+        icon: "/images/svgicons/php.svg",
+      },
+      {
+        title: "NodeJS",
+        icon: "/images/svgicons/nodeJS.svg",
+      },
+      {
+        title: "Python",
+        icon: "/images/svgicons/python.svg",
+      },
+    ],
+  },
+  {
+    title: "Free",
+    description: [
+      {
+        title: "No",
+        subtitle: "Free Domain",
+        icon: "/images/svgicons/i13.svg",
+      },
+      {
+        title: "Free",
+        subtitle: "SSL",
+        icon: "/images/svgicons/i2.svg",
+      },
+      {
+        title: "Free",
+        subtitle: "Website Migration",
+        icon: "/images/svgicons/i7.svg",
+      },
+    ],
+  },
+
+  {
+    title: "Others",
+    description: [
+      {
+        title: "24/7",
+        subtitle: "Support",
+        icon: "/images/svgicons/i23.svg",
+      },
+      {
+        title: "Single",
+        subtitle: "Data Centers",
+        icon: "/images/svgicons/dataCenter.svg",
+      },
+      {
+        title: "99.99%",
+        subtitle: "Uptime Guarantee",
+        icon: "/images/svgicons/uptime.svg",
+      },
+      {
+        title: "1",
+        subtitle: "Website",
+        icon: "/images/svgicons/i13.svg",
+      },
+    ],
+  },
+];
+
+const cloudBabaal = [
+  {
+    title: "Backups & Storage",
+    description: [
+      {
+        title: "Unlimited",
+        subtitle: "nvme-SSD Storage",
+        icon: "/images/svgicons/i17.svg",
+      },
+      {
+        title: "Unlimited",
+        subtitle: "Bandwidth",
+        icon: "/images/svgicons/i5.svg",
+      },
+      {
+        title: "Daily",
+        subtitle: "Backups",
+        icon: "/images/svgicons/i4.svg",
+      },
+    ],
+  },
+  {
+    title: "Database Support",
+    description: [
+      {
+        title: "Unlimited MySQL",
+        subtitle: "Databases",
+        icon: "/images/svgicons/i18.svg",
+      },
+      // {
+      //   title: "Unlimited PostgreSQL",
+      //   subtitle: "Databases",
+      //   icon: "/images/svgicons/i19.svg",
+      // },
+    ],
+  },
+  {
+    title: "Security",
+    description: [
+      {
+        title: "Immunify",
+        subtitle: "360",
+        icon: "/images/svgicons/i11.svg",
+      },
+      {
+        title: "",
+        subtitle: "Free SSL",
+        icon: "/images/svgicons/i2.svg",
+      },
+      {
+        title: "",
+        subtitle: "IP Blocker",
+        icon: "/images/svgicons/i20.svg",
+      },
+    ],
+  },
+  {
+    title: "Emails",
+    description: [
+      {
+        title: "Unlimited",
+        subtitle: "E-mail Accounts",
+        icon: "/images/svgicons/i21.svg",
+      },
+    ],
+  },
+  {
+    title: "Tools",
+    description: [
+      {
+        title: "GIT",
+        subtitle: "Access",
+        icon: "/images/svgicons/Git.svg",
+      },
+      {
+        title: "cPanel",
+        subtitle: "+ 1 Click Installe",
+        icon: "/images/svgicons/cPanel.svg",
+      },
+      {
+        title: "SSH",
+        subtitle: "Access",
+        icon: "/images/svgicons/i22.svg",
+      },
+      {
+        title: "Managed",
+        subtitle: "WordPress",
+        icon: "/images/svgicons/i3.svg",
+      },
+      {
+        title: "Multiple",
+        subtitle: "PHP Versions",
+        icon: "/images/svgicons/php.svg",
+      },
+    ],
+  },
+  {
+    title: "Language Support",
+    description: [
+      {
+        title: "PHP",
+        icon: "/images/svgicons/php.svg",
+      },
+      {
+        title: "NodeJS",
+        icon: "/images/svgicons/nodeJS.svg",
+      },
+      {
+        title: "Python",
+        icon: "/images/svgicons/python.svg",
+      },
+    ],
+  },
+  {
+    title: "Free",
+    description: [
+      {
+        title: "Free",
+        subtitle: ".COM/.NET.ORG Domain",
+        icon: "/images/svgicons/i13.svg",
+      },
+      {
+        title: "Free",
+        subtitle: "SSL",
+        icon: "/images/svgicons/i2.svg",
+      },
+      {
+        title: "Free",
+        subtitle: "Website Migration",
+        icon: "/images/svgicons/i7.svg",
+      },
+    ],
+  },
+
+  {
+    title: "Others",
+    description: [
+      {
+        title: "24/7",
+        subtitle: "Support",
+        icon: "/images/svgicons/i23.svg",
+      },
+      {
+        title: "Multiple",
+        subtitle: "Data Centers",
+        icon: "/images/svgicons/dataCenter.svg",
+      },
+      {
+        title: "99.99%",
+        subtitle: "Uptime Guarantee",
+        icon: "/images/svgicons/uptime.svg",
+      },
+      {
+        title: "Unlimited",
+        subtitle: "Website",
+        icon: "/images/svgicons/i13.svg",
+      },
+    ],
+  },
+];
+
+const cloudRamro = [
+  {
+    title: "Backups & Storage",
+    description: [
+      {
+        title: "Unlimited",
+        subtitle: "nvme-SSD Storage",
+        icon: "/images/svgicons/i17.svg",
+      },
+      {
+        title: "Unlimited",
+        subtitle: "Bandwidth",
+        icon: "/images/svgicons/i5.svg",
+      },
+      {
+        title: "Daily",
+        subtitle: "Backups",
+        icon: "/images/svgicons/i4.svg",
+      },
+    ],
+  },
+  {
+    title: "Database Support",
+    description: [
+      {
+        title: "30 MySQL",
+        subtitle: "Databases",
+        icon: "/images/svgicons/i18.svg",
+      },
+      // {
+      //   title: "Unlimited PostgreSQL",
+      //   subtitle: "Databases",
+      //   icon: "/images/svgicons/i19.svg",
+      // },
+    ],
+  },
+  {
+    title: "Security",
+    description: [
+      {
+        title: "Immunify",
+        subtitle: "360",
+        icon: "/images/svgicons/i11.svg",
+      },
+      {
+        title: "",
+        subtitle: "Free SSL",
+        icon: "/images/svgicons/i2.svg",
+      },
+      {
+        title: "",
+        subtitle: "IP Blocker",
+        icon: "/images/svgicons/i20.svg",
+      },
+    ],
+  },
+  {
+    title: "Emails",
+    description: [
+      {
+        title: "50",
+        subtitle: "E-mail Accounts",
+        icon: "/images/svgicons/i21.svg",
+      },
+    ],
+  },
+  {
+    title: "Tools",
+    description: [
+      {
+        title: "GIT",
+        subtitle: "Access",
+        icon: "/images/svgicons/Git.svg",
+      },
+      {
+        title: "cPanel",
+        subtitle: "+ 1 Click Installe",
+        icon: "/images/svgicons/cPanel.svg",
+      },
+      {
+        title: "SSH",
+        subtitle: "Access",
+        icon: "/images/svgicons/i22.svg",
+      },
+      {
+        title: "Managed",
+        subtitle: "WordPress",
+        icon: "/images/svgicons/i3.svg",
+      },
+      {
+        title: "Multiple",
+        subtitle: "PHP Versions",
+        icon: "/images/svgicons/php.svg",
+      },
+    ],
+  },
+  {
+    title: "Language Support",
+    description: [
+      {
+        title: "PHP",
+        icon: "/images/svgicons/php.svg",
+      },
+      {
+        title: "NodeJS",
+        icon: "/images/svgicons/nodeJS.svg",
+      },
+      {
+        title: "Python",
+        icon: "/images/svgicons/python.svg",
+      },
+    ],
+  },
+  {
+    title: "Free",
+    description: [
+      {
+        title: "No",
+        subtitle: "Free Domain",
+        icon: "/images/svgicons/i13.svg",
+      },
+      {
+        title: "Free",
+        subtitle: " SSL",
+        icon: "/images/svgicons/i2.svg",
+      },
+      {
+        title: "Free",
+        subtitle: "Website Migration",
+        icon: "/images/svgicons/i7.svg",
+      },
+    ],
+  },
+
+  {
+    title: "Others",
+    description: [
+      {
+        title: "24/7",
+        subtitle: "Support",
+        icon: "/images/svgicons/i23.svg",
+      },
+      {
+        title: "Multiple",
+        subtitle: "Data Centers",
+        icon: "/images/svgicons/dataCenter.svg",
+      },
+      {
+        title: "99.99%",
+        subtitle: "Uptime Guarantee",
+        icon: "/images/svgicons/uptime.svg",
+      },
+      {
+        title: "5",
+        subtitle: "Websites",
+        icon: "/images/svgicons/i13.svg",
+      },
+    ],
+  },
+];
