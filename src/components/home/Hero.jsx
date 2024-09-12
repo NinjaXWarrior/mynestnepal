@@ -66,10 +66,11 @@ const Hero = () => {
                   <span className="flex whitespace-nowrap items-center">
                     with (
                     <Image
-                      src="/images/svgicons/AvatarGroup.svg"
+                      src="/images/hero/HeroAvatar.png"
                       alt="Hosting Excellence"
                       width={104}
                       height={40}
+                      priority
                     />{" "}
                     )
                   </span>
@@ -144,11 +145,12 @@ const Hero = () => {
             <div className="flex flex-col items-start  lg:pt-16">
               <div className="xl:flex items-start justify-center hidden relative group">
                 <Image
-                  src="/images/hero/home-main.png"
+                  src="/images/hero/hero-main1.png"
                   width={2000}
                   height={2000}
                   className="z-[1] h-[296px] "
                   alt="guy showing best hosting"
+                  priority
                 />
                 <Link
                   href="cloud-hosting"
@@ -197,11 +199,12 @@ const Hero = () => {
               </div>
               <div className="xl:flex items-start justify-center hidden relative">
                 <Image
-                  src="/images/hero/hero-main1.svg"
+                  src="/images/hero/hero-main2.png"
                   width={2000}
                   height={2000}
                   className="z-[1]"
                   alt="guy showing best hosting"
+                  priority
                 />
               </div>
             </div>
