@@ -572,7 +572,7 @@ const cloudThikka = [
       },
       {
         title: "cPanel",
-        subtitle: "+ 1 Click Installe",
+        subtitle: "+ 1 Click Installer",
         icon: "/images/svgicons/cPanel.svg",
       },
       {
@@ -733,7 +733,7 @@ const cloudBabaal = [
       },
       {
         title: "cPanel",
-        subtitle: "+ 1 Click Installe",
+        subtitle: "+ 1 Click Installer",
         icon: "/images/svgicons/cPanel.svg",
       },
       {
@@ -894,7 +894,7 @@ const cloudRamro = [
       },
       {
         title: "cPanel",
-        subtitle: "+ 1 Click Installe",
+        subtitle: "+ 1 Click Installer",
         icon: "/images/svgicons/cPanel.svg",
       },
       {
