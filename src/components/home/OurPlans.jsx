@@ -7,7 +7,7 @@ import { MoveUpRight } from "lucide-react";
 
 function OurPlans() {
   return (
-    <div className="container pt-40 xl:pt-56">
+    <div className="container pt-[60px]">
       <div className="w-full flex flex-col items-center justify-center my-20">
         <h2
           className={

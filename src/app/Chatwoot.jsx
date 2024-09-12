@@ -1,8 +1,13 @@
-"use client"
+"use client";
 
-import React from 'react'
+import React from "react";
 
 const Chatwoot = () => {
+  window.chatwootSettings = {
+    position: "right",
+    type: "expanded_bubble",
+    launcherTitle: "Chat with us",
+  };
   (function (d, t) {
     var BASE_URL = "https://chat.nestnepal.com";
     var g = d.createElement(t),
@@ -18,10 +23,7 @@ const Chatwoot = () => {
       });
     };
   })(document, "script");
-  
-  return (
-    <div></div>
-  )
-}
+  return <div></div>;
+};
 
-export default Chatwoot
+export default Chatwoot;
