@@ -21,7 +21,7 @@ export const metadata = {
 
   title: "Nodejs Hosting in Nepal | Best Nodejs Hosting - Nest Nepal",
   keyword:
-    "nodejs hosting in nepal, javascript hosting in nepal, express js hosting in nepal, react hosting in nepal, mern stack hosting in nepal, best nodejs hosting in nepal",
+    "Python hosting in Nepal, web hosting, server hosting, Python web applications, Django Hosting in Nepal, Django web hosting, Django host, Flask, WSGI, Python hosting plans, Python hosting providers, reliable hosting, fast hosting, affordable hosting",
   description:
     "Deploy Node.js or MERN stack apps with Nest Nepal in minutes. Start with basic Node.js hosting and scale up to dedicated servers as your needs grow.",
   alternates: {

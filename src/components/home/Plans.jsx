@@ -344,7 +344,7 @@ function Plans() {
                   <>
                     {cloudThikka.map((item, index) => (
                       <ul key={index} className="space-y-1 mt-4">
-                        <h1 className="font-semibold">{item?.title}</h1>
+                        <h3 className="font-semibold">{item?.title}</h3>
                         {item.description.map((desc, descIndex) => (
                           <li
                             key={descIndex}
@@ -405,7 +405,7 @@ function Plans() {
                 >
                   {cloudBabaal.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
-                      <h1 className="font-semibold">{item?.title}</h1>
+                      <h3 className="font-semibold">{item?.title}</h3>
                       {item.description.map((desc, descIndex) => (
                         <li
                           key={descIndex}
@@ -464,7 +464,7 @@ function Plans() {
                   <>
                     {cloudRamro.map((item, index) => (
                       <ul key={index} className="space-y-1 mt-4">
-                        <h1 className="font-semibold">{item?.title}</h1>
+                        <h3 className="font-semibold">{item?.title}</h3>
                         {item.description.map((desc, descIndex) => (
                           <li
                             key={descIndex}
