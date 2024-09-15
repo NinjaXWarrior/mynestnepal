@@ -29,7 +29,7 @@ export const metadata = {
 
   title: "Tomcat Hosting in Nepal | Best Tomcat Hosting - Nest Nepal",
   keyword:
-    "tomcat hosting in nepal, java hosting in nepal, apache hosting in nepal, tomcat apache hosting in nepal",
+    "Tomcat Nepal, Java Hosting Nepal, Tomcat Hosting, Nepal Web Hosting, Tomcat Server, Java Tomcat Nepal, Tomcat VPS, Nepal Tomcat, Tomcat Cloud, Web Hosting Nepal, Tomcat Solutions, Tomcat Plans, Tomcat Services, Nepal Java Hosting, Tomcat Hosting Plan",
   description:
     "Buy Tomcat Hosting in Nepal from Nest Nepal and enjoy high-performance server capabilities. Get affordable prices and reliable service for your web applications.",
   alternates: {

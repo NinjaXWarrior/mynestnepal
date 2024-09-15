@@ -52,7 +52,7 @@ const Hero = () => {
                 </h1>
               </div>
 
-              <h2
+              <h1
                 class={
                   "w-full mt-3 mb-3 font-[600] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[32px] md:text-left lg:text-left relative leading-[48px] non-italic text-[#242424] " +
                   sourceserifprofont
@@ -76,7 +76,7 @@ const Hero = () => {
                   </span>
                   Nest Nepal.
                 </div>
-              </h2>
+              </h1>
               <p
                 class={
                   "mt-2 w-full lg:w-4/5 lg:text-left md:text-left leading-6 text-[#393939] " +

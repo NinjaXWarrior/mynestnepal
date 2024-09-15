@@ -79,14 +79,14 @@ function EachPlans({
         >
           {planTitle}
         </div>
-        <h3
+        <h2
           className={
             "px-5 pt-4 pb-1 text-start font-semibold text-xl text-[#242424]" +
             poppinsfont
           }
         >
           {productTitle}
-        </h3>
+        </h2>
         <div
           className={`px-5 ${bgColor} flex flex-col items-start w-full h-full rounded-[4px] `}
         >
