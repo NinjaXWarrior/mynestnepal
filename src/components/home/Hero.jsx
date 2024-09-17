@@ -145,17 +145,17 @@ const Hero = () => {
             <div className="flex flex-col items-start  lg:pt-16">
               <div className="xl:flex items-start justify-center hidden relative group">
                 <Image
-                  src="/images/hero/hero-main1.png"
+                  src="/images/hero/heroImageMain.png"
                   width={2000}
                   height={2000}
-                  className="z-[1] h-[296px] "
+                  className="z-[1] object-contain"
                   alt="guy showing best hosting"
                   priority
                 />
                 <Link
                   href="cloud-hosting"
                   className={
-                    " absolute hidden group-hover:flex top-7 left-7 hover:bg-white/20 transition-all duration-300 text-white px-4 py-1 rounded-3xl border z-[2] gap-2 " +
+                    " absolute  ease-in-out opacity-0 group-hover:opacity-100 flex top-7 left-7 hover:bg-white/20 transition-all duration-500 text-white px-4 py-1 rounded-3xl border z-[2] gap-2 " +
                     poppinsfont
                   }
                 >
@@ -199,7 +199,7 @@ const Hero = () => {
               </div>
               <div className="xl:flex items-start justify-center hidden relative">
                 <Image
-                  src="/images/hero/hero-main2.png"
+                  src="/images/hero/heroimage2.png"
                   width={2000}
                   height={2000}
                   className="z-[1]"
