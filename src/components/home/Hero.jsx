@@ -183,7 +183,7 @@ const Hero = () => {
                     poppinsfont
                   }
                 >
-                  <h1 className="text-white font-semibold text-[24px] leading-[132%] ">
+                  <h1 className="text-white font-semibold text-[22px] leading-[132%] ">
                     Get Premium Cloud Hosting <br /> for Just{" "}
                     <span className="text-[#00D790]"> Rs. 449/Month</span>
                   </h1>
