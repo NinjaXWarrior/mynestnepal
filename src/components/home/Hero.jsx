@@ -145,7 +145,7 @@ const Hero = () => {
             <div className="flex flex-col items-start  lg:pt-16">
               <div className="xl:flex items-start justify-center hidden relative group">
                 <Image
-                  src="/images/hero/heroImageMain.png"
+                  src="/images/hero/heroImageMain11.png"
                   width={2000}
                   height={2000}
                   className="z-[1] object-contain"
@@ -188,10 +188,10 @@ const Hero = () => {
                     <span className="text-[#00D790]"> Rs. 449/Month</span>
                   </h1>
                   <div className={" flex gap-[10px] text-xs " + poppinsfont}>
-                    <div className="bg-[#404040] transition-all duration-500 cursor-pointer text-white rounded-3xl px-6 py-2">
+                    <div className="bg-[#404040] transition-all duration-500 text-white rounded-3xl px-6 py-2">
                       Limitless Scalability
                     </div>
-                    <div className="bg-[#404040] transition-all duration-500 cursor-pointer text-white rounded-3xl px-6 py-2">
+                    <div className="bg-[#404040] transition-all duration-500 text-white rounded-3xl px-6 py-2">
                       Ironclad Security
                     </div>
                   </div>
