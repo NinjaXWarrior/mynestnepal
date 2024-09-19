@@ -53,7 +53,12 @@ export default async function page() {
       <WeLoveHelping />
       <Comparison />
       <div id="whynest">
-        <BenefitsHeader />
+        <BenefitsHeader
+          buttonTitle="Navigating The Perks"
+          title1="Cloud Hosting"
+          title2="with Nest Nepal."
+          description="Transform Your Online Presence with Nest Nepal's Cloud Hosting: Enjoy Unrivaled Reliability, Exceptional Speed, and Robust Security for Optimal Performance and Success."
+        />
         <RightLeft
           subtitle="#1"
           title="Your Online Store powered by Cloud."
