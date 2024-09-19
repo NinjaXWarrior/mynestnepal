@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useMemo, useEffect, useState } from "react";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 
-import whmcsData from "../../../../../data/whmcs.json"
+import whmcsData from "../../../../../data/whmcs.json";
 
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
@@ -19,6 +19,7 @@ import {
 } from "@/utils/date.util";
 
 import ComparisonHeader from "./ComparisonHeader";
+import { schoolbellFont } from "@/components/font/schoolbell";
 
 function Comparision() {
   const [planData, setPlanData] = useState([
@@ -67,7 +68,8 @@ function Comparision() {
         annually: 0,
         triennially: 0,
       },
-      planLink: "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro",
+      planLink:
+        "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro",
       feaures: [
         "5",
         "-",
@@ -104,7 +106,8 @@ function Comparision() {
         annually: 0,
         triennially: 0,
       },
-      planLink: "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal",
+      planLink:
+        "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal",
       feaures: [
         "Unlimited",
         "✓",
@@ -236,15 +239,15 @@ function Comparision() {
       <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
         <div
           className={
-            "flex bg-[#F4F4F4] rounded-[2px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+            "flex bg-[#F4F4F4] rounded-[2px] sm:rounded-[110px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
             poppinsfont
           }
         >
           <div
             className={
               billingCycle === "monthly"
-                ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                ? "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                : "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
             }
             onClick={() => setBillingCycle("monthly")}
           >
@@ -253,8 +256,8 @@ function Comparision() {
           <div
             className={
               billingCycle === "annually"
-                ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                ? "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                : "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
             }
             onClick={() => setBillingCycle("annually")}
           >
@@ -263,8 +266,8 @@ function Comparision() {
           <div
             className={
               billingCycle === "triennially"
-                ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                ? "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
+                : "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
             }
             onClick={() => setBillingCycle("triennially")}
           >
@@ -273,16 +276,32 @@ function Comparision() {
           <div>
             <Image
               src="/images/other/bestdeal.png"
-              alt="70% off"
               width={100}
               height={20}
-              className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
+              className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px] sm:hidden"
+              alt="70% off"
             />
-            <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
+            <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1] sm:hidden">
+              70% off{" "}
+            </div>
+            <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0 sm:hidden">
               70% off
             </div>
-            <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
-              70% off
+
+            <Image
+              src="/images/other/arrow.png"
+              width={70}
+              height={40}
+              className="hidden sm:block absolute top-[10px] -right-[60px] sm:-right-[65px] h-[30px] sm:h-[40px] object-contain"
+              alt="70% off"
+            />
+            <div
+              className={
+                `hidden sm:block  absolute top-0 -right-[140px] sm:-right-[175px] h-[40px] object-contain text-[#707070] sm:text-[18px] ` +
+                schoolbellFont
+              }
+            >
+              Flat 70% off on <br /> Tri-annually Plan
             </div>
           </div>
         </div>

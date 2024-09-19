@@ -50,7 +50,13 @@ function page() {
       <BenefitsOfWeb />
       <WeLoveHelping />
       <Comparison />
-      <BenefitsHeader />
+      <BenefitsHeader
+        buttonTitle="Navigating The Perks"
+        title1="Web Hosting"
+        title2="with Nest Nepal"
+        description="Seamlessly integrate web hosting solutions with Nest Nepal's services to empower
+        your online presence, enhance operational productivity & benefit from our expert Support."
+      />
       <BestNepaliHosting />
       <StandardOnAll />
       <DomainSearch />

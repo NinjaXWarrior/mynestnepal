@@ -1,6 +1,7 @@
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { poppinsfont } from "../font/poppins";
 
 function WeLoveHelping() {
   return (
@@ -25,6 +26,14 @@ function WeLoveHelping() {
           </div>
           <div className="flex items-center justify-center lg:ms-20 py-10">
             <div className="flex-column">
+              <div
+                className={
+                  "text-[#1818B3] px-2 py-1 mt-5 mb-3 rounded-lg border border-[#1818b3] w-fit " +
+                  poppinsfont
+                }
+              >
+                Nurturing Support Team
+              </div>
               <h2 className="font-[700] text-[40px] lg:text-[46px] leading-[54px] text-[#1D2A3B] max-w-[700px]">
                 Our hosting support team is always available to help.
               </h2>

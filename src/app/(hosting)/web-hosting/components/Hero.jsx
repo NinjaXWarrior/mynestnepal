@@ -117,8 +117,10 @@ const Hero = () => {
                   </div>
                 </div>
               </div>
-              <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+              <div className=" grid grid-cols-2 md:grid-cols-4 mt-10">
+                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark ">
+                  <div className="absolute top-16 -left-[30%] bg-gradient-to-l from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
+                  <div className="absolute bottom-16 -left-[30%] bg-gradient-to-l from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
@@ -140,7 +142,9 @@ const Hero = () => {
                     High Performance and Speed
                   </div>
                 </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark">
+                  <div className="absolute top-16 left-0 w-[130%] md:w-full bg-gradient-to-r from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] h-[2px] "></div>
+                  <div className="absolute bottom-16 w-[130%] md:w-full left-0  bg-gradient-to-r from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] h-[2px] "></div>
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
@@ -162,7 +166,9 @@ const Hero = () => {
                     Witness the power of Hosting
                   </div>
                 </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark">
+                  <div className="absolute top-16 -left-[30%] md:left-0 bg-gradient-to-l from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] w-[130%] md:w-full h-[2px] "></div>
+                  <div className="absolute bottom-16 -left-[30%] md:left-0 bg-gradient-to-l from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] w-[130%] md:w-full h-[2px] "></div>
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
@@ -184,7 +190,9 @@ const Hero = () => {
                     99% Uptime Guarantee
                   </div>
                 </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark">
+                  <div className="absolute top-16 left-0 bg-gradient-to-r from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
+                  <div className="absolute bottom-16 left-0 bg-gradient-to-r from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
