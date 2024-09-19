@@ -52,7 +52,12 @@ export default async function page() {
       <WeLoveHelping />
       <Comparison />
       <div id="whynest">
-        <BenefitsHeader />
+        <BenefitsHeader
+          buttonTitle="Navigating The Perks"
+          title1="Wordpress Hosting"
+          title2="with Nest Nepal."
+          description="Experience Enhanced Digital Presence and Superior Performance with Nest Nepal's WordPress Hosting: Offering Unmatched Reliability, Blazing Fast Speeds, and Robust Security to Power Your Online Success."
+        />
         <RightLeft
           subtitle="#1"
           title="Your Online Store powered by WooCommerce."

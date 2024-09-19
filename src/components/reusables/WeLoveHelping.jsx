@@ -28,7 +28,7 @@ function WeLoveHelping() {
             <div className="flex-column">
               <div
                 className={
-                  "text-[#1818B3] px-2 py-1 mt-5 rounded-lg border border-[#1818b3] w-fit " +
+                  "text-[#1818B3] px-2 py-1 mt-5 mb-3 rounded-lg border border-[#1818b3] w-fit " +
                   poppinsfont
                 }
               >

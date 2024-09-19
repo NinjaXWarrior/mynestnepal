@@ -13,7 +13,7 @@ const Benefits = () => {
           title2="of Best Web Hosting"
           description="Get top-tier performance, enhanced security, and reliable 24/7 support for your WordPress site, providing a seamless and protected online experience for your visitors."
         />
-        <div className="relative grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-x-14 md:gap-y-28 mt-24">
+        <div className="relative grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-x-14 md:gap-y-28 mt-[60px]">
           <div className="hidden absolute top-[46%] transform -translate-y-[46%] w-full bg-[#E3E3E3] h-[2px] md:flex justify-center items-center"></div>
           {benefits.map((item, index) => (
             <div
