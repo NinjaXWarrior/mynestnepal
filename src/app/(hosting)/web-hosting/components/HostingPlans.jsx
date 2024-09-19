@@ -585,7 +585,7 @@ const webEssential = [
         icon: "/images/svgicons/dataCenter.svg",
       },
       {
-        title: "Control Panel",
+        title: "Direct Admin Panel",
         subtitle: "",
         icon: "/images/svgicons/i15.svg",
       },
@@ -651,7 +651,7 @@ const webEssential = [
       },
       {
         title: "Free SSL Certificate",
-        subtitle: "(Rs. 4490/yr value)",
+        subtitle: "(Rs. 4,490/yr value)",
         icon: "/images/svgicons/i2.svg",
       },
     ],
@@ -701,12 +701,12 @@ const webPlus = [
     title: "",
     description: [
       {
-        title: "US, Europe Data Center",
+        title: "US, UK Data Center",
         subtitle: "",
         icon: "/images/svgicons/dataCenter.svg",
       },
       {
-        title: "Control Panel",
+        title: "cPanel Control Panel",
         subtitle: "",
         icon: "/images/svgicons/cPanel.svg",
       },
@@ -772,7 +772,7 @@ const webPlus = [
       },
       {
         title: "Free SSL Certificate",
-        subtitle: "(Rs. 4490/yr value)",
+        subtitle: "(Rs. 4,490/yr value)",
         icon: "/images/svgicons/i2.svg",
       },
     ],
@@ -822,12 +822,12 @@ const webPro = [
     title: "",
     description: [
       {
-        title: "US, Europe Data Center",
+        title: "US, UK Center",
         subtitle: "",
         icon: "/images/svgicons/dataCenter.svg",
       },
       {
-        title: "Control Panel",
+        title: "cPanel Control Panel",
         subtitle: "",
         icon: "/images/svgicons/cPanel.svg",
       },
@@ -893,7 +893,7 @@ const webPro = [
       },
       {
         title: "Free SSL Certificate",
-        subtitle: "(Rs. 4490/yr value)",
+        subtitle: "(Rs. 4,490/yr value)",
         icon: "/images/svgicons/i2.svg",
       },
     ],
@@ -943,12 +943,12 @@ const webUltimate = [
     title: "",
     description: [
       {
-        title: "US, Europe Data Center",
+        title: "US, UK Data Center",
         subtitle: "",
         icon: "/images/svgicons/dataCenter.svg",
       },
       {
-        title: "Control Panel",
+        title: "cPanel Control Panel",
         subtitle: "",
         icon: "/images/svgicons/cPanel.svg",
       },
@@ -1014,7 +1014,7 @@ const webUltimate = [
       },
       {
         title: "Free SSL Certificate",
-        subtitle: "(Rs. 4490/yr value)",
+        subtitle: "(Rs. 4,490/yr value)",
         icon: "/images/svgicons/i2.svg",
       },
     ],

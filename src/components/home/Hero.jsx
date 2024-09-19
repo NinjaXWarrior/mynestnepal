@@ -185,7 +185,7 @@ const Hero = () => {
                 >
                   <h1 className="text-white font-semibold text-[22px] leading-[132%] ">
                     Get Premium Cloud Hosting <br /> for Just{" "}
-                    <span className="text-[#00D790]"> Rs. 449/Month</span>
+                    <span className="text-[#00D790]"> Rs. 150/Month</span>
                   </h1>
                   <div className={" flex gap-[10px] text-xs " + poppinsfont}>
                     <div className="bg-[#404040] transition-all duration-500 text-white rounded-3xl px-6 py-2">
