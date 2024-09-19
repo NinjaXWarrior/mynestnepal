@@ -42,14 +42,14 @@ const Hero = () => {
           <div className="md:container grid grid-cols-1 xl:grid-cols-2 w-full">
             <div className="flex flex-col items-start justify-center lg:pt-16 lg:pb-28 md:px-6">
               <div className="relative w-fit ">
-                <h1
+                <h2
                   className={
                     "whitespace-nowrap bg-gradient-to-r from-[#1818B3]/20 to-[#FFFFFF] font-[500]  leading-[21px] text-[14px] text-[#1818B3] px-6 py-2 w-fit  " +
                     poppinsfont
                   }
                 >
                   HOSTING IN NEPAL
-                </h1>
+                </h2>
               </div>
 
               <h1
@@ -183,10 +183,10 @@ const Hero = () => {
                     poppinsfont
                   }
                 >
-                  <h1 className="text-white font-semibold text-[22px] leading-[132%] ">
+                  <h2 className="text-white font-semibold text-[22px] leading-[132%] ">
                     Get Premium Cloud Hosting <br /> for Just{" "}
                     <span className="text-[#00D790]"> Rs. 150/Month</span>
-                  </h1>
+                  </h2>
                   <div className={" flex gap-[10px] text-xs " + poppinsfont}>
                     <div className="bg-[#404040] transition-all duration-500 text-white rounded-3xl px-6 py-2">
                       Limitless Scalability
