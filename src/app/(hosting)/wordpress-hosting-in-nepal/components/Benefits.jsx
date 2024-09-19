@@ -14,7 +14,7 @@ const Benefits = () => {
           description="Get top-tier performance, enhanced security, and reliable 24/7 support for your WordPress site, providing a seamless and protected online experience for your visitors."
         />
         <div className="relative grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-x-14 md:gap-y-28 mt-[60px]">
-          <div className="hidden absolute top-[46%] transform -translate-y-[46%] w-full bg-[#E3E3E3] h-[2px] md:flex justify-center items-center"></div>
+          <div className="hidden absolute top-[50%] transform -translate-y-[46%] w-full bg-[#E3E3E3] h-[2px] md:flex justify-center items-center"></div>
           {benefits.map((item, index) => (
             <div
               key={index}
@@ -55,22 +55,22 @@ export default Benefits;
 const benefits = [
   {
     title: "Enhanced Security Features",
-    description: `Protect your Website with advanced security, including updates, firewalls, and malware scanning.`,
+    description: `Protect your WordPress site with advanced security, including updates, firewalls, and malware scanning.`,
     icon: "/images/wordpress/i4.png",
   },
   {
-    title: "Cost-Effective Plans",
-    description: `Benefit from affordable hosting plans offering high-quality performance and excellent value for your investment.`,
-    icon: "/images/web-hosting/i8.png",
+    title: "Regular Backups & Restores",
+    description: `Keep your content safe with automatic daily backups and easy restore options. Ensure your data is always secure and recoverable in case of any issues.`,
+    icon: "/images/wordpress/i5.png",
   },
   {
-    title: "Scalable Resources",
-    description: `Easily scale hosting resources with flexible adjustments to handle growing traffic and data needs.`,
-    icon: "/images/web-hosting/i9.png",
+    title: "Enhanced SEO Performance",
+    description: `Boost SEO with optimized hosting for faster page speed and improved site performance.`,
+    icon: "/images/wordpress/i6.png",
   },
   {
-    title: "Reliable Uptime",
-    description: `Experience minimal downtime and maximum availability with our reliable web hosting solutions, ensuring your website remains accessible to visitors around the clock.`,
+    title: "Reliable Uptime Guarantees",
+    description: `Enjoy exceptional uptime and consistent performance with our reliable hosting for a dependable online experience.`,
     icon: "/images/wordpress/i7.png",
   },
   {
@@ -79,8 +79,8 @@ const benefits = [
     icon: "/images/wordpress/i8.png",
   },
   {
-    title: " Fast Loading Speeds",
-    description: `Enjoy quick page load times with optimized server performance, providing a smooth and efficient user experience that keeps visitors engaged.`,
-    icon: "/images/web-hosting/i10.png",
+    title: "Simplified Management",
+    description: `Effortlessly manage your WordPress site with user-friendly tools and intuitive controls for streamlined operations.`,
+    icon: "/images/wordpress/i9.png",
   },
 ];

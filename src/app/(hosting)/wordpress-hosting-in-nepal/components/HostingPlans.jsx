@@ -559,7 +559,7 @@ const wordpressRegular = [
     description: [
       {
         title: "",
-        subtitle: "Free .com/.net/.org Domain",
+        subtitle: "Free .com Domain",
         icon: "/images/svgicons/i13.svg",
       },
       {
