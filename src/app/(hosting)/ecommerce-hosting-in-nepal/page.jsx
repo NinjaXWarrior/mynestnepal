@@ -16,6 +16,7 @@ import AfterHero from "@/components/reusables/AfterHero";
 import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import BenefitsHeader from "./components/BenefitsHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -52,6 +53,12 @@ export default async function page() {
       <WeLoveHelping />
       <Comparison />
       <div id="whynest">
+        <BenefitsHeader
+          buttonTitle="Navigating The Perks"
+          title1="Ecommerce Hosting"
+          title2="with Nest Nepal."
+          description="Experience Enhanced Digital Presence and Superior Performance with Nest Nepal's WordPress Hosting: Offering Unmatched Reliability, Blazing Fast Speeds, and Robust Security to Power Your Online Success."
+        />
         <RightLeft
           subtitle="#1"
           title="Made for Loads & Traffic Spikes"
