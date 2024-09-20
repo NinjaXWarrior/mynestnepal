@@ -250,7 +250,9 @@ function HostingPlans() {
                 >
                   {basic.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
-                      <h3 className="font-semibold">{item?.title}</h3>
+                      <h3 className={`${item?.bgColor} font-semibold w-fit `}>
+                        {item?.title}
+                      </h3>
                       {item?.description?.map((desc, descIndex) => (
                         <li
                           key={descIndex}
@@ -290,7 +292,9 @@ function HostingPlans() {
                 >
                   {extreme.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
-                      <h3 className="font-semibold">{item?.title}</h3>
+                      <h3 className={`font-semibold ${item?.bgColor} w-fit`}>
+                        {item?.title}
+                      </h3>
                       {item?.description?.map((desc, descIndex) => (
                         <li
                           key={descIndex}
@@ -330,7 +334,9 @@ function HostingPlans() {
                 >
                   {starter.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
-                      <h3 className="font-semibold">{item?.title}</h3>
+                      <h3 className={`font-semibold ${item?.bgColor} w-fit`}>
+                        {item?.title}
+                      </h3>
                       {item?.description?.map((desc, descIndex) => (
                         <li
                           key={descIndex}
@@ -435,6 +441,7 @@ const basic = [
   },
   {
     title: "Dedicated vCPU: 2 Cores",
+    bgColor: "bg-[#FFEEA9]",
   },
   {
     title: "Dedicated LVE RAM: 2 GB",
@@ -517,6 +524,7 @@ const starter = [
   },
   {
     title: "Dedicated vCPU: 2 Cores",
+    bgColor: "bg-[#FFEEA9]",
   },
   {
     title: "Dedicated LVE RAM: 2 GB",
@@ -599,6 +607,7 @@ const extreme = [
   },
   {
     title: "Dedicated vCPU: 4 Cores",
+    bgColor: "bg-[#FFEEA9]",
   },
   {
     title: "Dedicated LVE RAM: 4 GB",

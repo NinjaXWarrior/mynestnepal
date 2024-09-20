@@ -1,35 +1,49 @@
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { poppinsfont } from "@/components/font/poppins";
+import Image from "next/image";
 import React from "react";
+import BenefitsHeader from "./BenefitsHeader";
 
 const Benefits = () => {
   return (
-    <div className="container w-full my-12 max-w-[1300px]" id="benefits">
-      <div className="text-[20px] font-[400] bg-[#F2F2F2] text-center border-collapse">
-        <div className="grid grid-cols-2 md:grid-cols-3 divide-x-2 divide-y-2">
-          <h2
-            className={
-              "text-[48px] font-[700] col-span-2 md:col-span-3 bg-white pb-6 " +
-              sourceserifprofont
-            }
-          >
-            Benefits of <span className="text-primaryBlue">VPS</span> Hosting
-          </h2>
-
-          <div className="py-5 px-1">Enhanced Performance</div>
-          <div className="py-5 px-1">Scalability</div>
-          <div className="py-5 px-1">Reliability</div>
-
-          <div className="py-5 px-1">Customization</div>
-          <div className="py-5 px-1">Quick Deployment</div>
-          <div className="py-5 px-1">Cost-Effective</div>
-
-          <div className="py-5 px-1">Security</div>
-          <div className="py-5 px-1">Dedicated IP Address</div>
-          <div className="py-5 px-1">Flexibility</div>
-
-          <div className="py-5 px-1">Root Access</div>
-          <div className="py-5 px-1">Resource Allocation</div>
-          <div className="py-5 px-1">Ease of Management</div>
+    <div className="container w-full mt-14 mb-16 max-w-[1300px]" id="benefits">
+      <div className="text-[20px] font-[400] text-center ">
+        <BenefitsHeader
+          buttonTitle="Benefits"
+          title1="Benefits"
+          title2="of VPS Hosting"
+          description="Maximize your website's efficiency, security, and flexibility with our innovative cloud hosting solutions. Designed for optimal performance and reliability, tailored to your specific needs."
+        />
+        <div className="relative grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-x-14 md:gap-y-28 mt-[60px]">
+          <div className="hidden absolute top-[50%] transform -translate-y-[46%] w-full bg-[#E3E3E3] h-[2px] md:flex justify-center items-center"></div>
+          {benefits.map((item, index) => (
+            <div
+              key={index}
+              className="flex flex-col gap-8 justify- items-center "
+            >
+              <Image
+                src={item?.icon}
+                width={60}
+                height={60}
+                className="w-[60px] h-[60px]"
+              />
+              <h1
+                className={
+                  `text-[20px] leading-[30px] font-semibold text-[#393939] ` +
+                  poppinsfont
+                }
+              >
+                {item?.title}
+              </h1>
+              <p
+                className={
+                  ` text-[18px] leading-[24px] font-[400px] text-[#707070] ` +
+                  poppinsfont
+                }
+              >
+                {item?.description}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
     </div>
@@ -37,3 +51,36 @@ const Benefits = () => {
 };
 
 export default Benefits;
+
+const benefits = [
+  {
+    title: "Quick Deployment",
+    description: `Accelerate Your Projects with Fast Development Solutions for Swift and Efficient Results`,
+    icon: "/images/vps/i1.png",
+  },
+  {
+    title: " Dedicated IP Address",
+    description: `Improve Email Deliverability and Security with a Dedicated IP Address`,
+    icon: "/images/vps/i2.png",
+  },
+  {
+    title: "Full Control and Customization",
+    description: `Root or administrative access allows for extensive customization and control over server settings and configurations.`,
+    icon: "/images/vps/i3.png",
+  },
+  {
+    title: "Cost-Effective Efficiency",
+    description: `Offers a middle ground between the affordability of shared hosting and the performance of dedicated hosting.`,
+    icon: "/images/cloud-hosting/i8.png",
+  },
+  {
+    title: " Dedicated Resources",
+    description: `Unlike shared hosting, VPS provides dedicated resources, ensuring that your performance is not affected by other users.`,
+    icon: "/images/cloud-hosting/i9.png",
+  },
+  {
+    title: "Automated Backups",
+    description: `VPS hosting offers automated backup solutions, ensuring data protection and easy recovery.`,
+    icon: "/images/vps/i4.png",
+  },
+];

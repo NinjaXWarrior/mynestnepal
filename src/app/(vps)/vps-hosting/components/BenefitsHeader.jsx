@@ -2,7 +2,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import React from "react";
 
-const BenefitsHeader = () => {
+const BenefitsHeader = ({ buttonTitle, title1, title2, description }) => {
   return (
     <div
       id="whynest"
@@ -14,7 +14,7 @@ const BenefitsHeader = () => {
           poppinsfont
         }
       >
-        Navigating The Perks
+        {buttonTitle}
       </div>
       <h2
         class={
@@ -22,7 +22,7 @@ const BenefitsHeader = () => {
           sourceserifprofont
         }
       >
-        <span className="text-primaryBlue">VPS Hosting</span> with Nest Nepal.
+        <span className="text-primaryBlue">{title1} </span> {title2}
       </h2>
 
       <div
@@ -31,10 +31,7 @@ const BenefitsHeader = () => {
           poppinsfont
         }
       >
-        Elevate your online presence with Nest Nepal's VPS Hosting. Experience
-        unparalleled performance, complete control over your server, and
-        unmatched reliability for your website's success and scalability in the
-        digital landscape.
+        {description}
       </div>
     </div>
   );

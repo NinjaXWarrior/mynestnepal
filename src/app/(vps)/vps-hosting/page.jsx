@@ -55,7 +55,12 @@ export default async function page() {
       <Comparison />
       <WorldMap />
       <div id="whynest">
-        <BenefitsHeader />
+        <BenefitsHeader
+          buttonTitle="Navigating The Perks"
+          title1="VPS Hosting"
+          title2="with Nest Nepal"
+          description="Elevate your online presence with Nest Nepal's VPS Hosting. Experience unparalleled performance, complete control over your server, and unmatched reliability for your website's success and scalability in the digital landscape."
+        />
         <RightLeft
           subtitle="Dedicated Resources"
           title="Your Choice of Dedicated Resources"
