@@ -132,7 +132,7 @@ function Hero() {
                     setIsModalOpen(true);
                   }}
                   className={
-                    "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#3B3B3B] hover:text-black transition-all duration-300 ease-in-out " +
+                    "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#3B3B3B] hover:border-[#3B3B3B] border border-transparent transition-all duration-300 ease-in-out " +
                     poppinsfont
                   }
                 >

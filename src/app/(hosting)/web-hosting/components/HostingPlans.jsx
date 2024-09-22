@@ -359,7 +359,9 @@ function HostingPlans() {
                   >
                     {webEssential?.map((item, index) => (
                       <ul key={index} className="space-y-1 mt-4">
-                        <h1 className={`${item?.bgColor} font-semibold`}>{item?.title}</h1>
+                        <h1 className={`${item?.bgColor} font-semibold`}>
+                          {item?.title}
+                        </h1>
                         {item?.description?.map((desc, descIndex) => (
                           <li
                             key={descIndex}
@@ -423,7 +425,9 @@ function HostingPlans() {
                   >
                     {webPlus?.map((item, index) => (
                       <ul key={index} className="space-y-1 mt-4">
-                        <h1 className={` ${item?.bgColor} font-semibold `}>{item?.title}</h1>
+                        <h1 className={` ${item?.bgColor} font-semibold `}>
+                          {item?.title}
+                        </h1>
                         {item?.description?.map((desc, descIndex) => (
                           <li
                             key={descIndex}
@@ -486,7 +490,9 @@ function HostingPlans() {
                   >
                     {webPro?.map((item, index) => (
                       <ul key={index} className="space-y-1 mt-4">
-                        <h3 className={`font-semibold ${item?.bgColor}`}>{item?.title}</h3>
+                        <h3 className={`font-semibold ${item?.bgColor}`}>
+                          {item?.title}
+                        </h3>
                         {item?.description?.map((desc, descIndex) => (
                           <li
                             key={descIndex}
@@ -550,7 +556,9 @@ function HostingPlans() {
                   >
                     {webUltimate?.map((item, index) => (
                       <ul key={index} className="space-y-1 mt-4">
-                        <h1 className={` font-semibold ${item?.bgColor}`}>{item?.title}</h1>
+                        <h1 className={` font-semibold ${item?.bgColor}`}>
+                          {item?.title}
+                        </h1>
                         {item?.description?.map((desc, descIndex) => (
                           <li
                             key={descIndex}
@@ -558,7 +566,9 @@ function HostingPlans() {
                           >
                             <img src={desc?.icon} alt="icons" />
                             <p className="text-sm">
-                              <span className={`font-semibold ${desc?.bgColor}`}>
+                              <span
+                                className={`font-semibold ${desc?.bgColor}`}
+                              >
                                 {desc?.title}
                               </span>
                               &nbsp;{desc?.subtitle}
@@ -701,7 +711,6 @@ const webEssential = [
   {
     title: "LVE RAM: 2 GB",
     bgColor: "bg-[#FFEEA9]",
-
   },
 ];
 
@@ -825,7 +834,6 @@ const webPlus = [
   {
     title: "LVE RAM: 2 GB",
     bgColor: "bg-[#FFEEA9]",
-
   },
 ];
 
@@ -949,7 +957,6 @@ const webPro = [
   {
     title: "LVE RAM: 4 GB",
     bgColor: "bg-[#FFEEA9]",
-
   },
 ];
 
@@ -1073,6 +1080,5 @@ const webUltimate = [
   {
     title: "LVE RAM: 4 GB",
     bgColor: "bg-[#FFEEA9]",
-
   },
 ];

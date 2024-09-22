@@ -20,33 +20,33 @@ function Hero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <section className="bg-[url('/images/python/hbg.png')] bg-contain bg-center bg-no-repeat px-4 lg:px-16 py-8 md:my-8 bg-[4F3F3F3]">
-        <div className="flex flex-col items-center justify-between min-h-[50vh] md:min-h-[60vh]">
+      <section className="bg-[url('/images/python/pythonHostingMain.png')] bg-contain bg-center bg-no-repeat px-4 lg:px-16 py-8 md:my-8 bg-[4F3F3F3]">
+        <div className="flex flex-col items-center min-h-[50vh] md:min-h-[60vh]">
           <h1
             class={
-              "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[32px] relative leading-[48px] non-italic text-[#363636] text-center max-w-[1000px] " +
+              "w-full mt-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[32px] relative leading-[48px] non-italic text-[#363636] text-center max-w-[1000px] " +
               sourceserifprofont
             }
           >
             Power Your Python Applications with Reliable and Scalable{" "}
             <span className="text-primaryBlue">Django Hosting</span>
           </h1>
-          <div className="flex flex-col items-center justify-center pb-4 md:pb-0">
+          <div className="flex flex-col items-center justify-center mt-8">
             <div
               className={
-                `text-[#707070] font-[400] text-[16px] text-center max-w-[500px] ` +
+                `text-[#707070] font-[400] text-[16px] text-center max-w-[500px]  ` +
                 poppinsfont
               }
             >
               Unleash the Power of Python and Django Hosting with Our Hosting
               Solutions for Your Business.
             </div>
-            <div className="flex gap-5 mt-8 items-center justify-center">
+            <div className="flex gap-5 items-center justify-center mt-8">
               <div>
                 <Link
                   href="#plans"
                   className={
-                    "bg-primaryBlue hover:bg-secondaryBlue text-white border border-primaryBlue md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
+                    "bg-primaryBlue hover:bg-secondaryBlue text-white border border-primaryBlue md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     poppinsfont
                   }
                 >
@@ -59,7 +59,7 @@ function Hero() {
                     setIsModalOpen(true);
                   }}
                   className={
-                    "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#3B3B3B] hover:text-black transition-all duration-300 ease-in-out " +
+                    "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#3B3B3B] hover:border-[#3B3B3B] border border-transparent transition-all duration-300 ease-in-out " +
                     poppinsfont
                   }
                 >

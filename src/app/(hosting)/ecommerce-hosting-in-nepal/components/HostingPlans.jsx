@@ -437,6 +437,11 @@ const basic = [
         subtitle: "Website",
         icon: "/images/svgicons/i13.svg",
       },
+      {
+        title:"",
+        subtitle:"Softaculous Installer",
+        icon:"/images/ecom/Softaculous.png"
+      }
     ],
   },
   {
@@ -520,6 +525,11 @@ const starter = [
         subtitle: "Website",
         icon: "/images/svgicons/i13.svg",
       },
+      {
+        title:"",
+        subtitle:"Softaculous Installer",
+        icon:"/images/ecom/Softaculous.png"
+      }
     ],
   },
   {
@@ -603,6 +613,11 @@ const extreme = [
         subtitle: "Website",
         icon: "/images/svgicons/i13.svg",
       },
+      {
+        title:"",
+        subtitle:"Softaculous Installer",
+        icon:"/images/ecom/Softaculous.png"
+      }
     ],
   },
   {
