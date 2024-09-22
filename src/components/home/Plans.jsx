@@ -653,6 +653,11 @@ const cloudThikka = [
         subtitle: "Website",
         icon: "/images/svgicons/i13.svg",
       },
+      {
+        title: "Anycast ",
+        subtitle: "Nameservers",
+        icon: "/images/svgicons/i13.svg",
+      },
     ],
   },
 ];
@@ -774,8 +779,8 @@ const cloudBabaal = [
     title: "Free",
     description: [
       {
-        title: "Free",
-        subtitle: ".COM/.NET.ORG Domain",
+        title: "Free .COM/.NET/.ORG ",
+        subtitle: "Domain",
         icon: "/images/svgicons/i13.svg",
       },
       {
@@ -812,6 +817,11 @@ const cloudBabaal = [
       {
         title: "Unlimited",
         subtitle: "Website",
+        icon: "/images/svgicons/i13.svg",
+      },
+      {
+        title: "Anycast ",
+        subtitle: "Nameservers",
         icon: "/images/svgicons/i13.svg",
       },
     ],
@@ -973,6 +983,11 @@ const cloudRamro = [
       {
         title: "5",
         subtitle: "Websites",
+        icon: "/images/svgicons/i13.svg",
+      },
+      {
+        title: "Anycast ",
+        subtitle: "Nameservers",
         icon: "/images/svgicons/i13.svg",
       },
     ],

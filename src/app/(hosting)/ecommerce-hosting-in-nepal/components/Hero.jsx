@@ -98,7 +98,7 @@ const Hero = () => {
                       setIsModalOpen(true);
                     }}
                     className={
-                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border hover:bg-[#3B3B3B] hover:text-[#F3F3F3] transition-all duration-300 ease-in-out " +
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#3B3B3B] hover:border-[#3B3B3B] border border-transparent transition-all duration-300 ease-in-out " +
                       poppinsfont
                     }
                   >
@@ -108,7 +108,9 @@ const Hero = () => {
                 </div>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
-              <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark">
+                <div className="absolute top-16 -left-[30%] bg-gradient-to-l from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
+                  <div className="absolute bottom-16 -left-[30%] bg-gradient-to-l from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
@@ -130,7 +132,9 @@ const Hero = () => {
                     Get Blazing Fast Performance
                   </div>
                 </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark">
+                <div className="absolute top-16 left-0 w-[130%] md:w-full bg-gradient-to-r from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] h-[2px] "></div>
+                  <div className="absolute bottom-16 w-[130%] md:w-full left-0  bg-gradient-to-r from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] h-[2px] "></div>
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
@@ -144,15 +148,13 @@ const Hero = () => {
                       poppinsfont
                     }
                   >
-                    <Image
-                      src="/images/ecom/hfi2.png"
-                      width={20}
-                      height={20}
-                    />{" "}
+                    <Image src="/images/ecom/hfi2.png" width={20} height={20} />{" "}
                     Tailored for Ecommerce
                   </div>
                 </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark">
+                <div className="absolute top-16 -left-[30%] md:left-0 bg-gradient-to-l from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] w-[130%] md:w-full h-[2px] "></div>
+                  <div className="absolute bottom-16 -left-[30%] md:left-0 bg-gradient-to-l from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] w-[130%] md:w-full h-[2px] "></div>
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
@@ -166,15 +168,13 @@ const Hero = () => {
                       poppinsfont
                     }
                   >
-                    <Image
-                      src="/images/ecom/hfi3.png"
-                      width={20}
-                      height={20}
-                    />{" "}
+                    <Image src="/images/ecom/hfi3.png" width={20} height={20} />{" "}
                     Automatic Backups
                   </div>
                 </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark">
+                <div className="absolute top-16 left-0 bg-gradient-to-r from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
+                  <div className="absolute bottom-16 left-0 bg-gradient-to-r from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
@@ -188,11 +188,7 @@ const Hero = () => {
                       poppinsfont
                     }
                   >
-                    <Image
-                      src="/images/ecom/hfi4.png"
-                      width={20}
-                      height={20}
-                    />{" "}
+                    <Image src="/images/ecom/hfi4.png" width={20} height={20} />{" "}
                     100% Support Guarantee
                   </div>
                 </div>

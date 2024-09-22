@@ -562,7 +562,10 @@ function HostingPlans() {
                 settings.
               </div>
               <div className="mt-4 flex items-center justify-between w-full">
-                <div className={`text-[#393939] font-[400] ${poppinsfont}`}>
+                <div
+                  className={`text-[#393939] font-[400] ${poppinsfont} flex items-center justify-center gap-2`}
+                >
+                  <i class="bi bi-check2 text-green-600 text-xl"></i>
                   vCore
                 </div>
                 <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
@@ -570,7 +573,10 @@ function HostingPlans() {
                 </div>
               </div>
               <div className="mt-2 flex items-center justify-between w-full">
-                <div className={`text-[#393939] font-[400] ${poppinsfont}`}>
+                <div
+                  className={`text-[#393939] font-[400] ${poppinsfont} flex items-center justify-center gap-2`}
+                >
+                  <i class="bi bi-check2 text-green-600 text-xl"></i>
                   RAM
                 </div>
                 <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
@@ -578,7 +584,10 @@ function HostingPlans() {
                 </div>
               </div>
               <div className="mt-2 flex items-center justify-between w-full">
-                <div className={`text-[#393939] font-[400] ${poppinsfont}`}>
+                <div
+                  className={`text-[#393939] font-[400] ${poppinsfont} flex justify-evenly items-center gap-2`}
+                >
+                  <i class="bi bi-check2 text-green-600 text-xl"></i>
                   SSD
                 </div>
                 <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
@@ -586,7 +595,10 @@ function HostingPlans() {
                 </div>
               </div>
               <div className="mt-2 flex items-center justify-between w-full">
-                <div className={`text-[#393939] font-[400] ${poppinsfont}`}>
+                <div
+                  className={`text-[#393939] font-[400] ${poppinsfont} flex items-center justify-center gap-2`}
+                >
+                  <i class="bi bi-check2 text-green-600 text-xl"></i>
                   IPV4 Address
                 </div>
                 <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
@@ -594,7 +606,10 @@ function HostingPlans() {
                 </div>
               </div>
               <div className="mt-2 flex items-center justify-between w-full">
-                <div className={`text-[#393939] font-[400] ${poppinsfont}`}>
+                <div
+                  className={`text-[#393939] font-[400] ${poppinsfont} flex justify-center items-center gap-2`}
+                >
+                  <i class="bi bi-check2 text-green-600 text-xl"></i>
                   Unmetered  Bandwidth
                 </div>
                 <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
@@ -604,7 +619,10 @@ function HostingPlans() {
                 </div>
               </div>
               <div className="mt-2 flex items-center justify-between w-full">
-                <div className={`text-[#393939] font-[400] ${poppinsfont}`}>
+                <div
+                  className={`text-[#393939] font-[400] ${poppinsfont} flex justify-center items-center gap-2`}
+                >
+                  <i class="bi bi-check2 text-green-600 text-xl"></i>
                   Root Access
                 </div>
                 <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
@@ -628,7 +646,10 @@ function HostingPlans() {
                 </div>
               </div> */}
               <div className="mt-2 flex items-center justify-between w-full">
-                <div className={`text-[#393939] font-[400] ${poppinsfont}`}>
+                <div
+                  className={`text-[#393939] font-[400] ${poppinsfont} flex justify-center items-center gap-2`}
+                >
+                  <i class="bi bi-check2 text-green-600 text-xl"></i>
                   Payment
                 </div>
                 <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
