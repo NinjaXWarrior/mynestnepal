@@ -774,8 +774,8 @@ const cloudBabaal = [
     title: "Free",
     description: [
       {
-        title: "Free",
-        subtitle: ".COM/.NET.ORG Domain",
+        title: "Free .COM/.NET/.ORG ",
+        subtitle: "Domain",
         icon: "/images/svgicons/i13.svg",
       },
       {

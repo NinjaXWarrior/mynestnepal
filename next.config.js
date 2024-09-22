@@ -45,6 +45,7 @@ const nextConfig = {
     NODEMAILER_HOST: process.env.NODEMAILER_HOST,
     RECAPTCHA_SECRET_KEY: process.env.RECAPTCHA_SECRET_KEY,
   },
+  output:"standalone",
   optimizeFonts: false,
 };
 

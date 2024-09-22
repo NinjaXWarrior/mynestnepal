@@ -917,6 +917,11 @@ const webPro = [
         icon: "/images/svgicons/i2.svg",
         bgColor: "bg-[#FFEEA9]",
       },
+      {
+        title: "Free .COM/.NET/.ORG",
+        subtitle: "Domain",
+        icon: "/images/svgicons/i13.svg",
+      },
     ],
   },
   {
@@ -1039,6 +1044,11 @@ const webUltimate = [
         subtitle: "(Rs. 4,490/yr value)",
         icon: "/images/svgicons/i2.svg",
         bgColor: "bg-[#FFEEA9]",
+      },
+      {
+        title: "Free .COM/.NET/.ORG",
+        subtitle: "Domain",
+        icon: "/images/svgicons/i13.svg",
       },
     ],
   },

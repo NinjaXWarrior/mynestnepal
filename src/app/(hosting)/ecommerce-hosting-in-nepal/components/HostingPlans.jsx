@@ -390,7 +390,7 @@ const basic = [
     title: "Database Support",
     description: [
       {
-        title: "10 MySQL",
+        title: "Unlimited",
         subtitle: "Databases",
         icon: "/images/svgicons/i18.svg",
       },
@@ -405,11 +405,7 @@ const basic = [
         subtitle: "SSL Certificate",
         icon: "/images/svgicons/i2.svg",
       },
-      {
-        title: "Free",
-        subtitle: "SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
+
       {
         title: "Free",
         subtitle: "Website Migration",
@@ -438,10 +434,10 @@ const basic = [
         icon: "/images/svgicons/i13.svg",
       },
       {
-        title:"",
-        subtitle:"Softaculous Installer",
-        icon:"/images/ecom/Softaculous.png"
-      }
+        title: "",
+        subtitle: "Softaculous Installer",
+        icon: "/images/ecom/Softaculous.png",
+      },
     ],
   },
   {
@@ -478,7 +474,7 @@ const starter = [
     title: "Database Support",
     description: [
       {
-        title: "10 MySQL",
+        title: "Unlimited",
         subtitle: "Databases",
         icon: "/images/svgicons/i18.svg",
       },
@@ -493,18 +489,14 @@ const starter = [
         subtitle: "SSL Certificate",
         icon: "/images/svgicons/i2.svg",
       },
-      {
-        title: "Free",
-        subtitle: "SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
+
       {
         title: "Free",
         subtitle: "Website Migration",
         icon: "/images/svgicons/i7.svg",
       },
       {
-        title: "Free",
+        title: "Free .com",
         subtitle: "Domain",
         icon: "/images/svgicons/i13.svg",
       },
@@ -526,10 +518,10 @@ const starter = [
         icon: "/images/svgicons/i13.svg",
       },
       {
-        title:"",
-        subtitle:"Softaculous Installer",
-        icon:"/images/ecom/Softaculous.png"
-      }
+        title: "",
+        subtitle: "Softaculous Installer",
+        icon: "/images/ecom/Softaculous.png",
+      },
     ],
   },
   {
@@ -566,7 +558,7 @@ const extreme = [
     title: "Database Support",
     description: [
       {
-        title: "10 MySQL",
+        title: "Unlimited",
         subtitle: "Databases",
         icon: "/images/svgicons/i18.svg",
       },
@@ -581,11 +573,7 @@ const extreme = [
         subtitle: "SSL Certificate",
         icon: "/images/svgicons/i2.svg",
       },
-      {
-        title: "Free",
-        subtitle: "SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
+
       {
         title: "Free",
         subtitle: "Website Migration",
@@ -614,10 +602,10 @@ const extreme = [
         icon: "/images/svgicons/i13.svg",
       },
       {
-        title:"",
-        subtitle:"Softaculous Installer",
-        icon:"/images/ecom/Softaculous.png"
-      }
+        title: "",
+        subtitle: "Softaculous Installer",
+        icon: "/images/ecom/Softaculous.png",
+      },
     ],
   },
   {
