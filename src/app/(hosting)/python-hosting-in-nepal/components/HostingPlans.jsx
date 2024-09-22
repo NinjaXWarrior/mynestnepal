@@ -295,10 +295,10 @@ function HostingPlans() {
               <Slider {...settings} ref={ref}>
                 {/* <!-- web essential plan starts here --> */}
                 <EachPlans
-                planTitle="Basic Plan"
-                planBg="bg-gradient-to-l from-[#363698] to-[#6262B5]"
-                priceColor="text-[#212121]"
-                border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
+                  planTitle="Basic Plan"
+                  planBg="bg-gradient-to-l from-[#363698] to-[#6262B5]"
+                  priceColor="text-[#212121]"
+                  border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Python Basic"
@@ -351,12 +351,12 @@ function HostingPlans() {
                     </ul>
                   ))}
                 </EachPlans>
-                  {/* <!-- web pro plan starts here --> */}
-                  <EachPlans
-                   planTitle="Best Selling"
-                   planBg="bg-gradient-to-r from-[#499636] to-[#1E9001]"
-                   priceColor="text-primaryBlue"
-                   border=" shadow-[0_3px_10px_rgb(0,0,0,0.2)] border-[#1818B3] "
+                {/* <!-- web pro plan starts here --> */}
+                <EachPlans
+                  planTitle="Best Selling"
+                  planBg="bg-gradient-to-r from-[#499636] to-[#1E9001]"
+                  priceColor="text-primaryBlue"
+                  border=" shadow-[0_3px_10px_rgb(0,0,0,0.2)] border-[#1818B3] "
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Python Advanced"
@@ -411,10 +411,10 @@ function HostingPlans() {
                 </EachPlans>
                 {/* <!-- web plus plan starts here --> */}
                 <EachPlans
-                 planTitle="Basic Standard"
-                 planBg="bg-gradient-to-l from-[#4545D6] to-[#3B3BD0]"
-                 priceColor="text-[#212121]"
-                 border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
+                  planTitle="Basic Standard"
+                  planBg="bg-gradient-to-l from-[#4545D6] to-[#3B3BD0]"
+                  priceColor="text-[#212121]"
+                  border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   bgColor="bg-white"
                   productTitle="Python Standard"
@@ -467,7 +467,6 @@ function HostingPlans() {
                     </ul>
                   ))}
                 </EachPlans>
-              
               </Slider>
             </SliderWrap>
           </div>
@@ -963,26 +962,7 @@ const pythonBasic = [
       },
     ],
   },
-  {
-    title: "Security",
-    description: [
-      {
-        title: "Immunify",
-        subtitle: "360",
-        icon: "/images/svgicons/i11.svg",
-      },
-      {
-        title: "",
-        subtitle: "Free SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "",
-        subtitle: "IP Blocker",
-        icon: "/images/svgicons/i20.svg",
-      },
-    ],
-  },
+
   {
     title: "Emails",
     description: [
@@ -1100,26 +1080,7 @@ const pythonStandard = [
       },
     ],
   },
-  {
-    title: "Security",
-    description: [
-      {
-        title: "Immunify",
-        subtitle: "360",
-        icon: "/images/svgicons/i11.svg",
-      },
-      {
-        title: "",
-        subtitle: "Free SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "",
-        subtitle: "IP Blocker",
-        icon: "/images/svgicons/i20.svg",
-      },
-    ],
-  },
+
   {
     title: "Emails",
     description: [
@@ -1236,26 +1197,7 @@ const pythonAdvanced = [
       },
     ],
   },
-  {
-    title: "Security",
-    description: [
-      {
-        title: "Immunify",
-        subtitle: "360",
-        icon: "/images/svgicons/i11.svg",
-      },
-      {
-        title: "",
-        subtitle: "Free SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "",
-        subtitle: "IP Blocker",
-        icon: "/images/svgicons/i20.svg",
-      },
-    ],
-  },
+
   {
     title: "Emails",
     description: [

@@ -523,26 +523,7 @@ const nodeBasic = [
       },
     ],
   },
-  {
-    title: "Security",
-    description: [
-      {
-        title: "Immunify",
-        subtitle: "360",
-        icon: "/images/svgicons/i11.svg",
-      },
-      {
-        title: "",
-        subtitle: "Free SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "",
-        subtitle: "IP Blocker",
-        icon: "/images/svgicons/i20.svg",
-      },
-    ],
-  },
+
   {
     title: "Emails",
     description: [
@@ -620,6 +601,11 @@ const nodeBasic = [
         subtitle: "Website",
         icon: "/images/svgicons/i13.svg",
       },
+      {
+        title: "Anycast ",
+        subtitle: "Nameservers",
+        icon: "/images/svgicons/i13.svg",
+      },
     ],
   },
 ];
@@ -655,26 +641,7 @@ const nodeStandard = [
       },
     ],
   },
-  {
-    title: "Security",
-    description: [
-      {
-        title: "Immunify",
-        subtitle: "360",
-        icon: "/images/svgicons/i11.svg",
-      },
-      {
-        title: "",
-        subtitle: "Free SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "",
-        subtitle: "IP Blocker",
-        icon: "/images/svgicons/i20.svg",
-      },
-    ],
-  },
+
   {
     title: "Emails",
     description: [
@@ -751,6 +718,11 @@ const nodeStandard = [
         subtitle: "Website",
         icon: "/images/svgicons/i13.svg",
       },
+      {
+        title: "Anycast ",
+        subtitle: "Nameservers",
+        icon: "/images/svgicons/i13.svg",
+      },
     ],
   },
 ];
@@ -786,26 +758,7 @@ const nodeAdvanced = [
       },
     ],
   },
-  {
-    title: "Security",
-    description: [
-      {
-        title: "Immunify",
-        subtitle: "360",
-        icon: "/images/svgicons/i11.svg",
-      },
-      {
-        title: "",
-        subtitle: "Free SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "",
-        subtitle: "IP Blocker",
-        icon: "/images/svgicons/i20.svg",
-      },
-    ],
-  },
+
   {
     title: "Emails",
     description: [
@@ -880,6 +833,11 @@ const nodeAdvanced = [
       {
         title: "Unlimited",
         subtitle: "Website",
+        icon: "/images/svgicons/i13.svg",
+      },
+      {
+        title: "Anycast ",
+        subtitle: "Nameservers",
         icon: "/images/svgicons/i13.svg",
       },
     ],

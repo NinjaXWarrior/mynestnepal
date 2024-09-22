@@ -609,7 +609,7 @@ const extreme = [
     ],
   },
   {
-    title: "Dedicated vCPU: 4 Cores",
+    title: "Dedicated vCPU: 2 Cores",
     bgColor: "bg-[#FFEEA9]",
   },
   {

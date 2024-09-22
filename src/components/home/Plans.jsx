@@ -653,6 +653,11 @@ const cloudThikka = [
         subtitle: "Website",
         icon: "/images/svgicons/i13.svg",
       },
+      {
+        title: "Anycast ",
+        subtitle: "Nameservers",
+        icon: "/images/svgicons/i13.svg",
+      },
     ],
   },
 ];
@@ -814,6 +819,11 @@ const cloudBabaal = [
         subtitle: "Website",
         icon: "/images/svgicons/i13.svg",
       },
+      {
+        title: "Anycast ",
+        subtitle: "Nameservers",
+        icon: "/images/svgicons/i13.svg",
+      },
     ],
   },
 ];
@@ -973,6 +983,11 @@ const cloudRamro = [
       {
         title: "5",
         subtitle: "Websites",
+        icon: "/images/svgicons/i13.svg",
+      },
+      {
+        title: "Anycast ",
+        subtitle: "Nameservers",
         icon: "/images/svgicons/i13.svg",
       },
     ],
