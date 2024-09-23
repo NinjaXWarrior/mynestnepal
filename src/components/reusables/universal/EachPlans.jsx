@@ -69,7 +69,10 @@ function EachPlans({
   return (
     <>
       <div
-        className={` border-[2px] ${border} md:mb-8 mx-3 md:mx-5 flex flex-col rounded-[4px] w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out ` + poppinsfont }
+        className={
+          ` border-[2px] ${border} md:mb-8 mx-3 flex flex-col rounded-[4px] w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out ` +
+          poppinsfont
+        }
       >
         <div
           className={

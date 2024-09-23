@@ -65,14 +65,14 @@ function HostingPlans() {
     arrows: false,
     responsive: [
       {
-        breakpoint: 1536,
+        breakpoint: 1140,
         settings: {
           slidesToShow: 3,
           slidesToScroll: 1,
         },
       },
       {
-        breakpoint: 1024,
+        breakpoint: 800,
         settings: {
           slidesToShow: 2,
           slidesToScroll: 1,
@@ -208,7 +208,7 @@ function HostingPlans() {
   return (
     <>
       <section class="mt-16 px-4 lg:px-16" id="plans">
-        <div class="container mx-auto">
+        <div class="container mx-auto px-0">
           <div class="mx-auto flex flex-col gap-4 items-center">
             <h2
               class={
@@ -650,16 +650,7 @@ const webEssential = [
         subtitle: "Backup",
         icon: "/images/svgicons/i4.svg",
       },
-      // {
-      //   title: "No Terminal",
-      //   subtitle: "Access",
-      //   icon: "/images/svgicons/i17.svg",
-      // },
-      // {
-      //   title: "No Python/Nodejs ",
-      //   subtitle: "Compatibility",
-      //   icon: "/images/svgicons/nodeJS.svg",
-      // },
+
       {
         title: "Free",
         subtitle: "1-click Wordpress install",
@@ -719,14 +710,14 @@ const webPlus = [
     title: "",
     description: [
       {
-        title: "US, UK Data Center",
+        title: "US & EU Data Center",
         subtitle: "",
         icon: "/images/svgicons/dataCenter.svg",
       },
       {
         title: "cPanel Control Panel",
         subtitle: "",
-        icon: "/images/svgicons/cPanel.svg",
+        icon: "/images/svgicons/cpanellogo.svg",
       },
       {
         title: "Private Data Center",
@@ -773,16 +764,7 @@ const webPlus = [
         subtitle: "Backup",
         icon: "/images/svgicons/i4.svg",
       },
-      // {
-      //   title: "No Terminal",
-      //   subtitle: "Access",
-      //   icon: "/images/svgicons/i17.svg",
-      // },
-      // {
-      //   title: "No Python/Nodejs ",
-      //   subtitle: "Compatibility",
-      //   icon: "/images/svgicons/nodeJS.svg",
-      // },
+
       {
         title: "Free",
         subtitle: "1-click Wordpress install",
@@ -842,14 +824,14 @@ const webPro = [
     title: "",
     description: [
       {
-        title: "US, UK Center",
+        title: "US & EU Center",
         subtitle: "",
         icon: "/images/svgicons/dataCenter.svg",
       },
       {
         title: "cPanel Control Panel",
         subtitle: "",
-        icon: "/images/svgicons/cPanel.svg",
+        icon: "/images/svgicons/cpanellogo.svg",
       },
       {
         title: "Private Data Center",
@@ -918,7 +900,7 @@ const webPro = [
         bgColor: "bg-[#FFEEA9]",
       },
       {
-        title: "Free Domain",
+        title: "Free .COM /.ORG /.NET Domain",
         subtitle: "",
         icon: "/images/svgicons/i13.svg",
         bgColor: "bg-[#FFEEA9]",
@@ -971,14 +953,14 @@ const webUltimate = [
     title: "",
     description: [
       {
-        title: "US, UK Data Center",
+        title: "US & EU Data Center",
         subtitle: "",
         icon: "/images/svgicons/dataCenter.svg",
       },
       {
         title: "cPanel Control Panel",
         subtitle: "",
-        icon: "/images/svgicons/cPanel.svg",
+        icon: "/images/svgicons/cpanellogo.svg",
       },
       {
         title: "Private Data Center",
@@ -1047,7 +1029,7 @@ const webUltimate = [
         bgColor: "bg-[#FFEEA9]",
       },
       {
-        title: "Free Domain",
+        title: "Free .COM /.ORG /.NET Domain",
         subtitle: "",
         icon: "/images/svgicons/i13.svg",
         bgColor: "bg-[#FFEEA9]",
