@@ -73,7 +73,7 @@ const Hero = () => {
           <div className="basis-full md:basis-8/12 mt-8 md:mt-0">
             {currentIndex !== null ? (
               <div>
-                <div className="hidden grids grid-cols-2 md:grid-cols-3 gap-4 md:gap-0 w-full">
+                {/* <div className=" grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-0 w-full">
                   {currentIndex < tosData.length - 1 ? (
                     <div
                       className={
@@ -121,7 +121,7 @@ const Hero = () => {
                   ) : (
                     <div></div>
                   )}
-                </div>
+                </div> */}
                 {currentIndex !== null &&
                   tosData[currentIndex].data.map((data, index) => (
                     <div key={index}>
