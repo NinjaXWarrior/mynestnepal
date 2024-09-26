@@ -143,6 +143,11 @@ const Teams = () => {
           Position="Tech Support"
           Picture="/images/team/nisha.jpg"
         />
+         <Employee
+          Name="Sanisha Sapkota"
+          Position="Customer Support Representative"
+          Picture="/images/team/sanisha.jpg"
+        />
         <Employee
           Name="Somita Rokaha"
           Position="Customer Support Representative"
