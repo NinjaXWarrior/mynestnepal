@@ -20,6 +20,12 @@ const Teams = () => {
           Position="Chief Operating Officer"
           Picture="/images/team/subash-kandel.jpg"
         />
+
+        <Employee
+          Name="Tirupati Pandey"
+          Position=" Manager"
+          Picture="/images/team/tirupati-pandey.jpg"
+        />
         <Employee
           Name="Abishek Ghorashini"
           Position="Finance Head"
@@ -35,6 +41,11 @@ const Teams = () => {
           Position=" Manager"
           Picture="/images/team/tirupati-pande.png"
         /> */}
+        <Employee
+          Name="Shree Krishna Timilsina"
+          Position="Graphics Designer"
+          Picture="/images/team/shreekrishna.jpg"
+        />
         <Employee
           Name="Nimesh K. Pokhrel"
           Position="Software Developer"
@@ -102,11 +113,7 @@ const Teams = () => {
           Position="Frontend Developer Intern"
           Picture="/images/team/thinley.jpg"
         /> */}
-        <Employee
-          Name="Shree Krishna Timilsina"
-          Position="Graphics Designer"
-          Picture="/images/team/shree.jpg"
-        />
+
         <Employee
           Name="Sunab Ranjitkar"
           Position="Backend Developer"
@@ -143,7 +150,7 @@ const Teams = () => {
           Position="Tech Support"
           Picture="/images/team/nisha.jpg"
         />
-         <Employee
+        <Employee
           Name="Sanisha Sapkota"
           Position="Customer Support Representative"
           Picture="/images/team/sanisha.jpg"
