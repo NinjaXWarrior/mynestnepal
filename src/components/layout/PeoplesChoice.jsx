@@ -95,10 +95,10 @@ function PeoplesChoice(children) {
             <div>
               <img
                 class="mx-auto sm:mx-0"
-                
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
                 width="100px"
+                height="10px"
               />
 
               <p class="text-lg my-5 font-[300]">
@@ -115,10 +115,10 @@ function PeoplesChoice(children) {
             <div>
               <img
                 class="mx-auto sm:mx-0"
-                
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
                 width="100px"
+                height="10px"
               />
 
               <p class="text-lg my-5 font-[300]">
@@ -136,10 +136,10 @@ function PeoplesChoice(children) {
             <div>
               <img
                 class="mx-auto sm:mx-0"
-                
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
                 width="100px"
+                height="10px"
               />
 
               <p class="text-lg my-5 font-[300]">
@@ -157,10 +157,10 @@ function PeoplesChoice(children) {
             <div>
               <img
                 class="mx-auto sm:mx-0"
-                
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
                 width="100px"
+                height="10px"
               />
 
               <p class="text-lg my-5 font-[300]">
@@ -177,10 +177,10 @@ function PeoplesChoice(children) {
             <div>
               <img
                 class="mx-auto sm:mx-0"
-                
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
                 width="100px"
+                height="10px"
               />
 
               <p class="text-lg my-5 font-[300]">
@@ -201,17 +201,17 @@ function PeoplesChoice(children) {
           <div>
             <div class="hidden md:flex flex-col gap-4 w-full items-center justify-center">
               <img
-                
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
                 alt="trustpilot"
                 width="150px"
+                height="20px"
               />
 
               <img
-                
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5 star rating"
                 width="150px"
+                height="20px"
               />
             </div>
           </div>
@@ -220,10 +220,10 @@ function PeoplesChoice(children) {
             <span class="font-bold"> Excellent</span>
             <img
               class="inline mx-1"
-              
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
               alt="trustpilot"
               width="150px"
+              height="20px"
             />{" "}
             with{" "}
             <Link

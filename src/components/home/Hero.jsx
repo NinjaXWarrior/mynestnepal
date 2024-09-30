@@ -146,8 +146,8 @@ const Hero = () => {
               <div className="xl:flex items-start justify-center hidden relative group">
                 <Image
                   src="/images/hero/heroImageMain11.png"
-                  width={2000}
-                  height={2000}
+                  width={700}
+                  height={300}
                   className="z-[1] object-contain"
                   alt="guy showing best hosting"
                   priority
@@ -241,7 +241,7 @@ const Hero = () => {
                 <p class="font-bold leading-loose">
                   .com
                   <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    Rs.1,599
+                    Rs.1,799
                     <Script
                       strategy="afterInteractive"
                       type="text/javascript"
@@ -254,7 +254,7 @@ const Hero = () => {
                 <p class="font-bold leading-loose">
                   .net
                   <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    Rs.1,799
+                    Rs.2,099
                     <Script
                       strategy="beforeInteractive"
                       type="text/javascript"
@@ -280,7 +280,7 @@ const Hero = () => {
                 <p class="font-bold leading-loose">
                   .xyz
                   <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    Rs.249
+                    Rs.300
                     <Script
                       strategy="beforeInteractive"
                       type="text/javascript"

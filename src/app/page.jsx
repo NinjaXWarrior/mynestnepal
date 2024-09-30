@@ -4,7 +4,7 @@ import FAQS from "@/components/home/FAQS";
 import HelpingYou from "@/components/home/HelpingYou";
 import Hero from "@/components/home/Hero";
 import OtherSimilar from "@/components/home/OtherSimilar";
-import Plans from "@/components/home/Plans";
+// import Plans from "@/components/home/Plans";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
 import TrustedBy from "@/components/home/TrustedBy";
@@ -20,6 +20,11 @@ import { Suspense } from "react";
 import TailoredSolutions from "@/components/home/TailoredSolutions";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import dynamic from "next/dynamic";
+
+const Plans = dynamic(() => import("@/components/home/Plans"), {
+  ssr: false,
+});
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

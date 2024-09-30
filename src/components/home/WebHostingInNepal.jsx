@@ -1,6 +1,6 @@
 import { poppinsfont } from "../font/poppins";
 import { sourceserifprofont } from "../font/sourceserifpro";
-import PriorityCard from "../reusables/home/priorityCard";
+// import PriorityCard from "../reusables/home/priorityCard";
 import Image from "next/image";
 
 function WebHostingInNepal() {

@@ -33,7 +33,7 @@ function Ticker({ reference }) {
   }, []);
 
   return (
-    <div classname="lg:block relative flex" id="myDiv" ref={myDiv}>
+    <div className="lg:block relative flex" id="myDiv" ref={myDiv}>
       <div
         className={`${show} hidden md:flex flex-col md:flex-row fixed z-40 bottom-0 left-0 justify-center h-auto md:h-20 w-full backdrop-brightness-75 backdrop-blur-md bg-white shadow-lg shadow-black transition-all duration-700 ease-out px-2 md:px-0`}
         id="ticker"
