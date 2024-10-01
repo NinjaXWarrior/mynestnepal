@@ -78,7 +78,7 @@ const Hero = () => {
               </h1>
               <p
                 className={
-                  "mt-2 w-full lg:w-4/5 lg:text-left md:text-left leading-6 text-[#393939] " +
+                  "mt-2 w-full lg:w-4/5 leading-6 text-[#393939] " +
                   poppinsfont
                 }
               >

@@ -1,21 +1,21 @@
 import CMS from "@/components/home/CMS";
-import DomainSearch from "@/components/home/DomainSearch";
+// import DomainSearch from "@/components/home/DomainSearch";
 import FAQS from "@/components/home/FAQS";
 import HelpingYou from "@/components/home/HelpingYou";
 import Hero from "@/components/home/Hero";
-import OtherSimilar from "@/components/home/OtherSimilar";
+// import OtherSimilar from "@/components/home/OtherSimilar";
 // import Plans from "@/components/home/Plans";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
 import TrustedBy from "@/components/home/TrustedBy";
 import WebHostingInNepal from "@/components/home/WebHostingInNepal";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
+// import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import OurPlans from "@/components/home/OurPlans";
 import WorldMap from "@/components/home/WorldMap";
 import Benefits from "@/components/home/Benefits";
-import StartJourney from "@/components/StartJourney";
+// import StartJourney from "@/components/StartJourney";
 import { Suspense } from "react";
 import TailoredSolutions from "@/components/home/TailoredSolutions";
 import Header from "@/components/layout/header/Header";
@@ -27,6 +27,25 @@ const Plans = dynamic(() => import("@/components/home/Plans"), {
 });
 
 const Footer = dynamic(() => import("@/components/layout/footer"), {
+  ssr: false,
+});
+
+const PeoplesChoice = dynamic(
+  () => import("@/components/layout/PeoplesChoice"),
+  {
+    ssr: false,
+  }
+);
+
+const StartJourney = dynamic(() => import("@/components/StartJourney"), {
+  ssr: false,
+});
+
+const DomainSearch = dynamic(() => import("@/components/home/DomainSearch"), {
+  ssr: false,
+});
+
+const OtherSimilar = dynamic(() => import("@/components/home/OtherSimilar"), {
   ssr: false,
 });
 

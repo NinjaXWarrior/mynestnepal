@@ -35,10 +35,10 @@ function Header() {
       <header class="container">
         <div class="flex items-center gap-4 sm:gap-12 mx-auto">
           <Link href="/">
-            <img
+            <Image
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/4c2f68d4-02fc-4d38-3a34-e48555ecbb00/public"
-              width="50px"
-              height="auto"
+              width={50}
+              height={10}
               alt="Nest Nepal Logo sm"
               class="sm:hidden cursor-pointer"
             />
