@@ -17,7 +17,7 @@ const TailoredSolutions = () => {
           Why Choose Nest Nepal ?
         </div>
         <h2
-          class={
+          className={
             "text-center font-[700] text-4xl md:text-5xl mt-3 text-white leading-[42px] md:leading-[72px] max-w-[1200px] " +
             sourceserifprofont
           }

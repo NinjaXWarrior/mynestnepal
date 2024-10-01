@@ -74,14 +74,14 @@ function PeoplesChoice(children) {
 
   return (
     <>
-      <section class="px-4 my-10 container mx-auto">
-        <p class="text-center text-xl text-[#1d2a3b] font-[500]">
+      <section className="px-4 my-10 container mx-auto">
+        <p className="text-center text-xl text-[#1d2a3b] font-[500]">
           Tens of Five Star Ratings.{" "}
-          <span class="text-[#00b67a]">Every Day.</span>
+          <span className="text-[#00b67a]">Every Day.</span>
         </p>
 
         <h2
-          class={
+          className={
             "text-center text-[#1D2A3B] font-bold text-4xl md:text-5xl mt-5 mb-12 " +
             sourceserifprofont
           }
@@ -94,34 +94,36 @@ function PeoplesChoice(children) {
           <Slider {...settings} ref={ref}>
             <div>
               <img
-                class="mx-auto sm:mx-0"
+                className="mx-auto sm:mx-0"
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
                 width="100px"
                 height="10px"
+                loading="lazy"
               />
 
-              <p class="text-lg my-5 font-[300]">
+              <p className="text-lg my-5 font-[300]">
                 They have good hosting in Nepal as well as very responsive
                 customer service. They provide wide variety and range of hosting
                 plans curated according to customer requirement.
               </p>
 
               <div>
-                <p class="font-medium">Basanta Thapaliya</p>
+                <p className="font-medium">Basanta Thapaliya</p>
                 <p>Nest Nepal Customer</p>
               </div>
             </div>
             <div>
               <img
-                class="mx-auto sm:mx-0"
+                className="mx-auto sm:mx-0"
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
                 width="100px"
                 height="10px"
+                loading="lazy"
               />
 
-              <p class="text-lg my-5 font-[300]">
+              <p className="text-lg my-5 font-[300]">
                 I have been using Nest Nepal as my hosting provider in Nepal for
                 quite a while now and to my surprise the support team is always
                 there even in the midnight to assist if anything goes out of
@@ -129,20 +131,21 @@ function PeoplesChoice(children) {
               </p>
 
               <div>
-                <p class="font-medium">Yuvraj Timalsina</p>
+                <p className="font-medium">Yuvraj Timalsina</p>
                 <p>Nest Nepal Customer</p>
               </div>
             </div>
             <div>
               <img
-                class="mx-auto sm:mx-0"
+                className="mx-auto sm:mx-0"
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
                 width="100px"
                 height="10px"
+                loading="lazy"
               />
 
-              <p class="text-lg my-5 font-[300]">
+              <p className="text-lg my-5 font-[300]">
                 Nest Nepal is great at its work. Their hosting packages is ideal
                 for any type of works. I have been using their hosting for a
                 year and it's best web hosting in Nepal. Customer Support is
@@ -150,47 +153,49 @@ function PeoplesChoice(children) {
               </p>
 
               <div>
-                <p class="font-medium">Sulav Parajuli</p>
+                <p className="font-medium">Sulav Parajuli</p>
                 <p>Nest Nepal Customer</p>
               </div>
             </div>
             <div>
               <img
-                class="mx-auto sm:mx-0"
+                className="mx-auto sm:mx-0"
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
                 width="100px"
                 height="10px"
+                loading="lazy"
               />
 
-              <p class="text-lg my-5 font-[300]">
+              <p className="text-lg my-5 font-[300]">
                 NestNepal.com is one of the best web hosting in Nepal. They've
                 been without fail being the affordable and quickest webhosting
                 company around.
               </p>
 
               <div>
-                <p class="font-medium">Dinesh Jung Rana</p>
+                <p className="font-medium">Dinesh Jung Rana</p>
                 <p>Nest Nepal Customer</p>
               </div>
             </div>
             <div>
               <img
-                class="mx-auto sm:mx-0"
+                className="mx-auto sm:mx-0"
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
                 width="100px"
                 height="10px"
+                loading="lazy"
               />
 
-              <p class="text-lg my-5 font-[300]">
+              <p className="text-lg my-5 font-[300]">
                 If you're looking for a top-notch web hosting provider in Nepal,
                 then Nest Nepal is the right choice for you. They offer quality
                 services and have the best 24/7 support team in the industry.
               </p>
 
               <div>
-                <p class="font-medium">Kushal Timalsina</p>
+                <p className="font-medium">Kushal Timalsina</p>
                 <p>Nest Nepal Customer</p>
               </div>
             </div>
@@ -199,12 +204,13 @@ function PeoplesChoice(children) {
 
         <div className="flex flex-col md:flex-row items-center justify-between mt-10 px-4">
           <div>
-            <div class="hidden md:flex flex-col gap-4 w-full items-center justify-center">
+            <div className="hidden md:flex flex-col gap-4 w-full items-center justify-center">
               <img
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
                 alt="trustpilot"
                 width="150px"
                 height="20px"
+                loading="lazy"
               />
 
               <img
@@ -212,23 +218,25 @@ function PeoplesChoice(children) {
                 alt="5 star rating"
                 width="150px"
                 height="20px"
+                loading="lazy"
               />
             </div>
           </div>
-          <div class="text-center text-2xl font-['source_serif_pro'] text-[#1d2a3b] my-5">
+          <div className="text-center text-2xl font-['source_serif_pro'] text-[#1d2a3b] my-5">
             Our customers rate us
-            <span class="font-bold"> Excellent</span>
+            <span className="font-bold"> Excellent</span>
             <img
-              class="inline mx-1"
+              className="inline mx-1"
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
               alt="trustpilot"
               width="150px"
               height="20px"
+              loading="lazy"
             />{" "}
             with{" "}
             <Link
               href="https://www.trustpilot.com/review/nestnepal.com"
-              class="font-bold underline"
+              className="font-bold underline"
             >
               Trustscore 4.6
             </Link>{" "}
