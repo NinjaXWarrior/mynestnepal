@@ -1,27 +1,30 @@
 "use client";
 
-import Header from "@/components/layout/header/Header";
 import "./globals.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
-import Footer from "@/components/layout/footer";
-import StartJourney from "@/components/StartJourney";
-import Testimonials from "@/components/Testimonials";
 import { montserratfont } from "@/components/font/montserrat";
 import NextTopLoader from "nextjs-toploader";
 import dynamic from "next/dynamic";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import SendToTop from "@/components/layout/SendToTop";
 import WhoisContext from "@/context/WhoisContext";
 import AdContext from "@/context/AdContext";
-import { usePathname } from "next/navigation";
 import NavbarMenuContext from "@/context/NavbarMenuContext";
-import OfferBar from "@/components/layout/OfferBar";
-// import SendToTopOffer from "@/components/layout/SendToTopOffer";
 import OfferContext from "@/context/OfferContext";
-import OfferModal from "@/components/reusables/OfferModal";
-import BusinessModal from "./(business)/business/components/BusinessModal";
-import Notice from "@/components/reusables/Notice";
+
+
+const SendToTop = dynamic(() => import("@/components/layout/SendToTop"), {
+  ssr: false,
+});
+
+const OfferModal = dynamic(() => import("@/components/reusables/OfferModal"), {
+  ssr: false,
+});
+
+const OfferBar = dynamic(() => import("@/components/layout/OfferBar"), {
+  ssr: false,
+});
+
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
@@ -43,7 +46,6 @@ const PixelAnalytics = dynamic(() => import("./PixelAnalytics"), {
   ssr: false,
 });
 export default function RootLayout({ children }) {
-  const pathname = usePathname();
 
   return (
     <html lang="en">
@@ -57,7 +59,7 @@ export default function RootLayout({ children }) {
         />
         <meta name="copyright" content="Nest Nepal" />
         <meta property="og:type" content="product" />
-        <meta http-equiv="Permissions-Policy" content="interest-cohort=()" />
+        <meta httpEquiv="Permissions-Policy" content="interest-cohort=()" />
         <Survicate />
       </head>
       <body className={"max-w-[100vw] overflow-x-hidden " + montserratfont}>
@@ -67,6 +69,7 @@ export default function RootLayout({ children }) {
             height="0"
             width="0"
             style={{ display: "none", visibility: "hidden" }}
+            strategy="afterInteractive"
           ></iframe>
         </noscript>
         <NextTopLoader
@@ -82,14 +85,6 @@ export default function RootLayout({ children }) {
         />
         <OfferContext>
           <OfferBar />
-          {/* {pathname != "/terms-of-service/" &&
-            pathname != "/privacy-policy/" &&
-            pathname != "/refund-policy/" &&
-            pathname != "/moneyback/" &&
-            pathname != "/affiliate-terms/" &&
-            pathname != "/career/" &&
-            pathname != "/contact/" && <Header />} */}
-
           <WhoisContext>
             <AdContext>
               <NavbarMenuContext>
@@ -103,7 +98,6 @@ export default function RootLayout({ children }) {
               </NavbarMenuContext>
             </AdContext>
           </WhoisContext>
-          {/* <Footer /> */}
         </OfferContext>
 
         {/* <SendToTopOffer /> */}

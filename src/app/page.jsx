@@ -19,10 +19,14 @@ import StartJourney from "@/components/StartJourney";
 import { Suspense } from "react";
 import TailoredSolutions from "@/components/home/TailoredSolutions";
 import Header from "@/components/layout/header/Header";
-import Footer from "@/components/layout/footer";
+// import Footer from "@/components/layout/footer";
 import dynamic from "next/dynamic";
 
 const Plans = dynamic(() => import("@/components/home/Plans"), {
+  ssr: false,
+});
+
+const Footer = dynamic(() => import("@/components/layout/footer"), {
   ssr: false,
 });
 

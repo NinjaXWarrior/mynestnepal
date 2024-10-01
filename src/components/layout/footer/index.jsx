@@ -204,6 +204,7 @@ function Footer() {
                 <Link
                   href="https://www.facebook.com/nestnepalofficial"
                   target="_blank"
+                  aria-label="Visit our Facebook page"
                   className="px-2 py-1 rounded bg-gray-600 hover:bg-white transition-all ease-in-out duration-300"
                 >
                   <i className="bi bi-facebook text-black"></i>
@@ -213,6 +214,7 @@ function Footer() {
                 <Link
                   href="https://twitter.com/nestnepal"
                   target="_blank"
+                  aria-label="Follow us on Twitter"
                   className="px-2 py-1 rounded bg-gray-600 hover:bg-white transition-all ease-in-out duration-300"
                 >
                   <i className="bi bi-twitter text-black"></i>
@@ -222,6 +224,7 @@ function Footer() {
                 <Link
                   href="https://www.linkedin.com/company/nestnepalofficial"
                   target="_blank"
+                  aria-label="Connect on LinkedIn"
                   className="px-2 py-1 rounded bg-gray-600 hover:bg-white transition-all ease-in-out duration-300"
                 >
                   <i className="bi bi-linkedin text-black"></i>
@@ -231,6 +234,7 @@ function Footer() {
                 <Link
                   href="https://www.instagram.com/nestnepal/"
                   target="_blank"
+                  aria-label="Check out our Instagram"
                   className="px-2 py-1 rounded bg-gray-600 hover:bg-white transition-all ease-in-out duration-300"
                 >
                   <i className="bi bi-instagram text-black"></i>
@@ -240,6 +244,7 @@ function Footer() {
                 <Link
                   href="https://www.youtube.com/@nestnepal5404"
                   target="_blank"
+                  aria-label="Watch our YouTube channel"
                   className="px-2 py-1 rounded bg-gray-600 hover:bg-white transition-all ease-in-out duration-300"
                 >
                   <i className="bi bi-youtube text-black"></i>

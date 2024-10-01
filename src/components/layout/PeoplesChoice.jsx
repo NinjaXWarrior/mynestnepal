@@ -240,6 +240,7 @@ function PeoplesChoice(children) {
               onClick={() => {
                 handlePrevSlide();
               }}
+              aria-label="Previous slide"
             >
               <ArrowLeft />
             </button>
@@ -248,6 +249,7 @@ function PeoplesChoice(children) {
               onClick={() => {
                 handleNextSlide();
               }}
+              aria-label="Next slide"
             >
               <ArrowRight />
             </button>

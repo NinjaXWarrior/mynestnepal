@@ -55,15 +55,15 @@ function HeaderReverse() {
               alt="Nest Nepal Logo sm"
               class="sm:hidden cursor-pointer"
             />
-            <img
+            <Image
               src={
                 opened
                   ? "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public"
                   : "/images/other/nest-white.png"
               }
               alt="Nest Nepal Logo"
-              width="191px"
-              height="25px"
+              width={191}
+              height={25}
               class="hidden sm:block cursor-pointer"
             />
           </Link>

@@ -352,7 +352,12 @@ function Plans() {
                             key={descIndex}
                             className="flex items-center gap-3 px-2"
                           >
-                            <img src={desc.icon} alt="icons" />
+                            <Image
+                              height={16}
+                              width={16}
+                              src={desc.icon}
+                              alt="icons"
+                            />
                             <p className="text-sm">
                               <span className="font-semibold">
                                 {desc.title}
@@ -415,7 +420,12 @@ function Plans() {
                           key={descIndex}
                           className="flex items-center gap-3 px-2"
                         >
-                          <img src={desc.icon} alt="icons" />
+                          <Image
+                            height={16}
+                            width={16}
+                            src={desc.icon}
+                            alt="icons"
+                          />
                           <p className="text-sm">
                             <span className="font-semibold">{desc.title}</span>
                             &nbsp;{desc.subtitle}
@@ -476,7 +486,12 @@ function Plans() {
                             key={descIndex}
                             className="flex items-center gap-3 px-2"
                           >
-                            <img src={desc.icon} alt="icons" />
+                            <Image
+                              height={16}
+                              width={16}
+                              src={desc.icon}
+                              alt="icons"
+                            />
                             <p className="text-sm">
                               <span className="font-semibold">
                                 {desc.title}

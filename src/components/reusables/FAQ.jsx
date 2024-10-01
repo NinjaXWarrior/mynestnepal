@@ -24,7 +24,11 @@ function FAQ({ menuItem }) {
         </h2>
         <Accordion type="single" collapsible>
           {menuItem.map((item, index) => (
-            <AccordionItem value={item.question} className="text-start">
+            <AccordionItem
+              value={item.question}
+              key={index}
+              className="text-start"
+            >
               <AccordionTrigger className="text-start">
                 {item.question}
               </AccordionTrigger>

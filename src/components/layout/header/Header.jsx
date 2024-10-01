@@ -67,11 +67,11 @@ function Header() {
                 class="hidden sm:block cursor-pointer"
               />
             ) : (
-              <img
+              <Image
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public"
                 alt="Nest Nepal Logo"
-                width="191px"
-                height="25px"
+                width={191}
+                height={25}
                 class="hidden sm:block cursor-pointer"
               />
             )}
