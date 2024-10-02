@@ -8,8 +8,13 @@ import { poppinsfont } from "../font/poppins";
 import Ticker from "../reusables/Ticker";
 import Link from "next/link";
 import TrustedBy from "./TrustedBy";
-import Modal from "@/components/reusables/Modal";
+// import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
+import dynamic from "next/dynamic";
+
+const Modal = dynamic(() => import("@/components/reusables/Modal"), {
+  ssr: false,
+});
 
 const Hero = () => {
   const [domain, setDomain] = React.useState("");
@@ -66,7 +71,7 @@ const Hero = () => {
                   <span className="flex whitespace-nowrap items-center">
                     with (
                     <Image
-                      src="/images/hero/HeroAvatar.png"
+                      src="/images/hero/HeroAvatar.webp"
                       alt="Hosting Excellence"
                       width={104}
                       height={40}
@@ -78,8 +83,7 @@ const Hero = () => {
               </h1>
               <p
                 className={
-                  "mt-2 w-full lg:w-4/5 leading-6 text-[#393939] " +
-                  poppinsfont
+                  "mt-2 w-full lg:w-4/5 leading-6 text-[#393939] " + poppinsfont
                 }
               >
                 Enjoy faster page load times, bulletproof security and 24/7
@@ -144,10 +148,10 @@ const Hero = () => {
             <div className="flex flex-col items-start  lg:pt-16">
               <div className="xl:flex items-start justify-center hidden relative group">
                 <Image
-                  src="/images/hero/heroImageMain11.png"
-                  width={700}
-                  height={300}
-                  className="z-[1] object-contain"
+                  src="/images/hero/heroImageMain11.webp"
+                  width={655}
+                  height={306}
+                  className="z-[1] object-contain max-h-[306px] max-w-[655px] h-full w-full"
                   alt="guy showing best hosting"
                   priority
                 />
@@ -198,7 +202,7 @@ const Hero = () => {
               </div>
               <div className="xl:flex items-start justify-center hidden relative">
                 <Image
-                  src="/images/hero/heroimage2.png"
+                  src="/images/hero/heroimage2.webp"
                   width={700}
                   height={300}
                   className="z-[1]"

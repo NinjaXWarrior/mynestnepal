@@ -94,11 +94,9 @@ function PeoplesChoice(children) {
           <Slider {...settings} ref={ref}>
             <div>
               <img
-                className="mx-auto sm:mx-0"
+                className="mx-auto sm:mx-0 h-[20px] w-[100px] object-contain "
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
-                width="100px"
-                height="10px"
                 loading="lazy"
               />
 
@@ -115,11 +113,9 @@ function PeoplesChoice(children) {
             </div>
             <div>
               <img
-                className="mx-auto sm:mx-0"
+                className="mx-auto sm:mx-0 h-[20px] w-[100px] object-contain "
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
-                width="100px"
-                height="10px"
                 loading="lazy"
               />
 
@@ -137,11 +133,9 @@ function PeoplesChoice(children) {
             </div>
             <div>
               <img
-                className="mx-auto sm:mx-0"
+                className="mx-auto sm:mx-0 h-[20px] w-[100px] object-contain "
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
-                width="100px"
-                height="10px"
                 loading="lazy"
               />
 
@@ -159,11 +153,9 @@ function PeoplesChoice(children) {
             </div>
             <div>
               <img
-                className="mx-auto sm:mx-0"
+                className="mx-auto sm:mx-0 h-[20px] w-[100px] object-contain "
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
-                width="100px"
-                height="10px"
                 loading="lazy"
               />
 
@@ -180,11 +172,9 @@ function PeoplesChoice(children) {
             </div>
             <div>
               <img
-                className="mx-auto sm:mx-0"
+                className="mx-auto sm:mx-0 h-[20px] w-[100px] object-contain "
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5-star-rating"
-                width="100px"
-                height="10px"
                 loading="lazy"
               />
 
@@ -208,16 +198,14 @@ function PeoplesChoice(children) {
               <img
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
                 alt="trustpilot"
-                width="150px"
-                height="20px"
+                className="  h-full w-full "
                 loading="lazy"
               />
 
               <img
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
                 alt="5 star rating"
-                width="150px"
-                height="20px"
+                className="w-[150px] h-[28px] object-contain"
                 loading="lazy"
               />
             </div>
@@ -226,11 +214,9 @@ function PeoplesChoice(children) {
             Our customers rate us
             <span className="font-bold"> Excellent</span>
             <img
-              className="inline mx-1"
+              className="inline mx-1 w-[150px] h-[28px] object-contain"
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
               alt="trustpilot"
-              width="150px"
-              height="20px"
               loading="lazy"
             />{" "}
             with{" "}

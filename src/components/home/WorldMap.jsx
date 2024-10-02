@@ -42,8 +42,9 @@ const WorldMap = () => {
           <Image
             src="/images/home/world.svg"
             width={1000}
-            height={1000}
+            height={518}
             alt="World Map"
+            className="h-full w-full max-h-[518px] max-w-[1000px] object-contain"
           />
         </div>
       </div>

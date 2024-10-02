@@ -258,7 +258,7 @@ function Footer() {
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/fa263730-6b61-4c65-6f27-d1c4ea53ce00/public"
               alt="logo"
-              className="w-32"
+              className="w-32 h-auto object-contain"
               loading="lazy"
             />
           </header>
@@ -280,8 +280,8 @@ function Footer() {
                   src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/13711a79-75df-431d-8188-518ac227fb00/coverimage"
                   alt="awards"
                   loading="lazy"
-                  height="70px"
-                  width="70px"
+                  height="71px"
+                  width="71px"
                 />
               </li>
               <li>
@@ -289,8 +289,8 @@ function Footer() {
                   src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8fdb7049-9cff-407f-9bcf-4e0614f47900/coverimage"
                   alt="awards"
                   loading="lazy"
-                  height="70px"
-                  width="70px"
+                  height="71px"
+                  width="71px"
                 />
               </li>
               <li>
@@ -298,8 +298,8 @@ function Footer() {
                   src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/242c7945-ae2e-4005-6549-8c0ec7d7bb00/coverimage"
                   alt="awards"
                   loading="lazy"
-                  height="70px"
-                  width="70px"
+                  height="71px"
+                  width="71px"
                 />
               </li>
               <li>
@@ -307,8 +307,8 @@ function Footer() {
                   src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/dc67d28b-e8f1-4836-243b-85e5a94b3900/coverimage"
                   alt="awards"
                   loading="lazy"
-                  height="70px"
-                  width="70px"
+                  height="71px"
+                  width="71px"
                 />
               </li>
             </ul>
