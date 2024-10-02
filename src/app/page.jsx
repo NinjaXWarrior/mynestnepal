@@ -53,9 +53,12 @@ const OtherSimilar = dynamic(() => import("@/components/home/OtherSimilar"), {
   ssr: false,
 });
 
-const TailoredSolutions = dynamic(() => import("@/components/StartJourney"), {
-  ssr: false,
-});
+const TailoredSolutions = dynamic(
+  () => import("@/components/home/TailoredSolutions"),
+  {
+    ssr: false,
+  }
+);
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
