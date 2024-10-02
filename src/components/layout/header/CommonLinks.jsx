@@ -8,16 +8,55 @@ import {
 } from "@/components/ui/navigation-menu";
 import {
   DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuLabel,
-  DropdownMenuSeparator,
+  // DropdownMenuContent,
+  // DropdownMenuItem,
+  // DropdownMenuLabel,
+  // DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { poppinsfont } from "@/components/font/poppins";
+import dynamic from "next/dynamic";
+
+const DropdownMenuContent = dynamic(
+  () =>
+    import("@/components/ui/dropdown-menu").then(
+      (mod) => mod.DropdownMenuContent
+    ),
+  {
+    ssr: false,
+  }
+);
+
+const DropdownMenuItem = dynamic(
+  () =>
+    import("@/components/ui/dropdown-menu").then((mod) => mod.DropdownMenuItem),
+  {
+    ssr: false,
+  }
+);
+
+const DropdownMenuLabel = dynamic(
+  () =>
+    import("@/components/ui/dropdown-menu").then(
+      (mod) => mod.DropdownMenuLabel
+    ),
+  {
+    ssr: false,
+  }
+);
+
+const DropdownMenuSeparator = dynamic(
+  () =>
+    import("@/components/ui/dropdown-menu").then(
+      (mod) => mod.DropdownMenuSeparator
+    ),
+  {
+    ssr: false,
+  }
+);
 
 function CommonLinks({
   handleNavbarContentState,
@@ -45,6 +84,11 @@ function CommonLinks({
       secondSpan.style.display = "inline";
     }
   }
+
+  const [menuOpen, setMenuOpen] = useState(false);
+  const toggleMenu = () => {
+    setMenuOpen((prevOpen) => !prevOpen);
+  };
 
   useEffect(() => {
     updateSpanVisibility();
@@ -116,7 +160,10 @@ function CommonLinks({
             </li>
 
             <DropdownMenu>
-              <DropdownMenuTrigger className="outline-none">
+              <DropdownMenuTrigger
+                className="outline-none"
+                onClick={toggleMenu}
+              >
                 <span className="hidden xl:block">Sign In</span>
                 <p class="cursor-pointer" id="menu-opener" data-name="signin">
                   <svg
@@ -136,35 +183,37 @@ function CommonLinks({
                   <span class="hidden xl:flex"></span>
                 </p>
               </DropdownMenuTrigger>
-              <DropdownMenuContent>
-                <DropdownMenuLabel>Registered Users</DropdownMenuLabel>
-                <p className="ml-2 text-[12px]">
-                  Have An Account? Sign In Now.
-                </p>
-                <Link href="https://myaccount.nestwebhost.com/clientarea.php">
-                  <DropdownMenuItem>Sign In</DropdownMenuItem>
-                </Link>
-                <DropdownMenuSeparator />
-                <DropdownMenuLabel>New Customer</DropdownMenuLabel>
-                <p className="ml-2 text-[12px]">
-                  New To Nest Nepal? Create An Account
-                  <br /> To Get Started Today.
-                </p>
-                <Link href="https://myaccount.nestwebhost.com/register.php">
-                  <DropdownMenuItem>Create An Account</DropdownMenuItem>
-                </Link>
-                <DropdownMenuSeparator />
-                <DropdownMenuLabel>CONTROL PANEL LINKS</DropdownMenuLabel>
-                <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=services">
-                  <DropdownMenuItem>Manage Hostings</DropdownMenuItem>
-                </Link>
-                <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=domains">
-                  <DropdownMenuItem>Manage Domains</DropdownMenuItem>
-                </Link>
-                <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=invoices">
-                  <DropdownMenuItem>Manage Invoices</DropdownMenuItem>
-                </Link>
-              </DropdownMenuContent>
+              {menuOpen && (
+                <DropdownMenuContent>
+                  <DropdownMenuLabel>Registered Users</DropdownMenuLabel>
+                  <p className="ml-2 text-[12px]">
+                    Have An Account? Sign In Now.
+                  </p>
+                  <Link href="https://myaccount.nestwebhost.com/clientarea.php">
+                    <DropdownMenuItem>Sign In</DropdownMenuItem>
+                  </Link>
+                  <DropdownMenuSeparator />
+                  <DropdownMenuLabel>New Customer</DropdownMenuLabel>
+                  <p className="ml-2 text-[12px]">
+                    New To Nest Nepal? Create An Account
+                    <br /> To Get Started Today.
+                  </p>
+                  <Link href="https://myaccount.nestwebhost.com/register.php">
+                    <DropdownMenuItem>Create An Account</DropdownMenuItem>
+                  </Link>
+                  <DropdownMenuSeparator />
+                  <DropdownMenuLabel>CONTROL PANEL LINKS</DropdownMenuLabel>
+                  <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=services">
+                    <DropdownMenuItem>Manage Hostings</DropdownMenuItem>
+                  </Link>
+                  <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=domains">
+                    <DropdownMenuItem>Manage Domains</DropdownMenuItem>
+                  </Link>
+                  <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=invoices">
+                    <DropdownMenuItem>Manage Invoices</DropdownMenuItem>
+                  </Link>
+                </DropdownMenuContent>
+              )}
             </DropdownMenu>
 
             <li>
@@ -245,26 +294,26 @@ function CommonLinks({
                           </g>
                         </svg> */}
 
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="1.5em"
-                            height="1.5em"
-                            viewBox="0 0 36 36"
-                            className="ml-1"
-                          >
-                            <path
-                              fill="#22408b"
-                              d="M27.796 19L8 5v26h19.796L15.918 19z"
-                            />
-                            <path
-                              fill="#DC143C"
-                              d="M25 18L9 7.196V30h16L13.574 18z"
-                            />
-                            <path
-                              fill="#fff"
-                              d="m14.291 24.041l.586-.816l-1 .098l.1-1l-.817.586l-.414-.916l-.414.916l-.817-.586l.099 1l-1-.098l.586.816l-.916.414l.916.414l-.586.816l1-.098l-.099 1l.817-.586l.414.916l.414-.916l.817.586l-.1-1l1 .098l-.586-.816l.916-.414zm-1.546-7.147l.001.002l.001-.002l.018.002c1.468 0 2.66-1.13 2.784-2.567a3.2 3.2 0 0 1-1.595 1.442l-.175-.244l.611-.276l-.611-.276l.391-.545l-.668.066l.067-.668l-.546.391l-.276-.612l-.276.612l-.546-.391l.067.668l-.668-.066l.391.545l-.611.276l.611.276l-.167.233a3.2 3.2 0 0 1-1.566-1.431a2.795 2.795 0 0 0 2.763 2.565"
-                            />
-                          </svg>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="1.5em"
+                          height="1.5em"
+                          viewBox="0 0 36 36"
+                          className="ml-1"
+                        >
+                          <path
+                            fill="#22408b"
+                            d="M27.796 19L8 5v26h19.796L15.918 19z"
+                          />
+                          <path
+                            fill="#DC143C"
+                            d="M25 18L9 7.196V30h16L13.574 18z"
+                          />
+                          <path
+                            fill="#fff"
+                            d="m14.291 24.041l.586-.816l-1 .098l.1-1l-.817.586l-.414-.916l-.414.916l-.817-.586l.099 1l-1-.098l.586.816l-.916.414l.916.414l-.586.816l1-.098l-.099 1l.817-.586l.414.916l.414-.916l.817.586l-.1-1l1 .098l-.586-.816l.916-.414zm-1.546-7.147l.001.002l.001-.002l.018.002c1.468 0 2.66-1.13 2.784-2.567a3.2 3.2 0 0 1-1.595 1.442l-.175-.244l.611-.276l-.611-.276l.391-.545l-.668.066l.067-.668l-.546.391l-.276-.612l-.276.612l-.546-.391l.067.668l-.668-.066l.391.545l-.611.276l.611.276l-.167.233a3.2 3.2 0 0 1-1.566-1.431a2.795 2.795 0 0 0 2.763 2.565"
+                          />
+                        </svg>
                       </span>
                       <span class="text-xs ml-2 -m-[0.2rem]">
                         (01-5917627 & 01-5917927)

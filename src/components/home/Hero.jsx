@@ -37,12 +37,14 @@ const Hero = () => {
 
   return (
     <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
+      {isModalOpen && (
+        <Modal
+          isModalOpen={isModalOpen}
+          setIsModalOpen={setIsModalOpen}
+          activeTab={activeTab}
+          setActiveTab={setActiveTab}
+        />
+      )}
       <section
         ref={reference}
         class="text-[#424B57] bg-gradient-to-r from-[#FFFFFF] to-[#FFFFFF] relative"
