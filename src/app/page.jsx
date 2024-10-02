@@ -12,15 +12,19 @@ import WebHostingInNepal from "@/components/home/WebHostingInNepal";
 // import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
-import OurPlans from "@/components/home/OurPlans";
+// import OurPlans from "@/components/home/OurPlans";
 import WorldMap from "@/components/home/WorldMap";
 import Benefits from "@/components/home/Benefits";
 // import StartJourney from "@/components/StartJourney";
 import { Suspense } from "react";
-import TailoredSolutions from "@/components/home/TailoredSolutions";
+// import TailoredSolutions from "@/components/home/TailoredSolutions";
 import Header from "@/components/layout/header/Header";
 // import Footer from "@/components/layout/footer";
 import dynamic from "next/dynamic";
+
+const OurPlans = dynamic(() => import("@/components/home/OurPlans"), {
+  ssr: false,
+});
 
 const Plans = dynamic(() => import("@/components/home/Plans"), {
   ssr: false,
@@ -46,6 +50,10 @@ const DomainSearch = dynamic(() => import("@/components/home/DomainSearch"), {
 });
 
 const OtherSimilar = dynamic(() => import("@/components/home/OtherSimilar"), {
+  ssr: false,
+});
+
+const TailoredSolutions = dynamic(() => import("@/components/StartJourney"), {
   ssr: false,
 });
 

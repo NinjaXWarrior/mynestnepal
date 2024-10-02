@@ -5,7 +5,7 @@ import Script from "next/script";
 import React, { use, useEffect, useRef } from "react";
 import { sourceserifprofont } from "../font/sourceserifpro";
 import { poppinsfont } from "../font/poppins";
-import Ticker from "../reusables/Ticker";
+// import Ticker from "../reusables/Ticker";
 import Link from "next/link";
 import TrustedBy from "./TrustedBy";
 // import Modal from "@/components/reusables/Modal";
@@ -13,6 +13,10 @@ import { MoveUpRight } from "lucide-react";
 import dynamic from "next/dynamic";
 
 const Modal = dynamic(() => import("@/components/reusables/Modal"), {
+  ssr: false,
+});
+
+const Ticker = dynamic(() => import("../reusables/Ticker"), {
   ssr: false,
 });
 
@@ -125,6 +129,7 @@ const Hero = () => {
                     "bg-primaryBlue whitespace-nowrap text-[14px] md:text-base rounded-[2px] py-[10px] md:py-[12px] px-[12px] md:px-[24px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out font-[500] text-white flex items-center justify-center " +
                     poppinsfont
                   }
+                  aria-label="Buy Web Hosting"
                 >
                   Buy Now
                 </Link>
@@ -135,7 +140,7 @@ const Hero = () => {
                       setIsModalOpen(true);
                     }}
                     className={
-                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#3B3B3B] hover:border-[#3B3B3B] border border-transparent transition-all duration-300 ease-in-out " +
+                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#3B3B3B] hover:border-[#3B3B3B] border border-transparent transition-all duration-300 ease-in-out active:scale-95 " +
                       poppinsfont
                     }
                   >
@@ -231,6 +236,7 @@ const Hero = () => {
                     placeholder="eg. yourbusinessname"
                     className="border border-[#E3E3E3] w-full me-6 px-5 outline-none rounded-xl focus-within:border-2 transition-all duration-200 ease-in-out"
                     required
+                    aria-label="Search for your next Brand"
                   />
                 </div>
 
@@ -249,6 +255,7 @@ const Hero = () => {
                       strategy="afterInteractive"
                       type="text/javascript"
                       src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.com&type=register&regperiod=1&format=1"
+                      defer
                     ></Script>
                   </span>
                 </p>
@@ -262,6 +269,7 @@ const Hero = () => {
                       strategy="beforeInteractive"
                       type="text/javascript"
                       src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.net&type=register&regperiod=1&format=1"
+                      defer
                     ></Script>
                   </span>
                 </p>
@@ -275,6 +283,7 @@ const Hero = () => {
                       strategy="beforeInteractive"
                       type="text/javascript"
                       src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.org&type=register&regperiod=1&format=1"
+                      defer
                     ></Script>
                   </span>
                 </p>
@@ -288,6 +297,7 @@ const Hero = () => {
                       strategy="beforeInteractive"
                       type="text/javascript"
                       src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.xyz&type=register&regperiod=1&format=1"
+                      defer
                     ></Script>
                   </span>
                 </p>
