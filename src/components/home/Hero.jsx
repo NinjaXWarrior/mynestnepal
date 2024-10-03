@@ -37,14 +37,12 @@ const Hero = () => {
 
   return (
     <>
-      {isModalOpen && (
-        <Modal
-          isModalOpen={isModalOpen}
-          setIsModalOpen={setIsModalOpen}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
-        />
-      )}
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
       <section
         ref={reference}
         class="text-[#424B57] bg-gradient-to-r from-[#FFFFFF] to-[#FFFFFF] relative"
@@ -158,7 +156,7 @@ const Hero = () => {
                   src="/images/hero/heroImageMain11.webp"
                   width={655}
                   height={306}
-                  className="z-[1] object-contain max-h-[306px] max-w-[655px] h-full w-full"
+                  className="z-[1] object-contain"
                   alt="guy showing best hosting"
                   priority
                 />

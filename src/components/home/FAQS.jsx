@@ -1,4 +1,9 @@
-import FAQ from "../reusables/FAQ";
+import dynamic from "next/dynamic";
+// import FAQ from "../reusables/FAQ";
+
+const FAQ = dynamic(() => import("../reusables/FAQ"), {
+	ssr: false,
+  });
 
 function FAQS() {
 	const menuItem = [
