@@ -168,9 +168,7 @@ const Hero = () => {
                   height={306}
                   className="z-[1] object-contain"
                   alt="guy showing best hosting"
-                  placeholder="blur"
-                  blurDataURL="/images/hero/heroImageMain11.webp"
-                  loading="lazy"
+                  fetchPriority="high"
                 />
                 <Link
                   href="cloud-hosting"
@@ -224,7 +222,7 @@ const Hero = () => {
                   height={300}
                   className="z-[1]"
                   alt="guy showing best hosting"
-                  loading="lazy"
+                  fetchPriority="high"
                 />
               </div>
             </div>
