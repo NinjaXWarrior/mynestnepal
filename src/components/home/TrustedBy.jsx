@@ -10,615 +10,38 @@ const TrustedBy = () => {
           <div className="flex overflow-hidden w-full group space-x-28">
             <Link href={"/about/?side=clients"}>
               <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll space-x-28">
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl8.png"
-                    alt="Code Himalaya logo"
-                    height={130}
-                    width={130}
-                    title="Code Himalaya"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl2.png"
-                    alt="Nagarik Dainik logo"
-                    height={130}
-                    width={130}
-                    title="Nagarik Dainik"
-                  />
-                </div>
-
-                <div className="max-h-[70px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl3.png"
-                    alt="Lumbini Province logo"
-                    height={70}
-                    width={70}
-                    title="Lumbini Province"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl4.png"
-                    alt="DHI Home Appliances logo"
-                    height={130}
-                    width={130}
-                    title="DHI Home Appliances"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl1.png"
-                    alt="Ministry of Health (NHRC) logo"
-                    height={130}
-                    width={130}
-                    title="Ministry of Health (NHRC)"
-                  />
-                </div>
-
-                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl6.png"
-                    alt="Cricket Association of Nepal (CAN) logo"
-                    height={90}
-                    width={90}
-                    title="Cricket Association of Nepal (CAN)"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl7.png"
-                    alt="AP1 HD logo"
-                    height={130}
-                    width={130}
-                    title="AP1 HD"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl5.png"
-                    alt="Rajdhani National Daily logo"
-                    height={130}
-                    width={130}
-                    title="Rajdhani National Daily"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl9.png"
-                    alt="Bhojmandu logo"
-                    height={130}
-                    width={130}
-                    title="Bhojmandu"
-                  />
-                </div>
-
-                <div className="max-h-[100px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl10.png"
-                    alt="SkillSewa logo"
-                    height={100}
-                    width={100}
-                    title="SkillSewa"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl11.png"
-                    alt="D.A.V College logo"
-                    height={130}
-                    width={130}
-                    title="D.A.V College"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl12.png"
-                    alt="IMS Group logo"
-                    height={130}
-                    width={130}
-                    title="IMS Group"
-                  />
-                </div>
-                <div className="max-h-[100px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl13.png"
-                    alt="ING Group logo"
-                    height={100}
-                    width={100}
-                    title="ING Group"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl14.png"
-                    alt="Nimbus Holdings logo"
-                    height={130}
-                    width={130}
-                    title="Nimbus Holdings"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl15.png"
-                    alt="Tundi Group logo"
-                    height={130}
-                    width={130}
-                    title="Tundi Group"
-                  />
-                </div>
-                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl16.png"
-                    alt="Center for Entrepreneurship & Innovation logo"
-                    height={90}
-                    width={90}
-                    title="Center for Entrepreneurship & Innovation"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl17.png"
-                    alt="RealHRSoft (AayuLogic) logo"
-                    height={130}
-                    width={130}
-                    title="RealHRSoft (AayuLogic)"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl18.png"
-                    alt="CloudTech Services logo"
-                    height={130}
-                    width={130}
-                    title="CloudTech Services"
-                  />
-                </div>
-                <div className="max-h-[110px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl19.png"
-                    alt="Lavie Hospitality Group logo"
-                    height={110}
-                    width={110}
-                    title="Lavie Hospitality Group"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl20.png"
-                    alt="Association for Craft Producers logo"
-                    height={130}
-                    width={130}
-                    title="Association for Craft Producers"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl21.png"
-                    alt="Natraj Tours & Travels logo"
-                    height={130}
-                    width={130}
-                    title="Natraj Tours & Travels"
-                  />
-                </div>
-                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl22.png"
-                    alt="KIST College logo"
-                    height={90}
-                    width={90}
-                    title="KIST College"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl23.png"
-                    alt="Twisting Scoops (ft. Shark Tank India) logo"
-                    height={130}
-                    width={130}
-                    title="Twisting Scoops (ft. Shark Tank India)"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl24.png"
-                    alt="ICTByte logo"
-                    height={130}
-                    width={130}
-                    title="ICTByte"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl25.png"
-                    alt="Theme Nepal logo"
-                    height={130}
-                    width={130}
-                    title="Theme Nepal"
-                  />
-                </div>
-                <div className="max-h-[320px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl26.png"
-                    alt="Keystone Global Network logo"
-                    height={130}
-                    width={130}
-                    title="Keystone Global Network"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl27.png"
-                    alt="Tech Minds Network logo"
-                    height={130}
-                    width={130}
-                    title="Tech Minds Network"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl28.png"
-                    alt="CREHPA logo"
-                    height={130}
-                    width={130}
-                    title="CREHPA"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl29.png"
-                    alt="Sharecast Initiative Nepal logo"
-                    height={130}
-                    width={130}
-                    title="Sharecast Initiative Nepal"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl30.png"
-                    alt="Artus Systems logo"
-                    height={130}
-                    width={130}
-                    title="Artus Systems"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl31.png"
-                    alt="InternSathi logo"
-                    height={130}
-                    width={130}
-                    title="InternSathi"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl32.png"
-                    alt="Intern Nepal | Recruit Nepal logo"
-                    height={130}
-                    width={130}
-                    title="Intern Nepal | Recruit Nepal"
-                  />
-                </div>
+                {trustedLogos.map((logo) => (
+                  <div
+                    className={`max-h-[${logo.height}px}] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max`}
+                    key={logo.title}
+                  >
+                    <Image
+                      src={logo.src}
+                      alt={logo.alt}
+                      height={logo.height}
+                      width={logo.height}
+                      title={logo.title}
+                    />
+                  </div>
+                ))}
               </div>
             </Link>
             <Link href={"/about/?side=clients"}>
-              <div
-                className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll space-x-28"
-                aria-hidden="true"
-              >
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl8.png"
-                    alt="Code Himalaya logo"
-                    height={130}
-                    width={130}
-                    title="Code Himalaya"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl2.png"
-                    alt="Nagarik Dainik logo"
-                    height={130}
-                    width={130}
-                    title="Nagarik Dainik"
-                  />
-                </div>
-
-                <div className="max-h-[70px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl3.png"
-                    alt="Lumbini Province logo"
-                    height={70}
-                    width={70}
-                    title="Lumbini Province"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl4.png"
-                    alt="DHI Home Appliances logo"
-                    height={130}
-                    width={130}
-                    title="DHI Home Appliances"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl1.png"
-                    alt="Ministry of Health (NHRC) logo"
-                    height={130}
-                    width={130}
-                    title="Ministry of Health (NHRC)"
-                  />
-                </div>
-
-                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl6.png"
-                    alt="Cricket Association of Nepal (CAN) logo"
-                    height={90}
-                    width={90}
-                    title="Cricket Association of Nepal (CAN)"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl7.png"
-                    alt="AP1 HD logo"
-                    height={130}
-                    width={130}
-                    title="AP1 HD"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl5.png"
-                    alt="Rajdhani National Daily logo"
-                    height={130}
-                    width={130}
-                    title="Rajdhani National Daily"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl9.png"
-                    alt="Bhojmandu logo"
-                    height={130}
-                    width={130}
-                    title="Bhojmandu"
-                  />
-                </div>
-
-                <div className="max-h-[100px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl10.png"
-                    alt="SkillSewa logo"
-                    height={100}
-                    width={100}
-                    title="SkillSewa"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl11.png"
-                    alt="D.A.V College logo"
-                    height={130}
-                    width={130}
-                    title="D.A.V College"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl12.png"
-                    alt="IMS Group logo"
-                    height={130}
-                    width={130}
-                    title="IMS Group"
-                  />
-                </div>
-                <div className="max-h-[100px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl13.png"
-                    alt="ING Group logo"
-                    height={100}
-                    width={100}
-                    title="ING Group"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl14.png"
-                    alt="Nimbus Holdings logo"
-                    height={130}
-                    width={130}
-                    title="Nimbus Holdings"
-                  />
-                </div>
-
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl15.png"
-                    alt="Tundi Group logo"
-                    height={130}
-                    width={130}
-                    title="Tundi Group"
-                  />
-                </div>
-                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl16.png"
-                    alt="Center for Entrepreneurship & Innovation logo"
-                    height={90}
-                    width={90}
-                    title="Center for Entrepreneurship & Innovation"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl17.png"
-                    alt="RealHRSoft (AayuLogic) logo"
-                    height={130}
-                    width={130}
-                    title="RealHRSoft (AayuLogic)"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl18.png"
-                    alt="CloudTech Services logo"
-                    height={130}
-                    width={130}
-                    title="CloudTech Services"
-                  />
-                </div>
-                <div className="max-h-[110px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl19.png"
-                    alt="Lavie Hospitality Group logo"
-                    height={110}
-                    width={110}
-                    title="Lavie Hospitality Group"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl20.png"
-                    alt="Association for Craft Producers logo"
-                    height={130}
-                    width={130}
-                    title="Association for Craft Producers"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl21.png"
-                    alt="Natraj Tours & Travels logo"
-                    height={130}
-                    width={130}
-                    title="Natraj Tours & Travels"
-                  />
-                </div>
-                <div className="max-h-[90px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl22.png"
-                    alt="KIST College logo"
-                    height={90}
-                    width={90}
-                    title="KIST College"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl23.png"
-                    alt="Twisting Scoops (ft. Shark Tank India) logo"
-                    height={130}
-                    width={130}
-                    title="Twisting Scoops (ft. Shark Tank India)"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl24.png"
-                    alt="ICTByte logo"
-                    height={130}
-                    width={130}
-                    title="ICTByte"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl25.png"
-                    alt="Theme Nepal logo"
-                    height={130}
-                    width={130}
-                    title="Theme Nepal"
-                  />
-                </div>
-                <div className="max-h-[320px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl26.png"
-                    alt="Keystone Global Network logo"
-                    height={130}
-                    width={130}
-                    title="Keystone Global Network"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl27.png"
-                    alt="Tech Minds Network logo"
-                    height={130}
-                    width={130}
-                    title="Tech Minds Network"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl28.png"
-                    alt="CREHPA logo"
-                    height={130}
-                    width={130}
-                    title="CREHPA"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl29.png"
-                    alt="Sharecast Initiative Nepal logo"
-                    height={130}
-                    width={130}
-                    title="Sharecast Initiative Nepal"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl30.png"
-                    alt="Artus Systems logo"
-                    height={130}
-                    width={130}
-                    title="Artus Systems"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl31.png"
-                    alt="InternSathi logo"
-                    height={130}
-                    width={130}
-                    title="InternSathi"
-                  />
-                </div>
-                <div className="max-h-[130px] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max">
-                  <Image
-                    src="/images/trusted/tl32.png"
-                    alt="Intern Nepal | Recruit Nepal logo"
-                    height={130}
-                    width={130}
-                    title="Intern Nepal | Recruit Nepal"
-                  />
-                </div>
+              <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll space-x-28">
+                {trustedLogos.map((logo) => (
+                  <div
+                    className={`max-h-[${logo.height}px}] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max`}
+                    key={logo.title}
+                  >
+                    <Image
+                      src={logo.src}
+                      alt={logo.alt}
+                      height={logo.height}
+                      width={logo.height}
+                      title={logo.title}
+                    />
+                  </div>
+                ))}
               </div>
             </Link>
           </div>
@@ -629,3 +52,200 @@ const TrustedBy = () => {
 };
 
 export default TrustedBy;
+
+const trustedLogos = [
+  {
+    src: "/images/trusted/tl8.png",
+    alt: "Code Himalaya logo",
+    title: "Code Himalaya",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl2.png",
+    alt: "Nagarik Dainik logo",
+    title: "Nagarik Dainik",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl3.png",
+    alt: "Lumbini Province logo",
+    title: "Lumbini Province",
+    height: 70,
+  },
+  {
+    src: "/images/trusted/tl4.png",
+    alt: "DHI Home Appliances logo",
+    title: "DHI Home Appliances",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl1.png",
+    alt: "Ministry of Health (NHRC) logo",
+    title: "Ministry of Health (NHRC)",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl6.png",
+    alt: "Cricket Association of Nepal (CAN) logo",
+    title: "Cricket Association of Nepal (CAN)",
+    height: 90,
+  },
+  {
+    src: "/images/trusted/tl7.png",
+    alt: "AP1 HD logo",
+    title: "AP1 HD",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl5.png",
+    alt: "Rajdhani National Daily logo",
+    title: "Rajdhani National Daily",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl9.png",
+    alt: "Bhojmandu logo",
+    title: "Bhojmandu",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl10.png",
+    alt: "SkillSewa logo",
+    title: "SkillSewa",
+    height: 100,
+  },
+  {
+    src: "/images/trusted/tl11.png",
+    alt: "D.A.V College logo",
+    title: "D.A.V College",
+    height: 130,
+  },
+
+  // change
+  {
+    src: "/images/trusted/tl12.png",
+    alt: "IMS Group logo",
+    title: "IMS Group",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl13.png",
+    alt: "ING Group logo",
+    title: "ING Group",
+    height: 100,
+  },
+  {
+    src: "/images/trusted/tl14.png",
+    alt: "Nimbus Holdings logo",
+    title: "Nimbus Holdings",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl15.png",
+    alt: "Tundi Group logo",
+    title: "Tundi Group",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl16.png",
+    alt: "Center for Entrepreneurship & Innovation logo",
+    title: "Center for Entrepreneurship & Innovation",
+    height: 90,
+  },
+  {
+    src: "/images/trusted/tl17.png",
+    alt: "RealHRSoft (AayuLogic) logo",
+    title: "RealHRSoft (AayuLogic)",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl18.png",
+    alt: "CloudTech Services logo",
+    title: "CloudTech Services",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl19.png",
+    alt: "Lavie Hospitality Group logo",
+    title: "Lavie Hospitality Group",
+    height: 110,
+  },
+  {
+    src: "/images/trusted/tl20.png",
+    alt: "Association for Craft Producers logo",
+    title: "Association for Craft Producers",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl21.png",
+    alt: "Natraj Tours & Travels logo",
+    title: "Natraj Tours & Travels",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl22.png",
+    alt: "KIST College logo",
+    title: "KIST College",
+    height: 90,
+  },
+  {
+    src: "/images/trusted/tl23.png",
+    alt: "Twisting Scoops (ft. Shark Tank India) logo",
+    title: "Twisting Scoops (ft. Shark Tank India)",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl24.png",
+    alt: "ICTByte logo",
+    title: "ICTByte",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl25.png",
+    alt: "Theme Nepal logo",
+    title: "Theme Nepal",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl26.png",
+    alt: "Keystone Global Network logo",
+    title: "Keystone Global Network",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl27.png",
+    alt: "Tech Minds Network logo",
+    title: "Tech Minds Network",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl28.png",
+    alt: "CREHPA logo",
+    title: "CREHPA",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl29.png",
+    alt: "Sharecast Initiative Nepal logo",
+    title: "Sharecast Initiative Nepal",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl30.png",
+    alt: "Artus Systems logo",
+    title: "Artus Systems",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl31.png",
+    alt: "InternSathi logo",
+    title: "InternSathi",
+    height: 130,
+  },
+  {
+    src: "/images/trusted/tl32.png",
+    alt: "Intern Nepal | Recruit Nepal logo",
+    title: "Intern Nepal | Recruit Nepal",
+    height: 130,
+  },
+];
