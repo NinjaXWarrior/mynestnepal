@@ -11,7 +11,6 @@ import TrustedBy from "./TrustedBy";
 // import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
 import dynamic from "next/dynamic";
-import Head from "next/head";
 
 const Modal = dynamic(() => import("@/components/reusables/Modal"), {
   ssr: false,
@@ -38,15 +37,6 @@ const Hero = () => {
 
   return (
     <>
-      <Head>
-        <link
-          rel="preload"
-          href="/sourceserifpro/normal.woff2"
-          as="font"
-          type="font/woff2"
-          crossOrigin="anonymous"
-        />
-      </Head>
       <Modal
         isModalOpen={isModalOpen}
         setIsModalOpen={setIsModalOpen}
@@ -89,6 +79,7 @@ const Hero = () => {
                       alt="Hosting Excellence"
                       width={104}
                       height={40}
+                      priority
                     />{" "}
                     )
                   </span>
@@ -168,7 +159,7 @@ const Hero = () => {
                   height={306}
                   className="z-[1] object-contain"
                   alt="guy showing best hosting"
-                  fetchPriority="high"
+                  priority
                 />
                 <Link
                   href="cloud-hosting"
@@ -222,7 +213,7 @@ const Hero = () => {
                   height={300}
                   className="z-[1]"
                   alt="guy showing best hosting"
-                  fetchPriority="high"
+                  priority
                 />
               </div>
             </div>
