@@ -20,6 +20,7 @@ function RightLeft(props) {
             src={props.image}
             class="rounded-[2px]"
             alt={props.alt}
+            loading="lazy"
           />
           {props.iconsrc && (
             <div

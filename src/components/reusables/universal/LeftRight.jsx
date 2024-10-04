@@ -7,7 +7,10 @@ import Link from "next/link";
 
 function LeftRight(props) {
   return (
-    <section class="mx-auto container px-4 lg:px-8 flex lg:w-full my-24" style={props.style ? props.style : null}>
+    <section
+      class="mx-auto container px-4 lg:px-8 flex lg:w-full my-24"
+      style={props.style ? props.style : null}
+    >
       <div class="flex flex-col lg:flex-row justify-around gap-6 items-center w-full">
         <div class="order-1 md:order-0 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start lg:me-10 xl:me-0">
           {props.subtitle && (
@@ -57,6 +60,7 @@ function LeftRight(props) {
             src={props.image}
             class="rounded-[2px]"
             alt={props.alt}
+            loading="lazy"
           />
           {props.iconsrc && (
             <div
