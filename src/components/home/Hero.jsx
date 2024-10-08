@@ -79,6 +79,7 @@ const Hero = () => {
                       alt="Hosting Excellence"
                       width={104}
                       height={40}
+                      priority
                     />{" "}
                     )
                   </span>
@@ -252,7 +253,7 @@ const Hero = () => {
                   <span class="ml-2 text-[14] align-bottom text-sm font-light">
                     Rs.1,799
                     <Script
-                      strategy="afterInteractive"
+                      strategy="lazyOnload"
                       type="text/javascript"
                       src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.com&type=register&regperiod=1&format=1"
                       defer
@@ -266,7 +267,7 @@ const Hero = () => {
                   <span class="ml-2 text-[14] align-bottom text-sm font-light">
                     Rs.2,099
                     <Script
-                      strategy="beforeInteractive"
+                      strategy="lazyOnload"
                       type="text/javascript"
                       src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.net&type=register&regperiod=1&format=1"
                       defer
@@ -280,7 +281,7 @@ const Hero = () => {
                   <span class="ml-2 text-[14] align-bottom text-sm font-light">
                     Rs.1,799
                     <Script
-                      strategy="beforeInteractive"
+                      strategy="lazyOnload"
                       type="text/javascript"
                       src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.org&type=register&regperiod=1&format=1"
                       defer
@@ -294,7 +295,7 @@ const Hero = () => {
                   <span class="ml-2 text-[14] align-bottom text-sm font-light">
                     Rs.300
                     <Script
-                      strategy="beforeInteractive"
+                      strategy="lazyOnload"
                       type="text/javascript"
                       src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.xyz&type=register&regperiod=1&format=1"
                       defer

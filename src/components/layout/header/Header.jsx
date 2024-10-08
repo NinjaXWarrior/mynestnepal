@@ -41,6 +41,7 @@ function Header() {
               height={10}
               alt="Nest Nepal Logo sm"
               class="sm:hidden cursor-pointer"
+              priority
             />
             {pathname === "/zoho/" ? (
               <Image
