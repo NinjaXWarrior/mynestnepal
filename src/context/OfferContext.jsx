@@ -6,7 +6,7 @@ import { useEffect } from "react";
 export const OfferContexts = React.createContext();
 
 const OfferContext = ({ children }) => {
-  const [offerVisible, setOfferVisible] = React.useState("hidden");
+  const [offerVisible, setOfferVisible] = React.useState("block");
   const [offerBarHeight, setOfferBarHeight] = React.useState(0);
 
   useEffect(() => {

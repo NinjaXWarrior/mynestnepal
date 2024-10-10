@@ -258,7 +258,7 @@ function CommonLinksReverse({
                         </svg>
                       </span>
                       <span class="text-xs ml-2 -m-[0.2rem]">
-                        (01-5917627 & 01-5917927)
+                        (Whatsapp Only)
                       </span>
                     </div>
                   </div>

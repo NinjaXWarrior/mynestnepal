@@ -19,6 +19,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { poppinsfont } from "@/components/font/poppins";
 import dynamic from "next/dynamic";
+import Image from "next/image";
 
 const DropdownMenuContent = dynamic(
   () =>
@@ -235,7 +236,7 @@ function CommonLinks({
                   <div class="hidden xl:flex items-top">
                     <div class="flex flex-col items-center">
                       <span class="flex text-xl font-bold text-primaryBlue items-center justify-center">
-                        <svg
+                        {/* <svg
                           id="firstSpan"
                           class="w-6 h-[22px] mr-2 mt-1 hidden"
                           viewBox="0 0 24 24"
@@ -248,7 +249,15 @@ function CommonLinks({
                             stroke-width="1.5"
                             strokeMiterlimit="10"
                           ></path>
-                        </svg>
+                        </svg> */}
+                        <Image
+                        id="firstSpan"
+                        src="/images/header/whatsapp.svg"
+                        alt="whatsapp"
+                        width={30}
+                        height={30}
+                        className="mr-2 mt-0.5"
+                        />
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           class="w-6 h-[28px] mr-2 mt-1 hidden"
@@ -316,7 +325,7 @@ function CommonLinks({
                         </svg>
                       </span>
                       <span class="text-xs ml-2 -m-[0.2rem]">
-                        (01-5917627 & 01-5917927)
+                        (Whatsapp Only)
                       </span>
                     </div>
                   </div>

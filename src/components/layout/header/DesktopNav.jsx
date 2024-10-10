@@ -183,7 +183,7 @@ const DesktopNav = () => {
               transition={{ duration: 0.5, origin: 1 }}
               style={{ top: `${81 + offerBarHeight}px` }}
               className={
-                "absolute border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-5 bg-white z-10 overflow-hidden"
+                "absolute border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-5 bg-white z-10 overflow-hidden mt-8"
               }
             >
               {isDomainOpen && (
@@ -1055,10 +1055,10 @@ const DesktopNav = () => {
                             class="underline text-[#09757a]"
                             href="tel:+9779815111199"
                           >
-                            +977-9815111199
+                            +977-9815111199 
                           </Link>
                         </li>
-                        <li>
+                        {/* <li>
                           <Link
                             class="underline text-[#09757a]"
                             href="tel:+977015917627"
@@ -1066,8 +1066,8 @@ const DesktopNav = () => {
                             +977-01-5917627
                           </Link>{" "}
                           &nbsp;(Sunday to Friday 7 AM to 5 PM NPT)
-                        </li>
-                        <li>
+                        </li> */}
+                        {/* <li>
                           <Link
                             class="underline text-[#09757a]"
                             href="tel:+977015917927"
@@ -1075,7 +1075,7 @@ const DesktopNav = () => {
                             +977-01-5917927
                           </Link>{" "}
                           &nbsp;(Sunday to Friday 7 AM to 5 PM NPT)
-                        </li>
+                        </li> */}
                       </ul>
                     </div>
                     <div>
