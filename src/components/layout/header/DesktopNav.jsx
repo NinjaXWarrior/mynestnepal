@@ -1048,14 +1048,72 @@ const DesktopNav = () => {
                       <p class="mt-3 mb-4">
                         Call Our Award Winning Support 24/7
                       </p>
-
-                      <ul class="space-y-2">
+                      <p class="text-lg font-semibold pb-2">
+                        Sales
+                      </p>
+                      <ul class="space-y-2 grid grid-cols-2 pb-2">
                         <li>
                           <Link
                             class="underline text-[#09757a]"
                             href="tel:+9779815111199"
                           >
                             +977-9815111199 
+                          </Link>
+                        </li>
+                        <li>
+                          <Link
+                            class="underline text-[#09757a]"
+                            href="tel:+9779704542912"
+                          >
+                            +977-9704542912 
+                          </Link>
+                        </li>
+                        <li>
+                          <Link
+                            class="underline text-[#09757a]"
+                            href="tel:+9779704543133"
+                          >
+                            +977-9704543133
+                          </Link>
+                        </li>
+                        <li>
+                          <Link
+                            class="underline text-[#09757a]"
+                            href="tel:+9779704543132"
+                          >
+                            +977-9704543132 
+                          </Link>
+                        </li>
+                        <li>
+                          <Link
+                            class="underline text-[#09757a]"
+                            href="tel:+9779704542913"
+                          >
+                            +977-9704542913 
+                          </Link>
+                        </li>
+                        <li>
+                          <Link
+                            class="underline text-[#09757a]"
+                            href="tel:+9779820102536"
+                          >
+                            +977-9820102536
+                          </Link>
+                        </li>
+                        <li>
+                          <Link
+                            class="underline text-[#09757a]"
+                            href="tel:+9779801362807"
+                          >
+                            +977-9801362807
+                          </Link>
+                        </li>
+                        <li>
+                          <Link
+                            class="underline text-[#09757a]"
+                            href="tel:+9779820102534"
+                          >
+                            +977-9820102534 
                           </Link>
                         </li>
                         {/* <li>
@@ -1077,9 +1135,33 @@ const DesktopNav = () => {
                           &nbsp;(Sunday to Friday 7 AM to 5 PM NPT)
                         </li> */}
                       </ul>
+                      <p class="text-lg font-semibold pt-1.5 pb-2">
+                        Technical Support
+                      </p>
+                      <ul class="space-y-2">
+                        <li>
+                          <Link
+                            class="underline text-[#09757a]"
+                            href="tel:+9779809326075"
+                          >
+                            +977-9809326075 
+                          </Link>
+                        </li>
+                        <li>
+                          <Link
+                            class="underline text-[#09757a]"
+                            href="tel:+9779704584182"
+                          >
+                            +977-9704584182 
+                          </Link>
+                        </li>
+                      </ul>
+                      <p className="text-sm md:text-base font-medium pt-1.5">
+                      For technical support, our agents are available from 6 AM to 10 PM via support tickets. For critical issues, please reach out to an agent using your Ticket ID at 9809326075
+                      </p>
                     </div>
                     <div>
-                      <p class="text-3xl font-medium mb-4">Chat Now</p>
+                      <p class="text-3xl font-normal mb-4">Chat Now</p>
                       <p>
                         Chat with our sales & support team for quick answers on
                         product features, pricing and more.

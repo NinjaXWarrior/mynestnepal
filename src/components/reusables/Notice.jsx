@@ -23,7 +23,7 @@ export default function Notice() {
             poppinsfont
           }
         >
-          Dear Customers Our call support will be unavailable until 16th October due to the Dashain festival. For any issues, please raise a support ticket.
+          Our official support numbers will be unavailable until October 16th due to the Dashain festival. Please refer to the "Contact Us" menu for alternative numbers.
         </div>
         <div className="flex justify-end">
           <button onClick={handleClose} aria-label="Close notice">
