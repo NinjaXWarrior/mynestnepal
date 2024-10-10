@@ -19,13 +19,11 @@ export default function Notice() {
       <div className="container  flex justify-between items-center gap-4 text-white w-full">
         <div
           className={
-            "flex justify-center items-center w-full font-semibold" +
+            " text-sm md:text-base flex justify-center items-center w-full font-semibold" +
             poppinsfont
           }
         >
-          Our call support will be unavailable from 2 PM today until Sunday
-          due to office relocation. Please use email or live chat for
-          assistance.
+          Dear Customers Our call support will be unavailable until 16th October due to the Dashain festival. For any issues, please raise a support ticket.
         </div>
         <div className="flex justify-end">
           <button onClick={handleClose} aria-label="Close notice">
