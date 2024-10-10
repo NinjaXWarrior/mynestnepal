@@ -1048,18 +1048,18 @@ const DesktopNav = () => {
                       <p class="mt-3 mb-4">
                         Call Our Award Winning Support 24/7
                       </p>
-                      <p class="text-lg font-semibold pb-2">
+                      <p class="text-lg font-semibold pb-0.5">
                         Sales
                       </p>
-                      <ul class="space-y-2 grid grid-cols-2 pb-2">
-                        <li>
+                      <ul class="space-y-2 grid grid-cols-2">
+                        {/* <li>
                           <Link
                             class="underline text-[#09757a]"
                             href="tel:+9779815111199"
                           >
                             +977-9815111199 
                           </Link>
-                        </li>
+                        </li> */}
                         <li>
                           <Link
                             class="underline text-[#09757a]"
@@ -1135,10 +1135,10 @@ const DesktopNav = () => {
                           &nbsp;(Sunday to Friday 7 AM to 5 PM NPT)
                         </li> */}
                       </ul>
-                      <p class="text-lg font-semibold pt-1.5 pb-2">
+                      <p class="text-lg font-semibold pt-2">
                         Technical Support
                       </p>
-                      <ul class="space-y-2">
+                      {/* <ul class="space-y-2">
                         <li>
                           <Link
                             class="underline text-[#09757a]"
@@ -1155,8 +1155,8 @@ const DesktopNav = () => {
                             +977-9704584182 
                           </Link>
                         </li>
-                      </ul>
-                      <p className="text-sm md:text-base font-medium pt-1.5">
+                      </ul> */}
+                      <p className="text-sm md:text-base font-medium">
                       For technical support, our agents are available from 6 AM to 10 PM via support tickets. For critical issues, please reach out to an agent using your Ticket ID at 9809326075
                       </p>
                     </div>
