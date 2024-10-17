@@ -35,10 +35,7 @@ function CommonLinksReverse({
     var secondSpan = document.getElementById("secondSpan");
 
     const dayTime =
-      currentDay >= 0 &&
-      currentDay <= 5 &&
-      currentHour >= 7 &&
-      currentHour < 18
+      currentDay >= 0 && currentDay <= 5 && currentHour >= 7 && currentHour < 18
         ? true
         : false;
 
@@ -234,7 +231,8 @@ function CommonLinksReverse({
                           <div className="bg-[#24FF00] h-[10px] w-[10px] rounded-[50%] me-2 absolute top-[2px]"></div>
                           <div className="bg-[rgba(34,255,0,0.25)] h-[18px] w-[18px] rounded-[50%] me-2 absolute -top-[2px] -right-[6px]"></div>
                         </div>
-                        <span>981-511-1199</span>
+                        {/* <span>981-511-1199</span> */}
+                        <span>01-5917627</span>
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           xmlnsXlink="http://www.w3.org/1999/xlink"
@@ -258,7 +256,7 @@ function CommonLinksReverse({
                         </svg>
                       </span>
                       <span class="text-xs ml-2 -m-[0.2rem]">
-                        (Whatsapp Only)
+                        (01-5917627 & 01-5917927)
                       </span>
                     </div>
                   </div>

@@ -193,7 +193,7 @@ const DesktopNavReverse = () => {
               exit={{ y: "-100vh" }}
               transition={{ duration: 0.5, origin: 1 }}
               style={{ top: `${80 + offerBarHeight}px` }}
-              className="absolute border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-5 bg-white text-black z-10 overflow-hidden mt-8"
+              className="absolute border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-5 bg-white text-black z-10 overflow-hidden"
             >
               {isDomainOpen && (
                 <motion.div
@@ -1077,7 +1077,7 @@ const DesktopNavReverse = () => {
                     <div>
                       <p class="text-lg font-medium">Call Us</p>
                       <p class="mt-3 mb-4">
-                        Call Our Award Winning Support 24/7
+                        Call Our Award Winning Support 18/6
                       </p>
 
                       <ul class="space-y-2">

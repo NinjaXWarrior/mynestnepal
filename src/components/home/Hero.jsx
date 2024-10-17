@@ -91,7 +91,7 @@ const Hero = () => {
                   "mt-2 w-full lg:w-4/5 leading-6 text-[#393939] " + poppinsfont
                 }
               >
-                Enjoy faster page load times, bulletproof security and 24/7
+                Enjoy faster page load times, bulletproof security and 18/6
                 friendly support. Join over 50,000+ customers who rely on us for
                 a robust online foundation.
               </p>
