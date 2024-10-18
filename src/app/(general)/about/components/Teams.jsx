@@ -26,103 +26,126 @@ const Teams = () => {
           Position=" Manager"
           Picture="/images/team/tirupati-pandey.jpg"
         /> */}
-        <Employee
+        {/* <Employee
           Name="Abishek Ghorashini"
           Position="Finance Head"
           Picture="/images/team/abishek.jpeg"
-        />
+        /> */}
         <Employee
           Name="Deepika Tuladhar"
           Position="Human Resource Manager"
           Picture="/images/team/deepika.jpg"
         />
         <Employee
-          Name="Bishnu Nakarmi "
-          Position="Marketing Manager"
-          Picture="/images/team/bishnu.jpg"
+          Name="Sachi"
+          Position="Finance Executive"
+          Picture="/images/team/sachi.jpg"
         />
+        <Employee
+          Name="jasmin"
+          Position="Admin Executive"
+          Picture="/images/team/jasmin.jpg"
+        />
+
         <Employee
           Name="Shree Krishna Timilsina"
           Position="Graphics Designer"
           Picture="/images/team/shreekrishna.jpg"
         />
-        <Employee
+        {/* <Employee
           Name="Nimesh K. Pokhrel"
-          Position="Software Developer"
+          Position="Software Engineer"
           Picture="/images/team/nimesh-pokhrel.png"
-        />
-        <Employee
+        /> */}
+        {/* <Employee
           Name="Pranav Tamrakar"
           Position="Business Development Officer"
           Picture="/images/team/pranav.jpg"
-        />
+        /> */}
         {/* <Employee
           Name="Saugat pyakurel"
           Position="Business Development Officer"
           Picture="/images/team/saugat.jpeg"
         /> */}
-        <Employee
+        {/* <Employee
           Name="Himanshu Mahato"
           Position="Jr. Technical Support"
           Picture="/images/team/himanshu.jpg"
-        />
-        <Employee
-          Name="Subash Neupane"
-          Position="Technical Support"
-          Picture="/images/team/subash.jpeg"
-        />
-
-        <Employee
-          Name="Susheel Khadka"
-          Position="UI / UX Designer"
-          Picture="/images/team/susheel-khadka.jpg"
-        />
+        /> */}
         <Employee
           Name="Jayash Rawal"
           Position="UI / UX Designer"
           Picture="/images/team/jayash.png"
         />
         <Employee
-          Name="Alex Chaudhary"
-          Position="Backend Developer"
-          Picture="/images/team/alex.jpg"
+          Name="Subash Neupane"
+          Position="DevOps"
+          Picture="/images/team/subash.jpeg"
         />
         <Employee
+          Name="Rohan KC"
+          Position="Tech Support"
+          Picture="/images/team/rohan.jpg"
+        />
+        <Employee
+          Name="Nisha Kiran Gnawaly "
+          Position="Tech Support"
+          Picture="/images/team/nisha.jpg"
+        />
+
+        {/* <Employee
+          Name="Susheel Khadka"
+          Position="UI / UX Designer"
+          Picture="/images/team/susheel-khadka.jpg"
+        /> */}
+
+        {/* <Employee
+          Name="Alex Chaudhary"
+          Position="Backend Engineer"
+          Picture="/images/team/alex.jpg"
+        /> */}
+        <Employee
           Name="Laxman Jonchhen"
-          Position="Software Developer"
+          Position="Software Engineer"
           Picture="/images/team/laxman.jpg"
         />
         <Employee
           Name="Hari Sharan Chaulagain"
-          Position="Frontend Developer"
+          Position="Frontend Engineer"
           Picture="/images/team/hari.png"
         />
         <Employee
           Name="Sujal Tuladhar"
-          Position="Frontend Developer"
+          Position="Frontend Engineer"
           Picture="/images/team/sujal.jpg"
+        />
+
+        <Employee
+          Name="Sunab Ranjitkar"
+          Position="Backend Engineer"
+          Picture="/images/team/sunab.jpeg"
         />
         <Employee
           Name="Nishant Pokharel"
-          Position="Backend Developer"
+          Position="Backend Engineer"
           Picture="/images/team/nishant-pokhrel.jpg"
         />
 
         {/* <Employee
           Name="Thinley Lama"
-          Position="Frontend Developer Intern"
+          Position="Frontend Engineer Intern"
           Picture="/images/team/thinley.jpg"
         /> */}
 
-        <Employee
-          Name="Sunab Ranjitkar"
-          Position="Backend Developer"
-          Picture="/images/team/sunab.jpeg"
-        />
-        <Employee
+        {/* <Employee
           Name="Prajwol Gainju"
           Position="SEO Executive"
           Picture="/images/team/aarya.jpg"
+        /> */}
+        <Employee
+          Name="Bishnu Nakarmi "
+          Position="Marketing Manager"
+          Picture="/images/team/bishnu.jpg"
         />
         <Employee
           Name="Smriti Waiba"
@@ -135,21 +158,12 @@ const Teams = () => {
           Picture="/images/team/sadikshya.jpg"
         />
 
-        <Employee
+        {/* <Employee
           Name="Nabin Tiwari"
           Position="Tech Support"
           Picture="/images/team/nabin.jpeg"
-        />
-        <Employee
-          Name="Rohan KC"
-          Position="Tech Support"
-          Picture="/images/team/rohan.jpg"
-        />
-        <Employee
-          Name="Nisha Kiran Gnawaly "
-          Position="Tech Support"
-          Picture="/images/team/nisha.jpg"
-        />
+        /> */}
+
         <Employee
           Name="Sanisha Sapkota"
           Position="Customer Support Representative"
@@ -160,11 +174,11 @@ const Teams = () => {
           Position="Customer Support Representative"
           Picture="/images/team/somita.jpg"
         />
-        <Employee
+        {/* <Employee
           Name="Anisha Rai"
           Position="Business Development Officer"
           Picture="/images/team/anisha.jpg"
-        />
+        /> */}
         <Employee
           Name="Nishant Bohora"
           Position="Business Development Officer"
@@ -183,7 +197,7 @@ const Teams = () => {
         <Employee
           Name="Nishant Bohora"
           Position="Business Development Officer"
-          Picture="/images/team/eliza.jpg"
+          Picture="/images/team/alija.jpg"
         />
       </div>
     </div>
