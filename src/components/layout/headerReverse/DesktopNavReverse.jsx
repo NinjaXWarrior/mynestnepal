@@ -1077,7 +1077,7 @@ const DesktopNavReverse = () => {
                     <div>
                       <p class="text-lg font-medium">Call Us</p>
                       <p class="mt-3 mb-4">
-                        Call Our Award Winning Support 18/6
+                        Call Our Award Winning Support 24/7
                       </p>
 
                       <ul class="space-y-2">
