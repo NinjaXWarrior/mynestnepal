@@ -307,6 +307,13 @@ function HostingPlans() {
                       ? updatedPrices["wordpress-basic"].annually
                       : updatedPrices["wordpress-basic"].triennially
                   }
+                  billedTitle={
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "tri-annually"
+                  }
                   billingCycle={billingCycle}
                   duration="mo"
                   buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=${
@@ -351,6 +358,13 @@ function HostingPlans() {
                       ? updatedPrices["wordpress-ideal"].annually
                       : updatedPrices["wordpress-ideal"].triennially
                   }
+                  billedTitle={
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "tri-annually"
+                  }
                   billingCycle={billingCycle}
                   duration="mo"
                   buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${
@@ -393,6 +407,13 @@ function HostingPlans() {
                       : billingCycle === "annually"
                       ? updatedPrices["wordpress-regular"].annually
                       : updatedPrices["wordpress-regular"].triennially
+                  }
+                  billedTitle={
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "tri-annually"
                   }
                   billingCycle={billingCycle}
                   duration="mo"

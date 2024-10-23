@@ -334,6 +334,13 @@ function HostingPlans() {
                         ? updatedPrices["web-essential"].annually
                         : updatedPrices["web-essential"].triennially
                     }
+                    billedTitle={
+                      billingCycle === "monthly"
+                        ? "monthly"
+                        : billingCycle === "annually"
+                        ? "annually"
+                        : "tri-annually"
+                    }
                     billingCycle={billingCycle}
                     buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-essential?billingcycle=${
                       billingCycle === "monthly"
@@ -400,6 +407,13 @@ function HostingPlans() {
                         ? updatedPrices["web-plus"].annually
                         : updatedPrices["web-plus"].triennially
                     }
+                    billedTitle={
+                      billingCycle === "monthly"
+                        ? "monthly"
+                        : billingCycle === "annually"
+                        ? "annually"
+                        : "tri-annually"
+                    }
                     billingCycle={billingCycle}
                     buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-plus?billingcycle=${
                       billingCycle === "monthly"
@@ -464,6 +478,13 @@ function HostingPlans() {
                         : billingCycle === "annually"
                         ? updatedPrices["web-pro"].annually
                         : updatedPrices["web-pro"].triennially
+                    }
+                    billedTitle={
+                      billingCycle === "monthly"
+                        ? "monthly"
+                        : billingCycle === "annually"
+                        ? "annually"
+                        : "tri-annually"
                     }
                     billingCycle={billingCycle}
                     buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-pro?billingcycle=${
@@ -530,6 +551,13 @@ function HostingPlans() {
                         : billingCycle === "annually"
                         ? updatedPrices["web-ultimate"].annually
                         : updatedPrices["web-ultimate"].triennially
+                    }
+                    billedTitle={
+                      billingCycle === "monthly"
+                        ? "monthly"
+                        : billingCycle === "annually"
+                        ? "annually"
+                        : "tri-annually"
                     }
                     billingCycle={billingCycle}
                     buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-ultimate?billingcycle=${

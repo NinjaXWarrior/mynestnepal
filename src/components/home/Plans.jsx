@@ -317,6 +317,13 @@ function Plans() {
                       ? updatedPrices["cloud-thikka"].annually
                       : updatedPrices["cloud-thikka"].triennially
                   }
+                  billedTitle={
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "tri-annually"
+                  }
                   billingCycle={billingCycle}
                   buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=${
                     billingCycle === "monthly"
@@ -386,6 +393,13 @@ function Plans() {
                       ? updatedPrices["cloud-babaal"].annually
                       : updatedPrices["cloud-babaal"].triennially
                   }
+                  billedTitle={
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "tri-annually"
+                  }
                   billingCycle={billingCycle}
                   buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=${
                     billingCycle === "monthly"
@@ -450,6 +464,13 @@ function Plans() {
                       : billingCycle === "annually"
                       ? updatedPrices["cloud-ramro"].annually
                       : updatedPrices["cloud-ramro"].triennially
+                  }
+                  billedTitle={
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "tri-annually"
                   }
                   billingCycle={billingCycle}
                   buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=${
@@ -851,7 +872,7 @@ const cloudBabaal = [
 
 const cloudRamro = [
   {
-    title: "Backups & Storage",
+    title: "Backups & Storage ",
     description: [
       {
         title: "Unlimited",

@@ -19,6 +19,7 @@ function EachPlans({
   planTitle,
   priceColor,
   border,
+  billedTitle,
 }) {
   const currentDate = new Date();
 
@@ -163,7 +164,7 @@ function EachPlans({
                   "text-[12px] font-[500] text-[#707070] " + poppinsfont
                 }
               >
-                per monthly <br /> billed annually
+                per monthly <br /> billed {billedTitle}
               </span>
             </div>
           </div>
