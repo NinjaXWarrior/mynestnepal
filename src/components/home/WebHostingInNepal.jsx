@@ -45,7 +45,7 @@ function WebHostingInNepal() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
-              <Image src="/images/hero/wh1.png" alt="" height={52} width={52} />
+              <Image src="/images/hero/wh1.png" alt="Priority Support Icon" height={52} width={52} />
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
@@ -67,7 +67,7 @@ function WebHostingInNepal() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
-              <Image src="/images/hero/wh2.png" alt="" height={52} width={52} />
+              <Image src="/images/hero/wh2.png" alt="Light-Speed Web Server Icon" height={52} width={52} />
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
@@ -89,7 +89,7 @@ function WebHostingInNepal() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
-              <Image src="/images/hero/wh3.png" alt="" height={52} width={52} />
+              <Image src="/images/hero/wh3.png" alt="SSL Certificate Icon" height={52} width={52} />
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
@@ -110,7 +110,7 @@ function WebHostingInNepal() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
-              <Image src="/images/hero/wh4.png" alt="" height={52} width={52} />
+              <Image src="/images/hero/wh4.png" alt="Daily Backup Icon" height={52} width={52} />
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
