@@ -180,6 +180,25 @@ function Plans() {
     getPrices();
   }, []);
 
+  const modifiedCloudBabaal = cloudBabaal.map((item) => {
+    if (item.title === "Free") {
+      return {
+        ...item,
+        description: item.description.map((desc) => {
+          if (billingCycle === "monthly" && desc.subtitle === "Domain") {
+            return {
+              ...desc,
+              title: "No",
+              subtitle:"Free Domain"
+            };
+          }
+          return desc;
+        }),
+      };
+    }
+    return item;
+  });
+
   return (
     <>
       <section ref={reference} class="mt-16 flex justify-between items-start">
@@ -424,7 +443,7 @@ function Plans() {
                   duration="mo"
                   viewMoreLink="/cloud-hosting#plans"
                 >
-                  {cloudBabaal.map((item, index) => (
+                  {modifiedCloudBabaal.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
                       <li>
                         <h3 className="font-semibold">{item?.title}</h3>

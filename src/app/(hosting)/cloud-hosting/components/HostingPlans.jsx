@@ -179,6 +179,25 @@ function HostingPlans() {
     getPrices();
   }, []);
 
+  const modifiedCloudBabaal = cloudBabaal.map((item) => {
+    if (item.title === "Free") {
+      return {
+        ...item,
+        description: item.description.map((desc) => {
+          if (billingCycle === "monthly" && desc.subtitle.includes("Domain")) {
+            return {
+              ...desc,
+              title: "No", 
+              subtitle: "Free Domain", 
+            };
+          }
+          return desc;
+        }),
+      };
+    }
+    return item;
+  });
+  
   return (
     <>
       <section class="px-6  mt-16 flex justify-between items-start">
@@ -408,7 +427,7 @@ function HostingPlans() {
                   duration="mo"
                   viewMoreLink="/cloud-hosting#plans"
                 >
-                  {cloudBabaal.map((item, index) => (
+                  {modifiedCloudBabaal.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
                       <h3 className="font-semibold">{item?.title}</h3>
                       {item.description.map((desc, descIndex) => (
@@ -791,8 +810,8 @@ const cloudBabaal = [
     title: "Free",
     description: [
       {
-        title: "Free .COM/.NET/.ORG",
-        subtitle: " Domain",
+        title: "Free .COM/.NET/.ORG ",
+        subtitle: "Domain",
         icon: "/images/svgicons/i13.svg",
       },
       {
