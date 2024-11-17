@@ -80,12 +80,13 @@ const Hero = () => {
                 </div>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 mt-10">
-              <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
+                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
                   <div>
                     <Image
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for easy website scaling"
                     />
                   </div>
                   <div
@@ -98,6 +99,7 @@ const Hero = () => {
                       src="/images/gcc/hfi4.png"
                       width={15}
                       height={15}
+                      alt=" easy website scaling"
                     />
                     Easy Website Scaling
                   </div>
@@ -108,6 +110,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for easy website scaling"
                     />
                   </div>
                   <div
@@ -120,6 +123,7 @@ const Hero = () => {
                       src="/images/gcc/hfi1.png"
                       width={20}
                       height={20}
+                      alt="effortless website operations"
                     />{" "}
                     Effortless Website Operations
                   </div>
@@ -130,6 +134,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for easy website scaling"
                     />
                   </div>
                   <div
@@ -142,6 +147,7 @@ const Hero = () => {
                       src="/images/aws/hfi3.png"
                       width={20}
                       height={20}
+                      alt="flexible storage "
                     />{" "}
                     Flexible Storage for Growth
                   </div>
@@ -152,6 +158,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for easy website scaling"
                     />
                   </div>
                   <div
@@ -164,6 +171,7 @@ const Hero = () => {
                       src="/images/microsoft/hfi2.png"
                       width={20}
                       height={20}
+                      alt="fast content delivery"
                     />{" "}
                     Blazing Fast Content Delivery
                   </div>
@@ -182,7 +190,12 @@ const Hero = () => {
               </div>
 
               <div className="absolute bottom-4 right-12 bg-white p-5 rounded-[4.6px] z-[2] flex flex-col items-center justify-center gap-3 min-w-[140px]">
-                <Image src={"/images/aws/h1.png"} width={40} height={85} />
+                <Image
+                  src={"/images/aws/h1.png"}
+                  width={40}
+                  height={85}
+                  alt="performance"
+                />
                 <div
                   className={
                     "font-[500] text-[12px] text-center " + poppinsfont
@@ -192,7 +205,12 @@ const Hero = () => {
                 </div>
               </div>
               <div className="absolute bottom-[13px] right-[51px] bg-[#3B82F6] p-5 rounded-[6px] z-[1] flex flex-col items-center justify-center gap-3 min-w-[140px]">
-                <Image src={"/images/aws/h1.png"} width={40} height={85} />
+                <Image
+                  src={"/images/aws/h1.png"}
+                  width={40}
+                  height={85}
+                  alt="performance"
+                />
                 <div
                   className={
                     "font-[500] text-[12px] text-center " + poppinsfont

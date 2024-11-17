@@ -136,6 +136,8 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for email platform"
+
                     />
                   </div>
                   <div
@@ -148,6 +150,7 @@ const Hero = () => {
                       src="/images/zoho/hfi1.png"
                       width={20}
                       height={20}
+                      alt="email platform"
                     />
                     Integrated Email Platform
                   </div>
@@ -158,6 +161,8 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for video conferencing tool"
+
                     />
                   </div>
                   <div
@@ -170,6 +175,7 @@ const Hero = () => {
                       src="/images/zoho/hfi2.png"
                       width={20}
                       height={20}
+                      alt="video conferencing"
                     />{" "}
                     Video Conferencing Tool
                   </div>
@@ -180,6 +186,8 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for document editing"
+
                     />
                   </div>
                   <div
@@ -192,6 +200,7 @@ const Hero = () => {
                       src="/images/zoho/hfi3.png"
                       width={20}
                       height={20}
+                      alt="document editing"
                     />{" "}
                     Collaborative Document Editing
                   </div>
@@ -202,6 +211,8 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for file storage"
+
                     />
                   </div>
                   <div
@@ -214,6 +225,7 @@ const Hero = () => {
                       src="/images/zoho/hfi4.png"
                       width={20}
                       height={20}
+                      alt="file storage"
                     />{" "}
                     Secure File Storage
                   </div>

@@ -25,6 +25,7 @@ const Benefits = () => {
                 width={60}
                 height={60}
                 className="w-[60px] h-[60px]"
+                alt={item?.title}
               />
               <h1
                 className={

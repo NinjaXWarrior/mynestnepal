@@ -94,6 +94,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for easy website control"
                     />
                   </div>
                   <div
@@ -102,7 +103,12 @@ const Hero = () => {
                       poppinsfont
                     }
                   >
-                    <Image src="/images/gcc/hfi1.png" width={15} height={15} />
+                    <Image
+                      src="/images/gcc/hfi1.png"
+                      width={15}
+                      height={15}
+                      alt="easy website"
+                    />
                     Easy Website Control
                   </div>
                 </div>
@@ -112,6 +118,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for clear cost tracking"
                     />
                   </div>
                   <div
@@ -124,6 +131,7 @@ const Hero = () => {
                       src="/images/microsoft/hfi2.png"
                       width={20}
                       height={20}
+                      alt="clear cost tracking"
                     />{" "}
                     Clear Cost Tracking
                   </div>
@@ -134,6 +142,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for secure access"
                     />
                   </div>
                   <div
@@ -142,7 +151,12 @@ const Hero = () => {
                       poppinsfont
                     }
                   >
-                    <Image src="/images/gcc/hfi3.png" width={20} height={20} />{" "}
+                    <Image
+                      src="/images/gcc/hfi3.png"
+                      width={20}
+                      height={20}
+                      alt="secure access"
+                    />{" "}
                     Secure Access
                   </div>
                 </div>
@@ -152,6 +166,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for dynamic scaling"
                     />
                   </div>
                   <div
@@ -160,7 +175,12 @@ const Hero = () => {
                       poppinsfont
                     }
                   >
-                    <Image src="/images/gcc/hfi4.png" width={20} height={20} />{" "}
+                    <Image
+                      src="/images/gcc/hfi4.png"
+                      width={20}
+                      height={20}
+                      alt="dynamic scaling"
+                    />{" "}
                     Dynamic Scaling
                   </div>
                 </div>
@@ -177,7 +197,12 @@ const Hero = () => {
                 />
               </div>
               <div className="absolute bottom-4 right-12 bg-white p-5 rounded-[4.6px] z-[2] flex flex-col items-center justify-center gap-3 min-w-[140px]">
-                <Image src={"/images/gcc/h1.png"} width={40} height={85} />
+                <Image
+                  src={"/images/gcc/h1.png"}
+                  width={40}
+                  height={85}
+                  alt="performance"
+                />
                 <div
                   className={
                     "font-[500] text-[12px] text-center " + poppinsfont
@@ -187,7 +212,12 @@ const Hero = () => {
                 </div>
               </div>
               <div className="absolute bottom-[13px] right-[51px] bg-[#3B82F6] p-5 rounded-[6px] z-[1] flex flex-col items-center justify-center gap-3 min-w-[140px]">
-                <Image src={"/images/gcc/h1.png"} width={40} height={85} />
+                <Image
+                  src={"/images/gcc/h1.png"}
+                  width={40}
+                  height={85}
+                  alt="performance"
+                />
                 <div
                   className={
                     "font-[500] text-[12px] text-center " + poppinsfont

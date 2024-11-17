@@ -40,7 +40,7 @@ function BenefitsOfZoho() {
             <Image
               className="h-[32px] w-[32px] mb-3"
               src="/images/zoho/p2.png"
-              alt="Zoho Cliq"
+              alt="Zoho Cliq "
               width={100}
               height={100}
             />

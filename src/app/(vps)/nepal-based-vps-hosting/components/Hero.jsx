@@ -86,6 +86,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for fast performance"
                     />
                   </div>
                   <div
@@ -98,6 +99,7 @@ const Hero = () => {
                       src="/images/web-hosting/hfi1.png"
                       width={15}
                       height={15}
+                      alt="fast performance"
                     />
                     Get Blazing Fast Performance
                   </div>
@@ -110,6 +112,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for power of hosting"
                     />
                   </div>
                   <div
@@ -122,6 +125,7 @@ const Hero = () => {
                       src="/images/microsoft/hfi2.png"
                       width={20}
                       height={20}
+                      alt="power of hosting"
                     />{" "}
                     Witness the power of Hosting
                   </div>
@@ -134,6 +138,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for uptime guarantee"
                     />
                   </div>
                   <div
@@ -146,6 +151,7 @@ const Hero = () => {
                       src="/images/microsoft/hfi3.png"
                       width={20}
                       height={20}
+                      alt="uptime auarantee"
                     />{" "}
                     99% Uptime Guarantee
                   </div>
@@ -158,6 +164,7 @@ const Hero = () => {
                       src="/images/hero/hero-check-dark.png"
                       height={40}
                       width={40}
+                      alt="checkmark for expert support"
                     />
                   </div>
                   <div
@@ -170,6 +177,7 @@ const Hero = () => {
                       src="/images/microsoft/hfi4.png"
                       width={20}
                       height={20}
+                      alt="expert support"
                     />{" "}
                     24/7 Expert Support
                   </div>
