@@ -31,27 +31,28 @@ const Teams = () => {
           Position="Finance Head"
           Picture="/images/team/abishek.jpeg"
         /> */}
-        <Employee
+        {/* <Employee
           Name="Deepika Tuladhar"
           Position="Human Resource Manager"
           Picture="/images/team/deepika.jpg"
+        /> */}
+         <Employee
+          Name="jasmin"
+          Position="HR & Admin"
+          Picture="/images/team/jasmin.jpg"
         />
         <Employee
           Name="Sachi"
           Position="Finance Executive"
           Picture="/images/team/sachi.jpg"
         />
-        <Employee
-          Name="jasmin"
-          Position="Administrator"
-          Picture="/images/team/jasmin.jpg"
-        />
+       
 
-        <Employee
+        {/* <Employee
           Name="Shree Krishna Timilsina"
           Position="Graphics Designer"
           Picture="/images/team/shreekrishna.jpg"
-        />
+        /> */}
         {/* <Employee
           Name="Nimesh K. Pokhrel"
           Position="Software Engineer"
@@ -114,17 +115,17 @@ const Teams = () => {
           Position="Frontend Engineer"
           Picture="/images/team/hari.png"
         />
-        <Employee
+        {/* <Employee
           Name="Sujal Tuladhar"
           Position="Frontend Engineer"
           Picture="/images/team/sujal.jpg"
-        />
+        /> */}
 
-        <Employee
+        {/* <Employee
           Name="Sunab Ranjitkar"
           Position="Backend Engineer"
           Picture="/images/team/sunab.jpeg"
-        />
+        /> */}
         <Employee
           Name="Nishant Pokharel"
           Position="Backend Engineer"
@@ -184,11 +185,11 @@ const Teams = () => {
           Position="Business Development Officer"
           Picture="/images/team/nishant.jpg"
         />
-        <Employee
+        {/* <Employee
           Name="Nishant Bohora"
           Position="Business Development Officer"
           Picture="/images/team/prabesh.jpg"
-        />
+        /> */}
         <Employee
           Name="Nishant Bohora"
           Position="Business Development Officer"
