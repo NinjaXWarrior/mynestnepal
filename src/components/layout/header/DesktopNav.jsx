@@ -183,7 +183,7 @@ const DesktopNav = () => {
               transition={{ duration: 0.5, origin: 1 }}
               style={{ top: `${81 + offerBarHeight}px` }}
               className={
-                "absolute border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-5 bg-white z-10 overflow-hidden mt-8"
+                "absolute border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-0 left-0 w-full h-auto py-5 bg-white z-10 overflow-hidden"
               }
             >
               {isDomainOpen && (
