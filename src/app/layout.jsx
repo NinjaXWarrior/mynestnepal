@@ -11,6 +11,7 @@ import WhoisContext from "@/context/WhoisContext";
 import AdContext from "@/context/AdContext";
 import NavbarMenuContext from "@/context/NavbarMenuContext";
 import OfferContext from "@/context/OfferContext";
+import OfferBar from "@/components/layout/OfferBar";
 
 
 const SendToTop = dynamic(() => import("@/components/layout/SendToTop"), {
@@ -21,9 +22,9 @@ const OfferModal = dynamic(() => import("@/components/reusables/OfferModal"), {
   ssr: false,
 });
 
-const OfferBar = dynamic(() => import("@/components/layout/OfferBar"), {
-  ssr: false,
-});
+// const OfferBar = dynamic(() => import("@/components/layout/OfferBar"), {
+//   ssr: false,
+// });
 
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {

@@ -5,7 +5,10 @@ import { sourceserifprofont } from "@/components/font/sourceserifpro";
 
 const ComparisonHeader = () => {
   return (
-    <div className="w-full flex items-center justify-center flex-col pt-4">
+    <div
+      id="comparision"
+      className="w-full flex items-center justify-center flex-col pt-4"
+    >
       <div
         className={
           "text-[#1818B3] px-2 py-1 mt-5 rounded-lg border border-[#1818b3] " +

@@ -10,7 +10,7 @@ const Benefits = () => {
         <BenefitsHeader
           buttonTitle="Benefits"
           title1="Benefits"
-          title2="of Cloud Hosting"
+          title2="of Ecommerce Hosting"
           description="Maximize your website's efficiency, security, and flexibility with our innovative cloud hosting solutions. Designed for optimal performance and reliability, tailored to your specific needs."
         />
         <div className="relative grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-x-14 md:gap-y-28 mt-[60px]">
