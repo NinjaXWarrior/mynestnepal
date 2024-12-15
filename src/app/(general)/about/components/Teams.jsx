@@ -22,7 +22,7 @@ const Teams = () => {
         />
         <Employee
           Name="Tirupati Pandey"
-          Position="Sales Manager"
+          Position="Manager"
           Picture="/images/team/tirupati-pandey.jpg"
         />
 
