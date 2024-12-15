@@ -10,15 +10,20 @@ const Teams = () => {
           Position="Chief Executive Officer"
           Picture="/images/team/kushal-kafle.jpeg"
         />
-        <Employee
+        {/* <Employee
           Name="Abiral Lamsal"
           Position="Chief Technology Officer"
           Picture="/images/team/abi-lamsal.jpg"
-        />
+        /> */}
         <Employee
           Name="Subas Kandel "
           Position="Chief Operating Officer"
           Picture="/images/team/subash-kandel.jpg"
+        />
+        <Employee
+          Name="Tirupati Pandey"
+          Position="Sales Manager"
+          Picture="/images/team/tirupati-pandey.jpg"
         />
 
         {/* <Employee
@@ -36,17 +41,26 @@ const Teams = () => {
           Position="Human Resource Manager"
           Picture="/images/team/deepika.jpg"
         /> */}
-         <Employee
+        <Employee
           Name="jasmin"
           Position="HR & Admin"
           Picture="/images/team/jasmin.jpg"
         />
         <Employee
+          Name="Nimesh Pokhrel"
+          Position="Software Engineer"
+          Picture="/images/team/nimesh-pokhrel.png"
+        />
+        <Employee
+          Name="Nishant Bohora"
+          Position="Finance Executive"
+          Picture="/images/team/alija.jpg"
+        />
+        {/* <Employee
           Name="Sachi"
           Position="Finance Executive"
           Picture="/images/team/sachi.jpg"
-        />
-       
+        /> */}
 
         {/* <Employee
           Name="Shree Krishna Timilsina"
@@ -105,7 +119,7 @@ const Teams = () => {
           Position="Backend Engineer"
           Picture="/images/team/alex.jpg"
         /> */}
-        <Employee
+        {/* <Employee
           Name="Laxman Jonchhen"
           Position="Software Engineer"
           Picture="/images/team/laxman.jpg"
@@ -114,7 +128,7 @@ const Teams = () => {
           Name="Hari Sharan Chaulagain"
           Position="Frontend Engineer"
           Picture="/images/team/hari.png"
-        />
+        /> */}
         {/* <Employee
           Name="Sujal Tuladhar"
           Position="Frontend Engineer"
@@ -126,11 +140,11 @@ const Teams = () => {
           Position="Backend Engineer"
           Picture="/images/team/sunab.jpeg"
         /> */}
-        <Employee
+        {/* <Employee
           Name="Nishant Pokharel"
           Position="Backend Engineer"
           Picture="/images/team/nishant-pokhrel.jpg"
-        />
+        /> */}
 
         {/* <Employee
           Name="Thinley Lama"
@@ -194,11 +208,6 @@ const Teams = () => {
           Name="Nishant Bohora"
           Position="Business Development Officer"
           Picture="/images/team/sashipa.jpg"
-        />
-        <Employee
-          Name="Nishant Bohora"
-          Position="Business Development Officer"
-          Picture="/images/team/alija.jpg"
         />
       </div>
     </div>
