@@ -21,6 +21,11 @@ const Teams = () => {
           Picture="/images/team/subash-kandel.jpg"
         />
         <Employee
+          Name="Nimesh Pokhrel"
+          Position="Chief Technology Officer"
+          Picture="/images/team/nimesh-pokhrel.png"
+        />
+        <Employee
           Name="Tirupati Pandey"
           Position="Manager"
           Picture="/images/team/tirupati-pandey.jpg"
@@ -45,11 +50,6 @@ const Teams = () => {
           Name="jasmin"
           Position="HR & Admin"
           Picture="/images/team/jasmin.jpg"
-        />
-        <Employee
-          Name="Nimesh Pokhrel"
-          Position="Software Engineer"
-          Picture="/images/team/nimesh-pokhrel.png"
         />
         <Employee
           Name="Nishant Bohora"
