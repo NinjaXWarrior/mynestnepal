@@ -160,7 +160,7 @@ function Page() {
                   dmsansfont
                 }
               >
-                Check Plans
+                Schedule Call
               </button>{" "}
             </div>
           </div>
