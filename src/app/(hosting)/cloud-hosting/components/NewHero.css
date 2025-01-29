@@ -1,0 +1,15 @@
+.text-gradient {
+  background: linear-gradient(to right, #2044ED, #4868FF);
+  background-clip: text; /* Standard property */
+  -webkit-background-clip: text; /* Vendor-prefixed for WebKit-based browsers */
+  -webkit-text-fill-color: transparent;
+
+}
+
+.te-gradient {
+  background: linear-gradient(to right, #2145ED, #4868FF);
+  background-clip: text; /* Standard property */
+  -webkit-background-clip: text; /* Vendor-prefixed for WebKit-based browsers */
+  -webkit-text-fill-color: transparent;
+  
+}
