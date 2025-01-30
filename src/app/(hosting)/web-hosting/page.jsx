@@ -1,4 +1,5 @@
 import Hero from "./components/Hero";
+import NewHero from "./components/NewHero"
 import Benefits from "./components/Benefits";
 import Comparison from "./components/Comparison";
 import BenefitsOfWeb from "./components/BenefitsOfWeb";
@@ -44,7 +45,8 @@ function page() {
     <>
       <Header />
       <SEOScript />
-      <Hero />
+      {/* <Hero /> */}
+      <NewHero />
       <AfterHero />
       <HostingPlans />
       <BenefitsOfWeb />

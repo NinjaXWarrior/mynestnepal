@@ -6,6 +6,7 @@ import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
+import NewHero from "./components/NewHero"
 
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
@@ -45,7 +46,8 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
+      {/* <Hero /> */}
+      <NewHero />
       <AfterHero />
       <HostingPlans />
       <BenefitsOfWordpress />
