@@ -38,7 +38,7 @@ function Page() {
             }
           >
             <div>
-              <li className="flex py-4 gap-x-1">
+              <li className="flex py-5 gap-x-1">
                 <Image
                   width={18}
                   height={18}
@@ -58,7 +58,7 @@ function Page() {
               </li>
             </div>
             <div>
-              <li className="flex py-4 gap-x-1">
+              <li className="flex py-5 gap-x-1">
                 <Image
                   width={18}
                   height={18}
@@ -105,7 +105,7 @@ function Page() {
         <div className="hidden xl:flex items-end justify-end   ">
           <Image
             src="/images/wordpress/wordpresshero.png"
-            width={430}
+            width={400}
             height={490}
             alt="cloud hero"
             className="object-contain"
@@ -132,7 +132,7 @@ function Page() {
           </h2>
           <button
             className={
-              "text-black bg-white px-3 py-3 text-sm  rounded-sm font-semibold " +
+              "text-black bg-white px-4 py-3 text-sm  rounded-sm font-semibold " +
               dmsansfont
             }
           >

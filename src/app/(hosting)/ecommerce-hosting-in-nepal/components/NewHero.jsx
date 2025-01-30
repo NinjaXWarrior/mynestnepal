@@ -40,7 +40,7 @@ function Page() {
             }
           >
             <div>
-              <li className="flex py-4 gap-x-1">
+              <li className="flex py-5 gap-x-1">
                 <Image
                   width={18}
                   height={18}
@@ -60,7 +60,7 @@ function Page() {
               </li>
             </div>
             <div>
-              <li className="flex py-4 gap-x-1">
+              <li className="flex py-5 gap-x-1">
                 <Image
                   width={18}
                   height={18}
@@ -107,7 +107,7 @@ function Page() {
         <div className="hidden xl:flex items-end justify-end ">
           <Image
             src="/images/ecom/bracegirl.png"
-            width={505}
+            width={500}
             height={549}
             alt="phone girl"
             className="object-contain rounded-md"
@@ -116,7 +116,7 @@ function Page() {
       </div>
 
       <div className="grid w-full md:col-span-3 rounded-md">
-        <div className="bg-[url(/images/ecom/backring.png)] bg-cover text-center text-white mb-4 flex flex-col items-center py-8 gap-2 pb-10 rounded-md  text-[16px]">
+        <div className="bg-[url(/images/cloud-hosting/linebg.svg)] bg-cover text-center text-white mb-4 flex flex-col items-center py-8 gap-2 pb-10 rounded-md  text-[16px]">
           <p
             className={
               "font-medium text-sm leading-5 text-[#ECECEC] " + dmsansfont

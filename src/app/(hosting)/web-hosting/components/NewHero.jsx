@@ -38,7 +38,7 @@ function Page() {
             }
           >
             <div>
-              <li className="flex py-4 gap-x-1">
+              <li className="flex py-5 gap-x-1">
                 <Image
                   width={18}
                   height={18}
@@ -58,7 +58,7 @@ function Page() {
               </li>
             </div>
             <div>
-              <li className="flex py-4 gap-x-1">
+              <li className="flex py-5 gap-x-1">
                 <Image
                   width={18}
                   height={18}
@@ -131,7 +131,7 @@ function Page() {
           </h2>
           <button
             className={
-              "text-black bg-white px-3 py-3 text-sm  leading-4 rounded-sm font-semibold " +
+              "text-black bg-white px-4 py-3 text-sm  leading-4 rounded-sm font-semibold " +
               dmsansfont
             }
           >
