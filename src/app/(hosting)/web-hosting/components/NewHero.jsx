@@ -31,7 +31,7 @@ function Page() {
               </span>
             </p>
             <h1
-              className={"font-bold text-4xl leading-[50px]  " + montserratfont}
+              className={"font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px]  " + montserratfont}
             >
               Soar High and Secure with our
               <span className="te-gradient "> Web Hosting</span>
@@ -96,7 +96,7 @@ function Page() {
               <Link
                 href="#plans"
                 className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-sm py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-sm py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -106,7 +106,7 @@ function Page() {
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className={
-                    "text-sm text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                    "text-sm text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
@@ -158,7 +158,7 @@ function Page() {
             </Link>
           </div>
 
-          <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid grid-cols-2 gap-2 row-span-1 h-full">
+          <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
             <div className="lg:max-w-40 py-3 flex flex-col items-start justify-center">
               <h2
                 className={"font-semibold text-lg leading-6 " + montserratfont}
