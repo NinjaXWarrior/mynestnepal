@@ -2,7 +2,7 @@ import Image from "next/image";
 import { dmsansfont } from "../font/dmsans";
 import { poppinsfont } from "../font/poppins";
 
-const Card = ({ title, subtitle, features }) => {
+const BenefitsReusable = ({ title, subtitle, features }) => {
 	return (
 		<div className="container">
 			<div className={"flex flex-col items-center justify-center pb-10 mt-4 "+ dmsansfont}>
@@ -47,4 +47,4 @@ const Card = ({ title, subtitle, features }) => {
 	);
 };
 
-export default Card;
+export default BenefitsReusable;

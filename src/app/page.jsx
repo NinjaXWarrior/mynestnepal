@@ -142,21 +142,21 @@ export default function Home() {
         // iconsrc="/images/hero/rli1.png"
         subtitle="Optimized Hosting"
         points={[
-          {
-            title: "NVMe Solid State Drives (SSDs)",
-            description:
-              "Benefit from up to 7x faster throughput² with NVMe SSDs, ideal for handling resource-intensive websites effortlessly.",
-          },
-          {
-            title: "PHP OPCache",
-            description:
-              "Optimize performance with PHP scripts executed once and cached in memory, enabling up to 33% faster server response times.",
-          },
-          {
-            title: "Enhanced I/O Capabilities",
-            description:
-              "Achieve quicker database queries and minimize website load delays with 10MB/s of I/O resources.",
-          },
+          // {
+          //   title: "NVMe Solid State Drives (SSDs)",
+          //   description:
+          //     "Benefit from up to 7x faster throughput² with NVMe SSDs, ideal for handling resource-intensive websites effortlessly.",
+          // },
+          // {
+          //   title: "PHP OPCache",
+          //   description:
+          //     "Optimize performance with PHP scripts executed once and cached in memory, enabling up to 33% faster server response times.",
+          // },
+          // {
+          //   title: "Enhanced I/O Capabilities",
+          //   description:
+          //     "Achieve quicker database queries and minimize website load delays with 10MB/s of I/O resources.",
+          // },
         ]}
       />
       <DataCenter />

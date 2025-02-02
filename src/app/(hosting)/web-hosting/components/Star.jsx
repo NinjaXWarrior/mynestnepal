@@ -12,7 +12,8 @@ const ratingData = [
 const Rating = () => {
   return (
     <div className="container mx-auto px-4">
-      <div className="flex flex-col lg:flex-row border-y-2 border-[#E3E3E3] mt-12">
+      <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50 mt-12"></div>
+      <div className="flex flex-col lg:flex-row py-1">
         <div className="flex justify-center items-center px-4 lg:px-8 py-4 lg:py-0">
           <p
             className={
@@ -64,6 +65,7 @@ const Rating = () => {
           ))}
         </div>
       </div>
+      <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50"></div>
     </div>
   );
 };
