@@ -13,6 +13,7 @@ import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import NewHero from "./components/NewHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,7 +43,8 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
+      {/* <Hero /> */}
+      <NewHero/>
       <CustomerHappiness />
       <WhatWeDo />
       <BestPlan />

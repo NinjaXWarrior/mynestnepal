@@ -1,0 +1,123 @@
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
+import { MoveUpRight } from "lucide-react";
+import Image from "next/image";
+function Page() {
+  return (
+    <div>
+      <div className="grid xl:grid-cols-[30%_70%] grid-cols-1 gap-3 container my-10">
+        <div className="bg-gradient-to-b from-[#2626C0] to-[#6060E1] text-white px-8 py-6 flex flex-col justify-center w-full  rounded-sm ">
+          <p className={" text-xs leading-4 font-medium " + poppinsfont}>
+            <span className="bg-[#FFFFFF1A] px-4 py-2 rounded-sm ">
+             
+              Business Hosting
+            </span>
+          </p>
+          <h1
+            className={
+              "text-3xl md:text-4xl font-bold  leading-[48px] my-5 xl:max-w-80 " +
+              montserratfont
+            }
+          >
+            Grow your Business with Nest Nepal.
+          </h1>
+          <p
+            className={
+              " leading-5 text-white tracking-wide  text-sm  pb-2  " +
+              dmsansfont
+            }
+          >
+            White-label reseller solutions, scalable plans, advanced security,
+            and 24/7 expert support for your business.
+          </p>
+          <ul
+            className={
+              "flex gap-x-8 text-sm leading-5 tracking-wider text-white pb-4 md:max-w-2xl " +
+              dmsansfont
+            }
+          >
+            <div>
+              <li className="flex py-5 gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/business/email.svg"
+                  alt="Email Archiving"
+                />
+                Email Archiving
+              </li>
+              <li className="flex gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/business/effortless.svg"
+                  alt="Effortless Migration"
+                />
+                Effortless Migration
+              </li>
+            </div>
+            <div>
+              <li className="flex py-5 gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/business/fort.svg"
+                  alt="Fortified"
+                />
+                Fortified
+              </li>
+              <li className="flex gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/business/brand.svg"
+                  alt="Branded Email"
+                />
+                Branded Email
+              </li>
+            </div>
+          </ul>
+          <div className="flex my-2 mb-4 ">
+            <button
+              className={
+                "bg-[#FFFFFF] text-[#1818B3] lg:text-nowrap font-medium  leading-5 py-3 px-6 " +
+                dmsansfont
+              }
+            >
+              Check Plans
+            </button>
+            <div className="flex">
+              <button
+                className={
+                  "text-[#FFFFFF] tracking-wider text-[15.12px] md:text-nowrap ml-2 xl:ml-8 flex items-center md:mr-2 gap-4 " +
+                  dmsansfont
+                }
+              >
+                Get a quotation
+                <span className="">
+                  <MoveUpRight size={14} />
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div className="xl:bg-[url('/images/business/bground.png')]  bg-cover  h-full py-4    ">
+            <div className=" xl:flex hidden justify-center items-center h-full ">
+              <Image
+                width={670}
+                height={443}
+                src={"/images/business/groupgirl.png"}
+                alt="hero girl"
+                className=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Page;
