@@ -6,7 +6,7 @@ import React from "react";
 
 const explore = () => {
   return (
-    <div className="container mx-auto py-10">
+    <div className="container mx-auto my-10">
       <div>
         <p className={"font-[700] text-4xl leading-9 text-center text-[#242424] pt-10 max-w-[822px] mx-auto "+ montserratfont}>
           Explore our most popular apps for creating anything you can imagine.
