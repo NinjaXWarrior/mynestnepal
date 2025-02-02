@@ -12,6 +12,7 @@ import Why from "./component/why";
 import FAQ from "./component/faq";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import RecentBlogs from "@/components/home/RecentBlogs";
 function page() {
   return (
     <div>
@@ -25,7 +26,8 @@ function page() {
       {/* <Features/> */}
       {/* <Plan/> */}
       {/* <Workspace/> */}
-      <Blogs />
+      {/* <Blogs /> */}
+      <RecentBlogs hiddenTitle={true} />
       <Why />
       <FAQ />
       {/* <Adobe/> */}
