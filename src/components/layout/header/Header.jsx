@@ -31,7 +31,7 @@ function Header() {
   const pathname = usePathname();
 
   return (
-    <div className="w-full z-[999] py-6 bg-white top-0 shadow-md header">
+    <div className="w-full z-[999] py-6 bg-white top-0 header">
       <header class="container">
         <div class="flex items-center gap-4 sm:gap-12 mx-auto">
           <Link href="/">
