@@ -17,6 +17,11 @@ import AfterHero from "@/components/reusables/AfterHero";
 import DomainSearch from "@/components/home/DomainSearch";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
+import Star from "./components/Star"
+import Chat from './components/Chat'
+import Plan from './components/Plan'
+import Neststandard from "./components/Neststandard";
+import Workspace from "./components/Workspace"
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,18 +52,23 @@ function page() {
       <SEOScript />
       {/* <Hero /> */}
       <NewHero />
+      <Star />
       {/* <AfterHero /> */}
-      <HostingPlans />
-      <BenefitsOfWeb />
-      <WeLoveHelping />
-      <Comparison />
-      <BenefitsHeader
+      {/* <HostingPlans /> */}
+      <Chat />
+      {/* <BenefitsOfWeb /> */}
+      {/* <WeLoveHelping /> */}
+      <Plan />
+      {/* <Comparison /> */}
+      <Neststandard />
+      {/* <BenefitsHeader
         buttonTitle="Navigating The Perks"
         title1="Web Hosting"
         title2="with Nest Nepal"
         description="Seamlessly integrate web hosting solutions with Nest Nepal's services to empower
         your online presence, enhance operational productivity & benefit from our expert Support."
-      />
+      /> */}
+      <Workspace />
       <BestNepaliHosting />
       <StandardOnAll />
       <DomainSearch />
