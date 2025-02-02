@@ -1,0 +1,50 @@
+import Image from "next/image";
+import { dmsansfont } from "../font/dmsans";
+import { poppinsfont } from "../font/poppins";
+
+const Card = ({ title, subtitle, features }) => {
+	return (
+		<div className="container">
+			<div className={"flex flex-col items-center justify-center pb-10 mt-4 "+ dmsansfont}>
+				<div className="text-center font-montserrat font-[700] text-4xl leading-[50.4px] text-[#242424]">
+					<div>
+						All <span className="text-blue-500">{title}</span> plan consists of
+					</div>
+				</div>
+				<div className="font-poppins font-[400] text-sm leading-5 text-center pt-2 text-[#393939]">
+					{subtitle}
+				</div>
+			</div>
+			<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-14 my-10">
+				{features.map((features, index) => (
+					<div
+						key={index}
+						style={{ boxShadow: "0px 0px 40px 3px #F2F2F2" }}
+						className="flex flex-col items-start justify-center bg-gradient-to-r from-[#FFFFFFE5] to-[#FFFFFF00] border-[1.1px] border-[#E9E9E9] transition-all duration-300 hover:translate-y-[-5px] ease-in-out px-10 py-5 rounded-2xl"
+					>
+						<div className="min-h-16 min-w-16 max-h-16 max-w-16 rounded-2xl bg-[#2447E7] relative z-[2] flex items-center justify-center">
+							<div className="z-[2] block ">
+								<Image
+									height={35}
+									width={35}
+									className="object-contain"
+									src={features.image}
+									alt="s"
+								/>
+							</div>
+							<div className="min-h-16 min-w-16 max-h-16 max-w-16 rounded-2xl bg-[#2447e740] absolute z-[1] -bottom-3 -right-3"></div>
+						</div>
+						<div className={" font-[500] text-xl leading-7 text-[#000000] tracking-tighter pt-8 pb-1 "+ poppinsfont}>
+							{features.title}
+						</div>
+						<div className={" font-[300] text-sm leading-6 tracking-wide text-[#393939] pt-2 pb-4 "+ dmsansfont}>
+							{features.description}
+						</div>
+					</div>
+				))}
+			</div>
+		</div>
+	);
+};
+
+export default Card;

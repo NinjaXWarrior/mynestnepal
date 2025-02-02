@@ -1,3 +1,4 @@
+import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
 import Link from "next/link";
 
@@ -71,34 +72,34 @@ function EachPlans({
     <>
       <div
         className={
-          ` border-[2px] ${border} md:mb-8 mx-3 flex flex-col rounded-[4px] w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out ` +
+          ` border-[2px]  md:mb-8 flex flex-col rounded-sm w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out ` +
           poppinsfont
         }
       >
         <div
           className={
-            `${planBg} mx-5 mt-6 py-1 px-2 w-fit text-white rounded-[4px] text-[14px] leading-[21px] ` +
-            poppinsfont
+            ` mx-4 mt-16 py-1 px-2 w-fit font-semibold text-black  text-lg leading-[21px] ` +
+            dmsansfont
           }
         >
           {planTitle}
         </div>
-        <h2
+        {/* <h2
           className={
             "px-5 pt-4 pb-1 text-start font-semibold text-xl text-[#242424]" +
             poppinsfont
           }
         >
           {productTitle}
-        </h2>
+        </h2> */}
         <div
           className={`px-5 ${bgColor} flex flex-col items-start w-full h-full rounded-[4px] `}
         >
-          <div className="text-sm text-[#707070] ">{productMoto}</div>
-          <div className="flex flex-col items-start mt-3 bg-gradient-to-r from-[#1818B3]/20 to-[#ffffff]  w-full p-2">
-            <div className="flex items-center gap-4">
-              <div className={`text-5xl font-bold ${priceColor} `}>
-                <span className="text-lg">Rs.</span>
+          <div className={"text-sm py-3 text-[#393939] font-light" + dmsansfont}>{productMoto}</div>
+          <div className="flex flex-col items-start mt-6 w-full p-2">
+            <div className="flex items-center gap-4 mb-3">
+              <div className={`text-5xl font-semibold `+ dmsansfont}>
+                <span className="text-lg" >Rs.</span>
                 {offer && offer === "active" ? (
                   <>
                     {price && !isNaN(price)
@@ -161,13 +162,21 @@ function EachPlans({
 
               <span
                 className={
-                  "text-[12px] font-[500] text-[#707070] " + poppinsfont
+                  "text-lg font-[500] text-[#707070] " + dmsansfont
                 }
-              >
-                per monthly <br /> billed {billedTitle}
+              >/mo
               </span>
             </div>
+            <div><span className={"bg-[#BBFFAA] text-[#242424] font-medium text-sm " + dmsansfont}>With a 3-yr term (50% savings)</span></div>
+            <div className={"mt-4 text-xs " + dmsansfont}><p className="text-[#707070] ">You pay ₹ 10,764.00 today<br/>
+            Renews Jan. 2026 for ₹ 599.00/mo (₹ 21,564.00 total)</p></div>
           </div>
+
+          <div className=" py-2 border-2 px-12 text-center mr-2 hover:shadow-lg hover:text-white hover:bg-black transition-all duration-300 ease-in-out">
+           <button className={" font-semibold " + dmsansfont}>
+              Buy Now
+            </button>
+            </div>
 
           <div className="w-full mt-2 flex flex-col">{children}</div>
         </div>

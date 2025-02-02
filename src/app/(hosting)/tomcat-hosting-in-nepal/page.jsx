@@ -23,6 +23,7 @@ import Comparison from "./components/Comparison";
 import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import NewHero from "./components/NewHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -51,7 +52,8 @@ export default async function page() {
     <>
       <Header />
       <SEOScript />
-      <Hero />
+      {/* <Hero /> */}
+      <NewHero/>
       <AfterHero />
       {/* <Features /> */}
       <HostingPlans />
