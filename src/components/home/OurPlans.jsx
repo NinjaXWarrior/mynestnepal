@@ -1,35 +1,29 @@
 import Image from "next/image";
 import React from "react";
-import { sourceserifprofont } from "../font/sourceserifpro";
 import { poppinsfont } from "../font/poppins";
 import Link from "next/link";
 import { MoveUpRight } from "lucide-react";
+import { dmsansfont } from "../font/dmsans";
 
 function OurPlans() {
   return (
-    <div className="container pt-[60px]">
+    <div className="container">
       <div className="w-full flex flex-col items-center justify-center my-20">
-        <h2
-          className={
-            "font-[700] text-4xl md:text-5xl text-center " + sourceserifprofont
-          }
-        >
-          Building Nests, Fostering{" "}
-          <span className="text-primaryBlue">Growth !</span>
+        <h2 className={"font-[700] text-4xl text-center " + dmsansfont}>
+          Some powerful features to help your website grow !
         </h2>
         <div
           className={
-            "mt-4 text-[#424B57] font-[400] text-[18px] max-w-[800px] text-center " +
-            poppinsfont
+            "mt-4 text-[#424B57] font-[400] text-[18px] max-w-[600px] text-center leading-7 " +
+            dmsansfont
           }
         >
-          Every website needs a nest, and ours comes with the promise of growth,
-          security, and unwavering support.
+          Get all these features with our web hosting plans.
         </div>
       </div>
       <div className="flex w-full items-center justify-center">
-        <div className="grid grid-cols-1 md:grid-cols-3 auto-rows-fr gap-10 max-w-[1300px]">
-          <div>
+        <div className="grid grid-cols-1 md:grid-cols-3 auto-rows-fr gap-10">
+          <div className="md:min-h-[300px]">
             <div className="bg-white border-2 border-[#F2F2F2] rounded-[8px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card">
               <div className="w-full flex items-center justify-start gap-6">
                 <div>
@@ -49,7 +43,7 @@ function OurPlans() {
                   Cloud Hosting
                 </h3>
               </div>
-              <div className={"font-[400] mt-6 " + poppinsfont}>
+              <div className={"font-[400] mt-6 text-[#424B57] " + poppinsfont}>
                 Harness the cloud’s potential with our cutting-edge cloud
                 hosting in Nepal.
               </div>
@@ -65,7 +59,7 @@ function OurPlans() {
               </Link>
             </div>
           </div>
-          <div>
+          <div className="md:min-h-[300px]">
             <div className="bg-white border-2 border-[#F2F2F2] rounded-[8px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card">
               <div className="w-full flex items-center justify-start gap-6">
                 <div>
@@ -85,7 +79,7 @@ function OurPlans() {
                   Cloud Solutions
                 </h3>
               </div>
-              <div className={"font-[400] mt-6 " + poppinsfont}>
+              <div className={"font-[400] mt-6 text-[#424B57] " + poppinsfont}>
                 Scalable, efficient cloud solutions for seamless business
                 operations and growth.
               </div>
@@ -153,7 +147,7 @@ function OurPlans() {
               </div>
             </div>
           </div>
-          <div>
+          <div className="md:min-h-[300px]">
             <div className="bg-white border-2 border-[#F2F2F2] rounded-[8px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card">
               <div className="w-full flex items-center justify-start gap-6">
                 <div>
@@ -173,11 +167,118 @@ function OurPlans() {
                   VPS Hosting
                 </h3>
               </div>
-              <div className={"font-[400] mt-6 " + poppinsfont}>
+              <div className={"font-[400] mt-6 text-[#424B57] " + poppinsfont}>
                 Supercharge your website with our high-performance VPS hosting .
               </div>
               <Link
                 href="/nepal-based-vps-hosting"
+                className={
+                  "text-primaryBlue font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
+                  poppinsfont
+                }
+              >
+                <div>Learn More </div>
+                <MoveUpRight size={20} />
+              </Link>
+            </div>
+          </div>
+          <div className="md:min-h-[300px]">
+            <div className="bg-white border-2 border-[#F2F2F2] rounded-[8px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card">
+              <div className="w-full flex items-center justify-start gap-6">
+                <div>
+                  <Image
+                    src="/images/hero/hp4.png"
+                    width={60}
+                    height={60}
+                    alt="cloud hosting logo"
+                  />
+                </div>
+                <h3
+                  className={
+                    "text-[#393939] font-[600] text-[28px] max-w-[100px] leading-[28px] " +
+                    poppinsfont
+                  }
+                >
+                  Web Hosting
+                </h3>
+              </div>
+              <div className={"font-[400] mt-6 text-[#424B57] " + poppinsfont}>
+                Harness the cloud’s potential with our cutting-edge cloud
+                hosting in Nepal.
+              </div>
+              <Link
+                href="/web-hosting"
+                className={
+                  "text-primaryBlue font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
+                  poppinsfont
+                }
+              >
+                <div>Learn More </div>
+                <MoveUpRight size={20} />
+              </Link>
+            </div>
+          </div>
+          <div className="md:min-h-[300px]">
+            <div className="bg-white border-2 border-[#F2F2F2] rounded-[8px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card">
+              <div className="w-full flex items-center justify-start gap-6">
+                <div>
+                  <Image
+                    src="/images/hero/hp5.png"
+                    width={60}
+                    height={60}
+                    alt="cloud hosting logo"
+                  />
+                </div>
+                <h3
+                  className={
+                    "text-[#393939] font-[600] text-[28px] max-w-[100px] leading-[28px] " +
+                    poppinsfont
+                  }
+                >
+                  Reseller Solutions
+                </h3>
+              </div>
+              <div className={"font-[400] mt-6 text-[#424B57] " + poppinsfont}>
+                Harness the cloud’s potential with our cutting-edge cloud
+                hosting in Nepal.
+              </div>
+              <Link
+                href="/reseller-hosting"
+                className={
+                  "text-primaryBlue font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
+                  poppinsfont
+                }
+              >
+                <div>Learn More </div>
+                <MoveUpRight size={20} />
+              </Link>
+            </div>
+          </div>
+          <div className="md:min-h-[300px]">
+            <div className="bg-white border-2 border-[#F2F2F2] rounded-[8px] p-8 text-[#393939] flex flex-col items-start justify-center h-full hover:scale-[1.03] transition-all ease-in-out duration-300 hover:shadow-custom-card">
+              <div className="w-full flex items-center justify-start gap-6">
+                <div>
+                  <Image
+                    src="/images/hero/hp6.png"
+                    width={60}
+                    height={60}
+                    alt="cloud hosting logo"
+                  />
+                </div>
+                <h3
+                  className={
+                    "text-[#393939] font-[600] text-[28px] max-w-[100px] leading-[28px] " +
+                    poppinsfont
+                  }
+                >
+                  Wordpress Hosting
+                </h3>
+              </div>
+              <div className={"font-[400] mt-6 text-[#424B57] " + poppinsfont}>
+                Supercharge your website with our high-performance VPS hosting .
+              </div>
+              <Link
+                href="/wordpress-hosting-in-nepal"
                 className={
                   "text-primaryBlue font-[400] text-[18px] mt-6 flex gap-2 items-center w-full justify-start " +
                   poppinsfont

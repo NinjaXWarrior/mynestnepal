@@ -31,7 +31,7 @@ function Page() {
               </span>
             </p>
             <h1
-              className={"font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px]  " + montserratfont}
+              className={"font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] " + montserratfont}
             >
               Soar High and Secure with our
               <span className="te-gradient "> Web Hosting</span>

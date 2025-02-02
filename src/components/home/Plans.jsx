@@ -189,7 +189,7 @@ function Plans() {
             return {
               ...desc,
               title: "No",
-              subtitle:"Free Domain"
+              subtitle: "Free Domain",
             };
           }
           return desc;
@@ -207,72 +207,68 @@ function Plans() {
             <h2
               class={
                 "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
-                sourceserifprofont
+                poppinsfont
               }
               id="plans"
             >
-              Choose Your{" "}
-              <span className="text-primaryBlue">Cloud Hosting</span> Plan
+              Choose your right plan !
             </h2>
             <div
               class={
-                "text-center text-[#424B57] font-normal text-lg max-w-[600px] " +
+                "text-center text-[#424B57] font-normal text-lg max-w-[600px] mt-2 " +
                 poppinsfont
               }
             >
-              Crash free, steady hosting with 99% Uptime.
+              Tailored Plans to Elevate and Empower Every Aspect of Your Online
+              Presence
             </div>
           </div>
 
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
             <div
               className={
-                "flex bg-[#F4F4F4] rounded-[2px] sm:rounded-[110px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+                "flex bg-[#F4F4F4] rounded-[46px] px-3 py-3 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
                 poppinsfont
               }
             >
               <div
                 className={
-                  billingCycle === "monthly"
-                    ? "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                }
-                onClick={() => setBillingCycle("monthly")}
-              >
-                Monthly
-              </div>
-              <div
-                className={
                   billingCycle === "annually"
-                    ? "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[16px] md:text-[18px] font-[500] md:font-[700]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[16px] md:text-[18px] font-[500] md:font-[700]"
                 }
                 onClick={() => setBillingCycle("annually")}
               >
                 Annually
+                <span className="text-[14.5px] font-[500] hidden md:flex text-center">
+                  A balanced choice for steady progress.
+                </span>
               </div>
               <div
                 className={
                   billingCycle === "triennially"
-                    ? "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-1 whitespace-nowrap md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[16px] md:text-[18px] font-[500] md:font-[700]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[16px] md:text-[18px] font-[500] md:font-[700]"
                 }
                 onClick={() => setBillingCycle("triennially")}
               >
-                Tri-annually
+                Tri-Annually
+                <span className="text-[14.5px] font-[500] hidden md:flex text-center">
+                  Great for long-term value and growth
+                </span>
               </div>
               <div>
                 <Image
                   src="/images/other/bestdeal.png"
                   width={100}
                   height={20}
-                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px] sm:hidden"
+                  className="absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden"
                   alt="70% off"
                 />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1] sm:hidden">
+                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-[500] z-[1] md:hidden">
                   {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
-                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0 sm:hidden">
+                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[58px] font-[500] z-0 md:hidden">
                   {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
 
