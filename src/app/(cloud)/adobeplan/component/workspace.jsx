@@ -1,9 +1,7 @@
-import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
-import Image from "next/image";
 
 function optimize() {
   return (
@@ -26,8 +24,7 @@ function optimize() {
             montserratfont
           }
         >
-          <span className="text-[#1818B3]">Microsoft Azure</span> Offering with
-          Nest Nepal
+          <span className="text-[#1818B3]">Adobe</span> Product with Nest Nepal
         </h1>
         <p
           className={
@@ -35,46 +32,59 @@ function optimize() {
             poppinsfont
           }
         >
-          Efficiency Boost: Seamlessly integrate Microsoft 365 with Nest Nepal's
-          services to empower teams and enhance productivity with streamlined
-          operations.
+          Simplify your workflow: Connect Adobe with Nest Nepal’s services to
+          make teamwork smoother and boost productivity.
         </p>
       </div>
       <LeftRight
-        title="Optimized Hosting"
-        image="/images/cloud-hosting/azure/azure.svg"
+        title="Unleash Your Creativity with the Power of Adobe"
+        image="/images/cloud-hosting/adobeplan/leftright.svg"
         alt="Optimized Hosting"
-        des="Modernize your operations with the advanced cloud solutions offered by Microsoft Azure. Harness the power of cutting-edge technologies to achieve unmatched efficiency, scalability, and reliability."
+        des="At Nest Nepal, accessing major creative tools—whether individually or as a team—has never been easier, thanks to Adobe's powerful suite of creative software. Adobe Creative Cloud empowers you to create everything from attention-grabbing visuals to professional-grade video edits."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "<b>NVMe Solid State Drives (SSDs)</b> Benefit from up to 7x faster throughput² with NVMe SSDs, ideal for handling resource-intensive websites effortlessly.",
+              "Access world-class apps like Photoshop, Illustrator, and Premiere Pro.",
           },
           {
             point:
-              "<b>PHP OPCache</b> Optimize performance with PHP scripts executed once and cached in memory, enabling up to 33% faster server response times.",
+              " Simplify subscription management for teams and businesses.",
           },
           {
             point:
-              "<b>Enhanced I/O Capabilities</b> Achieve quicker database queries and minimize website load delays with 10MB/s of I/O resources.",
+              "Stay ahead with regular updates and the latest features from Adobe.",
+          },
+          {
+            point: "Get expert support to unlock your full creative potential.",
           },
         ]}
       />
       <RightLeft
-        title="Empowering Innovation with Microsoft Azure"
-        image="/images/cloud-hosting/azure/msazure.svg"
+        title="Enhance Productivity with Adobe’s Cutting-Edge Solutions"
+        image="/images/cloud-hosting/adobeplan/rightleft.svg"
         alt="Empowering Innovation with Microsoft Azure"
-        des="Transform your business strategy with the comprehensive services of Microsoft Azure, designed to empower innovation across industries and drive success. Provides solutions ranging from cloud computing to AI capabilities in every domain."
+        des="Productivity and collaboration are key to success in the creative industry. That’s why Nest Nepal has partnered with Adobe to enhance workflows and drive innovation in design. Whether you’re working solo or with a team, Adobe’s advanced features and our support help you achieve your creative goals effortlessly."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "<b>Highly</b> secure infrastructure aligned with global compliance standards.",
+              "Collaborate in real-time with shared libraries and project folders.",
+          },
+          {
+            point:
+              "Boost productivity using templates, presets, and automation features.",
+          },
+          {
+            point:
+              "Access your projects seamlessly across devices, anytime, anywhere. ",
+          },
+          {
+            point: "Rely on expert support tailored to your creative needs.",
           },
         ]}
       />
