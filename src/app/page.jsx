@@ -21,6 +21,14 @@ import { Suspense } from "react";
 import Header from "@/components/layout/header/Header";
 // import Footer from "@/components/layout/footer";
 import dynamic from "next/dynamic";
+import Testimonials from "@/components/home/Testimonials";
+import Features from "@/components/home/Features";
+import MoneyBack from "@/components/home/MoneyBack";
+import DataCenter from "@/components/home/DataCenter";
+import RecentBlogs from "@/components/home/RecentBlogs";
+import WhyNest from "@/components/home/WhyNest";
+import WhyWork from "@/components/home/WhyWork";
+import FirstSuggestion from "@/components/home/FirstSuggestion";
 
 const OurPlans = dynamic(() => import("@/components/home/OurPlans"), {
   ssr: false,
@@ -89,38 +97,78 @@ export default function Home() {
       <SEOSchema />
       <Hero />
       {/* <TrustedBy /> */}
-      <OurPlans />
+      {/* <OurPlans /> */}
       <Plans />
+      <Testimonials />
+      <Features />
       {/* <CMS /> */}
-      <WebHostingInNepal />
+      {/* <WebHostingInNepal /> */}
       {/* <HelpingYou /> */}
       <TailoredSolutions />
-      <Benefits />
-      <RightLeft
+      <FirstSuggestion />
+      <MoneyBack />
+      {/* <Benefits /> */}
+      <LeftRight
         title="Ensuring Your Digital Platform is Always Online & Accessible."
-        image="/images/hero/rli2.png"
+        image="/images/hero/rli1.png"
         alt="get easily migrated to nest nepal"
         des="Discover the power of our cloud hosting services, designed to provide your website with unbeatable uptime and seamless access, ensuring it remains available and responsive around the clock."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         // iconsrc="/images/hero/rli2.png"
-        subtitle="#01"
+        subtitle="Optimized Hosting"
+        points={[
+          {
+            point:
+              "<b>NVMe Solid State Drives (SSDs)</b> Benefit from up to 7x faster throughput² with NVMe SSDs, ideal for handling resource-intensive websites effortlessly.",
+          },
+          {
+            point:
+              "<b>PHP OPCache</b> Optimize performance with PHP scripts executed once and cached in memory, enabling up to 33% faster server response times.",
+          },
+          {
+            point:
+              "<b>Enhanced I/O Capabilities</b> Achieve quicker database queries and minimize website load delays with 10MB/s of I/O resources.",
+          },
+        ]}
       />
-      <LeftRight
+      <RightLeft
         title="Advanced Security Measures to Protect Your Cloud-Hosted Data."
         des="Benefit from our advanced security features designed to protect your online assets. With us, rest assured that your data and transactions are safely managed on highly secure cloud platforms, providing robust protection against threats."
-        image="/images/hero/rli1.png"
+        image="/images/hero/rli2.png"
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="/wordpress-hosting-in-nepal"
         buttonName="Get Started"
         // iconsrc="/images/hero/rli1.png"
-        subtitle="#02"
+        subtitle="Optimized Hosting"
+        points={[
+          {
+            title: "NVMe Solid State Drives (SSDs)",
+            description:
+              "Benefit from up to 7x faster throughput² with NVMe SSDs, ideal for handling resource-intensive websites effortlessly.",
+          },
+          {
+            title: "PHP OPCache",
+            description:
+              "Optimize performance with PHP scripts executed once and cached in memory, enabling up to 33% faster server response times.",
+          },
+          {
+            title: "Enhanced I/O Capabilities",
+            description:
+              "Achieve quicker database queries and minimize website load delays with 10MB/s of I/O resources.",
+          },
+        ]}
       />
-      <DomainSearch />
-      <OtherSimilar />
-      <WorldMap />
-      <PeoplesChoice />
-      <StartJourney />
+      <DataCenter />
+      {/* <DomainSearch /> */}
+      {/* <OtherSimilar /> */}
+      {/* <WorldMap /> */}
+      {/* <PeoplesChoice /> */}
+      {/* <StartJourney /> */}
+      <OurPlans />
+      <WhyWork />
+      <WhyNest />
+      <RecentBlogs />
       <FAQS />
       <Footer />
     </Suspense>

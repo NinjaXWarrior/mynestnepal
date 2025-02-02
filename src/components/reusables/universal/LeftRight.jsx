@@ -1,3 +1,4 @@
+import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { MoveUpRight } from "lucide-react";
@@ -15,48 +16,56 @@ function LeftRight(props) {
         <div class="order-1 md:order-0 left-text lg:w-[50%] flex flex-col gap-5 justify-center items-center lg:items-start lg:me-10 xl:me-0">
           {props.subtitle && (
             <div
-              className={
-                "font-[700] text-[rgba(24,24,179,0.24)] text-[20px] " +
-                poppinsfont
-              }
+              className={"font-[600] text-[#1818B3] text-[20px] " + poppinsfont}
             >
               {props.subtitle}
             </div>
           )}
           <h3
             class={
-              "title text-4xl md:text-5xl leading-[50px] font-bold lg:text-left text-center " +
-              sourceserifprofont
+              "title text-4xl md:text-5xl font-bold lg:text-left text-center !leading-[56px] " +
+              poppinsfont
             }
           >
             {props.title}
           </h3>
           <div
             class={
-              "des text-md lg:text-lg font-[500] lg:text-left text-center leading-[24px] max-w-[650px] text-[#393939] " +
+              "des text-[17px] font-[400] lg:text-left text-center !leading-[32px] max-w-[650px] text-[#424B57] " +
               poppinsfont
             }
           >
             {props.des}
           </div>
+          {props.points && (
+            <div className="mt-4 pl-4">
+              {props.points.map((point) => (
+                <div className="mt-6 first:mt-0">
+                  <ul>
+                    <li
+                      className={`list-disc list-outside text-gray-800 ${poppinsfont} max-w-[600px]`}
+                      dangerouslySetInnerHTML={{ __html: point.point }}
+                    ></li>
+                  </ul>
+                </div>
+              ))}
+            </div>
+          )}
           <Link href={props.link}>
             <button
               class={
-                "cta text-primaryBlue hover:scale-105 text-[18px] transition duration-500 flex mt-6 font-[400] items-center justify-center " +
-                poppinsfont
+                "cta text-black border-black border-2 px-8 py-2 hover:scale-105 text-[16px] transition duration-500 flex mt-6 font-[500] items-center justify-center " +
+                montserratfont
               }
             >
               <span>{props.buttonName}</span>
-              <div className="ms-3">
-                <MoveUpRight />
-              </div>
             </button>
           </Link>
         </div>
         <div class="order-0 md:order-1 right-image rounded-[2px] relative">
           <Image
-            width={500}
-            height={500}
+            width={700}
+            height={700}
             src={props.image}
             class="rounded-[2px]"
             alt={props.alt}
