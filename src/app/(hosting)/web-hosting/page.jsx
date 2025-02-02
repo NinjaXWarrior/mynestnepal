@@ -18,7 +18,6 @@ import DomainSearch from "@/components/home/DomainSearch";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import WeLoveHelping from "@/components/reusables/WeLoveHelping";
 import Star from "./components/Star"
-import Chat from './components/Chat'
 import Plan from './components/Plan'
 import Neststandard from "./components/Neststandard";
 import Workspace from "./components/Workspace"
@@ -27,6 +26,7 @@ import WhyNest from "../hosting/components/WhyNest";
 import Why from "./components/Why";
 import Guarantee from "./components/Guarantee";
 import Scroll from "./components/Scroll"
+import SalesChat from "@/app/(cloud)/adobeplan/component/chat";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -60,7 +60,7 @@ function page() {
       <Star />
       {/* <AfterHero /> */}
       {/* <HostingPlans /> */}
-      <Chat />
+      <SalesChat />
       {/* <BenefitsOfWeb /> */}
       {/* <WeLoveHelping /> */}
       <Plan />
