@@ -47,7 +47,7 @@ function page() {
       <SEOScript />
       {/* <Hero /> */}
       <NewHero />
-      <AfterHero />
+      {/* <AfterHero /> */}
       <HostingPlans />
       <BenefitsOfWeb />
       <WeLoveHelping />

@@ -219,7 +219,7 @@ function CommonLinks({
 
             <li>
               <div class="hidden xl:block">
-                <Link href="tel:+9779815111199">
+                <Link href="tel:+015917627">
                   <svg
                     class="w-6 h-6 xl:hidden"
                     viewBox="0 0 24 24"
@@ -276,7 +276,7 @@ function CommonLinks({
                           <div className="bg-[#24FF00] h-[10px] w-[10px] rounded-[50%] me-2 absolute top-[2px]"></div>
                           <div className="bg-[rgba(34,255,0,0.25)] h-[18px] w-[18px] rounded-[50%] me-2 absolute -top-[2px] -right-[6px]"></div>
                         </div>
-                        <span> 981-511-1199</span>
+                        <span>01-5917627/927</span>
                         {/* <span id="secondSpan" style={{ display: "none" }}>
                           {" "}
                           982-010-2536
@@ -325,7 +325,7 @@ function CommonLinks({
                         </svg>
                       </span>
                       <span class="text-xs ml-2 -m-[0.2rem]">
-                        (01-5917627 & 01-5917927)
+                        (WhatsApp: 9815-1111-99)
                       </span>
                     </div>
                   </div>
