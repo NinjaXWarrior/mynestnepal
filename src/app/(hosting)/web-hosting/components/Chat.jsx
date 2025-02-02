@@ -1,51 +1,60 @@
 import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
+import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 
-export default function saleschat() {
+const SalesChat = () => {
   return (
-    <div className="my-12 bg-[#F5F8FF] ">
-      <div
-        className={
-          "grid lg:grid-cols-3 sm:grid-cols-2  py-10 justify-center items-center md:max-w-screen-lg md:mx-auto gap-16 font-dmsans container " +
-          dmsansfont
-        }
-      >
-        <div className=" border-b-2 md:border-b-0 md:border-r-2">
-          <Image
-            width={46}
-            height={46}
-            src="/images/cloud-hosting/azure/chat.png"
-            alt="f"
-          />
-          <h1 className="font-bold text-lg font-dmsans text-[#393939] py-2">
-            Sales Chat
-          </h1>
-          <p className="text-sm text-[#393939]">Instant response</p>
+    <div className="my-6 ">
+      <div className="bg-gradient-to-r from-[#2548EF] to-[#4566FE] grid grid-cols-1 xl:grid-cols-2">
+        <div className="flex flex-col justify-center items-center  py-10 pr-8 ">
+          <div>
+            <p
+              className={
+                " font-semibold text-5xl leading-[60px] text-white py-2 " +
+                poppinsfont
+              }
+            >
+              Let’s work together
+            </p>
+            <p
+              className={
+                "  text-lg leading-7 text-white pt-2 pb-4 max-w-[500px] " +
+                dmsansfont
+              }
+            >
+              Loremy Charlie XCX you the blocks lorem ipsum dipsum crlorem ipsum
+              jayesh rawal admin panel for your SaaS.
+            </p>
+
+            <div
+              className={
+                "my-4 flex flex-wrap gap-4 sm:gap-8  font-semibold text-sm leading-7 text-center " +
+                poppinsfont
+              }
+            >
+              <button className="flex gap-2 text-[#1F1F1F] bg-white rounded-full px-8 py-2 justify-center items-center hover:scale-[1.03]  transition-all duration-300 ease-in-out">
+                Call us <ArrowRight size={20} />
+              </button>
+              <button className="flex gap-2 text-white rounded-full px-6 py-2 justify-center items-center border border-white hover:scale-[1.03] transition-all duration-300 ease-in-out hover:bg-white hover:text-black">
+                Email us <ArrowRight size={20} />
+              </button>
+            </div>
+          </div>
         </div>
-        <div className="   border-b-2 md:border-b-0 md:border-r-2">
+
+        <div className="hidden xl:flex justify-end items-end ">
           <Image
-            width={46}
-            height={46}
-            src="/images/cloud-hosting/azure/email.png"
-            alt="f"
+            src="/images/cloud-hosting/adobeplan/saleschat.png"
+            height={361}
+            width={660}
+            alt="Sales Chat"
+            className="object-contain"
           />
-          <h1 className="font-bold text-lg text-[#393939] py-2 ">Email</h1>
-          <p className="text-sm font-dmsans text-[#393939]">
-            sales@nestnepal.com
-          </p>
-        </div>
-        <div>
-          <Image
-            width={46}
-            height={46}
-            src="/images/cloud-hosting/azure/buld.png"
-            alt="f"
-          />
-          <h1 className="font-bold font-dmsans max-w-sm text-[#393939] text-lg py-2">
-            Click here for a custom solution
-          </h1>
         </div>
       </div>
     </div>
   );
-}
+};
+
+export default SalesChat;
