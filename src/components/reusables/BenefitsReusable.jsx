@@ -48,7 +48,7 @@ const BenefitsReusable = ({ title, subtitle, features }) => {
             </div>
             <div
               className={
-                "font-[400] text-sm leading-6 tracking-wide text-[#393939] pt-3 pb-4 max-w-[325px]  " +
+                "font-[400] text-[15px] leading-6 tracking-wide text-[#393939] pt-3 pb-4 max-w-[350px]  " +
                 dmsansfont
               }
             >
