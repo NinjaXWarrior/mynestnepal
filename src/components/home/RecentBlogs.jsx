@@ -47,7 +47,7 @@ const RecentBlogs = ({ hiddenTitle }) => {
         </div>
       )}
 
-      <div className="grid grid-cols-1 md:grid-cols-3 md:max-w-[90%] gap-6 w-full mt-10">
+      <div className={`grid grid-cols-1 md:grid-cols-3 md:max-w-[90%] gap-6 w-full mt-0 ${!hiddenTitle && "mt-10"}`}>
         {blogItems &&
           blogItems.slice(0, 3).map((item, index) => (
             <div key={index} className="border rounded-md">
@@ -73,7 +73,7 @@ const RecentBlogs = ({ hiddenTitle }) => {
                 </div>
                 <Link href={item.link}>
                   <div
-                    className={`bg-[#111111] w-fit text-white mt-6 px-4 py-2.5 ${poppinsfont} text-[14px] rounded-md`}
+                    className={`bg-[#111111] w-fit text-white mt-6 px-4 py-2.5 ${poppinsfont} text-[14px] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out`}
                   >
                     Read Full Blog
                   </div>

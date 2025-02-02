@@ -31,14 +31,17 @@ function Page() {
               </span>
             </p>
             <h1
-              className={"font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] " + montserratfont}
+              className={
+                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] " +
+                montserratfont
+              }
             >
               Soar High and Secure with our
               <span className="te-gradient "> Web Hosting</span>
             </h1>
             <p
               className={
-                "text-[#242424] leading-7 text-[15px] pt-[18px] lg:max-w-2xl " +
+                "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
                 dmsansfont
               }
             >
@@ -47,7 +50,7 @@ function Page() {
             </p>
             <ul
               className={
-                "flex gap-x-8 text-sm leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
                 dmsansfont
               }
             >
@@ -92,11 +95,11 @@ function Page() {
                 </li>
               </div>
             </ul>
-            <div className="flex mt-2 gap-6">
+            <div className="flex mt-3 gap-6">
               <Link
                 href="#plans"
                 className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-sm py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -106,7 +109,7 @@ function Page() {
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className={
-                    "text-sm text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
@@ -159,7 +162,7 @@ function Page() {
           </div>
 
           <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
-            <div className="lg:max-w-40 py-3 flex flex-col items-start justify-center">
+            <div className="lg:max-w-45 py-3 flex flex-col items-start justify-center">
               <h2
                 className={"font-semibold text-lg leading-6 " + montserratfont}
               >
@@ -167,7 +170,7 @@ function Page() {
               </h2>
               <p
                 className={
-                  "text-[14.5px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
+                  "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
                   dmsansfont
                 }
               >
@@ -185,7 +188,7 @@ function Page() {
                 </button>{" "}
               </div>
             </div>
-            <div className=" justify-end items-end hidden xl:flex">
+            <div className="justify-end items-end hidden xl:flex">
               <Image
                 width={190}
                 height={123}

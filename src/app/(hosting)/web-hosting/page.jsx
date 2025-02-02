@@ -22,6 +22,8 @@ import Chat from './components/Chat'
 import Plan from './components/Plan'
 import Neststandard from "./components/Neststandard";
 import Workspace from "./components/Workspace"
+import MoneyBack from "@/components/home/MoneyBack";
+import WhyNest from "../hosting/components/WhyNest";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -68,12 +70,13 @@ function page() {
         description="Seamlessly integrate web hosting solutions with Nest Nepal's services to empower
         your online presence, enhance operational productivity & benefit from our expert Support."
       /> */}
-      <Workspace />
+      {/* <Workspace /> */}
       <BestNepaliHosting />
       <StandardOnAll />
-      <DomainSearch />
+      {/* <DomainSearch /> */}
+      <MoneyBack />
       <Benefits />
-      <PeoplesChoice />
+      {/* <PeoplesChoice /> */}
       <StartJourney />
       <FAQS />
       <Footer />

@@ -1,4 +1,4 @@
-import Plan from "@/components/reusables/Plan";
+import Plan from "@/components/reusables/BenefitsReusable";
 
 const hostingData = {
 	topTitle: "Web Hosting",

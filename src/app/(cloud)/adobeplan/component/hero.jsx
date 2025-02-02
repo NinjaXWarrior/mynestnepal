@@ -31,7 +31,7 @@ function Hero() {
               </h1>
               <p
                 className={
-                  "leading-7 text-[15px] pt-[18px] lg:max-w-[600px] " +
+                  "leading-7 text-base pt-[18px] lg:max-w-[600px] " +
                   dmsansfont
                 }
               >
@@ -41,7 +41,7 @@ function Hero() {
               </p>
               <ul
                 className={
-                  "flex gap-x-8 text-sm leading-5 tracking-wider text-white pt-6 pb-5 lg:max-w-2xl " +
+                  "flex gap-x-8 text-[15px] leading-5 tracking-wider text-white pt-6 pb-5 lg:max-w-2xl " +
                   dmsansfont
                 }
               >
@@ -88,10 +88,10 @@ function Hero() {
                   </li>
                 </div>
               </ul>
-              <div className="flex mt-2 gap-6">
+              <div className="flex mt-3 gap-6">
                 <button
                   className={
-                    "bg-white text-black lg:text-nowrap font-medium text-sm py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "bg-white text-black lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
@@ -100,7 +100,7 @@ function Hero() {
                 <div className="flex">
                   <button
                     className={
-                      "text-sm text-white tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
