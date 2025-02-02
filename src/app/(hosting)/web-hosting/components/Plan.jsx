@@ -5,7 +5,7 @@ const hostingData = {
   topDescription: "Get all these features with our web hosting plans.",
   features: [
     {
-      title: "Easy upgrade option",
+      title: "Easy Upgrade Option",
       description:
         "Nest Nepal's easy upgrade option offers seamless, user-friendly enhancements for a better living experience. ",
       image: "/images/web-hosting/settings.svg",
