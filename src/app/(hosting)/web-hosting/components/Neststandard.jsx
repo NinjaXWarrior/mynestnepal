@@ -23,7 +23,7 @@ function NestStandard() {
           </p>
 
           <div className="my-6">
-            <button className={"bg-black text-white px-6 py-3 font-medium leading-5 tracking-wider rounded-sm " + poppinsfont}>
+            <button className={"bg-black text-white px-6 py-3 font-medium leading-5 tracking-wider rounded-sm hover:scale-[1.03] transition-all duration-300 ease-in-out " + poppinsfont}>
               Contact Now
             </button>
           </div>

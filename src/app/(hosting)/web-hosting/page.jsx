@@ -24,6 +24,9 @@ import Neststandard from "./components/Neststandard";
 import Workspace from "./components/Workspace"
 import MoneyBack from "@/components/home/MoneyBack";
 import WhyNest from "../hosting/components/WhyNest";
+import Why from "./components/Why";
+import Guarantee from "./components/Guarantee";
+import Scroll from "./components/Scroll"
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -61,8 +64,10 @@ function page() {
       {/* <BenefitsOfWeb /> */}
       {/* <WeLoveHelping /> */}
       <Plan />
+      <Scroll />
       {/* <Comparison /> */}
       <Neststandard />
+      <Guarantee />
       {/* <BenefitsHeader
         buttonTitle="Navigating The Perks"
         title1="Web Hosting"
@@ -70,14 +75,15 @@ function page() {
         description="Seamlessly integrate web hosting solutions with Nest Nepal's services to empower
         your online presence, enhance operational productivity & benefit from our expert Support."
       /> */}
-      {/* <Workspace /> */}
-      <BestNepaliHosting />
-      <StandardOnAll />
+      <Workspace />
+      {/* <BestNepaliHosting />
+      <StandardOnAll /> */}
       {/* <DomainSearch /> */}
-      <MoneyBack />
-      <Benefits />
+      {/* <MoneyBack />
+      <Benefits /> */}
       {/* <PeoplesChoice /> */}
-      <StartJourney />
+      {/* <StartJourney /> */}
+      <Why />
       <FAQS />
       <Footer />
     </>
