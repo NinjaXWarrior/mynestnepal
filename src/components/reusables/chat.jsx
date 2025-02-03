@@ -20,7 +20,7 @@ const SalesChat = () => {
             </p>
             <p
               className={
-                " text-lg leading-7 text-white pt-2 pb-4 max-w-[600px] " +
+                " text-lg leading-8 text-white pt-2 pb-4 max-w-[600px] font-[300] " +
                 dmsansfont
               }
             >

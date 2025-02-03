@@ -37,7 +37,7 @@ function Page() {
               }
             >
               Soar High and Secure with our
-              <span className="te-gradient "> Web Hosting</span>
+              <span className="text-gradient"> Web Hosting</span>
             </h1>
             <p
               className={
