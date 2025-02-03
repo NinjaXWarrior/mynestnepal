@@ -39,20 +39,20 @@ export const metadata = {
 function page() {
   return (
     <>
-      {/* <Header />
-      <SEOScript /> */}
+      <Header />
+      <SEOScript />
       {/* <Hero /> */}
-      {/* <NewHero />
-      <Star /> */}
+      <NewHero />
+      <Star />
 
       <Webhostingbenefit />
       {/* <AfterHero /> */}
       {/* <HostingPlans /> */}
       {/* <BenefitsOfWeb /> */}
       {/* <WeLoveHelping /> */}
-      {/* <SalesChat />
+      <SalesChat />
       <Plan />
-      <Scroll /> */}
+      <Scroll />
       {/* <Comparison /> */}
       <Neststandard />
       <Guarantee />
