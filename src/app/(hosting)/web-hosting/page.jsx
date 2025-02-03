@@ -7,15 +7,15 @@ import Header from "@/components/layout/header/Header";
 import SalesChat from "@/components/reusables/chat";
 import Guarantee from "../../../components/reusables/Guarantee";
 import Neststandard from "../../../components/reusables/Neststandard";
-import Plan from "./components/Plan";
-import Scroll from "./components/Scroll";
 import Star from "../../../components/reusables/Star";
 import Why from "../../../components/reusables/Why";
+import Plan from "./components/Plan";
 import Workspace from "./components/Workspace";
-import Webhostingbenefit from "./components/Webhostingbenefit";
-import HostingPlans from "./components/HostingPlans";
+// import Webhostingbenefit from "./components/Webhostingbenefit";
 import Testimonials from "@/components/home/Testimonials";
+import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Comparison from "./components/Comparison";
+import HostingPlans from "./components/HostingPlans";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -73,7 +73,8 @@ function page() {
       {/* <PeoplesChoice /> */}
       {/* <StartJourney /> */}
       <Guarantee />
-      <Webhostingbenefit />
+      <WebHostingBenefit title={"Benefits of Web Hosting"}/>
+      {/* <Webhostingbenefit /> */}
       <Testimonials />
       <Why />
       <FAQS />

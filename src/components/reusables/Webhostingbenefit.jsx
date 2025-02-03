@@ -4,7 +4,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { Check } from "lucide-react";
 import Image from "next/image";
 
-const benifits = ({title}) => {
+const WebHostingBenefit = ({ title }) => {
   return (
     <div className="container">
       <div className="text-center">
@@ -15,8 +15,8 @@ const benifits = ({title}) => {
           }
         >
           {title}
-          </p>
-          <div
+        </p>
+        <div
           className={
             "  leading-6 sm:leading-[24px] items-center text-[#707070] mt-8 sm:mt-6 lg:px-36 " +
             poppinsfont
@@ -29,28 +29,43 @@ const benifits = ({title}) => {
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 rounded-lg">
         <div className="bg-[#F5E6FF] p-10 rounded-lg min-h-auto flex flex-col items-start justify-center">
-            <Image
-              src="/images/web-hosting/infinity.svg"
-              height={30}
-              width={60}
-              className="pb-3"
-              alt="Infinity Icon"
-            />
-            <p className={"text-[#3A0A5A] font-medium tracking-wide text-[18px] sm:text-[20px] " + dmsansfont}>
-              Focus on growing business
-            </p>
+          <Image
+            src="/images/web-hosting/infinity.svg"
+            height={30}
+            width={60}
+            className="pb-3"
+            alt="Infinity Icon"
+          />
+          <p
+            className={
+              "text-[#3A0A5A] font-medium tracking-wide text-[18px] sm:text-[20px] " +
+              dmsansfont
+            }
+          >
+            Focus on growing business
+          </p>
         </div>
         <div className="relative rounded-lg overflow-hidden">
           <div className="bg-[url('/images/web-hosting/tree.svg')] w-full h-[400px] bg-cover bg-center">
             <div className="absolute top-[50px] sm:top-[80px] w-full h-full flex justify-center ">
-              <p className={"text-[18px] sm:text-[20px] text-[#2F4F2F] font-[500] "+ dmsansfont}>
+              <p
+                className={
+                  "text-[18px] sm:text-[20px] text-[#2F4F2F] font-[500] " +
+                  dmsansfont
+                }
+              >
                 Cost-Effective Efficiency
               </p>
             </div>
           </div>
         </div>
         <div className="bg-[#FFF9E6] rounded-lg h-full overflow-hidden min-h-auto">
-          <div className={"font-[500] text-[18px] sm:text-[20px] leading-[25px] tracking-wide text-[#5A4B00] p-10 text-center "+ dmsansfont}>
+          <div
+            className={
+              "font-[500] text-[18px] sm:text-[20px] leading-[25px] tracking-wide text-[#5A4B00] p-10 text-center " +
+              dmsansfont
+            }
+          >
             Enhanced Security and Protection
           </div>
           <div className="bg-white ml-6 sm:ml-12 text-start rounded-3xl h-full w-full pl-16 pt-14 flex relative">
@@ -62,23 +77,23 @@ const benifits = ({title}) => {
                 alt="Security Icon"
               />
             </div>
-            <div className={"flex flex-col justify-start "+ poppinsfont}>
+            <div className={"flex flex-col justify-start " + poppinsfont}>
               <p className="font-medium leading-4 sm:leading-5">
                 Secure your e-commerce
               </p>
               <button className="bg-[#0D0D0D] text-[#FFFFFF] font-[500] leading-4 sm:leading-5 items-center px-6 py-3 text-sm rounded-lg my-5">
                 Activate Now
               </button>
-              <p className="leading-4 sm:leading-5 font-[500]">
-                Our Services:
-              </p>
+              <p className="leading-4 sm:leading-5 font-[500]">Our Services:</p>
               <div className="py-3 leading-4 sm:leading-5">
                 <p className="py-1 flex items-center justify-start gap-1 text-sm">
                   <Check size={18} />
-                   SSL Certificate</p>
+                  SSL Certificate
+                </p>
                 <p className="py-1 flex items-center justify-start gap-1 text-sm">
                   <Check size={18} />
-                   Firewall</p>
+                  Firewall
+                </p>
               </div>
             </div>
           </div>
@@ -101,7 +116,12 @@ const benifits = ({title}) => {
                   alt="Settings Icon"
                 />
               </div>
-              <div className={"text-[#2F4F2F] font-medium text-[18px] sm:text-[20px] sm:leading-6 items-center tracking-wide "+ dmsansfont}>
+              <div
+                className={
+                  "text-[#2F4F2F] font-medium text-[18px] sm:text-[20px] sm:leading-6 items-center tracking-wide " +
+                  dmsansfont
+                }
+              >
                 <span>Optimized </span>
                 <span className="text-[#DD5931]">Performance</span>
               </div>
@@ -109,7 +129,12 @@ const benifits = ({title}) => {
           </div>
         </div>
         <div className="col-span-1 sm:col-span-2 bg-gradient-to-r from-[#B4CCE7] to-[#E4F1FF] grid grid-cols-1 sm:grid-cols-2 rounded-lg">
-          <div className={"text-[#000076] font-semibold sm:text-xl leading-5 sm:leading-6 tracking-wide flex justify-center items-center px-10 sm:px-20 py-6 lg:max-w-7"+ dmsansfont}>
+          <div
+            className={
+              "text-[#000076] font-semibold sm:text-xl leading-5 sm:leading-6 tracking-wide flex justify-center items-center px-10 sm:px-20 py-6 lg:max-w-7" +
+              dmsansfont
+            }
+          >
             Reliable Uptime. Guarantee.**
           </div>
           <div className="relative flex items-center justify-end">
@@ -133,4 +158,4 @@ const benifits = ({title}) => {
   );
 };
 
-export default benifits;
+export default WebHostingBenefit;

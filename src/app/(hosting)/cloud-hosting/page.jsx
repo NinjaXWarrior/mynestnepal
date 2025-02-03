@@ -25,7 +25,7 @@ import Plan from "./components/Plan";
 import Workspaces from './components/Workspace'
 import Guarantee from "../../../components/reusables/Guarantee";
 import Why from "../../../components/reusables/Why";
-import Benefit from "./components/Benefittitle";
+import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -63,7 +63,7 @@ export default async function page() {
       <Neststandard />
       <Workspaces />
       <Guarantee />
-      <Benefit/>
+      <WebHostingBenefit title={"Benefits of Cloud Hosting"}/>
       <Why />
       {/* <Hero /> */}
       {/* <AfterHero />

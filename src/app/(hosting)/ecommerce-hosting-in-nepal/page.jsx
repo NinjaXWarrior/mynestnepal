@@ -1,32 +1,19 @@
-import Benefits from "./components/Benefits";
-import BenefitsOfEcom from "./components/BenefitsOfEcom";
-import Comparison from "./components/Comparison";
-import FAQS from "./components/FAQS";
-import Hero from "./components/Hero";
-import HostingPlans from "./components/HostingPlans";
-import SEOScript from "./components/SEOScript";
-import SEOSchema from "./components/SEOSchema";
-import NewHero from "./components/NewHero";
-import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import DomainSearch from "@/components/home/DomainSearch";
-import RightLeft from "@/components/reusables/universal/RightLeft";
-import LeftRight from "@/components/reusables/universal/LeftRight";
-import AfterHero from "@/components/reusables/AfterHero";
-import StartJourney from "@/components/StartJourney";
-import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-import BenefitsHeader from "./components/BenefitsHeader";
+import Header from "@/components/layout/header/Header";
+import FAQS from "./components/FAQS";
+import NewHero from "./components/NewHero";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
 
 import SalesChat from "@/components/reusables/chat";
 import Guarantee from "../../../components/reusables/Guarantee";
 import Neststandard from "../../../components/reusables/Neststandard";
 import Plan from "./components/Plan";
 
+import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Star from "../../../components/reusables/Star";
 import Why from "../../../components/reusables/Why";
 import Workspace from "./components/Workspace";
-import Benefit from "./components/benefittitle";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -57,7 +44,7 @@ export default async function page() {
       <SEOScript />
       <SEOSchema />
       {/* <Hero /> */}
-      <NewHero/>
+      <NewHero />
       <Star />
       <SalesChat />
       {/* <Scroll /> */}
@@ -65,7 +52,7 @@ export default async function page() {
       <Neststandard />
       <Workspace />
       <Guarantee />
-     <Benefit />
+      <WebHostingBenefit title={"Benefits of eCommerce Hosting"} />
       <Why />
       {/* <AfterHero />
       <HostingPlans />
