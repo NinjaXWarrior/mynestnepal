@@ -22,9 +22,9 @@ function Page() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 container my-12 ">
+      <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 container my-12 w-full">
         <div className="grid w-full lg:col-span-7 xl:grid-cols-2 bg-gradient-to-tl from-[#F3F2FF] via-[#F3F8FC] to-[#F6FBFF] rounded-lg">
-          <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center">
+          <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs  " + poppinsfont}>
               <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md  ">
                 <span className="text-gradient">Web Hosting in Nepal</span>
@@ -121,7 +121,7 @@ function Page() {
               </div>
             </div>
           </div>
-          <div className="hidden xl:flex items-end justify-end   ">
+          <div className="hidden xl:flex items-end justify-end">
             <Image
               src="/images/web-hosting/webhero.png"
               width={500}
@@ -132,70 +132,75 @@ function Page() {
           </div>
         </div>
 
-        <div className="grid w-full md:col-span-3 rounded-md grid-rows-2 gap-6">
-          <div className="bg-[url(/images/cloud-hosting/linebg.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full">
-            <p
-              className={
-                "font-[500] text-[15px] leading-5 text-[#EEEEEE] mb-1 " +
-                dmsansfont
-              }
-            >
-              3-year purchase required.
-            </p>
-            <h2
-              className={
-                "font-[600] w-2/3 tracking-wide text-2xl leading-8 mb-2 " +
-                poppinsfont
-              }
-            >
-              Available only at Rs. 1,099 /mo
-            </h2>
-            <Link
-              href="#plans"
-              className={
-                "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-sm font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
-                dmsansfont
-              }
-            >
-              Host Website
-            </Link>
-          </div>
-
-          <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
-            <div className="lg:max-w-45 py-3 flex flex-col items-start justify-center">
-              <h2
-                className={"font-semibold text-lg leading-6 " + montserratfont}
-              >
-                Book an <span className="font-bold text-2xl">Appointment</span>
-              </h2>
+        <div className="w-full lg:col-span-3 h-full">
+          <div className="grid rounded-md grid-rows-2 gap-6 h-full">
+            <div className="bg-[url(/images/cloud-hosting/linebg.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
               <p
                 className={
-                  "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
+                  "font-[500] text-[15px] leading-5 text-[#EEEEEE] mb-1 " +
                   dmsansfont
                 }
               >
-                Speak with our experts about your goals
+                3-year purchase required.
               </p>
-              <div>
-                {" "}
-                <button
+              <h2
+                className={
+                  "font-[600] w-2/3 tracking-wide text-2xl leading-8 mb-2 " +
+                  poppinsfont
+                }
+              >
+                Available only at Rs. 1,099 /mo
+              </h2>
+              <Link
+                href="#plans"
+                className={
+                  "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-sm font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                  dmsansfont
+                }
+              >
+                Host Website
+              </Link>
+            </div>
+
+            <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
+              <div className="lg:max-w-45 py-3 flex flex-col items-start justify-center">
+                <h2
                   className={
-                    "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                    "font-semibold text-lg leading-6 " + montserratfont
+                  }
+                >
+                  Book an{" "}
+                  <span className="font-bold text-2xl">Appointment</span>
+                </h2>
+                <p
+                  className={
+                    "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
                     dmsansfont
                   }
                 >
-                  Schedule Call
-                </button>{" "}
+                  Speak with our experts about your goals
+                </p>
+                <div>
+                  {" "}
+                  <button
+                    className={
+                      "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                      dmsansfont
+                    }
+                  >
+                    Schedule Call
+                  </button>{" "}
+                </div>
               </div>
-            </div>
-            <div className="justify-end items-end hidden xl:flex">
-              <Image
-                width={190}
-                height={123}
-                src="/images/cloud-hosting/consu.svg"
-                alt="obj"
-                className=""
-              />
+              <div className="justify-end items-end hidden xl:flex">
+                <Image
+                  width={190}
+                  height={123}
+                  src="/images/cloud-hosting/consu.svg"
+                  alt="obj"
+                  className=""
+                />
+              </div>
             </div>
           </div>
         </div>
