@@ -1,26 +1,22 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
+import { cn } from "@/lib/utils";
 import Link from "next/link";
 
 function EachPlans({
-  offer,
-  children,
-  bgColor,
   productTitle,
   productMoto,
+  featured,
+  renewOption,
+  offer,
   price,
-  viewMoreLink,
   billingCycle,
   buyLink,
   duration,
   buttonName,
   savings,
   renews,
-  planBg,
-  planTitle,
-  priceColor,
-  border,
-  billedTitle,
+  children,
 }) {
   const currentDate = new Date();
 
@@ -72,34 +68,40 @@ function EachPlans({
     <>
       <div
         className={
-          ` border-[2px]  md:mb-8 flex flex-col rounded-sm w-auto hover:scale-[1.03] transition-all duration-500 ease-in-out ` +
+          `border-[2px] md:mb-8 flex flex-col w-auto transition-all duration-500 ease-in-out -ms-0.5 h-full ` +
           poppinsfont
         }
       >
         <div
+          className={cn(
+            "bg-[#5D6DFF] w-full uppercase font-medium text-white text-[12.5px] px-4 py-2 text-center relative",
+            dmsansfont,
+            featured ? "visible" : "invisible"
+          )}
+        >
+          Recommended
+          <div class="w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent border-b-[20px] border-[#5D6DFF] absolute right-[50%] left-[50%] -bottom-3 -translate-x-[50%] rotate-180"></div>
+        </div>
+        <div
           className={
-            ` mx-4 mt-16 py-1 px-2 w-fit font-semibold text-black  text-lg leading-[21px] ` +
+            `px-5 mt-8 py-1 w-fit font-semibold text-black  text-lg leading-[21px] ` +
             dmsansfont
           }
         >
-          {planTitle}
-        </div>
-        {/* <h2
-          className={
-            "px-5 pt-4 pb-1 text-start font-semibold text-xl text-[#242424]" +
-            poppinsfont
-          }
-        >
           {productTitle}
-        </h2> */}
+        </div>
         <div
-          className={`px-5 ${bgColor} flex flex-col items-start w-full h-full rounded-[4px] `}
+          className={`px-5 pb-5 flex flex-col items-start w-full h-full rounded-[4px] `}
         >
-          <div className={"text-sm py-3 text-[#393939] font-light" + dmsansfont}>{productMoto}</div>
-          <div className="flex flex-col items-start mt-6 w-full p-2">
-            <div className="flex items-center gap-4 mb-3">
-              <div className={`text-5xl font-semibold `+ dmsansfont}>
-                <span className="text-lg" >Rs.</span>
+          <div
+            className={"text-sm py-3 text-[#393939] font-light" + dmsansfont}
+          >
+            {productMoto}
+          </div>
+          <div className="flex flex-col items-start w-full py-2">
+            <div className="flex items-end justify-start mb-3">
+              <div className={`text-5xl font-bold ` + dmsansfont}>
+                <span className="text-lg">Rs.</span>
                 {offer && offer === "active" ? (
                   <>
                     {price && !isNaN(price)
@@ -139,7 +141,7 @@ function EachPlans({
                 )}
                 <span className="ps-1 text-2xl">
                   {offer && offer === "active" && (
-                    <>
+                    <s>
                       {price && !isNaN(price)
                         ? parseInt(
                             billingCycle === "monthly"
@@ -155,42 +157,101 @@ function EachPlans({
                               : parseInt(price)
                           )
                         : price}
-                    </>
+                    </s>
                   )}
                 </span>
               </div>
 
               <span
-                className={
-                  "text-lg font-[500] text-[#707070] " + dmsansfont
-                }
-              >/mo
+                className={"text-lg font-[500] text-[#707070] " + dmsansfont}
+              >
+                /{duration}
               </span>
             </div>
-            <div><span className={"bg-[#BBFFAA] text-[#242424] font-medium text-sm " + dmsansfont}>With a 3-yr term (50% savings)</span></div>
-            <div className={"mt-4 text-xs " + dmsansfont}><p className="text-[#707070] ">You pay ₹ 10,764.00 today<br/>
-            Renews Jan. 2026 for ₹ 599.00/mo (₹ 21,564.00 total)</p></div>
+            <div>
+              <span
+                className={
+                  "bg-[#BBFFAA] text-[#242424] font-medium text-sm px-2 py-0.5 " +
+                  dmsansfont
+                }
+              >
+                {savings}
+              </span>
+            </div>
+            <div className={"mt-4 text-[12.5px] " + dmsansfont}>
+              <div className="text-[#707070] ">
+                {renews ? (
+                  <p>{renews}</p>
+                ) : (
+                  <>
+                    <p>
+                      {`You pay Rs.${
+                        billingCycle === "monthly"
+                          ? offer && offer === "active"
+                            ? parseInt(price) - parseInt(price) * 0.1
+                            : parseInt(price)
+                          : billingCycle === "annually"
+                          ? offer && offer === "active"
+                            ? parseInt(price) - parseInt(price) * 0.1
+                            : parseInt(price)
+                          : offer && offer === "active"
+                          ? parseInt(price) - parseInt(price) * 0.1
+                          : parseInt(price)
+                      } today.`}
+                    </p>
+                    <p className="py-1.5">
+                      {`Renews at ${
+                        offer && offer === "active"
+                          ? "different"
+                          : renewOption
+                          ? renewOption
+                          : "same"
+                      } price on ${
+                        billingCycle === "monthly"
+                          ? dateAfter1Month.getDate()
+                          : billingCycle === "semiannually"
+                          ? dateAfter6Months.getDate()
+                          : billingCycle === "annually"
+                          ? dateAfter1Year.getDate()
+                          : billingCycle === "biennially"
+                          ? dateAfter2Years.getDate()
+                          : dateAfter3Years.getDate()
+                      } ${
+                        billingCycle === "monthly"
+                          ? months[dateAfter1Month.getMonth()]
+                          : billingCycle === "semiannually"
+                          ? months[dateAfter6Months.getMonth()]
+                          : billingCycle === "annually"
+                          ? months[dateAfter1Year.getMonth()]
+                          : billingCycle === "biennially"
+                          ? months[dateAfter2Years.getMonth()]
+                          : months[dateAfter3Years.getMonth()]
+                      }, ${
+                        billingCycle === "monthly"
+                          ? dateAfter1Month.getFullYear()
+                          : billingCycle === "semiannually"
+                          ? dateAfter6Months.getFullYear()
+                          : billingCycle === "annually"
+                          ? dateAfter1Year.getFullYear()
+                          : billingCycle === "biennially"
+                          ? dateAfter2Years.getFullYear()
+                          : dateAfter3Years.getFullYear()
+                      }.`}
+                    </p>
+                  </>
+                )}
+              </div>
+            </div>
           </div>
 
-          <div className=" py-2 border-2 px-12 text-center mr-2 hover:shadow-lg hover:text-white hover:bg-black transition-all duration-300 ease-in-out">
-           <button className={" font-semibold " + dmsansfont}>
-              Buy Now
-            </button>
-            </div>
-
-          <div className="w-full mt-2 flex flex-col">{children}</div>
-        </div>
-
-        <div className="w-full  flex justify-center items-center px-5 pb-5 pt-[30px]">
           <Link
             href={buyLink}
-            className={
-              "text-center hover:scale-105 transition duration-500 w-full rounded-[2px] py-3 bg-[#212121] text-white font-[500] text-[14px] " +
-              poppinsfont
-            }
+            className="py-2 border-2 px-12 text-center mt-1 hover:shadow-lg hover:text-white hover:bg-black border-black transition-all duration-300 ease-in-out w-full"
           >
-            {buttonName ? buttonName : "Add to cart"}
+            <div className={" font-semibold " + dmsansfont}>{buttonName}</div>
           </Link>
+
+          <div className="w-full mt-2 flex flex-col">{children}</div>
         </div>
       </div>
     </>
