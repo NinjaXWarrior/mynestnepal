@@ -18,6 +18,16 @@ import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import BenefitsHeader from "./components/BenefitsHeader";
 
+import SalesChat from "@/components/reusables/chat";
+import Guarantee from "../../../components/reusables/Guarantee";
+import Neststandard from "../../../components/reusables/Neststandard";
+import Plan from "./components/Plan";
+
+import Star from "../../../components/reusables/Star";
+import Why from "../../../components/reusables/Why";
+import Workspace from "./components/Workspace";
+import Benefit from "./components/benefittitle";
+
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -48,12 +58,21 @@ export default async function page() {
       <SEOSchema />
       {/* <Hero /> */}
       <NewHero/>
-      <AfterHero />
+      <Star />
+      <SalesChat />
+      {/* <Scroll /> */}
+      <Plan />
+      <Neststandard />
+      <Workspace />
+      <Guarantee />
+     <Benefit />
+      <Why />
+      {/* <AfterHero />
       <HostingPlans />
       <BenefitsOfEcom />
       <WeLoveHelping />
-      <Comparison />
-      <div id="whynest">
+      <Comparison /> */}
+      {/* <div id="whynest">
         <BenefitsHeader
           buttonTitle="Navigating The Perks"
           title1="Ecommerce Hosting"
@@ -70,8 +89,8 @@ export default async function page() {
           alt="Boost your Digital Business Potential With eCommerce Hosting"
           // iconsrc="/images/ecom/rli1.png"
         />
-      </div>
-      <LeftRight
+      </div> */}
+      {/* <LeftRight
         subtitle="#2"
         title="Boost Ecommerce Confidence with Robust Security Measures"
         des="Our Website Backup automatically backs up your data – every day. You can restore your data with a single click. Plus, we do run a Daily Malware scan to ensure Your WordPress."
@@ -90,7 +109,7 @@ export default async function page() {
         image="/images/ecom/3.png"
         alt="Boost your Digital Business Potential With eCommerce Hosting"
         // iconsrc="/images/ecom/rli3.png"
-      />
+      /> */}
       {/* <LeftRight
         subtitle="High Uptime & Reliability"
         title="Sales in Full Swing? No Need to Stress About Downtime!"
@@ -101,10 +120,10 @@ export default async function page() {
         alt="Boost your Digital Business Potential With eCommerce Hosting"
         iconsrc="/images/ecom/rli4.png"
       /> */}
-      <DomainSearch />
+      {/* <DomainSearch />
       <Benefits />
       <PeoplesChoice />
-      <StartJourney />
+      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

@@ -12,7 +12,7 @@ import Scroll from "./components/Scroll";
 import Star from "../../../components/reusables/Star";
 import Why from "../../../components/reusables/Why";
 import Workspace from "./components/Workspace";
-import Webhostingbenefit from "../../../components/reusables/Webhostingbenefit";
+import Webhostingbenefit from "./components/Benefittitle";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
