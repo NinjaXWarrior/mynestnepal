@@ -18,6 +18,14 @@ import BenefitsHeader from "./components/BenefitsHeader";
 import BenefitsOfCloud from "./components/BenefitsOfCloud";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import Star from "../../../components/reusables/Star";
+import SalesChat from "@/components/reusables/chat";
+import Neststandard from "../../../components/reusables/Neststandard";
+import Plan from "./components/Plan";
+import Workspaces from './components/Workspace'
+import Guarantee from "../../../components/reusables/Guarantee";
+import Why from "../../../components/reusables/Why";
+import Benefit from "./components/Benefittitle";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,14 +56,22 @@ export default async function page() {
       <SEOScript />
       <SEOSchema />
       <NewHero/>
-      
+      <Star />
+      <SalesChat />
+      {/* <Scroll /> */}
+      <Plan />
+      <Neststandard />
+      <Workspaces />
+      <Guarantee />
+      <Benefit/>
+      <Why />
       {/* <Hero /> */}
-      <AfterHero />
+      {/* <AfterHero />
       <HostingPlans />
       <BenefitsOfCloud />
       <WeLoveHelping />
-      <Comparison />
-      <div id="whynest">
+      <Comparison /> */}
+      {/* <div id="whynest">
         <BenefitsHeader
           buttonTitle="Navigating The Perks"
           title1="Cloud Hosting"
@@ -72,8 +88,8 @@ export default async function page() {
           alt="Your Online Store powered by Cloud."
           // iconsrc="/images/cloud-hosting/rli1.png"
         />
-      </div>
-      <LeftRight
+      </div> */}
+      {/* <LeftRight
         subtitle="#2"
         title="Free Migration"
         des="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease. Our migration process is designed to minimize any downtime or disruptions to your website or application."
@@ -92,7 +108,7 @@ export default async function page() {
         image="/images/cloud-hosting/3.png"
         alt="Your Online Store powered by Cloud."
         // iconsrc="/images/cloud-hosting/rli3.png"
-      />
+      /> */}
       {/* <LeftRight
         subtitle="Super power Cloud"
         title="Leverage the power of cloud hosting"
@@ -103,9 +119,9 @@ export default async function page() {
         alt="By leveraging the power of cloud hosting, you can ensure that your website or application is always running smoothly, even during times of high traffic or unexpected spikes in demand."
         iconsrc="/images/cloud-hosting/rli1.png"
       /> */}
-      <DomainSearch />
+      {/* <DomainSearch />
       <Benefits />
-      <PeoplesChoice />
+      <PeoplesChoice /> */}
       <FAQS />
       <Footer />
     </>

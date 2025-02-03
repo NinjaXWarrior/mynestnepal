@@ -3,7 +3,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 
-const benifits = () => {
+const benifits = ({title}) => {
   return (
     <div className="container  px-4 sm:px-6 md:px-8">
       <div className="text-center">
@@ -13,9 +13,9 @@ const benifits = () => {
             montserratfont
           }
         >
-          Benifits of web Hosting
-        </p>
-        <div
+          {title}
+          </p>
+          <div
           className={
             "  leading-6 sm:leading-[24px] items-center text-[#707070] mt-8 sm:mt-6 lg:px-36 " +
             poppinsfont

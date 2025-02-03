@@ -6,13 +6,13 @@ import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import SalesChat from "@/components/reusables/chat";
 import Guarantee from "../../../components/reusables/Guarantee";
-import Neststandard from "./components/Neststandard";
+import Neststandard from "../../../components/reusables/Neststandard";
 import Plan from "./components/Plan";
 import Scroll from "./components/Scroll";
-import Star from "./components/Star";
+import Star from "../../../components/reusables/Star";
 import Why from "../../../components/reusables/Why";
 import Workspace from "./components/Workspace";
-import Webhostingbenefit from "./components/Webhostingbenefit";
+import Webhostingbenefit from "../../../components/reusables/Webhostingbenefit";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
