@@ -12,6 +12,7 @@ import Scroll from "./components/Scroll";
 import Star from "./components/Star";
 import Why from "../../../components/reusables/Why";
 import Workspace from "./components/Workspace";
+import Webhostingbenefit from "./components/Webhostingbenefit";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,18 +39,20 @@ export const metadata = {
 function page() {
   return (
     <>
-      <Header />
-      <SEOScript />
+      {/* <Header />
+      <SEOScript /> */}
       {/* <Hero /> */}
-      <NewHero />
-      <Star />
+      {/* <NewHero />
+      <Star /> */}
+
+      <Webhostingbenefit />
       {/* <AfterHero /> */}
       {/* <HostingPlans /> */}
       {/* <BenefitsOfWeb /> */}
       {/* <WeLoveHelping /> */}
-      <SalesChat />
+      {/* <SalesChat />
       <Plan />
-      <Scroll />
+      <Scroll /> */}
       {/* <Comparison /> */}
       <Neststandard />
       <Guarantee />
