@@ -45,9 +45,9 @@ function page() {
       <Star />
       {/* <AfterHero /> */}
       {/* <HostingPlans /> */}
-      <SalesChat />
       {/* <BenefitsOfWeb /> */}
       {/* <WeLoveHelping /> */}
+      <SalesChat />
       <Plan />
       <Scroll />
       {/* <Comparison /> */}

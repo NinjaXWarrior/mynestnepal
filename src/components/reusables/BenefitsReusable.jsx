@@ -4,10 +4,10 @@ import { poppinsfont } from "../font/poppins";
 
 const BenefitsReusable = ({ title, subtitle, features }) => {
   return (
-    <div className="container">
+    <div className="container my-14">
       <div
         className={
-          "flex flex-col items-center justify-center pb-10 mt-4 " + dmsansfont
+          "flex flex-col items-center justify-center " + dmsansfont
         }
       >
         <div className="text-center font-montserrat font-[700] text-4xl leading-[50.4px] text-[#242424]">
@@ -19,7 +19,7 @@ const BenefitsReusable = ({ title, subtitle, features }) => {
           {subtitle}
         </div>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-6 mb-16">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
         {features.map((features, index) => (
           <div
             key={index}
