@@ -1,32 +1,17 @@
-import Hero from "./components/Hero";
-import NewHero from "./components/NewHero"
-import Benefits from "./components/Benefits";
-import Comparison from "./components/Comparison";
-import BenefitsOfWeb from "./components/BenefitsOfWeb";
-import StandardOnAll from "./components/StandardOnAll";
-import HostingPlans from "./components/HostingPlans";
-import BestNepaliHosting from "./components/BestNepaliHosting";
+import NewHero from "./components/NewHero";
 import SEOScript from "./components/SEOScript";
-import BenefitsHeader from "./components/BenefitsHeader";
 
 import FAQS from "@/components/home/FAQS";
 import Footer from "@/components/layout/footer";
-import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
-import AfterHero from "@/components/reusables/AfterHero";
-import DomainSearch from "@/components/home/DomainSearch";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import Star from "./components/Star"
-import Plan from './components/Plan'
+import SalesChat from "@/components/reusables/chat";
+import Guarantee from "../../../components/reusables/Guarantee";
 import Neststandard from "./components/Neststandard";
-import Workspace from "./components/Workspace"
-import MoneyBack from "@/components/home/MoneyBack";
-import WhyNest from "../hosting/components/WhyNest";
-import Why from "./components/Why";
-import Guarantee from "./components/Guarantee";
-import Scroll from "./components/Scroll"
-import SalesChat from "@/app/(cloud)/adobeplan/component/chat";
+import Plan from "./components/Plan";
+import Scroll from "./components/Scroll";
+import Star from "./components/Star";
+import Why from "../../../components/reusables/Why";
+import Workspace from "./components/Workspace";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
