@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import React from "react";
 
-const SalesChat = () => {
+const Chat = () => {
   return (
     <div className="my-12 container">
       <div className="bg-gradient-to-r from-[#2548EF] to-[#4566FE] grid grid-cols-1 xl:grid-cols-2 rounded-xl">
@@ -59,4 +59,4 @@ const SalesChat = () => {
   );
 };
 
-export default SalesChat;
+export default Chat;

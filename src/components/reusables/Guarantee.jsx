@@ -2,7 +2,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import Image from "next/image";
 import React from "react";
 
-function guarantee() {
+function Guarantee() {
   return (
     <div className="bg-[#2447E7] my-16">
       <div className="grid grid-cols-1 md:grid-cols-[70%_30%] py-8 container">
@@ -32,4 +32,4 @@ function guarantee() {
   );
 }
 
-export default guarantee;
+export default Guarantee;

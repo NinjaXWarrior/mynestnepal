@@ -9,7 +9,7 @@ const ratingData = [
   { src: "facebook", score: "4.5", reviews: "51" },
 ];
 
-const Rating = () => {
+const Star = () => {
   return (
     <div className="container mx-auto px-4">
       <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50 mt-12"></div>
@@ -70,4 +70,4 @@ const Rating = () => {
   );
 };
 
-export default Rating;
+export default Star;

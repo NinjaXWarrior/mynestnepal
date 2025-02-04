@@ -4,11 +4,11 @@ import SEOScript from "./components/SEOScript";
 import FAQS from "@/components/home/FAQS";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import SalesChat from "@/components/reusables/chat";
-import Guarantee from "../../../components/reusables/Guarantee";
-import Neststandard from "../../../components/reusables/Neststandard";
-import Star from "../../../components/reusables/Star";
-import Why from "../../../components/reusables/Why";
+import Chat from "@/components/reusables/Chat";
+import Guarantee from "@/components/reusables/Guarantee";
+import Neststandard from "@/components/reusables/Neststandard";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
 import Plan from "./components/Plan";
 import Workspace from "./components/Workspace";
 // import Webhostingbenefit from "./components/Webhostingbenefit";
@@ -52,7 +52,7 @@ function page() {
       <HostingPlans />
       {/* <BenefitsOfWeb /> */}
       {/* <WeLoveHelping /> */}
-      <SalesChat />
+      <Chat />
       <Comparison />
       <Plan />
       {/* <Scroll /> */}
@@ -73,7 +73,7 @@ function page() {
       {/* <PeoplesChoice /> */}
       {/* <StartJourney /> */}
       <Guarantee />
-      <WebHostingBenefit title={"Benefits of Web Hosting"}/>
+      <WebHostingBenefit title={"Benefits of Web Hosting"} />
       {/* <Webhostingbenefit /> */}
       <Testimonials />
       <Why />

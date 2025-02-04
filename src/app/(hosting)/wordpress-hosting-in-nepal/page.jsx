@@ -1,33 +1,20 @@
-import Benefits from "./components/Benefits";
-import BenefitsOfWordpress from "./components/BenefitsOfWordpress";
-import Comparison from "./components/Comparison";
 import FAQS from "./components/FAQ";
-import Hero from "./components/Hero";
-import HostingPlans from "./components/HostingPlans";
-import SEOScript from "./components/SEOScript";
+import NewHero from "./components/NewHero";
 import SEOSchema from "./components/SEOSchema";
-import NewHero from "./components/NewHero"
+import SEOScript from "./components/SEOScript";
 
-import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import DomainSearch from "@/components/home/DomainSearch";
-import RightLeft from "@/components/reusables/universal/RightLeft";
-import LeftRight from "@/components/reusables/universal/LeftRight";
-import AfterHero from "@/components/reusables/AfterHero";
-import BenefitsHeader from "./components/BenefitsHeader";
-import StartJourney from "@/components/StartJourney";
-import Header from "@/components/layout/header/Header";
+import Testimonials from "@/components/home/Testimonials";
 import Footer from "@/components/layout/footer";
-import SalesChat from "@/components/reusables/chat";
-import Guarantee from "../../../components/reusables/Guarantee";
-import Neststandard from "../../../components/reusables/Neststandard";
+import Header from "@/components/layout/header/Header";
+import Chat from "@/components/reusables/Chat";
+import Guarantee from "@/components/reusables/Guarantee";
+import Neststandard from "@/components/reusables/Neststandard";
 import Plan from "./components/Plan";
 
-import Star from "../../../components/reusables/Star";
-import Why from "../../../components/reusables/Why";
-import Workspace from "./components/Workspace";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
-
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Workspace from "./components/Workspace";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -59,13 +46,14 @@ export default async function page() {
       {/* <Hero /> */}
       <NewHero />
       <Star />
-      <SalesChat />
+      <Chat />
       {/* <Scroll /> */}
       <Plan />
+      <Testimonials />
       <Neststandard />
       <Workspace />
       <Guarantee />
-     <WebHostingBenefit title={"Benefits of WordPress Hosting"} />
+      <WebHostingBenefit title={"Benefits of WordPress Hosting"} />
       <Why />
       {/* <AfterHero />
       <HostingPlans />

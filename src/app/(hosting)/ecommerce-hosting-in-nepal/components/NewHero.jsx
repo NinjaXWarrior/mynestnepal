@@ -159,7 +159,7 @@ function Page() {
               {" "}
               <button
                 className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] font-bold tracking-wide text-white py-2 px-4 rounded-sm mt-2 text-xs " +
+                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300  font-[500] tracking-wide text-white py-2 px-4 rounded-sm mt-2 text-xs " +
                   dmsansfont
                 }
               >

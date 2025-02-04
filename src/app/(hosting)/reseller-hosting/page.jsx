@@ -19,6 +19,15 @@ import Comparision from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 
+import Chat from "@/components/reusables/Chat";
+import Guarantee from "@/components/reusables/Guarantee";
+import Neststandard from "@/components/reusables/Neststandard";
+import Plan from "./components/Plan";
+import Testimonials from "@/components/home/Testimonials";
+import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Workspace from "./components/Workspace";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -49,12 +58,22 @@ export default async function page() {
       <SEOSchema />
       {/* <Hero /> */}
       <NewHero />
-      <AfterHero />
+      <Star />
+      <Chat />
+      {/* <Scroll /> */}
+      <Testimonials />
+      <Plan />
+      <Neststandard />
+      <Workspace />
+      <Guarantee />
+      <WebHostingBenefit title={"Benefits of WordPress Hosting"} />
+      <Why />
+      {/* <AfterHero />
       <HostingPlans />
       <BenefitsOfReseller />
       <WeLoveHelping />
-      <Comparision />
-      <div id="whynest">
+      <Comparision /> */}
+      {/* <div id="whynest">
         <BenefitsHeader />
         <RightLeft
           title="Take Control: Set Your Own Prices for Your Business."
@@ -65,8 +84,8 @@ export default async function page() {
           alt="Your Online Store powered by Cloud."
           // iconsrc="/images/reseller-hosting/rli1.png"
         />
-      </div>
-      <LeftRight
+      </div> */}
+      {/* <LeftRight
         title="Build a Unique Identity with White-Label Reseller Hosting"
         des="Make Your Mark in the Digital World by Offering Customized Hosting Solutions Branded with Your Name, Building Trust and Standing Out in Your Industry."
         link="#plans"
@@ -74,11 +93,11 @@ export default async function page() {
         image="/images/reseller-hosting/lr2.png"
         alt="Concentrate on business growth with the effortless management features offered by reseller hosting. Streamline your operations and focus on expansion with our user-friendly hosting solutions."
         // iconsrc="/images/reseller-hosting/rli2.png"
-      />
-      <DomainSearch />
+      /> */}
+      {/* <DomainSearch />
       <Benefits />
       <PeoplesChoice />
-      <StartJourney />
+      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

@@ -1,22 +1,20 @@
 "use client";
 
-import Slider from "react-slick";
-import "slick-carousel/slick/slick.css";
-import "slick-carousel/slick/slick-theme.css";
-import styled from "styled-components";
-import { useRef } from "react";
-import React from "react";
-import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
-import onWheelSlider from "@/lib/plansScroll";
-import whmcsData from "../../../../../data/whmcs.json";
-import { useMemo } from "react";
-import { useSearchParams } from "next/navigation";
-import EachPlans from "@/components/reusables/universal/EachPlans";
-import { schoolbellFont } from "@/components/font/schoolbell";
-import { cn } from "@/lib/utils";
 import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
+import { schoolbellFont } from "@/components/font/schoolbell";
+import EachPlans from "@/components/reusables/universal/EachPlans";
+import onWheelSlider from "@/lib/plansScroll";
+import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
+import Image from "next/image";
+import { useSearchParams } from "next/navigation";
+import React, { useMemo, useRef } from "react";
+import Slider from "react-slick";
+import "slick-carousel/slick/slick-theme.css";
+import "slick-carousel/slick/slick.css";
+import styled from "styled-components";
+import whmcsData from "../../../../../data/whmcs.json";
 import "./NewHero.css";
 
 function HostingPlans() {

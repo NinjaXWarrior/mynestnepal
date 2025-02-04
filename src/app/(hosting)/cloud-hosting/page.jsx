@@ -1,31 +1,19 @@
-import Benefits from "./components/Benefits";
-import Comparison from "./components/Comparison";
 import FAQS from "./components/FAQS";
-import Hero from "./components/Hero";
 import NewHero from "./components/NewHero";
-import HostingPlans from "./components/HostingPlans";
-import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
 
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import WeLoveHelping from "@/components/reusables/WeLoveHelping.jsx";
-import BenefitsOfWeb from "../web-hosting/components/BenefitsOfWeb";
-import DomainSearch from "@/components/home/DomainSearch";
-import LeftRight from "@/components/reusables/universal/LeftRight";
-import RightLeft from "@/components/reusables/universal/RightLeft";
-import AfterHero from "@/components/reusables/AfterHero";
-import BenefitsHeader from "./components/BenefitsHeader";
-import BenefitsOfCloud from "./components/BenefitsOfCloud";
-import Header from "@/components/layout/header/Header";
+import Testimonials from "@/components/home/Testimonials";
 import Footer from "@/components/layout/footer";
-import Star from "../../../components/reusables/Star";
-import SalesChat from "@/components/reusables/chat";
-import Neststandard from "../../../components/reusables/Neststandard";
-import Plan from "./components/Plan";
-import Workspaces from './components/Workspace'
-import Guarantee from "../../../components/reusables/Guarantee";
-import Why from "../../../components/reusables/Why";
+import Header from "@/components/layout/header/Header";
+import Chat from "@/components/reusables/Chat";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
+import Guarantee from "@/components/reusables/Guarantee";
+import Neststandard from "@/components/reusables/Neststandard";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Plan from "./components/Plan";
+import Workspaces from "./components/Workspace";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -55,15 +43,16 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <NewHero/>
+      <NewHero />
       <Star />
-      <SalesChat />
+      <Chat />
+      <Testimonials />
       {/* <Scroll /> */}
       <Plan />
       <Neststandard />
       <Workspaces />
       <Guarantee />
-      <WebHostingBenefit title={"Benefits of Cloud Hosting"}/>
+      <WebHostingBenefit title={"Benefits of Cloud Hosting"} />
       <Why />
       {/* <Hero /> */}
       {/* <AfterHero />

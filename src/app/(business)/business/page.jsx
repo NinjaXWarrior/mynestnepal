@@ -14,6 +14,16 @@ import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
+import Testimonials from "@/components/home/Testimonials";
+import Chat from "@/components/reusables/Chat";
+import Guarantee from "@/components/reusables/Guarantee";
+import Neststandard from "@/components/reusables/Neststandard";
+import Plan from "./components/Plan";
+
+import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Workspace from "./components/Workspace";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,14 +55,24 @@ export default async function page() {
       <SEOSchema />
       {/* <Hero /> */}
       <NewHero/>
-      <CustomerHappiness />
+      <Star />
+      <Chat />
+   
+      <Testimonials />
+      <Plan />
+      <Neststandard />
+      <Workspace />
+      <Guarantee />
+      <WebHostingBenefit title={"Benefits of WordPress Hosting"} />
+      <Why />
+      {/* <CustomerHappiness />
       <WhatWeDo />
       <BestPlan />
       <WebHostingInNepal />
       <DomainSearch />
       <OtherSimilar />
       <PeoplesChoice />
-      <StartJourney />
+      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

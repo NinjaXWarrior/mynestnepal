@@ -2,7 +2,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 
-const why = () => {
+const Why = () => {
   return (
     <div className="bg-gradient-to-r from-[#C9D5EB] from-60% to-[#FFFFFF] my-10 ">
       <div className="grid grid-cols-1 xl:grid-cols-2 mx-4 py-6 lg:py-0 ">
@@ -55,4 +55,4 @@ const why = () => {
   );
 };
 
-export default why;
+export default Why;
