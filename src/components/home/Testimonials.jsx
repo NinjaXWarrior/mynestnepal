@@ -31,7 +31,7 @@ const Testimonials = () => {
   const testimonialsSlider = useRef(null);
   var settings = {
     dots: false,
-    infinite: false,
+    infinite: true,
     speed: 500,
     slidesToShow: 1,
     slidesToScroll: 1,
