@@ -15,6 +15,17 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import NewHero from "./components/NewHero";
+import Chat from "@/components/reusables/Chat";
+import Guarantee from "@/components/reusables/Guarantee";
+import Neststandard from "@/components/reusables/Neststandard";
+import Plan from "./components/Plan";
+
+import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Workspace from "./components/Workspace";
+import Testimonials from "@/components/home/Testimonials";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -43,14 +54,25 @@ export default async function page() {
     <>
       <Header />
       <SEOScript />
-      <Hero />
-      <AfterHero />
+      {/* <Hero /> */}
+      <NewHero />
+      <Star />
+      <Chat />
+      {/* <Scroll /> */}
+      <Plan />
+      <Testimonials />
+      <Neststandard />
+      <Workspace />
+      <Guarantee />
+      {/* <WebHostingBenefit title={"Benefits of WordPress Hosting"} /> */}
+      <Why />
+      {/* <AfterHero />
       <HostingPlans />
       <BenefitsOfNodejs />
       <WeLoveHelping />
       <Comparison />
-      <Benefits />
-      <RightLeft
+      <Benefits /> */}
+      {/* <RightLeft
         subtitle="#1"
         title="Customizable Hosting Solutions for Developers."
         image="/images/nodejs/lr1.png"
@@ -79,7 +101,7 @@ export default async function page() {
         buttonName="Get Started"
         link="#plans"
         // iconsrc="/images/python/lrs1.png"
-      />
+      /> */}
       {/* <Search /> */}
       {/* <Panel /> */}
       {/* <SupportAndGuidance /> */}
@@ -91,10 +113,10 @@ export default async function page() {
       {/* <PeoplesChoice /> */}
       {/* <AndMore /> */}
       {/* <LakhsOfPlugins /> */}
-      <DomainSearch />
+      {/* <DomainSearch />
       <MajorBenefits />
       <PeoplesChoice />
-      <StartJourney />
+      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

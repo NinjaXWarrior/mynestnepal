@@ -24,6 +24,16 @@ import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
+import Chat from "@/components/reusables/Chat";
+import Guarantee from "@/components/reusables/Guarantee";
+import Neststandard from "@/components/reusables/Neststandard";
+import Plan from "./components/Plan";
+import Testimonials from "@/components/home/Testimonials";
+import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Workspace from "./components/Workspace";
+// import AnotherBenefit from "@/components/reusables/AnotherBenefit";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -53,13 +63,24 @@ export default async function page() {
       <Header />
       <SEOScript />
       {/* <Hero /> */}
+      {/* <AnotherBenefit /> */}
       <NewHero/>
-      <AfterHero />
+      <Star />
+      <Plan />
+      <Chat />
+    
+      <Testimonials />
+      {/* <Neststandard /> */}
+      <Workspace />
+      <Guarantee />
+      {/* <WebHostingBenefit title={"Benefits of WordPress Hosting"} /> */}
+      <Why />
+      {/* <AfterHero /> */}
       {/* <Features /> */}
-      <HostingPlans />
+      {/* <HostingPlans />
       <BenefitsOfTomcat />
       <WeLoveHelping />
-      <Comparison />
+      <Comparison /> */}
       {/* <SupportAndGuidance /> */}
       {/* <AndMore /> */}
       {/* <BenefitsOfTomcatHosting /> */}
@@ -68,7 +89,7 @@ export default async function page() {
       {/* <PoweredByTomcat /> */}
       {/* <InOurHands /> */}
       {/* <WeLoveHelping /> */}
-      <Benefits />
+      {/* <Benefits />
       <RightLeft
         subtitle="#1"
         title="Comprehensive Monitoring and Analytics Solutions."
@@ -78,8 +99,8 @@ export default async function page() {
         buttonName="Get Started"
         link="#plans"
         // iconsrc="/images/python/lrs1.png"
-      />
-      <LeftRight
+      /> */}
+      {/* <LeftRight
         subtitle="#2"
         title="Developer-Friendly Tools & Services."
         des="Access developer-friendly tools and utilities such as SSH (Secure Shell) access, Git integration, and remote debugging support, empowering developers to streamline development workflows and optimize application performance."
@@ -98,11 +119,11 @@ export default async function page() {
         buttonName="Get Started"
         link="#plans"
         // iconsrc="/images/python/lrs1.png"
-      />
-      <DomainSearch />
+      /> */}
+      {/* <DomainSearch />
       <MajorBenefits />
       <PeoplesChoice />
-      <StartJourney />
+      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>
