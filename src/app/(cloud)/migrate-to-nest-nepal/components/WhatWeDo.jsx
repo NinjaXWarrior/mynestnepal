@@ -9,6 +9,8 @@ import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import { ChevronDown } from "lucide-react";
 import { ChevronUp } from "lucide-react";
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
 
 const WhatWeDo = () => {
   const [showMore, setShowMore] = React.useState(false);
@@ -18,21 +20,21 @@ const WhatWeDo = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         <div className="px-2 flex flex-col items-start justify-center">
           <div
-            className={"text-[18px] font-[400] text-[#393939] " + poppinsfont}
+            className={"text-[18px] font-[400] text-[#242424] " + dmsansfont}
           >
-            What we Do
+            What we Do  
           </div>
           <h2
             className={
-              "font-[900] text-[40px] text-[#393939] leading-[45px] mt-6 max-w-[350px] " +
-              sourceserifprofont
+              "font-[900] text-[40px] text-[#393939] leading-[45px] mt-3 max-w-[396px] " +
+              montserratfont
             }
           >
-            Your <span className="text-primaryBlue">Website,</span> Moved with{" "}
-            <span className="text-primaryBlue">Care !</span>.
+            Your <span className="text-[#1F43ED]">Website,</span> Moved with{" "}
+            <span className="text-[#1F43ED]">Care !</span>
           </h2>
           <div
-            className={`text-[#707070] text-[18px] mt-4 max-w-[300px] ${poppinsfont}`}
+            className={"text-[#707070] text-[18px] mt-4 max-w-[300px] "+ dmsansfont }
           >
             Expert Solutions for Smooth and Hassle-Free Transfers
           </div>
@@ -40,9 +42,9 @@ const WhatWeDo = () => {
             Explore All <MoveUpRight size={15} className="ms-2" />
           </Link> */}
         </div>
-        <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+        <div className={"border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out "+ dmsansfont}>
           <div className="flex items-center justify-start gap-3">
-            <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1818B3] flex items-center justify-center">
+            <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1F43ED] flex items-center justify-center">
               <Image
                 src="/images/migrate/w1.png"
                 width={25}
@@ -51,26 +53,26 @@ const WhatWeDo = () => {
               />
             </div>
             <h3
-              className={
-                "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
-                poppinsfont
-              }
+              className=
+                "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " 
+                
+              
             >
               Server Migration
             </h3>
           </div>
           <div
-            className={
-              "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
-            }
+            className=
+              "font-[400] leading-[24px] text-base  text-[#707070] mt-6 " 
+            
           >
             Move your website to a new server without any downtime or data loss.
             This includes all files, databases, and configurations.
           </div>
         </div>
-        <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+        <div className={"border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out "+ dmsansfont}>
           <div className="flex items-center justify-start gap-3">
-            <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1818B3] flex items-center justify-center">
+            <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1F43ED] flex items-center justify-center">
               <Image
                 src="/images/migrate/w2.png"
                 width={30}
@@ -79,26 +81,26 @@ const WhatWeDo = () => {
               />
             </div>
             <h3
-              className={
-                "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
-                poppinsfont
-              }
+              className=
+                "text-[#242424] font-[600] text-[24px] leading-[24px] max-w-[50px] " 
+                
+              
             >
               Database Migration
             </h3>
           </div>
           <div
-            className={
-              "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
-            }
+            className=
+              "font-[400] leading-[24px] text-[#707070] mt-6 " 
+            
           >
             Safely transfer your website’s database to a new system, ensuring
             data integrity, minimal disruption & Top-notch Security.
           </div>
         </div>
-        <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+        <div className={"border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out "+ dmsansfont}>
           <div className="flex items-center justify-start gap-3">
-            <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1818B3] flex items-center justify-center">
+            <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1F43ED] flex items-center justify-center">
               <Image
                 src="/images/migrate/w3.png"
                 width={40}
@@ -107,27 +109,27 @@ const WhatWeDo = () => {
               />
             </div>
             <h3
-              className={
-                "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
-                poppinsfont
-              }
+              className=
+                "text-[#242424] font-[600] text-[24px] leading-[24px] max-w-[50px] " 
+               
+              
             >
               cPanel Migration
             </h3>
           </div>
           <div
-            className={
-              "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
-            }
+            className=
+              "font-[400] leading-[24px] text-[#707070] mt-6 " 
+            
           >
             Move your website from one cPanel account to another, ensuring all
             files, databases, emails, and configurations are transferred
             seamlessly.
           </div>
         </div>
-        <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+        <div className={"border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out "+ dmsansfont}>
           <div className="flex items-center justify-start gap-3">
-            <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1818B3] flex items-center justify-center">
+            <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1F43ED] flex items-center justify-center">
               <Image
                 src="/images/migrate/w4.png"
                 width={30}
@@ -136,26 +138,25 @@ const WhatWeDo = () => {
               />
             </div>
             <h3
-              className={
-                "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
-                poppinsfont
-              }
+              className=
+                "text-[#242424] font-[600] text-[24px] leading-[24px] max-w-[50px] " 
+              
             >
               VPS Migration
             </h3>
           </div>
           <div
-            className={
-              "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
-            }
+            className=
+              "font-[400] leading-[24px] text-[#707070] mt-6 " 
+            
           >
             Migrate your website to a new Virtual Private Server (VPS) to
             improve performance and scalability, ensuring minimal downtime.
           </div>
         </div>
-        <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+        <div className={"border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out "+ dmsansfont}>
           <div className="flex items-center justify-start gap-3">
-            <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1818B3] flex items-center justify-center">
+            <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1F43ED] flex items-center justify-center">
               <Image
                 src="/images/migrate/w5.png"
                 width={30}
@@ -164,18 +165,17 @@ const WhatWeDo = () => {
               />
             </div>
             <h3
-              className={
-                "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
-                poppinsfont
-              }
+              className=
+                "text-[#242424] font-[600] text-[24px] leading-[24px] max-w-[50px] "
+              
             >
               CMS Migration
             </h3>
           </div>
           <div
-            className={
-              "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
-            }
+            className=
+              "font-[400] leading-[24px] text-[#707070] mt-6 " 
+            
           >
             Perform a full migration including platform, server, design, and
             domain, essentially rebuilding your website on a new foundation.
@@ -183,9 +183,9 @@ const WhatWeDo = () => {
         </div>
         {showMore && (
           <>
-            <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+            <div className={"border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out "+ dmsansfont}>
               <div className="flex items-center justify-start gap-3">
-                <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1818B3] flex items-center justify-center">
+                <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1F43ED] flex items-center justify-center">
                   <Image
                     src="/images/migrate/w6.png"
                     width={30}
@@ -194,27 +194,26 @@ const WhatWeDo = () => {
                   />
                 </div>
                 <h3
-                  className={
-                    "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
-                    poppinsfont
-                  }
+                  className=
+                    "text-[#242424] font-[600] text-[24px] leading-[24px] max-w-[50px] " 
+                  
                 >
                   Platform Migration
                 </h3>
               </div>
               <div
-                className={
-                  "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
-                }
+                className=
+                  "font-[400] leading-[24px] text-[#707070] mt-6 "
+                
               >
                 Transition your website seamlessly from one platform to another,
                 ensuring all your data, content, and functionality are
                 preserved.
               </div>
             </div>
-            <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+            <div className={"border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out "+ dmsansfont}>
               <div className="flex items-center justify-start gap-3">
-                <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1818B3] flex items-center justify-center">
+                <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1F43ED] flex items-center justify-center">
                   <Image
                     src="/images/migrate/w7.png"
                     width={30}
@@ -223,26 +222,25 @@ const WhatWeDo = () => {
                   />
                 </div>
                 <h3
-                  className={
-                    "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
-                    poppinsfont
-                  }
+                  className=
+                    "text-[#242424] font-[600] text-[24px] leading-[24px] max-w-[50px] "
+                  
                 >
                   Domain Migration
                 </h3>
               </div>
               <div
-                className={
-                  "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
-                }
+                className=
+                  "font-[400] leading-[24px] text-[#707070] mt-6 "
+                
               >
                 Change your website's domain name and ensure that all links, SEO
                 rankings, and traffic are properly redirected to the new domain.
               </div>
             </div>
-            <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
+            <div className={"border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out "+ dmsansfont}>
               <div className="flex items-center justify-start gap-3">
-                <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1818B3] flex items-center justify-center">
+                <div className="w-[60px] h-[60px] rounded-[6px] bg-[#1F43ED] flex items-center justify-center">
                   <Image
                     src="/images/migrate/w8.png"
                     width={30}
@@ -251,18 +249,18 @@ const WhatWeDo = () => {
                   />
                 </div>
                 <h3
-                  className={
-                    "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
-                    poppinsfont
-                  }
+                  className=
+                    "text-[#242424] font-[600] text-[24px] leading-[24px] max-w-[50px] " 
+                    
+                  
                 >
                   WordPress Migration
                 </h3>
               </div>
               <div
-                className={
-                  "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
-                }
+                className=
+                  "font-[400] leading-[24px] text-[#707070] mt-6 " 
+                
               >
                 Transfer your WordPress site to a new host, domain, or server,
                 ensuring all themes, plugins, and settings are retained.

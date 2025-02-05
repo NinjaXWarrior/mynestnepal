@@ -1,5 +1,5 @@
-import { poppinsfont } from "@/components/font/poppins";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
 import Image from "next/image";
 
 function WhyNest() {
@@ -18,13 +18,13 @@ function WhyNest() {
         <h2
           class={
             "text-center font-[700] text-4xl md:text-5xl mt-5 text-[#242424] leading-[42px] md:leading-[72px] max-w-[650px] " +
-            sourceserifprofont
+            montserratfont
           }
         >
           What makes Nest Nepal The{" "}
-          <span className="text-primaryBlue">#1 </span>
+          <span className="text-[#1818B31F]">#1 </span>
           Choice for{" "}
-          <span className="text-primaryBlue relative">
+          <span className="text-[#1818B31F] relative">
             You
             <div className="absolute right-0 -bottom-2">
               <Image
@@ -49,16 +49,17 @@ function WhyNest() {
           designed to fit your unique digital needs & Digital Presence.
         </div> */}
 
-        <div className="grid grid-cols-1 md:grid-cols-2 w-full gap-8 mt-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 w-full gap-8 mt-8 ">
           <div
             className={
-              "p-8 rounded-[8px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[8px] flex flex-row flex-wrap hover:scale-[1.03] duration-300 transition-all ease-in-out hover:shadow-lg " +
+              dmsansfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
-                src="/images/hero/wh1.png"
+                src="/images/migrate/wh1.png"
                 alt="Priority Support"
                 height={52}
                 width={52}
@@ -66,26 +67,27 @@ function WhyNest() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] leading-6 tracking-wider text-[18px] text-[#242424]">
                   Priority Support
                 </h3>
-                <div className="text-[#393939] font-[400] mt-3">
-                  Nest Nepal's Priority Support ensures swift, personalized
-                  assistance for seamless hosting, prioritizing speedy
-                  resolutions for uninterrupted online presence.
+                <div className="text-[#707070] font-[400] text-lg leading-6 mt-3">
+                  Our Agents are always up for you. No Matter whether the issue
+                  is on our end or your end, We take it seriously and prioritize
+                  your issue.
                 </div>
               </div>
             </div>
           </div>
           <div
             className={
-              "p-8 rounded-[8px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[8px] flex flex-row flex-wrap hover:scale-[1.03] duration-300 transition-all ease-in-out hover:shadow-lg  " +
+              dmsansfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
-                src="/images/hero/wh2.png"
+                src="/images/migrate/wh2.png"
                 alt="Light-speed web server"
                 height={52}
                 width={52}
@@ -93,26 +95,27 @@ function WhyNest() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] leading-6 tracking-wider text-[18px] text-[#242424]">
                   Light-Speed Web Server
                 </h3>
-                <div className="text-[#393939] font-[400] mt-3">
-                  Elevate your website speed with Nest Nepal's Light-Speed Web
-                  Server. Enjoy rapid performance and enhanced user experience
-                  for a seamless online presence.
+                <div className="text-[#707070] font-[400] text-lg leading-6 mt-3">
+                  A web server designed for speed, efficiency, and optimized
+                  performance, enhancing website loading times and user
+                  experience.
                 </div>
               </div>
             </div>
           </div>
           <div
             className={
-              "p-8 rounded-[8px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[8px] flex flex-row flex-wrap hover:scale-[1.03] duration-300 transition-all ease-in-out hover:shadow-lg  " +
+              dmsansfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
-                src="/images/hero/wh3.png"
+                src="/images/migrate/wh3.png"
                 alt="Free ssl Certificate"
                 height={52}
                 width={52}
@@ -120,25 +123,26 @@ function WhyNest() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] leading-6 tracking-wider text-[18px] text-[#242424]">
                   Free SSL Certificate
                 </h3>
-                <div className="text-[#393939] font-[400] mt-3">
-                  Secure your website with Nest Nepal's Free SSL Certificate.
-                  Enhance online security effortlessly, at no extra cost.
+                <div className="text-[#707070] font-[400] text-lg leading-6 mt-3">
+                  Secure Socket Layer certificates provided at no additional
+                  cost, encrypting website data and enhancing security.
                 </div>
               </div>
             </div>
           </div>
           <div
             className={
-              "p-8 rounded-[8px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[8px] flex flex-row flex-wrap hover:scale-[1.03] duration-300 transition-all ease-in-out hover:shadow-lg  " +
+              dmsansfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
-                src="/images/migrate/i1.png"
+                src="/images/migrate/wh4.png"
                 alt="Scalable Solutions"
                 height={72}
                 width={72}
@@ -146,10 +150,10 @@ function WhyNest() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] leading-6 tracking-wider text-[18px] text-[#242424]">
                   Scalable Solutions
                 </h3>
-                <div className="text-[#393939] font-[400] mt-3">
+                <div className="text-[#707070] font-[400] text-lg leading-6 mt-3">
                   Whether you're a small startup or a large enterprise, our
                   hosting solutions would be scalable to accommodate your
                   growing.
@@ -159,13 +163,14 @@ function WhyNest() {
           </div>
           <div
             className={
-              "p-8 rounded-[8px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[8px] flex flex-row flex-wrap hover:scale-[1.03] duration-300 transition-all ease-in-out hover:shadow-lg  " +
+              dmsansfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
-                src="/images/migrate/i2.png"
+                src="/images/migrate/wh5.png"
                 alt="Competitive Pricing"
                 height={52}
                 width={52}
@@ -173,10 +178,10 @@ function WhyNest() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] leading-6 tracking-wider text-[18px] text-[#242424]">
                   Competitive Pricing
                 </h3>
-                <div className="text-[#393939] font-[400] mt-3">
+                <div className="text-[#707070] font-[400] text-lg leading-6 mt-3">
                   While offering premium hosting services, I would strive to
                   maintain competitive pricing to provide value for money.
                 </div>
@@ -185,13 +190,14 @@ function WhyNest() {
           </div>
           <div
             className={
-              "p-8 rounded-[8px] flex flex-row flex-wrap " + poppinsfont
+              "p-8 rounded-[8px] flex flex-row flex-wrap hover:scale-[1.03] duration-300 transition-all ease-in-out hover:shadow-lg  " +
+              dmsansfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className=" basis-2/12 flex items-center justify-start">
               <Image
-                src="/images/hero/wh4.png"
+                src="/images/migrate/wh6.png"
                 alt="Daily Backup"
                 height={52}
                 width={52}
@@ -199,13 +205,12 @@ function WhyNest() {
             </div>
             <div className="basis-10/12">
               <div className="w-full flex flex-col items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <h3 className="font-[600] leading-6 tracking-wider text-[18px] text-[#242424]">
                   Daily Backup
                 </h3>
-                <div className="text-[#393939] font-[400] mt-3">
-                  Ensure peace of mind with Nest Nepal's Daily Backup. Safeguard
-                  your data effortlessly with our automatic daily backup
-                  service.
+                <div className="text-[#707070] font-[400] text-lg leading-6 mt-3">
+                  We offer Automated daily backups to safeguard website data and
+                  ensure quick recovery in case of emergencies.
                 </div>
               </div>
             </div>

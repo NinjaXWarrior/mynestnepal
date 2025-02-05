@@ -16,7 +16,12 @@ import WhyNest from "./components/WhyNest";
 import OtherSimilar from "./components/OtherSimilar";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-
+import NewHero from "./components/NewHero";
+import HowToMigrate from "./components/HowToMigrate"
+import Guarantee from "@/components/reusables/Guarantee";
+import Why from "@/components/reusables/Why";
+import { Gurajada } from "next/font/google";
+import Workspace from "./components/Workspace"
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -45,16 +50,21 @@ export default async function page() {
       <Header />
       <SEOSchema />
       <SEOScript />
-      <Hero />
+      {/* <Hero /> */}
+      <NewHero />
       <TrustedBy />
       {/* <AWSFeatures /> */}
       {/* <AfterHero /> */}
       <WhatWeDo />
-      <ImageCards />
-      <WhatAreAWS />
+      <Workspace />
+      {/* <ImageCards />
+      <WhatAreAWS /> */}
+      <HowToMigrate />
       <WhyNest />
-      <DomainSearch />
+      <Guarantee />
       <OtherSimilar />
+      <Why />
+      {/* <DomainSearch /> */}
       <FAQS />
       <Footer />
     </>
