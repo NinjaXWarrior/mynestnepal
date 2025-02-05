@@ -117,7 +117,7 @@ const OtherSimilar = () => {
         <div className="basis-full md:basis-3/12">
           <div className="md:max-w-full md:max-h-[180px] overflow-hidden rounded-xl flex items-start justify-start">
             <Image
-              src="/images/migrate/b3.png"
+              src="/images/migrate/b5.png"
               width={500}
               height={500}
               alt="zoho"
