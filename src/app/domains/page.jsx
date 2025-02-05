@@ -12,6 +12,14 @@ import DomainSearch from "@/components/home/DomainSearch";
 import StartJourney from "@/components/StartJourney";
 import Footer from "@/components/layout/footer";
 import HeaderReverse from "@/components/layout/headerReverse/HeaderReverse";
+import NewHero from "./components/NewHero"
+import Header from "@/components/layout/header/Header";
+import Guarantee from "@/components/reusables/Guarantee";
+import Workspace from "./components/Workspace"
+import DomainNames from "./components/DomainNames"
+import DomainRegistration from "./components/DomainRegistration";
+import DomainProtection from "./components/DomainProtection"
+import Why from "@/components/reusables/Why";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,14 +46,21 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <HeaderReverse />
+      <Header />
       <SEOSchema />
       <SEOScript />
-      <Hero />
-      <Pricing />
+      {/* <Hero /> */}
+      <NewHero />
+      <DomainNames />
+      <DomainRegistration />
+      <Guarantee />
+      <DomainProtection/>
+      <Workspace />
+      <Why />
+      {/* <Pricing />
       <EasyRegistration />
-      <Benefits />
-      <RightLeft
+      <Benefits /> */}
+      {/* <RightLeft
         style={{
           marginTop: "4.5rem",
         }}
@@ -82,7 +97,7 @@ export default async function page() {
       />
       <DomainSearch />
       <PeoplesChoice />
-      <StartJourney />
+      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>
