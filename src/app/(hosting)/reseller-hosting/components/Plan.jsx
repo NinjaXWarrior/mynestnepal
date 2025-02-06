@@ -1,44 +1,44 @@
 import BenefitsReusable from "@/components/reusables/BenefitsReusable";
 
 const hostingData = {
-  topTitle: "Web Hosting",
+  topTitle: "Reseller Hosting",
   topDescription: "Get all these features with our web hosting plans.",
   features: [
     {
-      title: "Easy Upgrade Option",
+      title: "Automatic software updates",
       description:
-        "Nest Nepal's easy upgrade option offers seamless, user-friendly enhancements for a better living experience. ",
-      image: "/images/web-hosting/settings.svg",
+        "Keep your website secured with Automatic Updates ",
+      image: "/images/reseller-hosting/settings.svg",
     },
     {
-      title: "24/7 network security",
+      title: "Automatic Backups",
       description:
-        "Nest Nepal ensures 24/7 network security for robust protection and uninterrupted connectivity in your home.",
-      image: "/images/web-hosting/backups.svg",
+        "Your data is automatically backed up for easy recovery",
+      image: "/images/reseller-hosting/backups.svg",
     },
     {
-      title: "Lightspeed network server",
+      title: "Built-in SEO Tools",
       description:
-        "Lightspeed Network Server delivers blazing-fast performance, with seamless connectivity for users.",
-      image: "/images/web-hosting/tools.svg",
+        "Boost your sites rankings with built-in SEO tools.",
+      image: "/images/reseller-hosting/tools.svg",
     },
     {
-      title: "Free SSL certificate",
+      title: "Scalability and traffic handiling",
       description:
-        "Enjoy a secure online experience with Nest Nepal's free SSL certificate for encrypted, trustworthy connections.",
-      image: "/images/web-hosting/traffic.svg",
+        "Scale effortlessly to handle increased traffic and support business growth",
+      image: "/images/reseller-hosting/traffic.svg",
     },
     {
-      title: "Daily automated backups",
+      title: "Unlimited Bandwidth",
       description:
-        "Nest Nepal's daily automated backups guarantee data security, providing peace of mind for seamless recovery.",
-      image: "/images/web-hosting/bandwidth.svg",
+        "Enjoy unlimited bandwidth for seamless performance",
+      image: "/images/reseller-hosting/bandwidth.svg",
     },
     {
-      title: "Installation of 150+ apps",
+      title: "Easy migration",
       description:
-        "Nest Nepal simplifies with a 1-click install, offering over 150 free apps for instant functionality",
-      image: "/images/web-hosting/migrations.svg",
+        "Migrate your site quickly with minimal downtime",
+      image: "/images/reseller-hosting/migrations.svg",
     },
   ],
 };

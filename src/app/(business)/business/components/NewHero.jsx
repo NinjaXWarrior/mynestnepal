@@ -33,12 +33,12 @@ function Page() {
           </p>
           <ul
             className={
-              "flex gap-x-8 text-sm leading-5 tracking-wider text-white pb-4 md:max-w-2xl " +
+              "flex gap-x-8 text-sm leading-5 tracking-wider text-white pt-6 pb-5 md:max-w-2xl " +
               dmsansfont
             }
           >
-            <div>
-              <li className="flex py-5 gap-x-1">
+            <div className="flex flex-col gap-6">
+              <li className="flex  gap-x-1">
                 <Image
                   width={18}
                   height={18}
@@ -57,8 +57,8 @@ function Page() {
                 Effortless Migration
               </li>
             </div>
-            <div>
-              <li className="flex py-5 gap-x-1">
+            <div className="flex flex-col gap-6">
+              <li className="flex gap-x-1">
                 <Image
                   width={18}
                   height={18}
@@ -78,10 +78,10 @@ function Page() {
               </li>
             </div>
           </ul>
-          <div className="flex my-2 mb-4 ">
+          <div className="flex mt-3 gap-6 ">
             <button
               className={
-                "bg-[#FFFFFF] text-[#1818B3] lg:text-nowrap font-medium  leading-5 py-3 px-6 " +
+                "bg-[#FFFFFF] text-[#1818B3] text-[14.5px]  lg:text-nowrap font-medium  leading-5 py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                 dmsansfont
               }
             >
@@ -90,7 +90,7 @@ function Page() {
             <div className="flex">
               <button
                 className={
-                  "text-[#FFFFFF] tracking-wider text-[15.12px] md:text-nowrap ml-2 xl:ml-8 flex items-center md:mr-2 gap-4 " +
+                  "text-[#FFFFFF] tracking-wider text-[14.5px] md:text-nowrap  flex items-center  gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >

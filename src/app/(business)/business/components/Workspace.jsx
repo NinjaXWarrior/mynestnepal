@@ -37,55 +37,55 @@ function optimize() {
         </p> */}
       </div>
       <LeftRight
-        title="Web Hosting that's Faster — and Smarter"
-        image="/images/web-hosting/leftright.svg"
+        title="Comprehensive Hosting Solutions for Businesses"
+        image="/images/business/leftright.svg"
         alt="Optimized Hosting"
-        des="Get WordPress hosting that is fast, secure, and reliable. With NVMe SSD storage, load your web pages faster, easy one-click install, and advanced features to ensure seamless and secure operation for your site."
+        des="Nest Nepal offers Business Hosting to deliver robust, feature-rich solutions for businesses. This package includes unlimited NVMe SSD storage, free SSL, and business email accounts. It’s the perfect choice for startups and enterprises, offering seamless growth and scalability."
         buttonName="See Plans & Pricing"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "Enjoy lightning-fast load times and smooth user experiences.",
+              "Unlimited NVMe SSD storage and bandwidth keep your website running smoothly.",
           },
           {
             point:
-              " Easily scale your hosting as your business expands.",
+              " Free SSL and professional email accounts ensure security and reliability.",
           },
           {
             point:
-              "Protect your site with SSL encryption and secure features.",
+              "Flexible scaling options make it easy to grow as your business grows.",
           },
           {
             point: 
-            "Instantly install over 150 apps with just one click.",
+            "Perfect for startups and enterprises looking for speed and scalability.",
           },
         ]}
       />
       <RightLeft
-        title="Powerful Web Hosting for Optimal Website Performance"
-        image="/images/web-hosting/rightleft.svg"
+        title="High Performance and Scalable Hosting"
+        image="/images/business/rightleft.svg"
         alt="Empowering Innovation with Microsoft Azure"
-        des="Empower your website with a hosting solution that ensures instant loading speed and maximum reliability. Scale resources according to your demands and fortify your site with advanced features."
+        des="Nest Nepal delivers the fastest, most reliable, and scalable hosting solutions for businesses. With NVMe SSD storage and high uptime, it ensures a seamless, uninterrupted website experience. It's the perfect choice for growing businesses."
         buttonName="See Plans & Pricing"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "Deliver instant loading times with servers designed for high performance.",
+              "High-speed NVMe SSD storage which ensures smooth and seamless user experiences.",
           },
           {
             point:
-              "Easily adjust resources to match your website’s evolving needs.",
+              "Reliable uptime to keep your website reliable and always accessible.",
           },
           {
             point:
-              "Get your site up and running quickly with simple, easy-to-use installation tools. ",
+              "Scalable plans that  grow with your business, adapting to your needs. ",
           },
           {
-            point: "Enjoy uninterrupted performance without worrying about traffic limits.",
+            point: "Designed to handle traffic surges without compromising performance.",
           },
         ]}
       />

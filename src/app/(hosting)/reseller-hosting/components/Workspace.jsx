@@ -37,55 +37,55 @@ function optimize() {
         </p> */}
       </div>
       <LeftRight
-        title="Web Hosting that's Faster — and Smarter"
-        image="/images/web-hosting/leftright.svg"
+        title="Reseller Hosting with High Performance and Reliability"
+        image="/images/reseller-hosting/leftright.svg"
         alt="Optimized Hosting"
-        des="Get WordPress hosting that is fast, secure, and reliable. With NVMe SSD storage, load your web pages faster, easy one-click install, and advanced features to ensure seamless and secure operation for your site."
+        des="Our reseller hosting provides fast, secure, and scalable solutions with NVMe SSD storage, WHM, and cPanel. Enjoy free SSL certificates and advanced security for your clients' sites."
         buttonName="See Plans & Pricing"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "Enjoy lightning-fast load times and smooth user experiences.",
+              "Customizable hosting plans to suit your client’s unique requirements.",
           },
           {
             point:
-              " Easily scale your hosting as your business expands.",
+              "NVMe SSD storage delivers  fastest speed and optimized performance .",
           },
           {
             point:
-              "Protect your site with SSL encryption and secure features.",
+              "Easily manage your client accounts and resources with full WHM and cPanel integration.",
           },
           {
             point: 
-            "Instantly install over 150 apps with just one click.",
+            "Ensures your website security with free SSL certificates, backups, and advanced protection.",
           },
         ]}
       />
       <RightLeft
-        title="Powerful Web Hosting for Optimal Website Performance"
-        image="/images/web-hosting/rightleft.svg"
-        alt="Empowering Innovation with Microsoft Azure"
-        des="Empower your website with a hosting solution that ensures instant loading speed and maximum reliability. Scale resources according to your demands and fortify your site with advanced features."
+        title="Reliable, Secure, and Scalable Hosting Solutions"
+        image="/images/reseller-hosting/rightleft.svg"
+        alt="Reliable, Secure, and Scalable Hosting Solutions"
+        des="As your client base grows, so do your hosting resources. Rely on advanced technology, 24/7 support, seamless website migrations, and automated backups to ensure smooth operations and strong security."
         buttonName="See Plans & Pricing"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "Deliver instant loading times with servers designed for high performance.",
+              "Scale your hosting resources effortlessly as your client base expands.",
           },
           {
             point:
-              "Easily adjust resources to match your website’s evolving needs.",
+              "Experience reliable performance with industry leading technology, and 24/7 support.",
           },
           {
             point:
-              "Get your site up and running quickly with simple, easy-to-use installation tools. ",
+              "Migrate websites seamlessly without any downtime and with hassle-free transfer options. ",
           },
           {
-            point: "Enjoy uninterrupted performance without worrying about traffic limits.",
+            point: "Protect your clients data with automated backups and robust security protocols",
           },
         ]}
       />
