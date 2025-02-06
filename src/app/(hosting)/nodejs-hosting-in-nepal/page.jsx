@@ -57,14 +57,14 @@ export default async function page() {
       {/* <Hero /> */}
       <NewHero />
       <Star />
+      <Plan />
       <Chat />
       {/* <Scroll /> */}
-      <Plan />
       <Testimonials />
-      <Neststandard />
       <Workspace />
       <Guarantee />
-      {/* <WebHostingBenefit title={"Benefits of WordPress Hosting"} /> */}
+      {/* <Neststandard /> */}
+      <WebHostingBenefit title={"Benefits of NodeJS Hosting"} />
       <Why />
       {/* <AfterHero />
       <HostingPlans />

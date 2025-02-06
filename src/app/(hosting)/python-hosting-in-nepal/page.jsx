@@ -26,6 +26,17 @@ import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 
+import Testimonials from "@/components/home/Testimonials";
+import Chat from "@/components/reusables/Chat";
+import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
+import Guarantee from "@/components/reusables/Guarantee";
+import Neststandard from "@/components/reusables/Neststandard";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Plan from "./components/Plan";
+import Workspaces from "./components/Workspace";
+import NewHero from "./components/NewHero";
+
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -53,14 +64,24 @@ export default async function page() {
     <>
       <Header />
       <SEOScript />
-      <Hero />
-      <AfterHero />
+      {/* <Hero /> */}
+      <NewHero />
+      <Star />
+      <Plan />
+      <Chat />
+      <Testimonials />
+      {/* <Neststandard /> */}
+      <Workspaces />
+      <Guarantee />
+      <WebHostingBenefit title={"Benefits of Python Hosting"} />
+      <Why />
+      {/* <AfterHero />
       <HostingPlans />
       <BenefitsOfPython />
       <WeLoveHelping />
       <Comparison />
-      <Benefits />
-      <RightLeft
+      <Benefits /> */}
+      {/* <RightLeft
         subtitle="#1"
         title="Lightning-Quick Network Speed for Optimal Performance."
         image="/images/python/lr1.png"
@@ -79,8 +100,8 @@ export default async function page() {
         link="#plans"
         buttonName="Get Started"
         // iconsrc="/images/python/lrs2.png"
-      />
-      <RightLeft
+      /> */}
+      {/* <RightLeft
         subtitle="#3"
         title="Comprehensive Monitoring and Analytics Solutions."
         image="/images/python/lr3.png"
@@ -89,7 +110,7 @@ export default async function page() {
         buttonName="Get Started"
         link="#plans"
         // iconsrc="/images/python/lrs1.png"
-      />
+      /> */}
       {/* <Search /> */}
       {/* <Panel /> */}
       {/* <SupportAndGuidance /> */}
@@ -101,10 +122,10 @@ export default async function page() {
       {/* <AndMore /> */}
       {/* <LakhsOfPlugins /> */}
       {/* <WeHelpYou /> */}
-      <DomainSearch />
+      {/* <DomainSearch />
       <MajorBenefits />
       <PeoplesChoice />
-      <StartJourney />
+      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

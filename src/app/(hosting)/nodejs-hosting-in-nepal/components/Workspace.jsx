@@ -37,55 +37,55 @@ function optimize() {
         </p> */}
       </div>
       <LeftRight
-        title="Web Hosting that's Faster — and Smarter"
-        image="/images/web-hosting/leftright.svg"
+        title="Scalable and Optimized Node.js Hosting Solutions "
+        image="/images/nodejs/leftright.svg"
         alt="Optimized Hosting"
-        des="Get WordPress hosting that is fast, secure, and reliable. With NVMe SSD storage, load your web pages faster, easy one-click install, and advanced features to ensure seamless and secure operation for your site."
+        des="Our Node.js hosting provides pre-configured environments, Git support, and virtual environments for effortless development. Powered by NVMe SSDs, it ensures fast performance and scalable growth to meet the evolving needs of your applications."
         buttonName="See Plans & Pricing"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "Enjoy lightning-fast load times and smooth user experiences.",
+              "Pre-configured Node.js environments, with support for Git, SSH, and virtual environments.",
           },
           {
             point:
-              " Easily scale your hosting as your business expands.",
+              " Enjoy seamless development with support for JavaScript frameworks.",
           },
           {
             point:
-              "Protect your site with SSL encryption and secure features.",
+              "Powered by NVMe SSDs, ensuring your apps run at top speed.",
           },
           {
             point: 
-            "Instantly install over 150 apps with just one click.",
+            "Scale resources effortlessly to keep performance smooth.",
           },
         ]}
       />
       <RightLeft
-        title="Powerful Web Hosting for Optimal Website Performance"
-        image="/images/web-hosting/rightleft.svg"
+        title="Reliable Node.js Hosting for Enhanced Security"
+        image="/images/nodejs/rightleft.svg"
         alt="Empowering Innovation with Microsoft Azure"
-        des="Empower your website with a hosting solution that ensures instant loading speed and maximum reliability. Scale resources according to your demands and fortify your site with advanced features."
+        des="With automatic SSL, real-time backups, and continuous monitoring, your environment remains secure at all times. You can easily customize it to your needs, with expert support available to address any Node.js challenges that may arise."
         buttonName="See Plans & Pricing"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "Deliver instant loading times with servers designed for high performance.",
+              "Automatic SSL, real-time backups, and continuous monitoring for security.",
           },
           {
             point:
-              "Easily adjust resources to match your website’s evolving needs.",
+              "Full environment customization to install needed libraries and tools",
           },
           {
             point:
-              "Get your site up and running quickly with simple, easy-to-use installation tools. ",
+              "24/7 expert support for Node.js setup and troubleshooting. ",
           },
           {
-            point: "Enjoy uninterrupted performance without worrying about traffic limits.",
+            point: "Reliable infrastructure ensuring fast performance and high uptime.",
           },
         ]}
       />

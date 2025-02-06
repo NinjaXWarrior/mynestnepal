@@ -28,7 +28,8 @@ function NewHero() {
                 montserratfont
               }
             >
-              Enhance your{" "} <span className="text-[#E9BC34]"> Tomcat</span> <br/>
+              Enhance your <span className="text-[#E9BC34]"> Tomcat</span>{" "}
+              <br />
               Hosting Experience
             </h1>
             <p
@@ -37,7 +38,8 @@ function NewHero() {
                 dmsansfont
               }
             >
-            Optimized Java hosting, effortless scaling, robust security, and easy management.
+              Optimized Java hosting, effortless scaling, robust security, and
+              easy management.
             </p>
             <ul
               className={
@@ -112,15 +114,17 @@ function NewHero() {
             </div>
 
             <div
-              className={"md:flex items-center gap-2 py-5 rounded-lg " + dmsansfont}
+              className={
+                "md:flex items-center gap-2 py-5 rounded-lg " + dmsansfont
+              }
             >
               <div className="text-left md:text-center">
                 <p className="text-4xl font-bold py-2 ext-center flex-col flex gap-3 pr-8 md:border-r-2 t border-black">
                   10k+
-                  
                 </p>
-                <span className="text-sm  pr-8 text-[#242424]">Clients Served</span>
-                
+                <span className="text-sm  pr-8 text-[#242424]">
+                  Clients Served
+                </span>
               </div>
               <div className="text-left sm:text-center">
                 <p className="text-4xl font-bold py-2 sm:px-8 md:border-r-2 border-black">
@@ -145,31 +149,30 @@ function NewHero() {
               className=""
             />
           </div>
-        </div>
-        <div className="absolute left-[70%] top-[450px] bg-[#FBFBEA] rounded-lg p-6 hidden xl:flex items-center space-x-3 max-w-96 gradient-border">
-        <div className="">
-          <div className="object-contain px-1">
-            <Image
-              width={73}
-              height={73}
-              src="/images/hosting/phonecall.svg"
-              alt="phone"
-            />
+          <div className="absolute left-[48%] top-[450px] bg-[#FBFBEA] rounded-lg p-6 hidden xl:flex items-center space-x-3 max-w-96 gradient-border">
+            <div className="">
+              <div className="object-contain px-1">
+                <Image
+                  width={73}
+                  height={73}
+                  src="/images/hosting/phonecall.svg"
+                  alt="phone"
+                />
+              </div>
+            </div>
+
+            <div className={"flex-1 " + dmsansfont}>
+              <h2 className="text-sm font-bold">Book appointment</h2>
+              <p className="text-[10.7px] font-medium my-2 text-[#393939]">
+                Speak with our experts about your goals
+              </p>
+              <button className="bg-[#E9BC34] text-white font-semibold px-4 py-2 rounded-sm text-xs hover:bg-yellow-600 transition duration-300">
+                Schedule Now
+              </button>
+            </div>
           </div>
         </div>
-
-        <div className={"flex-1 " + dmsansfont}>
-          <h2 className="text-sm font-bold">Book appointment</h2>
-          <p className="text-[10.7px] font-medium my-2 text-[#393939]">
-            Speak with our experts about your goals
-          </p>
-          <button className="bg-[#E9BC34] text-white font-semibold px-4 py-2 rounded-sm text-xs hover:bg-yellow-600 transition duration-300">
-            Schedule Now
-          </button>
-        </div>
       </div>
-      </div>
-
     </div>
   );
 }

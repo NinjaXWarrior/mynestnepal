@@ -5,40 +5,40 @@ const hostingData = {
   topDescription: "Get all these features with our web hosting plans.",
   features: [
     {
-      title: "Easy Upgrade Option",
+      title: "NVMe Storage",
       description:
-        "Nest Nepal's easy upgrade option offers seamless, user-friendly enhancements for a better living experience. ",
-      image: "/images/web-hosting/settings.svg",
+        "Nest Nepal  offers lightning-fast NVMe storage that makes sure the data is retrieved quickly and provides high performance for Node.js applications.",
+      image: "/images/nodejs/settings.svg",
     },
     {
-      title: "24/7 network security",
+      title: "Free SSL Certificate",
       description:
-        "Nest Nepal ensures 24/7 network security for robust protection and uninterrupted connectivity in your home.",
-      image: "/images/web-hosting/backups.svg",
+        "Secure your website with a free SSL certificate, ensuring encrypted data transmission and user trust.",
+      image: "/images/nodejs/backups.svg",
     },
     {
-      title: "Lightspeed network server",
+      title: "Free Migration",
       description:
-        "Lightspeed Network Server delivers blazing-fast performance, with seamless connectivity for users.",
-      image: "/images/web-hosting/tools.svg",
+        "Seamlessly transfer your existing website to our platform at no extra cost for a hassle-free transition.",
+      image: "/images/nodejs/tools.svg",
     },
     {
-      title: "Free SSL certificate",
+      title: "FGit Access",
       description:
-        "Enjoy a secure online experience with Nest Nepal's free SSL certificate for encrypted, trustworthy connections.",
-      image: "/images/web-hosting/traffic.svg",
+        "Manage your  codebase with the features of Git access, easing the process of work collaboration and version control.",
+      image: "/images/nodejs/traffic.svg",
     },
     {
-      title: "Daily automated backups",
+      title: "Daily Backups",
       description:
-        "Nest Nepal's daily automated backups guarantee data security, providing peace of mind for seamless recovery.",
-      image: "/images/web-hosting/bandwidth.svg",
+        "Automatic daily backups safeguard your data, providing peace of mind and easy recovery options.",
+      image: "/images/nodejs/bandwidth.svg",
     },
     {
-      title: "Installation of 150+ apps",
+      title: "24/7 Expert Support",
       description:
-        "Nest Nepal simplifies with a 1-click install, offering over 150 free apps for instant functionality",
-      image: "/images/web-hosting/migrations.svg",
+        "Our expert support team is available round-the-clock to assist you with any queries or issues.",
+      image: "/images/nodejs/migrations.svg",
     },
   ],
 };

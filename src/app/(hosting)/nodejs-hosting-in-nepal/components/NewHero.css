@@ -4,5 +4,5 @@
   background-clip: padding-box, border-box;
   background-origin: border-box;
   background-image: linear-gradient(#f8fff8, #f8fff8),
-    linear-gradient(to bottom , #E4C35E 50%, #FBFBEA);
+    linear-gradient(to right, #BBD9BE , #F9FFF8); 
 }
