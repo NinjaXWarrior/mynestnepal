@@ -2,7 +2,7 @@ import BenefitsReusable from "@/components/reusables/BenefitsReusable";
 
 const hostingData = {
   topTitle: "Nepal Based Windows VPS",
-  topDescription: "Get all these features with our VPS hosting plans.",
+  topDescription: "Get all these features with our Nepal based Windows VPS hosting plans. ",
   features: [
     {
       title: "Fast Swift Server",
