@@ -34,16 +34,11 @@ function Comparision() {
         "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka",
       feaures: [
         "1",
-        "-",
         "5 GB",
         "Unlimited",
+        "Weekly",
+        "10",
         "✓",
-        "-",
-        "7",
-        "Unlimited",
-        "Unlimited",
-        "✓",
-        "1 GB",
         "10",
         "✓",
         "✓",
@@ -51,7 +46,13 @@ function Comparision() {
         "✓",
         "✓",
         "✓",
+        "Single",
         "✓",
+        "2GB",
+        "-",
+        "-",
+        "-",
+        "-",
       ],
     },
     {
@@ -65,16 +66,11 @@ function Comparision() {
         "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro",
       feaures: [
         "5",
-        "-",
         "Unlimited",
         "Unlimited",
+        "Daliy",
+        "30",
         "✓",
-        "5",
-        "15",
-        "Unlimited",
-        "Unlimited",
-        "✓",
-        "5 GB",
         "50",
         "✓",
         "✓",
@@ -82,7 +78,13 @@ function Comparision() {
         "✓",
         "✓",
         "✓",
+        "Single",
         "✓",
+        "2GB",
+        "✓",
+        "-",
+        "-",
+        "-",
       ],
     },
     {
@@ -96,20 +98,53 @@ function Comparision() {
         "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal",
       feaures: [
         "Unlimited",
-        "✓",
         "Unlimited",
         "Unlimited",
-        "✓",
-        "Unlimited",
-        "Unlimited",
-        "Unlimited",
+        "Daliy",
         "Unlimited",
         "✓",
-        "10 GB",
         "Unlimited",
         "✓",
         "✓",
         "✓",
+        "✓",
+        "✓",
+        "✓",
+        "Multiple",
+        "✓",
+        "2GB",
+        "✓",
+        "✓",
+        "✓",
+        "-",
+      ],
+    },
+    {
+      planName: "Python Ultimate",
+      price: {
+        monthly: 0,
+        annually: 0,
+        triennially: 0,
+      },
+      planLink:
+        "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal",
+      feaures: [
+        "Unlimited",
+        "Unlimited",
+        "Unlimited",
+        "Daliy",
+        "Unlimited",
+        "✓",
+        "Unlimited",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "Multiple",
+        "✓",
+        "2GB",
         "✓",
         "✓",
         "✓",
@@ -125,25 +160,26 @@ function Comparision() {
   });
 
   const features = [
-    "Host Website",
-    "Free Domain",
-    "nvme-SSD Disk Space",
+    "Websites",
+    "nvme SSD Storage",
     "Bandwidth",
-    "cPanel",
-    "Addon Domain",
-    "Subdomains",
-    "SSL Certificate",
-    "FTP Users",
-    "Free Website Backup",
-    "Quota Per Email Account",
-    "Email Accounts",
-    "Litespeed Webserver",
-    "Immunify360 Protection",
-    "PostGreSQL",
-    "Git Version Control",
-    "Automated Off-Site Backups",
-    "Terminal Access",
-    "React, Astro and npm Compatibility",
+    "Backups",
+    "MySQL Databases",
+    "FreenSSL",
+    "E-Mail Accounts",
+    "cPanel + 1-Click Installer",
+    "Managed WordPress",
+    "Multiple PHP Versions",
+    "PHP, Python & Node.js Support",
+    "Free Website Migration",
+    "24/7 Support",
+    "Data Centers",
+    "99.9% Uptime Guarantee",
+    "LVE RAM",
+    "SSH Access",
+    "Free .COM/.NET/.ORG Domain",
+    "Anycast Nameservers",
+    "Free Google Workspace Account",
   ];
 
   useEffect(() => {
@@ -172,6 +208,7 @@ function Comparision() {
             },
             prev[1],
             prev[2],
+            prev[3],
           ]);
         } else if (item.slug === "cloud-ramro") {
           setPlanData((prev) => [
@@ -185,6 +222,7 @@ function Comparision() {
               },
             },
             prev[2],
+            prev[3],
           ]);
         } else if (item.slug === "cloud-babaal") {
           setPlanData((prev) => [
@@ -192,6 +230,21 @@ function Comparision() {
             prev[1],
             {
               ...prev[2],
+              price: {
+                monthly: item.pricing.NPR.monthly,
+                annually: item.pricing.NPR.annually,
+                triennially: item.pricing.NPR.triennially,
+              },
+            },
+            prev[3],
+          ]);
+        } else if (item.slug === "cloud-babaal") {
+          setPlanData((prev) => [
+            prev[0],
+            prev[1],
+            prev[2],
+            {
+              ...prev[3],
               price: {
                 monthly: item.pricing.NPR.monthly,
                 annually: item.pricing.NPR.annually,
@@ -211,52 +264,39 @@ function Comparision() {
       <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
         <div
           className={
-            "flex bg-[#F4F4F4] rounded-[2px] sm:rounded-[110px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+            "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
             poppinsfont
           }
         >
           <div
             className={
-              billingCycle === "monthly"
-                ? "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-            }
-            onClick={() => setBillingCycle("monthly")}
-          >
-            Monthly
-          </div>
-          <div
-            className={
               billingCycle === "annually"
-                ? "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
             }
             onClick={() => setBillingCycle("annually")}
           >
             Annually
+            <span className="text-[14.5px] font-[300] hidden md:flex text-center">
+              A balanced choice for steady progress.
+            </span>
           </div>
           <div
             className={
               billingCycle === "triennially"
-                ? "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
             }
             onClick={() => setBillingCycle("triennially")}
           >
-            Tri-annually
+            Tri-Annually
+            <span className="text-[14.5px] font-[300] hidden md:flex text-center">
+              Great for long-term value and growth
+            </span>
           </div>
           <div>
-            <Image
-              src="/images/other/bestdeal.png"
-              width={100}
-              height={20}
-              className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px] sm:hidden"
-              alt="70% off"
-            />
-            <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1] sm:hidden">
-              70% off{" "}
-            </div>
-            <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0 sm:hidden">
+            <div className="w-[100px] bg-blue-500 absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden rounded-t-md" />
+            <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-[500] z-[1] md:hidden">
               70% off
             </div>
 
@@ -264,12 +304,12 @@ function Comparision() {
               src="/images/other/arrow.png"
               width={70}
               height={40}
-              className="hidden sm:block absolute top-[10px] -right-[60px] sm:-right-[65px] h-[30px] sm:h-[40px] object-contain"
+              className="hidden lg:block absolute top-[10px] -right-[60px] lg:-right-[65px] h-[30px] lg:h-[40px] object-contain"
               alt="70% off"
             />
             <div
               className={
-                `hidden sm:block  absolute top-0 -right-[140px] sm:-right-[175px] h-[40px] object-contain text-[#707070] sm:text-[18px] ` +
+                `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` +
                 schoolbellFont
               }
             >

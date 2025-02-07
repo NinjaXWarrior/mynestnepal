@@ -5,122 +5,125 @@ import { poppinsfont } from "../font/poppins";
 
 const TrustedBy = () => {
   return (
-    <div className="bg-[#FCFCFD]">
-      <div className="container pt-6 pb-20 xl:py-6">
-        <div className="flex flex-row flex-nowrap items-center justify-center md:divide-x-4 md:divide-gray-700">
-          <div
-            className={`w-auto pe-8 ${poppinsfont} text-[18px] hidden md:block`}
-          >
-            Trusted by the Best Clientele List
-          </div>
-          <div className="md:ps-8 md:max-w-[85%] w-full">
-            {/* <div className="flex overflow-hidden w-full group">
-              <Link href={"/about/?side=clients"}>
-                <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll">
-                  {trustedLogos.map((logo) => (
-                    <div
-                      className={`max-h-[${logo.height}px}] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max`}
-                      key={logo.title}
-                    >
-                      <Image
-                        src={logo.src}
-                        alt={logo.alt}
-                        height={logo.height}
-                        width={logo.height}
-                        title={logo.title}
-                      />
-                    </div>
-                  ))}
+    <div className="my-12">
+      <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50 mt-12"></div>
+
+      <div>
+        <div className="container pt-6 pb-6 xl:py-6">
+          <div className="flex flex-col gap-8 md:gap-0 md:flex-row flex-nowrap items-center justify-center md:divide-x-4 md:divide-gray-700">
+            <div className={`w-auto pe-8 ${poppinsfont} text-[18px]`}>
+              Trusted by the Best Clientele List
+            </div>
+            <div className="md:ps-8 md:max-w-[85%] w-full">
+              {/* <div className="flex overflow-hidden w-full group">
+          <Link href={"/about/?side=clients"}>
+            <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll">
+              {trustedLogos.map((logo) => (
+                <div
+                  className={`max-h-[${logo.height}px}] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max`}
+                  key={logo.title}
+                >
+                  <Image
+                    src={logo.src}
+                    alt={logo.alt}
+                    height={logo.height}
+                    width={logo.height}
+                    title={logo.title}
+                  />
                 </div>
-              </Link>
-              <Link href={"/about/?side=clients"}>
-                <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll">
-                  {trustedLogos.map((logo) => (
-                    <div
-                      className={`max-h-[${logo.height}px}] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max`}
-                      key={logo.title}
-                    >
-                      <Image
-                        src={logo.src}
-                        alt={logo.alt}
-                        height={logo.height}
-                        width={logo.height}
-                        title={logo.title}
-                      />
-                    </div>
-                  ))}
+              ))}
+            </div>
+          </Link>
+          <Link href={"/about/?side=clients"}>
+            <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll">
+              {trustedLogos.map((logo) => (
+                <div
+                  className={`max-h-[${logo.height}px}] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max`}
+                  key={logo.title}
+                >
+                  <Image
+                    src={logo.src}
+                    alt={logo.alt}
+                    height={logo.height}
+                    width={logo.height}
+                    title={logo.title}
+                  />
                 </div>
-              </Link>
-            </div> */}
-            <div className="flex items-center justify-around gap-8 w-full flex-shrink-[2] content-stretch">
-              <div className="">
-                <Image
-                  src="/images/trusted/tl1.png"
-                  alt="Code Himalaya logo"
-                  height={175}
-                  width={175}
-                />
-              </div>
-              <div className="">
-                <Image
-                  src="/images/trusted/tl6.png"
-                  alt="Code Himalaya logo"
-                  height={100}
-                  width={100}
-                />
-              </div>
-              <div className="">
-                <Image
-                  src="/images/trusted/tl33.png"
-                  alt="Code Himalaya logo"
-                  height={70}
-                  width={70}
-                />
-              </div>
-              <div className="">
-                <Image
-                  src="/images/trusted/tl34.png"
-                  alt="Code Himalaya logo"
-                  height={130}
-                  width={130}
-                />
-              </div>
-              <div className="">
-                <Image
-                  src="/images/trusted/tl4.png"
-                  alt="Code Himalaya logo"
-                  height={130}
-                  width={130}
-                />
-              </div>
-              <div className="">
-                <Image
-                  src="/images/trusted/tl12.png"
-                  alt="Code Himalaya logo"
-                  height={130}
-                  width={130}
-                />
-              </div>
-              <div className="">
-                <Image
-                  src="/images/trusted/tl35.png"
-                  alt="Code Himalaya logo"
-                  height={130}
-                  width={130}
-                />
-              </div>
-              <div className="">
-                <Image
-                  src="/images/trusted/tl2.png"
-                  alt="Code Himalaya logo"
-                  height={130}
-                  width={130}
-                />
+              ))}
+            </div>
+          </Link>
+        </div> */}
+              <div className="flex items-center justify-around gap-8 w-full flex-shrink-[2] content-stretch">
+                <div className="">
+                  <Image
+                    src="/images/trusted/tl1.png"
+                    alt="Code Himalaya logo"
+                    height={175}
+                    width={175}
+                  />
+                </div>
+                <div className="">
+                  <Image
+                    src="/images/trusted/tl6.png"
+                    alt="Code Himalaya logo"
+                    height={100}
+                    width={100}
+                  />
+                </div>
+                <div className="">
+                  <Image
+                    src="/images/trusted/tl33.png"
+                    alt="Code Himalaya logo"
+                    height={70}
+                    width={70}
+                  />
+                </div>
+                <div className="hidden md:block">
+                  <Image
+                    src="/images/trusted/tl34.png"
+                    alt="Code Himalaya logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="hidden md:block">
+                  <Image
+                    src="/images/trusted/tl4.png"
+                    alt="Code Himalaya logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="hidden md:block">
+                  <Image
+                    src="/images/trusted/tl12.png"
+                    alt="Code Himalaya logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="hidden md:block">
+                  <Image
+                    src="/images/trusted/tl35.png"
+                    alt="Code Himalaya logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
+                <div className="hidden md:block">
+                  <Image
+                    src="/images/trusted/tl2.png"
+                    alt="Code Himalaya logo"
+                    height={130}
+                    width={130}
+                  />
+                </div>
               </div>
             </div>
           </div>
         </div>
       </div>
+      <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50"></div>
     </div>
   );
 };

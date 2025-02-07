@@ -35,10 +35,10 @@ const Hero = () => {
     );
   }, [domain]);
 
-  const reference = useRef(null);
+  // const reference = useRef(null);
 
   return (
-    <>
+    <div>
       <Modal
         isModalOpen={isModalOpen}
         setIsModalOpen={setIsModalOpen}
@@ -46,7 +46,7 @@ const Hero = () => {
         setActiveTab={setActiveTab}
       />
       <section
-        ref={reference}
+        // ref={reference}
         class="text-[#424B57] bg-gradient-to-r from-[#1818B3] to-[#1818B3] relative"
       >
         <div className="px-8 lg:px-16 pt-14 lg:py-0 relative">
@@ -137,18 +137,18 @@ const Hero = () => {
               >
                 Rs.{" "}
                 <span className={`${dmsansfont} font-[900] text-[44px]`}>
-                  1200
+                  150
                 </span>{" "}
-                per annum
+                per month
               </div>
-              <div className="flex items-center justify-start gap-2 mt-3">
+              <div className="flex items-center justify-start gap-5 mt-3">
                 <div
-                  className={`bg-white text-black px-4 py-3 ${poppinsfont} font-[500] text-[14.5px] border-2 border-transparent`}
+                  className={`bg-white text-black px-8 py-3 ${poppinsfont} font-[500] text-[14.5px] border border-transparent`}
                 >
                   Get Started
                 </div>
                 <div
-                  className={`bg-transparent text-white px-4 py-3 ${poppinsfont} font-[500] text-[14.5px] border-2 border-white`}
+                  className={`bg-transparent text-white px-8 py-3 ${poppinsfont} font-[500] text-[14.5px] border border-white`}
                 >
                   Learn More
                 </div>
@@ -167,7 +167,6 @@ const Hero = () => {
           </div>
         </div>
 
-        <TrustedBy />
 
         {/* <div className="relative mt-[60px] flex items-center justify-center w-full z-[2]">
           <div className="absolute h-[2px] w-full bg-[#E3E3E3] z-[1]"></div>
@@ -254,8 +253,8 @@ const Hero = () => {
           </div>
         </div> */}
       </section>
-      {reference && <Ticker reference={reference} />}
-    </>
+      <TrustedBy />
+    </div>
   );
 };
 

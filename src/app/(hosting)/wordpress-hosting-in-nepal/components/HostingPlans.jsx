@@ -15,6 +15,9 @@ import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
 import { schoolbellFont } from "@/components/font/schoolbell";
 import EachPlans from "@/components/reusables/universal/EachPlans";
+import { dmsansfont } from "@/components/font/dmsans";
+import { Check } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = React.useState("triennially");
@@ -42,7 +45,7 @@ function HostingPlans() {
     dotsClass: "custom-dots",
     infinite: false,
     speed: 500,
-    slidesToShow: 3,
+    slidesToShow: 4,
     slidesToScroll: 1,
     autoplay: false,
     autoplaySpeed: 5000,
@@ -77,6 +80,9 @@ function HostingPlans() {
           display: flex !important;
           .slick-slide {
             height: inherit !important;
+          }
+          .slick-slide > div:first-child {
+            height: 100% !important;
           }
         }
       }
@@ -176,88 +182,76 @@ function HostingPlans() {
       >
         <div class="container mx-auto w-full">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <h2
+          <h2
               class={
-                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
-                sourceserifprofont
+                "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
+                poppinsfont
+              }
+              id="plans"
+            >
+              Choose your <span className="text-gradient">Wordpress Hosting</span>{" "}
+              plan !
+            </h2>
+            <div
+              class={
+                "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
+                poppinsfont
               }
             >
-              Choose the Best WordPress Hosting Plan
-            </h2>
-          </div>
-          <div
-            className={
-              "mt-3 text-[#424B57] font-[400] text-[18px] text-center w-full mb-6 flex items-center justify-center " +
-              poppinsfont
-            }
-          >
-            Whether you’re just starting your business or ready to level up,
-            there is a plan for you.
+              Tailored Plans to Elevate and Empower Every Aspect of Your Online
+              Presence.
+            </div>
           </div>
 
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
             <div
               className={
-                "flex bg-[#F4F4F4] rounded-[2px] sm:rounded-[110px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
                 poppinsfont
               }
             >
               <div
                 className={
-                  billingCycle === "monthly"
-                    ? "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                }
-                onClick={() => setBillingCycle("monthly")}
-              >
-                Monthly
-              </div>
-              <div
-                className={
                   billingCycle === "annually"
-                    ? "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
                 }
                 onClick={() => setBillingCycle("annually")}
               >
                 Annually
+                <span className="text-[14.5px] font-[300] hidden md:flex text-center">
+                  A balanced choice for steady progress.
+                </span>
               </div>
               <div
                 className={
                   billingCycle === "triennially"
-                    ? "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
                 }
                 onClick={() => setBillingCycle("triennially")}
               >
-                Tri-annually
+                Tri-Annually
+                <span className="text-[14.5px] font-[300] hidden md:flex text-center">
+                  Great for long-term value and growth
+                </span>
               </div>
-              <div className="sm:hidden">
-                <Image
-                  src="/images/other/bestdeal.png"
-                  alt="70% off"
-                  width={100}
-                  height={20}
-                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px]"
-                />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1]">
+              <div>
+                <div className="w-[100px] bg-blue-500 absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden rounded-t-md" />
+                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-[500] z-[1] md:hidden">
                   70% off
                 </div>
-                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0">
-                  70% off
-                </div>
-              </div>
-              <div className="hidden sm:block">
+
                 <Image
                   src="/images/other/arrow.png"
                   width={70}
                   height={40}
-                  className="hidden sm:block absolute top-[10px] -right-[60px] sm:-right-[65px] h-[30px] sm:h-[40px] object-contain"
+                  className="hidden lg:block absolute top-[10px] -right-[60px] lg:-right-[65px] h-[30px] lg:h-[40px] object-contain"
                   alt="70% off"
                 />
                 <div
                   className={
-                    `hidden sm:block  absolute top-0 -right-[140px] sm:-right-[175px] h-[40px] object-contain text-[#707070] sm:text-[18px] ` +
+                    `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` +
                     schoolbellFont
                   }
                 >
@@ -299,7 +293,7 @@ function HostingPlans() {
                   bgColor="bg-white"
                   productTitle="WordPress Basic"
                   border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
-                  productMoto="A great way to get started for WordPress Newbies/Beginners."
+                  productMoto="For a Seamless Start and Reliable Performance of Small Business Websites."
                   price={
                     billingCycle === "monthly"
                       ? updatedPrices["wordpress-basic"].monthly
@@ -326,73 +320,24 @@ function HostingPlans() {
                 >
                   {wordpressBasic?.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
-                      <h1 className="font-semibold">{item?.title}</h1>
-                      {item?.description?.map((desc, descIndex) => (
-                        <li
-                          key={descIndex}
-                          className="flex items-center gap-3 px-2"
-                        >
-                          <img src={desc?.icon} alt="icons" />
-                          <p className="text-sm">
-                            <span className="font-semibold">{desc?.title}</span>
-                            &nbsp;{desc?.subtitle}
-                          </p>
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
+
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
                         </li>
-                      ))}
+                      )}
                     </ul>
                   ))}
                 </EachPlans>
 
-                <EachPlans
-                  planTitle="Best Selling"
-                  planBg="bg-gradient-to-r from-[#499636] to-[#1E9001]"
-                  priceColor="text-primaryBlue"
-                  bgColor="bg-white"
-                  productTitle="WordPress Ideal"
-                  border=" shadow-[0_3px_10px_rgb(0,0,0,0.2)] border-[#1818B3] "
-                  productMoto="For the Optimal Performance of eCommerce Sites with High Loads."
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["wordpress-ideal"].monthly
-                      : billingCycle === "annually"
-                      ? updatedPrices["wordpress-ideal"].annually
-                      : updatedPrices["wordpress-ideal"].triennially
-                  }
-                  billedTitle={
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "tri-annually"
-                  }
-                  billingCycle={billingCycle}
-                  duration="mo"
-                  buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }`}
-                >
-                  {wordpressIdeal?.map((item, index) => (
-                    <ul key={index} className="space-y-1 mt-4">
-                      <h1 className="font-semibold">{item?.title}</h1>
-                      {item?.description?.map((desc, descIndex) => (
-                        <li
-                          key={descIndex}
-                          className="flex items-center gap-3 px-2"
-                        >
-                          <img src={desc?.icon} alt="icons" />
-                          <p className="text-sm">
-                            <span className="font-semibold">{desc?.title}</span>
-                            &nbsp;{desc?.subtitle}
-                          </p>
-                        </li>
-                      ))}
-                    </ul>
-                  ))}
-                </EachPlans>
                 <EachPlans
                   planTitle="Basic Standard"
                   planBg="bg-gradient-to-l from-[#4545D6] to-[#3B3BD0]"
@@ -400,7 +345,7 @@ function HostingPlans() {
                   bgColor="bg-white"
                   border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
                   productTitle="WordPress Regular"
-                  productMoto="An economical, 3-Site plan with a Free Domain Registration."
+                  productMoto="For Growing Websites That Need Stability, Security, and Consistent Speed."
                   price={
                     billingCycle === "monthly"
                       ? updatedPrices["wordpress-regular"].monthly
@@ -427,19 +372,123 @@ function HostingPlans() {
                 >
                   {wordpressRegular?.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
-                      <h1 className="font-semibold">{item?.title}</h1>
-                      {item?.description?.map((desc, descIndex) => (
-                        <li
-                          key={descIndex}
-                          className="flex items-center gap-3 px-2"
-                        >
-                          <img src={desc?.icon} alt="icons" />
-                          <p className="text-sm">
-                            <span className="font-semibold">{desc?.title}</span>
-                            &nbsp;{desc?.subtitle}
-                          </p>
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
+
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
                         </li>
-                      ))}
+                      )}
+                    </ul>
+                  ))}
+                </EachPlans>
+
+                <EachPlans
+                  planTitle="Best Selling"
+                  planBg="bg-gradient-to-r from-[#499636] to-[#1E9001]"
+                  priceColor="text-primaryBlue"
+                  bgColor="bg-white"
+                  productTitle="WordPress Ideal"
+                  border=" shadow-[0_3px_10px_rgb(0,0,0,0.2)] border-[#1818B3] "
+                  productMoto="For High-Performance Websites Requiring Speed, Security, and Scalability."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["wordpress-ideal"].monthly
+                      : billingCycle === "annually"
+                      ? updatedPrices["wordpress-ideal"].annually
+                      : updatedPrices["wordpress-ideal"].triennially
+                  }
+                  billedTitle={
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "tri-annually"
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
+                  }`}
+                >
+                  {wordpressIdeal?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
+
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
+                    </ul>
+                  ))}
+                </EachPlans>
+                <EachPlans
+                  planTitle="Best Selling"
+                  planBg="bg-gradient-to-r from-[#499636] to-[#1E9001]"
+                  priceColor="text-primaryBlue"
+                  bgColor="bg-white"
+                  productTitle="WordPress Ultimate"
+                  border=" shadow-[0_3px_10px_rgb(0,0,0,0.2)] border-[#1818B3] "
+                  productMoto="For the Optimal Performance of eCommerce Sites with High Loads."
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["wordpress-ideal"].monthly
+                      : billingCycle === "annually"
+                      ? updatedPrices["wordpress-ideal"].annually
+                      : updatedPrices["wordpress-ideal"].triennially
+                  }
+                  billedTitle={
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "tri-annually"
+                  }
+                  billingCycle={billingCycle}
+                  duration="mo"
+                  buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
+                  }`}
+                >
+                  {wordpressUltimate?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
+
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
                     </ul>
                   ))}
                 </EachPlans>
@@ -456,308 +505,593 @@ function HostingPlans() {
 
 export default HostingPlans;
 
+// const wordpressBasic = [
+//   {
+//     description: [
+//       {
+//         title: "London",
+//         subtitle: "Data Center ",
+//         icon: "/images/svgicons/i16.svg",
+//       },
+//       {
+//         title: "DA",
+//         subtitle: "Control Panel",
+//         icon: "/images/svgicons/i15.svg",
+//       },
+//       {
+//         title: "Cloud",
+//         subtitle: "Based",
+//         icon: "/images/svgicons/i14.svg",
+//       },
+//     ],
+//   },
+//   {
+//     title: "Top features",
+//     description: [
+//       {
+//         title: "",
+//         subtitle: "Single Website ",
+//         icon: "/images/svgicons/i1.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "250% Faster Performance",
+//         icon: "/images/svgicons/i6.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Unmetered Bandwidth & Storage",
+//         icon: "/images/svgicons/i5.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Unmetered Databases & Email Accounts",
+//         icon: "/images/svgicons/i9.svg",
+//       },
+//     ],
+//   },
+//   {
+//     title: "Performance & Security",
+//     description: [
+//       {
+//         title: "",
+//         subtitle: "Let’s Encrypt Certificate",
+//         icon: "/images/svgicons/i12.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "LiteSpeed Web Server",
+//         icon: "/images/svgicons/i8.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Immunify Malware Scans & Protection",
+//         icon: "/images/svgicons/i11.svg",
+//       },
+//     ],
+//   },
+
+//   {
+//     title: "Utilites & Tools",
+//     description: [
+//       {
+//         title: "",
+//         subtitle: "Daily Automated Backups",
+//         icon: "/images/svgicons/i4.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Softaculous Installer",
+//         icon: "/images/svgicons/i2.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Free Website Migration",
+//         icon: "/images/svgicons/i7.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Wordpress Cache Optimization",
+//         icon: "/images/svgicons/i4.svg",
+//       },
+//     ],
+//   },
+//   {
+//     title: "LVE RAM : 2 GB",
+//   },
+//   {
+//     title: "vCPU : 2",
+//   },
+// ];
+
+// const wordpressRegular = [
+//   {
+//     description: [
+//       {
+//         title: "London",
+//         subtitle: "Data Center ",
+//         icon: "/images/svgicons/i16.svg",
+//       },
+//       {
+//         title: "DA",
+//         subtitle: "Control Panel",
+//         icon: "/images/svgicons/i15.svg",
+//       },
+//       {
+//         title: "Cloud",
+//         subtitle: "Based",
+//         icon: "/images/svgicons/i14.svg",
+//       },
+//     ],
+//   },
+//   {
+//     title: "Top features",
+//     description: [
+//       {
+//         title: "",
+//         subtitle: "Free .com Domain",
+//         icon: "/images/svgicons/i13.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Unlimited Website ",
+//         icon: "/images/svgicons/i1.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "400% Faster Performance",
+//         icon: "/images/svgicons/i6.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Unmetered Bandwidth & Storage",
+//         icon: "/images/svgicons/i5.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Unmetered Databases & Email Accounts",
+//         icon: "/images/svgicons/i9.svg",
+//       },
+//     ],
+//   },
+//   {
+//     title: "Performance & Security",
+//     description: [
+//       {
+//         title: "",
+//         subtitle: "Let’s Encrypt Certificate",
+//         icon: "/images/svgicons/i12.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "LiteSpeed Web Server",
+//         icon: "/images/svgicons/i8.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Immunify Malware Scans & Protection",
+//         icon: "/images/svgicons/i11.svg",
+//       },
+//     ],
+//   },
+
+//   {
+//     title: "Utilites & Tools",
+//     description: [
+//       {
+//         title: "",
+//         subtitle: "Daily Automated Backups",
+//         icon: "/images/svgicons/i4.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Softaculous Installer",
+//         icon: "/images/svgicons/i2.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Free Website Migration",
+//         icon: "/images/svgicons/i7.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Wordpress Cache Optimization",
+//         icon: "/images/svgicons/i4.svg",
+//       },
+//     ],
+//   },
+//   {
+//     title: "LVE RAM : 4 GB",
+//   },
+//   {
+//     title: "vCPU : 3",
+//   },
+// ];
+// const wordpressIdeal = [
+//   {
+//     description: [
+//       {
+//         title: "London",
+//         subtitle: "Data Center ",
+//         icon: "/images/svgicons/i16.svg",
+//       },
+//       {
+//         title: "DA",
+//         subtitle: "Control Panel",
+//         icon: "/images/svgicons/i15.svg",
+//       },
+//       {
+//         title: "Cloud",
+//         subtitle: "Based",
+//         icon: "/images/svgicons/i14.svg",
+//       },
+//     ],
+//   },
+//   {
+//     title: "Top features",
+//     description: [
+//       {
+//         title: "",
+//         subtitle: "Free .com/.net/.org Domain",
+//         icon: "/images/svgicons/i13.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Unlimited Website ",
+//         icon: "/images/svgicons/i1.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "500% Faster Performance",
+//         icon: "/images/svgicons/i6.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Unmetered Bandwidth & Storage",
+//         icon: "/images/svgicons/i5.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Unmetered Databases & Email Accounts",
+//         icon: "/images/svgicons/i9.svg",
+//       },
+//     ],
+//   },
+//   {
+//     title: "Performance & Security",
+//     description: [
+//       {
+//         title: "",
+//         subtitle: "Let’s Encrypt Certificate",
+//         icon: "/images/svgicons/i12.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "LiteSpeed Web Server",
+//         icon: "/images/svgicons/i8.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Immunify Malware Scans & Protection",
+//         icon: "/images/svgicons/i11.svg",
+//       },
+//     ],
+//   },
+
+//   {
+//     title: "Utilites & Tools",
+//     description: [
+//       {
+//         title: "",
+//         subtitle: "Daily Automated Backups",
+//         icon: "/images/svgicons/i4.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Softaculous Installer",
+//         icon: "/images/svgicons/i2.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Free Website Migration",
+//         icon: "/images/svgicons/i7.svg",
+//       },
+//       {
+//         title: "",
+//         subtitle: "Wordpress Cache Optimization",
+//         icon: "/images/svgicons/i4.svg",
+//       },
+//     ],
+//   },
+//   {
+//     title: "LVE RAM : 6 GB",
+//   },
+//   {
+//     title: "vCPU : 4",
+//   },
+// ];
+
 const wordpressBasic = [
   {
-    description: [
-      {
-        title: "London",
-        subtitle: "Data Center ",
-        icon: "/images/svgicons/i16.svg",
-      },
-      {
-        title: "DA",
-        subtitle: "Control Panel",
-        icon: "/images/svgicons/i15.svg",
-      },
-      {
-        title: "Cloud",
-        subtitle: "Based",
-        icon: "/images/svgicons/i14.svg",
-      },
-    ],
+    feature: "<b>Basic</b> Performance",
+    bg: "",
   },
   {
-    title: "Top features",
-    description: [
-      {
-        title: "",
-        subtitle: "Single Website ",
-        icon: "/images/svgicons/i1.svg",
-      },
-      {
-        title: "",
-        subtitle: "250% Faster Performance",
-        icon: "/images/svgicons/i6.svg",
-      },
-      {
-        title: "",
-        subtitle: "Unmetered Bandwidth & Storage",
-        icon: "/images/svgicons/i5.svg",
-      },
-      {
-        title: "",
-        subtitle: "Unmetered Databases & Email Accounts",
-        icon: "/images/svgicons/i9.svg",
-      },
-    ],
+    feature: "<b>Single</b> Website",
+    bg: "",
   },
   {
-    title: "Performance & Security",
-    description: [
-      {
-        title: "",
-        subtitle: "Let’s Encrypt Certificate",
-        icon: "/images/svgicons/i12.svg",
-      },
-      {
-        title: "",
-        subtitle: "LiteSpeed Web Server",
-        icon: "/images/svgicons/i8.svg",
-      },
-      {
-        title: "",
-        subtitle: "Immunify Malware Scans & Protection",
-        icon: "/images/svgicons/i11.svg",
-      },
-    ],
-  },
-
-  {
-    title: "Utilites & Tools",
-    description: [
-      {
-        title: "",
-        subtitle: "Daily Automated Backups",
-        icon: "/images/svgicons/i4.svg",
-      },
-      {
-        title: "",
-        subtitle: "Softaculous Installer",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "",
-        subtitle: "Free Website Migration",
-        icon: "/images/svgicons/i7.svg",
-      },
-      {
-        title: "",
-        subtitle: "Wordpress Cache Optimization",
-        icon: "/images/svgicons/i4.svg",
-      },
-    ],
+    feature: "<b>Unlimited</b> Bandwidth & Storage",
+    bg: "",
   },
   {
-    title: "LVE RAM : 2 GB",
+    feature: "<b>Weekly Backups</b>",
+    bg: "",
   },
   {
-    title: "vCPU : 2",
+    feature: "<b>3</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>DA</b> Control Panel",
+    bg: "",
+  },
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime",
+    bg: "",
+  },
+  {
+    feature: "<b>Single</b> Data Center",
+    bg: "",
+  },
+  {
+    feature: "<b>Wordpress</b> Cache Optimization",
+    bg: "",
+  },
+  {
+    feature: "<b>Litespeed</b> Enabled Servers",
+    bg: "",
+  },
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>2GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>File Limit: 1,00,000</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free</b> SSL Certificate",
+    bg: "bg-[#BBFFAA]",
   },
 ];
-
 const wordpressRegular = [
   {
-    description: [
-      {
-        title: "London",
-        subtitle: "Data Center ",
-        icon: "/images/svgicons/i16.svg",
-      },
-      {
-        title: "DA",
-        subtitle: "Control Panel",
-        icon: "/images/svgicons/i15.svg",
-      },
-      {
-        title: "Cloud",
-        subtitle: "Based",
-        icon: "/images/svgicons/i14.svg",
-      },
-    ],
+    feature: "<b>Standard</b> Performance",
+    bg: "",
   },
   {
-    title: "Top features",
-    description: [
-      {
-        title: "",
-        subtitle: "Free .com Domain",
-        icon: "/images/svgicons/i13.svg",
-      },
-      {
-        title: "",
-        subtitle: "Unlimited Website ",
-        icon: "/images/svgicons/i1.svg",
-      },
-      {
-        title: "",
-        subtitle: "400% Faster Performance",
-        icon: "/images/svgicons/i6.svg",
-      },
-      {
-        title: "",
-        subtitle: "Unmetered Bandwidth & Storage",
-        icon: "/images/svgicons/i5.svg",
-      },
-      {
-        title: "",
-        subtitle: "Unmetered Databases & Email Accounts",
-        icon: "/images/svgicons/i9.svg",
-      },
-    ],
+    feature: "<b>3</b> Websites",
+    bg: "",
   },
   {
-    title: "Performance & Security",
-    description: [
-      {
-        title: "",
-        subtitle: "Let’s Encrypt Certificate",
-        icon: "/images/svgicons/i12.svg",
-      },
-      {
-        title: "",
-        subtitle: "LiteSpeed Web Server",
-        icon: "/images/svgicons/i8.svg",
-      },
-      {
-        title: "",
-        subtitle: "Immunify Malware Scans & Protection",
-        icon: "/images/svgicons/i11.svg",
-      },
-    ],
-  },
-
-  {
-    title: "Utilites & Tools",
-    description: [
-      {
-        title: "",
-        subtitle: "Daily Automated Backups",
-        icon: "/images/svgicons/i4.svg",
-      },
-      {
-        title: "",
-        subtitle: "Softaculous Installer",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "",
-        subtitle: "Free Website Migration",
-        icon: "/images/svgicons/i7.svg",
-      },
-      {
-        title: "",
-        subtitle: "Wordpress Cache Optimization",
-        icon: "/images/svgicons/i4.svg",
-      },
-    ],
+    feature: "<b>Unlimited</b> Bandwidth & Storage",
+    bg: "",
   },
   {
-    title: "LVE RAM : 4 GB",
+    feature: "<b>Daily Backups</b>",
+    bg: "",
   },
   {
-    title: "vCPU : 3",
+    feature: "<b>5</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>DA</b> Control Panel",
+    bg: "",
+  },
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime",
+    bg: "",
+  },
+  {
+    feature: "<b>Single</b> Data Center",
+    bg: "",
+  },
+  {
+    feature: "<b>Wordpress</b> Cache Optimization",
+    bg: "",
+  },
+  {
+    feature: "<b>Litespeed</b> Enabled Servers + LSCache",
+    bg: "",
+  },
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>4GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>File Limit: 2,50,000</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free</b> SSL Certificate",
+    bg: "bg-[#BBFFAA]",
   },
 ];
 const wordpressIdeal = [
   {
-    description: [
-      {
-        title: "London",
-        subtitle: "Data Center ",
-        icon: "/images/svgicons/i16.svg",
-      },
-      {
-        title: "DA",
-        subtitle: "Control Panel",
-        icon: "/images/svgicons/i15.svg",
-      },
-      {
-        title: "Cloud",
-        subtitle: "Based",
-        icon: "/images/svgicons/i14.svg",
-      },
-    ],
+    feature: "<b>Standard</b> Performance",
+    bg: "",
   },
   {
-    title: "Top features",
-    description: [
-      {
-        title: "",
-        subtitle: "Free .com/.net/.org Domain",
-        icon: "/images/svgicons/i13.svg",
-      },
-      {
-        title: "",
-        subtitle: "Unlimited Website ",
-        icon: "/images/svgicons/i1.svg",
-      },
-      {
-        title: "",
-        subtitle: "500% Faster Performance",
-        icon: "/images/svgicons/i6.svg",
-      },
-      {
-        title: "",
-        subtitle: "Unmetered Bandwidth & Storage",
-        icon: "/images/svgicons/i5.svg",
-      },
-      {
-        title: "",
-        subtitle: "Unmetered Databases & Email Accounts",
-        icon: "/images/svgicons/i9.svg",
-      },
-    ],
+    feature: "<b>Unlimited</b> Website",
+    bg: "",
   },
   {
-    title: "Performance & Security",
-    description: [
-      {
-        title: "",
-        subtitle: "Let’s Encrypt Certificate",
-        icon: "/images/svgicons/i12.svg",
-      },
-      {
-        title: "",
-        subtitle: "LiteSpeed Web Server",
-        icon: "/images/svgicons/i8.svg",
-      },
-      {
-        title: "",
-        subtitle: "Immunify Malware Scans & Protection",
-        icon: "/images/svgicons/i11.svg",
-      },
-    ],
-  },
-
-  {
-    title: "Utilites & Tools",
-    description: [
-      {
-        title: "",
-        subtitle: "Daily Automated Backups",
-        icon: "/images/svgicons/i4.svg",
-      },
-      {
-        title: "",
-        subtitle: "Softaculous Installer",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "",
-        subtitle: "Free Website Migration",
-        icon: "/images/svgicons/i7.svg",
-      },
-      {
-        title: "",
-        subtitle: "Wordpress Cache Optimization",
-        icon: "/images/svgicons/i4.svg",
-      },
-    ],
+    feature: "<b>Unlimited</b> Bandwidth & Storage",
+    bg: "",
   },
   {
-    title: "LVE RAM : 6 GB",
+    feature: "<b>Daily Backups</b>",
+    bg: "",
   },
   {
-    title: "vCPU : 4",
+    feature: "<b>10</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>DA</b> Control Panel",
+    bg: "",
+  },
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple</b> Data Centers",
+    bg: "",
+  },
+  {
+    feature: "<b>Wordpress</b> Cache Optimization",
+    bg: "",
+  },
+  {
+    feature: "<b>Litespeed</b> Enabled Servers + LSCache",
+    bg: "",
+  },
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>6GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>File Limit: 5,00,000</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free</b> SSL Certificate",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+];
+const wordpressUltimate = [
+  {
+    feature: "<b>Boosted</b> Performance",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> Websites",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> Bandwidth & Storage",
+    bg: "",
+  },
+  {
+    feature: "<b>Daily Backups</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>DA</b> Control Panel",
+    bg: "",
+  },
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support & <b>99.99%</b> Uptime",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple</b> Data Centers",
+    bg: "",
+  },
+  {
+    feature: "<b>Wordpress</b> Cache Optimization",
+    bg: "",
+  },
+  {
+    feature: "<b>Litespeed</b> Enabled Servers + LSCache",
+    bg: "",
+  },
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>8GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>File Limit: Unlimited</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free</b> SSL Certificate",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
+    bg: "bg-[#BBFFAA]",
   },
 ];

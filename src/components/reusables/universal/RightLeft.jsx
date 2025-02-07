@@ -39,7 +39,8 @@ function RightLeft(props) {
           {props.subtitle && (
             <div
               className={
-                "font-[500] text-[#1818B3] text-[18px] ps-0.5 " + poppinsfont
+                "font-[500] text-[#1818B3] text-[18px] ps-0.5 text-left w-full " +
+                poppinsfont
               }
             >
               {props.subtitle}
@@ -47,7 +48,7 @@ function RightLeft(props) {
           )}
           <h3
             class={
-              "title text-4xl font-bold lg:text-left text-center !leading-[56px] mt-2 " +
+              "title text-4xl font-bold text-left !leading-[52px] mt-2 " +
               poppinsfont
             }
           >
@@ -55,7 +56,7 @@ function RightLeft(props) {
           </h3>
           <div
             class={
-              "des text-base font-[400] lg:text-left text-center !leading-[28px] max-w-[650px] text-[#424B57] mt-5 " +
+              "des text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-5 " +
               poppinsfont
             }
           >
@@ -75,16 +76,18 @@ function RightLeft(props) {
               ))}
             </div>
           )}
-          <Link href={props.link}>
-            <button
-              class={
-                "cta text-black border-black border-2 px-8 py-2 hover:scale-105 text-[15px] rounded-md transition duration-500 flex mt-8 font-[500] items-center justify-center " +
-                montserratfont
-              }
-            >
-              <span>{props.buttonName}</span>
-            </button>
-          </Link>
+          <div className="flex items-center justify-start w-full">
+            <Link href={props.link}>
+              <button
+                class={
+                  "cta text-black border-black border-2 px-8 py-2 hover:scale-105 text-[15px] rounded-md transition duration-500 flex mt-8 font-[500] items-center justify-center " +
+                  montserratfont
+                }
+              >
+                <span>{props.buttonName}</span>
+              </button>
+            </Link>
+          </div>
         </div>
       </div>
     </section>

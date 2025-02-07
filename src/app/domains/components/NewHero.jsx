@@ -20,23 +20,21 @@ function Domain() {
       }
     };
 
-    // Set the initial value
     handleResize();
 
-    // Add event listener for window resize
     window.addEventListener("resize", handleResize);
 
-    // Clean up the event listener on component unmount
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
   return (
-    <div className="container w-6/6">
-      <div className="bg-[url('/images/domains/backgrounds.png')] bg-cover flex items-center justify-center rounded-md relative h-[400px] lg:h-[500px]">
-        <div className="xl:w-[45%] mx-auto my-8 absolute left-[8%]">
+    <div className="mb-12">
+      <div className="bg-[url('/images/domains/backgrounds.png')] bg-cover bg-start">
+      <div className="container grid xl:grid-cols-2 overflow-hidden relative p-10">
+        <div className="flex flex-col items-start justify-center xl:px-4">
           <h1
             className={
-              "font-[700] leading-[50px] text-5xl text-white mb-3 " +
+              "font-[700] leading-[48px] xl:leading-[56px] text-4xl xl:text-5xl text-white mb-4 " +
               montserratfont
             }
           >
@@ -44,7 +42,7 @@ function Domain() {
           </h1>
           <p
             className={
-              "text-[17px] leading-5 text-white font-[400] " + dmsansfont
+              "text-[17px] leading-7 text-white font-[400] " + dmsansfont
             }
           >
             Kickstart your online journey with Nepal's No.1 Domain Registrar.
@@ -54,35 +52,41 @@ function Domain() {
           </p>
         </div>
 
-        <Image
-          className="absolute bottom-0 right-[5%] hidden xl:flex"
-          src="/images/domains/laptopgirl.png"
-          height={525}
-          width={521}
-          alt="laptopgirl"
-        />
+        <div className="hidden xl:flex items-end justify-evenly">
+          <Image
+            src="/images/domains/laptopgirl.png"
+            height={525}
+            width={521}
+            alt="laptopgirl"
+          />
+        </div>
+      </div>
       </div>
 
       <div>
-        <div className="bg-white md:px-6 py-6 rounded-lg shadow-lg lg:w-5/6 mx-auto lg:relative top-0 lg:top-[-80px]">
-          <div className="flex px-4 py-2 sm:mx-6 mt-4">
+        <div
+        style={{
+          boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
+        }}
+        className="bg-white md:px-6 py-6 rounded-lg xl:w-5/6 mx-auto xl:relative top-0 xl:top-[-80px]">
+          <div className="flex px-4 py-2 mx-4 xl:mx-6 mt-4">
             <div
               className={
-                "px-4 sm:px-8 rounded-lg py-2 flex justify-between border w-full outline-none " +
+                "px-4 rounded-lg py-2 flex justify-between border w-full outline-none " +
                 dmsansfont
               }
             >
               <input
                 type="text"
                 placeholder="Enter Your Name Here..."
-                className="outline-none mr-4 w-full"
+                className="outline-none w-full"
               />
             </div>
             <div className="ml-4">
               <button
                 type="button"
                 className={
-                  "bg-black text-white px-4 md:px-14 py-4 rounded-lg font-[700] text-lg leading-4 whitespace-nowrap " +
+                  "bg-black text-white px-4 md:px-14 py-4 rounded-lg font-[600] text-base leading-4 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -92,7 +96,7 @@ function Domain() {
           </div>
           <div
             className={
-              "flex justify-center flex-wrap font-semibold text-[#393939] text-xl gap-10 mt-3 " +
+              "flex justify-center flex-wrap font-semibold text-[#393939] text-xl gap-6 mt-3 " +
               dmsansfont
             }
           >
@@ -114,7 +118,7 @@ function Domain() {
           </div>
           <div
             className={
-              "mt-4 flex justify-center text-[16px] leading-5 " + dmsansfont
+              "mt-6 flex justify-center text-[16px] leading-5 " + dmsansfont
             }
           >
             <span className="text-[#E3E3E3] flex items-center justify-center px-2">

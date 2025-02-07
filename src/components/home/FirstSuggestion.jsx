@@ -16,12 +16,12 @@ const FirstSuggestion = () => {
         <h2 className={"font-[600] text-4xl text-center " + montserratfont}>
           What’s first up for your business?
         </h2>
-        <div className="mt-8 flex items-center justify-center gap-6 w-full">
+        <div className="mt-8 flex items-center justify-center gap-2 md:gap-6 w-full">
           <button
             onClick={() => {
               setActiveTab("email");
             }}
-            className={`${montserratfont} font-[500] text-[16px] bg-[#F3F3F3] rounded-3xl px-8 py-2.5 ${
+            className={`${montserratfont} font-[500] text-[14.5px] md:text-[16px] bg-[#F3F3F3] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max ${
               activeTab === "email" && "!bg-[#000000] text-white"
             }`}
           >
@@ -31,7 +31,7 @@ const FirstSuggestion = () => {
             onClick={() => {
               setActiveTab("server");
             }}
-            className={`${montserratfont} font-[500] text-[16px] bg-[#F3F3F3] rounded-3xl px-8 py-2.5 ${
+            className={`${montserratfont} font-[500] text-[14.5px] md:text-[16px] bg-[#F3F3F3] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max ${
               activeTab === "server" && "!bg-[#000000] text-white"
             }`}
           >
@@ -41,7 +41,7 @@ const FirstSuggestion = () => {
             onClick={() => {
               setActiveTab("recommended");
             }}
-            className={`${montserratfont} font-[500] text-[16px] bg-[#F3F3F3] rounded-3xl px-8 py-2.5 ${
+            className={`${montserratfont} font-[500] text-[14.5px] md:text-[16px] bg-[#F3F3F3] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max ${
               activeTab === "recommended" && "!bg-[#000000] text-white"
             }`}
           >
@@ -58,7 +58,7 @@ const FirstSuggestion = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <div className="bg-[#F8F9FA] p-6 rounded-2xl flex items-center justify-evenly flex-col">
+            <div className="bg-[#F8F9FA] p-6 rounded-2xl flex items-center justify-evenly flex-col md:min-h-[650px]">
               <Image
                 src="/images/home/fs1.png"
                 alt="email"
@@ -158,12 +158,12 @@ const FirstSuggestion = () => {
         {activeTab === "server" && (
           <motion.div
             key={`server_${Math.random()}`}
-            className="grid md:grid-cols-2 gap-8 mt-16"
+            className="grid md:grid-cols-2 gap-8 mt-16 w-full"
             initial={{ opacity: 0, x: 100 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <div className="bg-[#E4FFED] p-6 rounded-2xl flex items-center justify-evenly flex-col">
+            <div className="bg-[#E4FFED] p-6 rounded-2xl flex items-center justify-evenly flex-col md:min-h-[650px]">
               <Image
                 src="/images/home/fs6.png"
                 alt="email"
@@ -221,12 +221,12 @@ const FirstSuggestion = () => {
         {activeTab === "recommended" && (
           <motion.div
             key={`recommended_${Math.random()}`}
-            className="grid md:grid-cols-2 gap-8 mt-16"
+            className="grid md:grid-cols-2 gap-8 mt-16 w-full"
             initial={{ opacity: 0, x: 100 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <div className="bg-[#E4FFED] p-6 rounded-2xl flex items-center justify-evenly flex-col">
+            <div className="bg-[#E4FFED] p-6 rounded-2xl flex items-center justify-evenly flex-col md:min-h-[650px]">
               <Image
                 src="/images/home/fs6.png"
                 alt="email"
