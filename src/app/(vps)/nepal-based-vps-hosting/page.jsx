@@ -16,6 +16,18 @@ import AfterHero from "@/components/reusables/AfterHero";
 import Comparison from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import NewHero from "./components/NewHero"
+import Chat from "@/components/reusables/Chat";
+import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
+import Guarantee from "@/components/reusables/Guarantee";
+import Neststandard from "@/components/reusables/Neststandard";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Plan from "./components/Plan";
+import Workspaces from "./components/Workspace";
+import Testimonials from "@/components/home/Testimonials";
+import Choose from "../../../components/reusables/Choose";
+
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,13 +57,32 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
-      <AfterHero />
+      {/* <Hero /> */}
+      <NewHero />
+      <Star />
+      <Chat />
+      <Plan />
+      <Testimonials />
+     
+      <Choose />
+      <Neststandard />
+      <Workspaces />
+      <Guarantee />
+      <WebHostingBenefit title={"Benefits of Cloud Hosting"} />
+      <Why />
+
+
+
+
+
+
+
+      {/* <AfterHero />
       <HostingPlans />
       <BenefitsOfNepalVPS />
       <WeLoveHelping />
-      <Comparison />
-      <div id="whynest">
+      <Comparison /> */}
+      {/* <div id="whynest">
         <RightLeft
           subtitle="Scalability"
           title="Boost your Digital Business Potential With Nepal Based VPS Hosting"
@@ -102,11 +133,11 @@ export default async function page() {
           alt="If you're a gamer looking to host your own server, consider our Nepal-based Virtual Private Server for the ultimate gaming experience. Experience a flawless gaming environment with an assured average latency of just 5ms, making it the ideal choice for gaming enthusiasts seeking top-notch performance and responsiveness."
           iconsrc="/images/nepal-vps/rli1.png"
         />
-      </div>
-      <DomainSearch />
+      </div> */}
+      {/* <DomainSearch />
       <OtherSimilar />
       <Benefits />
-      <PeoplesChoice />
+      <PeoplesChoice /> */}
       <FAQS />
       <Footer />
     </>
