@@ -5,9 +5,21 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-
+import Modal from "@/components/reusables/Modal";
+import { useState } from "react";
+import Link from "next/link";
 function NewHero() {
+    const [isModalOpen, setIsModalOpen] = useState(false);
+    const [activeTab, setActiveTab] = useState("vps");
+  
   return (
+    <>
+    <Modal
+      isModalOpen={isModalOpen}
+      setIsModalOpen={setIsModalOpen}
+      activeTab={activeTab}
+      setActiveTab={setActiveTab}
+    />
     <div className="container ">
       <div className=" bg-[url('/images/vps/backgroundss.png')] bg-cover h-[550px]  grid lg:grid-cols-2 relative mt-8  ">
         <div className="grid w-full pl-6 ">
@@ -85,16 +97,18 @@ function NewHero() {
             </ul>
 
             <div className="flex mt-3 gap-6 ">
-              <button
+              <Link
+              href="#plans"
                 className={
                   "bg-[#FFFFFF] text-[#1818B3] text-[14.5px] font-[500]  lg:text-nowrap leading-5 py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
                 Check Plans
-              </button>
+              </Link>
               <div className="flex">
                 <button
+                onClick={() => setIsModalOpen(true)}
                   className={
                     "text-[#FFFFFF] tracking-wider text-[14.5px] md:text-nowrap  flex items-center  gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
@@ -123,6 +137,7 @@ function NewHero() {
         </div>
       </div>
     </div>
+    </>
   );
 }
 

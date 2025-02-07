@@ -1,11 +1,26 @@
+"use client"
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import "./NewHero.css";
+import Modal from "@/components/reusables/Modal";
+import { useState } from "react";
+import Link from "next/link";
+
 function Page() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("reseller");
+
   return (
+    <>
+    <Modal
+      isModalOpen={isModalOpen}
+      setIsModalOpen={setIsModalOpen}
+      activeTab={activeTab}
+      setActiveTab={setActiveTab}
+    />
     <div>
       <div className="grid xl:grid-cols-[30%_70%] grid-cols-1 gap-3 container my-10">
         <div className="bg-[#E7EAFF] text-black px-8 py-8 flex flex-col justify-center w-full  rounded-md ">
@@ -80,16 +95,18 @@ function Page() {
             </div>
           </ul>
           <div className="flex mt-3 gap-6 ">
-            <button
+            <Link
+            href="#plans"
               className={
                 "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium  text-[14.5px] py-3  px-6 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                 dmsansfont
               }
             >
               Check Plans
-            </button>
+            </Link>
             <div className="flex">
               <button
+              onClick={() => setIsModalOpen(true)}
                 className={
                   "text-black tracking-wider text-[14.5px] md:text-nowrap  flex items-center  gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
@@ -118,6 +135,7 @@ function Page() {
         </div>
       </div>
     </div>
+    </>
   );
 }
 
