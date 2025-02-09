@@ -15,6 +15,15 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import Comparison from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import NewHero from "./components/NewHero"
+import Chat from "@/components/reusables/Chat";
+import Guarantee from "@/components/reusables/Guarantee";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Blogs from "@/components/reusables/Blogs";
+
+import Workspaces from "./components/Workspace";
+import Plan from "./components/Plan";
 
 
 export const metadata = {
@@ -45,13 +54,22 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
-      <AfterHero />
+      {/* <Hero /> */}
+      <NewHero />
+      <Star />
+     <Plan />
+      <Chat />
+      <Guarantee />
+      <Workspaces />
+     <Blogs />
+      {/* <WebHostingBenefit title={"Benefits of Cloud Hosting"} /> */}
+      <Why />
+      {/* <AfterHero />
       <Plans />
       <BenefitsOfOffice />
       <WeLoveHelping />
-      <Comparison />
-      <div id="whynest">
+      <Comparison /> */}
+      {/* <div id="whynest">
         <RightLeft
           subtitle="Apps & Extensions"
           title="Comprehensive Suite of Applications"
@@ -72,10 +90,10 @@ export default async function page() {
         image="/images/microsoft/i2.jpg"
         alt="Buy microsoft office 365 from nest nepal and enjoy the advantage of cloud based features"
         iconsrc="/images/microsoft/rli2.png"
-      />
-      <OtherSimilar />
+      /> */}
+      {/* <OtherSimilar />
       <DomainSearch />
-      <PeoplesChoice />
+      <PeoplesChoice /> */}
       <FAQS />
       <Footer />
     </>
