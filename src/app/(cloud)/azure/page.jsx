@@ -1,6 +1,6 @@
 
 import Hero from "./component/hero"
-import Blogs from "./component/blogs"
+import Blogs from "../../../components/reusables/Blogs"
 import Chat from "./component/chat"
 import Faq from "./component/faq"
 import Features from "./component/features"

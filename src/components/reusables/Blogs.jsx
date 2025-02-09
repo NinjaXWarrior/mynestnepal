@@ -28,10 +28,10 @@ function Blogs() {
               <Image height={253} width={407} src={item.img} alt="hi" />
             </div>
             <div className="border flex flex-col gap-y-3 px-6 ">
-              <h1 className=" text-lg font-medium py-2 text-[#393939] w-5/6 ">{item.data}</h1>
+              <h1 className=" text-lg font-medium py-2 text-[#393939] w-5/6  ">{item.data}</h1>
               <p className=" text-sm text-[#707070] ">{item.description}</p>
-              <div className="py-5">
-                <button className="text-white text-xs px-5 py-3 bg-black hover:scale-105 duration-300 transition-all ease-in-out hover:shadow-lg">Read full blog</button>
+              <div className={"py-5 "+ dmsansfont}>
+                <button className="text-white text-xs px-5 py-3 bg-black hover:scale-[1.03] duration-300 transition-all ease-in-out ">Read full blog</button>
               </div>
             </div>
           </div>

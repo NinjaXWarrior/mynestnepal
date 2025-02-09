@@ -16,6 +16,15 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import Comparison from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import NewHero from "./components/NewHero";
+import Chat from "@/components/reusables/Chat";
+import Guarantee from "@/components/reusables/Guarantee";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Blogs from "@/components/reusables/Blogs";
+
+import Workspaces from "./components/Workspace";
+
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,13 +54,24 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
+      <NewHero />
+      <Star />
+      <Chat />
+      {/* <Testimonials /> */}
+    
+      {/* <Plan /> */}
+      <Guarantee />
+      <Workspaces />
+     <Blogs />
+      {/* <WebHostingBenefit title={"Benefits of Cloud Hosting"} /> */}
+      <Why />
+      {/* <Hero />
       <AfterHero />
       <Plans />
       <BenefitsOfGsuite />
       <WeLoveHelping />
-      <Comparison />
-      <div id="whynest">
+      <Comparison /> */}
+      {/* <div id="whynest">
         <RightLeft
           subtitle="Collaborate"
           title="Secured by Google"
@@ -61,8 +81,8 @@ export default async function page() {
           image="/images/gsuite/4.png"
           alt="collaboration"
         />
-      </div>
-      <LeftRight
+      </div> */}
+      {/* <LeftRight
         subtitle="Collaborate"
         title="Make smart schedules for meetings"
         des="Host HD video conferences with Google Meet for up to 250 participants within or outside your team. Get great features like built-in screen-sharing, automatic focus on whoever is speaking, intelligent muting to prevent background noise."
@@ -70,8 +90,8 @@ export default async function page() {
         buttonName="Get Started"
         image="/images/gsuite/2.png"
         alt="collaboration"
-      />
-      <OtherSimilar />
+      /> */}
+      {/* <OtherSimilar />
       <LeftRight
         subtitle="Ease & Comfortability"
         title="Email on your Domain"
@@ -82,8 +102,8 @@ export default async function page() {
         alt="ease and comfort"
       />
       <DomainSearch />
-      <CreateAWebsite />
-      <RightLeft
+      <CreateAWebsite /> */}
+      {/* <RightLeft
         subtitle="The Flexibility You Deserve"
         title="Efficient control from a single place"
         des="Effortlessly control user management, group configurations, permissions, and facilitate a smooth migration of current accounts to Google Workspace through the user-friendly Admin Console."
@@ -92,7 +112,7 @@ export default async function page() {
         image="/images/gsuite/3.jpg"
         alt="easy management"
       />
-      <PeoplesChoice />
+      <PeoplesChoice /> */}
       <FAQS />
       <Footer />
     </>

@@ -6,16 +6,19 @@ const BenefitsReusable = ({ title, subtitle, features }) => {
   return (
     <div className="container my-14">
       <div
-        className={
-          "flex flex-col items-center justify-center " + dmsansfont
-        }
+        className={"flex flex-col items-center justify-center " + dmsansfont}
       >
         <div className="text-center font-montserrat font-[700] text-4xl leading-[50.4px] text-[#242424]">
           <div>
             All <span className="text-[#4969FF]">{title}</span> plan consists of
           </div>
         </div>
-        <div className={"font-[400] text-base leading-5 text-center pt-3 text-[#393939] " + poppinsfont}>
+        <div
+          className={
+            "font-[400] text-base leading-5 text-center pt-3 text-[#393939] " +
+            poppinsfont
+          }
+        >
           {subtitle}
         </div>
       </div>
