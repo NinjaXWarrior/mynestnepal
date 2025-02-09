@@ -154,21 +154,24 @@ function HostingPlans() {
       <section class="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <h2
+          <h2
               class={
-                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
-                sourceserifprofont
+                "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
+                poppinsfont
               }
               id="plans"
             >
-              Customize Your{" "}
-              <span className="text-primaryBlue">Tomcat VPS </span> Plan
+              Choose your{" "}
+              <span className="text-[#E9BC34]">Tomcat Hosting</span> plan !
             </h2>
             <div
-              className={`text-[#707070] font-[500] text-[18px] ${poppinsfont}`}
+              class={
+                "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
+                poppinsfont
+              }
             >
-              Whether you’re just starting your business or ready to level up,
-              there is a plan for you.
+              Tailored Plans to Elevate and Empower Every Aspect of Your Online
+              Presence.
             </div>
           </div>
 
@@ -659,7 +662,7 @@ function HostingPlans() {
                     onChange={(e) => setBillingCycle(e.target.value)}
                     className="bg-white text-[14px] border-[1px] border-[#1818B3] outline-none rounded-[6px] py-[8px] px-[6px]"
                   >
-                    <option value="monthly">Monthly</option>
+                    {/* <option value="monthly">Monthly</option> */}
                     <option value="semiannually">Semi-Annually</option>
                     <option value="annually">Annually</option>
                   </select>

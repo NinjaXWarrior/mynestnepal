@@ -26,7 +26,7 @@ function DomainRegistration() {
     },
     {
       title: "Renewal Reminders",
-      desc: "Automated renewal reminders to ensure uninterrupted domain ownership, preventing accidental expiration and potential loss of online identity.",
+      desc: "Automated renewal reminders for uninterrupted domain ownership, preventing accidental expiration and potential loss of online identity.",
       img: "/images/domains/bell.svg",
     },
     {
@@ -36,9 +36,9 @@ function DomainRegistration() {
     },
   ];
   return (
-    <div className="container">
-      <div className="p-6 text-center">
-        <div className="py-8">
+    <div className="container my-14">
+      <div className="text-center">
+        <div>
           <h2
             className={
               "text-4xl font-[700] text-[#242424] leading-[48px] " +
@@ -49,7 +49,7 @@ function DomainRegistration() {
           </h2>
           <p
             className={
-              "font-[400] text-lg leading-7 text-[#242424] mt-2 mb-6 " +
+              "font-[400] text-lg leading-7 text-[#242424] mt-2 mb-12 " +
               poppinsfont
             }
           >
@@ -57,11 +57,11 @@ function DomainRegistration() {
             online!
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-16 gap-y-6  ">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {features.map((feature, index) => (
             <div
               key={index}
-              className="bg-[#FBFBFB]  flex flex-col items-center justify-center border border-[#F2F2F2] rounded-lg pb-12 p-6 shadow-sm hover:scale-[1.03] duration-300 transition-all ease-in-out hover:shadow-md "
+              className="bg-white flex flex-col items-center justify-center border border-gray-100 rounded-lg pb-12 p-6 shadow-sm hover:scale-[1.03] duration-300 transition-all ease-in-out"
             >
               <div>
                 <div className="py-8">
@@ -75,7 +75,7 @@ function DomainRegistration() {
                 </div>
                 <h3
                   className={
-                    "text-lg tracking-wide leading-6 font-[600] text-[#242424] " +
+                    "text-base tracking-wide leading-6 font-[600] text-[#242424] " +
                     dmsansfont
                   }
                 >
@@ -83,7 +83,7 @@ function DomainRegistration() {
                 </h3>
                 <p
                   className={
-                    "text-[#707070] font-[400]  text-lg max-w-72  leading-6 my-2 " +
+                    "text-[#707070] font-[400] text-base max-w-sm leading-6 my-2 " +
                     dmsansfont
                   }
                 >

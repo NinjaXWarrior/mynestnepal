@@ -20,6 +20,8 @@ import DomainNames from "./components/DomainNames"
 import DomainRegistration from "./components/DomainRegistration";
 import DomainProtection from "./components/DomainProtection"
 import Why from "@/components/reusables/Why";
+import Chat from "@/components/reusables/chat";
+import CompanyStats from "@/components/home/CompanyStats";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -53,8 +55,9 @@ export default async function page() {
       <NewHero />
       <DomainNames />
       <DomainRegistration />
-      <Guarantee />
-      <DomainProtection/>
+      {/* <Guarantee /> */}
+      <Chat />
+      {/* <DomainProtection/> */}
       <Workspace />
       <Why />
       {/* <Pricing />
@@ -99,6 +102,7 @@ export default async function page() {
       <PeoplesChoice />
       <StartJourney /> */}
       <FAQS />
+      <CompanyStats />
       <Footer />
     </>
   );

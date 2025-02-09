@@ -236,7 +236,7 @@ function Comparision() {
   return (
     <div className="container pb-10">
       <ComparisonHeader />
-      <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
+      {/* <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
         <div
           className={
             "flex bg-[#F4F4F4] rounded-[2px] sm:rounded-[110px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
@@ -305,7 +305,7 @@ function Comparision() {
             </div>
           </div>
         </div>
-      </div>
+      </div> */}
       <div className="mt-16 flex flex-col">
         <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
           <div className="flex flex-col">

@@ -13,17 +13,10 @@ import { useRef } from "react";
 const TestimonialsData = [
   {
     quote:
-      "Building our website with Nest Nepal cPanel was user-friendly and as easy as delivering food to our customers.",
+      "Building our website with Nest Nepal's cPanel was incredibly user-friendly. The whole process was smooth and effortless just like delivering food to our customers. For any business looking for a hassle-free hosting solution, I’d definitely recommend Nest Nepal!",
     name: "Sunil Yadav",
     designation: "Founder of Bhojmandu",
-    image: "/images/hero/home-main.png",
-  },
-  {
-    quote:
-      "Building our website with Nest Nepal cPanel was user-friendly and as easy as delivering food to our customers.",
-    name: "Sunil Yadav",
-    designation: "Founder of Bhojmandu",
-    image: "/images/hero/tst1.png",
+    image: "/images/testimonials/sunil.jpeg",
   },
 ];
 
@@ -47,7 +40,7 @@ const Testimonials = () => {
         <Slider {...settings} ref={testimonialsSlider}>
           {TestimonialsData.map((item, index) => (
             <div key={index}>
-              <div className="grid md:grid-cols-7 gap-8 w-full min-h-[500px] max-h-[500px]">
+              <div className="grid md:grid-cols-7 gap-8 w-full min-h-[500px] md:max-h-[500px]">
                 <div className="min-h-[500px] max-h-[500px] relative col-span-2 w-full rounded-2xl overflow-hidden hidden md:block">
                   <Image
                     src={item.image}
@@ -66,7 +59,7 @@ const Testimonials = () => {
                     />
                   </div>
                   <div
-                    className={`${dmsansfont} text-[28px] font-[500] md:max-w-[800px] w-full`}
+                    className={`${dmsansfont} text-[20px] md:text-[28px] font-[500] md:max-w-[800px] w-full`}
                   >
                     {item.quote}
                   </div>
@@ -90,7 +83,7 @@ const Testimonials = () => {
             </div>
           ))}
         </Slider>
-        <div className="absolute bottom-10 right-10 flex items-center justify-center gap-4">
+        {/* <div className="absolute bottom-10 right-10 flex items-center justify-center gap-4">
           <button
             onClick={() => {
               testimonialsSlider.current?.slickPrev();
@@ -107,7 +100,7 @@ const Testimonials = () => {
           >
             <ChevronRight size={24} color="#1818B3" />
           </button>
-        </div>
+        </div> */}
       </div>
     </div>
   );

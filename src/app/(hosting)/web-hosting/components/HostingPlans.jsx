@@ -356,16 +356,20 @@ function HostingPlans() {
                   >
                     {webEssential?.map((item, index) => (
                       <ul key={index} className="space-y-1 mt-4">
-                        <li className="flex items-center justify-start gap-1">
-                          <Check size={18} color="#00A871" strokeWidth={2} />
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
 
-                          <div
-                            className={cn(item.bg, "text-sm", dmsansfont)}
-                            dangerouslySetInnerHTML={{
-                              __html: item.feature,
-                            }}
-                          ></div>
-                        </li>
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
                       </ul>
                     ))}
                   </EachPlans>
@@ -409,16 +413,20 @@ function HostingPlans() {
                   >
                     {webPlus?.map((item, index) => (
                       <ul key={index} className="space-y-1 mt-4">
-                        <li className="flex items-center justify-start gap-1">
-                          <Check size={18} color="#00A871" strokeWidth={2} />
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
 
-                          <div
-                            className={cn(item.bg, "text-sm", dmsansfont)}
-                            dangerouslySetInnerHTML={{
-                              __html: item.feature,
-                            }}
-                          ></div>
-                        </li>
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
                       </ul>
                     ))}
                   </EachPlans>
@@ -462,16 +470,20 @@ function HostingPlans() {
                   >
                     {webPro?.map((item, index) => (
                       <ul key={index} className="space-y-1 mt-4">
-                        <li className="flex items-center justify-start gap-1">
-                          <Check size={18} color="#00A871" strokeWidth={2} />
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
 
-                          <div
-                            className={cn(item.bg, "text-sm", dmsansfont)}
-                            dangerouslySetInnerHTML={{
-                              __html: item.feature,
-                            }}
-                          ></div>
-                        </li>
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
                       </ul>
                     ))}
                   </EachPlans>
@@ -514,16 +526,20 @@ function HostingPlans() {
                   >
                     {webUltimate?.map((item, index) => (
                       <ul key={index} className="space-y-1 mt-4">
-                        <li className="flex items-center justify-start gap-1">
-                          <Check size={18} color="#00A871" strokeWidth={2} />
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
 
-                          <div
-                            className={cn(item.bg, "text-sm", dmsansfont)}
-                            dangerouslySetInnerHTML={{
-                              __html: item.feature,
-                            }}
-                          ></div>
-                        </li>
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
                       </ul>
                     ))}
                   </EachPlans>
@@ -541,27 +557,23 @@ export default HostingPlans;
 
 const webEssential = [
   {
-    feature: "<b>UK Data Center</b>",
+    feature: "<b>Standard</b> Performance",
     bg: "",
   },
   {
-    feature: "<b>Direct Admin Panel</b>",
+    feature: "<b>1</b> Website",
     bg: "",
   },
   {
-    feature: "<b>Private Data Center</b>",
+    feature: "<b>Unlimited</b> nvme-SSD Storage",
     bg: "",
   },
   {
-    feature: "<b>No. of Website</b> (Max 1)",
+    feature: "<b>Unmetered</b> Bandwidth",
     bg: "",
   },
   {
-    feature: "<b>No. of Emails</b> (Max 10)",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> nvme-SSD",
+    feature: "<b>Weekly Backups</b>",
     bg: "",
   },
   {
@@ -569,74 +581,73 @@ const webEssential = [
     bg: "",
   },
   {
+    feature: "<b>Free</b> SSL Certificate",
+    bg: "",
+  },
+  {
+    feature: "<b>10</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>DA</b> Control Panel",
+    bg: "",
+  },
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Single</b> Data Center",
+    bg: "",
+  },
+  {
+    feature: "<b>99.99%</b> Uptime Guarantee",
+    bg: "",
+  },
+
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>2GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>File Limit: 1,00,000</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+];
+const webPlus = [
+  {
+    feature: "<b>Standard</b> Performance",
+    bg: "",
+  },
+  {
+    feature: "<b>5</b> Website",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> nvme-SSD Storage",
+    bg: "",
+  },
+  {
     feature: "<b>Unmetered</b> Bandwidth",
     bg: "",
   },
   {
-    feature: "<b>Weekly Backup</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free</b> 1-click Wordpress install",
-    bg: "",
-  },
-  {
-    feature: "<b>Free SSL Certificate</b> (Rs. 4,490/yr value)",
-    bg: "",
-  },
-  {
-    feature: "<b>Let's Encrypt</b> Certificate",
-    bg: "",
-  },
-  {
-    feature: "<b>LiteSpeed</b> Web Server",
-    bg: "",
-  },
-  {
-    feature: "Immunify Malware Scans & Protection",
-    bg: "",
-  },
-  {
-    feature: "Web Application Firewall",
-    bg: "",
-  },
-  {
-    feature: "Malware Scanner",
-    bg: "",
-  },
-  {
-    feature: "Secure Access Manager",
-    bg: "",
-  },
-  {
-    feature: "<b>LVE RAM: 2 GB</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-];
-
-const webPlus = [
-  {
-    feature: "<b>US & EU Data Center</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>cPanel Control Panel</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Private Data Center</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>No. of Website</b> (Max 5)",
-    bg: "",
-  },
-  {
-    feature: "<b>No. of Emails</b> (Max 25)",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> nvme-SSD",
+    feature: "<b>Daily Backups</b>",
     bg: "",
   },
   {
@@ -644,74 +655,73 @@ const webPlus = [
     bg: "",
   },
   {
+    feature: "<b>Free</b> SSL Certificate",
+    bg: "",
+  },
+  {
+    feature: "<b>25</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>cPanel</b> Control Panel",
+    bg: "",
+  },
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Single</b> Data Center",
+    bg: "",
+  },
+  {
+    feature: "<b>99.99%</b> Uptime Guarantee",
+    bg: "",
+  },
+
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>2GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>File Limit: 2,50,000</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+];
+const webPro = [
+  {
+    feature: "<b>Boosted</b> Performance",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> Website",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> nvme-SSD Storage",
+    bg: "",
+  },
+  {
     feature: "<b>Unmetered</b> Bandwidth",
     bg: "",
   },
   {
-    feature: "<b>Daily Backup</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free</b> 1-click Wordpress install",
-    bg: "",
-  },
-  {
-    feature: "<b>Free SSL Certificate</b> (Rs. 4,490/yr value)",
-    bg: "",
-  },
-  {
-    feature: "<b>Let's Encrypt</b> Certificate",
-    bg: "",
-  },
-  {
-    feature: "<b>LiteSpeed</b> Web Server",
-    bg: "",
-  },
-  {
-    feature: "Immunify Malware Scans & Protection",
-    bg: "",
-  },
-  {
-    feature: "Web Application Firewall",
-    bg: "",
-  },
-  {
-    feature: "Malware Scanner",
-    bg: "",
-  },
-  {
-    feature: "Secure Access Manager",
-    bg: "",
-  },
-  {
-    feature: "<b>LVE RAM: 2 GB</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-];
-
-const webPro = [
-  {
-    feature: "<b>US & EU Data Center</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>cPanel Control Panel</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Private Data Center</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Websites",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Emails",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> nvme-SSD",
+    feature: "<b>Daily Backups</b>",
     bg: "",
   },
   {
@@ -719,86 +729,81 @@ const webPro = [
     bg: "",
   },
   {
+    feature: "<b>Unlimited Free</b> SSL Certificate",
+    bg: "",
+  },
+  {
+    feature: "<b>25</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>cPanel</b> Control Panel + 1-Click Installer",
+    bg: "",
+  },
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple</b> Data Centers",
+    bg: "",
+  },
+  {
+    feature: "<b>99.99%</b> Uptime Guarantee",
+    bg: "",
+  },
+
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>4GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>File Limit: 2,50,000</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Python/Node.js Support</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+];
+const webUltimate = [
+  {
+    feature: "<b>Boosted</b> Performance",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> Website",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> nvme-SSD Storage",
+    bg: "",
+  },
+  {
     feature: "<b>Unmetered</b> Bandwidth",
     bg: "",
   },
   {
-    feature: "<b>Daily Backup</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Terminal Access</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Python/Nodejs</b> Compatibility",
-    bg: "",
-  },
-  {
-    feature: "<b>Free</b> 1-click Wordpress install",
-    bg: "",
-  },
-  {
-    feature: "<b>Free SSL Certificate</b> (Rs. 4,490/yr value)",
-    bg: "",
-  },
-  {
-    feature: "<b>Free .COM /.ORG /.NET Domain</b>",
-    bg: "#BBFFAA",
-  },
-  {
-    feature: "<b>Let's Encrypt</b> Certificate",
-    bg: "",
-  },
-  {
-    feature: "<b>LiteSpeed</b> Web Server",
-    bg: "",
-  },
-  {
-    feature: "Immunify Malware Scans & Protection",
-    bg: "",
-  },
-  {
-    feature: "Web Application Firewall",
-    bg: "",
-  },
-  {
-    feature: "Malware Scanner",
-    bg: "",
-  },
-  {
-    feature: "Secure Access Manager",
-    bg: "",
-  },
-  {
-    feature: "<b>LVE RAM: 4 GB</b>",
-    bg: "bg-[#BBFFAA]",
-  },
-];
-
-const webUltimate = [
-  {
-    feature: "<b>US & EU Data Center</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>cPanel Control Panel</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Private Data Center</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Websites",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Emails",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> nvme-SSD",
+    feature: "<b>Daily Backups</b>",
     bg: "",
   },
   {
@@ -806,59 +811,63 @@ const webUltimate = [
     bg: "",
   },
   {
-    feature: "<b>Unmetered</b> Bandwidth",
+    feature: "<b>Free</b> SSL Certificate",
     bg: "",
   },
   {
-    feature: "<b>Daily Backup</b>",
+    feature: "<b>Unlimited</b> E-mail Accounts",
     bg: "",
   },
   {
-    feature: "<b>Terminal Access</b>",
+    feature: "<b>cPanel</b> Control Panel + 1-Click Installer",
     bg: "",
   },
   {
-    feature: "<b>Python/Nodejs</b> Compatibility",
+    feature: "<b>Managed WordPress</b>",
     bg: "",
   },
   {
-    feature: "<b>Free</b> 1-click Wordpress install",
+    feature: "<b>Multiple PHP Versions</b>",
     bg: "",
   },
   {
-    feature: "<b>Free SSL Certificate</b> (Rs. 4,490/yr value)",
+    feature: "<b>Free</b> Website Migration",
     bg: "",
   },
   {
-    feature: "<b>Free .COM /.ORG /.NET Domain</b>",
-    bg: "#BBFFAA",
-  },
-  {
-    feature: "<b>Let's Encrypt</b> Certificate",
+    feature: "<b>24/7</b> Support",
     bg: "",
   },
   {
-    feature: "<b>LiteSpeed</b> Web Server",
+    feature: "<b>Multiple</b> Data Centers",
     bg: "",
   },
   {
-    feature: "Immunify Malware Scans & Protection",
+    feature: "<b>99.99%</b> Uptime Guarantee",
     bg: "",
   },
+
   {
-    feature: "Web Application Firewall",
-    bg: "",
+    divider: true,
   },
   {
-    feature: "Malware Scanner",
-    bg: "",
+    feature: "<b>4GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
   },
   {
-    feature: "Secure Access Manager",
-    bg: "",
+    feature: "<b>File Limit: 5,00,000</b>",
+    bg: "bg-[#BBFFAA]",
   },
   {
-    feature: "<b>LVE RAM: 4 GB</b>",
+    feature: "<b>Python/Node.js Support</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>5x Faster</b>",
     bg: "bg-[#BBFFAA]",
   },
 ];

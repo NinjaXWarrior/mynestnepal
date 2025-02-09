@@ -6,7 +6,7 @@ import Image from "next/image";
 
 const WebHostingBenefit = ({ title }) => {
   return (
-    <div className="container">
+    <div className="container my-14">
       <div className="text-center">
         <p
           className={
@@ -27,7 +27,7 @@ const WebHostingBenefit = ({ title }) => {
           and reliability, tailored to your specific needs.
         </div>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 rounded-lg">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 rounded-lg mt-12">
         <div className="bg-[#F5E6FF] p-10 rounded-lg min-h-auto flex flex-col items-start justify-center">
           <Image
             src="/images/web-hosting/infinity.svg"
@@ -107,7 +107,7 @@ const WebHostingBenefit = ({ title }) => {
               height={450}
               className="object-cover "
             /> */}
-            <div className="absolute top-[50px] sm:top-[41px] w-full h-full flex justify-center items-center gap-2 ">
+            <div className="absolute top-[50px] sm:top-[41px] w-full h-full flex justify-center items-start gap-2 ">
               <div>
                 <Image
                   src="/images/web-hosting/sett.svg"

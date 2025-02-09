@@ -1,5 +1,8 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
+import { Phone } from "lucide-react";
+import { Mail } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import React from "react";
@@ -12,35 +15,45 @@ const Chat = () => {
           <div>
             <p
               className={
-                " font-semibold text-5xl leading-[60px] text-white py-2 " +
+                " font-semibold text-4xl leading-[60px] text-white py-2 " +
                 poppinsfont
               }
             >
-              Let's work together !
+              Need a customized solution ?
             </p>
             <p
               className={
-                " text-lg leading-8 text-white pt-2 pb-4 max-w-[600px] font-[300] " +
+                " text-base leading-8 text-white pt-2 pb-4 max-w-[600px] font-[300] " +
                 dmsansfont
               }
             >
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil
-              adipisci aperiam ducimus dolor sed dicta possimus itaque maxime
-              corporis.
+              Every business has unique needs, and we’re here to help! Whether
+              you require tailored hosting configurations, custom cloud
+              solutions, or specific integrations, our experts can craft a
+              solution that fits your requirements.
             </p>
 
             <div
               className={
-                "my-4 flex flex-wrap gap-4 font-semibold text-sm leading-7 text-center " +
+                "my-4 flex gap-6 font-semibold text-sm leading-7 text-center items-center whitespace-nowrap flex-wrap " +
                 poppinsfont
               }
             >
-              <button className="flex gap-2 text-[#1F1F1F] bg-white rounded-full px-8 py-2 justify-center items-center hover:scale-[1.03]  transition-all duration-300 ease-in-out">
+              <button className="flex gap-2 text-[#1F1F1F] bg-white rounded-full px-8 py-2 justify-center items-center hover:scale-[1.03] transition-all duration-300 ease-in-out">
                 Call us <ArrowRight size={20} />
               </button>
-              <button className="flex gap-2 text-white rounded-full px-6 py-2 justify-center items-center border border-white hover:scale-[1.03] transition-all duration-300 ease-in-out hover:bg-white hover:text-black">
-                Email us <ArrowRight size={20} />
-              </button>
+              <div className="min-w-[1px] min-h-[60px] h-full bg-white hidden md:block"></div>
+              <div className="min-h-[1px] w-full bg-white block md:hidden"></div>
+              <div className="flex flex-col items-start justify-center text-white font-[400]">
+                <div className="flex items-center justify-start gap-1.5">
+                  <Mail size={16} />
+                  support@nestnepal.com
+                </div>
+                <div className="flex items-center justify-start gap-1">
+                  <Phone size={16} />
+                  +977-9815-1111-99
+                </div>
+              </div>
             </div>
           </div>
         </div>

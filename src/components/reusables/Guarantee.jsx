@@ -1,35 +1,34 @@
-import { dmsansfont } from "@/components/font/dmsans";
 import Image from "next/image";
 import React from "react";
+import { dmsansfont } from "../font/dmsans";
 
-function Guarantee() {
+const Guarantee = () => {
   return (
-    <div className="bg-[#2447E7] my-16">
-      <div className="grid grid-cols-1 md:grid-cols-[70%_30%] py-8 container">
-        <div
-          className={
-            "flex flex-col justify-center container gap-6 text-white " +
-            dmsansfont
-          }
-        >
-          <h1 className="text-4xl font-bold">14-day money back guarantee</h1>
-          <p className="leading-6 md:max-w-3xl">
+    <div className="bg-[#2347EF]">
+      <div className="container grid md:grid-cols-6 py-8 gap-6">
+        <div className="md:col-span-4 flex flex-col items-start justify-center md:ps-10">
+          <div className={`${dmsansfont} font-[700] text-[32px] text-white`}>
+            14-day money back guarantee
+          </div>
+          <div
+            className={`${dmsansfont} font-[400] text-[16px] text-white mt-2 max-w-[800px] leading-7`}
+          >
             Fully explore the features, performance, and assess our customer
             support. If we do not meet your expectations, ask for a refund & we
             will process it promptly with no questions asked.
-          </p>
+          </div>
         </div>
-        <div className="h-[230px] w-[275px] hidden lg:flex">
+        <div className="col-span-2 hidden md:flex items-center justify-center">
           <Image
-            width={275}
-            height={229}
-            src="/images/cloud-hosting/azure/gurarantee.png"
-            alt="guarantee"
+            src="/images/home/mb1.png"
+            alt="moneyback"
+            width={300}
+            height={300}
           />
         </div>
       </div>
     </div>
   );
-}
+};
 
 export default Guarantee;

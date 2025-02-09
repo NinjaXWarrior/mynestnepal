@@ -9,8 +9,8 @@ import "./NewHero.css";
 function NewHero() {
   return (
     <div className="container">
-      <div className="grid xl:grid-cols-10 relative">
-        <div className="grid w-full xl:col-span-5  justify-center">
+      <div className="grid xl:grid-cols-2 relative">
+        <div className="grid w-full justify-center">
           <div className="flex flex-col justify-center ">
             <div className="py-4">
               <span
@@ -28,7 +28,7 @@ function NewHero() {
                 montserratfont
               }
             >
-              Enhance your{" "} <span className="text-gradient"> Python </span> 
+              Enhance your <span className="text-gradient"> Python </span>
               Hosting Experience
             </h1>
             <p
@@ -37,7 +37,8 @@ function NewHero() {
                 dmsansfont
               }
             >
-            Pre-configured setups, robust security, effortless scaling, and fast response times for your apps.
+              Pre-configured setups, robust security, effortless scaling, and
+              fast response times for your apps.
             </p>
             <ul
               className={
@@ -112,30 +113,27 @@ function NewHero() {
             </div>
 
             <div
-              className={"md:flex items-center gap-2 py-5 rounded-lg " + dmsansfont}
+              className={
+                "flex items-center divide-x-2 divide-black pt-8 rounded-lg " +
+                dmsansfont
+              }
             >
-              <div className="text-left md:text-center">
-                <p className="text-4xl font-bold py-2 ext-center flex-col flex gap-3 pr-8 md:border-r-2 t border-black">
-                  10k+
-                  
-                </p>
-                <span className="text-sm  pr-8 text-[#242424]">Clients Served</span>
-                
+              <div className="text-center pe-6">
+                <p className="text-4xl font-bold">10k+</p>
+                <span className="text-sm text-[#242424]">Clients Served</span>
               </div>
-              <div className="text-left sm:text-center">
-                <p className="text-4xl font-bold py-2 sm:px-8 md:border-r-2 border-black">
-                  30k+
-                </p>
+              <div className="text-center px-6">
+                <p className="text-4xl font-bold">30k+</p>
                 <span className="text-sm text-[#242424]">Websites Hosted</span>
               </div>
-              <div className="text-left sm:text-center">
-                <p className="text-4xl font-bold py-2 sm:px-8">390</p>
+              <div className="text-center ps-6">
+                <p className="text-4xl font-bold">390</p>
                 <span className="text-sm text-[#242424]">Resources</span>
               </div>
             </div>
           </div>
         </div>
-        <div className="lg:col-span-5 relative xl:flex hidden">
+        <div className="relative xl:flex hidden">
           <div className="xl:flex hidden justify-start h-full w-full">
             <Image
               width={800}
@@ -146,37 +144,31 @@ function NewHero() {
             />
           </div>
           <div className="absolute left-[45%] top-[71%] bg-[#D8F0FF] rounded-lg p-6 hidden xl:flex items-center space-x-3 max-w-80 border border-[#BCDEFD]">
-        <div className="">
-          <div className="object-contain px-1">
-            <Image
-              width={73}
-              height={73}
-              src="/images/python/bluecall.svg"
-              alt="phone"
-            />
+            <div className="">
+              <div className="object-contain px-1">
+                <Image
+                  width={73}
+                  height={73}
+                  src="/images/python/bluecall.svg"
+                  alt="phone"
+                />
+              </div>
+            </div>
+
+            <div className={"flex-1 " + dmsansfont}>
+              <h2 className="text-sm font-bold">Book appointment</h2>
+              <p className="text-[10.7px] font-medium my-2 text-[#393939]">
+                Speak with our experts about your goals
+              </p>
+              <button className="bg-[#2682D2] text-white font-semibold px-4 py-2 rounded-sm text-xs hover:scale-[1.03] transition-all duration-300 ease-in-out">
+                Schedule Now
+              </button>
+            </div>
           </div>
         </div>
-
-        <div className={"flex-1 " + dmsansfont}>
-          <h2 className="text-sm font-bold">Book appointment</h2>
-          <p className="text-[10.7px] font-medium my-2 text-[#393939]">
-            Speak with our experts about your goals
-          </p>
-          <button className="bg-[#2682D2] text-white font-semibold px-4 py-2 rounded-sm text-xs hover:scale-[1.03] transition-all duration-300 ease-in-out">
-            Schedule Now
-          </button>
-        </div>
       </div>
-        </div>
-   
-      </div>
-
-   
     </div>
   );
 }
 
 export default NewHero;
-
-
-

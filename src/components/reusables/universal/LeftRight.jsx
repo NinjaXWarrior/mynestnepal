@@ -17,14 +17,17 @@ function LeftRight(props) {
         <div class="order-1 md:order-0 left-text lg:w-[50%] flex flex-col justify-center items-center lg:items-start lg:me-10 xl:me-0">
           {props.subtitle && (
             <div
-              className={"font-[500] text-[#1818B3] text-[18px] ps-0.5 " + poppinsfont}
+              className={
+                "font-[500] text-[#1818B3] text-[18px] ps-0.5 text-left w-full " +
+                poppinsfont
+              }
             >
               {props.subtitle}
             </div>
           )}
           <h3
             class={
-              "title text-4xl font-bold lg:text-left text-center !leading-[56px] mt-2 " +
+              "title text-4xl font-bold text-left !leading-[52px] mt-2 " +
               poppinsfont
             }
           >
@@ -32,7 +35,7 @@ function LeftRight(props) {
           </h3>
           <div
             class={
-              "des text-base font-[400] lg:text-left text-center !leading-[28px] max-w-[650px] text-[#424B57] mt-5 " +
+              "des text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-5 " +
               dmsansfont
             }
           >
@@ -52,16 +55,18 @@ function LeftRight(props) {
               ))}
             </div>
           )}
-          <Link href={props.link}>
-            <button
-              class={
-                "cta text-black border-black border-2 rounded-md px-8 py-2 hover:scale-105 text-[15px] transition duration-500 flex mt-8 font-[500] items-center justify-center " +
-                montserratfont
-              }
-            >
-              <span>{props.buttonName}</span>
-            </button>
-          </Link>
+          <div className="flex items-center justify-start w-full">
+            <Link href={props.link}>
+              <button
+                class={
+                  "cta text-black border-black border-2 rounded-md px-8 py-2 hover:scale-105 text-[15px] transition duration-500 flex mt-8 font-[500] items-center justify-center " +
+                  montserratfont
+                }
+              >
+                <span>{props.buttonName}</span>
+              </button>
+            </Link>
+          </div>
         </div>
         <div class="order-0 md:order-1 right-image rounded-[2px] relative">
           <Image

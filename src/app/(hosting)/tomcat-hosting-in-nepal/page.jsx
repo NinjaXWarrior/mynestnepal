@@ -66,6 +66,7 @@ export default async function page() {
       {/* <AnotherBenefit /> */}
       <NewHero/>
       <Star />
+      <HostingPlans />
       <Plan />
       <Chat />
     

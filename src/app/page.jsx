@@ -23,12 +23,15 @@ import Header from "@/components/layout/header/Header";
 import dynamic from "next/dynamic";
 import Testimonials from "@/components/home/Testimonials";
 import Features from "@/components/home/Features";
-import MoneyBack from "@/components/home/MoneyBack";
 import DataCenter from "@/components/home/DataCenter";
 import RecentBlogs from "@/components/home/RecentBlogs";
 import WhyNest from "@/components/home/WhyNest";
 import WhyWork from "@/components/home/WhyWork";
 import FirstSuggestion from "@/components/home/FirstSuggestion";
+import Guarantee from "@/components/reusables/Guarantee";
+import Chat from "@/components/reusables/chat";
+import Why from "@/components/reusables/Why";
+import CompanyStats from "@/components/home/CompanyStats";
 
 const OurPlans = dynamic(() => import("@/components/home/OurPlans"), {
   ssr: false,
@@ -100,13 +103,15 @@ export default function Home() {
       {/* <OurPlans /> */}
       <Plans />
       <Testimonials />
-      <Features />
+      {/* <Features /> */}
+      <Chat />
       {/* <CMS /> */}
       {/* <WebHostingInNepal /> */}
       {/* <HelpingYou /> */}
       <TailoredSolutions />
       <FirstSuggestion />
-      <MoneyBack />
+      {/* <MoneyBack /> */}
+      <Guarantee />
       {/* <Benefits /> */}
       <LeftRight
         title="Ensuring Your Digital Platform is Always Online & Accessible."
@@ -141,23 +146,25 @@ export default function Home() {
         buttonName="Get Started"
         // iconsrc="/images/hero/rli1.png"
         subtitle="Optimized Hosting"
-        points={[
-          // {
-          //   title: "NVMe Solid State Drives (SSDs)",
-          //   description:
-          //     "Benefit from up to 7x faster throughput² with NVMe SSDs, ideal for handling resource-intensive websites effortlessly.",
-          // },
-          // {
-          //   title: "PHP OPCache",
-          //   description:
-          //     "Optimize performance with PHP scripts executed once and cached in memory, enabling up to 33% faster server response times.",
-          // },
-          // {
-          //   title: "Enhanced I/O Capabilities",
-          //   description:
-          //     "Achieve quicker database queries and minimize website load delays with 10MB/s of I/O resources.",
-          // },
-        ]}
+        points={
+          [
+            // {
+            //   title: "NVMe Solid State Drives (SSDs)",
+            //   description:
+            //     "Benefit from up to 7x faster throughput² with NVMe SSDs, ideal for handling resource-intensive websites effortlessly.",
+            // },
+            // {
+            //   title: "PHP OPCache",
+            //   description:
+            //     "Optimize performance with PHP scripts executed once and cached in memory, enabling up to 33% faster server response times.",
+            // },
+            // {
+            //   title: "Enhanced I/O Capabilities",
+            //   description:
+            //     "Achieve quicker database queries and minimize website load delays with 10MB/s of I/O resources.",
+            // },
+          ]
+        }
       />
       <DataCenter />
       {/* <DomainSearch /> */}
@@ -167,9 +174,11 @@ export default function Home() {
       {/* <StartJourney /> */}
       <OurPlans />
       <WhyWork />
-      <WhyNest />
+      {/* <WhyNest /> */}
+      <Why />
       <RecentBlogs />
       <FAQS />
+      <CompanyStats />
       <Footer />
     </Suspense>
   );

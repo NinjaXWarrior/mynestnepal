@@ -6,7 +6,7 @@ import Image from "next/image";
 
 function NewHero() {
   return (
-    <div className="container">
+    <div className="container my-14">
       <div className="bg-[url('/images/migrate/cloudbg.png')] bg-cover bg-no-repeat h-[500px] md:h-[600px] grid-cols-1 grid lg:grid-cols-2">
         <div className="flex flex-col justify-center items-center h-full text-white">
           <div className="max-w-xl text-center lg:text-start ">

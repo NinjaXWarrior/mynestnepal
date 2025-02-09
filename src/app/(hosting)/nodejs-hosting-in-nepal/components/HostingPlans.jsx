@@ -1,8 +1,7 @@
 "use client";
 
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import EachPlan from "@/components/reusables/universal/eachPlan";
-import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
+import EachPlans from "@/components/reusables/universal/EachPlans";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -16,17 +15,21 @@ import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
 import { useSearchParams } from "next/navigation";
 import { schoolbellFont } from "@/components/font/schoolbell";
-import EachPlans from "@/components/reusables/universal/EachPlans";
+import { Check } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { dmsansfont } from "@/components/font/dmsans";
 
 function HostingPlans() {
   const searchParams = useSearchParams();
-  const refFrom = searchParams.get("offer");
+  // const refFrom = searchParams.get("offer");
 
-  // const refFrom = "none";
+  const refFrom = "none";
 
-  const activeOffer = "nestraksha";
+  const activeOffer = "nestnew81";
 
   const [billingCycle, setBillingCycle] = useState("triennially");
+
+  const reference = useRef(null);
 
   const [updatedPrices, setUpdatedPrices] = useState({
     "cloud-thikka": {
@@ -44,6 +47,11 @@ function HostingPlans() {
       annually: 0,
       triennially: 0,
     },
+    "cloud-mazzako": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
   });
 
   var settings = {
@@ -51,7 +59,7 @@ function HostingPlans() {
     dotsClass: "custom-dots",
     infinite: false,
     speed: 500,
-    slidesToShow: 3,
+    slidesToShow: 4,
     slidesToScroll: 1,
     autoplay: false,
     autoplaySpeed: 5000,
@@ -60,7 +68,14 @@ function HostingPlans() {
     arrows: false,
     responsive: [
       {
-        breakpoint: 768, // tablet breakpoint
+        breakpoint: 1024,
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll: 1,
+        },
+      },
+      {
+        breakpoint: 768,
         settings: {
           slidesToShow: 1,
           slidesToScroll: 1,
@@ -73,7 +88,7 @@ function HostingPlans() {
 
   const SliderWrap = styled.div`
     .slick-slider {
-      margin-top: 5rem !important;
+      margin-top: 3.5rem;
       -webkit-user-select: text;
       -khtml-user-select: text;
       -moz-user-select: text;
@@ -86,6 +101,10 @@ function HostingPlans() {
           display: flex !important;
           .slick-slide {
             height: inherit !important;
+            color: #393939 !important;
+          }
+          .slick-slide > div:first-child {
+            height: 100% !important;
           }
         }
       }
@@ -94,15 +113,16 @@ function HostingPlans() {
         display: flex !important;
         align-items: center !important;
         justify-content: center !important;
+        margin-top: 1rem !important;
         position: absolute !important;
-        top: 0;
-        left: 0;
-        right: 0;
-        margin-top: -2.5rem !important;
+        left: calc(50%);
       }
 
       @media only screen and (max-width: 768px) {
         .custom-dots {
+          top: 0;
+          left: 0;
+          right: 0;
           margin-top: -3.5rem !important;
         }
       }
@@ -130,11 +150,6 @@ function HostingPlans() {
       .custom-dots li.slick-active button {
         width: 60px !important;
         opacity: 1 !important;
-      }
-    }
-    @media only screen and (max-width: 768px) {
-      .slick-slider {
-        margin-top: 3.5rem !important;
       }
     }
   `;
@@ -177,81 +192,87 @@ function HostingPlans() {
     getPrices();
   }, []);
 
+  const modifiedCloudBabaal = cloudBabaal.map((item) => {
+    if (item.title === "Free") {
+      return {
+        ...item,
+        description: item.description.map((desc) => {
+          if (billingCycle === "monthly" && desc.subtitle === "Domain") {
+            return {
+              ...desc,
+              title: "No",
+              subtitle: "Free Domain",
+            };
+          }
+          return desc;
+        }),
+      };
+    }
+    return item;
+  });
+
   return (
     <>
-      <section class="px-6  mt-16 flex justify-between items-start">
+      <section ref={reference} class="mt-16 flex justify-between items-start">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <h2
+          <h2
               class={
-                "text-center font-bold text-4xl md:text-5xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
-                sourceserifprofont
+                "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
+                poppinsfont
               }
               id="plans"
             >
-              Choose Your{" "}
-              <span className="text-primaryBlue">Node.js Hosting</span> Plan
+              Choose your{" "}
+              <span className="text-[#9ABD57]">Node.js Hosting</span> plan !
             </h2>
             <div
-              className={
-                "mt-2 text-[#707070] font-[500] text-[16px] max-w-[1000px] text-center w-full " +
+              class={
+                "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
                 poppinsfont
               }
             >
-              Whether you’re just starting your business or ready to level up,
-              there is a plan for you.
+              Tailored Plans to Elevate and Empower Every Aspect of Your Online
+              Presence.
             </div>
           </div>
 
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
             <div
               className={
-                "flex bg-[#F4F4F4] rounded-[2px] sm:rounded-[110px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
                 poppinsfont
               }
             >
               <div
                 className={
-                  billingCycle === "monthly"
-                    ? "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                }
-                onClick={() => setBillingCycle("monthly")}
-              >
-                Monthly
-              </div>
-              <div
-                className={
                   billingCycle === "annually"
-                    ? "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
                 }
                 onClick={() => setBillingCycle("annually")}
               >
                 Annually
+                <span className="text-[14.5px] font-[300] hidden md:flex text-center">
+                  A balanced choice for steady progress.
+                </span>
               </div>
               <div
                 className={
                   billingCycle === "triennially"
-                    ? "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                    : "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
                 }
                 onClick={() => setBillingCycle("triennially")}
               >
-                Tri-annually
+                Tri-Annually
+                <span className="text-[14.5px] font-[300] hidden md:flex text-center">
+                  Great for long-term value and growth
+                </span>
               </div>
               <div>
-                <Image
-                  src="/images/other/bestdeal.png"
-                  width={100}
-                  height={20}
-                  className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px] sm:hidden"
-                  alt="70% off"
-                />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1] sm:hidden">
-                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
-                </div>
-                <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0 sm:hidden">
+                <div className="w-[100px] bg-blue-500 absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden rounded-t-md" />
+                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-[500] z-[1] md:hidden">
                   {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
 
@@ -259,12 +280,12 @@ function HostingPlans() {
                   src="/images/other/arrow.png"
                   width={70}
                   height={40}
-                  className="hidden sm:block absolute top-[10px] -right-[60px] sm:-right-[65px] h-[30px] sm:h-[40px] object-contain"
+                  className="hidden lg:block absolute top-[10px] -right-[60px] lg:-right-[65px] h-[30px] lg:h-[40px] object-contain"
                   alt="70% off"
                 />
                 <div
                   className={
-                    `hidden sm:block  absolute top-0 -right-[140px] sm:-right-[175px] h-[40px] object-contain text-[#707070] sm:text-[18px] ` +
+                    `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` +
                     schoolbellFont
                   }
                 >
@@ -300,18 +321,11 @@ function HostingPlans() {
             }}
           >
             <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
-              {" "}
               <Slider {...settings} ref={ref}>
-                {/* <!-- web essential plan starts here --> */}
                 <EachPlans
-                  planTitle="Basic Plan"
-                  planBg="bg-gradient-to-l from-[#363698] to-[#6262B5]"
-                  priceColor="text-[#212121]"
-                  border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  bgColor="bg-white"
                   productTitle="Node Basic"
-                  productMoto="Empower Your Business with Nodejs Hosting"
+                  productMoto="Kickstart Your Business with the Power of Node."
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   price={
                     billingCycle === "monthly"
                       ? updatedPrices["cloud-thikka"].monthly
@@ -327,6 +341,8 @@ function HostingPlans() {
                       ? "annually"
                       : "triennially"
                   }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  duration="mo"
+                  buttonName={"Buy Now"}
                   savings={
                     billingCycle === "monthly"
                       ? refFrom === activeOffer
@@ -340,98 +356,32 @@ function HostingPlans() {
                       ? "with a 3-yr term (80% Savings)"
                       : "with a 3-yr term (70% Savings)"
                   }
-                  duration="mo"
                 >
-                  {nodeBasic.map((item, index) => (
-                    <ul key={index} className="space-y-1 mt-4">
-                      <h3 className="font-semibold">{item?.title}</h3>
-                      {item.description.map((desc, descIndex) => (
-                        <li
-                          key={descIndex}
-                          className="flex items-center gap-3 px-2"
-                        >
-                          <img src={desc.icon} alt="icons" />
-                          <p className="text-sm">
-                            <span className="font-semibold">{desc.title}</span>
-                            &nbsp;{desc.subtitle}
-                          </p>
-                        </li>
-                      ))}
-                    </ul>
-                  ))}
-                </EachPlans>
-                {/* <!-- web plus plan starts here --> */}
-                <EachPlans
-                  planTitle="Best Selling"
-                  planBg="bg-gradient-to-r from-[#499636] to-[#1E9001]"
-                  priceColor="text-primaryBlue"
-                  border=" shadow-[0_3px_10px_rgb(0,0,0,0.2)] border-[#1818B3] "
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  // bgColor={
-                  //   refFrom === activeOffer
-                  //     ? "bg-gradient-to-r from-[#033898] to-[#CD1127]"
-                  //     : "bg-primaryBlue"
-                  // }
-                  bgColor="bg-white"
-                  productTitle="Node Advanced"
-                  productMoto="Unleash Business Potential with Nodejs Hosting."
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["cloud-babaal"].monthly
-                      : billingCycle === "annually"
-                      ? updatedPrices["cloud-babaal"].annually
-                      : updatedPrices["cloud-babaal"].triennially
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (50% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                  }
-                  duration="mo"
-                >
-                  {nodeAdvanced.map((item, index) => (
-                    <ul key={index} className="space-y-1 mt-4">
-                      <h3 className="font-semibold">{item?.title}</h3>
-                      {item.description.map((desc, descIndex) => (
-                        <li
-                          key={descIndex}
-                          className="flex items-center gap-3 px-2"
-                        >
-                          <img src={desc.icon} alt="icons" />
-                          <p className="text-sm">
-                            <span className="font-semibold">{desc.title}</span>
-                            &nbsp;{desc.subtitle}
-                          </p>
-                        </li>
-                      ))}
-                    </ul>
-                  ))}
+                  <>
+                    {cloudThikka?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </>
                 </EachPlans>
                 <EachPlans
-                  planTitle="Basic Standard"
-                  planBg="bg-gradient-to-l from-[#4545D6] to-[#3B3BD0]"
-                  priceColor="text-[#212121]"
-                  border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  bgColor="bg-white"
                   productTitle="Node Standard"
-                  productMoto="Transform Your Business with Node Hosting."
+                  productMoto="Elevate Your Business with Scalable Node Solutions."
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
                   price={
                     billingCycle === "monthly"
                       ? updatedPrices["cloud-ramro"].monthly
@@ -447,6 +397,8 @@ function HostingPlans() {
                       ? "annually"
                       : "triennially"
                   }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  duration="mo"
+                  buttonName={"Buy Now"}
                   savings={
                     billingCycle === "monthly"
                       ? refFrom === activeOffer
@@ -460,30 +412,141 @@ function HostingPlans() {
                       ? "with a 3-yr term (80% Savings)"
                       : "with a 3-yr term (70% Savings)"
                   }
-                  duration="mo"
                 >
-                  {nodeStandard.map((item, index) => (
+                  <>
+                    {cloudRamro?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </>
+                </EachPlans>
+                <EachPlans
+                  productTitle="Node Advanced"
+                  productMoto="Maximize Efficiency with High-Performance Node Development."
+                  featured={true}
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["cloud-babaal"].monthly
+                      : billingCycle === "annually"
+                      ? updatedPrices["cloud-babaal"].annually
+                      : updatedPrices["cloud-babaal"].triennially
+                  }
+                  billingCycle={billingCycle}
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  duration="mo"
+                  buttonName={"Buy Now"}
+                  savings={
+                    billingCycle === "monthly"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
+                      : billingCycle === "annually"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
+                  }
+                >
+                  {cloudBabaal?.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
-                      <h3 className="font-semibold">{item?.title}</h3>
-                      {item.description.map((desc, descIndex) => (
-                        <li
-                          key={descIndex}
-                          className="flex items-center gap-3 px-2"
-                        >
-                          <img src={desc.icon} alt="icons" />
-                          <p className="text-sm">
-                            <span className="font-semibold">{desc.title}</span>
-                            &nbsp;{desc.subtitle}
-                          </p>
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
+
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
                         </li>
-                      ))}
+                      )}
+                    </ul>
+                  ))}
+                </EachPlans>
+                <EachPlans
+                  productTitle="Node Ultimate"
+                  productMoto="Unleash Unlimited Potential with Cutting-Edge Node Capabilities."
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["cloud-mazzako"].monthly
+                      : billingCycle === "annually"
+                      ? updatedPrices["cloud-mazzako"].annually
+                      : updatedPrices["cloud-mazzako"].triennially
+                  }
+                  billingCycle={billingCycle}
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-mazzako&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  duration="mo"
+                  buttonName={"Buy Now"}
+                  savings={
+                    billingCycle === "monthly"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
+                      : billingCycle === "annually"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
+                  }
+                >
+                  {cloudMazzako?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
+
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
                     </ul>
                   ))}
                 </EachPlans>
               </Slider>
             </SliderWrap>
           </div>
-          <div class="grid md:grid-cols-3 mt-16"></div>
+          {/* <div class="grid md:grid-cols-3 mt-16"></div> */}
         </div>
       </section>
     </>
@@ -492,354 +555,315 @@ function HostingPlans() {
 
 export default HostingPlans;
 
-const nodeBasic = [
+const cloudRamro = [
   {
-    title: "Backups & Storage",
-    description: [
-      {
-        title: "5GB",
-        subtitle: "nvme-SSD Storage",
-        icon: "/images/svgicons/i17.svg",
-      },
-      {
-        title: "Unlimited",
-        subtitle: "Bandwidth",
-        icon: "/images/svgicons/i5.svg",
-      },
-      {
-        title: "Daily",
-        subtitle: "Backups",
-        icon: "/images/svgicons/i4.svg",
-      },
-    ],
+    feature: "<b>5</b> Website",
+    bg: "",
   },
   {
-    title: "Database Support",
-    description: [
-      {
-        title: "10 MySQL",
-        subtitle: "Databases",
-        icon: "/images/svgicons/i18.svg",
-      },
-    ],
-  },
-
-  {
-    title: "Emails",
-    description: [
-      {
-        title: "10",
-        subtitle: "E-mail Accounts",
-        icon: "/images/svgicons/i21.svg",
-      },
-    ],
+    feature: "<b>Unlimited</b> nvme-SSD Storage",
+    bg: "",
   },
   {
-    title: "Tools",
-    description: [
-      {
-        title: "GIT",
-        subtitle: "Access",
-        icon: "/images/svgicons/Git.svg",
-      },
-
-      {
-        title: "SSH",
-        subtitle: "Access",
-        icon: "/images/svgicons/i22.svg",
-      },
-      {
-        title: "WordPress",
-        subtitle: "Staging Tool",
-        icon: "/images/svgicons/i3.svg",
-      },
-      {
-        title: "WordPress",
-        subtitle: "Acceleration",
-        icon: "/images/svgicons/i3.svg",
-      },
-    ],
+    feature: "<b>Unlimited</b> Bandwidth",
+    bg: "",
   },
-
   {
-    title: "Free",
-    description: [
-      {
-        title: "No",
-        subtitle: "Free Domain",
-        icon: "/images/svgicons/i13.svg",
-      },
-      {
-        title: "Free",
-        subtitle: "SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "Free",
-        subtitle: "Website Migration",
-        icon: "/images/svgicons/i7.svg",
-      },
-    ],
+    feature: "<b>Daily Backups</b>",
+    bg: "",
   },
-
   {
-    title: "Others",
-    description: [
-      {
-        title: "24/7",
-        subtitle: "Support",
-        icon: "/images/svgicons/i23.svg",
-      },
-
-      {
-        title: "99.99%",
-        subtitle: "Uptime Guarantee",
-        icon: "/images/svgicons/uptime.svg",
-      },
-      {
-        title: "1",
-        subtitle: "Website",
-        icon: "/images/svgicons/i13.svg",
-      },
-      {
-        title: "Anycast ",
-        subtitle: "Nameservers",
-        icon: "/images/svgicons/i13.svg",
-      },
-    ],
+    feature: "<b>30</b> MySQL Databases",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited Free</b> SSL",
+    bg: "",
+  },
+  {
+    feature: "<b>50</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>cPanel + 1 Click Installer</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>PHP, NodeJS & Python</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Single</b> Data Centers",
+    bg: "",
+  },
+  {
+    feature: "<b>99.99%</b> Uptime Guarantee",
+    bg: "",
+  },
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>2GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>SSH Access</b>",
+    bg: "bg-[#BBFFAA]",
   },
 ];
-
-const nodeStandard = [
+const cloudThikka = [
   {
-    title: "Backups & Storage",
-    description: [
-      {
-        title: "Unlimited",
-        subtitle: "nvme-SSD Storage",
-        icon: "/images/svgicons/i17.svg",
-      },
-      {
-        title: "Unlimited",
-        subtitle: "Bandwidth",
-        icon: "/images/svgicons/i5.svg",
-      },
-      {
-        title: "Daily",
-        subtitle: "Backups",
-        icon: "/images/svgicons/i4.svg",
-      },
-    ],
+    feature: "<b>1</b> Website",
+    bg: "",
   },
   {
-    title: "Database Support",
-    description: [
-      {
-        title: "30 MySQL",
-        subtitle: "Databases",
-        icon: "/images/svgicons/i18.svg",
-      },
-    ],
-  },
-
-  {
-    title: "Emails",
-    description: [
-      {
-        title: "50",
-        subtitle: "E-mail Accounts",
-        icon: "/images/svgicons/i21.svg",
-      },
-    ],
+    feature: "<b>5GB</b> nvme-SSD Storage",
+    bg: "",
   },
   {
-    title: "Tools",
-    description: [
-      {
-        title: "GIT",
-        subtitle: "Access",
-        icon: "/images/svgicons/Git.svg",
-      },
-
-      {
-        title: "SSH",
-        subtitle: "Access",
-        icon: "/images/svgicons/i22.svg",
-      },
-      {
-        title: "Website ",
-        subtitle: "Builder",
-        icon: "/images/svgicons/i13.svg",
-      },
-    ],
+    feature: "<b>Unlimited</b> Bandwidth",
+    bg: "",
   },
-
   {
-    title: "Free",
-    description: [
-      {
-        title: "No",
-        subtitle: "Free Domain",
-        icon: "/images/svgicons/i13.svg",
-      },
-      {
-        title: "Free",
-        subtitle: "SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "Free",
-        subtitle: "Website Migration",
-        icon: "/images/svgicons/i7.svg",
-      },
-    ],
+    feature: "<b>Weekly Backups</b>",
+    bg: "",
   },
-
   {
-    title: "Others",
-    description: [
-      {
-        title: "24/7",
-        subtitle: "Support",
-        icon: "/images/svgicons/i23.svg",
-      },
-      {
-        title: "Multiple",
-        subtitle: "Data Centers",
-        icon: "/images/svgicons/dataCenter.svg",
-      },
-      {
-        title: "99.99%",
-        subtitle: "Uptime Guarantee",
-        icon: "/images/svgicons/uptime.svg",
-      },
-      {
-        title: "5",
-        subtitle: "Website",
-        icon: "/images/svgicons/i13.svg",
-      },
-      {
-        title: "Anycast ",
-        subtitle: "Nameservers",
-        icon: "/images/svgicons/i13.svg",
-      },
-    ],
+    feature: "<b>10</b> MySQL Databases",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> SSL",
+    bg: "",
+  },
+  {
+    feature: "<b>10</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>cPanel + 1 Click Installer</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>PHP, NodeJS & Python</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Single</b> Data Centers",
+    bg: "",
+  },
+  {
+    feature: "<b>99.99%</b> Uptime Guarantee",
+    bg: "",
+  },
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>2GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
   },
 ];
-
-const nodeAdvanced = [
+const cloudBabaal = [
   {
-    title: "Backups & Storage",
-    description: [
-      {
-        title: "Unlimited",
-        subtitle: "nvme-SSD Storage",
-        icon: "/images/svgicons/i17.svg",
-      },
-      {
-        title: "Unlimited",
-        subtitle: "Bandwidth",
-        icon: "/images/svgicons/i5.svg",
-      },
-      {
-        title: "Daily",
-        subtitle: "Backups",
-        icon: "/images/svgicons/i4.svg",
-      },
-    ],
+    feature: "<b>Unlimited</b> Website",
+    bg: "",
   },
   {
-    title: "Database Support",
-    description: [
-      {
-        title: "Unlimited MySQL",
-        subtitle: "Databases",
-        icon: "/images/svgicons/i18.svg",
-      },
-    ],
-  },
-
-  {
-    title: "Emails",
-    description: [
-      {
-        title: "Unlimited",
-        subtitle: "E-mail Accounts",
-        icon: "/images/svgicons/i21.svg",
-      },
-    ],
+    feature: "<b>Unlimited</b> nvme-SSD Storage",
+    bg: "",
   },
   {
-    title: "Tools",
-    description: [
-      {
-        title: "GIT",
-        subtitle: "Access",
-        icon: "/images/svgicons/Git.svg",
-      },
-
-      {
-        title: "SSH",
-        subtitle: "Access",
-        icon: "/images/svgicons/i22.svg",
-      },
-      {
-        title: "Website ",
-        subtitle: "Builder",
-        icon: "/images/svgicons/i13.svg",
-      },
-    ],
+    feature: "<b>Unlimited</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>Daily Backups</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> MySQL Databases",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited Free</b> SSL",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>cPanel + 1 Click Installer</b>",
+    bg: "",
   },
 
   {
-    title: "Free",
-    description: [
-      {
-        title: "Free .COM/.NET/.ORG",
-        subtitle: "Domain",
-        icon: "/images/svgicons/i13.svg",
-      },
-      {
-        title: "Free",
-        subtitle: "SSL",
-        icon: "/images/svgicons/i2.svg",
-      },
-      {
-        title: "Free",
-        subtitle: "Website Migration",
-        icon: "/images/svgicons/i7.svg",
-      },
-    ],
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>PHP, NodeJS & Python</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple</b> Data Centers",
+    bg: "",
+  },
+  {
+    feature: "<b>99.99%</b> Uptime Guarantee",
+    bg: "",
   },
 
   {
-    title: "Others",
-    description: [
-      {
-        title: "24/7",
-        subtitle: "Support",
-        icon: "/images/svgicons/i23.svg",
-      },
-      {
-        title: "Multiple",
-        subtitle: "Data Centers",
-        icon: "/images/svgicons/dataCenter.svg",
-      },
-      {
-        title: "99.99%",
-        subtitle: "Uptime Guarantee",
-        icon: "/images/svgicons/uptime.svg",
-      },
-      {
-        title: "Unlimited",
-        subtitle: "Website",
-        icon: "/images/svgicons/i13.svg",
-      },
-      {
-        title: "Anycast ",
-        subtitle: "Nameservers",
-        icon: "/images/svgicons/i13.svg",
-      },
-    ],
+    divider: true,
+  },
+  {
+    feature: "<b>2GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Anycast Nameservers</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>SSH Access</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+];
+const cloudMazzako = [
+  {
+    feature: "<b>Unlimited</b> Website",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> nvme-SSD Storage",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>Daily Backups</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> MySQL Databases",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited Free</b> SSL",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>cPanel + 1 Click Installer</b>",
+    bg: "",
+  },
+
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>PHP, NodeJS & Python</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple</b> Data Centers",
+    bg: "",
+  },
+  {
+    feature: "<b>99.99%</b> Uptime Guarantee",
+    bg: "",
+  },
+
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>4GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Anycast Nameservers</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>SSH Access</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>1 Free Google Workspace Account</b>",
+    bg: "bg-[#BBFFAA]",
   },
 ];

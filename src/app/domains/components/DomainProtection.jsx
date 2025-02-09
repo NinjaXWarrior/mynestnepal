@@ -7,7 +7,7 @@ import Image from "next/image";
 
 export default function DomainPrivacy() {
   return (
-    <div className="container">
+    <div className="container my-14">
       <div className="text-center">
         <h2
           className={
@@ -25,8 +25,8 @@ export default function DomainPrivacy() {
           Hide your personal information, protect your domain and website.
         </p>
       </div>
-      <div className="bg-white py-16 px-6 md:px-20">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 items-center gap-10">
+      <div className="bg-white py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-10">
           <div className="xl:w-full text-left">
             <ul className="mt-6 space-y-2">
               {[

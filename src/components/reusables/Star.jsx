@@ -27,23 +27,21 @@ const Star = () => {
 
         <div className="hidden lg:block border-x-2 border-black h-auto my-8 "></div>
 
-        <div className=" grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 sm:gap-10 px-4 lg:pl-16 py-4 overflow-y-auto w-full snap-start scrollbar-hide">
+        <div className=" grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-10 px-4 lg:pl-16 py-4 overflow-y-auto w-full snap-start scrollbar-hide">
           {ratingData.map((item, index) => (
             <div key={index} className=" leading-4">
-           
               <Image
                 height={64}
-                width={180}
+                width={250}
                 alt="star"
                 src={`/images/zohocrm/${item.src}.svg`}
-                className="object-contain mb-2"
+                className="object-contain mb-2 !max-w-[200px] md:!max-w-[190px]"
               />
 
               {item.isTrustpilot ? (
                 <p
                   className={
-                    " text-sm leading-4 text-[#191919]  " +
-                    poppinsfont
+                    " text-sm leading-4 text-[#191919]  " + poppinsfont
                   }
                 >
                   TrustScore{" "}
@@ -54,9 +52,7 @@ const Star = () => {
                 </p>
               ) : (
                 <p
-                  className={
-                    " text-sm leading-4 text-[#123455]  " + dmsansfont
-                  }
+                  className={" text-sm leading-4 text-[#123455]  " + dmsansfont}
                 >
                   <b> {item.reviews}</b> Reviews | <b>{item.score}/5</b>
                 </p>

@@ -4,7 +4,7 @@ import SEOScript from "./components/SEOScript";
 import FAQS from "@/components/home/FAQS";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import Chat from "@/components/reusables/Chat";
+// import Chat from "@/components/reusables/Chat";
 import Guarantee from "@/components/reusables/Guarantee";
 import Neststandard from "@/components/reusables/Neststandard";
 import Star from "@/components/reusables/Star";
@@ -16,6 +16,8 @@ import Testimonials from "@/components/home/Testimonials";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Comparison from "./components/Comparison";
 import HostingPlans from "./components/HostingPlans";
+import Chat from "@/components/reusables/chat";
+import CompanyStats from "@/components/home/CompanyStats";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -78,6 +80,7 @@ function page() {
       <Testimonials />
       <Why />
       <FAQS />
+      <CompanyStats />
       <Footer />
     </>
   );
