@@ -66,7 +66,7 @@ export default async function page() {
       <Neststandard />
       <Workspace />
       <Guarantee />
-      <WebHostingBenefit title={"Benefits of WordPress Hosting"} />
+      <WebHostingBenefit title={"Benefits of Reseller Hosting"} />
       <Why />
       {/* <AfterHero />
       <HostingPlans />

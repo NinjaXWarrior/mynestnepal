@@ -19,6 +19,20 @@ import Comparison from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 
+
+import Chat from "@/components/reusables/Chat";
+import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
+import Guarantee from "@/components/reusables/Guarantee";
+import Neststandard from "@/components/reusables/Neststandard";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Plan from "./components/Plan";
+import Workspaces from "./components/Workspace";
+import Testimonials from "@/components/home/Testimonials";
+import Choose from "@/components/reusables/Choose";
+import NewHero from "./components/NewHero";
+
+
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -47,14 +61,27 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
-      <AfterHero />
+{/* 
+      <Hero /> */}
+     <NewHero />
+      <Star />
+      <Chat />
+      <Plan />
+      <Testimonials />
+     
+      <Choose />
+      <Neststandard />
+      <Workspaces />
+      <Guarantee />
+      <WebHostingBenefit title={"Benefits of Cloud Hosting"} />
+      <Why />
+      {/* <AfterHero />
       <HostingPlans />
       <BenefitsOfNepalVPS />
       <WeLoveHelping />
       <Comparison />
-      <WorldMap />
-      <div id="whynest">
+      <WorldMap /> */}
+      {/* <div id="whynest">
         <BenefitsHeader />
         <RightLeft
           subtitle="#1"
@@ -76,11 +103,11 @@ export default async function page() {
           alt="Experience peace of mind with our Nepal-based Virtual Private Server hosting. Your online security is our top priority. Benefit from reliable performance, local data protection, and a dedicated support team, ensuring your website stays secure and runs seamlessly in the heart of Nepal's hosting infrastructure."
           // iconsrc="/images/nepal-vps/rli2.png"
         />
-      </div>
-      <DomainSearch />
+      </div> */}
+      {/* <DomainSearch />
       <Benefits />
       <PeoplesChoice />
-      <StartJourney />
+      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

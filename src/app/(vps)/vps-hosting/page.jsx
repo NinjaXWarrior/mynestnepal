@@ -18,6 +18,17 @@ import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import WorldMap from "@/components/home/WorldMap";
 import BenefitsHeader from "./components/BenefitsHeader";
+import NewHero from "./components/NewHero"
+import Chat from "@/components/reusables/Chat";
+import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
+import Guarantee from "@/components/reusables/Guarantee";
+import Neststandard from "@/components/reusables/Neststandard";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Plan from "./components/Plan";
+import Workspaces from "./components/Workspace";
+import Testimonials from "@/components/home/Testimonials";
+import Choose from "@/components/reusables/Choose";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,14 +58,28 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
-      <AfterHero />
+      {/* <Hero /> */}
+      <NewHero />
+      <Star />
+      <Chat />
+      <Plan />
+      <Testimonials />
+      <Choose />
+     
+  
+      <Neststandard />
+      <Workspaces />
+      <Guarantee />
+      <WebHostingBenefit title={"Benefits of Cloud Hosting"} />
+      <Why />
+
+      {/* <AfterHero />
       <HostingPlans />
       <BenefitsOfVPS />
       <WeLoveHelping />
       <Comparison />
-      <WorldMap />
-      <div id="whynest">
+      <WorldMap /> */}
+      {/* <div id="whynest">
         <BenefitsHeader
           buttonTitle="Navigating The Perks"
           title1="VPS Hosting"
@@ -71,8 +96,8 @@ export default async function page() {
           alt="get the dedicated resources for the vps you buy from nest nepal"
           iconsrc="/images/vps/rli1.png"
         />
-      </div>
-      <LeftRight
+      </div> */}
+      {/* <LeftRight
         subtitle="Root Access"
         title="Your Server, Your Control"
         des="With VPS hosting, you have administrative access to the server, allowing you to have full control over your hosting environment and make customizations as needed."
@@ -85,7 +110,7 @@ export default async function page() {
       <DomainSearch />
       <OtherSimilar />
       <Benefits />
-      <PeoplesChoice />
+      <PeoplesChoice /> */}
       <FAQS />
       <Footer />
     </>
