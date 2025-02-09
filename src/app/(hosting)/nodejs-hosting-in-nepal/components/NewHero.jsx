@@ -149,7 +149,7 @@ function NewHero() {
             className=""
           />
         </div>
-        <div className="absolute left-14 bottom-12 bg-[#F8FFF8B2] rounded-lg p-4 hidden xl:flex items-center space-x-6 max-w-72 gradient-border">
+        <div className="absolute left-[88px] bottom-10 bg-[#F8FFF8B2] rounded-lg p-4 hidden xl:flex items-center space-x-6 max-w-72 gradient-border">
           <div className="object-contain px-1">
             <Image
               width={60}
@@ -168,14 +168,6 @@ function NewHero() {
               Schedule Now
             </button>
           </div>
-        </div>
-        <div className="absolute -top-[70px] -left-12">
-          <Image
-            src="/images/nodejs/js.svg"
-            alt="js"
-            width={125}
-            height={125}
-          />
         </div>
       </div>
     </div>
