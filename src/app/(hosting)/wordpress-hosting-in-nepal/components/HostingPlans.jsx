@@ -182,15 +182,15 @@ function HostingPlans() {
       >
         <div class="container mx-auto w-full">
           <div class="mx-auto flex flex-col gap-4 items-center">
-          <h2
+            <h2
               class={
                 "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
                 poppinsfont
               }
               id="plans"
             >
-              Choose your <span className="text-gradient">Wordpress Hosting</span>{" "}
-              plan !
+              Choose your{" "}
+              <span className="text-gradient">Wordpress Hosting</span> plan !
             </h2>
             <div
               class={
@@ -287,12 +287,7 @@ function HostingPlans() {
             <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
               <Slider {...settings} ref={ref}>
                 <EachPlans
-                  planTitle="Basic Plan"
-                  planBg="bg-gradient-to-l from-[#363698] to-[#6262B5]"
-                  priceColor="text-[#212121]"
-                  bgColor="bg-white"
                   productTitle="WordPress Basic"
-                  border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
                   productMoto="For a Seamless Start and Reliable Performance of Small Business Websites."
                   price={
                     billingCycle === "monthly"
@@ -301,15 +296,7 @@ function HostingPlans() {
                       ? updatedPrices["wordpress-basic"].annually
                       : updatedPrices["wordpress-basic"].triennially
                   }
-                  billedTitle={
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "tri-annually"
-                  }
                   billingCycle={billingCycle}
-                  duration="mo"
                   buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
@@ -317,6 +304,15 @@ function HostingPlans() {
                       ? "annually"
                       : "triennially"
                   }`}
+                  duration="mo"
+                  buttonName={"Buy Now"}
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "annually"
+                      ? "with a 1-yr term (50% Savings)"
+                      : "with a 3-yr term (70% Savings)"
+                  }
                 >
                   {wordpressBasic?.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
@@ -339,11 +335,6 @@ function HostingPlans() {
                 </EachPlans>
 
                 <EachPlans
-                  planTitle="Basic Standard"
-                  planBg="bg-gradient-to-l from-[#4545D6] to-[#3B3BD0]"
-                  priceColor="text-[#212121]"
-                  bgColor="bg-white"
-                  border="shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] border-[#F0F0F0]"
                   productTitle="WordPress Regular"
                   productMoto="For Growing Websites That Need Stability, Security, and Consistent Speed."
                   price={
@@ -353,15 +344,7 @@ function HostingPlans() {
                       ? updatedPrices["wordpress-regular"].annually
                       : updatedPrices["wordpress-regular"].triennially
                   }
-                  billedTitle={
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "tri-annually"
-                  }
                   billingCycle={billingCycle}
-                  duration="mo"
                   buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
@@ -369,6 +352,15 @@ function HostingPlans() {
                       ? "annually"
                       : "triennially"
                   }`}
+                  duration="mo"
+                  buttonName={"Buy Now"}
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "annually"
+                      ? "with a 1-yr term (50% Savings)"
+                      : "with a 3-yr term (70% Savings)"
+                  }
                 >
                   {wordpressRegular?.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
@@ -391,13 +383,9 @@ function HostingPlans() {
                 </EachPlans>
 
                 <EachPlans
-                  planTitle="Best Selling"
-                  planBg="bg-gradient-to-r from-[#499636] to-[#1E9001]"
-                  priceColor="text-primaryBlue"
-                  bgColor="bg-white"
                   productTitle="WordPress Ideal"
-                  border=" shadow-[0_3px_10px_rgb(0,0,0,0.2)] border-[#1818B3] "
                   productMoto="For High-Performance Websites Requiring Speed, Security, and Scalability."
+                  featured={true}
                   price={
                     billingCycle === "monthly"
                       ? updatedPrices["wordpress-ideal"].monthly
@@ -405,15 +393,7 @@ function HostingPlans() {
                       ? updatedPrices["wordpress-ideal"].annually
                       : updatedPrices["wordpress-ideal"].triennially
                   }
-                  billedTitle={
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "tri-annually"
-                  }
                   billingCycle={billingCycle}
-                  duration="mo"
                   buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
@@ -421,6 +401,15 @@ function HostingPlans() {
                       ? "annually"
                       : "triennially"
                   }`}
+                  duration="mo"
+                  buttonName={"Buy Now"}
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "annually"
+                      ? "with a 1-yr term (50% Savings)"
+                      : "with a 3-yr term (70% Savings)"
+                  }
                 >
                   {wordpressIdeal?.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
@@ -442,12 +431,7 @@ function HostingPlans() {
                   ))}
                 </EachPlans>
                 <EachPlans
-                  planTitle="Best Selling"
-                  planBg="bg-gradient-to-r from-[#499636] to-[#1E9001]"
-                  priceColor="text-primaryBlue"
-                  bgColor="bg-white"
                   productTitle="WordPress Ultimate"
-                  border=" shadow-[0_3px_10px_rgb(0,0,0,0.2)] border-[#1818B3] "
                   productMoto="For the Optimal Performance of eCommerce Sites with High Loads."
                   price={
                     billingCycle === "monthly"
@@ -456,15 +440,7 @@ function HostingPlans() {
                       ? updatedPrices["wordpress-ideal"].annually
                       : updatedPrices["wordpress-ideal"].triennially
                   }
-                  billedTitle={
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "tri-annually"
-                  }
                   billingCycle={billingCycle}
-                  duration="mo"
                   buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
@@ -472,6 +448,15 @@ function HostingPlans() {
                       ? "annually"
                       : "triennially"
                   }`}
+                  duration="mo"
+                  buttonName={"Buy Now"}
+                  savings={
+                    billingCycle === "monthly"
+                      ? "with a 1-mo term (No Savings)"
+                      : billingCycle === "annually"
+                      ? "with a 1-yr term (50% Savings)"
+                      : "with a 3-yr term (70% Savings)"
+                  }
                 >
                   {wordpressUltimate?.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">

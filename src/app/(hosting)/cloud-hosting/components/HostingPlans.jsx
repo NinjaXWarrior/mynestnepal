@@ -21,14 +21,15 @@ import { dmsansfont } from "@/components/font/dmsans";
 
 function HostingPlans() {
   const searchParams = useSearchParams();
-  const refFrom = searchParams.get("offer");
-  const plans = searchParams.get("plans");
+  // const refFrom = searchParams.get("offer");
 
-  // const refFrom = "none";
+  const refFrom = "none";
 
-  const activeOffer = "nestraksha";
+  const activeOffer = "nestnew81";
 
   const [billingCycle, setBillingCycle] = useState("triennially");
+
+  const reference = useRef(null);
 
   const [updatedPrices, setUpdatedPrices] = useState({
     "cloud-thikka": {
@@ -46,6 +47,11 @@ function HostingPlans() {
       annually: 0,
       triennially: 0,
     },
+    "cloud-mazzako": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    },
   });
 
   var settings = {
@@ -53,7 +59,7 @@ function HostingPlans() {
     dotsClass: "custom-dots",
     infinite: false,
     speed: 500,
-    slidesToShow: 3,
+    slidesToShow: 4,
     slidesToScroll: 1,
     autoplay: false,
     autoplaySpeed: 5000,
@@ -95,6 +101,10 @@ function HostingPlans() {
           display: flex !important;
           .slick-slide {
             height: inherit !important;
+            color: #393939 !important;
+          }
+          .slick-slide > div:first-child {
+            height: 100% !important;
           }
         }
       }
@@ -182,12 +192,31 @@ function HostingPlans() {
     getPrices();
   }, []);
 
+  const modifiedCloudBabaal = cloudBabaal.map((item) => {
+    if (item.title === "Free") {
+      return {
+        ...item,
+        description: item.description.map((desc) => {
+          if (billingCycle === "monthly" && desc.subtitle === "Domain") {
+            return {
+              ...desc,
+              title: "No",
+              subtitle: "Free Domain",
+            };
+          }
+          return desc;
+        }),
+      };
+    }
+    return item;
+  });
+
   return (
     <>
-      <section class="px-6  mt-16 flex justify-between items-start">
+      <section ref={reference} class="mt-16 flex justify-between items-start">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <h2
+          <h2
               class={
                 "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
                 poppinsfont
@@ -331,16 +360,76 @@ function HostingPlans() {
                   <>
                     {cloudThikka?.map((item, index) => (
                       <ul key={index} className="space-y-1 mt-4">
-                        <li className="flex items-center justify-start gap-1">
-                          <Check size={18} color="#00A871" strokeWidth={2} />
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
 
-                          <div
-                            className={cn(item.bg, "text-sm", dmsansfont)}
-                            dangerouslySetInnerHTML={{
-                              __html: item.feature,
-                            }}
-                          ></div>
-                        </li>
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </>
+                </EachPlans>
+                <EachPlans
+                  productTitle="Cloud Ramro"
+                  productMoto="Transform Your Business with Cloud Power"
+                  offer={refFrom === activeOffer ? "active" : "inactive"}
+                  price={
+                    billingCycle === "monthly"
+                      ? updatedPrices["cloud-ramro"].monthly
+                      : billingCycle === "annually"
+                      ? updatedPrices["cloud-ramro"].annually
+                      : updatedPrices["cloud-ramro"].triennially
+                  }
+                  billingCycle={billingCycle}
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=${
+                    billingCycle === "monthly"
+                      ? "monthly"
+                      : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  duration="mo"
+                  buttonName={"Buy Now"}
+                  savings={
+                    billingCycle === "monthly"
+                      ? refFrom === activeOffer
+                        ? "with a 1-mo term (10% Savings)"
+                        : "with a 1-mo term (No Savings)"
+                      : billingCycle === "annually"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                      ? "with a 3-yr term (80% Savings)"
+                      : "with a 3-yr term (70% Savings)"
+                  }
+                >
+                  <>
+                    {cloudRamro?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
                       </ul>
                     ))}
                   </>
@@ -383,32 +472,36 @@ function HostingPlans() {
                 >
                   {cloudBabaal?.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
-                      <li className="flex items-center justify-start gap-1">
-                        <Check size={18} color="#00A871" strokeWidth={2} />
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
 
-                        <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
-                          dangerouslySetInnerHTML={{
-                            __html: item.feature,
-                          }}
-                        ></div>
-                      </li>
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
                     </ul>
                   ))}
                 </EachPlans>
                 <EachPlans
-                  productTitle="Cloud Ramro"
-                  productMoto="Transform Your Business with Cloud Power"
+                  productTitle="Cloud Mazzako"
+                  productMoto="Unleash Business Potential with Cloud Hosting"
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   price={
                     billingCycle === "monthly"
-                      ? updatedPrices["cloud-ramro"].monthly
+                      ? updatedPrices["cloud-mazzako"].monthly
                       : billingCycle === "annually"
-                      ? updatedPrices["cloud-ramro"].annually
-                      : updatedPrices["cloud-ramro"].triennially
+                      ? updatedPrices["cloud-mazzako"].annually
+                      : updatedPrices["cloud-mazzako"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-mazzako&billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
@@ -431,9 +524,11 @@ function HostingPlans() {
                       : "with a 3-yr term (70% Savings)"
                   }
                 >
-                  <>
-                  {cloudRamro?.map((item, index) => (
-                      <ul key={index} className="space-y-1 mt-4">
+                  {cloudMazzako?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
                         <li className="flex items-center justify-start gap-1">
                           <Check size={18} color="#00A871" strokeWidth={2} />
 
@@ -444,9 +539,9 @@ function HostingPlans() {
                             }}
                           ></div>
                         </li>
-                      </ul>
-                    ))}
-                  </>
+                      )}
+                    </ul>
+                  ))}
                 </EachPlans>
               </Slider>
             </SliderWrap>
@@ -460,205 +555,11 @@ function HostingPlans() {
 
 export default HostingPlans;
 
-const cloudThikka = [
-  {
-    feature: "<b>5GB</b> nvme-SSD Storage",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Bandwidth",
-    bg: "",
-  },
-  {
-    feature: "<b>Daily Backups</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>10</b> MySQL Databases",
-    bg: "",
-  },
-  {
-    feature: "<b>Immunify 360</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free SSL</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>IP Blocker</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>10</b> E-mail Accounts",
-    bg: "",
-  },
-  {
-    feature: "<b>GIT Access</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>cPanel + 1 Click Installer</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>SSH Access</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Managed WordPress</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Multiple PHP Versions</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>PHP</b> Support",
-    bg: "",
-  },
-  {
-    feature: "<b>NodeJS</b> Support",
-    bg: "",
-  },
-  {
-    feature: "<b>Python</b> Support",
-    bg: "",
-  },
-  {
-    feature: "<b>No Free Domain</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free SSL</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free</b> Website Migration",
-    bg: "",
-  },
-  {
-    feature: "<b>24/7</b> Support",
-    bg: "",
-  },
-  {
-    feature: "<b>Single</b> Data Center",
-    bg: "",
-  },
-  {
-    feature: "<b>99.99%</b> Uptime Guarantee",
-    bg: "",
-  },
-  {
-    feature: "<b>1</b> Website",
-    bg: "",
-  },
-  {
-    feature: "<b>Anycast Nameservers</b>",
-    bg: "",
-  },
-];
-
-const cloudBabaal = [
-  {
-    feature: "<b>Unlimited</b> nvme-SSD Storage",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Bandwidth",
-    bg: "",
-  },
-  {
-    feature: "<b>Daily Backups</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> MySQL Databases",
-    bg: "",
-  },
-  {
-    feature: "<b>Immunify 360</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free SSL</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>IP Blocker</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> E-mail Accounts",
-    bg: "",
-  },
-  {
-    feature: "<b>GIT Access</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>cPanel + 1 Click Installer</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>SSH Access</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Managed WordPress</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Multiple PHP Versions</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>PHP</b> Support",
-    bg: "",
-  },
-  {
-    feature: "<b>NodeJS</b> Support",
-    bg: "",
-  },
-  {
-    feature: "<b>Python</b> Support",
-    bg: "",
-  },
-  {
-    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free SSL</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free</b> Website Migration",
-    bg: "",
-  },
-  {
-    feature: "<b>24/7</b> Support",
-    bg: "",
-  },
-  {
-    feature: "<b>Multiple</b> Data Centers",
-    bg: "",
-  },
-  {
-    feature: "<b>99.99%</b> Uptime Guarantee",
-    bg: "",
-  },
-  {
-    feature: "<b>Unlimited</b> Website",
-    bg: "",
-  },
-  {
-    feature: "<b>Anycast Nameservers</b>",
-    bg: "",
-  },
-];
-
 const cloudRamro = [
+  {
+    feature: "<b>5</b> Website",
+    bg: "",
+  },
   {
     feature: "<b>Unlimited</b> nvme-SSD Storage",
     bg: "",
@@ -676,15 +577,7 @@ const cloudRamro = [
     bg: "",
   },
   {
-    feature: "<b>Immunify 360</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>Free SSL</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>IP Blocker</b>",
+    feature: "<b>Unlimited Free</b> SSL",
     bg: "",
   },
   {
@@ -692,15 +585,7 @@ const cloudRamro = [
     bg: "",
   },
   {
-    feature: "<b>GIT Access</b>",
-    bg: "",
-  },
-  {
     feature: "<b>cPanel + 1 Click Installer</b>",
-    bg: "",
-  },
-  {
-    feature: "<b>SSH Access</b>",
     bg: "",
   },
   {
@@ -712,23 +597,150 @@ const cloudRamro = [
     bg: "",
   },
   {
-    feature: "<b>PHP</b> Support",
+    feature: "<b>PHP, NodeJS & Python</b> Support",
     bg: "",
   },
   {
-    feature: "<b>NodeJS</b> Support",
+    feature: "<b>Free</b> Website Migration",
     bg: "",
   },
   {
-    feature: "<b>Python</b> Support",
+    feature: "<b>24/7</b> Support",
     bg: "",
   },
   {
-    feature: "<b>No Free Domain</b>",
+    feature: "<b>Single</b> Data Centers",
     bg: "",
   },
   {
-    feature: "<b>Free SSL</b>",
+    feature: "<b>99.99%</b> Uptime Guarantee",
+    bg: "",
+  },
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>2GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>SSH Access</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+];
+const cloudThikka = [
+  {
+    feature: "<b>1</b> Website",
+    bg: "",
+  },
+  {
+    feature: "<b>5GB</b> nvme-SSD Storage",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>Weekly Backups</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>10</b> MySQL Databases",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> SSL",
+    bg: "",
+  },
+  {
+    feature: "<b>10</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>cPanel + 1 Click Installer</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>PHP, NodeJS & Python</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Single</b> Data Centers",
+    bg: "",
+  },
+  {
+    feature: "<b>99.99%</b> Uptime Guarantee",
+    bg: "",
+  },
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>2GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+];
+const cloudBabaal = [
+  {
+    feature: "<b>Unlimited</b> Website",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> nvme-SSD Storage",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>Daily Backups</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> MySQL Databases",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited Free</b> SSL",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>cPanel + 1 Click Installer</b>",
+    bg: "",
+  },
+
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>PHP, NodeJS & Python</b> Support",
     bg: "",
   },
   {
@@ -747,13 +759,111 @@ const cloudRamro = [
     feature: "<b>99.99%</b> Uptime Guarantee",
     bg: "",
   },
+
   {
-    feature: "<b>5</b> Websites",
-    bg: "",
+    divider: true,
+  },
+  {
+    feature: "<b>2GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
+    bg: "bg-[#BBFFAA]",
   },
   {
     feature: "<b>Anycast Nameservers</b>",
-    bg: "",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>SSH Access</b>",
+    bg: "bg-[#BBFFAA]",
   },
 ];
+const cloudMazzako = [
+  {
+    feature: "<b>Unlimited</b> Website",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> nvme-SSD Storage",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>Daily Backups</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> MySQL Databases",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited Free</b> SSL",
+    bg: "",
+  },
+  {
+    feature: "<b>Unlimited</b> E-mail Accounts",
+    bg: "",
+  },
+  {
+    feature: "<b>cPanel + 1 Click Installer</b>",
+    bg: "",
+  },
 
+  {
+    feature: "<b>Managed WordPress</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple PHP Versions</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>PHP, NodeJS & Python</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Free</b> Website Migration",
+    bg: "",
+  },
+  {
+    feature: "<b>24/7</b> Support",
+    bg: "",
+  },
+  {
+    feature: "<b>Multiple</b> Data Centers",
+    bg: "",
+  },
+  {
+    feature: "<b>99.99%</b> Uptime Guarantee",
+    bg: "",
+  },
+
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>4GB LVE RAM</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Anycast Nameservers</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>SSH Access</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>1 Free Google Workspace Account</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+];

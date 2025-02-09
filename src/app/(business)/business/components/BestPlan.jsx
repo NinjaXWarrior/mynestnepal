@@ -33,7 +33,7 @@ const BestPlan = () => {
 
       <div
         id="plans"
-        className="bg-[#F1F1FF] py-10 h-full xl:h-[760px] flex items-start justify-center overflow-hidden"
+        className="bg-[#F1F1FF] py-10 h-full xl:h-[760px] flex items-start justify-center overflow-hidden my-12"
       >
         <div className="container">
           <div className="w-full flex md:items-center md:justify-center items-start justify-center flex-col">

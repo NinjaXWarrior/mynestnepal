@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { useMemo, useEffect, useState } from "react";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 
@@ -19,7 +18,6 @@ import {
 } from "@/utils/date.util";
 
 import ComparisonHeader from "./ComparisonHeader";
-import { schoolbellFont } from "@/components/font/schoolbell";
 
 function Comparision() {
   const [planData, setPlanData] = useState([
@@ -33,20 +31,24 @@ function Comparision() {
       planLink:
         "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic",
       feaures: [
-        "London",
+        "Basic",
+        "Single",
+        "Unlimited",
+        "Weekly",
+        "3",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "Single",
+        "✓",
+        "✓",
+        "-",
         "2 GB",
-        "2 vCPU",
-        "Unlimited",
-        "1",
-        "Unlimited",
-        "Unlimited",
-        "Unlimited",
-        "Unlimited",
+        "1,00,000",
         "✓",
-        "✓",
-        "✓",
-        "✓",
-        "✓",
+        "-",
       ],
     },
     {
@@ -59,18 +61,52 @@ function Comparision() {
       planLink:
         "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-regular",
       feaures: [
-        "London",
-        "4 GB",
-        "3 vCPU",
-        "Unlimited",
+        "Standard",
         "3",
         "Unlimited",
-        "Unlimited",
-        "Unlimited",
-        "Unlimited",
+        "Daily",
+        "5",
         "✓",
         "✓",
         "✓",
+        "✓",
+        "✓",
+        "Single",
+        "✓",
+        "✓",
+        "✓",
+        "4 GB",
+        "2,50,000",
+        "✓",
+        "-",
+      ],
+    },
+    {
+      planName: "WordPress Ideal",
+      price: {
+        monthly: 0,
+        annually: 0,
+        triennially: 0,
+      },
+      planLink:
+        "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-ideal",
+      feaures: [
+        "Standard",
+        "Unlimited",
+        "Unlimited",
+        "Daily",
+        "10",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "Multiple",
+        "✓",
+        "✓",
+        "✓",
+        "6 GB",
+        "5,00,000",
         "✓",
         "✓",
       ],
@@ -85,18 +121,22 @@ function Comparision() {
       planLink:
         "https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-ideal",
       feaures: [
-        "London",
-        "6 GB",
-        "4 vCPU",
+        "Boosted",
         "Unlimited",
         "Unlimited",
-        "Unlimited",
-        "Unlimited",
-        "Unlimited",
+        "Daily",
         "Unlimited",
         "✓",
         "✓",
         "✓",
+        "✓",
+        "✓",
+        "Multiple",
+        "✓",
+        "✓",
+        "✓",
+        "8 GB",
+        "Unlimited",
         "✓",
         "✓",
       ],
@@ -110,20 +150,24 @@ function Comparision() {
   });
 
   const features = [
+    "Performance",
+    "Websites",
+    "Bandwidth & Storage",
+    "Backups",
+    "E-Mail Accounts",
+    "DA Control Panel",
+    "Managed WordPress",
+    "Multiple PHP Versions",
+    "Free Website Migration",
+    "24/7 Uptime & 99.99% Uptime",
     "Data Center",
-    "Physical RAM",
-    "CPU Cores",
-    "SSD Storage",
-    "Number of Websites",
-    "Bandwidth",
-    "Database",
-    "Email Account",
-    "Quota Per Email Account",
-    "Free SSL",
-    "Litespeed Webserver",
-    "Free Migration",
     "WP Cache Optimization",
-    "Daily Automated Backups",
+    "LiteSpeed Enabled Servers",
+    "LSCache",
+    "LVE RAM",
+    "File Limit",
+    "Free SSL Certificate",
+    "Free .COM/.NET/.ORG Domain",
   ];
 
   useEffect(() => {
@@ -152,6 +196,7 @@ function Comparision() {
             },
             prev[1],
             prev[2],
+            prev[3],
           ]);
         } else if (item.slug === "wordpress-regular") {
           setPlanData((prev) => [
@@ -165,6 +210,7 @@ function Comparision() {
               },
             },
             prev[2],
+            prev[3],
           ]);
         } else if (item.slug === "wordpress-ideal") {
           setPlanData((prev) => [
@@ -172,6 +218,21 @@ function Comparision() {
             prev[1],
             {
               ...prev[2],
+              price: {
+                monthly: item.pricing.NPR.monthly,
+                annually: item.pricing.NPR.annually,
+                triennially: item.pricing.NPR.triennially,
+              },
+            },
+            prev[3],
+          ]);
+        } else if (item.slug === "wordpress-ideal") {
+          setPlanData((prev) => [
+            prev[0],
+            prev[1],
+            prev[2],
+            {
+              ...prev[3],
               price: {
                 monthly: item.pricing.NPR.monthly,
                 annually: item.pricing.NPR.annually,
@@ -188,76 +249,6 @@ function Comparision() {
   return (
     <div className="container pb-10">
       <ComparisonHeader />
-      <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
-        <div
-          className={
-            "flex bg-[#F4F4F4] rounded-[2px] sm:rounded-[110px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-            poppinsfont
-          }
-        >
-          <div
-            className={
-              billingCycle === "monthly"
-                ? "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-            }
-            onClick={() => setBillingCycle("monthly")}
-          >
-            Monthly
-          </div>
-          <div
-            className={
-              billingCycle === "annually"
-                ? "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-            }
-            onClick={() => setBillingCycle("annually")}
-          >
-            Annually
-          </div>
-          <div
-            className={
-              billingCycle === "triennially"
-                ? "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-            }
-            onClick={() => setBillingCycle("triennially")}
-          >
-            Tri-annually
-          </div>
-          <div>
-            <Image
-              src="/images/other/bestdeal.png"
-              width={100}
-              height={20}
-              className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px] sm:hidden"
-              alt="70% off"
-            />
-            <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1] sm:hidden">
-              70% off{" "}
-            </div>
-            <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0 sm:hidden">
-              70% off
-            </div>
-
-            <Image
-              src="/images/other/arrow.png"
-              width={70}
-              height={40}
-              className="hidden sm:block absolute top-[10px] -right-[60px] sm:-right-[65px] h-[30px] sm:h-[40px] object-contain"
-              alt="70% off"
-            />
-            <div
-              className={
-                `hidden sm:block  absolute top-0 -right-[140px] sm:-right-[175px] h-[40px] object-contain text-[#707070] sm:text-[18px] ` +
-                schoolbellFont
-              }
-            >
-              Flat 70% off on <br /> Tri-annually Plan
-            </div>
-          </div>
-        </div>
-      </div>
       <div className="mt-16 flex flex-col">
         <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
           <div className="flex flex-col">

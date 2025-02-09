@@ -54,16 +54,18 @@ export default async function page() {
       <SEOScript />
       <SEOSchema />
       {/* <Hero /> */}
-      <NewHero/>
+      <NewHero />
       <Star />
+      <BestPlan />
+      <WebHostingInNepal />
       <Chat />
-   
+
       <Testimonials />
       <Plan />
       <Neststandard />
       <Workspace />
-      <Guarantee />
-      <WebHostingBenefit title={"Benefits of WordPress Hosting"} />
+      {/* <Guarantee /> */}
+      {/* <WebHostingBenefit title={"Benefits of WordPress Hosting"} /> */}
       <Why />
       {/* <CustomerHappiness />
       <WhatWeDo />

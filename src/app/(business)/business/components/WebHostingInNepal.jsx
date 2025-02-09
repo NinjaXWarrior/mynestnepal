@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 import { poppinsfont } from "@/components/font/poppins";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import "./NewHero.css";
 
 function WebHostingInNepal() {
   return (
@@ -10,28 +10,27 @@ function WebHostingInNepal() {
         <div className="relative">
           <h2
             class={
-              "text-center font-[700] text-4xl md:text-5xl text-[#242424] leading-[42px] md:leading-[72px] max-w-[650px] " +
-              sourceserifprofont
+              "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 max-w-[650px] leading-[42px] md:leading-[72px] " +
+              poppinsfont
             }
           >
             How will Nest Nepal Help you{" "}
-            <span className="text-primaryBlue">Grow</span> your{" "}
-            <span className="text-primaryBlue">Business ?</span>
+            <span className="text-gradient">Grow</span> your{" "}
+            <span className="text-gradient">Business ?</span>
           </h2>
           <Image
             src={"/images/business/stroke.png"}
             width={200}
             height={200}
             alt="stroke"
-            className="absolute m-auto -bottom-6 left-56 right-0 hidden md:block"
+            className="absolute m-auto -bottom-6 right-12 hidden md:block"
           />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 w-full gap-8 mt-16">
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
-              poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -53,8 +52,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
-              poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -76,8 +74,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
-              poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -98,13 +95,12 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
-              poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
-              <Image src="/images/hero/wh6.png" alt="" height={52} width={52} />
+              <Image src="/images/hero/wh6.png" alt="" height={72} width={72} />
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
@@ -121,8 +117,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
-              poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -143,8 +138,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " +
-              poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
