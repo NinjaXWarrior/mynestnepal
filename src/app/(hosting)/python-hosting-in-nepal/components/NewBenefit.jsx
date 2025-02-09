@@ -5,11 +5,11 @@ import Image from "next/image";
 
 function NewBenefit() {
   return (
-    <div className="container">
-      <div className="py-10 ">
+    <div className="container my-14">
+      <div>
         <div className="text-center">
           <h1
-            className={"text-4xl font-[700] leading-[48px]  " + montserratfont}
+            className={"text-4xl font-[700] leading-[48px] " + montserratfont}
           >
             Benefits of Python Hosting
           </h1>
@@ -24,22 +24,14 @@ function NewBenefit() {
           </p>
         </div>
 
-        <div className="grid grid-cols-3 gap-6 mt-10">
-          <div className="bg-[#A8D1E7] rounded-2xl  row-span-2">
-            <div className="px-6 py-4">
-              <h2
-                className={
-                  "text-base leading-5 text-white font-semibold  " + poppinsfont
-                }
-              >
+        <div className="grid md:grid-cols-3 gap-6 mt-12">
+          <div className="bg-[#A8D1E7] rounded-2xl row-span-2 overflow-hidden">
+            <div className="p-6">
+              <h2 className={"text-2xl font-semibold " + poppinsfont}>
                 Real time collaboration
               </h2>
-              <p
-                className={
-                  "text-white text-xs leading-4 max-w-36 pt-2 " + dmsansfont
-                }
-              >
-                Seamless teamwork with instant updates
+              <p className={"text-[#252222] mt-1 " + dmsansfont}>
+                Seamless Teamwork with Instant Updates
               </p>
             </div>
             <div className="flex items-center justify-start">
@@ -52,34 +44,32 @@ function NewBenefit() {
             </div>
           </div>
 
-          <div className="bg-[#B3DBD8]  rounded-lg ">
-            <div className="bg-[#B3DBD8] rounded-lg p-6 w-full h-full px-10">
-              <h2
-                className={"text-xl font-semibold text-white  " + poppinsfont}
-              >
+          <div className="bg-[#B3DBD8] rounded-2xl overflow-hidden">
+            <div className="p-6">
+              <h2 className={"text-2xl font-semibold " + poppinsfont}>
                 Community Support
               </h2>
-              <p className={"text-white  pt-5 " + dmsansfont}>
+              <p className={"text-[#252222] mt-1 " + dmsansfont}>
                 Avoid launching unapproved content
               </p>
+            </div>
 
-              <div className="flex  justify-center h-full">
-                <Image
-                  width={500}
-                  height={182}
-                  src="/images/python/convo.svg"
-                  alt="conversation"
-                />
-              </div>
+            <div className="flex  justify-center h-full">
+              <Image
+                width={500}
+                height={182}
+                src="/images/python/convo.svg"
+                alt="conversation"
+              />
             </div>
           </div>
 
-          <div className="bg-[#FEE5E0] overflow-hidden  rounded-2xl ">
-            <div className="p-6 ">
-              <h2 className={"text-xl font-semibold " + poppinsfont}>
+          <div className="bg-[#FEE5E0] overflow-hidden rounded-2xl">
+            <div className="p-6">
+              <h2 className={"text-2xl font-semibold " + poppinsfont}>
                 Staging
               </h2>
-              <p className={"text-[#252222]" + dmsansfont}>
+              <p className={"text-[#252222] mt-1 " + dmsansfont}>
                 Avoid launching unapproved content
               </p>
             </div>
@@ -93,12 +83,16 @@ function NewBenefit() {
             </div>
           </div>
 
-          <div className="bg-white p-6 rounded-2xl shadow-md overflow-hidden">
-            <h2 className="text-xl font-semibold">Version Control</h2>
-            <p className="text-gray-600">
-              Each deploy gets its own unique link. Rollback to any previous
-              deploy in seconds.
-            </p>
+          <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
+            <div className="p-6">
+              <h2 className={"text-2xl font-semibold " + poppinsfont}>
+                Version Control
+              </h2>
+              <p className={"text-[#252222] mt-1 " + dmsansfont}>
+                Each deploy gets its own unique link. Rollback to any previous
+                deploy in seconds.
+              </p>
+            </div>
             <div className="flex justify-center items-center h-full">
               <Image
                 src="/images/python/version.svg"
@@ -109,12 +103,14 @@ function NewBenefit() {
             </div>
           </div>
 
-          <div className="bg-[url('/images/python/pinkbg.png')] bg-center bg-cover  ">
+          <div className="bg-[url('/images/python/pinkbg.png')] bg-center bg-cover rounded-2xl overflow-hidden min-h-[400px]">
             <div className="p-6">
-            <h2 className={"text-2xl text-white font-[600]  " + poppinsfont}>
-              Scalability
-            </h2>
-            <p className="text-white">Pages optimized for fast performance.</p>
+              <h2 className={"text-2xl font-semibold " + poppinsfont}>
+                Scalability
+              </h2>
+              <p className={"text-[#252222] mt-1 " + dmsansfont}>
+                Pages optimized for fast performance.
+              </p>
             </div>
           </div>
         </div>

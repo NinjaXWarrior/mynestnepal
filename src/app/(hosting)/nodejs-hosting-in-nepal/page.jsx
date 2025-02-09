@@ -26,6 +26,7 @@ import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Workspace from "./components/Workspace";
 import Testimonials from "@/components/home/Testimonials";
+import NewBenefit from "./components/NewBenefit";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -60,12 +61,13 @@ export default async function page() {
       <HostingPlans />
       <Plan />
       <Chat />
+      <Comparison />
       {/* <Scroll /> */}
-      <Testimonials />
       <Workspace />
       <Guarantee />
       {/* <Neststandard /> */}
-      <WebHostingBenefit title={"Benefits of NodeJS Hosting"} />
+      <NewBenefit title={"Benefits of NodeJS Hosting"} />
+      <Testimonials />
       <Why />
       {/* <AfterHero />
       <HostingPlans />

@@ -11,7 +11,7 @@ function NewHero() {
   return (
     <div className="grid xl:grid-cols-2 relative container w-full">
       <div className="grid w-full justify-start">
-        <div className="flex flex-col justify-center ">
+        <div className="flex flex-col justify-center">
           <div className="pb-5 font-medium leading-4 text-xs">
             <span
               className={
@@ -149,24 +149,22 @@ function NewHero() {
             className=""
           />
         </div>
-        <div className="absolute left-[45%] top-[71%] bg-[#D8F0FF] rounded-lg p-6 hidden xl:flex items-center space-x-3 max-w-80 border border-[#BCDEFD]">
-          <div className="">
-            <div className="object-contain px-1">
-              <Image
-                width={73}
-                height={73}
-                src="/images/python/bluecall.svg"
-                alt="phone"
-              />
-            </div>
+        <div className="absolute right-16 bottom-10 bg-[#D8F0FF] rounded-lg p-4 hidden xl:flex items-center space-x-6 max-w-96 border border-[#BCDEFD]">
+          <div className="object-contain px-1">
+            <Image
+              width={60}
+              height={60}
+              src="/images/python/bluecall.svg"
+              alt="phone"
+            />
           </div>
 
           <div className={"flex-1 " + dmsansfont}>
-            <h2 className="text-sm font-bold">Book appointment</h2>
-            <p className="text-[10.7px] font-medium my-2 text-[#393939]">
-              Speak with our experts about your goals
+            <h2 className="text-sm font-bold">Book Appointment</h2>
+            <p className="text-[12px] font-medium mt-2 mb-3 text-[#393939]">
+              Speak with our experts about your goals.
             </p>
-            <button className="bg-[#2682D2] text-white font-semibold px-4 py-2 rounded-sm text-xs hover:scale-[1.03] transition-all duration-300 ease-in-out">
+            <button className="bg-[#2682D2] text-white font-[500] px-4 py-2 rounded-sm text-xs hover:bg-yellow-600 transition duration-300">
               Schedule Now
             </button>
           </div>
