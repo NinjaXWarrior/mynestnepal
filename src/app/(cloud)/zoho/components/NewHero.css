@@ -1,13 +1,10 @@
-.text-container {
-  background: linear-gradient(to right, #EBC9FF
-  , #B4C3FF);
-
-  display: inline-block; 
- 
+.background-container {
+  background: linear-gradient(to right, #FFDFDF 0%, #FFBAB7 13%, #FFECEC 95%);
+  display: inline-block;
 }
 .text-gradient {
-  background: linear-gradient(to right, #8F68FA
-  , #6481F8);
+  background: linear-gradient(to right, #DC171A
+  , #F48D8E);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;

@@ -37,55 +37,55 @@ function optimize() {
         </p> */}
       </div>
       <LeftRight
-        title="Google Workspace for Smarter Collaboration"
-        image="/images/gsuite/leftright.svg"
+        title="Seamless Collaboration with Zoho Meetings"
+        image="/images/zoho/leftright.svg"
         alt="Optimized Hosting"
-        des="Give your team the communication tools and seamless collaboration they need. Google Workspace covers it all, from emails to real-time documentation, to keep a team connected and productive from anywhere."
+        des="Zoho Meetings is an ideal platform for bridging communication and collaboration gaps. It enhances efficiency by offering a rich set of tools to connect users, colleagues, clients, and teams, boosting productivity and ensuring smooth operations."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "Manage emails and schedules within a single integrated solution with ease.",
+              "Enjoy high-quality video and audio calling options for clear communication.",
           },
           {
             point:
-              "Collaborate on documents, spreadsheets, and presentations from anywhere.",
+              "Share your screen for better presentations and seamless team collaboration.",
           },
           {
             point:
-              "Securely access and share files using cloud-based storage solutions.",
+              "Fully integrate with Zoho apps to streamline and enhance business workflows.",
           },
           {
             point: 
-            "Set up virtual meetings using the excellent features of Google Meet.",
+            "Have secure meetings with up to 100 participants effortlessly.",
           },
         ]}
       />
       <RightLeft
-        title="Google Workspace for Business Productivity"
-        image="/images/gsuite/rightleft.svg"
+        title="Unleash the Power of Zoho Connect"
+        image="/images/zoho/rightleft.svg"
         alt="Empowering Innovation with Microsoft Azure"
-        des="One-stop productivity suites to manage the operations of business without any hurdle. Google Workspace keeps businesses of all sizes running efficiently and fast with secure cloud storage, easy administration, and advanced protection."
+        des="Zoho Connect is a team collaboration platform that helps keep teams engaged and productive. It combines messaging, task management, and file sharing into one unified space, streamlining communication and collaboration."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "Easily control user and permission settings using a single admin console.",
+              "Instantly send messages to discuss quick tasks and boost team productivity.",
           },
           {
             point:
-              "Protect sensitive data using Google’s advanced encryption technologies.",
+              "Organize your workspace by creating dedicated channels for teams, projects, or topics.",
           },
           {
             point:
-              "Access emails and files anytime with mobile-friendly applications.",
+              "Assign tasks effortlessly and track workflows directly within the platform.",
           },
           {
-            point: "Receive 24/7 expert support for uninterrupted business productivity.",
+            point: "Share files securely and collaborate with your team in real-time.",
           },
         ]}
       />
