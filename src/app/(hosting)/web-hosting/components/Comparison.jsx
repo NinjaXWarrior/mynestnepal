@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { useMemo, useEffect, useState } from "react";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 
@@ -19,7 +18,6 @@ import {
 } from "@/utils/date.util";
 
 import ComparisonHeader from "./ComparisonHeader";
-import { schoolbellFont } from "@/components/font/schoolbell";
 
 function Comparison() {
   const [planData, setPlanData] = useState([
@@ -33,45 +31,23 @@ function Comparison() {
       planLink:
         "https://myaccount.nestwebhost.com/store/web-hosting/web-essential",
       feaures: [
-        "-",
+        "Standard",
+        "1",
         "Unlimited",
-        "Unlimited",
-        "10",
         "Unmetered",
-        "1",
-        "2 GB",
-        "5 Mb/s",
-        "-",
-        "-",
-        "-",
-        "1",
-        "5",
-        "-",
         "Weekly",
+        "5",
         "✓",
-        "✓",
-        "✓",
-        "Unlimited",
-        "25",
-        "Unlimited",
-        "Direct Admin",
+        "10",
         "✓",
         "✓",
         "✓",
         "✓",
         "✓",
-        "-",
+        "Single",
         "✓",
-        "✓",
-        "✓",
-        "-",
-        "✓",
-        "✓",
-        "✓",
-        "✓",
-        "Upto 1,00,000",
-        "✓",
-        "✓",
+        "2 GB",
+        "1,00,000",
         "-",
         "-",
         "-",
@@ -86,45 +62,23 @@ function Comparison() {
       },
       planLink: "https://myaccount.nestwebhost.com/store/web-hosting/web-plus",
       feaures: [
-        "-",
-        "Unlimited",
-        "Unlimited",
-        "25",
-        "Unmetered",
-        "1",
-        "2 GB",
-        "10 Mb/s",
-        "-",
-        "-",
-        "-",
+        "Standard",
         "5",
-        "10",
-        "-",
+        "Unlimited",
+        "Unmetered",
         "Daily",
+        "10",
         "✓",
-        "✓",
-        "✓",
-        "Unlimited",
-        "50",
-        "Unlimited",
-        "cPanel",
+        "25",
         "✓",
         "✓",
         "✓",
         "✓",
         "✓",
-        "-",
+        "Single",
         "✓",
-        "✓",
-        "✓",
-        "-",
-        "✓",
-        "✓",
-        "✓",
-        "✓",
-        "Upto 2,50,000",
-        "✓",
-        "✓",
+        "2 GB",
+        "2,50,000",
         "-",
         "-",
         "-",
@@ -139,48 +93,26 @@ function Comparison() {
       },
       planLink: "https://myaccount.nestwebhost.com/store/web-hosting/web-pro",
       feaures: [
-        `✓`,
-        "Unlimited",
+        "Boosted",
         "Unlimited",
         "Unlimited",
         "Unmetered",
-        "2",
-        "4 GB",
-        "20 Mb/s",
-        `✓`,
-        `✓`,
-        `✓`,
-        "25",
-        "25",
-        `✓`,
         "Daily",
-        `✓`,
-        "Premium DNS",
-        `✓`,
-        "Unlimited",
-        "75",
-        "Unlimited",
-        "cPanel",
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        "Up to 5,00,000",
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
+        "25",
+        "✓",
+        "25",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "Multiple",
+        "✓",
+        "4 GB",
+        "2,50,000",
+        "✓",
+        "✓",
+        "-",
       ],
     },
     {
@@ -193,48 +125,26 @@ function Comparison() {
       planLink:
         "https://myaccount.nestwebhost.com/store/web-hosting/web-ultimate",
       feaures: [
-        `✓`,
-        "Unlimited",
+        "Boosted",
         "Unlimited",
         "Unlimited",
         "Unmetered",
-        "2",
-        "4 GB",
-        "30 Mb/s",
-        `✓`,
-        `✓`,
-        `✓`,
-        "50",
-        "Unlimited",
-        `✓`,
         "Daily",
-        `✓`,
-        "Premium DNS",
-        `✓`,
         "Unlimited",
-        "100",
+        "✓",
         "Unlimited",
-        "cPanel",
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        "Unlimited",
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
-        `✓`,
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "Multiple",
+        "✓",
+        "4 GB",
+        "5,00,000",
+        "✓",
+        "✓",
+        "✓",
       ],
     },
   ]);
@@ -246,48 +156,26 @@ function Comparison() {
   });
 
   const features = [
-    "Free Domain",
+    "Performance",
     "Websites",
-    "NVMe SSD Storage",
-    "Email Accounts",
-    "Monthly bandwidth",
-    "Shared CPUs",
-    "Memory",
-    "Input/output (I/O)",
-    "Terminal Access",
-    "Python Compatibility",
-    "Nodejs Compatibility",
-    "FTP users",
-    "MySQL databases",
-    "PostgreSQL",
+    "nvme-SSD Storage",
+    "Bandwidth",
     "Backups",
-    "Direct database access",
-    "DNS management",
-    "Access with www.",
-    "External domains",
-    "Subdomains",
-    "Alias domains",
-    "Panel type",
-    "Easy application installer",
-    "phpMyAdmin",
-    "CloudLinux",
-    "CageFS",
-    "Password protected directories",
-    "SSH access",
-    "FTP over SSL (FTPS)",
-    "Raw access logs",
-    "Site statistics",
-    "Premium DNS",
-    "SSL certificate",
-    "24/7 hosting expert support",
-    "Cron jobs",
-    "File manager",
-    "Number of files",
-    "125+ free applications",
-    "Web Mail",
-    "Python",
-    "Nodejs",
+    "MySQL Databases",
+    "SSL Certificate",
+    "E-Mail Accounts",
+    "Control Panel",
+    "Managed WordPress",
+    "Multiple PHP Versions",
+    "Free Website Migration",
+    "24/7 Support",
+    "Data Centers",
     "99.99% Uptime Guarantee",
+    "LVE RAM",
+    "File Limit",
+    "Python/Node.js Support",
+    "Free .COM/.NET/.ORG Domain",
+    "5x Faster",
   ];
 
   useEffect(() => {
@@ -369,76 +257,6 @@ function Comparison() {
   return (
     <div className="container my-14">
       <ComparisonHeader />
-      {/* <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
-        <div
-          className={
-            "flex bg-[#F4F4F4] rounded-[2px] sm:rounded-[110px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-            poppinsfont
-          }
-        >
-          <div
-            className={
-              billingCycle === "monthly"
-                ? "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-1 md:py-2 px-2 md:px-4 me-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-            }
-            onClick={() => setBillingCycle("monthly")}
-          >
-            Monthly
-          </div>
-          <div
-            className={
-              billingCycle === "annually"
-                ? "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-1 md:py-2 px-2 md:px-4 mx-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-            }
-            onClick={() => setBillingCycle("annually")}
-          >
-            Annually
-          </div>
-          <div
-            className={
-              billingCycle === "triennially"
-                ? "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-1 md:py-2 px-2 md:px-4 ms-[8px] rounded-[2px] sm:rounded-[110px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-            }
-            onClick={() => setBillingCycle("triennially")}
-          >
-            Tri-annually
-          </div>
-          <div>
-            <Image
-              src="/images/other/bestdeal.png"
-              width={100}
-              height={20}
-              className="absolute md:-top-[26px] md:right-[20px] -top-[27px] right-[5px] h-[26px] sm:hidden"
-              alt="70% off"
-            />
-            <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[32px] font-[500] z-[1] sm:hidden">
-              70% off{" "}
-            </div>
-            <div className="absolute text-[#0000007d] md:-top-[22px] md:right-[45px] -top-[22px] right-[32px] font-[500] z-0 sm:hidden">
-              70% off
-            </div>
-
-            <Image
-              src="/images/other/arrow.png"
-              width={70}
-              height={40}
-              className="hidden sm:block absolute top-[10px] -right-[60px] sm:-right-[65px] h-[30px] sm:h-[40px] object-contain"
-              alt="70% off"
-            />
-            <div
-              className={
-                `hidden sm:block  absolute top-0 -right-[140px] sm:-right-[175px] h-[40px] object-contain text-[#707070] sm:text-[18px] ` +
-                schoolbellFont
-              }
-            >
-              Flat 70% off on <br /> Tri-annually Plan
-            </div>
-          </div>
-        </div>
-      </div> */}
       <div className="mt-16 flex flex-col">
         <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
           <div className="flex flex-col">
@@ -600,19 +418,6 @@ function Comparison() {
             </div>
           ))}
         </div>
-        {/* <div className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3 lg:gap-10">
-            <div></div>
-            {planData
-              .slice(indexState.initialIndex, indexState.finalIndex)
-              .map((plan, index) => (
-                <Link
-                  href={plan.planLink + `?billingcycle=${billingCycle}`}
-                  className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded font-[500] py-2.5 ${poppinsfont}`}
-                >
-                  Select Plan
-                </Link>
-              ))}
-          </div> */}
       </div>
     </div>
   );

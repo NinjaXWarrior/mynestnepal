@@ -59,14 +59,16 @@ export default async function page() {
       {/* <Hero /> */}
       <NewHero />
       <Star />
+      <HostingPlans />
       <Chat />
       {/* <Scroll /> */}
-      <Testimonials />
+      <Comparision />
       <Plan />
       <Neststandard />
       <Workspace />
       <Guarantee />
       <WebHostingBenefit title={"Benefits of Reseller Hosting"} />
+      <Testimonials />
       <Why />
       {/* <AfterHero />
       <HostingPlans />

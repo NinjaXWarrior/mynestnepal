@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { useMemo, useEffect, useState } from "react";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 
@@ -19,12 +18,11 @@ import {
 } from "@/utils/date.util";
 
 import ComparisonHeader from "./ComparisonHeader";
-import { schoolbellFont } from "@/components/font/schoolbell";
 
 function Comparision() {
   const [planData, setPlanData] = useState([
     {
-      planName: "Python Basic",
+      planName: "Cloud Thikka",
       price: {
         monthly: 0,
         annually: 0,
@@ -48,7 +46,7 @@ function Comparision() {
         "✓",
         "Single",
         "✓",
-        "2GB",
+        "2 GB",
         "-",
         "-",
         "-",
@@ -56,7 +54,7 @@ function Comparision() {
       ],
     },
     {
-      planName: "Python Standard",
+      planName: "Cloud Ramro",
       price: {
         monthly: 0,
         annually: 0,
@@ -68,7 +66,7 @@ function Comparision() {
         "5",
         "Unlimited",
         "Unlimited",
-        "Daliy",
+        "Daily",
         "30",
         "✓",
         "50",
@@ -80,15 +78,15 @@ function Comparision() {
         "✓",
         "Single",
         "✓",
-        "2GB",
+        "2 GB",
+        "-",
+        "-",
         "✓",
-        "-",
-        "-",
         "-",
       ],
     },
     {
-      planName: "Python Advanced",
+      planName: "Cloud Babaal",
       price: {
         monthly: 0,
         annually: 0,
@@ -100,9 +98,9 @@ function Comparision() {
         "Unlimited",
         "Unlimited",
         "Unlimited",
-        "Daliy",
+        "Daily",
         "Unlimited",
-        "✓",
+        "Unlimited",
         "Unlimited",
         "✓",
         "✓",
@@ -112,7 +110,7 @@ function Comparision() {
         "✓",
         "Multiple",
         "✓",
-        "2GB",
+        "2 GB",
         "✓",
         "✓",
         "✓",
@@ -120,7 +118,7 @@ function Comparision() {
       ],
     },
     {
-      planName: "Python Ultimate",
+      planName: "Cloud Mazzako",
       price: {
         monthly: 0,
         annually: 0,
@@ -132,9 +130,9 @@ function Comparision() {
         "Unlimited",
         "Unlimited",
         "Unlimited",
-        "Daliy",
+        "Daily",
         "Unlimited",
-        "✓",
+        "Unlimited",
         "Unlimited",
         "✓",
         "✓",
@@ -144,7 +142,7 @@ function Comparision() {
         "✓",
         "Multiple",
         "✓",
-        "2GB",
+        "4 GB",
         "✓",
         "✓",
         "✓",
@@ -161,25 +159,25 @@ function Comparision() {
 
   const features = [
     "Websites",
-    "nvme SSD Storage",
+    "nvme-SSD Storage",
     "Bandwidth",
     "Backups",
     "MySQL Databases",
-    "FreenSSL",
-    "E-Mail Accounts",
-    "cPanel + 1-Click Installer",
+    "Free SSL Certificate",
+    "Email Accounts",
+    "cPanel + 1-Click Install",
     "Managed WordPress",
     "Multiple PHP Versions",
-    "PHP, Python & Node.js Support",
+    "PHP, Node.js & Python Support",
     "Free Website Migration",
     "24/7 Support",
     "Data Centers",
-    "99.9% Uptime Guarantee",
+    "99.9% Uptime",
     "LVE RAM",
-    "SSH Access",
     "Free .COM/.NET/.ORG Domain",
     "Anycast Nameservers",
-    "Free Google Workspace Account",
+    "SSH Access",
+    "Google Workspace Account",
   ];
 
   useEffect(() => {
@@ -261,63 +259,6 @@ function Comparision() {
   return (
     <div className="container pb-10">
       <ComparisonHeader />
-      <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
-        <div
-          className={
-            "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-            poppinsfont
-          }
-        >
-          <div
-            className={
-              billingCycle === "annually"
-                ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-            }
-            onClick={() => setBillingCycle("annually")}
-          >
-            Annually
-            <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-              A balanced choice for steady progress.
-            </span>
-          </div>
-          <div
-            className={
-              billingCycle === "triennially"
-                ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-            }
-            onClick={() => setBillingCycle("triennially")}
-          >
-            Tri-Annually
-            <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-              Great for long-term value and growth
-            </span>
-          </div>
-          <div>
-            <div className="w-[100px] bg-blue-500 absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden rounded-t-md" />
-            <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-[500] z-[1] md:hidden">
-              70% off
-            </div>
-
-            <Image
-              src="/images/other/arrow.png"
-              width={70}
-              height={40}
-              className="hidden lg:block absolute top-[10px] -right-[60px] lg:-right-[65px] h-[30px] lg:h-[40px] object-contain"
-              alt="70% off"
-            />
-            <div
-              className={
-                `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` +
-                schoolbellFont
-              }
-            >
-              Flat 70% off on <br /> Tri-annually Plan
-            </div>
-          </div>
-        </div>
-      </div>
       <div className="mt-16 flex flex-col">
         <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
           <div className="flex flex-col">
@@ -479,19 +420,6 @@ function Comparision() {
             </div>
           ))}
         </div>
-        {/* <div className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3 lg:gap-10">
-            <div></div>
-            {planData
-              .slice(indexState.initialIndex, indexState.finalIndex)
-              .map((plan, index) => (
-                <Link
-                  href={plan.planLink + `?billingcycle=${billingCycle}`}
-                  className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded font-[500] py-2.5 ${poppinsfont}`}
-                >
-                  Select Plan
-                </Link>
-              ))}
-          </div> */}
       </div>
     </div>
   );

@@ -38,7 +38,6 @@ import Workspaces from "./components/Workspace";
 import NewHero from "./components/NewHero";
 import NewBenefit from "./components/NewBenefit";
 
-
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -72,13 +71,13 @@ export default async function page() {
       <HostingPlans />
       <Plan />
       <Chat />
-      <Testimonials />
       <Comparison />
       {/* <Neststandard /> */}
       <Workspaces />
       <Guarantee />
       <NewBenefit />
       {/* <WebHostingBenefit title={"Benefits of Python Hosting"} /> */}
+      <Testimonials />
       <Why />
       {/* <AfterHero />
       <HostingPlans />
