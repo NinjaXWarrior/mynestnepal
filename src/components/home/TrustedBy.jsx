@@ -5,7 +5,7 @@ import { poppinsfont } from "../font/poppins";
 
 const TrustedBy = () => {
   return (
-    <div className="my-12">
+    <div className="my-12 container">
       <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50 mt-12"></div>
 
       <div>

@@ -49,11 +49,11 @@ export default async function page() {
       <NewHero />
       <Star />
       <HostingPlans />
+      <Testimonials />
       <Chat />
       <Comparision />
       {/* <Scroll /> */}
       <Plan />
-      <Testimonials />
       <Neststandard />
       <Workspace />
       <Guarantee />

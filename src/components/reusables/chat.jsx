@@ -9,7 +9,7 @@ import React from "react";
 
 const Chat = () => {
   return (
-    <div className="my-12 container">
+    <div className="my-14 container">
       <div className="bg-gradient-to-r from-[#2548EF] to-[#4566FE] grid grid-cols-1 xl:grid-cols-2 rounded-xl">
         <div className="flex flex-col justify-center items-start p-10">
           <div>

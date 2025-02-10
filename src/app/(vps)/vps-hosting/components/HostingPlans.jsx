@@ -10,29 +10,32 @@ import { Minus } from "lucide-react";
 import { Plus } from "lucide-react";
 import { montserratfont } from "@/components/font/montserrat";
 import Link from "next/link";
+import "./NewHero.css";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");
 
-  const [selectedPlan, setSelectedPlan] = useState("vps-essential");
+  const [selectedRegion, setSelectedRegion] = useState("eu-intel");
+
+  const [selectedPlan, setSelectedPlan] = useState("2c4g");
 
   const [updatedPrices, setUpdatedPrices] = useState({
-    "vps-essential": {
+    "2c4g": {
       monthly: 0,
       annually: 0,
       semiannually: 0,
     },
-    "vps-plus": {
+    "4c8g": {
       monthly: 0,
       annually: 0,
       semiannually: 0,
     },
-    "vps-pro": {
+    "8c16g": {
       monthly: 0,
       annually: 0,
       semiannually: 0,
     },
-    "vps-ultimate": {
+    "16c32g": {
       monthly: 0,
       annually: 0,
       semiannually: 0,
@@ -40,37 +43,37 @@ function HostingPlans() {
   });
 
   const [vpsData, setVpsData] = useState({
-    "vps-essential": {
-      cpu: 1,
-      ram: 2,
-      storage: 20,
-      ipv4: 1,
-      bandwidth: "Unmetered",
-      rootAccess: true,
-      buyLink:
-        "https://myaccount.nestwebhost.com/store/vps-servers/vps-essential",
-    },
-    "vps-plus": {
+    "2c4g": {
       cpu: 2,
       ram: 4,
       storage: 40,
       ipv4: 1,
       bandwidth: "Unmetered",
       rootAccess: true,
-      buyLink: "https://myaccount.nestwebhost.com/store/vps-servers/vps-plus",
+      buyLink:
+        "https://myaccount.nestwebhost.com/store/vps-servers/vps-essential",
     },
-    "vps-pro": {
+    "4c8g": {
       cpu: 4,
       ram: 8,
+      storage: 80,
+      ipv4: 1,
+      bandwidth: "Unmetered",
+      rootAccess: true,
+      buyLink: "https://myaccount.nestwebhost.com/store/vps-servers/vps-plus",
+    },
+    "8c16g": {
+      cpu: 8,
+      ram: 16,
       storage: 160,
       ipv4: 1,
       bandwidth: "Unmetered",
       rootAccess: true,
       buyLink: "https://myaccount.nestwebhost.com/store/vps-servers/vps-pro",
     },
-    "vps-ultimate": {
-      cpu: 8,
-      ram: 16,
+    "16c32g": {
+      cpu: 16,
+      ram: 32,
       storage: 240,
       ipv4: 1,
       bandwidth: "Unmetered",
@@ -156,140 +159,73 @@ function HostingPlans() {
           <div class="mx-auto flex flex-col gap-4 items-center">
             <h2
               class={
-                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
-                sourceserifprofont
+                "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
+                poppinsfont
               }
               id="plans"
             >
-              Customize Your <span className="text-primaryBlue">VPS </span> Plan
+              Choose your{" "}
+              <span className="text-gradient">International VPS</span> plan !
             </h2>
             <div
-              className={`text-[#707070] font-[500] text-[18px] ${poppinsfont}`}
+              class={
+                "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
+                poppinsfont
+              }
             >
-              Whether you’re just starting your business or ready to level up,
-              there is a plan for you.
+              Tailored Plans to Elevate and Empower Every Aspect of Your Online
+              Presence.
             </div>
           </div>
 
-          <div className="flex items-center justify-center gap-8 w-full mt-12 pb-10 md:pb-0 relative flex-wrap">
-            {/* <div className="flex flex-col items-center justify-center">
-              <div className={`mb-2 text-[#393939] font-[500] ${poppinsfont}`}>
-                Base-Level VPS
+          <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
+            <div
+              className={
+                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+                poppinsfont
+              }
+            >
+              <div
+                className={
+                  selectedPlan === "2c4g"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
+                }
+                onClick={() => setSelectedPlan("2c4g")}
+              >
+                2C/4GB
               </div>
               <div
                 className={
-                  "flex bg-[#F4F4F4] rounded-[4px] px-1 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-                  poppinsfont
+                  selectedPlan === "4c8g"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
                 }
+                onClick={() => setSelectedPlan("4c8g")}
               >
-                <div
-                  className={
-                    selectedPlan === "np-1"
-                      ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                      : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                  }
-                  onClick={() => setSelectedPlan("np-1")}
-                >
-                  VPS-1
-                </div>
-                <div
-                  className={
-                    selectedPlan === "np-2"
-                      ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                      : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                  }
-                  onClick={() => setSelectedPlan("np-2")}
-                >
-                  VPS-2
-                </div>
-              </div>
-            </div> */}
-            <div className="flex flex-col items-center justify-center">
-              <div className={`mb-2 text-[#393939] font-[500] ${poppinsfont}`}>
-                VPS Elite
+                4C/8GB
               </div>
               <div
                 className={
-                  "flex bg-[#F4F4F4] rounded-[4px] px-1 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-                  poppinsfont
+                  selectedPlan === "8c16g"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
                 }
+                onClick={() => setSelectedPlan("8c16g")}
               >
-                <div
-                  className={
-                    selectedPlan === "vps-essential"
-                      ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                      : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                  }
-                  onClick={() => setSelectedPlan("vps-essential")}
-                >
-                  VPS Essential
-                </div>
-                <div
-                  className={
-                    selectedPlan === "vps-plus"
-                      ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                      : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                  }
-                  onClick={() => setSelectedPlan("vps-plus")}
-                >
-                  VPS Plus
-                </div>
+                8C/16GB
+              </div>
+              <div
+                className={
+                  selectedPlan === "16c32g"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
+                }
+                onClick={() => setSelectedPlan("16c32g")}
+              >
+                16C/32GB
               </div>
             </div>
-            <div className="flex flex-col items-center justify-center">
-              <div className={`mb-2 text-[#393939] font-[500] ${poppinsfont}`}>
-                Extreme-Level VPS
-              </div>
-              <div
-                className={
-                  "flex bg-[#F4F4F4] rounded-[4px] px-1 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-                  poppinsfont
-                }
-              >
-                <div
-                  className={
-                    selectedPlan === "vps-pro"
-                      ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                      : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                  }
-                  onClick={() => setSelectedPlan("vps-pro")}
-                >
-                  VPS Pro
-                </div>
-                <div
-                  className={
-                    selectedPlan === "vps-ultimate"
-                      ? "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                      : "py-2 md:py-3 px-2 md:px-4 mx-[8px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                  }
-                  onClick={() => setSelectedPlan("vps-ultimate")}
-                >
-                  VPS Ultimate
-                </div>
-              </div>
-            </div>
-            {/* <div className="flex flex-col items-center justify-center">
-              <div className={`mb-2 text-[#393939] font-[500] ${poppinsfont}`}>
-                Supreme VPS
-              </div>
-              <div
-                className={
-                  "border border-black rounded-[8px] font-[400] text-[13px] md:text-[14px] " +
-                  poppinsfont
-                }
-              >
-                <div
-                  className={
-                    selectedPlan === "custom"
-                      ? "px-4 py-[14px] rounded-[6px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                      : "px-4 py-[14px] rounded-[6px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-                  }
-                  onClick={() => setSelectedPlan("custom")}
-                >
-                  Custom Configurations
-                </div>
-              </div>
-            </div> */}
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-6 mt-12 gap-10">
@@ -670,7 +606,7 @@ function HostingPlans() {
                     <span className="text-2xl text-[#242424] font-[600]">
                       रू.
                     </span>
-                    <div
+                    {/* <div
                       className={`text-[#242424] font-[700] text-[48px] ${montserratfont}`}
                     >
                       {billingCycle === "triennially"
@@ -680,7 +616,7 @@ function HostingPlans() {
                         : billingCycle === "annually"
                         ? updatedPrices[selectedPlan][billingCycle] / 12
                         : updatedPrices[selectedPlan][billingCycle]}
-                    </div>
+                    </div> */}
                     <div
                       className={`text-[#242424] font-[400] text-[16px] pt-2 ${montserratfont}`}
                     >

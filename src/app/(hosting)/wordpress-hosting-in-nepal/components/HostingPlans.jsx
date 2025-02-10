@@ -481,7 +481,6 @@ function HostingPlans() {
             </SliderWrap>
           </div>
 
-          <div class="grid md:grid-cols-3 mt-16"></div>
         </div>
       </section>
     </>

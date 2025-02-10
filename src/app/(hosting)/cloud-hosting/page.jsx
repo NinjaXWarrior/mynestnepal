@@ -48,6 +48,7 @@ export default async function page() {
       <NewHero />
       <Star />
       <HostingPlans />
+      <Testimonials />
       <Chat />
       <Comparision />
       {/* <Scroll /> */}
@@ -56,7 +57,6 @@ export default async function page() {
       <Workspaces />
       <Guarantee />
       <WebHostingBenefit title={"Benefits of Cloud Hosting"} />
-      <Testimonials />
       <Why />
       {/* <Hero /> */}
       {/* <AfterHero />

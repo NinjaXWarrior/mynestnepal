@@ -33,6 +33,7 @@ import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Workspace from "./components/Workspace";
+import NewBenefit from "../nodejs-hosting-in-nepal/components/NewBenefit";
 // import AnotherBenefit from "@/components/reusables/AnotherBenefit";
 
 export const metadata = {
@@ -74,6 +75,7 @@ export default async function page() {
       {/* <Neststandard /> */}
       <Workspace />
       <Guarantee />
+      <NewBenefit title={"Benefits of Tomcat Hosting"} />
       {/* <WebHostingBenefit title={"Benefits of WordPress Hosting"} /> */}
       <Why />
       {/* <AfterHero /> */}

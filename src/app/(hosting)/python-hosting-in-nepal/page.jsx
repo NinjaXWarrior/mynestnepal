@@ -69,15 +69,15 @@ export default async function page() {
       <NewHero />
       <Star />
       <HostingPlans />
-      <Plan />
+      <Testimonials />
       <Chat />
+      <Plan />
       <Comparison />
       {/* <Neststandard /> */}
       <Workspaces />
       <Guarantee />
       <NewBenefit />
       {/* <WebHostingBenefit title={"Benefits of Python Hosting"} /> */}
-      <Testimonials />
       <Why />
       {/* <AfterHero />
       <HostingPlans />

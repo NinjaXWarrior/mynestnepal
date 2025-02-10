@@ -24,6 +24,7 @@ import Why from "@/components/reusables/Why";
 import Blogs from "@/components/reusables/Blogs";
 
 import Workspaces from "./components/Workspace";
+import TrustedBy from "@/components/home/TrustedBy";
 
 
 export const metadata = {
@@ -55,7 +56,8 @@ export default async function page() {
       <SEOScript />
       <SEOSchema />
       <NewHero />
-      <Star />
+      {/* <Star /> */}
+      <TrustedBy />
       <Chat />
       {/* <Testimonials /> */}
     

@@ -11,8 +11,8 @@ const ratingData = [
 
 const Star = () => {
   return (
-    <div className="container mx-auto px-4">
-      <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50 mt-12"></div>
+    <div className="container my-14">
+      <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50"></div>
       <div className="flex flex-col lg:flex-row py-1">
         <div className="flex justify-center items-center px-4 lg:px-8 py-4 lg:py-0">
           <p

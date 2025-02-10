@@ -49,6 +49,7 @@ export default async function page() {
       <NewHero />
       <Star />
       <HostingPlans />
+      <Testimonials />
       <Chat />
       <Comparision />
       {/* <Scroll /> */}
@@ -57,7 +58,6 @@ export default async function page() {
       <Workspace />
       <Guarantee />
       <WebHostingBenefit title={"Benefits of eCommerce Hosting"} />
-      <Testimonials />
       <Why />
       {/* <AfterHero />
       <HostingPlans />
