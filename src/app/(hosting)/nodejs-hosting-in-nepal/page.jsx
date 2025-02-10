@@ -59,15 +59,15 @@ export default async function page() {
       <NewHero />
       <Star />
       <HostingPlans />
-      <Plan />
+      <Testimonials />
       <Chat />
+      <Plan />
       <Comparison />
       {/* <Scroll /> */}
       <Workspace />
       <Guarantee />
       {/* <Neststandard /> */}
       <NewBenefit title={"Benefits of NodeJS Hosting"} />
-      <Testimonials />
       <Why />
       {/* <AfterHero />
       <HostingPlans />

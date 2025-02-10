@@ -12,6 +12,7 @@ import CommonLinks from "./CommonLinks";
 import Image from "next/image";
 import { useContext } from "react";
 import { OfferContexts } from "@/context/OfferContext";
+import { cn } from "@/lib/utils";
 
 const DesktopNav = () => {
   const [isDomainOpen, setIsDomainOpen] = React.useState(false);
@@ -380,7 +381,12 @@ const DesktopNav = () => {
                 >
                   <div className="grid grid-cols-4 container mx-auto justify-between items-start">
                     <div>
-                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                      <p
+                        className={cn(
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                          poppinsfont
+                        )}
+                      >
                         Hosting Options
                       </p>
 
@@ -485,7 +491,12 @@ const DesktopNav = () => {
                       </ul>
                     </div>
                     <div>
-                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                      <p
+                        className={cn(
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                          poppinsfont
+                        )}
+                      >
                         Code Based
                       </p>
 
@@ -553,13 +564,18 @@ const DesktopNav = () => {
                       </ul>
                     </div>
                     <div>
-                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                      <p
+                        className={cn(
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                          poppinsfont
+                        )}
+                      >
                         International VPS
                       </p>
 
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
-                        <NavItem
+                          <NavItem
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="International VPS Hosting"
                             menuDesc="Global Reach with Dependable Speed and Security"
@@ -573,11 +589,16 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <p className="text-[14px] text-gray-600 font-medium pt-4 mb-4 px-5">
+                        <p
+                          className={cn(
+                            "text-[13px] text-[#5870E1] font-medium mt-8 mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                            poppinsfont
+                          )}
+                        >
                           Nepal Based VPS
                         </p>
                         <li className="text-sm menu-bold">
-                        <NavItem
+                          <NavItem
                             handleNavbarContentState={handleNavbarContentState}
                             menuName="Nepal VPS Hosting"
                             menuDesc="Optimal Performance and Reliability for Local Businesses"
@@ -620,7 +641,12 @@ const DesktopNav = () => {
                       </ul>
                     </div>
                     <div>
-                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                      <p
+                        className={cn(
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                          poppinsfont
+                        )}
+                      >
                         Business
                       </p>
 
@@ -681,7 +707,12 @@ const DesktopNav = () => {
                 >
                   <div className="grid grid-cols-4 items-start container justify-between mx-auto">
                     <div className="w-4/4 col-span-1">
-                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                      <p
+                        className={cn(
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                          poppinsfont
+                        )}
+                      >
                         Workspace Solutions
                       </p>
 
@@ -693,332 +724,279 @@ const DesktopNav = () => {
                             href="/g-suite"
                             handleNavbarContentState={handleNavbarContentState}
                           >
-                            <svg
-                              xmlns="http://www.w3.org/2000/svg"
-                              height="20"
-                              fill="none"
-                              viewBox="0 0 16 16"
-                            >
-                              <path
-                                fill="#4285F4"
-                                d="M14.9 8.161c0-.476-.039-.954-.121-1.422h-6.64v2.695h3.802a3.24 3.24 0 01-1.407 2.127v1.75h2.269c1.332-1.22 2.097-3.02 2.097-5.15z"
-                              ></path>
-                              <path
-                                fill="#34A853"
-                                d="M8.14 15c1.898 0 3.499-.62 4.665-1.69l-2.268-1.749c-.631.427-1.446.669-2.395.669-1.836 0-3.393-1.232-3.952-2.888H1.85v1.803A7.044 7.044 0 008.14 15z"
-                              ></path>
-                              <path
-                                fill="#FBBC04"
-                                d="M4.187 9.342a4.17 4.17 0 010-2.68V4.859H1.849a6.97 6.97 0 000 6.286l2.338-1.803z"
-                              ></path>
-                              <path
-                                fill="#EA4335"
-                                d="M8.14 3.77a3.837 3.837 0 012.7 1.05l2.01-1.999a6.786 6.786 0 00-4.71-1.82 7.042 7.042 0 00-6.29 3.858L4.186 6.66c.556-1.658 2.116-2.89 3.952-2.89z"
-                              ></path>
-                            </svg>
-                          </NavItem>
-                        </li>
-                        <li className="text-sm menu-bold">
-                          <NavItem
-                            handleNavbarContentState={handleNavbarContentState}
-                            menuName="Microsoft Office 365"
-                            menuDesc="Enjoy Microsoft Office 365 Solutions for Seamless Productivity"
-                            href="/microsoft-office-365"
-                          >
-                            <svg
-                              xmlns="http://www.w3.org/2000/svg"
-                              height="20"
-                              fill="none"
-                              viewBox="0 0 16 16"
-                            >
-                              <path fill="#F35325" d="M1 1h6.5v6.5H1V1z"></path>
-                              <path
-                                fill="#81BC06"
-                                d="M8.5 1H15v6.5H8.5V1z"
-                              ></path>
-                              <path
-                                fill="#05A6F0"
-                                d="M1 8.5h6.5V15H1V8.5z"
-                              ></path>
-                              <path
-                                fill="#FFBA08"
-                                d="M8.5 8.5H15V15H8.5V8.5z"
-                              ></path>
-                            </svg>
-                          </NavItem>
-                        </li>
-                        <li className="text-sm menu-bold">
-                          <NavItem
-                            menuName="Zoho Workplace"
-                            menuDesc="Integrated Zoho Workspace Solutions for Productive Teamwork"
-                            href="/zoho/"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
                             <Image
-                              src="/images/zoho/work.png"
-                              alt="zoho"
-                              width={40}
-                              height={40}
+                              src={"/images/header/google.svg"}
+                              width={28}
+                              height={28}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
                         <li className="text-sm menu-bold">
-                          <Link
-                            href="/hosting"
-                            onClick={() => handleNavbarContentState("child")}
-                          >
-                            <button
-                              type="button"
-                              className="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
-                            >
-                              <div
-                                type="button"
-                                className="mr-5 inline-flex items-center rounded-lg py-2.5 text-sm font-medium"
-                              >
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  fill="none"
-                                  viewBox="0 0 24 24"
-                                  strokeWidth="1.5"
-                                  stroke="currentColor"
-                                  className="w-6 h-6"
-                                >
-                                  <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
-                                    className="view-all-options"
-                                  ></path>
-                                </svg>
-                              </div>
-                              <div className="text-left">
-                                <p>All Productivity Options</p>
-                              </div>
-                            </button>
-                          </Link>
-                        </li>
-                      </ul>
-                    </div>
-                    <div className="w-4/4 col-span-1">
-                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
-                        Email Solutions
-                      </p>
-
-                      <ul className="space-y-2">
-                        <li className="text-sm menu-bold">
                           <NavItem
-                            menuName="Zoho Mail Hosting"
-                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
-                            href="/zoho-mail"
+                            menuName="Google for Education"
+                            menuDesc="Streamlined Google Workspace Solutions for Efficient Collaboration"
+                            href="/g-suite"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src="/images/navbar/zoho.png"
-                              alt="zoho"
-                              width={40}
-                              height={40}
-                            />
-                          </NavItem>
-                        </li>
-                      </ul>
-                    </div>
-                    <div className="w-4/4 col-span-1">
-                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
-                        Cloud Services
-                      </p>
-
-                      <ul className="space-y-2">
-                        <li className="text-sm menu-bold">
-                          <NavItem
-                            menuName="AWS Services"
-                            menuDesc="Harness Powerful Cloud Technology for Any Scale"
-                            href="/aws"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src="/images/navbar/aws.png"
-                              alt="zoho"
-                              width={40}
-                              height={40}
+                              src={"/images/header/google.svg"}
+                              width={28}
+                              height={28}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Google Cloud Console"
-                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
-                            href="/google-cloud/"
+                            menuDesc="Streamlined Google Workspace Solutions for Efficient Collaboration"
+                            href="/g-suite"
                             handleNavbarContentState={handleNavbarContentState}
                           >
-                            <svg
-                              xmlns="http://www.w3.org/2000/svg"
-                              height="20"
-                              fill="none"
-                              viewBox="0 0 16 16"
-                            >
-                              <path
-                                fill="#4285F4"
-                                d="M14.9 8.161c0-.476-.039-.954-.121-1.422h-6.64v2.695h3.802a3.24 3.24 0 01-1.407 2.127v1.75h2.269c1.332-1.22 2.097-3.02 2.097-5.15z"
-                              ></path>
-                              <path
-                                fill="#34A853"
-                                d="M8.14 15c1.898 0 3.499-.62 4.665-1.69l-2.268-1.749c-.631.427-1.446.669-2.395.669-1.836 0-3.393-1.232-3.952-2.888H1.85v1.803A7.044 7.044 0 008.14 15z"
-                              ></path>
-                              <path
-                                fill="#FBBC04"
-                                d="M4.187 9.342a4.17 4.17 0 010-2.68V4.859H1.849a6.97 6.97 0 000 6.286l2.338-1.803z"
-                              ></path>
-                              <path
-                                fill="#EA4335"
-                                d="M8.14 3.77a3.837 3.837 0 012.7 1.05l2.01-1.999a6.786 6.786 0 00-4.71-1.82 7.042 7.042 0 00-6.29 3.858L4.186 6.66c.556-1.658 2.116-2.89 3.952-2.89z"
-                              ></path>
-                            </svg>
+                            <Image
+                              src={"/images/header/googlec.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
                           </NavItem>
                         </li>
                       </ul>
                     </div>
-
-                    <div className="space-y-4">
-                      <MenuBanner
-                        title="Get 25% OFF on Google Workspace"
-                        des="Tap into time-saving apps that help you stay on top of your calendar, collaborate on files, update your status, and more."
+                    <div className="w-4/4 col-span-1">
+                      <p
+                        className={cn(
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                          poppinsfont
+                        )}
                       >
-                        <svg
-                          xmlns="http://www.w3.org/2000/svg"
-                          width="80"
-                          height="80"
-                          fill="none"
-                          viewBox="0 0 110 110"
-                        >
-                          <g clipPath="url(#clip0_224_4629)">
-                            <path
-                              fill="url(#paint0_linear_224_4629)"
-                              d="M30.45 30.666c6.292-6.345 15.005-10.282 24.584-10.273a34.484 34.484 0 0123 8.777c.876.781 2.282.73 3.111-.1l11.213-11.212a2.276 2.276 0 00-.062-3.28C82.303 5.353 68.885-.212 54.162.006 39.278.228 25.814 6.41 16.034 16.25c-1.09 1.097.185 14.378.185 14.378s8.092 6.23 14.231.039z"
-                            ></path>
-                            <path
-                              fill="url(#paint1_linear_224_4629)"
-                              d="M30.45 30.666c6.292-6.345 15.005-10.282 24.584-10.273a34.482 34.482 0 0123 8.777c.876.781 2.282.73 3.111-.1l6.435-6.434a32.13 32.13 0 01-1.653-1.365C77.54 13.84 66.626 9.115 54.511 9.24 41.946 9.375 30.66 14.5 22.5 22.717c-.893.898-1.243 7.925-1.243 7.925s1.047-.095 9.192.025z"
-                            ></path>
-                            <path
-                              fill="url(#paint2_linear_224_4629)"
-                              d="M20.395 54.687c-.086 9.736 3.848 18.553 10.241 24.892L25.73 90.17l-9.511 3.829C6.218 84.053.021 70.29 0 55.079c-.022-15.104 6.11-28.85 16.034-38.83l14.417 14.417c-6.139 6.19-9.974 14.673-10.056 24.021z"
-                            ></path>
-                            <path
-                              fill="url(#paint3_linear_224_4629)"
-                              d="M20.396 54.687c-.086 9.736 3.848 18.554 10.24 24.893l-7.883 7.885C14.57 79.338 9.443 68.137 9.247 55.74c-.205-12.896 4.879-24.588 13.256-33.022l7.948 7.948c-6.138 6.19-9.973 14.673-10.055 24.021z"
-                            ></path>
-                            <path
-                              fill="url(#paint4_linear_224_4629)"
-                              d="M79.392 79.608c-6.306 6.248-15.012 10.059-24.616 9.998-9.413-.06-17.933-3.879-24.137-10.029l-14.42 14.42c9.906 9.852 23.544 15.957 38.608 16.003 15.096.046 28.824-6.161 38.811-16.146l-4.121-8.812-10.125-5.434z"
-                            ></path>
-                            <path
-                              fill="url(#paint5_linear_224_4629)"
-                              d="M79.392 79.607c-6.307 6.249-15.013 10.06-24.616 10-9.413-.06-17.933-3.879-24.137-10.03l-7.886 7.886C31.025 95.681 42.419 100.76 55 100.76s23.975-5.08 32.248-13.297l-7.856-7.856z"
-                            ></path>
-                            <path
-                              fill="url(#paint6_linear_224_4629)"
-                              d="M110 49.352a1.963 1.963 0 00-1.963-1.964H56.842c-.971 0-1.759.788-1.759 1.759v16.927c0 .971.788 1.759 1.759 1.759h25.002c2.576 0 4.175 2.81 2.85 5.019a34.472 34.472 0 01-5.281 6.733c-.008.007-.013.015-.02.023L93.64 93.856c.672-.673 1.355-1.346 2.043-2.02C104.586 81.961 110 68.863 110 54.573v-5.222z"
-                            ></path>
-                            <path
-                              fill="url(#paint7_linear_224_4629)"
-                              d="M98.448 69.403c2.012-6.082-2.495-12.354-8.901-12.354H55.083v9.025c0 .971.788 1.759 1.759 1.759h25.002c2.576 0 4.175 2.81 2.85 5.019a34.472 34.472 0 01-5.262 6.712c-.014.015-.025.029-.04.044l7.856 7.855a45.792 45.792 0 009.889-14.585c.48-1.137.918-2.295 1.311-3.475z"
-                            ></path>
-                          </g>
-                          <defs>
-                            <linearGradient
-                              id="paint0_linear_224_4629"
-                              x1="15.593"
-                              x2="93.025"
-                              y1="16.704"
-                              y2="16.704"
-                              gradientUnits="userSpaceOnUse"
-                            >
-                              <stop stopColor="#FF637B"></stop>
-                              <stop offset="1" stopColor="#F90217"></stop>
-                            </linearGradient>
-                            <linearGradient
-                              id="paint1_linear_224_4629"
-                              x1="74.233"
-                              x2="25.584"
-                              y1="46.453"
-                              y2="-2.196"
-                              gradientUnits="userSpaceOnUse"
-                            >
-                              <stop stopColor="#FF637B"></stop>
-                              <stop offset="1" stopColor="#F90217"></stop>
-                            </linearGradient>
-                            <linearGradient
-                              id="paint2_linear_224_4629"
-                              x1="1.308"
-                              x2="31.217"
-                              y1="40.306"
-                              y2="70.215"
-                              gradientUnits="userSpaceOnUse"
-                            >
-                              <stop stopColor="#FFD833"></stop>
-                              <stop offset="1" stopColor="#F2B631"></stop>
-                            </linearGradient>
-                            <linearGradient
-                              id="paint3_linear_224_4629"
-                              x1="38.014"
-                              x2="6.057"
-                              y1="70.477"
-                              y2="38.52"
-                              gradientUnits="userSpaceOnUse"
-                            >
-                              <stop stopColor="#FFD833"></stop>
-                              <stop offset="1" stopColor="#F2B631"></stop>
-                            </linearGradient>
-                            <linearGradient
-                              id="paint4_linear_224_4629"
-                              x1="50.263"
-                              x2="66.95"
-                              y1="86.914"
-                              y2="103.602"
-                              gradientUnits="userSpaceOnUse"
-                            >
-                              <stop stopColor="#28A265"></stop>
-                              <stop offset="1" stopColor="#28895E"></stop>
-                            </linearGradient>
-                            <linearGradient
-                              id="paint5_linear_224_4629"
-                              x1="76.319"
-                              x2="28.047"
-                              y1="108.782"
-                              y2="60.51"
-                              gradientUnits="userSpaceOnUse"
-                            >
-                              <stop stopColor="#28A265"></stop>
-                              <stop offset="1" stopColor="#28895E"></stop>
-                            </linearGradient>
-                            <linearGradient
-                              id="paint6_linear_224_4629"
-                              x1="78.507"
-                              x2="104.103"
-                              y1="53.635"
-                              y2="79.232"
-                              gradientUnits="userSpaceOnUse"
-                            >
-                              <stop stopColor="#7FAEF4"></stop>
-                              <stop offset="1" stopColor="#4C8DF1"></stop>
-                            </linearGradient>
-                            <linearGradient
-                              id="paint7_linear_224_4629"
-                              x1="99.943"
-                              x2="66.713"
-                              y1="87.611"
-                              y2="54.381"
-                              gradientUnits="userSpaceOnUse"
-                            >
-                              <stop stopColor="#7FAEF4"></stop>
-                              <stop offset="1" stopColor="#4C8DF1"></stop>
-                            </linearGradient>
-                            <clipPath id="clip0_224_4629">
-                              <path fill="#fff" d="M0 0H110V110H0z"></path>
-                            </clipPath>
-                          </defs>
-                        </svg>
-                      </MenuBanner>
+                        Microsoft
+                      </p>
+
+                      <ul className="space-y-2">
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Microsoft Office 365"
+                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                            href="/zoho-mail"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/365.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Office LTSC 2024"
+                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                            href="/zoho-mail"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/ltsc.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Microsof Windows"
+                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                            href="/zoho-mail"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/windows.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Microsoft Azure"
+                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                            href="/zoho-mail"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/az.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Microsoft Copilot"
+                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                            href="/zoho-mail"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/cp.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                      </ul>
+                    </div>
+                    <div className="w-4/4 col-span-1">
+                      <p
+                        className={cn(
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                          poppinsfont
+                        )}
+                      >
+                        Zoho
+                      </p>
+
+                      <ul className="space-y-2">
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Zoho CRM"
+                            menuDesc="Harness Powerful Cloud Technology for Any Scale"
+                            href="/aws"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/zcrm.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Zoho Bigin"
+                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                            href="/google-cloud/"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/zbigin.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Zoho Mail"
+                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                            href="/google-cloud/"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/zmail.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Zoho Workspace"
+                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                            href="/google-cloud/"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/zws.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                      </ul>
+                    </div>
+                    <div className="w-4/4 col-span-1">
+                      <p
+                        className={cn(
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                          poppinsfont
+                        )}
+                      >
+                        Others
+                      </p>
+
+                      <ul className="space-y-2">
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Amazon Web Services"
+                            menuDesc="Harness Powerful Cloud Technology for Any Scale"
+                            href="/aws"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/aws.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Adobe Creative Cloud"
+                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                            href="/google-cloud/"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/acc.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Zoom"
+                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                            href="/google-cloud/"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/zoom.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Visual Studio"
+                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                            href="/google-cloud/"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/vs.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                      </ul>
                     </div>
                   </div>
                 </motion.div>
@@ -1042,7 +1020,7 @@ const DesktopNav = () => {
                       : { duration: 0.5, origin: 1 }
                   }
                 >
-                 <div class="grid sm:grid-cols-2 gap-16 container mx-auto">
+                  <div class="grid sm:grid-cols-2 gap-16 container mx-auto">
                     <div>
                       <p class="text-lg font-medium">Call Us</p>
                       <p class="mt-3 mb-4">
@@ -1065,7 +1043,7 @@ const DesktopNav = () => {
                           >
                             +977-01-5917627
                           </Link>{" "}
-                           (Sunday to Friday 8 AM to 5 PM NPT)
+                          (Sunday to Friday 8 AM to 5 PM NPT)
                         </li>
                         <li>
                           <Link
@@ -1074,7 +1052,7 @@ const DesktopNav = () => {
                           >
                             +977-01-5917927
                           </Link>{" "}
-                           (Sunday to Friday 8 AM to 5 PM NPT)
+                          (Sunday to Friday 8 AM to 5 PM NPT)
                         </li>
                       </ul>
                     </div>
@@ -1085,7 +1063,15 @@ const DesktopNav = () => {
                         product features, pricing and more.
                       </p>
                       <p class="mt-4">Hours: 24x7 Chat</p>
-                      <p class="mt-4">For further queries, mail us at: <Link href={"mailto://sales@nestnepal.com.np"} className="text-primaryBlue font-[500]">sales@nestnepal.com.np</Link></p>
+                      <p class="mt-4">
+                        For further queries, mail us at:{" "}
+                        <Link
+                          href={"mailto://sales@nestnepal.com.np"}
+                          className="text-primaryBlue font-[500]"
+                        >
+                          sales@nestnepal.com.np
+                        </Link>
+                      </p>
                     </div>
                   </div>
                 </motion.div>

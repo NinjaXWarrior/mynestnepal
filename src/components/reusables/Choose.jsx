@@ -3,7 +3,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import Image from "next/image";
 function Choose() {
   return (
-    <div className="bg-[#F7F7FF] my-16">
+    <div className="bg-[#F7F7FF] my-14">
       <div className="container mx-auto px-4 sm:px-6 xl:px-8">
         <div className="grid grid-cols-1 xl:grid-cols-2 py-8 lg:py-14">
           <div className=" hidden xl:flex items-center justify-center">

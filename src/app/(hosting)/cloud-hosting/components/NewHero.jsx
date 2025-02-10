@@ -124,7 +124,7 @@ function Page() {
           <div className="hidden xl:flex items-center justify-evenly">
             <Image
               src="/images/cloud-hosting/cloudhero.png"
-              width={400}
+              width={450}
               height={390}
               alt="cloud hero"
               className="object-contain"

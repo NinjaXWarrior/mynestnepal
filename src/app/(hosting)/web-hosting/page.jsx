@@ -52,6 +52,7 @@ function page() {
 
       {/* <AfterHero /> */}
       <HostingPlans />
+      <Testimonials />
       {/* <BenefitsOfWeb /> */}
       {/* <WeLoveHelping /> */}
       <Chat />
@@ -77,7 +78,6 @@ function page() {
       <Guarantee />
       <WebHostingBenefit title={"Benefits of Web Hosting"} />
       {/* <Webhostingbenefit /> */}
-      <Testimonials />
       <Why />
       <FAQS />
       <CompanyStats />
