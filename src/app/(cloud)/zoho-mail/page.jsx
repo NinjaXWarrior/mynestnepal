@@ -18,7 +18,14 @@ import StartJourney from "@/components/StartJourney";
 import Comparison from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-
+import NewHero from "./components/NewHero";
+import Chat from "@/components/reusables/Chat";
+import Guarantee from "@/components/reusables/Guarantee";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Blogs from "@/components/reusables/Blogs";
+import Workspace from "./components/Workspace"
+import Plan from "./components/Plan"
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -47,11 +54,20 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
+      <NewHero />
+      <Star />
+      <Plan />
+      <Chat />
+      <Guarantee />
+      <Workspace />
+     <Blogs />
+      {/* <WebHostingBenefit title={"Benefits of Cloud Hosting"} /> */}
+      <Why />
+      {/* <Hero />
       <AfterHero />
-      <Plans />
+      <Plans /> */}
       {/* <BenefitsOfZoho /> */}
-      <WeLoveHelping />
+      {/* <WeLoveHelping />
       <Comparison />
       <div id="whynest">
         <BenefitsHeader />
@@ -65,9 +81,9 @@ export default async function page() {
           alt="zoho reseller in Nepal"
           // iconsrc="/images/zoho/rli1.png"
         />
-      </div>
+      </div> */}
 
-      <LeftRight
+      {/* <LeftRight
         subtitle="#2"
         title="Empowering Your Business with Comprehensive Solutions."
         des="Transform your business with our holistic solutions, meticulously crafted to address every aspect of your hosting needs. From email and web hosting to domain registration, we provide comprehensive services tailored to your success."
@@ -76,7 +92,7 @@ export default async function page() {
         image="/images/zoho_mail/lr2.png"
         alt="zoho connect in Nepal"
         // iconsrc="/images/zoho/rli2.png"
-      />
+      /> */}
       {/* <RightLeft
         subtitle="#3"
         title="Empower Your Team with Secure Cloud Storage and Collaboration"
@@ -87,11 +103,11 @@ export default async function page() {
         alt="Your Online Store powered by Cloud."
         iconsrc="/images/zoho/rli3.png"
       /> */}
-      <DomainSearch />
+      {/* <DomainSearch /> */}
       {/* <OtherSimilar /> */}
       {/* <CreateAWebsite /> */}
-      <PeoplesChoice />
-      <StartJourney />
+      {/* <PeoplesChoice />
+      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

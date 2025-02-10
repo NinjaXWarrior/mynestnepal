@@ -20,7 +20,7 @@ function NewHero() {
       <div className="grid grid-cols-1 xl:grid-cols-2">
         <div>
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
-            <p className={"pb-5 font-[600] leading-4 text-sm   " + poppinsfont}>
+            <p className={"pb-5 font-[600] leading-4 text-sm " + poppinsfont}>
               <span className="background-container px-3 py-2 rounded-sm  ">
                 <span className=" text-[#393939]">Zoho Workplace</span>
               </span>
