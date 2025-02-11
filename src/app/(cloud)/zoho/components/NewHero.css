@@ -1,0 +1,12 @@
+.background-container {
+  background: linear-gradient(to right, #FFDFDF 0%, #FFBAB7 13%, #FFECEC 95%);
+  display: inline-block;
+}
+.text-gradient {
+  background: linear-gradient(to right, #DC171A
+  , #F48D8E);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+}

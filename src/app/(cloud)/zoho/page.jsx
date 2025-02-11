@@ -18,7 +18,14 @@ import StartJourney from "@/components/StartJourney";
 import Comparison from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import NewHero from "./components/NewHero";
+import Chat from "@/components/reusables/Chat";
+import Guarantee from "@/components/reusables/Guarantee";
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Blogs from "@/components/reusables/Blogs";
 
+import Workspaces from "./components/Workspace";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -47,13 +54,22 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
-      <AfterHero />
+      {/* <Hero /> */}
+      <NewHero />
+      <Star />
+      <Chat />
+      
+      <Guarantee />
+      <Workspaces />
+     <Blogs />
+      {/* <WebHostingBenefit title={"Benefits of Cloud Hosting"} /> */}
+      <Why />
+      {/* <AfterHero />
       <Plans />
       <BenefitsOfZoho />
       <WeLoveHelping />
-      <Comparison />
-      <div id="whynest">
+      <Comparison /> */}
+      {/* <div id="whynest">
         <BenefitsHeader />
         <RightLeft
           subtitle="#1"
@@ -65,9 +81,9 @@ export default async function page() {
           alt="zoho reseller in Nepal"
           iconsrc="/images/zoho/rli1.png"
         />
-      </div>
+      </div> */}
 
-      <LeftRight
+      {/* <LeftRight
         subtitle="#2"
         title="Unleash The Power of Zoho Connect"
         des="Zoho Connect is a comprehensive collaboration platform that fosters seamless communication and engagement within teams. Featuring a unified workspace, it combines chat, file sharing, and task management. With customizable channels and real-time updates, Zoho Connect empowers teams to collaborate efficiently, enhancing productivity and fostering a collaborative work culture."
@@ -86,12 +102,12 @@ export default async function page() {
         image="/images/zoho/lr3.png"
         alt="Your Online Store powered by Cloud."
         iconsrc="/images/zoho/rli3.png"
-      />
-      <DomainSearch />
-      <OtherSimilar />
+      /> */}
+      {/* <DomainSearch />
+      <OtherSimilar /> */}
       {/* <CreateAWebsite /> */}
-      <PeoplesChoice />
-      <StartJourney />
+      {/* <PeoplesChoice />
+      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

@@ -1,0 +1,217 @@
+"use client";
+
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
+import { MoveUpRight } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import "./NewHero.css";
+
+function NewHero() {
+  return (
+    <div className="grid grid-cols-1 xl:grid-cols-10 gap-6 container my-12">
+      <div className="xl:col-span-5">
+        <div className="flex flex-col justify-center w-full">
+          <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
+            <span className="text-container px-3 py-2 rounded-md">
+              <span className=" text-[#393939]">
+                Managed GCC Services in Nepal
+              </span>
+            </span>
+          </p>
+          <h1
+            className={
+              "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-md " +
+              montserratfont
+            }
+          >
+            Effortless Cloud Management With{" "}
+            <span className="text-gradient">Google Cloud Console</span>
+          </h1>
+          <p
+            className={
+              "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-[600px] " +
+              dmsansfont
+            }
+          >
+            Google Cloud Console simplifies cloud management with real-time
+            performance tracking, easy resource scaling, built-in security, and
+            customizable dashboards.
+          </p>
+          <ul
+            className={
+              "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+              dmsansfont
+            }
+          >
+            <div className="flex flex-col gap-6">
+              <li className="flex gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/cloud-hosting/azure/email.svg"
+                  alt="Email Archiving"
+                />
+                Email Archiving
+              </li>
+              <li className="flex gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/cloud-hosting/azure/effortless.svg"
+                  alt="Effortless Migration"
+                />
+                Effortless Migration
+              </li>
+            </div>
+            <div className="flex flex-col gap-6">
+              <li className="flex gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/cloud-hosting/azure/fort.svg"
+                  alt="Fortified"
+                />
+                Fortified
+              </li>
+              <li className="flex gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/cloud-hosting/azure/brand.svg"
+                  alt="Branded Email"
+                />
+                Branded Email
+              </li>
+            </div>
+          </ul>
+          <div className="flex mt-3 gap-6">
+            <Link
+              href="#plans"
+              className={
+                "bg-[#2C77F4] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                dmsansfont
+              }
+            >
+              Check Plans
+            </Link>
+            <div className="flex">
+              <button
+                className={
+                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  dmsansfont
+                }
+              >
+                Get a quotation
+                <span className="">
+                  <MoveUpRight size={14} />
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="hidden xl:flex items-start col-span-5 relative">
+        <div className="grid grid-cols-2 gap-4 ">
+          <div className=" bg-white rounded-xl ">
+            <div className="grid grid-rows-2 gap-4 h-full ">
+              <div className="bg-gradient-to-br  from-[#EC5030] to-[#FF8268] relative rounded-lg">
+                <div className="text-white flex flex-col p-4">
+                  <h1 className={"font-[600] text-xl leading-6 " + poppinsfont}>
+                    Google Mail
+                  </h1>
+                  <p className={"font-[600] text-xs leading-6 " + dmsansfont}>
+                    Secure and Efficient Communication
+                  </p>
+                </div>
+                <div className="absolute px-5 py-5 bg-white rounded-full shadow-lg -left-16 -bottom-16">
+                  <Image
+                    src="/images/gcc/google.svg"
+                    height={77}
+                    width={75}
+                    alt="google"
+                  />
+                </div>
+                <div className="flex items-end justify-end  w-full">
+                  <Image src="/images/gcc/mail.svg" width={178} height={115} />
+                </div>
+              </div>
+              <div className=" grid grid-cols-2 bg-gradient-to-br from-[#34A850] to-[#5DE17D] rounded-lg px-8 ">
+                <div className=" flex items-center font-[600] text-xl leading-6 text-white">
+                  <p>Big Query Analytics</p>
+                </div>
+                <div className="flex items-center justify-center w-full h-full">
+                  <Image
+                    src="/images/gcc/up.svg"
+                    width={68}
+                    height={81}
+                    alt="up"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="gap-4 rounded-lg bg-gradient-to-br from-[#4285F4] to-[#69B1FF] relative">
+            <div className="   ">
+              <div className="flex absolute justify-center w-full top-4  ">
+                <Image
+                  src="/images/gcc/text.svg"
+                  width={280}
+                  height={102}
+                  alt="bg-cover"
+                />
+              </div>
+              <div className="flex absolute justify-center items-end w-full h-full ">
+                <Image
+                  src="/images/gcc/googlecloud.svg"
+                  width={300}
+                  height={296}
+                  alt="google girl"
+                />
+              </div>
+            </div>
+          </div>
+          <div className="grid grid-cols-10  bg-gradient-to-tr from-[#FAB109] via-[#FAB109] to-[#FED472] col-span-2 rounded-lg ">
+            <div className=" col-span-7 w-full h-full">
+              <div>
+                <Image
+                  src="/images/gcc/consultation.svg"
+                  width={400}
+                  height={266}
+                />
+              </div>
+            </div>
+            <div className=" col-span-3 text-white lg:max-w-40  flex flex-col items-start justify-center">
+              <h2
+                className={"font-semibold text-lg leading-6 " + montserratfont}
+              >
+                Book an <span className="font-bold text-2xl">Appointment</span>
+              </h2>
+              <p
+                className={
+                  "text-[12px] text-white  leading-5 font-medium " + dmsansfont
+                }
+              >
+                Speak with our experts about your goals
+              </p>
+              <div>
+                {" "}
+                <button
+                  className={
+                    "bg-[#3779DD] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                    dmsansfont
+                  }
+                >
+                  Schedule Call
+                </button>{" "}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default NewHero;
