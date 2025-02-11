@@ -732,7 +732,7 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <li className="text-sm menu-bold">
+                        {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Google for Education"
                             menuDesc="Streamlined Google Workspace Solutions for Efficient Collaboration"
@@ -746,12 +746,12 @@ const DesktopNav = () => {
                               alt="Google Workspace"
                             />
                           </NavItem>
-                        </li>
+                        </li> */}
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Google Cloud Console"
                             menuDesc="Streamlined Google Workspace Solutions for Efficient Collaboration"
-                            href="/g-suite"
+                            href="/google-cloud"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
