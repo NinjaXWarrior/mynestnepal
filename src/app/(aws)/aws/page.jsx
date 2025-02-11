@@ -13,6 +13,13 @@ import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import NewHero from "./components/NewHero"
+import Star from "@/components/reusables/Star";
+import Plan from "./components/Plan"
+import Workspace from "./components/Workspace"
+import Guarantee from "@/components/reusables/Guarantee";
+import Testimonials from "@/components/home/Testimonials";
+import Why from "@/components/reusables/Why";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,15 +49,25 @@ export default async function page() {
       <Header />
       <SEOSchema />
       <SEOScript />
-      <Hero />
+      {/* <Hero /> */}
+      <NewHero />
+      <Star />
       <AfterHero />
       <WhatAreAWS />
-      <WhatWeDo />
+      <Plan />
+      <Workspace />
+      <AWSFeatures />
+      <Guarantee />
+      <Testimonials />
+      <Why />
+      
+      
+      {/* <WhatWeDo />
       <ImageCards />
       <AWSFeatures />
       <DomainSearch />
       <PeoplesChoice />
-      <StartJourney />
+      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

@@ -6,6 +6,8 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import React, { useState, useEffect, useRef } from "react";
 
 import { poppinsfont } from "@/components/font/poppins";
+import { montserratfont } from "@/components/font/montserrat";
+import { dmsansfont } from "@/components/font/dmsans";
 
 const AWSFeatures = () => {
   const useEffectTriggered = React.useRef(false);
@@ -85,8 +87,8 @@ const AWSFeatures = () => {
         <div className="aws-features-heading">
           <div
             className={
-              "font-[500] text-[#393939] text-[36px] leading-[54px] bg-white z-[99] pt-[7rem] pb-[4rem] " +
-              poppinsfont
+              "font-[500] text-[#242424] text-[36px] leading-[54px] bg-white z-[99] pt-[7rem] pb-[4rem] " +
+              montserratfont
             }
           >
             Elevate your enterprise with scalable, enterprise-grade AWS managed
@@ -100,9 +102,9 @@ const AWSFeatures = () => {
                 className={
                   inView.op1
                     ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-[600] text-[20px] " +
-                      poppinsfont
+                      dmsansfont
                     : "flex items-center justify-start gap-3 w-full text-[#707070] font-[500] text-[20px] " +
-                      poppinsfont
+                      dmsansfont
                 }
               >
                 <div
@@ -118,9 +120,9 @@ const AWSFeatures = () => {
                 className={
                   inView.op2
                     ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-[600] text-[20px] " +
-                      poppinsfont
+                      dmsansfont
                     : "flex items-center justify-start gap-3 w-full text-[#707070] font-[500] text-[20px] " +
-                      poppinsfont
+                      dmsansfont
                 }
               >
                 <div
@@ -136,9 +138,9 @@ const AWSFeatures = () => {
                 className={
                   inView.op3
                     ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-[600] text-[20px] " +
-                      poppinsfont
+                      dmsansfont
                     : "flex items-center justify-start gap-3 w-full text-[#707070] font-[500] text-[20px] " +
-                      poppinsfont
+                      dmsansfont
                 }
               >
                 <div
@@ -154,9 +156,9 @@ const AWSFeatures = () => {
                 className={
                   inView.op4
                     ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-[600] text-[20px] " +
-                      poppinsfont
+                      dmsansfont
                     : "flex items-center justify-start gap-3 w-full text-[#707070] font-[500] text-[20px] " +
-                      poppinsfont
+                      dmsansfont
                 }
               >
                 <div
@@ -172,9 +174,9 @@ const AWSFeatures = () => {
                 className={
                   inView.op5
                     ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-[600] text-[20px] " +
-                      poppinsfont
+                      dmsansfont
                     : "flex items-center justify-start gap-3 w-full text-[#707070] font-[500] text-[20px] " +
-                      poppinsfont
+                      dmsansfont
                 }
               >
                 <div
@@ -194,7 +196,7 @@ const AWSFeatures = () => {
                 <div
                   className={
                     "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
+                    dmsansfont
                   }
                 >
                   Innovative AWS Solutions for Your Business{" "}
@@ -202,7 +204,7 @@ const AWSFeatures = () => {
                 <div
                   className={
                     "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
+                    dmsansfont
                   }
                 >
                   Discover unique AWS solutions tailored to your business needs.
@@ -216,7 +218,7 @@ const AWSFeatures = () => {
                 <div
                   className={
                     "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
+                    dmsansfont
                   }
                 >
                   Expert AWS-Certified Professionals at Your Service
@@ -224,7 +226,7 @@ const AWSFeatures = () => {
                 <div
                   className={
                     "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
+                    dmsansfont
                   }
                 >
                   Trust our team of AWS-certified experts to deliver excellence
@@ -238,7 +240,7 @@ const AWSFeatures = () => {
                 <div
                   className={
                     "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
+                    dmsansfont
                   }
                 >
                   Tailored Solutions for Scalability and Efficiency
@@ -246,7 +248,7 @@ const AWSFeatures = () => {
                 <div
                   className={
                     "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
+                    dmsansfont
                   }
                 >
                   Our services are not one-size-fits-all. We tailor solutions to
@@ -260,7 +262,7 @@ const AWSFeatures = () => {
                 <div
                   className={
                     "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
+                    dmsansfont
                   }
                 >
                   Strategic Collaboration with AWS
@@ -268,7 +270,7 @@ const AWSFeatures = () => {
                 <div
                   className={
                     "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
+                    dmsansfont
                   }
                 >
                   Gain exclusive benefits through our strategic collaboration
@@ -282,7 +284,7 @@ const AWSFeatures = () => {
                 <div
                   className={
                     "font-[500] text-[#393939] text-[36px] leading-[54px] " +
-                    poppinsfont
+                    dmsansfont
                   }
                 >
                   Client-Centric Approach for Mutual Success
@@ -290,7 +292,7 @@ const AWSFeatures = () => {
                 <div
                   className={
                     "font-[400] text-[#393939] text-[20px] leading-[30px] mt-8 " +
-                    poppinsfont
+                    dmsansfont
                   }
                 >
                   Your success is our priority. Our client-centric approach
