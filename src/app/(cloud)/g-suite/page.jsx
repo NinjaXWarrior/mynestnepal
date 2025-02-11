@@ -25,6 +25,7 @@ import Blogs from "@/components/reusables/Blogs";
 
 import Workspaces from "./components/Workspace";
 import TrustedBy from "@/components/home/TrustedBy";
+import Testimonials from "@/components/home/Testimonials";
 
 
 export const metadata = {
@@ -58,11 +59,14 @@ export default async function page() {
       <NewHero />
       {/* <Star /> */}
       <TrustedBy />
+      <Plans />
+      <Testimonials />
       <Chat />
+      <Comparison />
       {/* <Testimonials /> */}
     
       {/* <Plan /> */}
-      <Guarantee />
+      {/* <Guarantee /> */}
       <Workspaces />
      <Blogs />
       {/* <WebHostingBenefit title={"Benefits of Cloud Hosting"} /> */}

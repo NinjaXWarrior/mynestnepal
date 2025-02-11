@@ -7,14 +7,24 @@ import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import "./NewHero.css";
+import { useEffect } from "react";
+import { useState } from "react";
 
 function NewHero() {
+  const [isPhone, setIsPhone] = useState(false);
+
+  useEffect(() => {
+    if (window?.innerWidth <= 768) {
+      setIsPhone(true);
+    }
+  }, []);
+
   return (
     <div className="grid grid-cols-1 xl:grid-cols-10 gap-6 container my-12">
       <div className="xl:col-span-4">
         <div className="flex flex-col justify-center w-full">
           <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
-            <span className="text-container px-3 py-2 rounded-md">
+            <span className="gsuite-text-container px-3 py-2 rounded-md">
               <span className=" text-[#393939]">
                 Managed GCC Services in Nepal
               </span>
@@ -27,7 +37,17 @@ function NewHero() {
             }
           >
             Boost your Productivity And Efficiency With{" "}
-            <span className="text-gradient">Google Workspace</span>
+            {!isPhone ? (
+              <Image
+                src="/images/gsuite/gws.png"
+                width={300}
+                height={300}
+                alt="logo"
+                className="py-2 inline-block"
+              />
+            ) : (
+              <span className="gsuite-text-gradient">Google Workspace</span>
+            )}
           </h1>
           <p
             className={
