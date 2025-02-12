@@ -221,10 +221,10 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src="/images/navbar/search.png"
-                              width={40}
-                              height={40}
-                              alt="Web Hosting"
+                              src={"/images/header/dom.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -236,10 +236,10 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src="/images/navbar/whois.png"
-                              width={40}
-                              height={40}
-                              alt="Web Hosting"
+                              src={"/images/header/whois.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -260,8 +260,8 @@ const DesktopNav = () => {
                           >
                             <Image
                               src="/images/navbar/migrate.png"
-                              width={40}
-                              height={40}
+                              width={32}
+                              height={32}
                               alt="Web Hosting"
                             />
                           </NavItem>
@@ -275,8 +275,8 @@ const DesktopNav = () => {
                           >
                             <Image
                               src="/images/navbar/transfer.png"
-                              width={40}
-                              height={40}
+                              width={32}
+                              height={32}
                               alt="Web Hosting"
                             />
                           </NavItem>
@@ -399,10 +399,10 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src="/images/navbar/web.png"
-                              width={40}
-                              height={40}
-                              alt="Web Hosting"
+                              src={"/images/header/web.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -415,8 +415,8 @@ const DesktopNav = () => {
                           >
                             <Image
                               src="/images/navbar/cloud.png"
-                              width={40}
-                              height={40}
+                              width={32}
+                              height={32}
                               alt="Web Hosting"
                             />
                           </NavItem>
@@ -431,10 +431,10 @@ const DesktopNav = () => {
                             href="/wordpress-hosting-in-nepal"
                           >
                             <Image
-                              src="/images/navbar/word.png"
-                              width={40}
-                              height={40}
-                              alt="Web Hosting"
+                              src={"/images/header/wp.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -446,10 +446,10 @@ const DesktopNav = () => {
                             href="/ecommerce-hosting-in-nepal"
                           >
                             <Image
-                              src="/images/navbar/ecom.png"
-                              width={40}
-                              height={40}
-                              alt="Web Hosting"
+                              src={"/images/header/ecom.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -509,10 +509,10 @@ const DesktopNav = () => {
                             href="/python-hosting-in-nepal/"
                           >
                             <Image
-                              src="/images/navbar/python.png"
-                              width={40}
-                              height={40}
-                              alt="Web Hosting"
+                              src={"/images/header/python.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -524,10 +524,10 @@ const DesktopNav = () => {
                             href="/nodejs-hosting-in-nepal/"
                           >
                             <Image
-                              src="/images/navbar/node.png"
-                              width={40}
-                              height={40}
-                              alt="Web Hosting"
+                              src={"/images/header/nodejs.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -539,10 +539,10 @@ const DesktopNav = () => {
                             href="/tomcat-hosting-in-nepal/"
                           >
                             <Image
-                              src="/images/navbar/tomcat.png"
-                              width={40}
-                              height={40}
-                              alt="Web Hosting"
+                              src={"/images/header/tomcat.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -554,10 +554,10 @@ const DesktopNav = () => {
                             href="/python-hosting-in-nepal/"
                           >
                             <Image
-                              src="/images/navbar/django.png"
-                              width={40}
-                              height={40}
-                              alt="Django Hosting"
+                              src={"/images/header/django.svg"}
+                              width={24}
+                              height={24}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -583,8 +583,8 @@ const DesktopNav = () => {
                           >
                             <Image
                               src="/images/navbar/int.png"
-                              width={40}
-                              height={40}
+                              width={32}
+                              height={32}
                               alt="Django Hosting"
                             />
                           </NavItem>
@@ -604,23 +604,12 @@ const DesktopNav = () => {
                             menuDesc="Optimal Performance and Reliability for Local Businesses"
                             href="/nepal-based-vps-hosting/"
                           >
-                            <svg
-                              xmlns="http://www.w3.org/2000/svg"
-                              xmlnsXlink="http://www.w3.org/1999/xlink"
-                              height="24"
-                              width="24"
-                              viewBox="-17.582 -4.664 71.571 87.246"
-                            >
-                              <use stroke="#003893" xlinkHref="#a"></use>
-                              <path
-                                id="a"
-                                fill="#DC143C"
-                                d="M-15 37.57h60L-15 0v80h60l-60-60z"
-                              ></path>
-                              <g fill="#fff">
-                                <path d="M0 35.43c6.6 0 11.95-5.35 11.95-11.95a12.802 12.802 0 01-5.37 6.32l-1.02-.76 2-1.5-2.42-.62 1.28-2.17-2.5.36.37-2.48-2.17 1.3-.62-2.45-1.5 2-1.5-2-.63 2.44-2.16-1.28.37 2.5-2.5-.37 1.3 2.17-2.44.62 2 1.5-1 .77c-2.37-1.4-4.3-3.56-5.38-6.32 0 6.6 5.35 11.95 11.95 11.95zM-5.76 53.03l-5.36-.66 3.25 4.3-4.97 2.12 4.97 2.1-3.25 4.3 5.36-.66-.66 5.37 4.3-3.25L0 71.63l2.1-4.98 4.32 3.26-.66-5.36 5.36.67-3.25-4.3 4.97-2.1-4.97-2.12 3.25-4.3-5.36.65.66-5.36-4.3 3.25L0 45.95l-2.1 4.97-4.32-3.25.66 5.36z"></path>
-                              </g>
-                            </svg>
+                            <Image
+                              src={"/images/header/nep.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
                           </NavItem>
                         </li>
                         <li className="text-sm menu-bold">
@@ -631,10 +620,10 @@ const DesktopNav = () => {
                             href="/window-vps/"
                           >
                             <Image
-                              src="/images/navbar/win.png"
-                              width={40}
-                              height={40}
-                              alt="Django Hosting"
+                              src={"/images/header/nepwin.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -659,10 +648,10 @@ const DesktopNav = () => {
                             href="/reseller-hosting/"
                           >
                             <Image
-                              src="/images/navbar/reseller.png"
-                              width={40}
-                              height={40}
-                              alt="Django Hosting"
+                              src={"/images/header/ress.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -674,10 +663,10 @@ const DesktopNav = () => {
                             href="/business/"
                           >
                             <Image
-                              src="/images/navbar/business.png"
-                              width={40}
-                              height={40}
-                              alt="Django Hosting"
+                              src={"/images/header/bs365.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
                             />
                           </NavItem>
                         </li>
@@ -955,7 +944,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Adobe Creative Cloud"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
-                            href="/google-cloud/"
+                            href="/adobe/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
@@ -970,7 +959,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Zoom"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
-                            href="/google-cloud/"
+                            href="/zoom/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
