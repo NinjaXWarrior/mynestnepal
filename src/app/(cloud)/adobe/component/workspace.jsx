@@ -5,8 +5,8 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 
 function optimize() {
   return (
-    <div className="mt-8">
-      <div className="my-16">
+    <div className="my-12">
+      {/* <div className="my-16">
         <div className=" flex justify-center">
           <h2
             className={
@@ -35,7 +35,7 @@ function optimize() {
           Simplify your workflow: Connect Adobe with Nest Nepal’s services to
           make teamwork smoother and boost productivity.
         </p>
-      </div>
+      </div> */}
       <LeftRight
         title="Unleash Your Creativity with the Power of Adobe"
         image="/images/cloud-hosting/adobeplan/leftright.svg"

@@ -1,8 +1,9 @@
 import BenefitsReusable from "@/components/reusables/BenefitsReusable";
 
 const hostingData = {
-  topTitle: "GoogleCloud",
-  topDescription: "Get all these features with our Google cloud console services.",
+  topTitle: "AWS",
+  topDescription:
+    "Get all these features with our Google cloud console services.",
   features: [
     {
       title: "Amazon EC2 ",
@@ -50,6 +51,8 @@ const Page = () => {
         title={hostingData.topTitle}
         subtitle={hostingData.topDescription}
         features={hostingData.features}
+        primaryColor="#F18C46"
+        secondaryColor="#f18d4640"
       />
     </div>
   );

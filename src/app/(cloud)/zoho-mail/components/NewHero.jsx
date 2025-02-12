@@ -1,117 +1,120 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import { cn } from "@/lib/utils";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
 function NewHero() {
   return (
-    <div className="container">
+    <div className="container my-12">
       <div className="grid grid-cols-1 xl:grid-cols-2">
-        <div>
-          <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
-            <p className={"pb-5 font-[600] leading-4 text-sm   " + poppinsfont}>
-              <span className="bg-[#CBE2F8] px-3 py-2 rounded-sm  ">
-                <span className=" text-[#2E6BC3]">Office 2024</span>
-              </span>
-            </p>
-            <h1
+        <div className="flex flex-col justify-center w-full">
+          <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
+            <span className="bg-[#CBE2F8] px-3 py-2 rounded-md  ">
+              <span className=" text-[#2E6BC3]">Office 2024</span>
+            </span>
+          </p>
+          <h1
+            className={
+              "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-2xl " +
+              montserratfont
+            }
+          >
+            Effortlessly Email Handling For Business With{" "}
+            <span className="text-[#2E6BC3]">ZOHO Mail</span>
+          </h1>
+          <p
+            className={
+              "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
+              dmsansfont
+            }
+          >
+            Take control with Zoho CRM and Nest Nepal: track performance,
+            automate tasks, engage customers, and make data-driven decisions
+            effortlessly.
+          </p>
+          <ul
+            className={
+              "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+              dmsansfont
+            }
+          >
+            <div className="flex flex-col gap-6">
+              <li className="flex gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/cloud-hosting/azure/email.svg"
+                  alt="Email Archiving"
+                />
+                Email Archiving
+              </li>
+              <li className="flex gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/cloud-hosting/azure/effortless.svg"
+                  alt="Effortless Migration"
+                />
+                Effortless Migration
+              </li>
+            </div>
+            <div className="flex flex-col gap-6">
+              <li className="flex gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/cloud-hosting/azure/fort.svg"
+                  alt="Fortified"
+                />
+                Fortified
+              </li>
+              <li className="flex gap-x-1">
+                <Image
+                  width={18}
+                  height={18}
+                  src="/images/cloud-hosting/azure/brand.svg"
+                  alt="Branded Email"
+                />
+                Branded Email
+              </li>
+            </div>
+          </ul>
+          <div className="flex mt-3 gap-6">
+            <Link
+              href="#plans"
               className={
-                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] xl:max-w-[450px] " +
-                montserratfont
-              }
-            >
-             Effortlessly Email Handling For Business With <span className="text-[#2E6BC3]">ZOHO Mail</span>
-            </h1>
-            <p
-              className={
-                " leading-7 text-base pt-[18px] xl:max-w-[550px] " + dmsansfont
-              }
-            >
-             Take control with Zoho CRM and Nest Nepal: track performance, automate tasks, engage customers, and make data-driven decisions effortlessly.
-            </p>
-            <ul
-              className={
-                "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                "bg-[#2E6BC3] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                 dmsansfont
               }
             >
-              <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
-                    alt="Email Archiving"
-                  />
-                  Email Archiving
-                </li>
-                <li className="flex gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
-                    alt="Effortless Migration"
-                  />
-                  Effortless Migration
-                </li>
-              </div>
-              <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
-                    alt="Fortified"
-                  />
-                  Fortified
-                </li>
-                <li className="flex gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
-                    alt="Branded Email"
-                  />
-                  Branded Email
-                </li>
-              </div>
-            </ul>
-            <div className="flex mt-3 gap-6">
-              <Link
-                href="#plans"
+              Check Plans
+            </Link>
+            <div className="flex">
+              <button
                 className={
-                  "bg-[#2E6BC3] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
-                Check Plans
-              </Link>
-              <div className="flex">
-                <button
-                  className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
-                  }
-                >
-                  Get a quotation
-                  <span className="">
-                    <MoveUpRight size={14} />
-                  </span>
-                </button>
-              </div>
+                Get a quotation
+                <span className="">
+                  <MoveUpRight size={14} />
+                </span>
+              </button>
             </div>
           </div>
         </div>
-        <div className="grid grid-cols-2 gap-4 ">
+        <div className="grid grid-cols-2 gap-4">
           <div className="bg-[#FDF2CC] rounded-lg xl:flex flex-col hidden relative ">
-            <div className="px-4 py-4 rounded-full bg-white absolute shadow-xl -top-[70px] -left-16">
+            <div className="px-3 py-3 rounded-full bg-white absolute shadow-xl -top-12 -left-12">
               {" "}
               <Image
                 src="/images/zoho_mail/ring.svg"
-                height={85}
-                width={85}
+                height={75}
+                width={75}
                 alt="ring"
               />
             </div>
@@ -168,12 +171,12 @@ function NewHero() {
                   <div>
                     {" "}
                     <button
-                      className={
-                        "bg-[#2E6BC3] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-2 px-5 rounded-sm mt-2 text-[13px] " +
+                      className={cn(
+                        "bg-[#2E6BC3] font-[500] text-[12.5px] tracking-wide leading-3 text-[#FFFFFF] px-5 py-3 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300 mt-2",
                         dmsansfont
-                      }
+                      )}
                     >
-                       Check Plans
+                      Check Plans
                     </button>{" "}
                   </div>
                 </div>

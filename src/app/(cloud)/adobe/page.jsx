@@ -5,10 +5,11 @@ import Chat from "../../../components/reusables/Chat";
 import AdobeProducts from "./component/AdobeProducts";
 import Explore from "./component/explore";
 import FAQ from "./component/faq";
-import Guarantee from "./component/guarantee";
+// import Guarantee from "./component/guarantee";
 import Hero from "./component/Hero";
 import Why from "./component/why";
 import Workspace from "./component/workspace";
+import Guarantee from "@/components/reusables/Guarantee";
 function page() {
   return (
     <div>
@@ -17,6 +18,7 @@ function page() {
       <AdobeProducts />
       <Chat />
       <Explore />
+      {/* <Guarantee /> */}
       <Guarantee />
       <Workspace />
       {/* <Features/> */}

@@ -1,8 +1,9 @@
 import BenefitsReusable from "@/components/reusables/BenefitsReusable";
 
 const hostingData = {
-  topTitle: "GoogleCloud",
-  topDescription: "Get all these features with our Google cloud console services.",
+  topTitle: "Google Cloud",
+  topDescription:
+    "Get all these features with our Google cloud console services.",
   features: [
     {
       title: "Innovation Hub",
