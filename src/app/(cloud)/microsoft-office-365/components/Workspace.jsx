@@ -37,55 +37,55 @@ function optimize() {
         </p> */}
       </div>
       <LeftRight
-        title="All-in-One Suite with Powerful Features"
+        title="Comprehensive Suite of Productivity Applications"
         image="/images/microsoft/leftright.svg"
         alt="Optimized Hosting"
-        des="Microsoft Office 2024 redefines productivity with advanced tools that streamline work processes. Whether creating documents, managing data, or collaborating with teams, Office 2024 offers all the essential features in one comprehensive suite."
+        des="Microsoft Office 365 offers a suite of powerful applications designed for every professional need, including Word, Excel, PowerPoint, Outlook, and OneNote. These tools make work flow seamlessly, allowing you to create, edit, and collaborate on documents, spreadsheets, presentations, and emails."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              " Create professional documents with advanced editing and formatting tools.",
+              "Access essential tools for writing, data analysis, and presentations.",
           },
           {
             point:
-              " Analyze and visualize data with powerful formulas, charts, and pivot tables.",
+              " Work together in real-time with your team on shared documents and projects.",
           },
           {
             point:
-              "Design impactful presentations with dynamic templates and seamless integration",
+              "Seamlessly integrate with Teams, SharePoint, and other apps for smoother workflows.",
           },
           {
             point: 
-            " Communicate and collaborate effectively through email, calendar management, and real-time teamwork.",
+            "Stay productive by accessing your files on any device with cloud storage and syncing.",
           },
         ]}
       />
       <RightLeft
-        title="Effortless Collaboration with Cloud Integration"
+        title="Scalable Plans to Fit Businesses of All Sizes"
         image="/images/microsoft/rightleft.svg"
         alt="Empowering Innovation with Microsoft Azure"
-        des="With Office 2024’s cloud-based platform, all your files and apps are readily available, ensuring you can work from any location with ease. Whether at home, in the office, or on the go, collaboration is just a click away."
+        des="Office 365 offers plans that allow you to adjust your subscription to best fit your organization's needs. Whether it's a small business or a large enterprise, you can easily modify your plan as your team grows, ensuring you always have the right tools for your business."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              " Work together with your team on documents, spreadsheets, and presentations",
+              "Select from a variety of plans to suit your team's size and needs.",
           },
           {
             point:
-              " Access your files from any device, at any time, with OneDrive integration.",
+              "Easily add or remove users as your business evolves.",
           },
           {
             point:
-              " Enjoy peace of mind knowing your work is saved automatically in the cloud.  ",
+              " Enjoy cost-effective solutions for teams of all sizes.  ",
           },
           {
-            point: " Track changes and revert to earlier versions of documents with ease.",
+            point: " Access advanced enterprise tools as your business grows.",
           },
         ]}
       />

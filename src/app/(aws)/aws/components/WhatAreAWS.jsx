@@ -3,6 +3,8 @@ import React from "react";
 
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { montserratfont } from "@/components/font/montserrat";
+import { dmsansfont } from "@/components/font/dmsans";
 
 const WhatAreAWS = () => {
   return (
@@ -12,18 +14,18 @@ const WhatAreAWS = () => {
           <h2
             className={
               "font-[700] text-4xl text-center lg:text-start " +
-              sourceserifprofont
+              montserratfont
             }
           >
             What are <span className="text-[#F68536]">AWS</span> Managed{" "}
-            <span className="text-[#F68536]">Services</span> ?
+            <span className="text-[#F68536]">Services</span>?
           </h2>
         </div>
         <div className="col-span-12 lg:col-span-2"></div>
         <div
           className={
             "col-span-12 lg:col-span-7 font-[400] text-[16px] text-[#424B57] leading-[28px] text-center lg:text-start " +
-            poppinsfont
+            dmsansfont
           }
         >
           AWS Managed Services is a collection of tools and services related to
@@ -81,10 +83,10 @@ const WhatAreAWS = () => {
               alt="Assessment & Planning"
             />
           </div>
-          <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <h3 className={"text-center font-[500] text-[20px] text-[#242424] " + dmsansfont}>
             Assessment & Planning
           </h3>
-          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+          <div className={"text-center font-[300] text-[16px] text-[#707070] " + dmsansfont}>
             Engage with teams or clients to understand their current processes
             and challenges. Set clear objectives based on their DevOps maturity.
           </div>
@@ -98,10 +100,10 @@ const WhatAreAWS = () => {
               alt="Toolchain & Automation"
             />
           </div>
-          <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <h3 className={"text-center font-[500] text-[20px] text-[#242424] " + dmsansfont}>
             Toolchain & Automation
           </h3>
-          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+          <div className={"text-center font-[300] text-[16px] text-[#707070] " + dmsansfont}>
             Integrate and configure tools for CI/CD, infrastructure automation,
             and monitoring, ensuring a seamless & automated workflow from code
             to deployment.
@@ -116,10 +118,10 @@ const WhatAreAWS = () => {
               alt="Security & Monitoring"
             />
           </div>
-          <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <h3 className={"text-center font-[500] text-[20px] text-[#242424] " + dmsansfont}>
             Security & Monitoring
           </h3>
-          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+          <div className={"text-center font-[300] text-[16px] text-[#707070] " + dmsansfont}>
             Engage with teams or clients to understand their current processes
             and challenges. Set clear objectivesbased on their DevOps maturity.
           </div>
@@ -133,10 +135,10 @@ const WhatAreAWS = () => {
               alt="Training & Support"
             />
           </div>
-          <h3 className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <h3 className={"text-center font-[500] text-[20px] text-[#242424] " + dmsansfont}>
             Training & Support
           </h3>
-          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+          <div className={"text-center font-[300] text-[16px] text-[#707070] " + dmsansfont}>
             Integrate a variety of resources ranging from documentation and
             certifications to community support, professional training programs,
             and support plans.

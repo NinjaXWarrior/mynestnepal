@@ -2,6 +2,7 @@ import Link from "next/link";
 import React from "react";
 
 import { poppinsfont } from "@/components/font/poppins";
+import { dmsansfont } from "@/components/font/dmsans";
 
 const AfterHero = () => {
   return (
@@ -11,7 +12,7 @@ const AfterHero = () => {
           <div
             className={
               "bg-[#F4F4F4] max-w-[450px] flex items-center justify-center p-[12px] gap-4 " +
-              poppinsfont
+              dmsansfont
             }
           >
             <Link
@@ -35,7 +36,7 @@ const AfterHero = () => {
           </div>
           <div
             className={
-              "flex items-center justify-center gap-4 font-[400] " + poppinsfont
+              "flex items-center justify-center gap-4 font-[400] " + dmsansfont
             }
           >
             <Link

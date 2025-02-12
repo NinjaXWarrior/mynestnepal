@@ -9,30 +9,28 @@ import "./NewHero.css";
 function NewHero() {
   return (
     <div className="container">
-      <div className="grid grid-cols-1 xl:grid-cols-2">
-        <div>
+      <div className="grid grid-cols-1 xl:grid-cols-2  ">
+        <div className="py-12">
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-[600] leading-4 text-sm   " + poppinsfont}>
               <span className="text-container px-3 py-2 rounded-sm  ">
-                <span className=" text-gradient">Office 2024</span>
+                <span className=" ">Microsoft Office 365</span>
               </span>
             </p>
             <h1
               className={
-                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] xl:max-w-[450px] " +
+                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] xl:max-w-[420px] " +
                 montserratfont
               }
             >
-              Empower Your Business with Microsoft Office 2024
+            Collaborate, Create & Connect With <span className="text-gradient"> Microsoft 365</span>
             </h1>
             <p
               className={
                 " leading-7 text-base pt-[18px] xl:max-w-[550px] " + dmsansfont
               }
             >
-              Empower your business with Windows Server solutions: tailored
-              servers, robust security, scalable infrastructure, and expert
-              support.
+              Collaborate in real-time with Teams and Office apps, access files securely anywhere, protect data, and scale your Office 365 plan as you grow.
             </p>
             <ul
               className={
@@ -85,7 +83,7 @@ function NewHero() {
               <Link
                 href="#plans"
                 className={
-                  "bg-gradient-to-r from-[#1638D5] to-[#3853D3] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -107,106 +105,84 @@ function NewHero() {
             </div>
           </div>
         </div>
-        <div className="grid grid-cols-2 gap-4 ">
-          <div className="bg-gradient-to-br from-[#A0B2E4] to-[#EDF2FF] relative rounded-lg xl:flex hidden  ">
-            <div className="flex items-end h-full absolute bottom-0 -left-12">
-              <Image
-                src="/images/microsoft/msoffice.svg"
-                width={100}
-                height={400}
-                alt="msoffice"
-              />
-            </div>
-            <div className="flex absolute justify-center w-full top-6">
-              <Image
-                src="/images/microsoft/text.svg"
-                width={300}
-                height={108}
-                alt="text"
-              />
-            </div>
-            <div className="flex absolute justify-end items-end w-full h-full -right-6">
-              <Image
-                src="/images/microsoft/girl.svg"
-                width={285}
-                height={308}
-                alt="girl"
-              />
-            </div>
+        <div className="grid grid-rows-3 gap-1 ">
+          <div className=" hidden xl:flex row-span-2 col-span-2">
+            <Image src="/images/microsoft/ms365office.svg" height={350} width={753} />
           </div>
-          <div className=" hidden xl:flex  flex-col  gap-4  ">
-            <div className="bg-[#EDF2FF] rounded-lg pt-4">
-            <div className="bg-[#EDF2FF] h-full w-full grid grid-rows-2 rounded-xl">
-                <div className="pt-6 pl-6">
-                  <Image src="/images/microsoft/officertt.svg" height={24} width={130} alt="hello" />
-                  <div className={"pt-6 "+ montserratfont}>
-                    <p className=" font-[700] text-xl leading-6">
-                      Office
-                    </p>
-                    <p className=" font-[600] text-xl leading-6 text-[#1164AA]">
-                      Home
-                    </p>
-                    <p className=" font-[600] text-sm leading-5 ">
-                      2024
-                    </p>
-                  </div>
-                </div>
-                <div className="flex justify-end items-end">
-                  <Image src="/images/microsoft/office.svg" height={122} width={216} alt="" />
-                </div>
-              </div>
-              {/* <div className="flex items-end justify-end ">
-                <Image
-                  src="/images/microsoft/sec.svg"
-                  height={100}  
-                  width={320}
-                  alt="microsoft"
-                />
-              </div> */}
-            </div>
-            <div>
-              <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 pb-8 h-full">
-                <div className="lg:max-w-45 py-3 flex flex-col items-start justify-center">
-                  <h2
+
+          <div className="row-span-1">
+          <div className="grid rounded-md md:grid-cols-2 gap-3 h-full">
+          <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
+              <div className="lg:max-w-45 py-3 flex flex-col items-start justify-center">
+                <h2
+                  className={
+                    "font-semibold text-lg leading-6 " + montserratfont
+                  }
+                >
+                  Book an{" "}
+                  <span className="font-bold text-2xl">Appointment</span>
+                </h2>
+                <p
+                  className={
+                    "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
+                    dmsansfont
+                  }
+                >
+                  Speak with our experts about your goals
+                </p>
+                <div>
+                  {" "}
+                  <button
                     className={
-                      "font-semibold text-lg leading-6 " + montserratfont
-                    }
-                  >
-                    Book an{" "}
-                    <span className="font-bold text-2xl">Appointment</span>
-                  </h2>
-                  <p
-                    className={
-                      "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
+                      "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
                       dmsansfont
                     }
                   >
-                    Speak with our experts about your goals
-                  </p>
-                  <div>
-                    {" "}
-                    <button
-                      className={
-                        "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
-                        dmsansfont
-                      }
-                    >
-                      Schedule Call
-                    </button>{" "}
-                  </div>
-                </div>
-                <div className="justify-end items-end hidden xl:flex">
-                  <Image
-                    width={190}
-                    height={123}
-                    src="/images/cloud-hosting/consu.svg"
-                    alt="obj"
-                    className=""
-                  />
+                    Schedule Call
+                  </button>{" "}
                 </div>
               </div>
+              <div className="justify-center items-center hidden xl:flex">
+                <Image
+                  width={130}
+                  height={123}
+                  src="/images/cloud-hosting/consu.svg"
+                  alt="obj"
+                  className=""
+                />
+              </div>
             </div>
+            <div className="bg-[url(/images/microsoft/background.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
+              <p
+                className={
+                  "font-[500] text-[15px] leading-5 text-[#242424] mb-1 " +
+                  dmsansfont
+                }
+              >
+                3-year purchase required.
+              </p>
+              <h2
+                className={
+                  "font-[700] text-black w-2/3 tracking-wide text-2xl leading-8 mb-2 " +
+                  poppinsfont
+                }
+              >
+                Available only at Rs. 1,099 /mo
+              </h2>
+              <Link
+                href="#plans"
+                className={
+                  "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-sm font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                  dmsansfont
+                }
+              >
+                Host Website
+              </Link>
+            </div>
+
+            
           </div>
+        </div>
         </div>
       </div>
     </div>
