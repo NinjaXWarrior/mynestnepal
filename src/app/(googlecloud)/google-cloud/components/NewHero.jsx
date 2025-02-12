@@ -12,26 +12,26 @@ function NewHero() {
   return (
     <div className="grid grid-cols-1 xl:grid-cols-10 gap-6 container my-12">
       <div className="xl:col-span-5">
-        <div className="flex flex-col justify-center w-full">
-          <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
-            <span className="text-container px-3 py-2 rounded-md">
-              <span className=" text-[#393939]">
+        <div className="flex flex-col justify-center w-full h-full">
+          <p className={"pb-5 font-[500] leading-4 text-xs " + poppinsfont}>
+            <span className="gcc-text-container px-3 py-2 rounded-md">
+              <span className="text-[#393939]">
                 Managed GCC Services in Nepal
               </span>
             </span>
           </p>
           <h1
             className={
-              "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-md " +
+              "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-xl " +
               montserratfont
             }
           >
             Effortless Cloud Management With{" "}
-            <span className="text-gradient">Google Cloud Console</span>
+            <span className="gcc-text-gradient">Google Cloud Console</span>
           </h1>
           <p
             className={
-              "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-[600px] " +
+              "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
               dmsansfont
             }
           >
@@ -172,8 +172,8 @@ function NewHero() {
               </div>
             </div>
           </div>
-          <div className="grid grid-cols-10  bg-gradient-to-tr from-[#FAB109] via-[#FAB109] to-[#FED472] col-span-2 rounded-lg ">
-            <div className=" col-span-7 w-full h-full">
+          <div className="grid grid-cols-10 bg-gradient-to-tr from-[#FAB109] via-[#FAB109] to-[#FED472] col-span-2 rounded-lg ">
+            <div className="col-span-7 w-full h-full">
               <div>
                 <Image
                   src="/images/gcc/consultation.svg"
@@ -182,7 +182,7 @@ function NewHero() {
                 />
               </div>
             </div>
-            <div className=" col-span-3 text-white lg:max-w-40  flex flex-col items-start justify-center">
+            <div className="col-span-3 text-white lg:max-w-40 flex flex-col items-start justify-center">
               <h2
                 className={"font-semibold text-lg leading-6 " + montserratfont}
               >

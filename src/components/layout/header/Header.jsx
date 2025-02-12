@@ -9,26 +9,65 @@ import Image from "next/image";
 import DesktopNav from "./DesktopNav";
 
 function Header() {
-  const [navbarContentState, setNavbarContentState] = useState(false);
+  // const [navbarContentState, setNavbarContentState] = useState(false);
 
   const [isActive, setIsActive] = useState(false);
 
-  const handleClick = (event) => {
+  const handleClick = () => {
     setIsActive((current) => !current);
   };
 
-  useEffect(() => {
-    const navBox = document.getElementById("nav-menu-content");
-    const body = document.querySelector("body");
+  // useEffect(() => {
+  //   const navBox = document.getElementById("nav-menu-content");
+  //   const body = document.querySelector("body");
 
-    if (navbarContentState) {
-      body.classList.add("overflow-hidden");
-    } else {
-      body.classList.remove("overflow-hidden");
-    }
-  }, [navbarContentState]);
+  //   if (navbarContentState) {
+  //     body.classList.add("overflow-hidden");
+  //   } else {
+  //     body.classList.remove("overflow-hidden");
+  //   }
+  // }, [navbarContentState]);
 
   const pathname = usePathname();
+
+  const navbarIconMap = {
+    "/zoho/": {
+      src: "/images/header/zohowp.png",
+      alt: "Zoho authorized partner Nest Nepal",
+      width: 226,
+      height: 226,
+    },
+    "/zoho-mail/": {
+      src: "/images/header/zohowp.png",
+      alt: "Zoho authorized partner Nest Nepal",
+      width: 226,
+      height: 226,
+    },
+    "/microsoft-office-365/": {
+      src: "/images/other/office_logo.png",
+      alt: "microsoft 365 official partner Nest Nepal",
+      width: 256,
+      height: 256,
+    },
+    "/g-suite/": {
+      src: "/images/header/gcc.png",
+      alt: "Google Workspace with nest nepal",
+      width: 226,
+      height: 226,
+    },
+    "/google-cloud/": {
+      src: "/images/header/gcc.png",
+      alt: "Google Workspace with nest nepal",
+      width: 226,
+      height: 226,
+    },
+    default: {
+      src: "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
+      alt: "Nest Nepal Logo",
+      width: 191,
+      height: 25,
+    },
+  };
 
   return (
     <div className="w-full z-[999] py-6 bg-white top-0 header">
@@ -43,36 +82,20 @@ function Header() {
               class="sm:hidden cursor-pointer"
               priority
             />
-            {pathname === "/zoho/" ? (
+            {navbarIconMap[pathname] ? (
               <Image
-                src="/images/other/zoho_logo.png"
-                alt="Zoho authorized partner Nest Nepal"
-                width={256}
-                height={256}
-                class="hidden sm:block cursor-pointer"
-              />
-            ) : pathname === "/microsoft-office-365/" ? (
-              <Image
-                src="/images/other/office_logo.png"
-                alt="microsoft 365 official partner Nest Nepal"
-                width={256}
-                height={256}
-                class="hidden sm:block cursor-pointer"
-              />
-            ) : pathname === "/g-suite/" ? (
-              <Image
-                src="/images/other/gsuite_logo.png"
-                alt="Google Workspace with nest nepal"
-                width={256}
-                height={256}
+                src={navbarIconMap[pathname].src}
+                alt={navbarIconMap[pathname].alt}
+                width={navbarIconMap[pathname].width}
+                height={navbarIconMap[pathname].height}
                 class="hidden sm:block cursor-pointer"
               />
             ) : (
               <Image
-                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public"
-                alt="Nest Nepal Logo"
-                width={191}
-                height={25}
+                src={navbarIconMap.default.src}
+                alt={navbarIconMap.default.alt}
+                width={navbarIconMap.default.width}
+                height={navbarIconMap.default.height}
                 class="hidden sm:block cursor-pointer"
               />
             )}

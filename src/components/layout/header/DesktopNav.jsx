@@ -867,7 +867,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Zoho CRM"
                             menuDesc="Harness Powerful Cloud Technology for Any Scale"
-                            href="/aws"
+                            href="/zohocrm"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
@@ -897,7 +897,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Zoho Mail"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
-                            href="/google-cloud/"
+                            href="/zoho-mail/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
@@ -912,7 +912,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Zoho Workspace"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
-                            href="/google-cloud/"
+                            href="/zoho/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
@@ -1036,7 +1036,7 @@ const DesktopNav = () => {
                             +977-9815111199
                           </Link>
                         </li>
-                        <li>
+                        {/* <li>
                           <Link
                             class="underline text-[#09757a]"
                             href="tel:+977015917627"
@@ -1053,7 +1053,7 @@ const DesktopNav = () => {
                             +977-01-5917927
                           </Link>{" "}
                           (Sunday to Friday 8 AM to 5 PM NPT)
-                        </li>
+                        </li> */}
                       </ul>
                     </div>
                     <div>

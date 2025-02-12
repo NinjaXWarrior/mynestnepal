@@ -4,6 +4,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Modal from "@/components/reusables/Modal";
+import { cn } from "@/lib/utils";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -20,24 +21,18 @@ function NewHero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container ">
-        <div className=" bg-gradient-to-r from-[#FFEADC] via-[#FFFFFF] to-[#FFEADC] bg-cover   grid lg:grid-cols-2 relative mt-8 ">
-          <div className="grid w-full pl-6 ">
+      <div className="container my-12">
+        <div className=" bg-gradient-to-r from-[#FFEADC] via-[#FFFFFF] to-[#FFEADC] bg-cover grid lg:grid-cols-2 relative rounded-md">
+          <div className="grid w-full p-6">
             <div className="flex flex-col justify-center ">
-              <div className="py-4">
-                <p
-                  className={
-                    " font-[500] text-xs text-[#393939]  " + poppinsfont
-                  }
-                >
-                  <span className=" bg-gradient-to-r from-[#FFDADA] to-[#FFE3CF] px-4 py-2 rounded-sm  ">
-                    Managed AWS Services in Nepal
-                  </span>
-                </p>
-              </div>
+              <p className={"pb-5 font-[500] text-xs leading-4 " + poppinsfont}>
+                <span className="bg-gradient-to-r from-[#FFDADA] to-[#FFE3CF] px-3 py-2 rounded-md">
+                  Managed AWS Services in Nepal
+                </span>
+              </p>
               <h1
                 className={
-                  "text-3xl md:text-4xl font-[700]  leading-[48px]   xl:max-w-lg " +
+                  "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-xl " +
                   montserratfont
                 }
               >
@@ -47,7 +42,7 @@ function NewHero() {
 
               <p
                 className={
-                  " leading-6 tracking-wide  pt-[18px] text-sm lg:max-w-lg " +
+                  "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
                   dmsansfont
                 }
               >
@@ -129,8 +124,8 @@ function NewHero() {
               </div>
             </div>
           </div>
-          <div className="relative">
-            <div className="xl:flex hidden  items-end justify-start h-full w-full">
+          <div className="relative lg:block hidden">
+            <div className="flex items-end justify-evenly h-full w-full">
               <Image
                 width={590}
                 height={650}
@@ -139,23 +134,31 @@ function NewHero() {
                 className="object-contain"
               />
             </div>
-            <div className=" relative flex ">
-              <div className="flex px-4 py-5 flex-row justify-start items-center mx-auto rounded-lg space-y-1 absolute z-[1] right-80 -top-[110px] transform -translate-x-1/2 -translate-y-1/2 !bg-white/60 backdrop-blur-sm min-w-[340px]">
-                <div className="pr-8">
-                  <Image src="/images/aws/phone.svg" height={80} width={80} alt="" />
-                </div>
-                <div className="flex flex-col">
-                  <p className="font-dmsans font-[700] text-xs leading-4 text-[#393939]">
-                    Book Appointment
-                  </p>
-                  <p className="min-w-[160px] font-dmsans font-[500] text-[10px] leading-3 text-[#6D6969] py-1 mt-1">
-                    Speak with our experts about your goals
-                  </p>
-                  <div className="mt-2">
-                    <button className="bg-[#FA8432] font-dmsans font-[600] text-[10px] leading-3 text-[#FFFFFF] px-4 py-2 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300">
-                      Schedule Now
-                    </button>
-                  </div>
+            <div className="flex flex-row gap-8 justify-start items-center mx-auto rounded-lg space-y-1 absolute z-[1] -left-16 bottom-10 !bg-white/60 backdrop-blur-sm min-w-[340px] p-5">
+              <div>
+                <Image
+                  src="/images/aws/phone.svg"
+                  height={60}
+                  width={60}
+                  alt=""
+                />
+              </div>
+              <div className="flex flex-col">
+                <p className="font-dmsans font-[700] text-sm leading-4 text-[#393939]">
+                  Book Appointment
+                </p>
+                <p className="font-dmsans font-[500] text-xs leading-5 text-[#6D6969] py-1 mt-1 max-w-[200px]">
+                  Speak with our experts about your goals.
+                </p>
+                <div className="mt-1.5">
+                  <button
+                    className={cn(
+                      "bg-[#FA8432] font-[500] text-[13px] leading-3 text-[#FFFFFF] px-4 py-2.5 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300",
+                      dmsansfont
+                    )}
+                  >
+                    Schedule Now
+                  </button>
                 </div>
               </div>
             </div>

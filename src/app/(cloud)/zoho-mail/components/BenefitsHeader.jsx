@@ -32,8 +32,9 @@ const BenefitsHeader = () => {
           poppinsfont
         }
       >
-Nest Nepal presents Zoho Mail Hosting, a premier solution tailored for Nepali 
-businesses, ensuring secure, reliable, and seamless email communication experiences.
+        Nest Nepal presents Zoho Mail Hosting, a premier solution tailored for
+        Nepali businesses, ensuring secure, reliable, and seamless email
+        communication experiences.
       </div>
     </div>
   );

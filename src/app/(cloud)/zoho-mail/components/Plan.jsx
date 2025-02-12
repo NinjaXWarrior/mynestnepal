@@ -23,7 +23,7 @@ const hostingData = {
       image: "/images/web-hosting/tools.svg",
     },
     {
-      title: "FVirtual Backgrounds",
+      title: "Virtual Backgrounds",
       description:
         "Customize your meeting environment with virtual backgrounds.",
       image: "/images/web-hosting/traffic.svg",

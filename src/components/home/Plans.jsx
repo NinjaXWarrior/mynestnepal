@@ -223,7 +223,7 @@ function Plans() {
               }
               id="plans"
             >
-              Choose your right plan !
+              Choose your right plan
             </h2>
             <div
               class={

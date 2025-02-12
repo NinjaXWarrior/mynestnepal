@@ -2,7 +2,8 @@ import Image from "next/image";
 import React from "react";
 
 import { poppinsfont } from "@/components/font/poppins";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { montserratfont } from "@/components/font/montserrat";
+import { dmsansfont } from "@/components/font/dmsans";
 
 const WhatIsGCP = () => {
   return (
@@ -11,22 +12,21 @@ const WhatIsGCP = () => {
         <div className="col-span-12 lg:col-span-3">
           <div
             className={
-              "font-[700] text-4xl text-center lg:text-start " +
-              sourceserifprofont
+              "font-[700] text-4xl text-center lg:text-start leading-[48px] " +
+              montserratfont
             }
           >
-            <div className="flex items-center justify-center lg:justify-start gap-3">
-              What is
-              <Image src="/images/gcc/glogo.png" width={120} height={120} alt="Google Cloud" />
+            <div>
+              What is{" "}
+              <span className="gcc-text-gradient">Google Cloud Console ?</span>
             </div>
-            <span className="text-[#1A73E8]">Cloud</span> Console ?
           </div>
         </div>
         <div className="col-span-12 lg:col-span-2"></div>
         <div
           className={
             "col-span-12 lg:col-span-7 font-[400] text-[16px] text-[#424B57] leading-[28px] text-center lg:text-start " +
-            poppinsfont
+            dmsansfont
           }
         >
           Google Cloud Console provides the robust capabilities that streamline
@@ -44,7 +44,7 @@ const WhatIsGCP = () => {
           }
         >
           01
-          <div className="absolute w-[14px] h-[14px] bg-[#1A73E8] rounded-[50%] z-[2]"></div>
+          <div className="absolute w-[14px] h-[14px] bg-[#4969FF] rounded-[50%] z-[2]"></div>
         </div>
         <div
           className={
@@ -53,7 +53,7 @@ const WhatIsGCP = () => {
           }
         >
           02
-          <div className="absolute w-[14px] h-[14px] bg-[#1A73E8] rounded-[50%] z-[2]"></div>
+          <div className="absolute w-[14px] h-[14px] bg-[#4969FF] rounded-[50%] z-[2]"></div>
         </div>
         <div
           className={
@@ -62,7 +62,7 @@ const WhatIsGCP = () => {
           }
         >
           03
-          <div className="absolute w-[14px] h-[14px] bg-[#1A73E8] rounded-[50%] z-[2]"></div>
+          <div className="absolute w-[14px] h-[14px] bg-[#4969FF] rounded-[50%] z-[2]"></div>
         </div>
         <div
           className={
@@ -71,19 +71,30 @@ const WhatIsGCP = () => {
           }
         >
           04
-          <div className="absolute w-[14px] h-[14px] bg-[#1A73E8] rounded-[50%] z-[2]"></div>
+          <div className="absolute w-[14px] h-[14px] bg-[#4969FF] rounded-[50%] z-[2]"></div>
         </div>
         <div className="absolute w-[77%] left-[50%] -translate-x-[50%] h-[1px] bg-[#C1C7D0] z-[1]"></div>
       </div>
       <div className="mt-16 lg:mt-8 w-full grid grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 items-center justify-center">
         <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
           <div>
-            <Image src="/images/gcc/i1.png" width={40} height={40} alt="Manage Resources" />
+            <Image
+              src="/images/gcc/i1.png"
+              width={40}
+              height={40}
+              alt="Manage Resources"
+            />
           </div>
-          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <div
+            className={"text-center font-[600] text-[20px] " + montserratfont}
+          >
             Manage Resources
           </div>
-          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+          <div
+            className={
+              "text-center font-[300] text-[16px] leading-[26px] " + dmsansfont
+            }
+          >
             Users have the ability to create, edit, and delete various cloud
             resources like virtual machines, storage containers, databases, and
             similar items.
@@ -91,12 +102,23 @@ const WhatIsGCP = () => {
         </div>
         <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
           <div>
-            <Image src="/images/gcc/i2.png" width={40} height={40} alt="Analyze Data" />
+            <Image
+              src="/images/gcc/i2.png"
+              width={40}
+              height={40}
+              alt="Analyze Data"
+            />
           </div>
-          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <div
+            className={"text-center font-[600] text-[20px] " + montserratfont}
+          >
             Analyze Data
           </div>
-          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+          <div
+            className={
+              "text-center font-[300] text-[16px] leading-[26px] " + dmsansfont
+            }
+          >
             Utilize Google Cloud's analytics and machine learning tools,
             including BigQuery for large datasets and AI/ML APIs for integrating
             machine learning.
@@ -104,12 +126,23 @@ const WhatIsGCP = () => {
         </div>
         <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
           <div>
-            <Image src="/images/gcc/i3.png" width={40} height={40} alt="Monitor Services" />
+            <Image
+              src="/images/gcc/i3.png"
+              width={40}
+              height={40}
+              alt="Monitor Services"
+            />
           </div>
-          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <div
+            className={"text-center font-[600] text-[20px] " + montserratfont}
+          >
             Monitor Services
           </div>
-          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+          <div
+            className={
+              "text-center font-[300] text-[16px] leading-[26px] " + dmsansfont
+            }
+          >
             It provides tools for monitoring the performance and health of
             deployed services, including logs, metrics, and other diagnostic
             information.
@@ -117,12 +150,23 @@ const WhatIsGCP = () => {
         </div>
         <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
           <div>
-            <Image src="/images/gcc/i4.png" width={40} height={40} alt="Deploy Applications" />
+            <Image
+              src="/images/gcc/i4.png"
+              width={40}
+              height={40}
+              alt="Deploy Applications"
+            />
           </div>
-          <div className={"text-center font-[500] text-[20px] " + poppinsfont}>
+          <div
+            className={"text-center font-[600] text-[20px] " + montserratfont}
+          >
             Deploy Applications
           </div>
-          <div className={"text-center font-[300] text-[16px] " + poppinsfont}>
+          <div
+            className={
+              "text-center font-[300] text-[16px] leading-[26px] " + dmsansfont
+            }
+          >
             Users deploy and manage applications on Google Cloud, utilizing
             services such as Google App Engine, Kubernetes Engine, and other
             resources.
