@@ -1,0 +1,153 @@
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
+import { MoveUpRight } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+export default function Hero() {
+  return (
+    <div className="grid lg:grid-cols-10 gap-5 p-5 container py-12">
+      <div className="lg:col-span-4 flex flex-col justify-center">
+        <p className={"pb-5 font-[600]  text-[14px] " + poppinsfont}>
+          <span className="bg-[#CBE8FF] px-4 py-2 leading-5 rounded-sm ">
+            <span className="text-[#008DFF]">Zoom</span>
+          </span>
+        </p>
+        <h1
+          className={
+            "font-[700] text-3xl md:text-4xl md:leading-[50px] lg:max-w-md " +
+            montserratfont
+          }
+        >
+          <span className="text-[#008DFF]">Seamless</span> Online Meetings with{" "}
+          <span className="text-[#008DFF]">Zoom</span> by Nest Nepal
+        </h1>
+        <p
+          className={
+            "leading-7 text-[#242424] text-base pt-[18px] lg:max-w-[590px] " +
+            dmsansfont
+          }
+        >
+          Elevate virtual communication with Zoom and Nest Nepal: HD video,
+          secure meetings, seamless collaboration, and expert support.
+        </p>
+        <ul
+          className={
+            "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+            dmsansfont
+          }
+        >
+          <div className="flex flex-col gap-6">
+            <li className="flex gap-x-1">
+              <Image
+                width={18}
+                height={18}
+                src="/images/cloud-hosting/azure/email.svg"
+                alt="Email Archiving"
+              />
+              Email Archiving
+            </li>
+            <li className="flex gap-x-1">
+              <Image
+                width={18}
+                height={18}
+                src="/images/cloud-hosting/azure/effortless.svg"
+                alt="Effortless Migration"
+              />
+              Effortless Migration
+            </li>
+          </div>
+          <div className="flex flex-col gap-6">
+            <li className="flex gap-x-1">
+              <Image
+                width={18}
+                height={18}
+                src="/images/cloud-hosting/azure/fort.svg"
+                alt="Fortified"
+              />
+              Fortified
+            </li>
+            <li className="flex gap-x-1">
+              <Image
+                width={18}
+                height={18}
+                src="/images/cloud-hosting/azure/brand.svg"
+                alt="Branded Email"
+              />
+              Branded Email
+            </li>
+          </div>
+        </ul>
+        <div className="flex mt-3 gap-6">
+          <Link
+            href="#plans"
+            className={
+              "bg-[#008DFF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+              dmsansfont
+            }
+          >
+            Check Plans
+          </Link>
+          <div className="flex">
+            <button
+              className={
+                "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                dmsansfont
+              }
+            >
+              Get a quotation
+              <span className="">
+                <MoveUpRight size={14} />
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div className="lg:col-span-6 grid grid-cols-1 md:grid-cols-10 gap-5">
+        <div className="col-span-7 relative">
+          <div className="">
+            
+            <div className="flex flex-col items-center justify-center gap-5 absolute right-32 p-6 rounded-xl  backdrop-blur-[57.6px] bg-[#FFFFFFB2] shadow-md">
+              <h1 className="text-[#393939] font-bold leading-5 text-base">
+                Book appointment
+              </h1>
+              <p className="text-[#393939] font-medium text-xs leading-3 text-center">
+                Speak with our experts about your goals
+              </p>
+              <button className="px-5 py-3 bg-[#008DFF] text-white rounded-md font-semibold tracking-wide text-xs">
+                Schedule Now
+              </button>
+            </div>
+          </div>
+          <div className="flex justify-end items-end h-full">
+            <Image
+              src="/images/zoom/laptopguy.svg"
+              width={460}
+              height={280}
+              alt="guy with laptop"
+            />
+          </div>
+        </div>
+        <div className="col-span-3">
+          <div className="flex items-start pb-4">
+            <Image
+              src="/images/zoom/laptopright.svg"
+              width={220}
+              height={346}
+              alt="laptop all"
+            />
+          </div>
+          <div className="flex items-center justify-center">
+            <Image
+              src="/images/zoom/mettings.svg"
+              width={200}
+              height={146}
+              alt="laptop all"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
