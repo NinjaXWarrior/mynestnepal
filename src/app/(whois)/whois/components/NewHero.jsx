@@ -9,6 +9,8 @@ import { useContext } from "react";
 import { useEffect, useState } from "react";
 import { toast } from "react-toastify";
 import ClipLoader from "react-spinners/ClipLoader";
+import { cn } from "@/lib/utils";
+import { poppinsfont } from "@/components/font/poppins";
 
 function hero() {
   const [isMobile, setIsMobile] = useState(false);
@@ -57,73 +59,40 @@ function hero() {
   }, []);
 
   return (
-    <div className="container my-14">
-      <div className="bg-[url('/images/whois/backing.png')] bg-cover relative rounded-md bg-center overflow-hidden">
-        <div className="grid grid-cols-1 xl:grid-cols-2 h-full">
-          <div className="items-end h-full w-full hidden xl:flex pt-32">
-            <Image
-              width={732}
-              height={570}
-              alt="this is hero"
-              src="/images/whois/whoiswho.png"
-              className="object-cover"
+    <div className="container my-12">
+      <div className="relative">
+        <div className="absolute top-2 md:top-10 right-[50%] translate-x-[50%] flex flex-col items-center justify-center gap-5 w-full xl:w-auto max-w-3xl p-5 xl:p-0">
+          <div
+            className={cn(
+              "text-3xl md:text-4xl text-[#141415] font-[700] max-w-xs md:max-w-sm text-center leading-10 md:leading-[48px]",
+              montserratfont
+            )}
+          >
+            WHOIS Lookup By Nest Nepal
+          </div>
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              handleGetWhoisData();
+            }}
+            className="w-full flex items-center justify-between bg-white px-2 py-1 rounded-3xl md:min-w-[450px]"
+            style={{
+              boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
+            }}
+          >
+            <input
+              type="text"
+              value={domain}
+              onChange={(e) => setDomain(e.target.value)}
+              placeholder="Enter a domain name"
+              className="w-full py-3 md:py-4 px-3 text-xs md:text-[14.5px] border-none outline-none"
             />
-          </div>
-          <div className="flex flex-col items-start justify-center h-full w-full text-white gap-4 py-10 px-10">
-            <h1
-              className={
-                " font-[700] text-4xl lg:text-5xl leading-[45px] xl:text-left max-w-lg " +
-                montserratfont
-              }
-            >
-              WHOIS Lookup By Nest Nepal
-            </h1>
-            <p
-              className={
-                "text-lg font-[400] leading-7 max-w-lg mt-2 " + dmsansfont
-              }
-            >
-              Easily check domain ownership, registration details, and more with
-              Nest Nepal’s WHOIS Lookup. Get all the details you need in one
-              place, without any hassles.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div>
-        <div
-          style={{
-            boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
-          }}
-          className="bg-white xl:px-6 py-6 rounded-lg xl:w-5/6 mx-auto relative top-0 xl:top-[-60px]"
-        >
-          <div className="flex px-4 py-2">
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                handleGetWhoisData();
-              }}
-              className={
-                "px-4 rounded-lg py-2 flex justify-between border w-full outline-none " +
-                dmsansfont
-              }
-            >
-              <input
-                value={domain}
-                onChange={(e) => setDomain(e.target.value)}
-                type="text"
-                placeholder="Enter your domain name here..."
-                className="outline-none w-full"
-              />
-            </form>
-            <div className="ml-4">
+            <div>
               <button
-                type="button"
-                className={
-                  "bg-black text-white px-4 md:px-14 py-4 rounded-lg font-[600] text-base leading-4 whitespace-nowrap " +
+                className={cn(
+                  "bg-gradient-to-r from-[#2044ED] to-[#4969FF] text-white px-5 py-2 md:py-3 rounded-3xl font-[500] text-xs md:text-[14.5px] hover:scale-[1.03] transition-all ease-in-out duration-300",
                   dmsansfont
-                }
+                )}
               >
                 {loading ? (
                   <div className="flex items-center justify-center">
@@ -133,8 +102,7 @@ function hero() {
                       </>
                     ) : (
                       <>
-                        Loading{" "}
-                        <ClipLoader size={16} color="white" className="ms-3" />
+                        <ClipLoader size={16} color="white" />
                       </>
                     )}
                   </div>
@@ -143,7 +111,51 @@ function hero() {
                 )}
               </button>
             </div>
+          </form>
+        </div>
+        <div
+          className="hidden xl:flex items-center justify-start gap-4 bg-white rounded-md absolute bottom-[35%] left-56 p-4"
+          style={{
+            boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
+          }}
+        >
+          <Image src="/images/whois/globe.svg" width={50} height={50} />
+          <div
+            className={cn(
+              "flex flex-col items-start justify-center",
+              poppinsfont
+            )}
+          >
+            <div className="font-[600]">lorem ipsum </div>
+            <div className="text-[#A3A3A3] text-xs">
+              lorem ipsum dipsum sitsum
+            </div>
           </div>
+        </div>
+        <div
+          className="hidden xl:flex items-center justify-start gap-4 bg-white rounded-md absolute bottom-[25%] right-56 p-4"
+          style={{
+            boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
+          }}
+        >
+          <Image src="/images/whois/question.svg" width={35} height={35} />
+          <div
+            className={cn(
+              "flex flex-col items-start justify-center",
+              poppinsfont
+            )}
+          >
+            <div className="font-[600]">lorem ipsum </div>
+            <div className="text-[#A3A3A3] text-xs">
+              lorem ipsum dipsum sitsum
+            </div>
+          </div>
+        </div>
+        <div className="hidden lg:block">
+          <Image src="/images/whois/hero.png" width={2000} height={2000} />
+        </div>
+        <div className="block lg:hidden">
+          <Image src="/images/whois/heroblank.png" width={2000} height={2000} />
         </div>
       </div>
     </div>

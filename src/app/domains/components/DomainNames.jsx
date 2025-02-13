@@ -64,7 +64,7 @@ function DomainNames() {
     },
   ];
   return (
-    <div className="container my-12">
+    <div className="container my-12" id="domains">
       <div>
         <h1
           className={

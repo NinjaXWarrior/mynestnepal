@@ -11,7 +11,6 @@ import AWSFeatures from "./components/AWSFeatures";
 import DomainSearch from "@/components/home/DomainSearch";
 import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import StartJourney from "@/components/StartJourney";
-import TrustedBy from "@/app/(general)/about/components/TrustedBy";
 import WhyNest from "./components/WhyNest";
 import OtherSimilar from "./components/OtherSimilar";
 import Header from "@/components/layout/header/Header";
@@ -22,6 +21,7 @@ import Guarantee from "@/components/reusables/Guarantee";
 import Why from "@/components/reusables/Why";
 import { Gurajada } from "next/font/google";
 import Workspace from "./components/Workspace"
+import TrustedBy from "@/components/home/TrustedBy";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -52,6 +52,7 @@ export default async function page() {
       <SEOScript />
       {/* <Hero /> */}
       <NewHero />
+      {/* <TrustedBy /> */}
       <TrustedBy />
       {/* <AWSFeatures /> */}
       {/* <AfterHero /> */}
