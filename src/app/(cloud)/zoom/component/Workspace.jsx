@@ -37,55 +37,55 @@ function optimize() {
         </p> */}
       </div>
       <LeftRight
-        title="Boost Development Productivity with Visual Studio"
-        image="/images/cloud-hosting/visualstudio/leftright.svg"
+        title="Seamless Virtual Communication with Zoom"
+        image="/images/zoom/leftright.svg"
         alt="Optimized Hosting"
-        des="Visual Studio makes coding faster and easier with features like code completion, version control, and debugging tools. At Nest Nepal, we’re here to help you unlock its full potential and build apps that perform at their best."
+        des="Maximize your business's potential with Zoom’s easy-to-use platform for virtual meetings and webinars. Experience clear video and audio, along with smooth collaboration across your team, making every interaction more efficient and productive."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "Write code faster with intelligent suggestions and auto-completion.",
+              "High-definition video and audio for clear communication.",
           },
           {
             point:
-              "Simplify collaboration with built-in Git version control tools.",
+              "Screen sharing and file sharing for effective collaboration.",
           },
           {
             point:
-              "Debug and troubleshoot efficiently using advanced debugging features.",
+              "Secure meetings with advanced encryption for privacy.",
           },
           {
             point: 
-            "Build cross-platform applications with ease and flexibility.",
+            "Easy scheduling and seamless integration with calendars.",
           },
         ]}
       />
       <RightLeft
-        title="Unlock Development Potential with Visual Studio"
-        image="/images/cloud-hosting/visualstudio/rightleft.svg"
+        title="Boost Collaboration and Productivity with Zoom"
+        image="/images/zoom/rightleft.svg"
         alt="Empowering Innovation with Microsoft Azure"
-        des="Visual Studio provides tools to manage and optimize apps effectively. With real-time insights, seamless integrations, and an intuitive interface, it helps teams develop high-quality apps faster. Every process is streamlined for speed and quality."
+        des="Facilitate your team's productivity with Zoom's intuitive services, enabling seamless collaboration. Enhance organization and connectivity within your business through effortless screen sharing, engaging chat, and smooth coordination, no matter where your team is located."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "Manage your entire codebase with integrated version control.",
+              "Instant messaging and group chat for quick communication.",
           },
           {
             point:
-              "Collaborate seamlessly with your team using real-time updates.",
+              "Customizable virtual backgrounds for professional meetings.",
           },
           {
             point:
-              "Customize your development workspace with a wide range of extensions.",
+              "Breakout rooms for smaller team discussions and collaboration.",
           },
           {
-            point: "Optimize application performance with insightful real-time metrics.",
+            point: "Meeting recording for easy reference and sharing.",
           },
         ]}
       />

@@ -1,0 +1,7 @@
+.text-gradient {
+    background: linear-gradient(to right, #8F68FA, #6481F8);
+    background-clip: text; /* Standard property */
+    -webkit-background-clip: text; /* Vendor-prefixed for WebKit-based browsers */
+    -webkit-text-fill-color: transparent;
+  
+  }
