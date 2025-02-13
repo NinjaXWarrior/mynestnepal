@@ -9,13 +9,15 @@ import FAQS from "./component/FAQS";
 import Hero from "./component/Hero";
 import Plan from "./component/Plan";
 import Workspace from "./component/Workspace";
+import TrustedBy from "@/components/home/TrustedBy";
 
 function page() {
   return (
     <>
       <Header />
       <Hero />
-      <Star />
+      <TrustedBy />
+      {/* <Star /> */}
       <Plan />
       <Chat />
       <Guarantee />

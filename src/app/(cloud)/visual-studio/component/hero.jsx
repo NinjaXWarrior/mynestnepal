@@ -6,25 +6,25 @@ import Image from "next/image";
 import Link from "next/link";
 export default function Hero() {
   return (
-    <div className="grid lg:grid-cols-12 gap-5 p-5 container py-12">
-      <div className="lg:col-span-6 flex flex-col justify-center">
-        <p className={"pb-5 font-[600]  text-[14px] " + poppinsfont}>
-          <span className="bg-[#E4DCFF] px-4 py-2 leading-5 rounded-sm ">
+    <div className="grid xl:grid-cols-12 gap-5 container my-12">
+      <div className="xl:col-span-6 flex flex-col justify-center">
+        <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
+          <span className="bg-[#E4DCFF] px-3 py-2 leading-5 rounded-md">
             <span className="text-[#7166D7]">Visual Studio</span>
           </span>
         </p>
         <h1
           className={
-            "font-bold text-3xl md:text-4xl md:leading-[50px] lg:max-w-md " +
+            "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-xl " +
             montserratfont
           }
         >
-          <span className="text-[#7166D7]">Visual Studio</span>: The Complete
+          <span className="text-[#7166D7]">Visual Studio:</span> The Complete
           Toolkit for Developers
         </h1>
         <p
           className={
-            "leading-7 text-[#242424] text-base pt-[18px] lg:max-w-[590px] " +
+            "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
             dmsansfont
           }
         >
@@ -105,9 +105,9 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="lg:col-span-6 grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div className="bg-gradient-to-b from-[#9C88FF] to-[#D3BEF0] rounded-xl h-[502px]   hidden xl:flex flex-col relative">
-          <div className="absolute flex left-8 top-5 ">
+      <div className="xl:col-span-6 hidden xl:grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="bg-gradient-to-b from-[#9C88FF] to-[#D3BEF0] rounded-xl flex flex-col relative">
+          <div className="absolute flex left-8 top-5">
             <Image
               width={290}
               height={125}
@@ -127,20 +127,20 @@ export default function Hero() {
             />
           </div>
 
-          <div className="flex items-end absolute left-3 h-full z-[1]">
+          <div className="flex items-end absolute right-[50%] translate-x-[40%] h-full z-[1]">
             <Image
-              width={260}
-              height={415}
+              width={230}
+              height={230}
               src="/images/cloud-hosting/visualstudio/girl.svg"
               alt="A woman holding a laptop"
-              className="object-contain"
+              className="object-contain min-w-[235px]"
             />
           </div>
         </div>
 
-        <div className="hidden xl:grid gap-5 ">
-          <div className="bg-[#E2DCFF] p-5 rounded-xl text-center hidden lg:flex flex-col">
-            <div className="flex items-center justify-center w-full h-full ">
+        <div className="grid gap-5">
+          <div className="bg-[#E2DCFF] p-5 text-center rounded-xl flex flex-col gap-2">
+            <div className="flex items-center justify-center w-full h-full">
               <Image
                 width={122}
                 height={87}
@@ -149,8 +149,7 @@ export default function Hero() {
                 className="object-contain"
               />
             </div>
-
-            <div className=" flex items-center justify-center w-full h-full ">
+            <div className="flex items-center justify-center w-full h-full">
               <Image
                 width={192}
                 height={113}
@@ -160,9 +159,9 @@ export default function Hero() {
               />
             </div>
           </div>
-          <div className="bg-[#E2DCFF] w-full pl-6 rounded-md grid grid-cols-1 lg:grid-cols-2 gap-2 row-span-1 pb-4 h-full">
+          <div className="bg-[#E2DCFF] w-full pl-6 rounded-xl grid grid-cols-1 lg:grid-cols-2 gap-2 row-span-1 pb-4 h-full">
             <div className="flex flex-col items-center justify-center pl-4">
-              <div className="lg:max-w-48 pt-3  ">
+              <div className="lg:max-w-48 pt-3">
                 <h2
                   className={
                     "font-semibold text-lg leading-6 " + montserratfont
@@ -192,13 +191,12 @@ export default function Hero() {
                 </div>
               </div>
             </div>
-            <div className="justify-center items-end hidden xl:flex">
+            <div className="justify-center items-end flex">
               <Image
                 width={190}
                 height={123}
                 src="/images/cloud-hosting/visualstudio/consu.svg"
                 alt="obj"
-                className=""
               />
             </div>
           </div>

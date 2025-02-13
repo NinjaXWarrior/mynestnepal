@@ -43,11 +43,12 @@ const BenefitsReusable = ({
             style={{ boxShadow: "0px 0px 40px 3px #F2F2F2" }}
             className="flex flex-col items-start  justify-center bg-gradient-to-r from-[#FFFFFFE5] to-[#FFFFFF00] border-[1.1px] border-[#E9E9E9] transition-all duration-300 hover:translate-y-[-5px] ease-in-out px-10 py-5 rounded-2xl"
           >
-            <div 
-            style={{
-              backgroundColor: primaryColor,
-            }}
-            className="min-h-16 min-w-16 max-h-16 max-w-16 rounded-2xl relative z-[2] flex items-center justify-center">
+            <div
+              style={{
+                backgroundColor: primaryColor,
+              }}
+              className="min-h-16 min-w-16 max-h-16 max-w-16 rounded-2xl relative z-[2] flex items-center justify-center"
+            >
               <div className="z-[2] block ">
                 <Image
                   height={35}
@@ -57,11 +58,12 @@ const BenefitsReusable = ({
                   alt="s"
                 />
               </div>
-              <div 
-              style={{
-                backgroundColor: secondaryColor,
-              }}
-              className="min-h-16 min-w-16 max-h-16 max-w-16 rounded-2xl absolute z-[1] -bottom-3 -right-3"></div>
+              <div
+                style={{
+                  backgroundColor: secondaryColor,
+                }}
+                className="min-h-16 min-w-16 max-h-16 max-w-16 rounded-2xl absolute z-[1] -bottom-3 -right-3"
+              ></div>
             </div>
             <div
               className={
