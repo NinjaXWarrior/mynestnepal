@@ -27,7 +27,7 @@ function Page() {
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md  ">
-                <span className="text-gradient">Web Hosting in Nepal</span>
+                <span className="domain-text-gradient">Web Hosting in Nepal</span>
               </span>
             </p>
             <h1
