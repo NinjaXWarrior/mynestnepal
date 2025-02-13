@@ -6,16 +6,16 @@ import Image from "next/image";
 import Link from "next/link";
 export default function Hero() {
   return (
-    <div className="grid lg:grid-cols-10 gap-5  container py-12">
-      <div className="lg:col-span-4 flex flex-col justify-center">
-        <p className={"pb-5 font-[600]  text-[14px] " + poppinsfont}>
-          <span className="bg-[#CBE8FF] px-4 py-2 leading-5 rounded-sm ">
-            <span className="text-[#008DFF]">Zoom</span>
+    <div className="grid xl:grid-cols-10 gap-5 container py-12">
+      <div className="xl:col-span-4 flex flex-col justify-center">
+        <p className={"pb-5 font-medium text-xs " + poppinsfont}>
+          <span className="bg-[#CBE8FF] px-3 py-2 leading-5 rounded-md">
+            <span className="text-[#008DFF]">Seamless Meetings with Zoom</span>
           </span>
         </p>
         <h1
           className={
-            "font-[700] text-3xl md:text-4xl md:leading-[50px] lg:max-w-md " +
+            "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] " +
             montserratfont
           }
         >
@@ -24,7 +24,7 @@ export default function Hero() {
         </h1>
         <p
           className={
-            "leading-7 text-[#242424] text-base pt-[18px] lg:max-w-[590px] " +
+            "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
             dmsansfont
           }
         >
@@ -104,12 +104,16 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="lg:col-span-6 grid grid-cols-1 md:grid-cols-10 gap-5">
-        <div className="col-span-7 relative ">
-          
-            <div className={"  absolute right-3 top-16 p-6 rounded-2xl bg-[#F0EBEB] blur-[] shadow-md "+ dmsansfont}>
+      <div className="xl:col-span-6 grid grid-cols-1 md:grid-cols-10 gap-8">
+        <div className="col-span-7 relative">
+          <div
+            className={
+              "absolute right-0 top-12 p-6 rounded-2xl bg-gradient-to-tl from-[rgba(118,152,254,0.15)] to-[rgba(147,126,255,0.15)] " +
+              dmsansfont
+            }
+          >
             <div className="bg-white/70 p-4 shadow-lg flex flex-col items-center justify-center rounded-lg backdrop-blur-[57.6px] gap-4">
-            <h1 className="text-[#393939] font-[700]  leading-5 text-base">
+              <h1 className="text-[#393939] font-[700]  leading-5 text-base">
                 Book appointment
               </h1>
               <p className="text-[#393939] font-[500] text-xs leading-3 text-center ">
@@ -118,7 +122,7 @@ export default function Hero() {
               <button className="px-5 py-3 bg-[#008DFF] text-[#FBFCFD] rounded-md font-semibold tracking-wide text-xs hover:scale-[1.03] duration-300 transition-all ease-in-out">
                 Schedule Now
               </button>
-              <div className="absolute -left-20 top-6 ">
+              <div className="absolute -left-20 top-[50%] -translate-y-[50%]">
                 <Image
                   src="/images/zoom/zoomcall.svg"
                   width={110}
@@ -130,9 +134,9 @@ export default function Hero() {
           </div>
           <div className="flex justify-end items-end h-full">
             <Image
-              src="/images/zoom/laptopguy.svg"
-              width={460}
-              height={280}
+              src="/images/zoom/laptopguy.png"
+              width={500}
+              height={500}
               alt="guy with laptop"
             />
           </div>
@@ -141,8 +145,8 @@ export default function Hero() {
           <div className="flex items-start pb-4">
             <Image
               src="/images/zoom/laptopright.svg"
-              width={240}
-              height={346}
+              width={400}
+              height={400}
               alt="laptop all"
             />
           </div>
@@ -150,7 +154,7 @@ export default function Hero() {
             <Image
               src="/images/zoom/mettings.svg"
               width={200}
-              height={146}
+              height={200}
               alt="laptop all"
             />
           </div>

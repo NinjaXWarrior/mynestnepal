@@ -61,6 +61,12 @@ function Header() {
       width: 226,
       height: 226,
     },
+    "/zoom/": {
+      src: "/images/header/zoom.png",
+      alt: "Google Workspace with nest nepal",
+      width: 226,
+      height: 226,
+    },
     default: {
       src: "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
       alt: "Nest Nepal Logo",
