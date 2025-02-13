@@ -38,7 +38,7 @@ function optimize() {
       </div>
       <LeftRight
         title="All-in-One Suite with Powerful Features"
-        image="/images/microsoft/leftright.svg"
+        image="/images/microsoft/left.svg"
         alt="Optimized Hosting"
         des="Microsoft Office 2024 redefines productivity with advanced tools that streamline work processes. Whether creating documents, managing data, or collaborating with teams, Office 2024 offers all the essential features in one comprehensive suite."
         buttonName="Get Started"
@@ -51,21 +51,21 @@ function optimize() {
           },
           {
             point:
-              " Analyze and visualize data with powerful formulas, charts, and pivot tables.",
+              "  Analyze and visualize data with powerful formulas, charts, and pivot tables.",
           },
           {
             point:
-              "Design impactful presentations with dynamic templates and seamless integration",
+              " Design impactful presentations with dynamic templates and seamless integration.",
           },
           {
             point: 
-            " Communicate and collaborate effectively through email, calendar management, and real-time teamwork.",
+            "  Communicate and collaborate effectively through email, calendar management, and real-time teamwork.",
           },
         ]}
       />
       <RightLeft
         title="Effortless Collaboration with Cloud Integration"
-        image="/images/microsoft/rightleft.svg"
+        image="/images/microsoft/right.svg"
         alt="Empowering Innovation with Microsoft Azure"
         des="With Office 2024’s cloud-based platform, all your files and apps are readily available, ensuring you can work from any location with ease. Whether at home, in the office, or on the go, collaboration is just a click away."
         buttonName="Get Started"
