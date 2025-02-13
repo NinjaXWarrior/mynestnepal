@@ -6,7 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 export default function Hero() {
   return (
-    <div className="grid lg:grid-cols-10 gap-5 p-5 container py-12">
+    <div className="grid lg:grid-cols-10 gap-5  container py-12">
       <div className="lg:col-span-4 flex flex-col justify-center">
         <p className={"pb-5 font-[600]  text-[14px] " + poppinsfont}>
           <span className="bg-[#CBE8FF] px-4 py-2 leading-5 rounded-sm ">
@@ -105,19 +105,27 @@ export default function Hero() {
       </div>
 
       <div className="lg:col-span-6 grid grid-cols-1 md:grid-cols-10 gap-5">
-        <div className="col-span-7 relative">
-          <div className="">
-            
-            <div className="flex flex-col items-center justify-center gap-5 absolute right-32 p-6 rounded-xl  backdrop-blur-[57.6px] bg-[#FFFFFFB2] shadow-md">
-              <h1 className="text-[#393939] font-bold leading-5 text-base">
+        <div className="col-span-7 relative ">
+          
+            <div className={"  absolute right-3 top-16 p-6 rounded-2xl bg-[#F0EBEB] blur-[] shadow-md "+ dmsansfont}>
+            <div className="bg-white/70 p-4 shadow-lg flex flex-col items-center justify-center rounded-lg backdrop-blur-[57.6px] gap-4">
+            <h1 className="text-[#393939] font-[700]  leading-5 text-base">
                 Book appointment
               </h1>
-              <p className="text-[#393939] font-medium text-xs leading-3 text-center">
+              <p className="text-[#393939] font-[500] text-xs leading-3 text-center ">
                 Speak with our experts about your goals
               </p>
-              <button className="px-5 py-3 bg-[#008DFF] text-white rounded-md font-semibold tracking-wide text-xs">
+              <button className="px-5 py-3 bg-[#008DFF] text-[#FBFCFD] rounded-md font-semibold tracking-wide text-xs hover:scale-[1.03] duration-300 transition-all ease-in-out">
                 Schedule Now
               </button>
+              <div className="absolute -left-20 top-6 ">
+                <Image
+                  src="/images/zoom/zoomcall.svg"
+                  width={110}
+                  height={85}
+                  alt="zoomcall"
+                />
+              </div>
             </div>
           </div>
           <div className="flex justify-end items-end h-full">
@@ -133,7 +141,7 @@ export default function Hero() {
           <div className="flex items-start pb-4">
             <Image
               src="/images/zoom/laptopright.svg"
-              width={220}
+              width={240}
               height={346}
               alt="laptop all"
             />

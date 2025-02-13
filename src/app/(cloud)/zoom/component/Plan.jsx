@@ -1,44 +1,44 @@
 import BenefitsReusable from "@/components/reusables/BenefitsReusable";
 
 const hostingData = {
-  topTitle: "Visual Studio",
-  topDescription: "Get all these features with our Visual studio plans.",
+  topTitle: "Zoom",
+  topDescription: "Get all these features with our Zoom plans.",
   features: [
     {
-      title: "Customizable Workspaces",
+      title: "HD Video and Audio",
       description:
-        "Tailor your workspace to suit your development needs. border. ",
-      image: "/images/cloud-hosting/visualstudio/settings.svg",
+        "Experience crystal-clear video and audio for seamless communication. ",
+      image: "/images/zoom/settings.svg",
     },
     {
-      title: "Intelligent Code Completion",
+      title: "Screen Sharing",
       description:
-        "Speed up coding with smart code suggestions.",
-      image: "/images/cloud-hosting/visualstudio/backups.svg",
+        "Share your screen effortlessly for presentations or collaboration.",
+      image: "/images/zoom/backups.svg",
     },
     {
-      title: "Version Control Integration",
+      title: "Meeting Recording",
       description:
-        "Easily manage and track project versions.",
-      image: "/images/cloud-hosting/visualstudio/tools.svg",
+        "Record and save meetings for future reference or sharing.",
+      image: "/images/zoom/tools.svg",
     },
     {
-      title: " Advanced Debugging Tools",
+      title: "Virtual Backgrounds",
       description:
-        "Find and fix bugs faster with advanced debugging.",
-      image: "/images/cloud-hosting/visualstudio/traffic.svg",
+        "Customize your meeting environment with virtual backgrounds.",
+      image: "/images/zoom/traffic.svg",
     },
     {
-      title: "Cross-Platform Development",
+      title: "Chat and File Sharing",
       description:
-        "Build apps for multiple platforms seamlessly..",
-      image: "/images/cloud-hosting/visualstudio/bandwidth.svg",
+        "Engage through chat and share files instantly during meetings.",
+      image: "/images/zoom/bandwidth.svg",
     },
     {
-      title: "Team Collaboration Features",
+      title: "End-to-End Encryption",
       description:
-        "Work efficiently with your team using integrated tools.",
-      image: "/images/cloud-hosting/visualstudio/migrations.svg",
+        "Ensure your meetings are private and secure with advanced encryption.",
+      image: "/images/zoom/migrations.svg",
     },
   ],
 };

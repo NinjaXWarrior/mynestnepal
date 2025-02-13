@@ -1,44 +1,44 @@
 import Plan from "@/components/reusables/BenefitsReusable";
 
 const hostingData = {
-	topTitle: "Web Hosting",
-	topDescription: "Get all these features with our web hosting plans.",
+	topTitle: "Azure",
+	topDescription: "Get all these features with our Azure plans.",
 	features: [
 		{
-			title: "Automatic Software Updates",
+			title: "Azure Virtual Machines",
 			description:
-				"Keep your website secured with Automatic Updates Keep your website secured with Automatic Updates ",
-			image: "/settings.png",
+				"Deploy scalable virtual machines in seconds for any workload.",
+			image: "/images/cloud-hosting/azure/settings.svg",
 		},
 		{
-			title: "Automatic Backups",
+			title: "Azure SQL Database",
 			description:
-				"Keep your website secured with Automatic Updates Keep your website secured with Automatic Updates.",
-			image: "/backups.png",
+				"Build and manage secure, intelligent databases with ease.",
+			image: "/images/cloud-hosting/azure/backups.svg",
 		},
 		{
-			title: "Built-in SEO Tools",
+			title: "Azure Active Directory",
 			description:
-				"Keep your website secured with Automatic Updates Keep your website secured with Automatic Updates.",
-			image: "/tools.png",
+				"Control access and enhance security with identity management.",
+			image: "/images/cloud-hosting/azure/tools.svg",
 		},
 		{
-			title: "Scalability and Traffic Handling",
+			title: "Azure Storage",
 			description:
-				"Keep your website secured with Automatic Updates Keep your website secured with Automatic Updates",
-			image: "/traffic.png",
+				"Store data reliably with high availability and redundancy.",
+			image: "/images/cloud-hosting/azure/traffic.svg",
 		},
 		{
-			title: "Unlimited Bandwidth",
+			title: "Azure App Services",
 			description:
-				"Keep your website secured with Automatic Updates Keep your website secured with Automatic Updates",
-			image: "/bandwidth.png",
+				"Build and host web apps with enterprise-grade performance.",
+			image: "/images/cloud-hosting/azure/bandwidth.svg",
 		},
 		{
-			title: "Easy Migration",
+			title: "Azure Monitor",
 			description:
-				"Keep your website secured with Automatic Updates Keep your website secured with Automatic Updates",
-			image: "/migrations.png",
+				"Get real-time insights and analytics for better decision-making.",
+			image: "/images/cloud-hosting/azure/migrations.svg",
 		},
 	],
 };
