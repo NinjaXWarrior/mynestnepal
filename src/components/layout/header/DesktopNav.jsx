@@ -974,7 +974,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Visual Studio"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
-                            href="/google-cloud/"
+                            href="/visual-studio/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image

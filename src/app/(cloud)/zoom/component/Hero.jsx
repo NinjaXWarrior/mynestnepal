@@ -6,7 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 export default function Hero() {
   return (
-    <div className="grid xl:grid-cols-10 gap-5 container py-12">
+    <div className="grid xl:grid-cols-10 gap-5 container my-12">
       <div className="xl:col-span-4 flex flex-col justify-center">
         <p className={"pb-5 font-medium text-xs " + poppinsfont}>
           <span className="bg-[#CBE8FF] px-3 py-2 leading-5 rounded-md">
@@ -24,7 +24,7 @@ export default function Hero() {
         </h1>
         <p
           className={
-            "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
+            "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
             dmsansfont
           }
         >
@@ -104,7 +104,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="xl:col-span-6 grid grid-cols-1 md:grid-cols-10 gap-8">
+      <div className="xl:col-span-6 hidden xl:grid grid-cols-1 md:grid-cols-10 gap-8">
         <div className="col-span-7 relative">
           <div
             className={
