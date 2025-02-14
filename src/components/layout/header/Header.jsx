@@ -43,11 +43,17 @@ function Header() {
       width: 226,
       height: 226,
     },
+    "/zoho-crm/": {
+      src: "/images/header/zohowp.png",
+      alt: "Zoho authorized partner Nest Nepal",
+      width: 226,
+      height: 226,
+    },
     "/microsoft-office-365/": {
-      src: "/images/other/office_logo.png",
-      alt: "microsoft 365 official partner Nest Nepal",
-      width: 256,
-      height: 256,
+      src: "/images/header/microsoft.png",
+      alt: "Google Workspace with nest nepal",
+      width: 200,
+      height: 200,
     },
     "/g-suite/": {
       src: "/images/header/gcc.png",
@@ -72,6 +78,12 @@ function Header() {
       alt: "Google Workspace with nest nepal",
       width: 152,
       height: 152,
+    },
+    "/visual-studio/": {
+      src: "/images/header/microsoft.png",
+      alt: "Google Workspace with nest nepal",
+      width: 200,
+      height: 200,
     },
     default: {
       src: "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",

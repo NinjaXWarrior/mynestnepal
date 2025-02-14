@@ -768,7 +768,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Microsoft Office 365"
                             menuDesc="Optimize Your Business with Zoho Mail Hosting"
-                            href="/zoho-mail"
+                            href="/microsoft-office-365"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
@@ -783,7 +783,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Office LTSC 2024"
                             menuDesc="Optimize Your Business with Zoho Mail Hosting"
-                            href="/zoho-mail"
+                            href="/microsoft-office-ltsc"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
@@ -796,9 +796,9 @@ const DesktopNav = () => {
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItem
-                            menuName="Microsof Windows"
+                            menuName="Microsoft Windows"
                             menuDesc="Optimize Your Business with Zoho Mail Hosting"
-                            href="/zoho-mail"
+                            href="/microsoft-windows"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
@@ -813,7 +813,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Microsoft Azure"
                             menuDesc="Optimize Your Business with Zoho Mail Hosting"
-                            href="/zoho-mail"
+                            href="/microsoft-azure"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
@@ -856,7 +856,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Zoho CRM"
                             menuDesc="Harness Powerful Cloud Technology for Any Scale"
-                            href="/zohocrm"
+                            href="/zoho-crm"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image

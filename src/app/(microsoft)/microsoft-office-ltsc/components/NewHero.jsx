@@ -107,7 +107,7 @@ function NewHero() {
             </div>
           </div>
         </div>
-        <div className="grid grid-cols-2 gap-4 ">
+        <div className="grid grid-cols-2 gap-4">
           <div className="bg-gradient-to-br from-[#A0B2E4] to-[#EDF2FF] relative rounded-lg xl:flex hidden  ">
             <div className="flex items-end h-full absolute bottom-0 -left-12">
               <Image

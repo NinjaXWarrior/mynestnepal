@@ -4,6 +4,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+
 export default function Hero() {
   return (
     <div className="grid xl:grid-cols-12 gap-5 container my-12">
