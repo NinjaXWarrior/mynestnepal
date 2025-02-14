@@ -899,9 +899,9 @@ const DesktopNav = () => {
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItem
-                            menuName="Zoho Workspace"
+                            menuName="Zoho Workplace"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
-                            href="/zoho/"
+                            href="/zoho-workplace/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
@@ -974,7 +974,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Visual Studio"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
-                            href="/visual-studio/"
+                            href="/microsoft-visual-studio/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
