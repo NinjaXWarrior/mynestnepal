@@ -186,30 +186,20 @@ function Plans() {
               triennially: item.pricing.NPR.triennially,
             },
           }));
+        } else if (item.slug === "cloud-mazzako") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "cloud-mazzako": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
+          }));
         }
       });
     };
     getPrices();
   }, []);
-
-  const modifiedCloudBabaal = cloudBabaal.map((item) => {
-    if (item.title === "Free") {
-      return {
-        ...item,
-        description: item.description.map((desc) => {
-          if (billingCycle === "monthly" && desc.subtitle === "Domain") {
-            return {
-              ...desc,
-              title: "No",
-              subtitle: "Free Domain",
-            };
-          }
-          return desc;
-        }),
-      };
-    }
-    return item;
-  });
 
   return (
     <>
@@ -545,7 +535,6 @@ function Plans() {
               </Slider>
             </SliderWrap>
           </div>
-          {/* <div class="grid md:grid-cols-3 mt-16"></div> */}
         </div>
       </section>
     </>

@@ -105,10 +105,10 @@ function OurPlans() {
                       Google Workspace
                     </Link>
                     <Link
-                      href="/zoho"
+                      href="/zoho-workplace"
                       className="hover:bg-[#b2b2ff45] text-black hover:text-blue-900 p-2 rounded-lg cursor-pointer"
                     >
-                      Zoho Workspace
+                      Zoho Workplace
                     </Link>
                     <Link
                       href="/microsoft-office-365"

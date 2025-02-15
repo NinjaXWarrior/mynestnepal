@@ -10,7 +10,7 @@ const BenefitsReusable = ({
   secondaryColor = "#2447e740",
 }) => {
   return (
-    <div className="container my-14">
+    <div className="container my-12">
       <div
         className={"flex flex-col items-center justify-center " + dmsansfont}
       >

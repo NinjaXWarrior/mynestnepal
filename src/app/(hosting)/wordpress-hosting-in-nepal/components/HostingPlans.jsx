@@ -38,6 +38,11 @@ function HostingPlans() {
       annually: 0,
       triennially: 0,
     },
+    "wordpress-ultimate": {
+      monthly: 0,
+      annually: 0,
+      triennially: 0,
+    }
   });
 
   var settings = {
@@ -163,6 +168,15 @@ function HostingPlans() {
           setUpdatedPrices((prev) => ({
             ...prev,
             "wordpress-ideal": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
+          }));
+        } else if (item.slug === "wordpress-ultimate") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "wordpress-ultimate": {
               monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
               triennially: item.pricing.NPR.triennially,
@@ -435,10 +449,10 @@ function HostingPlans() {
                   productMoto="For the Optimal Performance of eCommerce Sites with High Loads."
                   price={
                     billingCycle === "monthly"
-                      ? updatedPrices["wordpress-ideal"].monthly
+                      ? updatedPrices["wordpress-ultimate"].monthly
                       : billingCycle === "annually"
-                      ? updatedPrices["wordpress-ideal"].annually
-                      : updatedPrices["wordpress-ideal"].triennially
+                      ? updatedPrices["wordpress-ultimate"].annually
+                      : updatedPrices["wordpress-ultimate"].triennially
                   }
                   billingCycle={billingCycle}
                   buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${
@@ -488,312 +502,6 @@ function HostingPlans() {
 }
 
 export default HostingPlans;
-
-// const wordpressBasic = [
-//   {
-//     description: [
-//       {
-//         title: "London",
-//         subtitle: "Data Center ",
-//         icon: "/images/svgicons/i16.svg",
-//       },
-//       {
-//         title: "DA",
-//         subtitle: "Control Panel",
-//         icon: "/images/svgicons/i15.svg",
-//       },
-//       {
-//         title: "Cloud",
-//         subtitle: "Based",
-//         icon: "/images/svgicons/i14.svg",
-//       },
-//     ],
-//   },
-//   {
-//     title: "Top features",
-//     description: [
-//       {
-//         title: "",
-//         subtitle: "Single Website ",
-//         icon: "/images/svgicons/i1.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "250% Faster Performance",
-//         icon: "/images/svgicons/i6.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Unmetered Bandwidth & Storage",
-//         icon: "/images/svgicons/i5.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Unmetered Databases & Email Accounts",
-//         icon: "/images/svgicons/i9.svg",
-//       },
-//     ],
-//   },
-//   {
-//     title: "Performance & Security",
-//     description: [
-//       {
-//         title: "",
-//         subtitle: "Let’s Encrypt Certificate",
-//         icon: "/images/svgicons/i12.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "LiteSpeed Web Server",
-//         icon: "/images/svgicons/i8.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Immunify Malware Scans & Protection",
-//         icon: "/images/svgicons/i11.svg",
-//       },
-//     ],
-//   },
-
-//   {
-//     title: "Utilites & Tools",
-//     description: [
-//       {
-//         title: "",
-//         subtitle: "Daily Automated Backups",
-//         icon: "/images/svgicons/i4.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Softaculous Installer",
-//         icon: "/images/svgicons/i2.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Free Website Migration",
-//         icon: "/images/svgicons/i7.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Wordpress Cache Optimization",
-//         icon: "/images/svgicons/i4.svg",
-//       },
-//     ],
-//   },
-//   {
-//     title: "LVE RAM : 2 GB",
-//   },
-//   {
-//     title: "vCPU : 2",
-//   },
-// ];
-
-// const wordpressRegular = [
-//   {
-//     description: [
-//       {
-//         title: "London",
-//         subtitle: "Data Center ",
-//         icon: "/images/svgicons/i16.svg",
-//       },
-//       {
-//         title: "DA",
-//         subtitle: "Control Panel",
-//         icon: "/images/svgicons/i15.svg",
-//       },
-//       {
-//         title: "Cloud",
-//         subtitle: "Based",
-//         icon: "/images/svgicons/i14.svg",
-//       },
-//     ],
-//   },
-//   {
-//     title: "Top features",
-//     description: [
-//       {
-//         title: "",
-//         subtitle: "Free .com Domain",
-//         icon: "/images/svgicons/i13.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Unlimited Website ",
-//         icon: "/images/svgicons/i1.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "400% Faster Performance",
-//         icon: "/images/svgicons/i6.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Unmetered Bandwidth & Storage",
-//         icon: "/images/svgicons/i5.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Unmetered Databases & Email Accounts",
-//         icon: "/images/svgicons/i9.svg",
-//       },
-//     ],
-//   },
-//   {
-//     title: "Performance & Security",
-//     description: [
-//       {
-//         title: "",
-//         subtitle: "Let’s Encrypt Certificate",
-//         icon: "/images/svgicons/i12.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "LiteSpeed Web Server",
-//         icon: "/images/svgicons/i8.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Immunify Malware Scans & Protection",
-//         icon: "/images/svgicons/i11.svg",
-//       },
-//     ],
-//   },
-
-//   {
-//     title: "Utilites & Tools",
-//     description: [
-//       {
-//         title: "",
-//         subtitle: "Daily Automated Backups",
-//         icon: "/images/svgicons/i4.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Softaculous Installer",
-//         icon: "/images/svgicons/i2.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Free Website Migration",
-//         icon: "/images/svgicons/i7.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Wordpress Cache Optimization",
-//         icon: "/images/svgicons/i4.svg",
-//       },
-//     ],
-//   },
-//   {
-//     title: "LVE RAM : 4 GB",
-//   },
-//   {
-//     title: "vCPU : 3",
-//   },
-// ];
-// const wordpressIdeal = [
-//   {
-//     description: [
-//       {
-//         title: "London",
-//         subtitle: "Data Center ",
-//         icon: "/images/svgicons/i16.svg",
-//       },
-//       {
-//         title: "DA",
-//         subtitle: "Control Panel",
-//         icon: "/images/svgicons/i15.svg",
-//       },
-//       {
-//         title: "Cloud",
-//         subtitle: "Based",
-//         icon: "/images/svgicons/i14.svg",
-//       },
-//     ],
-//   },
-//   {
-//     title: "Top features",
-//     description: [
-//       {
-//         title: "",
-//         subtitle: "Free .com/.net/.org Domain",
-//         icon: "/images/svgicons/i13.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Unlimited Website ",
-//         icon: "/images/svgicons/i1.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "500% Faster Performance",
-//         icon: "/images/svgicons/i6.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Unmetered Bandwidth & Storage",
-//         icon: "/images/svgicons/i5.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Unmetered Databases & Email Accounts",
-//         icon: "/images/svgicons/i9.svg",
-//       },
-//     ],
-//   },
-//   {
-//     title: "Performance & Security",
-//     description: [
-//       {
-//         title: "",
-//         subtitle: "Let’s Encrypt Certificate",
-//         icon: "/images/svgicons/i12.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "LiteSpeed Web Server",
-//         icon: "/images/svgicons/i8.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Immunify Malware Scans & Protection",
-//         icon: "/images/svgicons/i11.svg",
-//       },
-//     ],
-//   },
-
-//   {
-//     title: "Utilites & Tools",
-//     description: [
-//       {
-//         title: "",
-//         subtitle: "Daily Automated Backups",
-//         icon: "/images/svgicons/i4.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Softaculous Installer",
-//         icon: "/images/svgicons/i2.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Free Website Migration",
-//         icon: "/images/svgicons/i7.svg",
-//       },
-//       {
-//         title: "",
-//         subtitle: "Wordpress Cache Optimization",
-//         icon: "/images/svgicons/i4.svg",
-//       },
-//     ],
-//   },
-//   {
-//     title: "LVE RAM : 6 GB",
-//   },
-//   {
-//     title: "vCPU : 4",
-//   },
-// ];
 
 const wordpressBasic = [
   {
@@ -864,6 +572,7 @@ const wordpressBasic = [
     bg: "bg-[#BBFFAA]",
   },
 ];
+
 const wordpressRegular = [
   {
     feature: "<b>Standard</b> Performance",
@@ -933,6 +642,7 @@ const wordpressRegular = [
     bg: "bg-[#BBFFAA]",
   },
 ];
+
 const wordpressIdeal = [
   {
     feature: "<b>Standard</b> Performance",
@@ -1006,6 +716,7 @@ const wordpressIdeal = [
     bg: "bg-[#BBFFAA]",
   },
 ];
+
 const wordpressUltimate = [
   {
     feature: "<b>Boosted</b> Performance",

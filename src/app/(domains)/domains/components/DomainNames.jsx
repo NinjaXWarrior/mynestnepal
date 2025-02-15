@@ -4,6 +4,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
+import Link from "next/link";
 function DomainNames() {
   const domains = [
     {
@@ -135,14 +136,15 @@ function DomainNames() {
                   >
                     {domain.was}
                   </p>
-                  <button
+                  <Link
+                    href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     className={
                       "flex items-center justify-center bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white font-[700] text-sm leading-4 py-3 px-4 mt-4 rounded-md hover:scale-[1.03] duration-300 transition-all ease-in-out w-full " +
                       dmsansfont
                     }
                   >
                     <span>Add to cart</span>
-                  </button>
+                  </Link>
                   <p
                     className={
                       "text-center text-[#707070] font-[400] text-xs leading-6 mt-2 pb-2 " +

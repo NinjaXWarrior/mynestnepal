@@ -22,7 +22,7 @@ function Page() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 container my-12 w-full">
+      <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 container my-3 w-full">
         <div className="grid w-full lg:col-span-7 xl:grid-cols-2 bg-gradient-to-tl from-[#F3F2FF] via-[#F3F8FC] to-[#F6FBFF] rounded-lg">
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
@@ -183,6 +183,7 @@ function Page() {
                 <div>
                   {" "}
                   <button
+                    onClick={() => setIsModalOpen(true)}
                     className={
                       "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
                       dmsansfont

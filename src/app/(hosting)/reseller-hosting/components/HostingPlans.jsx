@@ -677,7 +677,7 @@ const rh10 = [
 
 const rh15 = [
   {
-    feature: "<b>10</b> cPanel Accounts",
+    feature: "<b>15</b> cPanel Accounts",
     bg: "",
   },
   {
@@ -756,7 +756,7 @@ const rh15 = [
 
 const rh30 = [
   {
-    feature: "<b>10</b> cPanel Accounts",
+    feature: "<b>30</b> cPanel Accounts",
     bg: "",
   },
   {
@@ -835,7 +835,7 @@ const rh30 = [
 
 const rh50 = [
   {
-    feature: "<b>10</b> cPanel Accounts",
+    feature: "<b>50</b> cPanel Accounts",
     bg: "",
   },
   {
@@ -914,7 +914,7 @@ const rh50 = [
 
 const rh100 = [
   {
-    feature: "<b>10</b> cPanel Accounts",
+    feature: "<b>100</b> cPanel Accounts",
     bg: "",
   },
   {

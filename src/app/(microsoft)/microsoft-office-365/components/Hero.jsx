@@ -9,10 +9,11 @@ import Modal from "@/components/reusables/Modal";
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { useState } from "react";
 
 const Hero = () => {
-  const [isModalOpen, setIsModalOpen] = React.useState(false);
-  const [activeTab, setActiveTab] = React.useState("microsoft");
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("microsoft");
 
   return (
     <>

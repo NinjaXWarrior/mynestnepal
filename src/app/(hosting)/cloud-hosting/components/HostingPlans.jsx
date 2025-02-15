@@ -21,7 +21,6 @@ import { dmsansfont } from "@/components/font/dmsans";
 
 function HostingPlans() {
   const searchParams = useSearchParams();
-  // const refFrom = searchParams.get("offer");
 
   const refFrom = "none";
 
@@ -186,30 +185,20 @@ function HostingPlans() {
               triennially: item.pricing.NPR.triennially,
             },
           }));
+        } else if (item.slug === "cloud-mazzako") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "cloud-mazzako": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
+          }));
         }
       });
     };
     getPrices();
   }, []);
-
-  const modifiedCloudBabaal = cloudBabaal.map((item) => {
-    if (item.title === "Free") {
-      return {
-        ...item,
-        description: item.description.map((desc) => {
-          if (billingCycle === "monthly" && desc.subtitle === "Domain") {
-            return {
-              ...desc,
-              title: "No",
-              subtitle: "Free Domain",
-            };
-          }
-          return desc;
-        }),
-      };
-    }
-    return item;
-  });
 
   return (
     <>

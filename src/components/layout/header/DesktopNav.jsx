@@ -794,7 +794,7 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <li className="text-sm menu-bold">
+                        {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Microsoft Windows"
                             menuDesc="Optimize Your Business with Zoho Mail Hosting"
@@ -838,7 +838,7 @@ const DesktopNav = () => {
                               alt="Google Workspace"
                             />
                           </NavItem>
-                        </li>
+                        </li> */}
                       </ul>
                     </div>
                     <div className="w-4/4 col-span-1">
@@ -867,7 +867,7 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <li className="text-sm menu-bold">
+                        {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Zoho Bigin"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
@@ -881,7 +881,7 @@ const DesktopNav = () => {
                               alt="Google Workspace"
                             />
                           </NavItem>
-                        </li>
+                        </li> */}
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Zoho Mail"
@@ -940,7 +940,7 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <li className="text-sm menu-bold">
+                        {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Adobe Creative Cloud"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
@@ -954,7 +954,7 @@ const DesktopNav = () => {
                               alt="Google Workspace"
                             />
                           </NavItem>
-                        </li>
+                        </li> */}
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Zoom"
@@ -970,7 +970,7 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <li className="text-sm menu-bold">
+                        {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Visual Studio"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
@@ -984,7 +984,7 @@ const DesktopNav = () => {
                               alt="Google Workspace"
                             />
                           </NavItem>
-                        </li>
+                        </li> */}
                       </ul>
                     </div>
                   </div>

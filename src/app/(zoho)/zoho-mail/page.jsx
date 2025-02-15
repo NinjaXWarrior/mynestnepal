@@ -26,6 +26,7 @@ import Why from "@/components/reusables/Why";
 import Blogs from "@/components/reusables/Blogs";
 import Workspace from "./components/Workspace"
 import Plan from "./components/Plan"
+import TrustedBy from "@/components/home/TrustedBy";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -55,10 +56,11 @@ export default async function page() {
       <SEOScript />
       <SEOSchema />
       <NewHero />
-      <Star />
+      {/* <Star /> */}
+      <TrustedBy />
+      <Plans />
       <Plan />
       <Chat />
-      <Guarantee />
       <Workspace />
      <Blogs />
       {/* <WebHostingBenefit title={"Benefits of Cloud Hosting"} /> */}

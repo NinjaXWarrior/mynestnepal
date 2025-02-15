@@ -6,6 +6,7 @@ import Image from "next/image";
 import { dmsansfont } from "../font/dmsans";
 import { motion, AnimatePresence } from "framer-motion";
 import { poppinsfont } from "../font/poppins";
+import Link from "next/link";
 
 const FirstSuggestion = () => {
   const [activeTab, setActiveTab] = React.useState("email");
@@ -83,11 +84,12 @@ const FirstSuggestion = () => {
                   />
                 </div>
 
-                <div
+                <Link
+                  href="/g-suite"
                   className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px]`}
                 >
                   Buy Google Workspace
-                </div>
+                </Link>
               </div>
             </div>
             <di className={`w-full grid gap-8`}>
@@ -110,11 +112,12 @@ const FirstSuggestion = () => {
                     365 app brings together your favorite Microsoft apps all in
                     one, intuitive platform.
                   </div>
-                  <div
+                  <Link
+                    href="/microsoft-office-365"
                     className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px] w-fit`}
                   >
                     Buy Microsoft Office 365
-                  </div>
+                  </Link>
                 </div>
                 <div className="ps-4">
                   <Image
@@ -137,11 +140,12 @@ const FirstSuggestion = () => {
                     business resiliently, with the magic of contextual AI and
                     thoughtful UI.
                   </div>
-                  <div
+                  <Link
+                    href="/zoho-crm"
                     className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px] w-fit`}
                   >
                     Buy Zoho CRM
-                  </div>
+                  </Link>
                 </div>
                 <div className="ps-4">
                   <Image
@@ -180,11 +184,12 @@ const FirstSuggestion = () => {
                   Effortlessly manage websites with white labelled branding.
                 </div>
 
-                <div
+                <Link
+                  href="/reseller-hosting"
                   className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px]`}
                 >
                   Buy Reseller Hosting
-                </div>
+                </Link>
               </div>
             </div>
             <div className="bg-[#FAF9FF] p-6 rounded-2xl flex items-center justify-evenly flex-col">
@@ -209,11 +214,12 @@ const FirstSuggestion = () => {
                   Secure and scalable hosting for seamless collaboration.
                 </div>
 
-                <div
+                <Link
+                  href="/cloud-hosting"
                   className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px]`}
                 >
                   Buy Cloud Hosting
-                </div>
+                </Link>
               </div>
             </div>
           </motion.div>
@@ -243,11 +249,12 @@ const FirstSuggestion = () => {
                   Effortlessly manage websites with white labelled branding.
                 </div>
 
-                <div
+                <Link
+                  href="/reseller-hosting"
                   className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px]`}
                 >
                   Buy Reseller Hosting
-                </div>
+                </Link>
               </div>
             </div>
             <div className="bg-[#FAF9FF] p-6 rounded-2xl flex items-center justify-evenly flex-col">
@@ -267,11 +274,12 @@ const FirstSuggestion = () => {
                   Secure and scalable hosting for seamless collaboration.
                 </div>
 
-                <div
+                <Link
+                  href="/cloud-hosting"
                   className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px]`}
                 >
                   Buy Cloud Hosting
-                </div>
+                </Link>
               </div>
             </div>
           </motion.div>

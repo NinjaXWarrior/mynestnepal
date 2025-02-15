@@ -8,10 +8,11 @@ import React, { useMemo, useRef, useState, useEffect } from "react";
 
 import whmcsData from "../../../../../data/whmcs.json";
 import onWheelSlider from "@/lib/plansScroll";
-import EachPlan from "@/components/reusables/universal/eachPlan";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
 import Image from "next/image";
+import EachPlans from "@/components/reusables/universal/EachPlans";
+import { cn } from "@/lib/utils";
+import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -40,7 +41,7 @@ function Plans() {
     dotsClass: "custom-dots",
     infinite: false,
     speed: 500,
-    slidesToShow: 3,
+    slidesToShow: 4,
     slidesToScroll: 1,
     autoplay: false,
     autoplaySpeed: 5000,
@@ -75,6 +76,9 @@ function Plans() {
           display: flex !important;
           .slick-slide {
             height: inherit !important;
+          }
+          .slick-slide > div:first-child {
+            height: 100% !important;
           }
         }
       }
@@ -173,12 +177,16 @@ function Plans() {
         <div className="mx-auto flex flex-col gap-4 items-center">
           <h2
             class={
-              "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
-              sourceserifprofont
+              "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
+              poppinsfont
             }
             id="plans"
           >
-            Choose the Best Microsoft Office 365 Plan
+            Get{" "}
+            <span className="ms-office-365-text-gradient">
+              Microsoft Office 365{" "}
+            </span>
+            with Nest Nepal
           </h2>
         </div>
 
@@ -207,715 +215,755 @@ function Plans() {
         >
           <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
             <Slider {...settings} ref={ref}>
-              <EachPlanBest
-                bgColor="bg-primaryBlue"
+              <EachPlans
                 productTitle="Business Basic"
-                productMoto="Get Started with Microsoft Office 365"
+                productMoto="Boost teamwork with Microsoft 365 Business Basic."
                 price={updatedPrices["business-basic"].annually}
                 billingCycle={billingCycle}
-                duration="user/mo"
-                savings="Receive Quotation in Your Mail"
                 buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/office365-business-basic"
+                duration="user/mo"
+                buttonName={"Buy Now"}
+                savings="Receive Quotation in Your Mail"
               >
-                <div class="mt-8 space-y-4">
-                  <div>
-                    <h3 class="font-semibold">Storage</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi1.svg"
-                          width={30}
-                          height={30}
-                          alt="Google drive"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">1 TB&nbsp;</span>
-                          Cloud Storage
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold">Communicate</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi2.webp"
-                          width={30}
-                          height={30}
-                          alt="gmail"
-                        />
-                        <p class="text-sm">
-                          Secured & Professional Email (50 GB Mailbox)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi3.png"
-                          width={30}
-                          height={30}
-                          alt="google calendar"
-                        />
-                        <p class="text-sm">
-                          HD Video Calls and Online Meetings (Upto 300 users)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi4.svg"
-                          width={30}
-                          height={30}
-                          alt="google meet"
-                        />
-                        <p class="text-sm">Shared Calendars and Scheduling</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold">Collaborate</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi5.png"
-                          width={30}
-                          height={30}
-                          alt="google docs"
-                        />
-                        <p class="text-sm">Create and Edit Documents Online</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi6.png"
-                          width={30}
-                          height={30}
-                          alt="google sheets"
-                        />
-                        <p class="text-sm">Advanced Data Analysis Online</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi7.png"
-                          width={30}
-                          height={30}
-                          alt="google slides"
-                        />
-                        <p class="text-sm">Online Presentations</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi8.png"
-                          width={30}
-                          height={30}
-                          alt="google surveys"
-                        />
-                        <p class="text-sm">Team Sites and Document Libraries</p>
-                      </li>
-                    </ul>
-                  </div>
+                <div className={cn(dmsansfont)}>
+                  <div class="mt-8 space-y-4">
+                    <div>
+                      <h3 class="font-semibold">Storage</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi1.svg"
+                            width={25}
+                            height={25}
+                            alt="Google drive"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">1 TB&nbsp;</span>
+                            Cloud Storage
+                          </p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold">Communicate</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi2.webp"
+                            width={25}
+                            height={25}
+                            alt="gmail"
+                          />
+                          <p class="text-sm">
+                            Secured & Professional Email (50 GB Mailbox)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi3.png"
+                            width={25}
+                            height={25}
+                            alt="google calendar"
+                          />
+                          <p class="text-sm">
+                            HD Video Calls and Online Meetings (Upto 300 users)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi4.svg"
+                            width={25}
+                            height={25}
+                            alt="google meet"
+                          />
+                          <p class="text-sm">Shared Calendars and Scheduling</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold">Collaborate</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi5.png"
+                            width={25}
+                            height={25}
+                            alt="google docs"
+                          />
+                          <p class="text-sm">
+                            Create and Edit Documents Online
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi6.png"
+                            width={25}
+                            height={25}
+                            alt="google sheets"
+                          />
+                          <p class="text-sm">Advanced Data Analysis Online</p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi7.png"
+                            width={25}
+                            height={25}
+                            alt="google slides"
+                          />
+                          <p class="text-sm">Online Presentations</p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi8.png"
+                            width={25}
+                            height={25}
+                            alt="google surveys"
+                          />
+                          <p class="text-sm">
+                            Team Sites and Document Libraries
+                          </p>
+                        </li>
+                      </ul>
+                    </div>
 
-                  <div>
-                    <h3 class="font-semibold">Control</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi9.png"
-                          width={30}
-                          height={30}
-                          alt="google admin console"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">Basic </span>
-                          Security & Admin Control
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi10.png"
-                          width={30}
-                          height={30}
-                          alt="google endpoint"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">Standard </span>
-                          Endpoint Management
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi11.png"
-                          width={30}
-                          height={30}
-                          alt="smart search"
-                        />
-                        <p class="text-sm">
-                          Basic Data Protection and Compliance
-                        </p>
-                      </li>
-                    </ul>
+                    <div>
+                      <h3 class="font-semibold">Control</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi9.png"
+                            width={25}
+                            height={25}
+                            alt="google admin console"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">Basic </span>
+                            Security & Admin Control
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi10.png"
+                            width={25}
+                            height={25}
+                            alt="google endpoint"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">Standard </span>
+                            Endpoint Management
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi11.png"
+                            width={25}
+                            height={25}
+                            alt="smart search"
+                          />
+                          <p class="text-sm">
+                            Basic Data Protection and Compliance
+                          </p>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
-              </EachPlanBest>
-              <EachPlan
-                bgColor="bg-white"
+              </EachPlans>
+              <EachPlans
                 productTitle="Business Standard"
-                productMoto="Transform Your Business with Email Plus"
+                productMoto="Achieve More with Microsoft 365 Business Standard."
                 price={updatedPrices["business-standard"].annually}
                 billingCycle={billingCycle}
-                duration="user/mo"
-                buttonName="Add to Cart"
-                savings="Receive Quotation in Your Mail"
                 buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-standard-1"
+                duration="user/mo"
+                buttonName="Buy Now"
+                savings="Receive Quotation in Your Mail"
               >
-                <div class="mt-8 space-y-4">
-                  <div>
-                    <h3 class="font-semibold">Storage</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi1.svg"
-                          width={30}
-                          height={30}
-                          alt="Google drive"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">1 TB&nbsp;</span>
-                          Cloud Storage
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold">Communicate</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi2.webp"
-                          width={30}
-                          height={30}
-                          alt="gmail"
-                        />
-                        <p class="text-sm">
-                          Secured & Professional Email (50 GB Mailbox)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi3.png"
-                          width={30}
-                          height={30}
-                          alt="google calendar"
-                        />
-                        <p class="text-sm">
-                          HD Video Calls and Online Meetings (Upto 300 users)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi4.svg"
-                          width={30}
-                          height={30}
-                          alt="google meet"
-                        />
-                        <p class="text-sm">Shared Calendars and Scheduling</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold">Collaborate</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi5.png"
-                          width={30}
-                          height={30}
-                          alt="google docs"
-                        />
-                        <p class="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi6.png"
-                          width={30}
-                          height={30}
-                          alt="google sheets"
-                        />
-                        <p class="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi7.png"
-                          width={30}
-                          height={30}
-                          alt="google slides"
-                        />
-                        <p class="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi8.png"
-                          width={30}
-                          height={30}
-                          alt="google surveys"
-                        />
-                        <p class="text-sm">Team Sites and Document Libraries</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi12.png"
-                          width={30}
-                          height={30}
-                          alt="google surveys"
-                        />
-                        <p class="text-sm">
-                          Advanced Database Management (PC Only)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi13.png"
-                          width={30}
-                          height={30}
-                          alt="google surveys"
-                        />
-                        <p class="text-sm">
-                          Professional Publications (PC Only)
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
+                <div className={cn(dmsansfont)}>
+                  <div class="mt-8 space-y-4">
+                    <div>
+                      <h3 class="font-semibold">Storage</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi1.svg"
+                            width={25}
+                            height={25}
+                            alt="Google drive"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">1 TB&nbsp;</span>
+                            Cloud Storage
+                          </p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold">Communicate</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi2.webp"
+                            width={25}
+                            height={25}
+                            alt="gmail"
+                          />
+                          <p class="text-sm">
+                            Secured & Professional Email (50 GB Mailbox)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi3.png"
+                            width={25}
+                            height={25}
+                            alt="google calendar"
+                          />
+                          <p class="text-sm">
+                            HD Video Calls and Online Meetings (Upto 300 users)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi4.svg"
+                            width={25}
+                            height={25}
+                            alt="google meet"
+                          />
+                          <p class="text-sm">Shared Calendars and Scheduling</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold">Collaborate</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi5.png"
+                            width={25}
+                            height={25}
+                            alt="google docs"
+                          />
+                          <p class="text-sm">
+                            Full Desktop and Online Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi6.png"
+                            width={25}
+                            height={25}
+                            alt="google sheets"
+                          />
+                          <p class="text-sm">
+                            Full Desktop and Online Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi7.png"
+                            width={25}
+                            height={25}
+                            alt="google slides"
+                          />
+                          <p class="text-sm">
+                            Full Desktop and Online Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi8.png"
+                            width={25}
+                            height={25}
+                            alt="google surveys"
+                          />
+                          <p class="text-sm">
+                            Team Sites and Document Libraries
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi12.png"
+                            width={25}
+                            height={25}
+                            alt="google surveys"
+                          />
+                          <p class="text-sm">
+                            Advanced Database Management (PC Only)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi13.png"
+                            width={25}
+                            height={25}
+                            alt="google surveys"
+                          />
+                          <p class="text-sm">
+                            Professional Publications (PC Only)
+                          </p>
+                        </li>
+                      </ul>
+                    </div>
 
-                  <div>
-                    <h3 class="font-semibold">Control</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi9.png"
-                          width={30}
-                          height={30}
-                          alt="google admin console"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">Enhanced </span>
-                          Security & Admin Control
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi10.png"
-                          width={30}
-                          height={30}
-                          alt="google endpoint"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">Standard </span>
-                          Endpoint Management
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi11.png"
-                          width={30}
-                          height={30}
-                          alt="smart search"
-                        />
-                        <p class="text-sm">
-                          Basic Data Protection and Compliance
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi14.png"
-                          width={30}
-                          height={30}
-                          alt="smart search"
-                        />
-                        <p class="text-sm">Appointment Scheduling</p>
-                      </li>
-                    </ul>
+                    <div>
+                      <h3 class="font-semibold">Control</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi9.png"
+                            width={25}
+                            height={25}
+                            alt="google admin console"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">Enhanced </span>
+                            Security & Admin Control
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi10.png"
+                            width={25}
+                            height={25}
+                            alt="google endpoint"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">Standard </span>
+                            Endpoint Management
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi11.png"
+                            width={25}
+                            height={25}
+                            alt="smart search"
+                          />
+                          <p class="text-sm">
+                            Basic Data Protection and Compliance
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi14.png"
+                            width={25}
+                            height={25}
+                            alt="smart search"
+                          />
+                          <p class="text-sm">Appointment Scheduling</p>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
-              </EachPlan>
-              <EachPlan
-                bgColor="bg-white"
+              </EachPlans>
+              <EachPlans
                 productTitle="Business Premium"
-                productMoto="Unleash Potential with Online Business Essentials."
+                productMoto="Unlock success with Microsoft 365 Business Premium."
+                featured={true}
                 price={updatedPrices["business-premium"].annually}
                 billingCycle={billingCycle}
-                buttonName="Add to Cart"
-                duration="user/mo"
-                savings="Receive Quotation in Your Mail"
                 buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-premium"
+                duration="user/mo"
+                buttonName="Buy Now"
+                savings="Receive Quotation in Your Mail"
               >
-                <div class="mt-8 space-y-4">
-                  <div>
-                    <h3 class="font-semibold">Storage</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi1.svg"
-                          width={30}
-                          height={30}
-                          alt="Google drive"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">1 TB&nbsp;</span>
-                          Cloud Storage
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold">Communicate</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi2.webp"
-                          width={30}
-                          height={30}
-                          alt="gmail"
-                        />
-                        <p class="text-sm">
-                          Secured & Professional Email (50 GB Mailbox)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi3.png"
-                          width={30}
-                          height={30}
-                          alt="google calendar"
-                        />
-                        <p class="text-sm">
-                          HD Video Calls and Online Meetings (Upto 300 users)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi4.svg"
-                          width={30}
-                          height={30}
-                          alt="google meet"
-                        />
-                        <p class="text-sm">Shared Calendars and Scheduling</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold">Collaborate</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi5.png"
-                          width={30}
-                          height={30}
-                          alt="google docs"
-                        />
-                        <p class="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi6.png"
-                          width={30}
-                          height={30}
-                          alt="google sheets"
-                        />
-                        <p class="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi7.png"
-                          width={30}
-                          height={30}
-                          alt="google slides"
-                        />
-                        <p class="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi8.png"
-                          width={30}
-                          height={30}
-                          alt="google surveys"
-                        />
-                        <p class="text-sm">Team Sites and Document Libraries</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi12.png"
-                          width={30}
-                          height={30}
-                          alt="google surveys"
-                        />
-                        <p class="text-sm">
-                          Advanced Database Management (PC Only)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi13.png"
-                          width={30}
-                          height={30}
-                          alt="google surveys"
-                        />
-                        <p class="text-sm">
-                          Professional Publications (PC Only)
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
+                <div className={cn(dmsansfont)}>
+                  <div class="mt-8 space-y-4">
+                    <div>
+                      <h3 class="font-semibold">Storage</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi1.svg"
+                            width={25}
+                            height={25}
+                            alt="Google drive"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">1 TB&nbsp;</span>
+                            Cloud Storage
+                          </p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold">Communicate</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi2.webp"
+                            width={25}
+                            height={25}
+                            alt="gmail"
+                          />
+                          <p class="text-sm">
+                            Secured & Professional Email (50 GB Mailbox)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi3.png"
+                            width={25}
+                            height={25}
+                            alt="google calendar"
+                          />
+                          <p class="text-sm">
+                            HD Video Calls and Online Meetings (Upto 300 users)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi4.svg"
+                            width={25}
+                            height={25}
+                            alt="google meet"
+                          />
+                          <p class="text-sm">Shared Calendars and Scheduling</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold">Collaborate</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi5.png"
+                            width={25}
+                            height={25}
+                            alt="google docs"
+                          />
+                          <p class="text-sm">
+                            Full Desktop and Online Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi6.png"
+                            width={25}
+                            height={25}
+                            alt="google sheets"
+                          />
+                          <p class="text-sm">
+                            Full Desktop and Online Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi7.png"
+                            width={25}
+                            height={25}
+                            alt="google slides"
+                          />
+                          <p class="text-sm">
+                            Full Desktop and Online Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi8.png"
+                            width={25}
+                            height={25}
+                            alt="google surveys"
+                          />
+                          <p class="text-sm">
+                            Team Sites and Document Libraries
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi12.png"
+                            width={25}
+                            height={25}
+                            alt="google surveys"
+                          />
+                          <p class="text-sm">
+                            Advanced Database Management (PC Only)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi13.png"
+                            width={25}
+                            height={25}
+                            alt="google surveys"
+                          />
+                          <p class="text-sm">
+                            Professional Publications (PC Only)
+                          </p>
+                        </li>
+                      </ul>
+                    </div>
 
-                  <div>
-                    <h3 class="font-semibold">Control</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi9.png"
-                          width={30}
-                          height={30}
-                          alt="google admin console"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">Advanced </span>
-                          Security & Admin Control
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi10.png"
-                          width={30}
-                          height={30}
-                          alt="google endpoint"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">Advanced </span>
-                          Device Management
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi15.png"
-                          width={30}
-                          height={30}
-                          alt="google endpoint"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">Advanced </span>
-                          Data Encryption
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi11.png"
-                          width={30}
-                          height={30}
-                          alt="smart search"
-                        />
-                        <p class="text-sm">Advanced Threat Protection</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi16.png"
-                          width={30}
-                          height={30}
-                          alt="smart search"
-                        />
-                        <p class="text-sm">Identity and Access Management</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi17.svg"
-                          width={30}
-                          height={30}
-                          alt="smart search"
-                        />
-                        <p class="text-sm">Intelligent Security Management</p>
-                      </li>
-                    </ul>
+                    <div>
+                      <h3 class="font-semibold">Control</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi9.png"
+                            width={25}
+                            height={25}
+                            alt="google admin console"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">Advanced </span>
+                            Security & Admin Control
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi10.png"
+                            width={25}
+                            height={25}
+                            alt="google endpoint"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">Advanced </span>
+                            Device Management
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi15.png"
+                            width={25}
+                            height={25}
+                            alt="google endpoint"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">Advanced </span>
+                            Data Encryption
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi11.png"
+                            width={25}
+                            height={25}
+                            alt="smart search"
+                          />
+                          <p class="text-sm">Advanced Threat Protection</p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi16.png"
+                            width={25}
+                            height={25}
+                            alt="smart search"
+                          />
+                          <p class="text-sm">Identity and Access Management</p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi17.svg"
+                            width={25}
+                            height={25}
+                            alt="smart search"
+                          />
+                          <p class="text-sm">Intelligent Security Management</p>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
-              </EachPlan>
-              <EachPlan
-                bgColor="bg-white"
+              </EachPlans>
+              <EachPlans
                 productTitle="Apps for business"
-                productMoto="Unleash Potential with Online Business Essentials."
+                productMoto="Transform your workflow with Microsoft 365 Apps for Business."
                 price={updatedPrices["apps-for-business"].annually}
                 billingCycle={billingCycle}
-                buttonName="Add to Cart"
-                duration="user/mo"
-                savings="Receive Quotation in Your Mail"
                 buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/apps-for-business"
+                duration="user/mo"
+                buttonName="Buy Now"
+                savings="Receive Quotation in Your Mail"
               >
-                <div class="mt-8 space-y-4">
-                  <div>
-                    <h3 class="font-semibold">Storage</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi1.svg"
-                          width={30}
-                          height={30}
-                          alt="Google drive"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">1 TB&nbsp;</span>
-                          Cloud Storage
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold">Communicate</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <p class="text-sm">
-                          (No dedicated email or calendar services included)
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold">Collaborate</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi5.png"
-                          width={30}
-                          height={30}
-                          alt="google docs"
-                        />
-                        <p class="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi6.png"
-                          width={30}
-                          height={30}
-                          alt="google sheets"
-                        />
-                        <p class="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi7.png"
-                          width={30}
-                          height={30}
-                          alt="google slides"
-                        />
-                        <p class="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi18.png"
-                          width={30}
-                          height={30}
-                          alt="google slides"
-                        />
-                        <p class="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi8.png"
-                          width={30}
-                          height={30}
-                          alt="google surveys"
-                        />
-                        <p class="text-sm">Team Sites and Document Libraries</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi12.png"
-                          width={30}
-                          height={30}
-                          alt="google surveys"
-                        />
-                        <p class="text-sm">
-                          Advanced Database Management (PC Only)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi13.png"
-                          width={30}
-                          height={30}
-                          alt="google surveys"
-                        />
-                        <p class="text-sm">
-                          Professional Publications (PC Only)
-                        </p>
-                      </li>
-                    </ul>
-                  </div>
+                <div className={cn(dmsansfont)}>
+                  <div class="mt-8 space-y-4">
+                    <div>
+                      <h3 class="font-semibold">Storage</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi1.svg"
+                            width={25}
+                            height={25}
+                            alt="Google drive"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">1 TB&nbsp;</span>
+                            Cloud Storage
+                          </p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold">Communicate</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <p class="text-sm">
+                            (No dedicated email or calendar services included)
+                          </p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold">Collaborate</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi5.png"
+                            width={25}
+                            height={25}
+                            alt="google docs"
+                          />
+                          <p class="text-sm">
+                            Full Desktop and Online Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi6.png"
+                            width={25}
+                            height={25}
+                            alt="google sheets"
+                          />
+                          <p class="text-sm">
+                            Full Desktop and Online Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi7.png"
+                            width={25}
+                            height={25}
+                            alt="google slides"
+                          />
+                          <p class="text-sm">
+                            Full Desktop and Online Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi18.png"
+                            width={25}
+                            height={25}
+                            alt="google slides"
+                          />
+                          <p class="text-sm">
+                            Full Desktop and Online Versions
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi8.png"
+                            width={25}
+                            height={25}
+                            alt="google surveys"
+                          />
+                          <p class="text-sm">
+                            Team Sites and Document Libraries
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi12.png"
+                            width={25}
+                            height={25}
+                            alt="google surveys"
+                          />
+                          <p class="text-sm">
+                            Advanced Database Management (PC Only)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi13.png"
+                            width={25}
+                            height={25}
+                            alt="google surveys"
+                          />
+                          <p class="text-sm">
+                            Professional Publications (PC Only)
+                          </p>
+                        </li>
+                      </ul>
+                    </div>
 
-                  <div>
-                    <h3 class="font-semibold">Control</h3>
-                    <ul class="space-y-2 mt-2">
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi9.png"
-                          width={30}
-                          height={30}
-                          alt="google admin console"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">Basic </span>
-                          Admin Control
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi10.png"
-                          width={30}
-                          height={30}
-                          alt="google endpoint"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">Advanced </span>
-                          Device Management (Optional Addon)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi15.png"
-                          width={30}
-                          height={30}
-                          alt="google endpoint"
-                        />
-                        <p class="text-sm">
-                          <span class="font-semibold">Advanced </span>
-                          Data Encryption (Optional Addon)
-                        </p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi11.png"
-                          width={30}
-                          height={30}
-                          alt="smart search"
-                        />
-                        <p class="text-sm">Advanced Threat Protection (Optional Addon)</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi16.png"
-                          width={30}
-                          height={30}
-                          alt="smart search"
-                        />
-                        <p class="text-sm">Identity and Access Management (Optional Addon)</p>
-                      </li>
-                      <li class="flex items-center gap-3">
-                        <Image
-                          src="/images/microsoft/pi17.svg"
-                          width={30}
-                          height={30}
-                          alt="smart search"
-                        />
-                        <p class="text-sm">Intelligent Security Management</p>
-                      </li>
-                    </ul>
+                    <div>
+                      <h3 class="font-semibold">Control</h3>
+                      <ul class="space-y-2 mt-2">
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi9.png"
+                            width={25}
+                            height={25}
+                            alt="google admin console"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">Basic </span>
+                            Admin Control
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi10.png"
+                            width={25}
+                            height={25}
+                            alt="google endpoint"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">Advanced </span>
+                            Device Management (Optional Addon)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi15.png"
+                            width={25}
+                            height={25}
+                            alt="google endpoint"
+                          />
+                          <p class="text-sm">
+                            <span class="font-semibold">Advanced </span>
+                            Data Encryption (Optional Addon)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi11.png"
+                            width={25}
+                            height={25}
+                            alt="smart search"
+                          />
+                          <p class="text-sm">
+                            Advanced Threat Protection (Optional Addon)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi16.png"
+                            width={25}
+                            height={25}
+                            alt="smart search"
+                          />
+                          <p class="text-sm">
+                            Identity and Access Management (Optional Addon)
+                          </p>
+                        </li>
+                        <li class="flex items-center gap-3">
+                          <Image
+                            src="/images/microsoft/pi17.svg"
+                            width={25}
+                            height={25}
+                            alt="smart search"
+                          />
+                          <p class="text-sm">Intelligent Security Management</p>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
-              </EachPlan>
+              </EachPlans>
             </Slider>
           </SliderWrap>
         </div>

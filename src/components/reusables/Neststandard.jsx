@@ -2,6 +2,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
+import Link from "next/link";
 
 function NestStandard() {
   return (
@@ -36,14 +37,15 @@ function NestStandard() {
           </p>
 
           <div className="mt-6">
-            <button
+            <Link
+              href={"tel:+977-9815-1111-99"}
               className={
                 "bg-black text-white px-6 py-3 text-sm font-medium leading-5 tracking-wider rounded-sm hover:scale-[1.03] transition-all duration-300 ease-in-out " +
                 poppinsfont
               }
             >
               Contact Now
-            </button>
+            </Link>
           </div>
         </div>
         <div

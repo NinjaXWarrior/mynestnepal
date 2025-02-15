@@ -4,14 +4,12 @@ import SEOScript from "./components/SEOScript";
 import FAQS from "@/components/home/FAQS";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-// import Chat from "@/components/reusables/Chat";
 import Guarantee from "@/components/reusables/Guarantee";
-import Neststandard from "@/components/reusables/Neststandard";
+import NestStandard from "@/components/reusables/NestStandard";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Plan from "./components/Plan";
 import Workspace from "./components/Workspace";
-// import Webhostingbenefit from "./components/Webhostingbenefit";
 import Testimonials from "@/components/home/Testimonials";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Comparison from "./components/Comparison";
@@ -46,38 +44,17 @@ function page() {
     <>
       <Header />
       <SEOScript />
-      {/* <Hero /> */}
       <NewHero />
       <Star />
-
-      {/* <AfterHero /> */}
       <HostingPlans />
       <Testimonials />
-      {/* <BenefitsOfWeb /> */}
-      {/* <WeLoveHelping /> */}
       <Chat />
       <Comparison />
       <Plan />
-      {/* <Scroll /> */}
-      <Neststandard />
-      {/* <BenefitsHeader
-        buttonTitle="Navigating The Perks"
-        title1="Web Hosting"
-        title2="with Nest Nepal"
-        description="Seamlessly integrate web hosting solutions with Nest Nepal's services to empower
-        your online presence, enhance operational productivity & benefit from our expert Support."
-      /> */}
+      <NestStandard />
       <Workspace />
-      {/* <BestNepaliHosting />
-      <StandardOnAll /> */}
-      {/* <DomainSearch /> */}
-      {/* <MoneyBack />
-      <Benefits /> */}
-      {/* <PeoplesChoice /> */}
-      {/* <StartJourney /> */}
       <Guarantee />
       <WebHostingBenefit title={"Benefits of Web Hosting"} />
-      {/* <Webhostingbenefit /> */}
       <Why />
       <FAQS />
       <CompanyStats />

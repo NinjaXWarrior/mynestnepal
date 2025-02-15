@@ -22,7 +22,7 @@ import NewHero from "./components/NewHero"
 import Chat from "@/components/reusables/Chat";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Guarantee from "@/components/reusables/Guarantee";
-import Neststandard from "@/components/reusables/Neststandard";
+import Neststandard from "@/components/reusables/NestStandard";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Plan from "./components/Plan";

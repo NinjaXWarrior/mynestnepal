@@ -184,6 +184,7 @@ function Page() {
                 <div>
                   {" "}
                   <button
+                    onClick={() => setIsModalOpen(true)}
                     className={
                       "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
                       dmsansfont

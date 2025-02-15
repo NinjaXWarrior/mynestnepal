@@ -142,16 +142,18 @@ const Hero = () => {
                 per month
               </div>
               <div className="flex items-center justify-start gap-5 mt-3">
-                <div
-                  className={`bg-white text-black px-8 py-3 ${poppinsfont} font-[500] text-[14.5px] border border-transparent`}
+                <Link
+                  href={"#plans"}
+                  className={`bg-white text-black px-8 py-3 ${poppinsfont} font-[500] text-[14.5px] border border-transparent hover:scale-[1.03] transition-all ease-in-out duration-300`}
                 >
                   Get Started
-                </div>
-                <div
-                  className={`bg-transparent text-white px-8 py-3 ${poppinsfont} font-[500] text-[14.5px] border border-white`}
+                </Link>
+                <Link
+                  href={"/web-hosting"}
+                  className={`bg-transparent text-white px-8 py-3 ${poppinsfont} font-[500] text-[14.5px] border border-white hover:scale-[1.03] transition-all ease-in-out duration-300`}
                 >
                   Learn More
-                </div>
+                </Link>
               </div>
             </div>
             <div className="hidden xl:flex w-full items-end justify-center xl:col-span-4">
@@ -166,7 +168,6 @@ const Hero = () => {
             </div>
           </div>
         </div>
-
 
         {/* <div className="relative mt-[60px] flex items-center justify-center w-full z-[2]">
           <div className="absolute h-[2px] w-full bg-[#E3E3E3] z-[1]"></div>

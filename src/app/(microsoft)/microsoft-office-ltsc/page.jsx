@@ -15,7 +15,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import Comparison from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-import NewHero from "./components/NewHero"
+import NewHero from "./components/NewHero";
 import Chat from "@/components/reusables/Chat";
 import Guarantee from "@/components/reusables/Guarantee";
 import Star from "@/components/reusables/Star";
@@ -24,7 +24,7 @@ import Blogs from "@/components/reusables/Blogs";
 
 import Workspaces from "./components/Workspace";
 import Plan from "./components/Plan";
-
+import Testimonials from "@/components/home/Testimonials";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -57,11 +57,12 @@ export default async function page() {
       {/* <Hero /> */}
       <NewHero />
       <Star />
-     <Plan />
+      <Plans />
+      <Testimonials />
+      <Plan />
       <Chat />
-      <Guarantee />
       <Workspaces />
-     <Blogs />
+      <Blogs />
       {/* <WebHostingBenefit title={"Benefits of Cloud Hosting"} /> */}
       <Why />
       {/* <AfterHero />

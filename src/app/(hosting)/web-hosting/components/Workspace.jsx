@@ -1,47 +1,15 @@
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 
 function optimize() {
   return (
-    <div className="mt-8">
-      <div className="my-16">
-        {/* <div className=" flex justify-center">
-          <h2
-            className={
-              "px-3 py-1 text-[#1818B3] border border-[#1818B3]  text-sm " +
-              poppinsfont
-            }
-          >
-            Navigating The Perks
-          </h2>
-        </div> */}
-{/* 
-        <h1
-          className={
-            "font-montserrat font-bold text-4xl py-4 text-center  " +
-            montserratfont
-          }
-        >
-          <span className="text-[#1818B3]">Adobe</span> Product with Nest Nepal
-        </h1> */}
-        {/* <p
-          className={
-            "font-poppins text-sm text-center text-[#393939] max-w-[905px] mx-auto tracking-wider " +
-            poppinsfont
-          }
-        >
-          Simplify your workflow: Connect Adobe with Nest Nepal’s services to
-          make teamwork smoother and boost productivity.
-        </p> */}
-      </div>
+    <div className="my-12">
       <LeftRight
         title="Web Hosting that's Faster — and Smarter"
         image="/images/web-hosting/leftright.svg"
         alt="Optimized Hosting"
         des="Get WordPress hosting that is fast, secure, and reliable. With NVMe SSD storage, load your web pages faster, easy one-click install, and advanced features to ensure seamless and secure operation for your site."
-        buttonName="See Plans & Pricing"
+        buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
@@ -50,16 +18,13 @@ function optimize() {
               "Enjoy lightning-fast load times and smooth user experiences.",
           },
           {
-            point:
-              " Easily scale your hosting as your business expands.",
+            point: " Easily scale your hosting as your business expands.",
           },
           {
-            point:
-              "Protect your site with SSL encryption and secure features.",
+            point: "Protect your site with SSL encryption and secure features.",
           },
           {
-            point: 
-            "Instantly install over 150 apps with just one click.",
+            point: "Instantly install over 150 apps with just one click.",
           },
         ]}
       />
@@ -68,7 +33,7 @@ function optimize() {
         image="/images/web-hosting/rightleft.svg"
         alt="Empowering Innovation with Microsoft Azure"
         des="Empower your website with a hosting solution that ensures instant loading speed and maximum reliability. Scale resources according to your demands and fortify your site with advanced features."
-        buttonName="See Plans & Pricing"
+        buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
@@ -85,7 +50,8 @@ function optimize() {
               "Get your site up and running quickly with simple, easy-to-use installation tools. ",
           },
           {
-            point: "Enjoy uninterrupted performance without worrying about traffic limits.",
+            point:
+              "Enjoy uninterrupted performance without worrying about traffic limits.",
           },
         ]}
       />
