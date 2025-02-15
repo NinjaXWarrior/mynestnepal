@@ -2,7 +2,6 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
 import { Phone } from "lucide-react";
 import { Mail } from "lucide-react";
-import { MessageCircle } from "lucide-react";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";

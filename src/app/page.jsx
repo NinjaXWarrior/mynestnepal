@@ -13,7 +13,7 @@ import RecentBlogs from "@/components/home/RecentBlogs";
 import WhyWork from "@/components/home/WhyWork";
 import FirstSuggestion from "@/components/home/FirstSuggestion";
 import Guarantee from "@/components/reusables/Guarantee";
-import Chat from "@/components/reusables/chat";
+import Chat from "@/components/reusables/Chat";
 import Why from "@/components/reusables/Why";
 import CompanyStats from "@/components/home/CompanyStats";
 

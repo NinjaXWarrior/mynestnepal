@@ -9,7 +9,7 @@ import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
 import Testimonials from "@/components/home/Testimonials";
 import Chat from "@/components/reusables/Chat";
-import Neststandard from "@/components/reusables/NestStandard";
+import NestStandard from "@/components/reusables/NestStandard";
 import Plan from "./components/Plan";
 
 import Star from "@/components/reusables/Star";
@@ -52,7 +52,7 @@ export default async function page() {
 
       <Testimonials />
       <Plan />
-      <Neststandard />
+      <NestStandard />
       <Workspace />
       <Why />
       <FAQS />

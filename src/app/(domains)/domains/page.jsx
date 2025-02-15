@@ -8,7 +8,7 @@ import Workspace from "./components/Workspace";
 import DomainNames from "./components/DomainNames";
 import DomainRegistration from "./components/DomainRegistration";
 import Why from "@/components/reusables/Why";
-import Chat from "@/components/reusables/chat";
+import Chat from "@/components/reusables/Chat";
 import CompanyStats from "@/components/home/CompanyStats";
 
 export const metadata = {

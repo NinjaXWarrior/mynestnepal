@@ -14,7 +14,7 @@ import Testimonials from "@/components/home/Testimonials";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Comparison from "./components/Comparison";
 import HostingPlans from "./components/HostingPlans";
-import Chat from "@/components/reusables/chat";
+import Chat from "@/components/reusables/Chat";
 import CompanyStats from "@/components/home/CompanyStats";
 
 export const metadata = {
