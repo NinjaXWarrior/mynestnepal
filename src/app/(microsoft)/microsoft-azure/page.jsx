@@ -6,20 +6,20 @@ import Guarantee from "@/components/reusables/Guarantee";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import FAQS from "./component/FAQS";
-import Hero from "./component/Hero";
-import Plan from "./component/Plan";
-import Workspace from "./component/Workspace";
+import MainHero from "./component/MainHero";
+import Benefits from "./component/Benefits";
+import Details from "./component/Details";
 
 function page() {
   return (
     <>
       <Header />
-      <Hero />
+      <MainHero />
       <Star />
-      <Plan />
+      <Benefits />
       <CustomizedSolution />
       <Guarantee />
-      <Workspace />
+      <Details />
       <Blogs />
       <Why />
       <FAQS />
