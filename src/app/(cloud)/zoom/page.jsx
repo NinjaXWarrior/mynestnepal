@@ -11,10 +11,11 @@ import Workspace from "./component/Workspace";
 import TrustedBy from "@/components/home/TrustedBy";
 import HostingPlans from "./component/HostingPlans";
 import Testimonials from "@/components/home/Testimonials";
+import { Suspense } from "react";
 
 function page() {
   return (
-    <>
+    <Suspense>
       <Header />
       <Hero />
       <TrustedBy />
@@ -27,7 +28,7 @@ function page() {
       <Why />
       <FAQS />
       <Footer />
-    </>
+    </Suspense>
   );
 }
 
