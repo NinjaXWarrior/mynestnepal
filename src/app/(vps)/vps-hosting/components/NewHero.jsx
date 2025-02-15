@@ -21,14 +21,14 @@ function NewHero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container my-12">
+      <div className="container my-3">
         <div className="bg-[url('/images/vps/backgroundss.png')] bg-cover bg-left xl:bg-center overflow-hidden grid xl:grid-cols-2 rounded-lg px-10 py-10 xl:py-5">
           <div className="grid w-full">
             <div className="flex flex-col justify-center">
               <p
                 className={"pb-5 font-medium leading-4 text-xs  " + poppinsfont}
               >
-                <span className="text-white bg-[#FFFFFF1A] px-3 py-2 rounded-md  ">
+                <span className="text-white bg-[#FFFFFF1A] px-3 py-2 rounded-md">
                   International VPS
                 </span>
               </p>

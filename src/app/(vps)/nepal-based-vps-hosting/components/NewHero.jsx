@@ -10,7 +10,7 @@ import { useState } from "react";
 import Link from "next/link";
 
 function NewHero() {
-    const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("vps");
   return (
     <>
@@ -20,123 +20,121 @@ function NewHero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-    <div className="container ">
-      <div className=" bg-[url('/images/nepal-vps/backgroundss.png')] bg-cover h-[500px]  grid lg:grid-cols-2 relative mt-8 ">
-        <div className="grid w-full pl-6 ">
-          <div className="flex flex-col justify-center ">
-            <div className="py-4">
-              <p className={" font-[500] text-xs  " + poppinsfont}>
-                <span className=" text-white bg-[#FFFFFF1A] px-4 py-2 rounded-sm  ">
+      <div className="container my-3">
+        <div className="bg-[url('/images/nepal-vps/backgroundss.png')] bg-cover h-[500px] bg-center grid lg:grid-cols-2 relative overflow-hidden rounded-lg">
+          <div className="grid w-full pl-6 ">
+            <div className="flex flex-col justify-center ">
+              <p className={"pb-5 font-medium text-xs " + poppinsfont}>
+                <span className="text-white bg-[#FFFFFF1A] px-3 py-2 rounded-md">
                   Nepal VPS
                 </span>
               </p>
-            </div>
-            <h1
-              className={
-                "text-3xl md:text-4xl font-[700] tracking-wider leading-[48px] text-white  xl:max-w-sm " +
-                montserratfont
-              }
-            >
-              Fast and Scalable VPS Hosting Powered in Nepal
-            </h1>
-
-            <p
-              className={
-                " leading-6 text-white tracking-wide  pt-[18px] text-sm lg:max-w-lg " +
-                dmsansfont
-              }
-            >
-              Lightning-fast NVMe SSD, powerful Nepal VPS, scalable solutions,
-              and full root access.
-            </p>
-            <ul
-              className={
-                "flex gap-x-8 text-sm leading-5 tracking-wider text-white pt-6 pb-5 md:max-w-2xl " +
-                dmsansfont
-              }
-            >
-              <div className="flex flex-col gap-6">
-                <li className="flex  gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/business/email.svg"
-                    alt="Email Archiving"
-                  />
-                  Email Archiving
-                </li>
-                <li className="flex gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/business/effortless.svg"
-                    alt="Effortless Migration"
-                  />
-                  Effortless Migration
-                </li>
-              </div>
-              <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/business/fort.svg"
-                    alt="Fortified"
-                  />
-                  Fortified
-                </li>
-                <li className="flex gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/business/brand.svg"
-                    alt="Branded Email"
-                  />
-                  Branded Email
-                </li>
-              </div>
-            </ul>
-
-            <div className="flex mt-3 gap-6 ">
-              <Link
-               href="#plans"
+              <h1
                 className={
-                  "bg-[#FFFFFF] text-[#1818B3] text-[14.5px]  lg:text-nowrap font-medium  leading-5 py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] text-white max-w-lg " +
+                  montserratfont
+                }
+              >
+                Fast and Scalable VPS Hosting Powered in Nepal
+              </h1>
+
+              <p
+                className={
+                  "text-white leading-7 text-base pt-[18px] lg:max-w-lg " +
                   dmsansfont
                 }
               >
-                Check Plans
-              </Link>
-              <div className="flex">
-                <button
-                onClick={() => setIsModalOpen(true)}
+                Lightning-fast NVMe SSD, powerful Nepal VPS, scalable solutions,
+                and full root access.
+              </p>
+              <ul
+                className={
+                  "flex gap-x-8 text-[15px] leading-5 tracking-wider text-white pt-6 pb-5 lg:max-w-2xl " +
+                  dmsansfont
+                }
+              >
+                <div className="flex flex-col gap-6">
+                  <li className="flex gap-x-1">
+                    <Image
+                      width={18}
+                      height={18}
+                      src="/images/business/email.svg"
+                      alt="Email Archiving"
+                    />
+                    Email Archiving
+                  </li>
+                  <li className="flex gap-x-1">
+                    <Image
+                      width={18}
+                      height={18}
+                      src="/images/business/effortless.svg"
+                      alt="Effortless Migration"
+                    />
+                    Effortless Migration
+                  </li>
+                </div>
+                <div className="flex flex-col gap-6">
+                  <li className="flex gap-x-1">
+                    <Image
+                      width={18}
+                      height={18}
+                      src="/images/business/fort.svg"
+                      alt="Fortified"
+                    />
+                    Fortified
+                  </li>
+                  <li className="flex gap-x-1">
+                    <Image
+                      width={18}
+                      height={18}
+                      src="/images/business/brand.svg"
+                      alt="Branded Email"
+                    />
+                    Branded Email
+                  </li>
+                </div>
+              </ul>
+
+              <div className="flex mt-3 gap-6">
+                <Link
+                  href="#plans"
                   className={
-                    "text-[#FFFFFF] tracking-wider text-[14.5px] md:text-nowrap  flex items-center  gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "bg-white text-[#1818B3] lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
-                  Get a quotation
-                  <span className="">
-                    <MoveUpRight size={14} />
-                  </span>
-                </button>
+                  Check Plans
+                </Link>
+                <div className="flex">
+                  <button
+                    onClick={() => setIsModalOpen(true)}
+                    className={
+                      "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      dmsansfont
+                    }
+                  >
+                    Get a quotation
+                    <span className="">
+                      <MoveUpRight size={14} />
+                    </span>
+                  </button>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-        <div className="mt-3">
-          <div className="xl:flex hidden  items-end   h-full w-full">
-            <Image
-              width={805}
-              height={650}
-              src="/images/nepal-vps/girlhero.png"
-              alt="hero girl"
-              className="object-contain"
-            />
+          <div className="mt-3">
+            <div className="xl:flex hidden  items-end   h-full w-full">
+              <Image
+                width={805}
+                height={650}
+                src="/images/nepal-vps/girlhero.png"
+                alt="hero girl"
+                className="object-contain"
+              />
+            </div>
           </div>
         </div>
       </div>
-    </div>
     </>
   );
 }

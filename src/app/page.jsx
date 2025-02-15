@@ -1,31 +1,15 @@
-import CMS from "@/components/home/CMS";
-// import DomainSearch from "@/components/home/DomainSearch";
 import FAQS from "@/components/home/FAQS";
-import HelpingYou from "@/components/home/HelpingYou";
 import Hero from "@/components/home/Hero";
-// import OtherSimilar from "@/components/home/OtherSimilar";
-// import Plans from "@/components/home/Plans";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
-import TrustedBy from "@/components/home/TrustedBy";
-import WebHostingInNepal from "@/components/home/WebHostingInNepal";
-// import PeoplesChoice from "@/components/layout/PeoplesChoice";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import LeftRight from "@/components/reusables/universal/LeftRight";
-// import OurPlans from "@/components/home/OurPlans";
-import WorldMap from "@/components/home/WorldMap";
-import Benefits from "@/components/home/Benefits";
-// import StartJourney from "@/components/StartJourney";
 import { Suspense } from "react";
-// import TailoredSolutions from "@/components/home/TailoredSolutions";
 import Header from "@/components/layout/header/Header";
-// import Footer from "@/components/layout/footer";
 import dynamic from "next/dynamic";
 import Testimonials from "@/components/home/Testimonials";
-import Features from "@/components/home/Features";
 import DataCenter from "@/components/home/DataCenter";
 import RecentBlogs from "@/components/home/RecentBlogs";
-import WhyNest from "@/components/home/WhyNest";
 import WhyWork from "@/components/home/WhyWork";
 import FirstSuggestion from "@/components/home/FirstSuggestion";
 import Guarantee from "@/components/reusables/Guarantee";
@@ -42,25 +26,6 @@ const Plans = dynamic(() => import("@/components/home/Plans"), {
 });
 
 const Footer = dynamic(() => import("@/components/layout/footer"), {
-  ssr: false,
-});
-
-const PeoplesChoice = dynamic(
-  () => import("@/components/layout/PeoplesChoice"),
-  {
-    ssr: false,
-  }
-);
-
-const StartJourney = dynamic(() => import("@/components/StartJourney"), {
-  ssr: false,
-});
-
-const DomainSearch = dynamic(() => import("@/components/home/DomainSearch"), {
-  ssr: false,
-});
-
-const OtherSimilar = dynamic(() => import("@/components/home/OtherSimilar"), {
   ssr: false,
 });
 
@@ -99,20 +64,12 @@ export default function Home() {
       <SEOScript />
       <SEOSchema />
       <Hero />
-      {/* <TrustedBy /> */}
-      {/* <OurPlans /> */}
       <Plans />
       <Testimonials />
-      {/* <Features /> */}
       <Chat />
-      {/* <CMS /> */}
-      {/* <WebHostingInNepal /> */}
-      {/* <HelpingYou /> */}
       <TailoredSolutions />
       <FirstSuggestion />
-      {/* <MoneyBack /> */}
       <Guarantee />
-      {/* <Benefits /> */}
       <LeftRight
         title="Ensuring Your Digital Platform is Always Online & Accessible."
         image="/images/hero/rli1.png"
@@ -120,7 +77,6 @@ export default function Home() {
         des="Discover the power of our cloud hosting services, designed to provide your website with unbeatable uptime and seamless access, ensuring it remains available and responsive around the clock."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        // iconsrc="/images/hero/rli2.png"
         subtitle="Optimized Hosting"
         points={[
           {
@@ -144,37 +100,11 @@ export default function Home() {
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="/wordpress-hosting-in-nepal"
         buttonName="Get Started"
-        // iconsrc="/images/hero/rli1.png"
         subtitle="Optimized Hosting"
-        points={
-          [
-            // {
-            //   title: "NVMe Solid State Drives (SSDs)",
-            //   description:
-            //     "Benefit from up to 7x faster throughput² with NVMe SSDs, ideal for handling resource-intensive websites effortlessly.",
-            // },
-            // {
-            //   title: "PHP OPCache",
-            //   description:
-            //     "Optimize performance with PHP scripts executed once and cached in memory, enabling up to 33% faster server response times.",
-            // },
-            // {
-            //   title: "Enhanced I/O Capabilities",
-            //   description:
-            //     "Achieve quicker database queries and minimize website load delays with 10MB/s of I/O resources.",
-            // },
-          ]
-        }
       />
       <DataCenter />
-      {/* <DomainSearch /> */}
-      {/* <OtherSimilar /> */}
-      {/* <WorldMap /> */}
-      {/* <PeoplesChoice /> */}
-      {/* <StartJourney /> */}
       <OurPlans />
       <WhyWork />
-      {/* <WhyNest /> */}
       <Why />
       <RecentBlogs />
       <FAQS />
