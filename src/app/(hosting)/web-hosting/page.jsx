@@ -5,7 +5,7 @@ import FAQS from "@/components/home/FAQS";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Guarantee from "@/components/reusables/Guarantee";
-import NestStandard from "@/components/reusables/NestStandard";
+import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Plan from "./components/Plan";
@@ -14,7 +14,7 @@ import Testimonials from "@/components/home/Testimonials";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Comparison from "./components/Comparison";
 import HostingPlans from "./components/HostingPlans";
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import CompanyStats from "@/components/home/CompanyStats";
 
 export const metadata = {
@@ -48,10 +48,10 @@ function page() {
       <Star />
       <HostingPlans />
       <Testimonials />
-      <Chat />
+      <CustomizedSolution />
       <Comparison />
       <Plan />
-      <NestStandard />
+      <TheNestStandard />
       <Workspace />
       <Guarantee />
       <WebHostingBenefit title={"Benefits of Web Hosting"} />

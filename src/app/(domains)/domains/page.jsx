@@ -8,7 +8,7 @@ import Workspace from "./components/Workspace";
 import DomainNames from "./components/DomainNames";
 import DomainRegistration from "./components/DomainRegistration";
 import Why from "@/components/reusables/Why";
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import CompanyStats from "@/components/home/CompanyStats";
 
 export const metadata = {
@@ -42,7 +42,7 @@ export default async function page() {
       <NewHero />
       <DomainNames />
       <DomainRegistration />
-      <Chat />
+      <CustomizedSolution />
       <Workspace />
       <Why />
       <FAQS />

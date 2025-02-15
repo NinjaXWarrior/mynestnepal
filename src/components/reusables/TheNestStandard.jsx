@@ -4,7 +4,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import Link from "next/link";
 
-function NestStandard() {
+function TheNestStandard() {
   return (
     <div className="container">
       <div className="grid grid-cols-1 md:grid-cols-2 bg-gradient-to-r from-[#FAFDFF] to-[#F5F5FF] p-14 rounded-md">
@@ -95,4 +95,4 @@ function NestStandard() {
   );
 }
 
-export default NestStandard;
+export default TheNestStandard;

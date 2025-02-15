@@ -13,7 +13,7 @@ import RecentBlogs from "@/components/home/RecentBlogs";
 import WhyWork from "@/components/home/WhyWork";
 import FirstSuggestion from "@/components/home/FirstSuggestion";
 import Guarantee from "@/components/reusables/Guarantee";
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
 import CompanyStats from "@/components/home/CompanyStats";
 
@@ -66,7 +66,7 @@ export default function Home() {
       <Hero />
       <Plans />
       <Testimonials />
-      <Chat />
+      <CustomizedSolution />
       <TailoredSolutions />
       <FirstSuggestion />
       <Guarantee />

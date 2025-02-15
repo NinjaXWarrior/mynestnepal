@@ -1,7 +1,7 @@
 import RecentBlogs from "@/components/home/RecentBlogs";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import Chat from "../../../components/reusables/Chat";
+import CustomizedSolution from "../../../components/reusables/CustomizedSolution";
 import AdobeProducts from "./component/AdobeProducts";
 import Explore from "./component/explore";
 import FAQ from "./component/faq";
@@ -16,7 +16,7 @@ function page() {
       <Header />
       <Hero />
       <AdobeProducts />
-      <Chat />
+      <CustomizedSolution />
       <Explore />
       {/* <Guarantee /> */}
       <Guarantee />

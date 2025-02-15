@@ -6,9 +6,9 @@ import SEOScript from "./components/SEOScript";
 import Testimonials from "@/components/home/Testimonials";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
-import Neststandard from "@/components/reusables/NestStandard";
+import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Plan from "./components/Plan";
 
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
@@ -49,10 +49,10 @@ export default async function page() {
       <Star />
       <HostingPlans />
       <Testimonials />
-      <Chat />
+      <CustomizedSolution />
       <Comparision />
       <Plan />
-      <Neststandard />
+      <TheNestStandard />
       <Workspace />
       <Guarantee />
       <WebHostingBenefit title={"Benefits of WordPress Hosting"} />

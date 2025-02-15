@@ -5,7 +5,7 @@ import SEOScript from "./components/SEOScript";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
 import Plan from "./components/Plan";
 
@@ -46,7 +46,7 @@ export default async function page() {
       <Star />
       <HostingPlans />
       <Testimonials />
-      <Chat />
+      <CustomizedSolution />
       <Plan />
       <Comparison />
       <Workspace />

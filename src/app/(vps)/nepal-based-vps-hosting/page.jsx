@@ -6,10 +6,10 @@ import SEOSchema from "./components/SEOSchema";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero"
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Guarantee from "@/components/reusables/Guarantee";
-import Neststandard from "@/components/reusables/NestStandard";
+import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Plan from "./components/Plan";
@@ -49,11 +49,11 @@ export default async function page() {
       <NewHero />
       <Star />
       <HostingPlans />
-      <Chat />
+      <CustomizedSolution />
       <Plan />
       <Testimonials />
       <Choose />
-      <Neststandard />
+      <TheNestStandard />
       <Workspaces />
       <Guarantee />
       <WebHostingBenefit title={"Benefits of Cloud Hosting"} />

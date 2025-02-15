@@ -6,7 +6,7 @@ import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 
 import Testimonials from "@/components/home/Testimonials";
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
@@ -46,7 +46,7 @@ export default async function page() {
       <Star />
       <HostingPlans />
       <Testimonials />
-      <Chat />
+      <CustomizedSolution />
       <Plan />
       <Comparison />
       <Workspaces />

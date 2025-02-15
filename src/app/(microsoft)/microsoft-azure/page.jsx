@@ -1,7 +1,7 @@
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Blogs from "@/components/reusables/Blogs";
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
@@ -17,7 +17,7 @@ function page() {
       <Hero />
       <Star />
       <Plan />
-      <Chat />
+      <CustomizedSolution />
       <Guarantee />
       <Workspace />
       <Blogs />

@@ -7,7 +7,7 @@ import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
-const Chat = () => {
+const CustomizedSolution = () => {
   return (
     <div className="my-12 container">
       <div className="bg-gradient-to-r from-[#2548EF] to-[#4566FE] grid grid-cols-1 xl:grid-cols-2 rounded-xl">
@@ -23,7 +23,7 @@ const Chat = () => {
             </p>
             <p
               className={
-                " text-base leading-8 text-white pt-2 pb-4 max-w-[600px] font-[300] " +
+                "text-base leading-8 text-white pt-2 pb-4 max-w-[600px] font-[300] " +
                 dmsansfont
               }
             >
@@ -75,4 +75,4 @@ const Chat = () => {
   );
 };
 
-export default Chat;
+export default CustomizedSolution;

@@ -8,8 +8,8 @@ import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
 import Testimonials from "@/components/home/Testimonials";
-import Chat from "@/components/reusables/Chat";
-import NestStandard from "@/components/reusables/NestStandard";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
+import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Plan from "./components/Plan";
 
 import Star from "@/components/reusables/Star";
@@ -48,11 +48,11 @@ export default async function page() {
       <Star />
       <BestPlan />
       <WebHostingInNepal />
-      <Chat />
+      <CustomizedSolution />
 
       <Testimonials />
       <Plan />
-      <NestStandard />
+      <TheNestStandard />
       <Workspace />
       <Why />
       <FAQS />

@@ -1,7 +1,7 @@
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Blogs from "@/components/reusables/Blogs";
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
 import FAQS from "./component/FAQS";
 import Hero from "./component/Hero";
@@ -16,7 +16,7 @@ function page() {
       <Hero />
       <TrustedBy />
       <Plan />
-      <Chat />
+      <CustomizedSolution />
       <Workspace />
       <Blogs />
       <Why />
