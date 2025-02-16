@@ -9,6 +9,7 @@ import { MoveUpRight } from "lucide-react";
 import dynamic from "next/dynamic";
 import { montserratfont } from "../font/montserrat";
 import { dmsansfont } from "../font/dmsans";
+import { cn } from "@/lib/utils";
 
 const Modal = dynamic(() => import("@/components/reusables/Modal"), {
   ssr: false,
@@ -72,8 +73,13 @@ const Hero = () => {
                   montserratfont
                 }
               >
-                Faster, Secure & Powerful Web Hosting Services
+                Scale the Summit of Hosting Excellence with Nest Nepal
               </h1>
+              <div className={cn("text-white text-sm leading-6 max-w-lg", montserratfont)}>
+                Enjoy faster page load times, bulletproof security and 24/7
+                friendly support. Join over 50,000+ customers who rely on us for
+                a robust online foundation.
+              </div>
               <div
                 className={`flex flex-col text-white ${poppinsfont} font-[400] text-[14.5px] gap-4 mt-3`}
               >
@@ -91,23 +97,7 @@ const Hero = () => {
                     width={15}
                     height={15}
                   />
-                  Install WordPress in 1-click
-                </div>
-                <div className="flex items-center justify-start gap-2">
-                  <Image
-                    src={"/images/global/check.png"}
-                    width={15}
-                    height={15}
-                  />
                   24/7 Customer support
-                </div>
-                <div className="flex items-center justify-start gap-2">
-                  <Image
-                    src={"/images/global/check.png"}
-                    width={15}
-                    height={15}
-                  />
-                  Seamless Performance
                 </div>
               </div>
               <div

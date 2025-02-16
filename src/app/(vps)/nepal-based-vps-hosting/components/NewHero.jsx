@@ -54,43 +54,43 @@ function NewHero() {
                 }
               >
                 <div className="flex flex-col gap-6">
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/email.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic1.svg"
                       alt="Email Archiving"
                     />
-                    Email Archiving
+                    Get Blazing Fast Performance
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/effortless.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic2.svg"
                       alt="Effortless Migration"
                     />
-                    Effortless Migration
+                    Witness the power of Hosting
                   </li>
                 </div>
                 <div className="flex flex-col gap-6">
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/fort.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic3.svg"
                       alt="Fortified"
                     />
-                    Fortified
+                    99% Uptime Guarantee
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/brand.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic4.svg"
                       alt="Branded Email"
                     />
-                    Branded Email
+                    24/7 Expert Support
                   </li>
                 </div>
               </ul>

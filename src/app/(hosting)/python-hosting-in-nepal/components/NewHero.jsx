@@ -59,43 +59,43 @@ function NewHero() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/python/phic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  1-Click App Deployment
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/python/phic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  Daily Automated Backups
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/python/phic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  Multi-version Support
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/python/phic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  Free SSL Certificate
                 </li>
               </div>
             </ul>

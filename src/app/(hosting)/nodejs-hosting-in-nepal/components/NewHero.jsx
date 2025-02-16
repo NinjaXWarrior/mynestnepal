@@ -59,43 +59,43 @@ function NewHero() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/nodejs/nhic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  Ultra-Fast Loading
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/nodejs/nhic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  Scalable Infrastructure
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/nodejs/nhic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  Dev-Friendly Tools
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/nodejs/nhic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  Cross-Platform Compatibility
                 </li>
               </div>
             </ul>

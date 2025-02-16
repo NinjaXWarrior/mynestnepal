@@ -56,43 +56,43 @@ function NewHero() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/gcc/gccic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  Easy Website Control
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/gcc/gccic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  Clear Cost Tracking
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/gcc/gccic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  Secure Access
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/gcc/gccic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  Dynamic Scaling
                 </li>
               </div>
             </ul>

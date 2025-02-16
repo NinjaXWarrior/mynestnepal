@@ -23,8 +23,8 @@ function Page() {
         setActiveTab={setActiveTab}
       />
       <div>
-        <div className="grid xl:grid-cols-10 grid-cols-1 gap-6 container my-12 w-full">
-          <div className="bg-[#E7EAFF] w-full xl:col-span-3 rounded-lg h-full p-6">
+        <div className="grid xl:grid-cols-11 grid-cols-1 gap-6 container my-3 w-full">
+          <div className="bg-[#E7EAFF] w-full xl:col-span-4 rounded-lg h-full p-6">
             <div className="text-black flex flex-col justify-center">
               <div
                 className={cn(
@@ -38,7 +38,7 @@ function Page() {
               </div>
               <h1
                 className={
-                  "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] " +
+                  "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-[300px] " +
                   montserratfont
                 }
               >
@@ -62,43 +62,43 @@ function Page() {
                 }
               >
                 <div className="flex flex-col gap-6">
-                  <li className="flex  gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/email.svg"
+                      width={24}
+                      height={24}
+                      src="/images/reseller-hosting/rhic1.svg"
                       alt="Email Archiving"
                     />
-                    Email Archiving
+                    White Labeled Solutions
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/effortless.svg"
+                      width={24}
+                      height={24}
+                      src="/images/reseller-hosting/rhic2.svg"
                       alt="Effortless Migration"
                     />
-                    Effortless Migration
+                    100%Support Guarantee
                   </li>
                 </div>
                 <div className="flex flex-col gap-6">
-                  <li className="flex  gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/fort.svg"
+                      width={24}
+                      height={24}
+                      src="/images/reseller-hosting/rhic3.svg"
                       alt="Fortified"
                     />
-                    Fortified
+                    Scalable Hosting Plans
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/brand.svg"
+                      width={24}
+                      height={24}
+                      src="/images/reseller-hosting/rhic4.svg"
                       alt="Branded Email"
                     />
-                    Branded Email
+                    Advanced Security
                   </li>
                 </div>
               </ul>

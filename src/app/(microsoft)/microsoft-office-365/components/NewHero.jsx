@@ -58,43 +58,43 @@ function NewHero() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/o365ic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  Reliable & Secure Hosting
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/o365ic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  Cost-Efficient Solutions
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/o365ic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  High Availability and Uptime
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/o365ic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  24/7 Expert Support
                 </li>
               </div>
             </ul>

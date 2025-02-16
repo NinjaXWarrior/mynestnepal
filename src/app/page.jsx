@@ -77,7 +77,7 @@ export default function Home() {
         des="Discover the power of our cloud hosting services, designed to provide your website with unbeatable uptime and seamless access, ensuring it remains available and responsive around the clock."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Empower Your Digital Presence"
         points={[
           {
             point:
@@ -100,7 +100,7 @@ export default function Home() {
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="/wordpress-hosting-in-nepal"
         buttonName="Get Started"
-        subtitle="Optimized Hosting"
+        subtitle="Reliable Cloud Solutions"
       />
       <DataCenter />
       <OurPlans />

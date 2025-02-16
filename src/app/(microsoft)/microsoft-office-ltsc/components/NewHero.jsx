@@ -55,43 +55,43 @@ function NewHero() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/ltscic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  Refreshed UI & Accessibility
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/ltscic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  New Collaboration Features
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/ltscic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  Expanded Cross-Platform Support
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/ltscic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  Enhanced AI-Powered Tools
                 </li>
               </div>
             </ul>

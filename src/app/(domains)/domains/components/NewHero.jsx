@@ -58,7 +58,7 @@ function Domain() {
                 montserratfont
               }
             >
-              Find the Perfect Domain for Your Business
+              Choose a Best Name for your Business
             </h1>
             <p
               className={

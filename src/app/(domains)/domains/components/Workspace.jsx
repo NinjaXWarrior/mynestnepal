@@ -12,7 +12,7 @@ function optimize() {
         des="Lock your domain to ensure it’s securely registered in your name. By doing so, you protect it from unauthorized transfers and safeguard your online identity. Keeping ownership secure helps prevent potential threats like identity theft and ensures that your domain stays under your control at all times."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Secure Your Domain with Confidence"
         points={[
           {
             point: "Lock your domain to prevent transfer.",
@@ -37,7 +37,7 @@ function optimize() {
 "
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Build your local brand"
+        subtitle="Build Trust with Local Domain Extensions"
         points={[
           {
             point: "Use local domain extensions for relevance.",

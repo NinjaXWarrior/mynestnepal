@@ -58,43 +58,43 @@ function Page() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/ecom/ehic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  High Performance & Speed
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/ecom/ehic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  Tailored for eCommerce
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/ecom/ehic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  Automatic Backups
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/ecom/ehic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  24/7 Support
                 </li>
               </div>
             </ul>

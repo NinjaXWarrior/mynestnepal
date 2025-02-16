@@ -55,43 +55,43 @@ function NewHero() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/zoho_mail/zmailic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  Email retention & e-Discovery
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/zoho_mail/zmailic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  Simplified Migration
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/zoho_mail/zmailic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  Unparalleled Security & Privacy
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/zoho_mail/zmailic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  Custom Domain Email Address
                 </li>
               </div>
             </ul>

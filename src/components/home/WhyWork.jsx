@@ -85,7 +85,7 @@ const WhyWork = () => {
             <div
               className={`${poppinsfont} font-[500] text-[28px] text-black leading-9`}
             >
-              Beyond hosting: 10,000+ trust us for websites, emails, and more.
+              Your trusted partner for websites, emails, and more.
             </div>
           </div>
           <div className="bg-gradient-to-br from-[#FFC997] to-[#FFE5CE] rounded-xl p-6 grid md:grid-cols-2 items-center justify-start md:col-span-2 gap-5 h-full">

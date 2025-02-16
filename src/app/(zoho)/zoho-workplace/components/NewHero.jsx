@@ -30,7 +30,9 @@ function NewHero() {
                 className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}
               >
                 <span className="zohows-background-container px-3 py-2 rounded-md">
-                  <span className="text-[#393939]">Zoho Workplace in Nepal</span>
+                  <span className="text-[#393939]">
+                    Zoho Workplace in Nepal
+                  </span>
                 </span>
               </p>
               <h1
@@ -58,43 +60,43 @@ function NewHero() {
                 }
               >
                 <div className="flex flex-col gap-6">
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/email.svg"
+                      width={24}
+                      height={24}
+                      src="/images/zoho/zwpic1.svg"
                       alt="Email Archiving"
                     />
-                    Email Archiving
+                    Integrated Email Platform
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/effortless.svg"
+                      width={24}
+                      height={24}
+                      src="/images/zoho/zwpic2.svg"
                       alt="Effortless Migration"
                     />
-                    Effortless Migration
+                    Video Conferencing Tool
                   </li>
                 </div>
                 <div className="flex flex-col gap-6">
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/fort.svg"
+                      width={24}
+                      height={24}
+                      src="/images/zoho/zwpic3.svg"
                       alt="Fortified"
                     />
-                    Fortified
+                    Collaborative Document Editing
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/brand.svg"
+                      width={24}
+                      height={24}
+                      src="/images/zoho/zwpic4.svg"
                       alt="Branded Email"
                     />
-                    Branded Email
+                    Secure File Storage
                   </li>
                 </div>
               </ul>
