@@ -1,6 +1,5 @@
 "use client";
 
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
