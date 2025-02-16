@@ -75,7 +75,7 @@ kill_existing() {
 website_build() {
     print_info "Installing required modules"
     set -x
-    pnpm install --force --frozen-lockfile 2>&1 | tee -a "$LOG_FILE" || {
+    pnpm install --frozen-lockfile 2>&1 | tee -a "$LOG_FILE" || {
         print_error "Failed to install modules"
         return 1
     }
