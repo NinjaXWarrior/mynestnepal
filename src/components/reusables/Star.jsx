@@ -44,7 +44,7 @@ const Star = () => {
                     " text-sm leading-4 text-[#191919]  " + poppinsfont
                   }
                 >
-                  {item.reviews} TrustScore{" "}
+                  {item.reviews} TrustScore{" "}|{" "}
                   <span className="font-bold">{item.score} / 5</span>
                 </p>
               ) : (
