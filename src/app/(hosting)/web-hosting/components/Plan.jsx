@@ -37,7 +37,7 @@ const hostingData = {
     {
       title: "Installation of 150+ apps",
       description:
-        "Nest Nepal simplifies with a 1-click install, offering over 150 free apps for instant functionality",
+        "Nest Nepal simplifies with a 1-click install, offering over 150 free apps for instant functionality.",
       image: "/images/web-hosting/migrations.svg",
     },
   ],

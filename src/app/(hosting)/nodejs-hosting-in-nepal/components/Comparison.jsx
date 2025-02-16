@@ -22,7 +22,7 @@ import ComparisonHeader from "./ComparisonHeader";
 function Comparision() {
   const [planData, setPlanData] = useState([
     {
-      planName: "Cloud Thikka",
+      planName: "Node Basic",
       price: {
         monthly: 0,
         annually: 0,
@@ -54,7 +54,7 @@ function Comparision() {
       ],
     },
     {
-      planName: "Cloud Ramro",
+      planName: "Node Standard",
       price: {
         monthly: 0,
         annually: 0,
@@ -86,7 +86,7 @@ function Comparision() {
       ],
     },
     {
-      planName: "Cloud Babaal",
+      planName: "Node Advanced",
       price: {
         monthly: 0,
         annually: 0,
@@ -118,7 +118,7 @@ function Comparision() {
       ],
     },
     {
-      planName: "Cloud Mazzako",
+      planName: "Node Ultimate",
       price: {
         monthly: 0,
         annually: 0,
@@ -236,7 +236,7 @@ function Comparision() {
             },
             prev[3],
           ]);
-        } else if (item.slug === "cloud-babaal") {
+        } else if (item.slug === "cloud-mazzako") {
           setPlanData((prev) => [
             prev[0],
             prev[1],

@@ -233,12 +233,12 @@ function HostingPlans() {
             </h2>
             <div
               class={
-                "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
+                "text-center text-[#424B57] font-normal text-lg max-w-[800px] mt-2 " +
                 poppinsfont
               }
             >
-              Tailored Plans to Elevate and Empower Every Aspect of Your Online
-              Presence.
+              Whether you’re just starting your business or ready to level up,
+              there is a plan for you.
             </div>
           </div>
 
@@ -677,7 +677,7 @@ const rh10 = [
 
 const rh15 = [
   {
-    feature: "<b>10</b> cPanel Accounts",
+    feature: "<b>15</b> cPanel Accounts",
     bg: "",
   },
   {
@@ -756,7 +756,7 @@ const rh15 = [
 
 const rh30 = [
   {
-    feature: "<b>10</b> cPanel Accounts",
+    feature: "<b>30</b> cPanel Accounts",
     bg: "",
   },
   {
@@ -835,7 +835,7 @@ const rh30 = [
 
 const rh50 = [
   {
-    feature: "<b>10</b> cPanel Accounts",
+    feature: "<b>50</b> cPanel Accounts",
     bg: "",
   },
   {
@@ -914,7 +914,7 @@ const rh50 = [
 
 const rh100 = [
   {
-    feature: "<b>10</b> cPanel Accounts",
+    feature: "<b>100</b> cPanel Accounts",
     bg: "",
   },
   {

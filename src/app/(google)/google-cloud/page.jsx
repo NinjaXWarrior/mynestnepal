@@ -1,25 +1,18 @@
-import AfterHero from "./components/AfterHero";
-import Hero from "./components/Hero";
 import FAQS from "./components/FAQS";
-import ImageCards from "./components/ImageCards";
-import WhatWeDo from "./components/WhatWeDo";
 import WhatIsGCP from "./components/WhatIsGCP";
 import GCPFeatures from "./components/GCPFeatures";
 
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import DomainSearch from "@/components/home/DomainSearch";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-import NewHero from "./components/NewHero"
-import Workspaces from "./components/Workspace"
+import NewHero from "./components/NewHero";
+import Workspaces from "./components/Workspace";
 import Star from "@/components/reusables/Star";
-import Guarantee from "@/components/reusables/Guarantee";
 import Testimonials from "@/components/home/Testimonials";
 import Why from "@/components/reusables/Why";
-import Plan from "./components/Plan"
+import Plan from "./components/Plan";
+
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -48,26 +41,14 @@ export default async function page() {
       <Header />
       <SEOSchema />
       <SEOScript />
-      {/* <Hero /> */}
       <NewHero />
       <Star />
       <WhatIsGCP />
       <Plan />
       <Workspaces />
       <GCPFeatures />
-      <Guarantee />
       <Testimonials />
       <Why />
-   
-  
-  
-      {/* <AfterHero /> */}
-      {/* <WhatWeDo />
-      <ImageCards />
-      <GCPFeatures />
-      <DomainSearch />
-      <PeoplesChoice />
-      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

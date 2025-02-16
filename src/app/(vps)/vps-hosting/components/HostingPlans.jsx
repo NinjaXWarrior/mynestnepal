@@ -1,137 +1,243 @@
 "use client";
 
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import React from "react";
 import { useState } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
-import { Minus } from "lucide-react";
-import { Plus } from "lucide-react";
-import { montserratfont } from "@/components/font/montserrat";
-import Link from "next/link";
 import "./NewHero.css";
+import Slider from "react-slick";
+import "slick-carousel/slick/slick-theme.css";
+import "slick-carousel/slick/slick.css";
+import styled from "styled-components";
+import { useRef } from "react";
+import onWheelSlider from "@/lib/plansScroll";
+import EachPlans from "@/components/reusables/universal/EachPlans";
+import { Check } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { dmsansfont } from "@/components/font/dmsans";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");
 
   const [selectedRegion, setSelectedRegion] = useState("eu-intel");
 
-  const [selectedPlan, setSelectedPlan] = useState("2c4g");
-
   const [updatedPrices, setUpdatedPrices] = useState({
-    "2c4g": {
-      monthly: 0,
+    "vps-2c-4g-eu-in": {
       annually: 0,
-      semiannually: 0,
     },
-    "4c8g": {
-      monthly: 0,
+    "vps-4c-8g-eu-in": {
       annually: 0,
-      semiannually: 0,
     },
-    "8c16g": {
-      monthly: 0,
+    "vps-8c-16g-eu-in": {
       annually: 0,
-      semiannually: 0,
     },
-    "16c32g": {
-      monthly: 0,
+    "vps-16c-32g-eu-in": {
       annually: 0,
-      semiannually: 0,
+    },
+    "vps-4c-8g-eu-us-amd": {
+      annually: 0,
+    },
+    "vps-8c-16g-eu-us-amd": {
+      annually: 0,
+    },
+    "vps-16c-32g-eu-us-amd": {
+      annually: 0,
+    },
+    "vps-4c-8g-ap-amd": {
+      annually: 0,
+    },
+    "vps-8c-16g-ap-amd": {
+      annually: 0,
+    },
+    "vps-16c-32g-ap-amd": {
+      annually: 0,
     },
   });
 
-  const [vpsData, setVpsData] = useState({
-    "2c4g": {
-      cpu: 2,
-      ram: 4,
-      storage: 40,
-      ipv4: 1,
-      bandwidth: "Unmetered",
-      rootAccess: true,
-      buyLink:
-        "https://myaccount.nestwebhost.com/store/vps-servers/vps-essential",
-    },
-    "4c8g": {
-      cpu: 4,
-      ram: 8,
-      storage: 80,
-      ipv4: 1,
-      bandwidth: "Unmetered",
-      rootAccess: true,
-      buyLink: "https://myaccount.nestwebhost.com/store/vps-servers/vps-plus",
-    },
-    "8c16g": {
-      cpu: 8,
-      ram: 16,
-      storage: 160,
-      ipv4: 1,
-      bandwidth: "Unmetered",
-      rootAccess: true,
-      buyLink: "https://myaccount.nestwebhost.com/store/vps-servers/vps-pro",
-    },
-    "16c32g": {
-      cpu: 16,
-      ram: 32,
-      storage: 240,
-      ipv4: 1,
-      bandwidth: "Unmetered",
-      rootAccess: true,
-      buyLink:
-        "https://myaccount.nestwebhost.com/store/vps-servers/vps-ultimate",
-    },
-    custom: {
-      cpu: 2,
-      ram: 2,
-      storage: 25,
-      ipv4: 1,
-      bandwidth: "Unmetered",
-      rootAccess: true,
-      buyLink:
-        "https://myaccount.nestwebhost.com/index.php?rp=/store/nepal-based-vps-hosting/np-6",
-    },
-  });
+  var settings = {
+    dots: true,
+    dotsClass: "custom-dots",
+    infinite: false,
+    speed: 500,
+    slidesToShow: 4,
+    slidesToScroll: 1,
+    autoplay: false,
+    autoplaySpeed: 5000,
+    pauseOnHover: true,
+    adaptiveHeight: true,
+    arrows: false,
+    responsive: [
+      {
+        breakpoint: 1140,
+        settings: {
+          slidesToShow: 3,
+          slidesToScroll: 1,
+        },
+      },
+      {
+        breakpoint: 800,
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll: 1,
+        },
+      },
+      {
+        breakpoint: 768,
+        settings: {
+          slidesToShow: 1,
+          slidesToScroll: 1,
+        },
+      },
+    ],
+  };
+
+  const ref = useRef(null);
+
+  const SliderWrap = styled.div`
+    .slick-slider {
+      margin-top: 4.5rem !important;
+      -webkit-user-select: text;
+      -khtml-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
+
+      .slick-list {
+        overflow: visible !important;
+        .slick-track {
+          display: flex !important;
+          .slick-slide {
+            height: inherit !important;
+          }
+          .slick-slide > div:first-child {
+            height: 100% !important;
+          }
+        }
+      }
+
+      .custom-dots {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        position: absolute !important;
+        top: 0;
+        left: 0;
+        right: 0;
+        margin-top: -2.5rem !important;
+      }
+
+      @media only screen and (max-width: 768px) {
+        .custom-dots {
+          margin-top: -3.5rem !important;
+        }
+      }
+
+      .custom-dots li:not(.slick-active) {
+        width: 60px !important;
+      }
+
+      .custom-dots li {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+      }
+
+      .custom-dots li button {
+        width: 35px !important;
+        height: 7px !important;
+        padding: 0 !important;
+        background-color: black !important;
+        border-radius: 10px !important;
+        opacity: 0.25 !important;
+        text-indent: -9999px;
+      }
+
+      .custom-dots li.slick-active button {
+        width: 60px !important;
+        opacity: 1 !important;
+      }
+    }
+    @media only screen and (max-width: 768px) {
+      .slick-slider {
+        margin-top: 3.5rem !important;
+      }
+    }
+  `;
 
   useMemo(() => {
     const getPrices = async () => {
       const data = whmcsData.products.product;
 
       data.map((item) => {
-        if (item.slug === "vps-essential") {
+        if (item.slug === "vps-2c-4g-eu-in") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "vps-essential": {
-              monthly: item.pricing.NPR.monthly,
+            "vps-2c-4g-eu-in": {
               annually: item.pricing.NPR.annually,
-              semiannually: item.pricing.NPR.semiannually,
             },
           }));
-        } else if (item.slug === "vps-plus") {
+        } else if (item.slug === "vps-4c-8g-eu-in") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "vps-plus": {
-              monthly: parseInt(item.pricing.NPR.monthly),
-              annually: parseInt(item.pricing.NPR.annually),
-              semiannually: parseInt(item.pricing.NPR.semiannually),
-            },
-          }));
-        } else if (item.slug === "vps-pro") {
-          setUpdatedPrices((prev) => ({
-            ...prev,
-            "vps-pro": {
-              monthly: item.pricing.NPR.monthly,
+            "vps-4c-8g-eu-in": {
               annually: item.pricing.NPR.annually,
-              semiannually: item.pricing.NPR.semiannually,
             },
           }));
-        } else if (item.slug === "vps-ultimate") {
+        } else if (item.slug === "vps-8c-16g-eu-in") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "vps-ultimate": {
-              monthly: parseInt(item.pricing.NPR.monthly),
-              annually: parseInt(item.pricing.NPR.annually),
-              semiannually: parseInt(item.pricing.NPR.semiannually),
+            "vps-8c-16g-eu-in": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "vps-16c-32g-eu-in") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-16c-32g-eu-in": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "vps-4c-8g-eu-us-amd") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-4c-8g-eu-us-amd": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "vps-8c-16g-eu-us-amd") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-8c-16g-eu-us-amd": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "vps-16c-32g-eu-us-amd") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-16c-32g-eu-us-amd": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "vps-4c-8g-ap-amd") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-4c-8g-ap-amd": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "vps-8c-16g-ap-amd") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-8c-16g-ap-amd": {
+              annually: item.pricing.NPR.annually,
+            },
+          }));
+        } else if (item.slug === "vps-16c-32g-ap-amd") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "vps-16c-32g-ap-amd": {
+              annually: item.pricing.NPR.annually,
             },
           }));
         }
@@ -139,18 +245,6 @@ function HostingPlans() {
     };
     getPrices();
   }, []);
-
-  const handleCalculateCustomPrice = () => {
-    let price = 0;
-
-    price += vpsData["custom"].cpu * 600;
-    price += vpsData["custom"].ram * 250;
-    price += vpsData["custom"].storage * 15;
-
-    price += (vpsData["custom"].cpu / 2) * 1400;
-
-    return price;
-  };
 
   return (
     <>
@@ -187,471 +281,431 @@ function HostingPlans() {
             >
               <div
                 className={
-                  selectedPlan === "2c4g"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
+                  selectedRegion === "eu-intel"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
                 }
-                onClick={() => setSelectedPlan("2c4g")}
+                onClick={() => setSelectedRegion("eu-intel")}
               >
-                2C/4GB
+                Europe (Intel)
               </div>
               <div
                 className={
-                  selectedPlan === "4c8g"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
+                  selectedRegion === "eu-us-amd"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
                 }
-                onClick={() => setSelectedPlan("4c8g")}
+                onClick={() => setSelectedRegion("eu-us-amd")}
               >
-                4C/8GB
+                Europe/US (AMD)
               </div>
               <div
                 className={
-                  selectedPlan === "8c16g"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
+                  selectedRegion === "ap-amd"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
                 }
-                onClick={() => setSelectedPlan("8c16g")}
+                onClick={() => setSelectedRegion("ap-amd")}
               >
-                8C/16GB
-              </div>
-              <div
-                className={
-                  selectedPlan === "16c32g"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[16px] font-[500]"
-                }
-                onClick={() => setSelectedPlan("16c32g")}
-              >
-                16C/32GB
+                Asia (AMD)
               </div>
             </div>
           </div>
+          <div
+            onMouseOver={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "none";
 
-          <div className="grid grid-cols-1 md:grid-cols-6 mt-12 gap-10">
-            <div className="col-span-1 md:col-span-4 border border-[#E3E3E3] rounded-lg p-5 flex flex-col items-center justify-center">
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-0 w-full md:divide-x-[1px] pb-8">
-                <div className="flex flex-col items-center justify-center">
-                  <div
-                    className={`text-[#393939] font-[500] text-[24px] ${poppinsfont}`}
-                  >
-                    CPU
-                  </div>
-                  <div
-                    className={`text-[#393939] font-[600] text-[40px] flex items-center justify-center w-full gap-8 ${poppinsfont}`}
-                  >
-                    {/* <button
-                      onClick={(e) => {
-                        setSelectedPlan("custom");
-                        if (vpsData["custom"].cpu > 2) {
-                          setVpsData((prev) => ({
-                            ...prev,
-                            custom: {
-                              ...prev.custom,
-                              cpu: prev.custom.cpu - 2,
-                            },
-                          }));
-                        }
-                      }}
-                      className="bg-[#F5F5F5] h-[40px] w-[40px] rounded-[4px] flex items-center justify-center"
-                    >
-                      <Minus size={20} />
-                    </button> */}
-                    {vpsData[selectedPlan].cpu}
-                    {/* <button
-                      onClick={(e) => {
-                        setSelectedPlan("custom");
-                        setVpsData((prev) => {
-                          return {
-                            ...prev,
-                            custom: {
-                              ...prev.custom,
-                              cpu: prev.custom.cpu + 2,
-                              ram: (prev.custom.cpu + 2) * 2,
-                            },
-                          };
-                          // if (
-                          //   vpsData["custom"].cpu + 2 >
-                          //   vpsData["custom"].ram
-                          // ) {
-                          //   return {
-                          //     ...prev,
-                          //     custom: {
-                          //       ...prev.custom,
-                          //       cpu: prev.custom.cpu + 2,
-                          //       ram: (prev.custom.cpu + 2) * 2,
-                          //     },
-                          //   };
-                          // }
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "none";
 
-                          // return {
-                          //   ...prev,
-                          //   custom: {
-                          //     ...prev.custom,
-                          //     cpu: prev.custom.cpu + 2,
-                          //   },
-                          // };
-                        });
-                      }}
-                      className="bg-[#F5F5F5] h-[40px] w-[40px] rounded-[4px] flex items-center justify-center"
-                    >
-                      <Plus size={20} />
-                    </button> */}
-                  </div>
-                  <div
-                    className={`text-[#393939] font-[400] text-[14px] ${poppinsfont}`}
+              if (window?.safari) {
+                history.pushState(null, null, location.href);
+                window.onpopstate = function () {
+                  history.go(1);
+                };
+              }
+            }}
+            onMouseOut={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "auto";
+
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "auto";
+            }}
+          >
+            {selectedRegion === "eu-intel" && (
+              <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
+                <Slider {...settings} ref={ref}>
+                  <EachPlans
+                    productTitle="2C / 4G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={updatedPrices["vps-2c-4g-eu-in"].annually}
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-2c-4g-eu-in?billingcycle=annually`}
+                    duration="mo"
+                    buttonName={"Buy Now"}
+                    savings={"with a 1-yr term"}
                   >
-                    Core
-                  </div>
-                </div>
-                <div className="flex flex-col items-center justify-center">
-                  <div
-                    className={`text-[#393939] font-[500] text-[24px] ${poppinsfont}`}
+                    {c2g4?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                  <EachPlans
+                    featured={true}
+                    productTitle="4C / 8G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={updatedPrices["vps-4c-8g-eu-in"].annually}
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-4c-8g-eu-in?billingcycle=annually`}
+                    duration="mo"
+                    buttonName={"Buy Now"}
+                    savings={"with a 1-yr term"}
                   >
-                    RAM
-                  </div>
-                  <div
-                    className={`text-[#393939] font-[600] text-[40px] flex items-center justify-center w-full gap-8 ${poppinsfont}`}
+                    {c4g8?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                  <EachPlans
+                    productTitle="8C / 16G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={updatedPrices["vps-8c-16g-eu-in"].annually}
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-8c-16g-eu-in?billingcycle=annually`}
+                    duration="mo"
+                    buttonName={"Buy Now"}
+                    savings={"with a 1-yr term"}
                   >
-                    {/* <button
-                      onClick={(e) => {
-                        setSelectedPlan("custom");
-                        if (vpsData["custom"].ram > 2) {
-                          if (vpsData["custom"].cpu < vpsData["custom"].ram) {
-                            setVpsData((prev) => ({
-                              ...prev,
-                              custom: {
-                                ...prev.custom,
-                                ram: prev.custom.ram - 1,
-                              },
-                            }));
-                          }
-                        }
-                      }}
-                      className="bg-[#F5F5F5] h-[40px] w-[40px] rounded-[4px] flex items-center justify-center"
-                    >
-                      <Minus size={20} />
-                    </button> */}
-                    {vpsData[selectedPlan].ram}
-                    {/* <button
-                      onClick={(e) => {
-                        setSelectedPlan("custom");
-                        setVpsData((prev) => ({
-                          ...prev,
-                          custom: {
-                            ...prev.custom,
-                            ram: prev.custom.ram + 1,
-                          },
-                        }));
-                      }}
-                      className="bg-[#F5F5F5] h-[40px] w-[40px] rounded-[4px] flex items-center justify-center"
-                    >
-                      <Plus size={20} />
-                    </button> */}
-                  </div>
-                  <div
-                    className={`text-[#393939] font-[400] text-[14px] ${poppinsfont}`}
+                    {c8g16?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                  <EachPlans
+                    productTitle="16C / 32G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={updatedPrices["vps-16c-32g-eu-in"].annually}
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-16c-32g-eu-in?billingcycle=annually`}
+                    duration="mo"
+                    buttonName={"Buy Now"}
+                    savings={"with a 1-yr term"}
                   >
-                    GB
-                  </div>
-                </div>
-                <div className="flex flex-col items-center justify-center">
-                  <div
-                    className={`text-[#393939] font-[500] text-[24px] ${poppinsfont}`}
+                    {c16g32?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                </Slider>
+              </SliderWrap>
+            )}
+            {selectedRegion === "eu-us-amd" && (
+              <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
+                <Slider {...settings} ref={ref}>
+                  <EachPlans
+                    productTitle="2C / 4G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={"XXX"}
+                    billingCycle={billingCycle}
+                    buyLink={`#`}
+                    duration="mo"
+                    buttonName={"Out of Stock"}
+                    savings={"with a 1-yr term"}
+                    renews={"Renews at $XXX/mo"}
                   >
-                    Storage
-                  </div>
-                  <div
-                    className={`text-[#393939] font-[600] text-[40px] flex items-center justify-center w-full gap-8 ${poppinsfont}`}
+                    {c2g4?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                  <EachPlans
+                    productTitle="4C / 8G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={updatedPrices["vps-4c-8g-eu-us-amd"].annually}
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-us-region-amd/vps-4c-8g-eu-us-amd?billingcycle=annually`}
+                    duration="mo"
+                    buttonName={"Buy Now"}
+                    savings={"with a 1-yr term"}
                   >
-                    {/* <button
-                      onClick={(e) => {
-                        setSelectedPlan("custom");
-                        if (vpsData["custom"].storage > 25) {
-                          setVpsData((prev) => ({
-                            ...prev,
-                            custom: {
-                              ...prev.custom,
-                              storage: prev.custom.storage - 5,
-                            },
-                          }));
-                        }
-                      }}
-                      className="bg-[#F5F5F5] h-[40px] w-[40px] rounded-[4px] flex items-center justify-center"
-                    >
-                      <Minus size={20} />
-                    </button> */}
-                    {vpsData[selectedPlan].storage}
-                    {/* <button
-                      onClick={(e) => {
-                        setSelectedPlan("custom");
-                        setVpsData((prev) => ({
-                          ...prev,
-                          custom: {
-                            ...prev.custom,
-                            storage: prev.custom.storage + 5,
-                          },
-                        }));
-                      }}
-                      className="bg-[#F5F5F5] h-[40px] w-[40px] rounded-[4px] flex items-center justify-center"
-                    >
-                      <Plus size={20} />
-                    </button> */}
-                  </div>
-                  <div
-                    className={`text-[#393939] font-[400] text-[14px] ${poppinsfont}`}
+                    {c4g8euusamd?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                  <EachPlans
+                    featured={true}
+                    productTitle="8C / 16G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={updatedPrices["vps-8c-16g-eu-us-amd"].annually}
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-us-region-amd/vps-8c-16g-eu-us-amd?billingcycle=annually`}
+                    duration="mo"
+                    buttonName={"Buy Now"}
+                    savings={"with a 1-yr term"}
                   >
-                    GB
-                  </div>
-                </div>
-              </div>
-              <div className="w-full border-t border-t-[#E3E3E3] pt-8 flex flex-col items-start justify-start">
-                <div
-                  className={`text-[#393939] font-[600] text-[20px] ${montserratfont}`}
-                >
-                  All International VPS Plan Includes:
-                </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-0 w-full mt-4">
-                  <div className="flex flex-col items-start justify-start gap-2">
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Global</b> Data Centers
-                    </div>
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>SSD</b> Storage
-                    </div>
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Full Root</b> Access
-                    </div>
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>DDoS</b> Protection
-                    </div>
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>24/7</b> Customer Support
-                    </div>
-                  </div>
-                  <div className="flex flex-col items-start justify-start gap-2">
-                    {/* <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Daily</b> Backups
-                    </div> */}
-                    {/* <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      Free Website Migration
-                    </div> */}
-                    {/* <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>Direct</b> Admin Panel
-                    </div> */}
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>IPv4 & IPv6</b> Support
-                    </div>
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>99.99%</b> Uptime Guarantee
-                    </div>
-                    <div
-                      className={`text-[#393939] flex items-center justify-center gap-2 ${poppinsfont}`}
-                    >
-                      <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      <b>High</b> Speed Connectivity
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="col-span-1 md:col-span-2 bg-[#F8F8F8] p-5 rounded-lg flex flex-col items-start justify-start">
-              <div
-                className={`text-[#393939] font-[600] text-[20px] ${montserratfont}`}
-              >
-                Your Customized VPS
-              </div>
-              <div
-                className={`text-[#707070] font-[400] text-[16px] mt-2 ${montserratfont}`}
-              >
-                Your VPS (Virtual Private Server) will be set up with these
-                settings.
-              </div>
-              <div className="mt-4 flex items-center justify-between w-full">
-                <div
-                  className={`text-[#393939] font-[400] ${poppinsfont} flex items-center justify-center gap-2`}
-                >
-                  <i class="bi bi-check2 text-green-600 text-xl"></i>
-                  vCore
-                </div>
-                <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
-                  {vpsData[selectedPlan].cpu}
-                </div>
-              </div>
-              <div className="mt-2 flex items-center justify-between w-full">
-                <div
-                  className={`text-[#393939] font-[400] ${poppinsfont} flex items-center justify-center gap-2`}
-                >
-                  <i class="bi bi-check2 text-green-600 text-xl"></i>
-                  RAM
-                </div>
-                <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
-                  {vpsData[selectedPlan].ram}
-                </div>
-              </div>
-              <div className="mt-2 flex items-center justify-between w-full">
-                <div
-                  className={`text-[#393939] font-[400] ${poppinsfont} flex justify-evenly items-center gap-2`}
-                >
-                  <i class="bi bi-check2 text-green-600 text-xl"></i>
-                  SSD
-                </div>
-                <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
-                  {vpsData[selectedPlan].storage}
-                </div>
-              </div>
-              <div className="mt-2 flex items-center justify-between w-full">
-                <div
-                  className={`text-[#393939] font-[400] ${poppinsfont} flex items-center justify-center gap-2`}
-                >
-                  <i class="bi bi-check2 text-green-600 text-xl"></i>
-                  IPV4 Address
-                </div>
-                <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
-                  {vpsData[selectedPlan].ipv4}
-                </div>
-              </div>
-              <div className="mt-2 flex items-center justify-between w-full">
-                <div
-                  className={`text-[#393939] font-[400] ${poppinsfont} flex justify-center items-center gap-2`}
-                >
-                  <i class="bi bi-check2 text-green-600 text-xl"></i>
-                  Unmetered  Bandwidth
-                </div>
-                <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
-                  {vpsData[selectedPlan].bandwidth === "Unmetered"
-                    ? "Yes"
-                    : "No"}
-                </div>
-              </div>
-              <div className="mt-2 flex items-center justify-between w-full">
-                <div
-                  className={`text-[#393939] font-[400] ${poppinsfont} flex justify-center items-center gap-2`}
-                >
-                  <i class="bi bi-check2 text-green-600 text-xl"></i>
-                  Root Access
-                </div>
-                <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
-                  {vpsData[selectedPlan].rootAccess ? "Yes" : "No"}
-                </div>
-              </div>
-              {/* <div className="mt-2 flex items-center justify-between w-full">
-                <div className={`text-[#393939] font-[400] ${poppinsfont}`}>
-                  Windows Licence
-                </div>
-                <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
-                  {selectedPlan === "np-2"
-                    ? "+ NPR. 1400"
-                    : selectedPlan === "np-4"
-                    ? "+ NPR. 2800"
-                    : selectedPlan === "np-5"
-                    ? "+ NPR. 4200"
-                    : selectedPlan === "np-6"
-                    ? "+ NPR. 5600"
-                    : `+ NPR. ${(vpsData["custom"].cpu / 2) * 1400}`}
-                </div>
-              </div> */}
-              <div className="mt-2 flex items-center justify-between w-full">
-                <div
-                  className={`text-[#393939] font-[400] ${poppinsfont} flex justify-center items-center gap-2`}
-                >
-                  <i class="bi bi-check2 text-green-600 text-xl"></i>
-                  Payment
-                </div>
-                <div className={`text-[#393939] font-[600] ${poppinsfont}`}>
-                  <select
-                    value={billingCycle}
-                    onChange={(e) => setBillingCycle(e.target.value)}
-                    className="bg-white text-[14px] border-[1px] border-[#1818B3] outline-none rounded-[6px] py-[8px] px-[6px]"
+                    {c8g16euusamd?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                  <EachPlans
+                    productTitle="16C / 32G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={updatedPrices["vps-16c-32g-eu-us-amd"].annually}
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-us-region-amd/vps-16c-32g-eu-us-amd?billingcycle=annually`}
+                    duration="mo"
+                    buttonName={"Buy Now"}
+                    savings={"with a 1-yr term"}
                   >
-                    <option value="monthly">Monthly</option>
-                    <option value="semiannually">Semi-Annually</option>
-                    <option value="annually">Annually</option>
-                  </select>
-                </div>
-              </div>
-              <div className="mt-4 w-full flex items-center justify-center">
-                {selectedPlan !== "custom" ? (
-                  <div className="flex items-center gap-2 justify-center">
-                    <span className="text-2xl text-[#242424] font-[600]">
-                      रू.
-                    </span>
-                    {/* <div
-                      className={`text-[#242424] font-[700] text-[48px] ${montserratfont}`}
-                    >
-                      {billingCycle === "triennially"
-                        ? updatedPrices[selectedPlan][billingCycle] / 36
-                        : billingCycle === "semiannually"
-                        ? updatedPrices[selectedPlan][billingCycle] / 6
-                        : billingCycle === "annually"
-                        ? updatedPrices[selectedPlan][billingCycle] / 12
-                        : updatedPrices[selectedPlan][billingCycle]}
-                    </div> */}
-                    <div
-                      className={`text-[#242424] font-[400] text-[16px] pt-2 ${montserratfont}`}
-                    >
-                      /mo
-                    </div>
-                  </div>
-                ) : (
-                  <div className="flex items-center gap-2 justify-center">
-                    <span className="text-2xl text-[#242424] font-[600]">
-                      रू.
-                    </span>
-                    <div
-                      className={`text-[#242424] font-[700] text-[48px] ${montserratfont}`}
-                    >
-                      {handleCalculateCustomPrice()}
-                    </div>
-                    <div
-                      className={`text-[#242424] font-[400] text-[16px] pt-2 ${montserratfont}`}
-                    >
-                      /mo
-                    </div>
-                  </div>
-                )}
-              </div>
-              <div className="w-full mt-2 flex items-center justify-center">
-                <Link
-                  href={vpsData[selectedPlan].buyLink}
-                  className="w-full bg-[#242424] text-white rounded-3xl py-[12px] text-[15px] font-[500] text-center"
-                >
-                  Add to cart
-                </Link>
-              </div>
-            </div>
+                    {c16g32euusamd?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                </Slider>
+              </SliderWrap>
+            )}
+            {selectedRegion === "ap-amd" && (
+              <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
+                <Slider {...settings} ref={ref}>
+                  <EachPlans
+                    productTitle="2C / 4G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={"XXX"}
+                    billingCycle={billingCycle}
+                    buyLink={`#`}
+                    duration="mo"
+                    buttonName={"Out of Stock"}
+                    savings={"with a 1-yr term"}
+                    renews={"Renews at $XXX/mo"}
+                  >
+                    {c2g4?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                  <EachPlans
+                    productTitle="4C / 8G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={updatedPrices["vps-4c-8g-ap-amd"].annually}
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/store/vps-ap-region-amd/vps-4c-8g-ap-amd?billingcycle=annually`}
+                    duration="mo"
+                    buttonName={"Buy Now"}
+                    savings={"with a 1-yr term"}
+                  >
+                    {c4g8euusamd?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                  <EachPlans
+                  featured={true}
+                    productTitle="8C / 16G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={updatedPrices["vps-8c-16g-ap-amd"].annually}
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/store/vps-ap-region-amd/vps-8c-16g-ap-amd?billingcycle=annually`}
+                    duration="mo"
+                    buttonName={"Buy Now"}
+                    savings={"with a 1-yr term"}
+                  >
+                    {c8g16euusamd?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                  <EachPlans
+                    productTitle="16C / 32G"
+                    productMoto="Affordable web hosting for individuals and small businesses."
+                    price={updatedPrices["vps-16c-32g-ap-amd"].annually}
+                    billingCycle={billingCycle}
+                    buyLink={`https://myaccount.nestwebhost.com/store/vps-ap-region-amd/vps-16c-32g-ap-amd?billingcycle=annually`}
+                    duration="mo"
+                    buttonName={"Buy Now"}
+                    savings={"with a 1-yr term"}
+                  >
+                    {c16g32euusamd?.map((item, index) => (
+                      <ul key={index} className="space-y-1 mt-4">
+                        {item.divider ? (
+                          <div className="min-h-[1px] w-full bg-gray-200"></div>
+                        ) : (
+                          <li className="flex items-center justify-start gap-1">
+                            <Check size={18} color="#00A871" strokeWidth={2} />
+
+                            <div
+                              className={cn(item.bg, "text-sm", dmsansfont)}
+                              dangerouslySetInnerHTML={{
+                                __html: item.feature,
+                              }}
+                            ></div>
+                          </li>
+                        )}
+                      </ul>
+                    ))}
+                  </EachPlans>
+                </Slider>
+              </SliderWrap>
+            )}
           </div>
-          <div class="grid md:grid-cols-3 mt-16"></div>
         </div>
       </section>
     </>
@@ -659,3 +713,276 @@ function HostingPlans() {
 }
 
 export default HostingPlans;
+
+const c2g4 = [
+  {
+    feature: "<b>2</b> vCPU",
+    bg: "",
+  },
+  {
+    feature: "<b>4 GB</b> RAM",
+    bg: "",
+  },
+  {
+    feature: "<b>40 GB</b> nvme-SSD",
+    bg: "",
+  },
+  {
+    feature: "<b>20 TB</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>1 Dedicated</b> IP",
+    bg: "",
+  },
+  {
+    feature: "<b>1 GBPS</b> Network",
+    bg: "",
+  },
+  {
+    feature: "<b>Full</b> Root Access",
+    bg: "",
+  },
+  {
+    feature: "<b>Linux</b> Operating Systems",
+    bg: "",
+  },
+  {
+    feature: "<b>VPS</b> Management Interface",
+    bg: "",
+  },
+];
+
+const c4g8 = [
+  {
+    feature: "<b>4</b> vCPU",
+    bg: "",
+  },
+  {
+    feature: "<b>8 GB</b> RAM",
+    bg: "",
+  },
+  {
+    feature: "<b>80 GB</b> nvme-SSD",
+    bg: "",
+  },
+  {
+    feature: "<b>20 TB</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>1 Dedicated</b> IP",
+    bg: "",
+  },
+  {
+    feature: "<b>1 GBPS</b> Network",
+    bg: "",
+  },
+  {
+    feature: "<b>Full</b> Root Access",
+    bg: "",
+  },
+  {
+    feature: "<b>Linux</b> Operating Systems",
+    bg: "",
+  },
+  {
+    feature: "<b>VPS</b> Management Interface",
+    bg: "",
+  },
+];
+
+const c8g16 = [
+  {
+    feature: "<b>8</b> vCPU",
+    bg: "",
+  },
+  {
+    feature: "<b>16 GB</b> RAM",
+    bg: "",
+  },
+  {
+    feature: "<b>160 GB</b> nvme-SSD",
+    bg: "",
+  },
+  {
+    feature: "<b>20 TB</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>1 Dedicated</b> IP",
+    bg: "",
+  },
+  {
+    feature: "<b>1 GBPS</b> Network",
+    bg: "",
+  },
+  {
+    feature: "<b>Full</b> Root Access",
+    bg: "",
+  },
+  {
+    feature: "<b>Linux</b> Operating Systems",
+    bg: "",
+  },
+  {
+    feature: "<b>VPS</b> Management Interface",
+    bg: "",
+  },
+];
+
+const c16g32 = [
+  {
+    feature: "<b>16</b> vCPU",
+    bg: "",
+  },
+  {
+    feature: "<b>32 GB</b> RAM",
+    bg: "",
+  },
+  {
+    feature: "<b>320 GB</b> nvme-SSD",
+    bg: "",
+  },
+  {
+    feature: "<b>20 TB</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>1 Dedicated</b> IP",
+    bg: "",
+  },
+  {
+    feature: "<b>1 GBPS</b> Network",
+    bg: "",
+  },
+  {
+    feature: "<b>Full</b> Root Access",
+    bg: "",
+  },
+  {
+    feature: "<b>Linux</b> Operating Systems",
+    bg: "",
+  },
+  {
+    feature: "<b>VPS</b> Management Interface",
+    bg: "",
+  },
+];
+
+const c4g8euusamd = [
+  {
+    feature: "<b>4</b> vCPU",
+    bg: "",
+  },
+  {
+    feature: "<b>8 GB</b> RAM",
+    bg: "",
+  },
+  {
+    feature: "<b>160 GB</b> nvme-SSD",
+    bg: "",
+  },
+  {
+    feature: "<b>20 TB</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>1 Dedicated</b> IP",
+    bg: "",
+  },
+  {
+    feature: "<b>1 GBPS</b> Network",
+    bg: "",
+  },
+  {
+    feature: "<b>Full</b> Root Access",
+    bg: "",
+  },
+  {
+    feature: "<b>Linux</b> Operating Systems",
+    bg: "",
+  },
+  {
+    feature: "<b>VPS</b> Management Interface",
+    bg: "",
+  },
+];
+
+const c8g16euusamd = [
+  {
+    feature: "<b>8</b> vCPU",
+    bg: "",
+  },
+  {
+    feature: "<b>16 GB</b> RAM",
+    bg: "",
+  },
+  {
+    feature: "<b>240 GB</b> nvme-SSD",
+    bg: "",
+  },
+  {
+    feature: "<b>20 TB</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>1 Dedicated</b> IP",
+    bg: "",
+  },
+  {
+    feature: "<b>1 GBPS</b> Network",
+    bg: "",
+  },
+  {
+    feature: "<b>Full</b> Root Access",
+    bg: "",
+  },
+  {
+    feature: "<b>Linux</b> Operating Systems",
+    bg: "",
+  },
+  {
+    feature: "<b>VPS</b> Management Interface",
+    bg: "",
+  },
+];
+
+const c16g32euusamd = [
+  {
+    feature: "<b>16</b> vCPU",
+    bg: "",
+  },
+  {
+    feature: "<b>32 GB</b> RAM",
+    bg: "",
+  },
+  {
+    feature: "<b>360 GB</b> nvme-SSD",
+    bg: "",
+  },
+  {
+    feature: "<b>20 TB</b> Bandwidth",
+    bg: "",
+  },
+  {
+    feature: "<b>1 Dedicated</b> IP",
+    bg: "",
+  },
+  {
+    feature: "<b>1 GBPS</b> Network",
+    bg: "",
+  },
+  {
+    feature: "<b>Full</b> Root Access",
+    bg: "",
+  },
+  {
+    feature: "<b>Linux</b> Operating Systems",
+    bg: "",
+  },
+  {
+    feature: "<b>VPS</b> Management Interface",
+    bg: "",
+  },
+];

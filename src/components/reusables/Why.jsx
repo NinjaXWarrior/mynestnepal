@@ -1,3 +1,5 @@
+"use client";
+
 import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
@@ -42,6 +44,9 @@ const Why = () => {
             experience.
           </p>
           <button
+            onClick={() => {
+              window?.$chatwoot.toggle();
+            }}
             className={
               "bg-[#111111] px-12 py-2.5 text-white hover:scale-[1.03] duration-300 transition-all ease-in-out rounded-md font-medium text-[15px] " +
               dmsansfont

@@ -1,28 +1,15 @@
-import Benefits from "./components/Benefits";
-import BenefitsOfVPS from "./components/BenefitsOfVPS";
-import Comparison from "./components/Comparison";
 import FAQS from "./components/FAQS";
-import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
-import OtherSimilar from "./components/OtherSimilar";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
 
-import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import DomainSearch from "@/components/home/DomainSearch";
-import RightLeft from "@/components/reusables/universal/RightLeft";
-import LeftRight from "@/components/reusables/universal/LeftRight";
-import AfterHero from "@/components/reusables/AfterHero";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-import WorldMap from "@/components/home/WorldMap";
-import BenefitsHeader from "./components/BenefitsHeader";
-import NewHero from "./components/NewHero"
-import Chat from "@/components/reusables/Chat";
+import NewHero from "./components/NewHero";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Guarantee from "@/components/reusables/Guarantee";
-import Neststandard from "@/components/reusables/Neststandard";
+import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Plan from "./components/Plan";
@@ -58,60 +45,18 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      {/* <Hero /> */}
       <NewHero />
       <Star />
       <HostingPlans />
-      <Chat />
+      <Testimonials />
+      <CustomizedSolution />
       <Plan />
       <Choose />
-     
-  
-      <Neststandard />
+      <TheNestStandard />
       <Workspaces />
       <Guarantee />
       <WebHostingBenefit title={"Benefits of Cloud Hosting"} />
-      <Testimonials />
       <Why />
-
-      {/* <AfterHero />
-      <HostingPlans />
-      <BenefitsOfVPS />
-      <WeLoveHelping />
-      <Comparison />
-      <WorldMap /> */}
-      {/* <div id="whynest">
-        <BenefitsHeader
-          buttonTitle="Navigating The Perks"
-          title1="VPS Hosting"
-          title2="with Nest Nepal"
-          description="Elevate your online presence with Nest Nepal's VPS Hosting. Experience unparalleled performance, complete control over your server, and unmatched reliability for your website's success and scalability in the digital landscape."
-        />
-        <RightLeft
-          subtitle="Dedicated Resources"
-          title="Your Choice of Dedicated Resources"
-          des="VPS hosting provides dedicated resources such as RAM (Random Access Memory), CPU, and storage specifically allocated to your virtual server, ensuring consistent performance and eliminating the risk of resource contention from other users."
-          link="#plans"
-          buttonName="Get Started"
-          image="/images/vps/1.png"
-          alt="get the dedicated resources for the vps you buy from nest nepal"
-          iconsrc="/images/vps/rli1.png"
-        />
-      </div> */}
-      {/* <LeftRight
-        subtitle="Root Access"
-        title="Your Server, Your Control"
-        des="With VPS hosting, you have administrative access to the server, allowing you to have full control over your hosting environment and make customizations as needed."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/vps/2.png"
-        alt="Get the root control of the server"
-        iconsrc="/images/vps/rli2.png"
-      />
-      <DomainSearch />
-      <OtherSimilar />
-      <Benefits />
-      <PeoplesChoice /> */}
       <FAQS />
       <Footer />
     </>

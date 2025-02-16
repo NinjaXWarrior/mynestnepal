@@ -6,7 +6,8 @@ import { poppinsfont } from "@/components/font/poppins";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-function NewHero() {
+
+function MainHero() {
   return (
     <div className="container">
       <div className="grid lg:grid-cols-10 relative mt-8">
@@ -148,4 +149,4 @@ function NewHero() {
   );
 }
 
-export default NewHero;
+export default MainHero;

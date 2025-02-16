@@ -8,9 +8,11 @@ import React, { useState, useRef, useMemo } from "react";
 
 import whmcsData from "../../../../../data/whmcs.json";
 import onWheelSlider from "@/lib/plansScroll";
-import EachPlan from "@/components/reusables/universal/eachPlan";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
+import EachPlans from "@/components/reusables/universal/EachPlans";
+import { Check } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -67,6 +69,9 @@ function Plans() {
           display: flex !important;
           .slick-slide {
             height: inherit !important;
+          }
+          .slick-slide > div:first-child {
+            height: 100% !important;
           }
         }
       }
@@ -160,14 +165,16 @@ function Plans() {
       >
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
-            <h1
+            <h2
               class={
-                "text-center font-bold text-4xl md:text-6xl flex gap-4 flex-col sm:flex-row sm:items-center mb-9 md:mb-0 " +
-                sourceserifprofont
+                "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
+                poppinsfont
               }
+              id="plans"
             >
-              Get Zoho Mail with Nest Nepal
-            </h1>
+              Get <span className="text-[#2E6BC3]">Zoho Mail</span> with Nest
+              Nepal
+            </h2>
           </div>
           <div
             onMouseOver={() => {
@@ -194,13 +201,14 @@ function Plans() {
           >
             <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
               <Slider {...settings} ref={ref}>
-                <EachPlanBest
-                  bgColor="bg-primaryBlue"
+                <EachPlans
                   productTitle="Mail Lite - 5 GB"
                   productMoto="Upgrade to Zoho Mail's 5GB package for a professional email solution that's both personalized and cost-effective solution."
                   price={updatedPrices["mail-lite-5"].annually}
                   billingCycle={billingCycle}
+                  buyLink="https://myaccount.nestwebhost.com/store/zoho-mail/zoho-mail-lite?billingcycle=annually"
                   duration="user/mo"
+                  buttonName={"Buy Now"}
                   savings={
                     billingCycle === "monthly"
                       ? "with a 1-mo term (No Savings)"
@@ -208,201 +216,34 @@ function Plans() {
                       ? "with a 1-yr term (25% savings)"
                       : ""
                   }
-                  renews=" "
-                  buyLink="https://myaccount.nestwebhost.com/store/zoho-mail/zoho-mail-lite?billingcycle=annually"
                 >
-                  <ul class="space-y-4 mt-4">
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email hosting</span> for
-                        multiple domains
-                      </p>
-                    </li>
+                  {mailLite5?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
 
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Domain </span>
-                        aliases
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email </span>routing
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email </span>
-                        and Folder sharing
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Streams </span>-
-                        Collaboration tool
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Offline </span>
-                        access
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">SecurePass </span>
-                        Email
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Email <span class="font-semibold">Recall</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        eWidget{" "}
-                        <span class="font-semibold">and Developer Space</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Tasks,{" "}
-                        <span class="font-semibold"> Notes and Bookmarks</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        IMAP/{" "}
-                        <span class="font-semibold">
-                          POP access in email clients
-                        </span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Huge
-                        <span class="font-semibold">
-                          {" "}
-                          Attachments upto 250 MB
-                        </span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>Exchange Activesync</p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold"> Mobile apps </span> for iOS
-                        and Android
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>Shared calendars</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Group </span> Calendars
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Appointment{" "}
-                        <span class="font-semibold">Scheduling</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Calendar <span class="font-semibold">Sync</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Calendar <span class="font-semibold">on mobile</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>Resource booking</p>
-                    </li>
-                  </ul>
-                </EachPlanBest>
-                <EachPlan
-                  bgColor="bg-white"
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
+                    </ul>
+                  ))}
+                </EachPlans>
+                <EachPlans
                   productTitle="Mail Lite - 10 GB"
                   productMoto="Store 10GB per user and keep your team's email flowing smoothly. Zoho Mail helps you collaborate and get work done faster."
                   price={updatedPrices["mail-lite-10"].annually}
                   billingCycle={billingCycle}
+                  buyLink="https://myaccount.nestwebhost.com/store/zoho-mail/mail-lite-10-gb?billingcycle=annually"
                   duration="user/mo"
+                  buttonName={"Buy Now"}
                   savings={
                     billingCycle === "monthly"
                       ? "with a 1-mo term (No Savings)"
@@ -410,435 +251,34 @@ function Plans() {
                       ? "with a 1-yr term (25% savings)"
                       : ""
                   }
-                  renews=" "
-                  buyLink="https://myaccount.nestwebhost.com/store/zoho-mail/mail-lite-10-gb?billingcycle=annually"
                 >
-                  <ul class="space-y-4 mt-4">
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email hosting</span> for
-                        multiple domains
-                      </p>
-                    </li>
+                  {mailLite10?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
 
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Domain </span>
-                        aliases
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email </span>routing
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email </span>
-                        and Folder sharing
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Streams </span>-
-                        Collaboration tool
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Offline </span>
-                        access
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">SecurePass </span>
-                        Email
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Email <span class="font-semibold">Recall</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        eWidget{" "}
-                        <span class="font-semibold">and Developer Space</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Tasks,{" "}
-                        <span class="font-semibold"> Notes and Bookmarks</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        IMAP/{" "}
-                        <span class="font-semibold">
-                          POP access in email clients
-                        </span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Huge
-                        <span class="font-semibold">
-                          {" "}
-                          Attachments upto 250 MB
-                        </span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>Exchange Activesync</p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold"> Mobile apps </span> for iOS
-                        and Android
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>Shared calendars</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Group </span> Calendars
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Appointment{" "}
-                        <span class="font-semibold">Scheduling</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Calendar <span class="font-semibold">Sync</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Calendar <span class="font-semibold">on mobile</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>Resource booking</p>
-                    </li>
-                  </ul>
-                </EachPlan>
-                <EachPlan
-                  bgColor="bg-white"
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
+                    </ul>
+                  ))}
+                </EachPlans>
+                <EachPlans
                   productTitle="Mail Premium - 50 GB"
-                  productMoto="Unlock next-level teamwork with Zoho and collaborate in real-time, automate tasks, and boost productivity – all within the Zoho suite."
+                  productMoto="Unlock next-level teamwork with Zoho and collaborate in real-time, automate tasks, and boost productivity - all within the Zoho suite."
                   price={updatedPrices["mail-premium"].annually}
                   billingCycle={billingCycle}
-                  duration="user/mo"
-                  savings={
-                    billingCycle === "monthly"
-                      ? "with a 1-mo term (No Savings)"
-                      : billingCycle === "annually"
-                      ? "with a 1-yr term (25% savings)"
-                      : ""
-                  }
-                  renews=" "
                   buyLink="https://myaccount.nestwebhost.com/store/zoho-mail/zoho-mail-premium?billingcycle=annually"
-                >
-                  <ul class="space-y-4 mt-4">
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email hosting</span> for
-                        multiple domains
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Domain </span>
-                        aliases
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email </span>routing
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email </span>
-                        and Folder sharing
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Streams </span>-
-                        Collaboration tool
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Offline </span>
-                        access
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">SecurePass </span>
-                        Email
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Email <span class="font-semibold">Recall</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        eWidget{" "}
-                        <span class="font-semibold">and Developer Space</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Tasks,{" "}
-                        <span class="font-semibold"> Notes and Bookmarks</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        IMAP/{" "}
-                        <span class="font-semibold">
-                          POP access in email clients
-                        </span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Huge
-                        <span class="font-semibold">
-                          {" "}
-                          Attachments upto 1 GB
-                        </span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>Exchange Activesync</p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold"> Mobile apps </span> for iOS
-                        and Android
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>Shared calendars</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Group </span> Calendars
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Appointment{" "}
-                        <span class="font-semibold">Scheduling</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Calendar <span class="font-semibold">Sync</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Calendar <span class="font-semibold">on mobile</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>Resource booking</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>Archival and eDiscovery</p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Email{" "}
-                        <span class="font-semibold">
-                          backup and restoration
-                        </span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        White <span class="font-semibold">labeling</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>S-MIME</p>
-                    </li>
-                  </ul>
-                </EachPlan>
-                {/* <EachPlan
-                  bgColor="bg-white"
-                  productTitle="Workplace Professional"
-                  productMoto="Use intelligent, cloud-based apps to collaborate and manage your team for boosted productivity"
-                  price={updatedPrices["workplace-professional"].annually}
-                  billingCycle={billingCycle}
-                  buttonName="Get A Quotation"
                   duration="user/mo"
+                  buttonName={"Buy Now"}
                   savings={
                     billingCycle === "monthly"
                       ? "with a 1-mo term (No Savings)"
@@ -846,330 +286,29 @@ function Plans() {
                       ? "with a 1-yr term (25% savings)"
                       : ""
                   }
-                  renews=" "
-                  buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/zoho-workplace-professional"
                 >
-                  <ul class="space-y-4 mt-4">
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">100 GB</span> Mail Storage
-                        per user
-                      </p>
-                    </li>
+                  {mailPremium?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
 
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">100 GB</span> Workdrive Team
-                        storage per user
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">40 MB</span>
-                        Mail Attachment Limit
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Upto 1 GB</span>
-                        Huge Mail Attachment Limit
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Migration</span>
-                        Tool
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Web Based</span> Mail
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email</span>
-                        Groups
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email</span>
-                        Sharing
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Folder Sharing with{" "}
-                        <span class="font-semibold">Delegation</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Email <span class="font-semibold">Recall</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Email <span class="font-semibold">Forwarding</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Active <span class="font-semibold">Sync</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Email <span class="font-semibold">Aliases</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Domain <span class="font-semibold">Aliases</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Custom</span> Login
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">White</span>
-                        Labeling
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">SAML</span> based
-                        <span class="font-semibold">SSO Integration</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">S/MIME</span> Integration
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">TLS</span> Encryption
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Email</span> Retention
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">eDiscovery</span> (Mail)
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Zoho Mail app</span>
-                        for iOS & Android
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Zoho Mail Admin</span>{" "}
-                        Mobile App
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Streams Mobile app for{" "}
-                        <span class="font-semibold">Team collaboration</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        1 GB{" "}
-                        <span class="font-semibold">Online File Storage</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Admin <span class="font-semibold">Dashboard</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Desktop <span class="font-semibold">Sync</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Integrated <span class="font-semibold">Calendar</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        Resource <span class="font-semibold">Booking</span>
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Tasks</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Notes</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Zoho Cliq</span>
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Zoho Meeting</span> Upto 100
-                        Participants
-                      </p>
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Cloud Storage</span>
-                        for Upto 10 Recordings
-                      </p>
-                    </li>
-                    <li class="flex items-center gap-3">
-                      <span>
-                        <i class="bi bi-check2 text-green-600 text-xl"></i>
-                      </span>
-                      <p>
-                        <span class="font-semibold">Zoho</span> Connect
-                      </p>
-                    </li>
-                  </ul>
-                </EachPlan> */}
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
+                    </ul>
+                  ))}
+                </EachPlans>
               </Slider>
             </SliderWrap>
           </div>
-
-          <div class="grid md:grid-cols-3 mt-16"></div>
         </div>
       </section>
     </>
@@ -1177,3 +316,281 @@ function Plans() {
 }
 
 export default Plans;
+
+const mailLite5 = [
+  {
+    feature: "<b>5 GB</b> Mail Storage per user",
+    bg: "",
+  },
+  {
+    feature: "<b>Email</b> Routing",
+    bg: "",
+  },
+  {
+    feature: "<b>Email and Folder</b> Sharing",
+    bg: "",
+  },
+  {
+    feature: "<b>Streams</b> - Collaboration Tool",
+    bg: "",
+  },
+  {
+    feature: "<b>Offline</b> Access",
+    bg: "",
+  },
+  {
+    feature: "<b>Email</b> Recall",
+    bg: "",
+  },
+  {
+    feature: "<b>eWidget</b> and Developer Space",
+    bg: "",
+  },
+  {
+    feature: "<b>Tasks, Notes</b> and Bookmarks",
+    bg: "",
+  },
+
+  {
+    feature: "<b>Huge Attachments</b> up to 250 MB",
+    bg: "",
+  },
+  {
+    feature: "<b>Exchange</b> ActiveSync",
+    bg: "",
+  },
+  {
+    feature: "<b>Mobile Apps</b> for iOS and Android",
+    bg: "",
+  },
+  {
+    feature: "<b>Shared</b> Calendars",
+    bg: "",
+  },
+  {
+    feature: "<b>Group</b> Calendars",
+    bg: "",
+  },
+  {
+    feature: "<b>Appointment</b> Scheduling",
+    bg: "",
+  },
+  {
+    feature: "<b>Calendar</b> Sync",
+    bg: "",
+  },
+  {
+    feature: "<b>Calendar</b> on Mobile",
+    bg: "",
+  },
+  {
+    feature: "<b>Resource</b> Booking",
+    bg: "",
+  },
+
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>Email Hosting</b> for Multiple Domains",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>IMAP/POP/SMTP</b> Access in Email Clients",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>SecurePass</b> Email",
+    bg: "bg-[#BBFFAA]",
+  },
+];
+
+const mailLite10 = [
+  {
+    feature: "<b>10 GB</b> Mail Storage per user",
+    bg: "",
+  },
+  {
+    feature: "<b>Email</b> Routing",
+    bg: "",
+  },
+  {
+    feature: "<b>Email and Folder</b> Sharing",
+    bg: "",
+  },
+  {
+    feature: "<b>Streams</b> - Collaboration Tool",
+    bg: "",
+  },
+  {
+    feature: "<b>Offline</b> Access",
+    bg: "",
+  },
+  {
+    feature: "<b>Email</b> Recall",
+    bg: "",
+  },
+  {
+    feature: "<b>eWidget</b> and Developer Space",
+    bg: "",
+  },
+  {
+    feature: "<b>Tasks, Notes</b> and Bookmarks",
+    bg: "",
+  },
+
+  {
+    feature: "<b>Huge Attachments</b> up to 250 MB",
+    bg: "",
+  },
+  {
+    feature: "<b>Exchange</b> ActiveSync",
+    bg: "",
+  },
+  {
+    feature: "<b>Mobile Apps</b> for iOS and Android",
+    bg: "",
+  },
+  {
+    feature: "<b>Shared</b> Calendars",
+    bg: "",
+  },
+  {
+    feature: "<b>Group</b> Calendars",
+    bg: "",
+  },
+  {
+    feature: "<b>Appointment</b> Scheduling",
+    bg: "",
+  },
+  {
+    feature: "<b>Calendar</b> Sync",
+    bg: "",
+  },
+  {
+    feature: "<b>Calendar</b> on Mobile",
+    bg: "",
+  },
+  {
+    feature: "<b>Resource</b> Booking",
+    bg: "",
+  },
+
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>Email Hosting</b> for Multiple Domains",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>IMAP/POP/SMTP</b> Access in Email Clients",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>SecurePass</b> Email",
+    bg: "bg-[#BBFFAA]",
+  },
+];
+
+const mailPremium = [
+  {
+    feature: "<b>Email Hosting</b> for Multiple Domains",
+    bg: "",
+  },
+  {
+    feature: "<b>Domain</b> Aliases",
+    bg: "",
+  },
+  {
+    feature: "<b>Email</b> Routing",
+    bg: "",
+  },
+  {
+    feature: "<b>Email and Folder</b> Sharing",
+    bg: "",
+  },
+  {
+    feature: "<b>Streams</b> - Collaboration Tool",
+    bg: "",
+  },
+  {
+    feature: "<b>Offline</b> Access",
+    bg: "",
+  },
+  {
+    feature: "<b>SecurePass</b> Email",
+    bg: "",
+  },
+  {
+    feature: "<b>Email</b> Recall",
+    bg: "",
+  },
+  {
+    feature: "<b>eWidget</b> and Developer Space",
+    bg: "",
+  },
+  {
+    feature: "<b>Tasks, Notes</b> and Bookmarks",
+    bg: "",
+  },
+  {
+    feature: "<b>IMAP/POP</b> Access in Email Clients",
+    bg: "",
+  },
+  {
+    feature: "<b>Huge Attachments</b> up to 1 GB",
+    bg: "",
+  },
+  {
+    feature: "<b>Exchange</b> ActiveSync",
+    bg: "",
+  },
+  {
+    feature: "<b>Mobile Apps</b> for iOS and Android",
+    bg: "",
+  },
+  {
+    feature: "<b>Shared</b> Calendars",
+    bg: "",
+  },
+  {
+    feature: "<b>Group</b> Calendars",
+    bg: "",
+  },
+  {
+    feature: "<b>Appointment</b> Scheduling",
+    bg: "",
+  },
+  {
+    feature: "<b>Calendar</b> Sync",
+    bg: "",
+  },
+  {
+    feature: "<b>Calendar</b> on Mobile",
+    bg: "",
+  },
+  {
+    feature: "<b>Resource</b> Booking",
+    bg: "",
+  },
+  {
+    divider: true,
+  },
+  {
+    feature: "<b>Archival</b> and eDiscovery",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>Email Backup</b> and Restoration",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>White</b> Labeling",
+    bg: "bg-[#BBFFAA]",
+  },
+  {
+    feature: "<b>S-MIME</b>",
+    bg: "bg-[#BBFFAA]",
+  },
+];

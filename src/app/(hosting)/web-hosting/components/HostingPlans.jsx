@@ -219,7 +219,7 @@ function HostingPlans() {
               }
               id="plans"
             >
-              Choose your <span className="text-gradient">Web Hosting</span>{" "}
+              Choose the Best <span className="web-hosting-text-gradient">Web Hosting</span>{" "}
               plan !
             </h2>
             <div

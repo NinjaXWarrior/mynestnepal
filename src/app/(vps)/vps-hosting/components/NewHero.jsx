@@ -21,15 +21,15 @@ function NewHero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container my-12">
+      <div className="container my-3">
         <div className="bg-[url('/images/vps/backgroundss.png')] bg-cover bg-left xl:bg-center overflow-hidden grid xl:grid-cols-2 rounded-lg px-10 py-10 xl:py-5">
           <div className="grid w-full">
             <div className="flex flex-col justify-center">
               <p
                 className={"pb-5 font-medium leading-4 text-xs  " + poppinsfont}
               >
-                <span className="text-white bg-[#FFFFFF1A] px-3 py-2 rounded-md  ">
-                  International VPS
+                <span className="text-white bg-[#FFFFFF1A] px-3 py-2 rounded-md">
+                  Best International VPS Hosting
                 </span>
               </p>
               <h1
@@ -38,7 +38,7 @@ function NewHero() {
                   montserratfont
                 }
               >
-                Reliable International VPS Hosting with Nest Nepal
+                Digital Growth with Superior Hosting Solutions
               </h1>
 
               <p
@@ -47,8 +47,9 @@ function NewHero() {
                   dmsansfont
                 }
               >
-                Global reach, low latency, high-performance NVMe-SSD, scalable
-                solutions, and advanced security.
+                Experience unmatched performance, scalability, and security on
+                your journey to digital excellence with International VPS,
+                setting the stage for your online success and growth.
               </p>
               <ul
                 className={
@@ -57,43 +58,43 @@ function NewHero() {
                 }
               >
                 <div className="flex flex-col gap-6">
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/email.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic1.svg"
                       alt="Email Archiving"
                     />
-                    Email Archiving
+                    Get Blazing Fast Performance
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/effortless.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic2.svg"
                       alt="Effortless Migration"
                     />
-                    Effortless Migration
+                    Witness the power of Hosting
                   </li>
                 </div>
                 <div className="flex flex-col gap-6">
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/fort.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic3.svg"
                       alt="Fortified"
                     />
-                    Fortified
+                    99% Uptime Guarantee
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/brand.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic4.svg"
                       alt="Branded Email"
                     />
-                    Branded Email
+                    24/7 Expert Support
                   </li>
                 </div>
               </ul>

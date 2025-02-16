@@ -7,7 +7,7 @@ const hostingData = {
     {
       title: "NVMe Storage",
       description:
-        "Nest Nepal  offers lightning-fast NVMe storage that makes sure the data is retrieved quickly and provides high performance for Node.js applications.",
+        "Lightning-fast NVMe storage ensures rapid data access and superior performance for your Node.js applications.",
       image: "/images/nodejs/settings.svg",
     },
     {
@@ -23,9 +23,9 @@ const hostingData = {
       image: "/images/nodejs/tools.svg",
     },
     {
-      title: "FGit Access",
+      title: "Git Access",
       description:
-        "Manage your  codebase with the features of Git access, easing the process of work collaboration and version control.",
+        "Easily manage your codebase with Git access, enabling streamlined collaboration and version control.",
       image: "/images/nodejs/traffic.svg",
     },
     {

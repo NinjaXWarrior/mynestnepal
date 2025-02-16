@@ -19,16 +19,16 @@ function Plans() {
   const [billingCycle, setBillingCycle] = useState("annually");
 
   const [updatedPrices, setUpdatedPrices] = useState({
-    "mail-lite": {
+    "mail-lite-5": {
       annually: 0,
     },
-    "mail-premium": {
+    "mail-lite-10": {
       annually: 0,
     },
-    "workplace-standard": {
+    "zoho-workplace-standard": {
       annually: 0,
     },
-    "workplace-professional": {
+    "zoho-workplace-professional": {
       annually: 0,
     },
   });
@@ -134,31 +134,31 @@ function Plans() {
       const data = whmcsData.products.product;
 
       data.map((item) => {
-        if (item.slug === "zoho-mail-lite") {
+        if (item.slug === "mail-lite-5") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "mail-lite": {
+            "mail-lite-5": {
               annually: item.pricing.NPR.annually,
             },
           }));
-        } else if (item.slug === "zoho-mail-premium") {
+        } else if (item.slug === "mail-lite-10") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "mail-premium": {
+            "mail-lite-10": {
               annually: item.pricing.NPR.annually,
             },
           }));
         } else if (item.slug === "zoho-workplace-standard") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "workplace-standard": {
+            "zoho-workplace-standard": {
               annually: item.pricing.NPR.annually,
             },
           }));
         } else if (item.slug === "zoho-workplace-professional") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "workplace-professional": {
+            "zoho-workplace-professional": {
               annually: item.pricing.NPR.annually,
             },
           }));
@@ -224,11 +224,11 @@ function Plans() {
               <Slider {...settings} ref={ref}>
                 <EachPlans
                   productTitle="Mail Lite - 5 GB"
-                  productMoto="Get the right set of tools for your growing online business for increased productivity & performance"
+                  productMoto="Upgrade to Zoho Mail's 5GB package for a professional email solution that's both personalized and cost-effective solution."
                   renewOption={"same"}
-                  price={updatedPrices["workplace-standard"].annually}
+                  price={updatedPrices["mail-lite-5"].annually}
                   billingCycle={billingCycle}
-                  buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/zoho-workplace-standard"
+                  buyLink="https://myaccount.nestwebhost.com/store/zoho-mail/zoho-mail-lite?billingcycle=annually"
                   duration="user/mo"
                   buttonName={"Buy Now"}
                   savings={
@@ -262,11 +262,11 @@ function Plans() {
                 </EachPlans>
                 <EachPlans
                   productTitle="Mail Lite - 10 GB"
-                  productMoto="Get the right set of tools for your growing online business for increased productivity & performance"
+                  productMoto="Store 10GB per user and keep your team's email flowing smoothly. Zoho Mail helps you collaborate and get work done faster."
                   renewOption={"same"}
-                  price={updatedPrices["workplace-standard"].annually}
+                  price={updatedPrices["mail-lite-10"].annually}
                   billingCycle={billingCycle}
-                  buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/zoho-workplace-standard"
+                  buyLink="https://myaccount.nestwebhost.com/store/zoho-mail/mail-lite-10-gb?billingcycle=annually"
                   duration="user/mo"
                   buttonName={"Buy Now"}
                   savings={
@@ -300,10 +300,10 @@ function Plans() {
                 </EachPlans>
                 <EachPlans
                   productTitle="Workplace Standard"
-                  productMoto="Get the right set of tools for your growing online business for increased productivity & performance"
+                  productMoto="Get the right set of tools for your growing online business for increased productivity & performance."
                   featured={true}
                   renewOption={"same"}
-                  price={updatedPrices["workplace-standard"].annually}
+                  price={updatedPrices["zoho-workplace-standard"].annually}
                   billingCycle={billingCycle}
                   buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/zoho-workplace-standard"
                   duration="user/mo"
@@ -517,9 +517,9 @@ function Plans() {
                 </EachPlans>
                 <EachPlans
                   productTitle="Workplace Professional"
-                  productMoto="Use intelligent, cloud-based apps to collaborate and manage your team for boosted productivity"
+                  productMoto="Use intelligent, cloud-based apps to collaborate and manage your team for boosted productivity."
                   renewOption={"same"}
-                  price={updatedPrices["workplace-professional"].annually}
+                  price={updatedPrices["zoho-workplace-professional"].annually}
                   billingCycle={billingCycle}
                   buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/zoho-workplace-professional"
                   duration="user/mo"

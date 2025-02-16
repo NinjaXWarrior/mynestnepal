@@ -42,13 +42,12 @@ function NewHero() {
 
               <p
                 className={
-                  "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
+                  "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
                   dmsansfont
                 }
               >
-                Maximize your AWS potential with specialized optimization,
-                cost-saving strategies, enhanced performance, and proactive
-                support for peak efficiency.
+                Tailored AWS solutions for unparalleled performance, security,
+                and scalability—your roadmap to digital transformation success.
               </p>
               <ul
                 className={
@@ -57,43 +56,43 @@ function NewHero() {
                 }
               >
                 <div className="flex flex-col gap-6">
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/email.svg"
+                      width={24}
+                      height={24}
+                      src="/images/aws/awsic1.svg"
                       alt="Email Archiving"
                     />
-                    Email Archiving
+                    Effortless Website Operations
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/effortless.svg"
+                      width={24}
+                      height={24}
+                      src="/images/aws/awsic2.svg"
                       alt="Effortless Migration"
                     />
-                    Effortless Migration
+                    Blazing Fast Content Delivery
                   </li>
                 </div>
                 <div className="flex flex-col gap-6">
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/fort.svg"
+                      width={24}
+                      height={24}
+                      src="/images/aws/awsic3.svg"
                       alt="Fortified"
                     />
-                    Fortified
+                    Flexible Storage for Growth
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/cloud-hosting/azure/brand.svg"
+                      width={24}
+                      height={24}
+                      src="/images/aws/awsic4.svg"
                       alt="Branded Email"
                     />
-                    Branded Email
+                    Easy Website Scaling
                   </li>
                 </div>
               </ul>

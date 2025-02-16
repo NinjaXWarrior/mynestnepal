@@ -35,7 +35,7 @@ const Testimonials = () => {
     arrows: false,
   };
   return (
-    <div className="container flex items-center justify-center my-14">
+    <div className="container flex items-center justify-center my-12">
       <div className="w-full relative">
         <Slider {...settings} ref={testimonialsSlider}>
           {TestimonialsData.map((item, index) => (

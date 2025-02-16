@@ -1,3 +1,5 @@
+"use client";
+
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
@@ -5,32 +7,49 @@ import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import "./NewHero.css";
+import { useState } from "react";
+import Modal from "@/components/reusables/Modal";
 
 function NewHero() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("microsoft");
+
   return (
-    <div className="container">
-      <div className="grid grid-cols-1 xl:grid-cols-2  ">
-        <div className="py-12">
-          <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
-            <p className={"pb-5 font-[600] leading-4 text-sm   " + poppinsfont}>
-              <span className="text-container px-3 py-2 rounded-sm  ">
-                <span className=" ">Microsoft Office 365</span>
+    <>
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
+      <div className="container my-3">
+        <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
+          <div className="flex flex-col justify-center h-full w-full">
+            <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
+              <span className="ms-office-365-text-container px-3 py-2 rounded-md">
+                <span>Microsoft Office 365</span>
               </span>
             </p>
             <h1
               className={
-                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] xl:max-w-[420px] " +
+                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-xl " +
                 montserratfont
               }
             >
-            Collaborate, Create & Connect With <span className="text-gradient"> Microsoft 365</span>
+              Collaborate, Create & Connect With{" "}
+              <span className="ms-office-365-text-gradient">
+                {" "}
+                Microsoft 365
+              </span>
             </h1>
             <p
               className={
-                " leading-7 text-base pt-[18px] xl:max-w-[550px] " + dmsansfont
+                "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
+                dmsansfont
               }
             >
-              Collaborate in real-time with Teams and Office apps, access files securely anywhere, protect data, and scale your Office 365 plan as you grow.
+              Seamless Integration, Robust Security, 24/7 Support: Elevate
+              Productivity with Tailored Microsoft 365 Hosting Solutions Today.
             </p>
             <ul
               className={
@@ -39,43 +58,43 @@ function NewHero() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/o365ic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  Reliable & Secure Hosting
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/o365ic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  Cost-Efficient Solutions
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/o365ic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  High Availability and Uptime
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/microsoft/o365ic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  24/7 Expert Support
                 </li>
               </div>
             </ul>
@@ -91,6 +110,7 @@ function NewHero() {
               </Link>
               <div className="flex">
                 <button
+                  onClick={() => setIsModalOpen(true)}
                   className={
                     "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
@@ -104,88 +124,89 @@ function NewHero() {
               </div>
             </div>
           </div>
-        </div>
-        <div className="grid grid-rows-3 gap-1 ">
-          <div className=" hidden xl:flex row-span-2 col-span-2">
-            <Image src="/images/microsoft/ms365office.svg" height={350} width={753} />
-          </div>
+          <div className="grid gap-4">
+            <div className="hidden xl:flex">
+              <Image
+                src="/images/microsoft/ms365office.svg"
+                height={350}
+                width={753}
+              />
+            </div>
 
-          <div className="row-span-1">
-          <div className="grid rounded-md md:grid-cols-2 gap-3 h-full">
-          <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
-              <div className="lg:max-w-45 py-3 flex flex-col items-start justify-center">
-                <h2
-                  className={
-                    "font-semibold text-lg leading-6 " + montserratfont
-                  }
-                >
-                  Book an{" "}
-                  <span className="font-bold text-2xl">Appointment</span>
-                </h2>
-                <p
-                  className={
-                    "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
-                    dmsansfont
-                  }
-                >
-                  Speak with our experts about your goals
-                </p>
-                <div>
-                  {" "}
-                  <button
+            <div className="grid rounded-md md:grid-cols-2 gap-4 h-full">
+              <div className="bg-[#F1F5FF] w-full p-6 md:pr-0 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
+                <div className="lg:max-w-45 py-3 flex flex-col items-start justify-center">
+                  <h2
                     className={
-                      "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                      "font-semibold text-lg leading-6 " + montserratfont
+                    }
+                  >
+                    Book an{" "}
+                    <span className="font-bold text-2xl">Appointment</span>
+                  </h2>
+                  <p
+                    className={
+                      "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
                       dmsansfont
                     }
                   >
-                    Schedule Call
-                  </button>{" "}
+                    Speak with our experts about your goals
+                  </p>
+                  <div>
+                    {" "}
+                    <button
+                      onClick={() => setIsModalOpen(true)}
+                      className={
+                        "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                        dmsansfont
+                      }
+                    >
+                      Schedule Call
+                    </button>{" "}
+                  </div>
+                </div>
+                <div className="justify-end items-center hidden xl:flex">
+                  <Image
+                    width={130}
+                    height={123}
+                    src="/images/cloud-hosting/consu.svg"
+                    alt="obj"
+                    className=""
+                  />
                 </div>
               </div>
-              <div className="justify-center items-center hidden xl:flex">
-                <Image
-                  width={130}
-                  height={123}
-                  src="/images/cloud-hosting/consu.svg"
-                  alt="obj"
-                  className=""
-                />
+              <div className="bg-[url(/images/microsoft/background.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
+                <p
+                  className={
+                    "font-[500] text-[15px] leading-5 text-[#242424] mb-1 " +
+                    dmsansfont
+                  }
+                >
+                  1-year purchase required.
+                </p>
+                <h2
+                  className={
+                    "font-[700] text-black max-w-[200px] tracking-wide text-2xl leading-8 mb-2 " +
+                    poppinsfont
+                  }
+                >
+                  Starting at only Rs. 349 /mo
+                </h2>
+                <Link
+                  href="#plans"
+                  className={
+                    "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-sm font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                    dmsansfont
+                  }
+                >
+                  Host Website
+                </Link>
               </div>
             </div>
-            <div className="bg-[url(/images/microsoft/background.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
-              <p
-                className={
-                  "font-[500] text-[15px] leading-5 text-[#242424] mb-1 " +
-                  dmsansfont
-                }
-              >
-                3-year purchase required.
-              </p>
-              <h2
-                className={
-                  "font-[700] text-black w-2/3 tracking-wide text-2xl leading-8 mb-2 " +
-                  poppinsfont
-                }
-              >
-                Available only at Rs. 1,099 /mo
-              </h2>
-              <Link
-                href="#plans"
-                className={
-                  "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-sm font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
-                  dmsansfont
-                }
-              >
-                Host Website
-              </Link>
-            </div>
-
-            
           </div>
         </div>
-        </div>
       </div>
-    </div>
+    </>
   );
 }
 

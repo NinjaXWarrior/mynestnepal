@@ -3,15 +3,15 @@ import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 
 const ratingData = [
-  { src: "trust", score: "4.7", reviews: "100", isTrustpilot: true },
-  { src: "GOOGLE", score: "4.5", reviews: "123" },
-  { src: "advice", score: "4.7", reviews: "5,732" },
-  { src: "facebook", score: "4.5", reviews: "51" },
+  { src: "trust", score: "4.5", reviews: "115", isTrustpilot: true },
+  { src: "GOOGLE", score: "4.5", reviews: "213" },
+  { src: "advice", score: "4.7", reviews: "19" },
+  { src: "facebook", score: "4.5", reviews: "33" },
 ];
 
 const Star = () => {
   return (
-    <div className="container my-14">
+    <div className="container my-12">
       <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50"></div>
       <div className="flex flex-col lg:flex-row py-1">
         <div className="flex justify-center items-center px-4 lg:px-8 py-4 lg:py-0">

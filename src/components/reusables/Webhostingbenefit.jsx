@@ -3,6 +3,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import { Check } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 const WebHostingBenefit = ({ title }) => {
   return (
@@ -81,9 +82,12 @@ const WebHostingBenefit = ({ title }) => {
               <p className="font-medium leading-4 sm:leading-5">
                 Secure your e-commerce
               </p>
-              <button className="bg-[#0D0D0D] text-[#FFFFFF] font-[500] leading-4 sm:leading-5 items-center px-6 py-3 text-sm rounded-lg my-5">
+              <Link
+                href={"/ecommerce-hosting-in-nepal"}
+                className="bg-[#0D0D0D] text-[#FFFFFF] font-[500] leading-4 sm:leading-5 items-center text-center px-6 py-3 text-sm rounded-lg my-5"
+              >
                 Activate Now
-              </button>
+              </Link>
               <p className="leading-4 sm:leading-5 font-[500]">Our Services:</p>
               <div className="py-3 leading-4 sm:leading-5">
                 <p className="py-1 flex items-center justify-start gap-1 text-sm">
@@ -100,13 +104,6 @@ const WebHostingBenefit = ({ title }) => {
         </div>
         <div className="relative rounded-lg overflow-hidden">
           <div className="w-full h-[400px] bg-[url('/images/web-hosting/laptop.svg')] bg-cover bg-center rounded-lg">
-            {/* <Image
-              src="/images/web-hosting/laptop.svg"
-              alt="Laptop"
-              width={400}
-              height={450}
-              className="object-cover "
-            /> */}
             <div className="absolute top-[50px] sm:top-[41px] w-full h-full flex justify-center items-start gap-2 ">
               <div>
                 <Image

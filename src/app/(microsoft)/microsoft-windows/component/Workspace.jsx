@@ -1,47 +1,15 @@
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 
 function optimize() {
   return (
-    <div className="mt-8">
-      <div className="my-16">
-        {/* <div className=" flex justify-center">
-          <h2
-            className={
-              "px-3 py-1 text-[#1818B3] border border-[#1818B3]  text-sm " +
-              poppinsfont
-            }
-          >
-            Navigating The Perks
-          </h2>
-        </div> */}
-{/* 
-        <h1
-          className={
-            "font-montserrat font-bold text-4xl py-4 text-center  " +
-            montserratfont
-          }
-        >
-          <span className="text-[#1818B3]">Adobe</span> Product with Nest Nepal
-        </h1> */}
-        {/* <p
-          className={
-            "font-poppins text-sm text-center text-[#393939] max-w-[905px] mx-auto tracking-wider " +
-            poppinsfont
-          }
-        >
-          Simplify your workflow: Connect Adobe with Nest Nepal’s services to
-          make teamwork smoother and boost productivity.
-        </p> */}
-      </div>
+    <div className="my-12">
       <LeftRight
         title="Experience the Power of Microsoft Windows"
         image="/images/mswindow/leftright.svg"
         alt="Optimized Hosting"
         des="Unleash remarkable speed, responsiveness, and efficiency with Microsoft Windows.Enjoy seamless performance across work, play, and entertainment, with intuitive features and broad compatibility across devices and software."
-        buttonName="Get Started"
+        buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
@@ -68,7 +36,7 @@ function optimize() {
         image="/images/mswindow/rightleft.svg"
         alt="Empowering Innovation with Microsoft Azure"
         des="Designed to safeguard your system with robust security features like built-in antivirus, firewall, and data encryption, ensuring protection against external threats. Stay secure from ransomware, malware, and cyber threats with advanced tools and regular security updates."
-        buttonName="Get Started"
+        buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
