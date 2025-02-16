@@ -30,7 +30,7 @@ function Comparision() {
         triennially: 0,
       },
       planLink:
-        "https://myaccount.nestwebhost.com/store/dedicated-hosting/basic",
+        "https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-basic",
       feaures: [
         "1",
         "10 GB",
@@ -57,7 +57,7 @@ function Comparision() {
         triennially: 0,
       },
       planLink:
-        "https://myaccount.nestwebhost.com/store/dedicated-hosting/starter",
+        "https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-starter",
       feaures: [
         "3",
         "Unlimited",
@@ -84,7 +84,7 @@ function Comparision() {
         triennially: 0,
       },
       planLink:
-        "https://myaccount.nestwebhost.com/store/dedicated-hosting/extreme",
+        "https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-extreme",
       feaures: [
         "Unlimited",
         "Unlimited",

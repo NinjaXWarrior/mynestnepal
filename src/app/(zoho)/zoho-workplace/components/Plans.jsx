@@ -134,14 +134,14 @@ function Plans() {
       const data = whmcsData.products.product;
 
       data.map((item) => {
-        if (item.slug === "mail-lite-5") {
+        if (item.slug === "zoho-mail-lite") {
           setUpdatedPrices((prev) => ({
             ...prev,
             "mail-lite-5": {
               annually: item.pricing.NPR.annually,
             },
           }));
-        } else if (item.slug === "mail-lite-10") {
+        } else if (item.slug === "mail-lite-10-gb") {
           setUpdatedPrices((prev) => ({
             ...prev,
             "mail-lite-10": {

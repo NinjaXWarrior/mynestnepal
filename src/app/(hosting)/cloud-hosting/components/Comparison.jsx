@@ -236,7 +236,7 @@ function Comparision() {
             },
             prev[3],
           ]);
-        } else if (item.slug === "cloud-babaal") {
+        } else if (item.slug === "cloud-mazzako") {
           setPlanData((prev) => [
             prev[0],
             prev[1],
