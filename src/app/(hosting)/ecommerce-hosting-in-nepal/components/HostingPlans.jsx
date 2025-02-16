@@ -46,7 +46,7 @@ function HostingPlans() {
       annually: 0,
       triennially: 0,
     },
-    "vps-4c-8g-in": {
+    "vps-4c-8g-eu-in": {
       monthly: 0,
       annually: 0,
       triennially: 0,
@@ -185,10 +185,10 @@ function HostingPlans() {
               triennially: item.pricing.NPR.triennially,
             },
           }));
-        } else if (item.slug === "vps-4c-8g-in") {
+        } else if (item.slug === "vps-4c-8g-eu-in") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "vps-4c-8g-in": {
+            "vps-4c-8g-eu-in": {
               monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
               triennially: item.pricing.NPR.triennially,
@@ -266,7 +266,7 @@ function HostingPlans() {
                       : updatedPrices["ecommerce-basic"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-basic&billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
@@ -322,7 +322,7 @@ function HostingPlans() {
                       : updatedPrices["ecommerce-starter"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-starter&billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
@@ -379,7 +379,7 @@ function HostingPlans() {
                       : updatedPrices["ecommerce-extreme"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-extreme&billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
@@ -427,13 +427,13 @@ function HostingPlans() {
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   price={
                     billingCycle === "monthly"
-                      ? updatedPrices["vps-4c-8g-in"].monthly
+                      ? updatedPrices["vps-4c-8g-eu-in"].monthly
                       : billingCycle === "annually"
-                      ? updatedPrices["vps-4c-8g-in"].annually
-                      : updatedPrices["vps-4c-8g-in"].triennially
+                      ? updatedPrices["vps-4c-8g-eu-in"].annually
+                      : updatedPrices["vps-4c-8g-eu-in"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-mazzako&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-4c-8g-eu-in&billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
