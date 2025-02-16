@@ -4,7 +4,7 @@ import Image from "next/image";
 
 const ratingData = [
   { src: "trust", score: "4.5", reviews: "115", isTrustpilot: true },
-  { src: "GOOGLE", score: "4.5", reviews: "213" },
+  { src: "Google", score: "4.5", reviews: "213" },
   { src: "advice", score: "4.7", reviews: "19" },
   { src: "facebook", score: "4.5", reviews: "33" },
 ];
