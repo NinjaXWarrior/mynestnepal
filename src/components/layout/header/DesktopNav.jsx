@@ -208,7 +208,12 @@ const DesktopNav = () => {
                 >
                   <div className="grid grid-cols-4 container mx-auto w-full justify-between items-start">
                     <div>
-                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                      <p
+                        className={cn(
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                          poppinsfont
+                        )}
+                      >
                         Registration & Lookup
                       </p>
 
@@ -246,7 +251,12 @@ const DesktopNav = () => {
                       </ul>
                     </div>
                     <div>
-                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                      <p
+                        className={cn(
+                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                          poppinsfont
+                        )}
+                      >
                         Transfer & Migration
                       </p>
 
@@ -453,7 +463,7 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <li className="text-sm menu-bold">
+                        {/* <li className="text-sm menu-bold">
                           <Link
                             href="/hosting"
                             onClick={() => handleNavbarContentState("child")}
@@ -487,7 +497,7 @@ const DesktopNav = () => {
                               </div>
                             </button>
                           </Link>
-                        </li>
+                        </li> */}
                       </ul>
                     </div>
                     <div>
@@ -589,14 +599,16 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <p
-                          className={cn(
-                            "text-[13px] text-[#5870E1] font-medium mt-8 mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                            poppinsfont
-                          )}
-                        >
-                          Nepal Based VPS
-                        </p>
+                      </ul>
+                      <p
+                        className={cn(
+                          "text-[13px] text-[#5870E1] font-medium mt-4 mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                          poppinsfont
+                        )}
+                      >
+                        Nepal Based VPS
+                      </p>
+                      <ul className="space-y-2">
                         <li className="text-sm menu-bold">
                           <NavItem
                             handleNavbarContentState={handleNavbarContentState}
@@ -739,7 +751,7 @@ const DesktopNav = () => {
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Google Cloud Console"
-                            menuDesc="Streamlined Google Workspace Solutions for Efficient Collaboration"
+                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
                             href="/google-cloud"
                             handleNavbarContentState={handleNavbarContentState}
                           >
@@ -767,7 +779,7 @@ const DesktopNav = () => {
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Microsoft Office 365"
-                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                            menuDesc="Boost productivity and collaboration with Microsoft Office 365’s powerful suite of cloud-based tools"
                             href="/microsoft-office-365"
                             handleNavbarContentState={handleNavbarContentState}
                           >
@@ -782,7 +794,7 @@ const DesktopNav = () => {
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Office LTSC 2024"
-                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                            menuDesc="Reliable and secure productivity solutions designed for businesses with fixed workflows"
                             href="/microsoft-office-ltsc"
                             handleNavbarContentState={handleNavbarContentState}
                           >
@@ -794,7 +806,7 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <li className="text-sm menu-bold">
+                        {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Microsoft Windows"
                             menuDesc="Optimize Your Business with Zoho Mail Hosting"
@@ -838,7 +850,7 @@ const DesktopNav = () => {
                               alt="Google Workspace"
                             />
                           </NavItem>
-                        </li>
+                        </li> */}
                       </ul>
                     </div>
                     <div className="w-4/4 col-span-1">
@@ -855,7 +867,7 @@ const DesktopNav = () => {
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Zoho CRM"
-                            menuDesc="Harness Powerful Cloud Technology for Any Scale"
+                            menuDesc="Optimize sales and customer engagement with Zoho CRM’s powerful automation and integrations"
                             href="/zoho-crm"
                             handleNavbarContentState={handleNavbarContentState}
                           >
@@ -867,7 +879,7 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <li className="text-sm menu-bold">
+                        {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Zoho Bigin"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
@@ -881,11 +893,11 @@ const DesktopNav = () => {
                               alt="Google Workspace"
                             />
                           </NavItem>
-                        </li>
+                        </li> */}
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Zoho Mail"
-                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
                             href="/zoho-mail/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
@@ -900,7 +912,7 @@ const DesktopNav = () => {
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Zoho Workplace"
-                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                            menuDesc="Enhance team collaboration with Zoho Workplace’s integrated communication and productivity tools"
                             href="/zoho-workplace/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
@@ -940,7 +952,7 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <li className="text-sm menu-bold">
+                        {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Adobe Creative Cloud"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
@@ -954,11 +966,11 @@ const DesktopNav = () => {
                               alt="Google Workspace"
                             />
                           </NavItem>
-                        </li>
+                        </li> */}
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Zoom"
-                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                            menuDesc="Seamless video conferencing and collaboration for teams of all sizes"
                             href="/zoom/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
@@ -970,7 +982,7 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <li className="text-sm menu-bold">
+                        {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Visual Studio"
                             menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
@@ -984,7 +996,7 @@ const DesktopNav = () => {
                               alt="Google Workspace"
                             />
                           </NavItem>
-                        </li>
+                        </li> */}
                       </ul>
                     </div>
                   </div>

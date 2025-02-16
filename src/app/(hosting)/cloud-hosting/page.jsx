@@ -6,10 +6,10 @@ import SEOScript from "./components/SEOScript";
 import Testimonials from "@/components/home/Testimonials";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Guarantee from "@/components/reusables/Guarantee";
-import Neststandard from "@/components/reusables/Neststandard";
+import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Plan from "./components/Plan";
@@ -49,72 +49,14 @@ export default async function page() {
       <Star />
       <HostingPlans />
       <Testimonials />
-      <Chat />
+      <CustomizedSolution />
       <Comparision />
-      {/* <Scroll /> */}
       <Plan />
-      <Neststandard />
+      <TheNestStandard />
       <Workspaces />
       <Guarantee />
       <WebHostingBenefit title={"Benefits of Cloud Hosting"} />
       <Why />
-      {/* <Hero /> */}
-      {/* <AfterHero />
-      <HostingPlans />
-      <BenefitsOfCloud />
-      <WeLoveHelping />
-      <Comparison /> */}
-      {/* <div id="whynest">
-        <BenefitsHeader
-          buttonTitle="Navigating The Perks"
-          title1="Cloud Hosting"
-          title2="with Nest Nepal."
-          description="Transform Your Online Presence with Nest Nepal's Cloud Hosting: Enjoy Unrivaled Reliability, Exceptional Speed, and Robust Security for Optimal Performance and Success."
-        />
-        <RightLeft
-          subtitle="#1"
-          title="Your Online Store powered by Cloud."
-          des="Looking for a reliable hosting solution to power your online store? Look no further than cloud hosting! With its flexible, scalable, and high-performance infrastructure, cloud hosting is the perfect choice for any online retailer."
-          link="#plans"
-          buttonName="Get Started"
-          image="/images/cloud-hosting/1.png"
-          alt="Your Online Store powered by Cloud."
-          // iconsrc="/images/cloud-hosting/rli1.png"
-        />
-      </div> */}
-      {/* <LeftRight
-        subtitle="#2"
-        title="Free Migration"
-        des="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease. Our migration process is designed to minimize any downtime or disruptions to your website or application."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/cloud-hosting/2.png"
-        alt="We offer a free migration service to help our customers transfer their data from their existing hosting provider to our cloud platform with ease."
-        // iconsrc="/images/cloud-hosting/rli2.png"
-      />
-      <RightLeft
-        subtitle="#3"
-        title="Get Online with a Simple Mouse Click !"
-        des="It's a convenient one-click installation process, allowing users to quickly set up a WordPress website without the need for manual configuration."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/cloud-hosting/3.png"
-        alt="Your Online Store powered by Cloud."
-        // iconsrc="/images/cloud-hosting/rli3.png"
-      /> */}
-      {/* <LeftRight
-        subtitle="Super power Cloud"
-        title="Leverage the power of cloud hosting"
-        des="By leveraging the power of cloud hosting, you can ensure that your website or application is always running smoothly, even during times of high traffic or unexpected spikes in demand. Plus, you'll have access to a range of tools and resources to help you manage your hosting, from automated backups and server scaling to comprehensive security features and round-the-clock support from our expert team."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/cloud-hosting/4.jpg"
-        alt="By leveraging the power of cloud hosting, you can ensure that your website or application is always running smoothly, even during times of high traffic or unexpected spikes in demand."
-        iconsrc="/images/cloud-hosting/rli1.png"
-      /> */}
-      {/* <DomainSearch />
-      <Benefits />
-      <PeoplesChoice /> */}
       <FAQS />
       <Footer />
     </>

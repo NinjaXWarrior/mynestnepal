@@ -18,6 +18,7 @@ import { schoolbellFont } from "@/components/font/schoolbell";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { dmsansfont } from "../font/dmsans";
+import "./NewHero.css"
 
 function Plans() {
   const searchParams = useSearchParams();
@@ -186,30 +187,20 @@ function Plans() {
               triennially: item.pricing.NPR.triennially,
             },
           }));
+        } else if (item.slug === "cloud-mazzako") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "cloud-mazzako": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
+          }));
         }
       });
     };
     getPrices();
   }, []);
-
-  const modifiedCloudBabaal = cloudBabaal.map((item) => {
-    if (item.title === "Free") {
-      return {
-        ...item,
-        description: item.description.map((desc) => {
-          if (billingCycle === "monthly" && desc.subtitle === "Domain") {
-            return {
-              ...desc,
-              title: "No",
-              subtitle: "Free Domain",
-            };
-          }
-          return desc;
-        }),
-      };
-    }
-    return item;
-  });
 
   return (
     <>
@@ -223,16 +214,18 @@ function Plans() {
               }
               id="plans"
             >
-              Choose your right plan
+              Choose your{" "}
+              <span className="cloud-hosting-text-gradient">Cloud Hosting</span>{" "}
+              plan !
             </h2>
             <div
               class={
-                "text-center text-[#424B57] font-normal text-lg max-w-[600px] mt-2 " +
+                "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
                 poppinsfont
               }
             >
-              Tailored Plans to Elevate and Empower Every Aspect of Your Online
-              Presence
+              Tailored plans to elevate and empower every aspect of your online
+              presence.
             </div>
           </div>
 
@@ -545,7 +538,6 @@ function Plans() {
               </Slider>
             </SliderWrap>
           </div>
-          {/* <div class="grid md:grid-cols-3 mt-16"></div> */}
         </div>
       </section>
     </>

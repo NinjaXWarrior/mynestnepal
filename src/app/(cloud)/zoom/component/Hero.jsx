@@ -32,52 +32,52 @@ export default function Hero() {
           secure meetings, seamless collaboration, and expert support.
         </p>
         <ul
-          className={
-            "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-            dmsansfont
-          }
-        >
-          <div className="flex flex-col gap-6">
-            <li className="flex gap-x-1">
-              <Image
-                width={18}
-                height={18}
-                src="/images/cloud-hosting/azure/email.svg"
-                alt="Email Archiving"
-              />
-              Email Archiving
-            </li>
-            <li className="flex gap-x-1">
-              <Image
-                width={18}
-                height={18}
-                src="/images/cloud-hosting/azure/effortless.svg"
-                alt="Effortless Migration"
-              />
-              Effortless Migration
-            </li>
-          </div>
-          <div className="flex flex-col gap-6">
-            <li className="flex gap-x-1">
-              <Image
-                width={18}
-                height={18}
-                src="/images/cloud-hosting/azure/fort.svg"
-                alt="Fortified"
-              />
-              Fortified
-            </li>
-            <li className="flex gap-x-1">
-              <Image
-                width={18}
-                height={18}
-                src="/images/cloud-hosting/azure/brand.svg"
-                alt="Branded Email"
-              />
-              Branded Email
-            </li>
-          </div>
-        </ul>
+                className={
+                  "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                  dmsansfont
+                }
+              >
+                <div className="flex flex-col gap-6">
+                  <li className="flex gap-x-1.5 items-center">
+                    <Image
+                      width={24}
+                      height={24}
+                      src="/images/zoom/zoomic1.svg"
+                      alt="Email Archiving"
+                    />
+                    Easy Setup & Integration
+                  </li>
+                  <li className="flex gap-x-1.5 items-center">
+                    <Image
+                      width={24}
+                      height={24}
+                      src="/images/zoom/zoomic2.svg"
+                      alt="Effortless Migration"
+                    />
+                    Multi Channel Communication
+                  </li>
+                </div>
+                <div className="flex flex-col gap-6">
+                  <li className="flex gap-x-1.5 items-center">
+                    <Image
+                      width={24}
+                      height={24}
+                      src="/images/zoom/zoomic3.svg"
+                      alt="Fortified"
+                    />
+                    Seamless Integration
+                  </li>
+                  <li className="flex gap-x-1.5 items-center">
+                    <Image
+                      width={24}
+                      height={24}
+                      src="/images/zoom/zoomic4.svg"
+                      alt="Branded Email"
+                    />
+                    Private and Secured
+                  </li>
+                </div>
+              </ul>
         <div className="flex mt-3 gap-6">
           <Link
             href="#plans"

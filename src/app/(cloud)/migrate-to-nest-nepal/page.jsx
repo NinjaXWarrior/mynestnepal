@@ -1,27 +1,19 @@
-import Hero from "./components/Hero";
 import FAQS from "./components/FAQS";
 import WhatWeDo from "./components/WhatWeDo";
 import SEOSchema from "./components/SEOSchema";
-import AfterHero from "./components/AfterHero";
 import SEOScript from "./components/SEOScript";
-import ImageCards from "./components/ImageCards";
-import WhatAreAWS from "./components/WhatAreAWS";
-import AWSFeatures from "./components/AWSFeatures";
 
-import DomainSearch from "@/components/home/DomainSearch";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import StartJourney from "@/components/StartJourney";
 import WhyNest from "./components/WhyNest";
-import OtherSimilar from "./components/OtherSimilar";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
-import HowToMigrate from "./components/HowToMigrate"
 import Guarantee from "@/components/reusables/Guarantee";
 import Why from "@/components/reusables/Why";
-import { Gurajada } from "next/font/google";
-import Workspace from "./components/Workspace"
+import Workspace from "./components/Workspace";
 import TrustedBy from "@/components/home/TrustedBy";
+import WhatAreAWS from "./components/WhatAreAWS";
+import Testimonials from "@/components/home/Testimonials";
+
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -50,22 +42,15 @@ export default async function page() {
       <Header />
       <SEOSchema />
       <SEOScript />
-      {/* <Hero /> */}
       <NewHero />
-      {/* <TrustedBy /> */}
       <TrustedBy />
-      {/* <AWSFeatures /> */}
-      {/* <AfterHero /> */}
       <WhatWeDo />
       <Workspace />
-      {/* <ImageCards />
-      <WhatAreAWS /> */}
-      <HowToMigrate />
+      <WhatAreAWS />
       <WhyNest />
       <Guarantee />
-      <OtherSimilar />
+      <Testimonials />
       <Why />
-      {/* <DomainSearch /> */}
       <FAQS />
       <Footer />
     </>

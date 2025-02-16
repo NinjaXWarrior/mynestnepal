@@ -186,45 +186,35 @@ function HostingPlans() {
               triennially: item.pricing.NPR.triennially,
             },
           }));
+        } else if (item.slug === "cloud-mazzako") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "cloud-mazzako": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
+          }));
         }
       });
     };
     getPrices();
   }, []);
 
-  const modifiedCloudBabaal = cloudBabaal.map((item) => {
-    if (item.title === "Free") {
-      return {
-        ...item,
-        description: item.description.map((desc) => {
-          if (billingCycle === "monthly" && desc.subtitle === "Domain") {
-            return {
-              ...desc,
-              title: "No",
-              subtitle: "Free Domain",
-            };
-          }
-          return desc;
-        }),
-      };
-    }
-    return item;
-  });
-
   return (
     <>
       <section ref={reference} class="mt-16 flex justify-between items-start">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
-          <h2
+            <h2
               class={
                 "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
                 poppinsfont
               }
               id="plans"
             >
-              Choose your{" "}
-              <span className="text-gradient">Python Hosting</span> plan !
+              Choose your <span className="text-gradient">Python Hosting</span>{" "}
+              plan !
             </h2>
             <div
               class={
@@ -546,7 +536,6 @@ function HostingPlans() {
               </Slider>
             </SliderWrap>
           </div>
-          {/* <div class="grid md:grid-cols-3 mt-16"></div> */}
         </div>
       </section>
     </>

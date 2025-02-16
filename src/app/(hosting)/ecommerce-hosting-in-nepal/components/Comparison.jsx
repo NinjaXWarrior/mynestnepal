@@ -143,7 +143,7 @@ function Comparision() {
       const data = whmcsData.products.product;
 
       data.map((item) => {
-        if (item.slug === "basic") {
+        if (item.slug === "ecommerce-basic") {
           setPlanData((prev) => [
             {
               ...prev[0],
@@ -156,7 +156,7 @@ function Comparision() {
             prev[1],
             prev[2],
           ]);
-        } else if (item.slug === "starter") {
+        } else if (item.slug === "ecommerce-starter") {
           setPlanData((prev) => [
             prev[0],
             {
@@ -169,7 +169,7 @@ function Comparision() {
             },
             prev[2],
           ]);
-        } else if (item.slug === "extreme") {
+        } else if (item.slug === "ecommerce-extreme") {
           setPlanData((prev) => [
             prev[0],
             prev[1],

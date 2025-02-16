@@ -112,7 +112,7 @@ function Comparision() {
       ],
     },
     {
-      planName: "WordPress Ideal",
+      planName: "WordPress Ultimate",
       price: {
         monthly: 0,
         annually: 0,
@@ -226,7 +226,7 @@ function Comparision() {
             },
             prev[3],
           ]);
-        } else if (item.slug === "wordpress-ideal") {
+        } else if (item.slug === "wordpress-ulitmate") {
           setPlanData((prev) => [
             prev[0],
             prev[1],
@@ -410,19 +410,6 @@ function Comparision() {
             </div>
           ))}
         </div>
-        {/* <div className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3 lg:gap-10">
-            <div></div>
-            {planData
-              .slice(indexState.initialIndex, indexState.finalIndex)
-              .map((plan, index) => (
-                <Link
-                  href={plan.planLink + `?billingcycle=${billingCycle}`}
-                  className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded font-[500] py-2.5 ${poppinsfont}`}
-                >
-                  Select Plan
-                </Link>
-              ))}
-          </div> */}
       </div>
     </div>
   );

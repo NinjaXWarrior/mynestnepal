@@ -21,12 +21,14 @@ function Page() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 container my-12 w-full">
+      <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 container my-3 w-full">
         <div className="grid w-full lg:col-span-7 xl:grid-cols-2 bg-gradient-to-tl from-[#F3F2FF] via-[#F3F8FC] to-[#F6FBFF] rounded-lg">
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 leading-4 rounded-md  ">
-                <span className="text-gradient">Cloud Hosting in Nepal</span>
+                <span className="cloud-hosting-text-gradient">
+                  Managed Cloud Hosting in Nepal
+                </span>
               </span>
             </p>
             <h1
@@ -36,7 +38,10 @@ function Page() {
               }
             >
               Unleash the power of
-              <span className="text-gradient "> Cloud Hosting</span>
+              <span className="cloud-hosting-text-gradient">
+                {" "}
+                Cloud Hosting
+              </span>
             </h1>
             <p
               className={
@@ -44,9 +49,9 @@ function Page() {
                 dmsansfont
               }
             >
-              Effortlessly scale your business, minimize downtime, optimize
-              speed, and protect data with secure cloud infrastructure and
-              backups.
+              Effortless Scalability for Growing Enterprises: Seamlessly Expand
+              Your Resources on Demand, Ensuring Unmatched Performance and
+              Flexibility.
             </p>
             <ul
               className={
@@ -55,43 +60,43 @@ function Page() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  High Performance & Speed
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  Powerful Hosting
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  99% Uptime
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  24/7 Expert Support
                 </li>
               </div>
             </ul>
@@ -145,11 +150,11 @@ function Page() {
               </p>
               <h2
                 className={
-                  "font-[600] w-2/3 tracking-wide text-2xl leading-8 mb-2 " +
+                  "font-[600] max-w-[200px] tracking-wide text-2xl leading-8 mb-2 " +
                   poppinsfont
                 }
               >
-                Available only at Rs. 1,099 /mo
+                Starting at only Rs. 150 /mo
               </h2>
               <Link
                 href="#plans"
@@ -183,6 +188,7 @@ function Page() {
                 <div>
                   {" "}
                   <button
+                    onClick={() => setIsModalOpen(true)}
                     className={
                       "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
                       dmsansfont

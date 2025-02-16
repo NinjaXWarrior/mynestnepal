@@ -19,7 +19,7 @@ import Comparison from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
@@ -28,6 +28,7 @@ import Blogs from "@/components/reusables/Blogs";
 import Workspaces from "./components/Workspace";
 import Testimonials from "@/components/home/Testimonials";
 import TrustedBy from "@/components/home/TrustedBy";
+import RecentBlogs from "@/components/home/RecentBlogs";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -62,11 +63,11 @@ export default async function page() {
       {/* <Star /> */}
       <Plans />
       <Testimonials />
-      <Chat />
-      
+      <CustomizedSolution />
+
       {/* <Guarantee /> */}
       <Workspaces />
-     <Blogs />
+      <RecentBlogs />
       {/* <WebHostingBenefit title={"Benefits of Cloud Hosting"} /> */}
       <Why />
       {/* <AfterHero />
@@ -91,7 +92,7 @@ export default async function page() {
       {/* <LeftRight
         subtitle="#2"
         title="Unleash The Power of Zoho Connect"
-        des="Zoho Connect is a comprehensive collaboration platform that fosters seamless communication and engagement within teams. Featuring a unified workspace, it combines chat, file sharing, and task management. With customizable channels and real-time updates, Zoho Connect empowers teams to collaborate efficiently, enhancing productivity and fostering a collaborative work culture."
+        des="Zoho Connect is a comprehensive collaboration platform that fosters seamless communication and engagement within teams. Featuring a unified workspace, it combines CustomizedSolution, file sharing, and task management. With customizable channels and real-time updates, Zoho Connect empowers teams to collaborate efficiently, enhancing productivity and fostering a collaborative work culture."
         link="#plans"
         buttonName="Get Started"
         image="/images/zoho/lr2.png"

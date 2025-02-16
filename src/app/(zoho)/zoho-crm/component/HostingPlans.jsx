@@ -18,22 +18,22 @@ function HostingPlans() {
   const [billingCycle, setBillingCycle] = React.useState("annually");
 
   const [updatedPrices, setUpdatedPrices] = React.useState({
-    "web-essential": {
+    "zoho-crm-standard": {
       monthly: 0,
       annually: 0,
       triennially: 0,
     },
-    "web-plus": {
+    "zoho-crm-professional": {
       monthly: 0,
       annually: 0,
       triennially: 0,
     },
-    "web-pro": {
+    "zoho-crm-enterprise": {
       monthly: 0,
       annually: 0,
       triennially: 0,
     },
-    "web-ultimate": {
+    "zoho-crm-ultimate": {
       monthly: 0,
       annually: 0,
       triennially: 0,
@@ -155,37 +155,37 @@ function HostingPlans() {
       const data = whmcsData.products.product;
 
       data.map((item) => {
-        if (item.slug === "web-essential") {
+        if (item.slug === "zoho-crm-standard") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "web-essential": {
+            "zoho-crm-standard": {
               monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
               triennially: item.pricing.NPR.triennially,
             },
           }));
-        } else if (item.slug === "web-plus") {
+        } else if (item.slug === "zoho-crm-professional") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "web-plus": {
+            "zoho-crm-professional": {
               monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
               triennially: item.pricing.NPR.triennially,
             },
           }));
-        } else if (item.slug === "web-pro") {
+        } else if (item.slug === "zoho-crm-enterprise") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "web-pro": {
+            "zoho-crm-enterprise": {
               monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
               triennially: item.pricing.NPR.triennially,
             },
           }));
-        } else if (item.slug === "web-ultimate") {
+        } else if (item.slug === "zoho-crm-ultimate") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "web-ultimate": {
+            "zoho-crm-ultimate": {
               monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
               triennially: item.pricing.NPR.triennially,
@@ -209,7 +209,7 @@ function HostingPlans() {
               }
               id="plans"
             >
-              Choose your <span className="text-gradient">Zoho CRM</span> plan !
+              Choose your <span className="zoho-crm-text-gradient">Zoho CRM</span> plan !
             </h2>
             <div
               class={
@@ -285,16 +285,16 @@ function HostingPlans() {
               <Slider {...settings} ref={ref}>
                 <EachPlans
                   productTitle="CRM Standard"
-                  productMoto="Affordable web hosting for individuals and small businesses."
+                  productMoto="Streamline your business with Zoho CRM Standard."
                   price={
                     billingCycle === "monthly"
-                      ? updatedPrices["web-essential"].monthly
+                      ? updatedPrices["zoho-crm-standard"].monthly
                       : billingCycle === "annually"
-                      ? updatedPrices["web-essential"].annually
-                      : updatedPrices["web-essential"].triennially
+                      ? updatedPrices["zoho-crm-standard"].annually
+                      : updatedPrices["zoho-crm-standard"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-essential?billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-standard?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
@@ -332,16 +332,16 @@ function HostingPlans() {
                 </EachPlans>
                 <EachPlans
                   productTitle="CRM Professional"
-                  productMoto="Enhanced rich-features for growing businesses and organizations."
+                  productMoto="Maximize growth and profit with Zoho CRM Professional."
                   price={
                     billingCycle === "monthly"
-                      ? updatedPrices["web-plus"].monthly
+                      ? updatedPrices["zoho-crm-professional"].monthly
                       : billingCycle === "annually"
-                      ? updatedPrices["web-plus"].annually
-                      : updatedPrices["web-plus"].triennially
+                      ? updatedPrices["zoho-crm-professional"].annually
+                      : updatedPrices["zoho-crm-professional"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-plus?billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-professional?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
@@ -379,17 +379,17 @@ function HostingPlans() {
                 </EachPlans>
                 <EachPlans
                   productTitle="CRM Enterprise"
-                  productMoto="Advanced tools for ambitious entrepreneurs for their success."
+                  productMoto="Boost efficiency and growth with Zoho CRM Enterprise."
                   featured={true}
                   price={
                     billingCycle === "monthly"
-                      ? updatedPrices["web-pro"].monthly
+                      ? updatedPrices["zoho-crm-enterprise"].monthly
                       : billingCycle === "annually"
-                      ? updatedPrices["web-pro"].annually
-                      : updatedPrices["web-pro"].triennially
+                      ? updatedPrices["zoho-crm-enterprise"].annually
+                      : updatedPrices["zoho-crm-enterprise"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-pro?billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-enterprise?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
@@ -427,16 +427,16 @@ function HostingPlans() {
                 </EachPlans>
                 <EachPlans
                   productTitle="CRM Ultimate"
-                  productMoto="Unparalleled performance and unlimited resources for power users."
+                  productMoto="Achieve peak potential with Zoho CRM Ultimate."
                   price={
                     billingCycle === "monthly"
-                      ? updatedPrices["web-ultimate"].monthly
+                      ? updatedPrices["zoho-crm-ultimate"].monthly
                       : billingCycle === "annually"
-                      ? updatedPrices["web-ultimate"].annually
-                      : updatedPrices["web-ultimate"].triennially
+                      ? updatedPrices["zoho-crm-ultimate"].annually
+                      : updatedPrices["zoho-crm-ultimate"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/web-hosting/web-ultimate?billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-ultimate?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"

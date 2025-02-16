@@ -4,63 +4,80 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
+import Link from "next/link";
 function DomainNames() {
   const domains = [
     {
-      desc: "Establish credibility with widely recognized domain names.",
-      price: "1,499 ",
+      desc: "Get the highly reputed name",
+      price: "1,799",
       img: "images/domains/com.svg",
-      renew: "*Renews at Rs.1,499/year",
-      was: "was Rs. 1,699/ yr",
+      renew: "*Renews at Rs.1,799/year",
+      was: "was Rs. 1,899/ yr",
+      width: 150,
+      height: 50,
     },
     {
-      desc: "Highlight your technology project using .cloud.",
-      price: "1,499 ",
-      img: "images/domains/cloud.svg",
-      renew: "*Renews at Rs.1,499/year",
-      was: "was Rs. 1,699/ yr",
+      desc: "Get the highly reputed name",
+      price: "2,099",
+      img: "images/domains/net.png",
+      renew: "*Renews at Rs.2,099/year",
+      was: "was Rs. 2,299/ yr",
+      width: 125,
+      height: 50,
     },
     {
-      desc: "Launch your online store and start selling with a .shop domain.",
-      price: "1,499",
-      img: "images/domains/shop.svg",
-      renew: "*Renews at Rs.1,499/year",
-      was: "was Rs. 1,699/ yr",
+      desc: "Get the highly reputed name",
+      price: "1,799",
+      img: "images/domains/org.webp",
+      renew: "*Renews at Rs.1,799/year",
+      was: "was Rs. 2,000/ yr",
+      width: 75,
+      height: 50,
     },
     {
       desc: "Showcase your expertise and professionalism with a .pro domain.",
-      price: "1,499 ",
-      img: "images/domains/pro.svg",
-      renew: "*Renews at Rs.1,499/year",
-      was: "was Rs. 1,699/ yr",
+      price: "300",
+      img: "images/domains/xyz.png",
+      renew: "*Renews at Rs.1999/year",
+      was: "was Rs. 400/ yr",
+      width: 100,
+      height: 50,
     },
     {
       desc: "Secure a .io domain to elevate your tech website’s presence.",
-      price: "1,499 ",
-      img: "images/domains/io.svg",
-      renew: "*Renews at Rs.1,499/year",
-      was: "was Rs. 1,699/ yr",
+      price: "799",
+      img: "images/domains/biz.svg",
+      renew: "*Renews at Rs.2250/year",
+      was: "was Rs. 999/ yr",
+      width: 100,
+      height: 50,
     },
     {
       desc: "Stand out with the distinctive .icu domain extension.",
-      price: "1,499 ",
-      img: "images/domains/icu.svg",
-      renew: "*Renews at Rs.1,499/year",
-      was: "was Rs. 1,699/ yr",
+      price: "799",
+      img: "images/domains/info.avif",
+      renew: "*Renews at Rs.3500/year",
+      was: "was Rs. 999/ yr",
+      width: 100,
+      height: 50,
     },
     {
       desc: "Build a resourceful and engaging website with a .info domain.",
-      price: "1,499 ",
-      img: "images/domains/info.svg",
-      renew: "*Renews at Rs.1,499/year",
-      was: "was Rs. 1,699/ yr",
+      price: "1,275",
+      img: "images/domains/me.avif",
+      renew: "*Renews at Rs.2,499/year",
+      was: "was Rs. 1,499/ yr",
+      width: 75,
+      height: 50,
     },
     {
       desc: "A versatile and universal alternative to .com.",
-      price: "1,499",
-      img: "images/domains/online.svg",
-      renew: "*Renews at Rs.1,499/year",
-      was: "was Rs. 1,699/ yr",
+      price: "1,199",
+      img: "images/domains/in.svg",
+      renew: "*Renews at Rs.1,199/year",
+      was: "was Rs. 1,499/ yr",
+      width: 75,
+      height: 50,
     },
   ];
   return (
@@ -94,8 +111,8 @@ function DomainNames() {
                 <Image
                   src={`/${domain.img}`}
                   alt={domain.name}
-                  width={135}
-                  height={50}
+                  width={domain.width}
+                  height={domain.height}
                   className="mb-4"
                 />
                 <div className="">
@@ -135,14 +152,15 @@ function DomainNames() {
                   >
                     {domain.was}
                   </p>
-                  <button
+                  <Link
+                    href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     className={
                       "flex items-center justify-center bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white font-[700] text-sm leading-4 py-3 px-4 mt-4 rounded-md hover:scale-[1.03] duration-300 transition-all ease-in-out w-full " +
                       dmsansfont
                     }
                   >
                     <span>Add to cart</span>
-                  </button>
+                  </Link>
                   <p
                     className={
                       "text-center text-[#707070] font-[400] text-xs leading-6 mt-2 pb-2 " +

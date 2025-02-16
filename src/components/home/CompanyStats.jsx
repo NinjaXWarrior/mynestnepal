@@ -3,6 +3,7 @@ import { MessageCircle } from "lucide-react";
 import Image from "next/image";
 import React from "react";
 import { dmsansfont } from "../font/dmsans";
+import Link from "next/link";
 
 const CompanyStats = () => {
   return (
@@ -16,16 +17,19 @@ const CompanyStats = () => {
         <div className="text-2xl text-white font-[400]">Hosting</div>
         <div className="text-3xl font-bold text-white">15,000+ Clients</div>
         <div className="text-3xl font-bold text-white">10,000+ Websites</div>
-        <div className="text-base font-[400] text-white">We’re only missing yours!</div>
+        <div className="text-base font-[400] text-white">
+          We’re only missing yours!
+        </div>
         <div className="bg-gradient-to-r from-transparent via-[#fff] to-transparent min-h-[1px] w-full max-w-[200px] mt-2"></div>
-        <div
+        <Link
+          href="tel:+977-9815-1111-99"
           className={cn(
             "bg-white flex items-center justify-center gap-1 px-5 py-3 rounded-md text-[#1818B3] hover:translate-x-2 transition-all ease-in-out duration-300 mt-2"
           )}
         >
           <MessageCircle size={18} />
           Talk to an expert
-        </div>
+        </Link>
       </div>
       <div className="absolute bottom-0 right-0 invisible md:visible">
         <Image src={"/images/stats/brl.png"} width={150} height={150} />

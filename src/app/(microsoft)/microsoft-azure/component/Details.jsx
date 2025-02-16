@@ -3,7 +3,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 
-function optimize() {
+function Details() {
   return (
     <div className="container mt-8">
       <div className="my-16">
@@ -40,11 +40,7 @@ function optimize() {
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2  items-center mb-12 ">
         <div className=" ml-2 md:ml-10 container">
-          <p
-            className={
-              " font-medium text-xl text-[#1818B3]  " + poppinsfont
-            }
-          >
+          <p className={" font-medium text-xl text-[#1818B3]  " + poppinsfont}>
             Optimized Hosting
           </p>
           <h1
@@ -86,7 +82,12 @@ function optimize() {
             </li>
           </ul>
           <div className="mt-4">
-            <button className={"border-2 border-black px-16 py-2  font-semibold hover:bg-black hover:text-white duration-300 ease-in-out transition-all "+ dmsansfont}>
+            <button
+              className={
+                "border-2 border-black px-16 py-2  font-semibold hover:bg-black hover:text-white duration-300 ease-in-out transition-all " +
+                dmsansfont
+              }
+            >
               Get Started
             </button>
           </div>
@@ -110,7 +111,7 @@ function optimize() {
           />
         </div>
         <div className="ml-10 font-dmsans">
-          <p className={"font-medium text-xl text-[#1818B3] "+ poppinsfont}>
+          <p className={"font-medium text-xl text-[#1818B3] " + poppinsfont}>
             Optimized Hosting
           </p>
           <h1 className="text-4xl  font-poppins py-2 pb-3 font-[700] max-w-[500px]">
@@ -139,7 +140,12 @@ function optimize() {
             </li>
           </ul>
           <div className="mt-4">
-            <button className={"border-2 border-black px-16 py-2 ml-1 font-semibold hover:bg-black hover:text-white duration-300 ease-in-out transition-all "+ dmsansfont}>
+            <button
+              className={
+                "border-2 border-black px-16 py-2 ml-1 font-semibold hover:bg-black hover:text-white duration-300 ease-in-out transition-all " +
+                dmsansfont
+              }
+            >
               Get Started
             </button>
           </div>
@@ -149,4 +155,4 @@ function optimize() {
   );
 }
 
-export default optimize;
+export default Details;

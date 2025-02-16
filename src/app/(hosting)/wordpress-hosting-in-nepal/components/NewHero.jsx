@@ -21,12 +21,12 @@ function Page() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 container my-12 w-full">
+      <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 container my-3 w-full">
         <div className="grid w-full lg:col-span-7 xl:grid-cols-2 bg-gradient-to-tl from-[#FFFFFF] via-[#F3F8FC] to-[#F6FBFF] rounded-lg">
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-lg  ">
-                <span className="text-gradient">
+                <span className="wordpress-hosting-text-gradient">
                   Wordpress Hosting in Nepal
                 </span>
               </span>
@@ -37,8 +37,10 @@ function Page() {
                 montserratfont
               }
             >
-              <span className="text-gradient">WordPress hosting</span> for
-              Seamless Performance
+              <span className="wordpress-hosting-text-gradient">
+                WordPress Hosting
+              </span>{" "}
+              for Seamless Performance
             </h1>
             <p
               className={
@@ -46,8 +48,10 @@ function Page() {
                 dmsansfont
               }
             >
-              High-performance NVMe-SSD, robust security, scalable solutions,
-              and 24/7 WordPress support.
+              Enhance your WordPress website's performance and reliability
+              effortlessly with our speed, secure, and scalable hosting
+              solutions, custom-designed to meet your needs for speed and
+              dependability.
             </p>
             <ul
               className={
@@ -56,43 +60,43 @@ function Page() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  High Performance & Speed
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/wordpress/whic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  Optimized for WordPress
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex  gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  99% Uptime
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  24/7 Expert Support
                 </li>
               </div>
             </ul>
@@ -146,11 +150,11 @@ function Page() {
               </p>
               <h2
                 className={
-                  "font-[600] w-2/3 tracking-wide text-2xl leading-8 mb-2 " +
+                  "font-[600] max-w-[200px] tracking-wide text-2xl leading-8 mb-2 " +
                   poppinsfont
                 }
               >
-                Available only at Rs. 1,099 /mo
+                Starting at only Rs. 120 /mo
               </h2>
               <Link
                 href="#plans"
@@ -184,6 +188,7 @@ function Page() {
                 <div>
                   {" "}
                   <button
+                    onClick={() => setIsModalOpen(true)}
                     className={
                       "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
                       dmsansfont

@@ -22,8 +22,8 @@ function Page() {
         setActiveTab={setActiveTab}
       />
       <div>
-        <div className="grid xl:grid-cols-10 grid-cols-1 gap-6 container my-12 w-full">
-          <div className="bg-gradient-to-b from-[#2626C0] to-[#6060E1] text-white p-6 flex flex-col justify-center w-full xl:col-span-3 rounded-lg">
+        <div className="grid xl:grid-cols-11 grid-cols-1 gap-6 container my-3 w-full">
+          <div className="bg-gradient-to-b from-[#2626C0] to-[#6060E1] text-white p-6 flex flex-col justify-center w-full xl:col-span-4 rounded-lg">
             <p className={"pb-4 text-xs leading-4 font-medium " + poppinsfont}>
               <span className="bg-[#FFFFFF1A] px-3 py-2 rounded-md">
                 Business Hosting
@@ -43,8 +43,9 @@ function Page() {
                 dmsansfont
               }
             >
-              White-label reseller solutions, scalable plans, advanced security,
-              and 24/7 expert support for your business.
+              Enhance Workflow Efficiency: Google Workspace Hosting Solutions
+              for Seamless Collaboration and Productivity Boost in Every
+              Business.
             </p>
             <ul
               className={
@@ -53,43 +54,43 @@ function Page() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/business/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/business/bhic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  White Labeled Solutions
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/business/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/business/bhic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  100%Support Guarantee
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/business/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/business/bhic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  Scalable Hosting Plans
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/business/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/business/bhic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  Advanced Security
                 </li>
               </div>
             </ul>

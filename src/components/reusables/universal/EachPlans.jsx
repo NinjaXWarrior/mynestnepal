@@ -94,7 +94,10 @@ function EachPlans({
           className={`px-5 pb-5 flex flex-col items-start w-full h-full rounded-[4px] `}
         >
           <div
-            className={"text-sm py-3 text-[#393939] font-light" + dmsansfont}
+            className={
+              "text-[14.5px] py-3 text-[#393939] font-light leading-6 " +
+              dmsansfont
+            }
           >
             {productMoto}
           </div>

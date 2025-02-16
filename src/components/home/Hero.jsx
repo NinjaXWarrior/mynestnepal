@@ -1,41 +1,23 @@
 "use client";
 
 import Image from "next/image";
-import Script from "next/script";
-import React, { use, useEffect, useRef } from "react";
-import { sourceserifprofont } from "../font/sourceserifpro";
+import React from "react";
 import { poppinsfont } from "../font/poppins";
-// import Ticker from "../reusables/Ticker";
 import Link from "next/link";
 import TrustedBy from "./TrustedBy";
-// import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
 import dynamic from "next/dynamic";
 import { montserratfont } from "../font/montserrat";
 import { dmsansfont } from "../font/dmsans";
+import { cn } from "@/lib/utils";
 
 const Modal = dynamic(() => import("@/components/reusables/Modal"), {
   ssr: false,
 });
 
-const Ticker = dynamic(() => import("../reusables/Ticker"), {
-  ssr: false,
-});
-
 const Hero = () => {
-  const [domain, setDomain] = React.useState("");
-  const [actionQuery, setActionQuery] = React.useState("");
   const [isModalOpen, setIsModalOpen] = React.useState(false);
   const [activeTab, setActiveTab] = React.useState("web-hosting");
-
-  useEffect(() => {
-    return setActionQuery(
-      "https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query=" +
-        domain
-    );
-  }, [domain]);
-
-  // const reference = useRef(null);
 
   return (
     <div>
@@ -45,12 +27,9 @@ const Hero = () => {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <section
-        // ref={reference}
-        class="text-[#424B57] bg-gradient-to-r from-[#1818B3] to-[#1818B3] relative"
-      >
+      <section class="text-[#424B57] bg-gradient-to-r from-[#1818B3] to-[#1818B3] relative">
         <div className="px-8 lg:px-16 pt-14 lg:py-0 relative">
-          <div className="absolute bottom-0 left-[50%] -translate-x-[50%]">
+          <div className="absolute hidden md:block bottom-0 left-[50%] -translate-x-[50%]">
             <Image
               src={"/images/hero/hero_lines.svg"}
               width={700}
@@ -94,8 +73,13 @@ const Hero = () => {
                   montserratfont
                 }
               >
-                Faster, Secure & Powerful Web Hosting Services
+                Scale the Summit of Hosting Excellence with Nest Nepal
               </h1>
+              <div className={cn("text-white text-sm leading-6 max-w-lg", montserratfont)}>
+                Enjoy faster page load times, bulletproof security and 24/7
+                friendly support. Join over 50,000+ customers who rely on us for
+                a robust online foundation.
+              </div>
               <div
                 className={`flex flex-col text-white ${poppinsfont} font-[400] text-[14.5px] gap-4 mt-3`}
               >
@@ -113,23 +97,7 @@ const Hero = () => {
                     width={15}
                     height={15}
                   />
-                  Install WordPress in 1-click
-                </div>
-                <div className="flex items-center justify-start gap-2">
-                  <Image
-                    src={"/images/global/check.png"}
-                    width={15}
-                    height={15}
-                  />
                   24/7 Customer support
-                </div>
-                <div className="flex items-center justify-start gap-2">
-                  <Image
-                    src={"/images/global/check.png"}
-                    width={15}
-                    height={15}
-                  />
-                  Seamless Performance
                 </div>
               </div>
               <div
@@ -141,17 +109,25 @@ const Hero = () => {
                 </span>{" "}
                 per month
               </div>
-              <div className="flex items-center justify-start gap-5 mt-3">
-                <div
-                  className={`bg-white text-black px-8 py-3 ${poppinsfont} font-[500] text-[14.5px] border border-transparent`}
+              <div className="flex items-center justify-start gap-6 mt-3">
+                <Link
+                  href={"/web-hosting"}
+                  className={`bg-white text-black px-8 py-3 ${poppinsfont} font-[500] text-[14.5px] border border-transparent hover:scale-[1.03] transition-all ease-in-out duration-300 rounded-md`}
                 >
-                  Get Started
-                </div>
-                <div
-                  className={`bg-transparent text-white px-8 py-3 ${poppinsfont} font-[500] text-[14.5px] border border-white`}
+                  Buy Now
+                </Link>
+                <button
+                  onClick={() => setIsModalOpen(true)}
+                  className={
+                    "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    dmsansfont
+                  }
                 >
-                  Learn More
-                </div>
+                  Get a quotation
+                  <span className="">
+                    <MoveUpRight size={14} />
+                  </span>
+                </button>
               </div>
             </div>
             <div className="hidden xl:flex w-full items-end justify-center xl:col-span-4">
@@ -166,92 +142,6 @@ const Hero = () => {
             </div>
           </div>
         </div>
-
-
-        {/* <div className="relative mt-[60px] flex items-center justify-center w-full z-[2]">
-          <div className="absolute h-[2px] w-full bg-[#E3E3E3] z-[1]"></div>
-          <div className="z-[2] bg-white text-black rounded-xl px-[24px] md:px-[56px] py-[40px] shadow border-[rgba(0,168,112,0.1)] border flex flex-col items-center w-full md:w-[75%] xl:w-[60%] max-w-[1000px]">
-            <div className="flex w-full">
-              <form method="post" action={actionQuery} className="flex w-full">
-                <div className="flex relative w-full">
-                  <span className="absolute -top-[5px] md:-top-[10px] left-6 bg-white px-2 text-[10px] md:text-[14px] text-[#1C3796]">
-                    Search for your next Brand
-                  </span>
-                  <input
-                    onChange={(e) => setDomain(e.target.value)}
-                    type="text"
-                    placeholder="eg. yourbusinessname"
-                    className="border border-[#E3E3E3] w-full me-6 px-5 outline-none rounded-xl focus-within:border-2 transition-all duration-200 ease-in-out"
-                    required
-                    aria-label="Search for your next Brand"
-                  />
-                </div>
-
-                <button className="bg-primaryBlue text-white rounded-[16px] w-[168px] h-[52px] transition-all duration-200 ease-in-out hover:bg-secondaryBlue">
-                  Search
-                </button>
-              </form>
-            </div>
-            <div class="mt-5 flex flex-row flex-wrap text-[#5F5F5F] w-full items-center justify-center">
-              <div className="flex items-center justify-center basis-1/3 md:basis-1/4">
-                <p class="font-bold leading-loose">
-                  .com
-                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    Rs.1,799
-                    <Script
-                      strategy="lazyOnload"
-                      type="text/javascript"
-                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.com&type=register&regperiod=1&format=1"
-                      defer
-                    ></Script>
-                  </span>
-                </p>
-              </div>
-              <div className="flex items-center justify-center basis-1/3 md:basis-1/4">
-                <p class="font-bold leading-loose">
-                  .net
-                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    Rs.2,099
-                    <Script
-                      strategy="lazyOnload"
-                      type="text/javascript"
-                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.net&type=register&regperiod=1&format=1"
-                      defer
-                    ></Script>
-                  </span>
-                </p>
-              </div>
-              <div className="flex items-center justify-center basis-1/3 md:basis-1/4">
-                <p class="font-bold leading-loose">
-                  .org
-                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    Rs.1,799
-                    <Script
-                      strategy="lazyOnload"
-                      type="text/javascript"
-                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.org&type=register&regperiod=1&format=1"
-                      defer
-                    ></Script>
-                  </span>
-                </p>
-              </div>
-              <div className="flex items-center justify-center basis-1/3 md:basis-1/4 mt-4 md:mt-0">
-                <p class="font-bold leading-loose">
-                  .xyz
-                  <span class="ml-2 text-[14] align-bottom text-sm font-light">
-                    Rs.300
-                    <Script
-                      strategy="lazyOnload"
-                      type="text/javascript"
-                      src="https://myaccount.nestwebhost.com/feeds/domainprice.php?tld=.xyz&type=register&regperiod=1&format=1"
-                      defer
-                    ></Script>
-                  </span>
-                </p>
-              </div>
-            </div>
-          </div>
-        </div> */}
       </section>
       <TrustedBy />
     </div>

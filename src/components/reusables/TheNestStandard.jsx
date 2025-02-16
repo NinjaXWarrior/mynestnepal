@@ -2,8 +2,9 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
+import Link from "next/link";
 
-function NestStandard() {
+function TheNestStandard() {
   return (
     <div className="container">
       <div className="grid grid-cols-1 md:grid-cols-2 bg-gradient-to-r from-[#FAFDFF] to-[#F5F5FF] p-14 rounded-md">
@@ -36,14 +37,15 @@ function NestStandard() {
           </p>
 
           <div className="mt-6">
-            <button
+            <Link
+              href={"tel:+977-9815-1111-99"}
               className={
                 "bg-black text-white px-6 py-3 text-sm font-medium leading-5 tracking-wider rounded-sm hover:scale-[1.03] transition-all duration-300 ease-in-out " +
                 poppinsfont
               }
             >
               Contact Now
-            </button>
+            </Link>
           </div>
         </div>
         <div
@@ -93,4 +95,4 @@ function NestStandard() {
   );
 }
 
-export default NestStandard;
+export default TheNestStandard;

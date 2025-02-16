@@ -1,27 +1,16 @@
-import Benefits from "./components/Benefits";
-import BenefitsOfReseller from "./components/BenefitsOfReseller";
 import FAQS from "./components/FAQS";
-import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
 import NewHero from "./components/NewHero";
 
-import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import AfterHero from "@/components/reusables/AfterHero";
-import DomainSearch from "@/components/home/DomainSearch";
-import RightLeft from "@/components/reusables/universal/RightLeft";
-import LeftRight from "@/components/reusables/universal/LeftRight";
-import StartJourney from "@/components/StartJourney";
-import BenefitsHeader from "./components/BenefitsHeader";
 import Comparision from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 
-import Chat from "@/components/reusables/Chat";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
-import Neststandard from "@/components/reusables/Neststandard";
+import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Plan from "./components/Plan";
 import Testimonials from "@/components/home/Testimonials";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
@@ -56,50 +45,18 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      {/* <Hero /> */}
       <NewHero />
       <Star />
       <HostingPlans />
-      <Chat />
-      {/* <Scroll /> */}
+      <Testimonials />
+      <CustomizedSolution />
       <Comparision />
       <Plan />
-      <Neststandard />
+      <TheNestStandard />
       <Workspace />
       <Guarantee />
       <WebHostingBenefit title={"Benefits of Reseller Hosting"} />
-      <Testimonials />
       <Why />
-      {/* <AfterHero />
-      <HostingPlans />
-      <BenefitsOfReseller />
-      <WeLoveHelping />
-      <Comparision /> */}
-      {/* <div id="whynest">
-        <BenefitsHeader />
-        <RightLeft
-          title="Take Control: Set Your Own Prices for Your Business."
-          des="While many reseller programs focus on commission rates, ours stands out from the crowd. Enjoy the flexibility to establish your own profit margins, setting you apart from the rest in the realm of reselling opportunities. and eliminating the risk of resource contention from other users."
-          link="#plans"
-          buttonName="Get Started"
-          image="/images/reseller-hosting/lr1.png"
-          alt="Your Online Store powered by Cloud."
-          // iconsrc="/images/reseller-hosting/rli1.png"
-        />
-      </div> */}
-      {/* <LeftRight
-        title="Build a Unique Identity with White-Label Reseller Hosting"
-        des="Make Your Mark in the Digital World by Offering Customized Hosting Solutions Branded with Your Name, Building Trust and Standing Out in Your Industry."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/reseller-hosting/lr2.png"
-        alt="Concentrate on business growth with the effortless management features offered by reseller hosting. Streamline your operations and focus on expansion with our user-friendly hosting solutions."
-        // iconsrc="/images/reseller-hosting/rli2.png"
-      /> */}
-      {/* <DomainSearch />
-      <Benefits />
-      <PeoplesChoice />
-      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

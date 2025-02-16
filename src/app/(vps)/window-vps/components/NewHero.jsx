@@ -21,79 +21,77 @@ function NewHero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container ">
-        <div className=" bg-[url('/images/windows/backgroundss.png')] bg-cover h-[550px]  grid lg:grid-cols-2 relative mt-8  ">
-          <div className="grid w-full pl-6 ">
+      <div className="container my-3">
+        <div className="bg-[url('/images/windows/backgroundss.png')] bg-cover bg-center grid lg:grid-cols-2 relative overflow-hidden rounded-lg px-10 py-10">
+          <div className="grid w-full">
             <div className="flex flex-col justify-center ">
-              <div className="py-6">
-                <p className={" font-[500] text-xs  " + poppinsfont}>
-                  <span className=" text-white bg-[#FFFFFF1A] px-3 py-2 rounded-md  ">
-                    Windows VPS
-                  </span>
-                </p>
-              </div>
+              <p className={"pb-5 font-[500] text-xs " + poppinsfont}>
+                <span className="text-white bg-[#FFFFFF1A] px-3 py-2 rounded-md">
+                  BEST WINDOWS VPS HOSTING
+                </span>
+              </p>
               <h1
                 className={
-                  "text-3xl md:text-[38.4px] tracking-wider font-bold  leading-[48px] text-white  xl:max-w-md " +
+                  "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] text-white max-w-xl " +
                   montserratfont
                 }
               >
-                Command your Digital Realm with Windows VPS
+                Command Your Digital Realm with Windows VPS Solutions.
               </h1>
 
               <p
                 className={
-                  " leading-7 text-white tracking-wider  pt-[18px] text-sm  pb-2 xl:max-w-lg " +
+                  "text-white leading-7 text-base pt-[18px] lg:max-w-xl " +
                   dmsansfont
                 }
               >
-                Secure Nepal data centers, SSD storage, DDoS protection, 99.99%
-                uptime, and 24/7 support.
+                Empower Your Digital Journey by Leveraging the Versatility and
+                Control Offered by Our Comprehensive Windows VPS Solutions.
               </p>
               <ul
                 className={
-                  "flex gap-x-8 text-[15px] leading-5 tracking-wider text-white pt-6 pb-5 md:max-w-2xl " +
+                  "flex gap-x-8 text-[15px] leading-5 tracking-wider text-white pt-6 pb-5 lg:max-w-2xl " +
                   dmsansfont
                 }
               >
                 <div className="flex flex-col gap-6">
-                  <li className="flex  gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/email.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic1.svg"
                       alt="Email Archiving"
                     />
-                    Email Archiving
+                    Get Blazing Fast Performance
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/effortless.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic2.svg"
                       alt="Effortless Migration"
                     />
-                    Effortless Migration
+                    Witness the power of Hosting
                   </li>
                 </div>
                 <div className="flex flex-col gap-6">
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/fort.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic3.svg"
                       alt="Fortified"
                     />
-                    Fortified
+                    99% Uptime Guarantee
                   </li>
-                  <li className="flex gap-x-1">
+                  <li className="flex gap-x-1.5 items-center">
                     <Image
-                      width={18}
-                      height={18}
-                      src="/images/business/brand.svg"
+                      width={24}
+                      height={24}
+                      src="/images/vps/ivic4.svg"
                       alt="Branded Email"
                     />
-                    Branded Email
+                    24/7 Expert Support
                   </li>
                 </div>
               </ul>
@@ -102,7 +100,7 @@ function NewHero() {
                 <Link
                   href="#plans"
                   className={
-                    "bg-[#FFFFFF] text-[#1818B3] text-[14.5px]  lg:text-nowrap font-[500]  leading-5 py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "bg-white text-[#1818B3] lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
@@ -112,7 +110,7 @@ function NewHero() {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "text-[#FFFFFF] tracking-wider text-[14.5px] md:text-nowrap  flex items-center  gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >

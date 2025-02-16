@@ -1,26 +1,17 @@
-import Hero from "./components/Hero";
 import FAQS from "./components/FAQS";
-import WhatWeDo from "./components/WhatWeDo";
 import BestPlan from "./components/BestPlan";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import OtherSimilar from "./components/OtherSimilar";
 import WebHostingInNepal from "./components/WebHostingInNepal";
-import CustomerHappiness from "./components/CustomerHappiness";
 
-import DomainSearch from "@/components/home/DomainSearch";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
 import Testimonials from "@/components/home/Testimonials";
-import Chat from "@/components/reusables/Chat";
-import Guarantee from "@/components/reusables/Guarantee";
-import Neststandard from "@/components/reusables/Neststandard";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
+import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Plan from "./components/Plan";
 
-import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Workspace from "./components/Workspace";
@@ -53,28 +44,17 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      {/* <Hero /> */}
       <NewHero />
       <Star />
       <BestPlan />
       <WebHostingInNepal />
-      <Chat />
+      <CustomizedSolution />
 
       <Testimonials />
-      <Plan />
-      <Neststandard />
+      {/* <Plan /> */}
+      <TheNestStandard />
       <Workspace />
-      {/* <Guarantee /> */}
-      {/* <WebHostingBenefit title={"Benefits of WordPress Hosting"} /> */}
       <Why />
-      {/* <CustomerHappiness />
-      <WhatWeDo />
-      <BestPlan />
-      <WebHostingInNepal />
-      <DomainSearch />
-      <OtherSimilar />
-      <PeoplesChoice />
-      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>
