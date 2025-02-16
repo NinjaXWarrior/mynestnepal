@@ -214,7 +214,10 @@ function HostingPlans() {
               id="plans"
             >
               Choose your{" "}
-              <span className="text-gradient">eCommerce Hosting</span> plan !
+              <span className="ecom-hosting-text-gradient">
+                eCommerce Hosting
+              </span>{" "}
+              plan !
             </h2>
             <div
               class={

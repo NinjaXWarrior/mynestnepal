@@ -26,7 +26,7 @@ function NewHero() {
             <div className="flex flex-col justify-center ">
               <p className={"pb-5 font-medium text-xs " + poppinsfont}>
                 <span className="text-white bg-[#FFFFFF1A] px-3 py-2 rounded-md">
-                  Nepal VPS
+                  NEPAL BASED VPS HOSTING
                 </span>
               </p>
               <h1
@@ -35,7 +35,7 @@ function NewHero() {
                   montserratfont
                 }
               >
-                Fast and Scalable VPS Hosting Powered in Nepal
+                Get VPS whose hardware is located in Nepal.
               </h1>
 
               <p
@@ -44,8 +44,8 @@ function NewHero() {
                   dmsansfont
                 }
               >
-                Lightning-fast NVMe SSD, powerful Nepal VPS, scalable solutions,
-                and full root access.
+                Fast, secure, and scalable hosting solutions tailored to elevate
+                your WordPress website's performance and reliability seamlessly.
               </p>
               <ul
                 className={

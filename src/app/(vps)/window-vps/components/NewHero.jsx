@@ -27,7 +27,7 @@ function NewHero() {
             <div className="flex flex-col justify-center ">
               <p className={"pb-5 font-[500] text-xs " + poppinsfont}>
                 <span className="text-white bg-[#FFFFFF1A] px-3 py-2 rounded-md">
-                  Windows VPS
+                  BEST WINDOWS VPS HOSTING
                 </span>
               </p>
               <h1
@@ -36,7 +36,7 @@ function NewHero() {
                   montserratfont
                 }
               >
-                Command your Digital Realm with Windows VPS
+                Command Your Digital Realm with Windows VPS Solutions.
               </h1>
 
               <p
@@ -45,8 +45,8 @@ function NewHero() {
                   dmsansfont
                 }
               >
-                Secure Nepal data centers, SSD storage, DDoS protection, 99.99%
-                uptime, and 24/7 support.
+                Empower Your Digital Journey by Leveraging the Versatility and
+                Control Offered by Our Comprehensive Windows VPS Solutions.
               </p>
               <ul
                 className={

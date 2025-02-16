@@ -40,8 +40,8 @@ function NewHero() {
                 montserratfont
               }
             >
-              Enhance your <span className="text-[#9ABD57]"> NodeJS </span>
-              Hosting Experience
+              <span className="text-[#9ABD57]">Node.js Hosting </span>
+              for Performance & Security
             </h1>
             <p
               className={
@@ -49,8 +49,8 @@ function NewHero() {
                 dmsansfont
               }
             >
-              Optimized for Node.js, scalable resources, advanced security, and
-              seamless npm, Git, and monitoring integration.
+              Get blazing-fast Node.js hosting for scalable web apps. Expert
+              support, optimized environments, and seamless deployment.
             </p>
             <ul
               className={

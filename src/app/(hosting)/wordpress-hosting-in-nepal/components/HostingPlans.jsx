@@ -42,7 +42,7 @@ function HostingPlans() {
       monthly: 0,
       annually: 0,
       triennially: 0,
-    }
+    },
   });
 
   var settings = {
@@ -204,7 +204,10 @@ function HostingPlans() {
               id="plans"
             >
               Choose your{" "}
-              <span className="text-gradient">Wordpress Hosting</span> plan !
+              <span className="wordpress-hosting-text-gradient">
+                Wordpress Hosting
+              </span>{" "}
+              plan !
             </h2>
             <div
               class={
@@ -494,7 +497,6 @@ function HostingPlans() {
               </Slider>
             </SliderWrap>
           </div>
-
         </div>
       </section>
     </>

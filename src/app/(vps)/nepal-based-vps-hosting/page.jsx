@@ -5,7 +5,7 @@ import SEOSchema from "./components/SEOSchema";
 
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-import NewHero from "./components/NewHero"
+import NewHero from "./components/NewHero";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Guarantee from "@/components/reusables/Guarantee";
@@ -15,8 +15,6 @@ import Why from "@/components/reusables/Why";
 import Plan from "./components/Plan";
 import Workspaces from "./components/Workspace";
 import Testimonials from "@/components/home/Testimonials";
-import Choose from "../../../components/reusables/Choose";
-
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,10 +47,9 @@ export default async function page() {
       <NewHero />
       <Star />
       <HostingPlans />
+      <Testimonials />
       <CustomizedSolution />
       <Plan />
-      <Testimonials />
-      <Choose />
       <TheNestStandard />
       <Workspaces />
       <Guarantee />

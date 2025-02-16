@@ -27,7 +27,9 @@ function Page() {
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md  ">
-                <span className="domain-text-gradient">Web Hosting in Nepal</span>
+                <span className="web-hosting-text-gradient">
+                  Web Hosting in Nepal
+                </span>
               </span>
             </p>
             <h1
@@ -37,7 +39,7 @@ function Page() {
               }
             >
               Soar High and Secure with our
-              <span className="text-gradient"> Web Hosting</span>
+              <span className="web-hosting-text-gradient"> Web Hosting</span>
             </h1>
             <p
               className={
@@ -45,8 +47,9 @@ function Page() {
                 dmsansfont
               }
             >
-              Enjoy free SSL, Lightspeed server performance, daily backups, and
-              one-click app installation for seamless hosting.
+              Experience Unmatched Website Performance and Reliability with Our
+              State-of-the-Art Hosting Solutions - Empowering Your Online
+              Presence for Success 24/7.
             </p>
             <ul
               className={
@@ -55,43 +58,43 @@ function Page() {
               }
             >
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic1.svg"
                     alt="Email Archiving"
                   />
-                  Email Archiving
+                  High Performance & Speed
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic2.svg"
                     alt="Effortless Migration"
                   />
-                  Effortless Migration
+                  Powerful Hosting
                 </li>
               </div>
               <div className="flex flex-col gap-6">
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic3.svg"
                     alt="Fortified"
                   />
-                  Fortified
+                  99% Uptime
                 </li>
-                <li className="flex gap-x-1">
+                <li className="flex gap-x-1.5 items-center">
                   <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic4.svg"
                     alt="Branded Email"
                   />
-                  Branded Email
+                  24/7 Expert Support
                 </li>
               </div>
             </ul>
@@ -145,11 +148,11 @@ function Page() {
               </p>
               <h2
                 className={
-                  "font-[600] w-2/3 tracking-wide text-2xl leading-8 mb-2 " +
+                  "font-[600] max-w-[200px] tracking-wide text-2xl leading-8 mb-2 " +
                   poppinsfont
                 }
               >
-                Available only at Rs. 1,099 /mo
+                Starting at only Rs. 90/mo
               </h2>
               <Link
                 href="#plans"

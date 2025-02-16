@@ -27,20 +27,20 @@ function NewHero() {
           <div className="flex flex-col justify-center w-full h-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="text-container px-3 py-2 rounded-md  ">
-                <span className=" text-gradient">Office 2024</span>
+                <span className="text-gradient">Microsoft Office 2024</span>
               </span>
             </p>
             <h1
               className={
-                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-xl " +
+                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-lg " +
                 montserratfont
               }
             >
-              Empower Your Business with Microsoft Office 2024
+              Boost Productivity with Office LTSC 2024
             </h1>
             <p
               className={
-                "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
+                "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-lg " +
                 dmsansfont
               }
             >

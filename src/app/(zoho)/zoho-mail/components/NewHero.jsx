@@ -36,8 +36,8 @@ function NewHero() {
                 montserratfont
               }
             >
-              Effortlessly Email Handling For Business With{" "}
-              <span className="text-[#2E6BC3]">ZOHO Mail</span>
+              Effortless Email Handling for{" "}
+              <span className="text-[#2E6BC3]">Business Success.</span>
             </h1>
             <p
               className={
@@ -45,9 +45,8 @@ function NewHero() {
                 dmsansfont
               }
             >
-              Take control with Zoho CRM and Nest Nepal: track performance,
-              automate tasks, engage customers, and make data-driven decisions
-              effortlessly.
+              Fast, secure, and scalable hosting solutions tailored to elevate
+              your WordPress website's performance and reliability seamlessly.
             </p>
             <ul
               className={

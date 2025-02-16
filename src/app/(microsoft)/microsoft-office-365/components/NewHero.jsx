@@ -44,13 +44,12 @@ function NewHero() {
             </h1>
             <p
               className={
-                "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
+                "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
                 dmsansfont
               }
             >
-              Collaborate in real-time with Teams and Office apps, access files
-              securely anywhere, protect data, and scale your Office 365 plan as
-              you grow.
+              Seamless Integration, Robust Security, 24/7 Support: Elevate
+              Productivity with Tailored Microsoft 365 Hosting Solutions Today.
             </p>
             <ul
               className={
@@ -183,15 +182,15 @@ function NewHero() {
                     dmsansfont
                   }
                 >
-                  3-year purchase required.
+                  1-year purchase required.
                 </p>
                 <h2
                   className={
-                    "font-[700] text-black w-2/3 tracking-wide text-2xl leading-8 mb-2 " +
+                    "font-[700] text-black max-w-[200px] tracking-wide text-2xl leading-8 mb-2 " +
                     poppinsfont
                   }
                 >
-                  Available only at Rs. 1,099 /mo
+                  Starting at only Rs. 349 /mo
                 </h2>
                 <Link
                   href="#plans"

@@ -11,7 +11,7 @@ function optimize() {
         des="Our Python hosting is designed for ease of use, high performance, and scalability, perfect for frameworks like Django, Flask, and FastAPI. With NVMe SSDs,  applications run faster and scale effortlessly to meet growing demands."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Reliable and Secure Hosting"
         points={[
           {
             point:
@@ -26,8 +26,8 @@ function optimize() {
               "NVMe SSD-powered servers for up to 7x faster app performance.",
           },
           {
-            point: 
-            "Easily scale your resources as your projects grow, with no downtime.",
+            point:
+              "Easily scale your resources as your projects grow, with no downtime.",
           },
         ]}
       />
@@ -38,7 +38,7 @@ function optimize() {
         des="Enjoy secure Python hosting with free SSL, regular backups, and real-time monitoring. Gain full control over your project configuration and library updates, with 24/7 support for smooth, secure operations."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Advanced Python Hosting"
         points={[
           {
             point:
@@ -53,7 +53,8 @@ function optimize() {
               "24/7 support for setup, troubleshooting, and Python-specific questions. ",
           },
           {
-            point: "High-quality infrastructure with fast load times and consistent performance.",
+            point:
+              "High-quality infrastructure with fast load times and consistent performance.",
           },
         ]}
       />

@@ -233,12 +233,12 @@ function HostingPlans() {
             </h2>
             <div
               class={
-                "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
+                "text-center text-[#424B57] font-normal text-lg max-w-[800px] mt-2 " +
                 poppinsfont
               }
             >
-              Tailored Plans to Elevate and Empower Every Aspect of Your Online
-              Presence.
+              Whether you’re just starting your business or ready to level up,
+              there is a plan for you.
             </div>
           </div>
 

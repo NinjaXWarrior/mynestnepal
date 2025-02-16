@@ -24,8 +24,8 @@ import Guarantee from "@/components/reusables/Guarantee";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Blogs from "@/components/reusables/Blogs";
-import Workspace from "./components/Workspace"
-import Plan from "./components/Plan"
+import Workspace from "./components/Workspace";
+import Plan from "./components/Plan";
 import TrustedBy from "@/components/home/TrustedBy";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -59,10 +59,10 @@ export default async function page() {
       {/* <Star /> */}
       <TrustedBy />
       <Plans />
-      <Plan />
+      {/* <Plan /> */}
       <CustomizedSolution />
       <Workspace />
-     <Blogs />
+      <Blogs />
       {/* <WebHostingBenefit title={"Benefits of Cloud Hosting"} /> */}
       <Why />
       {/* <Hero />

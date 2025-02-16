@@ -11,7 +11,7 @@ function optimize() {
         des="Zoho CRM enables smooth business operations and strong customer relations. Key features of this robust tool include task automation, interaction tracking, and lead management. At Nest Nepal, we provide Zoho CRM, customized by our developers to perform at its best for your business."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Streamline Your Business Operations"
         points={[
           {
             point:
@@ -37,7 +37,7 @@ function optimize() {
         des="With Zoho CRM features, managing customer data, tracking interactions, and analyzing performance becomes easier. From customizable dashboards to real-time analytics, Zoho CRM gives you the power to make smarter decisions and increase customer satisfaction."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Empower Your Business with Zoho CRM"
         points={[
           {
             point:

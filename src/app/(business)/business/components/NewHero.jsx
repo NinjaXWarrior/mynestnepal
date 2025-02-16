@@ -43,8 +43,9 @@ function Page() {
                 dmsansfont
               }
             >
-              White-label reseller solutions, scalable plans, advanced security,
-              and 24/7 expert support for your business.
+              Enhance Workflow Efficiency: Google Workspace Hosting Solutions
+              for Seamless Collaboration and Productivity Boost in Every
+              Business.
             </p>
             <ul
               className={

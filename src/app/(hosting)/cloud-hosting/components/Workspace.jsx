@@ -5,13 +5,13 @@ function optimize() {
   return (
     <div className="my-12">
       <LeftRight
-        title="Cloud hosting that's scalable and reliable"
+        title="Cloud hosting that's Scalable and Reliable"
         image="/images/cloud-hosting/leftright.svg"
         alt="Optimized Hosting"
         des="Experience scalable cloud hosting with high performance and reliability. Handle traffic spikes seamlessly with automatic resource scaling. Stay protected with advanced encryption, daily backups, and robust security."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Effortless Scalability and Security"
         points={[
           {
             point:
@@ -26,8 +26,7 @@ function optimize() {
               "Your data is secured with in-flight encryption, security features, and daily backups.",
           },
           {
-            point: 
-            "One-Click Installations for Cloud Applications",
+            point: "One-Click Installations for Cloud Applications",
           },
         ]}
       />
@@ -38,7 +37,7 @@ function optimize() {
         des="Supercharge your website via Next-Gen Cloud Infrastructure. Our  powerful servers ensure  minimum latency, support for high-traffic, and flexibility under any environment to grow with requirements."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Next-Gen Cloud Infrastructure"
         points={[
           {
             point:
@@ -53,7 +52,8 @@ function optimize() {
               "Capacity for high-traffic, resource-intensive applications to operate smoothly.",
           },
           {
-            point: "Flexible hosting environment that will grow with your requirements.",
+            point:
+              "Flexible hosting environment that will grow with your requirements.",
           },
         ]}
       />

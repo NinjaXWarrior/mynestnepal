@@ -29,7 +29,7 @@ function NewHero() {
                 className={"pb-5 font-medium leading-4 text-xs  " + poppinsfont}
               >
                 <span className="text-white bg-[#FFFFFF1A] px-3 py-2 rounded-md">
-                  International VPS
+                  Best International VPS Hosting
                 </span>
               </p>
               <h1
@@ -38,7 +38,7 @@ function NewHero() {
                   montserratfont
                 }
               >
-                Reliable International VPS Hosting with Nest Nepal
+                Digital Growth with Superior Hosting Solutions
               </h1>
 
               <p
@@ -47,8 +47,9 @@ function NewHero() {
                   dmsansfont
                 }
               >
-                Global reach, low latency, high-performance NVMe-SSD, scalable
-                solutions, and advanced security.
+                Experience unmatched performance, scalability, and security on
+                your journey to digital excellence with International VPS,
+                setting the stage for your online success and growth.
               </p>
               <ul
                 className={

@@ -30,7 +30,7 @@ function NewHero() {
                 className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}
               >
                 <span className="zohows-background-container px-3 py-2 rounded-md">
-                  <span className="text-[#393939]">Zoho Workplace</span>
+                  <span className="text-[#393939]">Zoho Workplace in Nepal</span>
                 </span>
               </p>
               <h1

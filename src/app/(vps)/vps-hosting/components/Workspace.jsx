@@ -11,7 +11,7 @@ function optimize() {
         des="Take your business to the next level with a hosting solution that combines blazing-fast speed, global accessibility, and unmatched scalability. Perfect for businesses aiming for peak performance."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Built for Success, Anywhere"
         points={[
           {
             point: "Fast SSD Storage for seamless and responsive performance.",
@@ -37,7 +37,7 @@ function optimize() {
         des="Empowering businesses with robust features, advanced security, and expert support to ensure you stay ahead of the competition, no matter where you are."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Powerful VPS Hosting Solutions"
         points={[
           {
             point:

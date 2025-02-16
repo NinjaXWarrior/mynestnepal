@@ -5,13 +5,13 @@ function optimize() {
   return (
     <div className="my-12">
       <LeftRight
-        title="Comprehensive Hosting Solutions for Businesses"
+        title="Comprehensive Hosting Solutions for Business"
         image="/images/business/leftright.svg"
         alt="Optimized Hosting"
         des="Nest Nepal offers Business Hosting to deliver robust, feature-rich solutions for businesses. This package includes unlimited NVMe SSD storage, free SSL, and business email accounts. It’s the perfect choice for startups and enterprises, offering seamless growth and scalability."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Tailored for Business Success"
         points={[
           {
             point:
@@ -26,8 +26,8 @@ function optimize() {
               "Flexible scaling options make it easy to grow as your business grows.",
           },
           {
-            point: 
-            "Perfect for startups and enterprises looking for speed and scalability.",
+            point:
+              "Perfect for startups and enterprises looking for speed and scalability.",
           },
         ]}
       />
@@ -38,7 +38,7 @@ function optimize() {
         des="Nest Nepal delivers the fastest, most reliable, and scalable hosting solutions for businesses. With NVMe SSD storage and high uptime, it ensures a seamless, uninterrupted website experience. It's the perfect choice for growing businesses."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Boost Your Business"
         points={[
           {
             point:
@@ -53,7 +53,8 @@ function optimize() {
               "Scalable plans that  grow with your business, adapting to your needs. ",
           },
           {
-            point: "Designed to handle traffic surges without compromising performance.",
+            point:
+              "Designed to handle traffic surges without compromising performance.",
           },
         ]}
       />

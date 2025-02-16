@@ -35,7 +35,7 @@ function optimize() {
         des="Empower your website with a hosting solution that ensures instant loading speed and maximum reliability. Scale resources according to your demands and fortify your site with advanced features."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Boosted Performance"
         points={[
           {
             point:

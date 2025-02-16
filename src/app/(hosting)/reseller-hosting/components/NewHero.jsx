@@ -8,6 +8,7 @@ import "./NewHero.css";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
 import Link from "next/link";
+import { cn } from "@/lib/utils";
 
 function Page() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -23,100 +24,108 @@ function Page() {
       />
       <div>
         <div className="grid xl:grid-cols-10 grid-cols-1 gap-6 container my-12 w-full">
-          <div className="bg-[#E7EAFF] text-black p-6 flex flex-col justify-center w-full xl:col-span-3 rounded-lg h-full">
-            <p className={"pb-4 text-xs leading-4 font-medium " + poppinsfont}>
-              <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md  ">
-                <span className="text-gradient">Reseller Hosting</span>
-              </span>
-            </p>
-            <h1
-              className={
-                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] " +
-                montserratfont
-              }
-            >
-              Your <span className="text-gradient">Brand, </span>
-              Your <span className="text-gradient">Margin !</span>
-            </h1>
-            <p
-              className={
-                "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
-                dmsansfont
-              }
-            >
-              White-label reseller solutions, scalable plans, advanced security,
-              and 24/7 expert support for your business.
-            </p>
-            <ul
-              className={
-                "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                dmsansfont
-              }
-            >
-              <div className="flex flex-col gap-6">
-                <li className="flex  gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/email.svg"
-                    alt="Email Archiving"
-                  />
-                  Email Archiving
-                </li>
-                <li className="flex gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/effortless.svg"
-                    alt="Effortless Migration"
-                  />
-                  Effortless Migration
-                </li>
+          <div className="bg-[#E7EAFF] w-full xl:col-span-3 rounded-lg h-full p-6">
+            <div className="text-black flex flex-col justify-center">
+              <div
+                className={cn(
+                  "bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md mb-4 text-xs font-medium w-fit",
+                  poppinsfont
+                )}
+              >
+                <span className="text-gradient">
+                  BEST RESELLER HOSTING IN NEPAL
+                </span>
               </div>
-              <div className="flex flex-col gap-6">
-                <li className="flex  gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/fort.svg"
-                    alt="Fortified"
-                  />
-                  Fortified
-                </li>
-                <li className="flex gap-x-1">
-                  <Image
-                    width={18}
-                    height={18}
-                    src="/images/cloud-hosting/azure/brand.svg"
-                    alt="Branded Email"
-                  />
-                  Branded Email
-                </li>
-              </div>
-            </ul>
-            <div className="flex mt-3 gap-6 ">
-              <Link
-                href="#plans"
+              <h1
                 className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium  text-[14.5px] py-3 px-6 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] " +
+                  montserratfont
+                }
+              >
+                Your <span className="text-gradient">Brand, </span>
+                Your <span className="text-gradient">Margin !</span>
+              </h1>
+              <p
+                className={
+                  "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
                   dmsansfont
                 }
               >
-                Check Plans
-              </Link>
-              <div className="flex">
-                <button
-                  onClick={() => setIsModalOpen(true)}
+                Whether you're a designer, developer, agency owner or tech
+                entrepreneur - our reseller packages give you everything you
+                need to run your very own hosting biz from the ground up.
+              </p>
+              <ul
+                className={
+                  "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                  dmsansfont
+                }
+              >
+                <div className="flex flex-col gap-6">
+                  <li className="flex  gap-x-1">
+                    <Image
+                      width={18}
+                      height={18}
+                      src="/images/cloud-hosting/azure/email.svg"
+                      alt="Email Archiving"
+                    />
+                    Email Archiving
+                  </li>
+                  <li className="flex gap-x-1">
+                    <Image
+                      width={18}
+                      height={18}
+                      src="/images/cloud-hosting/azure/effortless.svg"
+                      alt="Effortless Migration"
+                    />
+                    Effortless Migration
+                  </li>
+                </div>
+                <div className="flex flex-col gap-6">
+                  <li className="flex  gap-x-1">
+                    <Image
+                      width={18}
+                      height={18}
+                      src="/images/cloud-hosting/azure/fort.svg"
+                      alt="Fortified"
+                    />
+                    Fortified
+                  </li>
+                  <li className="flex gap-x-1">
+                    <Image
+                      width={18}
+                      height={18}
+                      src="/images/cloud-hosting/azure/brand.svg"
+                      alt="Branded Email"
+                    />
+                    Branded Email
+                  </li>
+                </div>
+              </ul>
+              <div className="flex mt-3 gap-6 ">
+                <Link
+                  href="#plans"
                   className={
-                    "text-black tracking-wider text-[14.5px] md:text-nowrap  flex items-center  gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium  text-[14.5px] py-3 px-6 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
-                  Get a quotation
-                  <span className="">
-                    <MoveUpRight size={14} />
-                  </span>
-                </button>
+                  Check Plans
+                </Link>
+                <div className="flex">
+                  <button
+                    onClick={() => setIsModalOpen(true)}
+                    className={
+                      "text-black tracking-wider text-[14.5px] md:text-nowrap  flex items-center  gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      dmsansfont
+                    }
+                  >
+                    Get a quotation
+                    <span className="">
+                      <MoveUpRight size={14} />
+                    </span>
+                  </button>
+                </div>
               </div>
             </div>
           </div>

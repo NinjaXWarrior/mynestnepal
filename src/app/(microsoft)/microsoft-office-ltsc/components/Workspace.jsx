@@ -11,7 +11,7 @@ function optimize() {
         des="Microsoft Office 2024 redefines productivity with advanced tools that streamline work processes. Whether creating documents, managing data, or collaborating with teams, Office 2024 offers all the essential features in one comprehensive suite."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Stable and Secure Long-Term Support"
         points={[
           {
             point:
@@ -38,7 +38,7 @@ function optimize() {
         des="With Office 2024's cloud-based platform, all your files and apps are readily available, ensuring you can work from any location with ease. Whether at home, in the office, or on the go, collaboration is just a click away."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Reliable and Efficient Productivity"
         points={[
           {
             point:

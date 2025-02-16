@@ -205,14 +205,15 @@ function HostingPlans() {
       <section ref={reference} class="mt-16 flex justify-between items-start">
         <div class="container mx-auto">
           <div class="mx-auto flex flex-col gap-4 items-center">
-          <h2
+            <h2
               class={
                 "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
                 poppinsfont
               }
               id="plans"
             >
-              Choose your <span className="text-gradient">Cloud Hosting</span>{" "}
+              Choose your{" "}
+              <span className="cloud-hosting-text-gradient">Cloud Hosting</span>{" "}
               plan !
             </h2>
             <div

@@ -46,9 +46,8 @@ function NewHero() {
                 dmsansfont
               }
             >
-              Google Cloud Console simplifies cloud management with real-time
-              performance tracking, easy resource scaling, built-in security,
-              and customizable dashboards.
+              Build with generative AI, deploy apps fast, and analyze data in
+              seconds—all with Google-grade security.
             </p>
             <ul
               className={

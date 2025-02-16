@@ -11,7 +11,7 @@ function optimize() {
         des="Our Node.js hosting provides pre-configured environments, Git support, and virtual environments for effortless development. Powered by NVMe SSDs, it ensures fast performance and scalable growth to meet the evolving needs of your applications."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Enhanced Security and Reliability"
         points={[
           {
             point:
@@ -36,7 +36,7 @@ function optimize() {
         des="With automatic SSL, real-time backups, and continuous monitoring, your environment remains secure at all times. You can easily customize it to your needs, with expert support available to address any Node.js challenges that may arise."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="High-Performance Node.js Hosting"
         points={[
           {
             point:

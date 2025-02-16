@@ -13,7 +13,7 @@ function optimize() {
         des="Our reseller hosting provides fast, secure, and scalable solutions with NVMe SSD storage, WHM, and cPanel. Enjoy free SSL certificates and advanced security for your clients' sites."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="High Performance and Reliability"
         points={[
           {
             point:
@@ -40,7 +40,7 @@ function optimize() {
         des="As your client base grows, so do your hosting resources. Rely on advanced technology, 24/7 support, seamless website migrations, and automated backups to ensure smooth operations and strong security."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Empower Your Business"
         points={[
           {
             point:

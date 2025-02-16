@@ -209,7 +209,7 @@ function HostingPlans() {
               }
               id="plans"
             >
-              Choose your <span className="text-gradient">Zoho CRM</span> plan !
+              Choose your <span className="zoho-crm-text-gradient">Zoho CRM</span> plan !
             </h2>
             <div
               class={

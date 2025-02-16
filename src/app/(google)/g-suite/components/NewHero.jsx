@@ -36,7 +36,7 @@ function NewHero() {
             <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
               <span className="gsuite-text-container px-3 py-2 rounded-md">
                 <span className=" text-[#393939]">
-                  Managed GCC Services in Nepal
+                  GOOGLE WORKSPACE IN NEPAL
                 </span>
               </span>
             </p>
@@ -61,13 +61,12 @@ function NewHero() {
             </h1>
             <p
               className={
-                "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
+                "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-lg " +
                 dmsansfont
               }
             >
-              Google Cloud Console simplifies cloud management with real-time
-              performance tracking, easy resource scaling, built-in security,
-              and customizable dashboards.
+              Enhance Workflow Efficiency: Google Workspace for Seamless
+              Collaboration and Productivity Boost in Every Business
             </p>
             <ul
               className={
@@ -179,7 +178,8 @@ function NewHero() {
                       dmsansfont
                     }
                   >
-                    Secure and Efficient Communication with Lorem ipsum.{" "}
+                    Fast, secure, and intelligent email for seamless
+                    communication.
                   </p>
                 </div>
                 <div className="flex items-center justify-evenly">

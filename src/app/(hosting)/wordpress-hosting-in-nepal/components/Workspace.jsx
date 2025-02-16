@@ -5,29 +5,28 @@ function optimize() {
   return (
     <div className="my-12">
       <LeftRight
-        title="WordPress hosting that’s fast and secure"
+        title="WordPress hosting that’s Fast and Secure"
         image="/images/wordpress/leftright.svg"
         alt="Optimized Hosting"
         des="Get WordPress hosting that is fast, secure, and reliable. With NVMe SSD storage, load your web pages faster, easy one-click install, and advanced features to ensure seamless and secure operation for your site."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Optimized for Speed and Security"
         points={[
           {
             point:
               "Fully optimized for wordPress delivering high performance and reliability.",
           },
           {
-            point:
-              "Easy wordPress installation in one click and easy setup",
+            point: "Easy wordPress installation in one click and easy setup",
           },
           {
             point:
               "NVME ssd storage and integrated caching for faster loading speeds.",
           },
           {
-            point: 
-            "Automatic updates and robust security features to keep your site protected.",
+            point:
+              "Automatic updates and robust security features to keep your site protected.",
           },
         ]}
       />
@@ -38,7 +37,7 @@ function optimize() {
         des="Designed for performance and scalability, our wordpress hosting  offers fast load times,seamless resource scaling, and 24/7 fully managed support to help you grow your site without interruption."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Seamless Performance and Growth"
         points={[
           {
             point:
@@ -53,7 +52,8 @@ function optimize() {
               "High-performance infrastructure for smooth navigation and a better user experience.",
           },
           {
-            point: "Fully managed hosting with expert support to manage all your WordPress needs.",
+            point:
+              "Fully managed hosting with expert support to manage all your WordPress needs.",
           },
         ]}
       />

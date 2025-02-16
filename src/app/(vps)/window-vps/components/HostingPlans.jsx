@@ -208,7 +208,7 @@ function HostingPlans() {
               }
               id="plans"
             >
-              Choose your <span className="text-gradient">Nepal VPS</span> plan
+              Choose your <span className="text-gradient">Windows VPS</span> plan
               !
             </h2>
             <div

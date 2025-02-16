@@ -41,9 +41,8 @@ function NewHero() {
                 montserratfont
               }
             >
-              Enhance your <span className="text-[#E9BC34]"> Tomcat</span>{" "}
-              <br />
-              Hosting Experience
+              Java Powerhouse with{" "}
+              <span className="text-[#E9BC34]">Tomcat Hosting</span>
             </h1>
             <p
               className={
@@ -51,8 +50,8 @@ function NewHero() {
                 dmsansfont
               }
             >
-              Optimized Java hosting, effortless scaling, robust security, and
-              easy management.
+              We specialize in providing top-notch hosting solutions for Java
+              applications powered by Apache Tomcat.
             </p>
             <ul
               className={

@@ -42,13 +42,12 @@ function NewHero() {
 
               <p
                 className={
-                  "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
+                  "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
                   dmsansfont
                 }
               >
-                Maximize your AWS potential with specialized optimization,
-                cost-saving strategies, enhanced performance, and proactive
-                support for peak efficiency.
+                Tailored AWS solutions for unparalleled performance, security,
+                and scalability—your roadmap to digital transformation success.
               </p>
               <ul
                 className={

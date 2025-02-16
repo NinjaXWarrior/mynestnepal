@@ -40,12 +40,12 @@ export default async function page() {
     <>
       <Header />
       <SEOScript />
-      <NewHero/>
+      <NewHero />
       <Star />
       <HostingPlans />
+      <Testimonials />
       <Plan />
       <CustomizedSolution />
-      <Testimonials />
       <Workspace />
       <Guarantee />
       <NewBenefit title={"Benefits of Tomcat Hosting"} />

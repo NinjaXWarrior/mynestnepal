@@ -51,7 +51,7 @@ export default async function page() {
       <CustomizedSolution />
 
       <Testimonials />
-      <Plan />
+      {/* <Plan /> */}
       <TheNestStandard />
       <Workspace />
       <Why />

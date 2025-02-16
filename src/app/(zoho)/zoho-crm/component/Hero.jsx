@@ -29,8 +29,10 @@ function NewHero() {
               <p
                 className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}
               >
-                <span className="text-[#0067FF] bg-[#C1DAFE] px-3 py-2 rounded-md">
-                  Zoho CRM
+                <span className="bg-[#C1DAFE] px-3 py-2 rounded-md">
+                  <span className="zoho-crm-text-gradient">
+                    Zoho CRM in Nepal
+                  </span>
                 </span>
               </p>
 
@@ -41,7 +43,7 @@ function NewHero() {
                 }
               >
                 Transform Your Business With{" "}
-                <span className="text-[#0067FF]"> Zoho CRM </span>
+                <span className="zoho-crm-text-gradient"> Zoho CRM </span>
                 Solutions
               </h1>
 

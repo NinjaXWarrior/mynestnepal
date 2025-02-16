@@ -40,8 +40,8 @@ function NewHero() {
                 montserratfont
               }
             >
-              Enhance your <span className="text-gradient"> Python </span>
-              Hosting Experience
+              Reliable and Scalable
+              <span className="text-gradient"> Python Hosting</span>
             </h1>
             <p
               className={
@@ -49,8 +49,8 @@ function NewHero() {
                 dmsansfont
               }
             >
-              Pre-configured setups, robust security, effortless scaling, and
-              fast response times for your apps.
+              Unleash the Power of Python and Django Hosting with Our Hosting
+              Solutions for Your Business.
             </p>
             <ul
               className={

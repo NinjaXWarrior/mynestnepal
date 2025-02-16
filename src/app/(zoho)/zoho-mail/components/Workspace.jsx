@@ -11,7 +11,7 @@ function optimize() {
         des="Zoho Mail Hosting offers a secure, reliable email solution that simplifies the way in which businesses, regardless of size, communicate. Structured to keep you organized with its user-friendly interface, Zoho Mail Hosting facilitates teamwork and guarantees secure communication."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Secure and Reliable Mail Hosting"
         points={[
           {
             point:
@@ -26,8 +26,8 @@ function optimize() {
               "99.9% uptime guarantee for uninterrupted email delivery, ensuring reliable communication.",
           },
           {
-            point: 
-            "Seamless integration with Zoho’s productivity to enhance productivity.",
+            point:
+              "Seamless integration with Zoho’s productivity to enhance productivity.",
           },
         ]}
       />
@@ -38,7 +38,7 @@ function optimize() {
         des="Zoho Mail offers powerful tools and integrated features designed to simplify communication and foster seamless collaboration among team members. It ensures your business operations stay organized, efficient, and running smoothly, helping your team stay productive."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Optimized Hosting"
+        subtitle="Enhance Your Email Experience"
         points={[
           {
             point:
@@ -53,7 +53,8 @@ function optimize() {
               "Stay on top of important communication with integrated task management tools.",
           },
           {
-            point: "Securely store your emails in the cloud and access them from anywhere.",
+            point:
+              "Securely store your emails in the cloud and access them from anywhere.",
           },
         ]}
       />
