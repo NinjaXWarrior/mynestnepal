@@ -218,7 +218,7 @@ function Plans() {
                 price={
                   updatedPrices["office-ltsc-standard-for-mac-2024"].annually
                 }
-                billingCycle={billingCycle}
+                billingCycle={"monthly"}
                 buyLink="https://myaccount.nestwebhost.com/store/office-ltsc/office-ltsc-standard-for-mac-2024"
                 duration="device"
                 buttonName="Buy Now"
@@ -297,7 +297,7 @@ function Plans() {
                 productTitle="Office LTSC Standard 2024"
                 productMoto="Boost Productivity with Office LTSC Standard for Windows 2024."
                 price={updatedPrices["office-ltsc-standard-2024"].annually}
-                billingCycle={billingCycle}
+                billingCycle={"monthly"}
                 buyLink="https://myaccount.nestwebhost.com/store/office-ltsc/office-ltsc-standard-2024"
                 duration="device"
                 buttonName={"Buy Now"}
@@ -379,7 +379,7 @@ function Plans() {
                 price={
                   updatedPrices["office-ltsc-professional-plus-2024"].annually
                 }
-                billingCycle={billingCycle}
+                billingCycle={"monthly"}
                 buyLink="https://myaccount.nestwebhost.com/store/office-ltsc/office-ltsc-professional-plus-2024"
                 duration="device"
                 buttonName="Buy Now"
