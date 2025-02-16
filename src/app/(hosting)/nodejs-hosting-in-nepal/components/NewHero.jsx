@@ -133,21 +133,21 @@ function NewHero() {
               }
             >
               <div className="text-center pe-6">
-                <p className="text-2xl md:text-4xl font-bold">10k+</p>
+                <p className="text-2xl md:text-4xl font-bold">15k+</p>
                 <span className="text-xs md:text-sm text-[#242424]">
                   Clients Served
                 </span>
               </div>
               <div className="text-center px-6">
-                <p className="text-2xl md:text-4xl font-bold">30k+</p>
+                <p className="text-2xl md:text-4xl font-bold">10k+</p>
                 <span className="text-xs md:text-sm text-[#242424]">
                   Websites Hosted
                 </span>
               </div>
               <div className="text-center ps-6">
-                <p className="text-2xl md:text-4xl font-bold">390</p>
+                <p className="text-2xl md:text-4xl font-bold">24/7</p>
                 <span className="text-xs md:text-sm text-[#242424]">
-                  Resources
+                  Support
                 </span>
               </div>
             </div>

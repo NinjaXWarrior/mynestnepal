@@ -138,21 +138,21 @@ function Plans() {
           setUpdatedPrices((prev) => ({
             ...prev,
             "office-ltsc-standard-2024": {
-              annually: item.pricing.NPR.annually,
+              annually: item.pricing.NPR.monthly,
             },
           }));
         } else if (item.slug === "office-ltsc-professional-plus-2024") {
           setUpdatedPrices((prev) => ({
             ...prev,
             "office-ltsc-professional-plus-2024": {
-              annually: item.pricing.NPR.annually,
+              annually: item.pricing.NPR.monthly,
             },
           }));
         } else if (item.slug === "office-ltsc-standard-for-mac-2024") {
           setUpdatedPrices((prev) => ({
             ...prev,
             "office-ltsc-standard-for-mac-2024": {
-              annually: item.pricing.NPR.annually,
+              annually: item.pricing.NPR.monthly,
             },
           }));
         } else if (item.slug === "apps-for-business") {
