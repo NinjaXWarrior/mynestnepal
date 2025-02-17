@@ -8,7 +8,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Complete Control for Seamless Experience"
-        image="/images/nepal-vps/leftright.svg"
+        image="/images/nepal-vps/leftright.png"
         alt="Optimized Hosting"
         des="Full root access for complete customization. Our VPS offers SSD storage, 24/7 support, and IPv4/IPv6 for peak performance and seamless connectivity."
         buttonName="See Plans & Pricing"
@@ -34,7 +34,7 @@ function optimize() {
       />
       <RightLeft
         title="Performance and Reliability You Can Trust"
-        image="/images/nepal-vps/rightleft.svg"
+        image="/images/nepal-vps/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="Hosted in Nepal-based data centers, our Windows VPS ensures fast, low-latency performance for both local and global traffic. With a 99.99% uptime guarantee and robust DDoS protection, your services will remain secure and always available."
         buttonName="See Plans & Pricing"

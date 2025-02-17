@@ -23,7 +23,6 @@ export default function Notice() {
             poppinsfont
           }
         >
-          We are facing network issue on our some server located in germany, due to urgent maintenance. It will be resolved within ( 2 hours max ). 
         </div> 
         <div className="flex justify-end">
           <button onClick={handleClose} aria-label="Close notice">

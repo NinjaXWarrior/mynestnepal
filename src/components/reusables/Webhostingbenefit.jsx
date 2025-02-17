@@ -47,7 +47,7 @@ const WebHostingBenefit = ({ title }) => {
           </p>
         </div>
         <div className="relative rounded-lg overflow-hidden">
-          <div className="bg-[url('/images/web-hosting/tree.svg')] w-full h-[400px] bg-cover bg-center">
+          <div className="bg-[url('/images/web-hosting/tree.png')] w-full h-[400px] bg-cover bg-center">
             <div className="absolute top-[50px] sm:top-[80px] w-full h-full flex justify-center ">
               <p
                 className={
@@ -136,14 +136,14 @@ const WebHostingBenefit = ({ title }) => {
           </div>
           <div className="relative flex items-center justify-end">
             <Image
-              className="absolute h-[95px] w-[98px] top-28 left-10 hidden sm:block"
+              className="absolute h-[95px] w-[98px] top-28 -left-0 bg-white rounded-lg overflow-hidden hidden sm:block"
               src="/images/web-hosting/clock.svg"
               alt="Clock Icon"
               width={81}
               height={85}
             />
             <Image
-              src="/images/web-hosting/magnolia.svg"
+              src="/images/web-hosting/magnolia.png"
               alt="Magnolia Icon"
               width={447}
               height={321}

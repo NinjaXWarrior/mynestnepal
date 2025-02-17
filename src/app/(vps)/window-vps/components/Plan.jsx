@@ -1,9 +1,9 @@
 import BenefitsReusable from "@/components/reusables/BenefitsReusable";
 
 const hostingData = {
-  topTitle: "International VPS",
+  topTitle: "Nepal VPS",
   topDescription:
-    "Get all these features with our International VPS hosting plans.",
+    "Get all these features with our Nepal VPS hosting plans.",
   features: [
     {
       title: "Swift Server",

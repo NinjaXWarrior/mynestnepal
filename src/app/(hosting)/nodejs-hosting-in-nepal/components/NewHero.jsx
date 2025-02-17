@@ -158,7 +158,7 @@ function NewHero() {
             <Image
               width={750}
               height={600}
-              src={"/images/nodejs/nodegirl.svg"}
+              src={"/images/nodejs/nodegirl.png"}
               alt="hero girl"
               className=""
             />

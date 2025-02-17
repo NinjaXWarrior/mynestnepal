@@ -77,7 +77,7 @@ const Hero = () => {
               </h1>
               <div className={cn("text-white text-sm leading-6 max-w-lg", montserratfont)}>
                 Enjoy faster page load times, bulletproof security and 24/7
-                friendly support. Join over 50,000+ customers who rely on us for
+                friendly support. Join over 10,000+ customers who rely on us for
                 a robust online foundation.
               </div>
               <div

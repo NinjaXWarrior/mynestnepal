@@ -129,12 +129,12 @@ function Page() {
               </div>
             </div>
           </div>
-          <div className="xl:bg-[url('/images/reseller-hosting/cloudbg.png')] bg-cover bg-center overflow-hidden rounded-lg xl:col-span-7 h-full">
+          <div className="xl:bg-[url('/images/reseller-hosting/cloudbg.png')] bg-cover bg-center overflow-hidden rounded-lg xl:col-span-7 h-full px-6 pt-6">
             <div className="xl:flex hidden justify-center items-end h-full">
               <Image
-                width={820}
-                height={800}
-                src={"/images/reseller-hosting/herogirl.svg"}
+                width={2000}
+                height={2000}
+                src={"/images/reseller-hosting/herogirl.png"}
                 alt="hero girl"
                 className=""
               />

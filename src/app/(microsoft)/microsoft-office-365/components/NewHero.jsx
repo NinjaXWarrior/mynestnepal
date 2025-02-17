@@ -190,7 +190,7 @@ function NewHero() {
                     poppinsfont
                   }
                 >
-                  Starting at only Rs. 349 /mo
+                  Starting at only Rs. 399 /mo
                 </h2>
                 <Link
                   href="#plans"

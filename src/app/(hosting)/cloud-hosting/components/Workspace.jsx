@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Cloud hosting that's Scalable and Reliable"
-        image="/images/cloud-hosting/leftright.svg"
+        image="/images/cloud-hosting/leftright.png"
         alt="Optimized Hosting"
         des="Experience scalable cloud hosting with high performance and reliability. Handle traffic spikes seamlessly with automatic resource scaling. Stay protected with advanced encryption, daily backups, and robust security."
         buttonName="WhatsApp Now"
@@ -32,7 +32,7 @@ function optimize() {
       />
       <RightLeft
         title="High-Performance Cloud Hosting for Your Website"
-        image="/images/cloud-hosting/rightleft.svg"
+        image="/images/cloud-hosting/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="Supercharge your website via Next-Gen Cloud Infrastructure. Our  powerful servers ensure  minimum latency, support for high-traffic, and flexibility under any environment to grow with requirements."
         buttonName="WhatsApp Now"

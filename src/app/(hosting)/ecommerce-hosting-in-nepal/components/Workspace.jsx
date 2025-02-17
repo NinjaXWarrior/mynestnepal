@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="High-Performance Hosting for Your Online Store"
-        image="/images/ecom/leftright.svg"
+        image="/images/ecom/leftright.png"
         alt="Optimized Hosting"
         des="Boost your store’s performance with fast load times and optimized hosting, ensuring a seamless shopping experience for your customers."
         buttonName="WhatsApp Now"
@@ -29,7 +29,7 @@ function optimize() {
       />
       <RightLeft
         title="Optimized Hosting for Seamless eCommerce Growth"
-        image="/images/ecom/rightleft.svg"
+        image="/images/ecom/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="Our hosting infrastructure adapts to meet the growing demands of your eCommerce business, ensuring smooth operations as your store expands."
         buttonName="WhatsApp Now"

@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Fast, Scalable, and Developer-Focused Python Hosting"
-        image="/images/python/leftright.svg"
+        image="/images/python/leftright.png"
         alt="Optimized Hosting"
         des="Our Python hosting is designed for ease of use, high performance, and scalability, perfect for frameworks like Django, Flask, and FastAPI. With NVMe SSDs,  applications run faster and scale effortlessly to meet growing demands."
         buttonName="WhatsApp Now"
@@ -33,7 +33,7 @@ function optimize() {
       />
       <RightLeft
         title="Secure and Robust Python Hosting Solutions"
-        image="/images/python/rightleft.svg"
+        image="/images/python/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="Enjoy secure Python hosting with free SSL, regular backups, and real-time monitoring. Gain full control over your project configuration and library updates, with 24/7 support for smooth, secure operations."
         buttonName="WhatsApp Now"

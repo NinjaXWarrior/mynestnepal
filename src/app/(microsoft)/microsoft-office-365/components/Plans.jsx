@@ -220,7 +220,7 @@ function Plans() {
                 productMoto="Boost teamwork with Microsoft 365 Business Basic."
                 price={updatedPrices["business-basic"].annually}
                 billingCycle={billingCycle}
-                buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/office365-business-basic"
+                buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-basic-with-teams"
                 duration="user/mo"
                 buttonName={"Buy Now"}
                 savings="Receive Quotation in Your Mail"

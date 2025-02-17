@@ -159,7 +159,7 @@ function NewHero() {
             <Image
               width={900}
               height={800}
-              src={"/images/hosting/tomcat.png"}
+              src={"/images/tomcat/tomcat.png"}
               alt="hero girl"
               className=""
             />

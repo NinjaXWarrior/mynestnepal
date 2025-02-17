@@ -10,7 +10,6 @@ import NewHero from "./components/NewHero";
 import Testimonials from "@/components/home/Testimonials";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import TheNestStandard from "@/components/reusables/TheNestStandard";
-import Plan from "./components/Plan";
 
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
@@ -51,7 +50,6 @@ export default async function page() {
       <CustomizedSolution />
 
       <Testimonials />
-      {/* <Plan /> */}
       <TheNestStandard />
       <Workspace />
       <Why />

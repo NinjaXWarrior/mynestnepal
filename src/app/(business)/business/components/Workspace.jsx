@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Comprehensive Hosting Solutions for Business"
-        image="/images/business/leftright.svg"
+        image="/images/business/leftright.png"
         alt="Optimized Hosting"
         des="Nest Nepal offers Business Hosting to deliver robust, feature-rich solutions for businesses. This package includes unlimited NVMe SSD storage, free SSL, and business email accounts. It’s the perfect choice for startups and enterprises, offering seamless growth and scalability."
         buttonName="WhatsApp Now"
@@ -33,7 +33,7 @@ function optimize() {
       />
       <RightLeft
         title="High Performance and Scalable Hosting"
-        image="/images/business/rightleft.svg"
+        image="/images/business/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="Nest Nepal delivers the fastest, most reliable, and scalable hosting solutions for businesses. With NVMe SSD storage and high uptime, it ensures a seamless, uninterrupted website experience. It's the perfect choice for growing businesses."
         buttonName="WhatsApp Now"

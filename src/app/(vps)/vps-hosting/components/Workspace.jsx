@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Empower Your Website with Global VPS Hosting"
-        image="/images/vps/leftright.svg"
+        image="/images/vps/leftright.png"
         alt="Optimized Hosting"
         des="Take your business to the next level with a hosting solution that combines blazing-fast speed, global accessibility, and unmatched scalability. Perfect for businesses aiming for peak performance."
         buttonName="WhatsApp Now"
@@ -32,7 +32,7 @@ function optimize() {
       />
       <RightLeft
         title="Built for Success, Anywhere"
-        image="/images/vps/rightleft.svg"
+        image="/images/vps/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="Empowering businesses with robust features, advanced security, and expert support to ensure you stay ahead of the competition, no matter where you are."
         buttonName="WhatsApp Now"

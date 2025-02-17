@@ -52,7 +52,7 @@ export default async function page() {
       <Testimonials />
       <CustomizedSolution />
       <Plan />
-      <Choose />
+      {/* <Choose /> */}
       <TheNestStandard />
       <Workspaces />
       <Guarantee />
