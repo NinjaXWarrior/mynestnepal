@@ -19,7 +19,7 @@ const CustomizedSolution = () => {
                 poppinsfont
               }
             >
-              Need a customized solution ?
+              Need a customized solution?
             </p>
             <p
               className={

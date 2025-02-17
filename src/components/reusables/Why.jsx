@@ -7,7 +7,7 @@ import Image from "next/image";
 const Why = () => {
   return (
     <div className="bg-gradient-to-r from-[#C9D5EB] from-60% to-[#FFFFFF] my-10">
-      <div className="grid grid-cols-1 lg:grid-cols-2 container">
+      <div className="grid grid-cols-1 lg:grid-cols-2 container gap-8">
         <div className="hidden lg:flex justify-evenly items-end h-full">
           <Image
             width={650}
