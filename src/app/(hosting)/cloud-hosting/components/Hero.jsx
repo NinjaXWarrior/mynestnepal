@@ -1,18 +1,18 @@
 "use client";
 
-import { interfont } from "@/components/font/inter";
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
+import "./Hero.css";
 import Link from "next/link";
-import React from "react";
+import Modal from "@/components/reusables/Modal";
+import { useState } from "react";
 
-const Hero = () => {
-  const [isModalOpen, setIsModalOpen] = React.useState(false);
-  const [activeTab, setActiveTab] = React.useState("cloud-hosting");
-
+function Page() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("cloud-hosting");
   return (
     <>
       <Modal
@@ -21,196 +21,198 @@ const Hero = () => {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <section class="bg-gradient-to-r from-[#F1F8FF] to-[#F1F8FF] text-[#363636] relative">
-        <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
-          <div className="md:container flex flex-row w-full items-center">
-            <div className="xl:flex items-center justify-center hidden relative basis-2/5">
-              <div className="flex items-center justify-center relative">
-                <Image
-                  src="/images/cloud-hosting/main.png"
-                  alt="cloud hosting in  nepal"
-                  width={550}
-                  height={550}
-                  className="z-[1]"
-                />
+      <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 container my-3 w-full">
+        <div className="grid w-full lg:col-span-7 xl:grid-cols-2 bg-gradient-to-tl from-[#F3F2FF] via-[#F3F8FC] to-[#F6FBFF] rounded-lg">
+          <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
+            <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
+              <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 leading-4 rounded-md  ">
+                <span className="cloud-hosting-text-gradient">
+                  Managed Cloud Hosting in Nepal
+                </span>
+              </span>
+            </p>
+            <h1
+              className={
+                "font-bold text-3xl md:text-4xl md:leading-[50px] " +
+                montserratfont
+              }
+            >
+              Unleash the power of
+              <span className="cloud-hosting-text-gradient">
+                {" "}
+                Cloud Hosting
+              </span>
+            </h1>
+            <p
+              className={
+                "leading-7 text-[#242424] text-base pt-[18px] lg:max-w-2xl " +
+                dmsansfont
+              }
+            >
+              Effortless Scalability for Growing Enterprises: Seamlessly Expand
+              Your Resources on Demand, Ensuring Unmatched Performance and
+              Flexibility.
+            </p>
+            <ul
+              className={
+                "flex flex-col md:flex-row gap-x-8 gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                dmsansfont
+              }
+            >
+              <div className="flex flex-col gap-6">
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic1.svg"
+                    alt="Email Archiving"
+                  />
+                  High Performance & Speed
+                </li>
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic2.svg"
+                    alt="Effortless Migration"
+                  />
+                  Powerful Hosting
+                </li>
               </div>
-              <div
-                className="bg-white rounded-2xl text-black p-5 absolute right-0 bottom-12 box-glow z-[2] flex flex-col items-start justify-center"
-                style={{ boxShadow: "-6px 3px 14px 0px #4AB5F71A" }}
+              <div className="flex flex-col gap-6">
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic3.svg"
+                    alt="Fortified"
+                  />
+                  99% Uptime
+                </li>
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/web-hosting/whic4.svg"
+                    alt="Branded Email"
+                  />
+                  24/7 Expert Support
+                </li>
+              </div>
+            </ul>
+            <div className="flex mt-3 gap-6">
+              <Link
+                href="#plans"
+                className={
+                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  dmsansfont
+                }
               >
-                <div className="font-[400] text-[#4D4D4D] text-[14px]">
-                  Available Only at
-                </div>
-                <div className="font-['Yeseva_One'] font-[700] text-[24px] text-primaryOrange mt-1 leading-8">
-                  <span className="text-[24px]">Rs.</span> 150
-                  <span className="text-[32px]">/mo</span>
-                </div>
-                <Link href="#plans" className="mt-6 w-full">
-                  <button className="bg-primaryBlue w-[144px] h-[38px] rounded-[10px] text-white text-[12px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out">
-                    Host website
-                  </button>
-                </Link>
+                Check Plans
+              </Link>
+              <div className="flex">
+                <button
+                  onClick={() => setIsModalOpen(true)}
+                  className={
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    dmsansfont
+                  }
+                >
+                  Get a quotation
+                  <span className="">
+                    <MoveUpRight size={14} />
+                  </span>
+                </button>
               </div>
             </div>
-            <div className="flex flex-col items-start justify-center basis-full md:ps-16 xl:basis-3/5">
-              <h1
-                class={
-                  "uppercase font-[400] tracking-wider lg:text-left z-[1] text-[14px] " +
-                  poppinsfont
-                }
-              >
-                Managed cloud HOSTING IN NEPAL
-              </h1>
-              <h2
-                class={
-                  "w-full mt-3 mb-3 font-[900] md:text-[40px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[500px] " +
-                  sourceserifprofont
-                }
-              >
-                Unleash the <span className="text-primaryBlue">power</span> of{" "}
-                <span className="text-primaryBlue">Cloud</span> hosting.
-              </h2>
-              <div
+          </div>
+          <div className="hidden xl:flex items-center justify-evenly">
+            <Image
+              src="/images/cloud-hosting/cloudhero.png"
+              width={450}
+              height={390}
+              alt="cloud hero"
+              className="object-contain"
+            />
+          </div>
+        </div>
+
+        <div className="w-full lg:col-span-3 h-full">
+          <div className="grid rounded-md grid-rows-2 gap-6 h-full">
+            <div className="bg-[url(/images/cloud-hosting/linebg.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
+              <p
                 className={
-                  "font-[400] text-[16px] leading-6 max-w-[550px] mt-2 text-[#393939] " +
+                  "font-[500] text-[15px] leading-5 text-[#EEEEEE] mb-1 " +
+                  dmsansfont
+                }
+              >
+                3-year purchase required.
+              </p>
+              <h2
+                className={
+                  "font-[600] max-w-[200px] tracking-wide text-2xl leading-8 mb-2 " +
                   poppinsfont
                 }
               >
-                Effortless Scalability for Growing Enterprises: Seamlessly
-                Expand Your Resources on Demand, Ensuring Unmatched Performance
-                and Flexibility.
-              </div>
-              <div className="flex gap-5 mt-8 items-center justify-center">
+                Starting at only Rs. 150 /mo
+              </h2>
+              <Link
+                href="#plans"
+                className={
+                  "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-sm font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                  dmsansfont
+                }
+              >
+                Host Website
+              </Link>
+            </div>
+
+            <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
+              <div className="lg:max-w-45 py-3 flex flex-col items-start justify-center">
+                <h2
+                  className={
+                    "font-semibold text-lg leading-6 " + montserratfont
+                  }
+                >
+                  Book an{" "}
+                  <span className="font-bold text-2xl">Appointment</span>
+                </h2>
+                <p
+                  className={
+                    "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
+                    dmsansfont
+                  }
+                >
+                  Speak with our experts about your goals
+                </p>
                 <div>
-                  <Link
-                    href="#plans"
-                    className={
-                      "bg-primaryBlue hover:bg-secondaryBlue text-white border border-primaryBlue md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
-                      poppinsfont
-                    }
-                  >
-                    Check Plans
-                  </Link>
-                </div>
-                <div>
+                  {" "}
                   <button
-                    onClick={() => {
-                      setIsModalOpen(true);
-                    }}
+                    onClick={() => setIsModalOpen(true)}
                     className={
-                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#3B3B3B] hover:border-[#3B3B3B] border border-transparent transition-all duration-300 ease-in-out " +
-                      poppinsfont
+                      "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                      dmsansfont
                     }
                   >
-                    Get a quotation
-                    <MoveUpRight className="ms-3" size={18} />
-                  </button>
+                    Schedule Call
+                  </button>{" "}
                 </div>
               </div>
-              <div className=" grid grid-cols-2 md:grid-cols-4 mt-10">
-                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark ">
-                  <div className="absolute top-16 -left-[30%] bg-gradient-to-l from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
-                  <div className="absolute bottom-16 -left-[30%] bg-gradient-to-l from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
-                  <div>
-                    <Image
-                      src="/images/hero/hero-check-dark.png"
-                      height={40}
-                      width={40}
-                    />
-                  </div>
-                  <div
-                    className={
-                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
-                      poppinsfont
-                    }
-                  >
-                    <Image
-                      src="/images/web-hosting/hfi1.png"
-                      width={15}
-                      height={15}
-                    />
-                    High Performance and Speed
-                  </div>
-                </div>
-                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark">
-                  <div className="absolute top-16 left-0 w-[130%] md:w-full bg-gradient-to-r from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] h-[2px] "></div>
-                  <div className="absolute bottom-16 w-[130%] md:w-full left-0  bg-gradient-to-r from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] h-[2px] "></div>
-                  <div>
-                    <Image
-                      src="/images/hero/hero-check-dark.png"
-                      height={40}
-                      width={40}
-                    />
-                  </div>
-                  <div
-                    className={
-                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
-                      poppinsfont
-                    }
-                  >
-                    <Image
-                      src="/images/microsoft/hfi2.png"
-                      width={20}
-                      height={20}
-                    />{" "}
-                    Witness the power of Hosting
-                  </div>
-                </div>
-                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark">
-                  <div className="absolute top-16 -left-[30%] md:left-0 bg-gradient-to-l from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] w-[130%] md:w-full h-[2px] "></div>
-                  <div className="absolute bottom-16 -left-[30%] md:left-0 bg-gradient-to-l from-[#00000080] to-[#00000000] md:from-[#00000080] md:to-[#00000080] w-[130%] md:w-full h-[2px] "></div>
-                  <div>
-                    <Image
-                      src="/images/hero/hero-check-dark.png"
-                      height={40}
-                      width={40}
-                    />
-                  </div>
-                  <div
-                    className={
-                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
-                      poppinsfont
-                    }
-                  >
-                    <Image
-                      src="/images/microsoft/hfi3.png"
-                      width={20}
-                      height={20}
-                    />{" "}
-                    99% Uptime Guarantee
-                  </div>
-                </div>
-                <div className="relative flex flex-col px-4 py-20 items-start justify-center hero-tile-border-dark">
-                  <div className="absolute top-16 left-0 bg-gradient-to-r from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
-                  <div className="absolute bottom-16 left-0 bg-gradient-to-r from-[#00000080] to-[#00000000] w-[130%] h-[2px] "></div>
-                  <div>
-                    <Image
-                      src="/images/hero/hero-check-dark.png"
-                      height={40}
-                      width={40}
-                    />
-                  </div>
-                  <div
-                    className={
-                      "font-[500] text-[15px] mt-4 flex items-center justify-start w-full gap-2 " +
-                      poppinsfont
-                    }
-                  >
-                    <Image
-                      src="/images/microsoft/hfi4.png"
-                      width={20}
-                      height={20}
-                    />{" "}
-                    24/7 Expert Support
-                  </div>
-                </div>
+              <div className="justify-end items-end hidden xl:flex">
+                <Image
+                  width={190}
+                  height={123}
+                  src="/images/cloud-hosting/consu.svg"
+                  alt="obj"
+                  className=""
+                />
               </div>
             </div>
           </div>
         </div>
-      </section>
+      </div>
     </>
   );
-};
+}
 
-export default Hero;
+export default Page;

@@ -1,12 +1,13 @@
 import FAQS from "./components/FAQS";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import Footer from "@/components/layout/footer";
-import NewHero from "./components/NewHero";
-import Header from "@/components/layout/header/Header";
 import Workspace from "./components/Workspace";
+import Hero from "./components/Hero";
 import DomainNames from "./components/DomainNames";
 import DomainRegistration from "./components/DomainRegistration";
+
+import Footer from "@/components/layout/footer";
+import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import CompanyStats from "@/components/home/CompanyStats";
@@ -39,7 +40,7 @@ export default async function page() {
       <Header />
       <SEOSchema />
       <SEOScript />
-      <NewHero />
+      <Hero />
       <DomainNames />
       <DomainRegistration />
       <CustomizedSolution />

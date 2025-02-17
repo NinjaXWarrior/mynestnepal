@@ -1,9 +1,10 @@
 import FAQS from "./components/FAQS";
 import SEOSchema from "./components/SEOSchema";
-import Footer from "@/components/layout/footer";
-import Header from "@/components/layout/header/Header";
 import NewHero from "./components/NewHero";
 import WhoIs from "./components/WhoIs";
+
+import Header from "@/components/layout/header/Header";
+import Footer from "@/components/layout/footer";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

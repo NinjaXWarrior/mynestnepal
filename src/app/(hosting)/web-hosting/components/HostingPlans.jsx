@@ -15,7 +15,6 @@ import "slick-carousel/slick/slick-theme.css";
 import "slick-carousel/slick/slick.css";
 import styled from "styled-components";
 import whmcsData from "../../../../../data/whmcs.json";
-import "./NewHero.css";
 
 function HostingPlans() {
   const searchParams = useSearchParams();

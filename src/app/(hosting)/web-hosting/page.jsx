@@ -1,5 +1,9 @@
-import NewHero from "./components/NewHero";
+import Hero from "./components/Hero";
 import SEOScript from "./components/SEOScript";
+import Plan from "./components/Plan";
+import Workspace from "./components/Workspace";
+import Comparison from "./components/Comparison";
+import HostingPlans from "./components/HostingPlans";
 
 import FAQS from "@/components/home/FAQS";
 import Footer from "@/components/layout/footer";
@@ -8,12 +12,8 @@ import Guarantee from "@/components/reusables/Guarantee";
 import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
-import Plan from "./components/Plan";
-import Workspace from "./components/Workspace";
 import Testimonials from "@/components/home/Testimonials";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
-import Comparison from "./components/Comparison";
-import HostingPlans from "./components/HostingPlans";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import CompanyStats from "@/components/home/CompanyStats";
 
@@ -44,7 +44,7 @@ function page() {
     <>
       <Header />
       <SEOScript />
-      <NewHero />
+      <Hero />
       <Star />
       <HostingPlans />
       <Testimonials />

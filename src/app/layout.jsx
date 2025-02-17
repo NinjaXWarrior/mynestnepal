@@ -82,7 +82,7 @@ export default function RootLayout({ children }) {
           showSpinner={false}
           easing="ease"
           speed={200}
-          shadow="0 0 10px #F58400,0 0 5px #F58400"
+          shadow="0 0 10px #2563eb,0 0 5px #2563eb"
         />
         <OfferContext>
           <OfferBar />
