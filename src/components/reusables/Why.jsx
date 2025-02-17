@@ -16,7 +16,7 @@ const Why = () => {
             alt="lt"
           />
         </div>
-        <div className="px-10 lg:px-0 py-10 flex flex-col items-start justify-center">
+        <div className="py-10 flex flex-col items-start justify-center">
           <Image
             className=" object-contain "
             src="/images/cloud-hosting/azure/nest.png"

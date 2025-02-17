@@ -17,22 +17,22 @@ import RecentBlogs from "@/components/home/RecentBlogs";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Microsoft Office 365 in Nepal | Trusted Microsoft Reseller",
+  title: "Buy Microsoft Office LTSC 2024 in Nepal - Best Reseller",
   keywords:
-    "office 365, microsoft 365, outlook 365, microsoft 365 office, office outlook 365, microsoft 365 pricing, mail 365, mail 365 outlook, microsoft outlook 365, microsoft office, email 365, windows 365, microsoft 365 email, microsoft 365 pricing, microsoft 365 business, buy microsoft office, microsoft products, microsoft 365 price in nepal, office 365 price in nepal, microsoft 365 reseller in nepal, Microsoft Office 365 in nepal, microsoft reseller in nepal",
+    "office ltsc 2024 in nepal, buy office ltsc in nepal, microsoft office ltsc reseller nepal, cheap office ltsc 2024 in nepal, authorized office ltsc reseller nepal, office ltsc professional plus nepal, office ltsc 2024 price nepal",
   description:
-    "Buy Microsoft Office 365 from a trustworthy Microsoft reseller in Nepal. Enjoy genuine software and top-notch support for your productivity requirements.",
+    "Buy Microsoft Office LTSC 2024 in Nepal at the best price from Nest Nepal. Get a secure, one-time purchase Office solution for your business with 24/7 Support.",
   alternates: {
-    canonical: "microsoft-office-365/",
+    canonical: "microsoft-office-ltsc/",
   },
 
   openGraph: {
-    title: "Buy Microsoft Office 365 in Nepal | Trusted Microsoft Reseller",
+    title: "Buy Microsoft Office LTSC 2024 in Nepal - Best Reseller",
     description:
-      "Buy Microsoft Office 365 from a trustworthy Microsoft reseller in Nepal. Enjoy genuine software and top-notch support for your productivity requirements.",
+      "Buy Microsoft Office LTSC 2024 in Nepal at the best price from Nest Nepal. Get a secure, one-time purchase Office solution for your business with 24/7 Support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
-    url: "microsoft-office-365/",
+    url: "microsoft-office-ltsc/",
   },
 };
 
