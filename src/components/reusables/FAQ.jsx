@@ -7,6 +7,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { poppinsfont } from "../font/poppins";
+import { cn } from "@/lib/utils";
 
 function FAQ({ menuItem }) {
   return (
@@ -29,10 +30,10 @@ function FAQ({ menuItem }) {
               key={index}
               className="text-start"
             >
-              <AccordionTrigger className="text-start font-[500]">
+              <AccordionTrigger className={cn("text-start font-medium text-[#111111] text-[20px]", poppinsfont)}>
                 {item.question}
               </AccordionTrigger>
-              <AccordionContent className="text-[15px] leading-7">
+              <AccordionContent className={cn("text-[16px] leading-8", poppinsfont)}>
                 <div dangerouslySetInnerHTML={{ __html: item.answer }}></div>
               </AccordionContent>
             </AccordionItem>

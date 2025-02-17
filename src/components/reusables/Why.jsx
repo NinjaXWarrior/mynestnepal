@@ -30,7 +30,7 @@ const Why = () => {
           />
           <p
             className={
-              "font-bold text-4xl lg:text-5xl leading-[48px] lg:leading-[60px] pt-6 pb-4 text-black lg:max-w-[500px] " +
+              "font-bold text-4xl lg:text-5xl leading-[48px] lg:leading-[60px] pt-10 pb-4 text-black lg:max-w-[500px] " +
               poppinsfont
             }
           >
