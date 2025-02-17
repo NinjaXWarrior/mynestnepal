@@ -10,7 +10,7 @@ const Why = () => {
       <div className="grid grid-cols-1 lg:grid-cols-2 container">
         <div className="hidden lg:flex justify-evenly items-end h-full">
           <Image
-            width={550}
+            width={650}
             height={400}
             src="/images/cloud-hosting/azure/asia.png"
             alt="lt"
