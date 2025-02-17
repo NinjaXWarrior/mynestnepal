@@ -74,7 +74,7 @@ export default function RootLayout({ children }) {
           ></iframe>
         </noscript>
         <NextTopLoader
-          color="#F58400"
+          color="#2563eb"
           initialPosition={0.08}
           crawlSpeed={200}
           height={3}
