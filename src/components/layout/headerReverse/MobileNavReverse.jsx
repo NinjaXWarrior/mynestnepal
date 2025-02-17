@@ -734,7 +734,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                     <MenuItem
                       menuName="Zoho Workplace"
                       menuDesc="Integrated tools for seamless team collaboration"
-                      href="/zoho-workplace/"
+                      href="/zoho/"
                       handleClick={handleClick}
                     >
                       <Image

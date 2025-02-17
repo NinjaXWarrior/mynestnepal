@@ -922,7 +922,7 @@ const DesktopNavReverse = () => {
                           <NavItemReverse
                             menuName="Zoho Workplace"
                             menuDesc="Integrated tools for seamless team collaboration"
-                            href="/zoho-workplace/"
+                            href="/zoho/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image

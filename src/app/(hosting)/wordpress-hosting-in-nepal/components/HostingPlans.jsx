@@ -8,7 +8,6 @@ import "slick-carousel/slick/slick-theme.css";
 import styled from "styled-components";
 import { useRef } from "react";
 import { poppinsfont } from "@/components/font/poppins";
-import "./style.css";
 import Image from "next/image";
 import onWheelSlider from "@/lib/plansScroll";
 import whmcsData from "../../../../../data/whmcs.json";
