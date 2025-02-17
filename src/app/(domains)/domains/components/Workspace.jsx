@@ -3,13 +3,12 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 
 function optimize() {
   return (
-    <div className="mt-8">
-      <div className="my-16"></div>
+    <div className="my-12">
       <LeftRight
         title="Web Hosting that's Faster — and Smarter"
-        image="/images/domains/leftright.svg"
+        image="/images/domains/leftright.png"
         alt="Optimized Hosting"
-        des="Lock your domain to ensure it’s securely registered in your name. By doing so, you protect it from unauthorized transfers and safeguard your online identity. Keeping ownership secure helps prevent potential threats like identity theft and ensures that your domain stays under your control at all times."
+        des="Lock your domain to ensure it's securely registered in your name. By doing so, you protect it from unauthorized transfers and safeguard your online identity. Keeping ownership secure helps prevent potential threats like identity theft and ensures that your domain stays under your control at all times."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Secure Your Domain with Confidence"
@@ -31,7 +30,7 @@ function optimize() {
       />
       <RightLeft
         title="Establish a Strong Local Identity"
-        image="/images/domains/rightleft.svg"
+        image="/images/domains/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="Create a lasting and memorable online presence with local domain extensions. By choosing a local extension, you can connect directly with your community, build trust, and enhance your brand’s credibility. Establishing a local identity online helps you stand out and foster stronger connections with your target audience.
 "

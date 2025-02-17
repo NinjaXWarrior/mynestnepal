@@ -137,7 +137,7 @@ function Plans() {
       const data = whmcsData.products.product;
 
       data.map((item) => {
-        if (item.slug === "office365-business-basic") {
+        if (item.slug === "business-basic-with-teams") {
           setUpdatedPrices((prev) => ({
             ...prev,
             "business-basic": {

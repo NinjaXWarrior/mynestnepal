@@ -7,12 +7,12 @@ import Image from "next/image";
 const Why = () => {
   return (
     <div className="bg-gradient-to-r from-[#C9D5EB] from-60% to-[#FFFFFF] my-10">
-      <div className="grid grid-cols-1 lg:grid-cols-2">
-        <div className="hidden lg:flex justify-end items-end h-full  ">
+      <div className="grid grid-cols-1 lg:grid-cols-2 container">
+        <div className="hidden lg:flex justify-evenly items-end h-full">
           <Image
-            width={700}
+            width={500}
             height={400}
-            src="/images/cloud-hosting/azure/asia.svg"
+            src="/images/cloud-hosting/azure/asia.png"
             alt="lt"
           />
         </div>
