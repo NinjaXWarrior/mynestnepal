@@ -132,7 +132,7 @@ const Hero = () => {
             </div>
             <div className="hidden xl:flex w-full items-end justify-end xl:col-span-4 mt-10 relative">
               <Image
-                src="/images/hero/hero.png"
+                src="/images/hero/main-hero.png"
                 className="z-[1] object-contain"
                 alt="guy showing best hosting"
                 priority
