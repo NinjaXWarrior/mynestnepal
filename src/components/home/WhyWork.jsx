@@ -16,7 +16,7 @@ const WhyWork = () => {
             poppinsfont
           }
         >
-          Trusted by 7,500+ customers and powering 10,000+ websites, we drive
+          Trusted by 15,000+ customers and powering 10,000+ websites, we drive
           business growth with reliable hosting, email, and security solutions.
         </div>
         <div className="mt-10 grid md:grid-cols-3 w-full gap-7 md:auto-rows-fr">
