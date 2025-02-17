@@ -55,9 +55,9 @@ const FirstSuggestion = () => {
           <motion.div
             key={`email_${Math.random()}`}
             className="grid md:grid-cols-2 gap-8 mt-16"
-            initial={{ opacity: 0, x: 100 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5 }}
+            // initial={{ opacity: 0, x: 100 }}
+            // animate={{ opacity: 1, x: 0 }}
+            // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#F8F9FA] p-6 rounded-2xl flex items-center justify-evenly flex-col md:min-h-[650px]">
               <Image
@@ -163,9 +163,9 @@ const FirstSuggestion = () => {
           <motion.div
             key={`server_${Math.random()}`}
             className="grid md:grid-cols-2 gap-8 mt-16 w-full"
-            initial={{ opacity: 0, x: 100 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5 }}
+            // initial={{ opacity: 0, x: 100 }}
+            // animate={{ opacity: 1, x: 0 }}
+            // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#E4FFED] p-6 rounded-2xl flex items-center justify-evenly flex-col md:min-h-[650px]">
               <Image
@@ -228,9 +228,9 @@ const FirstSuggestion = () => {
           <motion.div
             key={`recommended_${Math.random()}`}
             className="grid md:grid-cols-2 gap-8 mt-16 w-full"
-            initial={{ opacity: 0, x: 100 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5 }}
+            // initial={{ opacity: 0, x: 100 }}
+            // animate={{ opacity: 1, x: 0 }}
+            // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#F5DFC6] p-6 rounded-2xl flex items-center justify-evenly flex-col md:min-h-[650px]">
               <Image
