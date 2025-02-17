@@ -17,6 +17,38 @@ function Domain() {
 
   const [isMobile, setIsMobile] = useState(false);
   const arr = [".com", ".net", ".org", ".org", ".xyz", ".biz"];
+  const domainsArr = [
+    {
+      name: ".com",
+      price: "1,799",
+      prevPrice: "1,899",
+    },
+    {
+      name: ".net",
+      price: "2,099",
+      prevPrice: "2,299",
+    },
+    {
+      name: ".org",
+      price: "1,799",
+      prevPrice: "2,000",
+    },
+    {
+      name: ".xyz",
+      price: "300",
+      prevPrice: "400",
+    },
+    {
+      name: ".biz",
+      price: "799",
+      prevPrice: "999",
+    },
+    {
+      name: ".info",
+      price: "799",
+      prevPrice: "999",
+    },
+  ];
 
   useEffect(() => {
     const handleResize = () => {
@@ -153,7 +185,7 @@ function Domain() {
                 dmsansfont
               }
             >
-              {arr.map((data, index) => (
+              {domainsArr.map((data, index) => (
                 <div
                   key={index}
                   className={
@@ -161,12 +193,12 @@ function Domain() {
                     dmsansfont
                   }
                 >
-                  <p className="px-7 font-[600] text-[#393939] ">{data}</p>
+                  <p className="px-7 font-[600] text-[#393939] ">{data.name}</p>
                   <span className="text-xs line-through font-[300]">
-                    Rs.1999
+                    Rs.{data.prevPrice}
                   </span>
                   <span className="font-[600] text-[#393939] text-sm">
-                    Rs.1499
+                    Rs.{data.price}
                   </span>
                 </div>
               ))}

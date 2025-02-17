@@ -6,7 +6,7 @@ function DomainRegistration() {
   const features = [
     {
       title: "Diverse Domain Extensions",
-      desc: "Gain access to a wide array of domain extensions, like .edu, .com, and .net, offering versatility for your website's identity and purpose.",
+      desc: "Gain access to a wide array of domain extensions, like .org, .com, and .net, offering versatility for your website's identity and purpose.",
       img: "/images/domains/globe.svg",
     },
     {

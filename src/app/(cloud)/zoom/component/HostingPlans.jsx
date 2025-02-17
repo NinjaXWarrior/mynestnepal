@@ -24,7 +24,7 @@ function HostingPlans() {
 
   const activeOffer = "nestraksha";
 
-  const [billingCycle, setBillingCycle] = React.useState("triennially");
+  const [billingCycle, setBillingCycle] = React.useState("annually");
 
   const [updatedPrices, setUpdatedPrices] = React.useState({
     "zoom-pro": {
@@ -228,66 +228,6 @@ function HostingPlans() {
             >
               Tailored Plans to Elevate and Empower Every Aspect of Your Online
               Presence.
-            </div>
-          </div>
-
-          <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
-            <div
-              className={
-                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-                poppinsfont
-              }
-            >
-              <div
-                className={
-                  billingCycle === "annually"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                }
-                onClick={() => setBillingCycle("annually")}
-              >
-                Annually
-                <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-                  A balanced choice for steady progress.
-                </span>
-              </div>
-              <div
-                className={
-                  billingCycle === "triennially"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                }
-                onClick={() => setBillingCycle("triennially")}
-              >
-                Tri-Annually
-                <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-                  Great for long-term value and growth
-                </span>
-              </div>
-              <div>
-                <div className="w-[100px] bg-blue-500 absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden rounded-t-md" />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-[500] z-[1] md:hidden">
-                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
-                </div>
-
-                <Image
-                  src="/images/other/arrow.png"
-                  width={70}
-                  height={40}
-                  className="hidden lg:block absolute top-[10px] -right-[60px] lg:-right-[65px] h-[30px] lg:h-[40px] object-contain"
-                  alt="70% off"
-                />
-                <div
-                  className={
-                    `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` +
-                    schoolbellFont
-                  }
-                >
-                  Flat{" "}
-                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}{" "}
-                  on <br /> Tri-annually Plan
-                </div>
-              </div>
             </div>
           </div>
 
