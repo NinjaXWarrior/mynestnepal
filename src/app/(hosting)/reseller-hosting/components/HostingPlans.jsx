@@ -259,7 +259,7 @@ function HostingPlans() {
               >
                 Semi-Annually
                 <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-                  Great for long-term value and growth
+                  A balanced choice for steady progress.
                 </span>
               </div>
               <div
@@ -272,7 +272,7 @@ function HostingPlans() {
               >
                 Annually
                 <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-                  A balanced choice for steady progress.
+                  Great for long-term value and growth
                 </span>
               </div>
             </div>

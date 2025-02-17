@@ -1,23 +1,14 @@
-import Hero from "./components/Hero";
 import FAQS from "./components/FAQS";
-import WhatWeDo from "./components/WhatWeDo";
 import SEOSchema from "./components/SEOSchema";
-import AfterHero from "./components/AfterHero";
 import SEOScript from "./components/SEOScript";
-import ImageCards from "./components/ImageCards";
 import WhatAreAWS from "./components/WhatAreAWS";
 import AWSFeatures from "./components/AWSFeatures";
 
-import DomainSearch from "@/components/home/DomainSearch";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import StartJourney from "@/components/StartJourney";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
-import Star from "@/components/reusables/Star";
 import Plan from "./components/Plan";
 import Workspace from "./components/Workspace";
-import Guarantee from "@/components/reusables/Guarantee";
 import Testimonials from "@/components/home/Testimonials";
 import Why from "@/components/reusables/Why";
 import TrustedBy from "@/components/home/TrustedBy";
@@ -50,25 +41,14 @@ export default async function page() {
       <Header />
       <SEOSchema />
       <SEOScript />
-      {/* <Hero /> */}
       <NewHero />
       <TrustedBy />
-      {/* <Star /> */}
-      {/* <AfterHero /> */}
       <WhatAreAWS />
       <Plan />
       <Workspace />
       <AWSFeatures />
-      {/* <Guarantee /> */}
       <Testimonials />
       <Why />
-
-      {/* <WhatWeDo />
-      <ImageCards />
-      <AWSFeatures />
-      <DomainSearch />
-      <PeoplesChoice />
-      <StartJourney /> */}
       <FAQS />
       <Footer />
     </>

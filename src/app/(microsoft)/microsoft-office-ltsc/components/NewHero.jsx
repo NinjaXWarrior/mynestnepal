@@ -141,7 +141,7 @@ function NewHero() {
               </div>
               <div className="flex absolute justify-end items-end w-full h-full right-[50%] translate-x-[50%]">
                 <Image
-                  src="/images/microsoft/girl.svg"
+                  src="/images/microsoft/girl.png"
                   width={285}
                   height={308}
                   alt="girl"
@@ -168,7 +168,7 @@ function NewHero() {
                   </div>
                   <div className="flex justify-end items-end">
                     <Image
-                      src="/images/microsoft/office.svg"
+                      src="/images/microsoft/office.png"
                       height={122}
                       width={216}
                       alt=""

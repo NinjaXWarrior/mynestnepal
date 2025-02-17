@@ -603,7 +603,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Google Workspace"
-                      menuDesc="Streamlined Google Workspace Solutions for Efficient Collaboration"
+                      menuDesc="Streamlined solutions for efficient collaboration"
                       href="/g-suite"
                       handleClick={handleClick}
                     >
@@ -618,7 +618,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Google Cloud Console"
-                      menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                      menuDesc="Easily manage and scale your applications"
                       href="/google-cloud"
                       handleClick={handleClick}
                     >
@@ -645,7 +645,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Microsoft Office 365"
-                      menuDesc="Boost productivity and collaboration with Microsoft Office 365’s powerful suite of cloud-based tools"
+                      menuDesc="Boost productivity with cloud-based tools"
                       href="/microsoft-office-365"
                       handleClick={handleClick}
                     >
@@ -660,7 +660,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Office LTSC 2024"
-                      menuDesc="Reliable and secure productivity solutions designed for businesses with fixed workflows"
+                      menuDesc="A stable, long-term solution for business efficiency"
                       href="/microsoft-office-ltsc"
                       handleClick={handleClick}
                     >
@@ -688,7 +688,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Zoho CRM"
-                      menuDesc="Optimize sales and customer engagement with Zoho CRM’s powerful automation and integrations"
+                      menuDesc="Streamline sales and customer engagement with automation"
                       href="/zoho-crm"
                       handleClick={handleClick}
                     >
@@ -718,7 +718,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Zoho Mail"
-                      menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                      menuDesc="Secure and efficient email hosting for businesses"
                       href="/zoho-mail/"
                       handleClick={handleClick}
                     >
@@ -733,7 +733,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Zoho Workplace"
-                      menuDesc="Enhance team collaboration with Zoho Workplace’s integrated communication and productivity tools"
+                      menuDesc="Integrated tools for seamless team collaboration"
                       href="/zoho-workplace/"
                       handleClick={handleClick}
                     >
@@ -761,7 +761,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Amazon Web Services"
-                      menuDesc="Harness Powerful Cloud Technology for Any Scale"
+                      menuDesc="Harness power from cloud technology for any scale"
                       href="/aws"
                       handleClick={handleClick}
                     >
@@ -791,7 +791,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Zoom"
-                      menuDesc="Seamless video conferencing and collaboration for teams of all sizes"
+                      menuDesc="Seamless video conferencing and collaboration"
                       href="/zoom/"
                       handleClick={handleClick}
                     >

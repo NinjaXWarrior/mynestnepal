@@ -32,52 +32,52 @@ export default function Hero() {
           secure meetings, seamless collaboration, and expert support.
         </p>
         <ul
-                className={
-                  "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                  dmsansfont
-                }
-              >
-                <div className="flex flex-col gap-6">
-                  <li className="flex gap-x-1.5 items-center">
-                    <Image
-                      width={24}
-                      height={24}
-                      src="/images/zoom/zoomic1.svg"
-                      alt="Email Archiving"
-                    />
-                    Easy Setup & Integration
-                  </li>
-                  <li className="flex gap-x-1.5 items-center">
-                    <Image
-                      width={24}
-                      height={24}
-                      src="/images/zoom/zoomic2.svg"
-                      alt="Effortless Migration"
-                    />
-                    Multi Channel Communication
-                  </li>
-                </div>
-                <div className="flex flex-col gap-6">
-                  <li className="flex gap-x-1.5 items-center">
-                    <Image
-                      width={24}
-                      height={24}
-                      src="/images/zoom/zoomic3.svg"
-                      alt="Fortified"
-                    />
-                    Seamless Integration
-                  </li>
-                  <li className="flex gap-x-1.5 items-center">
-                    <Image
-                      width={24}
-                      height={24}
-                      src="/images/zoom/zoomic4.svg"
-                      alt="Branded Email"
-                    />
-                    Private and Secured
-                  </li>
-                </div>
-              </ul>
+          className={
+            "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+            dmsansfont
+          }
+        >
+          <div className="flex flex-col gap-6">
+            <li className="flex gap-x-1.5 items-center">
+              <Image
+                width={24}
+                height={24}
+                src="/images/zoom/zoomic1.svg"
+                alt="Email Archiving"
+              />
+              Easy Setup & Integration
+            </li>
+            <li className="flex gap-x-1.5 items-center">
+              <Image
+                width={24}
+                height={24}
+                src="/images/zoom/zoomic2.svg"
+                alt="Effortless Migration"
+              />
+              Multi Channel Communication
+            </li>
+          </div>
+          <div className="flex flex-col gap-6">
+            <li className="flex gap-x-1.5 items-center">
+              <Image
+                width={24}
+                height={24}
+                src="/images/zoom/zoomic3.svg"
+                alt="Fortified"
+              />
+              Seamless Integration
+            </li>
+            <li className="flex gap-x-1.5 items-center">
+              <Image
+                width={24}
+                height={24}
+                src="/images/zoom/zoomic4.svg"
+                alt="Branded Email"
+              />
+              Private and Secured
+            </li>
+          </div>
+        </ul>
         <div className="flex mt-3 gap-6">
           <Link
             href="#plans"
@@ -144,7 +144,7 @@ export default function Hero() {
         <div className="col-span-3">
           <div className="flex items-start pb-4">
             <Image
-              src="/images/zoom/laptopright.svg"
+              src="/images/zoom/laptopright.png"
               width={400}
               height={400}
               alt="laptop all"

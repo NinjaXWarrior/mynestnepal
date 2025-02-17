@@ -21,7 +21,7 @@ function NewHero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container my-12">
+      <div className="container my-3">
         <div className=" bg-gradient-to-r from-[#FFEADC] via-[#FFFFFF] to-[#FFEADC] bg-cover grid lg:grid-cols-2 relative rounded-md">
           <div className="grid w-full p-6">
             <div className="flex flex-col justify-center ">

@@ -1,26 +1,13 @@
 import FAQS from "./components/FAQS";
-import Hero from "./components/Hero";
 import Plans from "./components/Plans";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
-import OtherSimilar from "./components/OtherSimilar";
-import BenefitsOfOffice from "./components/BenefitsOfOffice";
-
-import AfterHero from "@/components/reusables/AfterHero";
-import DomainSearch from "@/components/home/DomainSearch";
-import PeoplesChoice from "@/components/layout/PeoplesChoice";
-import WeLoveHelping from "@/components/reusables/WeLoveHelping";
-import LeftRight from "@/components/reusables/universal/LeftRight";
-import RightLeft from "@/components/reusables/universal/RightLeft";
-import Comparison from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Guarantee from "@/components/reusables/Guarantee";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
-import Blogs from "@/components/reusables/Blogs";
 
 import Workspaces from "./components/Workspace";
 import Plan from "./components/Plan";
@@ -55,7 +42,6 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      {/* <Hero /> */}
       <NewHero />
       <Star />
       <Plans />
@@ -64,38 +50,7 @@ export default async function page() {
       <CustomizedSolution />
       <Workspaces />
       <RecentBlogs />
-      {/* <WebHostingBenefit title={"Benefits of Cloud Hosting"} /> */}
       <Why />
-      {/* <AfterHero />
-      <Plans />
-      <BenefitsOfOffice />
-      <WeLoveHelping />
-      <Comparison /> */}
-      {/* <div id="whynest">
-        <RightLeft
-          subtitle="Apps & Extensions"
-          title="Comprehensive Suite of Applications"
-          des="Microsoft Office 365 provides a comprehensive suite of productivity applications, including Word, Excel, PowerPoint, Outlook, OneNote, and more. This allows you to have all the essential tools for creating, editing, and collaborating on various types of documents."
-          link="#plans"
-          buttonName="Get Started"
-          image="/images/microsoft/i1.jpg"
-          alt="Your Online Store powered by Cloud."
-          iconsrc="/images/microsoft/rli1.png"
-        />
-      </div>
-      <LeftRight
-        subtitle="Cloud Based"
-        title="Cloud-Based Accessibility"
-        des="Office 365 is cloud-based, meaning you can access your files and applications from anywhere, using any device with an internet connection. This flexibility enables you to work on your documents on the go, collaborate with teammates remotely, and access your files from multiple devices seamlessly."
-        link="#plans"
-        buttonName="Get Started"
-        image="/images/microsoft/i2.jpg"
-        alt="Buy microsoft office 365 from nest nepal and enjoy the advantage of cloud based features"
-        iconsrc="/images/microsoft/rli2.png"
-      /> */}
-      {/* <OtherSimilar />
-      <DomainSearch />
-      <PeoplesChoice /> */}
       <FAQS />
       <Footer />
     </>

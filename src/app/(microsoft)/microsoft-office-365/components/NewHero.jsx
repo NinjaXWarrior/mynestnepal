@@ -127,7 +127,7 @@ function NewHero() {
           <div className="grid gap-4">
             <div className="hidden xl:flex">
               <Image
-                src="/images/microsoft/ms365office.svg"
+                src="/images/microsoft/ms365office.png"
                 height={350}
                 width={753}
               />

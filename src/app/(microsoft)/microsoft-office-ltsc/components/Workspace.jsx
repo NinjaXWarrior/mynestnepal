@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="All-in-One Suite with Powerful Features"
-        image="/images/microsoft/left.svg"
+        image="/images/microsoft/leftright.png"
         alt="Optimized Hosting"
         des="Microsoft Office 2024 redefines productivity with advanced tools that streamline work processes. Whether creating documents, managing data, or collaborating with teams, Office 2024 offers all the essential features in one comprehensive suite."
         buttonName="WhatsApp Now"
@@ -33,7 +33,7 @@ function optimize() {
       />
       <RightLeft
         title="Effortless Collaboration with Cloud Integration"
-        image="/images/microsoft/right.svg"
+        image="/images/microsoft/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="With Office 2024's cloud-based platform, all your files and apps are readily available, ensuring you can work from any location with ease. Whether at home, in the office, or on the go, collaboration is just a click away."
         buttonName="WhatsApp Now"

@@ -143,7 +143,7 @@ function NewHero() {
               </div>
               <div className="flex  justify-center absolute items-end w-full h-full ">
                 <Image
-                  src="/images/zoho_mail/herogirl.svg"
+                  src="/images/zoho_mail/herogirl.png"
                   width={265}
                   height={400}
                   alt="girl"
@@ -155,7 +155,7 @@ function NewHero() {
                 <div className=" h-full w-full rounded-xl">
                   <div className=" flex justify-center">
                     <Image
-                      src="/images/zoho_mail/zoho.svg"
+                      src="/images/zoho_mail/zoho.png"
                       height={275}
                       width={265}
                       alt="hello"

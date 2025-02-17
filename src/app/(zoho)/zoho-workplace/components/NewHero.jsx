@@ -157,7 +157,7 @@ function NewHero() {
                 </div>
               </div>
               <Image
-                src="/images/zoho/mainzoho.svg"
+                src="/images/zoho/mainzoho.png"
                 height={900}
                 width={900}
                 alt="zoho image"
