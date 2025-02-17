@@ -55,7 +55,7 @@ function Page() {
             </p>
             <ul
               className={
-                "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                "flex flex-col md:flex-row gap-x-8 gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
                 dmsansfont
               }
             >
