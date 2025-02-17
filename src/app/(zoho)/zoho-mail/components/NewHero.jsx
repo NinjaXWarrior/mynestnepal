@@ -22,7 +22,7 @@ function NewHero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container my-12 md:my-3">
+      <div className="container my-3">
         <div className="grid grid-cols-1 xl:grid-cols-2">
           <div className="flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>

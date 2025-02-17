@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { poppinsfont } from "@/components/font/poppins";
-import "./NewHero.css";
+import "./Hero.css";
 
 function WhyNest() {
   return (

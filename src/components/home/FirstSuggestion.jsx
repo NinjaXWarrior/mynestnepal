@@ -232,53 +232,55 @@ const FirstSuggestion = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <div className="bg-[#E4FFED] p-6 rounded-2xl flex items-center justify-evenly flex-col md:min-h-[650px]">
+            <div className="bg-[#F5DFC6] p-6 rounded-2xl flex items-center justify-evenly flex-col md:min-h-[650px]">
               <Image
-                src="/images/home/fs6.png"
+                src="/images/home/fs9.png"
                 alt="email"
-                width={500}
-                height={500}
+                width={1000}
+                height={1000}
               />
               <div className="w-full flex flex-col items-start justify-start gap-2 mt-5">
                 <div className={`${dmsansfont} font-[700] text-[20px]`}>
-                  Reseller Hosting
+                  Zoom
                 </div>
                 <div
                   className={`${dmsansfont} text-[#394E63] text-[500] max-w-[400px]`}
                 >
-                  Effortlessly manage websites with white labelled branding.
+                  Seamless virtual meetings and collaboration for businesses of
+                  all sizes.
                 </div>
 
                 <Link
-                  href="/reseller-hosting"
+                  href="/zoom"
                   className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px]`}
                 >
-                  Buy Reseller Hosting
+                  Buy Zoom
                 </Link>
               </div>
             </div>
-            <div className="bg-[#FAF9FF] p-6 rounded-2xl flex items-center justify-evenly flex-col">
+            <div className="bg-[#EFF5FF] p-6 rounded-2xl flex items-center justify-evenly flex-col">
               <Image
-                src="/images/home/fs7.png"
+                src="/images/home/fs8.png"
                 alt="email"
-                width={500}
-                height={500}
+                width={550}
+                height={550}
               />
               <div className="w-full flex flex-col items-start justify-start gap-2 mt-5">
                 <div className={`${dmsansfont} font-[700] text-[20px]`}>
-                  Cloud Hosting
+                  Zoho Mail
                 </div>
                 <div
                   className={`${dmsansfont} text-[#394E63] text-[500] max-w-[400px]`}
                 >
-                  Secure and scalable hosting for seamless collaboration.
+                  Reliable and efficient email communication for businesses of
+                  all sizes.
                 </div>
 
                 <Link
-                  href="/cloud-hosting"
+                  href="/zoho-mail"
                   className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px]`}
                 >
-                  Buy Cloud Hosting
+                  Buy Zoho Mail
                 </Link>
               </div>
             </div>

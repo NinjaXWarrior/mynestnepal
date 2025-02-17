@@ -5,7 +5,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
 import { dmsansfont } from "@/components/font/dmsans";
 
-const WhatAreAWS = () => {
+const MigrationProcess = () => {
   return (
     <div className="container my-20">
       <div className="flex w-full items-center justify-center">
@@ -144,4 +144,4 @@ const WhatAreAWS = () => {
   );
 };
 
-export default WhatAreAWS;
+export default MigrationProcess;

@@ -28,15 +28,15 @@ const Hero = () => {
         setActiveTab={setActiveTab}
       />
       <section class="text-[#424B57] bg-gradient-to-r from-[#1818B3] to-[#1818B3] relative">
-        <div className="px-8 lg:px-16 pt-14 lg:py-0 relative">
-          <div className="absolute hidden md:block bottom-0 left-[50%] -translate-x-[50%]">
+        <div className="container pt-14 lg:py-0 relative">
+          <div className="absolute hidden xl:block bottom-0 left-[50%] -translate-x-[50%]">
             <Image
               src={"/images/hero/hero_lines.svg"}
               width={700}
               height={700}
             />
           </div>
-          <div className="text-white absolute bottom-10 left-[50%] -translate-x-[75%] md:flex items-center justify-center divide-x-2 hidden">
+          <div className="text-white absolute bottom-10 left-[50%] -translate-x-[75%] xl:flex items-center justify-center divide-x-2 hidden">
             <div className="flex flex-col items-center justify-center pe-4">
               <div className={`${dmsansfont} text-[26px] font-[700]`}>
                 10,000 +
@@ -54,8 +54,8 @@ const Hero = () => {
               </div>
             </div>
           </div>
-          <div className="md:container grid grid-cols-1 xl:grid-cols-7 w-full">
-            <div className="flex flex-col items-start justify-center lg:pt-16 pb-16 md:px-6 xl:col-span-3">
+          <div className="grid grid-cols-1 xl:grid-cols-7 w-full">
+            <div className="flex flex-col items-start justify-center lg:pt-16 pb-16 xl:col-span-3">
               <div className="relative w-fit ">
                 <h2
                   className={
@@ -69,19 +69,24 @@ const Hero = () => {
 
               <h1
                 className={
-                  "w-full mt-3 mb-3 font-[700] lg:text-[45px] md:text-[50px] sm:text-[45px] text-[32px] md:text-left lg:text-left relative leading-[48px] non-italic text-white max-w-[500px] md:max-w-[600px] xl:max-w-[500px] " +
+                  "w-full mt-3 mb-4 font-[700] lg:text-[45px] md:text-[50px] sm:text-[45px] text-[32px] md:text-left lg:text-left relative leading-[48px] non-italic text-white max-w-[500px] md:max-w-[600px] xl:max-w-[500px] " +
                   montserratfont
                 }
               >
                 Scale the Summit of Hosting Excellence with Nest Nepal
               </h1>
-              <div className={cn("text-white text-sm leading-6 max-w-lg", montserratfont)}>
+              <div
+                className={cn(
+                  "text-white text-sm leading-6 max-w-lg",
+                  montserratfont
+                )}
+              >
                 Enjoy faster page load times, bulletproof security and 24/7
                 friendly support. Join over 10,000+ customers who rely on us for
                 a robust online foundation.
               </div>
               <div
-                className={`flex flex-col text-white ${poppinsfont} font-[400] text-[14.5px] gap-4 mt-3`}
+                className={`flex flex-col text-white ${poppinsfont} font-[400] text-[14.5px] gap-4 mt-4`}
               >
                 <div className="flex items-center justify-start gap-2">
                   <Image

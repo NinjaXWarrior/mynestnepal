@@ -1,7 +1,7 @@
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 
-function optimize() {
+function ImageCards() {
   return (
     <div className="my-12">
       <LeftRight
@@ -54,4 +54,4 @@ function optimize() {
   );
 }
 
-export default optimize;
+export default ImageCards;

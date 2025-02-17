@@ -22,7 +22,7 @@ function NewHero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container grid xl:grid-cols-2 relative w-full">
+      <div className="container grid xl:grid-cols-2 relative w-full my-3">
         <div className="grid w-full justify-start">
           <div className="flex flex-col justify-center">
             <div className="pb-5 font-medium leading-4 text-xs">

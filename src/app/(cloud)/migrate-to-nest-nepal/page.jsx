@@ -2,16 +2,16 @@ import FAQS from "./components/FAQS";
 import WhatWeDo from "./components/WhatWeDo";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-
 import WhyNest from "./components/WhyNest";
+import NewHero from "./components/Hero";
+import ImageCards from "./components/ImageCards";
+import MigrationProcess from "./components/MigrationProcess";
+
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-import NewHero from "./components/NewHero";
 import Guarantee from "@/components/reusables/Guarantee";
 import Why from "@/components/reusables/Why";
-import Workspace from "./components/Workspace";
 import TrustedBy from "@/components/home/TrustedBy";
-import WhatAreAWS from "./components/WhatAreAWS";
 import Testimonials from "@/components/home/Testimonials";
 
 export const metadata = {
@@ -45,8 +45,8 @@ export default async function page() {
       <NewHero />
       <TrustedBy />
       <WhatWeDo />
-      <Workspace />
-      <WhatAreAWS />
+      <ImageCards />
+      <MigrationProcess />
       <WhyNest />
       <Guarantee />
       <Testimonials />

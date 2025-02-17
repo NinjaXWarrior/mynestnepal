@@ -1,17 +1,18 @@
 "use client";
 
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
-import Link from "next/link";
-import React from "react";
+import Image from "next/image";
+import "./Hero.css";
 import { useState } from "react";
+import Modal from "@/components/reusables/Modal";
+import Link from "next/link";
 
-function Hero() {
+function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("cloud-hosting");
-
   return (
     <>
       <Modal
@@ -20,129 +21,175 @@ function Hero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <section className="bg-[url('/images/python/pythonHostingMain.png')] bg-contain bg-center bg-no-repeat px-4 lg:px-16 py-8 md:my-8 bg-[4F3F3F3]">
-        <div className="flex flex-col items-center min-h-[50vh] md:min-h-[60vh]">
-          <h1
-            class={
-              "w-full mt-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[32px] relative leading-[48px] non-italic text-[#363636] text-center max-w-[1000px] " +
-              sourceserifprofont
-            }
-          >
-            Power Your Python Applications with Reliable and Scalable{" "}
-            <span className="text-primaryBlue">Django Hosting</span>
-          </h1>
-          <div className="flex flex-col items-center justify-center mt-8">
-            <div
+      <div className="grid xl:grid-cols-2 relative container w-full my-3">
+        <div className="grid w-full justify-start">
+          <div className="flex flex-col justify-center">
+            <div className="pb-5 font-medium leading-4 text-xs">
+              <span
+                className={
+                  "bg-[#D5EEFD] text-[#3774A6] px-3 py-2 rounded-md " +
+                  poppinsfont
+                }
+              >
+                Python Hosting in Nepal
+              </span>
+            </div>
+            <h1
               className={
-                `text-[#707070] font-[400] text-[16px] text-center max-w-[500px]  ` +
-                poppinsfont
+                "font-bold text-4xl md:text-5xl md:leading-[56px] " +
+                montserratfont
+              }
+            >
+              Reliable and Scalable
+              <span className="text-gradient"> Python Hosting</span>
+            </h1>
+            <p
+              className={
+                "leading-7 text-[#242424] text-base pt-[18px] lg:max-w-xl " +
+                dmsansfont
               }
             >
               Unleash the Power of Python and Django Hosting with Our Hosting
               Solutions for Your Business.
-            </div>
-            <div className="flex gap-5 items-center justify-center mt-8">
-              <div>
-                <Link
-                  href="#plans"
-                  className={
-                    "bg-primaryBlue hover:bg-secondaryBlue text-white border border-primaryBlue md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    poppinsfont
-                  }
-                >
-                  Get Started
-                </Link>
+            </p>
+            <ul
+              className={
+                "flex flex-col md:flex-row gap-x-8 gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                dmsansfont
+              }
+            >
+              <div className="flex flex-col gap-6">
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/python/phic1.svg"
+                    alt="Email Archiving"
+                  />
+                  1-Click App Deployment
+                </li>
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/python/phic2.svg"
+                    alt="Effortless Migration"
+                  />
+                  Daily Automated Backups
+                </li>
               </div>
-              <div>
+              <div className="flex flex-col gap-6">
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/python/phic3.svg"
+                    alt="Fortified"
+                  />
+                  Multi-version Support
+                </li>
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/python/phic4.svg"
+                    alt="Branded Email"
+                  />
+                  Free SSL Certificate
+                </li>
+              </div>
+            </ul>
+
+            <div className="flex mt-3 gap-6 flex-wrap">
+              <Link
+                href="#plans"
+                className={
+                  "bg-black text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  dmsansfont
+                }
+              >
+                Check Plans
+              </Link>
+              <div className="flex">
                 <button
-                  onClick={() => {
-                    setIsModalOpen(true);
-                  }}
+                  onClick={() => setIsModalOpen(true)}
                   className={
-                    "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center text-[#3B3B3B] hover:border-[#3B3B3B] border border-transparent transition-all duration-300 ease-in-out " +
-                    poppinsfont
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    dmsansfont
                   }
                 >
                   Get a quotation
-                  <MoveUpRight className="ms-3" size={18} />
+                  <span className="">
+                    <MoveUpRight size={14} />
+                  </span>
                 </button>
+              </div>
+            </div>
+
+            <div
+              className={
+                "flex items-center divide-x-2 divide-black pt-8 rounded-lg" +
+                dmsansfont
+              }
+            >
+              <div className="text-center pe-6">
+                <p className="text-2xl md:text-4xl font-bold">15k+</p>
+                <span className="text-xs md:text-sm text-[#242424]">
+                  Clients Served
+                </span>
+              </div>
+              <div className="text-center px-6">
+                <p className="text-2xl md:text-4xl font-bold">10k+</p>
+                <span className="text-xs md:text-sm text-[#242424]">
+                  Websites Hosted
+                </span>
+              </div>
+              <div className="text-center ps-6">
+                <p className="text-2xl md:text-4xl font-bold">24/7</p>
+                <span className="text-xs md:text-sm text-[#242424]">
+                  Support
+                </span>
               </div>
             </div>
           </div>
         </div>
-      </section>
-    </>
-    // <section class="px-4 lg:px-16 pt-16 pb-16 lg:pb-0 bg-[#FFEAA7] text-[#111111]">
-    //   <div class="container mx-auto">
-    //     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-20 relative pb-9">
-    //       <div>
-    //         <div class="uppercase font-bold text-[15] tracking-wider">
-    //           <h1 style={{ margin: "0;" }}>Django Hosting in Nepal</h1>| Managed
-    //           Django Host - Nest Nepal
-    //         </div>
+        <div className="relative xl:flex hidden">
+          <div className="xl:flex hidden justify-start h-full w-full">
+            <Image
+              width={800}
+              height={600}
+              src={"/images/python/hero.png"}
+              alt="hero girl"
+              className=""
+            />
+          </div>
+          <div className="absolute right-16 bottom-10 bg-[#D8F0FF] rounded-lg p-4 hidden xl:flex items-center space-x-6 max-w-96 border border-[#BCDEFD]">
+            <div className="object-contain px-1">
+              <Image
+                width={60}
+                height={60}
+                src="/images/python/bluecall.svg"
+                alt="phone"
+              />
+            </div>
 
-    //         <p
-    //           class={
-    //             "mt-4 mb-5 font-black text-3xl md:text-[40px] leading-[36px] md:leading-[48px] " +
-    //             sourceserifprofont
-    //           }
-    //         >
-    //           Unleash the Power of Django Hosting for Your Business
-    //         </p>
-    //         <p class="font-bold text-2xl font-['source_serif_pro']">
-    //           As Low as <br />
-    //           <span class="text-4xl">Rs. 150/</span>mo
-    //         </p>
-    //         <Link href="#plans">
-    //           <button class="px-8 py-4 text-lg capitalize font-medium g-[#63C9FA] bg-[#111111] hover:bg-[#111111] text-[#ffffff] transition ease-in-out duration-300 my-5">
-    //             host your site
-    //           </button>
-    //         </Link>
-    //         <ul class="list-disc pl-4">
-    //           <li>Get blazing fast performance</li>
-    //           <li>Witness the power of cloud</li>
-    //           <li>99.99% uptime guarantee</li>
-    //           <li>100% support assured</li>
-    //         </ul>
-    //       </div>
-    //       <div class="hidden items-center lg:flex justify-center">
-    //         <img
-    //           src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/b2972271-a3e4-4ada-ac76-2c853dd64800/public"
-    //           alt="hero"
-    //           width="380px"
-    //           class="absolute"
-    //         />
-    //       </div>
-    //       <div class="text-black">
-    //         <div class="hidden lg:block"></div>
-    //         <div class="bg-white rounded p-4 md:p-8">
-    //           <p class="text-lg font-medium">
-    //             Pros of Python Hosting from Nest Nepal:
-    //           </p>
-    //           <ul class="list-disc pl-8 mt-4 space-y-3">
-    //             <li>
-    //               <span class="underline">Scalability</span>: Easily adjust to
-    //               changing business needs with on-demand resources.
-    //             </li>
-    //             <li>
-    //               <span class="underline">Cost-efficiency</span>: Lower costs
-    //               compared to traditional on-premise hosting solutions.
-    //             </li>
-    //             <li>
-    //               <span class="underline">Reliability</span>: High uptime and
-    //               improved disaster recovery options.
-    //             </li>
-    //             <li>
-    //               <span class="underline">Accessibility</span>: Access your data
-    //               and applications from anywhere with an internet connection.
-    //             </li>
-    //           </ul>
-    //         </div>
-    //       </div>
-    //     </div>
-    //   </div>
-    // </section>
+            <div className={"flex-1 " + dmsansfont}>
+              <h2 className="text-sm font-bold">Book Appointment</h2>
+              <p className="text-[12px] font-medium mt-2 mb-3 text-[#393939]">
+                Speak with our experts about your goals.
+              </p>
+              <button
+                onClick={() => setIsModalOpen(true)}
+                className="bg-[#2682D2] text-white font-[500] px-4 py-2 rounded-sm text-xs hover:bg-yellow-600 transition duration-300"
+              >
+                Schedule Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </>
   );
 }
 
-export default Hero;
+export default NewHero;
