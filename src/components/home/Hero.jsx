@@ -36,7 +36,7 @@ const Hero = () => {
               height={700}
             />
           </div>
-          <div className="text-white absolute bottom-10 left-[50%] -translate-x-[50%] md:flex items-center justify-center divide-x-2 hidden">
+          <div className="text-white absolute bottom-10 left-[50%] -translate-x-[75%] md:flex items-center justify-center divide-x-2 hidden">
             <div className="flex flex-col items-center justify-center pe-4">
               <div className={`${dmsansfont} text-[26px] font-[700]`}>
                 10,000 +
@@ -130,14 +130,15 @@ const Hero = () => {
                 </button>
               </div>
             </div>
-            <div className="hidden xl:flex w-full items-end justify-center xl:col-span-4">
+            <div className="hidden xl:flex w-full items-end justify-end xl:col-span-4 mt-10 relative">
               <Image
                 src="/images/hero/hero.png"
-                width={1500}
-                height={1500}
                 className="z-[1] object-contain"
                 alt="guy showing best hosting"
                 priority
+                fill
+                objectFit="contain"
+                objectPosition="bottom"
               />
             </div>
           </div>
