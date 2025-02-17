@@ -181,7 +181,7 @@ function NewHero() {
                 </div>
                 <div className="flex absolute justify-center items-end w-full h-full ">
                   <Image
-                    src="/images/gcc/googlecloud.svg"
+                    src="/images/gcc/googlecloud.png"
                     width={300}
                     height={296}
                     alt="google girl"

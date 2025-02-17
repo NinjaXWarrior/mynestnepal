@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Google Workspace for Smarter Collaboration"
-        image="/images/gsuite/leftright.svg"
+        image="/images/gsuite/leftright.png"
         alt="Optimized Hosting"
         des="Give your team the communication tools and seamless collaboration they need. Google Workspace covers it all, from emails to real-time documentation, to keep a team connected and productive from anywhere."
         buttonName="WhatsApp Now"
@@ -33,7 +33,7 @@ function optimize() {
       />
       <RightLeft
         title="Google Workspace for Business Productivity"
-        image="/images/gsuite/rightleft.svg"
+        image="/images/gsuite/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="One-stop productivity suites to manage the operations of business without any hurdle. Google Workspace keeps businesses of all sizes running efficiently and fast with secure cloud storage, easy administration, and advanced protection."
         buttonName="WhatsApp Now"
