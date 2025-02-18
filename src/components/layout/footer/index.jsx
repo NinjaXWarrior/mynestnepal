@@ -16,19 +16,19 @@ function Footer() {
               About Nest Nepal
             </header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/about">About Us</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/support">Support</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/career">Careers</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/contact">Contact Us</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/blog">Nest Nepal Blog</Link>
               </li>
             </ul>
@@ -38,10 +38,10 @@ function Footer() {
               Affiliate Program
             </header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/affiliates">Join Now</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/affiliates/resources">Resources</Link>
               </li>
             </ul>
@@ -53,25 +53,25 @@ function Footer() {
               Cloud Services
             </header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/g-suite">Google Workspace</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/google-cloud">Google Cloud Console</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/zoho">Zoho Workplace</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/zoho-mail">Zoho Mail</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/zoho-crm">Zoho CRM</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/zoom">Zoom</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/aws">AWS Services</Link>
               </li>
               {/* <li className="mb-3 text-sm">
@@ -86,46 +86,46 @@ function Footer() {
               Hosting
             </header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/web-hosting">Web Hosting in Nepal</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/cloud-hosting">Cloud Hosting in Nepal</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/wordpress-hosting-in-nepal">
                   Wordpress Hosting in Nepal
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/ecommerce-hosting-in-nepal">
                   Managed eCommerce Hosting
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/nodejs-hosting-in-nepal">
                   NodeJs Hosting in Nepal
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/python-hosting-in-nepal">
                   Python Hosting in Nepal
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/python-hosting-in-nepal">
                   Django Hosting in Nepal
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/tomcat-hosting-in-nepal">
                   Tomcat Hosting in Nepal
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/business">Business Hosting in Nepal</Link>
               </li>
-              <li className="text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/reseller-hosting">Reseller Hosting in Nepal</Link>
               </li>
             </ul>
@@ -137,20 +137,20 @@ function Footer() {
               Domain
             </header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=domains">
                   My Domains
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/domains">Register New Domain</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer">
                   Transfer Domain
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="https://myaccount.nestwebhost.com/cart/domain/renew">
                   Domain Registration in Nepal
                 </Link>
@@ -162,10 +162,10 @@ function Footer() {
               Microsoft
             </header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/microsoft-office-365">Microsoft Office 365</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/microsoft-office-ltsc">Microsoft Office LTSC</Link>
               </li>
             </ul>
@@ -177,17 +177,17 @@ function Footer() {
               Account
             </header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=services">
                   My Products
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=invoices">
                   Renewals & Billing
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="https://myaccount.nestwebhost.com/clientarea.php">
                   Create Account
                 </Link>
@@ -197,15 +197,15 @@ function Footer() {
           <aticle>
             <header className="text-lg font-bold mb-4 text-white">VPS</header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/nepal-based-vps-hosting">
                   Nepal Based VPS Hosting
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/vps-hosting">VPS Hosting in Nepal</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/window-vps">Windows VPS Hosting</Link>
               </li>
             </ul>
@@ -215,23 +215,23 @@ function Footer() {
           <aticle>
             <header className="text-lg font-bold mb-4 text-white">Help</header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="https://myaccount.nestwebhost.com/knowledgebase">
                   Knowledgebase
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="https://myaccount.nestwebhost.com/supporttickets.php">
                   Support Ticket
                 </Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="tel:+977-9815111199">Call Us</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/sitemap">Sitemap</Link>
               </li>
-              <li className="mb-3 text-sm">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="https://myaccount.nestwebhost.com/supporttickets.php">
                   Report Abuse
                 </Link>

@@ -1,6 +1,9 @@
+import Header from "@/components/layout/header/Header";
 import AfterHero from "./components/AfterHero";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
+import Footer from "@/components/layout/footer";
+import CompanyStats from "@/components/home/CompanyStats";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -27,9 +30,12 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <Header />
       <Hero />
       <AfterHero />
       <FAQS />
+      <CompanyStats />
+      <Footer />
     </>
   );
 }
