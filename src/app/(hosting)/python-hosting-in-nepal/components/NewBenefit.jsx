@@ -36,7 +36,7 @@ function NewBenefit() {
             </div>
             <div className="flex items-center justify-start">
               <Image
-                src="/images/python/box.svg"
+                src="/images/python/box.png"
                 width={577}
                 height={600}
                 alt="box"
@@ -103,7 +103,7 @@ function NewBenefit() {
             </div>
           </div>
 
-          <div className="bg-[url('/images/python/pinkbg.png')] bg-center bg-cover rounded-2xl overflow-hidden min-h-[400px]">
+          <div className="bg-[url('/images/python/bluebg.png')] bg-center bg-cover rounded-2xl overflow-hidden min-h-[400px]">
             <div className="p-6">
               <h2 className={"text-2xl font-semibold " + poppinsfont}>
                 Scalability

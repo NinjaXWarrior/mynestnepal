@@ -15,19 +15,19 @@ import { Suspense } from "react";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Zoom Subscription in Nepal - Best Reseller",
+  title: "Buy Zoom Solutions with Nest Nepal - Authorized Zoom Partner",
   keywords:
-    "zoom in nepal, buy zoom in nepal, zoom subscription nepal, zoom reseller in nepal, cheap zoom in nepal, authorized zoom reseller nepal, zoom pro in nepal, zoom business in nepal",
+    "buy zoom services in nepal, buy zoom solutions in nepal, zoom reseller in nepal, cheap zoom services in nepal, cheap zoom solutions in nepal, affordable zoom services in nepal, authorized zoom reseller in nepal, authorized zoom solutions reseller in nepal, zoom nepal, zoom for business nepal, best zoom provider nepal, zoom hosting nepal, secure online meetings nepal, remote work tools nepal, zoom subscription nepal",
   description:
-    "Buy Zoom Subscription in Nepal at the best price from Nest Nepal. Get your Zoom Pro, Business, or Enterprise plan with 24/7 Support and hassle-free setup.",
+    "Experience smooth & secure online meetings with Zoom. Get Nest Nepal's Zoom services with setup, support & more at an affordable price.",
   alternates: {
     canonical: "zoom/",
   },
 
   openGraph: {
-    title: "Buy Zoom Subscription in Nepal - Best Reseller",
+    title: "Buy Zoom Solutions with Nest Nepal - Authorized Zoom Partner",
     description:
-      "Buy Zoom Subscription in Nepal at the best price from Nest Nepal. Get your Zoom Pro, Business, or Enterprise plan with 24/7 Support and hassle-free setup.",
+      "Experience smooth & secure online meetings with Zoom. Get Nest Nepal's Zoom services with setup, support & more at an affordable price.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "zoom/",

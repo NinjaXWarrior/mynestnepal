@@ -126,9 +126,9 @@ function hero() {
               poppinsfont
             )}
           >
-            <div className="font-[600]">lorem ipsum </div>
+            <div className="font-[600]">Global System</div>
             <div className="text-[#A3A3A3] text-xs">
-              lorem ipsum dipsum sitsum
+              Search for domain registrations worldwide
             </div>
           </div>
         </div>
@@ -145,9 +145,9 @@ function hero() {
               poppinsfont
             )}
           >
-            <div className="font-[600]">lorem ipsum </div>
+            <div className="font-[600]">Which Domain</div>
             <div className="text-[#A3A3A3] text-xs">
-              lorem ipsum dipsum sitsum
+              Check domain availability, ownership, and status
             </div>
           </div>
         </div>

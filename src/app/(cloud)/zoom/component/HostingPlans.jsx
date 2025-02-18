@@ -210,7 +210,7 @@ function HostingPlans() {
     <>
       <section class="mt-16" id="plans">
         <div class="container">
-          <div class="mx-auto flex flex-col gap-4 items-center">
+          <div class="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
             <h2
               class={
                 "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +

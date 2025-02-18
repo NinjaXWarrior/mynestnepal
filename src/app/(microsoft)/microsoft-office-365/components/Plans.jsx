@@ -174,7 +174,7 @@ function Plans() {
   return (
     <section class="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
       <div class="container mx-auto">
-        <div className="mx-auto flex flex-col gap-4 items-center">
+        <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
           <h2
             class={
               "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +

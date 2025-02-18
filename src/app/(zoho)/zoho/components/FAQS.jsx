@@ -1,59 +1,39 @@
 const menuItem = [
   {
-    question: "What is Zoho Workplace?",
+    question: "What is Zoho CRM, and how can it benefit my business?",
     answer:
-      "Zoho Workplace is a comprehensive suite of cloud-based productivity and collaboration tools offered by Zoho. It includes various applications such as email, document management, spreadsheets, presentations, video conferencing, and more, designed to enhance productivity and streamline communication within organizations.",
+      "Zoho CRM is a cloud-based customer relationship management (CRM) platform designed to help businesses manage leads, sales, automation, and customer interactions. It can be very beneficial for your business as it can offer automated sales & marketing workflows, centralized customer data management, seamless integration with third-party tools, AI-powered insights, and even scalability for businesses of all sizes. Nest Nepal provides expert Zoho CRM setup, customization, and integration services to help your business streamline its sales and operations.",
   },
   {
-    question: "Is Nest Nepal an authorized reseller for Zoho products?",
+    question: "Why should I choose Nest Nepal for Zoho CRM Services?",
     answer:
-      "Yes, Nest Nepal is an authorized reseller for Zoho products. As an authorized reseller, they have the expertise to provide and support Zoho solutions to businesses in Nepal.",
+      "You should choose Nest Nepal as we can offer custom Zoho CRM solutions tailored to your business needs, expert integration with existing software & third-party tools, 24/7 expert support & training, and affordable pricing plans for businesses of all sizes.",
   },
   {
-    question:
-      "What are the advantages of purchasing Zoho products through Nest Nepal?",
+    question: "Can I integrate Zoho CRM with other tools my business uses?",
     answer:
-      "By purchasing Zoho products through Nest Nepal, you can benefit from our specialized knowledge and support in implementing and integrating Zoho solutions. We can assist you in selecting the right Zoho products for your business and provide ongoing technical support.",
+      "Yes. Zoho CRM integrates seamlessly with Zoho apps (Books, Desk, Campaigns, and more), as well as third-party platforms like Google Workspace, Microsoft 365, Slack, Shopify, Hubspot, and many more.",
   },
   {
-    question:
-      "Can Nest Nepal help with the setup and configuration of Zoho applications?",
+    question: "How does Zoho CRM help in increasing sales?",
     answer:
-      "Yes, our technical support team at Nest Nepal can assist you with the setup and configuration of Zoho applications. Our team has experience in deploying and customizing Zoho solutions to meet your specific business requirements.",
+      "Zoho CRM automates sales processes, provides AI-powered sales insights, and enhances lead tracking with features including effectively organizing customer interactions, automating deals and workflows, and real-time analytics & reporting.",
   },
   {
-    question:
-      "Does Nest Nepal offer training and onboarding support for Zoho products?",
-    answer: `Yes, Nest Nepal provides training and onboarding support for Zoho products. We can help your team understand and effectively utilize Zoho applications through training sessions and guidance during the implementation process.`,
+    question: "Is Zoho CRM suitable for small businesses?",
+    answer: `Zoho CRM is designed to cater to businesses of all sizes, offering affordable pricing, robust features, and scalable plans that suit startups, small businesses, and even large enterprises.`,
   },
   {
-    question:
-      "Can Nest Nepal provide consultation on selecting the right Zoho products for my business?",
-    answer: `Absolutely, Nest Nepal offers consultation services to help you choose the most suitable Zoho products for your business needs. We can analyze your requirements and provide recommendations on the Zoho applications that will optimize your productivity and efficiency.`,
+    question: "How long does it take for Nest Nepal to set up Zoho CRM?",
+    answer: `The implementation time depends on your business requirements, data migration, and customizations. Typically, it takes 1-4 weeks for a full setup, including integration and training.`,
   },
   {
-    question: `Can Nest Nepal assist with data migration to Zoho applications?`,
-    answer: `Yes, Nest Nepal can assist you with the migration of your existing data to Zoho applications. Our team can help you securely transfer your data from legacy systems or other platforms to the relevant Zoho applications.`,
+    question: `How much does Zoho CRM cost with Nest Nepal's services?`,
+    answer: `Nest Nepal offers different pricing plans for affordable Zoho CRM implementation and support services based on your needs. Contact us for a custom quote.`,
   },
   {
-    question: `Can Nest Nepal help integrate Zoho applications with other systems or third-party software?`,
-    answer: `Absolutely Yes, Nest Nepal has expertise in integrating and customer Zoho applications with other systems and third-party software. We can assist in connecting Zoho applications with your existing infrastructure, CRM systems, or other tools for seamless data flow and process automation.`,
-  },
-  {
-    question: `Does Nest Nepal offer competitive pricing for Zoho products?`,
-    answer: `Yes, Nest Nepal provides competitive pricing for Zoho products. As an authorized reseller, we can offer favorable pricing options for Zoho solutions, ensuring you receive value for your investment.`,
-  },
-  {
-    question: `Does Zoho Workplace include video conferencing capabilities?`,
-    answer: `Yes, Zoho Workplace includes Zoho Meeting, a video conferencing and webinar solution. It offers features such as screen sharing, chat, recording, and participant management, allowing you to conduct virtual meetings and collaborate with team members and clients.`,
-  },
-  {
-    question: `How can I contact Nest Nepal to discuss purchasing Zoho products?`,
-    answer: `You can contact Nest Nepal through their website or reach out to their sales team directly via phone or email. We will be happy to discuss your requirements and provide guidance on purchasing Zoho products for your organization.`,
-  },
-  {
-    question: `What is the pricing structure for Zoho Workplace?`,
-    answer: `Nest Nepal offers different pricing plans for Zoho Workplace based on the number of users and the features required. The pricing is typically based on a subscription model, and you can choose the plan that best fits your organization's needs. For detailed pricing information, please visit Zoho Workplace's page on our website or contact the sales team.`,
+    question: `How do I get started with Zoho CRM services from Nest Nepal?`,
+    answer: `Getting started is easy! Contact Nest Nepal for a free consultation, and we'll guide you through setup, integration, and training. Our industry-expert consultants are available at your service 24/7.`,
   },
 ];
 

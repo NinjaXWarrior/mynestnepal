@@ -17,19 +17,19 @@ import RecentBlogs from "@/components/home/RecentBlogs";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Microsoft Office LTSC 2024 in Nepal - Best Reseller",
+  title: "Buy Office LTSC with Nest Nepal | Authorized Microsoft Partner",
   keywords:
-    "office ltsc 2024 in nepal, buy office ltsc in nepal, microsoft office ltsc reseller nepal, cheap office ltsc 2024 in nepal, authorized office ltsc reseller nepal, office ltsc professional plus nepal, office ltsc 2024 price nepal",
+    "office ltsc in nepal, microsoft ltsc in nepal, microsoft ltsc pricing in nepal, office ltsc standard 2024 price in nepal, office ltsc professional 2024 price in nepal, microsoft ltsc pricing in nepal, buy microsoft ltsc in nepal, office ltsc price in nepal, office ltsc 2024 for mac in nepal, microsoft reseller in nepal, microsoft ltsc reseller in nepal, office reseller in nepal, microsoft product reseller in nepal, office subscription nepal, ltsc subscription nepal, offline suite, offline productivity tool, microsoft offline, office one-time purchase, one-time license office, no subscription office, office lifetime access, office offline access, single payment office, microsoft products, ltsc professional, ltsc standard for mac",
   description:
-    "Buy Microsoft Office LTSC 2024 in Nepal at the best price from Nest Nepal. Get a secure, one-time purchase Office solution for your business with 24/7 Support.",
+    "Are you searching for offline and secure Office applications for your business? Get Nest Nepal's Office LTSC today at an affordable starting price of Rs. 420.",
   alternates: {
     canonical: "microsoft-office-ltsc/",
   },
 
   openGraph: {
-    title: "Buy Microsoft Office LTSC 2024 in Nepal - Best Reseller",
+    title: "Buy Office LTSC with Nest Nepal | Authorized Microsoft Partner",
     description:
-      "Buy Microsoft Office LTSC 2024 in Nepal at the best price from Nest Nepal. Get a secure, one-time purchase Office solution for your business with 24/7 Support.",
+      "Are you searching for offline and secure Office applications for your business? Get Nest Nepal's Office LTSC today at an affordable starting price of Rs. 420.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "microsoft-office-ltsc/",

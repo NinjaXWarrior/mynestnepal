@@ -175,7 +175,7 @@ function Plans() {
         id="plans"
       >
         <div class="container mx-auto">
-          <div class="mx-auto flex flex-col gap-4 items-center">
+          <div class="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
             <h2
               class={
                 "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +

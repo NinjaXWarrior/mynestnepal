@@ -13,19 +13,19 @@ import HostingPlans from "./component/HostingPlans";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Zoho CRM in Nepal - Best Reseller",
+  title: "Buy Zoho CRM | Authorized Zoho Partners",
   keywords:
-    "zoho crm in nepal, buy zoho crm in nepal, zoho crm reseller nepal, cheap zoho crm in nepal, authorized zoho crm reseller nepal, zoho crm price nepal, zoho crm subscription nepal",
+    "zoho crm in nepal, zoho crm services nepal, zoho crm solutions nepal, zoho mail in nepal, zoho drive, zoho hosting in nepal, zoho crm nepal pricing, zoho crm for sales nepal, zoho reseller in nepal, zoho products reseller nepal, authorized zoho reseller nepal, zoho subscription nepal, zoho crm, customer management system, lead management system, automating workflows, process management system, tools integration, zoho crm download, zoho crm marketplace, zoho crm tool",
   description:
-    "Buy Zoho CRM in Nepal at the best price from Nest Nepal. Optimize your sales and customer engagement with Zoho CRM’s powerful automation and integrations, backed by 24/7 Support.",
+    "Looking for a CRM that will seamlessly automate your business? Get Nest Nepal's Zoho CRM Solution today at an affordable price.",
   alternates: {
     canonical: "zoho-crm/",
   },
 
   openGraph: {
-    title: "Buy Zoho CRM in Nepal - Best Reseller",
+    title: "Buy Zoho CRM | Authorized Zoho Partners",
     description:
-      "Buy Zoho CRM in Nepal at the best price from Nest Nepal. Optimize your sales and customer engagement with Zoho CRM’s powerful automation and integrations, backed by 24/7 Support.",
+      "Looking for a CRM that will seamlessly automate your business? Get Nest Nepal's Zoho CRM Solution today at an affordable price.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "zoho-crm/",
