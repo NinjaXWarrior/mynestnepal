@@ -170,10 +170,10 @@ function HostingPlans() {
               triennially: item.pricing.NPR.triennially,
             },
           }));
-        } else if (item.slug === "bigin-crm-360") {
+        } else if (item.slug === "bigin-360") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "bigin-360": {
+            "bigin-crm-360": {
               monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
               triennially: item.pricing.NPR.triennially,
