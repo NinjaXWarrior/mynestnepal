@@ -452,14 +452,6 @@ const biginExpress = [
       "<b>Facebook, Instagram, LinkedIn, TikTok</b> Leads Ads Integration",
     bg: "",
   },
-
-  {
-    divider: true,
-  },
-  {
-    feature: "<b>+ Everything in Free</b>",
-    bg: "bg-[#BBFFAA]",
-  },
 ];
 
 const biginPremier = [

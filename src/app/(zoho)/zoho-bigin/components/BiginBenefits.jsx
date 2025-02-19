@@ -36,7 +36,7 @@ function BiginBenefits() {
 
           <div className="flex items-end justify-end w-full h-full pt-5 md:pt-0">
             <Image
-              src="/images/bigin/hand.svg"
+              src="/images/bigin/hand.png"
               height={330}
               width={251}
               alt="Phone"
@@ -52,7 +52,7 @@ function BiginBenefits() {
           </div>
           <div className="flex items-center justify-center mt-5">
             <Image
-              src="/images/bigin/puzzle.svg"
+              src="/images/bigin/puzzle.png"
               height={247}
               width={229}
               alt="Puzzle"
@@ -68,7 +68,7 @@ function BiginBenefits() {
           </div>
           <div className="flex items-end justify-end mt-5">
             <Image
-              src="/images/bigin/tree.svg"
+              src="/images/bigin/tree.png"
               height={314}
               width={306}
               alt="Automation"
@@ -82,7 +82,7 @@ function BiginBenefits() {
           </div>
           <div className="flex justify-center items-end mt-5">
             <Image
-              src="/images/bigin/girl.svg"
+              src="/images/bigin/girl.png"
               height={338}
               width={221}
               alt="Mobile"
@@ -102,7 +102,7 @@ function BiginBenefits() {
           </div>
           <div className="flex justify-end items-end w-full h-full">
             <Image
-              src="/images/bigin/google.svg"
+              src="/images/bigin/google.png"
               height={270}
               width={380}
               alt="Google"

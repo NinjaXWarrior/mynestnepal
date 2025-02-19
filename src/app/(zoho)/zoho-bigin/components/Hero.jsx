@@ -40,7 +40,7 @@ function Hero() {
             <div className={"flex flex-col " + poppinsfont}>
               <h1
                 className={
-                  "font-[800] text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-2xl " +
+                  "font-[800] text-3xl md:text-4xl leading-[40px] md:leading-[50px] max-w-2xl " +
                   montserratfont
                 }
               >
