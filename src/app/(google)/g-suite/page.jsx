@@ -18,7 +18,7 @@ import RecentBlogs from "@/components/home/RecentBlogs";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Google WorkSpace (G-Suite) in Nepal - Authorized Partner",
+  title: "Buy Google WorkSpace (G-Suite) in Nepal - Best Reseller",
   keywords:
     "google workspace in nepal, gsuite in nepal, buy google workspace in nepal, buy gsuite in nepal, google workspace reseller in nepal, gsuite reseller in nepal, cheap google workspace in nepal, cheap gsuite in nepal, authorized gsuite reseller in nepal, authorized google workspace reseller in nepal",
   description:
@@ -28,7 +28,7 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Buy Google WorkSpace (G-Suite) in Nepal - Authorized Partner",
+    title: "Buy Google WorkSpace (G-Suite) in Nepal - Best Reseller",
     description:
       "Buy G-Suite in Nepal at Rs. 420 per month from Nest Nepal. Get your Google WorkSpace from Nepal's Best Reseller at an affordable price with 24/7 Support.",
     images:

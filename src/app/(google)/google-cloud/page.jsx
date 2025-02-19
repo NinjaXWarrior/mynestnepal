@@ -16,7 +16,7 @@ import Plan from "./components/Plan";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Managed Google Cloud Console in Nepal | GCP - Nest Nepal",
+  title: "Google Cloud Authorized Partner in Nepal - Nest Nepal",
   keywords:
     "Google Cloud Console, Google Cloud Platform, Google Coud Console Services, Google Cloud, Google cloud resources, GCC Services in nepal, Google Cloud Console in Nepal, GCP in Nepal, Google Cloud Platform resources, Google Cloud Platform in Nepal, GCC in Nepal, GCC, GCP, Google Cloud Hosting in Nepal, Google Hosting, Google Cloud Hosting, Google Cloud Services in Nepal, Google Cloud Services, GCP for business, Google Cloud Console for business, best Google cloud console services in nepal, best gcp provider in nepal, best GCC provider in nepal, Google Cloud hosting in Nepal, Google cloud hosting, Google partner in nepal, google cloud company in nepal,best cloud service provider in nepal, cloud service provider, gcp nepal, gcp pricing, gcp cloud storage, cloud console",
   description:
@@ -26,7 +26,7 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Managed Google Cloud Console in Nepal | GCP - Nest Nepal",
+    title: "Google Cloud Authorized Partner in Nepal - Nest Nepal",
     description:
       "Unlock the power of cloud management with Google Cloud Console in Nest Nepal. Optimize your online presence with reliable Google Cloud Platform resources.",
     images:
