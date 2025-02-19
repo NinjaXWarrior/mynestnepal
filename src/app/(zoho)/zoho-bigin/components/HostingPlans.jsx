@@ -292,6 +292,7 @@ function HostingPlans() {
                 <EachPlans
                   productTitle="Bigin Premier"
                   productMoto="Advanced CRM solution for scaling businesses with automation and customization."
+                  featured={true}
                   price={
                     billingCycle === "monthly"
                       ? updatedPrices["bigin-crm-premier"].monthly
@@ -344,7 +345,6 @@ function HostingPlans() {
                 <EachPlans
                   productTitle="Bigin 360"
                   productMoto="Enterprise-grade CRM with premium features for large teams and high-volume operations."
-                  featured={true}
                   price={
                     billingCycle === "monthly"
                       ? updatedPrices["bigin-crm-360"].monthly
