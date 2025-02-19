@@ -879,6 +879,21 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Zoho Bigin"
+                            menuDesc="Automate sales and boost customer engagement with Zoho Bigin"
+                            href="/zoho-bigin"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/zbigin.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
                         {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Zoho Bigin"

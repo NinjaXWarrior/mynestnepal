@@ -700,6 +700,21 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       />
                     </MenuItem>
                   </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      menuName="Zoho Bigin"
+                      menuDesc="Automate sales and boost customer engagement with Zoho Bigin"
+                      href="/zoho-bigin"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src={"/images/header/zbigin.svg"}
+                        width={32}
+                        height={32}
+                        alt="Google Workspace"
+                      />
+                    </MenuItem>
+                  </li>
                   {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Zoho Bigin"

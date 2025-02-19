@@ -39,9 +39,11 @@ function RightLeft(props) {
           {props.subtitle && (
             <div
               className={
-                "font-[500] text-[#2347EF] text-[18px] ps-0.5 text-left w-full " +
-                poppinsfont
+                "font-[500] text-[18px] ps-0.5 text-left w-full " + poppinsfont
               }
+              style={{
+                color: props.subtitleColor ? props.subtitleColor : "#2347EF",
+              }}
             >
               {props.subtitle}
             </div>

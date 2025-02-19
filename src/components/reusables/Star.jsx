@@ -35,7 +35,7 @@ const Star = () => {
                 width={250}
                 alt="star"
                 src={`/images/zohocrm/${item.src}.svg`}
-                className="object-contain mb-2 !max-w-[200px] md:!max-w-[190px]"
+                className="object-contain mb-2 !max-w-[200px] md:!max-w-[190px] w-[150px] md:w-full"
               />
 
               {item.isTrustpilot ? (
