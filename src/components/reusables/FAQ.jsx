@@ -9,7 +9,7 @@ import {
 import { poppinsfont } from "../font/poppins";
 import { cn } from "@/lib/utils";
 
-function FAQ({ menuItem }) {
+function FAQ({ menuItem, primaryColor = "#2246EE" }) {
   return (
     <section class="px-4 lg:px-16 my-14 w-full md:w-1/2 mx-auto">
       <div class="container mx-auto md:4/4">
@@ -21,7 +21,13 @@ function FAQ({ menuItem }) {
           id="faqs"
         >
           frequently asked questions{" "}
-          <span className="text-[#2246EE]">(FAQ):</span>
+          <span
+            style={{
+              color: primaryColor,
+            }}
+          >
+            (FAQ):
+          </span>
         </h2>
         <Accordion type="single" collapsible>
           {menuItem.map((item, index) => (
@@ -30,10 +36,17 @@ function FAQ({ menuItem }) {
               key={index}
               className="text-start"
             >
-              <AccordionTrigger className={cn("text-start font-medium text-[#111111] text-[20px]", poppinsfont)}>
+              <AccordionTrigger
+                className={cn(
+                  "text-start font-medium text-[#111111] text-[20px]",
+                  poppinsfont
+                )}
+              >
                 {item.question}
               </AccordionTrigger>
-              <AccordionContent className={cn("text-[16px] leading-8", poppinsfont)}>
+              <AccordionContent
+                className={cn("text-[16px] leading-8", poppinsfont)}
+              >
                 <div dangerouslySetInnerHTML={{ __html: item.answer }}></div>
               </AccordionContent>
             </AccordionItem>

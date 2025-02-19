@@ -49,7 +49,19 @@ function Header() {
       width: 226,
       height: 226,
     },
+    "/zoho-bigin/": {
+      src: "/images/header/zohowp.png",
+      alt: "Zoho authorized partner Nest Nepal",
+      width: 226,
+      height: 226,
+    },
     "/microsoft-office-365/": {
+      src: "/images/header/microsoft.png",
+      alt: "Google Workspace with nest nepal",
+      width: 200,
+      height: 200,
+    },
+    "/microsoft-office-ltsc/": {
       src: "/images/header/microsoft.png",
       alt: "Google Workspace with nest nepal",
       width: 200,

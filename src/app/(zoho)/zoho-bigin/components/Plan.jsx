@@ -47,6 +47,8 @@ const Page = () => {
   return (
     <div>
       <BenefitsReusable
+        primaryColor="#0ECA6D"
+        secondaryColor="#BFFFDF"
         title={hostingData.topTitle}
         subtitle={hostingData.topDescription}
         features={hostingData.features}

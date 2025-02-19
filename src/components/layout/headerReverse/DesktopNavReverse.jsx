@@ -888,6 +888,21 @@ const DesktopNavReverse = () => {
                             />
                           </NavItemReverse>
                         </li>
+                        <li className="text-sm menu-bold">
+                          <NavItemReverse
+                            menuName="Zoho Bigin"
+                            menuDesc="Automate sales and boost customer engagement with Zoho Bigin"
+                            href="/zoho-bigin"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/header/zbigin.svg"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItemReverse>
+                        </li>
                         {/* <li className="text-sm menu-bold">
                           <NavItemReverse
                             menuName="Zoho Bigin"

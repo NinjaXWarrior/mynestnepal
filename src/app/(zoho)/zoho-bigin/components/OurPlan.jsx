@@ -7,20 +7,25 @@ import Image from "next/image";
 
 function OurPlan() {
   return (
-    <div className="container  py-12 ">
-      <div className=" max-w-screen-xl mx-auto">
-        <div className="  grid  md:grid-cols-10 items-center gap-8 bg-white shadow-lg rounded-lg p-6 border border-gray-200">
+    <div className="container my-12">
+      <div className="max-w-screen-xl mx-auto">
+        <div
+          style={{
+            boxShadow: "0px 10px 20px rgba(0, 0, 0, 0.05)",
+          }}
+          className="grid md:grid-cols-10 items-center gap-8 bg-white rounded-lg p-10 md:py-10 md:px-16"
+        >
           <div className="col-span-7">
             <h2
               className={
-                "text-[30px] font-[600] leading-[45px] mb-4 " + poppinsfont
+                "text-[30px] font-[600] leading-[45px] mb-5 " + poppinsfont
               }
             >
               All our paid plans include:
             </h2>
             <ul
               className={
-                "space-y-3 text-[#222222] font-[400] text-lg leading-6 " +
+                "space-y-5 text-[#222222] font-[400] text-lg leading-6 " +
                 dmsansfont
               }
             >
@@ -56,21 +61,19 @@ function OurPlan() {
               </li>
             </ul>
             <p
-              className={
-                "text-sm text-[#535353] font-[400]  mt-4 " + dmsansfont
-              }
+              className={"text-sm text-[#535353] font-[400] mt-6 " + dmsansfont}
             >
               Local taxes (VAT, GST, etc.) will be charged in addition to the
               prices mentioned.
             </p>
           </div>
 
-          <div className="hidden xl:flex col-span-3 ">
+          <div className="hidden xl:flex col-span-3">
             <Image
               src="/images/bigin/greengirl.png"
               alt="Thumbs up"
-              width={350}
-              height={400}
+              width={500}
+              height={500}
               className="rounded-lg"
             />
           </div>
