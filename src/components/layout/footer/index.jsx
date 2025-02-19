@@ -69,6 +69,9 @@ function Footer() {
                 <Link href="/zoho-crm">Zoho CRM</Link>
               </li>
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
+                <Link href="/zoho-bigin">Zoho Bigin</Link>
+              </li>
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/zoom">Zoom</Link>
               </li>
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
