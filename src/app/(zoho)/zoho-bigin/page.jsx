@@ -40,7 +40,7 @@ function page() {
     <div>
       <Header />
       <Hero />
-      <div className="bg-gradient-to-b from-[#0ECA6D] from-[20%] via-[#0ECA1B1A] to-[#FFFFFF] my-12 xl:my-0">
+      <div className="bg-gradient-to-b from-[#0ECA6D] from-[20%] via-[#0ECA1B1A] to-[#FFFFFF] my-12 xl:my-0 overflow-hidden">
         <Star />
         <HostingPlans />
         <OurPlan />
