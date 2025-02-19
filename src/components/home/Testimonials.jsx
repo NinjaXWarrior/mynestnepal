@@ -18,6 +18,13 @@ const TestimonialsData = [
     designation: "Founder of Bhojmandu",
     image: "/images/testimonials/sunil.jpeg",
   },
+  {
+    quote:
+      "Nest Nepal has been an exceptional tech partner, providing top-notch support with a polite and professional team. Their dedication to excellence, strong security measures, and seamless performance ensure uninterrupted operations, while their swift issue resolution truly makes a difference.",
+    name: "Ashok K.C",
+    designation: "Founder of ABSSoft",
+    image: "/images/testimonials/ashok.jpeg",
+  },
 ];
 
 const Testimonials = () => {
@@ -83,7 +90,7 @@ const Testimonials = () => {
             </div>
           ))}
         </Slider>
-        {/* <div className="absolute bottom-10 right-10 flex items-center justify-center gap-4">
+        <div className="absolute bottom-10 right-10 flex items-center justify-center gap-4">
           <button
             onClick={() => {
               testimonialsSlider.current?.slickPrev();
@@ -100,7 +107,7 @@ const Testimonials = () => {
           >
             <ChevronRight size={24} color="#1818B3" />
           </button>
-        </div> */}
+        </div>
       </div>
     </div>
   );
