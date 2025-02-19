@@ -15,7 +15,7 @@ import { Suspense } from "react";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Zoom Solutions with Nest Nepal - Authorized Zoom Partner",
+  title: "Buy Zoom in Nepal - Authorized Zoom Reseller",
   keywords:
     "buy zoom services in nepal, buy zoom solutions in nepal, zoom reseller in nepal, cheap zoom services in nepal, cheap zoom solutions in nepal, affordable zoom services in nepal, authorized zoom reseller in nepal, authorized zoom solutions reseller in nepal, zoom nepal, zoom for business nepal, best zoom provider nepal, zoom hosting nepal, secure online meetings nepal, remote work tools nepal, zoom subscription nepal",
   description:
@@ -25,7 +25,7 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Buy Zoom Solutions with Nest Nepal - Authorized Zoom Partner",
+    title: "Buy Zoom in Nepal - Authorized Zoom Reseller",
     description:
       "Experience smooth & secure online meetings with Zoom. Get Nest Nepal's Zoom services with setup, support & more at an affordable price.",
     images:

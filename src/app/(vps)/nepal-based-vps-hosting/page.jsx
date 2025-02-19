@@ -19,7 +19,7 @@ import Testimonials from "@/components/home/Testimonials";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "#1 High Performance Nepal Based VPS Hosting - Nest Nepal",
+  title: "Buy Nepal Based VPS Hosting | Fast & Affordable",
   keywords:
     "local server in nepal, local server, nepal based vps, vps in nepal, nepal based vps hosting, vps located in nepal",
   description:
@@ -29,7 +29,7 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "#1 High Performance Nepal Based VPS Hosting - Nest Nepal",
+    title: "Buy Nepal Based VPS Hosting | Fast & Affordable",
     description:
       "Get High-Performance Nepal based VPS Hosting with all the scalability, power, and security. Get started in just Rs. 999 with local VPS hosting in Nepal.",
     images:

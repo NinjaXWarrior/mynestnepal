@@ -21,7 +21,7 @@ import NewHero from "./components/NewHero";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Windows VPS Hosting | Windows VPS Server - Nest Nepal",
+  title: "Buy VPS Hosting in Nepal | Reliable, Secure, and High-Performance",
   keywords:
     "windows vps, windows vps server, windows vps in nepal, windows vps nepal, windows vps server in nepal, windows vps hosting in  nepal, windows vps hosting nepal, windows vps provider, vps os windows, cheap windows vps, cheap windows vps hosting, cheap windows vps server, windows 10 vps hosting",
   description:
@@ -31,7 +31,7 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Buy Windows VPS Hosting | Windows VPS Server - Nest Nepal",
+    title: "Buy VPS Hosting in Nepal | Reliable, Secure, and High-Performance",
     description:
       "Buy Windows VPS hosting in Nepal at Rs. 3475 per month from Nest Nepal. Get the best Windows VPS Server with dedicated CPU, RAM & storage with 24/7 Support.",
     images:

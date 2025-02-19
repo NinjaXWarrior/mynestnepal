@@ -253,19 +253,34 @@ function Footer() {
           />
         </div>
         <div className="flex items-center justify-start lg:justify-end w-full gap-4">
-          <Link href={"https://www.facebook.com/nestnepalofficial"} className="hover:opacity-50 transition-all ease-in-out duration-300">
+          <Link
+            href={"https://www.facebook.com/nestnepalofficial"}
+            className="hover:opacity-50 transition-all ease-in-out duration-300"
+          >
             <Image src="/images/footer/fb.png" width={36} height={36} />
           </Link>
-          <Link href={"https://www.instagram.com/nestnepal"} className="hover:opacity-50 transition-all ease-in-out duration-300">
+          <Link
+            href={"https://www.instagram.com/nestnepal"}
+            className="hover:opacity-50 transition-all ease-in-out duration-300"
+          >
             <Image src="/images/footer/ig.png" width={36} height={36} />
           </Link>
-          <Link href={"https://www.linkedin.com/company/nestnepalofficial/"} className="hover:opacity-50 transition-all ease-in-out duration-300">
+          <Link
+            href={"https://www.linkedin.com/company/nestnepalofficial/"}
+            className="hover:opacity-50 transition-all ease-in-out duration-300"
+          >
             <Image src="/images/footer/in.png" width={36} height={36} />
           </Link>
-          <Link href={"https://x.com/nestnepal"} className="hover:opacity-50 transition-all ease-in-out duration-300">
+          <Link
+            href={"https://x.com/nestnepal"}
+            className="hover:opacity-50 transition-all ease-in-out duration-300"
+          >
             <Image src="/images/footer/x.png" width={36} height={36} />
           </Link>
-          <Link href={"https://www.youtube.com/@nestnepal5404"} className="hover:opacity-50 transition-all ease-in-out duration-300">
+          <Link
+            href={"https://www.youtube.com/@nestnepal5404"}
+            className="hover:opacity-50 transition-all ease-in-out duration-300"
+          >
             <Image src="/images/footer/yt.png" width={36} height={36} />
           </Link>
         </div>
@@ -282,8 +297,13 @@ function Footer() {
           <br />
           <div>
             Use of this Site is subject to express terms of use. By using this
-            site, you signify that you agree to be bound by Universal Terms of
-            Service.
+            site, you signify that you agree to be bound by Universal{" "}
+            <Link
+              href={"/terms-of-service/"}
+              className="border-b border-b-transparent hover:border-b-white transition-all ease-in-out duration-300"
+            >
+              Terms of Service.
+            </Link>
           </div>
         </div>
         <div className="lg:col-span-4 flex flex-col items-start lg:items-end justify-center gap-4">
