@@ -13,17 +13,17 @@ import { useRef } from "react";
 const TestimonialsData = [
   {
     quote:
-      "Building our website with Nest Nepal's cPanel was incredibly user-friendly. The whole process was smooth and effortless just like delivering food to our customers. For any business looking for a hassle-free hosting solution, I’d definitely recommend Nest Nepal!",
-    name: "Sunil Yadav",
-    designation: "Founder of Bhojmandu",
-    image: "/images/testimonials/sunil.jpeg",
-  },
-  {
-    quote:
       "Nest Nepal has been an exceptional tech partner, providing top-notch support with a polite and professional team. Their dedication to excellence, strong security measures, and seamless performance ensure uninterrupted operations, while their swift issue resolution truly makes a difference.",
     name: "Ashok K.C",
     designation: "Founder of ABSSoft",
     image: "/images/testimonials/ashok.jpeg",
+  },
+  {
+    quote:
+      "Building our website with Nest Nepal's cPanel was incredibly user-friendly. The whole process was smooth and effortless just like delivering food to our customers. For any business looking for a hassle-free hosting solution, I’d definitely recommend Nest Nepal!",
+    name: "Sunil Yadav",
+    designation: "Founder of Bhojmandu",
+    image: "/images/testimonials/sunil.jpeg",
   },
 ];
 
