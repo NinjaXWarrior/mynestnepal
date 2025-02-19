@@ -2,7 +2,7 @@ import Testimonials from "@/components/home/Testimonials";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import CustomizedSolution from "./components/CustomizedSolution";
-import Star from "./components/Star";
+// import Star from "./components/Star";
 import TheNestStandard from "./components/TheNestStandard";
 import Why from "./components/Why";
 import BiginBenefits from "./components/BiginBenefits";
@@ -12,6 +12,7 @@ import OurPlan from "./components/OurPlan";
 import Plan from "./components/Plan";
 import ImageCards from "./components/ImageCards";
 import HostingPlans from "./components/HostingPlans";
+import Star from "@/components/reusables/Star";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -41,6 +42,7 @@ function page() {
       <Header />
       <Hero />
       <div className="bg-gradient-to-b from-[#0ECA6D] from-[20%] via-[#0ECA1B1A] to-[#FFFFFF] my-12 xl:my-0 overflow-hidden">
+        {/* <Star /> */}
         <Star />
         <HostingPlans />
         <OurPlan />
