@@ -39,7 +39,7 @@ const OfferTimer = ({ timerRef }) => {
   useEffect(() => {
     if (!useEffectRef.current) {
       useEffectRef.current = true;
-      const endDate = new Date("Sat Apr 13 2024 23:59:59 GMT+0545 (Nepal Time)");
+      const endDate = new Date(new Date().getTime() + 3 * 60 * 60 * 1000);
       const now = new Date();
 
       const timeLeft = endDate.getTime() - now.getTime();
@@ -53,27 +53,10 @@ const OfferTimer = ({ timerRef }) => {
   }, []);
 
   return (
-    <div className="flex flex-row items-center justify-start gap-2 mt-8">
-      <div className="w-[40px] h-[40px] flex items-center justify-center border relative">
-        {formatTime(timer).days}
-        <div className="text-[10px] absolute -top-[19px] left-0">Days</div>
-      </div>
-      <div className="flex items-center justify-center w-fit">:</div>
-      <div className="w-[40px] h-[40px] flex items-center justify-center border relative">
-        {formatTime(timer).hours}
-        <div className="text-[10px] absolute -top-[19px] left-0">Hours</div>
-      </div>
-      <div className="flex items-center justify-center w-fit">:</div>
-      <div className="w-[40px] h-[40px] flex items-center justify-center border relative">
-        {formatTime(timer).minutes}
-        <div className="text-[10px] absolute -top-[19px] left-0">Minutes</div>
-      </div>
-      <div className="flex items-center justify-center w-fit">:</div>
-      <div className="w-[40px] h-[40px] flex items-center justify-center border relative">
-        {formatTime(timer).seconds}
-        <div className="text-[10px] absolute -top-[19px] left-0">Seconds</div>
-      </div>
-    </div>
+    <>
+      {formatTime(timer).hours} : {formatTime(timer).minutes} :{" "}
+      {formatTime(timer).seconds}
+    </>
   );
 };
 

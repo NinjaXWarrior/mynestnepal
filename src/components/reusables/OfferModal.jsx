@@ -8,14 +8,20 @@ import React, { useContext, useEffect, useState, useRef } from "react";
 
 import OfferTimer from "./OfferTimer";
 
-import { poppinsfont } from "@/components/font/poppins";
 import { AdContexts } from "@/context/AdContext";
 import { useCallback } from "react";
-import { bebasnunefont } from "../font/bebasnune";
+import { dmsansfont } from "../font/dmsans";
+import { Phone } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { montserratfont } from "../font/montserrat";
+import "./OfferModal.css";
+import { useRouter } from "next/navigation";
 
 const OfferModal = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [closable, setClosable] = useState(false);
+  const router = useRouter();
 
   const modelRef = useRef(false);
   const timerRef = useRef(null);
@@ -24,7 +30,7 @@ const OfferModal = () => {
   const { opened, setOpened } = useContext(AdContexts);
 
   const handleMouseLeft = useCallback(() => {
-    const endDate = new Date("Sat Apr 13 2024 23:59:59 GMT+0545 (Nepal Time)");
+    const endDate = new Date("Sat Apr 13 2025 23:59:59 GMT+0545 (Nepal Time)");
     const now = new Date();
 
     const timeLeft = endDate.getTime() - now.getTime();
@@ -32,9 +38,9 @@ const OfferModal = () => {
 
     setIsModalOpen(true);
 
-    setTimeout(() => {
-      setClosable(true);
-    }, 3500);
+    setClosable(true);
+    // setTimeout(() => {
+    // }, 3500);
   }, [setIsModalOpen]);
 
   useEffect(() => {
@@ -52,7 +58,7 @@ const OfferModal = () => {
   }, []);
 
   useEffect(() => {
-    const body = document.querySelector("html");
+    const body = document.querySelector("body");
 
     if (isModalOpen) {
       setOpened((prev) => ({ ...prev, business_modal: true }));
@@ -71,7 +77,7 @@ const OfferModal = () => {
       {isModalOpen && (
         <div>
           <div
-            className="fixed top-0 left-0 right-0 bottom-0 bg-black bg-opacity-50 z-[100]"
+            className="fixed top-0 left-0 right-0 bottom-0 bg-black bg-opacity-50 z-[100] backdrop-blur"
             onClick={() => {
               if (closable) {
                 setIsModalOpen(false);
@@ -84,173 +90,125 @@ const OfferModal = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-xl fixed overflow-hidden md:overflow-visible bg-white max-w-[90%] w-full md:w-[50%] md:max-w-[50%] p-8 md:py-10"
+            className="top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-xl fixed overflow-visible bg-gradient-to-r from-[#4740E5] to-[#4364FD] max-w-[90%] w-full md:w-[65%] md:max-w-[65%] p-4 lg:p-20 xl:py-24 xl:px-48"
           >
-            <div className="relative">
-              <div className="absolute top-0 md:-top-[60px] right-0 md:-right-[60px] w-[30px] h-[30px] text-black md:text-white flex items-center justify-center z-[102]">
-                <button
-                  onClick={() => {
-                    setIsModalOpen(false);
-                    clearInterval(timerRef.current);
-                  }}
-                >
-                  <X />
-                </button>
-              </div>
+            <div className="absolute -top-4 -right-4 w-[30px] h-[30px] text-black bg-white rounded-full flex items-center justify-center z-[102]">
+              <button
+                onClick={() => {
+                  setIsModalOpen(false);
+                  clearInterval(timerRef.current);
+                }}
+              >
+                <X size={18} />
+              </button>
             </div>
-            <div className="flex flex-col gap-4 max-h-[75vh] overflow-y-scroll quote-scrollable">
-              <div className="grid w-full grid-cols-12">
-                <div className="col-span-12 md:col-span-6 py-4 overflow-x-hidden">
-                  {/* <div
-                    className={
-                      "font-[400] text-[14px] text-[#1D2A3B] " + poppinsfont
-                    }
-                  >
-                    Fueling Business Growth
-                  </div> */}
-                  <Image src="/images/offer/mi2.png" width={200} height={100} />
+            <div className="absolute top-5 left-5 max-w-[150px] z-[1] hidden md:block">
+              <Image
+                src={"/images/popup/nestwhite.png"}
+                width={2000}
+                height={100}
+              />
+            </div>
+            <div className="absolute top-[50%] -translate-y-[50%] left-0 max-w-[100px] z-[1]">
+              <Image
+                src={"/images/popup/shape1.png"}
+                width={2000}
+                height={100}
+              />
+            </div>
+            <div className="absolute bottom-0 right-0 max-w-[200px] z-[1] rounded-br-xl overflow-hidden">
+              <Image
+                src={"/images/popup/shape2.png"}
+                width={2000}
+                height={100}
+              />
+            </div>
+            <div className="absolute top-0 right-[10%] max-w-[150px] z-[1]">
+              <Image
+                src={"/images/popup/shape3.png"}
+                width={2000}
+                height={100}
+              />
+            </div>
+            <div className="absolute top-[50%] -translate-y-[0%] left-0 max-w-[175px] z-[1] hidden md:block">
+              <Image
+                src={"/images/popup/gsuite.png"}
+                width={2000}
+                height={100}
+              />
+            </div>
+            <div className="absolute top-0 left-[50%] -translate-x-[50%] max-w-[200px] z-[1] hidden md:block">
+              <Image src={"/images/popup/vs.png"} width={2000} height={100} />
+            </div>
+            <div className="absolute bottom-0 left-[50%] translate-x-[10%] max-w-[200px] z-[1] hidden md:block">
+              <Image
+                src={"/images/popup/domain.png"}
+                width={2000}
+                height={100}
+              />
+            </div>
+            <div className="absolute top-[50%] -translate-y-[100%] right-0 max-w-[175px] z-[1] hidden md:block">
+              <Image src={"/images/popup/gcc.png"} width={2000} height={100} />
+            </div>
+            <div className="flex items-center justify-center w-full z-[2] relative">
+              <div className="bg-white w-full rounded-xl grid xl:grid-cols-5">
+                <div className="p-10 xl:p-14 h-full flex flex-col items-center justify-start text-center xl:col-span-3">
                   <div
-                    className={
-                      "text-[24px] text-[#1D2A3B] font-[600] leading-[32px] max-w-[350px] mt-4 " +
-                      poppinsfont
-                    }
+                    className={cn(
+                      "font-[600] text-[#222121] text-xl",
+                      montserratfont
+                    )}
                   >
-                    Celebrate Nepali New Year with Incredible{" "}
-                    <span className="bg-[#1818b314] text-primaryBlue px-2">
-                      Hosting Offers!
-                    </span>
-                  </div>
-                  {/* <div
-                    className={
-                      "text-[15px] text-[#707070] font-[400] leading-[24px] max-w-[350px] mt-6 " +
-                      poppinsfont
-                    }
-                  >
-                    Explore the potential of customized solutions to meet your
-                    business needs, now with an exclusive 70% discount.
-                  </div> */}
-                  <div className="flex items-center justify-start pt-5 pb-2 gap-3">
-                    <div
-                      className={
-                        "text-[#D11E00] font-[400] text-[18px] uppercase tracking-wide " +
-                        bebasnunefont
-                      }
-                    >
-                      USe Promo COde :
-                    </div>
-                    <div className="flex items-center justify-start relative">
-                      <Image
-                        src="/images/offer/mi3.png"
-                        width={150}
-                        height={150}
-                      />
-                      <div className="absolute font-bold text-white right-6">
-                      NESTRAKSHA
-                      </div>
-                    </div>
+                    Remaining Time
                   </div>
                   <div
-                    className={
-                      "text-[#616161] font-[400] text-[17px] uppercase tracking-wider mt-3 " +
-                      bebasnunefont
-                    }
+                    className={cn(
+                      "mt-6 offer-modal-text-gradient font-black text-4xl",
+                      montserratfont
+                    )}
                   >
-                    Enjoy UP to 80% discount on our premium Business solutions!
+                    <OfferTimer timerRef={timerRef} />
                   </div>
-                  <OfferTimer timerRef={timerRef} />
-                  <div
-                    className={
-                      "font-[400] text-[12px] text-[#393939] mt-4 uppercase " +
-                      poppinsfont
-                    }
-                  >
-                    Offer Ends soon...
+                  <div className={cn("text-[#667394] mt-6", dmsansfont)}>
+                    Get{" "}
+                    <span className="text-[#2D6EE2] font-[600]">70% off</span>{" "}
+                    on Web Hosting for limited time only. Free SSL and other
+                    benefits await.
                   </div>
-                  <div className="mt-10">
-                    <Link
-                      href="/web-hosting/?offer=nestraksha#plans"
+                  <div className="flex flex-col w-full items-start justify-start gap-4 mt-8">
+                    <button
                       onClick={() => {
                         setIsModalOpen(false);
                         clearInterval(timerRef.current);
+                        router.push("/web-hosting");
                       }}
                       className={
-                        "py-[12px] px-[40px] bg-[#242424] text-white font-[500] " +
-                        poppinsfont
+                        "border-2 border-[#4969FF] text-[#4969FF] lg:text-nowrap font-medium text-[14.5px] py-2.5 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap w-full flex items-center justify-center gap-2 " +
+                        dmsansfont
                       }
                     >
-                      Grab the Offer
+                      Explore Now
+                      <ArrowUpRight size={16} />
+                    </button>
+                    <Link
+                      href="tel:+977-9815111199"
+                      className={
+                        "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap w-full flex items-center justify-center gap-2 " +
+                        dmsansfont
+                      }
+                    >
+                      <Phone size={16} />
+                      Contact Us
                     </Link>
                   </div>
                 </div>
-                <div className="hidden md:block col-span-6">
-                  <Image
-                    src="/images/offer/mi1.png"
-                    alt="Business Hosting with Nest Nepal"
-                    width={800}
-                    height={800}
-                  />
-                </div>
-              </div>
-              <div className="grid w-full grid-cols-12">
-                <div className="md:mt-2 mt-6 col-span-12 md:col-span-7">
-                  <div
-                    className={
-                      "font-[400] text-[14px] text-[#393939] text-center md:text-start " +
-                      poppinsfont
-                    }
-                  >
-                    Trusted By:
-                  </div>
-                  <div className="grid grid-cols-3 gap-3 md:gap-2 mt-4">
+                <div className="relative hidden xl:block xl:col-span-2">
+                  <div className="relative bottom-[18px] -right-2 h-full z-[1] scale-125">
                     <Image
-                      src="/images/trusted/2.png"
-                      height={120}
-                      width={120}
+                      src={"/images/popup/girl.png"}
+                      fill
+                      objectFit="contain"
                     />
-                    <Image
-                      src="/images/trusted/3.png"
-                      height={120}
-                      width={120}
-                    />
-                    <Image
-                      src="/images/trusted/7.png"
-                      height={120}
-                      width={120}
-                    />
-                  </div>
-                </div>
-                <div className="md:mt-2 col-span-12 mt-6 md:col-span-5 flex items-end justify-center">
-                  <div className="flex items-center justify-start gap-8">
-                    <div className="flex flex-col items-center justify-center gap-2">
-                      <Image
-                        src="/images/business/tp.png"
-                        alt="trustpilot"
-                        width={110}
-                        height={110}
-                      />
-
-                      <Image
-                        src="/images/business/sr.png"
-                        alt="5 star rating"
-                        width={110}
-                        height={110}
-                      />
-                    </div>
-                    <div className="flex flex-col items-center justify-center gap-2">
-                      <Image
-                        src="/images/business/gg.png"
-                        alt="google"
-                        width={110}
-                        height={110}
-                      />
-
-                      <Image
-                        src="/images/business/sr.png"
-                        alt="5 star rating"
-                        width={110}
-                        height={110}
-                      />
-                    </div>
                   </div>
                 </div>
               </div>
