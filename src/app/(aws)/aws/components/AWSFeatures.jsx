@@ -70,15 +70,6 @@ const AWSFeatures = () => {
 
       useEffectTriggered.current = true;
     }
-
-    const scrollEvent = (e) => {
-      ScrollTrigger.refresh();
-    };
-    window.addEventListener("scroll", scrollEvent);
-
-    return () => {
-      window.removeEventListener("scroll", scrollEvent);
-    };
   }, []);
 
   return (
