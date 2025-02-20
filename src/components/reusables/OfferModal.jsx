@@ -90,7 +90,7 @@ const OfferModal = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-xl fixed overflow-visible bg-gradient-to-r from-[#4740E5] to-[#4364FD] max-w-[90%] w-full md:w-[65%] md:max-w-[65%] p-4 lg:p-20 xl:py-24 xl:px-48"
+            className="top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-xl fixed overflow-visible bg-gradient-to-r from-[#4740E5] to-[#4364FD] max-w-[90%] w-full md:w-[65%] md:max-w-[65%] p-4 lg:p-20 2xl:py-24 2xl:px-48"
           >
             <div className="absolute -top-4 -right-4 w-[30px] h-[30px] text-black bg-white rounded-full flex items-center justify-center z-[102]">
               <button
@@ -102,7 +102,7 @@ const OfferModal = () => {
                 <X size={18} />
               </button>
             </div>
-            <div className="absolute top-5 left-5 max-w-[150px] z-[1] hidden md:block">
+            <div className="absolute top-5 left-5 max-w-[200px] z-[1] hidden md:block">
               <Image
                 src={"/images/popup/nestwhite.png"}
                 width={2000}

@@ -1,69 +1,122 @@
+"use client";
+
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import { ShoppingCart } from "lucide-react";
 import Image from "next/image";
-
-const products = [
-  {
-    name: "Adobe Lightroom",
-    price: "Rs.2100/mo",
-    image: "/images/cloud-hosting/adobeplan/l1.svg",
-    description:
-      "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
-  },
-  {
-    name: "Adobe After Effects",
-    price: "Rs.2100/mo",
-    image: "/images/cloud-hosting/adobeplan/l2.svg",
-    description:
-      "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
-  },
-  {
-    name: "Adobe Illustrator",
-    price: "Rs.2100/mo",
-    image: "/images/cloud-hosting/adobeplan/l3.svg",
-    description:
-      "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
-  },
-  {
-    name: "Adobe Lightroom (Alt)",
-    price: "Rs.2100/mo",
-    image: "/images/cloud-hosting/adobeplan/l4.svg",
-    description:
-      "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
-  },
-  {
-    name: "Adobe Photoshop",
-    price: "Rs.2100/mo",
-    image: "/images/cloud-hosting/adobeplan/l5.svg",
-    description:
-      "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
-  },
-  {
-    name: "Adobe Acrobat Pro",
-    price: "Rs.2100/mo",
-    image: "/images/cloud-hosting/adobeplan/l6.svg",
-    description:
-      "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs.",
-  },
-  {
-    name: "Adobe After Effects",
-    price: "Rs.2100/mo",
-    image: "/images/cloud-hosting/adobeplan/l7.svg",
-    description:
-      "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
-  },
-  {
-    name: "Adobe Premiere Pro",
-    price: "Rs.2100/mo",
-    image: "/images/cloud-hosting/adobeplan/l8.svg",
-    description:
-      "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
-  },
-];
+import whmcsData from "../../../../../data/whmcs.json";
+import { useState } from "react";
+import { useMemo } from "react";
 
 export default function AdobeProducts() {
+  const [adobeProducts, setAdobeProducts] = useState({
+    "adobe-acrobat-pro-for-teams": {
+      name: "Adobe Lightroom",
+      price: "Rs.2100/mo",
+      image: "/images/cloud-hosting/adobeplan/l1.svg",
+      description:
+        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    },
+    "adobe-acrobat-pro-for-teams": {
+      name: "Adobe After Effects",
+      price: "Rs.2100/mo",
+      image: "/images/cloud-hosting/adobeplan/l2.svg",
+      description:
+        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    },
+    "adobe-acrobat-pro-for-teams": {
+      name: "Adobe Illustrator",
+      price: "Rs.2100/mo",
+      image: "/images/cloud-hosting/adobeplan/l3.svg",
+      description:
+        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    },
+    "adobe-acrobat-pro-for-teams": {
+      name: "Adobe Lightroom (Alt)",
+      price: "Rs.2100/mo",
+      image: "/images/cloud-hosting/adobeplan/l4.svg",
+      description:
+        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    },
+    "adobe-acrobat-pro-for-teams": {
+      name: "Adobe Photoshop",
+      price: "Rs.2100/mo",
+      image: "/images/cloud-hosting/adobeplan/l5.svg",
+      description:
+        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    },
+    "adobe-acrobat-pro-for-teams": {
+      name: "Adobe Acrobat Pro",
+      price: "Rs.2100/mo",
+      image: "/images/cloud-hosting/adobeplan/l6.svg",
+      description:
+        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs.",
+    },
+    "adobe-acrobat-pro-for-teams": {
+      name: "Adobe After Effects",
+      price: "Rs.2100/mo",
+      image: "/images/cloud-hosting/adobeplan/l7.svg",
+      description:
+        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    },
+    "adobe-acrobat-pro-for-teams": {
+      name: "Adobe Premiere Pro",
+      price: "Rs.2100/mo",
+      image: "/images/cloud-hosting/adobeplan/l8.svg",
+      description:
+        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    },
+  });
+
+  useMemo(() => {
+    const getPrices = async () => {
+      const data = whmcsData.products.product;
+
+      // https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-pro-for-teams?billingcycle=annually
+      data.map((item) => {
+        if (item.slug === "adobe-acrobat-pro-for-teams") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "web-essential": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
+          }));
+        } else if (item.slug === "web-plus") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "web-plus": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
+          }));
+        } else if (item.slug === "web-pro") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "web-pro": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
+          }));
+        } else if (item.slug === "web-ultimate") {
+          setUpdatedPrices((prev) => ({
+            ...prev,
+            "web-ultimate": {
+              monthly: item.pricing.NPR.monthly,
+              annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
+            },
+          }));
+        }
+      });
+    };
+    getPrices();
+  }, []);
+
   return (
     <div className="container min-h-screen my-12">
       <h1
@@ -82,7 +135,7 @@ export default function AdobeProducts() {
         Product to Elevate and Empower Every Aspect of Your Online Presence
       </p>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12">
-        {products.map((product, index) => (
+        {/* {adobeProducts.map((product, index) => (
           <div
             key={index}
             className="bg-white border border-gray-200/75 rounded-lg flex flex-col justify-between w-full"
@@ -125,7 +178,7 @@ export default function AdobeProducts() {
               </button>
             </div>
           </div>
-        ))}
+        ))} */}
       </div>
     </div>
   );
