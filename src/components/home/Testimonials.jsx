@@ -20,7 +20,7 @@ const TestimonialsData = [
   },
   {
     quote:
-      "Building our website with Nest Nepal's cPanel was incredibly user-friendly. The whole process was smooth and effortless just like delivering food to our customers. For any business looking for a hassle-free hosting solution, I’d definitely recommend Nest Nepal!",
+      "Building our website with Nest Nepal's cPanel was incredibly user-friendly. The whole process was smooth and effortless just like delivering food to our customers. For any business looking for a hassle-free hosting solution, I'd definitely recommend Nest Nepal!",
     name: "Sunil Yadav",
     designation: "Founder of Bhojmandu",
     image: "/images/testimonials/sunil.jpeg",
@@ -66,7 +66,7 @@ const Testimonials = () => {
                     />
                   </div>
                   <div
-                    className={`${dmsansfont} text-[20px] md:text-[28px] font-[500] md:max-w-[800px] w-full`}
+                    className={`${dmsansfont} text-[20px] md:text-[28px] font-[500] md:max-w-[800px] w-full md:line-clamp-5`}
                   >
                     {item.quote}
                   </div>
