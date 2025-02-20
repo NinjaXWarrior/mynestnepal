@@ -203,11 +203,12 @@ const OfferModal = () => {
                   </div>
                 </div>
                 <div className="relative hidden xl:block xl:col-span-2">
-                  <div className="relative bottom-[18px] -right-2 h-full z-[1] scale-125">
+                  <div className="absolute bottom-0 -right-2 h-full z-[1] flex items-end justify-end">
                     <Image
                       src={"/images/popup/girl.png"}
-                      fill
-                      objectFit="contain"
+                      width={4000}
+                      height={4000}
+                      alt="girl"
                     />
                   </div>
                 </div>
