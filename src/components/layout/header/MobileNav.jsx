@@ -805,6 +805,21 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                         </li> */}
                   <li className="text-sm menu-bold">
                     <MenuItem
+                      menuName="Adobe Creative Cloud"
+                      menuDesc="Bring your creative ideas to life with adobe creative cloud"
+                      href="/adobe/"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src={"/images/header/acc.svg"}
+                        width={32}
+                        height={32}
+                        alt="Google Workspace"
+                      />
+                    </MenuItem>
+                  </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
                       menuName="Zoom"
                       menuDesc="Seamless video conferencing and collaboration"
                       href="/zoom/"

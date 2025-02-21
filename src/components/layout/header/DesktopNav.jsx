@@ -967,10 +967,10 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        {/* <li className="text-sm menu-bold">
+                        <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Adobe Creative Cloud"
-                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                            menuDesc="Bring your creative ideas to life with adobe creative cloud"
                             href="/adobe/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
@@ -981,7 +981,7 @@ const DesktopNav = () => {
                               alt="Google Workspace"
                             />
                           </NavItem>
-                        </li> */}
+                        </li>
                         <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Zoom"

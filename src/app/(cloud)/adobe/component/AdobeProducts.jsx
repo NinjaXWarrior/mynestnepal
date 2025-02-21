@@ -1,184 +1,405 @@
 "use client";
 
 import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import { ShoppingCart } from "lucide-react";
 import Image from "next/image";
 import whmcsData from "../../../../../data/whmcs.json";
 import { useState } from "react";
 import { useMemo } from "react";
+import Link from "next/link";
 
 export default function AdobeProducts() {
   const [adobeProducts, setAdobeProducts] = useState({
-    "adobe-acrobat-pro-for-teams": {
-      name: "Adobe Lightroom",
-      price: "Rs.2100/mo",
-      image: "/images/cloud-hosting/adobeplan/l1.svg",
-      description:
-        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    "adobe-acrobat": {
+      standard: {
+        name: "Adobe Acrobat Standard For Teams",
+        price: 0,
+        image: "/images/adobe/aa.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-standard-for-teams?billingcycle=annually",
+        description:
+          "Create, edit, sign, and manage your PDFs—quickly, easily, anywhere.",
+      },
+      hasPro: true,
+      pro: {
+        name: "Adobe Acrobat Pro For Teams",
+        price: 0,
+        image: "/images/adobe/aapro.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-pro-for-teams?billingcycle=annually",
+        description:
+          "Advanced PDF tools for creating, editing, signing, and securing documents with ease.",
+      },
     },
-    "adobe-acrobat-pro-for-teams": {
-      name: "Adobe After Effects",
-      price: "Rs.2100/mo",
-      image: "/images/cloud-hosting/adobeplan/l2.svg",
-      description:
-        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    "adobe-premiere-pro": {
+      standard: {
+        name: "Adobe Premiere Pro For Teams",
+        price: 0,
+        image: "/images/adobe/pr.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/adobe-premiere-pro-for-teams?billingcycle=annually",
+        description:
+          "Industry-leading video editing software for film, TV, and web content creation.",
+      },
+      hasPro: true,
+      pro: {
+        name: "Adobe Premiere Pro - Pro For Teams",
+        price: 0,
+        image: "/images/adobe/prpro.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/adobe-premiere-pro-pro-for-teams?billingcycle=annually",
+        description:
+          "Professional-grade video editing with advanced color grading, effects, and audio tools.",
+      },
     },
-    "adobe-acrobat-pro-for-teams": {
-      name: "Adobe Illustrator",
-      price: "Rs.2100/mo",
-      image: "/images/cloud-hosting/adobeplan/l3.svg",
-      description:
-        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    "adobe-photoshop": {
+      standard: {
+        name: "Adobe Photoshop For Teams",
+        price: 0,
+        image: "/images/adobe/ps.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/adobe-photoshop-for-teams?billingcycle=annually",
+        description:
+          "The world's best imaging and graphic design software for photo editing and digital art.",
+      },
+      hasPro: true,
+      pro: {
+        name: "Adobe Photoshop Pro For Teams",
+        price: 0,
+        image: "/images/adobe/pspro.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/adobe-photoshop-pro-for-teams?billingcycle=annually",
+        description:
+          "Advanced features for high-end digital art, image retouching, and professional design workflows.",
+      },
     },
-    "adobe-acrobat-pro-for-teams": {
-      name: "Adobe Lightroom (Alt)",
-      price: "Rs.2100/mo",
-      image: "/images/cloud-hosting/adobeplan/l4.svg",
-      description:
-        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    "adobe-illustrator": {
+      standard: {
+        name: "Adobe Illustrator For Teams",
+        price: 0,
+        image: "/images/adobe/ai.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/adobe-illustrator-for-teams?billingcycle=annually",
+        description:
+          "Vector graphics software for creating logos, icons, illustrations, and more.",
+      },
+      hasPro: true,
+      pro: {
+        name: "Adobe Illustrator Pro For Teams",
+        price: 0,
+        image: "/images/adobe/aipro.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/adobe-illustrator-pro-for-teams?billingcycle=annually",
+        description:
+          "Enhanced tools for precision vector design, typography, and professional artwork.",
+      },
     },
-    "adobe-acrobat-pro-for-teams": {
-      name: "Adobe Photoshop",
-      price: "Rs.2100/mo",
-      image: "/images/cloud-hosting/adobeplan/l5.svg",
-      description:
-        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    "adobe-indesign": {
+      standard: {
+        name: "Adobe Indesign For Teams",
+        price: 0,
+        image: "/images/adobe/id.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/adobe-indesign-for-teams?billingcycle=annually",
+        description:
+          "Industry-standard software for layout and page design, perfect for print and digital media.",
+      },
+      hasPro: true,
+      pro: {
+        name: "Adobe Indesign Pro For Teams",
+        price: 0,
+        image: "/images/adobe/idpro.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/adobe-indesign-pro-for-teams?billingcycle=annually",
+        description:
+          "Advanced design tools for creating complex layouts, interactive PDFs, and eBooks.",
+      },
     },
-    "adobe-acrobat-pro-for-teams": {
-      name: "Adobe Acrobat Pro",
-      price: "Rs.2100/mo",
-      image: "/images/cloud-hosting/adobeplan/l6.svg",
-      description:
-        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs.",
-    },
-    "adobe-acrobat-pro-for-teams": {
-      name: "Adobe After Effects",
-      price: "Rs.2100/mo",
-      image: "/images/cloud-hosting/adobeplan/l7.svg",
-      description:
-        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
-    },
-    "adobe-acrobat-pro-for-teams": {
-      name: "Adobe Premiere Pro",
-      price: "Rs.2100/mo",
-      image: "/images/cloud-hosting/adobeplan/l8.svg",
-      description:
-        "Create, edit, sign, and manage your PDFs — quickly, easily, anywhere. Create, edit, sign, and manage your PDFs",
+    "creative-cloud-all-apps": {
+      standard: {
+        name: "Creative Cloud All Apps For Teams",
+        price: 0,
+        image: "/images/adobe/cc.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/creative-cloud-all-apps-for-teams?billingcycle=annually",
+        description:
+          "Access the full suite of Adobe creative apps, including Photoshop, Illustrator, Premiere Pro, and more.",
+      },
     },
   });
 
+  const [viewStates, setViewStates] = useState({
+    "adobe-acrobat": "standard",
+    "adobe-premiere-pro": "standard",
+    "adobe-photoshop": "standard",
+    "adobe-illustrator": "standard",
+    "adobe-indesign": "standard",
+    "creative-cloud-all-apps": "standard",
+  });
+
   useMemo(() => {
-    const getPrices = async () => {
+    const getPrices = () => {
       const data = whmcsData.products.product;
 
-      // https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-pro-for-teams?billingcycle=annually
-      data.map((item) => {
-        if (item.slug === "adobe-acrobat-pro-for-teams") {
-          setUpdatedPrices((prev) => ({
+      data.forEach((item) => {
+        if (item.slug === "adobe-acrobat-standard-for-teams") {
+          setAdobeProducts((prev) => ({
             ...prev,
-            "web-essential": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
+            "adobe-acrobat": {
+              ...prev["adobe-acrobat"],
+              standard: {
+                ...prev["adobe-acrobat"].standard,
+                price: item.pricing.NPR.annually,
+              },
             },
           }));
-        } else if (item.slug === "web-plus") {
-          setUpdatedPrices((prev) => ({
+        } else if (item.slug === "adobe-acrobat-pro-for-teams") {
+          setAdobeProducts((prev) => ({
             ...prev,
-            "web-plus": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
+            "adobe-acrobat": {
+              ...prev["adobe-acrobat"],
+              pro: {
+                ...prev["adobe-acrobat"].pro,
+                price: item.pricing.NPR.annually,
+              },
             },
           }));
-        } else if (item.slug === "web-pro") {
-          setUpdatedPrices((prev) => ({
+        } else if (item.slug === "adobe-premiere-pro-for-teams") {
+          setAdobeProducts((prev) => ({
             ...prev,
-            "web-pro": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
+            "adobe-premiere-pro": {
+              ...prev["adobe-premiere-pro"],
+              standard: {
+                ...prev["adobe-premiere-pro"].standard,
+                price: item.pricing.NPR.annually,
+              },
             },
           }));
-        } else if (item.slug === "web-ultimate") {
-          setUpdatedPrices((prev) => ({
+        } else if (item.slug === "adobe-premiere-pro-pro-for-teams") {
+          setAdobeProducts((prev) => ({
             ...prev,
-            "web-ultimate": {
-              monthly: item.pricing.NPR.monthly,
-              annually: item.pricing.NPR.annually,
-              triennially: item.pricing.NPR.triennially,
+            "adobe-premiere-pro": {
+              ...prev["adobe-premiere-pro"],
+              pro: {
+                ...prev["adobe-premiere-pro"].pro,
+                price: item.pricing.NPR.annually,
+              },
+            },
+          }));
+        } else if (item.slug === "adobe-photoshop-for-teams") {
+          setAdobeProducts((prev) => ({
+            ...prev,
+            "adobe-photoshop": {
+              ...prev["adobe-photoshop"],
+              standard: {
+                ...prev["adobe-photoshop"].standard,
+                price: item.pricing.NPR.annually,
+              },
+            },
+          }));
+        } else if (item.slug === "adobe-photoshop-pro-for-teams") {
+          setAdobeProducts((prev) => ({
+            ...prev,
+            "adobe-photoshop": {
+              ...prev["adobe-photoshop"],
+              pro: {
+                ...prev["adobe-photoshop"].pro,
+                price: item.pricing.NPR.annually,
+              },
+            },
+          }));
+        } else if (item.slug === "adobe-illustrator-for-teams") {
+          setAdobeProducts((prev) => ({
+            ...prev,
+            "adobe-illustrator": {
+              ...prev["adobe-illustrator"],
+              standard: {
+                ...prev["adobe-illustrator"].standard,
+                price: item.pricing.NPR.annually,
+              },
+            },
+          }));
+        } else if (item.slug === "adobe-illustrator-pro-for-teams") {
+          setAdobeProducts((prev) => ({
+            ...prev,
+            "adobe-illustrator": {
+              ...prev["adobe-illustrator"],
+              pro: {
+                ...prev["adobe-illustrator"].pro,
+                price: item.pricing.NPR.annually,
+              },
+            },
+          }));
+        } else if (item.slug === "adobe-indesign-for-teams") {
+          setAdobeProducts((prev) => ({
+            ...prev,
+            "adobe-indesign": {
+              ...prev["adobe-indesign"],
+              standard: {
+                ...prev["adobe-indesign"].standard,
+                price: item.pricing.NPR.annually,
+              },
+            },
+          }));
+        } else if (item.slug === "adobe-indesign-pro-for-teams") {
+          setAdobeProducts((prev) => ({
+            ...prev,
+            "adobe-indesign": {
+              ...prev["adobe-indesign"],
+              pro: {
+                ...prev["adobe-indesign"].pro,
+                price: item.pricing.NPR.annually,
+              },
+            },
+          }));
+        } else if (item.slug === "creative-cloud-all-apps-for-teams") {
+          setAdobeProducts((prev) => ({
+            ...prev,
+            "creative-cloud-all-apps": {
+              ...prev["creative-cloud-all-apps"],
+              standard: {
+                ...prev["creative-cloud-all-apps"].standard,
+                price: item.pricing.NPR.annually,
+              },
             },
           }));
         }
       });
     };
+
     getPrices();
   }, []);
 
   return (
-    <div className="container min-h-screen my-12">
-      <h1
-        className={
-          "text-4xl font-bold leading-[48px] text-center mb-4 " + montserratfont
-        }
-      >
-        Choose Your <span className="text-[#77362C]">Adobe</span> Product
-      </h1>
-      <p
-        className={
-          "text-center text-[#393939] leading-[27px] text-lg mb-12 " +
-          poppinsfont
-        }
-      >
-        Product to Elevate and Empower Every Aspect of Your Online Presence
-      </p>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12">
-        {/* {adobeProducts.map((product, index) => (
+    <div id="plans" className="container min-h-screen my-12">
+      <div class="mx-auto flex flex-col gap-4 items-center">
+        <h2
+          class={
+            "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
+            poppinsfont
+          }
+          id="plans"
+        >
+          Choose your <span className="text-[#77362C]">Adobe</span> product
+        </h2>
+        <div
+          class={
+            "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
+            poppinsfont
+          }
+        >
+          Tailored Plans to Elevate and Empower Every Aspect of Your Online
+          Presence.
+        </div>
+      </div>
+
+      <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
+        <div
+          className={
+            "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
+            poppinsfont
+          }
+        >
           <div
-            key={index}
-            className="bg-white border border-gray-200/75 rounded-lg flex flex-col justify-between w-full"
+            className={
+              Object.keys(viewStates).every(
+                (key) => viewStates[key] === "standard"
+              )
+                ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
+                : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
+            }
+            onClick={() => {
+              const newViewStates = {};
+              for (const key in viewStates) {
+                newViewStates[key] = "standard";
+              }
+              setViewStates(newViewStates);
+            }}
           >
-            <div className="p-2">
-              <div className="min-h-44 max-h-44 flex items-center justify-center w-full relative rounded-md overflow-hidden">
-                <Image
-                  src={product.image}
-                  alt={product.name}
-                  fill
-                  objectFit="cover"
-                />
+            Standard
+          </div>
+          <div
+            className={
+              Object.keys(viewStates).every((key) => {
+                return adobeProducts[key].hasPro
+                  ? viewStates[key] === "pro"
+                  : true;
+              })
+                ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
+                : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
+            }
+            onClick={() => {
+              const newViewStates = {};
+              for (const key in viewStates) {
+                if (adobeProducts[key].hasPro) {
+                  newViewStates[key] = "pro";
+                } else {
+                  newViewStates[key] = "standard";
+                }
+              }
+              setViewStates(newViewStates);
+            }}
+          >
+            Professional
+          </div>
+        </div>
+      </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12 mt-12">
+        {Object.keys(adobeProducts).map((product, index) => (
+          <>
+            {index === 4 && <div className="w-full h-0 hidden lg:block" />}
+            <div
+              key={index}
+              className="bg-white border border-gray-200/75 rounded-lg flex flex-col justify-between w-full"
+            >
+              <div className="p-2">
+                <div className="min-h-44 max-h-44 flex items-center justify-center w-full relative rounded-md overflow-hidden">
+                  <Image
+                    src={adobeProducts[product][viewStates[product]].image}
+                    alt={adobeProducts[product][viewStates[product]].name}
+                    fill
+                    objectFit="cover"
+                  />
+                </div>
+              </div>
+
+              <div className="px-4 py-3">
+                <h2
+                  className={"text-xl font-semibold leading-7 " + poppinsfont}
+                >
+                  {adobeProducts[product][viewStates[product]].name}
+                </h2>
+                <p
+                  className={
+                    "mt-2 text-3xl font-medium leading-10 " + poppinsfont
+                  }
+                >
+                  Rs.{adobeProducts[product][viewStates[product]].price / 12}/mo
+                </p>
+                <p className={"mt-3 leading-6 text-sm " + dmsansfont}>
+                  {adobeProducts[product][viewStates[product]].description}
+                </p>
+              </div>
+
+              <div className="flex justify-end items-center border-t border-t-gray-200/75 m-2">
+                <Link
+                  href={adobeProducts[product][viewStates[product]].buyLink}
+                  className="border rounded-md border-[#000000] flex px-4 py-2 mt-2 justify-between items-center hover:bg-black hover:text-white transition-all ease-in-out duration-300"
+                >
+                  <ShoppingCart size={18} />
+                  <span
+                    className={
+                      "font-[500] text-sm leading-5 pl-2 " + dmsansfont
+                    }
+                  >
+                    Buy Now
+                  </span>
+                </Link>
               </div>
             </div>
-
-            <div className="px-4 py-3">
-              <h2 className={"text-xl font-semibold leading-7 " + poppinsfont}>
-                {product.name}
-              </h2>
-              <p
-                className={
-                  "mt-2 text-3xl font-medium leading-10 " + poppinsfont
-                }
-              >
-                {product.price}
-              </p>
-              <p className={"mt-3 leading-6 text-sm " + dmsansfont}>
-                {product.description}
-              </p>
-            </div>
-
-            <div className="flex justify-end items-center border-t border-t-gray-200/75 m-2">
-              <button className="border rounded-md border-[#000000] flex px-4 py-2 justify-between items-center mt-2 hover:bg-black hover:text-white transition-all ease-in-out duration-300">
-                <ShoppingCart size={18} />
-                <span
-                  className={"font-[500] text-sm leading-5 pl-2 " + dmsansfont}
-                >
-                  Buy Now
-                </span>
-              </button>
-            </div>
-          </div>
-        ))} */}
+          </>
+        ))}
       </div>
     </div>
   );

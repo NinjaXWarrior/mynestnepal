@@ -72,10 +72,13 @@ function Footer() {
                 <Link href="/zoho-bigin">Zoho Bigin</Link>
               </li>
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
-                <Link href="/zoom">Zoom</Link>
+                <Link href="/aws">AWS Services</Link>
               </li>
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
-                <Link href="/aws">AWS Services</Link>
+                <Link href="/adobe">Adobe Creative Cloud</Link>
+              </li>
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
+                <Link href="/zoom">Zoom</Link>
               </li>
               {/* <li className="mb-3 text-sm">
                 <Link href="/adobe">Adobe</Link>
