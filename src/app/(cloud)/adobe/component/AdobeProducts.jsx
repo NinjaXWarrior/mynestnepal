@@ -375,7 +375,11 @@ export default function AdobeProducts() {
                     "mt-2 text-3xl font-medium leading-10 " + poppinsfont
                   }
                 >
-                  Rs.{adobeProducts[product][viewStates[product]].price / 12}/mo
+                  Rs.
+                  {Math.ceil(
+                    adobeProducts[product][viewStates[product]].price / 12
+                  )}
+                  /mo
                 </p>
                 <p className={"mt-3 leading-6 text-sm " + dmsansfont}>
                   {adobeProducts[product][viewStates[product]].description}
