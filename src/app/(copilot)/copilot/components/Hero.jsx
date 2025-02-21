@@ -40,7 +40,7 @@ const Hero = () => {
                   dmsansfont
                 }
               >
-                Unlock your coding potential with Visual Studio: multi-platform
+                Unlock your coding potential with Copilot: multi-platform
                 tools, integrated Git, advanced debugging, and extensive
                 extensions for faster app development.
               </p>
