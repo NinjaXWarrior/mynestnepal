@@ -354,11 +354,13 @@ export default function AdobeProducts() {
               className="bg-white border border-gray-200/75 rounded-lg flex flex-col justify-between w-full"
             >
               <div className="p-2">
-                <div className="min-h-44 max-h-44 flex items-center justify-center w-full relative rounded-md overflow-hidden">
+                <div className="flex items-center justify-center w-full relative rounded-md overflow-hidden">
                   <Image
                     src={adobeProducts[product][viewStates[product]].image}
                     alt={adobeProducts[product][viewStates[product]].name}
-                    fill
+                    layout="responsive"
+                    width={1000}
+                    height={1000}
                     objectFit="cover"
                   />
                 </div>
