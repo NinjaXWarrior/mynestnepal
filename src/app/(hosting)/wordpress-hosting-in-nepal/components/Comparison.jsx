@@ -226,7 +226,7 @@ function Comparision() {
             },
             prev[3],
           ]);
-        } else if (item.slug === "wordpress-ulitmate") {
+        } else if (item.slug === "wordpress-ultimate") {
           setPlanData((prev) => [
             prev[0],
             prev[1],
