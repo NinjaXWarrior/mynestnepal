@@ -19,7 +19,7 @@ export default function AdobeProducts() {
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-standard-for-teams?billingcycle=annually",
         description:
-          "Create, edit, sign, and manage your PDFs—quickly, easily, anywhere.",
+          "Create, edit, sign, and manage PDFs effortlessly across all devices.",
       },
       hasPro: true,
       pro: {
@@ -29,7 +29,7 @@ export default function AdobeProducts() {
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-pro-for-teams?billingcycle=annually",
         description:
-          "Advanced PDF tools for creating, editing, signing, and securing documents with ease.",
+          "Advanced PDF tools for editing, signing, and securing documents.",
       },
     },
     "adobe-premiere-pro": {
@@ -40,7 +40,7 @@ export default function AdobeProducts() {
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-premiere-pro-for-teams?billingcycle=annually",
         description:
-          "Industry-leading video editing software for film, TV, and web content creation.",
+          "Industry-leading video editing software for film, TV, and web content.",
       },
       hasPro: true,
       pro: {
@@ -50,7 +50,7 @@ export default function AdobeProducts() {
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-premiere-pro-pro-for-teams?billingcycle=annually",
         description:
-          "Professional-grade video editing with advanced color grading, effects, and audio tools.",
+          "Professional video editing with advanced effects, color, and audio tools.",
       },
     },
     "adobe-photoshop": {
@@ -61,7 +61,7 @@ export default function AdobeProducts() {
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-photoshop-for-teams?billingcycle=annually",
         description:
-          "The world's best imaging and graphic design software for photo editing and digital art.",
+          "Powerful software for photo editing, digital art, and graphic design.",
       },
       hasPro: true,
       pro: {
@@ -71,7 +71,7 @@ export default function AdobeProducts() {
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-photoshop-pro-for-teams?billingcycle=annually",
         description:
-          "Advanced features for high-end digital art, image retouching, and professional design workflows.",
+          "Advanced features for high-end design, retouching, and professional workflows.",
       },
     },
     "adobe-illustrator": {
@@ -82,7 +82,7 @@ export default function AdobeProducts() {
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-illustrator-for-teams?billingcycle=annually",
         description:
-          "Vector graphics software for creating logos, icons, illustrations, and more.",
+          "Vector graphics software for creating logos, icons, and detailed illustrations.",
       },
       hasPro: true,
       pro: {
@@ -92,28 +92,28 @@ export default function AdobeProducts() {
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-illustrator-pro-for-teams?billingcycle=annually",
         description:
-          "Enhanced tools for precision vector design, typography, and professional artwork.",
+          "Enhanced tools for precise vector design, typography, and professional artwork.",
       },
     },
     "adobe-indesign": {
       standard: {
-        name: "Adobe Indesign For Teams",
+        name: "Adobe InDesign For Teams",
         price: 0,
         image: "/images/adobe/id.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-indesign-for-teams?billingcycle=annually",
         description:
-          "Industry-standard software for layout and page design, perfect for print and digital media.",
+          "Industry-standard layout and page design software for print and digital media.",
       },
       hasPro: true,
       pro: {
-        name: "Adobe Indesign Pro For Teams",
+        name: "Adobe InDesign Pro For Teams",
         price: 0,
         image: "/images/adobe/idpro.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-indesign-pro-for-teams?billingcycle=annually",
         description:
-          "Advanced design tools for creating complex layouts, interactive PDFs, and eBooks.",
+          "Advanced tools for professional publishing, interactive PDFs, and eBooks.",
       },
     },
     "creative-cloud-all-apps": {
@@ -124,7 +124,7 @@ export default function AdobeProducts() {
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/creative-cloud-all-apps-for-teams?billingcycle=annually",
         description:
-          "Access the full suite of Adobe creative apps, including Photoshop, Illustrator, Premiere Pro, and more.",
+          "Full access to Adobe's creative apps, including Photoshop, Illustrator, and more.",
       },
     },
   });
@@ -306,8 +306,8 @@ export default function AdobeProducts() {
               Object.keys(viewStates).every(
                 (key) => viewStates[key] === "standard"
               )
-                ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
-                : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
+                ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
             }
             onClick={() => {
               const newViewStates = {};
@@ -318,6 +318,9 @@ export default function AdobeProducts() {
             }}
           >
             Standard
+            <span className="text-[14.5px] font-[300] hidden md:flex text-center">
+              Great for short-term use & quick solutions
+            </span>
           </div>
           <div
             className={
@@ -326,8 +329,8 @@ export default function AdobeProducts() {
                   ? viewStates[key] === "pro"
                   : true;
               })
-                ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
-                : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
+                ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
             }
             onClick={() => {
               const newViewStates = {};
@@ -342,6 +345,9 @@ export default function AdobeProducts() {
             }}
           >
             Professional
+            <span className="text-[14.5px] font-[300] hidden md:flex text-center">
+              Ideal for long-term use & advanced features
+            </span>
           </div>
         </div>
       </div>
@@ -368,7 +374,10 @@ export default function AdobeProducts() {
 
               <div className="px-4 py-3">
                 <h2
-                  className={"text-xl font-semibold leading-7 " + poppinsfont}
+                  className={
+                    "text-xl font-semibold leading-7 md:max-w-[250px] " +
+                    poppinsfont
+                  }
                 >
                   {adobeProducts[product][viewStates[product]].name}
                 </h2>
@@ -378,10 +387,8 @@ export default function AdobeProducts() {
                   }
                 >
                   Rs.
-                  {Math.ceil(
-                    adobeProducts[product][viewStates[product]].price / 12
-                  )}
-                  /mo
+                  {Math.ceil(adobeProducts[product][viewStates[product]].price)}
+                  /yr
                 </p>
                 <p className={"mt-3 leading-6 text-sm " + dmsansfont}>
                   {adobeProducts[product][viewStates[product]].description}
