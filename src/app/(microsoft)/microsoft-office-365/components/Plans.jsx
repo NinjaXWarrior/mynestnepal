@@ -853,39 +853,6 @@ function Plans() {
                             Full Desktop and Online Versions
                           </p>
                         </li>
-                        <li class="flex items-center gap-3">
-                          <Image
-                            src="/images/microsoft/pi8.png"
-                            width={25}
-                            height={25}
-                            alt="google surveys"
-                          />
-                          <p class="text-sm">
-                            Team Sites and Document Libraries
-                          </p>
-                        </li>
-                        <li class="flex items-center gap-3">
-                          <Image
-                            src="/images/microsoft/pi12.png"
-                            width={25}
-                            height={25}
-                            alt="google surveys"
-                          />
-                          <p class="text-sm">
-                            Advanced Database Management (PC Only)
-                          </p>
-                        </li>
-                        <li class="flex items-center gap-3">
-                          <Image
-                            src="/images/microsoft/pi13.png"
-                            width={25}
-                            height={25}
-                            alt="google surveys"
-                          />
-                          <p class="text-sm">
-                            Professional Publications (PC Only)
-                          </p>
-                        </li>
                       </ul>
                     </div>
 

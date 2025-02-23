@@ -266,7 +266,7 @@ function HostingPlans() {
                       : updatedPrices["ecommerce-basic"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-basic&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-basic?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
@@ -322,7 +322,7 @@ function HostingPlans() {
                       : updatedPrices["ecommerce-starter"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-starter&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-starter?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
@@ -379,7 +379,7 @@ function HostingPlans() {
                       : updatedPrices["ecommerce-extreme"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-extreme&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-extreme?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
@@ -433,7 +433,7 @@ function HostingPlans() {
                       : updatedPrices["vps-4c-8g-eu-in"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-4c-8g-eu-in&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-4c-8g-eu-in?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"

@@ -976,10 +976,10 @@ const DesktopNavReverse = () => {
                             />
                           </NavItemReverse>
                         </li>
-                        {/* <li className="text-sm menu-bold">
+                        <li className="text-sm menu-bold">
                           <NavItemReverse
                             menuName="Adobe Creative Cloud"
-                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
+                            menuDesc="Bring your creative ideas to life with adobe creative cloud"
                             href="/adobe/"
                             handleNavbarContentState={handleNavbarContentState}
                           >
@@ -990,7 +990,7 @@ const DesktopNavReverse = () => {
                               alt="Google Workspace"
                             />
                           </NavItemReverse>
-                        </li> */}
+                        </li>
                         <li className="text-sm menu-bold">
                           <NavItemReverse
                             menuName="Zoom"
