@@ -128,7 +128,7 @@ function NewHero() {
               <Image
                 width={590}
                 height={650}
-                src="/images/aws/awsgirl.png"
+                src="/images/aws/awsgirlhero.png"
                 alt="hero girl"
                 className="object-contain"
               />
