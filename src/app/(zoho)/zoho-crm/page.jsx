@@ -42,7 +42,7 @@ function page() {
       <Plan />
       <CustomizedSolution />
       <Workspace />
-      <Blogs />
+      {/* <Blogs /> */}
       <Why />
       <FAQS />
       <Footer />

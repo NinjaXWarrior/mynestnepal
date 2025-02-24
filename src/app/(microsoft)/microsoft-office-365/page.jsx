@@ -50,7 +50,7 @@ export default async function page() {
       <Plan />
       <CustomizedSolution />
       <Workspaces />
-      <Blogs />
+      {/* <Blogs /> */}
       <Why />
       <FAQS />
       <Footer />

@@ -69,10 +69,10 @@ function NewHero() {
             </div>
           </div>
           <div className="absolute bottom-[50%] translate-y-[50%] left-0 hidden xl:block">
-            <Image src="/images/migrate/itemsl.svg" width={300} height={300} />
+            <Image src="/images/migrate/itemslh.png" width={300} height={300} />
           </div>
           <div className="absolute bottom-[50%] translate-y-[50%] right-0 hidden xl:block">
-            <Image src="/images/migrate/itemsr.svg" width={300} height={300} />
+            <Image src="/images/migrate/itemsrh.png" width={300} height={300} />
           </div>
           <Image
             src="/images/migrate/gridbg.svg"
