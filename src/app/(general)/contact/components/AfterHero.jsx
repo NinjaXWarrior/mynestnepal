@@ -42,13 +42,13 @@ function AfterHero() {
             </div>
           </div>
           <Link
-            href="tel:+977015917627"
+            href="tel:+977-9815111199"
             className={
               "mt-6 bg-[#242424] text-white rounded-[4px] w-full py-2 flex items-center justify-center text-[14px] font-[400] transition-all ease-in-out duration-300 hover:scale-105 " +
               poppinsfont
             }
           >
-            Call : 01-5917627
+            Call : +977-9815-1111-99
           </Link>
         </div>
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out flex flex-col items-start justify-between">
