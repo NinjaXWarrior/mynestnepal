@@ -57,7 +57,7 @@ const ContactPlan = () => {
               Support and Solutions.
             </p>
             <div>
-              <button className={"font-[600] text-sm leading-5 tracking-wide text-center bg-black text-white px-10 sm:px-14 py-3 rounded-lg mt-3 "+ poppinsfont}>
+              <button className={"font-[600] text-sm leading-5 tracking-wide text-center bg-black text-white px-10 sm:px-14 py-3 rounded-lg mt-3 hover:scale-[1.03] transition-all duration-300 ease-in-out "+ poppinsfont}>
                 Call Now
               </button>
             </div>
