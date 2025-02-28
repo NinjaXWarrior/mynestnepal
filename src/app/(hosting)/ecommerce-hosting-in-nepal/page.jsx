@@ -20,19 +20,19 @@ import Why from "@/components/reusables/Why";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Ecommerce Hosting in Nepal - Nest Nepal",
+  title: "Best Cloud Hosting for eCommerce in Nepal | Nest Nepal",
   keywords:
-    "ecommerce hosting in nepal, enterprise hosting in nepal, high load hosting, cloud hosting nepal, scalabale hosting in nepal",
+    "ecommerce hosting in nepal, ecommerce hosting nest nepal, cheapest ecommerce hosting nepal, ecommerce hosting in kathmandu, buy ecommerce hosting nepal, enterprise hosting in nepal, ecommerce hosting sites nepal, enterprise cloud hosting nepal, high load hosting, fastest hosting for online stores nepal, best woocommerce hosting in nepal, ecommerce hosting price nepal, cloud hosting nepal, scalabale hosting in nepal, cheapest managed hosting for ecommerce nepal, high speed hosting, ecommerce hosting with free ssl nepal, enterprise hosting providers in nepal, shared cloud hosting ecommerce nepal, best cloud hosting for ecommerce, auto scaling cloud hosting nepal, cloud hosting nepal, cloud hosting service in nepal, nest nepal cloud hosting, best wordpress hosting for ecommerce nepal, best webhosting for small business ecommerce, best hosting for ecommerce, free webhosting for ecommerce, best webshosting plan for ecommerce website, managed enterprise hosting, free hosting with cpanel, auto-scaling hosting for high-traffic ecommerce sites",
   description:
-    "Get eCommerce Hosting in Nepal starting from Rs. 1099/mo with dedicated resources meant for enterprises, free domain name, scalable cloud servers & a cPanel Account.",
+    "Grow your business with the best E-commerce hosting in Nepal. With Nest Nepal, you can get scalable cloud servers, cPanel Accounts, and more with affordable pricing.",
   alternates: {
     canonical: "ecommerce-hosting-in-nepal/",
   },
 
   openGraph: {
-    title: "Buy Ecommerce Hosting in Nepal - Nest Nepal",
+    title: "Best Cloud Hosting for eCommerce in Nepal | Nest Nepal",
     description:
-      "Get eCommerce Hosting in Nepal starting from Rs. 1099/mo with dedicated resources meant for enterprises, free domain name, scalable cloud servers & a cPanel Account.",
+      "Grow your business with the best E-commerce hosting in Nepal. With Nest Nepal, you can get scalable cloud servers, cPanel Accounts, and more with affordable pricing.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "ecommerce-hosting-in-nepal/",
