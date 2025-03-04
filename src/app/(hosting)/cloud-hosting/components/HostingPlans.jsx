@@ -491,7 +491,7 @@ function HostingPlans() {
                       : updatedPrices["cloud-mazzako"].triennially
                   }
                   billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-mazzako&billingcycle=${
+                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-mazzako?billingcycle=${
                     billingCycle === "monthly"
                       ? "monthly"
                       : billingCycle === "annually"
