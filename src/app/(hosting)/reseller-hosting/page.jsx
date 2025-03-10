@@ -17,6 +17,7 @@ import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Workspace from "./components/Workspace";
+import NextHero from "./components/NextHero";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -45,8 +46,9 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <NewHero />
-      <Star />
+      {/* <NewHero /> */}
+      <NextHero />
+      {/* <Star />
       <HostingPlans />
       <Testimonials />
       <CustomizedSolution />
@@ -58,7 +60,7 @@ export default async function page() {
       <WebHostingBenefit title={"Benefits of Reseller Hosting"} />
       <Why />
       <FAQS />
-      <Footer />
+      <Footer /> */}
     </>
   );
 }
