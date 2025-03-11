@@ -48,7 +48,7 @@ export default async function page() {
       <SEOSchema />
       {/* <NewHero /> */}
       <NextHero />
-      {/* <Star />
+      <Star />
       <HostingPlans />
       <Testimonials />
       <CustomizedSolution />
@@ -60,7 +60,7 @@ export default async function page() {
       <WebHostingBenefit title={"Benefits of Reseller Hosting"} />
       <Why />
       <FAQS />
-      <Footer /> */}
+      <Footer />
     </>
   );
 }
