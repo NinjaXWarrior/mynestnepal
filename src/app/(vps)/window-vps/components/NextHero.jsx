@@ -11,7 +11,7 @@ import { useState } from "react";
 import './NextHero.css'
 function NextHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("window-vps");
+  const [activeTab, setActiveTab] = useState("vps");
 
 
   return (
@@ -65,7 +65,7 @@ function NextHero() {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-2 sm:gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -79,14 +79,14 @@ function NextHero() {
             </div>
             <div className={" mt-10 " + dmsansfont}>
               <div className=" flex-wrap md:flex gap-16 text-[#444444]">
-                <div className=" flex gap-2">
+                <div className=" flex gap-1">
                   <p className="text-[35px] font-[600] tracking-wide">10k+</p>
                   <p className="text-sm font-[500] flex items-center  justify-center ">
                     Websites Hosted
                     <br />
                   </p>
                 </div>
-                <div className=" flex gap-2">
+                <div className=" flex gap-1">
                   <p className="text-[35px] font-[600] tracking-wide">15k+</p>
                   <p className="text-sm font-[500] flex items-center justify-center">
                     Customer satisfied
@@ -95,7 +95,7 @@ function NextHero() {
               </div>
             </div>
           </div>
-          <div className="relative  bg-[#6D8BFF] ">
+          <div className="relative  bg-[rgb(109,139,255,0.4)] ">
             <div className="absolute top-4 -left-12 ">
               <Image
                 width={99}
@@ -114,10 +114,10 @@ function NextHero() {
               />
             </div>
             <div
-              className="absolute left-28 bottom-1 shadow-[0px_15px_21px_0px_rgba(255,255,255,0.25)] backdrop-blur-[16px] 
+              className="absolute left-28 bottom-2 shadow-[0px_15px_21px_0px_rgba(255,255,255,0.25)] backdrop-blur-[16px] 
   hidden xl:flex items-center gap-8  z-[1]"
             >
-              <div className="bg-[#FFFFFF99] shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs border-[1px] border-white ">
+              <div className="bg-[#FFFFFF99] shadow-md rounded-2xl p-3 flex flex-col items-center text-center max-w-xs border-[1px] border-white ">
                 <p
                   className={" font-[700] text-lg text-[#3D4979] " + dmsansfont}
                 >
