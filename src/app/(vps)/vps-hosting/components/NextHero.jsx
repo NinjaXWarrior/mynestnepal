@@ -10,7 +10,7 @@ import Link from "next/link";
 import { useState } from "react";
 function NextHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("zoho-crm");
+  const [activeTab, setActiveTab] = useState("vps");
 
   return (
     <>
@@ -36,7 +36,7 @@ function NextHero() {
                   montserratfont
                 }
               >
-                Reliable and secure International VPS Hosting with Nest Nepal
+                Reliable And Secure International VPS Hosting With Nest Nepal
               </h1>
 
               <p
@@ -63,7 +63,7 @@ function NextHero() {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-2 sm:gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
