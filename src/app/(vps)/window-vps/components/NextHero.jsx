@@ -22,10 +22,10 @@ function NextHero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container my-3 bg-[linear-gradient(110.14deg,_rgba(226,233,255,0.7)_-7.35%,_rgba(255,245,255,0.7)_29.11%,_rgba(226,233,255,0.7)_94.09%)] z-[1]">
+      <div className=" my-3 bg-[linear-gradient(110.14deg,_rgba(226,233,255,0.7)_-7.35%,_rgba(255,245,255,0.7)_29.11%,_rgba(226,233,255,0.7)_94.09%)] z-[1]">
         <div className="grid xl:grid-cols-2 relative ">
-          <div className="flex flex-col justify-center ">
-            <div>
+          <div className="container flex flex-col justify-center ">
+            <div className="">
               <p className={"pb-5 font-[600] leading-4 text-sm " + poppinsfont}>
                 <span className="bg-[linear-gradient(90deg,_rgba(39,74,240,0.2)_0%,_rgba(161,128,243,0.2)_100%)] px-3 py-2 rounded-sm">
                   <span className="te-gradient ">Windows VPS</span>
@@ -79,24 +79,24 @@ function NextHero() {
             </div>
             <div className={" mt-10 " + dmsansfont}>
               <div className=" flex-wrap md:flex gap-16 text-[#444444]">
-                <div className=" flex gap-1">
+                <div className=" flex gap-2">
                   <p className="text-[35px] font-[600] tracking-wide">10k+</p>
-                  <p className="text-sm font-[500] flex items-center  justify-center ">
-                    Websites Hosted
+                  <p className="text-sm font-[500] flex items-center  justify-center max-w-32 ">
+                    Websites Hosted Lorem Ipsum
                     <br />
                   </p>
                 </div>
-                <div className=" flex gap-1">
+                <div className=" flex gap-2">
                   <p className="text-[35px] font-[600] tracking-wide">15k+</p>
-                  <p className="text-sm font-[500] flex items-center justify-center">
-                    Customer satisfied
+                  <p className="text-sm font-[500] flex items-center justify-center  max-w-32">
+                    Customer satisfied Lorem Ipsum
                   </p>
                 </div>
               </div>
             </div>
           </div>
           <div className="relative  bg-[rgb(109,139,255,0.4)] ">
-            <div className="absolute top-4 -left-12 ">
+            <div className="xl:flex hidden absolute top-4 -left-12 ">
               <Image
                 width={99}
                 height={97}
@@ -140,7 +140,12 @@ function NextHero() {
                 >
                   <span className="h-7 w-7 bg-white rounded-full flex items-center justify-center">
                     {" "}
-                    <Phone color="#0067FF" fill="#0067FF" size={16} />
+                    <Phone
+                      color="#4435F0"
+                      fill="#4435F0"
+                      size={16}
+                      stroke="12"
+                    />
                   </span>
                   Schedule an appointment
                 </button>
