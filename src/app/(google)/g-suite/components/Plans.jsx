@@ -215,7 +215,7 @@ function Plans() {
           </div>
         </div>
 
-        <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
+        {/* <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
           <div
             className={
               "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
@@ -249,7 +249,7 @@ function Plans() {
               </span>
             </div>
           </div>
-        </div>
+        </div> */}
 
         <div
           onMouseOver={() => {
@@ -284,7 +284,7 @@ function Plans() {
                   billingCycle === "monthly"
                     ? updatedPrices["business-starter"].monthly
                     : billingCycle === "annually"
-                    ? 5040
+                    ? 5988
                     : 0
                 }
                 billingCycle={billingCycle}
