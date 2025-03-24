@@ -25,7 +25,7 @@ function Comparison() {
       planName: "Business Starter",
       price: {
         monthly: 666,
-        annually: 5040,
+        annually: 5988,
       },
       planLink:
         "https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-starter",
