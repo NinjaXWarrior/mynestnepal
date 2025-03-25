@@ -2,6 +2,7 @@ import HostingPlans from "./components/HostingPlans";
 import Comparison from "./components/Comparison";
 import FAQS from "./components/FAQS";
 import SEOScript from "./components/SEOScript";
+import SEOSchema from "./components/SEOSchema";
 import Plan from "./components/Plan";
 import ImageCards from "./components/ImageCards";
 import Hero from "./components/Hero";
@@ -42,6 +43,7 @@ export default async function page() {
     <>
       <Header />
       <SEOScript />
+      <SEOSchema />
       <Hero />
       <Star />
       <HostingPlans />

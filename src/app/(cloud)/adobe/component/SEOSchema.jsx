@@ -1,65 +1,68 @@
-import React from "react";
-
 const SEOSchema = () => {
   const homepageSchema = () => {
     return {
       __html: `
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Why should I pay for Google Workspace when Google offers a similar suite for free?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The paid Google Workspace Account allows you to access your favorite Google Apps such as Gmail, Drive, Docs etc. for your business linked to your own domain name and includes premium services that are not part of the free account such as: custom email addresses, twice the storage of free Gmail, enhanced security features and full administration rights with access to all the user accounts. You also get unlimited group email addresses, 99.9% guaranteed uptime, zero ads, 24/7 phone and email support, Google Workspace Sync for Microsoft Outlook, and more."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is Google Workspace compatible with my current email client?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes it is compatible. Depending on the client, you can use either the IMAP or POP mail protocol. You can use Google Workspace Sync if you are switching from Microsoft Exchange or some other Outlook service."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "How do I transfer my current free @gmail.com id to @mycompanyname.com?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Once you purchase your Google Workspace account (google business email), you will get access to email transfer solutions. Tools are available for migration from Microsoft Exchange, Lotus Notes, IMAP servers and other Google accounts."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "Can I transfer my current Google Workspace account to Nest Nepal?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, you will be able to transfer your existing Google Workspace account to Nest Nepal. Unlike Domains, However, any existing tenure with the other provider, if any, will not be moved to us."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "Are there any hidden charges for Nest Nepal Customers?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Since We are a VAT registered company, We only charge 13% VAT as an extra amount. Beside these, There are no Hidden or Extra Costs. That’s why we’re called as Best Web Hosting Company in Nepal."
-                }
-            },
-{
-                "@type": "Question",
-                "name": "What all does Gsuite productivity suite include?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Your Google Workspace account comes with Gmail for Work, Google Calendar, Google Chats and Meet, Google Drive, Google Sheets, Google Docs, Google Sites and more. On top of that it directly integrates with your mobile device. You do not need to worry about security or leaks as the experts at Google manage and update everything for you on the Gsuite Productivity Suite."
-                }
-            }
-           
-        ]
+   {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "How does Nest Nepal help provide Zoom Services?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nest Nepal provides Zoom setup, integration, and support services, ensuring smooth, high-quality virtual meetings and webinars."
     }
-
+  },{
+    "@type": "Question",
+    "name": "Why should I choose Nest Nepal's Zoom services?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You should choose Nest Nepal as we offer hassle-free installation, custom zoom solutions tailored for your business, and 24/7 technical support. We also ensure safe and private meetings."
+    }
+  },{
+    "@type": "Question",
+    "name": "What types of Zoom services does Nest Nepal provide?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nest Nepal provides the following services including Zoom meetings & webinars to host secure video meetings and conferences, Zoom cloud recording to store meeting recordings, Zoom API & integration to connect with CRM, LMS, and business tools as well as Zoom training & support."
+    }
+  },{
+    "@type": "Question",
+    "name": "Can Zoom be integrated with my existing business tools?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zoom includes real-time screen sharing, interactive whiteboarding, breakout rooms, live chat, file sharing, and AI-powered productivity tools, as well as integration with third-party platforms like Google Workspace, Microsoft 365, Zoho, Slack, and many more."
+    }
+  },{
+    "@type": "Question",
+    "name": "How many participants can join a Zoom meeting?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zoom supports meetings for up to 1,000 participants, depending on your plan. The basic plan allows 100 participants, while Zoom Enterprise plans provide expanded meeting capacities and advanced features."
+    }
+  },{
+    "@type": "Question",
+    "name": "Can I record Zoom meetings and access them later?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zoom offers cloud and local recording options, allowing you to save, share, and review meetings anytime. Automated transcription and AI-powered summaries are also available for quick meeting insights."
+    }
+  },{
+    "@type": "Question",
+    "name": "How much does it cost to use Zoom with Nest Nepal's services?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zoom offers various pricing plans, and Nest Nepal provides customized Zoom services based on your business needs. Contact us for a free consultation & pricing details."
+    }
+  },{
+    "@type": "Question",
+    "name": "How do I get started with Nest Nepal's Zoom services?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Getting started is simple. Contact Nest Nepal for expert Zoom setup, integration, and support to enhance your virtual meetings and collaborations."
+    }
+  }]
+}
       `,
     };
   };

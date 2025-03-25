@@ -1,60 +1,191 @@
-import React from "react";
-
 const SEOScript = () => {
-  const gSuiteSchema = () => {
+  const adobeSchema = () => {
     return {
       __html: `
-      {
-        "@context": "http://schema.org",
-        "@graph": [
-           {
-             "@type":"Organization",
-             "name":"Nest Nepal | Web Hosting Nepal",
-             "url": "https://nestnepal.com/",
-             "logo":"https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
-       
-             "address" : {
-                 "@type": "PostalAddress",
-                 "addressCountry": "NP",
-                 "addressLocality": "Lalitpur",
-                 "postalCode": "44600",
-                 "streetAddress": "Dhobighat, Lalitpur",
-                 "addressRegion": "NP "
-             },
-             "contactPoint" : {
-                 "@type" : "ContactPoint",
-                 "telephone" : "+977-981-511-1199",
-                 "contactType" : "Customer Service"
-             },
-             "sameAs" : [
-         "https://www.facebook.com/nestnepalofficial",
-         "https://twitter.com/nestnepal",
-         "https://www.linkedin.com/company/nestnepalofficial/",
-         "https://www.instagram.com/nestnepalofficial/"
-             ]
-           },
-           {
-               "@type": "WebSite",
-               "name": "Nest Nepal | Best Web Hosting in Nepal",
-               "url": "https://nestnepal.com/"
-           },
-         {
-         "@type": "Product","name": "Google Workspace",
-                       "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
-                       "description": "Buy G-Suite in Nepal at Rs. 420 per month from Nest Nepal. Get your Google WorkSpace from Nepal's Best Reseller at an affordable price with 24/7 Support.",
-                       "sku": "g-suite",
-                       "brand": { "@type": "Brand", "name": "Nest Nepal" },
-                      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "7860" },
-        "offers": {
-            "@type": "AggregateOffer",
-            "priceCurrency": "NPR",
-            "lowprice": "420",
-            "highprice": "2999",
-"offercount": "5"
+  {
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "Adobe Products in Nepal",
+  "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
+  "description": "Explore Adobe's industry-leading software with flexible pricing plans for teams.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Nest Nepal"
+  },
+  "sku": "Adobe Products",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "7860"
+  },
+"review": [
+    {
+      "@type": "Review",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "4.7",
+        "bestRating": "5"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Nest Nepal"
+      }
+    }
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Adobe Acrobat Standard For Teams",
+      "description": "Create, edit, sign, and manage PDFs effortlessly across all devices.",
+      "price": "29500",
+      "priceCurrency": "NPR",
+      "url": "https://nestnepal.com/adobe/",
+      "eligibleDuration": {
+        "@type": "QuantitativeValue",
+        "value": 1,
+        "unitCode": "ANN"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Adobe Premiere Pro For Teams",
+      "description": "Industry-leading video editing software for film, TV, and web content.",
+      "price": "77500",
+      "priceCurrency": "NPR",
+      "url": "https://nestnepal.com/adobe/",
+      "eligibleDuration": {
+        "@type": "QuantitativeValue",
+        "value": 1,
+        "unitCode": "ANN"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Adobe Photoshop For Teams",
+      "description": "Powerful software for photo editing, digital art, and graphic design.",
+      "price": "77500",
+      "priceCurrency": "NPR",
+      "url": "https://nestnepal.com/adobe/",
+      "eligibleDuration": {
+        "@type": "QuantitativeValue",
+        "value": 1,
+        "unitCode": "ANN"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Adobe Illustrator For Teams",
+      "description": "Vector graphics software for creating logos, icons, and detailed illustrations.",
+      "price": "77500",
+      "priceCurrency": "NPR",
+      "url": "https://nestnepal.com/adobe/",
+      "eligibleDuration": {
+        "@type": "QuantitativeValue",
+        "value": 1,
+        "unitCode": "ANN"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Adobe InDesign For Teams",
+      "description": "Industry-standard layout and page design software for print and digital media.",
+      "price": "77500",
+      "priceCurrency": "NPR",
+      "url": "https://nestnepal.com/adobe/",
+      "eligibleDuration": {
+        "@type": "QuantitativeValue",
+        "value": 1,
+        "unitCode": "ANN"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Adobe Acrobat Pro For Teams",
+      "description": "Create, edit, sign, and manage PDFs effortlessly across all devices.",
+      "price": "47500",
+      "priceCurrency": "NPR",
+      "url": "https://nestnepal.com/adobe/",
+      "eligibleDuration": {
+        "@type": "QuantitativeValue",
+        "value": 1,
+        "unitCode": "ANN"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Adobe Premiere Pro - Pro For Teams",
+      "description": "Industry-leading video editing software for film, TV, and web content.",
+      "price": "90000",
+      "priceCurrency": "NPR",
+      "url": "https://nestnepal.com/adobe/",
+      "eligibleDuration": {
+        "@type": "QuantitativeValue",
+        "value": 1,
+        "unitCode": "ANN"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Adobe Photoshop Pro For Teams",
+      "description": "Powerful software for photo editing, digital art, and graphic design.",
+      "price": "90000",
+      "priceCurrency": "NPR",
+      "url": "https://nestnepal.com/adobe/",
+      "eligibleDuration": {
+        "@type": "QuantitativeValue",
+        "value": 1,
+        "unitCode": "ANN"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Adobe Illustrator Pro For Teams",
+      "description": "Vector graphics software for creating logos, icons, and detailed illustrations.",
+      "price": "90000",
+      "priceCurrency": "NPR",
+      "url": "https://nestnepal.com/adobe/",
+      "eligibleDuration": {
+        "@type": "QuantitativeValue",
+        "value": 1,
+        "unitCode": "ANN"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Adobe InDesign Pro For Teams",
+      "description": "Industry-standard layout and page design software for print and digital media.",
+      "price": "90000",
+      "priceCurrency": "NPR",
+      "url": "https://nestnepal.com/adobe/",
+      "eligibleDuration": {
+        "@type": "QuantitativeValue",
+        "value": 1,
+        "unitCode": "ANN"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Creative Cloud All Apps For Teams",
+      "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
+      "description": "Full access to Adobe's creative apps, including Photoshop, Illustrator, and more.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Adobe"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "185000",
+        "priceCurrency": "NPR",
+        "url": "https://nestnepal.com/adobe/",
+        "eligibleDuration": {
+          "@type": "QuantitativeValue",
+          "value": 1,
+          "unitCode": "ANN"
         }
-       }
-        ]
-       }
+      }
+    }
+  ]
+}
       `,
     };
   };
@@ -62,7 +193,7 @@ const SEOScript = () => {
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={gSuiteSchema()}
+      dangerouslySetInnerHTML={adobeSchema()}
       key="product-jsonld"
     />
   );
