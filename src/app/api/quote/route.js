@@ -1,5 +1,7 @@
 import { sendMail } from "@/service/mailService";
 import { NextResponse } from "next/server";
+import fs from "fs";
+import path from "path";
 
 export const POST = async (req, res) => {
   try {
@@ -37,74 +39,67 @@ export const POST = async (req, res) => {
     }
 
     if (dataBody.agreeTerms) {
-      if (
-        dataBody.selectedProduct.category === "gsuite" ||
-        dataBody.selectedProduct.category === "zoho" ||
-        dataBody.selectedProduct.category === "microsoft"
-      ) {
-        const mailData = `
-        New Quote Request
-        <br />
-        Customer Details:
-        <br />
-        Full Name: ${dataBody.fullName}
-        <br/>
-        Email: ${dataBody.email}
-        <br/>
-        Phone Number: ${dataBody.phoneNumber}
-        <br/>
-        Company Name: ${dataBody.companyName}
-        <br/>
-        Country / Region: ${dataBody.countryRegion}
-        <br />
-        Additional Info: ${dataBody.additionalInfo}
-        <br />
-        Number of Users: ${dataBody.noUsers}
-        <br/>
-        Want to migrate: ${dataBody.wantMigrate ? "yes" : "no"}
-        <br/>
-        Already has workspace in domain: ${
-          dataBody.currentWorkspace ? "yes" : "no"
+      const salesUserIds = [25, 28, 8, 23, 12, 4];
+
+      const activityCreation = await fetch(
+        "https://deals.nest.net.np/api/activities",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+            Authorization: `Bearer ${process.env.DEALS_AUTH_TOKEN}`,
+          },
+          body: JSON.stringify({
+            title: `Quotation Requested By: ${dataBody.fullName}`,
+            user_id:
+              salesUserIds[Math.floor(Math.random() * salesUserIds.length)],
+            due_date: new Date(
+              new Date().getFullYear(),
+              new Date().getMonth(),
+              new Date().getDate() + 1
+            ).toJSON(),
+            description: `
+            Full Name: ${dataBody.fullName} |
+            Email: ${dataBody.email} |
+            Phone Number: ${dataBody.phoneNumber} |
+            Product Interested: ${dataBody.productInterested} |
+            Message: ${dataBody.message}
+            `,
+          }),
         }
-        <br />
-        <br />
-        Product Details:
-        <br />
-        Category: ${dataBody.selectedProduct.category}
-        <br/>
-        Title: ${dataBody.selectedProduct.title}
-        <br/>
-        Description: ${dataBody.selectedProduct.description}
-        <br/>
-        Billing Cycle: ${dataBody.selectedProduct.billingCycle}
-    `;
-        await sendMail(mailData);
-        return NextResponse.json(dataBody);
-      } else {
-        const mailData = `
-        New Quote Request
-        <br />
-        Customer Details:
-        <br />
-        Full Name: ${dataBody.fullName}
-        Email: ${dataBody.email}
-        Phone Number: ${dataBody.phoneNumber}
-        Company Name: ${dataBody.companyName}
-        Country / Region: ${dataBody.countryRegion}
-        <br />
-        Additional Info: ${dataBody.additionalInfo}
-        <br />
-        <br />
-        Product Details:
-        <br />
-        Category: ${dataBody.selectedProduct.category}
-        Title: ${dataBody.selectedProduct.title}
-        Description: ${dataBody.selectedProduct.description}
-        Billing Cycle: ${dataBody.selectedProduct.billingCycle}
-    `;
-        await sendMail(mailData);
-        return NextResponse.json(dataBody);
+      );
+
+      const response = await activityCreation.json();
+
+      const attachment = [
+        {
+          filename: "company_profile.pdf",
+          content: Buffer.from(
+            fs.readFileSync(
+              path.resolve(__dirname, "../../../../../nestcp.pdf")
+            )
+          ),
+        },
+      ];
+
+      sendMail(
+        `Please find the attached company profile.`,
+        attachment,
+        "Company Profile - Nest Nepal",
+        dataBody.email
+      );
+
+      if (!activityCreation.ok) {
+        return NextResponse.json(
+          { error: "Activity creation failed!", error_details: response },
+          { status: 500 }
+        );
       }
+
+      return NextResponse.json({
+        message: "Quotation request has been sent successfully!",
+      });
     }
   } catch (err) {
     return NextResponse.json({ error: err.message }, { status: 500 });

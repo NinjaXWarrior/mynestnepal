@@ -702,7 +702,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                   <li className="text-sm menu-bold">
                     <MenuItem
-                      menuName="Zoho Bigin"
+                      menuName="Bigin by Zoho CRM"
                       menuDesc="Automate sales and boost customer engagement with Zoho Bigin"
                       href="/zoho-bigin"
                       handleClick={handleClick}

@@ -881,7 +881,7 @@ const DesktopNav = () => {
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItem
-                            menuName="Zoho Bigin"
+                            menuName="Bigin by Zoho CRM"
                             menuDesc="Automate sales and boost customer engagement with Zoho Bigin"
                             href="/zoho-bigin"
                             handleNavbarContentState={handleNavbarContentState}

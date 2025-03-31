@@ -69,7 +69,7 @@ function Footer() {
                 <Link href="/zoho-crm">Zoho CRM</Link>
               </li>
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
-                <Link href="/zoho-bigin">Zoho Bigin</Link>
+                <Link href="/zoho-bigin">Bigin by Zoho CRM</Link>
               </li>
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/aws">AWS Services</Link>
