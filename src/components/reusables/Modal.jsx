@@ -1289,7 +1289,7 @@ import Image from "next/image";
 const Modal = ({ isModalOpen, setIsModalOpen }) => {
   const [reCaptchaToken, setReCaptchaToken] = React.useState(null);
   const [loading, setLoading] = React.useState(false);
-  const [sent, setSent] = React.useState(true);
+  const [sent, setSent] = React.useState(false);
   const recaptcha = useRef(null);
   const [quoteData, setQuoteData] = React.useState({
     fullName: "",
