@@ -70,7 +70,7 @@ export const POST = async (req, res) => {
 
       const attachment = [
         {
-          filename: "company_profile.pdf",
+          filename: "Nest Nepal Business Solutions Pvt Ltd.pdf",
           content: Buffer.from(
             fs.readFileSync(
               path.resolve(__dirname, "../../../../../nestcp.pdf")

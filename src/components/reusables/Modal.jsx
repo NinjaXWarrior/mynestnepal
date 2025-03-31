@@ -1369,7 +1369,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
         message: "",
       });
       recaptcha.current.reset();
-      agreeTermsRef.current.checked = false;
+      true;
       setSent(true);
     }
 
