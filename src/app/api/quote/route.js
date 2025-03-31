@@ -54,11 +54,7 @@ export const POST = async (req, res) => {
             title: `Quotation Requested By: ${dataBody.fullName}`,
             user_id:
               salesUserIds[Math.floor(Math.random() * salesUserIds.length)],
-            due_date: new Date(
-              new Date().getFullYear(),
-              new Date().getMonth(),
-              new Date().getDate() + 1
-            ).toJSON(),
+            due_date: new Date().toJSON(),
             description: `
             Full Name: ${dataBody.fullName} |
             Email: ${dataBody.email} |
