@@ -1298,7 +1298,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
     productInterested: "",
     message: "",
   });
-  const agreeTermsRef = useRef(false);
+  const agreeTermsRef = useRef(true);
 
   const onCaptchaChange = (token) => {
     if (token) {
@@ -1394,8 +1394,8 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
             transition={{ duration: 0.3 }}
             className={
               sent
-                ? "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow- overflow-y-scroll fixed bg-white max-w-[90%] w-full md:w-auto md:max-w-[80%]"
-                : "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow-hidden overflow-y-scroll fixed bg-white max-w-[90%] w-full md:w-[80%] md:max-w-[80%]"
+                ? "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow- overflow-y-scroll fixed bg-white max-w-[90%] w-full md:w-auto md:max-w-[1200px]"
+                : "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow-hidden overflow-y-scroll fixed bg-white max-w-[90%] w-full md:max-w-[1200px]"
             }
           >
             <div className="absolute top-6 right-6 w-[30px] h-[30px] bg-[#1919B3] rounded-[50%] text-white flex items-center justify-center z-[102]">
@@ -1415,7 +1415,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                     src={"/images/home/modalgirl.png"}
                     fill
                     objectFit="contain"
-                    objectPosition="left"
+                    objectPosition="center"
                   />
                 </div>
                 <div className="p-10">
@@ -1519,7 +1519,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                       onChange={onCaptchaChange}
                       ref={recaptcha}
                     />
-                    <div className="text-[12px] text-[#676767] flex items-center justify-start ms-1 mt-8">
+                    {/* <div className="text-[12px] text-[#676767] flex items-center justify-start ms-1 mt-8">
                       <input
                         type="checkbox"
                         className="me-1 accent-black"
@@ -1527,7 +1527,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                       />
                       I agree to share my information for the purpose of this
                       quotation.
-                    </div>
+                    </div> */}
                     <button
                       disabled={loading}
                       onClick={() => {
