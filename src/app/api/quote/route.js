@@ -80,9 +80,26 @@ export const POST = async (req, res) => {
       ];
 
       sendMail(
-        `Please find the attached company profile.`,
+        `Dear ${dataBody.fullName},<br /><br />
+
+Thank you for reaching out to us! We have received your quotation request and will get back to you shortly with the details.
+
+In the meantime, we'd love for you to explore Nest Nepal. As a trusted Cloud Service Provider (CSP), we are committed to delivering innovative and reliable solutions that help businesses grow and thrive in the digital world.
+
+<br /><br />
+At Nest Nepal, we genuinely care about our customers. Your success is our priority, and our dedicated support team is always here to assist you whenever you need help. If you have any questions or require further assistance, don't hesitate to reach out - we're always happy to help!
+
+<br />
+Looking forward to working with you.<br /><br />
+
+
+Best regards,<br />
+Subas Kandel<br />
+COO / Enterprise Solutions Expert (SaaS/PaaS)<br />
++977-9815-1111-99 (Sales)
+`,
         attachment,
-        "Company Profile - Nest Nepal",
+        "We've Just Received Your Quotation Request - Meanwhile, Here's Our Company Profile",
         dataBody.email
       );
 

@@ -1346,7 +1346,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
       email: quoteData.email,
       productInterested: quoteData.productInterested,
       message: quoteData.message,
-      agreeTerms: agreeTermsRef.current.checked,
+      agreeTerms: true,
       recaptcha: reCaptchaToken,
     };
     const response = await fetch("/api/quote", {
@@ -1527,7 +1527,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                       quotation.
                     </div> */}
                     <button
-                      disabled={loading}
+                      // disabled={loading}
                       onClick={() => {
                         handleGetQuote();
                       }}
@@ -1568,6 +1568,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                 </div>
                 <div className="mt-10 flex items-center justify-center w-full">
                   <button
+                    disabled={loading}
                     onClick={() => {
                       setSent(false);
                       setIsModalOpen(false);
