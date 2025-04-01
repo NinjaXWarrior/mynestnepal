@@ -13,7 +13,10 @@ export async function sendMail(mailData, attachments, subject, mailTo) {
   });
 
   var mailOptions = {
-    from: process.env.NODEMAILER_EMAIL,
+    from: {
+      name: "Sales | Nest Nepal",
+      address: process.env.NODEMAILER_EMAIL,
+    },
     to: mailTo || process.env.MAIL_TO,
     subject: subject || "Get a Quote Request",
     html: mailData,
