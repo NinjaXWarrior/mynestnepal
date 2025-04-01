@@ -1559,10 +1559,13 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                   <div className="font-semibold text-4xl mt-4 text-center">
                     Your request has been sent!
                   </div>
-                  <div className="text-sm mt-4 text-gray-600 text-center flex items-center justify-center">
+                  <div className="text-[14.5px] mt-4 text-gray-600 text-center flex items-center justify-center">
                     <div className="max-w-[550px]">
-                      Our team will get back to you within 24 hours, meanwhile
-                      we have sent you with your company profile in your email.
+                      Our team will get back to you within few hours,{" "}
+                      <span className="font-[500]">
+                        meanwhile we have sent you with your company profile in
+                        your email.
+                      </span>
                     </div>
                   </div>
                 </div>
