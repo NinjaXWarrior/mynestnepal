@@ -1327,8 +1327,6 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
       return toast.error("Please enter your email !");
     } else if (!validateEmail(quoteData.email)) {
       return toast.error("Please enter a valid email address !");
-    } else if (!agreeTermsRef.current.checked) {
-      return toast.error("Please agree to the terms and conditions !");
     } else if (!reCaptchaToken) {
       return toast.error("Please verify that you are not a robot !");
     } else if (
@@ -1496,7 +1494,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                     </div>
                     <div className="flex flex-col items-start justify-center w-full col-span-2">
                       <span className={cn("font-medium text-xs", poppinsfont)}>
-                        Message
+                        Requirement
                       </span>
                       <textarea
                         rows={5}
