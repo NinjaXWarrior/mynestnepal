@@ -45,7 +45,7 @@ export default async function page() {
       <Plans />
       <CustomizedSolution />
       <Workspace />
-      <Blogs />
+      {/* <Blogs /> */}
       <Why />
       <FAQS />
       <Footer />
