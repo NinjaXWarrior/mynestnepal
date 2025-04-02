@@ -45,8 +45,8 @@ function NewHero() {
                 dmsansfont
               }
             >
-              Fast, secure, and scalable hosting solutions tailored to elevate
-              your WordPress website's performance and reliability seamlessly.
+              Fast, secure, and reliable email solutions designed to streamline
+              your business communication effortlessly.
             </p>
             <ul
               className={
