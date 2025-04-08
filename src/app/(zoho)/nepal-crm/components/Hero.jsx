@@ -10,7 +10,7 @@ const Hero = () => {
       <div className="h-full w-full ">
         <div className="grid grid-cols-1 xl:grid-cols-2 h-full w-full justify-center">
           <div className="flex flex-col justify-evenly">
-            <div className="flex flex-col gap-6 max-w-lg ">
+            <div className="flex flex-col gap-6 max-w-lg pt-12 xl:pt-0 ">
               <h1
                 className={
                   "text-4xl lg:text-5xl font-[800] text-[#0B0D0F] " +
@@ -20,7 +20,7 @@ const Hero = () => {
                 CRM in Nepal
               </h1>
               <p
-                className={"text-lg  text-[#404040] font-[400] " + poppinsfont}
+                className={"text-lg  text-[#404040] font-[400]  " + poppinsfont}
               >
                 We are a certified Google Cloud Partner in Nepal, dedicated to
                 enabling businesses harness the power of Google Cloud for
