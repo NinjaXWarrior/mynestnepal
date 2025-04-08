@@ -2,42 +2,42 @@ import BenefitsReusable from "@/components/reusables/BenefitsReusable";
 
 const hostingData = {
   topTitle: "Office 2024",
-  topDescription: "Get all these features with our Office 2024 plans.",
+  topDescription: "Enjoy the following features with our LTSC plans.",
   features: [
     {
-      title: "Powerful Productivity Tools",
+      title: "One-Time Purchase",
       description:
-        "Get Word, Excel, PowerPoint, and more with cutting-edge features. ",
+        "Pay once and use forever without any additional fees or subscriptions in the future.",
       image: "/images/microsoft/settings.svg",
     },
     {
-      title: "Seamless Cloud Integration",
+      title: "Offline Functionality",
       description:
-        "Access your files anytime, anywhere, with OneDrive’s secure cloud storage",
+        "Perfect for businesses and professionals to use in disconnected and restricted environments far from Clouds.",
       image: "/images/microsoft/backups.svg",
     },
     {
-      title: "Real-Time Collaboration",
+      title: "Long-Term Stability",
       description:
-        "Collaborate effortlessly with Teams and co-author documents in real time.",
+        "Ensures a stable user experience without frequent security updates and bug fixes.",
       image: "/images/microsoft/tools.svg",
     },
     {
-      title: " Customizable Templates",
+      title: "Classic Office Applications",
       description:
-        "Streamline your tasks with professional templates for documents, presentations, and spreadsheets.",
+        "Consists of all the essential Office Applications, including Word, Excel, and more.",
       image: "/images/microsoft/traffic.svg",
     },
     {
       title: "Enhanced Security",
       description:
-        "Protect your data with industry-leading security and compliance features.",
+        "Ensures protection against cyber threats and vulnerabilities with enterprise-grade security.",
       image: "/images/microsoft/bandwidth.svg",
     },
     {
-      title: "Multi-Device Compatibility",
+      title: "For Businesses & Enterprises",
       description:
-        "Work across PCs, Macs, tablets, and smartphones with a unified experience.",
+        "Perfect for organizations that require a predictable, long-term Office solution with minimal disruptions.",
       image: "/images/microsoft/migrations.svg",
     },
   ],

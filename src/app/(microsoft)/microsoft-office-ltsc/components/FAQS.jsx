@@ -1,45 +1,27 @@
 const menuItem = [
   {
-    question: "What is Microsoft 365?",
-    answer: `Microsoft 365 is a suite of cloud-based productivity tools, including apps like Word, Excel, PowerPoint, and collaboration services, offered by Microsoft.`,
+    question: "What is Microsoft LSTC 2024?",
+    answer: `Microsoft Office LTSC, or Long-Term Servicing Channel, is a one-time purchase version of Office that was recently updated in 2024. It is designed for businesses and professionals who need offline, stable, and secure productivity tools without ongoing feature updates or cloud dependency.`,
   },
   {
-    question: "How can I purchase Microsoft 365 in Nepal?",
-    answer: `You can purchase Microsoft 365 subscriptions in Nepal through authorized Microsoft partner Nest Nepal.`,
+    question: "Does Microsoft Office LTSC require an internet connection?",
+    answer: `Office LTSC doesn't require an internet connection as it is designed for offline use. However, you may need internet access for activation and security updates.`,
   },
   {
-    question: "What are the key features of Microsoft 365 for businesses?",
-    answer: `Microsoft 365 for businesses offers features like email hosting, online collaboration, cloud storage, and security tools to enhance productivity and communication.`,
+    question: "How is Microsoft LSTC different from Microsoft 365?",
+    answer: `Microsoft 365 requires a monthly or annual subscription, but users just need to pay once for Office LTSC. This gives you lifetime access to essential Office apps like Word, Excel, and PowerPoint, without frequent updates.`,
   },
   {
-    question: "Is Microsoft 365 suitable for small businesses in Nepal?",
-    answer: `Yes, Microsoft 365 is suitable for small businesses in Nepal, providing scalable solutions for communication, collaboration, and productivity.`,
+    question: "Is Microsoft LSTC fit for my business?",
+    answer: `You can use Microsoft LSTC if your business requires a stable, long-term, secure office solution. Freelancers and professionals looking for a one-time payment are highly suggested to use LSTC. It can also be used by governments and enterprises that prefer offline work modules.`,
   },
   {
-    question: "Are there Microsoft 365 training programs available in Nepal?",
-    answer: `Yes, you can find Microsoft 365 training programs and resources in Nepal to help users make the most of the software suite`,
+    question: "Where can I buy Microsoft Office LTSC in Nepal?",
+    answer: `You can buy a genuine Microsoft Office LTSC license from Nest Nepal at competitive prices, with local support for installation and activation.`,
   },
   {
-    question: "Can I use Microsoft 365 on multiple devices in Nepal?",
-    answer: `Yes, Microsoft 365 subscriptions typically allow users to install and use the software on multiple devices, providing flexibility in Nepal.`,
-  },
-  {
-    question:
-      "What security features does Microsoft 365 offer for businesses in Nepal?",
-    answer: `Microsoft 365 provides advanced security features such as threat protection, data loss prevention, and identity management to safeguard business data in Nepal.`,
-  },
-  {
-    question: "Is Microsoft 365 suitable for remote work in Nepal?",
-    answer: `Yes, Microsoft 365's collaboration tools, cloud storage, and communication features make it well-suited for remote work scenarios in Nepal.`,
-  },
-  {
-    question:
-      "What support options are available for Microsoft 365 users in Nepal?",
-    answer: `Microsoft offers online support, documentation, and community forums for Microsoft 365 users in Nepal. Additionally, Nest Nepal provides support services for users 24/7.`,
-  },
-  {
-    question: "Can I customize Microsoft 365 plans for my business needs?",
-    answer: `Yes, Microsoft 365 plans are often customizable to suit the specific needs and size of your business in Nepal. You can consult with Nest Nepal support team or check nestnepal.com website for further information about Microsoft 365 plans.`,
+    question: "What Office apps are included in Office LTSC?",
+    answer: `Office LSTC includes all the classic Microsoft Office applications: Word, Excel, PowerPoint, Outlook, & OneNote.`,
   },
 ];
 import FAQ from "@/components/reusables/FAQ";

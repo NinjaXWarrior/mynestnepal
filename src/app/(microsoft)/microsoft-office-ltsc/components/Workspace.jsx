@@ -5,37 +5,37 @@ function optimize() {
   return (
     <div className="my-12">
       <LeftRight
-        title="All-in-One Suite with Powerful Features"
+        title="Lifetime Access to Office Suite By Just Paying Once with LSTC 2024"
         image="/images/microsoft/leftright.png"
         alt="Optimized Hosting"
-        des="Microsoft Office 2024 redefines productivity with advanced tools that streamline work processes. Whether creating documents, managing data, or collaborating with teams, Office 2024 offers all the essential features in one comprehensive suite."
+        des="Microsoft Office LTSC is a one-time purchase model, allowing users to access the full suite of Office applications without any recurring subscription fees. Unlike Microsoft 365, which requires monthly or yearly payments, Office LTSC provides a lifetime license, making it a cost-effective and reliable choice for businesses, professionals, and organizations."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Stable and Secure Long-Term Support"
         points={[
           {
             point:
-              "Create professional documents with advanced editing and formatting tools.",
+              "A cost-effective investment for businesses avoiding ongoing expenses.",
           },
           {
             point:
-              "Analyze and visualize data with powerful formulas, charts, and pivot tables.",
+              "Long-term reliability, stability, and support without frequent updates.",
           },
           {
             point:
-              "Design impactful presentations with dynamic templates and seamless integration.",
+              "Enhanced stability as there’s no disruption of workflows due to unexpected updates.",
           },
           {
             point:
-              "Communicate and collaborate effectively through email, calendar management, and real-time teamwork.",
+              "Ideal for companies, government offices, and professionals who need long-term software without continuous feature changes or cloud reliance.",
           },
         ]}
       />
       <RightLeft
-        title="Effortless Collaboration with Cloud Integration"
+        title="Work Anytime & Anywhere With Office LSTC 2024’s Full Offline Access"
         image="/images/microsoft/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
-        des="With Office 2024's cloud-based platform, all your files and apps are readily available, ensuring you can work from any location with ease. Whether at home, in the office, or on the go, collaboration is just a click away."
+        des="Microsoft Office LSTC is ideally best for businesses, government agencies, and organizations operating in restricted or disconnected environments due to its offline functionality. Unlike Microsoft 365, which relies heavily on cloud services, Office LTSC 2024 can be installed, activated, and used without an internet connection after initial setup."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Reliable and Efficient Productivity"

@@ -214,7 +214,7 @@ function Plans() {
             <Slider {...settings} ref={ref}>
               <EachPlans
                 productTitle="Office LTSC Standard for Mac 2024"
-                productMoto="Boost Productivity with Office LTSC Standard for Mac 2024."
+                productMoto="Boost Your Productivity with Office LSTC Standard For Mac"
                 price={
                   updatedPrices["office-ltsc-standard-for-mac-2024"].annually
                 }
@@ -295,7 +295,7 @@ function Plans() {
               </EachPlans>
               <EachPlans
                 productTitle="Office LTSC Standard 2024"
-                productMoto="Boost Productivity with Office LTSC Standard for Windows 2024."
+                productMoto="Elevate Your Workflow with Office LSTC Standard for Windows 2024"
                 price={updatedPrices["office-ltsc-standard-2024"].annually}
                 billingCycle={"monthly"}
                 buyLink="https://myaccount.nestwebhost.com/store/office-ltsc/office-ltsc-standard-2024"
@@ -374,7 +374,7 @@ function Plans() {
               </EachPlans>
               <EachPlans
                 productTitle="Office LTSC Professional Plus 2024"
-                productMoto="Enhance Efficiency with Office LTSC Professional Plus 2024."
+                productMoto="Enhance Your Efficiency with Office LSTC Professional Plus 2024"
                 featured={true}
                 price={
                   updatedPrices["office-ltsc-professional-plus-2024"].annually
@@ -465,7 +465,7 @@ function Plans() {
               </EachPlans>
               <EachPlans
                 productTitle="Apps for business"
-                productMoto="Transform your workflow with Microsoft 365 Apps for Business."
+                productMoto="Transform Your Business with 365 Apps for Business"
                 price={updatedPrices["apps-for-business"].annually}
                 billingCycle={billingCycle}
                 buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/apps-for-business"
