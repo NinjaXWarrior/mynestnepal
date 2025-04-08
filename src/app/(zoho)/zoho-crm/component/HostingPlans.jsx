@@ -12,7 +12,7 @@ import "slick-carousel/slick/slick-theme.css";
 import "slick-carousel/slick/slick.css";
 import styled from "styled-components";
 import whmcsData from "../../../../../data/whmcs.json";
-import "./NewHero.css";
+import "./Hero.css";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = React.useState("annually");
@@ -209,7 +209,8 @@ function HostingPlans() {
               }
               id="plans"
             >
-              Choose your <span className="zoho-crm-text-gradient">Zoho CRM</span> plan !
+              Choose your{" "}
+              <span className="zoho-crm-text-gradient">Zoho CRM</span> plan !
             </h2>
             <div
               class={

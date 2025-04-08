@@ -65,7 +65,7 @@ function NewHero() {
                     src="/images/microsoft/o365ic1.svg"
                     alt="Email Archiving"
                   />
-                  Reliable & Secure Hosting
+                  Cloud-Based Flexibility
                 </li>
                 <li className="flex gap-x-1.5 items-center">
                   <Image
@@ -74,7 +74,7 @@ function NewHero() {
                     src="/images/microsoft/o365ic2.svg"
                     alt="Effortless Migration"
                   />
-                  Cost-Efficient Solutions
+                  Cross-Platform Support
                 </li>
               </div>
               <div className="flex flex-col gap-6">
@@ -85,7 +85,7 @@ function NewHero() {
                     src="/images/microsoft/o365ic3.svg"
                     alt="Fortified"
                   />
-                  High Availability and Uptime
+                  Collaboration Features
                 </li>
                 <li className="flex gap-x-1.5 items-center">
                   <Image
@@ -94,7 +94,7 @@ function NewHero() {
                     src="/images/microsoft/o365ic4.svg"
                     alt="Branded Email"
                   />
-                  24/7 Expert Support
+                  Enhanced AI-Powered Tools
                 </li>
               </div>
             </ul>

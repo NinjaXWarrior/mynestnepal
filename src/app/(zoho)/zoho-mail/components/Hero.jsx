@@ -1,18 +1,18 @@
 "use client";
 
-import React from "react";
-import Link from "next/link";
-import Image from "next/image";
-import { MoveUpRight } from "lucide-react";
-
-import Modal from "@/components/reusables/Modal";
-import { poppinsfont } from "@/components/font/poppins";
+import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
+import { poppinsfont } from "@/components/font/poppins";
+import Modal from "@/components/reusables/Modal";
+import { cn } from "@/lib/utils";
+import { MoveUpRight } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import { useState } from "react";
 
-const Hero = () => {
-  const [isModalOpen, setIsModalOpen] = React.useState(false);
-  const [activeTab, setActiveTab] = React.useState("gsuite");
+function Hero() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("zoho-mail");
 
   return (
     <>
@@ -22,258 +22,196 @@ const Hero = () => {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <section class="bg-[#F3F3F3] text-[rgb(255,255,255)] bg-gradient-to-r from-[#F3F3F3] to-[#F3F3F3] relative overflow-hidden">
-        <div className="px-8 lg:px-16 pt-14 pb-14 md:py-10">
-          <div className="md:container flex flex-row w-full items-center">
-            <div className="flex flex-col items-start justify-center xl:ms-16 basis-full xl:basis-3/5">
-              {/* <h1
-                class={
-                  "uppercase font-[400] tracking-wider lg:text-left z-[1] text-[#808080] text-[14px] " +
-                  poppinsfont
-                }
-              >
-                GOOGLE WORKSPACE
-              </h1> */}
-              <h2
-                class={
-                  "w-full mt-3 mb-3 font-[900] lg:text-[44px] md:text-[50px] sm:text-[45px] text-[38px] md:text-left lg:text-left relative leading-[48px] non-italic max-w-[550px] text-[#363636] " +
-                  sourceserifprofont
-                }
-              >
-                Effortless Email Handling for <span className="text-primaryBlue">Business Success.</span>
-              </h2>
-
-              <div
+      <div className="container my-3">
+        <div className="grid grid-cols-1 xl:grid-cols-2">
+          <div className="flex flex-col justify-center w-full">
+            <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
+              <span className="bg-[#CBE2F8] px-3 py-2 rounded-md  ">
+                <span className=" text-[#2E6BC3]">Zoho Mail for Business</span>
+              </span>
+            </p>
+            <h1
+              className={
+                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-2xl " +
+                montserratfont
+              }
+            >
+              Effortless Email Handling for{" "}
+              <span className="text-[#2E6BC3]">Business Success.</span>
+            </h1>
+            <p
+              className={
+                "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
+                dmsansfont
+              }
+            >
+              Fast, secure, and reliable email solutions designed to streamline
+              your business communication effortlessly.
+            </p>
+            <ul
+              className={
+                "flex flex-col md:flex-row gap-x-8 gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                dmsansfont
+              }
+            >
+              <div className="flex flex-col gap-6">
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/zoho_mail/zmailic1.svg"
+                    alt="Email Archiving"
+                  />
+                  Email Retention & e-Discovery
+                </li>
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/zoho_mail/zmailic2.svg"
+                    alt="Effortless Migration"
+                  />
+                  Simplified Migration
+                </li>
+              </div>
+              <div className="flex flex-col gap-6">
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/zoho_mail/zmailic3.svg"
+                    alt="Fortified"
+                  />
+                  Unparalleled Security & Privacy
+                </li>
+                <li className="flex gap-x-1.5 items-center">
+                  <Image
+                    width={24}
+                    height={24}
+                    src="/images/zoho_mail/zmailic4.svg"
+                    alt="Branded Email"
+                  />
+                  Custom Domain Email Address
+                </li>
+              </div>
+            </ul>
+            <div className="flex mt-3 gap-6">
+              <Link
+                href="#plans"
                 className={
-                  "font-[400] text-[16px] max-w-[600px] mt-2 text-[#393939] " +
-                  poppinsfont
+                  "bg-[#2E6BC3] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  dmsansfont
                 }
               >
-                Fast, secure, and scalable hosting solutions tailored to elevate
-                your WordPress website's performance and reliability seamlessly.
-              </div>
-              <div className="flex gap-5 mt-8 items-center justify-center">
-                <div>
-                  <Link
-                    href="#plans"
-                    className={
-                      "bg-primaryBlue hover:bg-secondaryBlue text-white border border-primaryBlue md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] transition-all ease-in-out duration-300 " +
-                      poppinsfont
-                    }
-                  >
-                    Check Plans
-                  </Link>
-                </div>
-                <div>
-                  <button
-                    onClick={() => {
-                      setIsModalOpen(true);
-                    }}
-                    className={
-                      "md:py-[12px] md:px-[24px] text-sm md:text-base py-[12px] px-[12px] font-[400] flex items-center justify-center border-[#3B3B3B] text-[#3B3B3B] border hover:bg-[#3B3B3B] hover:text-[#F3F3F3] transition-all duration-300 ease-in-out " +
-                      poppinsfont
-                    }
-                  >
-                    Get a quotation
-                    <MoveUpRight className="ms-3" size={18} />
-                  </button>
-                </div>
-              </div>
-              <div className="grid grid-cols-2 md:grid-cols-4 mt-10 text-[#2C2C2C]">
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
-                  <div>
-                    <Image
-                      src="/images/hero/hero-check-dark.png"
-                      height={40}
-                      width={40}
-                      alt="Email retention"
-                    />
-                  </div>
-                  <div
-                    className={
-                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
-                      poppinsfont
-                    }
-                  >
-                    <Image
-                      src="/images/zoho_mail/hi1.png"
-                      height={20}
-                      width={20}
-                      alt="Email retention"
-                    />
-                    Email retention & e-Discovery
-                  </div>
-                </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
-                  <div>
-                    <Image
-                      src="/images/hero/hero-check-dark.png"
-                      height={40}
-                      width={40}
-                      alt="Privacy & security"
-                    />
-                  </div>
-                  <div
-                    className={
-                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
-                      poppinsfont
-                    }
-                  >
-                    <Image
-                      src="/images/zoho_mail/hi2.png"
-                      height={20}
-                      width={20}
-                      alt="Privacy & security"
-                      className="pt-1"
-                    />
-                    Unparalleled Security & Privacy
-                  </div>
-                </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
-                  <div>
-                    <Image
-                      src="/images/hero/hero-check-dark.png"
-                      height={40}
-                      width={40}
-                      alt="Simplified Migration"
-                    />
-                  </div>
-                  <div
-                    className={
-                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
-                      poppinsfont
-                    }
-                  >
-                    <Image
-                      src="/images/zoho_mail/hi3.png"
-                      height={20}
-                      width={20}
-                      alt="Simplified Migration"
-                      className="pt-1"
-                    />
-                    Simplified Migration
-                  </div>
-                </div>
-                <div className="flex flex-col p-4 items-start justify-center hero-tile-border-dark">
-                  <div>
-                    <Image
-                      src="/images/hero/hero-check-dark.png"
-                      height={40}
-                      width={40}
-                      alt="Custom Domain email address"
-                    />
-                  </div>
-                  <div
-                    className={
-                      "font-[500] text-[15px] mt-4 flex items-start justify-start gap-2 " +
-                      poppinsfont
-                    }
-                  >
-                    <Image
-                      src="/images/zoho_mail/hi4.png"
-                      height={20}
-                      width={20}
-                      alt="Custom Domain email address"
-                      className="pt-1"
-                    />
-                    Custom Domain Email Address
-                  </div>
-                </div>
+                Check Plans
+              </Link>
+              <div className="flex">
+                <button
+                  onClick={() => setIsModalOpen(true)}
+                  className={
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    dmsansfont
+                  }
+                >
+                  Get a quotation
+                  <span className="">
+                    <MoveUpRight size={14} />
+                  </span>
+                </button>
               </div>
             </div>
-            <div className="xl:flex items-center justify-center hidden relative basis-2/5">
-              <div className="relative">
+          </div>
+          <div className="grid grid-cols-2 gap-4">
+            <div className="bg-[#FDF2CC] rounded-lg xl:flex flex-col hidden relative ">
+              <div className="px-3 py-3 rounded-full bg-white absolute shadow-xl -top-12 -left-12">
+                {" "}
                 <Image
-                  src="/images/zoho_mail/main.png"
-                  alt="gsuite provider in nepal"
-                  width={1625}
-                  height={1625}
-                  className="relative z-[1]"
+                  src="/images/zoho_mail/ring.svg"
+                  height={75}
+                  width={75}
+                  alt="ring"
                 />
-                <div className="hero-image-shadow-secondary right-0 left-0 top-0 bottom-0 m-auto z-[0] absolute"></div>
               </div>
-              <div className="bg-white rounded-2xl text-black p-5 absolute -right-2 -bottom-6 box-glow flex flex-col z-[2] shadow-xl min-w-[175px]">
-                <div
-                  className={
-                    "font-[600] text-[#4D4D4D] text-[10px] " + poppinsfont
-                  }
-                >
-                  Available Only at
-                </div>
-                <div
-                  className={
-                    "font-[600] text-[40px] text-[#407BFF] mt-3 leading-6 text-end pe-3 " +
-                    montserratfont
-                  }
-                >
-                  <span className="text-[24px]">Rs.</span>199
-                </div>
-                <div
-                  className={
-                    "font-[600] text-[10px] text-[#8E8E8E] w-full text-end pe-3 " +
-                    poppinsfont
-                  }
-                >
-                  per month
-                </div>
-                <s
-                  className={
-                    "text-[#FFC46C] font-[400] text-[24px] w-full text-center mb-2 " +
-                    montserratfont
-                  }
-                >
-                  Rs.399
-                </s>
-                <Link className="w-full" href={"#plans"}>
-                  <button className="bg-primaryBlue w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out">
-                    Browse Plans
-                  </button>
-                </Link>
+              <div className="flex items-start justify-center absolute top-10 w-full h-full ">
+                <Image
+                  src="/images/zoho_mail/text.svg"
+                  width={290}
+                  height={108}
+                  alt="text"
+                  className=""
+                />
               </div>
-              {/* <div className="bg-white rounded-2xl text-black p-5 absolute -right-2 -bottom-6 box-glow flex flex-col z-[2] shadow-xl min-w-[175px]">
-                <div
-                  className={
-                    "font-[600] text-[#4D4D4D] text-[10px] " + poppinsfont
-                  }
-                >
-                  Available Only at
+              <div className="flex  justify-center absolute items-end w-full h-full ">
+                <Image
+                  src="/images/zoho_mail/herogirl.png"
+                  width={265}
+                  height={400}
+                  alt="girl"
+                />
+              </div>
+            </div>
+            <div className=" hidden xl:flex  flex-col  gap-4  ">
+              <div className="bg-[#FFF6D9] rounded-lg pt-6">
+                <div className=" h-full w-full rounded-xl">
+                  <div className=" flex justify-center">
+                    <Image
+                      src="/images/zoho_mail/zoho.png"
+                      height={275}
+                      width={265}
+                      alt="hello"
+                    />
+                  </div>
                 </div>
-                <div
-                  className={
-                    "font-[600] text-[40px] text-[#407BFF] mt-3 leading-6 text-end pe-3 " +
-                    montserratfont
-                  }
-                >
-                  <span className="text-[24px]">Rs.</span>499
+              </div>
+              <div>
+                <div className="bg-[#FFF6D9] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
+                  <div className="lg:max-w-45 py-4 flex flex-col items-start justify-center">
+                    <h2
+                      className={
+                        "font-semibold text-lg leading-6 " + montserratfont
+                      }
+                    >
+                      Book an{" "}
+                      <span className="font-bold text-2xl">Appointment</span>
+                    </h2>
+                    <p
+                      className={
+                        "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
+                        dmsansfont
+                      }
+                    >
+                      Speak with our experts about your goals
+                    </p>
+                    <div>
+                      {" "}
+                      <button
+                        onClick={() => setIsModalOpen(true)}
+                        className={cn(
+                          "bg-[#2E6BC3] font-[500] text-[12.5px] tracking-wide leading-3 text-[#FFFFFF] px-5 py-3 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300 mt-2",
+                          dmsansfont
+                        )}
+                      >
+                        Check Plans
+                      </button>{" "}
+                    </div>
+                  </div>
+                  <div className="justify-end items-end hidden xl:flex ">
+                    <Image
+                      width={190}
+                      height={123}
+                      src="/images/zoho_mail/consu.png"
+                      alt="obj"
+                      className="bg-blend-normal"
+                    />
+                  </div>
                 </div>
-                <div
-                  className={
-                    "font-[600] text-[10px] text-[#8E8E8E] w-full text-end pe-3 " +
-                    poppinsfont
-                  }
-                >
-                  per month
-                </div>
-                <s
-                  className={
-                    "text-[#FFC46C] font-[400] text-[24px] w-full text-center mb-2 " +
-                    montserratfont
-                  }
-                >
-                  Rs.999
-                </s>
-                <div className="w-full" onClick={() => setIsModalOpen(true)}>
-                  <button className="bg-primaryBlue w-full h-[38px] rounded-[10px] text-white text-[12px] hover:bg-secondaryBlue transition-all duration-200 ease-in-out">
-                    Get a quotation
-                  </button>
-                </div>
-              </div> */}
+              </div>
             </div>
           </div>
         </div>
-      </section>
+      </div>
     </>
   );
-};
+}
 
 export default Hero;

@@ -19,7 +19,7 @@ function optimize() {
           },
           {
             point:
-              " Work together in real-time with your team on shared documents and projects.",
+              "Work together in real-time with your team on shared documents and projects.",
           },
           {
             point:
@@ -48,7 +48,7 @@ function optimize() {
             point: "Easily add or remove users as your business evolves.",
           },
           {
-            point: " Enjoy cost-effective solutions for teams of all sizes.  ",
+            point: "Enjoy cost-effective solutions for teams of all sizes.  ",
           },
           {
             point: " Access advanced enterprise tools as your business grows.",

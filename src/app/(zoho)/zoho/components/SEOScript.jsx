@@ -4,20 +4,20 @@ const SEOScript = () => {
   const zohoSchema = () => {
     return {
       __html: `
-     {
+{
   "@context": "https://schema.org/",
   "@type": "Product",
-  "name": "Zoho CRM In Nepal",
-  "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
-  "description": "Customize and Grow Your Business with Nest Nepal's Zoho CRM Solutions.",
+  "name": "Zoho Workplace in Nepal",
+  "image": "https://nestnepal.com/wp-content/uploads/2023/07/Zoho-Workplace-Nepal.png",
+  "description": "Enhance your business communication and collaboration with Zoho Workplace from Nest Nepal.",
   "brand": {
     "@type": "Brand",
     "name": "Nest Nepal"
   },
-  "sku": "Zoho CRM",
+  "sku": "Zoho Workplace",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.7",
+    "ratingValue": "4.6",
     "reviewCount": "7860"
   },
   "review": [
@@ -25,7 +25,7 @@ const SEOScript = () => {
       "@type": "Review",
       "reviewRating": {
         "@type": "Rating",
-        "ratingValue": "4.7",
+        "ratingValue": "4.6",
         "bestRating": "5"
       },
       "author": {
@@ -37,81 +37,81 @@ const SEOScript = () => {
   "offers": [
     {
       "@type": "AggregateOffer",
-      "name": "Zoho CRM Monthly Plans",
-      "url": "https://nestnepal.com/zoho-crm/",
+      "name": "Zoho Workplace Monthly Plans",
+      "url": "https://nestnepal.com/zoho/",
       "priceCurrency": "NPR",
-      "lowPrice": "2800",
-      "highPrice": "9100",
+      "lowPrice": "149",
+      "highPrice": "899",
       "offerCount": "4",
       "offers": [
         {
           "@type": "Offer",
-          "name": "CRM Standard Monthly Plan",
-          "description": "Streamline your business with Zoho CRM Standard.",
-          "price": "2800",
+          "name": "Mail Lite 5GB Monthly Plan",
+          "description": "Essential email hosting with 5GB storage.",
+          "price": "149",
           "priceCurrency": "NPR",
           "eligibleQuantity": {
             "@type": "QuantitativeValue",
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
+          "url": "https://nestnepal.com/zoho/"
         },
         {
           "@type": "Offer",
-          "name": "CRM Professional Monthly Plan",
-          "description": "Maximize growth and profit with Zoho CRM Professional.",
-          "price": "4900",
+          "name": "Mail Lite 10GB Monthly Plan",
+          "description": "Enhanced email hosting with 10GB storage.",
+          "price": "199",
           "priceCurrency": "NPR",
           "eligibleQuantity": {
             "@type": "QuantitativeValue",
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
+          "url": "https://nestnepal.com/zoho/"
         },
         {
           "@type": "Offer",
-          "name": "CRM Enterprise Monthly Plan",
-          "description": "Boost efficiency and growth with Zoho CRM Enterprise.",
-          "price": "7000",
+          "name": "Workplace Standard Monthly Plan",
+          "description": "Comprehensive suite with email, storage, and office apps.",
+          "price": "449",
           "priceCurrency": "NPR",
           "eligibleQuantity": {
             "@type": "QuantitativeValue",
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
+          "url": "https://nestnepal.com/zoho/"
         },
         {
           "@type": "Offer",
-          "name": "CRM Ultimate Monthly Plan",
-          "description": "Achieve peak potential with Zoho CRM Ultimate.",
-          "price": "9100",
+          "name": "Workplace Professional Monthly Plan",
+          "description": "Advanced features with more storage and tools.",
+          "price": "899",
           "priceCurrency": "NPR",
           "eligibleQuantity": {
             "@type": "QuantitativeValue",
             "value": 1,
             "unitCode": "MON"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
+          "url": "https://nestnepal.com/zoho/"
         }
       ]
     },
     {
       "@type": "AggregateOffer",
-      "name": "Zoho CRM Annual Plans with Savings",
-      "url": "https://nestnepal.com/zoho-crm/",
+      "name": "Zoho Workplace Annual Plans",
+      "url": "https://nestnepal.com/zoho/",
       "priceCurrency": "NPR",
-      "lowPrice": "1960",
-      "highPrice": "7280",
+      "lowPrice": "1788",
+      "highPrice": "10788",
       "offerCount": "4",
       "offers": [
         {
           "@type": "Offer",
-          "name": "CRM Standard Annual Plan",
-          "description": "Streamline your business with Zoho CRM Standard. Save up to 34% with the annual plan.",
-          "price": "1960",
+          "name": "Mail Lite 5GB Annual Plan",
+          "description": "Essential email hosting with 5GB storage (annual billing).",
+          "price": "1788",
           "priceCurrency": "NPR",
           "eligibleQuantity": {
             "@type": "QuantitativeValue",
@@ -123,13 +123,13 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
+          "url": "https://nestnepal.com/zoho/"
         },
         {
           "@type": "Offer",
-          "name": "CRM Professional Annual Plan",
-          "description": "Maximize growth and profit with Zoho CRM Professional. Save up to 34% with the annual plan.",
-          "price": "3220",
+          "name": "Mail Lite 10GB Annual Plan",
+          "description": "Enhanced email hosting with 10GB storage (annual billing).",
+          "price": "2388",
           "priceCurrency": "NPR",
           "eligibleQuantity": {
             "@type": "QuantitativeValue",
@@ -141,13 +141,13 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
+          "url": "https://nestnepal.com/zoho/"
         },
         {
           "@type": "Offer",
-          "name": "CRM Enterprise Annual Plan",
-          "description": "Boost efficiency and growth with Zoho CRM Enterprise. Save up to 34% with the annual plan.",
-          "price": "5600",
+          "name": "Workplace Standard Annual Plan",
+          "description": "Comprehensive suite with email, storage, and office apps (annual billing).",
+          "price": "5388",
           "priceCurrency": "NPR",
           "eligibleQuantity": {
             "@type": "QuantitativeValue",
@@ -159,13 +159,13 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
+          "url": "https://nestnepal.com/zoho/"
         },
         {
           "@type": "Offer",
-          "name": "CRM Ultimate Annual Plan",
-          "description": "Achieve peak potential with Zoho CRM Ultimate. Save up to 34% with the annual plan.",
-          "price": "7280",
+          "name": "Workplace Professional Annual Plan",
+          "description": "Advanced features with more storage and tools (annual billing).",
+          "price": "10788",
           "priceCurrency": "NPR",
           "eligibleQuantity": {
             "@type": "QuantitativeValue",
@@ -177,12 +177,13 @@ const SEOScript = () => {
             "value": 12,
             "unitCode": "ANN"
           },
-          "url": "https://nestnepal.com/zoho-crm/"
+          "url": "https://nestnepal.com/zoho/"
         }
       ]
     }
   ]
 }
+
       `,
     };
   };

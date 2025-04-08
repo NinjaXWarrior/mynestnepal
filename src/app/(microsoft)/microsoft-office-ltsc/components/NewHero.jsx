@@ -27,7 +27,7 @@ function NewHero() {
           <div className="flex flex-col justify-center w-full h-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="text-container px-3 py-2 rounded-md  ">
-                <span className="text-gradient">Microsoft Office 2024</span>
+                <span className="text-gradient">Office LTSC in Nepal</span>
               </span>
             </p>
             <h1
@@ -36,7 +36,8 @@ function NewHero() {
                 montserratfont
               }
             >
-              Boost Productivity with Office LTSC 2024
+              Boost Productivity with Office LTSC 2024: No Subscription with
+              Lifetime Access
             </h1>
             <p
               className={
@@ -44,9 +45,9 @@ function NewHero() {
                 dmsansfont
               }
             >
-              Empower your business with Windows Server solutions: tailored
-              servers, robust security, scalable infrastructure, and expert
-              support.
+              Upgrade to Microsoft Office LTSC. For a one-time purchase, you can
+              enjoy stability, security, and lifetime offline access with Nest
+              Nepal.
             </p>
             <ul
               className={
@@ -62,7 +63,7 @@ function NewHero() {
                     src="/images/microsoft/ltscic1.svg"
                     alt="Email Archiving"
                   />
-                  Refreshed UI & Accessibility
+                  Perpetual License
                 </li>
                 <li className="flex gap-x-1.5 items-center">
                   <Image
@@ -71,7 +72,7 @@ function NewHero() {
                     src="/images/microsoft/ltscic2.svg"
                     alt="Effortless Migration"
                   />
-                  New Collaboration Features
+                  Offline Accessibility
                 </li>
               </div>
               <div className="flex flex-col gap-6">
@@ -82,7 +83,7 @@ function NewHero() {
                     src="/images/microsoft/ltscic3.svg"
                     alt="Fortified"
                   />
-                  Expanded Cross-Platform Support
+                  No Cloud Dependency
                 </li>
                 <li className="flex gap-x-1.5 items-center">
                   <Image
@@ -91,7 +92,7 @@ function NewHero() {
                     src="/images/microsoft/ltscic4.svg"
                     alt="Branded Email"
                   />
-                  Enhanced AI-Powered Tools
+                  Long-Term Support
                 </li>
               </div>
             </ul>
