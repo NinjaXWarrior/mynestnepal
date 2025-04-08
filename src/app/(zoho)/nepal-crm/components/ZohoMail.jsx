@@ -6,7 +6,7 @@ import { Quote } from "lucide-react";
 const ZohoMail = () => {
   return (
     <div className="bg-[#FED600]">
-      <div className="container relative min-h-[400px] flex flex-col lg:flex-row items-center justify-center  lg:gap-20 px-10 lg:px-0 ">
+      <div className=" relative min-h-[400px] flex flex-col lg:flex-row items-center justify-center  lg:gap-20 px-4 lg:px-0 ">
         <div className="absolute top-0 left-0 xl:flex hidden">
           <Image
             src="/images/nepal-crm/mail1.png"
@@ -32,10 +32,15 @@ const ZohoMail = () => {
         </div>
 
         <div className="relative">
-          <div className="space-y-6">
+          <div className="space-y-6 container">
             <div className="items-center justify-center flex flex-col max-w-[600px]  lg:text-left">
-              <div className="absolute -top-7 -left-10 rotate-180">
-                <Quote size={28} color="#226DB4" fill="#226DB4" />
+              <div className="absolute -top-7 -left-2 rotate-180">
+                <Quote
+                  size={28}
+                  color="#226DB4"
+                  fill="#226DB4"
+                  strokeWidth={0}
+                />
               </div>
               <p
                 className={"font-[400] text-base text-[#404040] " + poppinsfont}
