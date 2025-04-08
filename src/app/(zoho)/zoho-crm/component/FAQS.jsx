@@ -1,45 +1,49 @@
 const menuItem = [
-	{
-		question:
-			"Why should I pay for Google Workspace when Google offers a similar suite      for free?",
-		answer: `The paid Google Workspace Account allows you to access your favorite      Google Apps such as Gmail, Drive, Docs etc. for your business linked to      your own domain name and includes premium services that are not part of      the free account such as: custom email addresses, twice the storage of      free Gmail, enhanced security features and full administration rights with      access to all the user accounts. \
-  
-  
-  You also get unlimited group email      addresses, 99.9% guaranteed uptime, zero ads, 24/7 phone and email      support, Google Workspace Sync for Microsoft Outlook, and more.`,
-	},
-	{
-		question: "Is Google Workspace compatible with my current email client?",
-		answer:
-			"Yes it is compatible. Depending on the client, you can use either the IMAP      or POP mail protocol. You can use Google Workspace Sync if you are      switching from Microsoft Exchange or some other Outlook service.",
-	},
-	{
-		question:
-			"How do I transfer my current free @gmail.com id to @mycompanyname.com?",
-		answer:
-			"Once you purchase your Google Workspace account (google business email),      you will get access to email transfer solutions. Tools are available for      migration from Microsoft Exchange, Lotus Notes, IMAP servers and other      Google accounts.",
-	},
-	{
-		question:
-			"Can I transfer my current Google Workspace account to Nest Nepal?",
-		answer:
-			"Yes, you will be able to transfer your existing Google Workspace account      to Nest Nepal. Unlike Domains, However, any existing tenure with the other      provider, if any, will not be moved to us.",
-	},
-	{
-		question: "Are there any hidden charges for Nest Nepal Customers?",
-		answer:
-			"Since We are a VAT registered company, We only charge 13% VAT as an extra      amount. Beside these, There are no Hidden or Extra Costs. That’s why we’re      called as Best Web Hosting Company in Nepal.",
-	},
-	{
-		question: "What all does Gsuite productivity suite include?",
-		answer:
-			"Your Google Workspace account comes with Gmail for Work, Google Calendar,      Google Chats and Meet, Google Drive, Google Sheets, Google Docs, Google      Sites and more. On top of that it directly integrates with your mobile      device. You do not need to worry about security or leaks as the experts at      Google manage and update everything for you on the Gsuite Productivity      Suite.",
-	},
+  {
+    question: "What is Zoho CRM,  and how can it benefit my business?",
+    answer: `Zoho CRM is a cloud-based customer relationship management (CRM) platform designed to help businesses manage leads, sales, automation, and customer interactions. It can be very beneficial for your business, offering automated sales and marketing workflows, centralized customer data management, seamless integration with third-party tools, AI-powered insights, and even scalability for businesses of all sizes. Nest Nepal provides expert Zoho CRM setup, customization, and integration services to help your business streamline its sales and operations.`,
+  },
+  {
+    question: "Why should I choose Nest Nepal for Zoho CRM Services?",
+    answer:
+      "You should choose Nest Nepal, as we can offer custom Zoho CRM solutions tailored to your business needs, expert integration with existing software and third-party tools, 24/7 expert support and training, and affordable pricing plans for businesses of all sizes.",
+  },
+  {
+    question: "Can I integrate Zoho CRM with other tools my business uses?",
+    answer:
+      "Yes. Zoho CRM integrates seamlessly with Zoho apps (Books, Desk, Campaigns, etc.) and third-party platforms like Google Workspace, Microsoft 365, Slack, Shopify, Hubspot, etc.",
+  },
+  {
+    question: "How does Zoho CRM help in increasing sales?",
+    answer:
+      "Zoho CRM automates sales processes, provides AI-powered insights, and enhances lead tracking. Its features include effectively organizing customer interactions, automating deals and workflows, and providing real-time analytics and reporting.",
+  },
+  {
+    question: "Is Zoho CRM suitable for small businesses?",
+    answer:
+      "Zoho CRM is designed to cater to businesses of all sizes, offering affordable pricing, robust features, and scalable plans that suit startups, small businesses, and even large enterprises.",
+  },
+  {
+    question: "How long does it take for Nest Nepal to set up Zoho CRM?",
+    answer:
+      "The implementation time depends on your business requirements, data migration, and customizations. Typically, it takes 1-4 weeks for a full setup, including integration and training.",
+  },
+  {
+    question: "How much does Zoho CRM cost with Nest Nepal's services?",
+    answer:
+      "Nest Nepal offers different pricing plans for affordable Zoho CRM implementation and support services based on your needs. Contact us for a custom quote.",
+  },
+  {
+    question: "How do I get started with Zoho CRM services from Nest Nepal?",
+    answer:
+      "Getting started is easy. Contact Nest Nepal for a free consultation, and we'll guide you through setup, integration, and training. Our industry-expert consultants are available at your service 24/7.",
+  },
 ];
 
 import FAQ from "@/components/reusables/FAQ";
 
 function FAQS() {
-	return <FAQ menuItem={menuItem} />;
+  return <FAQ menuItem={menuItem} />;
 }
 
 export default FAQS;

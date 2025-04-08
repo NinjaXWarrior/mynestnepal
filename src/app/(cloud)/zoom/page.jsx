@@ -1,6 +1,5 @@
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import Blogs from "@/components/reusables/Blogs";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
 import FAQS from "./component/FAQS";
@@ -13,6 +12,7 @@ import Testimonials from "@/components/home/Testimonials";
 import { Suspense } from "react";
 import SEOSchema from "./component/SEOSchema";
 import SEOScript from "./component/SEOScript";
+import RecentBlogs from "@/components/home/RecentBlogs";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,7 +49,7 @@ function page() {
       <Plan />
       <CustomizedSolution />
       <Workspace />
-      <Blogs />
+      <RecentBlogs />
       <Why />
       <FAQS />
       <Footer />
