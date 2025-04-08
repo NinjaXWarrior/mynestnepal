@@ -19,7 +19,7 @@ export const metadata = {
 
   title: "Buy Zoom in Nepal - Authorized Zoom Reseller",
   keywords:
-    "buy zoom services in nepal, buy zoom solutions in nepal, zoom reseller in nepal, cheap zoom services in nepal, cheap zoom solutions in nepal, affordable zoom services in nepal, authorized zoom reseller in nepal, authorized zoom solutions reseller in nepal, zoom nepal, zoom for business nepal, best zoom provider nepal, zoom hosting nepal, secure online meetings nepal, remote work tools nepal, zoom subscription nepal",
+    "zoom free download, zoom meet, zoom pro, zoom authorized reseller nepal, nest nepal zoom services, nest nepal zoom plans, local zoom support in nepal, zoom reseller in kathmandu, zoom partner kathmandu, zoom subscription in nepal, zoom reseller in nepal, zoom in nepal price, zoom in nepal download, zoom in nepal app, get zoom pro license nepal, upgrade zoom plan in nepal, zoom subscription plans, zoom video conferencing, zoom cloud meetings, download zoom for pc, zoom collaboration tools nepal, zoom enterprise solutions nepal, zoom integration services nepal, cost of zoom video conferencing, 4k video conferencing zoom, zoom pro video conferencing​, zoom upgrade to 500 participants. zoom cloud meetings download for laptop, teams and zoom video conferencing, zoom video conferencing pricing, alternatives to zoom for video conferencing",
   description:
     "Experience smooth & secure online meetings with Zoom. Get Nest Nepal's Zoom services with setup, support & more at an affordable price.",
   alternates: {
