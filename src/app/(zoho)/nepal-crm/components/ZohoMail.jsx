@@ -1,0 +1,52 @@
+import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
+import Image from "next/image";
+import { Quote } from "lucide-react";
+
+const ZohoMail = () => {
+  return (
+    <div className="">
+      <div className="bg-[#FED600] relative min-h-[400px] flex items-center justify-center gap-20 ">
+        <div className="absolute top-0 left-0 lg:flex hidden">
+          <Image src="/images/nepal-crm/mail1.png" width={120} height={224} />
+        </div>
+        <div className="bg-[#FED600]  flex items-center justify-center gap-4">
+          <div className="relative w-48 h-48 flex items-center justify-center">
+            <div className="absolute w-full h-full rounded-full border-4 border-[#FFE75B]"></div>
+
+            <div className="w-[70%] h-[70%] rounded-full bg-[#FFFDEB] border-4 border-[#FFE75B]"></div>
+          </div>
+        </div>
+
+        <div className="relative">
+          <div className=" absolute -top-7 -left-10 rotate-180 ">
+            <Quote size={28} color="#226DB4" fill="#226DB4" />
+          </div>
+          <div className=" items-center justify-center flex flex-col max-w-[600px]">
+            <div>
+              <p
+                className={
+                  "font-[400] text-base text-[#404040] mb-6 " + poppinsfont
+                }
+              >
+                We are a certified Google Cloud Partner in Nepal, dedicated to
+                enabling businesses harness the power of Google Cloud for
+                innovation, scalability, and growth.
+              </p>{" "}
+            </div>
+          </div>
+          <div className="flex gap-3 items-center ">
+            <p className="font-bold text-[#000000]">Jayesh Rawal</p>
+            <p className="text-[#404040] text-sm ">CEO, Torch Bali</p>
+          </div>
+        </div>
+
+        <div className="absolute right-0 bottom-0 lg:flex hidden">
+          <Image src="/images/nepal-crm/mail2.png" width={200} height={224} />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ZohoMail;
