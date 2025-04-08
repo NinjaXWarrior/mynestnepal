@@ -15,19 +15,19 @@ function optimize() {
         points={[
           {
             point:
-              "A cost-effective investment for businesses avoiding ongoing expenses.",
+              "Cost-effective investment with a one-time software purchase and no subscriptions.",
           },
           {
             point:
-              "Long-term reliability, stability, and support without frequent updates.",
+              "Enjoy stable, reliable performance with minimal updates.",
           },
           {
             point:
-              "Enhanced stability as there’s no disruption of workflows due to unexpected updates.",
+              "Uninterrupted workflows as no unexpected updates or changes occur frequently.",
           },
           {
             point:
-              "Ideal for companies, government offices, and professionals who need long-term software without continuous feature changes or cloud reliance.",
+              "Ideal for businesses focusing on stability, especially government and enterprise uses.",
           },
         ]}
       />
@@ -42,19 +42,19 @@ function optimize() {
         points={[
           {
             point:
-              "Work together with your team on documents, spreadsheets, and presentations",
+              "Collaborate on docs, sheets, and slides effortlessly",
           },
           {
             point:
-              "Access your files from any device, at any time, with OneDrive integration.",
+              "Access files anytime with OneDrive integration",
           },
           {
             point:
-              "Enjoy peace of mind knowing your work is saved automatically in the cloud.  ",
+              "Auto-save ensures your data is always safe",
           },
           {
             point:
-              "Track changes and revert to earlier versions of documents with ease.",
+              "Easily track changes and restore previous versions",
           },
         ]}
       />

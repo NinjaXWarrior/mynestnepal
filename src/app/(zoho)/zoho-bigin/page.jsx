@@ -1,18 +1,18 @@
 import Testimonials from "@/components/home/Testimonials";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import CustomizedSolution from "./components/CustomizedSolution";
-// import Star from "./components/Star";
-import TheNestStandard from "./components/TheNestStandard";
-import Why from "./components/Why";
+import Star from "@/components/reusables/Star";
+
 import BiginBenefits from "./components/BiginBenefits";
+import CustomizedSolution from "./components/CustomizedSolution";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
+import HostingPlans from "./components/HostingPlans";
+import ImageCards from "./components/ImageCards";
 import OurPlan from "./components/OurPlan";
 import Plan from "./components/Plan";
-import ImageCards from "./components/ImageCards";
-import HostingPlans from "./components/HostingPlans";
-import Star from "@/components/reusables/Star";
+import TheNestStandard from "./components/TheNestStandard";
+import Why from "./components/Why";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 
@@ -46,7 +46,6 @@ function page() {
       <SEOSchema />
       <Hero />
       <div className="bg-gradient-to-b from-[#0ECA6D] from-[20%] via-[#0ECA1B1A] to-[#FFFFFF] my-12 xl:my-0 overflow-hidden">
-        {/* <Star /> */}
         <Star />
         <HostingPlans />
         <OurPlan />

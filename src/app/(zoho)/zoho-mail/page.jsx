@@ -2,15 +2,15 @@ import FAQS from "./components/FAQS";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import Workspace from "./components/Workspace";
+import Hero from "./components/Hero";
 
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-import NewHero from "./components/NewHero";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
-import Blogs from "@/components/reusables/Blogs";
-import Workspace from "./components/Workspace";
 import TrustedBy from "@/components/home/TrustedBy";
+import RecentBlogs from "@/components/home/RecentBlogs";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,12 +40,12 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <NewHero />
+      <Hero />
       <TrustedBy />
       <Plans />
       <CustomizedSolution />
       <Workspace />
-      {/* <Blogs /> */}
+      <RecentBlogs />
       <Why />
       <FAQS />
       <Footer />
