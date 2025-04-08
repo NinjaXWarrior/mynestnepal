@@ -7,20 +7,20 @@ import React from "react";
 const BenefitCrm = () => {
   return (
     <div className=" relative py-12 ">
-      <div className="absolute right-0 z-[-1]">
+      <div className=" hidden xl:flex absolute right-0 z-[-1]">
         <Image
           src="/images/nepal-crm/design1.png"
           height={563}
           width={480}
-          alt="phone"
+          alt="design1"
         />
       </div>
-      <div className="absolute left-0 bottom-0 z-[-1]">
+      <div className=" hidden xl:flex absolute left-0 bottom-0 z-[-1]">
         <Image
           src="/images/nepal-crm/design2.png"
           height={629}
           width={552}
-          alt="phone"
+          alt="design2"
         />
       </div>
       <h1
@@ -89,7 +89,7 @@ const BenefitCrm = () => {
             </div>
           </div>
 
-          <div className="lg:flex hidden md:mt-0 py-4 ">
+          <div className="flex  md:mt-0 py-4 ">
             <Image
               src="/images/nepal-crm/contactimg.png"
               height={300}

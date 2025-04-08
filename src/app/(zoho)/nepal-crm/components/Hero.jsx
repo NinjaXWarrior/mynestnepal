@@ -41,8 +41,8 @@ const Hero = () => {
             <div></div>
             <div></div>
           </div>
-          <div className="flex items-center justify-start lg:justify-center  ">
-            <div className="w-1/2  ">
+          <div className="flex items-center justify-start xl:justify-center  ">
+            <div className="lg:w-1/2  ">
               <div className="  p-4 bg-white rounded-lg">
                 <h2
                   className={

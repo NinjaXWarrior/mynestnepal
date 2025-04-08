@@ -171,56 +171,58 @@ const UltimateSolution = () => {
             </p>
           </div>
 
-          <div className="w-full overflow-hidden absolute top-1/3 left-0 z-0">
-            <div className="overflow-hidden">
-              <div
-                ref={marqueeRef1}
-                className="flex space-x-8 whitespace-nowrap"
-              >
-                {duplicatedItems.map((item, index) => (
-                  <span
-                    key={`line1-${index}`}
-                    className={`px-6 py-3 rounded-full font-poppins font-[700] text-[30px] leading-[30px] ${item.bgColor} ${item.textColor}`}
-                  >
-                    {item.text}
-                  </span>
-                ))}
+          <div className="xl:flex hidden">
+            <div className="w-full overflow-hidden absolute top-1/3 left-0 z-0">
+              <div className="overflow-hidden">
+                <div
+                  ref={marqueeRef1}
+                  className="flex space-x-8 whitespace-nowrap"
+                >
+                  {duplicatedItems.map((item, index) => (
+                    <span
+                      key={`line1-${index}`}
+                      className={`px-6 py-3 rounded-full font-poppins font-[700] text-[30px] leading-[30px] ${item.bgColor} ${item.textColor}`}
+                    >
+                      {item.text}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="h-6"> </div>
+
+              <div className="overflow-hidden">
+                <div
+                  ref={marqueeRef2}
+                  className="flex space-x-8 whitespace-nowrap"
+                >
+                  {[...duplicatedItems].reverse().map((item, index) => (
+                    <span
+                      key={`line2-${index}`}
+                      className={`px-6 py-3 rounded-full font-poppins font-[700] text-[30px] leading-[30px] ${item.bgColor} ${item.textColor}`}
+                    >
+                      {item.text}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
 
-            <div className="h-6"> </div>
-
-            <div className="overflow-hidden">
-              <div
-                ref={marqueeRef2}
-                className="flex space-x-8 whitespace-nowrap"
-              >
-                {[...duplicatedItems].reverse().map((item, index) => (
-                  <span
-                    key={`line2-${index}`}
-                    className={`px-6 py-3 rounded-full font-poppins font-[700] text-[30px] leading-[30px] ${item.bgColor} ${item.textColor}`}
-                  >
-                    {item.text}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          <div className="z-[1] mt-14">
-            <Image
-              src="/images/nepal-crm/dashboard.png"
-              width={1090}
-              height={620}
-              alt="Dashboard"
-            />
-            <div className="absolute bottom-0 left-0 ">
+            <div className="z-[1] mt-14">
               <Image
-                src="/images/nepal-crm/laptopgirl.png"
-                width={681}
-                height={682}
-                alt="Dashboard Overlay"
+                src="/images/nepal-crm/dashboard.png"
+                width={1090}
+                height={620}
+                alt="Dashboard"
               />
+              <div className="absolute bottom-0 left-0 ">
+                <Image
+                  src="/images/nepal-crm/laptopgirl.png"
+                  width={681}
+                  height={682}
+                  alt="Dashboard Overlay"
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -248,32 +250,34 @@ const UltimateSolution = () => {
                 customize workflows for a personalized CRM experience.
               </p>
             </div>
-            <div className="absolute left-36 top-60">
-              <Image
-                src="/images/nepal-crm/dot.png"
-                alt="Girl"
-                width={150}
-                height={150}
-                className=""
-              />
-            </div>
-
-            <div className="mt-10 flex justify-center relative">
-              <Image
-                src="/images/nepal-crm/dashboard.png"
-                alt="Dashboard"
-                width={1090}
-                height={620}
-                className=""
-              />
-              <div className="absolute bottom-0 right-0">
+            <div className="xl:flex hidden justify-center ">
+              <div className="absolute left-36 top-60 ">
                 <Image
-                  src="/images/nepal-crm/girl2.png"
-                  alt="Girl"
-                  width={350}
-                  height={400}
-                  className=" "
+                  src="/images/nepal-crm/dot.png"
+                  alt="dot"
+                  width={150}
+                  height={150}
+                  className=""
                 />
+              </div>
+
+              <div className="mt-10 flex justify-center z-[1] ">
+                <Image
+                  src="/images/nepal-crm/dashboard.png"
+                  alt="Dashboard"
+                  width={1090}
+                  height={620}
+                  className=""
+                />
+                <div className="absolute bottom-0 right-0">
+                  <Image
+                    src="/images/nepal-crm/girl2.png"
+                    alt="Girl"
+                    width={350}
+                    height={400}
+                    className=" "
+                  />
+                </div>
               </div>
             </div>
           </div>
