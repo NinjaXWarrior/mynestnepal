@@ -3,6 +3,8 @@ import Hero from "./component/Hero";
 import ImageCards from "./component/ImageCards";
 import ExploreOptions from "./component/ExploreOptions";
 import FAQS from "./component/FAQS";
+import SEOScript from "./component/SEOScript";
+import SEOSchema from "./component/SEOSchema";
 
 import RecentBlogs from "@/components/home/RecentBlogs";
 import Footer from "@/components/layout/footer";
@@ -37,6 +39,8 @@ function page() {
   return (
     <div>
       <Header />
+      <SEOScript />
+      <SEOSchema />
       <Hero />
       <TrustedBy />
       <AdobeProducts />

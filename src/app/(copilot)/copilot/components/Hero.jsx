@@ -1,0 +1,201 @@
+"use client";
+
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
+import { MoveUpRight } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import "./Hero.css";
+const Hero = () => {
+  return (
+    <>
+      <div className="container py-12">
+        <div className="grid xl:grid-cols-2 ">
+          <div className="flex flex-col justify-center">
+            <div>
+              <p
+                className={
+                  "pb-5 font-[600] leading-4 text-[14px] " + poppinsfont
+                }
+              >
+                <span className="bg-[linear-gradient(85.78deg,rgba(194,80,99,0.3)_4.87%,rgba(211,114,246,0.3)_25.16%,rgba(35,66,212,0.3)_96.68%)] px-4 py-2 rounded-sm ">
+                  <span className="copilot-text-gradient ">Copilot</span>
+                </span>
+              </p>
+
+              <h1
+                className={
+                  "font-[700] text-3xl md:text-[40px] md:leading-[50px] lg:max-w-lg " +
+                  montserratfont
+                }
+              >
+                <span className="text-gradient ">Microsoft Copilot</span>{" "}
+                Solutions in Nepal - Smarter Coding with AI
+              </h1>
+
+              <p
+                className={
+                  "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
+                  dmsansfont
+                }
+              >
+                Unlock your coding potential with Copilot: multi-platform
+                tools, integrated Git, advanced debugging, and extensive
+                extensions for faster app development.
+              </p>
+              <ul
+                className={
+                  "flex flex-col md:flex-row gap-x-8 gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                  dmsansfont
+                }
+              >
+                <div className="flex flex-col gap-6">
+                  <li className="flex gap-x-1.5 items-center">
+                    <Image
+                      width={24}
+                      height={24}
+                      src="/images/copilot/fire.svg"
+                      alt="Email Archiving"
+                    />
+                    Real-time Assistance
+                  </li>
+                  <li className="flex gap-x-1.5 items-center">
+                    <Image
+                      width={24}
+                      height={24}
+                      src="/images/copilot/thunder.svg"
+                      alt="Effortless Migration"
+                    />
+                    Automated Documentation
+                  </li>
+                </div>
+                <div className="flex flex-col gap-6">
+                  <li className="flex gap-x-1.5 items-center">
+                    <Image
+                      width={24}
+                      height={24}
+                      src="/images/copilot/time.svg"
+                      alt="Fortified"
+                    />
+                    Intelligent Debugging
+                  </li>
+                  <li className="flex gap-x-1.5 items-center">
+                    <Image
+                      width={24}
+                      height={24}
+                      src="/images/copilot/hour.svg"
+                      alt="Branded Email"
+                    />
+                    IDE Integration
+                  </li>
+                </div>
+              </ul>
+
+              <div className="flex mt-3 gap-6">
+                <Link
+                  href="#plans"
+                  className={
+                    "bg-[linear-gradient(106.05deg,#FFADC5_-13.65%,#8483F1_11.72%,#1638D5_60.74%)] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    dmsansfont
+                  }
+                >
+                  Check Plans
+                </Link>
+                <div className="flex">
+                  <button
+                    className={
+                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      dmsansfont
+                    }
+                  >
+                    Get a quotation
+                    <span className="">
+                      <MoveUpRight size={14} />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="xl:flex hidden items-center justify-center h-full w-full relative">
+            <Image
+              width={2000}
+              height={2000}
+              src="/images/copilot/copilothero.png"
+              alt="hero girl"
+              className="object-contain"
+            />
+            <div
+              className="absolute bottom-[-50px] -left-[70px] h-0 w-0 lg:min-h-[400px] lg:min-w-[400px] z-[-1] hidden xl:block   "
+              style={{
+                background:
+                  " radial-gradient(circle, rgba(66, 133, 244, 0.5) 0%, rgba(255, 255, 255, 1) 70%,  rgba(87, 150, 224, 1) 100%)",
+                borderRadius: "50%",
+              }}
+            ></div>
+            <div
+              className="absolute top-[-40px] right-[-30px] h-0 w-0 lg:min-h-[400px] lg:min-w-[400px] z-[-1] hidden xl:block   "
+              style={{
+                background:
+                  " radial-gradient(circle, rgba(99, 73, 229, 0.5) 0%, rgba(255, 255, 255, 1) 70%, rgba(255, 255, 255, 0.5) 100%)",
+                borderRadius: "50%",
+              }}
+            ></div>
+            <div
+              className="absolute top-[-50px] right-[170px] h-0 w-0 lg:min-h-[400px] lg:min-w-[400px] z-[-1] hidden xl:block   "
+              style={{
+                background:
+                  " radial-gradient(circle, rgba(99, 73, 229, 0.5) 0%, rgba(255, 255, 255, 0.5) 70%,  rgba(99, 73, 229, 0.2) 100%)",
+                borderRadius: "50%",
+              }}
+            ></div>
+
+            <div className="absolute  -bottom-10 right-44 bg-white/70 backdrop-blur-lg rounded-xl p-5 hidden xl:flex items-center justify-center gap-6 shadow-lg z-[1]">
+              <div className="flex-shrink-0">
+                <Image
+                  width={111}
+                  height={111}
+                  src="/images/copilot/book.png"
+                  alt="phone"
+                />
+              </div>
+
+              <div className="flex flex-col gap-2 ">
+                <p
+                  className={
+                    " font-[700] text-base leading-6 text-[#6378FF] tracking-wide " +
+                    montserratfont
+                  }
+                >
+                  Book Appointment
+                </p>
+                <p
+                  className={
+                    " font-[500] text-xs leading-5 text-[#8597E9]  max-w-[150px] " +
+                    dmsansfont
+                  }
+                >
+                  Speak with our experts about your goals
+                </p>
+                <div className="mt-1.5">
+                  <button
+                    className={
+                      "bg-[#6378FF] font-[500] text-[13px] leading-3 text-[#FBFCFD] px-4 py-2.5 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300" +
+                      dmsansfont
+                    }
+                  >
+                    Check Plans
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+};
+
+export default Hero;

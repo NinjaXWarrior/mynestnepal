@@ -1,5 +1,6 @@
 import Hero from "./components/Hero";
 import SEOScript from "./components/SEOScript";
+import SEOSchema from "./components/SEOSchema";
 import Plan from "./components/Plan";
 import Workspace from "./components/Workspace";
 import Comparison from "./components/Comparison";
@@ -44,6 +45,7 @@ function page() {
     <>
       <Header />
       <SEOScript />
+      <SEOSchema />
       <Hero />
       <Star />
       <HostingPlans />

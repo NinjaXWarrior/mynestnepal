@@ -7,6 +7,14 @@ import SEOSchema from "./components/SEOSchema";
 import { Suspense } from "react";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import NewHero from "./components/NewHero"
+import Mission from "./components/Mission";
+import OurClient from "./components/OurClient";
+
+import OurTeam from "./components/OurTeam"
+import Why from "@/components/reusables/Why";
+import FAQS from "./components/FAQS";
+import Testimonials from "@/components/home/Testimonials";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -36,9 +44,17 @@ const About = () => {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
-      <TrustedBy />
-      <Toggler />
+      {/* <Hero /> */}
+      <NewHero />
+      <Mission />
+      <OurClient />
+     
+      <Testimonials />
+      <OurTeam />
+      <Why />
+      {/* <TrustedBy />
+      <Toggler /> */}
+      <FAQS />
       <Footer />
     </Suspense>
   );

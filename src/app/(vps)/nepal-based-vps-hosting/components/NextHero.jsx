@@ -1,0 +1,129 @@
+"use client";
+
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
+import Modal from "@/components/reusables/Modal";
+import { MoveUpRight, Phone } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import { useState } from "react";
+function NextHero() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("zoho-crm");
+
+  return (
+    <>
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
+      <div className="container my-3">
+        <div className="grid xl:grid-cols-2 relative">
+          <div className="flex flex-col justify-center">
+            <div>
+              <p className={"pb-5 font-[600] leading-4 text-sm " + poppinsfont}>
+                <span className="bg-[#BED5FF] text-[#345EF0] px-3 py-2 rounded-sm">
+                  <span className=" ">Nepal VPS</span>
+                </span>
+              </p>
+
+              <h1
+                className={
+                  "font-[700] text-3xl md:text-4xl leading-[44px] md:leading-[50px] lg:max-w-[500px] " +
+                  montserratfont
+                }
+              >
+                Reliable And Secure International VPS Hosting With Nest Nepal
+              </h1>
+
+              <p
+                className={
+                  "text-[#393939] leading-7 text-base pt-[18px] lg:max-w-xl " +
+                  dmsansfont
+                }
+              >
+                Unlock your business potential with Azure: build, deploy, scale,
+                and integrate seamlessly for global performance.
+              </p>
+
+              <div className="flex mt-6 gap-6">
+                <Link
+                  href="#plans"
+                  className={
+                    "bg-gradient-to-r from-[#325BF0] to-[#4C87F1] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    dmsansfont
+                  }
+                >
+                  Check Plans
+                </Link>
+                <div className="flex">
+                  <button
+                    onClick={() => setIsModalOpen(true)}
+                    className={
+                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      dmsansfont
+                    }
+                  >
+                    Get a quotation
+                    <span className="">
+                      <MoveUpRight size={14} />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="relative">
+            <div className="xl:flex hidden items-center h-full w-full">
+              <Image
+                width={2000}
+                height={2000}
+                src="/images/nepal-vps/nexthero.png"
+                alt="hero girl"
+                className="object-contain"
+              />
+            </div>
+            <div
+              className="absolute right-6 top-[310px] shadow-[0px_15px_21px_0px_rgba(255,255,255,0.25)] 
+  hidden xl:flex items-center gap-8  z-[1]"
+            >
+              <div className="bg-[#FFFFFF99] shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs border-[1px] border-white ">
+                <p
+                  className={" font-[700] text-lg text-[#3D4979] " + dmsansfont}
+                >
+                  Book a call
+                </p>
+                <p
+                  className={
+                    " font-[400] text-sm text-[#000000] py-1 mt-1 max-w-[230px] " +
+                    dmsansfont
+                  }
+                >
+                  Talk to our experts and find the perfect solution you need
+                </p>
+                <button
+                  onClick={() => setIsModalOpen(true)}
+                  className={
+                    "bg-gradient-to-r from-[#3161F0] to-[#4883F1] font-[600] text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-lg flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                    dmsansfont
+                  }
+                >
+                  <span className="h-7 w-7 bg-white rounded-full flex items-center justify-center">
+                    {" "}
+                    <Phone color="#0067FF" fill="#0067FF" size={16} />
+                  </span>
+                  Schedule an appointment
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}
+
+export default NextHero;

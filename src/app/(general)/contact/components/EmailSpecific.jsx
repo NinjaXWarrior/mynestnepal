@@ -1,0 +1,140 @@
+import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
+import Image from "next/image";
+
+const Specific = () => {
+  return (
+    <div className="container py-12">
+      <div>
+        <div>
+          <p
+            className={
+              "font-[400] text-base leading-6 tracking-wide text-[#393939] text-center pt-10 " +
+              poppinsfont
+            }
+          >
+            CONTACT PRESS, MEDIA AND LEGAL
+          </p>
+          <p
+            className={
+              "font-[700] text-[40px] leading-[44px] tracking-wider text-[#393939] text-center pt-1 pb-12 " +
+              montserratfont
+            }
+          >
+            Email specific programs & offices.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div className="bg-[#F8F9FA] rounded-xl flex flex-col py-6">
+            <div className="hidden lg:flex justify-center items-center">
+              <Image
+                src="/images/contact/program.png"
+                height={251}
+                width={600}
+                alt=""
+              />
+            </div>
+            <div className="flex flex-col pl-6 justify-center ">
+              <div className="flex flex-col justify-center p-8">
+                <p
+                  className={
+                    "font-[600] text-2xl leading-6 tracking-wide text-[#393939] py-2 pt-0 lg:pt-8 " +
+                    poppinsfont
+                  }
+                >
+                  Affiliate Program
+                </p>
+                <p
+                  className={
+                    "font-[400] text-base leading-6 text-[#424B57] max-w-[470px] " +
+                    poppinsfont
+                  }
+                >
+                  For any questions about our affiliate program, please email:{" "}
+                  <span className="text-[#1818B3] underline">
+                    press@nestnepal.com
+                  </span>
+                   
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="grid grid-rows-2 gap-6">
+            <div className="bg-[#F0F4FF] grid grid-cols-10  rounded-xl">
+              <div className=" col-span-6 flex flex-col justify-center p-8">
+                <p
+                  className={
+                    "font-[600] text-2xl leading-6 tracking-wide text-[#393939] py-2 " +
+                    poppinsfont
+                  }
+                >
+                  Press & Media{" "}
+                </p>
+                <p
+                  className={
+                    "font-[400] text-base leading-6 text-[#424B57] max-w-[300px] " +
+                    poppinsfont
+                  }
+                >
+                  If you’re a member of the press or have media related question
+                  <br />
+                  please email:{" "}
+                  <span className="text-[#1818B3] underline">
+                    press@nestnepal.com
+                  </span>
+                   
+                </p>
+              </div>
+              <div className=" col-span-4  items-center justify-center hidden lg:flex ">
+                <Image
+                  src="/images/contact/mic.png"
+                  height={195}
+                  width={200}
+                  alt=""
+                />
+              </div>
+            </div>
+            <div className="bg-[#FFEBC8] grid grid-cols-10  rounded-xl">
+              <div className=" col-span-5 flex flex-col justify-center py-8 pl-8">
+                <p
+                  className={
+                    "font-[600] text-2xl leading-6 tracking-wide text-[#393939] py-2 " +
+                    poppinsfont
+                  }
+                >
+                  Legal Acts
+                </p>
+                <p
+                  className={
+                    "font-[400] text-base leading-6 text-[#424B57]  max-w-[300px] " +
+                    poppinsfont
+                  }
+                >
+                  Please review our{" "}
+                  <span className="text-[#1818B3] underline">
+                    terms of service
+                  </span>
+                  . For all other legal questions <br />
+                  email:{" "}
+                  <span className="text-[#1818B3] underline">
+                     legal@nestnepal.com
+                  </span>
+                </p>
+              </div>
+              <div className="hidden lg:flex col-span-5 items-center justify-center">
+                <Image
+                  src="/images/contact/legal.png"
+                  height={171}
+                  width={300}
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Specific;

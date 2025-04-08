@@ -13,6 +13,8 @@ import Plan from "./components/Plan";
 import ImageCards from "./components/ImageCards";
 import HostingPlans from "./components/HostingPlans";
 import Star from "@/components/reusables/Star";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,6 +42,8 @@ function page() {
   return (
     <div>
       <Header />
+      <SEOScript />
+      <SEOSchema />
       <Hero />
       <div className="bg-gradient-to-b from-[#0ECA6D] from-[20%] via-[#0ECA1B1A] to-[#FFFFFF] my-12 xl:my-0 overflow-hidden">
         {/* <Star /> */}

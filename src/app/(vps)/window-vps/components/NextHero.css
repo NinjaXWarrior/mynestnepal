@@ -1,0 +1,8 @@
+
+.te-gradient {
+  background: linear-gradient(90deg, #274AF0 23.44%, #8A5CFE 71.35%);
+  background-clip: text;
+  -webkit-background-clip: text; /* Vendor-prefixed for WebKit-based browsers */
+  -webkit-text-fill-color: transparent;
+  
+}

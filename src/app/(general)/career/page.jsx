@@ -1,9 +1,15 @@
+import WhyWork from "./components/WhyWork";
 import CurrentVacancy from "./components/CurrentVacancy";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
+import NewHero from "./components/NewHero";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import Support from "./components/Support";
+import WhyChoose from "./components/WhyChoose";
 import WhyNest from "./components/WhyNest";
+import Vacancies from "./components/Vacancies";
+import BuildFuture from "./components/BuildFuture";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -32,9 +38,15 @@ export default async function page() {
     <>
       <SEOSchema />
       <SEOScript />
-      <Hero />
-      <WhyNest />
-      <CurrentVacancy />
+      {/* <Hero /> */}
+      <NewHero />
+      <WhyChoose />
+      <Support />
+      <WhyWork />
+      <Vacancies />
+      {/* <WhyNest /> */}
+      {/* <CurrentVacancy /> */}
+      <BuildFuture />
       <FAQS />
     </>
   );
