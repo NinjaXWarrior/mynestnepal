@@ -6,12 +6,33 @@ import React from "react";
 
 const BenefitCrm = () => {
   return (
-    <div className="container ">
-      <h1 className={"font-[700] text-5xl leading-[50px] text-[#242424] text-center py-12 "+ montserratfont}>
+    <div className=" relative py-12 ">
+      <div className="absolute right-0 z-[-1]">
+        <Image
+          src="/images/nepal-crm/design1.png"
+          height={563}
+          width={480}
+          alt="phone"
+        />
+      </div>
+      <div className="absolute left-0 bottom-0 z-[-1]">
+        <Image
+          src="/images/nepal-crm/design2.png"
+          height={629}
+          width={552}
+          alt="phone"
+        />
+      </div>
+      <h1
+        className={
+          "font-[700] text-5xl leading-[50px] text-[#242424] text-center py-12 " +
+          montserratfont
+        }
+      >
         Benefits of CRM In Nepal
       </h1>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8  ">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 container ">
         <div className="row-span-2  bg-[#FFFFFF] rounded-xl shadow-[0px_15px_21px_10px_#6F6F6F14] ">
           <div className="flex flex-col items-center justify-between  max-w-full ">
             <div className=" p-8  ">
