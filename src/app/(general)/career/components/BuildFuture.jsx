@@ -196,7 +196,7 @@ export default function CareerForm() {
               }
             >
               Join Nest Nepal Digital Solution Pvt. Ltd., a leader in Nepal’s
-              tech industry! Work in an innovative environment with exciting
+              hosting and cloud service provider! Work in an innovative environment with exciting
               challenges, collaborate on impactful web hosting projects, and
               help shape the digital future—locally and globally.
             </p>
