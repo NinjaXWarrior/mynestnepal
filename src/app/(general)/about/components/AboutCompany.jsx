@@ -1,6 +1,6 @@
 import React from "react";
 import FAQS from "./FAQS";
-import WhyNest from "@/app/(hosting)/hosting/components/WhyNest";
+// import WhyNest from "@/app/(hosting)/hosting/components/WhyNest";
 import CompanyText from "./CompanyText";
 import CompanyVision from "./CompanyVision";
 import CompanyStats from "./CompanyStats";
@@ -14,7 +14,7 @@ const AboutCompany = () => {
       <CompanyStats />
       <CompanyVision />
       <CompanyObjectives />
-      <WhyNest />
+      {/* <WhyNest /> */}
       <DomainSearch />
       <FAQS />
     </div>
