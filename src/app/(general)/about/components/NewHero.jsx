@@ -29,13 +29,13 @@ const NewHero = () => {
   ];
 
   return (
-    <div className="container my-12 ">
+    <div className="container my-12">
       <div className="grid grid-cols-1 lg:grid-cols-2 justify-center items-center ">
         <div className=" ">
-          <div className=" flex flex-col justify-center gap-5 w-full mx-auto  max-w-[543px]">
+          <div className=" flex flex-col justify-center gap-5 w-full mx-auto max-w-[543px]">
             <p
               className={
-                " font-[700] text-5xl sm:text-6xl lg:text-8xl leading-[59px]  text-gradient " +
+                " font-[700] text-5xl sm:text-6xl lg:text-8xl leading-[59px] text-gradient " +
                 montserratfont
               }
             >
@@ -86,13 +86,13 @@ const NewHero = () => {
         </div>
       </div>
 
-      <div className="flex justify-center w-full">
-        <div className="bg-white rounded-xl shadow-[0px_3.88px_10px_5px_#76696914] py-16 mx-auto w-full max-w-[1600px]">
-          <div className="flex flex-col lg:flex-row gap-12 items-center justify-evenly">
-            <div className="max-w-[835px] text-center lg:text-left">
+      <div className="flex justify-center w-full mt-10 lg:mt-0">
+        <div className="bg-white rounded-xl shadow-[0px_3.88px_10px_5px_#76696914] p-8 lg:py-16 mx-auto w-full max-w-[1600px]">
+          <div className="flex flex-col lg:flex-row gap-12 items-start lg:items-center justify-evenly">
+            <div className="max-w-[835px] text-start lg:text-left">
               <p
                 className={
-                  "font-[400] text-xl leading-6 tracking-wide text-[#424B57] " +
+                  "font-[400] text-lg lg:text-xl leading-7 lg:leading-8 tracking-wide text-[#424B57] " +
                   dmsansfont
                 }
               >
@@ -113,7 +113,7 @@ const NewHero = () => {
               />
             </div>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4  justify-end items-end pt-16 w-10/12 mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 justify-end items-end pt-12 lg:w-10/12 mx-auto">
             {stats.map((stat, index) => (
               <div key={index} className="flex gap-4 items-center">
                 <div className="flex justify-center items-center">

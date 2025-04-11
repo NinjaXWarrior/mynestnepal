@@ -95,11 +95,11 @@ const OurTeam = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mx-auto ">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mx-auto">
         {people.map((person, index) => (
           <div
             key={index}
-            className="flex flex-col justify-end relative text-center shadow-lg rounded-lg overflow-hidden border-4 border-[#2145ED] bg-[#2145ED] h-[300px] transition-all duration-300 hover:translate-y-[-5px] ease-in-out"
+            className="flex flex-col justify-end relative text-center shadow-lg rounded-lg overflow-hidden border-4 border-[#2145ED] bg-[#2145ED] h-[350px] transition-all duration-300 hover:translate-y-[-5px] ease-in-out"
           >
             <Image
               src={person.imgSrc}
@@ -130,7 +130,7 @@ const OurTeam = () => {
         ))}
       </div>
 
-      <div
+      {/* <div
         className={
           "flex flex-col justify-center items-center py-10 " + poppinsfont
         }
@@ -141,7 +141,7 @@ const OurTeam = () => {
         <button className=" font-[500] text-base text-white bg-gradient-to-l from-[#4868FF] to-[#2044ED] hover:scale-[1.03] px-14 py-3 rounded-lg  transition-all duration-300 ease-in-out">
           Join Us
         </button>
-      </div>
+      </div> */}
     </div>
   );
 };
