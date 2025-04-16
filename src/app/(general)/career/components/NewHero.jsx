@@ -41,12 +41,11 @@ const NewHero = () => {
             </div>
             <p
               className={
-                "font-[700] text-[50px]  leading-[59px] text-[#242424] " +
+                "font-[700] text-[50px] leading-[59px] text-[#242424] " +
                 montserratfont
               }
             >
-              Shaping the Future of <br /> 
-              Web Hosting Solutions.
+              Shaping the Future of Web Hosting Solutions.
             </p>
             <div className="flex flex-col lg:flex-row gap-8  text-base leading-5 text-center py-3">
               <Link

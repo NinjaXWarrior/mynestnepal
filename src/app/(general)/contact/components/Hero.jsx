@@ -24,8 +24,8 @@ function Hero() {
         <div
           className={cn("text-[#183B56] text-lg max-w-2xl mt-6", dmsansfont)}
         >
-          We work with several leading insurance companies to secure insurance
-          coverages tailored to meet your needs.
+          Empower your business with cutting-edge web hosting and cloud services
+          designed to scale with your needs.
         </div>
         <div
           className={cn(
@@ -43,7 +43,7 @@ function Hero() {
               )}
             >
               <div className="text-[#183B56] font-bold">Affordable Rates</div>
-              <div className="text-[#5A7184] text-sm">Cheap Pricing</div>
+              <div className="text-[#5A7184] text-sm">Easy Purchase</div>
             </div>
           </div>
           <div className="flex items-center justify-start gap-3">
@@ -57,9 +57,7 @@ function Hero() {
               )}
             >
               <div className="text-[#183B56] font-bold">Business Inquiries</div>
-              <div className="text-[#5A7184] text-sm">
-                Get in Touch with Us
-              </div>
+              <div className="text-[#5A7184] text-sm">Get in Touch with Us</div>
             </div>
           </div>
           <div className="flex items-center justify-start gap-3">

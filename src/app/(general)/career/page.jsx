@@ -43,10 +43,10 @@ export default async function page() {
       <WhyChoose />
       <Support />
       <WhyWork />
-      <Vacancies />
+      {/* <Vacancies /> */}
       {/* <WhyNest /> */}
       {/* <CurrentVacancy /> */}
-      <BuildFuture />
+      {/* <BuildFuture /> */}
       <FAQS />
     </>
   );
