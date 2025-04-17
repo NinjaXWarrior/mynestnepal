@@ -1,6 +1,5 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import React from "react";
 
@@ -30,16 +29,6 @@ const OurTeam = () => {
       name: "Eliza Chaudhary",
       role: "Finance",
       imgSrc: "/images/team/eliza.jpg",
-    },
-    {
-      name: "Dipesh",
-      role: "Sales Lead",
-      imgSrc: "/images/team/dipesh.jpg",
-    },
-    {
-      name: "Subash Neupane",
-      role: "DevOps & Server Admin",
-      imgSrc: "/images/team/subash.jpeg",
     },
     {
       name: "Jayesh Rawal",
@@ -77,6 +66,16 @@ const OurTeam = () => {
       imgSrc: "/images/team/sonam.jpg",
     },
     {
+      name: "Praptee",
+      role: "Frontend Intern",
+      imgSrc: "/images/team/praptee.jpg",
+    },
+    {
+      name: "Subash Neupane",
+      role: "DevOps & Server Admin",
+      imgSrc: "/images/team/subash.jpeg",
+    },
+    {
       name: "Himanshu Mahato",
       role: "Server Admin",
       imgSrc: "/images/team/himanshu.jpg",
@@ -90,6 +89,11 @@ const OurTeam = () => {
       name: "Ananta",
       role: "Server Admin",
       imgSrc: "/images/team/ananta.jpeg",
+    },
+    {
+      name: "Dipesh",
+      role: "Sales Lead",
+      imgSrc: "/images/team/dipesh.jpg",
     },
     {
       name: "Prasiddha Bogati",
@@ -120,11 +124,6 @@ const OurTeam = () => {
       name: "Sanisha",
       role: "Customer Support",
       imgSrc: "/images/team/sanisha.jpg",
-    },
-    {
-      name: "Praptee",
-      role: "Frontend Intern",
-      imgSrc: "/images/team/praptee.jpg",
     },
     {
       name: "Sahaj Maharjan",

@@ -805,7 +805,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                         </li> */}
                   <li className="text-sm menu-bold">
                     <MenuItem
-                      menuName="Adobe Creative Cloud"
+                      menuName="Adobe"
                       menuDesc="Bring your creative ideas to life with adobe creative cloud"
                       href="/adobe/"
                       handleClick={handleClick}

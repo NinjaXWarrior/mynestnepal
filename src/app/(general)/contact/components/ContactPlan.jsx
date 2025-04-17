@@ -34,8 +34,8 @@ const ContactPlan = () => {
                   dmsansfont
                 }
               >
-                Our Team is Ready to Assist You - Dial Our Number for Instant
-                Support and Solutions.
+                Don't hesitate to reach out to us - whether by email, WhatsApp,
+                or AI chat.
               </p>
               <div className={"flex mt-4 " + poppinsfont}>
                 <button
