@@ -28,7 +28,7 @@ const OurTeam = () => {
     {
       name: "Eliza Chaudhary",
       role: "Finance",
-      imgSrc: "/images/team/eliza.jpg",
+      imgSrc: "/images/team/elizac.jpg",
     },
     {
       name: "Jayesh Rawal",
@@ -108,7 +108,7 @@ const OurTeam = () => {
     {
       name: "Sashipa G.C",
       role: "Business Development Officer",
-      imgSrc: "/images/team/sashipa.jpg",
+      imgSrc: "/images/team/sashipagc.jpg",
     },
     {
       name: "Nishant Bohora",
@@ -123,7 +123,7 @@ const OurTeam = () => {
     {
       name: "Sanisha",
       role: "Customer Support",
-      imgSrc: "/images/team/sanisha.jpg",
+      imgSrc: "/images/team/sanishan.jpg",
     },
     {
       name: "Sahaj Maharjan",
