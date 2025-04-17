@@ -160,11 +160,11 @@ const OurTeam = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mx-auto">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mx-auto">
         {people.map((person, index) => (
           <div
             key={index}
-            className="flex flex-col justify-end relative text-center shadow-lg rounded-xl overflow-hidden h-[350px] transition-all duration-300 hover:translate-y-[-5px] ease-in-out group"
+            className="flex flex-col justify-end relative text-center shadow-lg rounded-xl overflow-hidden h-[250px] lg:h-[350px] transition-all duration-300 hover:translate-y-[-5px] ease-in-out group"
           >
             <Image
               src={person.imgSrc}
@@ -173,7 +173,7 @@ const OurTeam = () => {
               objectFit="cover"
               className="absolute inset-0 "
             />
-            <div className="bg-gradient-to-t from-[rgba(0,0,0,0.9)] to-transparent h-[350px] w-full relative z-[1] flex items-end justify-center group-hover:opacity-0 transition-all ease-in-out duration-300">
+            <div className="bg-gradient-to-t from-[rgba(0,0,0,0.9)] to-transparent h-[250px] lg:h-[350px] w-full relative z-[1] flex items-end justify-center group-hover:opacity-0 transition-all ease-in-out duration-300">
               <div className="flex items-center text-white py-4 font-semibold text-[16px]">
                 {person.role}
               </div>
