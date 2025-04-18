@@ -184,6 +184,9 @@ function Footer() {
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/crm-in-nepal">CRM in Nepal</Link>
               </li>
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
+                <Link href="/google-partner-in-nepal">Google Partner in Nepal</Link>
+              </li>
             </ul>
           </aticle>
         </section>

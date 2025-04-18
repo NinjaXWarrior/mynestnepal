@@ -1,0 +1,119 @@
+import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
+import Image from "next/image";
+import React from "react";
+
+const GoogleCloudServices = () => {
+  const services = [
+    {
+      title: "Effortless Cloud Migration",
+      description:
+        "Survey research is a quantitative method research method used for collecting data from a set of panel or respondents.",
+      image: "/images/google-partner/gp1.png",
+    },
+    {
+      title: "Tailored Cloud Architecture",
+      description:
+        "Business finance refers to funds availed by business owners to meet their needs that include commencing a business.",
+      image: "/images/google-partner/gp2.png",
+    },
+    {
+      title: "Data Insights and Analytics",
+      description:
+        "Consulting Services means the provision of expertise or strategic advice that is the presented for consideration.",
+      image: "/images/google-partner/gp3.png",
+    },
+    {
+      title: "DevOps and Automation",
+      description:
+        "In the simplest of terms, marketing is the building awareness of your organization and brand to potential customers.",
+      image: "/images/google-partner/gp4.png",
+    },
+    {
+      title: "Industry Grade Security",
+      description:
+        "Supply chain planning is the process of accurately planning the journey of a term of process of coordinating assets.",
+      image: "/images/google-partner/gp5.png",
+    },
+    {
+      title: "Managed Cloud Services",
+      description:
+        "Essentially, the UX designer designs the start-to-end experience & design teams use to create products.",
+      image: "/images/google-partner/gp6.png",
+    },
+  ];
+
+  return (
+    <div className="bg-[#2C77F4] relative">
+      <div className="container py-12">
+        <div className="flex flex-col justify-center items-center md:pb-20">
+          <p
+            className={
+              "text-start md:text-center font-[700] text-3xl md:text-[44px] leading-[52px]  text-[#FFFFFF] max-w-[600px] " +
+              poppinsfont
+            }
+          >
+            What’s included in our Google Cloud Services?
+          </p>
+        </div>
+        <div className="hidden xl:flex absolute left-20 top-32">
+          <Image
+            src="/images/google-partner/orange.png"
+            height={100}
+            width={70}
+            alt=""
+          />
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 ">
+          {services.map((data, index) => (
+            <div
+              key={index}
+              className=" flex flex-col justify-center items-center py-8"
+            >
+              <div className="w-full">
+                <div className="h-16 w-16 rounded-full bg-white flex justify-center items-center">
+                  <Image src={data.image} height={28} width={28} alt="" />
+                </div>
+                <p
+                  className={
+                    "font-[700] text-lg leading-6 text-[#FAFAFA] py-4 " +
+                    poppinsfont
+                  }
+                >
+                  {data.title}
+                </p>
+                <p
+                  className={
+                    "font-[400] text-sm leading-5 text-[#FAFAFA] max-w-[275px] " +
+                    dmsansfont
+                  }
+                >
+                  {data.description}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+        <div className="hidden xl:flex absolute right-[10%] bottom-0">
+          <Image
+            src="/images/google-partner/yellow.png"
+            height={87}
+            width={68}
+            alt=""
+          />
+        </div>
+        <div className="hidden xl:flex absolute right-0 top-[20%]">
+          <Image
+            src="/images/google-partner/whitecircle.png"
+            height={120}
+            width={120}
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default GoogleCloudServices;

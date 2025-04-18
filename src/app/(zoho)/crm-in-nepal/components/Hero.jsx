@@ -35,7 +35,7 @@ const Hero = () => {
                 </h1>
                 <p
                   className={
-                    "text-lg  text-[#404040] font-[400]  " + poppinsfont
+                    "text-lg  text-[#404040] font-[400]  " + dmsansfont
                   }
                 >
                   Convert more, build lasting relationships, and simplify your
@@ -100,7 +100,7 @@ const Hero = () => {
                     </div>
                   </Link>
                   <Link href="/zoho-bigin">
-                    <div className="bg-[#226DB40D] p-4 rounded-lg mb-4 flex justify-between hover:scale-[1.03] transition-all duration-300 ease-in-out  ">
+                    <div className="bg-[#226DB40D] p-4 rounded-lg  flex justify-between hover:scale-[1.03] transition-all duration-300 ease-in-out  ">
                       <div className="flex flex-col ">
                         <Image
                           src="/images/nepal-crm/bigin.png"
