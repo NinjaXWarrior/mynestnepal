@@ -24,8 +24,8 @@ function Hero() {
         <div
           className={cn("text-[#183B56] text-lg max-w-2xl mt-6", dmsansfont)}
         >
-          We work with several leading insurance companies to secure insurance
-          coverages tailored to meet your needs.
+          Empower your business with cutting-edge web hosting and cloud services
+          designed to scale with your needs.
         </div>
         <div
           className={cn(
@@ -34,7 +34,7 @@ function Hero() {
         >
           <div className="flex items-center justify-start gap-3">
             <div>
-              <Image src={"/images/contact/ci1.png"} width={40} height={40} />
+              <Image src={"/images/contact/ci5.png"} width={40} height={40} />
             </div>
             <div
               className={cn(
@@ -42,8 +42,26 @@ function Hero() {
                 dmsansfont
               )}
             >
-              <div className="text-[#183B56] font-bold">Affordable Rates</div>
-              <div className="text-[#5A7184] text-sm">Cheap Pricing</div>
+              <div className="text-[#183B56] font-bold">
+                Seamless Onboarding
+              </div>
+              <div className="text-[#5A7184] text-sm">Easy Service Setup</div>
+            </div>
+          </div>
+          <div className="flex items-center justify-start gap-3">
+            <div>
+              <Image src={"/images/contact/ci6.png"} width={40} height={40} />
+            </div>
+            <div
+              className={cn(
+                "flex flex-col items-start justify-center gap-0.5",
+                dmsansfont
+              )}
+            >
+              <div className="text-[#183B56] font-bold">
+                Dedicated Account Assistance
+              </div>
+              <div className="text-[#5A7184] text-sm">From Setup to Launch</div>
             </div>
           </div>
           <div className="flex items-center justify-start gap-3">
@@ -57,9 +75,7 @@ function Hero() {
               )}
             >
               <div className="text-[#183B56] font-bold">Business Inquiries</div>
-              <div className="text-[#5A7184] text-sm">
-                Get in Touch with Us
-              </div>
+              <div className="text-[#5A7184] text-sm">Get in Touch with Us</div>
             </div>
           </div>
           <div className="flex items-center justify-start gap-3">
@@ -73,23 +89,7 @@ function Hero() {
               )}
             >
               <div className="text-[#183B56] font-bold">Support Team</div>
-              <div className="text-[#5A7184] text-sm">24/7 Support</div>
-            </div>
-          </div>
-          <div className="flex items-center justify-start gap-3">
-            <div>
-              <Image src={"/images/contact/ci4.png"} width={40} height={40} />
-            </div>
-            <div
-              className={cn(
-                "flex flex-col items-start justify-center gap-0.5",
-                dmsansfont
-              )}
-            >
-              <div className="text-[#183B56] font-bold">
-                Clean Documentation
-              </div>
-              <div className="text-[#5A7184] text-sm">Easy to Understand</div>
+              <div className="text-[#5A7184] text-sm">24/7 Expert Support</div>
             </div>
           </div>
         </div>

@@ -117,7 +117,7 @@ const Specific = () => {
                   . For all other legal questions <br />
                   email:{" "}
                   <span className="text-[#1818B3] underline">
-                     legal@nestnepal.com
+                    legal@nestnepal.com
                   </span>
                 </p>
               </div>

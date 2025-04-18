@@ -79,6 +79,27 @@ export const POST = async (req, res) => {
         },
       ];
 
+      const mailData = `
+      New Quotation Request Received
+      <br />
+      Full Name: ${dataBody.fullName}
+      <br />
+      Email: ${dataBody.email}
+      <br />
+      Phone Number: ${dataBody.phoneNumber}
+      <br />
+      Product Interested: ${dataBody.productInterested}
+      <br />
+      Message: ${dataBody.message}
+      `;
+
+      await sendMail(
+        mailData,
+        null,
+        "New Quotation Request Received",
+        "kushal@nestnepal.com.np"
+      );
+
       sendMail(
         `Dear ${dataBody.fullName},<br /><br />
 

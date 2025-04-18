@@ -1,6 +1,5 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import React from "react";
 
@@ -22,13 +21,58 @@ const OurTeam = () => {
       imgSrc: "/images/team/nimesh-pokhrel.png",
     },
     {
+      name: "Deepika Tuladhar",
+      role: "Human Resource",
+      imgSrc: "/images/team/deepika.jpg",
+    },
+    {
       name: "Eliza Chaudhary",
-      role: "HR & Finance",
-      imgSrc: "/images/team/eliza.jpg",
+      role: "Finance",
+      imgSrc: "/images/team/elizac.jpg",
+    },
+    {
+      name: "Jayesh Rawal",
+      role: "Graphics Designer",
+      imgSrc: "/images/team/jayeshr.jpg",
+    },
+    {
+      name: "Ayush Raj Shrestha",
+      role: "UI/UX Designer",
+      imgSrc: "/images/team/ayushrs.jpg",
+    },
+    {
+      name: "Abhishek Shrestha",
+      role: "UI / UX Intern",
+      imgSrc: "/images/team/abhishek.jpg",
+    },
+    {
+      name: "Nishant Neupane",
+      role: "Software Developer",
+      imgSrc: "/images/team/nishantn.jpg",
+    },
+    {
+      name: "Suraj Pandit",
+      role: "Software Developer",
+      imgSrc: "/images/team/surajp.jpg",
+    },
+    {
+      name: "Biplab",
+      role: "Content Writer Intern",
+      imgSrc: "/images/team/biplav.jpg",
+    },
+    {
+      name: "Sonam Lama",
+      role: "SEO Executive",
+      imgSrc: "/images/team/sonam.jpg",
+    },
+    {
+      name: "Praptee",
+      role: "Frontend Intern",
+      imgSrc: "/images/team/praptee.jpg",
     },
     {
       name: "Subash Neupane",
-      role: "Tech Support",
+      role: "DevOps & Server Admin",
       imgSrc: "/images/team/subash.jpeg",
     },
     {
@@ -39,17 +83,37 @@ const OurTeam = () => {
     {
       name: "Rohan KC",
       role: "Server Admin",
-      imgSrc: "/images/team/rohan.jpg",
+      imgSrc: "/images/team/rohan.jpeg",
     },
     {
-      name: "Jayesh Rawal",
-      role: "Graphics Designer",
-      imgSrc: "/images/team/jayash.png",
+      name: "Ananta",
+      role: "Server Admin",
+      imgSrc: "/images/team/ananta.jpeg",
     },
     {
-      name: "Ayush Raj Shrestha",
-      role: "UI/UX Designer",
-      imgSrc: "/images/about/aayush.svg",
+      name: "Dipesh",
+      role: "Sales Lead",
+      imgSrc: "/images/team/dipesh.jpg",
+    },
+    {
+      name: "Prasiddha Bogati",
+      role: "Business Development Officer",
+      imgSrc: "/images/team/prasiddha.jpg",
+    },
+    {
+      name: "Aryan Pal",
+      role: "Business Development Officer",
+      imgSrc: "/images/team/aryan.jpg",
+    },
+    {
+      name: "Sashipa G.C",
+      role: "Business Development Officer",
+      imgSrc: "/images/team/sashipagc.jpg",
+    },
+    {
+      name: "Nishant Bohora",
+      role: "Business Development Officer",
+      imgSrc: "/images/team/nishant.jpg",
     },
     {
       name: "Somita Rokaha",
@@ -59,17 +123,17 @@ const OurTeam = () => {
     {
       name: "Sanisha",
       role: "Customer Support",
-      imgSrc: "/images/team/sanisha.jpg",
+      imgSrc: "/images/team/sanishan.jpg",
     },
     {
-      name: "Sashipa G.C",
-      role: "Business Development",
-      imgSrc: "/images/team/sashipa.jpg",
+      name: "Sahaj Maharjan",
+      role: "Product Manager Intern",
+      imgSrc: "/images/team/sahajm.jpeg",
     },
     {
-      name: "Nishant Bohora",
-      role: "Business Development",
-      imgSrc: "/images/team/nishant.jpg",
+      name: "Bigyan",
+      role: "Logistics",
+      imgSrc: "/images/team/bigyan.jpeg",
     },
   ];
 
@@ -95,11 +159,11 @@ const OurTeam = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mx-auto">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mx-auto">
         {people.map((person, index) => (
           <div
             key={index}
-            className="flex flex-col justify-end relative text-center shadow-lg rounded-lg overflow-hidden border-4 border-[#2145ED] bg-[#2145ED] h-[350px] transition-all duration-300 hover:translate-y-[-5px] ease-in-out"
+            className="flex flex-col justify-end relative text-center shadow-lg rounded-xl overflow-hidden h-[250px] lg:h-[350px] transition-all duration-300 hover:translate-y-[-5px] ease-in-out group"
           >
             <Image
               src={person.imgSrc}
@@ -108,40 +172,14 @@ const OurTeam = () => {
               objectFit="cover"
               className="absolute inset-0 "
             />
-            <div className="absolute bottom-[70px] right-0 z-[1]">
-              <Image
-                src="/images/about/curve.svg"
-                height={43.52}
-                width={30}
-                alt="image curve"
-              />
-            </div>
-
-            <div
-              className={
-                "bg-[#2145ED] py-3 rounded-tl-[30px] relative z-[1] " +
-                dmsansfont
-              }
-            >
-              <p className="font-semibold text-lg text-white">{person.name}</p>
-              <p className="text-sm text-gray-200">{person.role}</p>
+            <div className="bg-gradient-to-t from-[rgba(0,0,0,0.9)] to-transparent h-[250px] lg:h-[350px] w-full relative z-[1] flex items-end justify-center group-hover:opacity-0 transition-all ease-in-out duration-300">
+              <div className="flex items-center text-white py-4 font-semibold text-[16px]">
+                {person.role}
+              </div>
             </div>
           </div>
         ))}
       </div>
-
-      {/* <div
-        className={
-          "flex flex-col justify-center items-center py-10 " + poppinsfont
-        }
-      >
-        <p className=" text-lg text-center text-[#707070] py-4">
-          If You Think You're a Fit, Apply Now! We're Eager to Hear from You.
-        </p>
-        <button className=" font-[500] text-base text-white bg-gradient-to-l from-[#4868FF] to-[#2044ED] hover:scale-[1.03] px-14 py-3 rounded-lg  transition-all duration-300 ease-in-out">
-          Join Us
-        </button>
-      </div> */}
     </div>
   );
 };

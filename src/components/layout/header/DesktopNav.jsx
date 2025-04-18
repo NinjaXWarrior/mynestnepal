@@ -969,7 +969,7 @@ const DesktopNav = () => {
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItem
-                            menuName="Adobe Creative Cloud"
+                            menuName="Adobe"
                             menuDesc="Bring your creative ideas to life with adobe creative cloud"
                             href="/adobe/"
                             handleNavbarContentState={handleNavbarContentState}

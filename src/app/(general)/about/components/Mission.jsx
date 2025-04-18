@@ -5,9 +5,9 @@ import React from "react";
 
 const Mission = () => {
   return (
-    <div className="container my-12">
+    <div className="container my-12" id="mission">
       <div className="flex flex-col w-full gap-12">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
           <div className="flex flex-col items-start justify-center">
             <p
               className={
@@ -43,20 +43,20 @@ const Mission = () => {
               industry.
             </p>
           </div>
-          <div className="hidden lg:flex items-center">
+          <div className="hidden lg:flex items-center justify-end">
             <Image
-              height={500}
-              width={600}
+              height={2000}
+              width={2000}
               src="/images/about/mission.png"
               alt=""
             />
           </div>
         </div>
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <div className="hidden lg:flex items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
+          <div className="hidden lg:flex items-center justify-start">
             <Image
-              height={500}
-              width={600}
+              height={2000}
+              width={2000}
               src="/images/about/missionleft.png"
               alt=""
             />
@@ -72,7 +72,7 @@ const Mission = () => {
             </p>
             <p
               className={
-                "font-[400] text-lg leading-7 text-[#393939] pt-6 max-w-[570px] " +
+                "font-[400] text-lg leading-7 text-[#393939] pt-6 max-w-[600px] " +
                 dmsansfont
               }
             >
@@ -95,7 +95,7 @@ const Mission = () => {
             </p>
           </div>
         </div>
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
           <div className="flex flex-col items-start justify-center">
             <p
               className={
@@ -119,7 +119,7 @@ const Mission = () => {
             </p>
             <p
               className={
-                "font-[400] text-lg leading-7 text-[#393939] pt-4 max-w-[550px] " +
+                "font-[400] text-lg leading-7 text-[#393939] pt-4 max-w-[600px] " +
                 dmsansfont
               }
             >
@@ -127,10 +127,10 @@ const Mission = () => {
               online success begins.
             </p>
           </div>
-          <div className="hidden lg:flex items-center">
+          <div className="hidden lg:flex items-center justify-end">
             <Image
-              height={500}
-              width={600}
+              height={2000}
+              width={2000}
               src="/images/about/objectives.png"
               alt=""
             />
