@@ -1,17 +1,16 @@
 "use client";
 
-import Image from "next/image";
-import React, { useEffect, useRef } from "react";
-import gsap from "gsap";
-import { poppinsfont } from "@/components/font/poppins";
 import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
+import gsap from "gsap";
+import Image from "next/image";
+import { useEffect, useRef } from "react";
 
 const UltimateSolution = () => {
   const marqueeRef1 = useRef(null);
   const marqueeRef2 = useRef(null);
 
   useEffect(() => {
-    
     gsap.to(marqueeRef1.current, {
       xPercent: -100,
       repeat: -1, // Infinite loop
@@ -145,13 +144,13 @@ const UltimateSolution = () => {
   const duplicatedItems = [...marqueeItems, ...marqueeItems];
 
   return (
-    <div className=" py-12 ">
+    <div className=" my-12 ">
       <div className="grid grid-row-2">
-        <div className="flex flex-col items-center justify-between  relative">
+        <div className="flex flex-col  justify-between  relative">
           <div className="container mx-auto max-w-[900px]">
             <h1
               className={
-                " font-[700] text-[43px] leading-[52px] text-[#12141D] text-center flex items-center justify-center  " +
+                " font-[700] text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#12141D] text-center flex items-center justify-center pb-4 " +
                 poppinsfont
               }
             >
@@ -159,7 +158,7 @@ const UltimateSolution = () => {
             </h1>
             <p
               className={
-                "font-[400] text-base leading-7 text-[#12141D] text-center max-w-[910px] py-12  " +
+                "font-[400] text-base leading-7 text-[#12141D] text-center max-w-[910px] py-6  " +
                 dmsansfont
               }
             >
@@ -172,7 +171,7 @@ const UltimateSolution = () => {
           </div>
 
           <div className="xl:flex hidden">
-            <div className="w-full overflow-hidden absolute top-1/3 left-0 z-0">
+            <div className="w-full overflow-hidden absolute top-1/3 left-0 z-0 pt-6 ">
               <div className="overflow-hidden">
                 <div
                   ref={marqueeRef1}
@@ -208,21 +207,21 @@ const UltimateSolution = () => {
               </div>
             </div>
 
-            <div className="z-[1] mt-14">
+            <div className="z-[1] flex items-end justify-start  w-full ">
               <Image
-                src="/images/nepal-crm/dashboard.png"
-                width={1090}
-                height={620}
+                src="/images/nepal-crm/girl1.png"
+                width={1380}
+                height={791}
                 alt="Dashboard"
               />
-              <div className="absolute bottom-0 left-0 ">
+              {/* <div className="absolute bottom-0 left-0 ">
                 <Image
                   src="/images/nepal-crm/laptopgirl.png"
                   width={681}
                   height={682}
                   alt="Dashboard Overlay"
                 />
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
@@ -231,7 +230,7 @@ const UltimateSolution = () => {
             <div className="container mx-auto max-w-[900px]">
               <h1
                 className={
-                  " font-[700] text-[42px] leading-[52px] text-white text-center flex items-center justify-center py-6  " +
+                  " font-[700] text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#FFF] text-center flex items-center justify-center pb-4 " +
                   poppinsfont
                 }
               >
@@ -251,7 +250,7 @@ const UltimateSolution = () => {
               </p>
             </div>
             <div className="xl:flex hidden justify-center ">
-              <div className="absolute left-36 top-60 ">
+              <div className="absolute left-36  ">
                 <Image
                   src="/images/nepal-crm/dot.png"
                   alt="dot"
@@ -261,20 +260,20 @@ const UltimateSolution = () => {
                 />
               </div>
 
-              <div className="mt-10 flex justify-center z-[1] ">
-                <Image
+              <div className="mt-10 flex justify-end items-end w-full z-[1] ">
+                {/* <Image
                   src="/images/nepal-crm/dashboard.png"
                   alt="Dashboard"
                   width={1090}
                   height={620}
                   className=""
-                />
-                <div className="absolute bottom-0 right-0">
+                /> */}
+                <div className="">
                   <Image
                     src="/images/nepal-crm/girl2.png"
                     alt="Girl"
-                    width={350}
-                    height={400}
+                    width={1345}
+                    height={772}
                     className=" "
                   />
                 </div>
