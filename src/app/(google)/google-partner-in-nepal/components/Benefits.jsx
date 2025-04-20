@@ -3,7 +3,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 
-const Benifits = () => {
+const Benefits = () => {
   const services = [
     {
       title: "Drive Digital Transformation",
@@ -24,7 +24,7 @@ const Benifits = () => {
     {
       title: "Foster Innovation and Growth",
       description:
-        "Calendar application for scheduling events, appointments, and sharing schedules with others.",
+        "Calendar application for scheduling various events, appointments, and sharing schedules with your team.",
       image: "/images/google-partner/ben3.png",
       bgtop: "bg-[#FAFAFA]",
       bgbottom: "bg-[#CFCFCF40]",
@@ -58,15 +58,15 @@ const Benifits = () => {
   return (
     <div className="container py-12">
       <div>
-        <p className={"font-[700] text-4xl leading-[50.px] text-center text-[#242424] "+ montserratfont}>
+        <p className={"font-[700] text-3xl md:text-4xl leading-[40px] lg:leading-[50px] text-center text-[#242424] "+ montserratfont}>
           Benefits of Using Nest Nepal’s Cloud Services
         </p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 z-[2] bg-[#FFFFFFE5] py-12 ">
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 z-[2] bg-[#FFFFFFE5] pt-12">
         {services.map((service, index) => (
           <div
             key={index}
-            className=" z-[1] border-[1.06px] border-[#E9E9E9] shadow-[0px_0px_38.4px_2.88px_#F2F2F2] pl-8 py-6 pr-2 rounded-2xl hover:scale-[1.03] transition-all duration-300 ease-in-out"
+            className="z-[1] border-[1.06px] border-[#E9E9E9] shadow-[0px_0px_38.4px_2.88px_#F2F2F2] pl-8 py-6 pr-2 rounded-2xl hover:scale-[1.03] transition-all duration-300 ease-in-out"
           >
             <div
               className={`h-14 w-14 rounded-xl ${service.bgtop} relative flex justify-center items-center`}
@@ -101,4 +101,4 @@ const Benifits = () => {
   );
 };
 
-export default Benifits;
+export default Benefits;

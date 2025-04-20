@@ -3,35 +3,44 @@ import FAQ from "@/components/reusables/FAQ";
 function FAQS() {
   const menuItem = [
     {
-      question: " What is Google Cloud Console?",
-      answer: `Google Cloud Console is a web-based interface provided by Google for managing resources and services on Google Cloud Platform. It allows users to deploy and manage applications, monitor resources, analyze data, and more.`,
+      question: "What does it mean to be a Google Cloud Partner in Nepal?",
+      answer: `Being a Google Cloud Partner means Nest Nepal is officially recognized by Google to provide expert support, cloud solutions, and consulting services for businesses using Google Cloud products in Nepal.`,
     },
     {
-      question:
-        "Can I deploy applications with Google Cloud Console through Nest Nepal?",
-      answer: `Yes, Nest Nepal offers seamless integration with Google Cloud Console, allowing users to deploy and manage applications efficiently. You can leverage the console's features to deploy and scale applications as needed.`,
+      question: "What services do Google Cloud Partners like Nest Nepal offer?",
+      answer: `We help with Google Cloud Platform (GCP) setup, cloud hosting, Workspace (formerly G Suite) deployment, cloud migration, server management, billing, and ongoing support tailored to your business.`,
     },
     {
-      question: "What services can I manage with Google Cloud Console?",
-      answer: `With Google Cloud Console, you can manage a wide range of services offered by Google Cloud Platform. This includes Compute Engine, App Engine, Kubernetes Engine, Cloud Storage, BigQuery, and more.`,
+      question: "Is Google Cloud available in Nepal?",
+      answer: `Yes, businesses in Nepal can access all Google Cloud services, including GCP, Google Workspace, cloud storage, and more, through certified partners like Nest Nepal.`,
     },
     {
-      question: "Is Google Cloud Console user-friendly for beginners?",
-      answer: `Yes, Google Cloud Console is designed to be user-friendly, with an intuitive interface and guided workflows. Beginners can easily navigate through the console and perform various tasks without extensive technical knowledge.`,
+      question: "How can Google Cloud benefit my business in Nepal?",
+      answer: `Google Cloud offers scalable infrastructure, secure cloud storage, real-time collaboration tools, and advanced data analytics — all designed to improve efficiency and reduce IT costs.`,
     },
     {
-      question: "Can I customize the dashboard in Google Cloud Console?",
-      answer: `Yes, Google Cloud Console allows users to customize the dashboard according to their preferences. You can add or remove widgets, rearrange elements, and display metrics and resources relevant to your specific projects and workflows.`,
+      question: "How much does Google Cloud cost in Nepal?",
+      answer: `Pricing depends on the services you use. Google Cloud offers flexible pay-as-you-go models. Nest Nepal also provides local billing support and pricing consultation based on your needs.`,
     },
     {
-      question:
-        "What are the benefits of accessing Google Cloud Console through Nest Nepal?",
-      answer: `Accessing Google Cloud Console through Nest Nepal provides users with additional convenience and integration options. It allows for seamless management of Google Cloud services within the Nest Nepal platform, streamlining workflows and enhancing productivity.`,
+      question: "Can Nest Nepal help with Google Cloud migration?",
+      answer: `We specialize in smooth and secure migration from on-premise or other platforms to Google Cloud, including emails, files, and databases.`,
     },
     {
-      question:
-        "How can I get support for Google Cloud Console-related issues through Nest Nepal?",
-      answer: `Nest Nepal provides comprehensive support for Google Cloud Console-related issues through its dedicated support channels. Users can reach out to Nest Nepal's support team for assistance with any console-related queries or problems.`,
+      question: "Is Google Workspace part of Google Cloud?",
+      answer: `Yes. Google Workspace (formerly G Suite) is a core part of the Google Cloud suite, offering productivity tools like Gmail, Drive, Meet, Docs, and more for business collaboration.`,
+    },
+    {
+      question: "Can I get local support for Google Cloud issues in Nepal?",
+      answer: `Yes. As your local Google Cloud Partner, Nest Nepal provides dedicated support, consultation, and quick troubleshooting to ensure your business runs smoothly in the cloud.`,
+    },
+    {
+      question: "Does Google Cloud offer hosting services for websites?",
+      answer: `Yes! Google Cloud supports high-performance website hosting, including WordPress, with scalable and secure infrastructure. We also assist with setup and server management.`,
+    },
+    {
+      question: "How do I get started with Google Cloud through Nest Nepal?",
+      answer: `Simply contact our team. We'll assess your business needs and guide you through the setup, subscription, migration, and optimization process — making your cloud journey effortless.`,
     },
   ];
   return <FAQ menuItem={menuItem} />;

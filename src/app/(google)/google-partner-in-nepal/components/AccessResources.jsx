@@ -5,10 +5,10 @@ import Link from "next/link";
 
 const AccessResources = () => {
   return (
-    <div className="container  py-12 ">
-      <div className="grid gap-12">
+    <div className="container py-12">
+      <div className="grid gap-10">
         <div className="grid grid-cols-1 lg:grid-cols-10 gap-10">
-          <div className=" col-span-5 hidden lg:flex justify-center items-center">
+          <div className="col-span-5 hidden lg:flex justify-center items-center">
             <Image
               src="/images/google-partner/accessgirl.png"
               width={423}
@@ -17,7 +17,7 @@ const AccessResources = () => {
               className="max-w-full h-auto"
             />
           </div>
-          <div className="col-span-5 flex flex-col justify-center items-start  lg:text-left">
+          <div className="col-span-5 flex flex-col justify-center items-start lg:text-left">
             <p
               className={
                 "font-[700] text-3xl md:text-4xl lg:text-[44px] leading-[40px] md:leading-[52px] text-[#12141D] max-w-[656px] " +
@@ -50,11 +50,11 @@ const AccessResources = () => {
           </div>
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <div className="flex flex-col justify-center items-center  lg:text-left">
+          <div className="flex flex-col justify-center items-center lg:text-left">
             <div>
               <p
                 className={
-                  "font-[700] text-3xl md:text-4xl lg:text-[44px]  md:leading-[52px] text-[#12141D] max-w-[656px] " +
+                  "font-[700] text-3xl md:text-4xl lg:text-[44px] leading-[40px] md:leading-[52px] text-[#12141D] max-w-[656px] " +
                   poppinsfont
                 }
               >
@@ -75,14 +75,15 @@ const AccessResources = () => {
                 </p>
               </div>
               <div>
-                <Link
-                  href="/g-suite"
-                  className={
-                    "bg-[#2C77F4] px-6 py-3 text-base leading-5 text-white font-[500] rounded-sm hover:scale-[1.03] transition-all duration-300 ease-in-out " +
-                    poppinsfont
-                  }
-                >
-                  Get Started
+                <Link href="/g-suite">
+                  <div
+                    className={
+                      "inline-block bg-[#2C77F4] px-8 py-3 font-[500] text-[14.5px] text-base leading-5 text-white  rounded-sm transform hover:scale-[1.03] transition-all duration-300 ease-in-out " +
+                      poppinsfont
+                    }
+                  >
+                    Get Started
+                  </div>
                 </Link>
               </div>
             </div>
@@ -92,7 +93,7 @@ const AccessResources = () => {
               src="/images/google-partner/tools.png"
               width={522}
               height={400}
-              alt=""
+              alt="tools"
               className="max-w-full h-auto"
             />
           </div>

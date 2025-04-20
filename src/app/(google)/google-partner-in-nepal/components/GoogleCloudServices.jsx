@@ -49,7 +49,7 @@ const GoogleCloudServices = () => {
         <div className="flex flex-col justify-center items-center md:pb-20">
           <p
             className={
-              "text-start md:text-center font-[700] text-3xl md:text-[44px] leading-[52px]  text-[#FFFFFF] max-w-[600px] " +
+              "text-start md:text-center font-[700] text-3xl lg:text-[44px] leading-[40px] lg:leading-[52px] text-[#FFFFFF] max-w-[600px] " +
               poppinsfont
             }
           >
@@ -65,32 +65,39 @@ const GoogleCloudServices = () => {
           />
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 ">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((data, index) => (
             <div
               key={index}
               className=" flex flex-col justify-center items-center py-8"
             >
-              <div className="w-full">
-                <div className="h-16 w-16 rounded-full bg-white flex justify-center items-center">
-                  <Image src={data.image} height={28} width={28} alt="" />
+              <div className="w-full flex flex-col md:items-center ">
+                <div>
+                  <div className="h-16 w-16 rounded-full bg-white flex justify-center items-center">
+                    <Image
+                      src={data.image}
+                      height={28}
+                      width={28}
+                      alt="google image"
+                    />
+                  </div>
+                  <p
+                    className={
+                      "font-[700] text-lg leading-6 text-[#FAFAFA] py-4 " +
+                      poppinsfont
+                    }
+                  >
+                    {data.title}
+                  </p>
+                  <p
+                    className={
+                      "font-[400] text-base leading-5 text-[#FAFAFA] max-w-[275px] " +
+                      dmsansfont
+                    }
+                  >
+                    {data.description}
+                  </p>
                 </div>
-                <p
-                  className={
-                    "font-[700] text-lg leading-6 text-[#FAFAFA] py-4 " +
-                    poppinsfont
-                  }
-                >
-                  {data.title}
-                </p>
-                <p
-                  className={
-                    "font-[400] text-sm leading-5 text-[#FAFAFA] max-w-[275px] " +
-                    dmsansfont
-                  }
-                >
-                  {data.description}
-                </p>
               </div>
             </div>
           ))}

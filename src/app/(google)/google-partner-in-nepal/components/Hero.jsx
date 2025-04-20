@@ -63,11 +63,10 @@ const Hero = () => {
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-2 container z-[2] relative">
           <div className="flex flex-col justify-center">
-            <div className="">
               <div>
                 <p
                   className={
-                    " font-[800] text-3xl md:text:4xl lg:text-[50px] lg:leading-[52px] text-[#0B0D0F] max-w-[500px] py-6 " +
+                    " font-[800] text-4xl lg:text-[50px] lg:leading-[52px] text-[#0B0D0F] pb-6 " +
                     montserratfont
                   }
                 >
@@ -75,7 +74,7 @@ const Hero = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-base lg:text-lg leading-7 text-[#404040] max-w-[500px] pb-6 " +
+                    "font-[400] text-lg leading-7 text-[#404040] max-w-[520px] pb-6 " +
                     dmsansfont
                   }
                 >
@@ -85,7 +84,6 @@ const Hero = () => {
                   journey, we make it simple and reliable.
                 </p>
               </div>
-            </div>
             <div
               className={
                 "flex flex-col sm:flex-row text-center gap-4 font-[600] text-base " +
@@ -94,13 +92,13 @@ const Hero = () => {
             >
               <Link
                 href="#whynest"
-                className="px-6 py-2 font-[500] bg-[#2C77F4] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                className=" px-8 py-3 font-[500] text-[14.5px] bg-[#2C77F4] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
               >
                 Learn More
               </Link>
               <button
                 onClick={() => setIsModalOpen(true)}
-                className=" flex items-center gap-4 px-6 py-2 justify-center border border-[#EBEBEB] text-[#242424] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                className=" flex items-center gap-4 px-8 py-3 font-[500] text-[14.5px] justify-center border border-[#EBEBEB] text-[#242424] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
               >
                 Get a quotation
                 <span className="">

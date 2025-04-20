@@ -32,11 +32,11 @@ const Services = () => {
     },
   ];
   return (
-    <div className="bg-[#F8F9FC] pt-16 pb-28 px-4" id="whynest" >
+    <div className="bg-[#F8F9FC] pt-16 pb-28" id="whynest" >
       <div className="flex flex-col justify-center items-center container mx-auto">
         <p
           className={
-            "font-[700] text-[32px] md:text-[43px] leading-[40px] md:leading-[52px] pb-10 md:pb-14 text-center text-[#12141D] max-w-[504px] " +
+            "font-[700] text-3xl md:text-4xl lg:text-[43px] leading-[40px] md:leading-[52px] pb-10 md:pb-14 text-center text-[#12141D] max-w-[504px] " +
             poppinsfont
           }
         >

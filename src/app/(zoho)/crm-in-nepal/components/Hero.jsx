@@ -42,17 +42,20 @@ const Hero = () => {
                   sales resiliently using the best CRM from Zoho, here in Nepal
                 </p>
                 <div
-                  className={"flex flex-col sm:flex-row text-center gap-4 font-[600] text-base " + dmsansfont}
+                  className={
+                    "flex flex-col sm:flex-row text-center gap-4 font-[600] text-base " +
+                    dmsansfont
+                  }
                 >
                   <Link
                     href="#plans"
-                    className="px-6 py-2 bg-[#EC0318] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                    className=" px-8 py-3 font-[500] text-[14.5px] bg-[#EC0318] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
                   >
                     View Benefits
                   </Link>
                   <button
                     onClick={() => setIsModalOpen(true)}
-                    className=" flex items-center gap-4 px-6 py-2 justify-center border border-[#EBEBEB] text-[#242424] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                    className=" flex items-center gap-4  px-8 py-3 font-[500] text-[14.5px] justify-center border border-[#EBEBEB] text-[#242424] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
                   >
                     Get a quotation
                     <span className="">
@@ -69,8 +72,7 @@ const Hero = () => {
                 <div className="  lg:p-4 bg-white rounded-lg">
                   <h2
                     className={
-                      "text-2xl text-[#242424] font-[500] mb-4  " +
-                      dmsansfont
+                      "text-2xl text-[#242424] font-[500] mb-4  " + dmsansfont
                     }
                   >
                     Featured Apps
