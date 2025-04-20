@@ -1,41 +1,118 @@
+"use client"
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
+import { ChevronRight, MoveUpRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
-import React from "react";
+import Modal from "@/components/reusables/Modal";
 
-function Hero() {
+import { useState } from "react";
+
+const Hero = () => {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+    const [activeTab, setActiveTab] = useState("affiliates");
+
   return (
-    <section class="text-white bg-[url('https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/369103cd-e3fc-4177-f7fc-bc0954340800/public')] bg-no-repeat bg-cover">
-      <div class="bg-gray-500/50 px-4 lg:px-16 py-20">
-        <div class="grid md:grid-cols-2 gap-16">
-          <div>
-            <p class="text-4xl md:text-6xl font-light leading-snug">
-              Nepal's Highest Paying Affiliate Program
-            </p>
-            <p class="mt-4 md:text-xl leading-relaxed font-light">
-              Refer visitors to Nest Nepal and earn up to रु.7,250 for each
-              qualified sign-up.
-              <br />
-              It couldn't be more simple. We're proud to be the Best Affiliate
-              Program in Nepal.
-            </p>
-            <div class="mt-4 flex flex-col gap-2 w-fit">
-              <Link
-                href="https://myaccount.nestnepal.com/affiliates.php"
-                class="px-16 py-3 capitalize text-xl bg-[#16c70f] hover:bg-[#46d740] transition duration-300 transition-ease"
+    <>
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
+      <div className="container py-12">
+        <div className="">
+          <div className="grid lg:grid-cols-2">
+            <div className="flex flex-col justify-center">
+              <div>
+                <p
+                  className={"pb-5 font-[600] leading-4 text-sm " + poppinsfont}
+                >
+                  <span className="bg-gradient-to-r from-[#D3E1FF] to-[#EEEFFFE5] backdrop-[40px] px-3 py-2 leading-4 rounded-md">
+                    <span className="text-[#577DC5]">Affiliate Program</span>
+                  </span>
+                </p>
+              </div>
+              <h1
+                className={
+                  "font-bold text-4xl lg:text-[45px] md:leading-[50px] max-w-[590px] " +
+                  montserratfont
+                }
               >
-                Sign Up 🤝
-              </Link>
-              <Link
-                href="https://myaccount.nestnepal.com/affiliates.php"
-                class="px-16 py-3 capitalize text-xl bg-transparent border-[3px] hover:bg-[#16c70f] transition duration-300 transition-ease"
-              >
-                log in 🔐
-              </Link>
+                Nepal’s Top Affiliate Program With Nest Nepal 
+              </h1>
+              <div className="">
+                <p
+                  className={
+                    "leading-7 text-[#393939] text-base pt-[18px] lg:max-w-xl py-3 " +
+                    dmsansfont
+                  }
+                >
+                  Earn big by sharing fast, secure, and scalable hosting. And
+                  boost your income while empowering websites to perform at
+                  their best.
+                </p>
+              </div>
+              <div className="flex mt-3 gap-6">
+                <Link
+                  href="#program"
+                  className={
+                    "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    dmsansfont
+                  }
+                >
+                  Learn More
+                </Link>
+                <div className="flex">
+                  <button
+                    onClick={() => setIsModalOpen(true)}
+                    className={
+                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      dmsansfont
+                    }
+                  >
+                    Get a quotation
+                    <span className="">
+                      <MoveUpRight size={14} />
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <div className={"mt-6 " + dmsansfont}>
+                <div className="flex-wrap md:flex gap-16 text-[#0166FF]">
+                  <div className=" flex">
+                    <p className="text-[35px] font-[600] tracking-wide">10k+</p>
+                    <p className="text-sm font-[500] flex items-center justify-center">
+                      Websites Hosted
+                      <br />
+                    </p>
+                  </div>
+                  <div className="flex">
+                    <p className="text-[35px] font-[600] tracking-wide">15k+</p>
+                    <p className="text-sm font-[500] flex items-center justify-center">
+                      Customer satisfied
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="hidden lg:flex justify-end items-center rounded-2xl overflow-hidden">
+              <Image
+                height={700}
+                width={700}
+                src="/images/optimized/affiliates/heroimage.png"
+                alt="Node JS Hosting"
+                className="rounded-2xl overflow-hidden"
+              />
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </>
   );
-}
+};
 
 export default Hero;

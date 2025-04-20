@@ -1,56 +1,56 @@
-import React from "react";
-import Hero from "./components/Hero";
-import WhyIsItBest from "./components/WhyIsItBest";
-import PaidToAfiliates from "./components/PaidToAfiliates";
-import HowWorks from "./components/HowWorks";
-import WeTakeCare from "./components/WeTakeCare";
-import ItConverts from "./components/ItConverts";
-import FreeTemplates from "./components/FreeTemplates";
-import NoLimits from "./components/NoLimits";
-import WeNeverCompromise from "./components/WeNeverCompromise";
-import FAQS from "./components/FAQS";
-import Header from "@/components/layout/header/Header";
-import Footer from "@/components/layout/footer";
+import React from 'react'
+import Hero from './components/Hero'
+import Join from './components/Join'
+import Program from './components/Program'
+import Affiliate from './components/Affiliate'
+import Commit from './components/Commit'
+import Started from './components/Started'
+import FAQ from './components/FAQS'
+import Header from '@/components/layout/header/Header'
+import Footer from '@/components/layout/footer'
+import Testimonials from '@/components/home/Testimonials'
+import SEOSchema from './components/SEOSchema'
+import Workspace from './components/Workspace'
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "#1 Best Affiliate Program in Nepal | Nest Nepal Affiliates",
+  title: "Affiliate Marketing in Nepal | Earn with Nest Nepal Referral ",
   keywords:
-    "referral program nest nepal, web hosting nepal, hosting in nepal, nepal hosting, nest nepal refer, referral program in nepal",
+    "affiliate marketing in nepal, affiliate marketing sites in nepal, best affiliate programs in nepal, nest nepal affiliate program, nest nepal referral program, nest nepal refer, referral program in nepal, nest nepal payout methods​, refersion affiliate marketing, affiliate marketing networks list, amazon affiliate marketing, affiliate marketing website template, online affiliate marketing, affiliate marketing daraz, amazon affiliate marketing, web hosting, free web hosting, cheap web hosting, reseller hosting, cpanel hosting, cloud web hosting, domain hosting, free domain hosting, best wordpress hosting, daraz affiliate marketing sign up, start affiliate marketing free, nepal web hosting commission, earn money with nest nepal, web hosting affiliate earnings nepal, affordable web hosting services, cheap shared hosting plans, vps hosting for high traffic websites, become an affiliate marketer, best web hosting for affiliate marketing websites, profitable niche for affiliate marketing, best blogging platform for affiliate marketing.",
   description:
-    "Refer visitors to Nest Nepal and earn up to रु.7,250 for each qualified sign-up. The Affiliate Program helps Nepali Creator to make an easy income.",
+    "Start earning with the Nest Nepal Affiliate Program. Share your link, refer customers, and get 10% commission! Ideal for Nepali creators to make an easy income.",
   alternates: {
     canonical: "affiliates/",
   },
 
   openGraph: {
-    title: "#1 Best Affiliate Program in Nepal | Nest Nepal Affiliates",
+    title: "Affiliate Marketing in Nepal | Earn with Nest Nepal Referral ",
     description:
-      "Refer visitors to Nest Nepal and earn up to रु.7,250 for each qualified sign-up. The Affiliate Program helps Nepali Creator to make an easy income.",
+      "Start earning with the Nest Nepal Affiliate Program. Share your link, refer customers, and get 10% commission! Ideal for Nepali creators to make an easy income.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "affiliates/",
   },
 };
 
-function page() {
+const page = () => {
   return (
-    <>
-      <Header />
-      <Hero />
-      <WhyIsItBest />
-      <PaidToAfiliates />
-      <HowWorks />
-      <WeTakeCare />
-      <ItConverts />
-      <FreeTemplates />
-      <NoLimits />
-      <WeNeverCompromise />
-      <FAQS />
-      <Footer />
-    </>
-  );
+    <div>
+        <Header />
+        <SEOSchema />
+        <Hero />
+        {/* <Join /> */}
+        <Affiliate />
+        <Workspace />
+        {/* <Commit /> */}
+        {/* <Started />
+        <Program /> */}
+        <Testimonials />
+        <FAQ />
+        <Footer />
+    </div>
+  )
 }
 
-export default page;
+export default page

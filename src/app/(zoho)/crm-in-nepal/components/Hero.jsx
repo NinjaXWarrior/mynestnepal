@@ -31,7 +31,7 @@ const Hero = () => {
                     montserratfont
                   }
                 >
-                  All-in-One CRM Platform in Nepal
+                  All-in-One Platform for CRM in Nepal
                 </h1>
                 <p
                   className={
