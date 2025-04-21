@@ -53,7 +53,7 @@ const Affiliate = () => {
     <div className="container my-12" id="program">
       <div className="text-center pb-12">
         <h2 className={"text-3xl md:text-4xl font-bold text-[#242424] max-w-[460px] mx-auto "+ montserratfont}>
-          An affiliate Program tailored to your success
+          An Affiliate Program Tailored to your Success
         </h2>
       </div>
 

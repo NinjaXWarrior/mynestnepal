@@ -20,7 +20,7 @@ const Hero = () => {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="xl:bg-[url('/images/nepal-crm/herobg.png')] lg:h-[800px] bg-cover container">
+      <div className="xl:bg-[url('/images/nepal-crm/herobg.png')] lg:h-[800px] bg-cover container rounded-lg">
         <div className="h-full w-full ">
           <div className="grid grid-cols-1 xl:grid-cols-2 h-full w-full justify-center">
             <div className="flex flex-col justify-evenly">

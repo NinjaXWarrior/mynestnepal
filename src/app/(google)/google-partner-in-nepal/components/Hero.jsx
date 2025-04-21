@@ -92,7 +92,7 @@ const Hero = () => {
             >
               <Link
                 href="#whynest"
-                className=" px-8 py-3 font-[500] text-[14.5px] bg-[#2C77F4] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                className="px-8 py-3 font-[500] text-[14.5px] bg-[#2C77F4] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
               >
                 Learn More
               </Link>

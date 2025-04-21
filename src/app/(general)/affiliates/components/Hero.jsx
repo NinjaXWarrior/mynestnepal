@@ -79,7 +79,6 @@ const Hero = () => {
                   </button>
                 </div>
               </div>
-
               <div className={"mt-6 " + dmsansfont}>
                 <div className="flex-wrap md:flex gap-16 text-[#0166FF]">
                   <div className=" flex">

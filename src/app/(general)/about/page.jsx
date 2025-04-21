@@ -15,6 +15,10 @@ import OurTeam from "./components/OurTeam"
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
 import Testimonials from "@/components/home/Testimonials";
+import NextHero from "./components/NextHero";
+import Fuel from "./components/Fuel";
+import Core from "./components/Core";
+import Workspace from "./components/Workspace"
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -44,11 +48,14 @@ const About = () => {
       <Header />
       <SEOScript />
       <SEOSchema />
+      <NextHero />
+      <Fuel />
+      <Workspace />
+      <Core />
       {/* <Hero /> */}
-      <NewHero />
-      <Mission />
+      {/* <NewHero />
+      <Mission /> */}
       <OurClient />
-     
       <Testimonials />
       <OurTeam />
       <Why />

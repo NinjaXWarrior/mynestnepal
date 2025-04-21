@@ -9,6 +9,9 @@ import Testimonials from '@/components/home/Testimonials'
 import FAQS from './components/FAQS'
 import Header from '@/components/layout/header/Header'
 import Footer from '@/components/layout/footer'
+import Workspace from './components/Workspace'
+import EmpowerTeam from './components/EmpowerTeam'
+import WhyGoogle from './components/WhyGoogle'
 
 
 export const metadata = {
@@ -43,6 +46,9 @@ const page = () => {
         <GoogleCloudServices />
         <Benefits />
         {/* <OtherServices /> */}
+        <WhyGoogle />
+        <Workspace />
+        <EmpowerTeam />
         <Testimonials />
         <FAQS />
         <Footer />
