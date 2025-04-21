@@ -12,20 +12,22 @@ import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import CopilotBenefits from "./components/CopilotBenefit";
 import FAQ from "./components/FAQS";
+import Scroll from "./components/Scroll";
 
 function page() {
   return (
     <>
       <Header />
       <Hero />
-      <Star />
+      {/* <Star /> */}
       <CustomizedSolution />
       <Testimonials />
       <CopilotPlan />
       <TheNestStandard />
       <Workspace />
-      <Guarantee />
+      {/* <Guarantee /> */}
       <CopilotBenefits />
+      {/* <Scroll /> */}
       <Why />
       <FAQ />
       <Footer />

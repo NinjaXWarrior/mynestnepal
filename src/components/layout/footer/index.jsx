@@ -41,9 +41,9 @@ function Footer() {
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/affiliates">Join Now</Link>
               </li>
-              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
+              {/* <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/affiliates/resources">Resources</Link>
-              </li>
+              </li> */}
             </ul>
           </aticle>
         </section>

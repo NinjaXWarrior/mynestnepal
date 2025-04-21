@@ -1,0 +1,18 @@
+.gradient-border {
+  border: 4px solid transparent;
+  border-radius: 12px;
+  background-image: linear-gradient(white, white),
+    linear-gradient(
+      180deg,
+      #1646c999 0%,
+      #1394d799 50%,
+      #74b85a99 75%,
+      #f7c70599 87.5%,
+      rgba(255, 99, 62, 0.6) 93.75%,
+      rgba(192, 81, 196, 0.6) 100%
+    );
+  background-origin: border-box;
+  background-clip: padding-box, border-box; 
+  -webkit-background-origin: border-box;
+  -webkit-background-clip: padding-box, border-box;
+}

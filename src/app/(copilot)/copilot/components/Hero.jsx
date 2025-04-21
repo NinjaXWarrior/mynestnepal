@@ -3,15 +3,26 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import { MoveUpRight } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
+import Image from "next/image";
+import { MoveUpRight } from "lucide-react";
+import Modal from "@/components/reusables/Modal";
+import { useState } from "react";
+import React from "react";
 import "./Hero.css";
 const Hero = () => {
+    const [isModalOpen, setIsModalOpen] = React.useState(false);
+    const [activeTab, setActiveTab] = React.useState("copilot");
   return (
     <>
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
       <div className="container py-12">
-        <div className="grid xl:grid-cols-2 ">
+        <div className="grid xl:grid-cols-2">
           <div className="flex flex-col justify-center">
             <div>
               <p
@@ -40,9 +51,9 @@ const Hero = () => {
                   dmsansfont
                 }
               >
-                Unlock your coding potential with Copilot: multi-platform
-                tools, integrated Git, advanced debugging, and extensive
-                extensions for faster app development.
+                Unlock your coding potential with Copilot: multi-platform tools,
+                integrated Git, advanced debugging, and extensive extensions for
+                faster app development.
               </p>
               <ul
                 className={
@@ -104,6 +115,9 @@ const Hero = () => {
                 </Link>
                 <div className="flex">
                   <button
+                    onClick={() => {
+                      setIsModalOpen(true);
+                    }}
                     className={
                       "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
@@ -118,7 +132,6 @@ const Hero = () => {
               </div>
             </div>
           </div>
-
           <div className="xl:flex hidden items-center justify-center h-full w-full relative">
             <Image
               width={2000}

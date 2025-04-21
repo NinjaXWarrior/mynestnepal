@@ -11,7 +11,7 @@ import { useEffect, useRef, useState } from "react";
 
 const NextHero = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("affiliates");
+  const [activeTab, setActiveTab] = useState("about");
 
   const topImageRef = useRef(null);
   const bottomImageRef = useRef(null);
