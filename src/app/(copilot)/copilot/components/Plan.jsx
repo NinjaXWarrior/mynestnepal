@@ -49,7 +49,7 @@ const Plan = () => {
               <div className="flex flex-col justify-between gap-4 ">
                 <div className="flex gap-4 items-center">
                   <Image
-                    src="/images/copilot/copilotplan.png"
+                    src="/images/optimized/copilot/copilotplan.png"
                     height={80}
                     width={80}
                     alt="copilotplan"
