@@ -30,18 +30,18 @@ const Hero = () => {
                   "pb-5 font-[600] leading-4 text-[14px] " + poppinsfont
                 }
               >
-                <span className="bg-[linear-gradient(85.78deg,rgba(194,80,99,0.3)_4.87%,rgba(211,114,246,0.3)_25.16%,rgba(35,66,212,0.3)_96.68%)] px-4 py-2 rounded-sm ">
+                <span className="bg-[linear-gradient(85.78deg,rgba(194,80,99,0.3)_4.87%,rgba(211,114,246,0.3)_25.16%,rgba(35,66,212,0.3)_96.68%)]  px-3 py-2 rounded-md">
                   <span className="copilot-text-gradient ">Copilot</span>
                 </span>
               </p>
 
               <h1
                 className={
-                  "font-[700] text-3xl md:text-[40px] md:leading-[50px] lg:max-w-lg " +
+                  "font-[700] text-4xl md:text-[40px] md:leading-[50px] lg:max-w-xl " +
                   montserratfont
                 }
               >
-                <span className="text-gradient ">Microsoft Copilot</span>{" "}
+                <span className="text-gradient">Microsoft Copilot</span>{" "}
                 Solutions in Nepal - Smarter Coding with AI
               </h1>
 
@@ -136,36 +136,36 @@ const Hero = () => {
             <Image
               width={2000}
               height={2000}
-              src="/images/copilot/copilothero.png"
+              src="/images/optimized/copilot/copilothero.png"
               alt="hero girl"
               className="object-contain"
             />
             <div
-              className="absolute bottom-[-50px] -left-[70px] h-0 w-0 lg:min-h-[400px] lg:min-w-[400px] z-[-1] hidden xl:block   "
-              style={{
-                background:
-                  " radial-gradient(circle, rgba(66, 133, 244, 0.5) 0%, rgba(255, 255, 255, 1) 70%,  rgba(87, 150, 224, 1) 100%)",
-                borderRadius: "50%",
-              }}
+              className="absolute bottom-[-60px] -left-[40px] h-0 w-0 lg:min-h-[400px] lg:min-w-[400px] z-[-1] hidden xl:block bg-[radial-gradient(circle,_rgba(66,_133,_244,_0.3)_0%,_rgba(255,_255,_255,_0.3)_70%,_rgba(87,_150,_224,_0.3)_100%)] rounded-full"
+              // style={{
+              //   background:
+              //     " radial-gradient(circle, rgba(66, 133, 244, 0.5) 0%, rgba(255, 255, 255, 1) 70%,  rgba(87, 150, 224, 1) 100%)",
+              //   borderRadius: "50%",
+              // }}
             ></div>
             <div
-              className="absolute top-[-40px] right-[-30px] h-0 w-0 lg:min-h-[400px] lg:min-w-[400px] z-[-1] hidden xl:block   "
-              style={{
-                background:
-                  " radial-gradient(circle, rgba(99, 73, 229, 0.5) 0%, rgba(255, 255, 255, 1) 70%, rgba(255, 255, 255, 0.5) 100%)",
-                borderRadius: "50%",
-              }}
+              className="absolute top-[-50px] right-[-20px] h-0 w-0 lg:min-h-[500px] lg:min-w-[500px] z-[-1] hidden xl:block bg-[radial-gradient(circle,_rgba(99,_73,_229,_0.4)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"
+              // style={{
+              //   background:
+              //     " radial-gradient(circle, rgba(99, 73, 229, 0.5) 0%, rgba(255, 255, 255, 1) 70%, rgba(255, 255, 255, 0.5) 100%)",
+              //   borderRadius: "50%",
+              // }}
             ></div>
             <div
-              className="absolute top-[-50px] right-[170px] h-0 w-0 lg:min-h-[400px] lg:min-w-[400px] z-[-1] hidden xl:block   "
-              style={{
-                background:
-                  " radial-gradient(circle, rgba(99, 73, 229, 0.5) 0%, rgba(255, 255, 255, 0.5) 70%,  rgba(99, 73, 229, 0.2) 100%)",
-                borderRadius: "50%",
-              }}
+              className="absolute top-[-50px] left-[90px] h-0 w-0 lg:min-h-[450px] lg:min-w-[450px] z-[-1] hidden xl:block bg-[radial-gradient(circle,_rgba(99,_73,_229,_0.3)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(99,_73,_229,_0.2)_100%)] rounded-full"
+              // style={{
+              //   background:
+              //     " radial-gradient(circle, rgba(99, 73, 229, 0.5) 0%, rgba(255, 255, 255, 0.5) 70%,  rgba(99, 73, 229, 0.2) 100%)",
+              //   borderRadius: "50%",
+              // }}
             ></div>
 
-            <div className="absolute  -bottom-10 right-44 bg-white/70 backdrop-blur-lg rounded-xl p-5 hidden xl:flex items-center justify-center gap-6 shadow-lg z-[1]">
+            <div className="absolute -bottom-6 right-36 bg-white/70 backdrop-blur-lg rounded-xl p-4 hidden xl:flex items-center justify-center gap-6 shadow-lg z-[1]">
               <div className="flex-shrink-0">
                 <Image
                   width={111}
@@ -175,7 +175,7 @@ const Hero = () => {
                 />
               </div>
 
-              <div className="flex flex-col gap-2 ">
+              <div className="flex flex-col gap-1.5">
                 <p
                   className={
                     " font-[700] text-base leading-6 text-[#6378FF] tracking-wide " +
@@ -186,7 +186,7 @@ const Hero = () => {
                 </p>
                 <p
                   className={
-                    " font-[500] text-xs leading-5 text-[#8597E9]  max-w-[150px] " +
+                    " font-[500] text-xs leading-5 text-[#8597E9] max-w-[150px] " +
                     dmsansfont
                   }
                 >
@@ -194,8 +194,11 @@ const Hero = () => {
                 </p>
                 <div className="mt-1.5">
                   <button
+                    onClick={() => {
+                      setIsModalOpen(true);
+                    }}
                     className={
-                      "bg-[#6378FF] font-[500] text-[13px] leading-3 text-[#FBFCFD] px-4 py-2.5 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300" +
+                      "bg-[#3544FB] font-[500] text-[13px] leading-3 text-[#FFFFFF] px-4 py-2.5 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300" +
                       dmsansfont
                     }
                   >

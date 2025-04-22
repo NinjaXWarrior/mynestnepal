@@ -5,48 +5,102 @@ function optimize() {
   return (
     <div className="my-12">
       <LeftRight
-        title=" AI-Powered Coding with Microsoft Copilot"
-        image="/images/copilot/leftright.png"
+        title="Talk to Your Code Naturally"
+        image="/images/optimized/copilot/leftright.png"
         alt="Optimized Hosting"
-        des="Microsoft Copilot is an AI-powered assistant designed to write, debug, and optimize code faster. With intelligent code suggestions, automated testing, and seamless IDE integration."
-        buttonName="See Plans & Pricing"
+        des="Let your ideas flow. Copilot turns plain English into production-ready code."
+        buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Copilot"
+        subtitle="Say It. Code It."
         points={[
           {
-            point: "Real-time AI-generated suggestions & Smarter Code Completions.",
+            point:
+              "Skip the syntax struggle — describe what you need, and Copilot writes the code.",
+          },
+          {
+            point: "Get smart, real-time suggestions tailored to your context.",
           },
           {
             point:
-              "Seamless Integration with VS Code, JetBrains, GitHub, and more.",
+              "Seamless integration with IDEs like VS Code and Visual Studio.",
           },
           {
-            point: "Detect and fix errors before deployment.",
+            point:
+              "Focus on logic and creativity while Copilot handles the repetitive stuff.",
           },
-          
         ]}
       />
       <RightLeft
-        title="Smarter Development with AI-Powered Copilot"
-        image="/images/copilot/rightleft.png"
+        title="Let AI Do the Heavy Lifting"
+        image="/images/optimized/copilot/rightleftt.png"
         alt="Empowering Innovation with Microsoft Azure"
-        des="Microsoft Copilot is the ultimate AI assistant for developers, enabling faster, smarter, and more efficient coding. Copilot integrates with top developer tools to streamline workflows."
-        buttonName="See Plans & Pricing"
+        des="Stay focused. Copilot automates the tedious parts of coding so you can build faster."
+        buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Copilot"
+        subtitle="Code Smart, Not Hard."
         points={[
           {
-            point: "Convert plain English into working Python, JavaScript, C++, and more.",
+            point: "Real-time suggestions that speed up your development flow.",
+          },
+          {
+            point: "Instantly spot bugs with built-in error detection.",
+          },
+          {
+            point: "Write cleaner code with context-aware guidance.",
+          },
+          {
+            point: "Spend less time debugging and more time building.",
+          },
+        ]}
+      />
+      <LeftRight
+        title="Code Together, Smarter & Safer"
+        image="/images/optimized/copilot/leftright1.png"
+        alt="Optimized Hosting"
+        des="Work better as a team. Copilot powers secure, seamless collaboration across your entire workflow."
+        buttonName="Get Started"
+        link="https://api.whatsapp.com/send?phone=9779815111199"
+        subtitle="Collaborate Without the Chaos."
+        points={[
+          {
+            point: "Collaborate in real time with shared coding environments.",
+          },
+          {
+            point: "Get synced suggestions that adapt to team workflows.",
           },
           {
             point:
-              "Optimize performance with AI-Driven Code Restructuring.",
+              "Stay protected with enterprise-level security from Microsoft.",
           },
           {
             point:
-              "Cloud-based security with enterprise-grade compliance.",
+              "Code confidently knowing your data is safe and performance stays top-tier.",
           },
-        
+        ]}
+      />
+      <RightLeft
+        title="Write. Refactor. Perfect."
+        image="/images/optimized/copilot/rightleft1.png"
+        alt="Empowering Innovation with Microsoft Azure"
+        des="Let Copilot clean up the clutter & focus on features while it handles the polish."
+        buttonName="Get Started"
+        link="https://api.whatsapp.com/send?phone=9779815111199"
+        subtitle="No Fluff, Just Clean Code."
+        points={[
+          {
+            point:
+              "Automatically suggest cleaner, more efficient versions of your code.",
+          },
+          {
+            point: "Speed up refactoring while maintaining coding standards.",
+          },
+          {
+            point: "Improve legacy code without starting from scratch.",
+          },
+          {
+            point:
+              "Keep your projects elegant, functional, and easy to maintain.",
+          },
         ]}
       />
     </div>

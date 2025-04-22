@@ -1,0 +1,144 @@
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
+import Image from "next/image";
+import React from "react";
+
+const KickStart = () => {
+  return (
+    <div className="relative">
+      <div className="container">
+        <div className="flex flex-col items-center justify-center gap-4 mt-8">
+          <p
+            className={
+              "font-[700] text-4xl leading-[50px] text-[#242424] text-center max-w-[706px] " +
+              montserratfont
+            }
+          >
+            Kick-start your generative AI experience
+          </p>
+          <p
+            className={
+              "font-[400] text-base text-center leading-[22px] text-[#393939] pb-4 " +
+              poppinsfont
+            }
+          >
+            Get all these features & more with our Microsoft Copilot plan
+          </p>
+        </div>
+        <div className="grid grid-rows-1 lg:grid-rows-2 gap-4 mt-8">
+          <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 ">
+            <div className="col-span-6 flex flex-col justify-between rounded-xl bg-white">
+              <div className="p-6">
+                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                  Seamless Integration with Developer Tools
+                </p>
+                <p
+                  className={
+                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    dmsansfont
+                  }
+                >
+                  Supports popular IDEs like VS, Version control like Github,
+                  multiple languages like Python, and many more.
+                </p>
+              </div>
+              <div>
+                <Image
+                  src="/images/optimized/copilot/grid1.png"
+                  alt="grid1"
+                  width={1000}
+                  height={1000}
+                  className="w-full h-full object-cover rounded-lg"
+                />
+              </div>
+              <div className="absolute top-0 left-0 h-[878px] w-[878px] lg:min-h-[500px] lg:min-w-[500px] -z-[1] hidden xl:block bg-[radial-gradient(circle,_rgba(233,_150,_226,_0.4)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"></div>
+              <div className="absolute top-0 right-10 h-[878px] w-[878px] lg:min-h-[500px] lg:min-w-[500px] -z-[1] hidden xl:block bg-[radial-gradient(circle,_rgba(233,_150,_226,_0.4)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"></div>
+              <div className="absolute bottom-0 left-0 h-[878px] w-[878px] lg:min-h-[500px] lg:min-w-[500px] -z-[1] hidden xl:block bg-[radial-gradient(circle,_rgba(212,214,255,_1)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"></div>
+              <div className="absolute bottom-0 left-1/2 h-[878px] w-[878px] lg:min-h-[500px] lg:min-w-[500px] -z-[1] hidden xl:block bg-[radial-gradient(circle,_rgba(212,214,255,_1)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"></div>
+              <div className="absolute bottom-0 right-0 h-[878px] w-[878px] lg:min-h-[500px] lg:min-w-[500px] -z-[1] hidden xl:block bg-[radial-gradient(circle,_rgba(212,214,255,_1)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"></div>
+            </div>
+            <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white">
+              <div className="p-4">
+                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                  Smarter Debugging and Code Optimization{" "}
+                </p>
+                <p
+                  className={
+                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    dmsansfont
+                  }
+                >
+                  Detect bugs automatically and perform automatic tests.
+                </p>
+              </div>
+              <div>
+                <Image
+                  src="/images/optimized/copilot/grid2.png"
+                  alt="grid2"
+                  width={1000}
+                  height={1000}
+                  className="w-full h-full object-cover rounded-lg"
+                />
+              </div>
+            </div>
+          </div>
+          <div className="grid grid-cols-1 lg:grid-cols-10 gap-6">
+            <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white">
+              <div className="p-6">
+                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                  Cloud-powered & Secure Development{" "}
+                </p>
+                <p
+                  className={
+                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
+                    dmsansfont
+                  }
+                >
+                  Cloud-based AI Model with Enterprise-grade Security and
+                  Role-based Access Control.{" "}
+                </p>
+              </div>
+              <div>
+                <Image
+                  src="/images/optimized/copilot/grid3.png"
+                  alt="grid3"
+                  width={1000}
+                  height={1000}
+                  className="w-full h-full object-cover rounded-lg"
+                />
+              </div>
+            </div>{" "}
+            <div className="col-span-6 flex flex-col justify-between rounded-xl bg-white">
+              <div className="p-6">
+                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                  AI-Powered Code Assistance{" "}
+                </p>
+                <p
+                  className={
+                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    dmsansfont
+                  }
+                >
+                  Real-time AI-powered code completions based on context,
+                  including English-to-code translation.{" "}
+                </p>
+              </div>
+              <div>
+                <Image
+                  src="/images/optimized/copilot/grid4.png"
+                  alt="grid4"
+                  width={1000}
+                  height={1000}
+                  className="w-full h-full object-cover rounded-lg"
+                />
+              </div>
+            </div>{" "}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default KickStart;

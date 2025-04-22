@@ -1,0 +1,92 @@
+"use client";
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
+import Modal from "@/components/reusables/Modal";
+import { MoveUpRight } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import React from "react";
+
+const CodingAssistant = () => {
+  const [isModalOpen, setIsModalOpen] = React.useState(false);
+  const [activeTab, setActiveTab] = React.useState("copilot");
+  return (
+    <>
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
+      <div className="bg-[#1D1F1E] flex justify-center items-center relative overflow-hidden z-[1]">
+        <div className="container flex flex-col justify-center items-center py-14 px-4">
+          <div className="flex flex-col justify-center items-center z-[3]">
+            <div>
+              <Image
+                src="/images/optimized/copilot/copilotplan.png"
+                alt="Copilot"
+                width={98}
+                height={98}
+              />
+            </div>
+            <div className="text-center mb-2">
+              <p
+                className={
+                  "font-[700]  text-3xl md:text-4xl lg:text-[40px] leading-[120%] text-white max-w-[735px] mx-auto pt-10 " +
+                  montserratfont
+                }
+              >
+                Your Intelligent Coding Assistant is Ready—Are You?
+              </p>
+              <p
+                className={
+                  "font-[400] text-xl leading-[130%] text-white max-w-[925px] mx-auto py-6 " +
+                  dmsansfont
+                }
+              >
+                Boost productivity, write better codes, and accelerate your
+                workflow smartly. Let Copilot handle the code, so you can focus
+                on innovation. Experience the future of software development.
+              </p>
+            </div>
+            <div className="flex mt-3 gap-6">
+              <Link
+                href="#plans"
+                className={
+                  "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-full px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  dmsansfont
+                }
+              >
+                Start now
+              </Link>
+              <div className="flex">
+                <button
+                  onClick={() => {
+                    setIsModalOpen(true);
+                  }}
+                  className={
+                    "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-full border border-white px-6 py-3 " +
+                    dmsansfont
+                  }
+                >
+                  Get a quotation
+                  <span className="">
+                    <MoveUpRight color="#FFFFFF" size={14} />
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div className="z-[2]">
+            <div className="absolute -bottom-96 -left-48 h-[683px] w-[683px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_rgba(51,_35,_51,_1)_0%,_rgba(0,_0,_0,_0.01)_70%,_rgba(0,_0,_0,_0.01)_100%)] rounded-full"></div>
+            <div className="absolute -bottom-96 left-[20%] h-[683px] w-[683px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_rgba(51,_35,_51,_1)_0%,_rgba(0,_0,_0,_0.01)_70%,_rgba(0,_0,_0,_0.01)_100%)] rounded-full "></div>
+            <div className="absolute -bottom-96 left-[45%] h-[683px] w-[683px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_rgba(51,_35,_51,_1)_0%,_rgba(0,_0,_0,_0.01)_70%,_rgba(0,_0,_0,_0.01)_100%)] rounded-full "></div>
+            <div className="absolute -bottom-96 -right-48 h-[683px] w-[683px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_rgba(51,_35,_51,_1)_0%,_rgba(0,_0,_0,_0.01)_70%,_rgba(0,_0,_0,_0.01)_100%)] rounded-full "></div>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+};
+
+export default CodingAssistant;
