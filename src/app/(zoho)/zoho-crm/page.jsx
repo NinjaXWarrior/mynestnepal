@@ -11,6 +11,7 @@ import HostingPlans from "./component/HostingPlans";
 import SEOScript from "./component/SEOScript";
 import SEOSchema from "./component/SEOSchema";
 import RecentBlogs from "@/components/home/RecentBlogs";
+import ZohoBenefits from "./component/ZohoBenefits";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -43,7 +44,8 @@ function page() {
       <Hero />
       <TrustedBy />
       <HostingPlans />
-      <Plan />
+      {/* <Plan /> */}
+      <ZohoBenefits />
       <CustomizedSolution />
       <Workspace />
       <RecentBlogs />

@@ -8,7 +8,7 @@ const KickStart = () => {
   return (
     <div className="relative">
       <div className="container">
-        <div className="flex flex-col items-center justify-center gap-4 mt-8">
+        <div className="flex flex-col items-center justify-center gap-4 mt-12">
           <p
             className={
               "font-[700] text-4xl leading-[50px] text-[#242424] text-center max-w-[706px] " +
@@ -74,7 +74,7 @@ const KickStart = () => {
               </div>
               <div className="bg-[linear-gradient(300.73deg,_#FFEEF1_0%,_#E7DEFF_100%)] rounded-xl flex justify-center">
                 <Image
-                  src="/images/optimized/copilot/grid2.png"
+                  src="/images/optimized/copilot/gridof2.png"
                   alt="grid2"
                   width={440}
                   height={500}

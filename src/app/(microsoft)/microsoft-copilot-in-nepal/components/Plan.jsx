@@ -13,10 +13,10 @@ const Plan = () => {
     title: "Microsoft Copilot",
     price: 0,
     features: [
-      "Designed for businesses with up to 25 employees.",
-      "Focuses on essential HR functions to support business growth.",
-      "Streamlines HR operations, allowing businesses to focus on expansion.",
-      "Plan for the future with projected cash flows.",
+      "Perfect for teams looking to streamline development",
+      "Focuses on core coding tasks with intelligent with AI-driven assistance",
+      "Automates repetitive coding and error-checking to boost efficiency",
+      "Manage projects effectively with smart suggestions",
     ],
   });
 
@@ -37,8 +37,8 @@ const Plan = () => {
   }, []);
 
   return (
-    <div className="container py-12 md:h-[100vh]" id="plans">
-      <div className="bg-[#E3E4FF] rounded-xl md:h-[60vh] w-full">
+    <div className="container py-12 xl:h-[100vh]" id="plans">
+      <div className="bg-[#E3E4FF] rounded-xl xl:h-[60vh] w-full">
         <div className="pt-12 pb-20">
           <h2
             className={
@@ -117,8 +117,12 @@ const Plan = () => {
                   </div>
                 </div>
                 <div className={"font-semibold text-[#18181F] " + poppinsfont}>
-                  <span className="text-[72px] leading-none">रु.</span>{" "}
-                  <span className="text-[72px] leading-none">{plan.price}</span>
+                  <span className="text-4xl md:text-6xl lg:text-[72px] leading-none">
+                    रु.
+                  </span>{" "}
+                  <span className="text-4xl md:text-6xl lg:text-[72px] leading-none">
+                    {plan.price}
+                  </span>
                   {/* <sup className="text-3xl leading-10">.{plan.price}</sup> */}
                   <span className="text-lg leading-8 text-[#18181F]/60">
                     /year
@@ -155,7 +159,7 @@ const Plan = () => {
                     href="https://myaccount.nestwebhost.com/store/microsoft-office-365/microsoft-copilot"
                     target="_blank"
                     className={
-                      "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-full " +
+                      "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-full text-center " +
                       dmsansfont
                     }
                   >
