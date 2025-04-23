@@ -26,15 +26,13 @@ const Hero = () => {
           <div className="flex flex-col justify-center">
             <div>
               <p
-                className={
-                  "pb-5 font-[600] leading-4 text-[14px] " + poppinsfont
-                }
+                className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}
               >
                 <span className="bg-[linear-gradient(85.78deg,rgba(194,80,99,0.3)_4.87%,rgba(211,114,246,0.3)_25.16%,rgba(35,66,212,0.3)_96.68%)]  px-3 py-2 rounded-md">
                   <span className="copilot-text-gradient ">Copilot</span>
                 </span>
               </p>
-
+              {/* font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] */}
               <h1
                 className={
                   "font-[700] text-4xl md:text-[40px] md:leading-[50px] lg:max-w-xl " +
@@ -44,7 +42,6 @@ const Hero = () => {
                 <span className="text-gradient">Microsoft Copilot</span>{" "}
                 Solutions in Nepal - Smarter Coding with AI
               </h1>
-
               <p
                 className={
                   "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
@@ -66,7 +63,7 @@ const Hero = () => {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/copilot/fire.svg"
+                      src="/images/optimized/copilot/icon1.svg"
                       alt="Email Archiving"
                     />
                     Real-time Assistance
@@ -75,10 +72,10 @@ const Hero = () => {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/copilot/thunder.svg"
+                      src="/images/optimized/copilot/icon3.svg"
                       alt="Effortless Migration"
                     />
-                    Automated Documentation
+                    Intelligent Debugging
                   </li>
                 </div>
                 <div className="flex flex-col gap-6">
@@ -86,23 +83,22 @@ const Hero = () => {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/copilot/time.svg"
+                      src="/images/optimized/copilot/icon2.svg"
                       alt="Fortified"
                     />
-                    Intelligent Debugging
+                    Automated Documentation
                   </li>
                   <li className="flex gap-x-1.5 items-center">
                     <Image
                       width={24}
                       height={24}
-                      src="/images/copilot/hour.svg"
+                      src="/images/optimized/copilot/icon4.svg"
                       alt="Branded Email"
                     />
                     IDE Integration
                   </li>
                 </div>
               </ul>
-
               <div className="flex mt-3 gap-6">
                 <Link
                   href="#plans"
@@ -192,7 +188,7 @@ const Hero = () => {
                 >
                   Speak with our experts about your goals
                 </p>
-                <div className="mt-1.5">
+                {/* <div className="mt-1.5">
                   <button
                     onClick={() => {
                       setIsModalOpen(true);
@@ -204,6 +200,18 @@ const Hero = () => {
                   >
                     Check Plans
                   </button>
+                </div> */}
+                <div>
+                  {" "}
+                  <button
+                    onClick={() => setIsModalOpen(true)}
+                    className={
+                      "bg-[#3544FB] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                      dmsansfont
+                    }
+                  >
+                    Schedule Call
+                  </button>{" "}
                 </div>
               </div>
             </div>

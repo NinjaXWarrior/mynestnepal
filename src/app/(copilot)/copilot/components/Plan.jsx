@@ -1,23 +1,41 @@
 "use client";
-import { Check, Tablet } from "lucide-react";
-import Image from "next/image";
-import React from "react";
-import "./Plan.css";
 import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
+import { Check, Tablet } from "lucide-react";
+import Image from "next/image";
+import { useMemo, useState } from "react";
+import whmcsData from "../../../../../data/whmcs.json";
+import "./Plan.css";
+import Link from "next/link";
 
 const Plan = () => {
-  const plan = {
+  const [plan, setPlan] = useState({
     title: "Microsoft Copilot",
-    price: "22.99",
+    price: 0,
     features: [
       "Designed for businesses with up to 25 employees.",
       "Focuses on essential HR functions to support business growth.",
       "Streamlines HR operations, allowing businesses to focus on expansion.",
       "Plan for the future with projected cash flows.",
     ],
-  };
-  const [mainPrice, subPrice] = plan.price.split(".");
+  });
+
+  useMemo(() => {
+    const getPrices = async () => {
+      const data = whmcsData.products.product;
+
+      data.map((item) => {
+        if (item.slug === "microsoft-copilot") {
+          setPlan({
+            ...plan,
+            price: item.pricing.NPR.annually,
+          });
+        }
+      });
+    };
+    getPrices();
+  }, []);
+
   return (
     <div className="container py-12 md:h-[100vh]" id="plans">
       <div className="bg-[#E3E4FF] rounded-xl md:h-[60vh] w-full">
@@ -30,7 +48,9 @@ const Plan = () => {
           >
             Choose Your Copilot Plan
           </h2>
-          <p className={"text-lg text-[#393939] text-center px-2 " + poppinsfont}>
+          <p
+            className={"text-lg text-[#393939] text-center px-2 " + poppinsfont}
+          >
             Tailored Plans to Elevate and Empower Every Aspect of Your Online
             Presence
           </p>
@@ -98,8 +118,8 @@ const Plan = () => {
                 </div>
                 <div className={"font-semibold text-[#18181F] " + poppinsfont}>
                   <span className="text-[72px] leading-none">रु.</span>{" "}
-                  <span className="text-[72px] leading-none">{mainPrice}</span>
-                  <sup className="text-3xl leading-10">.{subPrice}</sup>
+                  <span className="text-[72px] leading-none">{plan.price}</span>
+                  {/* <sup className="text-3xl leading-10">.{plan.price}</sup> */}
                   <span className="text-lg leading-8 text-[#18181F]/60">
                     /month
                   </span>
@@ -131,22 +151,24 @@ const Plan = () => {
                   ))}
                 </ul>
                 <div className="flex flex-col md:flex-row gap-4 mt-6 justify-between">
-                  <button
+                  <Link
+                    href="https://myaccount.nestwebhost.com/store/microsoft-office-365/microsoft-copilot"
+                    target="_blank"
                     className={
                       "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-full " +
                       dmsansfont
                     }
                   >
-                    Get Started
-                  </button>
-                  <button
+                    Buy Now
+                  </Link>
+                  {/* <button
                     className={
                       "hover:scale-[1.03] transition-all ease-in-out duration-300 font-semibold text-[14.5px] underline text-[#464FEB] " +
                       dmsansfont
                     }
                   >
                     Buy Now
-                  </button>
+                  </button> */}
                 </div>
               </div>
             </div>

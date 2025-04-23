@@ -49,7 +49,7 @@ const KickStart = () => {
                   alt="grid1"
                   width={1000}
                   height={1000}
-                  className="w-full h-full object-cover rounded-lg"
+                  className="w-full h-full object-cover rounded-xl"
                 />
               </div>
               <div className="absolute top-0 left-0 h-[878px] w-[878px] lg:min-h-[500px] lg:min-w-[500px] -z-[1] hidden xl:block bg-[radial-gradient(circle,_rgba(233,_150,_226,_0.4)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"></div>
@@ -72,13 +72,13 @@ const KickStart = () => {
                   Detect bugs automatically and perform automatic tests.
                 </p>
               </div>
-              <div>
+              <div className="bg-[linear-gradient(300.73deg,_#FFEEF1_0%,_#E7DEFF_100%)] rounded-xl flex justify-center">
                 <Image
                   src="/images/optimized/copilot/grid2.png"
                   alt="grid2"
-                  width={1000}
-                  height={1000}
-                  className="w-full h-full object-cover rounded-lg"
+                  width={440}
+                  height={500}
+                  className="object-cover rounded-xl"
                 />
               </div>
             </div>
@@ -101,11 +101,11 @@ const KickStart = () => {
               </div>
               <div>
                 <Image
-                  src="/images/optimized/copilot/grid3.png"
+                  src="/images/optimized/copilot/azuregrid3.png"
                   alt="grid3"
                   width={1000}
                   height={1000}
-                  className="w-full h-full object-cover rounded-lg"
+                  className="w-full h-full object-cover rounded-xl"
                 />
               </div>
             </div>{" "}
@@ -124,13 +124,13 @@ const KickStart = () => {
                   including English-to-code translation.{" "}
                 </p>
               </div>
-              <div>
+              <div className="bg-[linear-gradient(237.09deg,_#9FE4FF_0%,_#E9AEFC_95.06%)] flex items-end justify-end rounded-xl">
                 <Image
-                  src="/images/optimized/copilot/grid4.png"
+                  src="/images/optimized/copilot/robothand.png"
                   alt="grid4"
-                  width={1000}
-                  height={1000}
-                  className="w-full h-full object-cover rounded-lg"
+                  width={600}
+                  height={250}
+                  className="object-cover rounded-lg overflow-hidden"
                 />
               </div>
             </div>{" "}
