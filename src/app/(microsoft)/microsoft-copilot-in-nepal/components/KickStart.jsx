@@ -6,9 +6,9 @@ import React from "react";
 
 const KickStart = () => {
   return (
-    <div className="relative">
+    <div className="relative my-12">
       <div className="container">
-        <div className="flex flex-col items-center justify-center gap-4 mt-12">
+        <div className="flex flex-col items-center justify-center gap-4">
           <p
             className={
               "font-[700] text-4xl leading-[50px] text-[#242424] text-center max-w-[706px] " +
