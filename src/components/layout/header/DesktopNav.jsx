@@ -806,6 +806,21 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Microsoft Copilot"
+                            menuDesc="AI assistant for faster, smarter work in Microsoft 365."
+                            href="/microsoft-copilot-in-nepal"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/optimized/copilot/copilotplan.png"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
                         {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Microsoft Windows"

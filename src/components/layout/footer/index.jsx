@@ -174,6 +174,9 @@ function Footer() {
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/microsoft-office-ltsc">Microsoft Office LTSC</Link>
               </li>
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
+                <Link href="/microsoft-copilot-in-nepal">Microsoft Copilot</Link>
+              </li>
             </ul>
           </aticle>
           <aticle>
@@ -185,7 +188,9 @@ function Footer() {
                 <Link href="/crm-in-nepal">CRM in Nepal</Link>
               </li>
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
-                <Link href="/google-partner-in-nepal">Google Partner in Nepal</Link>
+                <Link href="/google-partner-in-nepal">
+                  Google Partner in Nepal
+                </Link>
               </li>
             </ul>
           </aticle>

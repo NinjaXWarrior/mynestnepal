@@ -2,7 +2,6 @@ import { poppinsfont } from "@/components/font/poppins";
 import MenuItem from "@/components/reusables/header/MenuItem";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
 
 function MobileNav({ ref, children, isActive, handleClick }) {
@@ -666,6 +665,21 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                     >
                       <Image
                         src={"/images/header/ltsc.svg"}
+                        width={32}
+                        height={32}
+                        alt="Google Workspace"
+                      />
+                    </MenuItem>
+                  </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      menuName="Microsoft Copilot"
+                      menuDesc="AI assistant for faster, smarter work in Microsoft 365."
+                      href="/microsoft-copilot-in-nepal"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src={"/images/optimized/copilot/copilotplan.png"}
                         width={32}
                         height={32}
                         alt="Google Workspace"

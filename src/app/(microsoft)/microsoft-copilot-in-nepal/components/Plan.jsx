@@ -121,14 +121,14 @@ const Plan = () => {
                   <span className="text-[72px] leading-none">{plan.price}</span>
                   {/* <sup className="text-3xl leading-10">.{plan.price}</sup> */}
                   <span className="text-lg leading-8 text-[#18181F]/60">
-                    /month
+                    /year
                   </span>
                   <div
                     className={
                       "text-base leading-6 text-[#494949]/80 " + dmsansfont
                     }
                   >
-                    Billed annually.
+                    Exclusive of taxes.
                   </div>
                 </div>
               </div>

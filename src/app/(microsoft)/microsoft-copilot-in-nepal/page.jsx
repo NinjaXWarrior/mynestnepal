@@ -27,7 +27,7 @@ export const metadata = {
   description:
     "Empower your organization with Microsoft Copilot in Nepal. Enhance productivity, streamline development, and collaborate smarter with Nest Nepal. Get it today!",
   alternates: {
-    canonical: "copilot/",
+    canonical: "microsoft-copilot-in-nepal/",
   },
 
   openGraph: {
@@ -36,7 +36,7 @@ export const metadata = {
       "Empower your organization with Microsoft Copilot in Nepal. Enhance productivity, streamline development, and collaborate smarter with Nest Nepal. Get it today!",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
-    url: "copilot/",
+    url: "microsoft-copilot-in-nepal/",
   },
 };
 
