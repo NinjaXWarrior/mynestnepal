@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Boost Efficiency and Customer Engagement with Zoho CRM"
-        image="/images/zohocrm/leftright.png"
+        image="/images/optimized/zohocrm/leftright.png"
         alt="Optimized Hosting"
         des="Zoho CRM enables smooth business operations and strong customer relations. Key features of this robust tool include task automation, interaction tracking, and lead management. At Nest Nepal, we provide Zoho CRM, customized by our developers to perform at its best for your business."
         buttonName="WhatsApp Now"
@@ -32,7 +32,7 @@ function optimize() {
       />
       <RightLeft
         title="Powerful Tools for Smarter Business Management"
-        image="/images/zohocrm/rightleft.png"
+        image="/images/optimized/zohocrm/rightleft.png"
         alt="Powerful Tools for Smarter Business Management"
         des="With Zoho CRM features, managing customer data, tracking interactions, and analyzing performance becomes easier. From customizable dashboards to real-time analytics, Zoho CRM gives you the power to make smarter decisions and increase customer satisfaction."
         buttonName="WhatsApp Now"

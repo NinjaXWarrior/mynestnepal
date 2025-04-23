@@ -12,7 +12,7 @@ import TrustedBy from '@/components/home/TrustedBy'
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: " The Best CRM Solution for Businesses in Nepal | Zoho Partner",
+  title: "Advanced CRM in Nepal | Nest Nepal - Certified Zoho Partner",
   keywords:
     "crm in nepal, nest nepal crm, nest nepal zoho support, crm esewa com np, crm for business in nepal, zoho crm, bigin zoho, crm software, crm business, crm automation, crm dashboard, crm partners, crm platform, crm products, crm marketing, crm support, crm software company, online crm, crm for startups, crm price, ecommerce crm, b2b crm, crm and sales, crm billing software, crm business solutions, retail crm, collaborative crm, zoho crm administrator, zoho crm login, zoho crm pricing, zoho crm support, bigin crm, zoho bigin pricing, zoho authorized partners, zoho consulting partner, customer relationship management system, customer complaint management system, lead management system features​, marketing automation workflow​, workflow automation platform, business process management system, crm software for small business, crm for retail stores, saas sales crm, sales pipeline crm, sales management crm, local zoho support in nepal, zoho partner kathmandu",
   description:
@@ -22,7 +22,7 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "The Best CRM Solution for Businesses in Nepal | Zoho Partner",
+    title: "Advanced CRM in Nepal | Nest Nepal - Certified Zoho Partner",
     description:
       " Accelerate your business growth with CRM in Nepal using Zoho CRM & Bigin. Nest Nepal delivers expert CRM solutions tailored to your sales, marketing & support.",
     images:

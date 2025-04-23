@@ -11,6 +11,7 @@ import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
 import TrustedBy from "@/components/home/TrustedBy";
 import RecentBlogs from "@/components/home/RecentBlogs";
+import Functionality from "./components/Functionality"
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -43,6 +44,7 @@ export default async function page() {
       <Hero />
       <TrustedBy />
       <Plans />
+      <Functionality />
       <CustomizedSolution />
       <Workspace />
       <RecentBlogs />

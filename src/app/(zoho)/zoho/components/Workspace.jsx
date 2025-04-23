@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Seamless Collaboration with Zoho Meetings"
-        image="/images/zoho/leftright.png"
+        image="/images/optimized/zoho/leftright.png"
         alt="Optimized Hosting"
         des="Zoho Meetings is an ideal platform for bridging communication and collaboration gaps. It enhances efficiency by offering a rich set of tools to connect users, colleagues, clients, and teams, boosting productivity and ensuring smooth operations."
         buttonName="WhatsApp Now"
@@ -33,7 +33,7 @@ function optimize() {
       />
       <RightLeft
         title="Unleash the Power of Zoho Connect"
-        image="/images/zoho/rightleft.png"
+        image="/images/optimized/zoho/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="Zoho Connect is a team collaboration platform that helps keep teams engaged and productive. It combines messaging, task management, and file sharing into one unified space, streamlining communication and collaboration."
         buttonName="WhatsApp Now"

@@ -3,10 +3,10 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
 import { Check, Tablet } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
 import "./Plan.css";
-import Link from "next/link";
 
 const Plan = () => {
   const [plan, setPlan] = useState({
@@ -37,7 +37,7 @@ const Plan = () => {
   }, []);
 
   return (
-    <div className="container py-12 xl:h-[100vh]" id="plans">
+    <div className="container py-12 xl:h-[90vh] 2xl:h-[100vh]" id="plans">
       <div className="bg-[#E3E4FF] rounded-xl xl:h-[60vh] w-full">
         <div className="pt-12 pb-20">
           <h2

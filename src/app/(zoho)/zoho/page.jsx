@@ -13,6 +13,7 @@ import Testimonials from "@/components/home/Testimonials";
 import TrustedBy from "@/components/home/TrustedBy";
 import RecentBlogs from "@/components/home/RecentBlogs";
 import Hero from "./components/Hero";
+import Functionality from "./components/Functionality";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,7 +46,8 @@ export default async function page() {
       <Hero />
       <TrustedBy />
       <Plans />
-      <Testimonials />
+      <Functionality />
+      {/* <Testimonials /> */}
       <CustomizedSolution />
       <Workspaces />
       <RecentBlogs />

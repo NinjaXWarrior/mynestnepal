@@ -1,0 +1,188 @@
+import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
+import Image from "next/image";
+import React from "react";
+
+const Functionality = () => {
+  return (
+    <div className="container py-12">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="flex flex-col justify-between bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+          <div className="flex justify-center items-center pt-6">
+            <span
+              className={
+                "text-center px-4 py-1 bg-[#F35D50] rounded-full font-[700] text-base leading-8 text-white " +
+                poppinsfont
+              }
+            >
+              Cross-Device Accessibility
+            </span>
+          </div>
+          <div className="flex justify-center items-center py-6">
+            <Image
+              src="/images/optimized/zoho/grid1.png"
+              height={251}
+              width={340}
+              alt=""
+            />
+          </div>
+          <p
+            className={
+              "font-[300] text-base text-[#393939] text-center py-6 px-4 " +
+              dmsansfont
+            }
+          >
+            Work from desktop, mobile, or tablet with a seamless experience.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div className="flex flex-col justify-between bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+            <div className="flex justify-center items-center pt-6">
+              <span
+                className={
+                  "text-center px-4 py-1 bg-[#41A536] rounded-full font-[700] text-base leading-8 text-white " +
+                  poppinsfont
+                }
+              >
+                Advanced Security
+              </span>
+            </div>
+            <div className="flex justify-center items-center py-10">
+              <Image
+                src="/images/optimized/zoho/grid2.png"
+                height={159}
+                width={266}
+                alt=""
+              />
+            </div>
+            <p
+              className={
+                "font-[300] text-base text-[#393939] text-center py-6 px-4 " +
+                dmsansfont
+              }
+            >
+              Enterprise-grade security with role-based access and encryption.
+            </p>
+          </div>
+          <div className="flex flex-col justify-between bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+            <div className="flex justify-center items-center pt-6">
+              <span
+                className={
+                  "text-center px-4 py-1 bg-[#4799EC] rounded-full font-[700] text-base leading-8 text-white " +
+                  poppinsfont
+                }
+              >
+                Seamless Team Collaboration
+              </span>
+            </div>
+            <div className="flex justify-center items-end py-6">
+              <Image
+                src="/images/optimized/zoho/grid3.png"
+                height={182}
+                width={282}
+                alt=""
+              />
+            </div>
+            <p
+              className={
+                "font-[300] text-base text-[#393939] text-center py-6 px-4 " +
+                dmsansfont
+              }
+            >
+              Real-time co-editing and task management for smooth workflow.
+            </p>
+          </div>
+        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div className="flex flex-col justify-between bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+            <div className="flex justify-center items-center pt-6">
+              <span
+                className={
+                  "text-center px-4 py-1 bg-[#E8B66C] rounded-full font-[700] text-base leading-8 text-white " +
+                  poppinsfont
+                }
+              >
+                Online Document Collboration
+              </span>
+            </div>
+            <div className="flex justify-center items-center py-6">
+              <Image
+                src="/images/optimized/zoho/grid4.png"
+                height={233}
+                width={281}
+                alt=""
+              />
+            </div>
+            <p
+              className={
+                "font-[300] text-base text-[#393939] text-center py-6 px-4 " +
+                dmsansfont
+              }
+            >
+              Create, edit, and share files seamlessly with the Zoho ecosystem.
+            </p>
+          </div>
+          <div className="flex flex-col justify-between bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+            <div className="flex justify-center items-center pt-6">
+              <span
+                className={
+                  "text-center px-4 py-1 bg-[#4799EC] rounded-full font-[700] text-base leading-8 text-white " +
+                  poppinsfont
+                }
+              >
+                Cloud Storage & Management
+              </span>
+            </div>
+            <div className="flex justify-center items-center py-6">
+              <Image
+                src="/images/optimized/zoho/grid5.png"
+                height={233}
+                width={283}
+                alt=""
+              />
+            </div>
+            <p
+              className={
+                "font-[300] text-base text-[#393939] text-center py-6 px-4 " +
+                dmsansfont
+              }
+            >
+              Store and manage business files securely with Zoho WorkDrive.
+            </p>
+          </div>
+        </div>
+        <div className="flex flex-col justify-between bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+          <div className="flex justify-center items-center pt-6">
+            <span
+              className={
+                "text-center px-4 py-1 bg-[#41A536] rounded-full font-[700] text-base leading-8 text-white " +
+                poppinsfont
+              }
+            >
+              Integrated Communication
+            </span>
+          </div>
+          <div className="flex justify-center items-center py-6">
+            <Image
+              src="/images/optimized/zoho/grid6.png"
+              height={240}
+              width={579}
+              alt=""
+            />
+          </div>
+          <p
+            className={
+              "font-[300] text-base text-[#393939] text-center py-6 px-4 max-w-[560px] mx-auto " +
+              dmsansfont
+            }
+          >
+            Secure business email with Zoho Mail, plus chat and video calls via
+            Zoho Cliq & Zoho Meeting.
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Functionality;
