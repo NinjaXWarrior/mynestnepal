@@ -1,21 +1,18 @@
 "use client";
 
-import React from "react";
-import { useState } from "react";
+import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
-import whmcsData from "../../../../../data/whmcs.json";
-import { useMemo } from "react";
-import "./NewHero.css";
+import EachPlans from "@/components/reusables/universal/EachPlans";
+import onWheelSlider from "@/lib/plansScroll";
+import { cn } from "@/lib/utils";
+import { Check } from "lucide-react";
+import { useMemo, useRef, useState } from "react";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick-theme.css";
 import "slick-carousel/slick/slick.css";
 import styled from "styled-components";
-import { useRef } from "react";
-import onWheelSlider from "@/lib/plansScroll";
-import EachPlans from "@/components/reusables/universal/EachPlans";
-import { Check } from "lucide-react";
-import { cn } from "@/lib/utils";
-import { dmsansfont } from "@/components/font/dmsans";
+import whmcsData from "../../../../../data/whmcs.json";
+import "./NewHero.css";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -259,7 +256,8 @@ function HostingPlans() {
               id="plans"
             >
               Choose your{" "}
-              <span className="text-gradient">International VPS</span> plan !
+              <span className="int-vps-text-gradient">International VPS</span>{" "}
+              plan !
             </h2>
             <div
               class={
@@ -644,7 +642,7 @@ function HostingPlans() {
                     ))}
                   </EachPlans>
                   <EachPlans
-                  featured={true}
+                    featured={true}
                     productTitle="8C / 16G"
                     productMoto="Affordable web hosting for individuals and small businesses."
                     price={updatedPrices["vps-8c-16g-ap-amd"].annually}

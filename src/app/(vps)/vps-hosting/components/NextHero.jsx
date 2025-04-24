@@ -24,19 +24,22 @@ function NextHero() {
         <div className="grid xl:grid-cols-2 relative">
           <div className="flex flex-col justify-center">
             <div>
-              <p className={"pb-5 font-[600] leading-4 text-sm " + poppinsfont}>
-                <span className="bg-gradient-to-r from-[#D3E1FF] to-[#EEEFFFE5] text-[#577DC5] px-3 py-2 rounded-sm">
-                  <span className=" ">International VPS</span>
-                </span>
-              </p>
-
+              <div
+                className={
+                  "mb-5 font-medium leading-4 text-xs bg-gradient-to-r from-[#D3E1FF] to-[#EEEFFFE5] text-[#577DC5] px-3 py-2 rounded-md w-fit " +
+                  poppinsfont
+                }
+              >
+                International VPS Hosting in Nepal
+              </div>
               <h1
                 className={
-                  "font-[700] text-3xl md:text-4xl leading-[44px] md:leading-[50px] lg:max-w-[500px] " +
+                  "font-[700] text-3xl md:text-4xl leading-[44px] md:leading-[50px] lg:max-w-xl " +
                   montserratfont
                 }
               >
-                Reliable And Secure International VPS Hosting With Nest Nepal
+                Grow Digitally in the Global Sphere with our VPS Hosting
+                Solutions.
               </h1>
 
               <p
@@ -45,8 +48,10 @@ function NextHero() {
                   dmsansfont
                 }
               >
-                Unlock your business potential with Azure: build, deploy, scale,
-                and integrate seamlessly for global performance.
+                Set the stage for your digital excellence and growth with
+                International VPS. Experience unrivaled performance,
+                scalability, and security with Nest Nepal’s scalable and
+                affordable VPS hosting solutions.
               </p>
 
               <div className="flex mt-6 gap-6">
@@ -76,12 +81,12 @@ function NextHero() {
               </div>
             </div>
           </div>
-          <div className="xl:flex hidden bg-[url('/images/vps/earth.png')] bg-cover h-[500px]  ">
+          <div className="xl:flex hidden bg-[url('/images/optimized/international-vps/earth.png')] bg-cover h-[500px]  ">
             <div className="grid grid-cols-2  items-center justify-center h-full w-full">
               <div className=" relative  flex flex-col items-center justify-center  ">
                 <div className="absolute bottom-0  flex items-end justify-center w-full h-full">
                   <Image
-                    src="/images/vps/vpshero.png"
+                    src="/images/optimized/international-vps/vpshero.png"
                     alt="hero girl"
                     className=" "
                     width={650}
@@ -91,7 +96,7 @@ function NextHero() {
                 <div className=" bg-gradient-to-b from-[#DDE5FC] to-[#CEDFFF] h-[350px] w-[230px] rounded-3xl   ">
                   <div className="flex justify-start items-start h-full w-full ">
                     <Image
-                      src="/images/vps/vpsbg.png"
+                      src="/images/optimized/international-vps/vpsbg.png"
                       alt="background"
                       className="object-contain "
                       width={230}
@@ -103,7 +108,7 @@ function NextHero() {
               <div className="grid grid-rows-2 gap-4 flex-col items-center justify-start">
                 <div className="bg-[#E4ECFF] flex flex-col items-center justify-center rounded-3xl my-2 ">
                   <Image
-                    src="/images/vps/unleash.png"
+                    src="/images/optimized/international-vps/unleash.png"
                     alt="hero girl"
                     className="object-contain drop-shadow-xl"
                     height={90}
@@ -111,29 +116,29 @@ function NextHero() {
                   />
                   <div className="text-[#5871A6] px-6">
                     <h1 className={"text-2xl font-bold mt-2 " + poppinsfont}>
-                      Unleashed
+                      Scalability
                     </h1>
                     <p
                       className={
                         "text-base my-2 font-[500] max-w-60 " + dmsansfont
                       }
                     >
-                      Check Plans like this and that and like this and yeah.
+                      Scalable Plans Fit For Your Business.
                     </p>
                   </div>
                 </div>
                 <div className=" bg-[#E4ECFF] rounded-3xl">
-                  <div className="p-6  text-[#667FB5]">
+                  <div className="p-6 text-[#667FB5]">
                     <h1 className={"text-2xl font-bold " + poppinsfont}>
-                      Reminder
+                      Configuration
                     </h1>
                     <p className={"text-base font-[500] mt-1  " + dmsansfont}>
-                      Check Plans like this and that.
+                      Check Plans Based On Your Needs.
                     </p>
                   </div>
                   <div className="flex items-end justify-end h-full w-full">
                     <Image
-                      src="/images/vps/reminder.png"
+                      src="/images/optimized/international-vps/reminder.png"
                       alt="hero girl"
                       className="object-cover"
                       height={150}

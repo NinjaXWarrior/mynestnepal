@@ -24,7 +24,7 @@ function NextHero() {
         <div className="grid xl:grid-cols-2 relative">
           <div className="flex flex-col justify-center">
             <div>
-              <p className={"pb-5 font-[600] leading-4 text-sm " + poppinsfont}>
+              <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
                 <span className="bg-[#BED5FF] text-[#345EF0] px-3 py-2 rounded-sm">
                   <span className=" ">Nepal VPS</span>
                 </span>
@@ -32,11 +32,11 @@ function NextHero() {
 
               <h1
                 className={
-                  "font-[700] text-3xl md:text-4xl leading-[44px] md:leading-[50px] lg:max-w-[500px] " +
+                  "font-[700] text-3xl md:text-4xl leading-[44px] md:leading-[50px] lg:max-w-xl " +
                   montserratfont
                 }
               >
-                Reliable And Secure International VPS Hosting With Nest Nepal
+                All the Features & Resources of VPS - Here in Nepal
               </h1>
 
               <p
@@ -45,8 +45,9 @@ function NextHero() {
                   dmsansfont
                 }
               >
-                Unlock your business potential with Azure: build, deploy, scale,
-                and integrate seamlessly for global performance.
+                Elevate your website’s performance with Nest Nepal’s fast,
+                secure, and scalable VPS hosting solutions. Engineered to
+                elevate businesses and websites of Nepal.
               </p>
 
               <div className="flex mt-6 gap-6">
@@ -88,9 +89,9 @@ function NextHero() {
             </div>
             <div
               className="absolute right-6 top-[310px] shadow-[0px_15px_21px_0px_rgba(255,255,255,0.25)] 
-  hidden xl:flex items-center gap-8  z-[1]"
+  hidden xl:flex items-center gap-8  z-[1] "
             >
-              <div className="bg-[#FFFFFF99] shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs border-[1px] border-white ">
+              <div className="bg-[#FFFFFF]/60 shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs border-[1px] border-white backdrop-blur-[16px]">
                 <p
                   className={" font-[700] text-lg text-[#3D4979] " + dmsansfont}
                 >

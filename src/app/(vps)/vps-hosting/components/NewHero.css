@@ -1,5 +1,5 @@
-.text-gradient {
-  background: linear-gradient(to right, #1F43ED, #4969FF);
+.int-vps-text-gradient {
+  background: linear-gradient(90deg, #70A0FC 0%, #8EB1F1 100%);
   background-clip: text; /* Standard property */
   -webkit-background-clip: text; /* Vendor-prefixed for WebKit-based browsers */
   -webkit-text-fill-color: transparent;

@@ -17,6 +17,7 @@ import Testimonials from "@/components/home/Testimonials";
 import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import CompanyStats from "@/components/home/CompanyStats";
+import Functionality from "./components/Functionality";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,10 +50,11 @@ function page() {
       <Hero />
       <Star />
       <HostingPlans />
+      <Functionality />
       <Testimonials />
       <CustomizedSolution />
       <Comparison />
-      <Plan />
+      {/* <Plan /> */}
       <TheNestStandard />
       <Workspace />
       <Guarantee />

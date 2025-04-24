@@ -26,9 +26,9 @@ function NextHero() {
         <div className="grid xl:grid-cols-2 relative ">
           <div className="container flex flex-col justify-center ">
             <div className="">
-              <p className={"pb-5 font-[600] leading-4 text-sm " + poppinsfont}>
+              <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
                 <span className="bg-[linear-gradient(90deg,_rgba(39,74,240,0.2)_0%,_rgba(161,128,243,0.2)_100%)] px-3 py-2 rounded-sm">
-                  <span className="te-gradient ">Windows VPS</span>
+                  <span className="te-gradient ">Windows VPS in Nepal</span>
                 </span>
               </p>
 
@@ -38,7 +38,7 @@ function NextHero() {
                   montserratfont
                 }
               >
-                Reliable and secure International VPS Hosting with Nest Nepal
+                Windows VPS Hosting in Nepal - Power. Control. Performance.
               </h1>
 
               <p
@@ -47,8 +47,10 @@ function NextHero() {
                   dmsansfont
                 }
               >
-                Unlock your business potential with Azure: build, deploy, scale,
-                and integrate seamlessly for global performance.
+                Whether you're running enterprise apps, remote desktops, or
+                custom Windows environments, Nest Nepal gives you the control
+                you need and the performance you deserve with our Windows VPS
+                Hosting.
               </p>
 
               <div className="flex mt-6 gap-6">
@@ -108,7 +110,7 @@ function NextHero() {
               <Image
                 width={620}
                 height={800}
-                src="/images/windows/nexthero.png"
+                src="/images/optimized/window-vps/herogirl.png"
                 alt="hero girl"
                 className="object-contain"
               />

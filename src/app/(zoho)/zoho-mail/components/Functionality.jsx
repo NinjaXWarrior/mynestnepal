@@ -8,7 +8,7 @@ const page = () => {
     <div className="container py-12">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="grid grid-rows-2 gap-6">
-          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
             <div className="flex flex-col sm:flex-row gap-6 p-4">
               <Image
                 src="/images/optimized/zohomail/grid1.png"
@@ -35,7 +35,7 @@ const page = () => {
               </div>
             </div>
           </div>
-          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
             <div className="flex flex-col sm:flex-row gap-6 p-4">
               <Image
                 src="/images/optimized/zohomail/gridd2.png"
@@ -63,7 +63,7 @@ const page = () => {
             </div>
           </div>
         </div>
-        <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+        <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
           <div className="flex flex-col justify-center items-start sm:items-center p-6">
             <Image
               src="/images/optimized/zohomail/grid3.png"
@@ -94,7 +94,7 @@ const page = () => {
         </div>
 
         <div className="">
-          <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+          <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
             <div className="flex flex-col justify-center items-start sm:items-center p-6">
               <Image
                 src="/images/optimized/zohomail/grid4.png"
@@ -126,7 +126,7 @@ const page = () => {
         </div>
 
         <div className="grid grid-rows-2 gap-6">
-          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
             <div className="flex flex-col sm:flex-row gap-6 p-4">
               <Image
                 src="/images/optimized/zohomail/grid5.png"
@@ -153,7 +153,7 @@ const page = () => {
               </div>
             </div>
           </div>
-          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
+          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
             <div className="flex flex-col sm:flex-row gap-6 p-4">
               <Image
                 src="/images/optimized/zohomail/grid6.png"
