@@ -86,7 +86,7 @@ const FirstSuggestion = () => {
 
                 <Link
                   href="/g-suite"
-                  className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px]`}
+                  className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px] hover:scale-[1.03] transition-all duration-300 ease-in-out`}
                 >
                   Buy Google Workspace
                 </Link>
@@ -114,7 +114,7 @@ const FirstSuggestion = () => {
                   </div>
                   <Link
                     href="/microsoft-office-365"
-                    className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px] w-fit`}
+                    className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px] w-fit hover:scale-[1.03] transition-all duration-300 ease-in-out`}
                   >
                     Buy Microsoft Office 365
                   </Link>
@@ -142,7 +142,7 @@ const FirstSuggestion = () => {
                   </div>
                   <Link
                     href="/zoho-crm"
-                    className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px] w-fit`}
+                    className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px] w-fit hover:scale-[1.03] transition-all duration-300 ease-in-out`}
                   >
                     Buy Zoho CRM
                   </Link>

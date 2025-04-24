@@ -14,6 +14,7 @@ import Workspaces from "./components/Workspace";
 import TrustedBy from "@/components/home/TrustedBy";
 import Testimonials from "@/components/home/Testimonials";
 import RecentBlogs from "@/components/home/RecentBlogs";
+import WorkspacePlan from "./components/WorkspacePlan";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -46,7 +47,8 @@ export default async function page() {
       <NewHero />
       <TrustedBy />
       <Plans />
-      <Testimonials />
+      {/* <Testimonials /> */}
+      <WorkspacePlan />
       <CustomizedSolution />
       <Comparison />
       <Workspaces />

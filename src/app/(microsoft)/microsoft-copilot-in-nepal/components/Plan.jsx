@@ -55,7 +55,7 @@ const Plan = () => {
             Presence
           </p>
         </div>
-        <div className="bg-[#E3E4FF] min-h-[30vh] h-[30vh] rounded-b-xl absolute -bottom-64 w-full">
+        <div className="bg-[#E3E4FF] min-h-[30vh] h-[30vh] rounded-b-xl absolute -bottom-56 w-full">
         </div>
       </div>
       <div className="md:px-8 relative bg-transparent">

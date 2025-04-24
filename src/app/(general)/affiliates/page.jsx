@@ -11,6 +11,7 @@ import Footer from '@/components/layout/footer'
 import Testimonials from '@/components/home/Testimonials'
 import SEOSchema from './components/SEOSchema'
 import Workspace from './components/Workspace'
+import Why from '@/components/reusables/Why'
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,6 +48,7 @@ const page = () => {
         {/* <Started />
         <Program /> */}
         <Testimonials />
+        <Why />
         <FAQ />
         <Footer />
     </div>

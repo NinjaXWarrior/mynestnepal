@@ -1,6 +1,7 @@
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
+import Link from "next/link";
 
 const Specific = () => {
   return (
@@ -51,10 +52,14 @@ const Specific = () => {
                   }
                 >
                   For any questions about our affiliate program, please email:{" "}
-                  <span className="text-[#1818B3] underline">
-                    press@nestnepal.com
-                  </span>
-                   
+                  <Link
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@nestnepal.com.np"
+                    target="_blank"
+                  >
+                    <span className="text-[#1818B3] underline">
+                      contact@nestnepal.com.np
+                    </span>
+                  </Link>
                 </p>
               </div>
             </div>
@@ -79,9 +84,14 @@ const Specific = () => {
                   If you’re a member of the press or have media related question
                   <br />
                   please email:{" "}
-                  <span className="text-[#1818B3] underline">
-                    press@nestnepal.com
-                  </span>
+                  <Link
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@nestnepal.com.np"
+                    target="_blank"
+                  >
+                    <span className="text-[#1818B3] underline">
+                      contact@nestnepal.com.np
+                    </span>
+                  </Link>
                    
                 </p>
               </div>
@@ -116,9 +126,14 @@ const Specific = () => {
                   </span>
                   . For all other legal questions <br />
                   email:{" "}
-                  <span className="text-[#1818B3] underline">
-                    legal@nestnepal.com
-                  </span>
+                  <Link
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@nestnepal.com.np"
+                    target="_blank"
+                  >
+                    <span className="text-[#1818B3] underline">
+                      contact@nestnepal.com.np
+                    </span>
+                  </Link>
                 </p>
               </div>
               <div className="hidden lg:flex col-span-5 items-center justify-center">
