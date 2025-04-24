@@ -40,7 +40,7 @@ const OfficePlan = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 " +
+                    "font-[300] text-base leading-[130%] text-[#393939] pt-2 " +
                     dmsansfont
                   }
                 >
@@ -64,7 +64,7 @@ const OfficePlan = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 " +
+                    "font-[300] text-base leading-[130%] text-[#393939] pt-2 " +
                     dmsansfont
                   }
                 >
@@ -95,7 +95,7 @@ const OfficePlan = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    "font-[300] text-base leading-[130%] text-[#393939] pt-2 pb-8 " +
                     dmsansfont
                   }
                 >
@@ -120,7 +120,7 @@ const OfficePlan = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
+                    "font-[300] text-base leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
                     dmsansfont
                   }
                 >

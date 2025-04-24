@@ -28,7 +28,7 @@ const WorkspacePlan = () => {
               <p className={"font-medium text-xl py-3 "+ poppinsfont}>
                 Smart Calendars & Scheduling
               </p>
-              <p className={"font-light text-lg text-[#393939] max-w-xl "+ dmsansfont}>
+              <p className={"font-light text-base text-[#393939] max-w-xl "+ dmsansfont}>
                 Coordinate meetings with smart calendar suggestions, room
                 availability, and team event syncing.
               </p>
@@ -45,7 +45,7 @@ const WorkspacePlan = () => {
               <p className={"font-medium text-xl py-4 "+ poppinsfont}>
                 Enterprise-Grade Compliance
               </p>
-              <p className={"font-light text-lg text-[#393939] max-w-xl "+ dmsansfont}>
+              <p className={"font-light text-base text-[#393939] max-w-xl "+ dmsansfont}>
                 Compliant with GDPR, ISO/IEC 27001, HIPAA, and more to
                 prioritize data privacy.
               </p>
@@ -65,7 +65,7 @@ const WorkspacePlan = () => {
               <p className={"font-medium text-xl py-4 "+ poppinsfont}>
                 Flexible Plans for Any Business Size
               </p>
-              <p className={"font-light text-lg text-[#393939] max-w-xl "+ dmsansfont}>
+              <p className={"font-light text-base text-[#393939] max-w-xl "+ dmsansfont}>
                 From startups to enterprises, choose the right plan tailored to
                 your storage, security, and collaboration needs.
               </p>
@@ -82,7 +82,7 @@ const WorkspacePlan = () => {
               <p className={"font-medium text-xl py-4 "+ poppinsfont}>
                 Built-in Security & Admin Controls
               </p>
-              <p className={"font-light text-lg text-[#393939] max-w-xl "+ dmsansfont}>
+              <p className={"font-light text-base text-[#393939] max-w-xl "+ dmsansfont}>
                 Advanced admin panel to manage users, permissions, 2FA, data
                 loss prevention, and more.
               </p>

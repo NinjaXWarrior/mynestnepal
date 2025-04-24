@@ -42,7 +42,7 @@ const ContactPlan = () => {
                   onClick={() => {
                     window?.$chatwoot.toggle();
                   }}
-                  className=" font-[600] text-base leading-5 text-center bg-black text-white px-10 sm:px-14 py-3 rounded-lg hover:scale-[1.03] transition-all duration-300 ease-in-out "
+                  className="font-[600] text-base leading-5 text-center bg-black text-white px-10 sm:px-14 py-3 rounded-lg hover:scale-[1.03] transition-all duration-300 ease-in-out "
                 >
                   Chat Now
                 </button>
@@ -101,7 +101,7 @@ const ContactPlan = () => {
                 Our Team is Ready to Assist You - Dial Our Number for Instant
                 Support and Solutions.
               </p>
-              <div className="mt-3">
+              <div className="flex mt-3">
                 <Link
                   href={"tel:+977-981-511-1199"}
                   className={

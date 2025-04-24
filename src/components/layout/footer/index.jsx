@@ -19,9 +19,9 @@ function Footer() {
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/about">About Us</Link>
               </li>
-              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
+              {/* <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/support">Support</Link>
-              </li>
+              </li> */}
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/career">Careers</Link>
               </li>

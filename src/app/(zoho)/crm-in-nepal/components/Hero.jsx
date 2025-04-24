@@ -1,17 +1,17 @@
-"use client"
+"use client";
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Modal from "@/components/reusables/Modal";
 import { ChevronRight, MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import Modal from "@/components/reusables/Modal";
 
 import { useState } from "react";
 
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
-    const [activeTab, setActiveTab] = useState("crm-in-nepal");
+  const [activeTab, setActiveTab] = useState("crm-in-nepal");
   return (
     <>
       <Modal
@@ -24,22 +24,21 @@ const Hero = () => {
         <div className="h-full w-full ">
           <div className="grid grid-cols-1 xl:grid-cols-2 h-full w-full justify-center">
             <div className="flex flex-col justify-evenly">
-              <div className="flex flex-col gap-6 max-w-lg py-12 xl:pt-0 ">
+              <div className="flex flex-col gap-6 max-w-2xl py-12 xl:pt-0 ">
                 <h1
                   className={
-                    "text-4xl lg:text-5xl font-[800] text-[#0B0D0F] " +
+                    "font-[700] lg:text-[45px] md:text-[50px] sm:text-[45px] text-[32px] lg:leading-[48px] text-[#0B0D0F] " +
                     montserratfont
                   }
                 >
-                  All-in-One Platform for CRM in Nepal
+                  CRM In Nepal - Automate Your Business Operations Easily
                 </h1>
                 <p
-                  className={
-                    "text-lg  text-[#404040] font-[400]  " + dmsansfont
-                  }
+                  className={"text-lg  text-[#404040] font-[400] " + dmsansfont}
                 >
-                  Convert more, build lasting relationships, and simplify your
-                  sales resiliently using the best CRM from Zoho, here in Nepal
+                  Transform the way your business operates with Nest Nepal.
+                  Convert more leads, build lasting customer relationships, and
+                  simplify your sales using the best CRMs here in Nepal.
                 </p>
                 <div
                   className={
