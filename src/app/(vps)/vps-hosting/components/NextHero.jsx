@@ -91,7 +91,7 @@ function NextHero() {
                 <div className=" flex gap-2">
                   <p className="text-[35px] font-[600] tracking-wide">15k+</p>
                   <p className="text-sm font-[500] flex items-center justify-center  max-w-40">
-                    Customer satisfied happy & fulfilled
+                    Customer Satisfied happy & fulfilled
                   </p>
                 </div>
               </div>

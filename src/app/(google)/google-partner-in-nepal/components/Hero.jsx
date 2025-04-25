@@ -2,14 +2,75 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import Modal from "@/components/reusables/Modal";
+import gsap from "gsap";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("google-partner");
+
+    const topImageRef = useRef(null);
+    const bottomImageRef = useRef(null);
+    const leftImageRef = useRef(null);
+    const rightImageRef = useRef(null);
+    const toprightRef = useRef(null);
+
+    useEffect(() => {
+      gsap.to(topImageRef.current, {
+        y: -20,
+        rotation: -10,
+        duration: 2,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut",
+      });
+
+      gsap.to(bottomImageRef.current, {
+        y: 20,
+        rotation: 10,
+        duration: 2,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut",
+        delay: 0.5,
+      });
+
+      gsap.to(toprightRef.current, {
+        y: 20,
+        // rotation: -10,
+        duration: 2,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut",
+        delay: 0.5,
+      });
+
+      gsap.to(leftImageRef.current, {
+        x: -20,
+        y: 20,
+        rotation: 10,
+        duration: 2,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut",
+        delay: 0.3,
+      });
+
+      gsap.to(rightImageRef.current, {
+        // x: 20,
+        y: -20,
+        // rotation: -10,
+        duration: 2,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut",
+        delay: 0.7,
+      });
+    }, []);
+
   return (
     <>
       <Modal
@@ -20,7 +81,7 @@ const Hero = () => {
       />
       <div className="relative py-12">
         <div className="hidden 2xl:flex">
-          <div className="absolute left-[25%] top-8">
+          <div className="absolute left-[25%] top-8" ref={topImageRef}>
             <Image
               src="/images/google-partner/circle.png"
               width={200}
@@ -28,7 +89,7 @@ const Hero = () => {
               alt="circle"
             />
           </div>
-          <div className="absolute left-0 top-8">
+          <div className="absolute left-0 top-8" ref={leftImageRef}>
             <Image
               src="/images/google-partner/zigzag.png"
               width={64}
@@ -36,7 +97,7 @@ const Hero = () => {
               alt="b"
             />
           </div>
-          <div className="absolute left-0 bottom-8">
+          <div className="absolute left-0 bottom-8" ref={rightImageRef}>
             <Image
               src="/images/google-partner/square.png"
               width={110}
@@ -44,7 +105,7 @@ const Hero = () => {
               alt="c"
             />
           </div>
-          <div className="absolute bottom-8 left-[25%]">
+          <div className="absolute bottom-8 left-[25%]" ref={bottomImageRef}>
             <Image
               src="/images/google-partner/triangle.png"
               width={73}
@@ -52,7 +113,7 @@ const Hero = () => {
               alt="d"
             />
           </div>
-          <div className="absolute top-0 right-0">
+          <div className="absolute top-0 right-0" ref={toprightRef}>
             <Image
               src="/images/google-partner/green.png"
               width={200}
@@ -63,27 +124,27 @@ const Hero = () => {
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-2 container z-[2] relative">
           <div className="flex flex-col justify-center">
-              <div>
-                <p
-                  className={
-                    " font-[800] text-4xl lg:text-[50px] lg:leading-[52px] text-[#0B0D0F] pb-6 " +
-                    montserratfont
-                  }
-                >
-                  Migrate, Secure & Scale with Nest Nepal
-                </p>
-                <p
-                  className={
-                    "font-[400] text-lg leading-7 text-[#404040] max-w-[520px] pb-6 " +
-                    dmsansfont
-                  }
-                >
-                  We are your trusted Google Cloud Partner in Nepal, dedicated
-                  to helping businesses. Whether it’s setting up Google
-                  Workspace, managing cloud hosting, or guiding your GCP
-                  journey, we make it simple and reliable.
-                </p>
-              </div>
+            <div>
+              <p
+                className={
+                  " font-[800] text-4xl lg:text-[50px] lg:leading-[52px] text-[#0B0D0F] pb-6 " +
+                  montserratfont
+                }
+              >
+                Migrate, Secure & Scale with Nest Nepal
+              </p>
+              <p
+                className={
+                  "font-[400] text-lg leading-7 text-[#404040] max-w-[520px] pb-6 " +
+                  dmsansfont
+                }
+              >
+                We are your trusted Google Cloud Partner in Nepal, dedicated to
+                helping businesses. Whether it’s setting up Google Workspace,
+                managing cloud hosting, or guiding your GCP journey, we make it
+                simple and reliable.
+              </p>
+            </div>
             <div
               className={
                 "flex flex-col sm:flex-row text-center gap-4 font-[600] text-base " +

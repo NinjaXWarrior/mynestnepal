@@ -25,11 +25,14 @@ function NextHero() {
         <div className="grid xl:grid-cols-2 relative">
           <div className="flex flex-col justify-center">
             <div className="">
-              <p className={"mb-5 font-[600] leading-4 text-xs " + poppinsfont}>
-                <span className="bg-[linear-gradient(90deg,_rgba(39,74,240,0.2)_0%,_rgba(161,128,243,0.2)_100%)] px-3 py-2 rounded-md">
+              <div
+                className={
+                  "mb-5 font-[600] leading-4 text-xs bg-[linear-gradient(90deg,_rgba(39,74,240,0.2)_0%,_rgba(161,128,243,0.2)_100%)] px-3 py-2 rounded-md w-fit " +
+                  poppinsfont
+                }
+              >
                   <span className="te-gradient">Windows VPS in Nepal</span>
-                </span>
-              </p>
+              </div>
               <h1
                 className={
                   "font-[700] text-3xl md:text-4xl leading-[44px] md:leading-[50px] lg:max-w-[500px] " +
@@ -88,7 +91,7 @@ function NextHero() {
                 <div className=" flex gap-2">
                   <p className="text-[35px] font-[600] tracking-wide">15k+</p>
                   <p className="text-sm font-[500] flex items-center justify-center  max-w-40">
-                    Customer satisfied happy & fulfilled
+                    Customer Satisfied happy & fulfilled
                   </p>
                 </div>
               </div>
