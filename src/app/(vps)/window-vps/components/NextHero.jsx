@@ -8,11 +8,10 @@ import { MoveUpRight, Phone } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import './NextHero.css'
+import "./NextHero.css";
 function NextHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("vps");
-
 
   return (
     <>
@@ -22,23 +21,22 @@ function NextHero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className=" my-3 bg-[linear-gradient(110.14deg,_rgba(226,233,255,0.7)_-7.35%,_rgba(255,245,255,0.7)_29.11%,_rgba(226,233,255,0.7)_94.09%)] z-[1]">
-        <div className="grid xl:grid-cols-2 relative ">
-          <div className="container flex flex-col justify-center ">
+      <div className="my-3 container">
+        <div className="grid xl:grid-cols-2 relative">
+          <div className="flex flex-col justify-center">
             <div className="">
-              <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
-                <span className="bg-[linear-gradient(90deg,_rgba(39,74,240,0.2)_0%,_rgba(161,128,243,0.2)_100%)] px-3 py-2 rounded-sm">
-                  <span className="te-gradient ">Windows VPS in Nepal</span>
+              <p className={"mb-5 font-[600] leading-4 text-xs " + poppinsfont}>
+                <span className="bg-[linear-gradient(90deg,_rgba(39,74,240,0.2)_0%,_rgba(161,128,243,0.2)_100%)] px-3 py-2 rounded-md">
+                  <span className="te-gradient">Windows VPS in Nepal</span>
                 </span>
               </p>
-
               <h1
                 className={
                   "font-[700] text-3xl md:text-4xl leading-[44px] md:leading-[50px] lg:max-w-[500px] " +
                   montserratfont
                 }
               >
-                Windows VPS Hosting in Nepal - Power. Control. Performance.
+                Windows VPS in Nepal - Built for Speed, Control, and Scale
               </h1>
 
               <p
@@ -49,8 +47,8 @@ function NextHero() {
               >
                 Whether you're running enterprise apps, remote desktops, or
                 custom Windows environments, Nest Nepal gives you the control
-                you need and the performance you deserve with our Windows VPS
-                Hosting.
+                you need and the performance you deserve with our Windows VPS,
+                based in Nepal.
               </p>
 
               <div className="flex mt-6 gap-6">
@@ -79,25 +77,24 @@ function NextHero() {
                 </div>
               </div>
             </div>
-            <div className={" mt-10 " + dmsansfont}>
-              <div className=" flex-wrap md:flex gap-16 text-[#444444]">
-                <div className=" flex gap-2">
+            <div className={"mt-10 " + dmsansfont}>
+              <div className="flex-wrap md:flex gap-16 text-[#444444]">
+                <div className="flex gap-2">
                   <p className="text-[35px] font-[600] tracking-wide">10k+</p>
-                  <p className="text-sm font-[500] flex items-center  justify-center max-w-32 ">
-                    Websites Hosted Lorem Ipsum
-                    <br />
+                  <p className="text-sm font-[500] flex items-center  justify-center max-w-44">
+                    Websites Hosted <br></br>for scalable businesses
                   </p>
                 </div>
                 <div className=" flex gap-2">
                   <p className="text-[35px] font-[600] tracking-wide">15k+</p>
-                  <p className="text-sm font-[500] flex items-center justify-center  max-w-32">
-                    Customer satisfied Lorem Ipsum
+                  <p className="text-sm font-[500] flex items-center justify-center  max-w-40">
+                    Customer satisfied happy & fulfilled
                   </p>
                 </div>
               </div>
             </div>
           </div>
-          <div className="relative  bg-[rgb(109,139,255,0.4)] ">
+          <div className="relative bg-[rgb(109,139,255,0.4)] rounded-2xl">
             <div className="xl:flex hidden absolute top-4 -left-12 ">
               <Image
                 width={99}
@@ -116,7 +113,7 @@ function NextHero() {
               />
             </div>
             <div
-              className="absolute left-28 bottom-2 shadow-[0px_15px_21px_0px_rgba(255,255,255,0.25)] backdrop-blur-[16px] 
+              className="absolute left-28 bottom-2 shadow-[0px_15px_21px_0px_rgba(255,255,255,0.25)] backdrop-blur-[16px]
   hidden xl:flex items-center gap-8  z-[1]"
             >
               <div className="bg-[#FFFFFF99] shadow-md rounded-2xl p-3 flex flex-col items-center text-center max-w-xs border-[1px] border-white ">

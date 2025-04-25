@@ -30,7 +30,7 @@ function NextHero() {
                   poppinsfont
                 }
               >
-                International VPS Hosting in Nepal
+                International VPS In Nepal
               </div>
               <h1
                 className={
@@ -38,8 +38,8 @@ function NextHero() {
                   montserratfont
                 }
               >
-                Grow Digitally in the Global Sphere with our VPS Hosting
-                Solutions.
+                Power Your Digital Growth with International VPS Hosting in
+                Nepal
               </h1>
 
               <p
@@ -77,6 +77,22 @@ function NextHero() {
                       <MoveUpRight size={14} />
                     </span>
                   </button>
+                </div>
+              </div>
+            </div>
+            <div className={"mt-10 " + dmsansfont}>
+              <div className="flex-wrap md:flex gap-16 text-[#444444]">
+                <div className="flex gap-2">
+                  <p className="text-[35px] font-[600] tracking-wide">10k+</p>
+                  <p className="text-sm font-[500] flex items-center  justify-center max-w-44">
+                    Websites Hosted <br></br>for scalable businesses
+                  </p>
+                </div>
+                <div className=" flex gap-2">
+                  <p className="text-[35px] font-[600] tracking-wide">15k+</p>
+                  <p className="text-sm font-[500] flex items-center justify-center  max-w-40">
+                    Customer satisfied happy & fulfilled
+                  </p>
                 </div>
               </div>
             </div>

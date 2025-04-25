@@ -10,7 +10,7 @@ import Link from "next/link";
 import { useState } from "react";
 function NextHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("zoho-crm");
+  const [activeTab, setActiveTab] = useState("nepal-vps");
 
   return (
     <>
@@ -24,11 +24,14 @@ function NextHero() {
         <div className="grid xl:grid-cols-2 relative">
           <div className="flex flex-col justify-center">
             <div>
-              <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
-                <span className="bg-[#BED5FF] text-[#345EF0] px-3 py-2 rounded-sm">
-                  <span className=" ">Nepal VPS</span>
-                </span>
-              </p>
+              <div
+                className={
+                  "mb-5 font-[600] leading-4 text-xs bg-[#BED5FF] text-[#345EF0] px-3 py-2 rounded-md w-fit " +
+                  poppinsfont
+                }
+              >
+                Nepal Based VPS
+              </div>
 
               <h1
                 className={
@@ -36,7 +39,7 @@ function NextHero() {
                   montserratfont
                 }
               >
-                All the Features & Resources of VPS - Here in Nepal
+                Reliable VPS Solutions - Optimized for Nepal’s Digital Ecosystem
               </h1>
 
               <p
@@ -46,7 +49,7 @@ function NextHero() {
                 }
               >
                 Elevate your website’s performance with Nest Nepal’s fast,
-                secure, and scalable VPS hosting solutions. Engineered to
+                secure, and scalable local VPS hosting solutions. Engineered to
                 elevate businesses and websites of Nepal.
               </p>
 
@@ -73,6 +76,22 @@ function NextHero() {
                       <MoveUpRight size={14} />
                     </span>
                   </button>
+                </div>
+              </div>
+            </div>
+            <div className={"mt-10 " + dmsansfont}>
+              <div className="flex-wrap md:flex gap-16 text-[#444444]">
+                <div className="flex gap-2">
+                  <p className="text-[35px] font-[600] tracking-wide">10k+</p>
+                  <p className="text-sm font-[500] flex items-center  justify-center max-w-44">
+                    Websites Hosted <br></br>for scalable businesses
+                  </p>
+                </div>
+                <div className=" flex gap-2">
+                  <p className="text-[35px] font-[600] tracking-wide">15k+</p>
+                  <p className="text-sm font-[500] flex items-center justify-center  max-w-40">
+                    Customer satisfied happy & fulfilled
+                  </p>
                 </div>
               </div>
             </div>
