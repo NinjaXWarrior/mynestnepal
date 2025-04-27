@@ -8,25 +8,25 @@ const KickStart = () => {
   return (
     <div className="relative my-12">
       <div className="container">
-        <div className="flex flex-col items-center justify-center gap-8">
+        <div className="flex flex-col items-center justify-center gap-5 pb-12">
           <p
             className={
-              "font-[700] text-3xl lg:text-4xl lg:leading-[50px] text-[#242424] text-center max-w-[706px] " +
+              "font-[700] text-3xl lg:text-4xl lg:leading-[50px] text-[#242424] text-center max-w-3xl " +
               montserratfont
             }
           >
-            Kick-start your generative AI experience
+            Supercharge your Workflow with AI
           </p>
           <p
             className={
-              "font-[400] text-base text-center leading-[22px] text-[#393939] pb-4 " +
+              "font-[400] text-base text-center leading-[22px] text-[#393939] " +
               poppinsfont
             }
           >
             Get all these features & more with our Microsoft Copilot plan
           </p>
         </div>
-        <div className="grid gap-8 mt-8">
+        <div className="grid gap-8">
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-8 ">
             <div className="col-span-6 flex flex-col justify-between rounded-xl bg-white">
               <div className="p-6">
@@ -84,7 +84,7 @@ const KickStart = () => {
             </div>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-6">
-            <div className="col-span-4 flex flex-col justify-between rounded-b-xl bg-white">
+            <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white">
               <div className="p-6">
                 <p className={"font-[500] text-xl text-black " + poppinsfont}>
                   Cloud-powered & Secure Development{" "}
@@ -108,7 +108,7 @@ const KickStart = () => {
                   className="max-h-[400px] rounded-b-2xl"
                 />
               </div>
-            </div>{" "}
+            </div>
             <div className="col-span-6 flex flex-col justify-between rounded-xl bg-white">
               <div className="p-6">
                 <p className={"font-[500] text-xl text-black " + poppinsfont}>

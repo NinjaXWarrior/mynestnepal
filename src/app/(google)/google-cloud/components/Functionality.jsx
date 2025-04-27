@@ -8,11 +8,19 @@ const ZohoBenefits = () => {
     <div className="container py-12">
       <div
         className={
-          "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
-        <h1>Benefits of Google Cloud Console</h1>
+        <h1>Why Choose Google Cloud Console?</h1>
+        <p
+          className={
+            "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +
+            poppinsfont
+          }
+        >
+          Experience these features with our Google Cloud Console Services
+        </p>
       </div>
       <div className="grid gap-6 grid-cols-1 lg:grid-rows-2 lg:grid-cols-1">
         <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
@@ -22,7 +30,7 @@ const ZohoBenefits = () => {
                 src="/images/optimized/google-cloud-console/grid1.png"
                 height={217}
                 width={333}
-                alt=""
+                alt="image1"
               />
             </div>
             <div className="p-6 flex flex-col justify-end gap-2">
@@ -51,7 +59,7 @@ const ZohoBenefits = () => {
                 src="/images/optimized/google-cloud-console/grid2.png"
                 height={320}
                 width={600}
-                alt=""
+                alt="image2"
               />
             </div>
             <div className="p-6 flex flex-col justify-end gap-2">
@@ -80,7 +88,7 @@ const ZohoBenefits = () => {
                 src="/images/optimized/google-cloud-console/grid3.png"
                 height={230}
                 width={566}
-                alt=""
+                alt="image3"
               />
             </div>
             <div className="p-6 flex flex-col justify-end gap-2">
@@ -111,7 +119,8 @@ const ZohoBenefits = () => {
                 src="/images/optimized/google-cloud-console/grid4.png"
                 height={302}
                 width={770}
-                alt=""
+                alt="image3"
+                className="rounded-2xl"
               />
             </div>
             <div className="p-6 flex flex-col justify-end gap-2">
@@ -135,12 +144,13 @@ const ZohoBenefits = () => {
           </div>
 
           <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border-[1px] border-[#F5F5F5]">
-            <div className="flex justify-center md:justify-end items-center rounded-t-2xl">
+            <div className="flex justify-center md:justify-end items-center rounded-2xl">
               <Image
                 src="/images/optimized/google-cloud-console/grid5.png"
                 height={253}
                 width={854}
-                alt=""
+                alt="image5"
+                className="rounded-2xl"
               />
             </div>
             <div className="p-6 flex flex-col justify-end gap-2">

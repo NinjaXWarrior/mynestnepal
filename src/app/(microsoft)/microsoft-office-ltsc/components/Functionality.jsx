@@ -7,26 +7,25 @@ const Functionality = () => {
   return (
     <div className="relative my-12">
       <div className="container">
-        <div className="flex flex-col items-center justify-center gap-4">
+        <div className="flex flex-col items-center justify-center gap-5 pb-12">
           <p
             className={
-              "font-[700] text-3xl lg:text-4xl lg:leading-[50px] text-[#242424] text-center max-w-[706px] " +
+              "font-[700] text-3xl lg:text-4xl lg:leading-[50px] text-[#242424] text-center max-w-4xl " +
               montserratfont
             }
           >
-            All <span className="text-[#4565FD]">LTSC 2024</span> plans consist
-            of
+            Why Choose Our Office LTSC plan?
           </p>
           <p
             className={
-              "font-[400] text-base text-center leading-[22px] text-[#393939] pb-4 " +
+              "font-[400] text-base text-center leading-[22px] text-[#393939] " +
               poppinsfont
             }
           >
             Enjoy the following features with our Microsoft LTSC plans.
           </p>
         </div>
-        <div className="grid gap-8 mt-8">
+        <div className="grid gap-8">
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-8 ">
             <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
               <div className="p-6">
