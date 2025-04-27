@@ -105,7 +105,7 @@ const KickStart = () => {
                   alt="grid3"
                   width={1000}
                   height={1000}
-                  className="max-h-[400px] rounded-b-xl overflow-hidden"
+                  className="max-h-[400px] rounded-b-2xl"
                 />
               </div>
             </div>{" "}

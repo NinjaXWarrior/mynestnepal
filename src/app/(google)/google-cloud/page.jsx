@@ -12,6 +12,7 @@ import Star from "@/components/reusables/Star";
 import Testimonials from "@/components/home/Testimonials";
 import Why from "@/components/reusables/Why";
 import Plan from "./components/Plan";
+import Functionality from "./components/Functionality";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -44,7 +45,8 @@ export default async function page() {
       <NewHero />
       <Star />
       <WhatIsGCP />
-      <Plan />
+      <Functionality />
+      {/* <Plan /> */}
       <Workspaces />
       <GCPFeatures />
       <Testimonials />
