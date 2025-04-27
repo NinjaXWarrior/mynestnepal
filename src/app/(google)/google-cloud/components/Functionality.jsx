@@ -3,7 +3,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 
-const ZohoBenefits = () => {
+const Functionality = () => {
   return (
     <div className="container py-12">
       <div
@@ -178,4 +178,4 @@ const ZohoBenefits = () => {
   );
 };
 
-export default ZohoBenefits;
+export default Functionality;

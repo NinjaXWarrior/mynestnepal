@@ -15,6 +15,7 @@ import TheNestStandard from "./components/TheNestStandard";
 import Why from "./components/Why";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import Functionality from "./components/Functionality";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -52,7 +53,8 @@ function page() {
         <CustomizedSolution />
       </div>
       <Testimonials />
-      <Plan />
+      {/* <Plan /> */}
+      <Functionality />
       <TheNestStandard />
       <ImageCards />
       <BiginBenefits />
