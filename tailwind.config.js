@@ -94,7 +94,7 @@ module.exports = {
         "loop-scroll": "loop-scroll 200s linear infinite",
       },
       boxShadow: {
-        'custom-card': '0px 32px 80px 0px #00000014',
+        'custom-card': '0px 4px 10px 0px #00000014',
       }
     },
   },

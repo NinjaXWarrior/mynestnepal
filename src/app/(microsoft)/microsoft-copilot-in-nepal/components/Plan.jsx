@@ -42,7 +42,7 @@ const Plan = () => {
         <div className="pt-12 pb-20">
           <h2
             className={
-              "font-semibold text-3xl sm:text-4xl lg:text-[42px] leading-[52px] text-[#12141D] text-center pb-4 " +
+              "font-semibold text-3xl sm:text-4xl lg:text-[42px] leading-[52px] text-[#12141D] text-center pb-4 px-2 " +
               poppinsfont
             }
           >
@@ -55,18 +55,18 @@ const Plan = () => {
             Presence
           </p>
         </div>
-        <div className="bg-[#E3E4FF] min-h-[30vh] h-[30vh] rounded-b-xl absolute -bottom-56 w-full">
-        </div>
+        <div className="bg-[#E3E4FF] min-h-[30vh] h-[30vh] rounded-b-xl absolute -bottom-56 w-full"></div>
       </div>
       <div className="md:px-8 relative bg-transparent">
         <div className="relative w-full rounded-xl gradient-border shadow-md mx-auto bg-transparent">
           <div
             className={
-              "absolute -top-8 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#F39E98] via-[#AC8EE8] to-[#7A93C5] text-white px-4 md:px-8 lg:px-24 py-2 md:py-3 lg:py-4 rounded-full shadow-md font-semibold text-base lg:text-[22px] text-center min-w-[200px] " +
+              "absolute -top-6 md:-top-8 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#F39E98] via-[#AC8EE8] to-[#7A93C5] text-white px-4 md:px-8 lg:px-24 py-2 md:py-3 lg:py-4 rounded-full shadow-md font-semibold text-base lg:text-[22px] text-center min-w-[200px] " +
               poppinsfont
             }
           >
-            Best Starter Plan – Try Now!
+            <span className="hidden lg:block">Best Starter Plan – Try Now!</span>
+            <span className="block lg:hidden ">Best Starter Plan</span>
           </div>
           <div className="p-8 pt-16 grid grid-cols-1 lg:grid-cols-2 lg:divide-x-[1.36px] divide-[#EAECF7]">
             <div className="flex flex-col justify-between gap-4 ">
@@ -126,7 +126,6 @@ const Plan = () => {
                 <span className="text-4xl md:text-6xl lg:text-[72px] leading-none">
                   {plan.price}
                 </span>
-                {/* <sup className="text-3xl leading-10">.{plan.price}</sup> */}
                 <span className="text-lg leading-8 text-[#18181F]/60">
                   /year
                 </span>
@@ -168,14 +167,6 @@ const Plan = () => {
                 >
                   Buy Now
                 </Link>
-                {/* <button
-                    className={
-                      "hover:scale-[1.03] transition-all ease-in-out duration-300 font-semibold text-[14.5px] underline text-[#464FEB] " +
-                      dmsansfont
-                    }
-                  >
-                    Buy Now
-                  </button> */}
               </div>
             </div>
           </div>

@@ -11,7 +11,7 @@ const KickStart = () => {
         <div className="flex flex-col items-center justify-center gap-4">
           <p
             className={
-              "font-[700] text-4xl leading-[50px] text-[#242424] text-center max-w-[706px] " +
+              "font-[700] text-3xl lg:text-4xl lg:leading-[50px] text-[#242424] text-center max-w-[706px] " +
               montserratfont
             }
           >

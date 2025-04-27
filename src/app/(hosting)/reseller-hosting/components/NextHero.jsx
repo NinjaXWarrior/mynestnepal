@@ -79,7 +79,7 @@ function NextHero() {
                 </div>
               </div>
             </div>
-            <div className={" mt-6 " + dmsansfont}>
+            {/* <div className={" mt-6 " + dmsansfont}>
               <div className=" flex-wrap md:flex gap-16 text-[#547DE2]">
                 <div className=" flex">
                   <p className="text-[35px] font-[600] tracking-wide">10k+</p>
@@ -92,6 +92,22 @@ function NextHero() {
                   <p className="text-[35px] font-[600] tracking-wide">15k+</p>
                   <p className="text-sm font-[500] flex items-center justify-center">
                     Customer satisfied
+                  </p>
+                </div>
+              </div>
+            </div> */}
+            <div className={"mt-10 " + dmsansfont}>
+              <div className="flex-wrap md:flex gap-16 text-[#547DE2]">
+                <div className="flex gap-2">
+                  <p className="text-[35px] font-[600] tracking-wide">10k+</p>
+                  <p className="text-sm font-[500] flex items-center  justify-center max-w-44">
+                    Websites Hosted <br></br>for scalable businesses
+                  </p>
+                </div>
+                <div className=" flex gap-2">
+                  <p className="text-[35px] font-[600] tracking-wide">15k+</p>
+                  <p className="text-sm font-[500] flex items-center justify-center  max-w-40">
+                    Customer Satisfied happy & fulfilled
                   </p>
                 </div>
               </div>

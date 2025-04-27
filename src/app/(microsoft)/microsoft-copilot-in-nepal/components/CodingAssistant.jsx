@@ -25,14 +25,15 @@ const CodingAssistant = () => {
               <Image
                 src="/images/optimized/copilot/copilotplan.png"
                 alt="Copilot"
-                width={98}
-                height={98}
+                width={92}
+                height={92}
+                className="max-w-[75px] md:max-w-[92px]"
               />
             </div>
             <div className="text-center mb-2">
               <p
                 className={
-                  "font-[700]  text-3xl md:text-4xl lg:text-[40px] leading-[120%] text-white max-w-[735px] mx-auto pt-10 " +
+                  "font-[700] text-2xl sm:text-3xl md:text-4xl lg:text-[40px] leading-[120%] text-white max-w-[735px] mx-auto pt-10 " +
                   montserratfont
                 }
               >
@@ -40,7 +41,7 @@ const CodingAssistant = () => {
               </p>
               <p
                 className={
-                  "font-[400] text-xl leading-[130%] text-white max-w-[925px] mx-auto py-6 " +
+                  "font-[400] text-base lg:text-xl lg:!leading-[130%] text-white max-w-[925px] mx-auto py-6 " +
                   dmsansfont
                 }
               >
