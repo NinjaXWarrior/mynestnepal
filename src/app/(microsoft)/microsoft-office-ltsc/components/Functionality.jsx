@@ -1,0 +1,139 @@
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
+import Image from "next/image";
+
+const Functionality = () => {
+  return (
+    <div className="relative my-12">
+      <div className="container">
+        <div className="flex flex-col items-center justify-center gap-4">
+          <p
+            className={
+              "font-[700] text-3xl lg:text-4xl lg:leading-[50px] text-[#242424] text-center max-w-[706px] " +
+              montserratfont
+            }
+          >
+            All <span className="text-[#4565FD]">LTSC 2024</span> plans consist
+            of
+          </p>
+          <p
+            className={
+              "font-[400] text-base text-center leading-[22px] text-[#393939] pb-4 " +
+              poppinsfont
+            }
+          >
+            Enjoy the following features with our Microsoft LTSC plans.
+          </p>
+        </div>
+        <div className="grid gap-8 mt-8">
+          <div className="grid grid-cols-1 lg:grid-cols-10 gap-8 ">
+            <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
+              <div className="p-6">
+                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                  One-Time Purchase
+                </p>
+                <p
+                  className={
+                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    dmsansfont
+                  }
+                >
+                  Pay once and use forever without any additional subscriptions
+                </p>
+              </div>
+              <div className="max-h-[400px]">
+                <Image
+                  src="/images/optimized/microsoft-ltsc/grid1.png"
+                  alt="grid1"
+                  width={1000}
+                  height={400}
+                  className="object-cover max-h-[400px] rounded-b-xl"
+                />
+              </div>
+            </div>
+            <div className="col-span-6 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
+              <div className="p-6">
+                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                  Classic Office Applications
+                </p>
+                <p
+                  className={
+                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    dmsansfont
+                  }
+                >
+                  Consists of all the essential Office Applications, including
+                  Word, Excel, and more.
+                </p>
+              </div>
+              <div className=" max-h-[400px] rounded-xl flex justify-center">
+                <Image
+                  src="/images/optimized/microsoft-ltsc/grid2.png"
+                  alt="grid2"
+                  width={1100}
+                  height={1200}
+                  className="object-cover max-h-[400px] rounded-b-xl"
+                />
+              </div>
+            </div>
+          </div>
+          <div className="grid grid-cols-1 lg:grid-cols-10 gap-8">
+            <div className="col-span-6 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
+              <div className="p-6">
+                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                  Offline Functionality
+                </p>
+                <p
+                  className={
+                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
+                    dmsansfont
+                  }
+                >
+                  Perfect for businesses to use in disconnected and restricted
+                  environments.
+                </p>
+              </div>
+              <div className="max-h-[400px]">
+                <Image
+                  src="/images/optimized/microsoft-ltsc/grid3.png"
+                  alt="grid3"
+                  width={1000}
+                  height={1000}
+                  className="object-cover rounded-b-xl max-h-[400px]"
+                />
+              </div>
+            </div>
+            <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
+              <div className="p-6">
+                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                  Enhanced Security
+                </p>
+                <p
+                  className={
+                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    dmsansfont
+                  }
+                >
+                  Ensures protection against cyber threats and vulnerabilities
+                  with enterprise-grade security.
+                </p>
+              </div>
+              <div className="max-h-[400px] flex items-end justify-end rounded-xl">
+                <Image
+                  src="/images/optimized/microsoft-ltsc/grid4.png"
+                  alt="grid4"
+                  width={1000}
+                  height={2500}
+                  className="object-cover rounded-b-xl max-h-[400px]"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Functionality;

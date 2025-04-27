@@ -8,7 +8,7 @@ const KickStart = () => {
   return (
     <div className="relative my-12">
       <div className="container">
-        <div className="flex flex-col items-center justify-center gap-4">
+        <div className="flex flex-col items-center justify-center gap-8">
           <p
             className={
               "font-[700] text-3xl lg:text-4xl lg:leading-[50px] text-[#242424] text-center max-w-[706px] " +
@@ -26,8 +26,8 @@ const KickStart = () => {
             Get all these features & more with our Microsoft Copilot plan
           </p>
         </div>
-        <div className="grid grid-rows-1 lg:grid-rows-2 gap-4 mt-8">
-          <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 ">
+        <div className="grid gap-8 mt-8">
+          <div className="grid grid-cols-1 lg:grid-cols-10 gap-8 ">
             <div className="col-span-6 flex flex-col justify-between rounded-xl bg-white">
               <div className="p-6">
                 <p className={"font-[500] text-xl text-black " + poppinsfont}>
@@ -43,13 +43,13 @@ const KickStart = () => {
                   multiple languages like Python, and many more.
                 </p>
               </div>
-              <div>
+              <div className="max-h-[400px]">
                 <Image
                   src="/images/optimized/copilot/grid1.png"
                   alt="grid1"
                   width={1000}
                   height={1000}
-                  className="w-full h-full object-cover rounded-xl"
+                  className="max-h-[400px] object-cover rounded-b-xl"
                 />
               </div>
               <div className="absolute top-0 left-0 h-[878px] w-[878px] lg:min-h-[500px] lg:min-w-[500px] -z-[1] hidden xl:block bg-[radial-gradient(circle,_rgba(233,_150,_226,_0.4)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"></div>
@@ -59,7 +59,7 @@ const KickStart = () => {
               <div className="absolute bottom-0 right-0 h-[878px] w-[878px] lg:min-h-[500px] lg:min-w-[500px] -z-[1] hidden xl:block bg-[radial-gradient(circle,_rgba(212,214,255,_1)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"></div>
             </div>
             <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white">
-              <div className="p-4">
+              <div className="p-6">
                 <p className={"font-[500] text-xl text-black " + poppinsfont}>
                   Smarter Debugging and Code Optimization{" "}
                 </p>
@@ -72,19 +72,19 @@ const KickStart = () => {
                   Detect bugs automatically and perform automatic tests.
                 </p>
               </div>
-              <div className="bg-[linear-gradient(300.73deg,_#FFEEF1_0%,_#E7DEFF_100%)] rounded-xl flex justify-center">
+              <div className="bg-[linear-gradient(300.73deg,_#FFEEF1_0%,_#E7DEFF_100%)] rounded-b-xl flex justify-center max-h-[400px]">
                 <Image
                   src="/images/optimized/copilot/gridof2.png"
                   alt="grid2"
                   width={440}
                   height={500}
-                  className="object-cover rounded-xl"
+                  className="object-cover max-h-[400px] rounded-b-xl"
                 />
               </div>
             </div>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-6">
-            <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white">
+            <div className="col-span-4 flex flex-col justify-between rounded-b-xl bg-white">
               <div className="p-6">
                 <p className={"font-[500] text-xl text-black " + poppinsfont}>
                   Cloud-powered & Secure Development{" "}
@@ -99,13 +99,13 @@ const KickStart = () => {
                   Role-based Access Control.{" "}
                 </p>
               </div>
-              <div>
+              <div className="max-h-[400px]">
                 <Image
                   src="/images/optimized/copilot/azuregrid3.png"
                   alt="grid3"
                   width={1000}
                   height={1000}
-                  className="w-full h-full object-cover rounded-xl"
+                  className="max-h-[400px] rounded-b-xl overflow-hidden"
                 />
               </div>
             </div>{" "}
@@ -124,13 +124,13 @@ const KickStart = () => {
                   including English-to-code translation.{" "}
                 </p>
               </div>
-              <div className="bg-[linear-gradient(237.09deg,_#9FE4FF_0%,_#E9AEFC_95.06%)] flex items-end justify-end rounded-xl">
+              <div className="bg-[linear-gradient(237.09deg,_#9FE4FF_0%,_#E9AEFC_95.06%)] max-h-[400px] flex items-end justify-end rounded-b-xl">
                 <Image
                   src="/images/optimized/copilot/robothand.png"
                   alt="grid4"
                   width={600}
                   height={250}
-                  className="object-cover rounded-lg overflow-hidden"
+                  className="max-h-[400px] rounded-b-xl"
                 />
               </div>
             </div>{" "}
