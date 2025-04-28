@@ -13,7 +13,7 @@ import Why from "@/components/reusables/Why";
 import TrustedBy from "@/components/home/TrustedBy";
 import Hero from "./components/Hero";
 import Functionality from "./components/Functionality";
-import AWSProduct from "./components/AwsProduct";
+import AWSProduct from "./components/AWSProduct";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
