@@ -38,7 +38,7 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end items-center text-center">
               <p
                 className={
-                  "font-[600] text-lg lg:text-[22px] text-[#0E0E0E] leading-6 " +
+                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
                   poppinsfont
                 }
               >
@@ -68,7 +68,7 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end items-center text-center">
               <p
                 className={
-                  "font-[600] text-lg lg:text-[22px] text-[#0E0E0E] leading-6 " +
+                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
                   poppinsfont
                 }
               >
@@ -98,7 +98,7 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end items-center text-center">
               <p
                 className={
-                  "font-[600] text-lg lg:text-[22px] text-[#0E0E0E] leading-6 " +
+                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
                   poppinsfont
                 }
               >
@@ -119,7 +119,7 @@ const Functionality = () => {
         <div className="bg-[#2CF984] xl:bg-[url('/images/optimized/zoho-bigin/greenbg.png')] bg-cover border-[1px] p-6 sm:p-8 border-[#F5F5F5] rounded-2xl shadow-[0px_15px_21px_3px_#91919114] flex flex-col justify-center items-center">
           <p
             className={
-              "font-[600] text-lg lg:text-[22px] leading-8 text-[#0E0E0E] " +
+              "font-[600] text-lg lg:text-xl leading-8 text-[#0E0E0E] " +
               poppinsfont
             }
           >
@@ -141,7 +141,7 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-center  text-center lg:text-left items-center lg:items-start">
               <p
                 className={
-                  "font-[600] text-lg lg:text-[22px] text-[#0E0E0E] leading-6 " +
+                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
                   poppinsfont
                 }
               >
@@ -178,7 +178,7 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-center text-center lg:text-left items-center lg:items-start">
               <p
                 className={
-                  "font-[600] text-lg lg:text-[22px] text-[#0E0E0E] leading-6 " +
+                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
                   poppinsfont
                 }
               >

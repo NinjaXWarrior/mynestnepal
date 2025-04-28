@@ -27,14 +27,18 @@ const Functionality = () => {
         </div>
         <div className="grid gap-8">
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-8 ">
-            <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
+            <div className="lg:col-span-4 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014] ">
               <div className="p-6">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg lg:text-xl text-black " + poppinsfont
+                  }
+                >
                   One-Time Purchase
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    "font-[300] text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
                     dmsansfont
                   }
                 >
@@ -47,18 +51,22 @@ const Functionality = () => {
                   alt="grid1"
                   width={1000}
                   height={400}
-                  className="object-cover max-h-[400px] rounded-b-xl"
+                  className="object-cover max-h-[400px] rounded-b-xl w-full "
                 />
               </div>
             </div>
-            <div className="col-span-6 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
+            <div className="lg:col-span-6 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
               <div className="p-6">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg lg:text-xl text-black " + poppinsfont
+                  }
+                >
                   Classic Office Applications
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    "font-[300] text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
                     dmsansfont
                   }
                 >
@@ -66,7 +74,7 @@ const Functionality = () => {
                   Word, Excel, and more.
                 </p>
               </div>
-              <div className=" max-h-[400px] rounded-xl flex justify-center">
+              <div className="max-h-[400px] rounded-xl flex justify-center">
                 <Image
                   src="/images/optimized/microsoft-ltsc/grid2.png"
                   alt="grid2"
@@ -78,14 +86,18 @@ const Functionality = () => {
             </div>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-8">
-            <div className="col-span-6 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
+            <div className="lg:col-span-6 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
               <div className="p-6">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg lg:text-xl text-black " + poppinsfont
+                  }
+                >
                   Offline Functionality
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
+                    "font-[300] text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
                     dmsansfont
                   }
                 >
@@ -103,14 +115,18 @@ const Functionality = () => {
                 />
               </div>
             </div>
-            <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
+            <div className="lg:col-span-4 flex flex-col justify-between rounded-xl bg-white shadow-[0px_4px_21px_0px_#00000014]">
               <div className="p-6">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg lg:text-xl text-black " + poppinsfont
+                  }
+                >
                   Enhanced Security
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    "font-[300] text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
                     dmsansfont
                   }
                 >

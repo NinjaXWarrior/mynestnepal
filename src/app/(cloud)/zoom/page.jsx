@@ -13,6 +13,7 @@ import { Suspense } from "react";
 import SEOSchema from "./component/SEOSchema";
 import SEOScript from "./component/SEOScript";
 import RecentBlogs from "@/components/home/RecentBlogs";
+import Functionality from "./component/Functionality";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -46,7 +47,8 @@ function page() {
       <TrustedBy />
       <HostingPlans />
       <Testimonials />
-      <Plan />
+      <Functionality />
+      {/* <Plan /> */}
       <CustomizedSolution />
       <Workspace />
       <RecentBlogs />
