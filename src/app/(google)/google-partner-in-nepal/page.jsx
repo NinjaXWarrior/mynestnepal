@@ -13,6 +13,7 @@ import Workspace from './components/Workspace'
 import EmpowerTeam from './components/EmpowerTeam'
 import WhyGoogle from './components/WhyGoogle'
 import Why from '@/components/reusables/Why'
+import Functionality from './components/Functionality'
 
 
 export const metadata = {
@@ -45,7 +46,8 @@ const page = () => {
         <Services />
         <AccessResources />
         <GoogleCloudServices />
-        <Benefits />
+        <Functionality />
+        {/* <Benefits /> */}
         {/* <OtherServices /> */}
         <WhyGoogle />
         <Workspace />
