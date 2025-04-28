@@ -12,6 +12,8 @@ import Testimonials from "@/components/home/Testimonials";
 import Why from "@/components/reusables/Why";
 import TrustedBy from "@/components/home/TrustedBy";
 import Hero from "./components/Hero";
+import Functionality from "./components/Functionality";
+import AWSProduct from "./components/AwsProduct";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -44,8 +46,10 @@ export default async function page() {
       <Hero />
       <TrustedBy />
       <WhatAreAWS />
-      <Plan />
+      {/* <Plan /> */}
+      <Functionality />
       <Workspace />
+      <AWSProduct />
       <AWSFeatures />
       <Testimonials />
       <Why />

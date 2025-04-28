@@ -82,7 +82,7 @@ const Functionality = () => {
           </div>
         </div>
 
-        <div className="lg:col-span-4 lg:row-span-2 bg-[#F8F4E8] border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_15px_21px_3px_#91919114] flex flex-col  justify-end  text-center lg:text-left">
+        <div className="lg:col-span-4 lg:row-span-2 bg-[#F8F4E8] border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_15px_21px_3px_#91919114] flex flex-col items-center justify-end text-center lg:text-left">
           <div className="h-full relative w-full">
             <Image
               src="/images/optimized/zoom/grid3.png"
@@ -176,7 +176,7 @@ const Functionality = () => {
           </div>
         </div>
 
-        <div className="lg:col-span-6 bg-[#0B123F] lg:bg-[url('/images/optimized/zoom/grid6.png')] border-[1px] border-[#F5F5F5] lg:h-[430px] bg-cover bg-center rounded-2xl shadow-[0px_15px_21px_3px_#91919114] flex flex-col items-center lg:items-start text-center lg:text-left">
+        <div className="lg:col-span-6  lg:bg-[url('/images/optimized/zoom/grid6.png')] lg:h-[430px] bg-cover bg-center rounded-2xl shadow-[0px_15px_21px_3px_#91919114] flex flex-col items-center lg:items-start text-center lg:text-left">
           <div className="flex flex-col items-center lg:items-start justify-center h-full p-6">
             <p
               className={
