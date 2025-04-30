@@ -1,9 +1,9 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import { cn } from "@/lib/utils";
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
 
 function RightLeft(props) {
   return (
@@ -35,15 +35,17 @@ function RightLeft(props) {
             </div>
           )}
         </div>
-        <div class="mt-6 lg:mt-0 lg:ms-10 xl:ms-10 left-text lg:w-[50%] flex flex-col justify-center items-center lg:items-start">
+        <div class="mt-6 lg:mt-0 lg:ms-10 xl:ms-10 left-text lg:w-[50%] flex flex-col justify-center items-start">
           {props.subtitle && (
             <div
-              className={
-                "font-[500] text-[18px] ps-0.5 text-left w-full " + poppinsfont
-              }
-              style={{
-                color: props.subtitleColor ? props.subtitleColor : "#2347EF",
-              }}
+              className={cn(
+                "font-[500] text-[18px] ps-0.5 text-left w-full text-[#2347EF]",
+                poppinsfont,
+                props.subtitleClass
+              )}
+              // style={{
+              //   color: props.subtitleColor ? props.subtitleColor : "#2347EF",
+              // }}
             >
               {props.subtitle}
             </div>
@@ -78,18 +80,20 @@ function RightLeft(props) {
               ))}
             </div>
           )}
-          <div className="flex items-center justify-start w-full">
-            <Link href={props.link}>
-              <button
-                class={
-                  "cta text-black border-black border-2 px-8 py-2 hover:scale-105 text-[15px] rounded-md transition duration-500 flex mt-8 font-[500] items-center justify-center " +
-                  montserratfont
-                }
-              >
-                <span>{props.buttonName}</span>
-              </button>
-            </Link>
-          </div>
+          {props.link && props.buttonName && (
+            <div className="flex items-center justify-start w-full">
+              <Link href={props.link}>
+                <button
+                  class={
+                    "cta text-black border-black border-2 px-8 py-2 hover:scale-105 text-[15px] rounded-md transition duration-500 flex mt-8 font-[500] items-center justify-center " +
+                    montserratfont
+                  }
+                >
+                  <span>{props.buttonName}</span>
+                </button>
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </section>

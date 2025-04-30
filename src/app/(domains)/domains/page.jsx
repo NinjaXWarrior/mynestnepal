@@ -11,6 +11,7 @@ import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import CompanyStats from "@/components/home/CompanyStats";
+import Functionality from "./components/Functionality";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,7 +43,8 @@ export default async function page() {
       <SEOScript />
       <Hero />
       <DomainNames />
-      <DomainRegistration />
+      {/* <DomainRegistration /> */}
+      <Functionality />
       <CustomizedSolution />
       <Workspace />
       <Why />

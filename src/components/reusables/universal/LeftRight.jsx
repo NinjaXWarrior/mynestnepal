@@ -1,9 +1,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
-import { MoveUpRight } from "lucide-react";
-import { ArrowRight } from "lucide-react";
+import { cn } from "@/lib/utils";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -14,16 +12,14 @@ function LeftRight(props) {
       style={props.style ? props.style : null}
     >
       <div class="flex flex-col lg:flex-row justify-around gap-6 items-center w-full">
-        <div class="order-1 md:order-0 left-text lg:w-[50%] flex flex-col justify-center items-center lg:items-start lg:me-10 xl:me-0">
+        <div class="order-1 md:order-0 left-text lg:w-[50%] flex flex-col justify-center items-start lg:me-10 xl:me-0">
           {props.subtitle && (
             <div
-              className={
-                "font-[500] text-[18px] ps-0.5 text-left w-full " +
-                poppinsfont
-              }
-              style={{
-                color: props.subtitleColor ? props.subtitleColor : "#2347EF",
-              }}
+              className={cn(
+                "font-[500] text-[18px] ps-0.5 text-left w-full text-[#2347EF]",
+                poppinsfont,
+                props.subtitleClass
+              )}
             >
               {props.subtitle}
             </div>
@@ -58,18 +54,20 @@ function LeftRight(props) {
               ))}
             </div>
           )}
-          <div className="flex items-center justify-start w-full">
-            <Link href={props.link}>
-              <button
-                class={
-                  "cta text-black border-black border-2 rounded-md px-8 py-2 hover:scale-105 text-[15px] transition duration-500 flex mt-8 font-[500] items-center justify-center " +
-                  montserratfont
-                }
-              >
-                <span>{props.buttonName}</span>
-              </button>
-            </Link>
-          </div>
+          {props.link && props.buttonName && (
+            <div className="flex items-center justify-start w-full">
+              <Link href={props.link}>
+                <button
+                  class={
+                    "cta text-black border-black border-2 rounded-md px-8 py-2 hover:scale-105 text-[15px] transition duration-500 flex mt-8 font-[500] items-center justify-center " +
+                    montserratfont
+                  }
+                >
+                  <span>{props.buttonName}</span>
+                </button>
+              </Link>
+            </div>
+          )}
         </div>
         <div class="order-0 md:order-1 right-image rounded-[2px] relative">
           <Image
