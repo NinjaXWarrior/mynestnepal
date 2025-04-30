@@ -26,7 +26,7 @@ const Functionality = () => {
           Choose the perfect domain name for your business and stand out online!
         </p>
       </div>
-      <div className="grid gap-8 grid-cols-1 lg:grid-rows-2 lg:grid-cols-1">
+      <div className="grid gap-8 grid-cols-1 lg:grid-cols-1">
         <div className="grid gap-8 grid-cols-1 sm:grid-cols-2 xl:grid-cols-3">
           <div className="bg-[#FCFDFD] grid items-end border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008]">
             <div className="flex justify-center items-center">
@@ -119,45 +119,46 @@ const Functionality = () => {
               </p>
             </div>
           </div>
-        </div>
-        <div className="bg-[#FCFDFD] border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008] grid lg:grid-cols-10">
-          <div className="lg:col-span-3 flex flex-col justify-center items-center p-6">
-            <div>
-              <p
-                className={
-                  "font-[600] text-lg lg:text-xl leading-8 text-[#0E0E0E] max-w-[275px] " +
-                  poppinsfont
-                }
-              >
-                Automated Renewal Reminders{" "}
-              </p>
-              <p
-                className={
-                  "font-[300] text-base text-[#393939] max-w-[275px] pt-2 " +
-                  dmsansfont
-                }
-              >
-                Stay in control with automated renewal reminders & never miss a
-                domain renewal.
-              </p>
+          <div className="xl:col-span-3 bg-[#FCFDFD] border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008] grid xl:grid-cols-10">
+            <div className="lg:col-span-3 flex flex-col justify-center items-center p-6">
+              <div>
+                <p
+                  className={
+                    "font-[600] text-lg lg:text-xl leading-8 text-[#0E0E0E] max-w-[275px] " +
+                    poppinsfont
+                  }
+                >
+                  Automated Renewal Reminders{" "}
+                </p>
+                <p
+                  className={
+                    "font-[300] text-base text-[#393939] max-w-[275px] pt-2 " +
+                    dmsansfont
+                  }
+                >
+                  Stay in control with automated renewal reminders & never miss
+                  a domain renewal.
+                </p>
+              </div>
+            </div>
+            <div className="lg:col-span-7 flex flex-col-reverse justify-center items-center">
+              <Image
+                src="/images/optimized/domains/grid14.png"
+                height={477}
+                width={957}
+                alt="image6"
+              />
             </div>
           </div>
-          <div className="lg:col-span-7 flex flex-col-reverse justify-center items-center">
-            <Image
-              src="/images/optimized/domains/grid14.png"
-              height={277}
-              width={757}
-              alt="image6"
-            />
-          </div>
         </div>
+
         <div className="grid gap-8 grid-cols-1 md:grid-cols-2">
           <div className="bg-[#FCFDFD] grid border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008]">
             <div className="flex justify-center items-end rounded-t-2xl">
               <Image
                 src="/images/optimized/domains/grid15.png"
                 height={252}
-                width={427}
+                width={420}
                 alt="image4"
                 className="h-full w-full"
               />
@@ -188,7 +189,7 @@ const Functionality = () => {
               <Image
                 src="/images/optimized/domains/grid16.png"
                 height={336}
-                width={600}
+                width={500}
                 alt="image5"
                 className="h-full w-full rounded-2xl"
               />
