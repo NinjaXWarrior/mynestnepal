@@ -16,6 +16,7 @@ import Guarantee from "@/components/reusables/Guarantee";
 import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
+import Functionality from "./components/Functionality";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -51,7 +52,8 @@ export default async function page() {
       <Testimonials />
       <CustomizedSolution />
       <Comparision />
-      <Plan />
+      {/* <Plan /> */}
+      <Functionality />
       <TheNestStandard />
       <Workspaces />
       <Guarantee />

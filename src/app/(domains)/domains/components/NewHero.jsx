@@ -108,7 +108,7 @@ const NewHero = () => {
           </form>
         </div>
 
-        <div className="hidden lg:flex ">
+        <div className="hidden lg:flex justify-center ">
           <div>
             <Image
               src="/images/optimized/domains/hero.png"
