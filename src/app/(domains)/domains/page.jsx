@@ -3,7 +3,7 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import Workspace from "./components/Workspace";
 import Hero from "./components/Hero";
-import DomainNames from "./components/DomainNames";
+import NewDomainName from "./components/NewDomainName";
 import DomainRegistration from "./components/DomainRegistration";
 
 import Footer from "@/components/layout/footer";
@@ -12,7 +12,7 @@ import Why from "@/components/reusables/Why";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import CompanyStats from "@/components/home/CompanyStats";
 import Functionality from "./components/Functionality";
-
+import NewHero from './components/NewHero'
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -41,8 +41,9 @@ export default async function page() {
       <Header />
       <SEOSchema />
       <SEOScript />
-      <Hero />
-      <DomainNames />
+      <NewHero />
+      {/* <Hero /> */}
+      <NewDomainName />
       {/* <DomainRegistration /> */}
       <Functionality />
       <CustomizedSolution />
