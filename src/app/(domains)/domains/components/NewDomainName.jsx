@@ -28,9 +28,9 @@ const calculateSavings = (original, discounted) => {
 };
 function NewDomainNames() {
   return (
-    <div className="container my-12 ">
+    <div className="container my-12">
       <div className="">
-        <div className="bg-[#F4F5F7] py-12 rounded-2xl sm:px-8 ">
+        <div className="bg-[#F4F5F7] py-12 rounded-2xl sm:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-10 gap-8">
             <div className="lg:col-span-4 flex flex-col lg:px-0 px-4">
               <h1
@@ -86,8 +86,8 @@ function NewDomainNames() {
                     </p>
                   </div>
 
-                  <div className="flex items-center my-2 ">
-                    <span className="font-[700] text-[20px] leading-5 pt-1 ">
+                  <div className="flex items-center my-2">
+                    <span className="font-[700] text-[20px] leading-5 pt-1">
                       &#x930;&#x941;.
                     </span>
                     <p
@@ -117,7 +117,7 @@ function NewDomainNames() {
                   </Link>
                   <p
                     className={
-                      "text-center text-[#707070] font-[500] text-xs leading-6 mt-2  " +
+                      "text-center text-[#707070] font-[500] text-xs leading-6 mt-2 " +
                       dmsansfont
                     }
                   >
@@ -224,7 +224,7 @@ function NewDomainNames() {
                     className="mb-4"
                   />
                 </div>
-                <div className="flex items-center justify-center w-full ">
+                <div className="flex items-center justify-center w-full">
                   <div className="w-full">
                     <div className="flex items-center gap-3">
                       <p
@@ -320,7 +320,7 @@ function NewDomainNames() {
                         montserratfont
                       }
                     >
-                      Save
+                      Save{" "}
                       {calculateSavings(
                         domainPricing.in.original,
                         domainPricing.in.discounted
@@ -360,7 +360,7 @@ function NewDomainNames() {
                   </Link>
                   <p
                     className={
-                      "text-center text-[#707070] font-[500] text-xs leading-6 mt-2  " +
+                      "text-center text-[#707070] font-[500] text-xs leading-6 mt-2 " +
                       dmsansfont
                     }
                   >
@@ -678,7 +678,7 @@ function NewDomainNames() {
                   </Link>
                   <p
                     className={
-                      "text-center text-[#707070] font-[500] text-xs leading-6 mt-2  " +
+                      "text-center text-[#707070] font-[500] text-xs leading-6 mt-2 " +
                       dmsansfont
                     }
                   >
