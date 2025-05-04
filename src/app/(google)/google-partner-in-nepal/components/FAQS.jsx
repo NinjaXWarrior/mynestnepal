@@ -3,11 +3,11 @@ import FAQ from "@/components/reusables/FAQ";
 function FAQS() {
   const menuItem = [
     {
-      question: "What does it mean to be a Google Cloud Partner in Nepal?",
-      answer: `Being a Google Cloud Partner means Nest Nepal is officially recognized by Google to provide expert support, cloud solutions, and consulting services for businesses using Google Cloud products in Nepal.`,
+      question: "What does it mean to be a Google Partner in Nepal?",
+      answer: `Being a Google Partner means Nest Nepal is officially recognized by Google to provide expert support, cloud solutions, and consulting services for businesses using Google Cloud products in Nepal.`,
     },
     {
-      question: "What services do Google Cloud Partners like Nest Nepal offer?",
+      question: "What services do Google Partners like Nest Nepal offer?",
       answer: `We help with Google Cloud Platform (GCP) setup, cloud hosting, Workspace (formerly G Suite) deployment, cloud migration, server management, billing, and ongoing support tailored to your business.`,
     },
     {
@@ -32,7 +32,7 @@ function FAQS() {
     },
     {
       question: "Can I get local support for Google Cloud issues in Nepal?",
-      answer: `Yes. As your local Google Cloud Partner, Nest Nepal provides dedicated support, consultation, and quick troubleshooting to ensure your business runs smoothly in the cloud.`,
+      answer: `Yes. As your Google Partner in Nepal, Nest Nepal provides dedicated support, consultation, and quick troubleshooting to ensure your business runs smoothly in the cloud.`,
     },
     {
       question: "Does Google Cloud offer hosting services for websites?",

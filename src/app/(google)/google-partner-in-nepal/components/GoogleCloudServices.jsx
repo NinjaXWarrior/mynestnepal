@@ -8,37 +8,37 @@ const GoogleCloudServices = () => {
     {
       title: "Effortless Cloud Migration",
       description:
-        "Survey research is a quantitative method research method used for collecting data from a set of panel or respondents.",
+        "Seamlessly transition to Google Cloud with minimal disruption, ensuring data integrity and a smooth transfer of services.",
       image: "/images/google-partner/gp1.png",
     },
     {
       title: "Tailored Cloud Architecture",
       description:
-        "Business finance refers to funds availed by business owners to meet their needs that include commencing a business.",
+        "Customized cloud infrastructures that are aligned with your business goals, ensuring optimal performance, scalability, and security.",
       image: "/images/google-partner/gp2.png",
     },
     {
       title: "Data Insights and Analytics",
       description:
-        "Consulting Services means the provision of expertise or strategic advice that is the presented for consideration.",
+        "Unlock the power of your data with advanced analytics, enabling informed decision-making and driving business growth with insights.",
       image: "/images/google-partner/gp3.png",
     },
     {
       title: "DevOps and Automation",
       description:
-        "In the simplest of terms, marketing is the building awareness of your organization and brand to potential customers.",
+        "Best practices to streamline development and operational processes, increasing efficiency and reducing time-to-market with automated solutions.",
       image: "/images/google-partner/gp4.png",
     },
     {
-      title: "Industry Grade Security",
+      title: "Industry-Grade Security",
       description:
-        "Supply chain planning is the process of accurately planning the journey of a term of process of coordinating assets.",
+        " Protect your data and applications with robust, enterprise-grade security features, including encryption, access control, and threat detection.",
       image: "/images/google-partner/gp5.png",
     },
     {
       title: "Managed Cloud Services",
       description:
-        "Essentially, the UX designer designs the start-to-end experience & design teams use to create products.",
+        "Management of your Google Cloud environment, providing proactive monitoring, maintenance, and support to ensure optimal performance.",
       image: "/images/google-partner/gp6.png",
     },
   ];
@@ -91,7 +91,7 @@ const GoogleCloudServices = () => {
                   </p>
                   <p
                     className={
-                      "font-[400] text-base leading-5 text-[#FAFAFA] max-w-[275px] " +
+                      "font-[400] text-base leading-5 text-[#FAFAFA] max-w-sm " +
                       dmsansfont
                     }
                   >

@@ -70,7 +70,7 @@ const AccessResources = () => {
                   We provide expert G-Suite (Google Workspace) services to help
                   businesses streamline collaboration, improve productivity, and
                   securely manage their digital workspace. As a trusted Google
-                  Partner, we offer comprehensive solutions to set up, optimize,
+                  Partner in Nepal, we offer comprehensive solutions to set up, optimize,
                   and support G-Suite.
                 </p>
               </div>

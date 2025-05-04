@@ -33,7 +33,7 @@ function optimize() {
         title="It’s the Perfect Time to Move Your Business Forward"
         image="/images/google-partner/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
-        des="Join the growing number of businesses in Nepal transforming with Google Workspace—powered by Nest Nepal, your trusted Google Cloud Partner."
+        des="Join the growing number of businesses in Nepal transforming with Google Workspace—powered by Nest Nepal, your trusted Google Cloud Partner in Nepal."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         // subtitle="Next-Gen Cloud Infrastructure"

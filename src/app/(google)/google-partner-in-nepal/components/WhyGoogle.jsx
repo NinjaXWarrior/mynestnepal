@@ -21,8 +21,8 @@ const WhyGoogle = () => {
       >
         At Nest Nepal, we help companies harness the full potential of Google
         Cloud Services, from cloud storage and billing to networking and DevOps.
-        Let us guide your cloud journey with the expertise of a Google Cloud
-        Certified Partner and accelerate your path to growth in this AI-driven
+        Let us guide your cloud journey with the expertise of a Certified Google
+        Partner in Nepal and accelerate your path to growth in this AI-driven
         future.
       </p>
       <button
