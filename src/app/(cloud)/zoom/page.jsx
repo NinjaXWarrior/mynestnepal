@@ -46,8 +46,8 @@ function page() {
       <Hero />
       <TrustedBy />
       <HostingPlans />
-      <Testimonials />
       <Functionality />
+      <Testimonials />
       {/* <Plan /> */}
       <CustomizedSolution />
       <Workspace />

@@ -46,9 +46,9 @@ export default async function page() {
       <NewHero />
       <Star />
       <Plans />
+      <Functionality />
       <Testimonials />
       {/* <Plan /> */}
-      <Functionality />
       <CustomizedSolution />
       <Workspaces />
       <RecentBlogs />

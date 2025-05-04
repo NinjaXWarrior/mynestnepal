@@ -52,9 +52,9 @@ function page() {
         <OurPlan />
         <CustomizedSolution />
       </div>
+      <Functionality />
       <Testimonials />
       {/* <Plan /> */}
-      <Functionality />
       <TheNestStandard />
       <ImageCards />
       <BiginBenefits />

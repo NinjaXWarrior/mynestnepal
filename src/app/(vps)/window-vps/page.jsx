@@ -54,12 +54,14 @@ export default async function page() {
       <Testimonials />
       <CustomizedSolution />
       <Plan />
-      
+
       {/* <Choose /> */}
       <TheNestStandard />
       <Workspaces />
       <Guarantee />
-      <WebHostingBenefit title={"Benefits of Cloud Hosting"} />
+      <WebHostingBenefit
+        title={"Benefits of Windows VPS Hosting with Nest Nepal"}
+      />
       <Why />
       <FAQS />
       <Footer />

@@ -54,7 +54,9 @@ export default async function page() {
       <TheNestStandard />
       <Workspaces />
       <Guarantee />
-      <WebHostingBenefit title={"Benefits of Cloud Hosting"} />
+      <WebHostingBenefit
+        title={"Benefits of Local VPS Hosting with Nest Nepal"}
+      />
       <Why />
       <FAQS />
       <Footer />
