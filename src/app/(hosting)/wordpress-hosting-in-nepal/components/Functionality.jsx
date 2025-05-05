@@ -205,7 +205,7 @@ const Functionality = () => {
             <Image
               src="/images/optimized/wordpress-hosting/grid6.png"
               height={477}
-              width={957}
+              width={730}
               alt="image6"
             />
           </div>
