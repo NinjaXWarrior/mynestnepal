@@ -69,7 +69,7 @@ function NewDomainNames() {
                         dmsansfont
                       }
                     >
-                      Rs. {domainPricing.xyz.original} yr
+                      Rs. {domainPricing.xyz.original}/ yr
                     </p>
                     <p
                       className={
@@ -233,7 +233,7 @@ function NewDomainNames() {
                           dmsansfont
                         }
                       >
-                        Rs. {domainPricing.com.original} yr
+                        Rs. {domainPricing.com.original}/ yr
                       </p>
                       <p
                         className={

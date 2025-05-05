@@ -27,7 +27,7 @@ const Functionality = () => {
           Get all these features with our eCommerce hosting plans.
         </p>
       </div>
-      <div className="grid gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 ">
+      <div className="grid gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-6">
         <div className="lg:col-span-2 bg-[#F7F7F7] grid border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008]">
           <div className="p-6 flex flex-col items-center">
             <p
@@ -88,7 +88,7 @@ const Functionality = () => {
           </div>
         </div>
         <div className="lg:col-span-2 bg-[#F7F7F7] grid border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008]">
-          <div className="p-6 flex flex-col items-center ">
+          <div className="p-6 flex flex-col items-center">
             <p
               className={
                 "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 text-center " +
@@ -150,7 +150,7 @@ const Functionality = () => {
           </div>
         </div>
         <div className="lg:col-span-3 bg-[#F7F7F7] grid border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008]">
-          <div className="p-6 flex flex-col items-center ">
+          <div className="p-6 flex flex-col items-center">
             <p
               className={
                 "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 text-center " +
@@ -171,7 +171,7 @@ const Functionality = () => {
           </div>
           <div className="flex justify-center items-end rounded-t-2xl">
             <Image
-              src="/images/optimized/ecom-hosting/grid5.png"
+              src="/images/optimized/ecom-hosting/newgrid5.png"
               height={252}
               width={340}
               alt="image4"
