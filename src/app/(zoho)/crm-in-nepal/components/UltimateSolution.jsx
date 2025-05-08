@@ -154,7 +154,7 @@ const UltimateSolution = () => {
                 poppinsfont
               }
             >
-              The Ultimate Solution for Business Management
+              Automate the Busywork. Focus on What Matters.
             </h1>
             <p
               className={
@@ -162,11 +162,11 @@ const UltimateSolution = () => {
                 dmsansfont
               }
             >
-              As a Zoho Authorized Partner, Nest Nepal helps businesses automate
-              workflows, optimize sales, and enhance customer management. From
-              lead management system features to automation of workflows, our
-              Zoho CRM solutions empower businesses to grow with AI-driven
-              insights and seamless integration tools.
+              Automate repetitive tasks and streamline business operations
+              effortlessly. With smart workflows, assign tasks, send reminders,
+              and trigger actions based on custom rules—no manual follow-up
+              required. Save time, reduce errors, and boost team productivity
+              from day one.
             </p>
           </div>
 
@@ -234,7 +234,7 @@ const UltimateSolution = () => {
                   poppinsfont
                 }
               >
-                Effortless Sales & Deal Management
+                Build Processes That Work as Hard as You Do.
               </h1>
               <p
                 className={
@@ -242,11 +242,10 @@ const UltimateSolution = () => {
                   dmsansfont
                 }
               >
-                Bigin by Zoho is a simple CRM designed for startups and small
-                businesses. With Bigin Solutions, Nest Nepal helps you track
-                deals, manage workflows, and streamline customer interactions in
-                one easy-to-use platform. Gain real-time sales insights and
-                customize workflows for a personalized CRM experience.
+                Design, track, and optimize your business processes in a
+                centralized system. From lead nurturing to sales approvals,
+                build clear stages that ensure consistency and accountability.
+                Custom pipelines let your team focus on results—not paperwork.
               </p>
             </div>
             <div className="xl:flex hidden justify-center ">

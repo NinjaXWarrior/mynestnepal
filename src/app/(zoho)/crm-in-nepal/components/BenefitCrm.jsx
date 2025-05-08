@@ -5,8 +5,8 @@ import Image from "next/image";
 
 const BenefitCrm = () => {
   return (
-    <div className=" relative " id="plans">
-      <div className=" hidden xl:flex absolute right-0 z-[-1]">
+    <div className="relative" id="plans">
+      <div className="hidden xl:flex absolute right-0 z-[-1]">
         <Image
           src="/images/nepal-crm/design1.png"
           height={563}
@@ -33,35 +33,34 @@ const BenefitCrm = () => {
         </h1>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 ">
-          <div className="row-span-2  bg-[#FFFFFF] rounded-xl shadow-[0px_15px_21px_10px_#6F6F6F14] ">
-            <div className="flex flex-col items-center justify-between  max-w-full ">
-              <div className=" p-8 ">
+          <div className="row-span-2 bg-[#FFFFFF] rounded-xl shadow-[0px_15px_21px_10px_#6F6F6F14] ">
+            <div className="flex flex-col items-center justify-between h-full">
+              <div className="p-8">
                 <p
                   className={
-                    "font-[600] text-xl sm:text-2xl leading-9  " + poppinsfont
+                    "font-[600] text-xl sm:text-2xl leading-9 " + poppinsfont
                   }
                 >
-                  Lead Management
+                  Performance Management
                 </p>
                 <p
                   className={
-                    "font-[400] text-base leading-5 text-[#393939] py-4  " +
+                    "font-[400] text-base leading-5 text-[#393939] pt-2 " +
                     dmsansfont
                   }
                 >
-                  Effortlessly capture, track, and nurture leads with an
-                  intuitive system designed for seamless organization and
-                  conversion.
+                  Set goals, monitor KPIs, and empower your team with real-time
+                  performance insights.
                 </p>
               </div>
 
-              <div className="rounded-xl flex justify-center items-end ">
+              <div className="rounded-xl flex justify-end items-end h-full">
                 <Image
                   src="/images/nepal-crm/man.png"
                   height={400}
-                  width={360}
+                  width={390}
                   alt="phone"
-                  className="rounded-xl h-full "
+                  className="rounded-xl"
                 />
               </div>
             </div>
@@ -76,7 +75,7 @@ const BenefitCrm = () => {
                     poppinsfont
                   }
                 >
-                  Contact & Deal Management
+                  Omnichannel Communication
                 </p>
                 <p
                   className={
@@ -84,13 +83,13 @@ const BenefitCrm = () => {
                     dmsansfont
                   }
                 >
-                  Easy deal tracking with drag-and-drop, multi-sales pipeline
-                  management.
+                  Stay connected via email, phone, chat, and social — all in one
+                  place.
                 </p>
               </div>
             </div>
 
-            <div className="flex  md:mt-0 py-4 ">
+            <div className="flex md:mt-0 py-4">
               <Image
                 src="/images/nepal-crm/contactimg.png"
                 height={300}
@@ -106,11 +105,12 @@ const BenefitCrm = () => {
               <h2 className={"text-2xl font-semibold " + poppinsfont}>
                 Customizable Dashboards
               </h2>
-              <p className={"text-[#252222] mt-1 " + dmsansfont}>
-                Track key metrics with personalized and easy-to-read dashboards.
+              <p className={"text-[#252222] mt-2 " + dmsansfont}>
+                Tailor dashboards, modules, and fields to fit your workflow, not
+                the other way around.
               </p>
             </div>
-            <div className=" flex items-center justify-center  ">
+            <div className="flex items-center justify-center">
               <Image
                 width={320}
                 height={204}
@@ -120,16 +120,17 @@ const BenefitCrm = () => {
             </div>
           </div>
 
-          <div className="bg-[#FFFFFF] overflow-hidden rounded-2xl shadow-[0px_15px_21px_10px_#6F6F6F14] flex flex-col ">
+          <div className="bg-[#FFFFFF] overflow-hidden rounded-2xl shadow-[0px_15px_21px_10px_#6F6F6F14] flex flex-col">
             <div className="p-8">
               <h2 className={"text-2xl font-semibold " + poppinsfont}>
                 Collaboration Tools
               </h2>
-              <p className={"text-[#252222] mt-1 " + dmsansfont}>
-                Integrates seamlessly with Zoho apps and third-party platforms.
+              <p className={"text-[#252222] mt-2 " + dmsansfont}>
+                Break down silos with seamless team collaboration and integrate
+                your favorite apps for a smoother workflow.
               </p>
             </div>
-            <div className="flex items-end h-full justify-center ">
+            <div className="flex items-end h-full justify-center">
               <Image
                 width={250}
                 height={200}

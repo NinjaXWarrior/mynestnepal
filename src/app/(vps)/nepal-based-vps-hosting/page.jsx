@@ -16,6 +16,7 @@ import Plan from "./components/Plan";
 import Workspaces from "./components/Workspace";
 import Testimonials from "@/components/home/Testimonials";
 import NextHero from "./components/NextHero";
+import Functionality from "./components/Functionality";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,9 +49,10 @@ export default async function page() {
       <NextHero />
       <Star />
       <HostingPlans />
+      <Functionality />
       <Testimonials />
       <CustomizedSolution />
-      <Plan />
+      {/* <Plan /> */}
       <TheNestStandard />
       <Workspaces />
       <Guarantee />
