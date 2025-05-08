@@ -6,7 +6,12 @@ import React from "react";
 const page = () => {
   return (
     <div className="container py-12">
-      <h1 className={"text-center font-[700] text-4xl leading-[50.4px] text-[#242424] pb-12 "+ dmsansfont} >
+      <h1
+        className={
+          "text-center font-[700] text-4xl leading-[50.4px] text-[#242424] pb-12 " +
+          dmsansfont
+        }
+      >
         All Web Hosting Plans consist of
       </h1>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -17,7 +22,7 @@ const page = () => {
                 src="/images/optimized/webhosting/grid1.png"
                 height={95}
                 width={106}
-                alt=""
+                alt="image1"
               />
               <div className="flex flex-col justify-center">
                 <p
@@ -25,7 +30,7 @@ const page = () => {
                     "font-[600] text-xl leading-8 text-[#0E0E0E] " + poppinsfont
                   }
                 >
-                  Lightspeed network server
+                  Lightspeed Network Server
                 </p>
                 <p
                   className={
@@ -33,7 +38,8 @@ const page = () => {
                     dmsansfont
                   }
                 >
-                  Manage emails, events, and tasks from one unified platform.
+                  Experience ultra-fast site speeds and seamless performance
+                  with our Lightspeed-powered infrastructure.
                 </p>
               </div>
             </div>
@@ -52,7 +58,7 @@ const page = () => {
                     "font-[600] text-xl leading-8 text-[#0E0E0E] " + poppinsfont
                   }
                 >
-                  Free SSL certificate
+                  Free SSL Certificate
                 </p>
                 <p
                   className={
@@ -60,7 +66,8 @@ const page = () => {
                     dmsansfont
                   }
                 >
-                  Manage emails, events, and tasks from one unified platform.
+                  Encrypt your site with free SSL—boost trust, security, and
+                  search engine rankings.
                 </p>
               </div>
             </div>
@@ -114,7 +121,7 @@ const page = () => {
                     poppinsfont
                   }
                 >
-                  Daily automated backups
+                  Daily Automated Backups
                 </p>
                 <p
                   className={
@@ -122,8 +129,8 @@ const page = () => {
                     dmsansfont
                   }
                 >
-                  Stay connected with Zoho Mail’s mobile apps and offline email
-                  access.
+                  Automatic daily backups keep your data safe, restorable, and
+                  always within reach.
                 </p>
               </div>
             </div>
@@ -153,7 +160,8 @@ const page = () => {
                     dmsansfont
                   }
                 >
-                  Use Streams for email-based discussions.
+                  Seamlessly scale your hosting plan anytime—no downtime, no
+                  hassle, just growth.
                 </p>
               </div>
             </div>
@@ -172,7 +180,7 @@ const page = () => {
                     "font-[600] text-xl leading-8 text-[#0E0E0E] " + poppinsfont
                   }
                 >
-                  24/7 network security
+                  24/7 Network Security
                 </p>
                 <p
                   className={
@@ -180,7 +188,8 @@ const page = () => {
                     dmsansfont
                   }
                 >
-                  Manage emails, events, and tasks from one unified platform.
+                  Stay protected around the clock with real-time monitoring and
+                  advanced threat defense.
                 </p>
               </div>
             </div>

@@ -7,23 +7,23 @@ import React from "react";
 const Functionality = () => {
   const features = [
     {
-      title: "Easy upgrade option",
+      title: "Easy Upgrade Option",
       description:
-        "Next Nepal’s easy upgrade option offers seamless, user-friendly enhancements for a better living experience.",
+        "Nest Nepal’s easy upgrade option offers seamless, user-friendly enhancements for a better living experience.",
       icon: "/images/optimized/cloud-hosting/grid1.png",
       width: 286,
       height: 198,
     },
     {
-      title: "24/7 network security",
+      title: "24/7 Network Security",
       description:
-        "Next Nepal ensures 24/7 network security for robust protection and uninterrupted connectivity in your home.",
+        "Nest Nepal ensures 24/7 network security for robust protection and uninterrupted connectivity in your home.",
       icon: "/images/optimized/cloud-hosting/grid2.png",
       width: 316,
       height: 252,
     },
     {
-      title: "Lightspeed network server",
+      title: "Lightspeed Network Server",
       description:
         "Lightspeed Network Server delivers blazing-fast performance, with seamless connectivity for users.",
       icon: "/images/optimized/cloud-hosting/grid3.png",
@@ -31,31 +31,30 @@ const Functionality = () => {
       height: 271,
     },
     {
-      title: "Free SSL certificate",
+      title: "Free SSL Certificate",
       description:
-        "Enjoy a secure online experience with Next Nepal’s free SSL certificates for encrypted, trustworthy connections.",
+        "Enjoy a secure online experience with Nest Nepal’s free SSL certificates for encrypted, trustworthy connections.",
       icon: "/images/optimized/cloud-hosting/grid4.png",
       width: 320,
       height: 190,
     },
     {
-      title: "Daily automated backups",
+      title: "Daily Automated Backups",
       description:
-        "Next Nepal’s daily automated backups guarantee data security, providing peace of mind for seamless recovery.",
+        "Nest Nepal’s daily automated backups guarantee data security, providing peace of mind for seamless recovery.",
       icon: "/images/optimized/cloud-hosting/grid5.png",
       width: 380,
       height: 199,
     },
     {
-      title: "Installation of 150+ apps",
+      title: "Installation of 150+ Apps",
       description:
-        "Next Nepal simplifies tech with a 1-click install, offering over 150 free apps for instant functionality.",
+        "Nest Nepal simplifies tech with a 1-click install, offering over 150 free apps for instant functionality.",
       icon: "/images/optimized/cloud-hosting/grid6.png",
       width: 335,
       height: 268,
     },
   ];
-
   return (
     <div>
       <section className="container py-12">
