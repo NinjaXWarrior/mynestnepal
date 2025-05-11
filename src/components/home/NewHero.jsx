@@ -18,15 +18,15 @@ const features = [
   },
   {
     src: "/images/optimized/home/grid2.png",
-    alt: "Software Services",
-    title: "Software Services",
-    subtitle: "Partners with Tech Giants",
-  },
-  {
-    src: "/images/optimized/home/grid3.png",
     alt: "Domain Registration",
     title: "Domain Registration",
     subtitle: "Find Desired Domain Names",
+  },
+  {
+    src: "/images/optimized/home/grid3.png",
+    alt: "Software Services",
+    title: "Software Services",
+    subtitle: "Partners with Tech Giants",
   },
   {
     src: "/images/optimized/home/grid4.png",
