@@ -59,9 +59,7 @@ function NextHero() {
               >
                 <span>Hosting in Nepal</span>
               </div> */}
-              <p
-                className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}
-              >
+              <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
                 <span className="bg-[#E5EEFF] text-[#2E76F3] px-3 py-2 leading-4 rounded-md  ">
                   Hosting in Nepal
                 </span>
@@ -116,21 +114,21 @@ function NextHero() {
               </div> */}
               <section className="rounded-xl">
                 <div className="mx-auto py-6">
-                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                  <div className="grid grid-cols-1 lg:grid-cols-10 gap-8">
                     {features.map(({ src, alt, title, subtitle }) => (
-                      <div key={title} className="flex space-x-4 items-center">
-                        <div className="bg-[#4291FC] min-h-[54px] min-w-[54px] rounded-2xl flex items-center justify-center">
+                      <div key={title} className="flex space-x-4 items-center lg:col-span-4">
+                        <div className="bg-[#4291FC] min-h-[44px] min-w-[44px] rounded-2xl flex items-center justify-center">
                           <div className="">
                             <Image
                               src={src}
                               alt={alt}
-                              width={35}
-                              height={30}
+                              width={24}
+                              height={24}
                               className="object-contain"
                             />
                           </div>
                         </div>
-                        <div className={"" + poppinsfont}>
+                        <div className={"" + dmsansfont}>
                           <h3 className="text-base font-[600] text-[#122345]">
                             {title}
                           </h3>
