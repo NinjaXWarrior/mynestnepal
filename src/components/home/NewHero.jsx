@@ -12,9 +12,9 @@ import { useState } from "react";
 const features = [
   {
     src: "/images/optimized/home/grid1.png",
-    alt: "Cloud Solutions",
-    title: "Cloud Solutions",
-    subtitle: "Secure Hosting Solutions",
+    alt: "Secured Cloud Solutions",
+    title: "Secured Cloud Solutions",
+    subtitle: "Hosting & Cloud Platforms",
   },
   {
     src: "/images/optimized/home/grid2.png",
@@ -73,7 +73,6 @@ function NextHero() {
               >
                 Soar the Summit of Digital Excellence with Nest Nepal
               </h1>
-
               <p
                 className={
                   "text-[#393939] leading-7 text-base pt-[18px] lg:max-w-xl " +
@@ -84,7 +83,6 @@ function NextHero() {
                 software Services—Nest Nepal is The trusted partner for The
                 Growth of your online Presence, performance, & productivity.
               </p>
-
               {/* <div className="flex gap-6 mt-6 items-center">
                 <div className="flex flex-col justify-center h-full">
                   <p
@@ -170,7 +168,7 @@ function NextHero() {
               <Image
                 width={2000}
                 height={2000}
-                src="/images/optimized/home/heroimage.png"
+                src="/images/optimized/home/newheroimage.png"
                 alt="hero girl"
                 className="object-cover"
               />
