@@ -18,6 +18,7 @@ import Why from "@/components/reusables/Why";
 import CompanyStats from "@/components/home/CompanyStats";
 import NewHero from "@/components/home/NewHero";
 import TrustedBy from "@/components/home/TrustedBy";
+import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
 
 const OurPlans = dynamic(() => import("@/components/home/OurPlans"), {
   ssr: false,
@@ -71,7 +72,8 @@ export default function Home() {
       <Plans />
       <Testimonials />
       <CustomizedSolution />
-      <TailoredSolutions />
+      {/* <TailoredSolutions /> */}
+      <NewTailoredSolutions />
       <FirstSuggestion />
       <Guarantee />
       <LeftRight
