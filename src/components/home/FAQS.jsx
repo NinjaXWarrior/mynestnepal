@@ -62,7 +62,7 @@ function FAQS() {
     },
     {
       question: "What email solutions do you offer?",
-      answer: `We provide a range of email solutions to suit different business needs:
+      answer: `We provide a range of email solutions to suit different business needs:<br>
 	  <b>Google Workspace:</b> Professional email and collaboration tools.<br>
 	  <b>Microsoft 365:</b> Cloud-based productivity and email services.<br>
 	  <b>Zoho Mail:</b> Secure and ad-free email hosting.

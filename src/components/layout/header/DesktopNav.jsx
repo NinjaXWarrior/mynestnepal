@@ -714,7 +714,7 @@ const DesktopNav = () => {
                           poppinsfont
                         )}
                       >
-                        Workspace Solutions
+                        Google
                       </p>
 
                       <ul className="space-y-2">

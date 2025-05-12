@@ -38,8 +38,8 @@ const TailoredSolutions = () => {
           digital solutions are designed to meet your unique needs.
         </div>
         <div className="">
-          <div className="mt-16 grid grid-cols-1 lg:grid-cols-5 w-full gap-8 md:px-10">
-            <div className="col-span-2 border-[1px] border-[#181729] bg-[#11101E99] shadow-[0px_1px_7px_0px_#0F1C350A] backdrop-blur-[24px] flex flex-col justify-between rounded-2xl">
+          <div className="mt-16 grid grid-cols-1 lg:grid-cols-5 w-full gap-y-8 md:gap-8 md:px-10">
+            <div className="col-span-3 md:col-span-2 border-[1px] border-[#181729] bg-[#11101E99] shadow-[0px_1px_7px_0px_#0F1C350A] backdrop-blur-[24px] flex flex-col justify-between rounded-2xl">
               <div className="p-6">
                 <h1 className={"font-[600] text-xl leading-7 " + poppinsfont}>
                   For Bloggers
@@ -124,7 +124,7 @@ const TailoredSolutions = () => {
               </div>
               <div className="flex flex-col justify-end-end h-full p-6">
                 <h1 className={"font-[600] text-xl leading-7 " + poppinsfont}>
-                  WEBSITE MIGRATION
+                  Website Migration
                 </h1>
                 <p
                   className={

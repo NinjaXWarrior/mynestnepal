@@ -595,7 +595,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                     poppinsfont
                   )}
                 >
-                  Workspace Solutions
+                  Google
                 </p>
 
                 <ul class="space-y-2">
