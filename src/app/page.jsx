@@ -19,7 +19,7 @@ import CompanyStats from "@/components/home/CompanyStats";
 import NewHero from "@/components/home/NewHero";
 import TrustedBy from "@/components/home/TrustedBy";
 import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
-
+import NewOurPlans from "@/components/home/NewOurPlans";
 const OurPlans = dynamic(() => import("@/components/home/OurPlans"), {
   ssr: false,
 });
@@ -101,15 +101,38 @@ export default function Home() {
       />
       <RightLeft
         title="Advanced Security Measures to Protect Your Cloud-Hosted Data."
-        des="Benefit from our advanced security features designed to protect your online assets. With us, rest assured that your data and transactions are safely managed on highly secure cloud platforms, providing robust protection against threats."
+        des="Protect your digital assets with next-gen cloud security built for reliability, trust, and peace of mind. From encryption to disaster recovery, we’ve got every angle covered."
         image="/images/hero/rli2.png"
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="/wordpress-hosting-in-nepal"
         buttonName="Get Started"
         subtitle="Reliable Cloud Solutions"
+        points={[
+          {
+            point:
+              "Your data is protected at every step; encrypted during transfer and storage.",
+          },
+          {
+            point:
+              "Enterprise-grade firewalls actively prevent unauthorized access to your environment.",
+          },
+          {
+            point:
+              "Restrict access with precision. Only the right people can reach sensitive data or settings.",
+          },
+          {
+            point:
+              " Daily backups & fast recovery. Easy restore points included.",
+          },
+          {
+            point:
+              "We align with top standards like ISO 27001, GDPR, and SOC 2.",
+          },
+        ]}
       />
       <DataCenter />
-      <OurPlans />
+      {/* <OurPlans /> */}
+      <NewOurPlans />
       <WhyWork />
       <Why />
       <RecentBlogs />
