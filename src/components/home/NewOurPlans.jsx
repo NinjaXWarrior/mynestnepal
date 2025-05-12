@@ -3,6 +3,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
+import Link from "next/link";
 
 const NewOurPlans = () => {
   const plans = [
@@ -119,14 +120,15 @@ const NewOurPlans = () => {
               >
                 {plan.description}
               </p>
-              <button
+              <Link
+                href="#plans"
                 className={
                   `px-6 py-3 border-[1px] rounded-full font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 ` +
                   poppinsfont
                 }
               >
                 Check Plans
-              </button>
+              </Link>
             </div>
           </div>
         ))}
