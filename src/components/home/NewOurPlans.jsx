@@ -143,7 +143,7 @@ const NewOurPlans = () => {
                   </button>
                   <div
                     className={
-                      "absolute hidden group-hover:flex flex-col bg-white rounded-xl shadow-2xl left-1/2 -translate-x-1/2 min-w-[220px] z-[100] py-2 " +
+                      "absolute hidden group-hover:flex flex-col bg-white rounded-xl shadow-2xl left-1/2 -translate-x-1/2 min-w-[220px] z-[100] p-2 " +
                       poppinsfont
                     }
                   >
