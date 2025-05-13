@@ -57,9 +57,9 @@ const NewWhyWork = () => {
               }
             >
               <div className="flex items-center justify-between h-full ">
-                <div className="p-4 md:p-6 flex flex-col items-center justify-center">
+                <div className="p-6 flex flex-col items-center justify-center">
                   <div>
-                    <p className="font-[700] text-2xl sm:text-3xl md:text-4xl text-white">
+                    <p className="font-[700] text-lg sm:text-3xl md:text-4xl text-white">
                       10,000 +
                     </p>
                     <p className="text-white font-[500] text-base md:text-lg ">
@@ -94,11 +94,11 @@ const NewWhyWork = () => {
         <div className="col-span-1 sm:col-span-1 lg:col-span-2 bg-gradient-to-l from-[#4CCFFA] to-[#2A70CF] shadow-[0px_4px_21px_2px_#00000014] rounded-2xl flex">
           <div
             className={
-              "flex items-end h-full w-full justify-center text-white p-4 md:p-6 lg:min-h-[350px] font-[600] text-lg md:text-xl leading-[130%] " +
+              "flex items-end h-full w-full justify-center text-white p-6 lg:min-h-[350px] font-[600] text-lg md:text-xl leading-[130%] " +
               poppinsfont
             }
           >
-            <p className="p-2 md:p-6 lg:max-w-[210px]">
+            <p className=" md:p-6 lg:max-w-[210px]">
               Your trusted partner for websites, emails & more.
             </p>
           </div>
@@ -126,7 +126,7 @@ const NewWhyWork = () => {
         <div className="col-span-1 sm:col-span-2 lg:col-span-2 bg-[#4697FE] lg:bg-[url('/images/optimized/home/why6.png')] min-h-[200px] lg:min-h-[390px] bg-cover rounded-2xl h-full w-full shadow-[0px_4px_21px_2px_#00000014]">
           <p
             className={
-              "font-[600] text-lg md:text-xl leading-[130%] text-white flex items-center h-full max-w-[350px] mx-auto w-full p-4 md:p-6 " +
+              "font-[600] text-lg md:text-xl leading-[130%] text-white flex items-center h-full max-w-[350px] md:mx-auto w-full p-6 " +
               poppinsfont
             }
           >
@@ -134,9 +134,9 @@ const NewWhyWork = () => {
             and more.
           </p>
         </div>
-        <div className="col-span-1 sm:col-span-2 lg:col-span-4 relative bg-[#FCFDFD] shadow-[0px_4px_21px_2px_#00000014] rounded-2xl flex flex-col md:flex-row p-4 md:p-6">
+        <div className="col-span-1 sm:col-span-2 lg:col-span-4 relative bg-[#FCFDFD] shadow-[0px_4px_21px_2px_#00000014] rounded-2xl flex flex-col md:flex-row sm:p-4 md:p-6">
           <div>
-            <p className={"font-[600] text-lg md:text-xl leading-[130%] text-[#060606] p-4 md:p-6 max-w-md flex items-center "+ poppinsfont}>
+            <p className={"font-[600] text-lg md:text-xl leading-[130%] text-[#060606] p-6 max-w-md flex items-center "+ poppinsfont}>
               Free SSL, daily backups, DDoS protection, and industry-grade
               security measures to keep your data safe.
             </p>
