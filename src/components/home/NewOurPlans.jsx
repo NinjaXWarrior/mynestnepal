@@ -15,6 +15,7 @@ const NewOurPlans = () => {
         "Launch your brand with customizable white-labeled reseller hosting packages.",
       buttonColor: "text-[#F58B37] border-[#F68C38]",
       hover: "hover:bg-[#F68C38]",
+      anchor: "reseller-hosting/#plans",
     },
     {
       bgImage: "/images/optimized/home/background2.png",
@@ -24,6 +25,12 @@ const NewOurPlans = () => {
         "Empower your business with advanced cloud solutions suited to your needs.",
       buttonColor: "text-[#41B723] border-[#41B723]",
       hover: "hover:bg-[#41B723]",
+      dropdown: [
+        { name: "Google Workspace", href: "/g-suite" },
+        { name: "Zoho", href: "/zoho" },
+        { name: "Microsoft Office 365", href: "/microsoft-office-365" },
+      ],
+      // anchor: "cloud-solutions",
     },
     {
       bgImage: "/images/optimized/home/background3.png",
@@ -33,6 +40,7 @@ const NewOurPlans = () => {
         "Get robust and affordable web hosting services to run your business seamlessly.",
       buttonColor: "text-[#F6BA3A] border-[#F6BA3A] ",
       hover: "hover:bg-[#F6BA3A]",
+      anchor: "web-hosting/#plans",
     },
     {
       bgImage: "/images/optimized/home/background4.png",
@@ -42,6 +50,7 @@ const NewOurPlans = () => {
         "Power your business with reliable domain registration & cloud hosting.",
       buttonColor: "text-[#529CFC] border-[#529CFC]",
       hover: "hover:bg-[#529CFC]",
+      anchor: "cloud-hosting/#plans",
     },
     {
       bgImage: "/images/optimized/home/background5.png",
@@ -51,6 +60,7 @@ const NewOurPlans = () => {
         "Achieve superior performance with our dedicated VPS hosting plans.",
       buttonColor: "text-[#D946EF] border-[#D946EF]",
       hover: "hover:bg-[#D946EF]",
+      anchor: "nepal-based-vps-hosting/#plans",
     },
     {
       bgImage: "/images/optimized/home/background6.png",
@@ -60,6 +70,7 @@ const NewOurPlans = () => {
         "Optimize your WordPress website with fast and secure hosting services.",
       buttonColor: "text-[#475CD8] border-[#475CD8] ",
       hover: "hover:bg-[#475CD8]",
+      anchor: "wordpress-hosting-in-nepal/#plans",
     },
   ];
 
@@ -86,7 +97,7 @@ const NewOurPlans = () => {
         {plans.map((plan, index) => (
           <div
             key={index}
-            className="bg-white rounded-2xl shadow-[0px_4px_21px_2px_#00000014] overflow-hidden hover:scale-[1.03] transition-all duration-300 ease-in-out flex flex-col h-full"
+            className="bg-white rounded-2xl shadow-[0px_4px_21px_2px_#00000014] transition-all duration-300 ease-in-out flex flex-col h-full"
           >
             <div className="relative h-[250px] w-full">
               <Image
@@ -114,21 +125,50 @@ const NewOurPlans = () => {
               </h3>
               <p
                 className={
-                  "font-[300] text-base leading-[130%] text-[#393939] pt-2 pb-4 max-w-sm " +
+                  "font-[300] text-base leading-[130%] text-[#393939] pt-2 pb-5 max-w-sm " +
                   dmsansfont
                 }
               >
                 {plan.description}
               </p>
-              <Link
-                href="#plans"
-                className={
-                  `px-6 py-3 border-[1px] rounded-full font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 ` +
-                  poppinsfont
-                }
-              >
-                Check Plans
-              </Link>
+              {plan.dropdown ? (
+                <div className="relative group">
+                  <button
+                    className={
+                      `px-6 py-2.5 border-[1px] rounded-full font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 overflow-visible ` +
+                      poppinsfont
+                    }
+                  >
+                    Check Plans
+                  </button>
+                  <div
+                    className={
+                      "absolute hidden group-hover:flex flex-col bg-white rounded-xl shadow-2xl left-1/2 -translate-x-1/2 min-w-[220px] z-[100] py-2 " +
+                      poppinsfont
+                    }
+                  >
+                    {plan.dropdown.map((item, idx) => (
+                      <Link
+                        key={idx}
+                        href={item.href}
+                        className="px-5 py-3 text-sm font-medium text-[#2D2D2D] text-left hover:bg-[#41B723] hover:text-white hover:rounded-2xl "
+                      >
+                        {item.name}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              ) : (
+                <Link
+                  href={`/${plan.anchor}`}
+                  className={
+                    `px-6 py-2.5 border-[1px] rounded-full font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 ` +
+                    poppinsfont
+                  }
+                >
+                  Check Plans
+                </Link>
+              )}
             </div>
           </div>
         ))}

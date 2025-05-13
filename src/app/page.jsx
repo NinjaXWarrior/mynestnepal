@@ -20,6 +20,7 @@ import NewHero from "@/components/home/NewHero";
 import TrustedBy from "@/components/home/TrustedBy";
 import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
 import NewOurPlans from "@/components/home/NewOurPlans";
+import NewWhyWork from "@/components/home/NewWhyWork";
 const OurPlans = dynamic(() => import("@/components/home/OurPlans"), {
   ssr: false,
 });
@@ -133,7 +134,8 @@ export default function Home() {
       <DataCenter />
       {/* <OurPlans /> */}
       <NewOurPlans />
-      <WhyWork />
+      {/* <WhyWork /> */}
+      <NewWhyWork />
       <Why />
       <RecentBlogs />
       <FAQS />
