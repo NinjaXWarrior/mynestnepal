@@ -1,17 +1,50 @@
 "use client";
 
-import React from "react";
-import { montserratfont } from "../font/montserrat";
-import Image from "next/image";
-import { dmsansfont } from "../font/dmsans";
-import { motion, AnimatePresence } from "framer-motion";
-import { poppinsfont } from "../font/poppins";
-import Link from "next/link";
+import { AnimatePresence, motion } from "framer-motion";
 import gsap from "gsap";
+import Image from "next/image";
+import Link from "next/link";
+import React, { useEffect, useRef } from "react";
+import { dmsansfont } from "../font/dmsans";
+import { montserratfont } from "../font/montserrat";
+import { poppinsfont } from "../font/poppins";
 
 const FirstSuggestion = () => {
   const [activeTab, setActiveTab] = React.useState("email");
+  const buttonsRef = useRef(null);
+  const sliderRef = useRef(null);
+  const initializedRef = useRef(false);
 
+  useEffect(() => {
+    // Get the active button element
+    const activeButton = buttonsRef.current?.querySelector(
+      `button[data-active="${activeTab}"]`
+    );
+
+    if (!activeButton || !sliderRef.current) return;
+
+    // Get button position and dimensions
+    const { left, width } = activeButton.getBoundingClientRect();
+    const containerLeft = buttonsRef.current.getBoundingClientRect().left;
+    const position = left - containerLeft;
+
+    // Set initial position immediately on first render
+    if (!initializedRef.current) {
+      gsap.set(sliderRef.current, {
+        x: position,
+        width: width,
+      });
+      initializedRef.current = true;
+      return;
+    }
+
+    gsap.to(sliderRef.current, {
+      x: position,
+      width: width,
+      duration: 0.3,
+      ease: "power2.out",
+    });
+  }, [activeTab]);
 
   return (
     <div className="container mb-16 flex justify-start flex-col">
@@ -22,7 +55,7 @@ const FirstSuggestion = () => {
             montserratfont
           }
         >
-          What’s First Up For Your{" "}
+          What's First Up For Your{" "}
           <span className="text-[#2E76F3]">Business</span>?
         </h2>
         <p
@@ -33,33 +66,46 @@ const FirstSuggestion = () => {
         >
           Choose the perfect domain name for your business and stand out online!
         </p>
-        <div className="mt-8 flex items-center justify-center gap-2 md:gap-6 w-full">
+
+        <div
+          ref={buttonsRef}
+          className="mt-8 flex items-center justify-center gap-2 md:gap-6 w-full relative"
+        >
+          <div
+            ref={sliderRef}
+            className="absolute bottom-0 left-0 h-full bg-[#2E76F3] rounded-3xl z-0"
+          />
+
+          {/* Buttons */}
           <button
-            onClick={() => {
-              setActiveTab("email");
-            }}
-            className={`${dmsansfont} font-[600] text-xl md:text-[16px] bg-[#F2F7FF] text-[#2E76F3] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max ${
-              activeTab === "email" && "!bg-[#2E76F3] text-white"
+            data-active="email"
+            onClick={() => setActiveTab("email")}
+            className={`${dmsansfont} font-[600] text-xl md:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+              activeTab === "email"
+                ? "text-white"
+                : "text-[#2E76F3] bg-[#F2F7FF]"
             }`}
           >
             Email & Cloud
           </button>
           <button
-            onClick={() => {
-              setActiveTab("server");
-            }}
-            className={`${dmsansfont} font-[600] text-xl md:text-[16px] bg-[#F2F7FF] text-[#2E76F3] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max ${
-              activeTab === "server" && "!bg-[#2E76F3] text-white"
+            data-active="server"
+            onClick={() => setActiveTab("server")}
+            className={`${dmsansfont} font-[600] text-xl md:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+              activeTab === "server"
+                ? "text-white"
+                : "text-[#2E76F3] bg-[#F2F7FF]"
             }`}
           >
             Servers & Hosting
           </button>
           <button
-            onClick={() => {
-              setActiveTab("recommended");
-            }}
-            className={`${dmsansfont} font-[600] text-xl md:text-[16px] bg-[#F2F7FF] text-[#2E76F3] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max ${
-              activeTab === "recommended" && "!bg-[#2E76F3] text-white"
+            data-active="recommended"
+            onClick={() => setActiveTab("recommended")}
+            className={`${dmsansfont} font-[600] text-xl md:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+              activeTab === "recommended"
+                ? "text-white"
+                : "text-[#2E76F3] bg-[#F2F7FF]"
             }`}
           >
             Recommended
@@ -69,110 +115,20 @@ const FirstSuggestion = () => {
       <AnimatePresence mode="wait">
         {activeTab === "email" && (
           <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{
+              duration: 0.3,
+              ease: [0.25, 0.1, 0.25, 1],
+              type: "tween",
+            }}
             key={`email_${Math.random()}`}
             className="grid md:grid-cols-2 gap-8 mt-16"
             // initial={{ opacity: 0, x: 100 }}
             // animate={{ opacity: 1, x: 0 }}
             // transition={{ duration: 0.5 }}
           >
-            {/* <div className="bg-[#F8F9FA] p-6 rounded-2xl flex items-center justify-evenly flex-col md:min-h-[650px]">
-              <Image
-                src="/images/home/fs1.png"
-                alt="email"
-                width={500}
-                height={500}
-              />
-              <div className="w-full flex flex-col items-start justify-start gap-2 mt-5">
-                <div className={`${dmsansfont} font-[700] text-[20px]`}>
-                  Create, connect, and collaborate
-                </div>
-                <div
-                  className={`${dmsansfont} text-[#394E63] text-[500] max-w-[400px]`}
-                >
-                  Productivity and collaboration tools for all the ways we work
-                  with
-                  <Image
-                    src="/images/home/fs2.png"
-                    alt="email"
-                    width={150}
-                    height={150}
-                    className="inline-block ml-2"
-                  />
-                </div>
-
-                <Link
-                  href="/g-suite"
-                  className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px] hover:scale-[1.03] transition-all duration-300 ease-in-out`}
-                >
-                  Buy Google Workspace
-                </Link>
-              </div>
-            </div>
-            <di className={`w-full grid gap-8`}>
-              <div className={`bg-[#DDE4FB] p-6 rounded-2xl grid grid-cols-2`}>
-                <div className="flex items-start flex-col justify-center">
-                  <div className={`${montserratfont} font-[700] text-[20px]`}>
-                    More apps in one place
-                  </div>
-                  <div
-                    className={`${montserratfont} text-[#394E63] text-[500] max-w-[400px] mt-3`}
-                  >
-                    The Microsoft{" "}
-                    <Image
-                      src="/images/home/fs3.png"
-                      alt="email"
-                      width={20}
-                      height={20}
-                      className="inline-block"
-                    />{" "}
-                    365 app brings together your favorite Microsoft apps all in
-                    one, intuitive platform.
-                  </div>
-                  <Link
-                    href="/microsoft-office-365"
-                    className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px] w-fit hover:scale-[1.03] transition-all duration-300 ease-in-out`}
-                  >
-                    Buy Microsoft Office 365
-                  </Link>
-                </div>
-                <div className="ps-4">
-                  <Image
-                    src="/images/home/fs4.png"
-                    alt="email"
-                    width={500}
-                    height={500}
-                  />
-                </div>
-              </div>
-              <div className={`bg-[#FEFFE0] p-6 rounded-2xl grid grid-cols-2`}>
-                <div className="flex items-start flex-col justify-center">
-                  <div className={`${montserratfont} font-[700] text-[20px]`}>
-                    It’s easy to grow
-                  </div>
-                  <div
-                    className={`${montserratfont} text-[#394E63] text-[500] max-w-[400px] mt-3`}
-                  >
-                    Convert more, build lasting relationships, and grow your
-                    business resiliently, with the magic of contextual AI and
-                    thoughtful UI.
-                  </div>
-                  <Link
-                    href="/zoho-crm"
-                    className={`${montserratfont} font-[500] bg-black text-white px-6 py-2.5 rounded-lg mt-4 text-[14px] w-fit hover:scale-[1.03] transition-all duration-300 ease-in-out`}
-                  >
-                    Buy Zoho CRM
-                  </Link>
-                </div>
-                <div className="ps-4">
-                  <Image
-                    src="/images/home/fs5.png"
-                    alt="email"
-                    width={500}
-                    height={500}
-                  />
-                </div>
-              </div>
-            </di> */}
             <div className="bg-[#4388FB] rounded-2xl ">
               <div className="text-white flex flex-col justify-center items-start gap-2 p-6 max-w-xl">
                 <h1
@@ -203,7 +159,7 @@ const FirstSuggestion = () => {
               <div className="flex items-end justify-end">
                 <Image
                   src="/images/optimized/home/suggestion1.png"
-                  width={550}
+                  width={600}
                   height={380}
                   alt="first suggestion"
                   className=""
@@ -286,6 +242,14 @@ const FirstSuggestion = () => {
         )}
         {activeTab === "server" && (
           <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{
+              duration: 0.3,
+              ease: [0.25, 0.1, 0.25, 1],
+              type: "tween",
+            }}
             key={`server_${Math.random()}`}
             className="grid md:grid-cols-2 gap-8 mt-16 w-full"
             // initial={{ opacity: 0, x: 100 }}
@@ -372,6 +336,14 @@ const FirstSuggestion = () => {
         )}
         {activeTab === "recommended" && (
           <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{
+              duration: 0.3,
+              ease: [0.25, 0.1, 0.25, 1],
+              type: "tween",
+            }}
             key={`recommended_${Math.random()}`}
             className="grid md:grid-cols-2 gap-8 mt-16 w-full"
             // initial={{ opacity: 0, x: 100 }}
