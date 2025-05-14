@@ -129,7 +129,7 @@ const FirstSuggestion = () => {
             // animate={{ opacity: 1, x: 0 }}
             // transition={{ duration: 0.5 }}
           >
-            <div className="bg-[#4388FB] rounded-2xl ">
+            <div className="bg-[#4388FB] rounded-2xl flex flex-col justify-between">
               <div className="text-white flex flex-col justify-center items-start gap-2 p-6 md:p-8 max-w-2xl">
                 <h1
                   className={
@@ -166,8 +166,8 @@ const FirstSuggestion = () => {
                 />
               </div>
             </div>
-            <div className="bg-[#FFFFFF] border border-[#E3E3E3] rounded-2xl">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-[420px]">
+            <div className="bg-[#FFFFFF] border border-[#E3E3E3] rounded-2xl flex-col justify-between">
+              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8">
                 <h1
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-[#091329] leading-9 " +
@@ -176,7 +176,12 @@ const FirstSuggestion = () => {
                 >
                   More apps in one place
                 </h1>
-                <p className={"font-[500] text-base leading-6 " + dmsansfont}>
+                <p
+                  className={
+                    "font-[500] text-base leading-6  max-w-[350px] " +
+                    dmsansfont
+                  }
+                >
                   The Microsoft 365 app brings together your favorite Microsoft
                   apps all in one, intuitive platform.
                 </p>
@@ -195,7 +200,7 @@ const FirstSuggestion = () => {
               <div className="flex items-end justify-end">
                 <Image
                   src="/images/optimized/home/suggestion2.png"
-                  width={650}
+                  width={661}
                   height={380}
                   alt="first suggestion"
                   className="rounded-b-2xl"
@@ -389,7 +394,7 @@ const FirstSuggestion = () => {
               <div className="flex items-center justify-center">
                 <Image
                   src="/images/optimized/home/zoho.png"
-                  width={685}
+                  width={690}
                   height={380}
                   alt="first suggestion"
                   className="rounded-b-2xl"
