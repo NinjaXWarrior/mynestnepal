@@ -11,7 +11,7 @@ import gsap from "gsap";
 
 const FirstSuggestion = () => {
   const [activeTab, setActiveTab] = React.useState("email");
-  
+
 
   return (
     <div className="container mb-16 flex justify-start flex-col">
@@ -262,7 +262,7 @@ const FirstSuggestion = () => {
                 </p>
                 <div className="flex mt-3 gap-6 ">
                   <Link
-                    href="/zoho-crm"
+                    href="/zoho"
                     className={
                       "bg-[#2C77F4] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
@@ -398,7 +398,7 @@ const FirstSuggestion = () => {
                 </p>
                 <div className="flex mt-3 gap-6 ">
                   <Link
-                    href="/zoho-mail"
+                    href="/zoho-mail/#plans"
                     className={
                       "bg-[#327CF5] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
@@ -434,7 +434,7 @@ const FirstSuggestion = () => {
                 </p>
                 <div className="flex mt-3 gap-6 ">
                   <Link
-                    href="/zoom"
+                    href="zoom/#plans"
                     className={
                       "bg-[#FFFFFF] text-[#0641A5] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
