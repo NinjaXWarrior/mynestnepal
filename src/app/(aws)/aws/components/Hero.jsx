@@ -109,6 +109,7 @@ function Hero() {
                 </Link>
                 <div className="flex">
                   <button
+                    onClick={() => setIsModalOpen(true)}
                     className={
                       "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
@@ -151,6 +152,7 @@ function Hero() {
                 </p>
                 <div className="mt-1.5">
                   <button
+                    onClick={() => setIsModalOpen(true)}
                     className={cn(
                       "bg-[#FA8432] font-[500] text-[13px] leading-3 text-[#FFFFFF] px-4 py-2.5 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300",
                       dmsansfont

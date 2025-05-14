@@ -159,7 +159,7 @@ const FirstSuggestion = () => {
               <div className="flex items-end justify-end">
                 <Image
                   src="/images/optimized/home/suggestion1.png"
-                  width={600}
+                  width={610}
                   height={380}
                   alt="first suggestion"
                   className=""
@@ -195,7 +195,7 @@ const FirstSuggestion = () => {
               <div className="flex items-end justify-end">
                 <Image
                   src="/images/optimized/home/suggestion2.png"
-                  width={641}
+                  width={650}
                   height={380}
                   alt="first suggestion"
                   className="rounded-b-2xl"
@@ -203,7 +203,7 @@ const FirstSuggestion = () => {
               </div>
             </div>
             <div className="md:col-span-2 bg-[#F5F5F5] grid lg:grid-cols-5 justify-center rounded-2xl">
-              <div className="md:col-span-2 flex flex-col justify-center h-full gap-2 p-6 md:p-8  max-w-sm ">
+              <div className="md:col-span-2 flex flex-col justify-center h-full gap-2 p-6 md:p-8 max-w-md ">
                 <h1
                   className={
                     "font-[600] text-2xl lg:text-[30px] leading-9 " +
@@ -228,7 +228,7 @@ const FirstSuggestion = () => {
                   </Link>
                 </div>
               </div>
-              <div className="md:col-span-3 flex items-end justify-end p-6">
+              <div className="md:col-span-3 flex items-center justify-center p-6">
                 <Image
                   src="/images/optimized/home/suggestion3.png"
                   width={770}
