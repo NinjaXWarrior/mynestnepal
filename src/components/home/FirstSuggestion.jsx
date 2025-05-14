@@ -130,7 +130,7 @@ const FirstSuggestion = () => {
             // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#4388FB] rounded-2xl ">
-              <div className="text-white flex flex-col justify-center items-start gap-2 p-6 max-w-xl">
+              <div className="text-white flex flex-col justify-center items-start gap-2 p-6 md:p-8 max-w-2xl">
                 <h1
                   className={
                     "font-[600] text-2xl lg:text-[30px] leading-9 " +
@@ -139,7 +139,7 @@ const FirstSuggestion = () => {
                 >
                   Create, Connect and Collaborate
                 </h1>
-                <p className={"font-[500] text-base " + dmsansfont}>
+                <p className={"font-[500] text-base leading-6 " + dmsansfont}>
                   Productivity and collaboration tools for all the ways we work
                   with Google Workspace. Google Workspace smoothly integrates
                   the business solutions your team needs in one place.
@@ -167,7 +167,7 @@ const FirstSuggestion = () => {
               </div>
             </div>
             <div className="bg-[#FFFFFF] border border-[#E3E3E3] rounded-2xl">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 max-w-[420px]">
+              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-[420px]">
                 <h1
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-[#091329] leading-9 " +
@@ -176,7 +176,7 @@ const FirstSuggestion = () => {
                 >
                   More apps in one place
                 </h1>
-                <p className={"font-[500] text-base " + dmsansfont}>
+                <p className={"font-[500] text-base leading-6 " + dmsansfont}>
                   The Microsoft 365 app brings together your favorite Microsoft
                   apps all in one, intuitive platform.
                 </p>
@@ -202,8 +202,8 @@ const FirstSuggestion = () => {
                 />
               </div>
             </div>
-            <div className="md:col-span-2 bg-[#F5F5F5] grid lg:grid-cols-5 justify-between rounded-2xl">
-              <div className="md:col-span-2 flex flex-col justify-center h-full gap-2 p-6 max-w-sm ">
+            <div className="md:col-span-2 bg-[#F5F5F5] grid lg:grid-cols-5 justify-center rounded-2xl">
+              <div className="md:col-span-2 flex flex-col justify-center h-full gap-2 p-6 md:p-8  max-w-sm ">
                 <h1
                   className={
                     "font-[600] text-2xl lg:text-[30px] leading-9 " +
@@ -212,7 +212,7 @@ const FirstSuggestion = () => {
                 >
                   It’s easy to grow
                 </h1>
-                <p className={"font-[500] text-base " + dmsansfont}>
+                <p className={"font-[500] text-base leading-6 " + dmsansfont}>
                   Convert more, build lasting relationships, and grow your
                   business resiliently.
                 </p>
@@ -231,7 +231,7 @@ const FirstSuggestion = () => {
               <div className="md:col-span-3 flex items-end justify-end p-6">
                 <Image
                   src="/images/optimized/home/suggestion3.png"
-                  width={786}
+                  width={770}
                   height={550}
                   alt="first suggestion"
                   className="rounded-b-2xl"
@@ -257,7 +257,7 @@ const FirstSuggestion = () => {
             // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#DDE9FF] rounded-2xl">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 max-w-xl">
+              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-xl">
                 <h1
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-[#091329] leading-9 " +
@@ -268,7 +268,8 @@ const FirstSuggestion = () => {
                 </h1>
                 <p
                   className={
-                    "font-[500] text-base text-[#091329CC] " + dmsansfont
+                    "font-[500] text-base text-[#091329CC] leading-6 " +
+                    dmsansfont
                   }
                 >
                   Secure and scalable hosting for seamless collaboration.
@@ -297,7 +298,7 @@ const FirstSuggestion = () => {
               </div>
             </div>
             <div className="bg-[#0D3883] rounded-2xl flex flex-col justify-between">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 max-w-xl">
+              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-xl">
                 <h1
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-white leading-9 " +
@@ -306,7 +307,11 @@ const FirstSuggestion = () => {
                 >
                   Cloud Hosting
                 </h1>
-                <p className={"font-[500] text-base text-white " + dmsansfont}>
+                <p
+                  className={
+                    "font-[500] text-base text-white leading-6 " + dmsansfont
+                  }
+                >
                   Secure and scalable hosting for seamless collaboration.
                   Scalable hosting for seamless collaboration.
                 </p>
@@ -324,8 +329,8 @@ const FirstSuggestion = () => {
               </div>
               <div className="flex items-end justify-end">
                 <Image
-                  src="/images/optimized/home/hosting2.png"
-                  width={670}
+                  src="/images/optimized/home/newhosting2.png"
+                  width={690}
                   height={380}
                   alt="first suggestion"
                   className="rounded-b-2xl"
@@ -351,7 +356,7 @@ const FirstSuggestion = () => {
             // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#FDF2CC] rounded-2xl">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 max-w-lg">
+              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-lg">
                 <h1
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-[#091329] leading-9 " +
@@ -362,7 +367,8 @@ const FirstSuggestion = () => {
                 </h1>
                 <p
                   className={
-                    "font-[500] text-base text-[#091329CC] " + dmsansfont
+                    "font-[500] text-base text-[#091329CC] leading-6 " +
+                    dmsansfont
                   }
                 >
                   Reliable and efficient email communication for businesses of
@@ -391,7 +397,7 @@ const FirstSuggestion = () => {
               </div>
             </div>
             <div className="bg-[#0A63D3] rounded-2xl flex flex-col justify-between">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 max-w-lg">
+              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-lg">
                 <h1
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-white leading-9 " +
@@ -400,7 +406,11 @@ const FirstSuggestion = () => {
                 >
                   Zoom
                 </h1>
-                <p className={"font-[500] text-base text-white " + dmsansfont}>
+                <p
+                  className={
+                    "font-[500] text-base text-white leading-6 " + dmsansfont
+                  }
+                >
                   Seamless virtual meetings and collaboration for businesses of
                   all sizes.
                 </p>
