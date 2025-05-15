@@ -80,7 +80,7 @@ export default function Home() {
       <Guarantee />
       <LeftRight
         title="Ensuring Your Digital Platform is Always Online & Accessible."
-        image="/images/hero/rli1.png"
+        image="/images/optimized/home/newleftright.png"
         alt="get easily migrated to nest nepal"
         des="Discover the power of our cloud hosting services, designed to provide your website with unbeatable uptime and seamless access, ensuring it remains available and responsive around the clock."
         buttonName="WhatsApp Now"
@@ -104,7 +104,7 @@ export default function Home() {
       <RightLeft
         title="Advanced Security Measures to Protect Your Cloud-Hosted Data."
         des="Protect your digital assets with next-gen cloud security built for reliability, trust, and peace of mind. From encryption to disaster recovery, we’ve got every angle covered."
-        image="/images/hero/rli2.png"
+        image="/images/optimized/home/rightleft.png"
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="/wordpress-hosting-in-nepal"
         buttonName="Get Started"
@@ -138,7 +138,7 @@ export default function Home() {
       {/* <WhyWork /> */}
       <NewWhyWork />
       {/* <Why /> */}
-      <NewWhy />  
+      <NewWhy />
       <RecentBlogs />
       <FAQS />
       <CompanyStats />

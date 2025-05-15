@@ -85,7 +85,7 @@ function RightLeft(props) {
               <Link href={props.link}>
                 <button
                   class={
-                    "cta text-black border-black border-2 px-8 py-2 hover:scale-105 text-[15px] rounded-md transition duration-500 flex mt-8 font-[500] items-center justify-center " +
+                    "cta bg-[#2C77F4] text-white px-8 py-3 hover:scale-[1.03] text-[14.5px] rounded-md transition duration-500 flex mt-8 font-[500] items-center justify-center " +
                     montserratfont
                   }
                 >
