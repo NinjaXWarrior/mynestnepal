@@ -176,7 +176,7 @@ const ExploreOptions = () => {
               href={
                 "https://myaccount.nestwebhost.com/store/adobe/adobe-indesign-pro-for-teams?billingcycle=annually"
               }
-              className="font-inter font-[700] text-sm leading-5 text-white border-2 border-white hover:text-red-400 hover:border-red-400 px-8 py-3 rounded-full"
+              className="font-inter font-[700] text-sm leading-5 text-white border-2 border-white hover:text-black hover:border-black px-8 py-3 rounded-full"
             >
               Buy now
             </Link>

@@ -13,6 +13,7 @@ import Guarantee from "@/components/reusables/Guarantee";
 import Why from "@/components/reusables/Why";
 import TrustedBy from "@/components/home/TrustedBy";
 import Testimonials from "@/components/home/Testimonials";
+import YourWebsite from "./components/YourWebsite";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -44,7 +45,8 @@ export default async function page() {
       <SEOScript />
       <NewHero />
       <TrustedBy />
-      <WhatWeDo />
+      {/* <WhatWeDo /> */}
+      <YourWebsite />
       <ImageCards />
       <MigrationProcess />
       <WhyNest />
