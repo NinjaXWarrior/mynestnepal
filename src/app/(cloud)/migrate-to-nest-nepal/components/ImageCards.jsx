@@ -6,7 +6,7 @@ function ImageCards() {
     <div className="my-12">
       <LeftRight
         title="Seamless and Efficient Migration Process"
-        image="/images/migrate/leftright.png"
+        image="/images/optimized/migration/leftright.png"
         alt="Optimized Hosting"
         des="At Nest Nepal, we work toward ensuring that the migration process is simple and hassle-free for all our clients. Our expert team ensures no data loss and minimal downtime. Migration processes at Nest Nepal are conducted in the following steps:"
         buttonName="WhatsApp Now"
@@ -29,7 +29,7 @@ function ImageCards() {
       />
       <RightLeft
         title="Seamless and Efficient Migration Process"
-        image="/images/migrate/rightleft.png"
+        image="/images/optimized/migration/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="At Nest Nepal, we employ the latest technology in hosting to ensure your website runs smoothly. With seamless migration, fast page loads, and great responsiveness across all devices, your website is up and reliable, ensuring top-notch performance at all times."
         buttonName="WhatsApp Now"
