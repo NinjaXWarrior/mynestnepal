@@ -73,7 +73,6 @@ const Result = () => {
                   >
                     <Globe /> Domain Information
                   </div>
-                  <div className={" " + dmsansfont}>
                     <table className={"whois-data " + dmsansfont}>
                       <tr>
                         <td>
@@ -172,7 +171,6 @@ const Result = () => {
                         </td>
                       </tr>
                     </table>
-                  </div>
                 </div>
                 <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
                   <div
@@ -183,7 +181,6 @@ const Result = () => {
                   >
                     <User /> Registrant Contact
                   </div>
-                  <div className={" " + dmsansfont}>
                     <table className={"whois-data " + dmsansfont}>
                       <tr>
                         <td>
@@ -286,7 +283,6 @@ const Result = () => {
                         <td>{whois.registrant.email}</td>
                       </tr>
                     </table>
-                  </div>
                 </div>
                 <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
                   <div
@@ -297,7 +293,6 @@ const Result = () => {
                   >
                     <Lock /> Administrative Contact
                   </div>
-                  <div className={" " + dmsansfont}>
                     <table className={"whois-data " + dmsansfont}>
                       <tr>
                         <td>
@@ -400,7 +395,6 @@ const Result = () => {
                         <td>{whois.admin.email}</td>
                       </tr>
                     </table>
-                  </div>
                 </div>
                 <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
                   <div
@@ -411,7 +405,6 @@ const Result = () => {
                   >
                     <Settings /> Technical Contact
                   </div>
-                  <div className={" "+ dmsansfont}>
                     <table className={"whois-data " + dmsansfont}>
                       <tr>
                         <td>
@@ -514,7 +507,6 @@ const Result = () => {
                         <td>{whois.tech.email}</td>
                       </tr>
                     </table>
-                  </div>
                 </div>
               </div>
               <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] mt-10 py-6 overflow-scroll no-scrollbar">
