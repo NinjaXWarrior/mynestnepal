@@ -10,6 +10,7 @@ import { Lock } from "lucide-react";
 import { Settings } from "lucide-react";
 import Link from "next/link";
 import { WhoisContexts } from "@/context/WhoisContext";
+import { dmsansfont } from "@/components/font/dmsans";
 
 const Result = () => {
   const searchParams = useSearchParams();
@@ -70,7 +71,7 @@ const Result = () => {
                   >
                     <Globe /> Domain Information
                   </div>
-                  <table className="whois-data">
+                  <table className={"whois-data "+ dmsansfont}>
                     <tr>
                       <td>
                         <div className="px-8">
@@ -178,7 +179,7 @@ const Result = () => {
                   >
                     <User /> Registrant Contact
                   </div>
-                  <table className="whois-data">
+                  <table className={"whois-data "+ dmsansfont}>
                     <tr>
                       <td>
                         <div className="px-8">
@@ -290,7 +291,7 @@ const Result = () => {
                   >
                     <Lock /> Administrative Contact
                   </div>
-                  <table className="whois-data">
+                  <table className={"whois-data "+ dmsansfont}>
                     <tr>
                       <td>
                         <div className="px-8">
@@ -402,7 +403,7 @@ const Result = () => {
                   >
                     <Settings /> Technical Contact
                   </div>
-                  <table className="whois-data">
+                  <table className={"whois-data "+ dmsansfont}>
                     <tr>
                       <td>
                         <div className="px-8">
@@ -515,7 +516,7 @@ const Result = () => {
                 >
                   RAW WHOIS Data
                 </div>
-                <table>
+                <table className={" "+ dmsansfont}>
                   <tr>
                     <td>
                       <div className="px-8">
