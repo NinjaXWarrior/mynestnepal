@@ -12,7 +12,7 @@ const GoogleTag = () => {
     j.async = true;
     j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
     f.parentNode.insertBefore(j, f);
-  })(window, document, "script", "dataLayer", "GTM-559CB4BC");
+  })(window, document, "script", "dataLayer", "G-S90KQ5CZVM");
 
   return <></>;
 };

@@ -9,7 +9,7 @@ const WeDoHosting = () => {
     <div className="container py-12 ">
       <div className="bg-gradient-to-r from-[#247CEF] to-[#1057DD] rounded-2xl">
         <div className="grid grid-cols-1 xl:grid-cols-2 lg:min-h-[420px]">
-          <div className="text-white flex flex-col justify-center p-6 sm:px-8 py-12">
+          <div className="text-white flex flex-col justify-center p-6 sm:p-14">
             <p
               className={
                 "pb-5 font-[500] text-xs md:text-sm leading-4 " + poppinsfont
