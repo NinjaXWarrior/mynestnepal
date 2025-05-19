@@ -35,7 +35,7 @@ export default function NotFound() {
   const router = useRouter();
   useEffect(() => {
     const handleRouteChange = () => {
-      router.push("/page_not_found");
+      router.push("/page-not-found");
     };
 
     handleRouteChange();
