@@ -394,7 +394,7 @@ body {
   border-bottom-width: 1px;
   padding-top: 0.75rem;
   padding-bottom: 0.75rem;
-  font-family: "dmsansfont", sans-serif;
+  /* font-family: "dmsansfont", sans-serif; */
 }
 
 .whois-data tr:last-child td {

@@ -14,6 +14,7 @@ import Why from "@/components/reusables/Why";
 import TrustedBy from "@/components/home/TrustedBy";
 import Testimonials from "@/components/home/Testimonials";
 import YourWebsite from "./components/YourWebsite";
+import HowToMigrate from "./components/HowToMigrate";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,7 +49,8 @@ export default async function page() {
       {/* <WhatWeDo /> */}
       <YourWebsite />
       <ImageCards />
-      <MigrationProcess />
+      {/* <MigrationProcess /> */}
+      <HowToMigrate />
       <WhyNest />
       <Guarantee />
       <Testimonials />
