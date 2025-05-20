@@ -22,7 +22,7 @@ function NextHero() {
         setActiveTab={setActiveTab}
       />
       <div className="bg-[#4465FE] py-3 relative">
-        <div className="hidden xl:block absolute top-[473px]">
+        <div className="hidden xl:block absolute top-[488px]">
           <Image
             width={88}
             height={35}
@@ -33,14 +33,6 @@ function NextHero() {
         <div className="container grid xl:grid-cols-10">
           <div className="xl:col-span-4 flex flex-col justify-center">
             <div>
-              {/* <div
-                className={
-                  "mb-5 font-[600] leading-4 text-xs bg-[#E5EEFF] text-[#2E76F3] px-3 py-2 rounded-md w-fit " +
-                  poppinsfont
-                }
-              >
-                <span>Hosting in Nepal</span>
-              </div> */}
               <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
                 <span className="bg-[#6A85FF] text-white px-3 py-2 leading-4 rounded-md  ">
                   Hosting in Nepal
@@ -61,9 +53,9 @@ function NextHero() {
                   dmsansfont
                 }
               >
-                Empowering Nepali businesses with Web solutions, domains &
-                software Services—Nest Nepal is The trusted partner for The
-                Growth of your online Presence, performance, & productivity.
+                Empowering Nepali businesses with web solutions, domains &
+                software services—Nest Nepal is the trusted partner for the
+                growth of your online presence, performance, & productivity.
               </p>
 
               {/* <section className="rounded-xl">
@@ -120,7 +112,7 @@ function NextHero() {
                   </span>
                 </button>
               </div>
-              <div className="flex mt-6 sm:mt-12 md:mt-16 lg:mt-20  gap-6 ">
+              {/* <div className="flex mt-6 sm:mt-12 md:mt-16 lg:mt-20  gap-6 ">
                 <div className="flex flex-col gap-2">
                   <Image
                     width={180}
@@ -144,6 +136,31 @@ function NextHero() {
                     <p className="font-[600] text-xl lg:text-2xl">15,000+</p>
                     <p className="font-[500] text-base">Happy Customers</p>
                   </div>
+                </div>
+              </div> */}
+              <div
+                className={
+                  "flex items-center text-white mt-12 divide-x-2 divide-white pt-8 rounded-lg" +
+                  dmsansfont
+                }
+              >
+                <div className={"text-center pe-6 "+ dmsansfont}>
+                  <p className="text-2xl md:text-4xl font-bold">15k+</p>
+                  <span className="text-xs md:text-sm">
+                    Clients Served
+                  </span>
+                </div>
+                <div className={"text-center px-6 "+ dmsansfont}>
+                  <p className="text-2xl md:text-4xl font-bold">10k+</p>
+                  <span className="text-xs md:text-sm">
+                    Websites Hosted
+                  </span>
+                </div>
+                <div className={"text-center ps-6 "+ dmsansfont}>
+                  <p className="text-2xl md:text-4xl font-bold">24/7</p>
+                  <span className="text-xs md:text-sm">
+                    Support
+                  </span>
                 </div>
               </div>
             </div>
