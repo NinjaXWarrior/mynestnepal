@@ -39,7 +39,7 @@ function HeaderReverse() {
       className={
         opened
           ? "w-full z-[999] py-6 bg-white text-black top-0 shadow-md header"
-          : "w-full z-[999] py-6 bg-[#1818B3] text-white top-0 shadow-md header"
+          : "w-full z-[999] py-6 bg-[#4465FE] text-white top-0 shadow-md header"
       }
     >
       <header class="container">

@@ -596,7 +596,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                     poppinsfont
                   )}
                 >
-                  Workspace Solutions
+                  Google
                 </p>
 
                 <ul class="space-y-2">
@@ -672,6 +672,21 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       />
                     </MenuItem>
                   </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      menuName="Microsoft Copilot"
+                      menuDesc="AI assistant for faster, smarter work in Microsoft 365."
+                      href="/microsoft-copilot-in-nepal"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src={"/images/optimized/copilot/copilotplan.png"}
+                        width={32}
+                        height={32}
+                        alt="Google Workspace"
+                      />
+                    </MenuItem>
+                  </li>
                 </ul>
               </div>
               <div>
@@ -702,7 +717,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   </li>
                   <li className="text-sm menu-bold">
                     <MenuItem
-                      menuName="Zoho Bigin"
+                      menuName="Bigin by Zoho CRM"
                       menuDesc="Automate sales and boost customer engagement with Zoho Bigin"
                       href="/zoho-bigin"
                       handleClick={handleClick}
@@ -790,7 +805,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   </li>
                   <li className="text-sm menu-bold">
                     <MenuItem
-                      menuName="Adobe Creative Cloud"
+                      menuName="Adobe"
                       menuDesc="Bring your creative ideas to life with adobe creative cloud"
                       href="/adobe/"
                       handleClick={handleClick}

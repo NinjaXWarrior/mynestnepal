@@ -1,27 +1,23 @@
+import CompanyStats from "@/components/home/CompanyStats";
+import DataCenter from "@/components/home/DataCenter";
 import FAQS from "@/components/home/FAQS";
-import Hero from "@/components/home/Hero";
+import FirstSuggestion from "@/components/home/FirstSuggestion";
+import NewHero from "@/components/home/NewHero";
+import NewOurPlans from "@/components/home/NewOurPlans";
+import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
+import RecentBlogs from "@/components/home/RecentBlogs";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
-import RightLeft from "@/components/reusables/universal/RightLeft";
-import LeftRight from "@/components/reusables/universal/LeftRight";
-import { Suspense } from "react";
-import Header from "@/components/layout/header/Header";
-import dynamic from "next/dynamic";
 import Testimonials from "@/components/home/Testimonials";
-import DataCenter from "@/components/home/DataCenter";
-import RecentBlogs from "@/components/home/RecentBlogs";
 import WhyWork from "@/components/home/WhyWork";
-import FirstSuggestion from "@/components/home/FirstSuggestion";
-import Guarantee from "@/components/reusables/Guarantee";
+import HeaderReverse from "@/components/layout/headerReverse/HeaderReverse";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Why from "@/components/reusables/Why";
-import CompanyStats from "@/components/home/CompanyStats";
-import NewHero from "@/components/home/NewHero";
-import TrustedBy from "@/components/home/TrustedBy";
-import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
-import NewOurPlans from "@/components/home/NewOurPlans";
-import NewWhyWork from "@/components/home/NewWhyWork";
+import Guarantee from "@/components/reusables/Guarantee";
 import NewWhy from "@/components/reusables/NewWhy";
+import LeftRight from "@/components/reusables/universal/LeftRight";
+import RightLeft from "@/components/reusables/universal/RightLeft";
+import dynamic from "next/dynamic";
+import { Suspense } from "react";
 const OurPlans = dynamic(() => import("@/components/home/OurPlans"), {
   ssr: false,
 });
@@ -65,12 +61,12 @@ export const metadata = {
 export default function Home() {
   return (
     <Suspense>
-      <Header />
+      <HeaderReverse />
       <SEOScript />
       <SEOSchema />
       {/* <Hero /> */}
       <NewHero />
-      <TrustedBy />
+      {/* <TrustedBy /> */}
       <Plans />
       <Testimonials />
       <CustomizedSolution />
@@ -135,8 +131,8 @@ export default function Home() {
       <DataCenter />
       {/* <OurPlans /> */}
       <NewOurPlans />
-      {/* <WhyWork /> */}
-      <NewWhyWork />
+      <WhyWork />
+      {/* <NewWhyWork /> */}
       {/* <Why /> */}
       <NewWhy />
       <RecentBlogs />

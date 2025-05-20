@@ -1,20 +1,26 @@
-"use client";
+"use client"
+import React, { useEffect } from "react";
 
-import React from "react";
+const GoogleAnalytics = () => {
+  useEffect(() => {
+    // Load gtag.js script
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = "https://www.googletagmanager.com/gtag/js?id=G-S90KQ5CZVM";
+    document.head.appendChild(script);
 
-const GoogleTag = () => {
-  (function (w, d, s, l, i) {
-    w[l] = w[l] || [];
-    w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-    var f = d.getElementsByTagName(s)[0],
-      j = d.createElement(s),
-      dl = l != "dataLayer" ? "&l=" + l : "";
-    j.async = true;
-    j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-    f.parentNode.insertBefore(j, f);
-  })(window, document, "script", "dataLayer", "G-S90KQ5CZVM");
+    // Inject inline gtag config
+    const inlineScript = document.createElement("script");
+    inlineScript.innerHTML = `
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-S90KQ5CZVM');
+    `;
+    document.head.appendChild(inlineScript);
+  }, []);
 
-  return <></>;
+  return null; // or return <></> or <div style={{ display: 'none' }}></div>
 };
 
-export default GoogleTag;
+export default GoogleAnalytics;

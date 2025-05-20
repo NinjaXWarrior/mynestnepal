@@ -90,7 +90,7 @@ const NewWhy = () => {
           <Image
             width={900}
             height={400}
-            src="/images/optimized/home/newwhy.png"
+            src="/images/optimized/home/newwhygo.png"
             alt="w-full"
           />
         </div>

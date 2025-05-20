@@ -67,6 +67,12 @@ function Header() {
       width: 200,
       height: 200,
     },
+    "/microsoft-copilot-in-nepal/": {
+      src: "/images/header/microsoft.png",
+      alt: "Google Workspace with nest nepal",
+      width: 200,
+      height: 200,
+    },
     "/g-suite/": {
       src: "/images/header/gcc.png",
       alt: "Google Workspace with nest nepal",

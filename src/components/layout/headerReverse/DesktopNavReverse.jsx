@@ -1,19 +1,16 @@
 "use client";
 
 import { poppinsfont } from "@/components/font/poppins";
-import React from "react";
-import { useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import Link from "next/link";
 import MenuBanner from "@/components/reusables/header/MenuBanner";
-import { useRef } from "react";
-import NavItemReverse from "./NavItemReverse";
-import CommonLinksReverse from "./CommonLinksReverse";
-import Image from "next/image";
-import { useContext } from "react";
 import { NavbarMenuContexts } from "@/context/NavbarMenuContext";
 import { OfferContexts } from "@/context/OfferContext";
 import { cn } from "@/lib/utils";
+import { AnimatePresence, motion } from "framer-motion";
+import Image from "next/image";
+import Link from "next/link";
+import React, { useContext, useEffect, useRef } from "react";
+import CommonLinksReverse from "./CommonLinksReverse";
+import NavItemReverse from "./NavItemReverse";
 
 const DesktopNavReverse = () => {
   const [isDomainOpen, setIsDomainOpen] = React.useState(false);
@@ -723,7 +720,7 @@ const DesktopNavReverse = () => {
                           poppinsfont
                         )}
                       >
-                        Workspace Solutions
+                        Google
                       </p>
 
                       <ul className="space-y-2">
@@ -815,6 +812,21 @@ const DesktopNavReverse = () => {
                             />
                           </NavItemReverse>
                         </li>
+                        <li className="text-sm menu-bold">
+                          <NavItemReverse
+                            menuName="Microsoft Copilot"
+                            menuDesc="AI assistant for faster, smarter work in Microsoft 365."
+                            href="/microsoft-copilot-in-nepal"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/optimized/copilot/copilotplan.png"}
+                              width={32}
+                              height={32}
+                              alt="Google Workspace"
+                            />
+                          </NavItemReverse>
+                        </li>
                         {/* <li className="text-sm menu-bold">
                           <NavItemReverse
                             menuName="Microsoft Windows"
@@ -890,7 +902,7 @@ const DesktopNavReverse = () => {
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItemReverse
-                            menuName="Zoho Bigin"
+                            menuName="Bigin by Zoho CRM"
                             menuDesc="Automate sales and boost customer engagement with Zoho Bigin"
                             href="/zoho-bigin"
                             handleNavbarContentState={handleNavbarContentState}
@@ -978,7 +990,7 @@ const DesktopNavReverse = () => {
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItemReverse
-                            menuName="Adobe Creative Cloud"
+                            menuName="Adobe"
                             menuDesc="Bring your creative ideas to life with adobe creative cloud"
                             href="/adobe/"
                             handleNavbarContentState={handleNavbarContentState}
