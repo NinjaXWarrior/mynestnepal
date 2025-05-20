@@ -22,7 +22,7 @@ function NextHero() {
         setActiveTab={setActiveTab}
       />
       <div className="bg-[#4465FE] py-3 relative">
-        <div className="hidden xl:block absolute top-[470px]">
+        <div className="hidden xl:block absolute top-[473px]">
           <Image
             width={88}
             height={35}
@@ -153,7 +153,7 @@ function NextHero() {
               <Image
                 width={2000}
                 height={2000}
-                src="/images/optimized/home/newheroimage.png"
+                src="/images/optimized/home/newnewheroimage.png"
                 alt="hero girl"
                 className="object-cover"
               />
