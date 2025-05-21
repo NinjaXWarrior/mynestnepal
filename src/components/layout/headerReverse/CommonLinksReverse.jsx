@@ -194,7 +194,7 @@ function CommonLinksReverse({
                       <span
                         class={
                           opened
-                            ? "flex text-xl font-bold text-primaryBlue items-center justify-center"
+                            ? "flex text-xl font-bold text-[#2347EF] items-center justify-center"
                             : "flex text-xl font-bold text-white items-center justify-center"
                         }
                       >
@@ -227,11 +227,11 @@ function CommonLinksReverse({
                           <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
                           <path d="M9 10a0.5 .5 0 0 0 1 0v-1a0.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a0.5 .5 0 0 0 0 -1h-1a0.5 .5 0 0 0 0 1" />
                         </svg>
-                        <div className="relative h-[16px] w-[16px] me-[4px]">
+                        {/* <div className="relative h-[16px] w-[16px] me-[4px]">
                           <div className="bg-[#24FF00] h-[10px] w-[10px] rounded-[50%] me-2 absolute top-[2px]"></div>
                           <div className="bg-[rgba(34,255,0,0.25)] h-[18px] w-[18px] rounded-[50%] me-2 absolute -top-[2px] -right-[6px]"></div>
-                        </div>
-                        <span>981-511-1199</span>
+                        </div> */}
+                        <span>+977-9815-1111-99</span>
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           xmlnsXlink="http://www.w3.org/1999/xlink"
@@ -255,7 +255,7 @@ function CommonLinksReverse({
                         </svg>
                       </span>
                       <span class="text-xs ml-2 -m-[0.2rem]">
-                        (01-5917627 & 01-5917927)
+                        (Sun-Fri, 8:00 AM - 5:00 PM)
                       </span>
                     </div>
                   </div>
