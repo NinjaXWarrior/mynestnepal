@@ -34,7 +34,7 @@ function NextHero() {
           <div className="xl:col-span-4 flex flex-col justify-center">
             <div>
               <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
-                <span className="bg-[#6A85FF] text-white px-3 py-2 leading-4 rounded-md  ">
+                <span className="bg-[#6A85FF] text-white px-3 py-2 leading-4 rounded-md ">
                   Hosting in Nepal
                 </span>
               </p>
@@ -140,27 +140,21 @@ function NextHero() {
               </div> */}
               <div
                 className={
-                  "flex items-center text-white mt-12 divide-x-2 divide-white pt-8 rounded-lg" +
+                  "flex items-center text-white mt-6 md:mt-12 divide-x-2 divide-white pt-4 md:pt-8 rounded-lg" +
                   dmsansfont
                 }
               >
-                <div className={"text-center pe-6 "+ dmsansfont}>
+                <div className={"text-center pe-6 " + dmsansfont}>
                   <p className="text-2xl md:text-4xl font-bold">15k+</p>
-                  <span className="text-xs md:text-sm">
-                    Clients Served
-                  </span>
+                  <span className="text-xs md:text-sm">Clients Served</span>
                 </div>
-                <div className={"text-center px-6 "+ dmsansfont}>
+                <div className={"text-center px-6 " + dmsansfont}>
                   <p className="text-2xl md:text-4xl font-bold">10k+</p>
-                  <span className="text-xs md:text-sm">
-                    Websites Hosted
-                  </span>
+                  <span className="text-xs md:text-sm">Websites Hosted</span>
                 </div>
-                <div className={"text-center ps-6 "+ dmsansfont}>
+                <div className={"text-center ps-6 " + dmsansfont}>
                   <p className="text-2xl md:text-4xl font-bold">24/7</p>
-                  <span className="text-xs md:text-sm">
-                    Support
-                  </span>
+                  <span className="text-xs md:text-sm">Expert Support</span>
                 </div>
               </div>
             </div>
@@ -178,10 +172,10 @@ function NextHero() {
           </div>
         </div>
 
-        <div className="my-4 container">
+        <div className="my-4">
           <div>
             <div className="container pb-6 ">
-              <div className="flex flex-col gap-8 md:gap-0 md:flex-row flex-nowrap items-center justify-center md:divide-x-4 md:divide-white">
+              <div className="flex flex-col gap-8 lg:gap-0 lg:flex-row flex-nowrap items-center justify-center md:divide-x-4 md:divide-white lg:px-4">
                 <div
                   className={`w-auto pe-8 text-white ${poppinsfont} text-[18px]`}
                 >
@@ -226,7 +220,7 @@ function NextHero() {
                     </div>
                   </Link>
                 </div> */}
-                  <div className="flex items-center justify-around gap-8 w-full flex-shrink-[2] content-stretch">
+                  <div className="flex items-center justify-around gap-8 w-full flex-shrink-[2] content-stretch flex-wrap xl:flex-nowrap">
                     <div className="">
                       <Image
                         src="/images/trusted/whitetl1.png"
@@ -251,7 +245,7 @@ function NextHero() {
                         width={70}
                       />
                     </div>
-                    <div className="hidden md:block">
+                    <div className="">
                       <Image
                         src="/images/trusted/newwhitel34.png"
                         alt="Code Himalaya logo"
@@ -259,7 +253,7 @@ function NextHero() {
                         width={130}
                       />
                     </div>
-                    <div className="hidden md:block">
+                    <div className="">
                       <Image
                         src="/images/trusted/whitetl4.png"
                         alt="Code Himalaya logo"
@@ -267,7 +261,7 @@ function NextHero() {
                         width={130}
                       />
                     </div>
-                    <div className="hidden md:block">
+                    <div className="">
                       <Image
                         src="/images/trusted/whitetl12.png"
                         alt="Code Himalaya logo"
@@ -275,7 +269,7 @@ function NextHero() {
                         width={130}
                       />
                     </div>
-                    <div className="hidden md:block">
+                    <div className="">
                       <Image
                         src="/images/trusted/whitetl35.png"
                         alt="Code Himalaya logo"
@@ -283,7 +277,7 @@ function NextHero() {
                         width={130}
                       />
                     </div>
-                    <div className="hidden md:block">
+                    <div className="">
                       <Image
                         src="/images/trusted/whitetl2.png"
                         alt="Code Himalaya logo"
