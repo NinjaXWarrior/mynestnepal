@@ -9,7 +9,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
-function NextHero() {
+function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("web-hosting");
 
@@ -98,13 +98,13 @@ function NextHero() {
               >
                 <Link
                   href="#plans"
-                  className="px-6 py-3 font-[600] text-[14.5px] bg-white text-[#2C4FF2] rounded-lg hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                  className="px-6 py-3 font-[600] text-[14.5px] bg-white text-[#2C4FF2] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
                 >
                   Check Plans
                 </Link>
                 <button
                   onClick={() => setIsModalOpen(true)}
-                  className=" flex items-center gap-4 px-6 py-3 font-[500] text-[14.5px] justify-center text-white rounded-lg hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                  className=" flex items-center gap-4 px-6 py-3 font-[500] text-[14.5px] justify-center text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out border"
                 >
                   Get a quotation
                   <span className="">
@@ -140,7 +140,7 @@ function NextHero() {
               </div> */}
               <div
                 className={
-                  "flex items-center text-white mt-6 md:mt-12 divide-x-2 divide-white pt-4 md:pt-8 rounded-lg" +
+                  "flex items-center text-white mt-6 md:mt-12 divide-x-2 divide-white pt-4 md:pt-8 rounded-md" +
                   dmsansfont
                 }
               >
@@ -296,4 +296,4 @@ function NextHero() {
   );
 }
 
-export default NextHero;
+export default NewHero;

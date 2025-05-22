@@ -189,7 +189,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="/microsoft-office-365"
                     className={
-                      "bg-[#2C77F4] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#2C77F4] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -225,7 +225,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="/zoho"
                     className={
-                      "bg-[#2C77F4] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#2C77F4] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -284,7 +284,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="/reseller-hosting/#plans"
                     className={
-                      "bg-[#5081D2] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#5081D2] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -324,7 +324,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="/cloud-hosting/#plans"
                     className={
-                      "bg-[#FFFFFF] text-[#0641A5] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#FFFFFF] text-[#0641A5] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -361,7 +361,7 @@ const FirstSuggestion = () => {
             // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#FDF2CC] rounded-2xl">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-lg">
+              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8 max-w-lg">
                 <h1
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-[#091329] leading-9 " +
@@ -383,7 +383,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="/zoho-mail/#plans"
                     className={
-                      "bg-[#327CF5] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#327CF5] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -402,7 +402,7 @@ const FirstSuggestion = () => {
               </div>
             </div>
             <div className="bg-[#0A63D3] rounded-2xl flex flex-col justify-between">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-lg">
+              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8 max-w-lg">
                 <h1
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-white leading-9 " +
@@ -423,7 +423,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="zoom/#plans"
                     className={
-                      "bg-[#FFFFFF] text-[#0641A5] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#FFFFFF] text-[#0641A5] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >

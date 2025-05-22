@@ -12,7 +12,7 @@ import ClipLoader from "react-spinners/ClipLoader";
 import { cn } from "@/lib/utils";
 import { poppinsfont } from "@/components/font/poppins";
 
-function hero() {
+function NewHero() {
   const [isMobile, setIsMobile] = useState(false);
   const [domain, setDomain] = useState("");
   const router = useRouter();
@@ -75,7 +75,7 @@ function hero() {
               e.preventDefault();
               handleGetWhoisData();
             }}
-            className="w-full flex items-center justify-between bg-white px-2 py-1 rounded-3xl md:min-w-[450px]"
+            className="w-full flex items-center justify-between bg-white px-2 py-1 rounded-md md:min-w-[450px]"
             style={{
               boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
             }}
@@ -90,7 +90,7 @@ function hero() {
             <div>
               <button
                 className={cn(
-                  "bg-gradient-to-r from-[#2044ED] to-[#4969FF] text-white px-5 py-2 md:py-3 rounded-3xl font-[500] text-xs md:text-[14.5px] hover:scale-[1.03] transition-all ease-in-out duration-300",
+                  "bg-gradient-to-r from-[#2044ED] to-[#4969FF] text-white px-5 py-2 md:py-3 rounded-md font-[500] text-xs md:text-[14.5px] hover:scale-[1.03] transition-all ease-in-out duration-300",
                   dmsansfont
                 )}
               >
@@ -162,4 +162,4 @@ function hero() {
   );
 }
 
-export default hero;
+export default NewHero;

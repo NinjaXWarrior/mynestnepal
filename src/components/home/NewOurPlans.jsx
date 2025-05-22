@@ -30,7 +30,7 @@ const NewOurPlans = () => {
         { name: "Zoho", href: "/zoho" },
         { name: "Microsoft Office 365", href: "/microsoft-office-365" },
       ],
-      // anchor: "cloud-solutions",
+      
     },
     {
       bgImage: "/images/optimized/home/background3.png",
@@ -135,7 +135,7 @@ const NewOurPlans = () => {
                 <div className="relative group">
                   <button
                     className={
-                      `px-6 py-2.5 border-[1px] rounded-full font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 overflow-visible ` +
+                      `px-6 py-2.5 border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 overflow-visible ` +
                       poppinsfont
                     }
                   >
@@ -151,7 +151,7 @@ const NewOurPlans = () => {
                       <Link
                         key={idx}
                         href={item.href}
-                        className="px-5 py-3 text-sm font-medium text-[#2D2D2D] text-left hover:bg-[#41B723] hover:text-white hover:rounded-2xl "
+                        className="px-5 py-3 text-sm font-medium text-[#2D2D2D] text-left hover:bg-[#41B723] hover:text-white hover:rounded-md "
                       >
                         {item.name}
                       </Link>
@@ -162,7 +162,7 @@ const NewOurPlans = () => {
                 <Link
                   href={`/${plan.anchor}`}
                   className={
-                    `px-6 py-2.5 border-[1px] rounded-full font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 ` +
+                    `px-6 py-2.5 border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 ` +
                     poppinsfont
                   }
                 >

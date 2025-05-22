@@ -109,7 +109,7 @@ function NewDomainNames() {
                   <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     className={
-                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -187,7 +187,7 @@ function NewDomainNames() {
                   <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     className={
-                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -273,7 +273,7 @@ function NewDomainNames() {
                     <Link
                       href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                       className={
-                        "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1] text-white lg:text-nowrap font-medium text-lg py-2.5 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                        "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1] text-white lg:text-nowrap font-medium text-lg py-2.5 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                         dmsansfont
                       }
                     >
@@ -352,7 +352,7 @@ function NewDomainNames() {
                   <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     className={
-                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -430,7 +430,7 @@ function NewDomainNames() {
                   <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     className={
-                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -515,7 +515,7 @@ function NewDomainNames() {
                     <Link
                       href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                       className={
-                        "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-lg py-2.5 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                        "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1] text-white lg:text-nowrap font-medium text-lg py-2.5 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                         dmsansfont
                       }
                     >
@@ -523,7 +523,7 @@ function NewDomainNames() {
                     </Link>
                     <p
                       className={
-                        "text-center md:text-left  text-[#707070] font-[500] text-base leading-6 mt-4  " +
+                        "text-center md:text-left  text-[#707070] font-[500] text-base leading-6 mt-4 " +
                         dmsansfont
                       }
                     >
@@ -593,7 +593,7 @@ function NewDomainNames() {
                   <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     className={
-                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -670,7 +670,7 @@ function NewDomainNames() {
                   <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     className={
-                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >

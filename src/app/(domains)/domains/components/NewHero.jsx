@@ -83,7 +83,7 @@ const NewHero = () => {
             id="check"
             method="post"
             action="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register&query"
-            className="max-w-[538px] flex items-center justify-between bg-white px-2 py-1 rounded-3xl md:min-w-[450px] shadow-[0px_15px_21px_0px_#00000014;]"
+            className="max-w-[538px] flex items-center justify-between bg-white px-2 py-1 rounded-md md:min-w-[450px] shadow-[0px_15px_21px_0px_#00000014;]"
           >
             <input
               type="text"
@@ -98,7 +98,7 @@ const NewHero = () => {
               <button
                 type="submit"
                 className={
-                  "bg-gradient-to-r from-[#499BFF] to-[#2064ED] text-white px-8 py-2 md:py-3 rounded-3xl font-[500] text-xs md:text-[14.5px] hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                  "bg-gradient-to-r from-[#499BFF] to-[#2064ED] text-white px-8 py-2 md:py-3 rounded-md font-[500] text-xs md:text-[14.5px] hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                   dmsansfont
                 }
               >

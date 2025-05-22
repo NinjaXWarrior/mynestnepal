@@ -41,7 +41,7 @@ const WeDoHosting = () => {
               <Link
                 href="/cloud-hosting/#plans"
                 className={
-                  "bg-white text-[#276EF0] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-white text-[#276EF0] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
