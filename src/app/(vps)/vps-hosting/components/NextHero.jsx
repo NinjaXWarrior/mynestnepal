@@ -132,9 +132,9 @@ function NextHero() {
                     width={190}
                   />
                   <div className="text-[#5871A6] px-6">
-                    <h1 className={"text-2xl font-bold mt-2 " + poppinsfont}>
+                    <h2 className={"text-2xl font-bold mt-2 " + poppinsfont}>
                       Scalability
-                    </h1>
+                    </h2>
                     <p
                       className={
                         "text-base my-2 font-[500] max-w-60 " + dmsansfont
@@ -146,9 +146,9 @@ function NextHero() {
                 </div>
                 <div className=" bg-[#E4ECFF] rounded-3xl">
                   <div className="p-6 text-[#667FB5]">
-                    <h1 className={"text-2xl font-bold " + poppinsfont}>
+                    <h2 className={"text-2xl font-bold " + poppinsfont}>
                       Configuration
-                    </h1>
+                    </h2>
                     <p className={"text-base font-[500] mt-1  " + dmsansfont}>
                       Check Plans Based On Your Needs.
                     </p>

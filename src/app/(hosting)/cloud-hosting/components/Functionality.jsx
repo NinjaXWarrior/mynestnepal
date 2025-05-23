@@ -59,7 +59,7 @@ const Functionality = () => {
     <div>
       <section className="container py-12">
         <div className="text-center pb-12">
-          <h1
+          <h2
             className={
               "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center" +
               montserratfont
@@ -70,7 +70,7 @@ const Functionality = () => {
               Cloud Hosting
             </span>{" "}
             plans consist of
-          </h1>
+          </h2>
           <p
             className={
               "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +

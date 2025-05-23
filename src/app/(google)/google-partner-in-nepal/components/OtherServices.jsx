@@ -78,9 +78,9 @@ const OtherServices = () => {
   return (
     <div className="container mx-auto p-6 relative">
       <div className="text-center mb-6">
-        <h1 className="font-poppins font-[700] text-4xl leading-[48px] text-[#323338]">
+        <h2 className="font-poppins font-[700] text-4xl leading-[48px] text-[#323338]">
           Other Services We Provide
-        </h1>
+        </h2>
       </div>
       <div className="relative flex items-center">
         <button

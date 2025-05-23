@@ -27,14 +27,14 @@ const Benefits = () => {
                 className="w-[60px] h-[60px]"
                 alt={item?.title}
               />
-              <h1
+              <h2
                 className={
                   `text-[20px] leading-[30px] font-semibold text-[#393939] ` +
                   poppinsfont
                 }
               >
                 {item?.title}
-              </h1>
+              </h2>
               <p
                 className={
                   ` text-[18px] leading-[24px] font-[400px] text-[#707070] ` +

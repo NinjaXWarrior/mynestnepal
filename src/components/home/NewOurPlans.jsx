@@ -82,7 +82,7 @@ const NewOurPlans = () => {
           montserratfont
         }
       >
-        <h1>Some powerful features to help your website grow !</h1>
+        <h2>Some powerful features to help your website grow !</h2>
         <p
           className={
             "font-[400] text-base lg:text-xl text-center leading-[22px] text-[#393939] pt-5 " +

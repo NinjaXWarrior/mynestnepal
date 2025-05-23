@@ -6,14 +6,14 @@ import React from "react";
 const page = () => {
   return (
     <div className="container py-12">
-      <h1
+      <h2
         className={
           "text-center font-[700] text-4xl leading-[50.4px] text-[#242424] pb-12 " +
           dmsansfont
         }
       >
         All Web Hosting Plans consist of
-      </h1>
+      </h2>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="grid grid-rows-2 gap-6">
           <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">

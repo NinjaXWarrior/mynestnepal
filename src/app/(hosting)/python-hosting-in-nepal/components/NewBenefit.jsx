@@ -8,11 +8,11 @@ function NewBenefit() {
     <div className="container my-14">
       <div>
         <div className="text-center">
-          <h1
+          <h2
             className={"text-4xl font-[700] leading-[48px] " + montserratfont}
           >
             Benefits of Python Hosting
-          </h1>
+          </h2>
           <p
             className={
               "text-[#707070] mt-2 text-base leading-6 font-[400] " +

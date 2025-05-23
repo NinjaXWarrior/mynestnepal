@@ -5,14 +5,14 @@ import { montserratfont } from "@/components/font/montserrat";
 const WhyGoogle = () => {
   return (
     <div className="container text-center pt-12">
-      <h1
+      <h2
         className={
           "text-3xl lg:text-4xl leading-[50px] text-[#242424] font-[700] " +
           montserratfont
         }
       >
         Why Google Cloud?
-      </h1>
+      </h2>
       <p
         className={
           "max-w-3xl mx-auto text-[#000000] py-6 leading-7 text-base " +

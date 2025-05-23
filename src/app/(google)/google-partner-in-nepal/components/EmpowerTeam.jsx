@@ -8,14 +8,14 @@ const EmpowerTeam = () => {
   return (
     <div className="container pb-12">
       <div className="flex flex-col items-center justify-center text-center">
-        <h1
+        <h2
           className={
             "text-3xl lg:text-4xl lg:leading-[50px] font-[700] max-w-3xl text-[#242424] " +
             montserratfont
           }
         >
           Empower your Team to Collaborate, Create, and Succeed
-        </h1>
+        </h2>
         <p className={"max-w-[800px] text-[#000000] text-base leading-7 py-6 " + dmsansfont}>
           Google Workspace in Nepal—featuring Gmail, Docs, Drive, Calendar, and
           Meet—helps businesses collaborate securely from anywhere, on any

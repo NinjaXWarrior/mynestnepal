@@ -131,14 +131,14 @@ const FirstSuggestion = () => {
           >
             <div className="bg-[#4388FB] rounded-2xl flex flex-col justify-between">
               <div className="text-white flex flex-col justify-center items-start gap-2 p-6 md:p-8 max-w-2xl">
-                <h1
+                <h2
                   className={
                     "font-[600] text-2xl lg:text-[30px] leading-9 " +
                     poppinsfont
                   }
                 >
                   Create, Connect and Collaborate
-                </h1>
+                </h2>
                 <p className={"font-[500] text-base leading-6 " + dmsansfont}>
                   Productivity and collaboration tools for all the ways we work
                   with Google Workspace. Google Workspace smoothly integrates
@@ -168,14 +168,14 @@ const FirstSuggestion = () => {
             </div>
             <div className="bg-[#FFFFFF] border border-[#E3E3E3] rounded-2xl flex-col justify-between">
               <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8">
-                <h1
+                <h2
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-[#091329] leading-9 " +
                     poppinsfont
                   }
                 >
                   More apps in one place
-                </h1>
+                </h2>
                 <p
                   className={
                     "font-[500] text-base leading-6  max-w-[350px] " +
@@ -209,14 +209,14 @@ const FirstSuggestion = () => {
             </div>
             <div className="md:col-span-2 bg-[#F5F5F5] grid lg:grid-cols-5 justify-center rounded-2xl">
               <div className="md:col-span-2 flex flex-col justify-center h-full gap-2 p-6 md:p-8 max-w-md ">
-                <h1
+                <h2
                   className={
                     "font-[600] text-2xl lg:text-[30px] leading-9 " +
                     poppinsfont
                   }
                 >
                   It’s easy to grow
-                </h1>
+                </h2>
                 <p className={"font-[500] text-base leading-6 " + dmsansfont}>
                   Convert more, build lasting relationships, and grow your
                   business resiliently.
@@ -263,14 +263,14 @@ const FirstSuggestion = () => {
           >
             <div className="bg-[#DDE9FF] rounded-2xl">
               <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-xl">
-                <h1
+                <h2
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-[#091329] leading-9 " +
                     poppinsfont
                   }
                 >
                   Reseller Hosting
-                </h1>
+                </h2>
                 <p
                   className={
                     "font-[500] text-base text-[#091329CC] leading-6 " +
@@ -304,14 +304,14 @@ const FirstSuggestion = () => {
             </div>
             <div className="bg-[#0D3883] rounded-2xl flex flex-col justify-between">
               <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-xl">
-                <h1
+                <h2
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-white leading-9 " +
                     poppinsfont
                   }
                 >
                   Cloud Hosting
-                </h1>
+                </h2>
                 <p
                   className={
                     "font-[500] text-base text-white leading-6 " + dmsansfont
@@ -362,14 +362,14 @@ const FirstSuggestion = () => {
           >
             <div className="bg-[#FDF2CC] rounded-2xl">
               <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8 max-w-lg">
-                <h1
+                <h2
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-[#091329] leading-9 " +
                     poppinsfont
                   }
                 >
                   Zoho Mail
-                </h1>
+                </h2>
                 <p
                   className={
                     "font-[500] text-base text-[#091329CC] leading-6 " +
@@ -403,14 +403,14 @@ const FirstSuggestion = () => {
             </div>
             <div className="bg-[#0A63D3] rounded-2xl flex flex-col justify-between">
               <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8 max-w-lg">
-                <h1
+                <h2
                   className={
                     "font-[600] text-2xl lg:text-[30px] text-white leading-9 " +
                     poppinsfont
                   }
                 >
                   Zoom
-                </h1>
+                </h2>
                 <p
                   className={
                     "font-[500] text-base text-white leading-6 " + dmsansfont

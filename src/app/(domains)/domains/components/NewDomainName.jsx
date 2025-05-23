@@ -33,14 +33,14 @@ function NewDomainNames() {
         <div className="bg-[#F4F5F7] py-12 rounded-2xl sm:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-10 gap-8">
             <div className="lg:col-span-4 flex flex-col lg:px-0 px-4">
-              <h1
+              <h2
                 className={
                   "text-3xl sm:text-4xl lg:text-[40px] font-[700] md:leading-[48px] text-[#242424] text-start max-w-[412px] " +
                   montserratfont
                 }
               >
                 Domain Names – Register, Renew & Transfer !
-              </h1>
+              </h2>
               <p
                 className={
                   "font-[400] text-lg leading-7 text-start text-[#707070] mt-4 " +

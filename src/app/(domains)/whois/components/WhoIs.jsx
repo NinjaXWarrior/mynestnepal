@@ -72,9 +72,9 @@ function Who() {
           >
             <div className="flex items-center pb-4">
               <Image height={56} width={56} alt="icon" src={item.imgSrc} />
-              <h1 className="pl-4 font-[500] text-[16px] leading-5 text-[#4566FE]">
+              <h2 className="pl-4 font-[500] text-[16px] leading-5 text-[#4566FE]">
                 {item.title}
-              </h1>
+              </h2>
             </div>
             <p className="pt-3 text-justify font-[300] text-[#242424] text-[14.5px] leading-6">
               {item.text}

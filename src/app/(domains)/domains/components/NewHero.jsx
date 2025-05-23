@@ -14,14 +14,14 @@ const NewHero = () => {
               Managed AWS Services in Nepal
             </span>
           </p>
-          <p
+          <h1
             className={
               "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] md:leading-[50px] max-w-xl text-[#242424] " +
               montserratfont
             }
           >
             Acquire the Best Domain Name for Your Business
-          </p>
+          </h1>
           <p
             className={
               "font-[400] text-[#565656]  leading-7 text-base pt-[18px] lg:max-w-xl " +
