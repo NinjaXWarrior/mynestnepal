@@ -26,7 +26,7 @@ function NewHero() {
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
           <div className="flex flex-col justify-center w-full h-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
-              <span className="text-container px-3 py-2 rounded-md  ">
+              <span className="text-container px-3 py-2 rounded-md">
                 <span className="text-gradient">Office LTSC in Nepal</span>
               </span>
             </p>
@@ -100,7 +100,7 @@ function NewHero() {
               <Link
                 href="#plans"
                 className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -110,7 +110,7 @@ function NewHero() {
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
                   }
                 >
@@ -201,7 +201,7 @@ function NewHero() {
                       <button
                         onClick={() => setIsModalOpen(true)}
                         className={
-                          "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                          "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
                           dmsansfont
                         }
                       >

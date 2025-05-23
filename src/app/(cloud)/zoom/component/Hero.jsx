@@ -97,7 +97,7 @@ export default function Hero() {
             <Link
               href="#plans"
               className={
-                "bg-[#008DFF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                "bg-[#008DFF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                 dmsansfont
               }
             >
@@ -107,7 +107,7 @@ export default function Hero() {
               <button
                 onClick={() => setIsModalOpen(true)}
                 className={
-                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                   dmsansfont
                 }
               >
@@ -129,9 +129,9 @@ export default function Hero() {
               }
             >
               <div className="bg-white/70 p-4 shadow-lg flex flex-col items-center justify-center rounded-lg backdrop-blur-[57.6px] gap-4">
-                <h1 className="text-[#393939] font-[700]  leading-5 text-base">
+                <h2 className="text-[#393939] font-[700]  leading-5 text-base">
                   Book appointment
-                </h1>
+                </h2>
                 <p className="text-[#393939] font-[500] text-xs leading-3 text-center ">
                   Speak with our experts about your goals
                 </p>

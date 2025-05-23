@@ -40,7 +40,7 @@ function TheNestStandard() {
             <Link
               href={"tel:+977-9815-1111-99"}
               className={
-                "bg-black text-white px-6 py-3 text-sm font-medium leading-5 tracking-wider rounded-sm hover:scale-[1.03] transition-all duration-300 ease-in-out w-fit mt-6 " +
+                "bg-black text-white px-6 py-3 text-sm font-medium leading-5 tracking-wider rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out w-fit mt-6 " +
                 poppinsfont
               }
             >

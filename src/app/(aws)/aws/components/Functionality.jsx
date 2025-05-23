@@ -12,7 +12,7 @@ const Functionality = () => {
           montserratfont
         }
       >
-        <h1>What’s So Great About Our AWS Plans?</h1>
+        <h2>What’s So Great About Our AWS Plans?</h2>
         <p
           className={
             "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +

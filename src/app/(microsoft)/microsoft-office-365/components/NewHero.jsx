@@ -102,7 +102,7 @@ function NewHero() {
               <Link
                 href="#plans"
                 className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -112,7 +112,7 @@ function NewHero() {
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
                   }
                 >
@@ -157,7 +157,7 @@ function NewHero() {
                     <button
                       onClick={() => setIsModalOpen(true)}
                       className={
-                        "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                        "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
                         dmsansfont
                       }
                     >
@@ -195,7 +195,7 @@ function NewHero() {
                 <Link
                   href="#plans"
                   className={
-                    "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-sm font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                    "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-md font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                     dmsansfont
                   }
                 >

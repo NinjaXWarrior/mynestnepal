@@ -12,7 +12,6 @@ import Modal from "@/components/reusables/Modal";
 const BestPlan = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
   const [activeProduct, setActiveProduct] = React.useState(null);
-
   const [activeTab, setActiveTab] = React.useState("gsuite");
   const [currentOrder, setCurrentOrder] = React.useState(0);
   const [previousOrder, setPreviousOrder] = React.useState(0);
@@ -245,7 +244,7 @@ const BestPlan = () => {
                           setIsModalOpen(true);
                         }}
                         className={
-                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md " +
+                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md hover:scale-[1.03] duration-300 transition-all ease-in-out " +
                           poppinsfont
                         }
                       >
@@ -414,7 +413,7 @@ const BestPlan = () => {
                           setIsModalOpen(true);
                         }}
                         className={
-                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md " +
+                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md hover:scale-[1.03] duration-300 transition-all ease-in-out " +
                           poppinsfont
                         }
                       >
@@ -584,7 +583,7 @@ const BestPlan = () => {
                           setIsModalOpen(true);
                         }}
                         className={
-                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md " +
+                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md hover:scale-[1.03] duration-300 transition-all ease-in-out " +
                           poppinsfont
                         }
                       >
@@ -754,7 +753,7 @@ const BestPlan = () => {
                           setIsModalOpen(true);
                         }}
                         className={
-                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md " +
+                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md hover:scale-[1.03] duration-300 transition-all ease-in-out " +
                           poppinsfont
                         }
                       >
@@ -924,7 +923,7 @@ const BestPlan = () => {
                           setIsModalOpen(true);
                         }}
                         className={
-                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md " +
+                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md hover:scale-[1.03] duration-300 transition-all ease-in-out " +
                           poppinsfont
                         }
                       >
@@ -1093,7 +1092,7 @@ const BestPlan = () => {
                           setIsModalOpen(true);
                         }}
                         className={
-                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md " +
+                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md hover:scale-[1.03] duration-300 transition-all ease-in-out " +
                           poppinsfont
                         }
                       >
@@ -1262,7 +1261,7 @@ const BestPlan = () => {
                           setIsModalOpen(true);
                         }}
                         className={
-                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md " +
+                          "py-[12px] px-[40px] bg-primaryBlue text-white font-[500] cursor-pointer rounded-md hover:scale-[1.03] duration-300 transition-all ease-in-out " +
                           poppinsfont
                         }
                       >

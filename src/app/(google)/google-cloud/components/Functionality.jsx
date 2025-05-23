@@ -12,7 +12,7 @@ const Functionality = () => {
           montserratfont
         }
       >
-        <h1>Why Choose Google Cloud Console?</h1>
+        <h2>Why Choose Google Cloud Console?</h2>
         <p
           className={
             "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +

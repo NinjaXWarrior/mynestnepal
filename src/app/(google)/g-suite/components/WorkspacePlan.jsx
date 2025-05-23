@@ -13,7 +13,7 @@ const WorkspacePlan = () => {
           montserratfont
         }
       >
-        <h1>What’s So Great About Our Google Workspace Plans?</h1>
+        <h2>What’s So Great About Our Google Workspace Plans?</h2>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="grid grid-rows-2 sm:grid-rows-10 gap-6">

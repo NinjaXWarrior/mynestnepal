@@ -65,7 +65,9 @@ const Plan = () => {
               poppinsfont
             }
           >
-            <span className="hidden lg:block">Best Starter Plan – Try Now!</span>
+            <span className="hidden lg:block">
+              Best Starter Plan – Try Now!
+            </span>
             <span className="block lg:hidden ">Best Starter Plan</span>
           </div>
           <div className="p-8 pt-16 grid grid-cols-1 lg:grid-cols-2 lg:divide-x-[1.36px] divide-[#EAECF7]">
@@ -161,7 +163,7 @@ const Plan = () => {
                   href="https://myaccount.nestwebhost.com/store/microsoft-office-365/microsoft-copilot"
                   target="_blank"
                   className={
-                    "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-full text-center " +
+                    "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md text-center " +
                     dmsansfont
                   }
                 >

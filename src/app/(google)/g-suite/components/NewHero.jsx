@@ -119,7 +119,7 @@ function NewHero() {
               <Link
                 href="#plans"
                 className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -129,7 +129,7 @@ function NewHero() {
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
                   }
                 >
@@ -165,13 +165,13 @@ function NewHero() {
             <div className="col-span-7 grid grid-rows-2 gap-4">
               <div className="bg-white grid grid-cols-2 shadow-lg items-center rounded-lg">
                 <div className="flex flex-col items-start justify-center p-4">
-                  <h1
+                  <h2
                     className={
                       "text-[#0B0B0B] font-[600] text-xl pb-1 " + poppinsfont
                     }
                   >
                     Google Mail
-                  </h1>
+                  </h2>
                   <p
                     className={
                       "font-[500] text-sm text-[#595858] mt-1 leading-5 " +
@@ -194,14 +194,14 @@ function NewHero() {
               <div className="grid grid-cols-10 gap-4">
                 <div className="col-span-7 grid grid-cols-2 bg-white shadow-lg rounded-lg items-center justify-center">
                   <div className="flex flex-col items-start justify-center px-6 py-4">
-                    <h1
+                    <h3
                       className={
                         "text-[#0B0B0B] font-[500] text-xl pb-1 " + poppinsfont
                       }
                     >
                       Book an{" "}
                       <span className="font-[700] text-xl">Appointment</span>
-                    </h1>
+                    </h3>
                     <p
                       className={
                         "font-[500] text-sm text-[#595858] mt-1 leading-5 " +
@@ -214,7 +214,7 @@ function NewHero() {
                       <button
                         onClick={() => setIsModalOpen(true)}
                         className={
-                          "font-[600] text-xs leading-4 text-white bg-[#2C77F4] px-3 py-2 rounded-sm hover:scale-[1.03] duration-300 transition-all ease-in-out " +
+                          "font-[600] text-xs leading-4 text-white bg-[#2C77F4] px-3 py-2 rounded-md hover:scale-[1.03] duration-300 transition-all ease-in-out " +
                           dmsansfont
                         }
                       >

@@ -9,7 +9,7 @@ import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
 import Link from "next/link";
 
-function Page() {
+function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("g-suite");
 
@@ -98,7 +98,7 @@ function Page() {
               <Link
                 href="#plans"
                 className={
-                  "bg-white text-[#1F43ED] lg:text-nowrap font-medium  text-[14.5px] py-3 px-6 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-white text-[#1F43ED] lg:text-nowrap font-medium  text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -108,7 +108,7 @@ function Page() {
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className={
-                    "text-white tracking-wider text-[14.5px] md:text-nowrap  flex items-center  gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "text-white tracking-wider text-[14.5px] md:text-nowrap  flex items-center  gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-white " +
                     dmsansfont
                   }
                 >
@@ -137,4 +137,4 @@ function Page() {
   );
 }
 
-export default Page;
+export default NewHero;

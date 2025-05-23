@@ -50,7 +50,7 @@ const ExploreOptions = () => {
               href={
                 "https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-pro-for-teams?billingcycle=annually"
               }
-              className="font-inter font-[700] text-sm leading-5 text-white border-2 border-white hover:text-black hover:border-black px-8 py-3 rounded-full"
+              className="font-inter font-[700] text-sm leading-5 text-white border-2 border-white hover:text-black hover:border-black px-8 py-3 rounded-md"
             >
               Buy Now
             </Link>
@@ -78,7 +78,7 @@ const ExploreOptions = () => {
                   href={
                     "https://myaccount.nestwebhost.com/store/adobe/adobe-photoshop-pro-for-teams?billingcycle=annually"
                   }
-                  className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-full"
+                  className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
                 >
                   Buy Now
                 </Link>
@@ -115,7 +115,7 @@ const ExploreOptions = () => {
                 href={
                   "https://myaccount.nestwebhost.com/store/adobe/adobe-premiere-pro-pro-for-teams?billingcycle=annually"
                 }
-                className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-full"
+                className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
               >
                 Buy Now
               </Link>
@@ -150,7 +150,7 @@ const ExploreOptions = () => {
               href={
                 "https://myaccount.nestwebhost.com/store/adobe/adobe-illustrator-pro-for-teams?billingcycle=annually"
               }
-              className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-full"
+              className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
             >
               Buy Now
             </Link>
@@ -176,7 +176,7 @@ const ExploreOptions = () => {
               href={
                 "https://myaccount.nestwebhost.com/store/adobe/adobe-indesign-pro-for-teams?billingcycle=annually"
               }
-              className="font-inter font-[700] text-sm leading-5 text-white border-2 border-white hover:text-black hover:border-black px-8 py-3 rounded-full"
+              className="font-inter font-[700] text-sm leading-5 text-white border-2 border-white hover:text-black hover:border-black px-8 py-3 rounded-md"
             >
               Buy now
             </Link>
@@ -204,7 +204,7 @@ const ExploreOptions = () => {
                   href={
                     "https://myaccount.nestwebhost.com/store/adobe/creative-cloud-all-apps-for-teams?billingcycle=annually"
                   }
-                  className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-full"
+                  className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
                 >
                   Buy now
                 </Link>

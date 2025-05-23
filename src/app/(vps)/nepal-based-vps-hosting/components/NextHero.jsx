@@ -57,7 +57,7 @@ function NextHero() {
                 <Link
                   href="#plans"
                   className={
-                    "bg-gradient-to-r from-[#325BF0] to-[#4C87F1] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "bg-gradient-to-r from-[#325BF0] to-[#4C87F1] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
@@ -67,7 +67,7 @@ function NextHero() {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                       dmsansfont
                     }
                   >
@@ -127,7 +127,7 @@ function NextHero() {
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className={
-                    "bg-gradient-to-r from-[#3161F0] to-[#4883F1] font-[600] text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-lg flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                    "bg-gradient-to-r from-[#3161F0] to-[#4883F1] font-[600] text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                     dmsansfont
                   }
                 >

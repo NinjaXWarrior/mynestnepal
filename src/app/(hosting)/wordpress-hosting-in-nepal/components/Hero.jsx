@@ -10,7 +10,7 @@ import "./Hero.css";
 import Link from "next/link";
 import { useState } from "react";
 
-function Page() {
+function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("wordpress-hosting");
   return (
@@ -25,7 +25,7 @@ function Page() {
         <div className="grid w-full lg:col-span-7 xl:grid-cols-2 bg-gradient-to-tl from-[#FFFFFF] via-[#F3F8FC] to-[#F6FBFF] rounded-lg">
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
-              <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-lg  ">
+              <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md ">
                 <span className="wordpress-hosting-text-gradient">
                   Wordpress Hosting in Nepal
                 </span>
@@ -104,7 +104,7 @@ function Page() {
               <Link
                 href="#plans"
                 className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -114,7 +114,7 @@ function Page() {
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
                   }
                 >
@@ -159,7 +159,7 @@ function Page() {
               <Link
                 href="#plans"
                 className={
-                  "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-sm font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                  "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-md font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                   dmsansfont
                 }
               >
@@ -190,7 +190,7 @@ function Page() {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                      "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
                       dmsansfont
                     }
                   >
@@ -215,4 +215,4 @@ function Page() {
   );
 }
 
-export default Page;
+export default Hero;

@@ -13,7 +13,7 @@ const YourWebsite = () => {
           montserratfont
         }
       >
-        <h1>Handled With Care—Migrated With Confidence</h1>
+        <h2>Handled With Care—Migrated With Confidence</h2>
         <p
           className={
             "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +
@@ -36,14 +36,14 @@ const YourWebsite = () => {
           </div>
           <div className="flex flex-col justify-end  pt-6">
             <div>
-              <h1
+              <h3
                 className={
                   "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl sm:leading-9 " +
                   poppinsfont
                 }
               >
                 Your WordPress Site, Fully Preserved
-              </h1>
+              </h3>
               <p
                 className={
                   "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-2xl " +
@@ -70,14 +70,14 @@ const YourWebsite = () => {
           </div>
           <div className="flex flex-col justify-end pt-6">
             <div>
-              <h1
+              <h3
                 className={
                   "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl sm:leading-9 " +
                   poppinsfont
                 }
               >
                 Flawless Transfers, Every Time
-              </h1>
+              </h3>
               <p
                 className={
                   "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-2xl " +
@@ -104,14 +104,14 @@ const YourWebsite = () => {
                   className=""
                 />
               </div>
-              <h1
+              <h3
                 className={
                   "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[250px] " +
                   poppinsfont
                 }
               >
                 Your Data, Safely Delivered
-              </h1>
+              </h3>
             </div>
             <div className="sm:mt-3">
               <p
@@ -137,14 +137,14 @@ const YourWebsite = () => {
                   className=""
                 />
               </div>
-              <h1
+              <h3
                 className={
                   "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[290px] " +
                   poppinsfont
                 }
               >
                 Changing Hosts? No Problem
-              </h1>
+              </h3>
             </div>
             <div className="sm:mt-3">
               <p
@@ -173,14 +173,14 @@ const YourWebsite = () => {
           </div>
           <div className="flex flex-col justify-end pt-6">
             <div>
-              <h1
+              <h3
                 className={
                   "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl sm:leading-9 " +
                   poppinsfont
                 }
               >
                 Scale Up, Stress Down
-              </h1>
+              </h3>
               <p
                 className={
                   "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-xl " +
@@ -206,14 +206,14 @@ const YourWebsite = () => {
           </div>
           <div className="flex flex-col justify-end pt-6">
             <div>
-              <h1
+              <h3
                 className={
                   "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl sm:leading-9 " +
                   poppinsfont
                 }
               >
                 Redesign. Rebuild. Reimagine.
-              </h1>
+              </h3>
               <p
                 className={
                   "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-xl " +
@@ -240,14 +240,14 @@ const YourWebsite = () => {
                   className=""
                 />
               </div>
-              <h1
+              <h3
                 className={
                   "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[270px] " +
                   poppinsfont
                 }
               >
                 Stress-free Server Switching
-              </h1>
+              </h3>
             </div>
             <div className="sm:mt-3">
               <p
@@ -273,14 +273,14 @@ const YourWebsite = () => {
                   className=""
                 />
               </div>
-              <h1
+              <h3
                 className={
                   "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[250px] " +
                   poppinsfont
                 }
               >
                 Keep Your SEO & Traffic Intact
-              </h1>
+              </h3>
             </div>
             <div className="sm:mt-3">
               <p

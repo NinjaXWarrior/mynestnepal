@@ -389,7 +389,7 @@ function Comparison() {
                   </p>
                   <Link
                     href={plan.planLink + `?billingcycle=${billingCycle}`}
-                    className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded font-[500] py-2.5 ${poppinsfont} hover:scale-105 transition-all ease-in-out duration-300`}
+                    className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded-md font-[500] py-2.5 ${poppinsfont} hover:scale-105 transition-all ease-in-out duration-300`}
                   >
                     Select Plan
                   </Link>

@@ -12,7 +12,7 @@ const Functionality = () => {
           montserratfont
         }
       >
-        <h1>Why Choose Nest Nepal’s Zoom Plan?</h1>
+        <h2>Why Choose Nest Nepal’s Zoom Plan?</h2>
         <p
           className={
             "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +

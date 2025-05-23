@@ -8,6 +8,7 @@ import { MoveUpRight, Phone } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+
 function NextHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("vps");
@@ -58,7 +59,7 @@ function NextHero() {
                 <Link
                   href="#plans"
                   className={
-                    "bg-gradient-to-r from-[#70A0FC] to-[#8EB1F1] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "bg-gradient-to-r from-[#70A0FC] to-[#8EB1F1] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
@@ -68,7 +69,7 @@ function NextHero() {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-2 sm:gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-2 sm:gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                       dmsansfont
                     }
                   >
@@ -100,7 +101,7 @@ function NextHero() {
           <div className="xl:flex hidden bg-[url('/images/optimized/international-vps/earth.png')] bg-cover h-[500px]  ">
             <div className="grid grid-cols-2  items-center justify-center h-full w-full">
               <div className=" relative  flex flex-col items-center justify-center  ">
-                <div className="absolute bottom-0  flex items-end justify-center w-full h-full">
+                <div className="absolute bottom-0 flex items-end justify-center w-full h-full">
                   <Image
                     src="/images/optimized/international-vps/vpshero.png"
                     alt="hero girl"

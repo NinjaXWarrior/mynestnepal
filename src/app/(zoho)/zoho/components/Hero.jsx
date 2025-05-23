@@ -104,7 +104,7 @@ function Hero() {
                 <Link
                   href="#plans"
                   className={
-                    "bg-[#DD3535] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "bg-[#DD3535] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
@@ -114,7 +114,7 @@ function Hero() {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                       dmsansfont
                     }
                   >
@@ -150,7 +150,7 @@ function Hero() {
                 <div className="flex justify-center items-center pt-1.5">
                   <button
                     onClick={() => setIsModalOpen(true)}
-                    className="bg-[#DD3535] font-[600] text-xs tracking-wide leading-3 text-[#FFFFFF] px-5 py-3 rounded-sm hover:scale-[1.03] transition-all ease-in-out duration-300"
+                    className="bg-[#DD3535] font-[600] text-xs tracking-wide leading-3 text-[#FFFFFF] px-5 py-3 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300"
                   >
                     Schedule Call
                   </button>

@@ -10,7 +10,7 @@ import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
 import Link from "next/link";
 
-function NewHero() {
+function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("cloud-hosting");
   return (
@@ -104,7 +104,7 @@ function NewHero() {
               <Link
                 href="#plans"
                 className={
-                  "bg-black text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-black text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -114,7 +114,7 @@ function NewHero() {
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
                   }
                 >
@@ -180,7 +180,7 @@ function NewHero() {
               </p>
               <button
                 onClick={() => setIsModalOpen(true)}
-                className="bg-[#2682D2] text-white font-[500] px-4 py-2 rounded-sm text-xs hover:bg-yellow-600 transition duration-300"
+                className="bg-[#2682D2] text-white font-[500] px-4 py-2 rounded-md text-xs hover:bg-yellow-600 transition duration-300"
               >
                 Schedule Now
               </button>
@@ -192,4 +192,4 @@ function NewHero() {
   );
 }
 
-export default NewHero;
+export default Hero;

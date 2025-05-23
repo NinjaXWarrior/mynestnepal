@@ -100,7 +100,7 @@ function NewHero() {
               <Link
                 href="tel:+977-9815-1111-99"
                 className={
-                  "bg-[#2C77F4] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-[#2C77F4] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -110,7 +110,7 @@ function NewHero() {
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
                   }
                 >
@@ -124,16 +124,16 @@ function NewHero() {
           </div>
         </div>
         <div className="hidden xl:flex items-start col-span-5 relative">
-          <div className="grid grid-cols-2 gap-4 ">
-            <div className=" bg-white rounded-xl ">
+          <div className="grid grid-cols-2 gap-4">
+            <div className=" bg-white rounded-xl">
               <div className="grid grid-rows-2 gap-4 h-full ">
                 <div className="bg-gradient-to-br  from-[#EC5030] to-[#FF8268] relative rounded-lg">
                   <div className="text-white flex flex-col p-4">
-                    <h1
+                    <h2
                       className={"font-[600] text-xl leading-6 " + poppinsfont}
                     >
                       Google Mail
-                    </h1>
+                    </h2>
                     <p className={"font-[600] text-xs leading-6 " + dmsansfont}>
                       Secure and Efficient Communication
                     </p>
@@ -221,7 +221,7 @@ function NewHero() {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "bg-[#3779DD] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                      "bg-[#3779DD] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
                       dmsansfont
                     }
                   >

@@ -61,7 +61,7 @@ const AWSProduct = () => {
           montserratfont
         }
       >
-        <h1>Access the Full Range of AWS Products</h1>
+        <h2>Access the Full Range of AWS Products</h2>
         <p
           className={
             "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +

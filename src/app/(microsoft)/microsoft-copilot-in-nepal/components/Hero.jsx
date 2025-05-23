@@ -29,7 +29,7 @@ const Hero = () => {
                 className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}
               >
                 <span className="bg-[linear-gradient(85.78deg,rgba(194,80,99,0.3)_4.87%,rgba(211,114,246,0.3)_25.16%,rgba(35,66,212,0.3)_96.68%)]  px-3 py-2 rounded-md">
-                  <span className="copilot-text-gradient ">Copilot</span>
+                  <span className="copilot-text-gradient">Copilot</span>
                 </span>
               </p>
               {/* font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] */}
@@ -103,7 +103,7 @@ const Hero = () => {
                 <Link
                   href="#plans"
                   className={
-                    "bg-[linear-gradient(106.05deg,#FFADC5_-13.65%,#8483F1_11.72%,#1638D5_60.74%)] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "bg-[linear-gradient(106.05deg,#FFADC5_-13.65%,#8483F1_11.72%,#1638D5_60.74%)] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
@@ -115,7 +115,7 @@ const Hero = () => {
                       setIsModalOpen(true);
                     }}
                     className={
-                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                       dmsansfont
                     }
                   >
@@ -206,7 +206,7 @@ const Hero = () => {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "bg-[#3544FB] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-sm mt-2 text-[13px] " +
+                      "bg-[#3544FB] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
                       dmsansfont
                     }
                   >
