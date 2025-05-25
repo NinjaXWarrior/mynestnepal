@@ -22,7 +22,7 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Best CRM in Nepal | Nest Nepal - Certified Zoho Partner",
+    title: "CRM in Nepal | Sales & Business Automation with Nest Nepal",
     description:
       "Get expert CRM services in Nepal - Easily scalable plans to automate sales, manage leads, & foster customer relations, tailored to your business from Nest Nepal.",
     images:
