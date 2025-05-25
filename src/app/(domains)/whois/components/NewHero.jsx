@@ -62,14 +62,14 @@ function NewHero() {
     <div className="container my-3">
       <div className="relative">
         <div className="absolute top-2 md:top-10 right-[50%] translate-x-[50%] flex flex-col items-center justify-center gap-5 w-full xl:w-auto max-w-3xl p-5 xl:p-0">
-          <div
+          <h1
             className={cn(
               "text-3xl md:text-4xl text-[#141415] font-[700] max-w-xs md:max-w-sm text-center leading-10 md:leading-[48px]",
               montserratfont
             )}
           >
             WHOIS Lookup By Nest Nepal
-          </div>
+          </h1>
           <form
             onSubmit={(e) => {
               e.preventDefault();
