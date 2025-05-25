@@ -20,7 +20,7 @@ export const metadata = {
   description:
     "Buy Zoho Mail in Nepal at Rs. 149 per month from Nest Nepal. Get your Zoho Mail from Zoho Authorized Reseller in Nepal at an affordable price with 24/7 support.",
   keywords:
-    "Zoho mail, zoho email, zoho mail nepal, zoho mail in nepal, zoho email nepal, zoho email in nepal, secure zoho email, email and collaboration, secure zoho mail and collaboration, zoho mail premium in nepal, zoho mail lite, zoho mail premium",
+    "zoho mail, zoho email, local zoho support in nepal, zoho partner kathmandu, zoho mail pricing nepal, zoho mail plans nepal, nest nepal zoho mail, mail services nest nepal, zoho email subscription, zoho setup email, zoho mail domain, zoho mail sign up, zoho business mail, zoho mail alternatives, zoho mail download, zoho email pricing, zoho mail server, zoho mail service, zoho mail login inbox, zoho mail login support, download zoho mail for windows, zoho email configuration, zoho email subscription, zoho mail authorized reseller nepal, professional email services nepal, secure email hosting nepal, custom domain email nepal, email migration services nepal, nest nepal zoho services, zoho services in nepal, email for business in nepal,",
   alternates: {
     canonical: "zoho-mail/",
   },

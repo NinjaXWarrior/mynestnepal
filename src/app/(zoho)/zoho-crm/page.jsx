@@ -18,7 +18,7 @@ export const metadata = {
 
   title: "Buy Zoho CRM in Nepal | Authorized Zoho Partner",
   keywords:
-    "zoho crm in nepal, zoho crm services nepal, zoho crm solutions nepal, zoho mail in nepal, zoho drive, zoho hosting in nepal, zoho crm nepal pricing, zoho crm for sales nepal, zoho reseller in nepal, zoho products reseller nepal, authorized zoho reseller nepal, zoho subscription nepal, zoho crm, customer management system, lead management system, automating workflows, process management system, tools integration, zoho crm download, zoho crm marketplace, zoho crm tool",
+    "zoho crm, nest nepal crm, zoho, zoho crm plus​, zoho mail, buy zoho crm, crm software, zoho crm partner, zoho crm reseller, zoho authorized partner, zoho crm pricing nepal, zoho crm subscription plans in nepal, zoho services in nepal, zoho reseller in kathmandu, zoho crm login​, zoho crm administrator​, zoho crm support, workflow automation, process management system, zoho subscriptions, customer relationship management system, customer queue management system, lead management system features​, workflow automation platform, business process management system, integrated marketing communication tools, dynamics crm integration tools, zoho mail support, zoho mail alternatives​, zoho mail pricing, nest nepal zoho support, local zoho support in nepal.",
   description:
     "Looking for a CRM that will seamlessly automate your business? Get Nest Nepal's Zoho CRM Solution today at an affordable price.",
   alternates: {

@@ -18,19 +18,19 @@ import Functionality from "./components/Functionality";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Office LTSC with Nest Nepal | Authorized Microsoft Partner",
+  title: "Office LTSC Licensing in Nepal - Lifetime Microsoft Access",
   keywords:
-    "office ltsc in nepal, microsoft ltsc in nepal, microsoft ltsc pricing in nepal, office ltsc standard 2024 price in nepal, office ltsc professional 2024 price in nepal, microsoft ltsc pricing in nepal, buy microsoft ltsc in nepal, office ltsc price in nepal, office ltsc 2024 for mac in nepal, microsoft reseller in nepal, microsoft ltsc reseller in nepal, office reseller in nepal, microsoft product reseller in nepal, office subscription nepal, ltsc subscription nepal, offline suite, offline productivity tool, microsoft offline, office one-time purchase, one-time license office, no subscription office, office lifetime access, office offline access, single payment office, microsoft products, ltsc professional, ltsc standard for mac",
+    "ltsc, office ltsc, office ltsc nepal login, office offline, microsoft ltsc, office ltsc nepal price, microsoft reseller nest nepal, microsoft reseller in kathmandu, nest nepal microsoft partner, ltsc licensing, office 2024 ltsc, ltsc subscription, office ltsc pricing, office ltsc download, microsoft office working offline, download office 2024 offline, office offline activation, office 365 offline setup, buy microsoft ltsc, microsoft ltsc license, microsoft ltsc for business, enterprise ltsc solution, ltsc for companies, office ltsc 2024 download, office ltsc 2024 product key, office ltsc standard 2024 price, office ltsc professional plus 2021 download, nest nepal microsoft ltsc, nest nepal office subscription, microsoft kathmandu, offline suite",
   description:
-    "Are you searching for offline and secure Office applications for your business? Get Nest Nepal's Office LTSC today at an affordable starting price of Rs. 420.",
+    "Upgrade your business with Office LTSC! Find the best pricing, subscription plans, and local support at Nest Nepal—your trusted Microsoft partner in Nepal!",
   alternates: {
     canonical: "microsoft-office-ltsc/",
   },
 
   openGraph: {
-    title: "Buy Office LTSC with Nest Nepal | Authorized Microsoft Partner",
+    title: "Office LTSC Licensing in Nepal - Lifetime Microsoft Access",
     description:
-      "Are you searching for offline and secure Office applications for your business? Get Nest Nepal's Office LTSC today at an affordable starting price of Rs. 420.",
+      "Upgrade your business with Office LTSC! Find the best pricing, subscription plans, and local support at Nest Nepal—your trusted Microsoft partner in Nepal!",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "microsoft-office-ltsc/",

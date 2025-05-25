@@ -20,13 +20,13 @@ const TrustedCrm = () => {
           <div className="flex flex-col justify-center items-center py-6 container">
             <div className="text-white space-y-6">
               <div className="space-y-6 lg:max-w-[520px]">
-                <h1
+                <h2
                   className={
                     "font-[700] text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] " + poppinsfont
                   }
                 >
                   Your Trusted CRM Partner in Nepal
-                </h1>
+                </h2>
                 <p className={"font-[400] text-lg leading-7 " + poppinsfont}>
                   Why work harder when you can streamline your business
                   processes with a powerful workflow automation platform? Get

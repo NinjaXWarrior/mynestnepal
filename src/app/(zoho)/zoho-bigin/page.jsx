@@ -20,19 +20,19 @@ import Functionality from "./components/Functionality";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Get Bigin by Zoho in Nepal | Authorized Zoho Partner",
+  title: "Bigin CRM | Simple & Easy-To-Use CRM by Zoho in Nepal",
   keywords:
-    "bigin nepal, bigin zoho nepal, bigin in nepal, bigin by zoho services in nepal, zoho alternatives nepal, zoho in nepal, zoho services in nepal, zoho partner nepal, beginner crm nepal, zoho reseller nepal, bigin reseller nepal, simple crm nepal, powerful crm nepal, crm for small businesses in nepal, crm for microbusinesses in nepal, crm for startups in nepal, simplified crm, cost-effective crm nepal, user-friendly crm in nepal, entry-level crm in nepal, small business crm in nepal, crm set up in nepal, best crm for startup in nepal",
+    "simple crm, crm pricing, crm for startups, bigin login, bigin zoho, bigin crm, bigin dashboard, nest nepal zoho services, nest nepal zoho support, zoho alternatives free, zoho bigin crm nepal, zoho bigin pricing nepal, zoho bigin services kathmandu, zoho partner kathmandu, zoho distributor kathmandu, zoho partners, zoho alternatives, zoho mail, zoho workspace, affordable crm for startups in nepal, zoho authorized partner nepal, best crm for nepali businesses, simple mobile crm, simple crm system, zoho authorized partners, zoho consulting partner, best sales crm for startups​, official zoho reseller nepal.",
   description:
-    "Looking for a simple CRM setup in Nepal? Bigin by Zoho is perfect for your startup business. Simplify your sales, track your leads & automate your workflows. Get expert setup & support from Nest Nepal today.",
+    "Nest Nepal is an authorized Zoho Bigin CRM partner in Nepal. Get local support, expertise, and scalable CRM solutions for your growing business today.",
   alternates: {
     canonical: "zoho- bigin/",
   },
 
   openGraph: {
-    title: "Get Bigin by Zoho in Nepal | Authorized Zoho Partner",
+    title: "Bigin CRM | Simple & Easy-To-Use CRM by Zoho in Nepal",
     description:
-      "Looking for a simple CRM setup in Nepal? Bigin by Zoho is perfect for your startup business. Simplify your sales, track your leads & automate your workflows. Get expert setup & support from Nest Nepal today.",
+      "Nest Nepal is an authorized Zoho Bigin CRM partner in Nepal. Get local support, expertise, and scalable CRM solutions for your growing business today.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "zoho- bigin/",

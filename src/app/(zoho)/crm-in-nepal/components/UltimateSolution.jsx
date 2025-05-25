@@ -148,14 +148,14 @@ const UltimateSolution = () => {
       <div className="grid grid-row-2">
         <div className="flex flex-col  justify-between  relative">
           <div className="container mx-auto max-w-[900px]">
-            <h1
+            <h2
               className={
                 " font-[700] text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#12141D] text-center flex items-center justify-center pb-4 " +
                 poppinsfont
               }
             >
               Automate the Busywork. Focus on What Matters.
-            </h1>
+            </h2>
             <p
               className={
                 "font-[400] text-base leading-7 text-[#12141D] text-center max-w-[910px] py-6  " +
@@ -228,14 +228,14 @@ const UltimateSolution = () => {
         <div>
           <div className="bg-[#202020] text-white pt-10 relative ">
             <div className="container mx-auto max-w-[900px]">
-              <h1
+              <h3
                 className={
                   " font-[700] text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#FFF] text-center flex items-center justify-center pb-4 " +
                   poppinsfont
                 }
               >
                 Build Processes That Work as Hard as You Do.
-              </h1>
+              </h3>
               <p
                 className={
                   "font-[400] text-base leading-7 text-white text-center max-w-[910px] py-6 " +

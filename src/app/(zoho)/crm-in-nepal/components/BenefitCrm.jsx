@@ -23,14 +23,14 @@ const BenefitCrm = () => {
         />
       </div>
       <div className="container ">
-        <h1
+        <h2
           className={
             "font-[700] text-3xl md:text-4xl lg:text-5xl lg:leading-[50px] text-[#242424] text-center py-12 " +
             montserratfont
           }
         >
           Benefits of CRM In Nepal
-        </h1>
+        </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 ">
           <div className="row-span-2 bg-[#FFFFFF] rounded-xl shadow-[0px_15px_21px_10px_#6F6F6F14] ">
