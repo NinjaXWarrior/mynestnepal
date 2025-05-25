@@ -17,7 +17,7 @@ function Choose() {
           </div>
           <div>
             <div className="flex flex-col justify-center items-start h-full xl:max-w-xl">
-              <h1 className={"font-[700] text-4xl leading-[50px] text-[#242424] py-1 "+ montserratfont}>Choose your data center for faster load times</h1>
+              <h2 className={"font-[700] text-4xl leading-[50px] text-[#242424] py-1 "+ montserratfont}>Choose your data center for faster load times</h2>
               <p className={"font-[400] text-base md:leading-6 text-[#707070] py-3 " + dmsansfont}>
                 We provide unparalleled global reach to our web hosting service
                 buyers. We offer superior web hosting solutions with robust data

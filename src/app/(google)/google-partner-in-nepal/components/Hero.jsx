@@ -125,14 +125,14 @@ const Hero = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 container z-[2] relative">
           <div className="flex flex-col justify-center">
             <div>
-              <p
+              <h1
                 className={
                   "font-[800] text-4xl lg:text-[50px] lg:leading-[52px] text-[#0B0D0F] pb-6 " +
                   montserratfont
                 }
               >
                 Google Partner in Nepal- Migrate, Secure & Scale
-              </p>
+              </h1>
               <p
                 className={
                   "font-[400] text-lg leading-7 text-[#404040] max-w-2xl pb-6 " +

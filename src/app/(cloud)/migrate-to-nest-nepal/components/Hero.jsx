@@ -23,14 +23,14 @@ function NewHero() {
       <div className="container my-12">
         <div className="relative">
           <div className="static md:absolute top-2 md:top-10 md:right-[50%] md:translate-x-[50%] md:bottom-[50%] md:translate-y-[50%] flex flex-col items-center justify-center gap-5 w-full xl:w-auto max-w-3xl p-5 xl:p-0 bg-white">
-            <div
+            <h1
               className={cn(
                 "text-3xl md:text-4xl text-[#141415] font-[800] md:max-w-lg text-center leading-10 md:leading-[52px]",
                 montserratfont
               )}
             >
               Migrate to Nest: Your New Digital Home Awaits!
-            </div>
+            </h1>
             <div
               className={cn(
                 "text-[16px] text-center md:max-w-lg font-[400] leading-7",

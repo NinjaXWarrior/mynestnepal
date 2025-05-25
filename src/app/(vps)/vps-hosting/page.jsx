@@ -48,7 +48,6 @@ export default async function page() {
       <SEOScript />
       <SEOSchema />
       <NextHero />
-      {/* <NewHero /> */}
       <Star />
       <HostingPlans />
       <Functionality />

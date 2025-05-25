@@ -101,7 +101,7 @@ const Functionality = () => {
             <Image
               src="/images/optimized/tomcat/grid3.png"
               height={285}
-              width={550}
+              width={500}
               alt="image3"
             />
           </div>
