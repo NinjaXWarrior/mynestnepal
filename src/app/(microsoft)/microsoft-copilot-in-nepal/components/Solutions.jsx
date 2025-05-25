@@ -40,7 +40,7 @@ const Solutions = () => {
             >
               <Link
                 href="tel:+977-9815-1111-99"
-                className="flex gap-2 text-[#194589] bg-white rounded-full px-8 py-2 justify-center items-center hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                className="flex gap-2 text-[#194589] bg-white rounded-md px-8 py-2 justify-center items-center hover:scale-[1.03] transition-all duration-300 ease-in-out"
               >
                 Message Us <ArrowRight size={20} />
               </Link>

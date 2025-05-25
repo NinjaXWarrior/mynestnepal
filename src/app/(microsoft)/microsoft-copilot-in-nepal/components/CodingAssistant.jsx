@@ -54,7 +54,7 @@ const CodingAssistant = () => {
               <Link
                 href="#plans"
                 className={
-                  "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-full px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
@@ -66,7 +66,7 @@ const CodingAssistant = () => {
                     setIsModalOpen(true);
                   }}
                   className={
-                    "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-full border border-white px-6 py-3 " +
+                    "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md border border-white px-6 py-3 " +
                     dmsansfont
                   }
                 >
