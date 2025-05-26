@@ -13,14 +13,14 @@ const Functionality = () => {
         }
       >
         <h2>Why Choose Nest Nepal’s Zoom Plan?</h2>
-        <p
+        <h3
           className={
             "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +
             poppinsfont
           }
         >
           Enjoy the following features with every Zoom plan
-        </p>
+        </h3>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8">

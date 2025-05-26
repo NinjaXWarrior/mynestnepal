@@ -199,7 +199,7 @@ function HostingPlans() {
             >
               Choose Your <span className="text-white">Bigin</span> Plan
             </h2>
-            <div
+            <h3
               class={
                 "text-center text-[#393939] font-normal text-lg max-w-[700px] mt-2 " +
                 poppinsfont
@@ -208,7 +208,7 @@ function HostingPlans() {
               Boost productivity with Bigin by Zoho - the ultimate CRM for small
               businesses. Contact us today for seamless integration & expert
               guidance.
-            </div>
+            </h3>
           </div>
 
           <div

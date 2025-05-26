@@ -194,14 +194,14 @@ function NewHero() {
               <div className="grid grid-cols-10 gap-4">
                 <div className="col-span-7 grid grid-cols-2 bg-white shadow-lg rounded-lg items-center justify-center">
                   <div className="flex flex-col items-start justify-center px-6 py-4">
-                    <h3
+                    <h2
                       className={
                         "text-[#0B0B0B] font-[500] text-xl pb-1 " + poppinsfont
                       }
                     >
                       Book an{" "}
                       <span className="font-[700] text-xl">Appointment</span>
-                    </h3>
+                    </h2>
                     <p
                       className={
                         "font-[500] text-sm text-[#595858] mt-1 leading-5 " +

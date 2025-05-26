@@ -13,14 +13,14 @@ const Functionality = () => {
         }
       >
         <h2>What’s So Great About Our AWS Plans?</h2>
-        <p
+        <h3
           className={
             "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +
             poppinsfont
           }
         >
           Enjoy the following features with every AWS plan
-        </p>
+        </h3>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         <div className="grid lg:grid-rows-10 gap-8">

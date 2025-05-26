@@ -211,7 +211,7 @@ function HostingPlans() {
               Choose your <span className="text-gradient">Nepal VPS</span> plan
               !
             </h2>
-            <div
+            <h3
               class={
                 "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
                 poppinsfont
@@ -219,7 +219,7 @@ function HostingPlans() {
             >
               Tailored Plans to Elevate and Empower Every Aspect of Your Online
               Presence.
-            </div>
+            </h3>
           </div>
 
           <div

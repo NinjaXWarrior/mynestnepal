@@ -31,14 +31,14 @@ const CodingAssistant = () => {
               />
             </div>
             <div className="text-center mb-2">
-              <p
+              <h2
                 className={
                   "font-[700] text-2xl sm:text-3xl md:text-4xl lg:text-[40px] leading-[120%] text-white max-w-[735px] mx-auto pt-10 " +
                   montserratfont
                 }
               >
                 Your Intelligent Coding Assistant is Ready—Are You?
-              </p>
+              </h2>
               <p
                 className={
                   "font-[400] text-base lg:text-xl lg:!leading-[130%] text-white max-w-[925px] mx-auto py-6 " +

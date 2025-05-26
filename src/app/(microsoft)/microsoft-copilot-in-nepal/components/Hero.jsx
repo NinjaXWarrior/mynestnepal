@@ -172,14 +172,14 @@ const Hero = () => {
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <p
+                <h2
                   className={
                     " font-[700] text-base leading-6 text-[#6378FF] tracking-wide " +
                     montserratfont
                   }
                 >
                   Book Appointment
-                </p>
+                </h2>
                 <p
                   className={
                     " font-[500] text-xs leading-5 text-[#8597E9] max-w-[150px] " +

@@ -39,14 +39,14 @@ const BestPlan = () => {
             Find the Best <span className="text-[#2347EF]">Plans</span> that
             suits your <span className="text-[#2347EF]">business</span>.
           </h2>
-          <div
+          <h3
             className={
               "text-[#393939] font-[500] text-[18px] mt-2 " + poppinsfont
             }
           >
             Whether you’re just starting your business or ready to level up,
             there is a plan for you.
-          </div>
+          </h3>
           <div className="md:max-w-[100%] w-full mt-4 px-10">
             <div
               className={

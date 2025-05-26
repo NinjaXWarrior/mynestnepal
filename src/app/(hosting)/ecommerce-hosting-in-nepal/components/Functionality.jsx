@@ -8,7 +8,7 @@ const Functionality = () => {
   return (
     <div className="container my-12">
       <div className="flex flex-col items-center justify-center text-center pb-12">
-        <p
+        <h2
           className={
             "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] " +
             montserratfont
@@ -16,15 +16,15 @@ const Functionality = () => {
         >
           All <span className="text-[#3759F7]">eCommerce Hosting</span> plans
           consist of
-        </p>
-        <p
+        </h2>
+        <h3
           className={
             "font-[400] text-xl leading-[100%] text-[#242424] mt-5 " +
             dmsansfont
           }
         >
           Get all these features with our eCommerce hosting plans.
-        </p>
+        </h3>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
         <div className="lg:col-span-6 bg-gradient-to-r from-[#E2EBFF80] to-[#F0F4FF66] flex flex-col lg:flex-row justify-between rounded-2xl">

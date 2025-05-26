@@ -28,14 +28,14 @@ const Why = () => {
             height={25.02}
             width={191}
           />
-          <p
+          <h2
             className={
               "font-bold text-4xl lg:text-5xl leading-[48px] lg:leading-[60px] pt-10 pb-4 text-white lg:max-w-[500px] " +
               poppinsfont
             }
           >
             Why go with Nest Nepal?
-          </p>
+          </h2>
           <p
             className={
               "text-[14.5px] leading-7 pb-5 w-full lg:max-w-lg text-white " +

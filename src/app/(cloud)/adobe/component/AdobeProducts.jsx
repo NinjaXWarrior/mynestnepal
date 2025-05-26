@@ -283,7 +283,7 @@ export default function AdobeProducts() {
         >
           Choose your <span className="text-[#77362C]">Adobe</span> product
         </h2>
-        <div
+        <h3
           class={
             "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
             poppinsfont
@@ -291,7 +291,7 @@ export default function AdobeProducts() {
         >
           Tailored Plans to Elevate and Empower Every Aspect of Your Online
           Presence.
-        </div>
+        </h3>
       </div>
 
       <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">

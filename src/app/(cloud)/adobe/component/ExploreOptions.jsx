@@ -9,22 +9,22 @@ const ExploreOptions = () => {
   return (
     <div className="container mx-auto my-12">
       <div>
-        <p
+        <h2
           className={
             "font-[700] text-4xl leading-10 text-center text-[#242424] pt-10 max-w-[822px] mx-auto " +
             montserratfont
           }
         >
           Explore our most popular apps for creating anything you can imagine.
-        </p>
-        <p
+        </h2>
+        <h3
           className={
             "font-[400] text-sm leading-6 text-center text-[#393939] pt-3 pb-8 " +
             poppinsfont
           }
         >
           Unleash Your Creativity with Our Top-Rated Products
-        </p>
+        </h3>
       </div>
       <div
         className={

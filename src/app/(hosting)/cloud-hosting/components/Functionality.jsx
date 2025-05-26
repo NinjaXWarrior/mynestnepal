@@ -71,14 +71,14 @@ const Functionality = () => {
             </span>{" "}
             plans consist of
           </h2>
-          <p
+          <h3
             className={
               "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +
               poppinsfont
             }
           >
             Get all these features with our cloud hosting plans.
-          </p>
+          </h3>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {features.map((feature, index) => (

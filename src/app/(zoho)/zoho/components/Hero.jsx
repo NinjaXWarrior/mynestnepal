@@ -138,7 +138,7 @@ function Hero() {
                     alt="consu"
                   />
                 </div>
-                <p
+                <h2
                   className={
                     "font-[700] text-lg leading-5 text-[#000000] text-center max-w-36 mt-1 " +
                     montserratfont
@@ -146,7 +146,7 @@ function Hero() {
                 >
                   <span className="font-[600] text-[#2B2B2B]">Book an</span>{" "}
                   Appointment
-                </p>
+                </h2>
                 <div className="flex justify-center items-center pt-1.5">
                   <button
                     onClick={() => setIsModalOpen(true)}

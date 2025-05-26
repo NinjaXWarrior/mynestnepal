@@ -231,7 +231,7 @@ function HostingPlans() {
               Resell our product with your own{" "}
               <span className="text-gradient">Brand.</span>
             </h2>
-            <div
+            <h3
               class={
                 "text-center text-[#424B57] font-normal text-lg max-w-[800px] mt-2 " +
                 poppinsfont
@@ -239,7 +239,7 @@ function HostingPlans() {
             >
               Whether you’re just starting your business or ready to level up,
               there is a plan for you.
-            </div>
+            </h3>
           </div>
 
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">

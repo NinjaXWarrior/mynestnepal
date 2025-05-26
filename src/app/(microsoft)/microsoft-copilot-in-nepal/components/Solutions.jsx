@@ -13,14 +13,14 @@ const Solutions = () => {
       <div className="bg-[#BFD8FF] grid grid-cols-1 xl:grid-cols-2 rounded-xl">
         <div className="flex flex-col justify-center items-start p-10">
           <div>
-            <p
+            <h2
               className={
                 " font-semibold text-4xl lg:text-[52px] leading-[60px] text-[#194589] py-2 " +
                 poppinsfont
               }
             >
               Let’s work together
-            </p>
+            </h2>
             <p
               className={
                 "text-base lg:text-lg text-[#194589] leading-8 pt-2 pb-4 max-w-[600px] font-[300] " +

@@ -9,7 +9,7 @@ const OfficePlan = () => {
       <div className="container mb-12">
         <div className="flex flex-col items-center justify-center gap-6">
           <div>
-            <p
+            <h2
               className={
                 "font-[700] text-4xl lg:leading-[50px] text-[#242424] text-center " +
                 montserratfont
@@ -20,16 +20,16 @@ const OfficePlan = () => {
                 Office 365
               </span>{" "}
               plans consist of
-            </p>
+            </h2>
           </div>
-          <p
+          <h3
             className={
               "font-[400] text-base leading-[22px] text-center text-[#393939] pb-4 " +
               poppinsfont
             }
           >
             Get all these features & more with our Microsoft Copilot plan
-          </p>
+          </h3>
         </div>
         <div className="grid grid-rows-1 lg:grid-rows-2 gap-4 mt-8">
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 ">

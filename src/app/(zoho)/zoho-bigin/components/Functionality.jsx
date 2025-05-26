@@ -14,14 +14,14 @@ const Functionality = () => {
         }
       >
         <h2>Why Choose Bigin with Nest Nepal?</h2>
-        <p
+        <h3
           className={
             "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +
             poppinsfont
           }
         >
           All of our Bigin plans consist of the following features.
-        </p>
+        </h3>
       </div>
       <div className="grid gap-6 grid-cols-1 xl:grid-rows-2 lg:grid-cols-1">
         <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 xl:grid-cols-3">

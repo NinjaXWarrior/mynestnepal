@@ -16,10 +16,10 @@ const WhatAreAWS = () => {
               montserratfont
             }
           >
-            <div>
+            <h2>
               What are{" "}
               <span className="text-[#F18C46]">AWS Managed Services ?</span>
-            </div>
+            </h2>
           </div>
         </div>
         <div className="col-span-12 lg:col-span-1"></div>

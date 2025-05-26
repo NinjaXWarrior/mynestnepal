@@ -8,15 +8,15 @@ const Functionality = () => {
   return (
     <div className="container my-12">
       <div className="flex flex-col items-center justify-center text-center pb-12">
-        <p
+        <h2
           className={
             "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] " +
             montserratfont
           }
         >
           All International VPS plan consists of
-        </p>
-        <p
+        </h2>
+        <h3
           className={
             "font-[400] text-xl leading-[100%] text-[#242424] mt-5 " +
             dmsansfont
@@ -24,7 +24,7 @@ const Functionality = () => {
         >
           All of our International VPS Hosting plans have the following
           features.
-        </p>
+        </h3>
       </div>
       <div className="grid  grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
         <div className="lg:col-span-2 bg-[#F9F9FA] rounded-2xl flex flex-col justify-between">

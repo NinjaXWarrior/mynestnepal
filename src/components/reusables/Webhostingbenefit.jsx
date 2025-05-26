@@ -9,15 +9,15 @@ const WebHostingBenefit = ({ title }) => {
   return (
     <div className="container my-14">
       <div className="text-center">
-        <p
+        <h2
           className={
             "font-bold text-3xl md:text-4xl leading-[40px] md:leading-[48.76px] tracking-wide items-center mt-8 " +
             montserratfont
           }
         >
           {title}
-        </p>
-        <div
+        </h2>
+        <h3
           className={
             "  leading-6 sm:leading-[24px] items-center text-[#707070] mt-8 sm:mt-6 lg:px-36 " +
             poppinsfont
@@ -26,7 +26,7 @@ const WebHostingBenefit = ({ title }) => {
           Maximize your website's efficiency, security, and flexibility with our
           innovative cloud hosting solutions. Designed for optimal performance
           and reliability, tailored to your specific needs.
-        </div>
+        </h3>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 rounded-lg mt-12">
         <div className="bg-[#F5E6FF] p-10 rounded-lg min-h-auto flex flex-col items-start justify-center">

@@ -120,11 +120,11 @@ function NextHero() {
   hidden xl:flex items-center gap-8  z-[1]"
             >
               <div className="bg-[#FFFFFF99] shadow-md rounded-2xl p-3 flex flex-col items-center text-center max-w-xs border-[1px] border-white ">
-                <p
+                <h2
                   className={" font-[700] text-lg text-[#3D4979] " + dmsansfont}
                 >
                   Book a call
-                </p>
+                </h2>
                 <p
                   className={
                     " font-[400] text-sm text-[#000000] py-1 mt-1 max-w-[230px] " +

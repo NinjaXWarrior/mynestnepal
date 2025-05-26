@@ -13,14 +13,14 @@ const CustomizedSolution = () => {
       <div className="bg-gradient-to-r from-[#0EC56A] to-[#0B9953] grid grid-cols-1 xl:grid-cols-2 rounded-xl">
         <div className="flex flex-col justify-center items-start p-10">
           <div>
-            <p
+            <h2
               className={
                 " font-semibold text-4xl leading-[60px] text-white py-2 " +
                 poppinsfont
               }
             >
               Need a customized solution ?
-            </p>
+            </h2>
             <p
               className={
                 "text-base leading-8 text-white pt-2 pb-4 max-w-[600px] font-[300] " +

@@ -34,14 +34,14 @@ const Services = () => {
   return (
     <div className="bg-[#F8F9FC] pt-16 pb-28" id="whynest">
       <div className="flex flex-col justify-center items-center container mx-auto">
-        <p
+        <h2
           className={
             "font-[700] text-3xl md:text-4xl lg:text-[43px] leading-[40px] md:leading-[52px] pb-10 md:pb-14 text-center text-[#12141D] max-w-2xl " +
             poppinsfont
           }
         >
           Why Choose Nest Nepal as Your Google Partner In Nepal?
-        </p>
+        </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 z-[1] relative w-full max-w-6xl">
           <div className="absolute -top-8 -left-16 z-[-1] hidden md:block">
             <Image

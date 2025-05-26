@@ -48,12 +48,12 @@ const Plan = () => {
           >
             Choose Your Copilot Plan
           </h2>
-          <p
+          <h3
             className={"text-lg text-[#393939] text-center px-2 " + poppinsfont}
           >
             Tailored Plans to Elevate and Empower Every Aspect of Your Online
             Presence
-          </p>
+          </h3>
         </div>
         <div className="bg-[#E3E4FF] min-h-[30vh] h-[30vh] rounded-b-xl absolute -bottom-56 w-full"></div>
       </div>

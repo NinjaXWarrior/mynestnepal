@@ -19,14 +19,14 @@ function TheNestStandard() {
               Your trusted hosting partner
             </div>
 
-            <div
+            <h2
               className={
                 "text-5xl md:text-[64px] font-bold leading-[54px] md:leading-[64px] tracking-wider max-w-[500px] pb-4 " +
                 montserratfont
               }
             >
               The Nest Standard
-            </div>
+            </h2>
 
             <div
               className={

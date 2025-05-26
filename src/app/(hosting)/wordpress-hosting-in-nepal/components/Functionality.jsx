@@ -9,7 +9,7 @@ const Functionality = () => {
   return (
     <div className="container my-12">
       <div className="flex flex-col items-center justify-center text-center pb-12">
-        <p
+        <h2
           className={
             "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] " +
             montserratfont
@@ -17,15 +17,15 @@ const Functionality = () => {
         >
           All <span className="text-[#3759F7]">WordPress Hosting</span> plans
           consist of
-        </p>
-        <p
+        </h2>
+        <h3
           className={
             "font-[400] text-xl leading-[100%] text-[#242424] mt-5 " +
             dmsansfont
           }
         >
           Get all these features with our wordPress hosting plans.
-        </p>
+        </h3>
       </div>
       <div className="grid gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-6">
         <div className="lg:col-span-2 bg-[#F7F7F7] grid border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008]">

@@ -7,7 +7,7 @@ const Functionality = () => {
   return (
     <div className="container my-12">
       <div className="flex flex-col items-center justify-center text-center pb-12">
-        <p
+        <h2
           className={
             "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] " +
             montserratfont
@@ -15,8 +15,8 @@ const Functionality = () => {
         >
           All <span className="text-[#E4BB24]">Tomcat Hosting</span> plan
           consists of
-        </p>
-        <p
+        </h2>
+        <h3
           className={
             "font-[400] text-xl leading-[100%] text-[#242424] mt-5 " +
             dmsansfont
@@ -24,7 +24,7 @@ const Functionality = () => {
         >
           Flexible and scalable features to power your
           project, regardless of size or complexity.
-        </p>
+        </h3>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
         <div className="lg:col-span-2 bg-[#5397F5] rounded-2xl lg:flex-row justify-between items-center">

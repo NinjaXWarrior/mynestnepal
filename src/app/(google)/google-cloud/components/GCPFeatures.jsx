@@ -92,7 +92,7 @@ const GCPFeatures = () => {
     >
       <div className="container my-32">
         <div className="aws-features-heading">
-          <div
+          <h1
             className={
               "font-[500] text-[#393939] text-[36px] leading-[54px] bg-white z-[99] pt-[7rem] pb-[4rem] " +
               poppinsfont
@@ -100,7 +100,7 @@ const GCPFeatures = () => {
           >
             Unleash Innovation and Efficiency of Google Cloud Console For your
             Business Growth
-          </div>
+          </h1>
         </div>
         <div className="flex aws-features">
           <div className="aws-status-container h-[75vh] justify-center w-1/2">

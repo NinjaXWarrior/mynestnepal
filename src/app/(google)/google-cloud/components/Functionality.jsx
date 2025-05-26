@@ -13,14 +13,14 @@ const Functionality = () => {
         }
       >
         <h2>Why Choose Google Cloud Console?</h2>
-        <p
+        <h3
           className={
             "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +
             poppinsfont
           }
         >
           Experience these features with our Google Cloud Console Services
-        </p>
+        </h3>
       </div>
       <div className="grid gap-6 grid-cols-1 lg:grid-rows-2 lg:grid-cols-1">
         <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">

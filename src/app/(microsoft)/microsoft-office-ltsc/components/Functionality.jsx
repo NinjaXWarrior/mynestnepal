@@ -8,22 +8,22 @@ const Functionality = () => {
     <div className="relative my-12">
       <div className="container">
         <div className="flex flex-col items-center justify-center gap-5 pb-12">
-          <p
+          <h2
             className={
               "font-[700] text-3xl lg:text-4xl lg:leading-[50px] text-[#242424] text-center max-w-4xl " +
               montserratfont
             }
           >
             Why Choose Our Office LTSC plan?
-          </p>
-          <p
+          </h2>
+          <h3
             className={
               "font-[400] text-base text-center leading-[22px] text-[#393939] " +
               poppinsfont
             }
           >
             Enjoy the following features with our Microsoft LTSC plans.
-          </p>
+          </h3>
         </div>
         <div className="grid gap-8">
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-8 ">

@@ -6,19 +6,19 @@ function BiginBenefits() {
   return (
     <div className="container my-12">
       <div className="text-center">
-        <p
+        <h2
           className={
             "font-bold text-3xl md:text-4xl tracking-wide mt-8 " +
             montserratfont
           }
         >
           Benefits of Bigin
-        </p>
-        <p className={"text-[#707070] mt-6 max-w-4xl mx-auto " + poppinsfont}>
+        </h2>
+        <h3 className={"text-[#707070] mt-6 max-w-4xl mx-auto " + poppinsfont}>
           Maximize your website's efficiency, security, and flexibility with our
           innovative web hosting solutions. Designed for optimal performance and
           reliability, tailored to your specific needs.
-        </p>
+        </h3>
       </div>
 
       <div

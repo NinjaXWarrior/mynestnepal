@@ -47,8 +47,7 @@ function NewDomainNames() {
                   poppinsfont
                 }
               >
-                Choose the perfect domain name for your business and stand out
-                online!
+                Start Your Website & Flourish Your Business Online with the Best Domain Registrar in Nepal
               </h3>
             </div>
             <div className="bg-white shadow-[0px_4px_12px_0px_#0000000A] lg:col-span-3 flex flex-col items-center justify-center rounded-2xl px-6 py-3 hover:-translate-y-2 transition-all ease-in-out duration-300 w-full">

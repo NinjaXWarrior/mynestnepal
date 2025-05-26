@@ -156,7 +156,7 @@ function NewHero() {
                 </div>
                 <div className=" grid grid-cols-2 bg-gradient-to-br from-[#34A850] to-[#5DE17D] rounded-lg px-8 ">
                   <div className=" flex items-center font-[600] text-xl leading-6 text-white">
-                    <p>Big Query Analytics</p>
+                    <h2>Big Query Analytics</h2>
                   </div>
                   <div className="flex items-center justify-center w-full h-full">
                     <Image
@@ -170,7 +170,7 @@ function NewHero() {
               </div>
             </div>
             <div className="gap-4 rounded-lg bg-gradient-to-br from-[#4285F4] to-[#69B1FF] relative">
-              <div className="   ">
+              <div className=" ">
                 <div className="flex absolute justify-center w-full top-4  ">
                   <Image
                     src="/images/gcc/text.svg"

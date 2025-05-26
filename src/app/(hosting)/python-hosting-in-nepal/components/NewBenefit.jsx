@@ -13,7 +13,7 @@ function NewBenefit() {
           >
             Benefits of Python Hosting
           </h2>
-          <p
+          <h3
             className={
               "text-[#707070] mt-2 text-base leading-6 font-[400] " +
               poppinsfont
@@ -21,7 +21,7 @@ function NewBenefit() {
           >
             Optimize your website with our secure, high-performance Python-based
             hosting—tailored for Django, Flask, and more.
-          </p>
+          </h3>
         </div>
 
         <div className="grid md:grid-cols-3 gap-6 mt-12">

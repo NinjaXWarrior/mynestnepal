@@ -76,7 +76,7 @@ const AWSFeatures = () => {
     <div className="aws-features-wrapper hidden lg:block bg-white">
       <div className="container my-32">
         <div className="aws-features-heading">
-          <div
+          <h1
             className={
               "font-[500] text-[#242424] text-[36px] leading-[54px] bg-white z-[99] pt-[7rem] pb-[4rem] " +
               montserratfont
@@ -84,7 +84,7 @@ const AWSFeatures = () => {
           >
             Elevate your enterprise with scalable, enterprise-grade AWS managed
             services designed for sustained growth.
-          </div>
+          </h1>
         </div>
         <div className="flex aws-features">
           <div className="aws-status-container h-[75vh] justify-center w-1/2">

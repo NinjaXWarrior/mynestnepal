@@ -16,10 +16,10 @@ const WhatIsGCP = () => {
               montserratfont
             }
           >
-            <div>
+            <h2>
               What is{" "}
               <span className="gcc-text-gradient">Google Cloud Console ?</span>
-            </div>
+            </h2>
           </div>
         </div>
         <div className="col-span-12 lg:col-span-2"></div>

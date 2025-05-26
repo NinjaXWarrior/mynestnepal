@@ -153,9 +153,9 @@ function Hero() {
               </div>
 
               <div className="flex flex-col">
-                <p className="font-dmsans font-[700] text-sm leading-4 text-[#393939]">
+                <h2 className="font-dmsans font-[700] text-sm leading-4 text-[#393939]">
                   Book appointment
-                </p>
+                </h2>
                 <p className="font-dmsans font-[500] text-xs leading-5 text-[#6D6969] py-1 mt-1 max-w-[200px]">
                   Speak with our experts about your goals
                 </p>

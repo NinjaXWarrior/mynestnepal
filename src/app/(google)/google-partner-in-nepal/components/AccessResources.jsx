@@ -18,14 +18,14 @@ const AccessResources = () => {
             />
           </div>
           <div className="col-span-5 flex flex-col justify-center items-start lg:text-left">
-            <p
+            <h2
               className={
                 "font-[700] text-3xl md:text-4xl lg:text-[44px] leading-[40px] md:leading-[52px] text-[#12141D] max-w-[656px] " +
                 poppinsfont
               }
             >
               Access Resources housed by Google around the world
-            </p>
+            </h2>
             <div
               className={
                 "font-[400] text-base leading-7 text-[#12141D] max-w-[556px] " +
@@ -52,14 +52,14 @@ const AccessResources = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="flex flex-col justify-center items-center lg:text-left">
             <div>
-              <p
+              <h2
                 className={
                   "font-[700] text-3xl md:text-4xl lg:text-[44px] leading-[40px] md:leading-[52px] text-[#12141D] max-w-[656px] " +
                   poppinsfont
                 }
               >
                 Tools to Enhance your Workflow Efficiency
-              </p>
+              </h2>
               <div
                 className={
                   " font-[400] text-base leading-7 text-[#12141D] max-w-[556px] " +
