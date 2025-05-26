@@ -7,6 +7,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
+
 export default function Hero() {
     const [isModalOpen, setIsModalOpen] = useState(false);
     const [activeTab, setActiveTab] = useState("migration");
@@ -93,30 +94,28 @@ export default function Hero() {
               </li>
             </div>
           </ul>
-          <div className="flex mt-3 gap-6">
+          <div className="flex flex-col sm:flex-row mt-3 gap-6">
             <Link
               href="#plans"
               className={
-                "bg-[#008DFF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                "bg-[#008DFF] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                 dmsansfont
               }
             >
               Check Plans
             </Link>
-            <div className="flex">
-              <button
-                onClick={() => setIsModalOpen(true)}
-                className={
-                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                  dmsansfont
-                }
-              >
-                Get a quotation
-                <span className="">
-                  <MoveUpRight size={14} />
-                </span>
-              </button>
-            </div>
+            <button
+              onClick={() => setIsModalOpen(true)}
+              className={
+                "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
+                dmsansfont
+              }
+            >
+              Get a quotation
+              <span className="">
+                <MoveUpRight size={14} />
+              </span>
+            </button>
           </div>
         </div>
 

@@ -99,7 +99,6 @@ function Hero() {
                 </li>
               </div>
             </ul>
-
             <div className="flex flex-col sm:flex-row mt-3 gap-6 flex-wrap">
               <Link
                 href="#plans"

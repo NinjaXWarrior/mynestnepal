@@ -107,28 +107,26 @@ function Hero() {
                   </li>
                 </div>
               </ul>
-              <div className="flex mt-3 gap-6 z-[1]">
+              <div className="flex flex-col sm:flex-row mt-3 gap-6 z-[1]">
                 <Link
                   href={"#plans"}
                   className={
-                    "bg-gradient-to-r from-[#0BB360] to-[#0ECA6D] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "bg-gradient-to-r from-[#0BB360] to-[#0ECA6D] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
                   Check Plans
                 </Link>
-                <div className="flex">
-                  <button
-                    onClick={() => setIsQuotationModalOpen(true)}
-                    className={
-                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                      dmsansfont
-                    }
-                  >
-                    Get a quotation
-                    <MoveUpRight className="ms-3" size={18} />
-                  </button>
-                </div>
+                <button
+                  onClick={() => setIsQuotationModalOpen(true)}
+                  className={
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
+                    dmsansfont
+                  }
+                >
+                  Get a quotation
+                  <MoveUpRight className="ms-3" size={18} />
+                </button>
               </div>
             </div>
           </div>
