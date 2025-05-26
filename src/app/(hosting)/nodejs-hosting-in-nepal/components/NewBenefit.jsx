@@ -27,9 +27,9 @@ function NewBenefit({ title }) {
         <div className="grid md:grid-cols-3 gap-6 mt-12">
           <div className="bg-[#A8D1E7] rounded-2xl row-span-2 overflow-hidden">
             <div className="p-6">
-              <h2 className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-2xl font-semibold " + poppinsfont}>
                 Real time collaboration
-              </h2>
+              </p>
               <p className={"text-[#252222] mt-1 " + dmsansfont}>
                 Seamless Teamwork with Instant Updates
               </p>
@@ -46,9 +46,9 @@ function NewBenefit({ title }) {
 
           <div className="bg-[#B3DBD8] rounded-2xl overflow-hidden">
             <div className="p-6">
-              <h2 className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-2xl font-semibold " + poppinsfont}>
                 Community Support
-              </h2>
+              </p>
               <p className={"text-[#252222] mt-1 " + dmsansfont}>
                 Avoid launching unapproved content
               </p>
@@ -66,9 +66,9 @@ function NewBenefit({ title }) {
 
           <div className="bg-[#FEE5E0] overflow-hidden rounded-2xl">
             <div className="p-6">
-              <h2 className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-2xl font-semibold " + poppinsfont}>
                 Staging
-              </h2>
+              </p>
               <p className={"text-[#252222] mt-1 " + dmsansfont}>
                 Avoid launching unapproved content
               </p>
@@ -85,9 +85,9 @@ function NewBenefit({ title }) {
 
           <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
             <div className="p-6">
-              <h2 className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-2xl font-semibold " + poppinsfont}>
                 Version Control
-              </h2>
+              </p>
               <p className={"text-[#252222] mt-1 " + dmsansfont}>
                 Each deploy gets its own unique link. Rollback to any previous
                 deploy in seconds.
@@ -105,9 +105,9 @@ function NewBenefit({ title }) {
 
           <div className="bg-[url('/images/python/bluebg.png')] bg-center bg-cover rounded-2xl overflow-hidden min-h-[400px]">
             <div className="p-6">
-              <h2 className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-2xl font-semibold " + poppinsfont}>
                 Scalability
-              </h2>
+              </p>
               <p className={"text-[#252222] mt-1 " + dmsansfont}>
                 Pages optimized for fast performance.
               </p>

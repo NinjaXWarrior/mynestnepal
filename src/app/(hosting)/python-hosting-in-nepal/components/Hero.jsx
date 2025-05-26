@@ -176,7 +176,7 @@ function Hero() {
               </p>
               <button
                 onClick={() => setIsModalOpen(true)}
-                className="bg-[#2682D2] text-white font-[500] px-4 py-2 rounded-md text-xs hover:bg-yellow-600 transition duration-300"
+                className="bg-[#2682D2] text-white font-[500] px-4 py-2 rounded-md text-xs hover:scale-[1.03] transition-all ease-in-out duration-300"
               >
                 Schedule Now
               </button>
