@@ -9,22 +9,22 @@ const Functionality = () => {
   return (
     <div className="container my-12">
       <div className="flex flex-col items-center justify-center text-center pb-12">
-        <p
+        <h2
           className={
             "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] " +
             montserratfont
           }
         >
           Domain Registration Made Easy.
-        </p>
-        <p
+        </h2>
+        <h3
           className={
             "font-[400] text-xl leading-[100%] text-[#242424] mt-5 " +
             dmsansfont
           }
         >
           Choose the perfect domain name for your business and stand out online!
-        </p>
+        </h3>
       </div>
       <div className="grid gap-8 grid-cols-1 lg:grid-cols-1">
         <div className="grid gap-8 grid-cols-1 sm:grid-cols-2 xl:grid-cols-3">

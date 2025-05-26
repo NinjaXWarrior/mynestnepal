@@ -41,7 +41,7 @@ function NewDomainNames() {
               >
                 Domain Names – Register, Renew & Transfer !
               </h2>
-              <p
+              <h3
                 className={
                   "font-[400] text-lg leading-7 text-start text-[#707070] mt-4 " +
                   poppinsfont
@@ -49,9 +49,8 @@ function NewDomainNames() {
               >
                 Choose the perfect domain name for your business and stand out
                 online!
-              </p>
+              </h3>
             </div>
-
             <div className="bg-white shadow-[0px_4px_12px_0px_#0000000A] lg:col-span-3 flex flex-col items-center justify-center rounded-2xl px-6 py-3 hover:-translate-y-2 transition-all ease-in-out duration-300 w-full">
               <div className="w-full">
                 <Image

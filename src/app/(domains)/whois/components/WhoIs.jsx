@@ -26,19 +26,19 @@ const whoisData = [
   },
 ];
 
-function Who() {
+function WhoIs() {
   return (
     <div className="container my-14">
       <div className={"grid-cols-1 grid md:grid-cols-2 gap-12 " + dmsansfont}>
         <div className="flex flex-col items-start justify-center">
-          <p
+          <h2
             className={
               "leading-[59px] tracking-wider text-4xl pb-6 font-[700] text-center md:text-left w-full " +
               poppinsfont
             }
           >
             What is WHOIs?
-          </p>
+          </h2>
           <p
             className={cn(
               "text-lg font-[400] leading-7 text-[#242424] max-w-2xl text-justify w-full",
@@ -72,9 +72,9 @@ function Who() {
           >
             <div className="flex items-center pb-4">
               <Image height={56} width={56} alt="icon" src={item.imgSrc} />
-              <h2 className="pl-4 font-[500] text-[16px] leading-5 text-[#4566FE]">
+              <h4 className="pl-4 font-[500] text-[16px] leading-5 text-[#4566FE]">
                 {item.title}
-              </h2>
+              </h4>
             </div>
             <p className="pt-3 text-justify font-[300] text-[#242424] text-[14.5px] leading-6">
               {item.text}
@@ -86,4 +86,4 @@ function Who() {
   );
 }
 
-export default Who;
+export default WhoIs;

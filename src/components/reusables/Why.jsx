@@ -28,7 +28,7 @@ const Why = () => {
             height={25.02}
             width={191}
           />
-          <p
+          <h2
             className={
               "font-bold text-4xl lg:text-5xl leading-[48px] lg:leading-[60px] pt-10 pb-4 text-black lg:max-w-[500px] " +
               poppinsfont
@@ -36,7 +36,7 @@ const Why = () => {
           >
             Why go with
             <span className="text-[#2347EF]"> Nest Nepal?</span>
-          </p>
+          </h2>
           <p
             className={
               "text-[14.5px] leading-7 pb-5 w-full lg:max-w-lg " + poppinsfont

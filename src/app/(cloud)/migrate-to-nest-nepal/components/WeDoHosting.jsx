@@ -19,14 +19,14 @@ const WeDoHosting = () => {
                 Hosting in Nepal
               </span>
             </p>
-            <p
+            <h2
               className={
                 "font-[700] text-3xl md:text-4xl lg:text-[50px] leading-[44px] md:leading-[50px] max-w-xl " +
                 montserratfont
               }
             >
               Hosting? Yup, We Do That Too.
-            </p>
+            </h2>
             <p
               className={
                 "font-[400] leading-7 text-base pt-[18px] lg:max-w-xl " +

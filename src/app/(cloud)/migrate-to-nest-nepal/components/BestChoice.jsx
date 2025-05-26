@@ -7,7 +7,7 @@ const BestChoice = () => {
   return (
     <div className="container my-12">
       <div className="flex flex-col items-center justify-center text-center pb-12">
-        <p
+        <h2
           className={
             "font-[700] text-3xl md:text-4xl lg:text-[50px] lg:leading-[130%] text-[#242424] max-w-3xl " +
             montserratfont
@@ -15,7 +15,7 @@ const BestChoice = () => {
         >
           What makes Nest Nepal the <span className="text-[#49A2FA]">#1</span>{" "}
           Choice for You?
-        </p>
+        </h2>
         {/* <p
           className={
             "font-[400] text-xl leading-[100%] text-[#242424] mt-5 " +
