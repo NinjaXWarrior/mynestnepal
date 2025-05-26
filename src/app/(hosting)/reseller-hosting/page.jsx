@@ -3,11 +3,9 @@ import HostingPlans from "./components/HostingPlans";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
 import NewHero from "./components/NewHero";
-
 import Comparision from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
 import TheNestStandard from "@/components/reusables/TheNestStandard";

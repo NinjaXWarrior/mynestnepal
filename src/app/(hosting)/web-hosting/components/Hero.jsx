@@ -98,21 +98,21 @@ function Hero() {
                 </li>
               </div>
             </ul>
-            <div className="flex mt-3 gap-6">
+            <div className="mt-3 gap-6 flex flex-col sm:flex-row">
               <Link
                 href="#plans"
                 className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
                 Check Plans
               </Link>
-              <div className="flex">
+              {/* <div className="flex"> */}
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap border border-black py-3 rounded-md px-6 " +
+                    "text-[14.5px] text-center text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap border border-black py-3 rounded-md px-6 " +
                     dmsansfont
                   }
                 >
@@ -122,7 +122,7 @@ function Hero() {
                   </span>
                 </button>
               </div>
-            </div>
+            {/* </div> */}
           </div>
           <div className="hidden xl:flex items-end justify-end">
             <Image

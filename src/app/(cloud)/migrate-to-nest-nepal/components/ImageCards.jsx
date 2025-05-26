@@ -5,48 +5,50 @@ function ImageCards() {
   return (
     <div className="my-12">
       <LeftRight
-        title="Seamless and Efficient Migration Process"
+        title="Move to Nest Nepal with Confidence"
         image="/images/optimized/migration/leftright.png"
         alt="Optimized Hosting"
-        des="At Nest Nepal, we work toward ensuring that the migration process is simple and hassle-free for all our clients. Our expert team ensures no data loss and minimal downtime. Migration processes at Nest Nepal are conducted in the following steps:"
+        des="At Nest Nepal, we prioritize a seamless and efficient migration process for all clients. Whether you're transferring a WordPress website or a complete business site, our experts handle everything with care, ensuring zero data loss and minimal downtime."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Hassle-free transfer"
         points={[
           {
-            point: "Full assessment of your current infrastructure.",
+            point: "Full assessment of your existing hosting setup",
           },
           {
-            point: " A customized migration plan to suit your needs.",
+            point: "A tailored migration plan based on your needs",
           },
           {
-            point: "Smooth and safe data transfer .",
+            point: "Safe and complete website transfer",
           },
           {
-            point: "Ongoing support after migration for optimal performance.",
+            point: "Post-migration support for optimal performance",
           },
         ]}
       />
       <RightLeft
-        title="Seamless and Efficient Migration Process"
+        title="Power Your Growth with a Seamless Transfer"
         image="/images/optimized/migration/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
-        des="At Nest Nepal, we employ the latest technology in hosting to ensure your website runs smoothly. With seamless migration, fast page loads, and great responsiveness across all devices, your website is up and reliable, ensuring top-notch performance at all times."
+        des="For businesses, migrating digital assets like your cPanel accounts, domains, CMS platforms, and email can be overwhelming, but not with Nest Nepal. We offer a fully managed, secure migration service tailored for businesses looking to upgrade performance and reliability without the risk of data loss or downtime."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Performance-Driven Hosting"
         points={[
           {
-            point: "Effortless migration with minimal downtime.",
+            point:
+              "Complete transfer of your cPanel files, databases, and emails",
           },
           {
-            point: "Instant page loads for a seamless experience.",
+            point: "Domain DNS reconfiguration and hosting consolidation",
           },
           {
-            point: "Easily handle traffic spikes without performance loss. ",
+            point:
+              "CMS-based site migration (WordPress, Joomla, custom systems)",
           },
           {
-            point: "Continuous availability to keep your business online.",
+            point: "Dedicated support team for real-time assistance",
           },
         ]}
       />

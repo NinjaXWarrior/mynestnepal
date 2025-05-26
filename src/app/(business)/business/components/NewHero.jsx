@@ -94,30 +94,28 @@ function NewHero() {
                 </li>
               </div>
             </ul>
-            <div className="flex mt-3 gap-6 ">
+            <div className="flex flex-col sm:flex-row mt-3 gap-6 ">
               <Link
                 href="#plans"
                 className={
-                  "bg-white text-[#1F43ED] lg:text-nowrap font-medium  text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-white text-[#1F43ED] lg:text-nowrap font-medium text-center text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
                 Check Plans
               </Link>
-              <div className="flex">
-                <button
-                  onClick={() => setIsModalOpen(true)}
-                  className={
-                    "text-white tracking-wider text-[14.5px] md:text-nowrap  flex items-center  gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-white " +
-                    dmsansfont
-                  }
-                >
-                  Get a quotation
-                  <span className="">
-                    <MoveUpRight size={14} />
-                  </span>
-                </button>
-              </div>
+              <button
+                onClick={() => setIsModalOpen(true)}
+                className={
+                  "text-white tracking-wider text-[14.5px] md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-white " +
+                  dmsansfont
+                }
+              >
+                Get a quotation
+                <span className="">
+                  <MoveUpRight size={14} />
+                </span>
+              </button>
             </div>
           </div>
           <div className="xl:bg-[url('/images/business/bground.png')] bg-cover bg-center h-full py-4 xl:col-span-7 overflow-hidden rounded-lg">

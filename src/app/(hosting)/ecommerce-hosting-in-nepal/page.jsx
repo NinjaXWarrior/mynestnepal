@@ -1,5 +1,5 @@
 import FAQS from "./components/FAQS";
-import NewHero from "./components/Hero";
+import Hero from "./components/Hero";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import ImageCards from "./components/ImageCards";
@@ -46,7 +46,7 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <NewHero />
+      <Hero />
       <Star />
       <HostingPlans />
       <Functionality />
