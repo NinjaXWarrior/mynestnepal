@@ -58,14 +58,14 @@ const FirstSuggestion = () => {
           What's First Up For Your{" "}
           <span className="text-[#2E76F3]">Business</span>?
         </h2>
-        <p
+        <h3
           className={
             "font-[400] text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-5 " +
             dmsansfont
           }
         >
           Choose the perfect domain name for your business and stand out online!
-        </p>
+        </h3>
 
         <div
           ref={buttonsRef}

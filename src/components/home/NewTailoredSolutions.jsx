@@ -28,7 +28,7 @@ const TailoredSolutions = () => {
         >
           Tailored Solutions for Every Need
         </h2>
-        <div
+        <h3
           className={
             "mt-5 text-[#707070] font-[500] max-w-2xl text-base md:text-lg text-center w-full leading-7 " +
             dmsansfont
@@ -36,14 +36,14 @@ const TailoredSolutions = () => {
         >
           Whether you're a blogger, a developer, or a business owner, our
           digital solutions are designed to meet your unique needs.
-        </div>
+        </h3>
         <div className="">
           <div className="mt-16 grid grid-cols-1 lg:grid-cols-5 w-full gap-y-8 md:gap-8 md:px-10">
             <div className="col-span-3 md:col-span-2 border-[1px] border-[#181729] bg-[#11101E99] shadow-[0px_1px_7px_0px_#0F1C350A] backdrop-blur-[24px] flex flex-col justify-between rounded-2xl">
               <div className="p-6">
-                <h2 className={"font-[600] text-xl leading-7 " + poppinsfont}>
+                <p className={"font-[600] text-xl leading-7 " + poppinsfont}>
                   For Bloggers
-                </h2>
+                </p>
                 <p
                   className={
                     "text-[#999CB2] font-[500] text-base leading-6 mt-2 max-w-lg " +
@@ -74,9 +74,9 @@ const TailoredSolutions = () => {
                 />
               </div>
               <div className="p-6">
-                <h2 className={"font-[600] text-xl leading-7 " + poppinsfont}>
+                <p className={"font-[600] text-xl leading-7 " + poppinsfont}>
                   For Developers
-                </h2>
+                </p>
                 <p
                   className={
                     "text-[#999CB2] font-[500] text-base leading-6 mt-2 max-w-md " +
@@ -90,9 +90,9 @@ const TailoredSolutions = () => {
             </div>
             <div className="col-span-3 border-[1px] border-[#181729] bg-[#11101E99] shadow-[0px_1px_7px_0px_#0F1C350A] backdrop-blur-[24px] flex flex-col justify-between rounded-2xl">
               <div className="p-6">
-                <h2 className={"font-[600] text-xl leading-7 " + poppinsfont}>
+                <p className={"font-[600] text-xl leading-7 " + poppinsfont}>
                   For Businesses
-                </h2>
+                </p>
                 <p
                   className={
                     "text-[#999CB2] font-[500] text-base leading-6 mt-2 max-w-lg " +
@@ -123,9 +123,9 @@ const TailoredSolutions = () => {
                 />
               </div>
               <div className="flex flex-col justify-end-end h-full p-6">
-                <h2 className={"font-[600] text-xl leading-7 " + poppinsfont}>
+                <p className={"font-[600] text-xl leading-7 " + poppinsfont}>
                   Website Migration
-                </h2>
+                </p>
                 <p
                   className={
                     "text-[#999CB2] font-[500] text-base leading-6 mt-2 max-w-lg " +

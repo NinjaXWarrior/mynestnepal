@@ -13,7 +13,7 @@ const WhyWork = () => {
         }
       >
         <h2>Why work with Nest Nepal?</h2>
-        <p
+        <h3
           className={
             "font-[400] text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-5 max-w-4xl mx-auto " +
             dmsansfont
@@ -21,7 +21,7 @@ const WhyWork = () => {
         >
           Trusted by 15,000+ customers and powering 10,000+ websites, we drive
           business growth with reliable hosting, email, and security solutions.
-        </p>
+        </h3>
       </div>
       <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4 md:gap-6 lg:gap-8 rounded-2xl">
         <div className="col-span-1 sm:col-span-2 lg:col-span-4 grid grid-cols-1 md:grid-cols-2 p-6 bg-[#FCFDFD] rounded-2xl shadow-[0px_4px_21px_2px_#00000014] overflow-hidden">

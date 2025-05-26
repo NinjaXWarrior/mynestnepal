@@ -16,14 +16,14 @@ const NewWhy = () => {
       <div className="bg-gradient-to-r from-[#247CEF] to-[#1057DD] grid grid-cols-1 xl:grid-cols-10 gap-8 rounded-2xl">
         <div className="lg:col-span-4 px-6 py-10 p flex flex-col items-center justify-center">
           <div>
-            <p
+            <h2
               className={
                 "font-[700] text-4xl lg:text-[50px] leading-[48px] lg:leading-[60px] pb-4 text-white  lg:max-w-[400px] " +
                 montserratfont
               }
             >
               Why go with Nest Nepal?
-            </p>
+            </h2>
             <p
               className={
                 "text-base leading-7 pb-5 w-full lg:max-w-[460px] text-white " +

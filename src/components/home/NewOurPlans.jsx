@@ -83,14 +83,14 @@ const NewOurPlans = () => {
         }
       >
         <h2>Some powerful features to help your website grow !</h2>
-        <p
+        <h3
           className={
             "font-[400] text-base lg:text-xl text-center leading-[22px] text-[#393939] pt-5 " +
             dmsansfont
           }
         >
           Get all these features with our web hosting plans.
-        </p>
+        </h3>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
