@@ -35,7 +35,7 @@ function NewDomainNames() {
             <div className="lg:col-span-4 flex flex-col lg:px-0 px-4">
               <h2
                 className={
-                  "text-3xl sm:text-4xl lg:text-[40px] font-[700] md:leading-[48px] text-[#242424] text-start max-w-[412px] " +
+                  "text-3xl sm:text-4xl lg:text-[40px] font-[700] leading-[44px] md:leading-[48px] text-[#242424] text-start max-w-[412px] " +
                   montserratfont
                 }
               >
@@ -43,7 +43,7 @@ function NewDomainNames() {
               </h2>
               <h3
                 className={
-                  "font-[400] text-lg leading-7 text-start text-[#707070] mt-4 " +
+                  "font-[400] text-base md:text-lg leading-7 text-start text-[#707070] mt-4 " +
                   poppinsfont
                 }
               >

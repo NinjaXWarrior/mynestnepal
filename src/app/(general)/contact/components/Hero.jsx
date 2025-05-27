@@ -13,14 +13,14 @@ function Hero() {
         <Image src="/images/contact/chero.png" width={600} height={600} />
       </div>
       <div className="h-full flex flex-col items-start justify-center container">
-        <div
+        <h1
           className={cn(
-            "text-[#123455] font-bold text-4xl md:text-5xl leading-[50px] md:leading-[56px] max-w-2xl",
+            "text-[#123455] font-[700] sm:font-bold text-3xl sm:text-4xl md:text-5xl leading-[44px] sm:leading-[50px] md:leading-[56px] max-w-2xl",
             montserratfont
           )}
         >
           Round-the-Clock Assistance, Just For You!
-        </div>
+        </h1>
         <div
           className={cn("text-[#183B56] text-lg max-w-2xl mt-6", dmsansfont)}
         >
@@ -99,7 +99,7 @@ function Hero() {
               window?.$chatwoot.toggle();
             }}
             className={
-              "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+              "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
               dmsansfont
             }
           >

@@ -16,9 +16,9 @@ const Fuel = () => {
           />
         </div>
         <div className="flex flex-col justify-center p-6 lg:p-0">
-          <p className={"font-[700] text-3xl md:text-4xl lg:text-5xl leading-[40px] lg:leading-[59px] max-w-[611px] text-[#2F2F2F] "+ montserratfont}>
+          <h2 className={"font-[700] text-3xl md:text-4xl lg:text-5xl leading-[44px] lg:leading-[59px] max-w-[611px] text-[#2F2F2F] "+ montserratfont}>
             Fueling Your Vision in the Digital Age
-          </p>
+          </h2>
           <p className={"font-[500] text-base leading-6 text-[#282828] pt-4 max-w-[580px] "+ dmsansfont}>
             Since 2020, Nest Nepal has been revolutionizing the digital sphere
             in Nepal with unmatched performance, reliability, and 24/7 support.{" "}

@@ -9,17 +9,17 @@ const CurrentVacancy = () => {
   return (
     <div id="currentvacancy" className="container mt-20">
       <div className="flex flex-col w-full items-center justify-center">
-        <h2 className={"font-[700] text-4xl " + sourceserifprofont}>
+        <h2 className={"font-[700] text-3xl sm:text-4xl " + sourceserifprofont}>
           <span className="text-primaryBlue">Current</span> Vacancies.
         </h2>
-        <div
+        <h3
           className={
             "text-[#707070] font-[400] text-[16px] mt-3 text-center " +
             poppinsfont
           }
         >
           If You Think You're a Fit, Apply Now! We're Eager to Hear from You.
-        </div>
+        </h3>
       </div>
       <div className="w-full items-center justify-center flex">
         <div className="mt-10 bg-[#F5F5F5] rounded-[24px] px-10 py-10 flex flex-col items-center justify-center max-w-[1200px] w-full divide-y divide-gray-300">
@@ -57,7 +57,7 @@ const CurrentVacancy = () => {
                 <Link
                   href={vacancy.applyLink}
                   className={
-                    "bg-[#1818B3] py-[12px] px-[24px] text-white font-[500] text-[14px] transition-all ease-in-out duration-300 hover:scale-[1.04] " +
+                    "bg-[#1818B3] py-[12px] px-[24px] text-white font-[500] text-[14px] transition-all ease-in-out duration-300 hover:scale-[1.04] rounded-md " +
                     poppinsfont
                   }
                 >

@@ -11,7 +11,7 @@ const WebHostingBenefit = ({ title }) => {
       <div className="text-center">
         <h2
           className={
-            "font-bold text-3xl md:text-4xl leading-[40px] md:leading-[48.76px] tracking-wide items-center mt-8 " +
+            "font-[700] sm:font-bold text-3xl md:text-4xl leading-[44px] md:leading-[48.76px] tracking-wide items-center mt-8 " +
             montserratfont
           }
         >
@@ -19,7 +19,7 @@ const WebHostingBenefit = ({ title }) => {
         </h2>
         <h3
           className={
-            "  leading-6 sm:leading-[24px] items-center text-[#707070] mt-8 sm:mt-6 lg:px-36 " +
+            "leading-6 sm:leading-[24px] items-center text-[#707070] mt-8 sm:mt-6 lg:px-36 " +
             poppinsfont
           }
         >

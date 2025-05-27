@@ -42,7 +42,7 @@ const ContactPlan = () => {
                   onClick={() => {
                     window?.$chatwoot.toggle();
                   }}
-                  className="font-[600] text-base leading-5 text-center bg-black text-white px-10 sm:px-14 py-3 rounded-lg hover:scale-[1.03] transition-all duration-300 ease-in-out "
+                  className="font-[600] text-base leading-5 text-center bg-black text-white px-10 sm:px-14 py-3 rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out "
                 >
                   Chat Now
                 </button>
@@ -60,7 +60,7 @@ const ContactPlan = () => {
           </div>
         </div>
 
-        <div className="bg-[url('/images/contact/feedback.png')] bg-cover bg-center w-full h-[375px]">
+        <div className="bg-[url('/images/contact/feedback.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
           <p
             className={
               "font-[600] text-2xl leading-9 tracking-wide text-center text-[#2F4F2F] pt-10 " +
@@ -70,7 +70,7 @@ const ContactPlan = () => {
             Suggest feedback
           </p>
         </div>
-        <div className="bg-[url('/images/contact/emailus.png')] bg-cover bg-center w-full h-[375px]">
+        <div className="bg-[url('/images/contact/emailus.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
           <p
             className={
               "font-[600] text-2xl leading-6 tracking-wide text-center text-[#5A4B00] pt-10 " +
@@ -105,7 +105,7 @@ const ContactPlan = () => {
                 <Link
                   href={"tel:+977-981-511-1199"}
                   className={
-                    "font-[600] text-sm leading-5 tracking-wide text-center bg-black text-white px-10 sm:px-14 py-3 rounded-lg hover:scale-[1.03] transition-all duration-300 ease-in-out " +
+                    "font-[600] text-sm leading-5 tracking-wide text-center bg-black text-white px-10 sm:px-14 py-3 rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out " +
                     poppinsfont
                   }
                 >

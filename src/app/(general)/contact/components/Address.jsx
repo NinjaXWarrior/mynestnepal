@@ -10,15 +10,15 @@ const Address = () => {
           <Image src="/images/contact/kathmandu.png" height={310} width={680} alt="kathmandu temple" />
         </div>
         <div className={"flex flex-col justify-center gap-3 py-5 "+ dmsansfont}>
-          <p className="font-[700] text-4xl leading-[50.4px] text-[#242424] ">
+          <h2 className="font-[700] text-3xl sm:text-4xl leading-[44px] sm:leading-[50.4px] text-[#242424] ">
             Address for correspondence
-          </p>
-          <p className=" font-[700] text-xl leading-7 text-[#1818B3] ">
+          </h2>
+          <h3 className="font-[700] text-base sm:text-xl leading-7 text-[#1818B3] ">
             Nest Nepal Business Solution Pvt. Ltd.
-          </p>
-          <p className=" font-[400] text-base leading-5 text-[#394E63]">
+          </h3>
+          <h4 className="font-[400] text-base leading-5 text-[#394E63]">
             Dhobighat, Lalitpur, Nepal
-          </p>
+          </h4>
         </div>
       </div>
     </div>

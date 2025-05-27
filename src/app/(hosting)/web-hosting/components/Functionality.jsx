@@ -8,7 +8,7 @@ const page = () => {
     <div className="container py-12">
       <h2
         className={
-          "text-center font-[700] text-4xl leading-[50.4px] text-[#242424] pb-12 " +
+          "text-center font-[700] text-3xl sm:text-4xl leading-[44px] md:leading-[50.4px] text-[#242424] pb-12 " +
           dmsansfont
         }
       >
@@ -34,7 +34,7 @@ const page = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] " +
+                    "font-[300] text-base leading-6 text-[#393939] mt-2 " +
                     dmsansfont
                   }
                 >
@@ -62,7 +62,7 @@ const page = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] " +
+                    "font-[300] text-base leading-6 text-[#393939] mt-2 " +
                     dmsansfont
                   }
                 >
@@ -86,7 +86,7 @@ const page = () => {
             <div className="flex flex-col justify-center">
               <p
                 className={
-                  "font-[600] text-xl leading-8 text-[#0E0E0E] text-left  sm:text-center " +
+                  "font-[600] text-xl leading-8 text-[#0E0E0E] text-left sm:text-center " +
                   poppinsfont
                 }
               >
@@ -94,7 +94,7 @@ const page = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] " +
+                  "font-[300] text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] mt-2 " +
                   dmsansfont
                 }
               >
@@ -117,7 +117,7 @@ const page = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-xl leading-8 text-[#0E0E0E] text-left sm:text-center pt-1 " +
+                    "font-[600] text-xl leading-8 text-[#0E0E0E] text-left sm:text-center " +
                     poppinsfont
                   }
                 >
@@ -125,7 +125,7 @@ const page = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] " +
+                    "font-[300] text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px]  mt-2 " +
                     dmsansfont
                   }
                 >
@@ -156,7 +156,7 @@ const page = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] " +
+                    "font-[300] text-base leading-6 text-[#393939] mt-2 " +
                     dmsansfont
                   }
                 >
@@ -184,7 +184,7 @@ const page = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] " +
+                    "font-[300] text-base leading-6 text-[#393939] mt-2 " +
                     dmsansfont
                   }
                 >

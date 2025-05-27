@@ -17,7 +17,7 @@ const ComparisonHeader = () => {
       </div> */}
       <h2
         className={
-          "text-center font-[700] text-4xl mt-3 text-[#242424] leading-[42px] md:leading-[72px] max-w-[1200px] " +
+          "text-center font-[700] text-3xl sm:text-4xl mt-3 text-[#242424] leading-[44px] md:leading-[72px] max-w-[1200px] " +
           montserratfont
         }
       >

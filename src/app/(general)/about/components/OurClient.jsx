@@ -157,15 +157,15 @@ const OurClient = () => {
   return (
     <div className="container my-12">
       <div className="flex flex-col items-center justify-center">
-        <p
+        <h2
           className={
-            "font-[700] text-6xl leading-[65px] text-center text-[#393939] " +
+            "font-[700] text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[44px] md:leading-[65px] text-center text-[#393939] " +
             montserratfont
           }
         >
           Our Client
-        </p>
-        <p
+        </h2>
+        <h3
           className={
             "font-normal text-base leading-7 tracking-wide text-center text-[#393939] pb-16 pt-4 max-w-[600px] " +
             dmsansfont
@@ -173,7 +173,7 @@ const OurClient = () => {
         >
           Get to know the remarkable clients who inspire us and discover how
           their collaboration and trust drive our company forward.
-        </p>
+        </h3>
         <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 p-8 justify-center items-center w-full">
           {clients.map((client, index) => (
             <div className="flex justify-center items-center bg-[#FDFDFD] shadow h-[150px] w-full rounded-lg overflow-hidden">

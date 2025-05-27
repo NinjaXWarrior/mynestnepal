@@ -90,7 +90,7 @@ const NextHero = () => {
             </div>
             <h1
               className={
-                "font-[700] text-4xl lg:text-5xl leading-[120%] text-[#2F2F2F] pb-4 " +
+                "font-[700] text-3xl sm:text-4xl lg:text-5xl leading-[44px] md:leading-[120%] text-[#2F2F2F] pb-4 " +
                 montserratfont
               }
             >
@@ -107,30 +107,28 @@ const NextHero = () => {
               solutions. From startups to enterprises, we empower growth with
               reliable, future-ready digital solutions.
             </p>
-            <div className="flex mt-3 gap-6">
+            <div className="flex flex-col sm:flex-row mt-3 gap-6">
               <Link
                 href="#values"
                 className={
-                  "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                  "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
               >
                 Learn More
               </Link>
-              <div className="flex">
-                <button
-                  onClick={() => setIsModalOpen(true)}
-                  className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
-                  }
-                >
-                  Get a quotation
-                  <span className="">
-                    <MoveUpRight size={14} />
-                  </span>
-                </button>
-              </div>
+              <button
+                onClick={() => setIsModalOpen(true)}
+                className={
+                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap px-6 py-3 rounded-md border border-black " +
+                  dmsansfont
+                }
+              >
+                Get a quotation
+                <span className="">
+                  <MoveUpRight size={14} />
+                </span>
+              </button>
             </div>
           </div>
         </div>

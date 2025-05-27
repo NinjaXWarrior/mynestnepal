@@ -31,22 +31,25 @@ const BestPlan = () => {
       />
       <div id="plans" className="my-12 container">
         <div className="w-full flex md:items-center md:justify-center items-start justify-center flex-col bg-[#F1F1FF] py-10 rounded-xl overflow-hidden">
-          <h2
-            className={
-              "font-[800] text-[40px] text-[#242424] " + montserratfont
-            }
-          >
-            Find the Best <span className="text-[#2347EF]">Plans</span> that
-            suits your <span className="text-[#2347EF]">business</span>.
-          </h2>
-          <h3
-            className={
-              "text-[#393939] font-[500] text-[18px] mt-2 " + poppinsfont
-            }
-          >
-            Whether you’re just starting your business or ready to level up,
-            there is a plan for you.
-          </h3>
+          <div className="text-center px-4">
+            {" "}
+            <h2
+              className={
+                "font-[800] text-[40px] text-[#242424] leading-[44px] " + montserratfont
+              }
+            >
+              Find the Best <span className="text-[#2347EF]">Plans</span> that
+              suits your <span className="text-[#2347EF]">business</span>.
+            </h2>
+            <h3
+              className={
+                "text-[#393939] font-[500] text-[18px] mt-2 " + poppinsfont
+              }
+            >
+              Whether you’re just starting your business or ready to level up,
+              there is a plan for you.
+            </h3>
+          </div>
           <div className="md:max-w-[100%] w-full mt-4 px-10">
             <div
               className={

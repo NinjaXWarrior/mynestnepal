@@ -138,17 +138,17 @@ const OurTeam = () => {
   ];
 
   return (
-    <div className="container  py-12">
+    <div className="container py-12">
       <div className="text-center pb-10 ">
         <h2
           className={
-            " font-bold text-4xl md:text-6xl leading-tight tracking-wider " +
+            "font-[700] sm:font-bold text-3xl sm:text-4xl md:text-6xl leading-[44px] md:leading-tight tracking-wider " +
             montserratfont
           }
         >
           Meet Our Team
         </h2>
-        <p
+        <h3
           className={
             "text-base md:text-lg leading-6 tracking-wide py-2 text-[#393939] " +
             dmsansfont
@@ -156,7 +156,7 @@ const OurTeam = () => {
         >
           Get to know the faces behind the services and discover the expertise
           that drives our company forward.
-        </p>
+        </h3>
       </div>
 
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mx-auto">

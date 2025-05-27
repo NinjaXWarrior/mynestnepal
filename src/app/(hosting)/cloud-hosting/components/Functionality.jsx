@@ -61,7 +61,7 @@ const Functionality = () => {
         <div className="text-center pb-12">
           <h2
             className={
-              "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center" +
+              "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center" +
               montserratfont
             }
           >

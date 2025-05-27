@@ -10,24 +10,24 @@ const Core = () => {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="grid lg:grid-rows-12 gap-6">
           <div className="lg:row-span-2">
-            <p
+            <h2
               className={
-                "font-[700] text-3xl md:text-4xl lg:text-5xl leading-[49px] text-[#2F2F2F] " +
+                "font-[700] text-3xl md:text-4xl lg:text-5xl leading-[44px] text-[#2F2F2F] " +
                 montserratfont
               }
             >
               Our Core Values
-            </p>
-            <p
+            </h2>
+            <h3
               className={
-                "font-[500] text-base leading-6 text-[#282828] md:pt-4 max-w-[610px] " +
+                "font-[400] sm:font-[500] text-base leading-6 text-[#282828] md:pt-4 max-w-[610px] " +
                 dmsansfont
               }
             >
               At Nest Nepal, we're all about honesty, trustworthiness, and
               personal connections. No corporate mumbo jumbo here, just genuine
               values.
-            </p>
+            </h3>
           </div>
 
           <div className="bg-[#FFF9E0] lg:row-span-6 rounded-lg">

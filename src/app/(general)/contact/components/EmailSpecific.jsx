@@ -16,14 +16,14 @@ const Specific = () => {
           >
             CONTACT PRESS, MEDIA AND LEGAL
           </p>
-          <p
+          <h2
             className={
-              "font-[700] text-[40px] leading-[44px] tracking-wider text-[#393939] text-center pt-1 pb-12 " +
+              "font-[700] text-3xl md:text-[40px] leading-[44px] tracking-wider text-[#393939] text-center pt-1 pb-12 " +
               montserratfont
             }
           >
             Email specific programs & offices.
-          </p>
+          </h2>
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-[#F8F9FA] rounded-xl flex flex-col py-6">
@@ -35,8 +35,8 @@ const Specific = () => {
                 alt=""
               />
             </div>
-            <div className="flex flex-col pl-6 justify-center ">
-              <div className="flex flex-col justify-center p-8">
+            <div className="flex flex-col sm:pl-6 justify-center ">
+              <div className="flex flex-col sm:justify-center p-8">
                 <p
                   className={
                     "font-[600] text-2xl leading-6 tracking-wide text-[#393939] py-2 pt-0 lg:pt-8 " +

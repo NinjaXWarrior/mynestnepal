@@ -18,14 +18,14 @@ const Hero = () => {
         >
           <div className="container">
             <div className="flex w-full items-center justify-center">
-              <h1 className="max-w-[800px] leading-[4rem]">
+              <h1 className="max-w-[800px] leading-[44px] md:leading-[4rem]">
                 Shaping the Future of Web Hosting Solutions.
               </h1>
             </div>
             <div className="flex w-full items-center justify-center">
               <div
                 className={
-                  "font-[400] text-[16px] mt-8 pb-4 leading-6 max-w-[900px] " +
+                  "font-[400] text-[16px] mt-4 md:mt-8 pb-4 leading-6 max-w-[900px] " +
                   poppinsfont
                 }
               >
@@ -38,7 +38,7 @@ const Hero = () => {
               {vacancyData.length > 0 && (
                 <div
                   className={
-                    "bg-[#242424] text-white py-[8px] md:py-[16px] px-[24px] text-[16px] font-[500] " +
+                    "bg-[#242424] text-white py-[8px] md:py-[16px] px-[24px] text-[16px] font-[500] rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                     poppinsfont
                   }
                 >
@@ -48,7 +48,7 @@ const Hero = () => {
               <Link
                 href="#currentvacancy"
                 className={
-                  "font-[400] text-[16px] flex items-center justify-center gap-3 hover:scale-105 transition-all ease-in-out duration-300 " +
+                  "font-[400] text-[16px] flex items-center justify-center gap-3 hover:scale-[1.03] transition-all ease-in-out duration-300 border px-6 py-3 rounded-md " +
                   poppinsfont
                 }
               >

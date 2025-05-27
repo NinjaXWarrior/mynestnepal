@@ -18,17 +18,17 @@ const WhyNest = () => {
           </div>
           <h2
             className={
-              "font-[900] text-[40px] text-[#393939] leading-[45px] mt-6 max-w-[350px] " +
+              "font-[900] text-3xl sm:text-[40px] text-[#393939] leading-[44px] mt-6 max-w-[350px] " +
               sourceserifprofont
             }
           >
             Nest Nepal <span className="text-primaryBlue">Values</span> .
           </h2>
-          <div className={"text-[#424B57] font-[400] mt-6 " + poppinsfont}>
+          <h3 className={"text-[#424B57] font-[400] mt-6 " + poppinsfont}>
             At Nest Nepal, we keep it real. We're all about honesty,
             trustworthiness, and personal connections. No corporate mumbo jumbo
             here, just genuine values.
-          </div>
+          </h3>
         </div>
         <div className="border-[#F4F4F4] border-2 rounded-[16px] p-8 business-card transition-all duration-300 ease-in-out">
           <div className="flex items-center justify-start gap-3">
@@ -40,14 +40,14 @@ const WhyNest = () => {
                 alt="Work-Life Balance"
               />
             </div>
-            <h3
+            <p
               className={
                 "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[125px] " +
                 poppinsfont
               }
             >
               Work-Life Balance
-            </h3>
+            </p>
           </div>
           <div
             className={
@@ -68,14 +68,14 @@ const WhyNest = () => {
                 alt="Personal Growth"
               />
             </div>
-            <h3
+            <p
               className={
                 "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
               Personal Growth
-            </h3>
+            </p>
           </div>
           <div
             className={
@@ -96,14 +96,14 @@ const WhyNest = () => {
                 alt="Meaningful Work"
               />
             </div>
-            <h3
+            <p
               className={
                 "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
               Meaningful Work
-            </h3>
+            </p>
           </div>
           <div
             className={
@@ -124,14 +124,14 @@ const WhyNest = () => {
                 alt="Community Engagement"
               />
             </div>
-            <h3
+            <p
               className={
                 "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
               Community Engagement
-            </h3>
+            </p>
           </div>
           <div
             className={
@@ -152,14 +152,14 @@ const WhyNest = () => {
                 alt="Innovating Creatively"
               />
             </div>
-            <h3
+            <p
               className={
                 "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
               Innovating Creatively
-            </h3>
+            </p>
           </div>
           <div
             className={

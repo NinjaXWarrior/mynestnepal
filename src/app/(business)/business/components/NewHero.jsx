@@ -31,7 +31,7 @@ function NewHero() {
             </p>
             <h1
               className={
-                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] " +
+                "font-[700] sm:font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] " +
                 montserratfont
               }
             >

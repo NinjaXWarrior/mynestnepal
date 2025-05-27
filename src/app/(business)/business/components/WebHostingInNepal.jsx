@@ -10,7 +10,7 @@ function WebHostingInNepal() {
         <div className="relative">
           <h2
             class={
-              "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 max-w-[650px] leading-[42px] md:leading-[72px] " +
+              "text-center font-[700] sm:font-bold text-3xl sm:text-4xl md:text-5xl sm:items-center mb-0 max-w-[650px] leading-[44px] md:leading-[72px] " +
               poppinsfont
             }
           >

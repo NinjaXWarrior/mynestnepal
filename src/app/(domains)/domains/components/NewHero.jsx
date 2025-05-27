@@ -24,7 +24,7 @@ const NewHero = () => {
           </h1>
           <p
             className={
-              "font-[400] text-[#565656]  leading-7 text-base pt-[18px] lg:max-w-xl " +
+              "font-[400] text-[#565656] leading-7 text-base pt-[18px] lg:max-w-xl " +
               dmsansfont
             }
           >
