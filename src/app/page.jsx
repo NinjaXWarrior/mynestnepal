@@ -13,7 +13,7 @@ import WhyWork from "@/components/home/WhyWork";
 import HeaderReverse from "@/components/layout/headerReverse/HeaderReverse";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
-import NewWhy from "@/components/reusables/NewWhy";
+import Why from "@/components/reusables/Why";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import dynamic from "next/dynamic";
@@ -134,7 +134,7 @@ export default function Home() {
       <WhyWork />
       {/* <NewWhyWork /> */}
       {/* <Why /> */}
-      <NewWhy />
+      <Why />
       <RecentBlogs />
       <FAQS />
       <CompanyStats />

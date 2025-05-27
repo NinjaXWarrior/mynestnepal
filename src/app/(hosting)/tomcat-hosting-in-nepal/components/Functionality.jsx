@@ -9,7 +9,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] " +
+            "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] " +
             montserratfont
           }
         >
@@ -18,7 +18,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-xl leading-[100%] text-[#242424] mt-5 " +
+            "font-[400] text:base leading-6 sm:text-xl md:leading-[100%] text-[#242424] mt-5 " +
             dmsansfont
           }
         >

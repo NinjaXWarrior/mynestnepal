@@ -12,7 +12,7 @@ const WhatIsGCP = () => {
         <div className="col-span-12 lg:col-span-3">
           <div
             className={
-              "font-[700] text-4xl text-center lg:text-start leading-[48px] " +
+              "font-[700] text-3xl sm:text-4xl text-center lg:text-start leading-[44px] sm:leading-[48px] " +
               montserratfont
             }
           >

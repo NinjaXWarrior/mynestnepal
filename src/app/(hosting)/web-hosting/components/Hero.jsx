@@ -98,7 +98,7 @@ function Hero() {
                 </li>
               </div>
             </ul>
-            <div className="mt-3 gap-6 flex flex-col sm:flex-row">
+            <div className="mt-3 gap-3 sm:gap-6 flex flex-col sm:flex-row">
               <Link
                 href="#plans"
                 className={
@@ -109,19 +109,19 @@ function Hero() {
                 Check Plans
               </Link>
               {/* <div className="flex"> */}
-                <button
-                  onClick={() => setIsModalOpen(true)}
-                  className={
-                    "text-[14.5px] text-center text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap border border-black py-3 rounded-md px-6 " +
-                    dmsansfont
-                  }
-                >
-                  Get a quotation
-                  <span className="">
-                    <MoveUpRight size={14} />
-                  </span>
-                </button>
-              </div>
+              <button
+                onClick={() => setIsModalOpen(true)}
+                className={
+                  "text-[14.5px] text-center text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap border border-black py-3 rounded-md px-6 " +
+                  dmsansfont
+                }
+              >
+                Get a quotation
+                <span className="">
+                  <MoveUpRight size={14} />
+                </span>
+              </button>
+            </div>
             {/* </div> */}
           </div>
           <div className="hidden xl:flex items-end justify-end">

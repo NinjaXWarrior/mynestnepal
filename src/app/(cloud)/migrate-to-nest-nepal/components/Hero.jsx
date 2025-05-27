@@ -41,7 +41,7 @@ function NewHero() {
               hassle-free, and, best of all, completely free of charge.
             </div>
             <div>
-              <div className="flex mt-3 gap-6">
+              <div className="flex mt-3 gap-3 sm:gap-6">
                 <Link
                   href="tel:+977-9815-1111-99"
                   className={

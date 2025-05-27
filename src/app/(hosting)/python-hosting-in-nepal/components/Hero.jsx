@@ -36,7 +36,7 @@ function Hero() {
             </div>
             <h1
               className={
-                "font-bold text-4xl md:text-5xl md:leading-[56px] " +
+                "font-[700] sm:font-bold text-3xl sm:text-4xl md:text-5xl leading-[44px] md:leading-[56px] " +
                 montserratfont
               }
             >
@@ -99,7 +99,7 @@ function Hero() {
                 </li>
               </div>
             </ul>
-            <div className="flex flex-col sm:flex-row mt-3 gap-6 flex-wrap">
+            <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6 flex-wrap">
               <Link
                 href="#plans"
                 className={

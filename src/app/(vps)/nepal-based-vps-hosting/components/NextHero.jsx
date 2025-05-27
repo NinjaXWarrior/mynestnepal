@@ -53,7 +53,7 @@ function NextHero() {
                 elevate businesses and websites of Nepal.
               </p>
 
-              <div className="flex flex-col sm:flex-row mt-6 gap-6">
+              <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
                 <Link
                   href="#plans"
                   className={

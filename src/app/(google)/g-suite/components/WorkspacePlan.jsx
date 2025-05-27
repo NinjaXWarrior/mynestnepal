@@ -9,7 +9,7 @@ const WorkspacePlan = () => {
     <div className="container my-12">
       <div
         className={
-          "text-center font-[700] text-3xl md:text-4xl md:leading-[50.4px] text-[#242424] py-12 max-w-3xl mx-auto " +
+          "text-center font-[700] text-3xl md:text-4xl leading-[44px] md:leading-[50.4px] text-[#242424] py-12 max-w-3xl mx-auto " +
           montserratfont
         }
       >

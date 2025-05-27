@@ -42,7 +42,7 @@ function NewHero() {
             </p>
             <h1
               className={
-                "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-lg " +
+                "font-[700] sm:font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-lg " +
                 montserratfont
               }
             >
@@ -115,7 +115,7 @@ function NewHero() {
                 </li>
               </div>
             </ul>
-            <div className="flex flex-col sm:flex-row mt-3 gap-6">
+            <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
               <Link
                 href="#plans"
                 className={
@@ -125,18 +125,18 @@ function NewHero() {
               >
                 Check Plans
               </Link>
-                <button
-                  onClick={() => setIsModalOpen(true)}
-                  className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                    dmsansfont
-                  }
-                >
-                  Get a quotation
-                  <span className="">
-                    <MoveUpRight size={14} />
-                  </span>
-                </button>
+              <button
+                onClick={() => setIsModalOpen(true)}
+                className={
+                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
+                  dmsansfont
+                }
+              >
+                Get a quotation
+                <span className="">
+                  <MoveUpRight size={14} />
+                </span>
+              </button>
             </div>
           </div>
         </div>

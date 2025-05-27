@@ -9,7 +9,7 @@ function NewBenefit({ title }) {
       <div>
         <div className="text-center">
           <h2
-            className={"text-4xl font-[700] leading-[48px] " + montserratfont}
+            className={"text-3xl sm:text-4xl font-[700] leading-[44px] sm:leading-[48px] " + montserratfont}
           >
             {title ? title : "Benefits of Python Hosting"}
           </h2>

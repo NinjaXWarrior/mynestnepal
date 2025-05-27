@@ -42,7 +42,7 @@ const Hero = () => {
                 </p>
                 <div
                   className={
-                    "flex flex-col sm:flex-row text-center gap-4 font-[600] text-base " +
+                    "flex flex-col sm:flex-row text-center gap-3 sm:gap-6 font-[600] text-base " +
                     dmsansfont
                   }
                 >

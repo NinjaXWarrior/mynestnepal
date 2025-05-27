@@ -185,7 +185,7 @@ function Plans() {
         <div class="mx-auto flex flex-col gap-4 items-center">
           <h2
             class={
-              "text-center font-bold md:font-[500] text-4xl md:text-5xl sm:items-center mb-0 " +
+              "text-center font-[700] sm:font-bold md:font-[500] leading-[44px] text-3xl sm:text-4xl md:text-5xl sm:items-center mb-0 " +
               poppinsfont
             }
             id="plans"
@@ -206,7 +206,7 @@ function Plans() {
           </h2>
           <h3
             class={
-              "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
+              "text-center text-[#424B57] font-normal text-base sm:text-lg max-w-[700px] mt-2 " +
               poppinsfont
             }
           >
