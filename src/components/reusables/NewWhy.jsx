@@ -18,7 +18,7 @@ const NewWhy = () => {
           <div>
             <h2
               className={
-                "font-[700] text-4xl lg:text-[50px] leading-[48px] lg:leading-[60px] pb-4 text-white  lg:max-w-[400px] " +
+                "font-[700] text-3xl sm:text-4xl lg:text-[50px] leading-[44px] lg:leading-[60px] pb-4 text-white  lg:max-w-[400px] " +
                 montserratfont
               }
             >

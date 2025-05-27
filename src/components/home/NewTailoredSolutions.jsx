@@ -22,7 +22,7 @@ const TailoredSolutions = () => {
         </div>
         <h2
           className={
-            "text-center font-[700] text-3xl sm:text-4xl lg:text-5xl mt-5 text-white leading-[42px] md:leading-[72px] max-w-[1200px] z-[1] " +
+            "text-center font-[700] text-4xl lg:text-5xl mt-5 text-white leading-[42px] md:leading-[72px] max-w-[1200px] z-[1] " +
             montserratfont
           }
         >

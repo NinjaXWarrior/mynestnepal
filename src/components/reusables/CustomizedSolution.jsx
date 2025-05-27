@@ -15,7 +15,7 @@ const CustomizedSolution = () => {
           <div>
             <h2
               className={
-                " font-semibold text-4xl leading-[60px] text-white py-2 " +
+                "font-semibold text-3xl sm:text-4xl leading-[44px] md:leading-[60px] text-white py-2 " +
                 poppinsfont
               }
             >

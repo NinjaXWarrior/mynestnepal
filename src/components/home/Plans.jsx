@@ -209,7 +209,7 @@ function Plans() {
           <div class="mx-auto flex flex-col gap-4 items-center">
             <h2
               class={
-                "text-center font-bold text-4xl md:text-5xl sm:items-center mb-0 " +
+                "text-center font-[700] md:font-bold text-3xl sm:text-4xl md:text-5xl leading-[44px] sm:items-center mb-0 " +
                 poppinsfont
               }
               id="plans"

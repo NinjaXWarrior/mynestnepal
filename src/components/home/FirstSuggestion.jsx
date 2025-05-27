@@ -51,7 +51,7 @@ const FirstSuggestion = () => {
       <div className="w-full flex flex-col items-center justify-center">
         <h2
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center " +
+            "font-[700] text-3xl sm:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center " +
             montserratfont
           }
         >
@@ -80,7 +80,7 @@ const FirstSuggestion = () => {
           <button
             data-active="email"
             onClick={() => setActiveTab("email")}
-            className={`${dmsansfont} font-[600] text-xl md:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+            className={`${dmsansfont} font-[600] text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
               activeTab === "email"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -91,7 +91,7 @@ const FirstSuggestion = () => {
           <button
             data-active="server"
             onClick={() => setActiveTab("server")}
-            className={`${dmsansfont} font-[600] text-xl md:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+            className={`${dmsansfont} font-[600] text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
               activeTab === "server"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -102,7 +102,7 @@ const FirstSuggestion = () => {
           <button
             data-active="recommended"
             onClick={() => setActiveTab("recommended")}
-            className={`${dmsansfont} font-[600] text-xl md:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+            className={`${dmsansfont} font-[600] text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
               activeTab === "recommended"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
