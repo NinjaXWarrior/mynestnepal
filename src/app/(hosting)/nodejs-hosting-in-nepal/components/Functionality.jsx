@@ -125,7 +125,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base pt-2 max-w-[290px] " + dmsansfont
+                  "font-[300] text-base pt-2 md:max-w-[290px] " + dmsansfont
                 }
               >
                 Assistance with migrating your existing website or application
@@ -156,7 +156,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base  pt-2 max-w-[300px] " + dmsansfont
+                  "font-[300] text-base  pt-2 md:max-w-[300px] " + dmsansfont
                 }
               >
                 Assistance with migrating your existing website or application
@@ -194,7 +194,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base  pt-2 max-w-[340px] " + dmsansfont
+                  "font-[300] text-base  pt-2 md:max-w-[340px] " + dmsansfont
                 }
               >
                 Seamlessly transfer your existing website to our platform at no

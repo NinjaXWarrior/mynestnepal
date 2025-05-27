@@ -39,9 +39,9 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-[600] text-[18px] text-[#242424]">
                   Priority Support
-                </h3>
+                </p>
                 <div className="text-[#393939] font-[400] mt-3">
                   Nest Nepal's Priority Support ensures swift, personalized
                   assistance for seamless hosting, prioritizing speedy
@@ -61,9 +61,9 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-[600] text-[18px] text-[#242424]">
                   Light-Speed Web Server
-                </h3>
+                </p>
                 <div className="text-[#393939] font-[400] mt-3">
                   Elevate your website speed with Nest Nepal's Light-Speed Web
                   Server. Enjoy rapid performance and enhanced user experience
@@ -83,9 +83,9 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-[600] text-[18px] text-[#242424]">
                   Free SSL Certificate
-                </h3>
+                </p>
                 <div className="text-[#393939] font-[400] mt-3">
                   Secure your website with Nest Nepal's Free SSL Certificate.
                   Enhance online security effortlessly, at no extra cost.
@@ -104,9 +104,9 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-[600] text-[18px] text-[#242424]">
                   Scalable Solutions
-                </h3>
+                </p>
                 <div className="text-[#393939] font-[400] mt-3">
                   Whether you're a small startup or a large enterprise, our
                   hosting solutions would be scalable to accommodate your
@@ -126,9 +126,9 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-[600] text-[18px] text-[#242424]">
                   Competitive Pricing
-                </h3>
+                </p>
                 <div className="text-[#393939] font-[400] mt-3">
                   While offering premium hosting services, I would strive to
                   maintain competitive pricing to provide value for money.
@@ -147,9 +147,9 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <h3 className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-[600] text-[18px] text-[#242424]">
                   Daily Backup
-                </h3>
+                </p>
                 <div className="text-[#393939] font-[400] mt-3">
                   Ensure peace of mind with Nest Nepal's Daily Backup. Safeguard
                   your data effortlessly with our automatic daily backup

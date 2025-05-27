@@ -15,6 +15,7 @@ import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
+import Functionality from "./components/Functionality";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,9 +48,10 @@ export default async function page() {
       <Hero />
       <Star />
       <HostingPlans />
+      <Functionality />
       <Testimonials />
       <CustomizedSolution />
-      <Plan />
+      {/* <Plan /> */}
       <Comparison />
       <ImageCards />
       <Guarantee />

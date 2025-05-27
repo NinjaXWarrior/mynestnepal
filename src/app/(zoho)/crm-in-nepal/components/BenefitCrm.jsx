@@ -102,9 +102,9 @@ const BenefitCrm = () => {
 
           <div className="bg-[#FFFFFF] overflow-hidden rounded-2xl shadow-[0px_15px_21px_10px_#6F6F6F14] flex flex-col justify-between">
             <div className="p-8">
-              <h2 className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-2xl font-semibold " + poppinsfont}>
                 Customizable Dashboards
-              </h2>
+              </p>
               <p className={"text-[#252222] mt-2 " + dmsansfont}>
                 Tailor dashboards, modules, and fields to fit your workflow, not
                 the other way around.
@@ -122,9 +122,9 @@ const BenefitCrm = () => {
 
           <div className="bg-[#FFFFFF] overflow-hidden rounded-2xl shadow-[0px_15px_21px_10px_#6F6F6F14] flex flex-col">
             <div className="p-8">
-              <h2 className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-2xl font-semibold " + poppinsfont}>
                 Collaboration Tools
-              </h2>
+              </p>
               <p className={"text-[#252222] mt-2 " + dmsansfont}>
                 Break down silos with seamless team collaboration and integrate
                 your favorite apps for a smoother workflow.

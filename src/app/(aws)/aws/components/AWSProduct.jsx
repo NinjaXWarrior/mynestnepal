@@ -87,11 +87,11 @@ const AWSProduct = () => {
               />
             </div>
             <div className="p-6">
-              <h3
+              <p
                 className={"font-[600] text-xl leading-[130%] " + poppinsfont}
               >
                 {product.title}
-              </h3>
+              </p>
               <p
                 className={
                   "max-w-[341px] font-[300] text-base leading-[130%] text-[#393939] pt-2 " +

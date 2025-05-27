@@ -95,13 +95,13 @@ const Functionality = () => {
               />
             </div>
             <div className="flex flex-col items-center p-6">
-              <h3
+              <p
                 className={
                   "font-[600] text-xl leading-[130%] text-center " + poppinsfont
                 }
               >
                 {feature.title}
-              </h3>
+              </p>
               <p
                 className={
                   "font-[300] text-base leading-[130%] text-[#393939] text-center pt-2 " +

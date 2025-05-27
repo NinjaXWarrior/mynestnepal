@@ -373,14 +373,14 @@ export default function AdobeProducts() {
               </div>
 
               <div className="px-4 py-3">
-                <h2
+                <p
                   className={
                     "text-xl font-semibold leading-7 md:max-w-[250px] " +
                     poppinsfont
                   }
                 >
                   {adobeProducts[product][viewStates[product]].name}
-                </h2>
+                </p>
                 <p
                   className={
                     "mt-2 text-3xl font-medium leading-10 " + poppinsfont
