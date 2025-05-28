@@ -11,7 +11,7 @@ const OfficePlan = () => {
           <div>
             <h2
               className={
-                "font-[700] text-4xl lg:leading-[50px] text-[#242424] text-center " +
+                "font-[700] text-3xl sm:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center " +
                 montserratfont
               }
             >

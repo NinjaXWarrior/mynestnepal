@@ -12,7 +12,7 @@ const WhatAreAWS = () => {
         <div className="col-span-12 lg:col-span-4">
           <div
             className={
-              "font-[700] text-4xl text-center lg:text-start leading-[48px] max-w-sm" +
+              "font-[700] text-3xl sm:text-4xl text-center lg:text-start leading-[44px] sm:leading-[48px] max-w-sm" +
               montserratfont
             }
           >

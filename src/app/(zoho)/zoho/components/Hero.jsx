@@ -37,7 +37,7 @@ function Hero() {
               </p>
               <h1
                 className={
-                  "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-2xl " +
+                  "font-[700] sm:font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-2xl " +
                   montserratfont
                 }
               >

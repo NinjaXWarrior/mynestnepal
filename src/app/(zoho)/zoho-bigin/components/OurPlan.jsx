@@ -18,7 +18,7 @@ function OurPlan() {
           <div className="col-span-7">
             <h2
               className={
-                "text-[30px] font-[600] leading-[45px] mb-5 " + poppinsfont
+                "text-[30px] font-[600] leading-[44px] mb-5 " + poppinsfont
               }
             >
               All our paid plans include:

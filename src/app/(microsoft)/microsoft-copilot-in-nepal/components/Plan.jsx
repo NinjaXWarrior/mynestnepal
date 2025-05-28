@@ -42,14 +42,14 @@ const Plan = () => {
         <div className="pt-12 pb-20">
           <h2
             className={
-              "font-semibold text-3xl sm:text-4xl lg:text-[42px] leading-[52px] text-[#12141D] text-center pb-4 px-2 " +
+              "font-semibold text-3xl sm:text-4xl lg:text-[42px] leading-[44px] md:leading-[52px] text-[#12141D] text-center pb-4 px-2 " +
               poppinsfont
             }
           >
             Choose Your Copilot Plan
           </h2>
           <h3
-            className={"text-lg text-[#393939] text-center px-2 " + poppinsfont}
+            className={"text-base sm:text-lg text-[#393939] text-center px-2 " + poppinsfont}
           >
             Tailored Plans to Elevate and Empower Every Aspect of Your Online
             Presence

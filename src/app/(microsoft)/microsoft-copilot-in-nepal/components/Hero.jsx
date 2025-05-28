@@ -35,7 +35,7 @@ const Hero = () => {
               {/* font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] */}
               <h1
                 className={
-                  "font-[700] text-3xl md:text-4xl lg:text-[40px] md:leading-[50px] lg:max-w-xl " +
+                  "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] md:leading-[50px] lg:max-w-xl " +
                   montserratfont
                 }
               >

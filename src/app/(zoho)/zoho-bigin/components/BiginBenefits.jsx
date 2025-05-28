@@ -8,7 +8,7 @@ function BiginBenefits() {
       <div className="text-center">
         <h2
           className={
-            "font-bold text-3xl md:text-4xl tracking-wide mt-8 " +
+            "font-[700] sm:font-bold text-3xl md:text-4xl tracking-wide mt-8 " +
             montserratfont
           }
         >

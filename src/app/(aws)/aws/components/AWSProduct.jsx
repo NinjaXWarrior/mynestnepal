@@ -57,7 +57,7 @@ const AWSProduct = () => {
     <div className="container py-12">
       <div
         className={
-          "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
@@ -71,7 +71,6 @@ const AWSProduct = () => {
           Supercharge your Amazon Cloud Experience — now just a click away!
         </h3>
       </div>
-
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {awsProducts.map((product) => (
           <div
