@@ -92,7 +92,7 @@ function NewHero() {
               </section> */}
               <div
                 className={
-                  "flex flex-col sm:flex-row text-center gap-4 font-[600] text-base mt-3 " +
+                  "flex flex-col sm:flex-row text-center gap-3 sm:gap-6 font-[600] text-base mt-3 " +
                   dmsansfont
                 }
               >

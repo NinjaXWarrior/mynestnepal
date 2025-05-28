@@ -52,7 +52,7 @@ function RightLeft(props) {
           )}
           <h3
             class={
-              "title text-4xl font-bold text-left !leading-[52px] mt-2 " +
+              "title text-3xl sm:text-4xl font-[700] sm:font-bold text-left !leading-[44px] sm:!leading-[52px] mt-2 " +
               poppinsfont
             }
           >

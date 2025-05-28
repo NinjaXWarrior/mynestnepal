@@ -33,7 +33,7 @@ function WhoIs() {
         <div className="flex flex-col items-start justify-center">
           <h2
             className={
-              "leading-[59px] tracking-wider text-4xl pb-6 font-[700] text-center md:text-left w-full " +
+              "leading-[59px] tracking-wider text-3xl sm:text-4xl pb-6 font-[700] text-center md:text-left w-full " +
               poppinsfont
             }
           >

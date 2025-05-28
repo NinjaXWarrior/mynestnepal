@@ -9,7 +9,7 @@ const BestChoice = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-[50px] lg:leading-[130%] text-[#242424] max-w-3xl " +
+            "font-[700] text-3xl md:text-4xl lg:text-[50px] leading-[44px] lg:leading-[130%] text-[#242424] max-w-3xl " +
             montserratfont
           }
         >

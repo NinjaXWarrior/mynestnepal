@@ -121,7 +121,7 @@ const Functionality = () => {
           </div>
           <div className="xl:col-span-3 bg-[#FCFDFD] border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008] grid xl:grid-cols-10">
             <div className="lg:col-span-3 flex flex-col justify-center items-center p-6">
-              <div>
+              <div className="flex flex-col text-center sm:text-left">
                 <p
                   className={
                     "font-[600] text-lg lg:text-xl leading-8 text-[#0E0E0E] max-w-[275px] " +
