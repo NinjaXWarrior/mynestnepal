@@ -25,7 +25,7 @@ function NewHero() {
           <div className="static md:absolute top-2 md:top-10 md:right-[50%] md:translate-x-[50%] md:bottom-[50%] md:translate-y-[50%] flex flex-col items-center justify-center gap-3 sm:gap-5 w-full xl:w-auto max-w-3xl p-5 xl:p-0 bg-white">
             <h1
               className={cn(
-                "text-[22px] sm:text-3xl md:text-4xl text-[#141415] font-[800] md:max-w-lg text-center leading-10 md:leading-[52px]",
+                "text-[22px] sm:text-[22px] md:text-4xl text-[#141415] font-[800] md:max-w-lg text-center sm:leading-10 md:leading-[52px]",
                 montserratfont
               )}
             >
@@ -33,7 +33,7 @@ function NewHero() {
             </h1>
             <div
               className={cn(
-                "text-[14px] sm:text-[16px] text-center md:max-w-lg font-[400] leading-7",
+                "text-[14px] sm:text-[16px] text-center md:max-w-lg font-[400] md:leading-7",
                 dmsansfont
               )}
             >

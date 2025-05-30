@@ -113,7 +113,7 @@ function NewHero() {
                     <div className="relative flex items-baseline gap-1 sm:gap-2">
                       <div
                         className={
-                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 bg-[#FF3C3C] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 sm:py-1 text-white rounded-full animate-pulse shadow-lg border border-white/20 sm:border-2 z-10 " +
+                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 bg-[#FF3C3C] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 sm:py-1 text-white rounded-full animate-pulse shadow-lg border border-white/20 sm:border-2 z-[1] " +
                           montserratfont
                         }
                       >
