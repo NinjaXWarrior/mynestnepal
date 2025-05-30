@@ -184,7 +184,7 @@ export default function HowToMigrate() {
       <div className="py-12">
         <div
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-6 sm:pb-12 " +
             montserratfont
           }
         >
@@ -219,7 +219,7 @@ export default function HowToMigrate() {
           <div className="flex flex-col items-center justify-center sm:p-6">
             <div
               ref={contentRef}
-              className="transition-opacity duration-300 flex flex-col gap-4 transform-none"
+              className="transition-opacity duration-300 flex flex-col gap-2 sm:gap-4 transform-none"
             >
               <p
                 className={"text-[#737582] text-base font-[500] " + poppinsfont}
@@ -228,7 +228,7 @@ export default function HowToMigrate() {
               </p>
               <h3
                 className={
-                  "text-3xl leading-10 lg:text-[38px] text-black font-[700] " +
+                  "text-[22px] sm:text-3xl leading-10 lg:text-[38px] text-black font-[700] " +
                   montserratfont
                 }
               >
@@ -236,7 +236,7 @@ export default function HowToMigrate() {
               </h3>
               <p
                 className={
-                  "text-[#646464] font-[400] text-base max-w-md " + dmsansfont
+                  "text-[#646464] font-[400] text-sm sm:text-base max-w-md " + dmsansfont
                 }
               >
                 {steps[currentStep].content}

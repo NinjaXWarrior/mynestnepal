@@ -34,14 +34,14 @@ function LeftRight(props) {
           </h3>
           <div
             class={
-              "des text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 " +
+              "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 " +
               dmsansfont
             }
           >
             {props.des}
           </div>
           {props.points && (
-            <div className="mt-4 sm:mt-8 pl-4">
+            <div className=" text-[14px] sm:text-[16px] mt-4 sm:mt-8 pl-4">
               {props.points.map((point) => (
                 <div className="mt-6 first:mt-0">
                   <ul>

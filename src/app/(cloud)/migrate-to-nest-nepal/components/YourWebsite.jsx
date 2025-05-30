@@ -9,14 +9,14 @@ const YourWebsite = () => {
     <div className="container my-12">
       <div
         className={
-          "font-[700] text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
         <h2>Handled With Care—Migrated With Confidence</h2>
         <h3
           className={
-            "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +
+            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " +
             poppinsfont
           }
         >
@@ -38,7 +38,7 @@ const YourWebsite = () => {
             <div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl sm:leading-9 " +
+                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 " +
                   poppinsfont
                 }
               >
@@ -46,7 +46,7 @@ const YourWebsite = () => {
               </p>
               <p
                 className={
-                  "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-2xl " +
+                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-2xl " +
                   dmsansfont
                 }
               >
@@ -72,7 +72,7 @@ const YourWebsite = () => {
             <div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl sm:leading-9 " +
+                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 " +
                   poppinsfont
                 }
               >
@@ -80,7 +80,7 @@ const YourWebsite = () => {
               </p>
               <p
                 className={
-                  "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-2xl " +
+                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-2xl " +
                   dmsansfont
                 }
               >
@@ -106,7 +106,7 @@ const YourWebsite = () => {
               </div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[250px] " +
+                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[250px] " +
                   poppinsfont
                 }
               >
@@ -116,7 +116,7 @@ const YourWebsite = () => {
             <div className="sm:mt-3">
               <p
                 className={
-                  "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-[540px] " +
+                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[540px] " +
                   dmsansfont
                 }
               >
@@ -139,7 +139,7 @@ const YourWebsite = () => {
               </div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[290px] " +
+                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[290px] " +
                   poppinsfont
                 }
               >
@@ -149,7 +149,7 @@ const YourWebsite = () => {
             <div className="sm:mt-3">
               <p
                 className={
-                  "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-[540px] " +
+                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[540px] " +
                   dmsansfont
                 }
               >
@@ -175,7 +175,7 @@ const YourWebsite = () => {
             <div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl sm:leading-9 " +
+                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 " +
                   poppinsfont
                 }
               >
@@ -183,7 +183,7 @@ const YourWebsite = () => {
               </p>
               <p
                 className={
-                  "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-xl " +
+                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-xl " +
                   dmsansfont
                 }
               >
@@ -208,7 +208,7 @@ const YourWebsite = () => {
             <div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl sm:leading-9 " +
+                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 " +
                   poppinsfont
                 }
               >
@@ -216,7 +216,7 @@ const YourWebsite = () => {
               </p>
               <p
                 className={
-                  "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-xl " +
+                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-xl " +
                   dmsansfont
                 }
               >
@@ -242,7 +242,7 @@ const YourWebsite = () => {
               </div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[270px] " +
+                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[270px] " +
                   poppinsfont
                 }
               >
@@ -252,7 +252,7 @@ const YourWebsite = () => {
             <div className="sm:mt-3">
               <p
                 className={
-                  "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-[500px] " +
+                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[500px] " +
                   dmsansfont
                 }
               >
@@ -275,7 +275,7 @@ const YourWebsite = () => {
               </div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-xl sm:text-2xl md:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[250px] " +
+                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[250px] " +
                   poppinsfont
                 }
               >
@@ -285,7 +285,7 @@ const YourWebsite = () => {
             <div className="sm:mt-3">
               <p
                 className={
-                  "font-[500] text-base text-[#091329CC] leading-6 mt-2 max-w-[500px] " +
+                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[500px] " +
                   dmsansfont
                 }
               >

@@ -67,7 +67,7 @@ function RightLeft(props) {
             {props.des}
           </div>
           {props.points && (
-            <div className="mt-8 pl-4">
+            <div className="text-[14px] sm:text-[16px] mt-8 pl-4">
               {props.points.map((point) => (
                 <div className="mt-6 first:mt-0">
                   <ul>

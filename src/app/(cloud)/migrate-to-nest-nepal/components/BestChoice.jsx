@@ -9,7 +9,7 @@ const BestChoice = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-[50px] leading-[44px] lg:leading-[130%] text-[#242424] max-w-3xl " +
+            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] leading-[44px] lg:leading-[130%] text-[#242424] max-w-3xl " +
             montserratfont
           }
         >
@@ -48,7 +48,7 @@ const BestChoice = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#2B2B2B] leading-6 lg:max-w-[219px] pt-2 " +
+                  "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:max-w-[219px] pt-2 " +
                   dmsansfont
                 }
               >
@@ -71,7 +71,7 @@ const BestChoice = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#3AA323] leading-6 lg:text-center pt-2 max-w-xs " +
+                  "font-[300] text-sm sm:text-base text-[#3AA323] leading-6 lg:text-center pt-2 max-w-xs " +
                   dmsansfont
                 }
               >
@@ -102,7 +102,7 @@ const BestChoice = () => {
             </p>
             <p
               className={
-                "font-[300] text-base text-[#2B2B2B] leading-6 max-w-md pt-2 " +
+                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 max-w-md pt-2 " +
                 dmsansfont
               }
             >
@@ -141,7 +141,7 @@ const BestChoice = () => {
             </p>
             <p
               className={
-                "font-[300] text-base text-[#2B2B2B] leading-6 lg:text-right lg:max-w-[258px] pt-2 " +
+                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:text-right lg:max-w-[258px] pt-2 " +
                 dmsansfont
               }
             >
@@ -164,7 +164,7 @@ const BestChoice = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base leading-6 text-[#2B2B2B] lg:max-w-xs pt-2 " +
+                  "font-[300] text-sm sm:text-base leading-6 text-[#2B2B2B] lg:max-w-xs pt-2 " +
                   dmsansfont
                 }
               >
@@ -205,7 +205,7 @@ const BestChoice = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-white leading-6 lg:text-start pt-2 max-w-xs " +
+                  "font-[300] text-sm sm:text-base text-white leading-6 lg:text-start pt-2 max-w-xs " +
                   dmsansfont
                 }
               >

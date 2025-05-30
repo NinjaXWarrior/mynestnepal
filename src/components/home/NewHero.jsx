@@ -8,6 +8,8 @@ import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import { Check } from "lucide-react";
+
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -22,7 +24,7 @@ function NewHero() {
         setActiveTab={setActiveTab}
       />
       <div className="bg-[#4465FE] py-3 relative">
-        <div className="hidden xl:block absolute bottom-[265px]">
+        <div className="hidden xl:block absolute bottom-[260px]">
           <Image
             width={88}
             height={35}
@@ -46,46 +48,88 @@ function NewHero() {
               >
                 Soar the Summit of Digital Excellence with Nest Nepal
               </h1>
-              <p
+              <ul
                 className={
-                  "text-[#FEFEFE] leading-6 sm:leading-7 text-sm sm:text-base py-2 lg:max-w-xl " +
+                  "text-[#FEFEFE] leading-6 sm:leading-7 text-sm sm:text-base py-2 lg:max-w-xl space-y-2 " +
                   dmsansfont
                 }
               >
-                Empowering Nepali businesses with web solutions, domains &
-                software services—Nest Nepal is the trusted partner for the
-                growth of your online presence, performance, & productivity.
-              </p>
-              <div className="backdrop-blur-sm rounded-2xl py-3 ">
-                <div className="flex sm:items-center sm:justify-between gap-4">
-                  <div className="flex sm:gap-4">
-                    <div className="flex items-center gap-3 mb-2">
+                <li className="flex items-center  gap-2">
+                  <span className="text-white">
+                    <Check size={16} />
+                  </span>
+                  <div>
+                    <span className="block sm:hidden">
+                      All-in-One Web Services
+                    </span>
+                    <span className="hidden sm:inline">
+                      Hosting, domains, and tools to get your business online.
+                    </span>
+                  </div>
+                </li>
+                <li className="flex items-center gap-2">
+                  <span className="text-white">
+                    <Check size={16} />
+                  </span>
+                  <div>
+                    <span className="block sm:hidden ">
+                      Built to Help You Grow
+                    </span>
+                    <span className="hidden sm:inline">
+                      Boost your website’s reach and performance.
+                    </span>
+                  </div>
+                </li>
+                <li className="flex items-center gap-2">
+                  <span className="text-white">
+                    <Check size={16} />
+                  </span>
+                  <div>
+                    <span className="block sm:hidden ">Made for Nepal</span>
+                    <span className="hidden sm:inline">
+                      Local support and solutions that fit Nepali businesses.
+                    </span>
+                  </div>
+                </li>
+              </ul>
+
+              <div className="py-5">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
+                  <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4">
+                    <div className="relative flex flex-col items-start sm:items-center justify-center">
+                      <p className={"text-sm sm:text-base lg:text-lg text-white leading-5 sm:leading-6 tracking-wide font-[500] "+ dmsansfont}>
+                        Starting At
+                      </p>
                       <p
                         className={
-                          "text-lg line-through text-white/70 leading-6 tracking-wide font-[500] hidden sm:block " +
+                          "text-xs sm:text-sm line-through text-white/70 leading-5 sm:leading-6 tracking-wide font-[500] " +
                           dmsansfont
                         }
                       >
                         Rs. 250/mo
                       </p>
                     </div>
-                    <div className="relative flex items-baseline gap-2">
+
+                    <div className="relative flex items-baseline gap-1 sm:gap-2">
                       <div
                         className={
-                          "absolute -top-3 -right-2 bg-[#FF3C3C] font-[700] text-xs px-2 py-1 text-white rounded-full animate-pulse shadow-lg border-2 border-white/20 z-10 " +
+                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 bg-[#FF3C3C] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 sm:py-1 text-white rounded-full animate-pulse shadow-lg border border-white/20 sm:border-2 z-10 " +
                           montserratfont
                         }
                       >
                         70% OFF
                       </div>
 
-                      <p className="text-4xl sm:text-5xl font-bold text-white">
+                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
                         Rs 150
                       </p>
-                      <div className={"flex flex-col " + dmsansfont}>
-                        <span className="text-lg text-white/90">/mo</span>
-                        <span className="text-xs text-white/70">
-                          (tri-annually)
+                      <div className={"flex items-end " + dmsansfont}>
+                        <span className="text-sm sm:text-lg text-white/90">
+                          /mo{" "}
+                          <span className="text-[10px] sm:text-xs">
+                            {" "}
+                            (tri-annually)
+                          </span>
                         </span>
                       </div>
                     </div>
