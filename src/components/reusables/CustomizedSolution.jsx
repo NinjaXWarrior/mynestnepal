@@ -1,11 +1,8 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
-import { Phone } from "lucide-react";
-import { Mail } from "lucide-react";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Mail, Phone } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
 
 const CustomizedSolution = () => {
   return (
@@ -15,7 +12,7 @@ const CustomizedSolution = () => {
           <div>
             <h2
               className={
-                "font-semibold text-3xl sm:text-4xl leading-[44px] md:leading-[60px] text-white py-2 " +
+                "font-semibold text-[22px] sm:text-4xl md:leading-[60px] text-white py-2 " +
                 poppinsfont
               }
             >
@@ -23,7 +20,7 @@ const CustomizedSolution = () => {
             </h2>
             <p
               className={
-                "text-base leading-8 text-white pt-2 pb-4 max-w-[600px] font-[300] " +
+                "text-sm sm:text-base leading-6 sm:leading-8 text-white sm:pt-2 sm:pb-4 max-w-[600px] font-[300] " +
                 dmsansfont
               }
             >
@@ -41,7 +38,7 @@ const CustomizedSolution = () => {
             >
               <Link
                 href="tel:+977-9815-1111-99"
-                className="flex gap-2 text-[#1F1F1F] bg-white rounded-md px-8 py-2 justify-center items-center hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                className="text-[14.5px] flex gap-2 text-[#1F1F1F] bg-white rounded-md px-8 py-2 justify-center items-center hover:scale-[1.03] transition-all duration-300 ease-in-out"
               >
                 Call us <ArrowRight size={20} />
               </Link>

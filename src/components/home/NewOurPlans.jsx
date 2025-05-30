@@ -78,14 +78,14 @@ const NewOurPlans = () => {
     <div className="container py-12">
       <div
         className={
-          "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-[700] text-[22px] md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
         <h2>Some powerful features to help your website grow !</h2>
         <h3
           className={
-            "font-[400] text-base lg:text-xl text-center leading-[22px] text-[#393939] pt-5 " +
+            "font-[400] text-base lg:text-xl text-center leading-[22px] text-[#393939] pt-3 md:pt-5 " +
             dmsansfont
           }
         >
@@ -119,13 +119,13 @@ const NewOurPlans = () => {
 
             <div className="p-6 text-center flex flex-col justify-end items-center flex-grow">
               <h3
-                className={"font-[600] text-xl leading-[130%] " + poppinsfont}
+                className={"font-[600] text-lg sm:text-xl leading-[130%] " + poppinsfont}
               >
                 {plan.title}
               </h3>
               <p
                 className={
-                  "font-[300] text-base leading-[130%] text-[#393939] pt-2 pb-5 max-w-sm " +
+                  "font-[300] text-sm sm:text-base sm:leading-[130%] text-[#393939] pt-2 pb-5 max-w-sm " +
                   dmsansfont
                 }
               >
@@ -135,7 +135,7 @@ const NewOurPlans = () => {
                 <div className="relative group">
                   <button
                     className={
-                      `px-6 py-2.5 border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 overflow-visible ` +
+                      `px-6 py-2.5 text-[14.5px] border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 overflow-visible ` +
                       poppinsfont
                     }
                   >
@@ -162,7 +162,7 @@ const NewOurPlans = () => {
                 <Link
                   href={`/${plan.anchor}`}
                   className={
-                    `px-6 py-2.5 border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 ` +
+                    `px-6 py-2.5 text-[14.5px] border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 ` +
                     poppinsfont
                   }
                 >

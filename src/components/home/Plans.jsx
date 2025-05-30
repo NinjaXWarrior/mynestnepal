@@ -206,10 +206,10 @@ function Plans() {
     <>
       <section ref={reference} class="mt-16 flex justify-between items-start">
         <div class="container mx-auto">
-          <div class="mx-auto flex flex-col gap-4 items-center">
+          <div class="mx-auto flex flex-col gap-2 sm:gap-4 items-center">
             <h2
               class={
-                "text-center font-[700] md:font-bold text-3xl sm:text-4xl md:text-5xl leading-[44px] sm:items-center mb-0 " +
+                "text-center font-[700] md:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
                 poppinsfont
               }
               id="plans"
@@ -220,7 +220,7 @@ function Plans() {
             </h2>
             <h3
               class={
-                "text-center text-[#424B57] font-normal text-lg max-w-[700px] mt-2 " +
+                "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] md:mt-2 " +
                 poppinsfont
               }
             >

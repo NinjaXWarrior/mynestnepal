@@ -51,7 +51,7 @@ const FirstSuggestion = () => {
       <div className="w-full flex flex-col items-center justify-center">
         <h2
           className={
-            "font-[700] text-3xl sm:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center " +
+            "font-[700] text-[22px] sm:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center " +
             montserratfont
           }
         >
@@ -60,7 +60,7 @@ const FirstSuggestion = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-5 " +
+            "font-[400] text-sm sm:text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-2 sm:pt-5 " +
             dmsansfont
           }
         >
@@ -69,18 +69,16 @@ const FirstSuggestion = () => {
 
         <div
           ref={buttonsRef}
-          className="mt-8 flex items-center justify-center gap-2 md:gap-6 w-full relative"
+          className="mt-4 sm:mt-8 flex items-center justify-center gap-2 md:gap-6 w-full relative"
         >
           <div
             ref={sliderRef}
             className="absolute bottom-0 left-0 h-full bg-[#2E76F3] rounded-3xl z-0"
           />
-
-          {/* Buttons */}
           <button
             data-active="email"
             onClick={() => setActiveTab("email")}
-            className={`${dmsansfont} font-[600] text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
               activeTab === "email"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -91,7 +89,7 @@ const FirstSuggestion = () => {
           <button
             data-active="server"
             onClick={() => setActiveTab("server")}
-            className={`${dmsansfont} font-[600] text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
               activeTab === "server"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -102,7 +100,7 @@ const FirstSuggestion = () => {
           <button
             data-active="recommended"
             onClick={() => setActiveTab("recommended")}
-            className={`${dmsansfont} font-[600] text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
               activeTab === "recommended"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -124,22 +122,26 @@ const FirstSuggestion = () => {
               type: "tween",
             }}
             key={`email_${Math.random()}`}
-            className="grid md:grid-cols-2 gap-8 mt-16"
+            className="grid md:grid-cols-2 gap-8 mt-8 sm:mt-16"
             // initial={{ opacity: 0, x: 100 }}
             // animate={{ opacity: 1, x: 0 }}
             // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#4388FB] rounded-2xl flex flex-col justify-between">
-              <div className="text-white flex flex-col justify-center items-start gap-2 p-6 md:p-8 max-w-2xl">
+              <div className="text-white flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8 max-w-2xl">
                 <h2
                   className={
-                    "font-[600] text-2xl lg:text-[30px] leading-9 " +
+                    "font-[600] text-lg sm:text-xl md:text-2xl lg:text-[30px] md:leading-9 " +
                     poppinsfont
                   }
                 >
                   Create, Connect and Collaborate
                 </h2>
-                <p className={"font-[500] text-base leading-6 " + dmsansfont}>
+                <p
+                  className={
+                    "font-[500] text-sm sm:text-base leading-6 " + dmsansfont
+                  }
+                >
                   Productivity and collaboration tools for all the ways we work
                   with Google Workspace. Google Workspace smoothly integrates
                   the business solutions your team needs in one place.
@@ -148,7 +150,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="/g-suite"
                     className={
-                      "bg-white text-[#4388FB] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-white text-[#4388FB] lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -167,10 +169,10 @@ const FirstSuggestion = () => {
               </div>
             </div>
             <div className="bg-[#FFFFFF] border border-[#E3E3E3] rounded-2xl flex-col justify-between">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8">
+              <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8">
                 <h2
                   className={
-                    "font-[600] text-2xl lg:text-[30px] text-[#091329] leading-9 " +
+                    "font-[600] text-lg sm:text-xl  lg:text-[30px] text-[#091329] leading-9 " +
                     poppinsfont
                   }
                 >
@@ -178,7 +180,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-base leading-6  max-w-[350px] " +
+                    "font-[500] text-sm sm:text-base leading-6  max-w-[350px] " +
                     dmsansfont
                   }
                 >
@@ -189,7 +191,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="/microsoft-office-365"
                     className={
-                      "bg-[#2C77F4] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#2C77F4] text-white lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -208,16 +210,20 @@ const FirstSuggestion = () => {
               </div>
             </div>
             <div className="md:col-span-2 bg-[#F5F5F5] grid lg:grid-cols-5 justify-center rounded-2xl">
-              <div className="md:col-span-2 flex flex-col justify-center h-full gap-2 p-6 md:p-8 max-w-md ">
+              <div className="md:col-span-2 flex flex-col justify-center h-full gap-1 sm:gap-2 p-6 md:p-8 max-w-md ">
                 <h2
                   className={
-                    "font-[600] text-2xl lg:text-[30px] leading-9 " +
+                    "font-[600] text-lg sm:text-xl lg:text-[30px] leading-9 " +
                     poppinsfont
                   }
                 >
                   It’s easy to grow
                 </h2>
-                <p className={"font-[500] text-base leading-6 " + dmsansfont}>
+                <p
+                  className={
+                    "font-[500] text-sm sm:text-base leading-6 " + dmsansfont
+                  }
+                >
                   Convert more, build lasting relationships, and grow your
                   business resiliently.
                 </p>
@@ -225,7 +231,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="/zoho"
                     className={
-                      "bg-[#2C77F4] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#2C77F4] text-white lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -256,16 +262,16 @@ const FirstSuggestion = () => {
               type: "tween",
             }}
             key={`server_${Math.random()}`}
-            className="grid md:grid-cols-2 gap-8 mt-16 w-full"
+            className="grid md:grid-cols-2 gap-8 mt-8 sm:mt-16 w-full"
             // initial={{ opacity: 0, x: 100 }}
             // animate={{ opacity: 1, x: 0 }}
             // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#DDE9FF] rounded-2xl">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-xl">
+              <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8  max-w-xl">
                 <h2
                   className={
-                    "font-[600] text-2xl lg:text-[30px] text-[#091329] leading-9 " +
+                    "font-[600] text-lg sm:text-xl lg:text-[30px] text-[#091329] leading-9 " +
                     poppinsfont
                   }
                 >
@@ -273,7 +279,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-base text-[#091329CC] leading-6 " +
+                    "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 " +
                     dmsansfont
                   }
                 >
@@ -284,7 +290,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="/reseller-hosting/#plans"
                     className={
-                      "bg-[#5081D2] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#5081D2] text-white lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -303,10 +309,10 @@ const FirstSuggestion = () => {
               </div>
             </div>
             <div className="bg-[#0D3883] rounded-2xl flex flex-col justify-between">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8  max-w-xl">
+              <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8  max-w-xl">
                 <h2
                   className={
-                    "font-[600] text-2xl lg:text-[30px] text-white leading-9 " +
+                    "font-[600] text-lg sm:text-xl lg:text-[30px] text-white leading-9 " +
                     poppinsfont
                   }
                 >
@@ -314,7 +320,8 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-base text-white leading-6 " + dmsansfont
+                    "font-[500] text-sm sm:text-base text-white leading-6 " +
+                    dmsansfont
                   }
                 >
                   Secure and scalable hosting for seamless collaboration.
@@ -324,7 +331,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="/cloud-hosting/#plans"
                     className={
-                      "bg-[#FFFFFF] text-[#0641A5] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#FFFFFF] text-[#0641A5] lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -355,16 +362,16 @@ const FirstSuggestion = () => {
               type: "tween",
             }}
             key={`recommended_${Math.random()}`}
-            className="grid md:grid-cols-2 gap-8 mt-16 w-full"
+            className="grid md:grid-cols-2 gap-8 mt-8 sm:mt-16 w-full"
             // initial={{ opacity: 0, x: 100 }}
             // animate={{ opacity: 1, x: 0 }}
             // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#FDF2CC] rounded-2xl">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8 max-w-lg">
+              <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8 max-w-lg">
                 <h2
                   className={
-                    "font-[600] text-2xl lg:text-[30px] text-[#091329] leading-9 " +
+                    "font-[600] text-lg sm:text-xl lg:text-[30px] text-[#091329] leading-9 " +
                     poppinsfont
                   }
                 >
@@ -372,7 +379,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-base text-[#091329CC] leading-6 " +
+                    "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 " +
                     dmsansfont
                   }
                 >
@@ -383,7 +390,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="/zoho-mail/#plans"
                     className={
-                      "bg-[#327CF5] text-white lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#327CF5] text-white lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >
@@ -402,10 +409,10 @@ const FirstSuggestion = () => {
               </div>
             </div>
             <div className="bg-[#0A63D3] rounded-2xl flex flex-col justify-between">
-              <div className="flex flex-col justify-center items-start gap-2 p-6 md:p-8 max-w-lg">
+              <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8 max-w-lg">
                 <h2
                   className={
-                    "font-[600] text-2xl lg:text-[30px] text-white leading-9 " +
+                    "font-[600] text-lg sm:text-xl lg:text-[30px] text-white leading-9 " +
                     poppinsfont
                   }
                 >
@@ -413,7 +420,8 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-base text-white leading-6 " + dmsansfont
+                    "font-[500] text-sm sm:text-base text-white leading-6 " +
+                    dmsansfont
                   }
                 >
                   Seamless virtual meetings and collaboration for businesses of
@@ -423,7 +431,7 @@ const FirstSuggestion = () => {
                   <Link
                     href="zoom/#plans"
                     className={
-                      "bg-[#FFFFFF] text-[#0641A5] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "bg-[#FFFFFF] text-[#0641A5] lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
                   >

@@ -16,7 +16,7 @@ function LeftRight(props) {
           {props.subtitle && (
             <div
               className={cn(
-                "font-[500] text-[18px] ps-0.5 text-left w-full text-[#2347EF]",
+                "font-[500] text-base sm:text-[18px] ps-0.5 text-left w-full text-[#2347EF]",
                 poppinsfont,
                 props.subtitleClass
               )}
@@ -26,7 +26,7 @@ function LeftRight(props) {
           )}
           <h3
             class={
-              "title text-3xl sm:text-4xl font-[700] sm:font-bold text-left !leading-[44px] sm:!leading-[52px] mt-2 " +
+              "title text-[22px] sm:text-4xl font-[700] sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 " +
               poppinsfont
             }
           >
@@ -34,14 +34,14 @@ function LeftRight(props) {
           </h3>
           <div
             class={
-              "des text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-5 " +
+              "des text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 " +
               dmsansfont
             }
           >
             {props.des}
           </div>
           {props.points && (
-            <div className="mt-8 pl-4">
+            <div className="mt-4 sm:mt-8 pl-4">
               {props.points.map((point) => (
                 <div className="mt-6 first:mt-0">
                   <ul>
@@ -59,7 +59,7 @@ function LeftRight(props) {
               <Link href={props.link}>
                 <button
                   class={
-                    "cta bg-[#2C77F4] text-white rounded-md px-8 py-3 hover:scale-[1.03] text-[14.5px] transition duration-500 flex mt-8 font-[500] items-center justify-center " +
+                    "cta bg-[#2C77F4] text-white rounded-md px-8 py-3 hover:scale-[1.03] text-[14.5px] transition duration-500 flex mt-4 sm:mt-8 font-[500] items-center justify-center " +
                     montserratfont
                   }
                 >

@@ -18,7 +18,7 @@ const Why = () => {
           <div>
             <h2
               className={
-                "font-[700] text-3xl sm:text-4xl lg:text-[50px] leading-[44px] lg:leading-[60px] pb-4 text-white  lg:max-w-[400px] " +
+                "font-[700] text-[22px] sm:text-4xl lg:text-[50px] sm:leading-[44px] lg:leading-[60px] pb-2 sm:pb-4 text-white  lg:max-w-[400px] " +
                 montserratfont
               }
             >
@@ -26,7 +26,7 @@ const Why = () => {
             </h2>
             <p
               className={
-                "text-base leading-7 pb-5 w-full lg:max-w-[460px] text-white " +
+                "text-sm sm:text-base leading-7 pb-5 w-full lg:max-w-[460px] text-white " +
                 poppinsfont
               }
             >

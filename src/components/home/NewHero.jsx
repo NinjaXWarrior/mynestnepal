@@ -22,7 +22,7 @@ function NewHero() {
         setActiveTab={setActiveTab}
       />
       <div className="bg-[#4465FE] py-3 relative">
-        <div className="hidden xl:block absolute top-[488px]">
+        <div className="hidden xl:block absolute bottom-[265px]">
           <Image
             width={88}
             height={35}
@@ -33,15 +33,14 @@ function NewHero() {
         <div className="container grid xl:grid-cols-10">
           <div className="xl:col-span-4 flex flex-col justify-center">
             <div>
-              <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
+              <p className={"mb-5 font-[600] leading-4 text-xs " + poppinsfont}>
                 <span className="bg-[#6A85FF] text-white px-3 py-2 leading-4 rounded-md ">
                   Hosting in Nepal
                 </span>
               </p>
-
               <h1
                 className={
-                  "font-[700] text-white text-3xl md:text-4xl lg:text-[50px] leading-[44px] md:leading-[120%] lg:max-w-[530px] " +
+                  "font-[700] text-white text-2xl sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] md:leading-[120%] lg:max-w-[530px] " +
                   montserratfont
                 }
               >
@@ -49,7 +48,7 @@ function NewHero() {
               </h1>
               <p
                 className={
-                  "text-[#FEFEFE] leading-7 text-base pt-[18px] pb-3 lg:max-w-xl " +
+                  "text-[#FEFEFE] leading-6 sm:leading-7 text-sm sm:text-base py-2 lg:max-w-xl " +
                   dmsansfont
                 }
               >
@@ -57,39 +56,42 @@ function NewHero() {
                 software services—Nest Nepal is the trusted partner for the
                 growth of your online presence, performance, & productivity.
               </p>
-
-              {/* <section className="rounded-xl">
-                <div className="mx-auto py-6">
-                  <div className="grid grid-cols-1 lg:grid-cols-10 gap-8">
-                    {features.map(({ src, alt, title, subtitle }) => (
-                      <div
-                        key={title}
-                        className="flex space-x-4 items-center lg:col-span-4"
+              <div className="backdrop-blur-sm rounded-2xl py-3 ">
+                <div className="flex sm:items-center sm:justify-between gap-4">
+                  <div className="flex sm:gap-4">
+                    <div className="flex items-center gap-3 mb-2">
+                      <p
+                        className={
+                          "text-lg line-through text-white/70 leading-6 tracking-wide font-[500] hidden sm:block " +
+                          dmsansfont
+                        }
                       >
-                        <div className="bg-[#4291FC] min-h-[44px] min-w-[44px] rounded-2xl flex items-center justify-center">
-                          <div className="">
-                            <Image
-                              src={src}
-                              alt={alt}
-                              width={24}
-                              height={24}
-                              className="object-contain"
-                            />
-                          </div>
-                        </div>
-                        <div className={"" + dmsansfont}>
-                          <h3 className="text-base font-[600] text-[#122345]">
-                            {title}
-                          </h3>
-                          <p className="text-[#091329CC] font-[400] text-[15px] mt-1">
-                            {subtitle}
-                          </p>
-                        </div>
+                        Rs. 250/mo
+                      </p>
+                    </div>
+                    <div className="relative flex items-baseline gap-2">
+                      <div
+                        className={
+                          "absolute -top-3 -right-2 bg-[#FF3C3C] font-[700] text-xs px-2 py-1 text-white rounded-full animate-pulse shadow-lg border-2 border-white/20 z-10 " +
+                          montserratfont
+                        }
+                      >
+                        70% OFF
                       </div>
-                    ))}
+
+                      <p className="text-4xl sm:text-5xl font-bold text-white">
+                        Rs 150
+                      </p>
+                      <div className={"flex flex-col " + dmsansfont}>
+                        <span className="text-lg text-white/90">/mo</span>
+                        <span className="text-xs text-white/70">
+                          (tri-annually)
+                        </span>
+                      </div>
+                    </div>
                   </div>
                 </div>
-              </section> */}
+              </div>
               <div
                 className={
                   "flex flex-col sm:flex-row text-center gap-3 sm:gap-6 font-[600] text-base mt-3 " +
@@ -171,13 +173,12 @@ function NewHero() {
             </div>
           </div>
         </div>
-
         <div className="my-4">
           <div>
             <div className="container pb-6 ">
               <div className="flex flex-col gap-8 lg:gap-0 lg:flex-row flex-nowrap items-center justify-center md:divide-x-4 md:divide-white lg:px-4">
                 <div
-                  className={`w-auto pe-8 text-white ${poppinsfont} text-[18px]`}
+                  className={`w-auto sm:pe-8 text-white ${poppinsfont} text-[18px]`}
                 >
                   Trusted by the Best Clientele List
                 </div>

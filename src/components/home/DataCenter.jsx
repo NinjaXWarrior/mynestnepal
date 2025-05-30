@@ -16,8 +16,8 @@ const DataCenter = () => {
           />
         </div>
         <div className="flex flex-col items-start justify-center">
-          <h2 className={`${poppinsfont} font-[700] text-3xl sm:text-4xl leading-[44px] max-w-[500px]`}>Choose your data center for faster load times !</h2>
-          <div className={`${dmsansfont} text-[#707070] font-[400] text-[16px] max-w-[600px] mt-4`}>
+          <h2 className={`${poppinsfont} font-[700] text-[22px] sm:text-4xl sm:leading-[44px] max-w-[500px]`}>Choose your data center for faster load times !</h2>
+          <div className={`${dmsansfont} text-[#707070] font-[400] text-sm sm:text-base max-w-[600px] mt-3 sm:mt-4`}>
             We provide unparalleled global reach to our web hosting service
             buyers. We offer superior web hosting solutions with robust data
             centers in the USA, Canada, the United Kingdom, Singapore,
