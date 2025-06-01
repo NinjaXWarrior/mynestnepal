@@ -9,7 +9,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] " +
+            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
             montserratfont
           }
         >
@@ -18,7 +18,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-base md:text-xl leading-6 sm:leading-[100%] text-[#242424] mt-5 " +
+            "font-[400] text-sm sm:text-base md:text-xl leading-6 sm:leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
             dmsansfont
           }
         >
@@ -47,7 +47,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base leading-6 pt-2 md:max-w-[350px] " +
+                  "font-[300] text-sm sm:text-base leading-6 pt-2 md:max-w-[350px] " +
                   dmsansfont
                 }
               >
@@ -80,7 +80,9 @@ const Functionality = () => {
                 One-Click Application Deployment
               </p>
               <p
-                className={"font-[300] text-base leading-6 pt-2 " + dmsansfont}
+                className={
+                  "font-[300] text-sm sm:text-base leading-6 pt-2 " + dmsansfont
+                }
               >
                 Simplify the process of launching Python applications without
                 any hassle of jumping through hoops.
@@ -101,7 +103,7 @@ const Functionality = () => {
             </p>
             <p
               className={
-                "font-[300] text-base leading-6 sm:max-w-[300px] pt-2 " +
+                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[300px] pt-2 " +
                 dmsansfont
               }
             >
@@ -138,7 +140,7 @@ const Functionality = () => {
             </p>
             <p
               className={
-                "font-[300] text-base leading-6 sm:max-w-[350px] pt-2 " +
+                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[350px] pt-2 " +
                 dmsansfont
               }
             >
@@ -149,9 +151,9 @@ const Functionality = () => {
         </div>
         <div className="lg:col-span-2 bg-[#FFC33F] rounded-2xl flex flex-col">
           {" "}
-          <div className="flex justify-center items-center">
+          <div className="flex justify-center items-center w-full">
             <Image
-              src="/images/optimized/python/grid6.png"
+              src="/images/optimized/python/newgrid6.png"
               height={300}
               width={450}
               alt="image5"
@@ -169,7 +171,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#FFFFFF] leading-6 pt-2 md:max-w-[370px] " +
+                  "font-[300] text-sm sm:text-base text-[#FFFFFF] leading-6 pt-2 md:max-w-[370px] " +
                   dmsansfont
                 }
               >
@@ -191,7 +193,12 @@ const Functionality = () => {
               >
                 Git Access
               </p>
-              <p className={"font-[300] text-base pt-2 max-w-[350px] " + dmsansfont}>
+              <p
+                className={
+                  "font-[300] text-sm sm:text-base pt-2 max-w-[350px] " +
+                  dmsansfont
+                }
+              >
                 Seamlessly transfer your existing website to our platform at no
                 extra cost for a hassle-free transition.
               </p>

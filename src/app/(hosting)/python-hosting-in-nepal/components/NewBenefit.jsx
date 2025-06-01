@@ -9,13 +9,16 @@ function NewBenefit() {
       <div>
         <div className="text-center">
           <h2
-            className={"text-3xl sm:text-4xl font-[700] leading-[44px] sm:leading-[48px] " + montserratfont}
+            className={
+              "text-[22px] sm:text-3xl md:text-4xl font-[700] sm:leading-[44px] md:leading-[48px] " +
+              montserratfont
+            }
           >
             Benefits of Python Hosting
           </h2>
           <h3
             className={
-              "text-[#707070] mt-2 text-base leading-6 font-[400] " +
+              "text-[#707070] mt-2 text-sm sm:text-base leading-6 font-[400] " +
               poppinsfont
             }
           >
@@ -27,10 +30,14 @@ function NewBenefit() {
         <div className="grid md:grid-cols-3 gap-6 mt-12">
           <div className="bg-[#A8D1E7] rounded-2xl row-span-2 overflow-hidden">
             <div className="p-6">
-              <p className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>
                 Real time collaboration
               </p>
-              <p className={"text-[#252222] mt-1 " + dmsansfont}>
+              <p
+                className={
+                  "text-[#252222] mt-1 text-sm sm:text-base " + dmsansfont
+                }
+              >
                 Seamless Teamwork with Instant Updates
               </p>
             </div>
@@ -46,10 +53,14 @@ function NewBenefit() {
 
           <div className="bg-[#B3DBD8] rounded-2xl overflow-hidden">
             <div className="p-6">
-              <p className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>
                 Community Support
               </p>
-              <p className={"text-[#252222] mt-1 " + dmsansfont}>
+              <p
+                className={
+                  "text-[#252222] mt-1 text-sm sm:text-base " + dmsansfont
+                }
+              >
                 Avoid launching unapproved content
               </p>
             </div>
@@ -66,10 +77,14 @@ function NewBenefit() {
 
           <div className="bg-[#FEE5E0] overflow-hidden rounded-2xl">
             <div className="p-6">
-              <p className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>
                 Staging
               </p>
-              <p className={"text-[#252222] mt-1 " + dmsansfont}>
+              <p
+                className={
+                  "text-[#252222] mt-1 text-sm sm:text-base " + dmsansfont
+                }
+              >
                 Avoid launching unapproved content
               </p>
             </div>
@@ -85,10 +100,14 @@ function NewBenefit() {
 
           <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
             <div className="p-6">
-              <p className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>
                 Version Control
               </p>
-              <p className={"text-[#252222] mt-1 " + dmsansfont}>
+              <p
+                className={
+                  "text-[#252222] mt-1 text-sm sm:text-base " + dmsansfont
+                }
+              >
                 Each deploy gets its own unique link. Rollback to any previous
                 deploy in seconds.
               </p>
@@ -105,10 +124,14 @@ function NewBenefit() {
 
           <div className="bg-[url('/images/python/bluebg.png')] bg-center bg-cover rounded-2xl overflow-hidden min-h-[400px]">
             <div className="p-6">
-              <p className={"text-2xl font-semibold " + poppinsfont}>
+              <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>
                 Scalability
               </p>
-              <p className={"text-[#252222] mt-1 " + dmsansfont}>
+              <p
+                className={
+                  "text-[#252222] mt-1 text-sm sm:text-base " + dmsansfont
+                }
+              >
                 Pages optimized for fast performance.
               </p>
             </div>

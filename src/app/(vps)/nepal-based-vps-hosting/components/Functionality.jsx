@@ -9,7 +9,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] " +
+            "font-[700] text-2xl sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
             montserratfont
           }
         >
@@ -17,7 +17,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-base sm:text-xl leading-6 sm:leading-[100%] text-[#242424] mt-5 " +
+            "font-[400] text-sm sm:text-base md:text-xl leading-6 sm:leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
             dmsansfont
           }
         >
@@ -38,14 +38,16 @@ const Functionality = () => {
             <div className="p-6 flex flex-col">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0146AB] leading-6 "+ poppinsfont
+                  "font-[600] text-lg lg:text-xl text-[#0146AB] leading-6 " +
+                  poppinsfont
                 }
               >
                 Effortless Migration{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#0146AB] leading-6 lg:max-w-[219px] pt-2 "+ dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#0146AB] leading-6 lg:max-w-[219px] pt-2 " +
+                  dmsansfont
                 }
               >
                 Assistance with migrating your existing website or application
@@ -59,14 +61,16 @@ const Functionality = () => {
             <div className="flex flex-col p-6 lg:p-0 lg:pb-6">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#CD8907] lg:text-center leading-6 "+ poppinsfont
+                  "font-[600] text-lg lg:text-xl text-[#CD8907] lg:text-center leading-6 " +
+                  poppinsfont
                 }
               >
                 Linux Operating Systems{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#CD8907] leading-6 lg:text-center pt-2 "+ dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#CD8907] leading-6 lg:text-center pt-2 " +
+                  dmsansfont
                 }
               >
                 Support various Linux distributions, catering to different
@@ -88,14 +92,16 @@ const Functionality = () => {
           <div className="p-6 flex flex-col justify-center">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#2B2B2B] leading-6 "+ poppinsfont
+                "font-[600] text-lg lg:text-xl text-[#2B2B2B] leading-6 " +
+                poppinsfont
               }
             >
               Branded Email Services{" "}
             </p>
             <p
               className={
-                "font-[300] text-base text-[#2B2B2B] leading-6 max-w-[266px] pt-2 "+ dmsansfont
+                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 max-w-[266px] pt-2 " +
+                dmsansfont
               }
             >
               Options to set up professional email addresses associated with
@@ -124,14 +130,16 @@ const Functionality = () => {
           <div className="p-6 flex flex-col justify-center">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#2B2B2B] lg:text-right leading-6 "+ poppinsfont
+                "font-[600] text-lg lg:text-xl text-[#2B2B2B] lg:text-right leading-6 " +
+                poppinsfont
               }
             >
               Scalable Plans & Resources{" "}
             </p>
             <p
               className={
-                "font-[300] text-base text-[#2B2B2B] leading-6 lg:text-right max-w-[278px] pt-2 "+ dmsansfont
+                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:text-right max-w-[278px] pt-2 " +
+                dmsansfont
               }
             >
               Offers a range of plans to accommodate varying resource needs,
@@ -153,14 +161,16 @@ const Functionality = () => {
             <div>
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#FFFFFF] leading-6 "+ poppinsfont
+                  "font-[600] text-lg lg:text-xl text-[#FFFFFF] leading-6 " +
+                  poppinsfont
                 }
               >
                 Local Data Centers{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#FFFFFF] leading-6 lg:max-w-[219px] pt-2 "+ dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#FFFFFF] leading-6 lg:max-w-[219px] pt-2 " +
+                  dmsansfont
                 }
               >
                 Nepal-based servers to ensure low latency and faster access for
@@ -175,14 +185,16 @@ const Functionality = () => {
             <div className="flex flex-col lg:pb-6">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#2B2B2B] lg:text-center leading-6 "+ poppinsfont
+                  "font-[600] text-lg lg:text-xl text-[#2B2B2B] lg:text-center leading-6 " +
+                  poppinsfont
                 }
               >
                 Generous Bandwidth{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#2B2B2B] leading-6 lg:text-center pt-2 "+ dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:text-center pt-2 " +
+                  dmsansfont
                 }
               >
                 20TB Bandwidth per month, suitable for websites with moderate to

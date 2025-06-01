@@ -36,7 +36,7 @@ function NewHero() {
             </div>
             <h1
               className={
-                "font-[700] sm:font-bold text-3xl sm:text-4xl md:text-5xl leading-[44px] md:leading-[56px] " +
+                "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] lg:leading-[56px] " +
                 montserratfont
               }
             >
@@ -45,7 +45,7 @@ function NewHero() {
             </h1>
             <p
               className={
-                "leading-7 text-[#242424] text-base pt-[18px] lg:max-w-xl " +
+                "leading-7 text-[#242424] text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
                 dmsansfont
               }
             >
@@ -54,11 +54,11 @@ function NewHero() {
             </p>
             <ul
               className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
                 dmsansfont
               }
             >
-              <div className="flex flex-col gap-6">
+              <div className="flex flex-col gap-4 sm:gap-6">
                 <li className="flex gap-x-1.5 items-center">
                   <Image
                     width={24}
@@ -78,7 +78,7 @@ function NewHero() {
                   Scalable Infrastructure
                 </li>
               </div>
-              <div className="flex flex-col gap-6">
+              <div className="flex flex-col gap-4 sm:gap-6">
                 <li className="flex gap-x-1.5 items-center">
                   <Image
                     width={24}
@@ -144,7 +144,7 @@ function NewHero() {
               <div className="text-center ps-6">
                 <p className="text-2xl md:text-4xl font-bold">24/7</p>
                 <span className="text-xs md:text-sm text-[#242424]">
-                  Support
+                  Expert Support
                 </span>
               </div>
             </div>

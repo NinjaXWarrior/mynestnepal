@@ -9,7 +9,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] " +
+            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
             montserratfont
           }
         >
@@ -18,12 +18,12 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text:base leading-6 sm:text-xl md:leading-[100%] text-[#242424] mt-5 " +
+            "font-[400] text-sm sm:text-base leading-6 md:text-xl md:leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
             dmsansfont
           }
         >
-          Flexible and scalable features to power your
-          project, regardless of size or complexity.
+          Flexible and scalable features to power your project, regardless of
+          size or complexity.
         </h3>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
@@ -46,7 +46,9 @@ const Functionality = () => {
                 Installation of 150+ apps.
               </p>
               <p
-                className={"font-[300] text-base leading-6 pt-2 " + dmsansfont}
+                className={
+                  "font-[300] text-sm sm:text-base leading-6 pt-2 " + dmsansfont
+                }
               >
                 Nest Nepal simplifies with a 1-click install, offering over 150
                 free apps for instant functionality. offering over 150 free apps
@@ -55,26 +57,17 @@ const Functionality = () => {
             </div>
           </div>
         </div>
-        <div className="lg:col-span-4 bg-[#FFC33F] rounded-2xl p-6 flex flex-col lg:flex-row relative gap-8 overflow-hidden">
-          <div className="flex justify-end items-center w-fit z-[3] ">
+        <div className="lg:col-span-4 bg-gradient-to-br from-[#FF9D5F] to-[#FF4D4D] rounded-2xl p-6 flex flex-col lg:flex-row relative gap-8 overflow-hidden">
+          <div className="flex justify-end items-center w-fit">
             <div>
               <Image
-                src="/images/optimized/tomcat/newgrid2.png"
+                src="/images/optimized/tomcat/grid2.png"
                 height={246}
                 width={500}
                 alt="image2"
                 className="rounded-b-2xl"
               />
             </div>
-          </div>
-          <div className="hidden xl:block absolute right-0 -bottom-16 z-[2] ">
-            <Image
-              src="/images/optimized/tomcat/grid2bg.png"
-              height={246}
-              width={510}
-              alt="image2"
-              className="min-w-[570px]"
-            />
           </div>
           <div className="flex flex-col lg:items-end justify-start lg:justify-center h-full z-[3]">
             <div className="flex flex-col lg:p-0 lg:pb-6 justify-center h-full text-white sm:max-w-[300px]">
@@ -87,10 +80,12 @@ const Functionality = () => {
                 Light-Speed Network Server
               </p>
               <p
-                className={"font-[300] text-base leading-6 pt-2 " + dmsansfont}
+                className={
+                  "font-[300]text-sm sm:text-base leading-6 pt-2 " + dmsansfont
+                }
               >
-                Assistance with migrating your existing website or application
-                to Nest Nepal's VPS hosting
+                Delivers blazing-fast performance, with seamless connectivity
+                for users.
               </p>
             </div>
           </div>
@@ -99,7 +94,7 @@ const Functionality = () => {
           {" "}
           <div className="flex items-center justify-center">
             <Image
-              src="/images/optimized/tomcat/grid3.png"
+              src="/images/optimized/tomcat/newgrid3.png"
               height={285}
               width={500}
               alt="image3"
@@ -116,12 +111,12 @@ const Functionality = () => {
             </p>
             <p
               className={
-                "font-[300] text-base leading-6 sm:max-w-[266px] pt-2 " +
+                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[266px] pt-2 " +
                 dmsansfont
               }
             >
-              Assistance with migrating your existing website or application to
-              Nest Nepal's Tomcat hosting
+              Daily automated backups to guarantee data security, providing
+              peace of mind for seamless recovery.
             </p>
           </div>
         </div>
@@ -137,12 +132,12 @@ const Functionality = () => {
             </p>
             <p
               className={
-                "font-[300] text-base leading-6 sm:max-w-[350px] pt-2 " +
+                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[350px] pt-2 " +
                 dmsansfont
               }
             >
-              Nest Nepal's easy upgrade option offers seamless, user-friendly
-              enhancements for a better living experience.
+              Ensure seamless performance enhancements, giving your Tomcat
+              applications the speed, flexibility, and reliability they need.
             </p>
           </div>
           <div className="flex justify-center items-center h-full">
@@ -176,12 +171,12 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#FFFFFF] leading-6 pt-2 " +
+                  "font-[300] text-sm sm:text-base text-[#FFFFFF] leading-6 pt-2 " +
                   dmsansfont
                 }
               >
-                Nest Nepal's easy upgrade option offers seamless, user-friendly
-                enhancements for a better living experience.
+                Nest Nepal ensures 24/7 network security for robust protection
+                and uninterrupted connectivity in your home.
               </p>
             </div>
           </div>
@@ -199,10 +194,12 @@ const Functionality = () => {
                 Free SSL Certificate
               </p>
               <p
-                className={"font-[300] text-base  pt-2 max-w-sm " + dmsansfont}
+                className={
+                  "font-[300] text-sm sm:text-base  pt-2 max-w-sm " + dmsansfont
+                }
               >
-                Assistance with migrating your existing website or application
-                to Nest Nepal's Tomcat hosting
+                Secure your website with a free SSL certificate, ensuring
+                encrypted data transmission & user trust.
               </p>
             </div>
           </div>

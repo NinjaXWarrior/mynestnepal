@@ -61,7 +61,7 @@ const Functionality = () => {
         <div className="text-center pb-12">
           <h2
             className={
-              "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center" +
+              "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center" +
               montserratfont
             }
           >
@@ -73,7 +73,7 @@ const Functionality = () => {
           </h2>
           <h3
             className={
-              "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +
+              "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " +
               poppinsfont
             }
           >
@@ -87,10 +87,10 @@ const Functionality = () => {
               className="bg-gradient-to-b from-[#FFFFFFE5] to-[#FFFFFF00] border-[1px] border-[#E9E9E9] p-6 rounded-2xl flex flex-col justify-between"
             >
               <div className="">
-                <p className={"font-[600] text-xl leading-8 "+ poppinsfont}>
+                <p className={"font-[600] text-lg sm:text-xl leading-8 "+ poppinsfont}>
                   {feature.title}
                 </p>
-                <p className={"font-[300] text-base leading-6 text-[#393939] max-w-[320px] mt-2 "+ dmsansfont}>
+                <p className={"font-[300] text-sm sm:text-base leading-6 text-[#393939] max-w-[320px] mt-2 "+ dmsansfont}>
                   {feature.description}
                 </p>
               </div>

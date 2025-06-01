@@ -64,7 +64,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] " +
+            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
             montserratfont
           }
         >
@@ -72,7 +72,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-base sm:text-xl  leading-6 sm:leading-[100%] text-[#242424] mt-5 " +
+            "font-[400] text-sm sm:text-base md:text-xl leading-6 sm:leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
             dmsansfont
           }
         >
@@ -97,14 +97,14 @@ const Functionality = () => {
             <div className="flex flex-col items-center p-6">
               <p
                 className={
-                  "font-[600] text-xl leading-[130%] text-center " + poppinsfont
+                  "font-[600] text-lg sm:text-xl leading-[130%] text-center " + poppinsfont
                 }
               >
                 {feature.title}
               </p>
               <p
                 className={
-                  "font-[300] text-base leading-[130%] text-[#393939] text-center pt-2 " +
+                  "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] text-center pt-2 " +
                   dmsansfont
                 }
               >

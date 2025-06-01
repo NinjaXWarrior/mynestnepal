@@ -8,7 +8,7 @@ const page = () => {
     <div className="container py-12">
       <h2
         className={
-          "text-center font-[700] text-3xl sm:text-4xl leading-[44px] md:leading-[50.4px] text-[#242424] pb-12 " +
+          "text-center font-[700] text-[22px] sm:text-3xl md:text-4xl leading-[44px] md:leading-[50.4px] text-[#242424] pb-12 " +
           dmsansfont
         }
       >
@@ -27,14 +27,15 @@ const page = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-xl leading-8 text-[#0E0E0E] " + poppinsfont
+                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    poppinsfont
                   }
                 >
                   Lightspeed Network Server
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] mt-2 " +
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " +
                     dmsansfont
                   }
                 >
@@ -55,14 +56,15 @@ const page = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-xl leading-8 text-[#0E0E0E] " + poppinsfont
+                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    poppinsfont
                   }
                 >
                   Free SSL Certificate
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] mt-2 " +
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " +
                     dmsansfont
                   }
                 >
@@ -86,7 +88,7 @@ const page = () => {
             <div className="flex flex-col justify-center">
               <p
                 className={
-                  "font-[600] text-xl leading-8 text-[#0E0E0E] text-left sm:text-center " +
+                  "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left sm:text-center " +
                   poppinsfont
                 }
               >
@@ -94,7 +96,7 @@ const page = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] mt-2 " +
+                  "font-[300] text-sm sm:text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] mt-2 " +
                   dmsansfont
                 }
               >
@@ -117,7 +119,7 @@ const page = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-xl leading-8 text-[#0E0E0E] text-left sm:text-center " +
+                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left sm:text-center " +
                     poppinsfont
                   }
                 >
@@ -125,7 +127,7 @@ const page = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px]  mt-2 " +
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px]  mt-2 " +
                     dmsansfont
                   }
                 >
@@ -149,14 +151,15 @@ const page = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-xl leading-8 text-[#0E0E0E] " + poppinsfont
+                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    poppinsfont
                   }
                 >
                   Easy Upgrade Option
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] mt-2 " +
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " +
                     dmsansfont
                   }
                 >
@@ -177,14 +180,15 @@ const page = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-xl leading-8 text-[#0E0E0E] " + poppinsfont
+                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    poppinsfont
                   }
                 >
                   24/7 Network Security
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] mt-2 " +
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " +
                     dmsansfont
                   }
                 >

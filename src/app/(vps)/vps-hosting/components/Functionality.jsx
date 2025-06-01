@@ -10,7 +10,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] " +
+            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
             montserratfont
           }
         >
@@ -18,7 +18,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-base sm:text-xl text-base sm:leading-[100%] text-[#242424] mt-5 " +
+            "font-[400] sm:text-xl text-sm sm:leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
             dmsansfont
           }
         >
@@ -48,7 +48,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center " +
+                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center " +
                   dmsansfont
                 }
               >
@@ -79,7 +79,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center " +
+                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center " +
                   dmsansfont
                 }
               >
@@ -111,7 +111,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center " +
+                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center " +
                   dmsansfont
                 }
               >
@@ -142,7 +142,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#242424] leading-6 pt-2 max-w-xs " +
+                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 pt-2 max-w-xs " +
                   dmsansfont
                 }
               >
@@ -173,7 +173,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#242424] leading-6 max-w-md pt-2 " +
+                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 " +
                   dmsansfont
                 }
               >
@@ -187,12 +187,12 @@ const Functionality = () => {
           <div className="rounded-t-2xl flex items-end ">
             <Image
               src="/images/optimized/international-vps/grid6.png"
-            //   fill
-            //   objectFit="cover"
-            //   alt="vCores"
-            height={550}
-            width={550}
-            //   className="max-w-[550px] max-h-[500px]"
+              //   fill
+              //   objectFit="cover"
+              //   alt="vCores"
+              height={550}
+              width={550}
+              //   className="max-w-[550px] max-h-[500px]"
             />
           </div>
           <div className="p-6 flex flex-col justify-center lg:items-end w-full h-full xl:absolute">
@@ -207,7 +207,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-white leading-6 pt-2 max-w-xs " +
+                  "font-[300] text-sm sm:text-base text-white leading-6 pt-2 max-w-xs " +
                   dmsansfont
                 }
               >
@@ -219,7 +219,7 @@ const Functionality = () => {
         </div>
       </div>
     </div>
-   );
+  );
 };
 
 export default Functionality;

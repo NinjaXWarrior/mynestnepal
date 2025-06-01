@@ -35,7 +35,7 @@ function NextHero() {
 
               <h1
                 className={
-                  "font-[700] text-3xl md:text-4xl leading-[44px] md:leading-[50px] lg:max-w-xl " +
+                  "font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl " +
                   montserratfont
                 }
               >
@@ -44,7 +44,7 @@ function NextHero() {
 
               <p
                 className={
-                  "text-[#393939] leading-7 text-base pt-[18px] lg:max-w-xl " +
+                  "text-[#393939] sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
                   dmsansfont
                 }
               >
@@ -77,7 +77,7 @@ function NextHero() {
                 </button>
               </div>
             </div>
-            <div className={"mt-10 " + dmsansfont}>
+            <div className={"mt-6 sm:mt-10 " + dmsansfont}>
               <div className="flex-wrap md:flex gap-16 text-[#444444]">
                 <div className="flex gap-2">
                   <p className="text-[35px] font-[600] tracking-wide">10k+</p>

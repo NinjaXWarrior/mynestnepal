@@ -26,7 +26,7 @@ function Hero() {
         <div className="grid w-full lg:col-span-7 xl:grid-cols-2 bg-gradient-to-tl from-[#F3F2FF] via-[#F3F8FC] to-[#F6FBFF] rounded-lg">
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
-              <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md  ">
+              <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md">
                 <span className="web-hosting-text-gradient">
                   Web Hosting in Nepal
                 </span>
@@ -34,7 +34,7 @@ function Hero() {
             </p>
             <h1
               className={
-                "font-[700] sm:font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] " +
+                "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " +
                 montserratfont
               }
             >
@@ -43,7 +43,7 @@ function Hero() {
             </h1>
             <p
               className={
-                "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
+                "text-[#242424] leading-7 text-base pt-[10px] sm:pt-[18px] lg:max-w-2xl " +
                 dmsansfont
               }
             >
@@ -53,11 +53,11 @@ function Hero() {
             </p>
             <ul
               className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
                 dmsansfont
               }
             >
-              <div className="flex flex-col gap-6">
+              <div className="flex flex-col gap-4 sm:gap-6">
                 <li className="flex gap-x-1.5 items-center">
                   <Image
                     width={24}
@@ -77,7 +77,7 @@ function Hero() {
                   Powerful Hosting
                 </li>
               </div>
-              <div className="flex flex-col gap-6">
+              <div className="flex flex-col gap-4 sm:gap-6">
                 <li className="flex gap-x-1.5 items-center">
                   <Image
                     width={24}

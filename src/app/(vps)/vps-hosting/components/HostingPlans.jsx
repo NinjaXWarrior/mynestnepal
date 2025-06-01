@@ -250,7 +250,7 @@ function HostingPlans() {
           <div class="mx-auto flex flex-col gap-4 items-center">
             <h2
               class={
-                "text-center font-[700] sm:font-bold text-3xl sm:text-4xl md:text-5xl sm:items-center mb-0 " +
+                "text-center font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
                 poppinsfont
               }
               id="plans"
@@ -261,7 +261,7 @@ function HostingPlans() {
             </h2>
             <h3
               class={
-                "text-center text-[#424B57] font-normal text-base leading-6 sm:text-lg max-w-[700px] mt-2 " +
+                "text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-[700px] sm:mt-2 " +
                 poppinsfont
               }
             >
