@@ -35,7 +35,7 @@ const BestPlan = () => {
             {" "}
             <h2
               className={
-                "font-[800] text-[40px] text-[#242424] leading-[44px] " + montserratfont
+                "font-[800] text-[22px] sm:text-3xl md:text-[40px] text-[#242424] md:leading-[44px] " + montserratfont
               }
             >
               Find the Best <span className="text-[#2347EF]">Plans</span> that
@@ -43,7 +43,7 @@ const BestPlan = () => {
             </h2>
             <h3
               className={
-                "text-[#393939] font-[500] text-[18px] mt-2 " + poppinsfont
+                "text-[#393939] font-[500] text-sm sm:text-[18px] mt-2 " + poppinsfont
               }
             >
               Whether you’re just starting your business or ready to level up,

@@ -12,7 +12,7 @@ const WhatIsGCP = () => {
         <div className="col-span-12 lg:col-span-3">
           <div
             className={
-              "font-[700] text-3xl sm:text-4xl text-center lg:text-start leading-[44px] sm:leading-[48px] " +
+              "font-[700] text-[22px] sm:text-4xl text-center lg:text-start sm:leading-[44px] md:leading-[48px] " +
               montserratfont
             }
           >
@@ -25,7 +25,7 @@ const WhatIsGCP = () => {
         <div className="col-span-12 lg:col-span-2"></div>
         <div
           className={
-            "col-span-12 lg:col-span-7 font-[400] text-[16px] text-[#424B57] leading-[28px] text-center lg:text-start " +
+            "col-span-12 lg:col-span-7 font-[400] text-sm sm:text-[16px] text-[#424B57] sm:leading-[28px] text-center lg:text-start " +
             dmsansfont
           }
         >
@@ -92,7 +92,8 @@ const WhatIsGCP = () => {
           </div>
           <div
             className={
-              "text-center font-[300] text-[16px] leading-[26px] " + dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " +
+              dmsansfont
             }
           >
             Users have the ability to create, edit, and delete various cloud
@@ -116,7 +117,8 @@ const WhatIsGCP = () => {
           </div>
           <div
             className={
-              "text-center font-[300] text-[16px] leading-[26px] " + dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " +
+              dmsansfont
             }
           >
             Utilize Google Cloud's analytics and machine learning tools,
@@ -140,7 +142,8 @@ const WhatIsGCP = () => {
           </div>
           <div
             className={
-              "text-center font-[300] text-[16px] leading-[26px] " + dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " +
+              dmsansfont
             }
           >
             It provides tools for monitoring the performance and health of
@@ -148,7 +151,7 @@ const WhatIsGCP = () => {
             information.
           </div>
         </div>
-        <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
+        <div className="w-full flex flex-col items-center justify-start gap-2 sm:gap-4 h-full">
           <div>
             <Image
               src="/images/gcc/i4.png"
@@ -164,7 +167,8 @@ const WhatIsGCP = () => {
           </div>
           <div
             className={
-              "text-center font-[300] text-[16px] leading-[26px] " + dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] leading-[26px] " +
+              dmsansfont
             }
           >
             Users deploy and manage applications on Google Cloud, utilizing

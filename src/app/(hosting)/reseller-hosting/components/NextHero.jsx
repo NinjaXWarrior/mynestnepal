@@ -33,7 +33,7 @@ function NextHero() {
               </p>
               <h1
                 className={
-                  "font-[700] text-3xl md:text-4xl leading-[44px] md:leading-[50px] lg:max-w-[420px] " +
+                  "font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-[420px] " +
                   montserratfont
                 }
               >
@@ -42,7 +42,7 @@ function NextHero() {
 
               <p
                 className={
-                  "text-[#393939] leading-7 text-base pt-[18px] lg:max-w-xl " +
+                  "text-[#393939] sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
                   dmsansfont
                 }
               >

@@ -10,7 +10,7 @@ function WebHostingInNepal() {
         <div className="relative">
           <h2
             class={
-              "text-center font-[700] sm:font-bold text-3xl sm:text-4xl md:text-5xl sm:items-center mb-0 max-w-[650px] leading-[44px] md:leading-[72px] " +
+              "text-center font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 max-w-[650px] sm:leading-[44px] md:leading-[72px] " +
               poppinsfont
             }
           >
@@ -42,7 +42,7 @@ function WebHostingInNepal() {
                 <p className="font-[600] text-[18px] text-[#242424]">
                   Priority Support
                 </p>
-                <div className="text-[#393939] font-[400] mt-3">
+                <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">
                   Nest Nepal's Priority Support ensures swift, personalized
                   assistance for seamless hosting, prioritizing speedy
                   resolutions for uninterrupted online presence.
@@ -64,7 +64,7 @@ function WebHostingInNepal() {
                 <p className="font-[600] text-[18px] text-[#242424]">
                   Light-Speed Web Server
                 </p>
-                <div className="text-[#393939] font-[400] mt-3">
+                <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">
                   Elevate your website speed with Nest Nepal's Light-Speed Web
                   Server. Enjoy rapid performance and enhanced user experience
                   for a seamless online presence.
@@ -86,7 +86,7 @@ function WebHostingInNepal() {
                 <p className="font-[600] text-[18px] text-[#242424]">
                   Free SSL Certificate
                 </p>
-                <div className="text-[#393939] font-[400] mt-3">
+                <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">
                   Secure your website with Nest Nepal's Free SSL Certificate.
                   Enhance online security effortlessly, at no extra cost.
                 </div>
@@ -107,7 +107,7 @@ function WebHostingInNepal() {
                 <p className="font-[600] text-[18px] text-[#242424]">
                   Scalable Solutions
                 </p>
-                <div className="text-[#393939] font-[400] mt-3">
+                <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">
                   Whether you're a small startup or a large enterprise, our
                   hosting solutions would be scalable to accommodate your
                   growing.
@@ -129,7 +129,7 @@ function WebHostingInNepal() {
                 <p className="font-[600] text-[18px] text-[#242424]">
                   Competitive Pricing
                 </p>
-                <div className="text-[#393939] font-[400] mt-3">
+                <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">
                   While offering premium hosting services, I would strive to
                   maintain competitive pricing to provide value for money.
                 </div>
@@ -150,7 +150,7 @@ function WebHostingInNepal() {
                 <p className="font-[600] text-[18px] text-[#242424]">
                   Daily Backup
                 </p>
-                <div className="text-[#393939] font-[400] mt-3">
+                <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">
                   Ensure peace of mind with Nest Nepal's Daily Backup. Safeguard
                   your data effortlessly with our automatic daily backup
                   service.

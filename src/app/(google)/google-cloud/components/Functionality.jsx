@@ -8,14 +8,14 @@ const Functionality = () => {
     <div className="container py-12">
       <div
         className={
-          "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
         <h2>Why Choose Google Cloud Console?</h2>
         <h3
           className={
-            "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +
+            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " +
             poppinsfont
           }
         >
@@ -36,14 +36,15 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end gap-2">
               <p
                 className={
-                  "font-[600] text-xl text-[#0E0E0E] leading-6 " + poppinsfont
+                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
+                  poppinsfont
                 }
               >
                 Innovation Hub
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-lg " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg " +
                   dmsansfont
                 }
               >
@@ -65,14 +66,15 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end gap-2">
               <p
                 className={
-                  "font-[600] text-xl text-[#0E0E0E] leading-6 " + poppinsfont
+                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
+                  poppinsfont
                 }
               >
                 Data-Driven Decisions
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-lg " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg " +
                   dmsansfont
                 }
               >
@@ -94,14 +96,15 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end gap-2">
               <p
                 className={
-                  "font-[600] text-xl text-[#0E0E0E] leading-6 " + poppinsfont
+                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
+                  poppinsfont
                 }
               >
                 Robust Security
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-lg " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg " +
                   dmsansfont
                 }
               >
@@ -126,14 +129,15 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end gap-2">
               <p
                 className={
-                  "font-[600] text-xl text-[#0E0E0E] leading-6 " + poppinsfont
+                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
+                  poppinsfont
                 }
               >
                 Global Reach & Scalability
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-lg " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg " +
                   dmsansfont
                 }
               >
@@ -156,14 +160,15 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end gap-2">
               <p
                 className={
-                  "font-[600] text-xl text-[#0E0E0E] leading-6 " + poppinsfont
+                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
+                  poppinsfont
                 }
               >
                 AI & ML Integration
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-lg " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg " +
                   dmsansfont
                 }
               >

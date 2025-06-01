@@ -35,7 +35,7 @@ const Hero = () => {
               {/* font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] */}
               <h1
                 className={
-                  "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] md:leading-[50px] lg:max-w-xl " +
+                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[50px] lg:max-w-xl " +
                   montserratfont
                 }
               >
@@ -44,7 +44,7 @@ const Hero = () => {
               </h1>
               <p
                 className={
-                  "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
+                  "text-[#242424] sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
                   dmsansfont
                 }
               >
@@ -54,11 +54,11 @@ const Hero = () => {
               </p>
               <ul
                 className={
-                  "flex flex-col md:flex-row gap-x-8 gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
                   dmsansfont
                 }
               >
-                <div className="flex flex-col gap-6">
+                <div className="flex flex-col gap-4 sm:gap-6">
                   <li className="flex gap-x-1.5 items-center">
                     <Image
                       width={24}
@@ -78,7 +78,7 @@ const Hero = () => {
                     Intelligent Debugging
                   </li>
                 </div>
-                <div className="flex flex-col gap-6">
+                <div className="flex flex-col gap-4 sm:gap-6">
                   <li className="flex gap-x-1.5 items-center">
                     <Image
                       width={24}

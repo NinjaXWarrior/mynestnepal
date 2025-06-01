@@ -35,7 +35,7 @@ function NextHero() {
               </div>
               <h1
                 className={
-                  "font-[700] text-[22px] md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl " +
+                  "font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl " +
                   montserratfont
                 }
               >

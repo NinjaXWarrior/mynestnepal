@@ -15,7 +15,7 @@ const Solutions = () => {
           <div>
             <h2
               className={
-                "font-semibold text-3xl sm:text-4xl lg:text-[52px] leading-[44px] md:leading-[60px] text-[#194589] py-2 " +
+                "font-semibold text-[22px] sm:text-4xl lg:text-[52px] sm:leading-[44px] md:leading-[60px] text-[#194589] py-2 " +
                 poppinsfont
               }
             >
@@ -23,7 +23,7 @@ const Solutions = () => {
             </h2>
             <p
               className={
-                "text-base lg:text-lg text-[#194589] leading-8 pt-2 pb-4 max-w-[600px] font-[300] " +
+                "text-sm sm:text-base lg:text-lg text-[#194589] leading-8 sm:pt-2 pb-4 max-w-[600px] font-[300] " +
                 dmsansfont
               }
             >

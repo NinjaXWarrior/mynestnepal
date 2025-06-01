@@ -7,11 +7,11 @@ const OfficePlan = () => {
   return (
     <div className="relative">
       <div className="container mb-12">
-        <div className="flex flex-col items-center justify-center gap-6">
+        <div className="flex flex-col items-center justify-center gap-4 sm:gap-6">
           <div>
             <h2
               className={
-                "font-[700] text-3xl sm:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center " +
+                "font-[700] text-[22px] sm:text-4xl sm:leading-[44px] lg:leading-[50px] text-[#242424] text-center " +
                 montserratfont
               }
             >
@@ -24,7 +24,7 @@ const OfficePlan = () => {
           </div>
           <h3
             className={
-              "font-[400] text-base leading-[22px] text-center text-[#393939] pb-4 " +
+              "font-[400] text-sm sm:text-base leading-[22px] text-center text-[#393939] pb-4 " +
               poppinsfont
             }
           >
@@ -35,12 +35,16 @@ const OfficePlan = () => {
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 ">
             <div className="col-span-4 grid grid-rows-9 justify-between rounded-xl bg-white">
               <div className="p-4 row-span-2">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                  }
+                >
                   Real-Time Collaboration
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-[130%] text-[#393939] pt-2 " +
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 " +
                     dmsansfont
                   }
                 >
@@ -59,12 +63,16 @@ const OfficePlan = () => {
             </div>
             <div className="col-span-6 grid grid-rows-9 justify-between rounded-xl bg-white">
               <div className="p-6 row-span-2">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                  }
+                >
                   Powerful Productivity Tools
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-[130%] text-[#393939] pt-2 " +
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 " +
                     dmsansfont
                   }
                 >
@@ -90,12 +98,16 @@ const OfficePlan = () => {
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-6">
             <div className="col-span-6 grid grid-rows-9 justify-between rounded-xl bg-white">
               <div className="p-6 row-span-2">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                  }
+                >
                   Customizable Templates
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " +
                     dmsansfont
                   }
                 >
@@ -115,12 +127,16 @@ const OfficePlan = () => {
             </div>
             <div className="col-span-4 grid grid-rows-9 justify-between rounded-xl bg-white">
               <div className="p-6 row-span-2">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                  }
+                >
                   Enhanced Security
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
                     dmsansfont
                   }
                 >

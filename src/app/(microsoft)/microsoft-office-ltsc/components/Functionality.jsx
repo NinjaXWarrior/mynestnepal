@@ -7,10 +7,10 @@ const Functionality = () => {
   return (
     <div className="relative my-12">
       <div className="container">
-        <div className="flex flex-col items-center justify-center gap-5 pb-12">
+        <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pb-12">
           <h2
             className={
-              "font-[700] text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-4xl " +
+              "font-[700] text-[22px] sm:text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-4xl " +
               montserratfont
             }
           >
@@ -18,7 +18,7 @@ const Functionality = () => {
           </h2>
           <h3
             className={
-              "font-[400] text-base text-center leading-[22px] text-[#393939] " +
+              "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] " +
               poppinsfont
             }
           >
@@ -38,7 +38,7 @@ const Functionality = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
                     dmsansfont
                   }
                 >
@@ -66,7 +66,7 @@ const Functionality = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
                     dmsansfont
                   }
                 >
@@ -97,7 +97,7 @@ const Functionality = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
+                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
                     dmsansfont
                   }
                 >
@@ -126,7 +126,7 @@ const Functionality = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
                     dmsansfont
                   }
                 >

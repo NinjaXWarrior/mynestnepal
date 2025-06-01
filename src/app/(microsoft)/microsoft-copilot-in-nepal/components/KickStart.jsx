@@ -8,10 +8,10 @@ const KickStart = () => {
   return (
     <div className="relative my-12">
       <div className="container">
-        <div className="flex flex-col items-center justify-center gap-5 pb-12">
+        <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pb-12">
           <h2
             className={
-              "font-[700] text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-3xl " +
+              "font-[700] text-[22px] sm:text-3xl lg:text-4xl sm:leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-3xl " +
               montserratfont
             }
           >
@@ -19,7 +19,7 @@ const KickStart = () => {
           </h2>
           <h3
             className={
-              "font-[400] text-base text-center leading-[22px] text-[#393939] " +
+              "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] " +
               poppinsfont
             }
           >
@@ -30,12 +30,16 @@ const KickStart = () => {
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-8 ">
             <div className="col-span-6 flex flex-col justify-between rounded-xl bg-white">
               <div className="p-6">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                  }
+                >
                   Seamless Integration with Developer Tools
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " +
                     dmsansfont
                   }
                 >
@@ -60,12 +64,16 @@ const KickStart = () => {
             </div>
             <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white">
               <div className="p-6">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                  }
+                >
                   Smarter Debugging and Code Optimization{" "}
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " +
                     dmsansfont
                   }
                 >
@@ -86,12 +94,16 @@ const KickStart = () => {
           <div className="grid grid-cols-1 lg:grid-cols-10 gap-6">
             <div className="col-span-4 flex flex-col justify-between rounded-xl bg-white">
               <div className="p-6">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                  }
+                >
                   Cloud-powered & Secure Development{" "}
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
                     dmsansfont
                   }
                 >
@@ -111,12 +123,16 @@ const KickStart = () => {
             </div>
             <div className="col-span-6 flex flex-col justify-between rounded-xl bg-white">
               <div className="p-6">
-                <p className={"font-[500] text-xl text-black " + poppinsfont}>
+                <p
+                  className={
+                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                  }
+                >
                   AI-Powered Code Assistance{" "}
                 </p>
                 <p
                   className={
-                    "font-[300] text-[15px] leading-[130%] text-[#393939] pt-2 pb-8 " +
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " +
                     dmsansfont
                   }
                 >

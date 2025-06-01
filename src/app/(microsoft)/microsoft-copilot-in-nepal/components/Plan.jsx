@@ -42,14 +42,17 @@ const Plan = () => {
         <div className="pt-12 pb-20">
           <h2
             className={
-              "font-semibold text-3xl sm:text-4xl lg:text-[42px] leading-[44px] md:leading-[52px] text-[#12141D] text-center pb-4 px-2 " +
+              "font-semibold text-[22px] sm:text-4xl lg:text-[42px] sm:leading-[44px] md:leading-[52px] text-[#12141D] text-center pb-4 px-2 " +
               poppinsfont
             }
           >
             Choose Your Copilot Plan
           </h2>
           <h3
-            className={"text-base sm:text-lg text-[#393939] text-center px-2 " + poppinsfont}
+            className={
+              "text-sm sm:text-base md:text-lg text-[#393939] text-center px-2 " +
+              poppinsfont
+            }
           >
             Tailored Plans to Elevate and Empower Every Aspect of Your Online
             Presence
@@ -82,7 +85,7 @@ const Plan = () => {
                 <div>
                   <h3
                     className={
-                      "font-medium text-[34px] leading-[42px] text-[#18181F] " +
+                      "font-medium text-2xl sm:text-[34px] sm:leading-[42px] text-[#18181F] " +
                       poppinsfont
                     }
                   >
@@ -95,7 +98,8 @@ const Plan = () => {
                     }
                   >
                     <div className="flex gap-2 items-center">
-                      <Tablet /> <span>Mobile</span>
+                      <Tablet />{" "}
+                      <span className="text-sm sm:text-base">Mobile</span>
                     </div>
                     <div className="flex gap-2 items-center">
                       {/* <Earth /> */}
@@ -116,7 +120,7 @@ const Plan = () => {
                         <path d="M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" />
                         <circle cx="12" cy="12" r="10" />
                       </svg>
-                      <span>Web app</span>
+                      <span className="text-sm sm:text-base">Web app</span>
                     </div>
                   </div>
                 </div>
@@ -133,7 +137,7 @@ const Plan = () => {
                 </span>
                 <div
                   className={
-                    "text-base leading-6 text-[#494949]/80 " + dmsansfont
+                    "text-sm sm:text-base leading-6 text-[#494949]/80 " + dmsansfont
                   }
                 >
                   Exclusive of taxes.
@@ -149,7 +153,7 @@ const Plan = () => {
                     </div>
                     <span
                       className={
-                        "text-base md:text-lg lg:text-xl leading-7 text-[#494949] max-w-[444px] " +
+                        "text-sm sm:text-base md:text-lg lg:text-xl sm:leading-7 text-[#494949] max-w-[444px] " +
                         dmsansfont
                       }
                     >

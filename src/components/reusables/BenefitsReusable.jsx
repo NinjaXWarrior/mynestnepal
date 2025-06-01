@@ -14,7 +14,7 @@ const BenefitsReusable = ({
       <div
         className={"flex flex-col items-center justify-center " + dmsansfont}
       >
-        <div className="text-center font-montserrat font-[700] text-4xl leading-[50.4px] text-[#242424]">
+        <div className="text-center font-montserrat font-[700] text-[22px] sm:text-4xl md:leading-[50.4px] text-[#242424]">
           <div>
             All{" "}
             <span
@@ -29,7 +29,7 @@ const BenefitsReusable = ({
         </div>
         <div
           className={
-            "font-[400] text-base leading-5 text-center pt-3 text-[#393939] " +
+            "font-[400] text-sm sm:text-base leading-5 text-center pt-3 text-[#393939] " +
             poppinsfont
           }
         >
@@ -69,7 +69,7 @@ const BenefitsReusable = ({
             </div>
             <div
               className={
-                " font-medium text-xl leading-7 text-[#000000] tracking-tighter pt-8 pb-1 capitalize " +
+                " font-medium text-lg sm:text-xl leading-7 text-[#000000] tracking-tighter pt-8 pb-1 capitalize " +
                 poppinsfont
               }
             >
@@ -77,7 +77,7 @@ const BenefitsReusable = ({
             </div>
             <div
               className={
-                "font-[400] text-[15px] leading-6 tracking-wide text-[#393939] pt-3 pb-4 max-w-[350px]  " +
+                "font-[400] text-[15px] leading-6 tracking-wide text-[#393939] pt-2 pb-4 max-w-[350px]  " +
                 dmsansfont
               }
             >
