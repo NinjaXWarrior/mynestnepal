@@ -9,14 +9,14 @@ const Functionality = () => {
     <div className="container py-12">
       <div
         className={
-          "font-[700] text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
         <h2>Why Choose Bigin with Nest Nepal?</h2>
         <h3
           className={
-            "font-[400] text-base text-center leading-[22px] text-[#393939] pt-5 " +
+            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " +
             poppinsfont
           }
         >
@@ -46,7 +46,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
                   dmsansfont
                 }
               >
@@ -76,7 +76,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
                   dmsansfont
                 }
               >
@@ -106,7 +106,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
                   dmsansfont
                 }
               >
@@ -127,7 +127,7 @@ const Functionality = () => {
           </p>
           <p
             className={
-              "font-[300] text-base text-center text-[#393939] max-w-[482px] pt-2 " +
+              "font-[300] text-sm sm:text-base text-center text-[#393939] max-w-[482px] pt-2 " +
               dmsansfont
             }
           >
@@ -149,7 +149,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 md:max-w-[245px] pt-2 " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 md:max-w-[245px] pt-2 " +
                   dmsansfont
                 }
               >
@@ -186,7 +186,7 @@ const Functionality = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 md:max-w-[204px] pt-2 " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 md:max-w-[204px] pt-2 " +
                   dmsansfont
                 }
               >

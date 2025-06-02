@@ -12,7 +12,7 @@ const WhatAreAWS = () => {
         <div className="col-span-12 lg:col-span-4">
           <div
             className={
-              "font-[700] text-3xl sm:text-4xl text-center lg:text-start leading-[44px] sm:leading-[48px] max-w-sm" +
+              "font-[700] text-[22px] sm:text-4xl text-center lg:text-start sm:leading-[44px] md:leading-[48px] max-w-sm" +
               montserratfont
             }
           >
@@ -25,7 +25,7 @@ const WhatAreAWS = () => {
         <div className="col-span-12 lg:col-span-1"></div>
         <div
           className={
-            "col-span-12 lg:col-span-7 font-[400] text-[16px] text-[#424B57] leading-[28px] text-center lg:text-start " +
+            "col-span-12 lg:col-span-7 font-[400] text-sm sm:text-[16px] text-[#424B57] leading-[28px] text-center lg:text-start " +
             dmsansfont
           }
         >
@@ -86,14 +86,16 @@ const WhatAreAWS = () => {
           </div>
           <h3
             className={
-              "text-center font-[500] text-[20px] text-[#242424] " + montserratfont
+              "text-center font-[500] text-lg sm:text-[20px] text-[#242424] " +
+              montserratfont
             }
           >
             Assessment & Planning
           </h3>
           <div
             className={
-              "text-center font-[300] text-[16px] text-[#707070] " + dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] text-[#707070] " +
+              dmsansfont
             }
           >
             Engage with teams or clients to understand their current processes
@@ -111,14 +113,16 @@ const WhatAreAWS = () => {
           </div>
           <h3
             className={
-              "text-center font-[500] text-[20px] text-[#242424] " + montserratfont
+              "text-center font-[500] text-lg sm:text-[20px] text-[#242424] " +
+              montserratfont
             }
           >
             Toolchain & Automation
           </h3>
           <div
             className={
-              "text-center font-[300] text-[16px] text-[#707070] " + dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] text-[#707070] " +
+              dmsansfont
             }
           >
             Integrate and configure tools for CI/CD, infrastructure automation,
@@ -137,14 +141,16 @@ const WhatAreAWS = () => {
           </div>
           <h3
             className={
-              "text-center font-[500] text-[20px] text-[#242424] " + montserratfont
+              "text-center font-[500] text-lg sm:text-[20px] text-[#242424] " +
+              montserratfont
             }
           >
             Security & Monitoring
           </h3>
           <div
             className={
-              "text-center font-[300] text-[16px] text-[#707070] " + dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] text-[#707070] " +
+              dmsansfont
             }
           >
             Engage with teams or clients to understand their current processes
@@ -162,14 +168,16 @@ const WhatAreAWS = () => {
           </div>
           <h3
             className={
-              "text-center font-[500] text-[20px] text-[#242424] " + montserratfont
+              "text-center font-[500] text-lg sm:text-[20px] text-[#242424] " +
+              montserratfont
             }
           >
             Training & Support
           </h3>
           <div
             className={
-              "text-center font-[300] text-[16px] text-[#707070] " + dmsansfont
+              "text-center font-[300] text-sm sm:text-[16px] text-[#707070] " +
+              dmsansfont
             }
           >
             Integrate a variety of resources ranging from documentation and

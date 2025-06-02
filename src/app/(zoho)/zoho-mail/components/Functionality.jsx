@@ -19,14 +19,15 @@ const page = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-xl leading-8 text-[#0E0E0E] " + poppinsfont
+                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    poppinsfont
                   }
                 >
                   Team Collaboration Tools
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] " +
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] " +
                     dmsansfont
                   }
                 >
@@ -46,14 +47,15 @@ const page = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-xl leading-8 text-[#0E0E0E] " + poppinsfont
+                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    poppinsfont
                   }
                 >
                   Advanced Spam Protection{" "}
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] " +
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] " +
                     dmsansfont
                   }
                 >
@@ -74,7 +76,7 @@ const page = () => {
             <div className="flex flex-col justify-center">
               <p
                 className={
-                  "font-[600] text-xl leading-8 text-[#0E0E0E] text-left  sm:text-center pt-1 " +
+                  "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left  sm:text-center pt-1 " +
                   poppinsfont
                 }
               >
@@ -82,7 +84,7 @@ const page = () => {
               </p>
               <p
                 className={
-                  "font-[300] text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] " +
+                  "font-[300] text-sm sm:text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] " +
                   dmsansfont
                 }
               >
@@ -105,7 +107,7 @@ const page = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-xl leading-8 text-[#0E0E0E] text-left sm:text-center pt-1 " +
+                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left sm:text-center pt-1 " +
                     poppinsfont
                   }
                 >
@@ -113,7 +115,7 @@ const page = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] " +
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] " +
                     dmsansfont
                   }
                 >
@@ -137,14 +139,15 @@ const page = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-xl leading-8 text-[#0E0E0E] " + poppinsfont
+                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    poppinsfont
                   }
                 >
                   Calendar, Tasks & Notes
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] " +
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] " +
                     dmsansfont
                   }
                 >
@@ -164,14 +167,15 @@ const page = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-xl leading-8 text-[#0E0E0E] " + poppinsfont
+                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    poppinsfont
                   }
                 >
                   Ad-Free & Secure Email 
                 </p>
                 <p
                   className={
-                    "font-[300] text-base leading-6 text-[#393939] " +
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] " +
                     dmsansfont
                   }
                 >

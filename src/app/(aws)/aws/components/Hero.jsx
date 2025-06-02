@@ -32,7 +32,7 @@ function Hero() {
               </p>
               <h1
                 className={
-                  "font-[700] sm:font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-xl " +
+                  "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-xl " +
                   montserratfont
                 }
               >
@@ -42,7 +42,7 @@ function Hero() {
 
               <p
                 className={
-                  "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
+                  "text-[#242424] sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
                   dmsansfont
                 }
               >
@@ -51,11 +51,11 @@ function Hero() {
               </p>
               <ul
                 className={
-                  "flex flex-col md:flex-row gap-x-8 gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
+                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
                   dmsansfont
                 }
               >
-                <div className="flex flex-col gap-6">
+                <div className="flex flex-col gap-4 sm:gap-6">
                   <li className="flex gap-x-1.5 items-center">
                     <Image
                       width={24}
@@ -75,7 +75,7 @@ function Hero() {
                     Blazing Fast Content Delivery
                   </li>
                 </div>
-                <div className="flex flex-col gap-6">
+                <div className="flex flex-col gap-4 sm:gap-6">
                   <li className="flex gap-x-1.5 items-center">
                     <Image
                       width={24}
@@ -140,18 +140,18 @@ function Hero() {
                   alt=""
                 />
               </div>
-              <div className="flex flex-col">
-                <h2 className="font-dmsans font-[700] text-sm leading-4 text-[#393939]">
+              <div className={"flex flex-col "+ dmsansfont}>
+                <h2 className="font-[700] text-sm leading-4 text-[#393939]">
                   Book Appointment
                 </h2>
-                <p className="font-dmsans font-[500] text-xs leading-5 text-[#6D6969] py-1 mt-1 max-w-[200px]">
+                <p className="font-[500] text-xs leading-5 text-[#6D6969] py-1 mt-1 max-w-[200px]">
                   Speak with our experts about your goals.
                 </p>
                 <div className="mt-1.5">
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={cn(
-                      "bg-[#FA8432] font-[500] text-[13px] leading-3 text-[#FFFFFF] px-4 py-2.5 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300",
+                      "bg-[#FA8432] font-[500] text-[14.5px] leading-3 text-[#FFFFFF] px-4 py-3 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300",
                       dmsansfont
                     )}
                   >

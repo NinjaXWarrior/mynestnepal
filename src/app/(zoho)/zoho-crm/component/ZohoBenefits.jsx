@@ -20,14 +20,15 @@ const ZohoBenefits = () => {
             <div className="p-6 flex flex-col justify-center gap-2">
               <p
                 className={
-                  "font-[600] text-xl text-[#0E0E0E] leading-6 " + poppinsfont
+                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
+                  poppinsfont
                 }
               >
                 AI & Analytics
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-[345px] " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] " +
                   dmsansfont
                 }
               >
@@ -49,14 +50,15 @@ const ZohoBenefits = () => {
             <div className="p-6 flex flex-col justify-center gap-2">
               <p
                 className={
-                  "font-[600] text-xl text-[#0E0E0E] leading-6 " + poppinsfont
+                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
+                  poppinsfont
                 }
               >
                 Sales Force Management
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-[345px] " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] " +
                   dmsansfont
                 }
               >
@@ -78,14 +80,15 @@ const ZohoBenefits = () => {
             <div className="p-6 flex flex-col justify-center gap-2">
               <p
                 className={
-                  "font-[600] text-xl text-[#0E0E0E] leading-6 " + poppinsfont
+                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
+                  poppinsfont
                 }
               >
                 Performance Evaluation
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-[345px] " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] " +
                   dmsansfont
                 }
               >
@@ -109,14 +112,15 @@ const ZohoBenefits = () => {
             <div className="p-6 flex flex-col justify-center gap-2">
               <p
                 className={
-                  "font-[600] text-xl text-[#0E0E0E] leading-6 " + poppinsfont
+                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
+                  poppinsfont
                 }
               >
                 Easy Customization
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-[345px] " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] " +
                   dmsansfont
                 }
               >
@@ -138,14 +142,15 @@ const ZohoBenefits = () => {
             <div className="p-6 flex flex-col justify-center gap-2">
               <p
                 className={
-                  "font-[600] text-xl text-[#0E0E0E] leading-6 " + poppinsfont
+                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
+                  poppinsfont
                 }
               >
                 3rd Party Integrations
               </p>
               <p
                 className={
-                  "font-[300] text-base text-[#393939] leading-6 max-w-[345px] " +
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] " +
                   dmsansfont
                 }
               >

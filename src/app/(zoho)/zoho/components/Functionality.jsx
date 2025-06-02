@@ -11,7 +11,7 @@ const Functionality = () => {
           <div className="flex justify-center items-center pt-6">
             <span
               className={
-                "text-center px-4 py-1 bg-[#F35D50] rounded-full font-[700] text-base leading-8 text-white " +
+                "text-center px-4 py-1 bg-[#F35D50] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
                 poppinsfont
               }
             >
@@ -28,7 +28,7 @@ const Functionality = () => {
           </div>
           <p
             className={
-              "font-[300] text-base text-[#393939] text-center py-6 px-4 " +
+              "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 " +
               dmsansfont
             }
           >
@@ -40,7 +40,7 @@ const Functionality = () => {
             <div className="flex justify-center items-center pt-6">
               <span
                 className={
-                  "text-center px-4 py-1 bg-[#41A536] rounded-full font-[700] text-base leading-8 text-white " +
+                  "text-center px-4 py-1 bg-[#41A536] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
                   poppinsfont
                 }
               >
@@ -57,7 +57,7 @@ const Functionality = () => {
             </div>
             <p
               className={
-                "font-[300] text-base text-[#393939] text-center py-6 px-4 " +
+                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 " +
                 dmsansfont
               }
             >
@@ -68,7 +68,7 @@ const Functionality = () => {
             <div className="flex justify-center items-center pt-6">
               <span
                 className={
-                  "text-center px-4 py-1 bg-[#4799EC] rounded-full font-[700] text-base leading-8 text-white " +
+                  "text-center px-4 py-1 bg-[#4799EC] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
                   poppinsfont
                 }
               >
@@ -85,7 +85,7 @@ const Functionality = () => {
             </div>
             <p
               className={
-                "font-[300] text-base text-[#393939] text-center py-6 px-4 " +
+                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 " +
                 dmsansfont
               }
             >
@@ -98,7 +98,7 @@ const Functionality = () => {
             <div className="flex justify-center items-center pt-6">
               <span
                 className={
-                  "text-center px-4 py-1 bg-[#E8B66C] rounded-full font-[700] text-base leading-8 text-white " +
+                  "text-center px-4 py-1 bg-[#E8B66C] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
                   poppinsfont
                 }
               >
@@ -115,7 +115,7 @@ const Functionality = () => {
             </div>
             <p
               className={
-                "font-[300] text-base text-[#393939] text-center py-6 px-4 " +
+                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 " +
                 dmsansfont
               }
             >
@@ -126,7 +126,7 @@ const Functionality = () => {
             <div className="flex justify-center items-center pt-6">
               <span
                 className={
-                  "text-center px-4 py-1 bg-[#4799EC] rounded-full font-[700] text-base leading-8 text-white " +
+                  "text-center px-4 py-1 bg-[#4799EC] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
                   poppinsfont
                 }
               >
@@ -143,7 +143,7 @@ const Functionality = () => {
             </div>
             <p
               className={
-                "font-[300] text-base text-[#393939] text-center py-6 px-4 " +
+                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 " +
                 dmsansfont
               }
             >
@@ -155,7 +155,7 @@ const Functionality = () => {
           <div className="flex justify-center items-center pt-6">
             <span
               className={
-                "text-center px-4 py-1 bg-[#41A536] rounded-full font-[700] text-base leading-8 text-white " +
+                "text-center px-4 py-1 bg-[#41A536] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
                 poppinsfont
               }
             >
@@ -172,7 +172,7 @@ const Functionality = () => {
           </div>
           <p
             className={
-              "font-[300] text-base text-[#393939] text-center py-6 px-4 max-w-[560px] mx-auto " +
+              "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 max-w-[560px] mx-auto " +
               dmsansfont
             }
           >

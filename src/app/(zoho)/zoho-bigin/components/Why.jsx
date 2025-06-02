@@ -30,7 +30,7 @@ const Why = () => {
           />
           <h2
             className={
-              "font-[700] sm:font-bold text-3xl sm:text-4xl lg:text-5xl leading-[48px] lg:leading-[60px] pt-6 md:pt-10 pb-4 text-white lg:max-w-[500px] " +
+              "font-[700] sm:font-bold text-[22px] sm:text-4xl lg:text-5xl sm:leading-[48px] lg:leading-[60px] pt-6 md:pt-10 pb-2 sm:pb-4 text-white lg:max-w-[500px] " +
               poppinsfont
             }
           >
@@ -38,7 +38,7 @@ const Why = () => {
           </h2>
           <p
             className={
-              "text-[14.5px] leading-7 pb-5 w-full lg:max-w-lg text-white " +
+              "text-[14px] leading-7 pb-5 w-full lg:max-w-lg text-white " +
               poppinsfont
             }
           >

@@ -21,7 +21,7 @@ function TheNestStandard() {
 
             <h2
               className={
-                "text-5xl md:text-[64px] font-bold leading-[54px] md:leading-[64px] tracking-wider max-w-[500px] pb-4 " +
+                "text-3xl sm:text-5xl md:text-[64px] font-bold sm:leading-[54px] md:leading-[64px] tracking-wider max-w-[500px] pb-4 " +
                 montserratfont
               }
             >
@@ -40,7 +40,7 @@ function TheNestStandard() {
             <Link
               href={"tel:+977-9815-1111-99"}
               className={
-                "bg-black text-white px-6 py-3 text-sm font-medium leading-5 tracking-wider rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out w-fit mt-6 " +
+                "bg-black text-[14.5px] text-white px-6 py-3 text-sm font-medium leading-5 tracking-wider rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out w-fit mt-6 " +
                 poppinsfont
               }
             >
@@ -74,7 +74,7 @@ function TheNestStandard() {
               <div
                 key={index}
                 className={
-                  "py-6 flex items-center justify-start gap-2 space-x-2 text-[14.5px] leading-5 text-[#393939] w-full " +
+                  "py-6 flex items-center text-sm sm:text-base justify-start gap-2 space-x-2 text-[14.5px] leading-5 text-[#393939] w-full " +
                   dmsansfont
                 }
               >
