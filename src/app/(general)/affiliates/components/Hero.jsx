@@ -27,7 +27,7 @@ const Hero = () => {
             <div className="flex flex-col justify-center">
               <div>
                 <p
-                  className={"pb-5 font-[600] leading-4 text-sm " + poppinsfont}
+                  className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}
                 >
                   <span className="bg-gradient-to-r from-[#D3E1FF] to-[#EEEFFFE5] backdrop-[40px] px-3 py-2 leading-4 rounded-md">
                     <span className="text-[#577DC5]">Affiliate Program</span>
@@ -36,7 +36,7 @@ const Hero = () => {
               </div>
               <h1
                 className={
-                  "font-bold text-4xl lg:text-[45px] md:leading-[50px] max-w-[590px] " +
+                  "font-bold text-[22px] sm:text-4xl lg:text-[45px] md:leading-[50px] max-w-[590px] " +
                   montserratfont
                 }
               >
@@ -45,7 +45,7 @@ const Hero = () => {
               <div className="">
                 <p
                   className={
-                    "leading-7 text-[#393939] text-base pt-[18px] lg:max-w-xl py-3 " +
+                    "leading-7 text-[#393939] text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl py-2 sm:py-3 " +
                     dmsansfont
                   }
                 >
@@ -81,14 +81,14 @@ const Hero = () => {
               </div>
               <div className={"mt-6 " + dmsansfont}>
                 <div className="flex-wrap md:flex gap-16 text-[#0166FF]">
-                  <div className=" flex">
+                  <div className=" flex gap-2">
                     <p className="text-[35px] font-[600] tracking-wide">10k+</p>
                     <p className="text-sm font-[500] flex items-center justify-center">
                       Websites Hosted
                       <br />
                     </p>
                   </div>
-                  <div className="flex">
+                  <div className="flex gap-2">
                     <p className="text-[35px] font-[600] tracking-wide">15k+</p>
                     <p className="text-sm font-[500] flex items-center justify-center">
                       Customer satisfied

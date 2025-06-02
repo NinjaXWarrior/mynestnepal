@@ -9,7 +9,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { Check } from "lucide-react";
-import "./NewHero.css";
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -37,11 +36,11 @@ function NewHero() {
             <div>
               <p
                 className={
-                  "mb-5 font-[600] leading-4 text-xs cloud-hosting-text-gradient " +
+                  "mb-5 font-[600] leading-4 text-xs text-[#2267ee] " +
                   poppinsfont
                 }
               >
-                <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 leading-4 rounded-md ">
+                <span className="bg-[#E5EEFF] px-3 py-2 leading-4 rounded-md ">
                   Hosting in Nepal
                 </span>
               </p>

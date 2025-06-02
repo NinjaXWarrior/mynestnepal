@@ -9,7 +9,7 @@ const TrustedBy = () => {
       <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50 mt-12"></div>
 
       <div>
-        <div className="container pt-6 pb-6 xl:py-6">
+        <div className="pt-6 pb-6 xl:py-6">
           <div className="flex flex-col gap-8 md:gap-0 md:flex-row flex-nowrap items-center justify-center md:divide-x-4 md:divide-gray-700">
             <div className={`w-auto pe-8 ${poppinsfont} text-[18px]`}>
               Trusted by the Best Clientele List
