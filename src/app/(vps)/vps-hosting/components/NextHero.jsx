@@ -45,7 +45,7 @@ function NextHero() {
 
               <p
                 className={
-                  "text-[#393939] sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
+                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
                   dmsansfont
                 }
               >

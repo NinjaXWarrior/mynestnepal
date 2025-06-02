@@ -9,7 +9,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { Check } from "lucide-react";
-
+import "./NewHero.css";
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -23,8 +23,8 @@ function NewHero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="bg-[#4465FE] py-3 relative">
-        <div className="hidden xl:block absolute bottom-[260px]">
+      <div className="bg-white py-3 relative">
+        <div className="hidden xl:block absolute bottom-[140px] invert">
           <Image
             width={88}
             height={35}
@@ -35,14 +35,19 @@ function NewHero() {
         <div className="container grid xl:grid-cols-10">
           <div className="xl:col-span-4 flex flex-col justify-center">
             <div>
-              <p className={"mb-5 font-[600] leading-4 text-xs " + poppinsfont}>
-                <span className="bg-[#6A85FF] text-white px-3 py-2 leading-4 rounded-md ">
+              <p
+                className={
+                  "mb-5 font-[600] leading-4 text-xs cloud-hosting-text-gradient " +
+                  poppinsfont
+                }
+              >
+                <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 leading-4 rounded-md ">
                   Hosting in Nepal
                 </span>
               </p>
               <h1
                 className={
-                  "font-[700] text-white text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] md:leading-[120%] lg:max-w-[530px] " +
+                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] md:leading-[120%] lg:max-w-[530px] " +
                   montserratfont
                 }
               >
@@ -50,12 +55,12 @@ function NewHero() {
               </h1>
               <ul
                 className={
-                  "text-[#FEFEFE] leading-6 sm:leading-7 text-sm sm:text-base py-2 lg:max-w-xl space-y-2 " +
+                  "text-black leading-6 sm:leading-7 text-sm sm:text-base py-2 lg:max-w-xl space-y-2 " +
                   dmsansfont
                 }
               >
                 <li className="flex items-center  gap-2">
-                  <span className="text-white">
+                  <span className="">
                     <Check size={16} />
                   </span>
                   <div>
@@ -68,7 +73,7 @@ function NewHero() {
                   </div>
                 </li>
                 <li className="flex items-center gap-2">
-                  <span className="text-white">
+                  <span className="">
                     <Check size={16} />
                   </span>
                   <div>
@@ -81,7 +86,7 @@ function NewHero() {
                   </div>
                 </li>
                 <li className="flex items-center gap-2">
-                  <span className="text-white">
+                  <span className="">
                     <Check size={16} />
                   </span>
                   <div>
@@ -97,12 +102,17 @@ function NewHero() {
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
                   <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4">
                     <div className="relative flex flex-col items-start sm:items-center justify-center">
-                      <p className={"text-sm sm:text-base lg:text-lg text-white leading-5 sm:leading-6 tracking-wide font-[500] "+ dmsansfont}>
+                      <p
+                        className={
+                          "text-sm sm:text-base lg:text-lg leading-5 sm:leading-6 tracking-wide font-[500] " +
+                          dmsansfont
+                        }
+                      >
                         Starting At
                       </p>
                       <p
                         className={
-                          "text-xs sm:text-sm line-through text-white/70 leading-5 sm:leading-6 tracking-wide font-[500] " +
+                          "text-xs sm:text-sm line-through leading-5 sm:leading-6 tracking-wide font-[500] " +
                           dmsansfont
                         }
                       >
@@ -113,18 +123,18 @@ function NewHero() {
                     <div className="relative flex items-baseline gap-1 sm:gap-2">
                       <div
                         className={
-                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 bg-[#FF3C3C] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 sm:py-1 text-white rounded-full animate-pulse shadow-lg border border-white/20 sm:border-2 z-[1] " +
+                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 text-white bg-[#6A85FF] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full animate-pulse shadow-lg z-[1] " +
                           montserratfont
                         }
                       >
                         70% OFF
                       </div>
 
-                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold ">
                         Rs 150
                       </p>
                       <div className={"flex items-end " + dmsansfont}>
-                        <span className="text-sm sm:text-lg text-white/90">
+                        <span className="text-sm sm:text-lg">
                           /mo{" "}
                           <span className="text-[10px] sm:text-xs">
                             {" "}
@@ -144,13 +154,13 @@ function NewHero() {
               >
                 <Link
                   href="#plans"
-                  className="px-6 py-3 font-[600] text-[14.5px] bg-white text-[#2C4FF2] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                  className="px-6 py-3 font-[600] text-[14.5px] bg-[#6A85FF] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
                 >
                   Check Plans
                 </Link>
                 <button
                   onClick={() => setIsModalOpen(true)}
-                  className=" flex items-center gap-4 px-6 py-3 font-[500] text-[14.5px] justify-center text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out border"
+                  className=" flex items-center gap-4 px-6 py-3 font-[500] text-[14.5px] justify-center rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out border"
                 >
                   Get a quotation
                   <span className="">
@@ -186,7 +196,7 @@ function NewHero() {
               </div> */}
               <div
                 className={
-                  "flex items-center text-white mt-6 md:mt-12 divide-x-2 divide-white pt-4 md:pt-8 rounded-md" +
+                  "flex items-center mt-6 md:mt-12 divide-x-2 divide-black pt-4 md:pt-8 rounded-md" +
                   dmsansfont
                 }
               >
@@ -214,125 +224,6 @@ function NewHero() {
                 alt="hero girl"
                 className="object-cover"
               />
-            </div>
-          </div>
-        </div>
-        <div className="my-4">
-          <div>
-            <div className="container pb-6 ">
-              <div className="flex flex-col gap-8 lg:gap-0 lg:flex-row flex-nowrap items-center justify-center md:divide-x-4 md:divide-white lg:px-4">
-                <div
-                  className={`w-auto sm:pe-8 text-white ${poppinsfont} text-[18px]`}
-                >
-                  Trusted by the Best Clientele List
-                </div>
-                <div className="md:ps-8 md:max-w-[85%] w-full">
-                  {/* <div className="flex overflow-hidden w-full group">
-                  <Link href={"/about/?side=clients"}>
-                    <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll">
-                      {trustedLogos.map((logo) => (
-                        <div
-                          className={`max-h-[${logo.height}px}] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max`}
-                          key={logo.title}
-                        >
-                          <Image
-                            src={logo.src}
-                            alt={logo.alt}
-                            height={logo.height}
-                            width={logo.height}
-                            title={logo.title}
-                          />
-                        </div>
-                      ))}
-                    </div>
-                  </Link>
-                  <Link href={"/about/?side=clients"}>
-                    <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll">
-                      {trustedLogos.map((logo) => (
-                        <div
-                          className={`max-h-[${logo.height}px}] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max`}
-                          key={logo.title}
-                        >
-                          <Image
-                            src={logo.src}
-                            alt={logo.alt}
-                            height={logo.height}
-                            width={logo.height}
-                            title={logo.title}
-                          />
-                        </div>
-                      ))}
-                    </div>
-                  </Link>
-                </div> */}
-                  <div className="flex items-center justify-around gap-8 w-full flex-shrink-[2] content-stretch flex-wrap xl:flex-nowrap">
-                    <div className="">
-                      <Image
-                        src="/images/trusted/whitetl1.png"
-                        alt="Code Himalaya logo"
-                        height={175}
-                        width={175}
-                      />
-                    </div>
-                    <div className="">
-                      <Image
-                        src="/images/trusted/whitetl16.png"
-                        alt="Code Himalaya logo"
-                        height={100}
-                        width={100}
-                      />
-                    </div>
-                    <div className="">
-                      <Image
-                        src="/images/trusted/whitetl33.png"
-                        alt="Code Himalaya logo"
-                        height={70}
-                        width={70}
-                      />
-                    </div>
-                    <div className="">
-                      <Image
-                        src="/images/trusted/newwhitel34.png"
-                        alt="Code Himalaya logo"
-                        height={130}
-                        width={130}
-                      />
-                    </div>
-                    <div className="">
-                      <Image
-                        src="/images/trusted/whitetl4.png"
-                        alt="Code Himalaya logo"
-                        height={130}
-                        width={130}
-                      />
-                    </div>
-                    <div className="">
-                      <Image
-                        src="/images/trusted/whitetl12.png"
-                        alt="Code Himalaya logo"
-                        height={130}
-                        width={130}
-                      />
-                    </div>
-                    <div className="">
-                      <Image
-                        src="/images/trusted/whitetl35.png"
-                        alt="Code Himalaya logo"
-                        height={130}
-                        width={130}
-                      />
-                    </div>
-                    <div className="">
-                      <Image
-                        src="/images/trusted/whitetl2.png"
-                        alt="Code Himalaya logo"
-                        height={130}
-                        width={130}
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
             </div>
           </div>
         </div>

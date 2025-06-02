@@ -80,7 +80,7 @@ const TrustedBy = () => {
                 </div>
                 <div className="hidden md:block">
                   <Image
-                    src="/images/trusted/tl34.png"
+                    src="/images/trusted/newtl34.png"
                     alt="Code Himalaya logo"
                     height={130}
                     width={130}

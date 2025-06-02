@@ -49,7 +49,7 @@ function Hero() {
               </h1>
               <p
                 className={
-                  "text-[#242424] leading-7 text-base pt-[10px] sm:pt-[18px] lg:max-w-2xl " +
+                  "text-[#242424] leading-6 sm:leading-7 text-base pt-[10px] sm:pt-[18px] lg:max-w-2xl " +
                   dmsansfont
                 }
               >

@@ -15,7 +15,7 @@ function FAQ({ menuItem, primaryColor = "#2246EE" }) {
       <div class="container mx-auto md:4/4">
         <h2
           class={
-            "text-3xl md:text-4xl font-bold capitalize pb-12 border-b border-grey-300 text-center " +
+            "text-[22px] sm:text-3xl md:text-4xl font-bold capitalize pb-12 border-b border-grey-300 text-center " +
             poppinsfont
           }
           id="faqs"
@@ -38,14 +38,14 @@ function FAQ({ menuItem, primaryColor = "#2246EE" }) {
             >
               <AccordionTrigger
                 className={cn(
-                  "text-start font-medium text-[#111111] text-[20px]",
+                  "text-start font-medium text-[#111111] text-lg sm:text-[20px]",
                   poppinsfont
                 )}
               >
                 {item.question}
               </AccordionTrigger>
               <AccordionContent
-                className={cn("text-[16px] leading-8", poppinsfont)}
+                className={cn("text-sm sm:text-[16px] leading-6 sm:leading-8", poppinsfont)}
               >
                 <div dangerouslySetInnerHTML={{ __html: item.answer }}></div>
               </AccordionContent>

@@ -42,7 +42,7 @@ function Hero() {
 
               <p
                 className={
-                  "text-[#242424] sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
+                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
                   dmsansfont
                 }
               >
@@ -140,7 +140,7 @@ function Hero() {
                   alt=""
                 />
               </div>
-              <div className={"flex flex-col "+ dmsansfont}>
+              <div className={"flex flex-col " + dmsansfont}>
                 <h2 className="font-[700] text-sm leading-4 text-[#393939]">
                   Book Appointment
                 </h2>

@@ -9,6 +9,8 @@ import RecentBlogs from "@/components/home/RecentBlogs";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
 import Testimonials from "@/components/home/Testimonials";
+import TrustedBy from "@/components/home/TrustedBy";
+import Header from "@/components/layout/header/Header";
 import WhyWork from "@/components/home/WhyWork";
 import HeaderReverse from "@/components/layout/headerReverse/HeaderReverse";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
@@ -61,12 +63,13 @@ export const metadata = {
 export default function Home() {
   return (
     <Suspense>
-      <HeaderReverse />
+      {/* <HeaderReverse /> */}
+    <Header />
       <SEOScript />
       <SEOSchema />
       {/* <Hero /> */}
       <NewHero />
-      {/* <TrustedBy /> */}
+      <TrustedBy />
       <Plans />
       <Testimonials />
       <CustomizedSolution />

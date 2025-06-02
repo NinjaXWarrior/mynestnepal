@@ -46,7 +46,7 @@ function NewHero() {
             </h1>
             <p
               className={
-                "leading-7 text-[#242424] text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
+                "leading-6 sm:leading-7 text-[#242424] text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
                 dmsansfont
               }
             >
