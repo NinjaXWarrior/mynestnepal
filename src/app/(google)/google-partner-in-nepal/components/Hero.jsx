@@ -127,7 +127,7 @@ const Hero = () => {
             <div>
               <h1
                 className={
-                  "font-[800] text-4xl lg:text-[50px] lg:leading-[52px] text-[#0B0D0F] pb-6 " +
+                  "font-[800] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] lg:leading-[52px] text-[#0B0D0F] pb-3 sm:pb-6 " +
                   montserratfont
                 }
               >
@@ -135,7 +135,7 @@ const Hero = () => {
               </h1>
               <p
                 className={
-                  "font-[400] text-lg leading-7 text-[#404040] max-w-2xl pb-6 " +
+                  "font-[400] text-sm sm:text-lg leading-6 sm:leading-7 text-[#404040] max-w-2xl pb-6 " +
                   dmsansfont
                 }
               >

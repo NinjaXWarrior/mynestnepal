@@ -27,14 +27,14 @@ const Hero = () => {
               <div className="flex flex-col gap-6 max-w-2xl py-12 xl:pt-0 ">
                 <h1
                   className={
-                    "font-[700] lg:text-[45px] md:text-[50px] sm:text-[45px] text-[32px] lg:leading-[48px] text-[#0B0D0F] " +
+                    "font-[700] lg:text-[45px] md:text-[50px] sm:text-[45px] text-[22px] lg:leading-[48px] text-[#0B0D0F] " +
                     montserratfont
                   }
                 >
                   CRM In Nepal - Automate Your Business Operations Easily
                 </h1>
                 <p
-                  className={"text-lg  text-[#404040] font-[400] " + dmsansfont}
+                  className={"text-sm leading-6 sm:text-lg text-[#404040] font-[400] " + dmsansfont}
                 >
                   Transform the way your business operates with Nest Nepal.
                   Convert more leads, build lasting customer relationships, and
@@ -71,7 +71,7 @@ const Hero = () => {
                 <div className="  lg:p-4 bg-white rounded-lg">
                   <h2
                     className={
-                      "text-2xl text-[#242424] font-[500] mb-4  " + dmsansfont
+                      "text-xl md:text-2xl text-[#242424] font-[500] mb-4  " + dmsansfont
                     }
                   >
                     Featured Apps

@@ -150,7 +150,7 @@ const UltimateSolution = () => {
           <div className="container mx-auto max-w-[900px]">
             <h2
               className={
-                " font-[700] text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#12141D] text-center flex items-center justify-center pb-4 " +
+                " font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#12141D] text-center flex items-center justify-center pb-4 " +
                 poppinsfont
               }
             >
@@ -158,7 +158,7 @@ const UltimateSolution = () => {
             </h2>
             <p
               className={
-                "font-[400] text-base leading-7 text-[#12141D] text-center max-w-[910px] py-6  " +
+                "font-[400] text-sm sm:text-base leading-7 text-[#12141D] text-center max-w-[910px] sm:py-6  " +
                 dmsansfont
               }
             >
@@ -230,7 +230,7 @@ const UltimateSolution = () => {
             <div className="container mx-auto max-w-[900px]">
               <h2
                 className={
-                  " font-[700] text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#FFF] text-center flex items-center justify-center pb-4 " +
+                  " font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#FFF] text-center flex items-center justify-center pb-4 " +
                   poppinsfont
                 }
               >
@@ -238,7 +238,7 @@ const UltimateSolution = () => {
               </h2>
               <p
                 className={
-                  "font-[400] text-base leading-7 text-white text-center max-w-[910px] py-6 " +
+                  "font-[400] text-sm sm:text-base leading-7 text-white text-center max-w-[910px] sm:py-6 " +
                   dmsansfont
                 }
               >

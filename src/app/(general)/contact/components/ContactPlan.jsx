@@ -22,7 +22,7 @@ const ContactPlan = () => {
               />
               <p
                 className={
-                  "font-[600] text-xl sm:text-2xl leading-9 pt-6  " +
+                  "font-[600] text-lg sm:text-2xl leading-9 pt-6  " +
                   poppinsfont
                 }
               >
@@ -30,7 +30,7 @@ const ContactPlan = () => {
               </p>
               <p
                 className={
-                  "font-[400] text-base leading-6 text-[#393939] py-2 max-w-[280px] " +
+                  "font-[400] text-sm sm:text-base leading-6 text-[#393939] sm:py-2 max-w-[280px] " +
                   dmsansfont
                 }
               >
@@ -63,7 +63,7 @@ const ContactPlan = () => {
         <div className="bg-[url('/images/contact/feedback.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
           <p
             className={
-              "font-[600] text-2xl leading-9 tracking-wide text-center text-[#2F4F2F] pt-10 " +
+              "font-[600] text-lg sm:text-xl md:text-2xl leading-9 tracking-wide text-center text-[#2F4F2F] pt-10 " +
               poppinsfont
             }
           >
@@ -73,7 +73,7 @@ const ContactPlan = () => {
         <div className="bg-[url('/images/contact/emailus.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
           <p
             className={
-              "font-[600] text-2xl leading-6 tracking-wide text-center text-[#5A4B00] pt-10 " +
+              "font-[600] text-lg sm:text-xl md:text-2xl leading-6 tracking-wide text-center text-[#5A4B00] pt-10 " +
               poppinsfont
             }
           >
@@ -86,7 +86,7 @@ const ContactPlan = () => {
             <div>
               <p
                 className={
-                  "font-[600] text-xl sm:text-2xl leading-9 text-black " +
+                  "font-[600] text-lg sm:text-2xl leading-9 text-black " +
                   poppinsfont
                 }
               >
@@ -94,7 +94,7 @@ const ContactPlan = () => {
               </p>
               <p
                 className={
-                  "font-[400] text-base leading-6 text-[#393939] py-2 max-w-[261px] " +
+                  "font-[400] text-sm sm:text-base leading-6 text-[#393939] py-2 max-w-[261px] " +
                   dmsansfont
                 }
               >

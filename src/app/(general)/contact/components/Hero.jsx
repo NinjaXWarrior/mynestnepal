@@ -15,21 +15,21 @@ function Hero() {
       <div className="h-full flex flex-col items-start justify-center container">
         <h1
           className={cn(
-            "text-[#123455] font-[700] sm:font-bold text-3xl sm:text-4xl md:text-5xl leading-[44px] sm:leading-[50px] md:leading-[56px] max-w-2xl",
+            "text-[#123455] font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] md:leading-[50px] lg:leading-[56px] max-w-2xl",
             montserratfont
           )}
         >
           Round-the-Clock Assistance, Just For You!
         </h1>
         <div
-          className={cn("text-[#183B56] text-lg max-w-2xl mt-6", dmsansfont)}
+          className={cn("text-[#183B56] text-sm sm:text-lg max-w-2xl mt-3 sm:mt-6", dmsansfont)}
         >
           Empower your business with cutting-edge web hosting and cloud services
           designed to scale with your needs.
         </div>
         <div
           className={cn(
-            "mt-8 grid md:grid-cols-2 gap-8 md:gap-x-10 md:gap-y-8"
+            "mt-8 grid md:grid-cols-2 gap-4 sm:gap-8 md:gap-x-10 md:gap-y-8"
           )}
         >
           <div className="flex items-center justify-start gap-3">

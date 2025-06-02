@@ -12,7 +12,7 @@ const Core = () => {
           <div className="lg:row-span-2">
             <h2
               className={
-                "font-[700] text-3xl md:text-4xl lg:text-5xl leading-[44px] text-[#2F2F2F] " +
+                "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-5xl leading-[44px] text-[#2F2F2F] " +
                 montserratfont
               }
             >
@@ -20,7 +20,7 @@ const Core = () => {
             </h2>
             <h3
               className={
-                "font-[400] sm:font-[500] text-base leading-6 text-[#282828] md:pt-4 max-w-[610px] " +
+                "font-[400] sm:font-[500] text-sm sm:text-base leading-6 text-[#282828] md:pt-4 max-w-[610px] " +
                 dmsansfont
               }
             >
@@ -34,14 +34,16 @@ const Core = () => {
             <div className="p-6 flex flex-col gap-2">
               <p
                 className={
-                  "font-[700] text-2xl lg:text-3xl leading-8 text-[#BA8736] " +
+                  "font-[700] text-lg sm:text-xl md:text-2xl lg:text-3xl leading-8 text-[#BA8736] " +
                   poppinsfont
                 }
               >
                 A Better Place For All
               </p>
               <p
-                className={"font-[400] text-base text-[#BA8736] " + dmsansfont}
+                className={
+                  "font-[400] text-sm sm:text-base text-[#BA8736] " + dmsansfont
+                }
               >
                 We’re committed to building a digital ecosystem that’s
                 inclusive, empowering, and accessible to everyone.
@@ -76,14 +78,16 @@ const Core = () => {
             <div className="flex flex-col items-start justify-end h-full gap-2 p-6">
               <p
                 className={
-                  "font-[700] text-2xl lg:text-[30px] text-[#28741D] " +
+                  "font-[700] text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] text-[#28741D] " +
                   poppinsfont
                 }
               >
                 Reliability and Security
               </p>
               <p
-                className={"font-[400] text-base text-[#28741D] " + dmsansfont}
+                className={
+                  "font-[400] text-sm sm:text-base text-[#28741D] " + dmsansfont
+                }
               >
                 We provide rock-solid digital secure infrastructure you can
                 count on—day in, day out.
@@ -106,7 +110,7 @@ const Core = () => {
               <div className="flex flex-col justify-end p-6">
                 <p
                   className={
-                    "font-[700] text-2xl lg:text-[30px] text-[#23497F] " +
+                    "font-[700] text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] text-[#23497F] " +
                     poppinsfont
                   }
                 >
@@ -114,7 +118,8 @@ const Core = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-base text-[#23497F] pt-2 " + dmsansfont
+                    "font-[400] text-sm sm:text-base text-[#23497F] pt-2 " +
+                    dmsansfont
                   }
                 >
                   We simplify technology with easy to understand, use, and trust
@@ -135,7 +140,7 @@ const Core = () => {
               <div className="flex flex-col justify-center lg:items-end p-6 w-full lg:text-right">
                 <p
                   className={
-                    "font-[700] text-2xl lg:text-[30px] text-[#A22C1C] " +
+                    "font-[700] text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] text-[#A22C1C] " +
                     poppinsfont
                   }
                 >
@@ -143,7 +148,7 @@ const Core = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-base text-[#A22C1C] lg:max-w-[140px] pt-2 " +
+                    "font-[400] text-sm sm:text-base text-[#A22C1C] lg:max-w-[140px] pt-2 " +
                     dmsansfont
                   }
                 >
@@ -166,7 +171,7 @@ const Core = () => {
             <div className="flex flex-col justify-center p-6 lg:block w-full">
               <p
                 className={
-                  "font-[700] text-2xl lg:text-[30px] text-[#574EAC] " +
+                  "font-[700] text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] text-[#574EAC] " +
                   poppinsfont
                 }
               >
@@ -174,7 +179,7 @@ const Core = () => {
               </p>
               <p
                 className={
-                  "font-[400] text-base text-[#574EAC] lg:max-w-[240px] pt-2 " +
+                  "font-[400] text-sm sm:text-base text-[#574EAC] lg:max-w-[240px] pt-2 " +
                   dmsansfont
                 }
               >

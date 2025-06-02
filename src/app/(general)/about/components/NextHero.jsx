@@ -82,7 +82,7 @@ const NextHero = () => {
           </div>
           <div className="flex flex-col justify-center">
             <div>
-              <p className={"pb-5 font-[600] leading-4 text-sm " + poppinsfont}>
+              <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
                 <span className="bg-[#EFF3FF] px-3 py-2 leading-4 rounded-md">
                   <span className="text-[#577DC5]">About us</span>
                 </span>
@@ -90,7 +90,7 @@ const NextHero = () => {
             </div>
             <h1
               className={
-                "font-[700] text-3xl sm:text-4xl lg:text-5xl leading-[44px] md:leading-[120%] text-[#2F2F2F] pb-4 " +
+                "font-[700] text-[22px] sm:text-4xl lg:text-5xl sm:leading-[44px] md:leading-[120%] text-[#2F2F2F] pb-2 sm:pb-4 " +
                 montserratfont
               }
             >
@@ -98,7 +98,7 @@ const NextHero = () => {
             </h1>
             <p
               className={
-                "font-[500] text-base lg:text-lg leading-[150%] text-[#2F2F2F] max-w-[630px] pb-6 " +
+                "font-[500] text-sm sm:text-base lg:text-lg leading-6 sm:leading-[150%] text-[#2F2F2F] max-w-[630px] pb-6 " +
                 dmsansfont
               }
             >
@@ -107,7 +107,7 @@ const NextHero = () => {
               solutions. From startups to enterprises, we empower growth with
               reliable, future-ready digital solutions.
             </p>
-            <div className="flex flex-col sm:flex-row mt-3 gap-6">
+            <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
               <Link
                 href="#values"
                 className={

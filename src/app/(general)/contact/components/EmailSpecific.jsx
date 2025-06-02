@@ -10,7 +10,7 @@ const Specific = () => {
         <div>
           <p
             className={
-              "font-[400] text-base leading-6 tracking-wide text-[#393939] text-center pt-10 " +
+              "font-[400] text-sm sm:text-base leading-6 tracking-wide text-[#393939] text-center pt-10 " +
               poppinsfont
             }
           >
@@ -18,7 +18,7 @@ const Specific = () => {
           </p>
           <h2
             className={
-              "font-[700] text-3xl md:text-[40px] leading-[44px] tracking-wider text-[#393939] text-center pt-1 pb-12 " +
+              "font-[700] text-[22px] sm:text-3xl md:text-[40px] sm:leading-[44px] tracking-wider text-[#393939] text-center pt-1 pb-12 " +
               montserratfont
             }
           >
@@ -39,7 +39,7 @@ const Specific = () => {
               <div className="flex flex-col sm:justify-center p-8">
                 <p
                   className={
-                    "font-[600] text-2xl leading-6 tracking-wide text-[#393939] py-2 pt-0 lg:pt-8 " +
+                    "font-[600] text-lg sm:text-xl md:text-2xl leading-6 tracking-wide text-[#393939] py-2 pt-0 lg:pt-8 " +
                     poppinsfont
                   }
                 >
@@ -47,7 +47,7 @@ const Specific = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-base leading-6 text-[#424B57] max-w-[470px] " +
+                    "font-[400] text-sm sm:text-base leading-6 text-[#424B57] max-w-[470px] " +
                     poppinsfont
                   }
                 >
@@ -65,11 +65,11 @@ const Specific = () => {
             </div>
           </div>
           <div className="grid grid-rows-2 gap-6">
-            <div className="bg-[#F0F4FF] grid grid-cols-10  rounded-xl">
+            <div className="bg-[#F0F4FF] grid sm:grid-cols-10 rounded-xl">
               <div className=" col-span-6 flex flex-col justify-center p-8">
                 <p
                   className={
-                    "font-[600] text-2xl leading-6 tracking-wide text-[#393939] py-2 " +
+                    "font-[600] text-lg sm:text-xl md:text-2xl leading-6 tracking-wide text-[#393939] py-2 " +
                     poppinsfont
                   }
                 >
@@ -77,7 +77,7 @@ const Specific = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-base leading-6 text-[#424B57] max-w-[300px] " +
+                    "font-[400] text-sm sm:text-base leading-6 text-[#424B57] max-w-[300px] " +
                     poppinsfont
                   }
                 >
@@ -104,11 +104,11 @@ const Specific = () => {
                 />
               </div>
             </div>
-            <div className="bg-[#FFEBC8] grid grid-cols-10  rounded-xl">
+            <div className="bg-[#FFEBC8] grid sm:grid-cols-10 rounded-xl">
               <div className=" col-span-5 flex flex-col justify-center py-8 pl-8">
                 <p
                   className={
-                    "font-[600] text-2xl leading-6 tracking-wide text-[#393939] py-2 " +
+                    "font-[600] text-lg sm:text-xl md:text-2xl leading-6 tracking-wide text-[#393939] py-2 " +
                     poppinsfont
                   }
                 >
@@ -116,7 +116,7 @@ const Specific = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-base leading-6 text-[#424B57]  max-w-[300px] " +
+                    "font-[400] text-sm sm:text-base leading-6 text-[#424B57]  max-w-[300px] " +
                     poppinsfont
                   }
                 >

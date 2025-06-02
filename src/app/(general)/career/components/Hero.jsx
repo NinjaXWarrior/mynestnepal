@@ -12,20 +12,20 @@ const Hero = () => {
       <section>
         <div
           class={
-            "text-3xl md:text-5xl font-[600] text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center pt-10 pb-16 md:pt-[84px] md:pb-[84px] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain " +
+            "text-[22px] sm:text-3xl md:text-5xl font-[600] text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center pt-10 pb-16 md:pt-[84px] md:pb-[84px] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain " +
             poppinsfont
           }
         >
           <div className="container">
             <div className="flex w-full items-center justify-center">
-              <h1 className="max-w-[800px] leading-[44px] md:leading-[4rem]">
+              <h1 className="max-w-[800px] sm:leading-[44px] md:leading-[4rem]">
                 Shaping the Future of Web Hosting Solutions.
               </h1>
             </div>
             <div className="flex w-full items-center justify-center">
               <div
                 className={
-                  "font-[400] text-[16px] mt-4 md:mt-8 pb-4 leading-6 max-w-[900px] " +
+                  "font-[400] text-sm sm:text-[16px] mt-4 md:mt-8 pb-4 sm:leading-6 max-w-[900px] " +
                   poppinsfont
                 }
               >

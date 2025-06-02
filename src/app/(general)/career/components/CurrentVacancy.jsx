@@ -9,12 +9,12 @@ const CurrentVacancy = () => {
   return (
     <div id="currentvacancy" className="container mt-20">
       <div className="flex flex-col w-full items-center justify-center">
-        <h2 className={"font-[700] text-3xl sm:text-4xl " + sourceserifprofont}>
+        <h2 className={"font-[700] text-[22px] sm:text-4xl " + sourceserifprofont}>
           <span className="text-primaryBlue">Current</span> Vacancies.
         </h2>
         <h3
           className={
-            "text-[#707070] font-[400] text-[16px] mt-3 text-center " +
+            "text-[#707070] font-[400] text-sm sm:text-[16px] mt-3 text-center " +
             poppinsfont
           }
         >
@@ -40,7 +40,7 @@ const CurrentVacancy = () => {
                   <div className="flex flex-col items-start justify-center gap-1">
                     <div
                       className={
-                        "text-[#393939] font-[600] text-[20px] " + poppinsfont
+                        "text-[#393939] font-[600] text-lg sm:text-[20px] " + poppinsfont
                       }
                     >
                       {vacancy.post}
@@ -57,7 +57,7 @@ const CurrentVacancy = () => {
                 <Link
                   href={vacancy.applyLink}
                   className={
-                    "bg-[#1818B3] py-[12px] px-[24px] text-white font-[500] text-[14px] transition-all ease-in-out duration-300 hover:scale-[1.04] rounded-md " +
+                    "bg-[#1818B3] py-[12px] px-[24px] text-white font-[500] text-[14.5px] transition-all ease-in-out duration-300 hover:scale-[1.04] rounded-md " +
                     poppinsfont
                   }
                 >

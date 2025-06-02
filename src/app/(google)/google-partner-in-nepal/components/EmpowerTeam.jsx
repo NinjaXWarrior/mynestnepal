@@ -10,19 +10,19 @@ const EmpowerTeam = () => {
       <div className="flex flex-col items-center justify-center text-center">
         <h2
           className={
-            "text-3xl lg:text-4xl lg:leading-[50px] font-[700] max-w-3xl text-[#242424] " +
+            "text-[22px] sm:text-3xl lg:text-4xl lg:leading-[50px] font-[700] max-w-3xl text-[#242424] " +
             montserratfont
           }
         >
           Empower your Team to Collaborate, Create, and Succeed
         </h2>
-        <p className={"max-w-[800px] text-[#000000] text-base leading-7 py-6 " + dmsansfont}>
+        <p className={"max-w-[800px] text-[#000000] text-sm sm:text-base leading-7 py-6 " + dmsansfont}>
           Google Workspace in Nepal—featuring Gmail, Docs, Drive, Calendar, and
           Meet—helps businesses collaborate securely from anywhere, on any
           device. As a trusted Google Partner in Nepal, we ensure seamless
           setup, support, and scalability for your growing team.
         </p>
-        <p className={"font-[600] text-lg text-[#595959] mb-8 " + poppinsfont}>
+        <p className={"font-[600] text-base sm:text-lg text-[#595959] mb-8 " + poppinsfont}>
           Google Workspace includes:
         </p>
 

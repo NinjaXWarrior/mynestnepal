@@ -18,13 +18,18 @@ const WhyNest = () => {
           </div>
           <h2
             className={
-              "font-[900] text-3xl sm:text-[40px] text-[#393939] leading-[44px] mt-6 max-w-[350px] " +
+              "font-[900] text-lg sm:text-3xl sm:text-[40px] text-[#393939] leading-[44px] mt-3 sm:mt-6 max-w-[350px] " +
               sourceserifprofont
             }
           >
             Nest Nepal <span className="text-primaryBlue">Values</span> .
           </h2>
-          <h3 className={"text-[#424B57] font-[400] mt-6 " + poppinsfont}>
+          <h3
+            className={
+              "text-[#424B57] text-sm sm:text-base font-[400] sm:mt-6 " +
+              poppinsfont
+            }
+          >
             At Nest Nepal, we keep it real. We're all about honesty,
             trustworthiness, and personal connections. No corporate mumbo jumbo
             here, just genuine values.
@@ -42,7 +47,7 @@ const WhyNest = () => {
             </div>
             <p
               className={
-                "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[125px] " +
+                "text-[#393939] font-[600] text-lg sm:text-[24px] leading-[24px] max-w-[125px] " +
                 poppinsfont
               }
             >
@@ -51,7 +56,8 @@ const WhyNest = () => {
           </div>
           <div
             className={
-              "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
+              "font-[400] leading-[24px] text-sm sm:text-base text-[#424B57] mt-3 sm:mt-6 " +
+              poppinsfont
             }
           >
             Enjoy flexible work arrangements and benefits that prioritize your
@@ -70,7 +76,7 @@ const WhyNest = () => {
             </div>
             <p
               className={
-                "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
+                "text-[#393939] font-[600] text-lg sm:text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
@@ -79,7 +85,8 @@ const WhyNest = () => {
           </div>
           <div
             className={
-              "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
+              "font-[400] leading-[24px] text-sm sm:text-base text-[#424B57] mt-3 sm:mt-6 " +
+              poppinsfont
             }
           >
             Experience opportunities for professional development and
@@ -98,7 +105,7 @@ const WhyNest = () => {
             </div>
             <p
               className={
-                "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
+                "text-[#393939] font-[600] text-lg sm:text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
@@ -107,7 +114,8 @@ const WhyNest = () => {
           </div>
           <div
             className={
-              "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
+              "font-[400] leading-[24px] text-sm sm:text-base text-[#424B57] mt-3 sm:mt-6 " +
+              poppinsfont
             }
           >
             Contribute to projects that matter, knowing that your efforts are
@@ -126,7 +134,7 @@ const WhyNest = () => {
             </div>
             <p
               className={
-                "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
+                "text-[#393939] font-[600] text-lg sm:text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
@@ -135,7 +143,8 @@ const WhyNest = () => {
           </div>
           <div
             className={
-              "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
+              "font-[400] leading-[24px] text-[#424B57] text-sm sm:text-base mt-3 sm:mt-6 " +
+              poppinsfont
             }
           >
             Join a company that is actively involved in giving back to the
@@ -154,7 +163,7 @@ const WhyNest = () => {
             </div>
             <p
               className={
-                "text-[#393939] font-[600] text-[24px] leading-[24px] max-w-[50px] " +
+                "text-[#393939] font-[600] text-lg sm:text-[24px] leading-[24px] max-w-[50px] " +
                 poppinsfont
               }
             >
@@ -163,7 +172,8 @@ const WhyNest = () => {
           </div>
           <div
             className={
-              "font-[400] leading-[24px] text-[#424B57] mt-6 " + poppinsfont
+              "font-[400] leading-[24px] text-sm sm:text-base text-[#424B57] mt-3 sm:mt-6 " +
+              poppinsfont
             }
           >
             Be at the forefront of technological advancements in web hosting

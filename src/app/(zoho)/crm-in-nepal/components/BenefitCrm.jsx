@@ -25,7 +25,7 @@ const BenefitCrm = () => {
       <div className="container ">
         <h2
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-5xl lg:leading-[50px] text-[#242424] text-center py-12 " +
+            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-5xl lg:leading-[50px] text-[#242424] text-center py-12 " +
             montserratfont
           }
         >
@@ -38,14 +38,15 @@ const BenefitCrm = () => {
               <div className="p-8">
                 <p
                   className={
-                    "font-[600] text-xl sm:text-2xl leading-9 " + poppinsfont
+                    "font-[600] text-lg sm:text-xl md:text-2xl leading-9 " +
+                    poppinsfont
                   }
                 >
                   Performance Management
                 </p>
                 <p
                   className={
-                    "font-[400] text-base leading-5 text-[#393939] pt-2 " +
+                    "font-[400] text-sm sm:text-base leading-5 text-[#393939] pt-2 " +
                     dmsansfont
                   }
                 >
@@ -71,7 +72,7 @@ const BenefitCrm = () => {
               <div>
                 <p
                   className={
-                    "font-[600] text-xl sm:text-2xl leading-9 text-black " +
+                    "font-[600] text-lg sm:text-xl md:text-2xl leading-9 text-black " +
                     poppinsfont
                   }
                 >
@@ -79,7 +80,7 @@ const BenefitCrm = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-base leading-5 text-[#393939] py-2 max-w-[261px] " +
+                    "font-[400] text-sm sm:text-base leading-5  text-[#393939] py-2 max-w-[261px] " +
                     dmsansfont
                   }
                 >
@@ -102,10 +103,18 @@ const BenefitCrm = () => {
 
           <div className="bg-[#FFFFFF] overflow-hidden rounded-2xl shadow-[0px_15px_21px_10px_#6F6F6F14] flex flex-col justify-between">
             <div className="p-8">
-              <p className={"text-2xl font-semibold " + poppinsfont}>
+              <p
+                className={
+                  "text-lg sm:text-xl md:text-2xl font-semibold " + poppinsfont
+                }
+              >
                 Customizable Dashboards
               </p>
-              <p className={"text-[#252222] mt-2 " + dmsansfont}>
+              <p
+                className={
+                  "text-[#252222] mt-2 text-sm sm:text-base " + dmsansfont
+                }
+              >
                 Tailor dashboards, modules, and fields to fit your workflow, not
                 the other way around.
               </p>
@@ -122,10 +131,18 @@ const BenefitCrm = () => {
 
           <div className="bg-[#FFFFFF] overflow-hidden rounded-2xl shadow-[0px_15px_21px_10px_#6F6F6F14] flex flex-col">
             <div className="p-8">
-              <p className={"text-2xl font-semibold " + poppinsfont}>
+              <p
+                className={
+                  "text-lg sm:text-xl md:text-2xl font-semibold " + poppinsfont
+                }
+              >
                 Collaboration Tools
               </p>
-              <p className={"text-[#252222] mt-2 " + dmsansfont}>
+              <p
+                className={
+                  "text-[#252222] text-sm sm:text-base mt-2 " + dmsansfont
+                }
+              >
                 Break down silos with seamless team collaboration and integrate
                 your favorite apps for a smoother workflow.
               </p>

@@ -36,7 +36,7 @@ const Services = () => {
       <div className="flex flex-col justify-center items-center container mx-auto">
         <h2
           className={
-            "font-[700] text-3xl md:text-4xl lg:text-[43px] leading-[40px] md:leading-[52px] pb-10 md:pb-14 text-center text-[#12141D] max-w-2xl " +
+            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] sm:leading-[40px] md:leading-[52px] pb-10 md:pb-14 text-center text-[#12141D] max-w-2xl " +
             poppinsfont
           }
         >
@@ -73,7 +73,7 @@ const Services = () => {
                       </div>
                       <p
                         className={
-                          "max-w-[263px] font-[500] text-base text-[#5A5B61] " +
+                          "max-w-[263px] font-[500] text-sm sm:text-base text-[#5A5B61] " +
                           dmsansfont
                         }
                       >

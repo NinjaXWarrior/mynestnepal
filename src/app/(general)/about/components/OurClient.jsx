@@ -159,7 +159,7 @@ const OurClient = () => {
       <div className="flex flex-col items-center justify-center">
         <h2
           className={
-            "font-[700] text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[44px] md:leading-[65px] text-center text-[#393939] " +
+            "font-[700] text-[22px] sm:text-4xl md:text-5xl lg:text-6xl leading-[44px] md:leading-[65px] text-center text-[#393939] " +
             montserratfont
           }
         >
@@ -167,7 +167,7 @@ const OurClient = () => {
         </h2>
         <h3
           className={
-            "font-normal text-base leading-7 tracking-wide text-center text-[#393939] pb-16 pt-4 max-w-[600px] " +
+            "font-normal text-sm sm:text-base leading-6 sm:leading-7 tracking-wide text-center text-[#393939] pb-16 pt-2 sm:pt-4 max-w-[600px] " +
             dmsansfont
           }
         >

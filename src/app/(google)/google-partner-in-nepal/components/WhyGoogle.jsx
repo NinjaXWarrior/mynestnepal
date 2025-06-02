@@ -7,7 +7,7 @@ const WhyGoogle = () => {
     <div className="container text-center pt-12">
       <h2
         className={
-          "text-3xl lg:text-4xl leading-[50px] text-[#242424] font-[700] " +
+          "text-[22px] sm:text-3xl lg:text-4xl leading-[50px] text-[#242424] font-[700] " +
           montserratfont
         }
       >
@@ -15,7 +15,7 @@ const WhyGoogle = () => {
       </h2>
       <p
         className={
-          "max-w-3xl mx-auto text-[#000000] py-6 leading-7 text-base " +
+          "max-w-3xl mx-auto text-[#000000] py-4 sm:py-6 leading-6 sm:leading-7 text-sm sm:text-base " +
           dmsansfont
         }
       >
