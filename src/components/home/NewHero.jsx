@@ -123,7 +123,7 @@ function NewHero() {
                     <div className="relative flex items-baseline gap-1 sm:gap-2">
                       <div
                         className={
-                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 text-white bg-[#6A85FF] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full animate-pulse shadow-lg z-[1] " +
+                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 text-white bg-[#2267ee] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full animate-pulse shadow-lg z-[1] " +
                           montserratfont
                         }
                       >
@@ -154,7 +154,7 @@ function NewHero() {
               >
                 <Link
                   href="#plans"
-                  className="px-6 py-3 font-[600] text-[14.5px] bg-[#6A85FF] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                  className="px-6 py-3 font-[600] text-[14.5px] bg-[#2267ee] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
                 >
                   Check Plans
                 </Link>
