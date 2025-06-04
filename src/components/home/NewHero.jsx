@@ -58,7 +58,7 @@ function NewHero() {
                   dmsansfont
                 }
               >
-                <li className="flex items-center  gap-2">
+                <li className="flex items-center gap-2">
                   <span className="">
                     <Check size={16} />
                   </span>
@@ -132,7 +132,7 @@ function NewHero() {
                         70% OFF
                       </div>
 
-                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold ">
+                      <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
                         Rs 150
                       </p>
                       <div className={"flex items-end " + dmsansfont}>
