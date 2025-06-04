@@ -47,7 +47,8 @@ function NewDomainNames() {
                   poppinsfont
                 }
               >
-                Start Your Website & Flourish Your Business Online with the Best Domain Registrar in Nepal
+                Start Your Website & Flourish Your Business Online with the Best
+                Domain Registrar in Nepal
               </h3>
             </div>
             <div className="bg-white shadow-[0px_4px_12px_0px_#0000000A] lg:col-span-3 flex flex-col items-center justify-center rounded-2xl px-6 py-3 hover:-translate-y-2 transition-all ease-in-out duration-300 w-full">
@@ -119,10 +120,7 @@ function NewDomainNames() {
                       dmsansfont
                     }
                   >
-                    Renews at{" "}
-                    <span className="font-[700]">
-                      Rs.{domainPricing.xyz.discounted}/year
-                    </span>
+                    Renews at <span className="font-[700]">Rs.1999/year</span>
                   </p>
                 </div>
               </div>
@@ -440,10 +438,7 @@ function NewDomainNames() {
                       dmsansfont
                     }
                   >
-                    Renews at{" "}
-                    <span className="font-[700]">
-                      Rs.{domainPricing.biz.discounted}/year
-                    </span>
+                    Renews at <span className="font-[700]">Rs.2250/year</span>
                   </p>
                 </div>
               </div>
@@ -603,10 +598,7 @@ function NewDomainNames() {
                       dmsansfont
                     }
                   >
-                    Renews at{" "}
-                    <span className="font-[700]">
-                      Rs.{domainPricing.info.discounted}/year
-                    </span>
+                    Renews at <span className="font-[700]">Rs.3500/year</span>
                   </p>
                 </div>
               </div>
@@ -680,10 +672,7 @@ function NewDomainNames() {
                       dmsansfont
                     }
                   >
-                    Renews at{" "}
-                    <span className="font-[700]">
-                      Rs.{domainPricing.me.discounted}/year
-                    </span>
+                    Renews at <span className="font-[700]">Rs.2,499/year</span>
                   </p>
                 </div>
               </div>
