@@ -82,14 +82,14 @@ const NewOurPlans = () => {
           montserratfont
         }
       >
-        <h2>Some powerful features to help your website grow !</h2>
+        <h2>Everything You Need to Succeed Online</h2>
         <h3
           className={
             "font-[400] text-base lg:text-xl text-center leading-[22px] text-[#393939] pt-3 md:pt-5 " +
             dmsansfont
           }
         >
-          Get all these features with our web hosting plans.
+          Included in every hosting plan & business solution
         </h3>
       </div>
 
@@ -119,7 +119,9 @@ const NewOurPlans = () => {
 
             <div className="p-6 text-center flex flex-col justify-end items-center flex-grow">
               <h3
-                className={"font-[600] text-lg sm:text-xl leading-[130%] " + poppinsfont}
+                className={
+                  "font-[600] text-lg sm:text-xl leading-[130%] " + poppinsfont
+                }
               >
                 {plan.title}
               </h3>

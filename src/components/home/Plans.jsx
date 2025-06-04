@@ -214,9 +214,9 @@ function Plans() {
               }
               id="plans"
             >
-              Choose your{" "}
+              Choose the Right{" "}
               <span className="cloud-hosting-text-gradient">Cloud Hosting</span>{" "}
-              plan !
+              Plan
             </h2>
             <h3
               class={
@@ -224,8 +224,7 @@ function Plans() {
                 poppinsfont
               }
             >
-              Tailored plans to elevate and empower every aspect of your online
-              presence.
+              Plans crafted to meet every need – from startups to enterprises.
             </h3>
           </div>
 

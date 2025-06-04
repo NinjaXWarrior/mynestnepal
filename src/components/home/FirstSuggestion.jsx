@@ -55,8 +55,8 @@ const FirstSuggestion = () => {
             montserratfont
           }
         >
-          What's First Up For Your{" "}
-          <span className="text-[#2E76F3]">Business</span>?
+          Empower Your
+          <span className="text-[#2E76F3]"> Business</span> with Smarter Tools
         </h2>
         <h3
           className={
@@ -64,7 +64,7 @@ const FirstSuggestion = () => {
             dmsansfont
           }
         >
-          Choose the perfect domain name for your business and stand out online!
+          Helping thousands of Nepali businesses work smarter every day!
         </h3>
 
         <div

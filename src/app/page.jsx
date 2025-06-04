@@ -10,9 +10,8 @@ import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
 import Testimonials from "@/components/home/Testimonials";
 import TrustedBy from "@/components/home/TrustedBy";
-import Header from "@/components/layout/header/Header";
 import WhyWork from "@/components/home/WhyWork";
-import HeaderReverse from "@/components/layout/headerReverse/HeaderReverse";
+import Header from "@/components/layout/header/Header";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
 import Why from "@/components/reusables/Why";
@@ -44,7 +43,7 @@ export const metadata = {
 
   title: "Nest Nepal: #1 Best Web Hosting in Nepal | Web Hosting Nepal",
   keywords:
-    "nest nepal, best web hosting in nepal, cloud hosting nepal, managed cloud hosting nepal, affordable web hosting nepal, unlimited hosting in nepal, reseller hosting nepal, vps hosting in nepal, wordpress hosting nepal, professional wordpress hosting nepal, cheap wordpress hosting nepal, best wordpress hosting nepal, managed wordpress hosting nepal, wordpress hosting with cpanel nepal, secure cloud hosting nepal, cloud vps server hosting nepal, shared hosting nepal, domain registration nepal, cheap domain provider nepal, free domain nepal,  domain reseller nepal, domain reselling business Nepal, google workspace nepal, buy google workspace in nepal, google workspace reseller nepal, google cloud services nepal, google cloud partner nepal, gsuite nepal, gsuite pricing nepal, google cloud hosting nepal, google partner nepal, crm in nepal, zoho crm nepal, bigin crm nepal, crm software nepal, crm for business in nepal, crm automation nepal, crm support nepal, zoho partner, zoho reseller nepal, microsoft 365 nepal, buy microsoft 365 in nepal, office 365 business nepal, microsoft partner nepal, office ltsc nepal, microsoft copilot, adobe reseller nepal, buy adobe creative cloud nepal, adobe software nepal, adobe photoshop nepal, adobe license nepal, adobe creative cloud for teams nepal, affiliate marketing in nepal, nest nepal affiliate program, referral program in nepal, nest nepal referral program, nest nepal payout methods, zoom reseller nepal, buy zoom in nepal, zoom subscription nepal, zoom plans nepal, zoom authorized reseller nepal, hr software nepal, hrms software nepal, hr onboarding software Nepal, payroll software nepal, hr software provider kathmandu,",
+    "nest nepal, hosting in nepal, best web hosting in nepal, best hosting in nepal, unlimited hosting in nepal, cheapest web hosting in nepal, web hosting price in nepal, free web hosting in nepal, cloud hosting nepal, managed cloud hosting nepal, affordable web hosting nepal, reseller hosting nepal, vps hosting in nepal, wordpress hosting nepal, professional wordpress hosting nepal, cheap wordpress hosting nepal, best wordpress hosting nepal, managed wordpress hosting nepal, wordpress hosting with cpanel nepal, secure cloud hosting nepal, cloud vps server hosting nepal, shared hosting nepal, domain registration nepal, cheap domain provider nepal, free domain nepal,  domain reseller nepal, domain reselling business Nepal, google workspace nepal, buy google workspace in nepal, google workspace reseller nepal, google cloud services nepal, google cloud partner nepal, gsuite nepal, gsuite pricing nepal, google cloud hosting nepal, google partner nepal, crm in nepal, zoho crm nepal, bigin crm nepal, crm software nepal, crm for business in nepal, crm automation nepal, crm support nepal, zoho partner, zoho reseller nepal, microsoft 365 nepal, buy microsoft 365 in nepal, office 365 business nepal, microsoft partner nepal, office ltsc nepal, microsoft copilot, adobe reseller nepal, buy adobe creative cloud nepal, adobe software nepal, adobe photoshop nepal, adobe license nepal, adobe creative cloud for teams nepal, affiliate marketing in nepal, nest nepal affiliate program, referral program in nepal, nest nepal referral program, nest nepal payout methods, zoom reseller nepal, buy zoom in nepal, zoom subscription nepal, zoom plans nepal, zoom authorized reseller nepal, hr software nepal, hrms software nepal, hr onboarding software Nepal, payroll software nepal, hr software provider kathmandu.",
   description:
     "Nest Nepal is #1 best web hosting in Nepal, featuring unlimited nvme-SSD disk space and bandwidth along with free Domain, SSL, email accounts & 24/7 support.",
   alternates: {
@@ -64,7 +63,7 @@ export default function Home() {
   return (
     <Suspense>
       {/* <HeaderReverse /> */}
-    <Header />
+      <Header />
       <SEOScript />
       <SEOSchema />
       {/* <Hero /> */}

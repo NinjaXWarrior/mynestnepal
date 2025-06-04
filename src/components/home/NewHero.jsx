@@ -50,7 +50,7 @@ function NewHero() {
                   montserratfont
                 }
               >
-                Soar the Summit of Digital Excellence with Nest Nepal
+                Nest your Digital Vision with our Hosting Solutions
               </h1>
               <ul
                 className={
@@ -67,7 +67,8 @@ function NewHero() {
                       All-in-One Web Services
                     </span>
                     <span className="hidden sm:inline">
-                      Hosting, domains, and tools to get your business online.
+                      Cloud solution platforms to launch & scale your
+                      business online.
                     </span>
                   </div>
                 </li>
@@ -80,7 +81,8 @@ function NewHero() {
                       Built to Help You Grow
                     </span>
                     <span className="hidden sm:inline">
-                      Boost your website’s reach and performance.
+                      Boost your digital presence with smart & essential
+                      software.
                     </span>
                   </div>
                 </li>
@@ -91,7 +93,8 @@ function NewHero() {
                   <div>
                     <span className="block sm:hidden ">Made for Nepal</span>
                     <span className="hidden sm:inline">
-                      Local support and solutions that fit Nepali businesses.
+                      Local expertise and support tailored for Nepali
+                      businesses.
                     </span>
                   </div>
                 </li>

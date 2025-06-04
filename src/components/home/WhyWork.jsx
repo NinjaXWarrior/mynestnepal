@@ -12,7 +12,7 @@ const WhyWork = () => {
           montserratfont
         }
       >
-        <h2>Why work with Nest Nepal?</h2>
+        <h2>We’re Not Just Another Hosting Company</h2>
         <h3
           className={
             "font-[400] text-sm sm:text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-3 sm:pt-5 max-w-4xl mx-auto " +
