@@ -10,131 +10,118 @@ const SEOSchema = () => {
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which hosting plan is suitable for my needs?",
+      "name": "What is Web Hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Shared Hosting: Best for personal blogs and small websites.\n
-Cloud Hosting: Suitable for growing businesses needing scalability.\n
-WordPress Hosting: Optimized for WordPress websites with enhanced performance.\n
-eCommerce Hosting: Designed for online stores requiring secure transactions.\n
-VPS Hosting: Ideal for websites needing dedicated resources and greater control.\n
-Our team can assist you in selecting the most appropriate plan based on your goals."
+        "text": "Web hosting is the service that stores your website's files and makes them accessible online. With Nest Nepal, your website gets reliable hosting on SSD-powered servers, optimized for performance and speed across Nepal."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer domain registration services?",
+      "name": "What types of web hosting are available at Nest Nepal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, Nest Nepal provides domain registration and management services. You can search and register your domain names directly through our platform."
+        "text": "Nest Nepal offers shared hosting, reseller hosting, cloud hosting, and VPS hosting in Nepal—each tailored for startups, bloggers, businesses, and enterprises needing reliable and scalable solutions."
       }
     },
     {
       "@type": "Question",
-      "name": "Are SSL certificates included with hosting plans?",
+      "name": "What is VPS Hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Absolutely! All our hosting plans come with free SSL certificates to ensure secure data transmission and enhance website credibility."
+        "text": "VPS (Virtual Private Server) hosting gives you a dedicated slice of server resources, ideal for businesses in Nepal needing enhanced performance, security, and full control compared to shared hosting."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I migrate my existing website to Nest Nepal?",
+      "name": "What is Cloud Hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, we offer free website migration services. Our technical team will handle the entire process with minimal downtime."
+        "text": "Cloud hosting runs your website across a network of virtual servers, providing faster load times, better uptime, and easy scalability—perfect for growing Nepali businesses and high-traffic websites."
       }
     },
     {
       "@type": "Question",
-      "name": "What kind of customer support is available?",
+      "name": "What does 99.9% uptime mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nest Nepal provides 24/7 customer support via live chat, email, and phone. Our support team is always ready to assist you."
+        "text": "A 99.9% uptime guarantee means your website will be accessible online nearly all year long, with minimal downtime. Nest Nepal ensures this reliability for users across Nepal and beyond."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it possible to upgrade my hosting plan later?",
+      "name": "Why should I choose Nest Nepal for web hosting in Nepal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, our hosting plans are scalable. You can upgrade or downgrade anytime based on your website's evolving needs."
+        "text": "Nest Nepal offers fast, affordable, and optimized hosting services with SSD storage, 99.9% uptime, and plans suited for personal blogs, SMEs, and eCommerce businesses throughout Nepal."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you support CMS platforms like WordPress?",
+      "name": "Is cloud hosting better than traditional hosting for businesses in Nepal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Certainly! Our hosting is optimized for popular CMS platforms like WordPress, Joomla, and Drupal."
+        "text": "Yes. Cloud hosting provides greater flexibility, uptime, and performance, making it a smart choice for online stores, apps, and dynamic businesses in Nepal."
       }
     },
     {
       "@type": "Question",
-      "name": "What is your uptime guarantee?",
+      "name": "Can I host my Nepali business website with a .com.np domain on Nest Nepal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We guarantee a 99.9% uptime for all hosting services, ensuring your website remains accessible around the clock."
+        "text": "Absolutely. Nest Nepal supports .com.np and other local domains, helping businesses in Nepal establish a strong, locally optimized online presence."
       }
     },
     {
       "@type": "Question",
-      "name": "Are there any hidden fees in your hosting plans?",
+      "name": "How fast is Nest Nepal’s web hosting for visitors inside Nepal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, we follow transparent pricing. All charges are clearly listed during signup with no hidden fees."
+        "text": "Our servers are optimized for Nepal with caching, SSDs, and CDN support—delivering fast loading speeds and smooth browsing for both local and international users."
       }
     },
     {
       "@type": "Question",
-      "name": "What email solutions do you offer?",
+      "name": "Can I migrate my existing website to Nest Nepal’s hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Google Workspace: Professional email and collaboration tools.\n
-Microsoft 365: Cloud-based productivity and email services.\n
-Zoho Mail: Secure and ad-free email hosting.\n
-Zoho Workplace: Integrated suite of productivity apps."
+        "text": "Yes, Nest Nepal provides free migration with zero downtime, ensuring a smooth transition from your old hosting provider."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer CRM solutions?",
+      "name": "What factors should I consider when choosing a web hosting provider?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Zoho CRM: Comprehensive customer relationship management platform.\n
-Bigin by Zoho CRM: Simplified CRM for small businesses."
+        "text": "Look at uptime, speed, support, scalability, and price. Nest Nepal ticks all these boxes, offering performance-focused hosting built for Nepali businesses and creators."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I integrate cloud services like AWS or Google Cloud?",
+      "name": "Can I create a custom business email (e.g., info@yourbusiness.com)?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, we offer integration and support for AWS and Google Cloud Console to help you leverage powerful cloud resources."
+        "text": "Yes. All Nest Nepal hosting plans include domain-based email addresses to help you look professional and stay organized."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you provide software integrations for collaboration and creativity?",
+      "name": "Does Nest Nepal offer Google Workspace or Microsoft 365 setup?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Adobe Creative Cloud: Access to industry-leading creative apps.\n
-Zoom: Secure video conferencing and communication tools."
+        "text": "Yes. Nest Nepal is a trusted partner in Nepal for Google Workspace and Microsoft 365, offering official licenses, account setup, and renewals."
       }
     },
     {
       "@type": "Question",
-      "name": "How can I contact Nest Nepal for support or inquiries?",
+      "name": "What other software and cloud services does Nest Nepal provide?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Phone: +977-9815-1111-99 (Sun–Fri, 8:00 AM – 5:00 PM)\n
-Email: support@nestwebhost.com\n
-Live Chat: Available on our website for instant help."
+        "text": "We offer genuine subscriptions to tools like Adobe Creative Cloud, Zoho CRM, and Zoom, supporting business productivity and collaboration across Nepal."
       }
     }
   ]
 }
-       
       `,
     };
   };

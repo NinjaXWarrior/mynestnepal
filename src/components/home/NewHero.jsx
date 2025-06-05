@@ -23,7 +23,7 @@ function NewHero() {
         setActiveTab={setActiveTab}
       />
       <div className="bg-white py-3 relative">
-        <div className="hidden xl:block absolute bottom-[140px] invert">
+        <div className="hidden xl:block absolute bottom-[150px] invert">
           <Image
             width={88}
             height={35}
@@ -41,18 +41,18 @@ function NewHero() {
                 }
               >
                 <span className="bg-[#E5EEFF] px-3 py-2 leading-4 rounded-md">
-                  Web Hosting in Nepal
+                  Web Hosting
                 </span>
               </p>
               <h1
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] md:leading-[120%] lg:max-w-[560px] " +
+                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] md:leading-[120%] lg:max-w-[600px] " +
                   montserratfont
                 }
               >
-                Launch Your Website with the Best Web Hosting in Nepal
+                Faster, Secure & Powerful Web Hosting Services
               </h1>
-              <ul
+              {/* <ul
                 className={
                   "text-black leading-6 sm:leading-7 text-sm sm:text-base py-2 lg:max-w-xl space-y-2 " +
                   dmsansfont
@@ -97,11 +97,20 @@ function NewHero() {
                     </span>
                   </div>
                 </li>
-              </ul>
-
+              </ul> */}
+              <p
+                className={
+                  "leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] text-[#393939] max-w-lg " +
+                  dmsansfont
+                }
+              >
+                Experience lightning-fast page load times, rock-solid security,
+                and round-the-clock friendly support. Join 10,000+ satisfied
+                customers with Best Web Hosting in Nepal, Nest Nepal.
+              </p>
               <div className="py-5">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
-                  <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4">
+                  <div className="flex items-start sm:items-center gap-4 sm:gap-4">
                     <div className="relative flex flex-col items-start sm:items-center justify-center">
                       <p
                         className={
