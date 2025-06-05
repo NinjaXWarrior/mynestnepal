@@ -11,7 +11,7 @@ const NewHero = () => {
         <div className="flex flex-col justify-center">
           <p className={"pb-5 font-[500] text-xs leading-4 " + poppinsfont}>
             <span className="bg-[#E5EEFF] text-[#2E76F3] px-3 py-2 rounded-md">
-              Managed AWS Services in Nepal
+              Best Domains in Nepal
             </span>
           </p>
           <h1
@@ -28,7 +28,7 @@ const NewHero = () => {
               dmsansfont
             }
           >
-            Kickstart your website with the leading domain registrar in Nepal!
+            Kickstart your website with the leading domain registration in Nepal!
             Register your ideal domain at unbeatable prices to build a
             professional online presence today!
           </p>

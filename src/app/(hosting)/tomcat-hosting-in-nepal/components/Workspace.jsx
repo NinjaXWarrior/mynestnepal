@@ -7,7 +7,7 @@ function optimize() {
   return (
     <div className="my-12">
       <LeftRight
-        title="Tomcat Hosting that's Faster — and Smarter"
+        title="Tomcat Hosting that's Faster and Smarter"
         image="/images/tomcat/leftright.png"
         alt="Optimized Tomcat Hosting"
         des="Get Tomcat hosting that is fast, secure, and reliable. With high-performance servers, easy deployment, and advanced features, ensure seamless and secure operation for your Java applications."
@@ -32,7 +32,7 @@ function optimize() {
         ]}
       />
       <RightLeft
-        title="High-Performance Tomcat Hosting for Java Applications"
+        title="High-Performance Hosting for Java Applications"
         image="/images/tomcat/rightleft.png"
         alt="Optimized Tomcat Hosting"
         des="Power your Java applications with a hosting solution designed for speed, scalability, and security. Deploy with ease and enjoy seamless performance backed by robust infrastructure."

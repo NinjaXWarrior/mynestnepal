@@ -1,80 +1,43 @@
 const menuItem = [
-	{
-		question: "What is Reseller Hosting?",
-		answer: `Reseller hosting is a web hosting service that empowers individuals or businesses to start their own web hosting company. It allows you to purchase hosting resources, such as disk space, bandwidth, and server resources, from a hosting provider and then sell them to your own clients. As a reseller, you can create and manage multiple hosting accounts under your own brand or company name.
-
-	With reseller hosting, you have the flexibility to customize your hosting packages and set your own prices. You can offer a range of hosting services, including shared hosting, VPS hosting, or dedicated server hosting, depending on your clients' requirements.
-
-	Being a reseller doesn't require extensive technical knowledge or server management skills. The hosting provider handles the server maintenance, security, and infrastructure management, allowing you to focus on managing your client relationships and providing customer support.
-
-	Reseller hosting is an excellent opportunity for web designers, developers, or entrepreneurs who want to expand their services and generate additional revenue. It provides a scalable and cost-effective solution to enter the web hosting industry without the need for significant upfront investments.`,
-	},
-	{
-		question: "Can I brand the hosting services under my own name?",
-		answer: `Yes, with Nest Nepal's reseller hosting, you have the ability to brand the hosting services under your own name. Reseller hosting allows you to purchase hosting resources from a provider and then resell them to your own clients. This means you can create customized hosting packages, set your own prices, and offer the services under your own brand.
-
-	Nest Nepal offers white-label solutions, which means that your clients will see your branding and not the original provider's branding. You can customize the control panel, use your own logo and domain name, and create a seamless experience for your clients.
-
-	Branding the hosting services under your own name allows you to establish your own hosting business, build brand recognition, and provide a personalized experience to your clients.`,
-	},
-	{
-		question:
-			"What level of website performance can my clients expect with reseller hosting?",
-		answer: `With our reseller hosting services, your client's site will experience exceptional speed and performance. We have optimized our infrastructure and implemented advanced caching technologies to ensure lightning-fast website loading speeds. This means that your client's site will load quickly, captivating visitors and keeping them engaged. 
-		
-		Our robust hosting solution is designed to handle high traffic volumes effortlessly, ensuring a seamless browsing experience even during peak periods.
-	
-	Don't compromise on website speed and lose potential customers. Choose our reseller hosting services and provide your clients with a blazing-fast website that leaves a lasting impression.`,
-	},
-	{
-		question: "My Site Shows HTTP, How can I solve it ?",
-		answer: `If your site shows HTTP instead of HTTPS, it means that your website is not using a secure connection to transmit data. To solve this, you need to enable SSL/TLS encryption on your website. SSL (Secure Sockets Layer) or its successor TLS (Transport Layer Security) ensures that data transmitted between a user's browser and the website is encrypted and secure.
-
-	To enable HTTPS, you'll need to obtain an SSL certificate from a trusted certificate authority (CA) and install it on your web server. This certificate will validate your website's identity and enable secure connections. Additionally, you may need to configure your web server or content management system to redirect HTTP traffic to HTTPS.
-
-	By implementing HTTPS, you enhance the security of your website, protect user data, and build trust with your visitors.`,
-	},
-	{
-		question:
-			"If you initially selected an annual billing cycle but now wish to switch to a different billing cycle, what steps should you take?",
-		answer: `If you initially selected an annual billing cycle but now wish to switch to a different billing cycle, the best course of action is to contact our customer support and create a ticket. 
-	
-	Reach out to us via our designated support channels on website, email, live chat, or phone. Explain your situation and request the change of billing cycle. We will guide you through the necessary steps and assist you in making the switch.`,
-	},
-	{
-		question: "Are there any hidden charges for Nest Nepal Customers?",
-		answer:
-			"Since We are a VAT registered company, We only charge 13% VAT as an extra amount. Beside these, There are no Hidden or Extra Costs. That’s why we’re called as Best Web Hosting Company in Nepal.",
-	},
-	{
-		question: "What type of Control Panel do you offer ?",
-		answer:
-			"We provide the best highly advanced with unlimited features integrated cPanel control panel included in every plans for free.",
-	},
-	{
-		question: "What is Entry Process (EP) ?",
-		answer: `The Entry Process (EP) refers to the maximum number of simultaneous connections or processes that can be served by a hosting account at any given time. Each time a visitor accesses your website, it consumes an entry process. 
-	
-	This includes actions such as loading pages, running scripts, or accessing files. Think of the entry process as a ticket to enter your website. If the number of entry processes exceeds the limit set by your hosting plan, additional visitors may experience delays or be denied access until existing processes are completed. 
-	
-	It's important to choose a hosting plan with an entry process allocation that matches your website's expected traffic and resource needs.`,
-	},
-	{
-		question: "What is Physical & Virtual RAM ?",
-		answer: `Physical RAM, also known as Random Access Memory, is the actual hardware component inside your computer that stores and provides quick access to data. It plays a crucial role in determining your system's speed and performance by enabling fast data retrieval for running applications.
-
-	On the other hand, Virtual RAM, also referred to as swap space or page file, is a portion of your computer's hard drive that is allocated to act as supplementary memory when your physical RAM is fully utilized. It provides additional memory capacity to prevent performance slowdowns and allows your system to handle more demanding tasks efficiently.
-
-	Together, Physical and Virtual RAM work in tandem to optimize your computer's memory management, ensuring a smooth and responsive computing experience.`,
-	},
-	{
-		question: "Do you provide daily backups for Reseller Hosting?",
-		answer: `Absolutely! We offer daily backups as part of our Reseller Hosting services. We recognize the significance of safeguarding your data, and our robust backup system ensures that your website is protected. 
-	
-	Each day, we automatically create backups of your website files, databases, and emails, guaranteeing that you have a recent and reliable restore point in case of emergencies or data loss. 
-	
-	With our daily backup feature, you can rest assured knowing that your valuable information is backed up regularly, allowing you to quickly and effortlessly restore your website to a previous state whenever necessary. Your data's security is our top priority.`,
-	},
+  {
+    question: "What is Reseller Hosting?",
+    answer: `Reseller hosting allows individuals or businesses to start their own web hosting company by purchasing server space from a hosting provider and reselling it under their brand. With this model, you can create and manage multiple hosting accounts, offer custom packages, set your pricing, and run a fully branded hosting business—without managing hardware or servers. It’s a perfect solution for web developers, agencies, and entrepreneurs looking to generate recurring revenue.`,
+  },
+  {
+    question: "Can I brand the hosting services under my own name?",
+    answer: `Absolutely. Nest Nepal’s reseller hosting is fully white-labeled, allowing you to brand everything under your business name. Customize the control panel, add your logo and domain, and create hosting plans tailored to your clients. This way, you build brand identity, deliver a seamless customer experience, and grow your hosting business with confidence.`,
+  },
+  {
+    question: "What kind of performance can my clients expect?",
+    answer: `Your clients will benefit from high-performance hosting powered by advanced caching, SSD storage, and optimized servers. Nest Nepal ensures fast website load times, reliable uptime, and a smooth user experience, even during high traffic periods. Our infrastructure is designed to keep your clients happy and your hosting business competitive.`,
+  },
+  {
+    question:
+      "Why does my website show HTTP instead of HTTPS, and how do I fix it?",
+    answer: `If your website displays as HTTP, it means it lacks SSL security. You’ll need to install an SSL certificate, whether free or premium, available through Nest Nepal. Once installed, configure your server or CMS to redirect HTTP traffic to HTTPS. This not only protects user data but also boosts trust and SEO performance.`,
+  },
+  {
+    question: "Can I change my billing cycle after purchase?",
+    answer: `Yes, you can. If you selected an annual billing cycle but wish to switch to a monthly, quarterly, or tri-annual plan, just contact our customer support team. Open a ticket or reach out via live chat, email, or phone; we’ll guide you through the process and ensure a smooth transition.`,
+  },
+  {
+    question: "Are there any hidden charges with Nest Nepal?",
+    answer:
+      "No hidden fees guaranteed. As a VAT-registered company, we only apply the mandatory 13% VAT. That’s it. Transparency is one of the reasons why Nest Nepal is trusted as the best web hosting company in Nepal.",
+  },
+  {
+    question: "What type of control panel is included?",
+    answer:
+      "We provide the industry-leading cPanel control panel, included for free with every reseller hosting plan. It’s feature-rich, intuitive, and makes managing websites, emails, databases, and more extremely easy for you and your clients.",
+  },
+  {
+    question: "What is the Entry Process (EP) in hosting?",
+    answer: `Entry Process (EP) refers to the number of simultaneous processes a hosting account can handle. When a visitor loads your site or runs a script, it uses one EP. If your EP limit is reached, new requests may be temporarily delayed. Choosing a plan with the right EP allocation ensures smooth performance even during peak traffic.`,
+  },
+  {
+    question: "Do you provide daily backups for reseller accounts?",
+    answer: `Yes, we do. Nest Nepal offers automated daily backups for all reseller hosting plans. Your website files, emails, and databases are backed up securely and can be restored anytime in case of accidental loss or emergencies, giving you and your clients peace of mind.`,
+  },
 ];
 import FAQ from "@/components/reusables/FAQ";
 import React from "react";

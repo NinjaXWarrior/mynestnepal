@@ -5,86 +5,81 @@ const SEOSchema = () => {
   {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "What is Reseller Hosting?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Reseller hosting allows businesses to start their own web hosting company by purchasing server resources from a provider and selling them to clients under their own brand. It enables you to create and manage multiple hosting accounts, customize plans, and set your own pricing. With no need for server maintenance or technical expertise, it is ideal for web designers, developers, and entrepreneurs looking to expand their services and generate recurring revenue."
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Reseller Hosting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reseller hosting allows individuals or businesses to start their own web hosting company by purchasing server space from a hosting provider and reselling it under their brand. It enables creating and managing multiple hosting accounts, offering custom packages, and setting pricing—without managing hardware. It's ideal for web developers, agencies, and entrepreneurs seeking recurring revenue."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I brand the hosting services under my own name?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Nest Nepal’s reseller hosting is fully white-labeled, allowing complete branding under your business name. You can customize the control panel, use your logo and domain, and offer tailored hosting plans to your clients for a seamless experience."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What kind of performance can my clients expect?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your clients can expect high-performance hosting with fast load times, SSD storage, advanced caching, and reliable uptime. Nest Nepal’s infrastructure ensures smooth user experiences, even during traffic spikes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my website show HTTP instead of HTTPS, and how do I fix it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If your site shows HTTP, it lacks SSL security. To fix this, install an SSL certificate—available through Nest Nepal—and configure your server or CMS to redirect HTTP to HTTPS. This improves security and SEO."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I change my billing cycle after purchase?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, you can. To switch from an annual to a different billing cycle, contact Nest Nepal’s support team via ticket, chat, email, or phone. They’ll guide you through the billing adjustment process."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there any hidden charges with Nest Nepal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Nest Nepal only applies the mandatory 13% VAT as a VAT-registered company. There are no additional hidden fees, ensuring transparent pricing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What type of control panel is included?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every reseller hosting plan includes the cPanel control panel for free. It’s user-friendly and allows easy management of websites, emails, databases, and more."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Entry Process (EP) in hosting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Entry Process (EP) refers to the number of simultaneous processes a hosting account can handle. Each visit or script run uses one EP. If limits are exceeded, new requests may be delayed. Plans should be chosen based on traffic needs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide daily backups for reseller accounts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Nest Nepal provides automated daily backups for website files, emails, and databases. Data can be easily restored in case of loss or emergencies, ensuring peace of mind."
+      }
     }
-  },{
-    "@type": "Question",
-    "name": "Can I brand the hosting services under my own name?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, with Nest Nepal’s reseller hosting, you can fully and seamlessly brand the services under your name. Our white-labeled hosting lets you customize the control panel, use your logo and domain, and create personalized hosting packages.  Branding the hosting services under your own name allows you to establish your own hosting business, build brand recognition, and provide a personalized experience to your clients."
-    }
-  },{
-    "@type": "Question",
-    "name": "What level of website performance can my clients expect with reseller hosting?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Our reseller hosting is optimized for exceptional speed and performance with advanced caching and a powerful infrastructure. Your clients' websites will load very quickly, ensuring smooth user experiences even during high-traffic periods. Faster websites improve engagement and help retain visitors, helping your hosting services stand out."
-    }
-  },{
-    "@type": "Question",
-    "name": "How can I solve if my site shows HTTP?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "If your site displays HTTP instead of HTTPS, it means your connection isn’t secure. To fix this, enable SSL/TLS encryption by installing an SSL certificate from a trusted provider, like Nest Nepal. This ensures encrypted data transmission, protecting user information and enhancing security. Additionally, configure your server or CMS to redirect HTTP to HTTPS for a seamless secure experience and better SEO rankings."
-    }
-  },{
-    "@type": "Question",
-    "name": "If you initially selected an annual billing cycle but now wish to switch to a different billing cycle, what steps should you take?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "If you initially selected an annual billing cycle but now wish to switch to a different billing cycle, the best course of action is to contact our customer support and create a ticket. Reach out to us via our designated support channels on website, email, live chat, or phone. Explain your situation and request the change of billing cycle. We will guide you through the necessary steps and assist you in making the switch."
-    }
-  },{
-    "@type": "Question",
-    "name": "Are there any hidden charges for Nest Nepal Customers?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Since, we are a VAT registered company, We only charge 13% VAT as an extra amount. Beside these, There are no Hidden or Extra Costs. That’s why we’re called as Best Web Hosting Company in Nepal."
-    }
-  },{
-    "@type": "Question",
-    "name": "What type of Control Panel do you offer ?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "We provide the best highly advanced with unlimited features integrated cPanel control panel included in every plans for free."
-    }
-  },{
-    "@type": "Question",
-    "name": "What is Entry Process (EP)?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Entry Process (EP) is the maximum number of simultaneous connections a hosting account can handle at any moment. Every time a visitor loads your website, runs a script, or accesses files, it consumes an entry process. If the EP limit is exceeded, new visitors may experience delays or temporary access denial until ongoing processes are completed. Choosing a hosting plan with a suitable EP allocation ensures smooth performance based on your website's traffic and resource needs."
-    }
-  },{
-    "@type": "Question",
-    "name": "Do you provide daily backups for Reseller Hosting?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, we offer daily automatic backups for your website files, databases, and emails to ensure data security. You can easily restore your website in case of data loss or emergencies with our reliable backup system. We also consider your data safety to be our priority and ensure to give you peace of mind with every backup."
-    }
-  },{
-    "@type": "Question",
-    "name": "Can I migrate my existing Tomcat application to a new hosting provider?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, you can migrate your existing Tomcat application to a new hosting provider. Most hosting providers offer migration services or provide guidance on how to do it yourself."
-    }
-  },{
-    "@type": "Question",
-    "name": "How do I ensure the security of my Tomcat application?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "You can ensure the security of your Tomcat application by choosing a hosting provider with robust security features, regularly updating your software and packages, and following best practices for securing your application."
-    }
-  }]
+  ]
 }
-
       `,
     };
   };

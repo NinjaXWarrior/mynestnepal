@@ -24,7 +24,7 @@ const CompanyStats = () => {
         <Link
           href="tel:+977-9815-1111-99"
           className={cn(
-            "bg-white flex items-center text-[14.5px] justify-center gap-1 px-5 py-3 rounded-md text-[#1818B3] hover:translate-x-2 transition-all ease-in-out duration-300 mt-2"
+            "bg-white flex items-center text-[14.5px] justify-center gap-1 px-5 py-3 rounded-md text-[#1818B3] hover:translate-x-2 transition-all ease-in-out duration-300 mt-2 z-[1]"
           )}
         >
           <MessageCircle size={18} />
