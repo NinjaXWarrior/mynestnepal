@@ -34,11 +34,11 @@ const Hero = () => {
                 solutions.
               </div>
             </div>
-            <div className="flex items-center justify-center gap-8 mt-4">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 mt-4">
               {vacancyData.length > 0 && (
                 <div
                   className={
-                    "bg-[#242424] text-white py-[8px] md:py-[16px] px-[24px] text-[16px] font-[500] rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                    "bg-[#242424] text-white py-[12px] md:py-[16px] px-[24px] text-[16px] font-[500] w-full sm:w-fit rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                     poppinsfont
                   }
                 >
@@ -48,7 +48,7 @@ const Hero = () => {
               <Link
                 href="#currentvacancy"
                 className={
-                  "font-[400] text-[16px] flex items-center justify-center gap-3 hover:scale-[1.03] transition-all ease-in-out duration-300 border px-6 py-3 rounded-md " +
+                  "font-[400] text-[16px] flex items-center justify-center gap-3 hover:scale-[1.03] w-full sm:w-fit transition-all ease-in-out duration-300 border px-6 py-3 rounded-md " +
                   poppinsfont
                 }
               >

@@ -16,16 +16,25 @@ const DataCenter = () => {
           />
         </div>
         <div className="flex flex-col items-start justify-center">
-          <h2 className={`${poppinsfont} font-[700] text-[22px] sm:text-4xl sm:leading-[44px] max-w-[500px]`}>Choose your data center for faster load times !</h2>
-          <div className={`${dmsansfont} text-[#707070] font-[400] text-sm sm:text-base max-w-[600px] mt-3 sm:mt-4`}>
-            We provide unparalleled global reach to our web hosting service
-            buyers. We offer superior web hosting solutions with robust data
-            centers in the USA, Canada, the United Kingdom, Singapore,
-            Australia, and other locations.
+          <h2
+            className={`${poppinsfont} font-[700] text-[22px] sm:text-4xl sm:leading-[52px] max-w-[600px]`}
+          >
+            The Best Data Center for Optimal Hosting Performance
+          </h2>
+          <div
+            className={`${dmsansfont} text-[#707070] font-[400] text-sm sm:text-base max-w-[600px] mt-3 sm:mt-4`}
+          >
+            Enjoy faster load times and a smoother user experience with Nest
+            Nepal’s strategically placed global and local data centers. Whether
+            you're hosting a personal website or running a business platform,
+            selecting a server location closer to your audience ensures low
+            latency and high availability.
             <br />
             <br />
-            Get unmatched performance and minimal latency by hosting at a data
-            center location closest to your audience.
+            We offer reliable web hosting in Nepal with access to local
+            infrastructure, as well as global data centers in the USA, UK,
+            Singapore, Canada, and more, so you can deliver the best performance
+            no matter where your users are.
           </div>
         </div>
       </div>

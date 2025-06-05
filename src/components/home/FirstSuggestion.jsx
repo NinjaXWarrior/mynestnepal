@@ -283,8 +283,8 @@ const FirstSuggestion = () => {
                     dmsansfont
                   }
                 >
-                  Secure and scalable hosting for seamless collaboration.
-                  Scalable hosting for seamless collaboration.
+                  Start your own business with the best reseller hosting and
+                  white-labeled cloud solutions in Nepal.
                 </p>
                 <div className="flex mt-3 gap-6 ">
                   <Link
@@ -324,8 +324,8 @@ const FirstSuggestion = () => {
                     dmsansfont
                   }
                 >
-                  Secure and scalable hosting for seamless collaboration.
-                  Scalable hosting for seamless collaboration.
+                  Experience high-speed, secure cloud hosting in Nepal, built
+                  for performance, uptime, and growth.
                 </p>
                 <div className="flex mt-3 gap-6 ">
                   <Link

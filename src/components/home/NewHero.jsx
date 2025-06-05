@@ -40,17 +40,17 @@ function NewHero() {
                   poppinsfont
                 }
               >
-                <span className="bg-[#E5EEFF] px-3 py-2 leading-4 rounded-md ">
-                  Hosting in Nepal
+                <span className="bg-[#E5EEFF] px-3 py-2 leading-4 rounded-md">
+                  Web Hosting in Nepal
                 </span>
               </p>
               <h1
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] md:leading-[120%] lg:max-w-[530px] " +
+                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] md:leading-[120%] lg:max-w-[560px] " +
                   montserratfont
                 }
               >
-                Nest your Digital Vision with our Hosting Solutions
+                Launch Your Website with the Best Web Hosting in Nepal
               </h1>
               <ul
                 className={
@@ -67,8 +67,7 @@ function NewHero() {
                       All-in-One Web Services
                     </span>
                     <span className="hidden sm:inline">
-                      Cloud solution platforms to launch & scale your
-                      business online.
+                      Reliable web hosting in Nepal to launch your business digitally.
                     </span>
                   </div>
                 </li>
@@ -81,8 +80,8 @@ function NewHero() {
                       Built to Help You Grow
                     </span>
                     <span className="hidden sm:inline">
-                      Boost your digital presence with smart & essential
-                      software.
+                      Scalable cloud solutions built to grow with your business
+                      demands.
                     </span>
                   </div>
                 </li>
@@ -93,8 +92,8 @@ function NewHero() {
                   <div>
                     <span className="block sm:hidden ">Made for Nepal</span>
                     <span className="hidden sm:inline">
-                      Local expertise and support tailored for Nepali
-                      businesses.
+                      Secure and reliable hosting services trusted by businesses
+                      across Nepal.
                     </span>
                   </div>
                 </li>

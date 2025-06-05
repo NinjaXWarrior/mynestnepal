@@ -54,11 +54,11 @@ const Hero = () => {
                   their best.
                 </p>
               </div>
-              <div className="flex mt-3 gap-6">
+              <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
                 <Link
                   href="#program"
                   className={
-                    "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
@@ -68,7 +68,7 @@ const Hero = () => {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] rounded-md transition-all ease-in-out duration-300 w-full sm:w-fit whitespace-nowrap border border-black px-6 py-3  " +
                       dmsansfont
                     }
                   >
@@ -79,7 +79,7 @@ const Hero = () => {
                   </button>
                 </div>
               </div>
-              <div className={"mt-6 " + dmsansfont}>
+              <div className={"mt-3 sm:mt-6 " + dmsansfont}>
                 <div className="flex-wrap md:flex gap-16 text-[#0166FF]">
                   <div className=" flex gap-2">
                     <p className="text-[35px] font-[600] tracking-wide">10k+</p>

@@ -18,7 +18,7 @@ const TailoredSolutions = () => {
             poppinsfont
           }
         >
-          Why Choose Nest Nepal ?
+          Everything You Need. All from Nest Nepal.
         </div>
         <h2
           className={
@@ -111,8 +111,8 @@ const TailoredSolutions = () => {
                     dmsansfont
                   }
                 >
-                  Streamline Your Workflow with Powerful Development Tools and
-                  Staging Environments
+                  We make going digital simple, so your business can focus on
+                  what matters most.
                 </p>
               </div>
               <div className="">

@@ -214,7 +214,7 @@ function Plans() {
               }
               id="plans"
             >
-              Choose the Right{" "}
+              Choose the Best{" "}
               <span className="cloud-hosting-text-gradient">Cloud Hosting</span>{" "}
               Plan
             </h2>
@@ -315,7 +315,7 @@ function Plans() {
               <Slider {...settings} ref={ref}>
                 <EachPlans
                   productTitle="Cloud Thikka"
-                  productMoto="Empower Your Business with Cloud Hosting"
+                  productMoto="Empower Your Business with Cloud Thikka"
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   price={
                     billingCycle === "monthly"
@@ -371,7 +371,7 @@ function Plans() {
                 </EachPlans>
                 <EachPlans
                   productTitle="Cloud Ramro"
-                  productMoto="Transform Your Business with Cloud Power"
+                  productMoto="Transform Your Branding with Cloud Ramro"
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   price={
                     billingCycle === "monthly"
@@ -427,7 +427,7 @@ function Plans() {
                 </EachPlans>
                 <EachPlans
                   productTitle="Cloud Babaal"
-                  productMoto="Unleash Business Potential with Cloud Hosting"
+                  productMoto="Unleash Business Potential with Cloud Babaal"
                   featured={true}
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   price={
@@ -482,7 +482,7 @@ function Plans() {
                 </EachPlans>
                 <EachPlans
                   productTitle="Cloud Mazzako"
-                  productMoto="Unleash Business Potential with Cloud Hosting"
+                  productMoto="Elevate Your Website with Cloud Mazzako"
                   offer={refFrom === activeOffer ? "active" : "inactive"}
                   price={
                     billingCycle === "monthly"

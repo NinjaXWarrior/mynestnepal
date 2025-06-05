@@ -82,14 +82,15 @@ const NewOurPlans = () => {
           montserratfont
         }
       >
-        <h2>Everything You Need to Succeed Online</h2>
+        <h2>Hosting & Cloud Services Made for Nepal</h2>
         <h3
           className={
             "font-[400] text-base lg:text-xl text-center leading-[22px] text-[#393939] pt-3 md:pt-5 " +
             dmsansfont
           }
         >
-          Included in every hosting plan & business solution
+          Get fast, secure, and affordable solutions to launch & grow your
+          business digitally.
         </h3>
       </div>
 

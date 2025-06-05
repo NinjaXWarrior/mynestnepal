@@ -41,18 +41,18 @@ const TailoredSolutions = dynamic(
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Nest Nepal: #1 Best Web Hosting in Nepal | Web Hosting Nepal",
+  title: "Nest Nepal | #1 Web Hosting in Nepal – Fast, Secure & Trusted",
   keywords:
     "nest nepal, hosting in nepal, best web hosting in nepal, best hosting in nepal, unlimited hosting in nepal, cheapest web hosting in nepal, web hosting price in nepal, free web hosting in nepal, cloud hosting nepal, managed cloud hosting nepal, affordable web hosting nepal, reseller hosting nepal, vps hosting in nepal, wordpress hosting nepal, professional wordpress hosting nepal, cheap wordpress hosting nepal, best wordpress hosting nepal, managed wordpress hosting nepal, wordpress hosting with cpanel nepal, secure cloud hosting nepal, cloud vps server hosting nepal, shared hosting nepal, domain registration nepal, cheap domain provider nepal, free domain nepal,  domain reseller nepal, domain reselling business Nepal, google workspace nepal, buy google workspace in nepal, google workspace reseller nepal, google cloud services nepal, google cloud partner nepal, gsuite nepal, gsuite pricing nepal, google cloud hosting nepal, google partner nepal, crm in nepal, zoho crm nepal, bigin crm nepal, crm software nepal, crm for business in nepal, crm automation nepal, crm support nepal, zoho partner, zoho reseller nepal, microsoft 365 nepal, buy microsoft 365 in nepal, office 365 business nepal, microsoft partner nepal, office ltsc nepal, microsoft copilot, adobe reseller nepal, buy adobe creative cloud nepal, adobe software nepal, adobe photoshop nepal, adobe license nepal, adobe creative cloud for teams nepal, affiliate marketing in nepal, nest nepal affiliate program, referral program in nepal, nest nepal referral program, nest nepal payout methods, zoom reseller nepal, buy zoom in nepal, zoom subscription nepal, zoom plans nepal, zoom authorized reseller nepal, hr software nepal, hrms software nepal, hr onboarding software Nepal, payroll software nepal, hr software provider kathmandu.",
   description:
-    "Nest Nepal is #1 best web hosting in Nepal, featuring unlimited nvme-SSD disk space and bandwidth along with free Domain, SSL, email accounts & 24/7 support.",
+    "Nest Nepal is your trusted partner for web hosting, cloud, domains, & business software in Nepal: fast service, real support. Build your digital presence today!",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Nest Nepal: #1 Best Web Hosting in Nepal | Web Hosting Nepal",
+    title: "Nest Nepal | #1 Web Hosting in Nepal – Fast, Secure & Trusted",
     description:
-      "Nest Nepal is #1 best web hosting in Nepal, featuring unlimited nvme-SSD disk space and bandwidth along with free Domain, SSL, email accounts & 24/7 support.",
+      "Nest Nepal is your trusted partner for web hosting, cloud, domains, & business software in Nepal: fast service, real support. Build your digital presence today!",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "/",
@@ -77,10 +77,10 @@ export default function Home() {
       <FirstSuggestion />
       <Guarantee />
       <LeftRight
-        title="Ensuring Your Digital Platform is Always Online & Accessible."
+        title="Fast, Secure and Reliable Hosting in Nepal for Every Business Need"
         image="/images/optimized/home/newleftright.png"
         alt="get easily migrated to nest nepal"
-        des="Discover the power of our cloud hosting services, designed to provide your website with unbeatable uptime and seamless access, ensuring it remains available and responsive around the clock."
+        des="Whether you need web hosting, cloud hosting, WordPress hosting, VPS hosting, or reseller hosting, we’ve got you covered with fast infrastructure, local support, and unmatched reliability. With our NVMe-powered servers and optimized environments, your website gets the performance it deserves, no matter the size or traffic."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Empower Your Digital Presence"
@@ -97,10 +97,14 @@ export default function Home() {
             point:
               "<b>Enhanced I/O Capabilities</b> Achieve quicker database queries and minimize website load delays with 10MB/s of I/O resources.",
           },
+          {
+            point:
+              "<b>99.9% Uptime Guarantee</b> Your website stays online and accessible, backed by our reliable server infrastructure.",
+          },
         ]}
       />
       <RightLeft
-        title="Advanced Security Measures to Protect Your Cloud-Hosted Data."
+        title="Advanced Security Measures to Protect Your Cloud Hosted Data."
         des="Protect your digital assets with next-gen cloud security built for reliability, trust, and peace of mind. From encryption to disaster recovery, we’ve got every angle covered."
         image="/images/optimized/home/rightleft.png"
         alt="wordpress based sites are very fast with nest nepal hosting"
