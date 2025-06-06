@@ -2,12 +2,12 @@
 
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
-import Image from "next/image";
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
-import Header from "@/components/layout/header/Header";
-import Footer from "@/components/layout/footer";
+// import Image from "next/image";
+// import { poppinsfont } from "@/components/font/poppins";
+// import { montserratfont } from "@/components/font/montserrat";
+// import { dmsansfont } from "@/components/font/dmsans";
+// import Header from "@/components/layout/header/Header";
+// import Footer from "@/components/layout/footer";
 
 // export const metadata = {
 //   metadataBase: new URL("https://nestnepal.com/"),
