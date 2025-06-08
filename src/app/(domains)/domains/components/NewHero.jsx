@@ -28,8 +28,8 @@ const NewHero = () => {
               dmsansfont
             }
           >
-            Kickstart your website with the leading domain registration in Nepal!
-            Register your ideal domain at unbeatable prices to build a
+            Kickstart your website with the leading domain registration in
+            Nepal! Register your ideal domain at unbeatable prices to build a
             professional online presence today!
           </p>
           <ul
@@ -44,7 +44,7 @@ const NewHero = () => {
                   width={24}
                   height={24}
                   src="/images/optimized/domains/icon1.png"
-                  alt="Email Archiving"
+                  alt="Domain Registration"
                 />
                 Instant Domain Registration
               </li>
@@ -53,7 +53,7 @@ const NewHero = () => {
                   width={24}
                   height={24}
                   src="/images/optimized/domains/icon3.png"
-                  alt="Fortified"
+                  alt="DNS Management"
                 />
                 DNS Management
               </li>
@@ -64,7 +64,7 @@ const NewHero = () => {
                   width={24}
                   height={24}
                   src="/images/optimized/domains/icon2.png"
-                  alt="Effortless Migration"
+                  alt="Quick Domain Transfer"
                 />
                 Quick Domain Transfer
               </li>
@@ -73,7 +73,7 @@ const NewHero = () => {
                   width={24}
                   height={24}
                   src="/images/optimized/domains/icon4.png"
-                  alt="Branded Email"
+                  alt="24/7 Support"
                 />
                 24/7 Support
               </li>
@@ -97,6 +97,7 @@ const NewHero = () => {
             <div>
               <button
                 type="submit"
+                aria-label="Submit search"
                 className={
                   "bg-gradient-to-r from-[#499BFF] to-[#2064ED] text-white px-8 py-2 md:py-3 rounded-md font-[500] text-xs md:text-[14.5px] hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                   dmsansfont
@@ -107,7 +108,6 @@ const NewHero = () => {
             </div>
           </form>
         </div>
-
         <div className="hidden lg:flex justify-center ">
           <div>
             <Image

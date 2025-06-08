@@ -32,7 +32,7 @@ const BestChoice = () => {
               src="/images/optimized/migration/choice1.png"
               height={300}
               width={690}
-              alt="image1"
+              alt="Priority Support"
               className="rounded-b-2xl"
             />
           </div>
@@ -115,7 +115,7 @@ const BestChoice = () => {
               src="/images/optimized/migration/choice3.png"
               height={485}
               width={856}
-              alt="image3"
+              alt="Free SSL Certificate"
               className="rounded-b-2xl"
             />
           </div>
@@ -127,7 +127,7 @@ const BestChoice = () => {
               src="/images/optimized/migration/choice4.png"
               height={131}
               width={400}
-              alt="image4"
+              alt="Daily Backup"
             />
           </div>
           <div className="flex flex-col justify-center">
@@ -160,7 +160,7 @@ const BestChoice = () => {
                   poppinsfont
                 }
               >
-                Priority Support
+                Easy Migration
               </p>
               <p
                 className={
@@ -177,7 +177,7 @@ const BestChoice = () => {
                 src="/images/optimized/migration/choice5.png"
                 height={300}
                 width={493}
-                alt="image5"
+                alt="Easy Migration"
                 className="rounded-b-2xl "
               />
             </div>
@@ -191,7 +191,7 @@ const BestChoice = () => {
                 src="/images/optimized/migration/choice6.png"
                 height={389}
                 width={600}
-                alt="image6"
+                alt="Scalable Solutions"
               />
             </div>
             <div className="flex flex-col justify-center p-6 lg:pb-6">

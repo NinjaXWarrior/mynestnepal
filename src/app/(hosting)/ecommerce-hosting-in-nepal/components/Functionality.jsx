@@ -52,7 +52,7 @@ const Functionality = () => {
               src="/images/optimized/ecom-hosting/grid1.png"
               height={486}
               width={851}
-              alt="image1"
+              alt="Scalable Storage and Bandwidth"
             />
           </div>
         </div>
@@ -81,7 +81,7 @@ const Functionality = () => {
               src="/images/optimized/ecom-hosting/grid2.png"
               height={263}
               width={903}
-              alt="image1"
+              alt="Fast Loading Speeds"
               className="rorounded-b-2xl"
             />
           </div>
@@ -112,7 +112,7 @@ const Functionality = () => {
               src="/images/optimized/ecom-hosting/grid3.png"
               height={312}
               width={447}
-              alt="image1"
+              alt="24/7 Customer Support"
               className="rounded-b-2xl"
             />
           </div>
@@ -143,7 +143,7 @@ const Functionality = () => {
               src="/images/optimized/ecom-hosting/grid4.png"
               height={312}
               width={447}
-              alt="image1"
+              alt="Daily backups"
             />
           </div>
         </div>
@@ -202,7 +202,7 @@ const Functionality = () => {
                 src="/images/optimized/ecom-hosting/grid6.png"
                 height={156}
                 width={150}
-                alt="image1"
+                alt="99% Uptime Guaranteed"
                 className="object-contain"
               />
             </div>{" "}

@@ -30,7 +30,7 @@ function TheNestStandard() {
 
             <div
               className={
-                "font-dmsans text-[14.5px] font-[600] leading-5 tracking-wider " +
+                "text-[14.5px] font-[600] leading-5 tracking-wider " +
                 poppinsfont
               }
             >
@@ -39,6 +39,7 @@ function TheNestStandard() {
 
             <Link
               href={"tel:+977-9815-1111-99"}
+              aria-label="Call us now at plus nine seven seven nine eight one five one one one one nine nine"
               className={
                 "bg-black text-white text-[14.5px] px-6 py-3 text-sm font-medium leading-5 tracking-wider rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out w-fit mt-6 " +
                 poppinsfont
