@@ -232,6 +232,8 @@ function NewHero() {
                 src="/images/optimized/home/newwhero.png"
                 alt="hero girl"
                 className="object-cover"
+                priority
+                loading="eager"
               />
             </div>
           </div>
