@@ -27,9 +27,9 @@ const OfferModal = dynamic(() => import("@/components/reusables/OfferModal"), {
 // });
 
 
-const Chatwoot = dynamic(() => import("./Chatwoot"), {
-  ssr: false,
-});
+// const Chatwoot = dynamic(() => import("./Chatwoot"), {
+//   ssr: false,
+// });
 
 const Survicate = dynamic(() => import("./Survicate"), {
   ssr: false,
@@ -103,7 +103,7 @@ export default function RootLayout({ children }) {
 
         {/* <SendToTopOffer /> */}
         <SendToTop />
-        <Chatwoot />
+        {/* <Chatwoot /> */}
         <ToastContainer
           position="top-right"
           autoClose={5000}
