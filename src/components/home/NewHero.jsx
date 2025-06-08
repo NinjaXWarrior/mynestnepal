@@ -3,12 +3,17 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import Modal from "@/components/reusables/Modal";
+// import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
+import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
+import { Suspense } from "react";
 import { useState } from "react";
-import { Check } from "lucide-react";
+
+const Modal = dynamic(() => import("@/components/reusables/Modal"), {
+  ssr: false,
+});
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -16,12 +21,14 @@ function NewHero() {
 
   return (
     <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
+      <Suspense fallback={null}>
+        <Modal
+          isModalOpen={isModalOpen}
+          setIsModalOpen={setIsModalOpen}
+          activeTab={activeTab}
+          setActiveTab={setActiveTab}
+        />
+      </Suspense>
       <div className="bg-white py-3 relative">
         <div className="hidden xl:block absolute bottom-[150px] invert">
           <Image
@@ -237,6 +244,8 @@ function NewHero() {
                 src="/images/optimized/home/newwhero.png"
                 alt="hero girl"
                 className="object-cover"
+                priority
+                loading="eager"
               />
             </div>
           </div>

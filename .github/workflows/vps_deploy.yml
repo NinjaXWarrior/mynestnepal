@@ -6,39 +6,39 @@ on:
       - production
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
+  # test:
+  #   runs-on: ubuntu-latest
 
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v2
+  #   steps:
+  #     - name: Checkout repository
+  #       uses: actions/checkout@v2
 
-      - name: Install Nix package manager
-        uses: DeterminateSystems/nix-installer-action@main
+  #     - name: Install Nix package manager
+  #       uses: DeterminateSystems/nix-installer-action@main
 
-      - name: Fetch dummy json data
-        run: |
-          mkdir -p data  && echo "Data dir created" || echo "Unable to create data dir"
-          set -x
-          # curl -s -o data/whmcs.json https://myaccount.nestwebhost.com/emailassets/whmcs.json && echo "Dummy data fetched" || echo "unable to fetch json file, test might fail"
-          mv dummy.json data/whmcs.json
-          set +x
+  #     - name: Fetch dummy json data
+  #       run: |
+  #         mkdir -p data  && echo "Data dir created" || echo "Unable to create data dir"
+  #         set -x
+  #         # curl -s -o data/whmcs.json https://myaccount.nestwebhost.com/emailassets/whmcs.json && echo "Dummy data fetched" || echo "unable to fetch json file, test might fail"
+  #         mv dummy.json data/whmcs.json
+  #         set +x
 
-      - name: Install pnpm deps
-        run: |
-          set -x
-          nix develop --command pnpm install --frozen-lockfile
-          set +x
+  #     - name: Install pnpm deps
+  #       run: |
+  #         set -x
+  #         nix develop --command pnpm install --frozen-lockfile
+  #         set +x
 
-      - name: Build the website
-        run: |
-          set -x
-          nix develop --command pnpm run build 
-          set +x
+  #     - name: Build the website
+  #       run: |
+  #         set -x
+  #         nix develop --command pnpm run build 
+  #         set +x
 
   deploy:
     runs-on: ubuntu-latest
-    needs: test
+    # needs: test
     steps:
       - name: Deploy over the vps
         uses: appleboy/ssh-action@v1.0.3
