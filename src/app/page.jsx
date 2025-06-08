@@ -11,6 +11,7 @@ import SEOScript from "@/components/home/SEOScript";
 import Testimonials from "@/components/home/Testimonials";
 import TrustedBy from "@/components/home/TrustedBy";
 import WhyWork from "@/components/home/WhyWork";
+import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
@@ -19,24 +20,10 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
-const OurPlans = dynamic(() => import("@/components/home/OurPlans"), {
-  ssr: false,
-});
 
 const Plans = dynamic(() => import("@/components/home/Plans"), {
   ssr: false,
 });
-
-const Footer = dynamic(() => import("@/components/layout/footer"), {
-  ssr: false,
-});
-
-const TailoredSolutions = dynamic(
-  () => import("@/components/home/TailoredSolutions"),
-  {
-    ssr: false,
-  }
-);
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -61,18 +48,17 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <Suspense>
-      {/* <HeaderReverse /> */}
+    <>
       <Header />
       <SEOScript />
       <SEOSchema />
-      {/* <Hero /> */}
       <NewHero />
       <TrustedBy />
-      <Plans />
+      <Suspense fallback={null}>
+        <Plans />
+      </Suspense>
       <Testimonials />
       <CustomizedSolution />
-      {/* <TailoredSolutions /> */}
       <NewTailoredSolutions />
       <FirstSuggestion />
       <Guarantee />
@@ -135,16 +121,13 @@ export default function Home() {
         ]}
       />
       <DataCenter />
-      {/* <OurPlans /> */}
       <NewOurPlans />
       <WhyWork />
-      {/* <NewWhyWork /> */}
-      {/* <Why /> */}
       <Why />
       <RecentBlogs />
       <FAQS />
       <CompanyStats />
       <Footer />
-    </Suspense>
+    </>
   );
 }
