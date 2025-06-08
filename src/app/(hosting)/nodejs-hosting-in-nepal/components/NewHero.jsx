@@ -64,7 +64,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/nodejs/nhic1.svg"
-                    alt="Email Archiving"
+                    alt="Ultra-Fast Loading"
                   />
                   Ultra-Fast Loading
                 </li>
@@ -73,7 +73,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/nodejs/nhic2.svg"
-                    alt="Effortless Migration"
+                    alt="Scalable Infrastructure"
                   />
                   Scalable Infrastructure
                 </li>
@@ -84,7 +84,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/nodejs/nhic3.svg"
-                    alt="Fortified"
+                    alt="Dev-Friendly Tools"
                   />
                   Dev-Friendly Tools
                 </li>
@@ -93,7 +93,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/nodejs/nhic4.svg"
-                    alt="Branded Email"
+                    alt="Cross-Platform Compatibility"
                   />
                   Cross-Platform Compatibility
                 </li>
@@ -102,6 +102,7 @@ function NewHero() {
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6 flex-wrap">
               <Link
                 href="#plans"
+                aria-label="View available pricing and service plans"
                 className={
                   "bg-black text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
@@ -110,14 +111,17 @@ function NewHero() {
                 Check Plans
               </Link>
               <button
+                type="button"
                 onClick={() => setIsModalOpen(true)}
+                aria-label="Open quotation request modal"
+                aria-haspopup="dialog"
                 className={
                   "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                   dmsansfont
                 }
               >
                 Get a quotation
-                <span className="">
+                <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
               </button>
@@ -176,7 +180,10 @@ function NewHero() {
                 Speak with our experts about your goals.
               </p>
               <button
+                type="button"
                 onClick={() => setIsModalOpen(true)}
+                aria-label="Open scheduling modal to book a call"
+                aria-haspopup="dialog"
                 className="bg-[#749D76] text-white font-[500] px-4 py-2 rounded-md text-xs hover:scale-[1.03] transition-all ease-in-out duration-300"
               >
                 Schedule Now

@@ -46,7 +46,7 @@ function NewBenefit({ title }) {
                 src="/images/python/box.png"
                 width={577}
                 height={600}
-                alt="box"
+                alt="Real time collaboration"
               />
             </div>
           </div>
@@ -65,12 +65,12 @@ function NewBenefit({ title }) {
               </p>
             </div>
 
-            <div className="flex  justify-center h-full">
+            <div className="flex justify-center h-full">
               <Image
                 width={500}
                 height={182}
                 src="/images/python/convo.svg"
-                alt="conversation"
+                alt="Community Support"
               />
             </div>
           </div>

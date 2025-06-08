@@ -33,7 +33,7 @@ const Functionality = () => {
               src="/images/optimized/python/grid1.png"
               height={300}
               width={430}
-              alt="image1"
+              alt="Multiple Python Versions"
             />
           </div>
           <div>
@@ -64,7 +64,7 @@ const Functionality = () => {
                 src="/images/optimized/python/grid2.png"
                 height={246}
                 width={470}
-                alt="image2"
+                alt="One-Click Application Deployment"
                 className="rounded-b-2xl"
               />
             </div>
@@ -116,7 +116,7 @@ const Functionality = () => {
               src="/images/optimized/python/grid3.png"
               height={285}
               width={420}
-              alt="image3"
+              alt="Free Migration"
             />
           </div>
         </div>
@@ -127,7 +127,7 @@ const Functionality = () => {
               src="/images/optimized/python/grid4.png"
               height={131}
               width={550}
-              alt="image4"
+              alt="Free SSL Certificate"
             />
           </div>
           <div className="p-6 flex flex-col text-white">
@@ -156,7 +156,7 @@ const Functionality = () => {
               src="/images/optimized/python/newgrid6.png"
               height={300}
               width={450}
-              alt="image5"
+              alt="24/7 Network Security"
             />
           </div>
           <div className="flex flex-col justify-center h-full p-6">
@@ -209,7 +209,7 @@ const Functionality = () => {
               src="/images/optimized/python/grid5.png"
               height={389}
               width={500}
-              alt="image6"
+              alt="Git Access"
             />
           </div>
         </div>

@@ -33,7 +33,7 @@ const Functionality = () => {
               src="/images/optimized/tomcat/grid1.png"
               height={300}
               width={550}
-              alt="image1"
+              alt="Installation of 150+ apps."
             />
           </div>
           <div>
@@ -64,7 +64,7 @@ const Functionality = () => {
                 src="/images/optimized/tomcat/grid2.png"
                 height={246}
                 width={500}
-                alt="image2"
+                alt="Light-Speed Network Server"
                 className="rounded-b-2xl"
               />
             </div>
@@ -97,7 +97,7 @@ const Functionality = () => {
               src="/images/optimized/tomcat/newgrid3.png"
               height={285}
               width={500}
-              alt="image3"
+              alt="Daily-Automated Backups."
             />
           </div>
           <div className="flex flex-col justify-center text-white">
@@ -145,7 +145,7 @@ const Functionality = () => {
               src="/images/optimized/tomcat/grid4.png"
               height={131}
               width={500}
-              alt="image4"
+              alt="Easy Uprgrade Option."
             />
           </div>
         </div>
@@ -156,7 +156,7 @@ const Functionality = () => {
               src="/images/optimized/tomcat/grid5.png"
               height={300}
               width={400}
-              alt="image5"
+              alt="24/7 Network Security"
             />
           </div>
           <div className="flex flex-col justify-center lg:items-center h-full  p-6">
@@ -208,7 +208,7 @@ const Functionality = () => {
               src="/images/optimized/tomcat/grid6.png"
               height={389}
               width={891}
-              alt="image6"
+              alt="Free SSL Certificate"
             />
           </div>
         </div>

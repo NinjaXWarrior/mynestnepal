@@ -31,7 +31,7 @@ const Functionality = () => {
               src="/images/optimized/nodejs/grid1.png"
               height={285}
               width={500}
-              alt="image3"
+              alt="Daily-Automated Backups."
             />
           </div>
           <div className="flex flex-col justify-center text-white">
@@ -78,7 +78,7 @@ const Functionality = () => {
               src="/images/optimized/nodejs/newgrid2.png"
               height={131}
               width={370}
-              alt="image4"
+              alt="24/7 Support"
             />
           </div>
         </div>
@@ -107,7 +107,7 @@ const Functionality = () => {
               src="/images/optimized/nodejs/newgrid3.png"
               height={131}
               width={410}
-              alt="image4"
+              alt="Git Access"
             />
           </div>
         </div>
@@ -139,7 +139,7 @@ const Functionality = () => {
               src="/images/optimized/nodejs/grid4.png"
               height={389}
               width={750}
-              alt="image6"
+              alt="Free SSL Certificate"
             />
           </div>
         </div>
@@ -171,7 +171,7 @@ const Functionality = () => {
               src="/images/optimized/nodejs/grid5.png"
               height={389}
               width={390}
-              alt="image6"
+              alt="Free Migration"
             />
           </div>
         </div>
@@ -182,7 +182,7 @@ const Functionality = () => {
               src="/images/optimized/nodejs/newgrid6.png"
               height={289}
               width={400}
-              alt="image6"
+              alt="NVMe Storage"
             />
           </div>
           <div className="">
