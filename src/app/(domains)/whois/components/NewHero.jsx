@@ -1,16 +1,15 @@
 "use client";
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
 import { WhoisContexts } from "@/context/WhoisContext";
+import { cn } from "@/lib/utils";
 import { Search } from "lucide-react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import { useContext } from "react";
-import { useEffect, useState } from "react";
-import { toast } from "react-toastify";
+import { useContext, useEffect, useState } from "react";
 import ClipLoader from "react-spinners/ClipLoader";
-import { cn } from "@/lib/utils";
-import { poppinsfont } from "@/components/font/poppins";
+import { toast } from "react-toastify";
 
 function NewHero() {
   const [isMobile, setIsMobile] = useState(false);
@@ -123,7 +122,12 @@ function NewHero() {
             boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
           }}
         >
-          <Image src="/images/whois/globe.svg" width={50} height={50} />
+          <Image
+            src="/images/whois/globe.svg"
+            width={50}
+            height={50}
+            alt="globe icon"
+          />
           <div
             className={cn(
               "flex flex-col items-start justify-center",
@@ -142,7 +146,12 @@ function NewHero() {
             boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
           }}
         >
-          <Image src="/images/whois/question.svg" width={35} height={35} />
+          <Image
+            src="/images/whois/question.svg"
+            width={35}
+            height={35}
+            alt="question icon"
+          />
           <div
             className={cn(
               "flex flex-col items-start justify-center",
@@ -160,7 +169,7 @@ function NewHero() {
             src="/images/whois/hero.png"
             width={2000}
             height={2000}
-            alt="hero"
+            alt="hero image"
           />
         </div>
         <div className="block lg:hidden">
@@ -168,7 +177,7 @@ function NewHero() {
             src="/images/whois/heroblank.png"
             width={2000}
             height={2000}
-            alt="heroblank"
+            alt="hero blank"
           />
         </div>
       </div>

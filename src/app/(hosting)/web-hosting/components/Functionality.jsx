@@ -22,7 +22,7 @@ const page = () => {
                 src="/images/optimized/webhosting/grid1.png"
                 height={95}
                 width={106}
-                alt="image1"
+                alt="Lightspeed Network Server"
               />
               <div className="flex flex-col justify-center">
                 <p
@@ -51,7 +51,7 @@ const page = () => {
                 src="/images/optimized/webhosting/grid2.png"
                 height={108}
                 width={106}
-                alt=""
+                alt="Free SSL Certificate"
               />
               <div className="flex flex-col justify-center">
                 <p
@@ -82,7 +82,7 @@ const page = () => {
                 src="/images/optimized/webhosting/grid3.png"
                 height={253}
                 width={340}
-                alt=""
+                alt="User-Friendly Tools"
               />
             </div>
             <div className="flex flex-col justify-center">
@@ -106,7 +106,6 @@ const page = () => {
             </div>
           </div>
         </div>
-
         <div className="">
           <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
             <div className="flex flex-col justify-center items-start gap-3 sm:items-center p-6">
@@ -114,7 +113,7 @@ const page = () => {
                 src="/images/optimized/webhosting/grid4.png"
                 height={363}
                 width={350}
-                alt=""
+                alt="Daily Automated Backups"
               />
               <div className="flex flex-col justify-center">
                 <p
@@ -138,7 +137,6 @@ const page = () => {
             </div>
           </div>
         </div>
-
         <div className="grid grid-rows-2 gap-6">
           <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
             <div className="flex flex-col sm:flex-row gap-6 p-4">
@@ -146,7 +144,7 @@ const page = () => {
                 src="/images/optimized/webhosting/grid5.png"
                 height={101}
                 width={98}
-                alt=""
+                alt="Easy Upgrade Option"
               />
               <div className="flex flex-col justify-center">
                 <p
@@ -175,7 +173,7 @@ const page = () => {
                 src="/images/optimized/webhosting/grid6.png"
                 height={129}
                 width={105}
-                alt=""
+                alt="24/7 Network Security"
               />
               <div className="flex flex-col justify-center">
                 <p

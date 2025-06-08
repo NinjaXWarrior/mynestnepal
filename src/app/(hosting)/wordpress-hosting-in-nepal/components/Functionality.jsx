@@ -53,7 +53,7 @@ const Functionality = () => {
               src="/images/optimized/wordpress-hosting/grid1.png"
               height={216}
               width={400}
-              alt="image1"
+              alt="Uninterrupted Performance"
               className="w-full"
             />
           </div>
@@ -83,7 +83,7 @@ const Functionality = () => {
               src="/images/optimized/wordpress-hosting/grid2.png"
               height={274}
               width={450}
-              alt="image2"
+              alt="High-Performing Websites"
               className="h-full w-full rounded-2xl"
             />
           </div>
@@ -113,7 +113,7 @@ const Functionality = () => {
               src="/images/optimized/wordpress-hosting/grid3.png"
               height={206}
               width={426}
-              alt="image3"
+              alt="1 Click Wordpress Installation"
               className="h-full w-full rounded-2xl"
             />
           </div>
@@ -143,7 +143,7 @@ const Functionality = () => {
               src="/images/optimized/wordpress-hosting/grid4.png"
               height={252}
               width={420}
-              alt="image4"
+              alt="WordPress Specific Support"
               className=""
             />
           </div>
@@ -173,7 +173,7 @@ const Functionality = () => {
               src="/images/optimized/wordpress-hosting/grid5.png"
               height={336}
               width={700}
-              alt="image5"
+              alt="Enhanced Site Security"
               className="rounded-2xl"
             />
           </div>
@@ -206,7 +206,7 @@ const Functionality = () => {
               src="/images/optimized/wordpress-hosting/grid6.png"
               height={477}
               width={730}
-              alt="image6"
+              alt="Scalable For Anyone"
             />
           </div>
         </div>
