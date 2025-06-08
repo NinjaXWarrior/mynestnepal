@@ -235,8 +235,8 @@ function NewHero() {
           <div className="xl:col-span-6">
             <div className="xl:flex hidden items-center h-full w-full">
               <Image
-                width={2000}
-                height={2000}
+                width={900}
+                height={900}
                 src="/images/optimized/home/newwhero.png"
                 alt="hero girl"
                 className="object-cover"
