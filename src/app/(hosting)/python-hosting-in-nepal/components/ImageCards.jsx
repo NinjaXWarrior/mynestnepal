@@ -7,7 +7,7 @@ function ImageCards() {
       <LeftRight
         title="Fast, Scalable, and Developer-Focused Python Hosting"
         image="/images/python/leftright.png"
-        alt="Optimized Hosting"
+        alt="Fast, Scalable, and Developer-Focused Python Hosting"
         des="Our Python hosting is designed for ease of use, high performance, and scalability, perfect for frameworks like Django, Flask, and FastAPI. With NVMe SSDs,  applications run faster and scale effortlessly to meet growing demands."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
@@ -34,7 +34,7 @@ function ImageCards() {
       <RightLeft
         title="Secure and Robust Python Hosting Solutions"
         image="/images/python/rightleft.png"
-        alt="Empowering Innovation with Microsoft Azure"
+        alt="Secure and Robust Python Hosting Solutions"
         des="Enjoy secure Python hosting with free SSL, regular backups, and real-time monitoring. Gain full control over your project configuration and library updates, with 24/7 support for smooth, secure operations."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"

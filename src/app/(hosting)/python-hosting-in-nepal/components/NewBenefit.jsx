@@ -46,7 +46,7 @@ function NewBenefit() {
                 src="/images/python/box.png"
                 width={577}
                 height={600}
-                alt="box"
+                alt="Real time collaboration"
               />
             </div>
           </div>
@@ -70,7 +70,7 @@ function NewBenefit() {
                 width={500}
                 height={182}
                 src="/images/python/convo.svg"
-                alt="conversation"
+                alt="Community Support"
               />
             </div>
           </div>
@@ -117,11 +117,10 @@ function NewBenefit() {
                 src="/images/python/version.svg"
                 width={355}
                 height={264}
-                alt="version"
+                alt="Version Control"
               />
             </div>
           </div>
-
           <div className="bg-[url('/images/python/bluebg.png')] bg-center bg-cover rounded-2xl overflow-hidden min-h-[400px]">
             <div className="p-6">
               <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>

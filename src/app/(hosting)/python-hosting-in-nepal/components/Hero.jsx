@@ -64,7 +64,7 @@ function Hero() {
                     width={24}
                     height={24}
                     src="/images/python/phic1.svg"
-                    alt="Email Archiving"
+                    alt="1-Click App Deployment"
                   />
                   1-Click App Deployment
                 </li>
@@ -73,7 +73,7 @@ function Hero() {
                     width={24}
                     height={24}
                     src="/images/python/phic2.svg"
-                    alt="Effortless Migration"
+                    alt="Daily Automated Backups"
                   />
                   Daily Automated Backups
                 </li>
@@ -84,7 +84,7 @@ function Hero() {
                     width={24}
                     height={24}
                     src="/images/python/phic3.svg"
-                    alt="Fortified"
+                    alt="Multi-version Support"
                   />
                   Multi-version Support
                 </li>
@@ -93,7 +93,7 @@ function Hero() {
                     width={24}
                     height={24}
                     src="/images/python/phic4.svg"
-                    alt="Branded Email"
+                    alt="Free SSL Certificate"
                   />
                   Free SSL Certificate
                 </li>
@@ -102,6 +102,7 @@ function Hero() {
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6 flex-wrap">
               <Link
                 href="#plans"
+                aria-label="View available service plans"
                 className={
                   "bg-black text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
@@ -111,13 +112,15 @@ function Hero() {
               </Link>
               <button
                 onClick={() => setIsModalOpen(true)}
+                aria-label="Request a service quotation"
+                aria-haspopup="dialog"
                 className={
                   "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                   dmsansfont
                 }
               >
                 Get a quotation
-                <span className="">
+                <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
               </button>
@@ -175,7 +178,10 @@ function Hero() {
                 Speak with our experts about your goals.
               </p>
               <button
+                type="button"
                 onClick={() => setIsModalOpen(true)}
+                aria-label="Open schedule call modal"
+                aria-haspopup="dialog"
                 className="bg-[#2682D2] text-white font-[500] px-4 py-2 rounded-md text-xs hover:scale-[1.03] transition-all ease-in-out duration-300"
               >
                 Schedule Now
