@@ -5,7 +5,6 @@ const dmsans = DM_Sans({
   display: "swap",
   variable: "font-family",
   weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
-  preload: true,
 });
 
 export const dmsansfont = dmsans.variable;
