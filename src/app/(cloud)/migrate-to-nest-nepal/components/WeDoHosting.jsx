@@ -40,6 +40,7 @@ const WeDoHosting = () => {
             <div className="flex mt-4 gap-6 ">
               <Link
                 href="/cloud-hosting/#plans"
+                aria-label="View cloud hosting plans"
                 className={
                   "bg-white text-[#276EF0] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont

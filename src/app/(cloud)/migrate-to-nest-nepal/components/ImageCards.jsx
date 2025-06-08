@@ -7,7 +7,7 @@ function ImageCards() {
       <LeftRight
         title="Move to Nest Nepal with Confidence"
         image="/images/optimized/migration/leftright.png"
-        alt="Optimized Hosting"
+        alt="Seamless Migration to Nest Nepal"
         des="At Nest Nepal, we prioritize a seamless and efficient migration process for all clients. Whether you're transferring a WordPress website or a complete business site, our experts handle everything with care, ensuring zero data loss and minimal downtime."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
@@ -30,7 +30,7 @@ function ImageCards() {
       <RightLeft
         title="Power Your Growth with a Seamless Transfer"
         image="/images/optimized/migration/rightleft.png"
-        alt="Empowering Innovation with Microsoft Azure"
+        alt="Business Migration to Nest Nepal"
         des="For businesses, migrating digital assets like your cPanel accounts, domains, CMS platforms, and email can be overwhelming, but not with Nest Nepal. We offer a fully managed, secure migration service tailored for businesses looking to upgrade performance and reliability without the risk of data loss or downtime."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"

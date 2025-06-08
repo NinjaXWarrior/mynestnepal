@@ -28,7 +28,7 @@ const YourWebsite = () => {
           <div className="flex">
             <Image
               src="/images/optimized/migration/grid4.png"
-              alt="Your Website"
+              alt="Your Wordpress Site"
               width={800}
               height={500}
               className=""
@@ -57,12 +57,11 @@ const YourWebsite = () => {
             </div>
           </div>
         </div>
-
         <div className="bg-[#FAFAFA] w-full rounded-2xl p-6 md:p-8">
           <div className="flex">
             <Image
               src="/images/optimized/migration/grid5.png"
-              alt="Your Website"
+              alt="Flawless Transfers"
               width={800}
               height={500}
               className=""
@@ -98,7 +97,7 @@ const YourWebsite = () => {
               <div className="flex items-start">
                 <Image
                   src="/images/optimized/migration/grid11.png"
-                  alt="Your Website"
+                  alt="Your Data"
                   width={89}
                   height={80}
                   className=""
@@ -131,7 +130,7 @@ const YourWebsite = () => {
               <div>
                 <Image
                   src="/images/optimized/migration/grid12.png"
-                  alt="Your Website"
+                  alt="Changing Hosts"
                   width={90}
                   height={80}
                   className=""
@@ -165,7 +164,7 @@ const YourWebsite = () => {
           <div className="flex">
             <Image
               src="/images/optimized/migration/grid2.png"
-              alt="Your Website"
+              alt="Scale Up, Stress Down"
               width={800}
               height={500}
               className=""
@@ -198,7 +197,7 @@ const YourWebsite = () => {
           <div className="flex">
             <Image
               src="/images/optimized/migration/newgrid3.png"
-              alt="Your Website"
+              alt="Redesign. Rebuild. Reimagine."
               width={700}
               height={500}
               className=""
@@ -267,7 +266,7 @@ const YourWebsite = () => {
               <div>
                 <Image
                   src="/images/optimized/migration/grid14.png"
-                  alt="Your Website"
+                  alt="Keep Your SEO & Traffic Intact"
                   width={102}
                   height={80}
                   className=""

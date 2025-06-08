@@ -106,6 +106,7 @@ function NewDomainNames() {
                     </span>
                   </div>
                   <Link
+                    aria-label="Add domain to cart"
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     className={
                       "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -159,7 +160,6 @@ function NewDomainNames() {
                       %
                     </p>
                   </div>
-
                   <div className="flex items-center my-3">
                     <span className="font-[700] text-[20px] leading-5 pt-1">
                       &#x930;&#x941;.
@@ -182,6 +182,7 @@ function NewDomainNames() {
                   </div>
                   <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                    aria-label="Add domain to cart"
                     className={
                       "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
@@ -268,6 +269,7 @@ function NewDomainNames() {
                     </div>
                     <Link
                       href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                      aria-label="Add domain to cart"
                       className={
                         "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1] text-white lg:text-nowrap font-medium text-lg py-2.5 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                         dmsansfont
@@ -347,6 +349,7 @@ function NewDomainNames() {
                   </div>
                   <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                    aria-label="Add domain to cart"
                     className={
                       "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
@@ -368,7 +371,6 @@ function NewDomainNames() {
                 </div>
               </div>
             </div>
-
             <div className="bg-white shadow-[0px_4px_12px_0px_#0000000A] lg:col-span-3 flex flex-col items-center justify-center rounded-2xl px-6 py-3 hover:-translate-y-2 transition-all ease-in-out duration-300">
               <div className="w-full">
                 <Image
@@ -402,7 +404,6 @@ function NewDomainNames() {
                       %
                     </p>
                   </div>
-
                   <div className="flex items-center my-3">
                     <span className="font-[700] text-[20px] leading-5 pt-1">
                       &#x930;&#x941;.
@@ -425,6 +426,7 @@ function NewDomainNames() {
                   </div>
                   <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                    aria-label="Add domain to cart"
                     className={
                       "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
@@ -484,7 +486,6 @@ function NewDomainNames() {
                         %
                       </p>
                     </div>
-
                     <div className="flex items-center my-3">
                       <span className="font-[700] text-[20px] leading-5 pt-1">
                         &#x930;&#x941;.
@@ -507,6 +508,7 @@ function NewDomainNames() {
                     </div>
                     <Link
                       href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                      aria-label="Add domain to cart"
                       className={
                         "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1] text-white lg:text-nowrap font-medium text-lg py-2.5 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                         dmsansfont
@@ -562,7 +564,6 @@ function NewDomainNames() {
                       %
                     </p>
                   </div>
-
                   <div className="flex items-center my-3">
                     <span className="font-[700] text-[20px] leading-5 pt-1">
                       &#x930;&#x941;.
@@ -585,6 +586,7 @@ function NewDomainNames() {
                   </div>
                   <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                    aria-label="Add domain to cart"
                     className={
                       "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
@@ -659,6 +661,7 @@ function NewDomainNames() {
                   </div>
                   <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                    aria-label="Add domain to cart"
                     className={
                       "flex items-center justify-center bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont

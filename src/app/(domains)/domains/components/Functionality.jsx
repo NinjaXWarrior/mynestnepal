@@ -32,7 +32,7 @@ const Functionality = () => {
                 src="/images/optimized/domains/grid11.png"
                 height={216}
                 width={390}
-                alt="image1"
+                alt="Easy Registration Process"
               />
             </div>
             <div className="p-6 flex flex-col justify-end items-center">
@@ -55,14 +55,13 @@ const Functionality = () => {
               </p>
             </div>
           </div>
-
           <div className="bg-[#FCFDFD] grid border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008]">
             <div className="flex justify-center items-center">
               <Image
                 src="/images/optimized/domains/grid12.png"
                 height={274}
                 width={450}
-                alt="image2"
+                alt="Diverse Domain Extensions"
                 className="h-full w-full rounded-2xl"
               />
             </div>
@@ -86,14 +85,13 @@ const Functionality = () => {
               </p>
             </div>
           </div>
-
           <div className="bg-[#FCFDFD] grid border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008]">
             <div className="flex justify-center items-center rounded-t-2xl">
               <Image
                 src="/images/optimized/domains/grid13.png"
                 height={206}
                 width={426}
-                alt="image3"
+                alt="DNS Management Tools"
                 className="h-full w-full"
               />
             </div>
@@ -144,12 +142,11 @@ const Functionality = () => {
                 src="/images/optimized/domains/grid14.png"
                 height={477}
                 width={957}
-                alt="image6"
+                alt="Automated Renewal Reminders"
               />
             </div>
           </div>
         </div>
-
         <div className="grid gap-8 grid-cols-1 md:grid-cols-2">
           <div className="bg-[#FCFDFD] grid border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008]">
             <div className="flex justify-center items-end rounded-t-2xl">
@@ -157,7 +154,7 @@ const Functionality = () => {
                 src="/images/optimized/domains/grid15.png"
                 height={252}
                 width={420}
-                alt="image4"
+                alt="Domain Privacy Protection"
                 className="h-full w-full"
               />
             </div>
@@ -181,14 +178,13 @@ const Functionality = () => {
               </p>
             </div>
           </div>
-
           <div className="bg-[#FCFDFD] grid items-end border-[1px] border-[#F5F5F5] rounded-2xl shadow-[0px_4px_21px_0px_#00000008]">
             <div className="flex justify-center items-center rounded-t-2xl">
               <Image
                 src="/images/optimized/domains/grid16.png"
                 height={336}
                 width={500}
-                alt="image5"
+                alt="Expert Customer Support"
                 className="h-full w-full rounded-2xl"
               />
             </div>

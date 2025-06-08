@@ -44,6 +44,7 @@ function NewHero() {
               <div className="flex mt-3 gap-3 sm:gap-6">
                 <Link
                   href="tel:+977-9815-1111-99"
+                  aria-label="Call us to get started"
                   className={
                     "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
@@ -54,6 +55,7 @@ function NewHero() {
                 <div className="flex">
                   <button
                     onClick={() => setIsModalOpen(true)}
+                    aria-label="Open quotation request modal"
                     className={
                       "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md border px-6 py-3 " +
                       dmsansfont
@@ -73,6 +75,7 @@ function NewHero() {
               src="/images/migrate/itemslhero.png"
               width={300}
               height={300}
+              alt="Items Hero Image"
             />
           </div>
           <div className="absolute bottom-[50%] translate-y-[50%] right-0 hidden xl:block">
@@ -80,6 +83,7 @@ function NewHero() {
               src="/images/migrate/itemsrhero.png"
               width={300}
               height={300}
+              alt="Items Hero Image Right"
             />
           </div>
           <Image
@@ -87,6 +91,7 @@ function NewHero() {
             width={2000}
             height={2000}
             className="hidden md:block"
+            alt="Grid Background"
           />
         </div>
       </div>

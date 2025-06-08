@@ -78,8 +78,8 @@ const FirstSuggestion = () => {
             className="absolute bottom-0 left-0 h-full bg-[#2E76F3] rounded-3xl z-0"
           />
           <button
-            role="tab"
             id="tab-email"
+            role="tab"
             aria-selected={activeTab === "email"}
             aria-controls="tabpanel-email"
             data-active="email"
