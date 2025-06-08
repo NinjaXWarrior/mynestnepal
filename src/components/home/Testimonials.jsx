@@ -13,7 +13,7 @@ import { useRef } from "react";
 const TestimonialsData = [
   {
     quote:
-      "NestNepal is one of the best web hosting companies in Nepal. We've relied on their services for months now, and they’ve consistently delivered speed, reliability, and affordability. If you're looking for reliable and affordable web hosting in Nepal, Nest Nepal is the name to trust.",
+      "Nest Nepal is one of the best web hosting companies in Nepal. We've relied on their services for months now, and they’ve consistently delivered speed, reliability, and affordability. If you're looking for reliable and affordable web hosting in Nepal, Nest Nepal is the name to trust.",
     name: "Ashok K.C",
     designation: "Founder of ABSSoft",
     image: "/images/testimonials/ashok.jpeg",
