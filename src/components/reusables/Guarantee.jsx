@@ -21,7 +21,7 @@ const Guarantee = () => {
         <div className="col-span-2 hidden md:flex items-center justify-center">
           <Image
             src="/images/home/mb1.png"
-            alt="moneyback"
+            alt="moneyback guarantee"
             width={300}
             height={300}
           />

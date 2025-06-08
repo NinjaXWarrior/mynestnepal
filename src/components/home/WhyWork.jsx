@@ -42,12 +42,11 @@ const WhyWork = () => {
               src="/images/optimized/home/why1.png"
               width={600}
               height={324}
-              alt="image1"
+              alt="Local Partner"
               className="w-full"
             />
           </div>
         </div>
-
         <div className="col-span-1 sm:col-span-2 lg:col-span-2 lg:row-span-2 grid">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 lg:grid-rows-12 gap-4 md:gap-6 lg:gap-8">
             <div
@@ -72,7 +71,7 @@ const WhyWork = () => {
                     src="/images/optimized/home/why2.png"
                     width={140}
                     height={124}
-                    alt="image1"
+                    alt="website hosted"
                     className="w-full max-w-[100px] md:max-w-[170px]"
                   />
                 </div>
@@ -84,7 +83,7 @@ const WhyWork = () => {
                   src="/images/optimized/home/why3.png"
                   width={400}
                   height={524}
-                  alt="image1"
+                  alt="girl"
                   className="w-full"
                 />
               </div>
@@ -107,7 +106,7 @@ const WhyWork = () => {
               src="/images/optimized/home/why4.png"
               width={230}
               height={524}
-              alt="image1"
+              alt="trusted partner"
               className="rounded-2xl max-w-[120px] md:max-w-[230px] overflow-hidden"
             />
           </div>
@@ -118,7 +117,7 @@ const WhyWork = () => {
               src="/images/optimized/home/why5.png"
               width={250}
               height={524}
-              alt="image1"
+              alt="nestnepal"
               className="max-w-[150px] md:max-w-[250px]"
             />
           </div>
@@ -151,7 +150,7 @@ const WhyWork = () => {
               src="/images/optimized/home/why7.png"
               width={600}
               height={324}
-              alt="image1"
+              alt="Free SSL"
               className="w-full max-w-[300px] md:max-w-none"
             />
           </div>

@@ -164,16 +164,20 @@ function NewHero() {
               >
                 <Link
                   href="#plans"
+                  title="See available plans"
+                  aria-label="Check available service plans"
                   className="px-6 py-3 font-[600] text-[14.5px] bg-[#2267ee] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
                 >
                   Check Plans
                 </Link>
                 <button
+                  type="button"
                   onClick={() => setIsModalOpen(true)}
+                  aria-label="Get a service quotation"
                   className=" flex items-center gap-4 px-6 py-3 font-[500] text-[14.5px] justify-center rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out border"
                 >
                   Get a quotation
-                  <span className="">
+                  <span aria-hidden="true">
                     <MoveUpRight size={14} />
                   </span>
                 </button>
