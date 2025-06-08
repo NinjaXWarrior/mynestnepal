@@ -9,7 +9,7 @@ function optimize() {
       <LeftRight
         title="Reseller Hosting with High Performance and Reliability"
         image="/images/reseller-hosting/leftright.png"
-        alt="Optimized Hosting"
+        alt="Reseller Hosting"
         des="Our reseller hosting provides fast, secure, and scalable solutions with NVMe SSD storage, WHM, and cPanel. Enjoy free SSL certificates and advanced security for your clients' sites."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"

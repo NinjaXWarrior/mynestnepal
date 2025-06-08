@@ -31,7 +31,7 @@ const Functionality = () => {
               src="/images/optimized/nepal-vps/grid1.png"
               height={300}
               width={550}
-              alt="image1"
+              alt="Effortless Migration"
             />
           </div>
           <div>
@@ -83,7 +83,7 @@ const Functionality = () => {
               src="/images/optimized/nepal-vps/grid2.png"
               height={246}
               width={246}
-              alt="image2"
+              alt="Linux Operating Systems"
             />
           </div>
         </div>
@@ -113,7 +113,7 @@ const Functionality = () => {
               src="/images/optimized/nepal-vps/grid3.png"
               height={285}
               width={356}
-              alt="image3"
+              alt="Branded Email Services"
             />
           </div>
         </div>
@@ -124,7 +124,7 @@ const Functionality = () => {
               src="/images/optimized/nepal-vps/grid4.png"
               height={131}
               width={350}
-              alt="image4"
+              alt="Scalable Plans & Resources"
             />
           </div>
           <div className="p-6 flex flex-col justify-center">
@@ -154,7 +154,7 @@ const Functionality = () => {
               src="/images/optimized/nepal-vps/grid5.png"
               height={300}
               width={393}
-              alt="image5"
+              alt="Local Data Centers"
             />
           </div>
           <div className="p-6 flex flex-col justify-center lg:items-center h-full">
@@ -207,7 +207,7 @@ const Functionality = () => {
               src="/images/optimized/nepal-vps/grid6.png"
               height={189}
               width={331}
-              alt="image6"
+              alt="Generous Bandwidth"
             />
           </div>
         </div>

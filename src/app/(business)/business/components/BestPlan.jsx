@@ -35,7 +35,8 @@ const BestPlan = () => {
             {" "}
             <h2
               className={
-                "font-[800] text-[22px] sm:text-3xl md:text-[40px] text-[#242424] md:leading-[44px] " + montserratfont
+                "font-[800] text-[22px] sm:text-3xl md:text-[40px] text-[#242424] md:leading-[44px] " +
+                montserratfont
               }
             >
               Find the Best <span className="text-[#2347EF]">Plans</span> that
@@ -43,7 +44,8 @@ const BestPlan = () => {
             </h2>
             <h3
               className={
-                "text-[#393939] font-[500] text-sm sm:text-[18px] mt-2 " + poppinsfont
+                "text-[#393939] font-[500] text-sm sm:text-[18px] mt-2 " +
+                poppinsfont
               }
             >
               Whether you’re just starting your business or ready to level up,
@@ -56,8 +58,15 @@ const BestPlan = () => {
                 "bg-[#fafaff] py-2 px-2 mt-6 w-full shadow-md grid grid-col-1 md:grid-cols-7 items-center justify-between gap-4 rounded-full " +
                 poppinsfont
               }
+              role="tablist"
+              aria-label="Workspace and Hosting Options"
             >
               <button
+                id="tab-gsuite"
+                role="tab"
+                aria-selected={activeTab === "gsuite"}
+                aria-controls="panel-gsuite"
+                tabIndex={activeTab === "gsuite" ? 0 : -1}
                 onClick={() => {
                   updatePreviousOrder();
                   setActiveTab("gsuite");
@@ -73,6 +82,11 @@ const BestPlan = () => {
                 Google Workspace
               </button>
               <button
+                id="tab-zoho"
+                role="tab"
+                aria-selected={activeTab === "zoho"}
+                aria-controls="panel-zoho"
+                tabIndex={activeTab === "zoho" ? 0 : -1}
                 onClick={() => {
                   updatePreviousOrder();
                   setActiveTab("zoho");
@@ -88,6 +102,11 @@ const BestPlan = () => {
                 Zoho Workspace
               </button>
               <button
+                id="tab-microsoft"
+                role="tab"
+                aria-selected={activeTab === "microsoft"}
+                aria-controls="panel-microsoft"
+                tabIndex={activeTab === "microsoft" ? 0 : -1}
                 onClick={() => {
                   updatePreviousOrder();
                   setActiveTab("microsoft");
@@ -103,6 +122,11 @@ const BestPlan = () => {
                 MS Office 365
               </button>
               <button
+                id="tab-web-hosting"
+                role="tab"
+                aria-selected={activeTab === "web-hosting"}
+                aria-controls="panel-web-hosting"
+                tabIndex={activeTab === "web-hosting" ? 0 : -1}
                 className={
                   activeTab === "web-hosting"
                     ? "text-[14px] flex items-center justify-center gap-2 w-full py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3] rounded-full"
@@ -118,6 +142,11 @@ const BestPlan = () => {
                 Web Hosting
               </button>
               <button
+                id="tab-ecommerce-hosting"
+                role="tab"
+                aria-selected={activeTab === "ecommerce-hosting"}
+                aria-controls="panel-ecommerce-hosting"
+                tabIndex={activeTab === "ecommerce-hosting" ? 0 : -1}
                 className={
                   activeTab === "ecommerce-hosting"
                     ? "text-[14px] flex items-center justify-center gap-2 w-full py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3] rounded-full"
@@ -133,6 +162,11 @@ const BestPlan = () => {
                 Ecommerce Hosting
               </button>
               <button
+                id="tab-cloud-hosting"
+                role="tab"
+                aria-selected={activeTab === "cloud-hosting"}
+                aria-controls="panel-cloud-hosting"
+                tabIndex={activeTab === "cloud-hosting" ? 0 : -1}
                 className={
                   activeTab === "cloud-hosting"
                     ? "text-[14px] flex items-center justify-center gap-2 w-full py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3] rounded-full"
@@ -148,6 +182,11 @@ const BestPlan = () => {
                 Cloud Hosting
               </button>
               <button
+                id="tab-nepal-vps"
+                role="tab"
+                aria-selected={activeTab === "nepal-vps"}
+                aria-controls="panel-nepal-vps"
+                tabIndex={activeTab === "nepal-vps" ? 0 : -1}
                 className={
                   activeTab === "nepal-vps"
                     ? "text-[14px] flex items-center justify-center gap-2 w-full py-[10px] px-[12px] bg-white border-[1px] border-[#1919B3] rounded-full"

@@ -63,14 +63,16 @@ function NextHero() {
                   Check Plans
                 </Link>
                 <button
+                  type="button"
                   onClick={() => setIsModalOpen(true)}
                   className={
                     "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
                   }
+                  aria-label="Get a quotation"
                 >
                   Get a quotation
-                  <span className="">
+                  <span aria-hidden="true" className="">
                     <MoveUpRight size={14} />
                   </span>
                 </button>
@@ -122,7 +124,7 @@ function NextHero() {
             </div>
             <div
               className="absolute -left-0 -bottom-6 shadow-[0px_15px_21px_0px_#BDBDBD40] 
-  hidden xl:flex items-center gap-8  z-[1]"
+  hidden xl:flex items-center gap-8  z-[1] backdrop-blur-sm"
             >
               <div className="bg-[#FFFFFFE5] shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs">
                 <h2
@@ -139,13 +141,18 @@ function NextHero() {
                   Talk to our experts and find the perfect solution you need
                 </p>
                 <button
+                  type="button"
                   onClick={() => setIsModalOpen(true)}
+                  aria-label="Schedule an appointment"
                   className={
                     "bg-gradient-to-r from-[#3161F0] to-[#4883F1] font-[600] text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                     dmsansfont
                   }
                 >
-                  <span className="h-8 w-8 bg-white rounded-full flex items-center justify-center">
+                  <span
+                    className="h-8 w-8 bg-white rounded-full flex items-center justify-center"
+                    aria-hidden="true"
+                  >
                     {" "}
                     <Phone color="#0067FF" fill="#0067FF" size={16} />
                   </span>

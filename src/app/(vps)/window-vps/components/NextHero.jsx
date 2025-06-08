@@ -56,6 +56,7 @@ function NextHero() {
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
                 <Link
                   href="#plans"
+                  aria-label="Navigate to plans section"
                   className={
                     "bg-gradient-to-r from-[#3F2FF0] via-[#5244F1] to-[#584AF1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
@@ -64,7 +65,10 @@ function NextHero() {
                   Check Plans
                 </Link>
                 <button
+                  type="button"
                   onClick={() => setIsModalOpen(true)}
+                  aria-label="Open modal to get a quotation"
+                  aria-haspopup="dialog"
                   className={
                     "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-2 sm:gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
@@ -72,7 +76,7 @@ function NextHero() {
                 >
                   Get a quotation
                   <span className="">
-                    <MoveUpRight size={14} />
+                    <MoveUpRight aria-hidden="true" size={14} />
                   </span>
                 </button>
               </div>
@@ -101,6 +105,7 @@ function NextHero() {
                 height={97}
                 src="/images/windows/window.png"
                 className="object-contain"
+                alt="window illustration"
               />
             </div>
             <div className="xl:flex hidden items-center justify-center h-full w-full">
@@ -131,13 +136,19 @@ function NextHero() {
                   Talk to our experts and find the perfect solution you need
                 </p>
                 <button
+                  type="button"
                   onClick={() => setIsModalOpen(true)}
+                  aria-label="Schedule an appointment by opening a dialog"
+                  aria-haspopup="dialog"
                   className={
                     "bg-gradient-to-r from-[#4435F0] to-[#4850F1] font-[600] text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                     dmsansfont
                   }
                 >
-                  <span className="h-7 w-7 bg-white rounded-full flex items-center justify-center">
+                  <span
+                    className="h-7 w-7 bg-white rounded-full flex items-center justify-center"
+                    aria-hidden="true"
+                  >
                     {" "}
                     <Phone
                       color="#4435F0"

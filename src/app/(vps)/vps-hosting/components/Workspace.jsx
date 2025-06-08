@@ -7,7 +7,7 @@ function optimize() {
       <LeftRight
         title="Empower Your Website with Global VPS Hosting"
         image="/images/vps/leftright.png"
-        alt="Optimized Hosting"
+        alt="Global VPS Hosting"
         des="Take your business to the next level with a hosting solution that combines blazing-fast speed, global accessibility, and unmatched scalability. Perfect for businesses aiming for peak performance."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
@@ -33,7 +33,7 @@ function optimize() {
       <RightLeft
         title="Built for Success, Anywhere"
         image="/images/vps/rightleft.png"
-        alt="Empowering Innovation with Microsoft Azure"
+        alt="Built for Success, Anywhere"
         des="Empowering businesses with robust features, advanced security, and expert support to ensure you stay ahead of the competition, no matter where you are."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"

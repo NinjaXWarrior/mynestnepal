@@ -56,6 +56,7 @@ function NextHero() {
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
                 <Link
                   href="#plans"
+                  aria-label="View available service plans"
                   className={
                     "bg-gradient-to-r from-[#325BF0] to-[#4C87F1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
@@ -64,14 +65,17 @@ function NextHero() {
                   Check Plans
                 </Link>
                 <button
+                  type="button"
                   onClick={() => setIsModalOpen(true)}
+                  aria-label="Open modal to request a service quotation"
+                  aria-haspopup="dialog"
                   className={
                     "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
                   }
                 >
                   Get a quotation
-                  <span className="">
+                  <span aria-hidden="true" className="">
                     <MoveUpRight size={14} />
                   </span>
                 </button>
@@ -123,13 +127,19 @@ function NextHero() {
                   Talk to our experts and find the perfect solution you need
                 </p>
                 <button
+                  type="button"
                   onClick={() => setIsModalOpen(true)}
+                  aria-label="Open modal to schedule an appointment"
+                  aria-haspopup="dialog"
                   className={
                     "bg-gradient-to-r from-[#3161F0] to-[#4883F1] font-[600] text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                     dmsansfont
                   }
                 >
-                  <span className="h-7 w-7 bg-white rounded-full flex items-center justify-center">
+                  <span
+                    className="h-7 w-7 bg-white rounded-full flex items-center justify-center"
+                    aria-hidden="true"
+                  >
                     {" "}
                     <Phone color="#0067FF" fill="#0067FF" size={16} />
                   </span>

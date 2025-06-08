@@ -35,7 +35,12 @@ function WebHostingInNepal() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
-              <Image src="/images/hero/wh1.png" alt="" height={52} width={52} />
+              <Image
+                src="/images/hero/wh1.png"
+                alt="Priority Support"
+                height={52}
+                width={52}
+              />
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
@@ -57,7 +62,12 @@ function WebHostingInNepal() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
-              <Image src="/images/hero/wh2.png" alt="" height={52} width={52} />
+              <Image
+                src="/images/hero/wh2.png"
+                alt="Light-Speed Web Server"
+                height={52}
+                width={52}
+              />
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
@@ -79,7 +89,12 @@ function WebHostingInNepal() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
-              <Image src="/images/hero/wh3.png" alt="" height={52} width={52} />
+              <Image
+                src="/images/hero/wh3.png"
+                alt="SSl certificate"
+                height={52}
+                width={52}
+              />
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
@@ -100,7 +115,12 @@ function WebHostingInNepal() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
-              <Image src="/images/hero/wh6.png" alt="" height={72} width={72} />
+              <Image
+                src="/images/hero/wh6.png"
+                alt="Scalable solution"
+                height={72}
+                width={72}
+              />
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
@@ -122,7 +142,12 @@ function WebHostingInNepal() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
-              <Image src="/images/hero/wh5.png" alt="" height={52} width={52} />
+              <Image
+                src="/images/hero/wh5.png"
+                alt="Competitive Pricing"
+                height={52}
+                width={52}
+              />
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
@@ -143,7 +168,12 @@ function WebHostingInNepal() {
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
-              <Image src="/images/hero/wh4.png" alt="" height={52} width={52} />
+              <Image
+                src="/images/hero/wh4.png"
+                alt=" Daily Backup"
+                height={52}
+                width={52}
+              />
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
