@@ -68,6 +68,8 @@ const FirstSuggestion = () => {
         </h3>
 
         <div
+          role="tablist"
+          aria-label="Service tabs"
           ref={buttonsRef}
           className="mt-4 sm:mt-8 flex items-center justify-center gap-2 md:gap-6 w-full relative"
         >
@@ -76,6 +78,10 @@ const FirstSuggestion = () => {
             className="absolute bottom-0 left-0 h-full bg-[#2E76F3] rounded-3xl z-0"
           />
           <button
+            role="tab"
+            id="tab-email"
+            aria-selected={activeTab === "email"}
+            aria-controls="tabpanel-email"
             data-active="email"
             onClick={() => setActiveTab("email")}
             className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
@@ -87,6 +93,10 @@ const FirstSuggestion = () => {
             Email & Cloud
           </button>
           <button
+            role="tab"
+            id="tab-server"
+            aria-selected={activeTab === "server"}
+            aria-controls="tabpanel-server"
             data-active="server"
             onClick={() => setActiveTab("server")}
             className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
@@ -98,6 +108,10 @@ const FirstSuggestion = () => {
             Servers & Hosting
           </button>
           <button
+            role="tab"
+            id="tab-recommended"
+            aria-selected={activeTab === "recommended"}
+            aria-controls="tabpanel-recommended"
             data-active="recommended"
             onClick={() => setActiveTab("recommended")}
             className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
@@ -163,7 +177,7 @@ const FirstSuggestion = () => {
                   src="/images/optimized/home/suggestion1.png"
                   width={610}
                   height={380}
-                  alt="first suggestion"
+                  alt="Google Workspace"
                   className=""
                 />
               </div>
@@ -204,7 +218,7 @@ const FirstSuggestion = () => {
                   src="/images/optimized/home/suggestion2.png"
                   width={661}
                   height={380}
-                  alt="first suggestion"
+                  alt="microsoft 365"
                   className="rounded-b-2xl"
                 />
               </div>
@@ -244,7 +258,7 @@ const FirstSuggestion = () => {
                   src="/images/optimized/home/suggestion3.png"
                   width={770}
                   height={550}
-                  alt="first suggestion"
+                  alt="zoho workplace"
                   className="rounded-b-2xl"
                 />
               </div>
@@ -303,7 +317,7 @@ const FirstSuggestion = () => {
                   src="/images/optimized/home/hosting1.png"
                   width={641}
                   height={380}
-                  alt="first suggestion"
+                  alt="reseller hosting"
                   className="rounded-b-2xl"
                 />
               </div>
@@ -344,7 +358,7 @@ const FirstSuggestion = () => {
                   src="/images/optimized/home/newhosting2.png"
                   width={690}
                   height={380}
-                  alt="first suggestion"
+                  alt="cloud hosting"
                   className="rounded-b-2xl"
                 />
               </div>
@@ -403,7 +417,7 @@ const FirstSuggestion = () => {
                   src="/images/optimized/home/zoho.png"
                   width={690}
                   height={380}
-                  alt="first suggestion"
+                  alt="zoho mail"
                   className="rounded-b-2xl"
                 />
               </div>
@@ -444,7 +458,7 @@ const FirstSuggestion = () => {
                   src="/images/optimized/home/zoom.png"
                   width={690}
                   height={380}
-                  alt="first suggestion"
+                  alt="zoom"
                   className="rounded-b-2xl"
                 />
               </div>

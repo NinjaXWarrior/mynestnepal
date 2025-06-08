@@ -7,7 +7,7 @@ import Link from "next/link";
 import { dmsansfont } from "../font/dmsans";
 import { montserratfont } from "../font/montserrat";
 
-const TailoredSolutions = () => {
+const NewTailoredSolutions = () => {
   return (
     <div className="bg-[rgb(6,0,22)] my-20 relative overflow-hidden">
       <div className="absolute left-1/2 transform -translate-x-1/2 -top-28 h-[200px] w-[600px] lg:min-h-[260px] lg:min-w-[1400px] z-[] hidden xl:block bg-[radial-gradient(circle,_rgba(16,_83,_211,_0.4)_0%,_rgba(6,_0,_22,_0.1)_50%,_rgba(6,_0,_22,_0.1)_100%)] rounded-full"></div>
@@ -120,7 +120,7 @@ const TailoredSolutions = () => {
                   width={500}
                   height={282}
                   src="/images/optimized/home/newts3.png"
-                  alt="first grid"
+                  alt="third grid"
                   className="w-full"
                 />
               </div>
@@ -131,7 +131,7 @@ const TailoredSolutions = () => {
                   width={550}
                   height={282}
                   src="/images/optimized/home/ts4.png"
-                  alt="first grid"
+                  alt="fouth grid"
                 />
               </div>
               <div className="flex flex-col justify-end-end h-full p-6">
@@ -160,4 +160,4 @@ const TailoredSolutions = () => {
   );
 };
 
-export default TailoredSolutions;
+export default NewTailoredSolutions;

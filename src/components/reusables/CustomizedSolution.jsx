@@ -63,7 +63,7 @@ const CustomizedSolution = () => {
             src="/images/cloud-hosting/adobeplan/saleschat.png"
             height={361}
             width={760}
-            alt="Sales Chat"
+            alt="Sales Chat girl"
             className="object-contain"
           />
         </div>

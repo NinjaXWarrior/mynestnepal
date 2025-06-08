@@ -57,7 +57,7 @@ const TrustedBy = () => {
                 <div className="">
                   <Image
                     src="/images/trusted/tl1.png"
-                    alt="Code Himalaya logo"
+                    alt="Government of Nepal logo"
                     height={175}
                     width={175}
                   />
@@ -65,7 +65,7 @@ const TrustedBy = () => {
                 <div className="">
                   <Image
                     src="/images/trusted/tl6.png"
-                    alt="Code Himalaya logo"
+                    alt="CAN logo"
                     height={100}
                     width={100}
                   />
@@ -73,7 +73,7 @@ const TrustedBy = () => {
                 <div className="">
                   <Image
                     src="/images/trusted/tl33.png"
-                    alt="Code Himalaya logo"
+                    alt="Music Nepal logo"
                     height={70}
                     width={70}
                   />
@@ -81,7 +81,7 @@ const TrustedBy = () => {
                 <div className="hidden md:block">
                   <Image
                     src="/images/trusted/newtl34.png"
-                    alt="Code Himalaya logo"
+                    alt="Sita air logo"
                     height={130}
                     width={130}
                   />
@@ -89,7 +89,7 @@ const TrustedBy = () => {
                 <div className="hidden md:block">
                   <Image
                     src="/images/trusted/tl4.png"
-                    alt="Code Himalaya logo"
+                    alt="Dish home logo"
                     height={130}
                     width={130}
                   />
@@ -97,7 +97,7 @@ const TrustedBy = () => {
                 <div className="hidden md:block">
                   <Image
                     src="/images/trusted/tl12.png"
-                    alt="Code Himalaya logo"
+                    alt="Ims Group logo"
                     height={130}
                     width={130}
                   />
@@ -105,7 +105,7 @@ const TrustedBy = () => {
                 <div className="hidden md:block">
                   <Image
                     src="/images/trusted/tl35.png"
-                    alt="Code Himalaya logo"
+                    alt="Key Stone logo"
                     height={130}
                     width={130}
                   />
@@ -113,7 +113,7 @@ const TrustedBy = () => {
                 <div className="hidden md:block">
                   <Image
                     src="/images/trusted/tl2.png"
-                    alt="Code Himalaya logo"
+                    alt="Nagarik logo"
                     height={130}
                     width={130}
                   />

@@ -55,7 +55,7 @@ const Why = () => {
                 >
                   <input
                     placeholder="Search Knowledgebase"
-                    className={"outline-none w-full "+ dmsansfont}
+                    className={"outline-none w-full " + dmsansfont}
                     value={knowledgebaseSearch}
                     onChange={(e) => setKnowledgebaseSearch(e.target.value)}
                   />
@@ -63,6 +63,7 @@ const Why = () => {
                 <div className="ml-4">
                   <button
                     type="submit"
+                    aria-label="Search"
                     className={
                       "bg-gradient-to-r from-[#247CEF] to-[#1057DD] text-white px-4 py-3 rounded-md font-[500] hover:scale-[1.03] transition-all ease-in-out duration-300 text-sm leading-4 whitespace-nowrap " +
                       dmsansfont
@@ -73,6 +74,8 @@ const Why = () => {
                 </div>
               </form>
               <button
+                aria-label="Open live chat support"
+                type="button"
                 onClick={() => {
                   window?.$chatwoot.toggle();
                 }}
@@ -91,7 +94,8 @@ const Why = () => {
             width={900}
             height={400}
             src="/images/optimized/home/latestwhy.png"
-            alt="w-full"
+            alt="Team working together with technology to illustrate services"
+            aria-hidden="true"
           />
         </div>
       </div>
