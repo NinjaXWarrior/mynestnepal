@@ -59,7 +59,7 @@ export default function Hero() {
                   width={24}
                   height={24}
                   src="/images/zoom/zoomic1.svg"
-                  alt="Email Archiving"
+                  alt="Easy Setup & Integration"
                 />
                 Easy Setup & Integration
               </li>
@@ -68,7 +68,7 @@ export default function Hero() {
                   width={24}
                   height={24}
                   src="/images/zoom/zoomic2.svg"
-                  alt="Effortless Migration"
+                  alt="Multi Channel Communication"
                 />
                 Multi Channel Communication
               </li>
@@ -79,7 +79,7 @@ export default function Hero() {
                   width={24}
                   height={24}
                   src="/images/zoom/zoomic3.svg"
-                  alt="Fortified"
+                  alt="Seamless Integration"
                 />
                 Seamless Integration
               </li>
@@ -88,7 +88,7 @@ export default function Hero() {
                   width={24}
                   height={24}
                   src="/images/zoom/zoomic4.svg"
-                  alt="Branded Email"
+                  alt="Private and Secured"
                 />
                 Private and Secured
               </li>
@@ -101,6 +101,7 @@ export default function Hero() {
                 "bg-[#008DFF] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                 dmsansfont
               }
+              aria-label="View pricing plans"
             >
               Check Plans
             </Link>
@@ -110,15 +111,15 @@ export default function Hero() {
                 "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                 dmsansfont
               }
+              aria-label="Request a quotation"
             >
               Get a quotation
               <span className="">
-                <MoveUpRight size={14} />
+                <MoveUpRight aria-hidden="true" size={14} />
               </span>
             </button>
           </div>
         </div>
-
         <div className="xl:col-span-6 hidden xl:grid grid-cols-1 md:grid-cols-10 gap-8">
           <div className="col-span-7 relative">
             <div
@@ -137,6 +138,7 @@ export default function Hero() {
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className="px-5 py-3 bg-[#008DFF] text-[#FBFCFD] rounded-md font-semibold tracking-wide text-xs hover:scale-[1.03] duration-300 transition-all ease-in-out"
+                  aria-label="Schedule a call"
                 >
                   Schedule Now
                 </button>
@@ -173,7 +175,7 @@ export default function Hero() {
                 src="/images/zoom/mettings.svg"
                 width={200}
                 height={200}
-                alt="laptop all"
+                alt="mettings"
               />
             </div>
           </div>

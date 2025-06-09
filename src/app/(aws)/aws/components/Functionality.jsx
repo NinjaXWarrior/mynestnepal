@@ -48,7 +48,7 @@ const Functionality = () => {
                 src="/images/optimized/aws/grid1.png"
                 height={440}
                 width={522}
-                alt=""
+                alt="World’s Largest Cloud Community"
               />
             </div>
           </div>
@@ -77,7 +77,7 @@ const Functionality = () => {
                 src="/images/optimized/aws/grid4.png"
                 height={240}
                 width={240}
-                alt=""
+                alt="Built-In Security You Can Rely On"
               />
             </div>
           </div>
@@ -110,7 +110,7 @@ const Functionality = () => {
                   src="/images/optimized/aws/grid2.png"
                   height={256}
                   width={280}
-                  alt=""
+                  alt="Expertise You Can Count On"
                 />{" "}
               </div>
             </div>
@@ -139,7 +139,7 @@ const Functionality = () => {
                   src="/images/optimized/aws/grid3.png"
                   height={110}
                   width={229}
-                  alt=""
+                  alt="Drive Transformation & Innovation"
                 />{" "}
               </div>
             </div>
@@ -168,7 +168,7 @@ const Functionality = () => {
                 src="/images/optimized/aws/grid6.png"
                 height={295}
                 width={410}
-                alt=""
+                alt="Unmatched Cloud Capabilities"
               />{" "}
             </div>
           </div>

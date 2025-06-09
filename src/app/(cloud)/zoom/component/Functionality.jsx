@@ -29,7 +29,7 @@ const Functionality = () => {
             src="/images/optimized/zoom/grid1.png"
             height={217}
             width={460}
-            alt="image1"
+            alt="HD Video and Audio"
             className="rounded-2xl mb-2 hidden lg:block"
           />
           <div className="p-6">
@@ -58,7 +58,7 @@ const Functionality = () => {
             src="/images/optimized/zoom/grid2.png"
             height={220}
             width={460}
-            alt="image2"
+            alt="Screen Sharing"
             className="rounded-2xl mb-2 hidden lg:block"
           />
           <div className="p-6">
@@ -88,7 +88,7 @@ const Functionality = () => {
               src="/images/optimized/zoom/grid3.png"
               fill
               objectFit="cover"
-              alt=""
+              alt="Meeting Recording"
               className="rounded-2xl "
             />
           </div>
@@ -119,7 +119,7 @@ const Functionality = () => {
               src="/images/optimized/zoom/grid4.png"
               height={200}
               width={580}
-              alt=""
+              alt="Chat and File Sharing"
               className="rounded-2xl hidden lg:block"
             />
           </div>
@@ -151,7 +151,7 @@ const Functionality = () => {
               src="/images/optimized/zoom/grid5.png"
               height={200}
               width={460}
-              alt="image5"
+              alt="Virtual Backgrounds"
               className="rounded-2xl hidden lg:block"
             />
           </div>

@@ -65,7 +65,7 @@ function Hero() {
                         width={24}
                         height={24}
                         src="/images/adobe/adic1.svg"
-                        alt="Email Archiving"
+                        alt="Power Your Creativity"
                       />
                       Power Your Creativity
                     </li>
@@ -74,7 +74,7 @@ function Hero() {
                         width={24}
                         height={24}
                         src="/images/adobe/adic2.svg"
-                        alt="Effortless Migration"
+                        alt="Smart PDF Management"
                       />
                       Smart PDF Management
                     </li>
@@ -85,7 +85,7 @@ function Hero() {
                         width={24}
                         height={24}
                         src="/images/adobe/adic3.svg"
-                        alt="Fortified"
+                        alt="Cinematographic Videography"
                       />
                       Cinematographic Videography
                     </li>
@@ -94,7 +94,7 @@ function Hero() {
                         width={24}
                         height={24}
                         src="/images/adobe/adic4.svg"
-                        alt="Branded Email"
+                        alt="Professional Digital Designs"
                       />
                       Professional Digital Designs
                     </li>
@@ -107,6 +107,7 @@ function Hero() {
                       "bg-white text-black lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                       dmsansfont
                     }
+                    aria-label="View hosting plans"
                   >
                     Check Plans
                   </Link>
@@ -116,10 +117,11 @@ function Hero() {
                       "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-white " +
                       dmsansfont
                     }
+                    aria-label="Get a quotation"
                   >
                     Get a quotation
                     <span className="">
-                      <MoveUpRight size={14} />
+                      <MoveUpRight aria-hidden="true" size={14} />
                     </span>
                   </button>
                 </div>
