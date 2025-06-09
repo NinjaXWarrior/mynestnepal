@@ -30,7 +30,6 @@ const NewOurPlans = () => {
         { name: "Zoho", href: "/zoho" },
         { name: "Microsoft Office 365", href: "/microsoft-office-365" },
       ],
-      
     },
     {
       bgImage: "/images/optimized/home/background3.png",
@@ -82,7 +81,10 @@ const NewOurPlans = () => {
           montserratfont
         }
       >
-        <h2>Hosting & Cloud Services Made for Nepal</h2>
+        <h2>
+          Nest Nepal: <span className="text-[#2267ee]">Best Web Hosting </span>
+          in Nepal to Ever Exist
+        </h2>
         <h3
           className={
             "font-[400] text-base lg:text-xl text-center leading-[22px] text-[#393939] pt-3 md:pt-5 " +
