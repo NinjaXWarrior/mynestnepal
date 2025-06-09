@@ -7,7 +7,7 @@ function optimize() {
       <LeftRight
         title="Comprehensive Hosting Solutions for Business"
         image="/images/business/leftright.png"
-        alt="Optimized Hosting"
+        alt="Comprehensive Hosting Solutions for Business"
         des="Nest Nepal offers Business Hosting to deliver robust, feature-rich solutions for businesses. This package includes unlimited NVMe SSD storage, free SSL, and business email accounts. It’s the perfect choice for startups and enterprises, offering seamless growth and scalability."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
@@ -34,7 +34,7 @@ function optimize() {
       <RightLeft
         title="High Performance and Scalable Hosting"
         image="/images/business/rightleft.png"
-        alt="Empowering Innovation with Microsoft Azure"
+        alt="High Performance and Scalable Hosting"
         des="Nest Nepal delivers the fastest, most reliable, and scalable hosting solutions for businesses. With NVMe SSD storage and high uptime, it ensures a seamless, uninterrupted website experience. It's the perfect choice for growing businesses."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"

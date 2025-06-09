@@ -59,7 +59,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/business/bhic1.svg"
-                    alt="Email Archiving"
+                    alt="White Labeled Solutions"
                   />
                   White Labeled Solutions
                 </li>
@@ -68,7 +68,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/business/bhic2.svg"
-                    alt="Effortless Migration"
+                    alt="100%Support Guarantee"
                   />
                   100%Support Guarantee
                 </li>
@@ -79,7 +79,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/business/bhic3.svg"
-                    alt="Fortified"
+                    alt="Scalable Hosting Plans"
                   />
                   Scalable Hosting Plans
                 </li>
@@ -88,7 +88,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/business/bhic4.svg"
-                    alt="Branded Email"
+                    alt="Advanced Security"
                   />
                   Advanced Security
                 </li>
@@ -97,6 +97,7 @@ function NewHero() {
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
               <Link
                 href="#plans"
+                aria-label="Jump to plans section"
                 className={
                   "bg-white text-[#1F43ED] lg:text-nowrap font-medium text-center text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
@@ -105,14 +106,17 @@ function NewHero() {
                 Check Plans
               </Link>
               <button
+                type="button"
                 onClick={() => setIsModalOpen(true)}
+                aria-label="Request a quotation"
+                aria-haspopup="dialog"
                 className={
                   "text-white tracking-wider text-[14.5px] md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-white " +
                   dmsansfont
                 }
               >
                 Get a quotation
-                <span className="">
+                <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
               </button>

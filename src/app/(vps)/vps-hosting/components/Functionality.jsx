@@ -127,7 +127,7 @@ const Functionality = () => {
               src="/images/optimized/international-vps/grid4.png"
               height={216}
               width={500}
-              alt="IPv4 Address"
+              alt="Backups and Recovery"
             />
           </div>
           <div className="p-6 flex flex-col justify-end lg:justify-center items-end h-full ">
@@ -158,7 +158,7 @@ const Functionality = () => {
               src="/images/optimized/international-vps/grid5.png"
               height={216}
               width={222}
-              alt="NvMe SSD"
+              alt="vCores"
             />
           </div>
           <div>
@@ -192,6 +192,7 @@ const Functionality = () => {
               //   alt="vCores"
               height={550}
               width={550}
+              alt="Optimized for High Traffic"
               //   className="max-w-[550px] max-h-[500px]"
             />
           </div>
