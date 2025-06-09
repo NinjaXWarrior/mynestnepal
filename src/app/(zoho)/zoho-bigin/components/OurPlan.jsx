@@ -67,7 +67,6 @@ function OurPlan() {
               prices mentioned.
             </p>
           </div>
-
           <div className="hidden xl:flex col-span-3">
             <Image
               src="/images/bigin/greengirl.png"

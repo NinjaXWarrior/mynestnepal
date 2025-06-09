@@ -7,7 +7,7 @@ function ImageCards() {
       <LeftRight
         title="Effortless Sales & Deal Management with Bigin"
         image="/images/bigin/leftright.png"
-        alt="Optimized Hosting"
+        alt="Effortless Sales & Deal Management with Bigin"
         des="Bigin by Zoho optimizes the process with a visual, easy-to-use, simple CRM designed for small businesses and startups. Track deals, organize workflows, and keep customer interactions centralized—all in one place!"
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
@@ -35,7 +35,7 @@ function ImageCards() {
       <RightLeft
         title="Access Your CRM On-The-Go with Bigin By Zoho"
         image="/images/bigin/rightleft.png"
-        alt="Empowering Innovation with Microsoft Azure"
+        alt="Access Your CRM On-The-Go with Bigin By Zoho"
         des="Stay connected and in control of your business with Bigin by Zoho’s Mobile CRM & Cloud Access. Whether you're in the office or on the go, manage deals, track contacts, and collaborate seamlessly—anytime, anywhere!"
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"

@@ -38,7 +38,7 @@ const ExploreOptions = () => {
               src="/images/cloud-hosting/adobeplan/acro.svg"
               height={56}
               width={56}
-              alt=""
+              alt="Acrobat Pro"
             />
             <p className=" font-[700] leading-5 text-white">Acrobat Pro</p>
           </div>
@@ -51,6 +51,9 @@ const ExploreOptions = () => {
                 "https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-pro-for-teams?billingcycle=annually"
               }
               className="font-inter font-[700] text-sm leading-5 text-white border-2 border-white hover:text-black hover:border-black px-8 py-3 rounded-md"
+              aria-label="Buy Adobe Acrobat Pro for Teams annually"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               Buy Now
             </Link>
@@ -64,7 +67,7 @@ const ExploreOptions = () => {
                   src="/images/cloud-hosting/adobeplan/photos.svg"
                   height={56}
                   width={56}
-                  alt=""
+                  alt="Photoshop Pro"
                 />
                 <p className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C]">
                   Photoshop Pro
@@ -79,6 +82,9 @@ const ExploreOptions = () => {
                     "https://myaccount.nestwebhost.com/store/adobe/adobe-photoshop-pro-for-teams?billingcycle=annually"
                   }
                   className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
+                  aria-label="Buy Adobe Acrobat Pro for Teams annually"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   Buy Now
                 </Link>
@@ -90,7 +96,7 @@ const ExploreOptions = () => {
               src="/images/adobe/psimg.png"
               height={381}
               width={496}
-              alt=""
+              alt="Photoshop image"
             />
           </div>
         </div>
@@ -101,7 +107,7 @@ const ExploreOptions = () => {
                 src="/images/cloud-hosting/adobeplan/premierpro.svg"
                 height={56}
                 width={56}
-                alt=""
+                alt="Premiere Pro"
               />
               <p className="font-inter font-[700] flex items-center px-3 text-sm leading-5 text-[#2C2C2C]">
                 Premiere Pro
@@ -116,6 +122,9 @@ const ExploreOptions = () => {
                   "https://myaccount.nestwebhost.com/store/adobe/adobe-premiere-pro-pro-for-teams?billingcycle=annually"
                 }
                 className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
+                aria-label="Buy Adobe Acrobat Pro for Teams annually"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Buy Now
               </Link>
@@ -126,7 +135,7 @@ const ExploreOptions = () => {
               src="/images/adobe/ppimg.png"
               height={381}
               width={496}
-              alt=""
+              alt="Premiere Pro image"
             />
           </div>
         </div>
@@ -136,7 +145,7 @@ const ExploreOptions = () => {
               src="/images/cloud-hosting/adobeplan/illus.svg"
               height={56}
               width={56}
-              alt=""
+              alt="Adobe Illustrator Pro"
             />
             <p className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C]">
               Adobe Illustrator Pro
@@ -151,6 +160,9 @@ const ExploreOptions = () => {
                 "https://myaccount.nestwebhost.com/store/adobe/adobe-illustrator-pro-for-teams?billingcycle=annually"
               }
               className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
+              aria-label="Buy Adobe Acrobat Pro for Teams annually"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               Buy Now
             </Link>
@@ -162,7 +174,7 @@ const ExploreOptions = () => {
               src="/images/adobe/idicon.png"
               height={56}
               width={56}
-              alt=""
+              alt="Adobe Indesign Pro"
             />
             <p className="font-inter font-[700] text-sm leading-5 text-white">
               Adobe Indesign Pro
@@ -177,6 +189,9 @@ const ExploreOptions = () => {
                 "https://myaccount.nestwebhost.com/store/adobe/adobe-indesign-pro-for-teams?billingcycle=annually"
               }
               className="font-inter font-[700] text-sm leading-5 text-white border-2 border-white hover:text-black hover:border-black px-8 py-3 rounded-md"
+              aria-label="Buy Adobe Acrobat Pro for Teams annually"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               Buy now
             </Link>
@@ -190,7 +205,7 @@ const ExploreOptions = () => {
                   src="/images/adobe/ccicon.png"
                   height={56}
                   width={56}
-                  alt=""
+                  alt="Creative Cloud"
                 />
                 <p className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C]">
                   Creative Cloud
@@ -205,6 +220,9 @@ const ExploreOptions = () => {
                     "https://myaccount.nestwebhost.com/store/adobe/creative-cloud-all-apps-for-teams?billingcycle=annually"
                   }
                   className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
+                  aria-label="Buy Adobe Acrobat Pro for Teams annually"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   Buy now
                 </Link>
@@ -216,7 +234,7 @@ const ExploreOptions = () => {
               src="/images/adobe/dogimg.png"
               height={381}
               width={396}
-              alt=""
+              alt="dog image"
             />
           </div>
         </div>

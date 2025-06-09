@@ -54,7 +54,7 @@ const OfficePlan = () => {
               <div className="row-span-7 flex justify-end">
                 <Image
                   src="/images/optimized/microsoft-office/grid1.png"
-                  alt="grid2"
+                  alt="Real-Time Collaboration"
                   width={598}
                   height={384}
                   className="object-cover rounded-lg"
@@ -82,7 +82,7 @@ const OfficePlan = () => {
               <div className="row-span-7 flex justify-end">
                 <Image
                   src="/images/optimized/microsoft-office/grid2.png"
-                  alt="grid1"
+                  alt="Powerful Productivity Tools"
                   width={1006}
                   height={384}
                   className="object-cover rounded-lg"
@@ -118,7 +118,7 @@ const OfficePlan = () => {
               <div className="flex justify-end row-span-7">
                 <Image
                   src="/images/optimized/microsoft-office/grid3.png"
-                  alt="grid4"
+                  alt="Customizable Templates"
                   width={1008}
                   height={384}
                   className="object-cover rounded-lg"
@@ -146,7 +146,7 @@ const OfficePlan = () => {
               <div className="row-span-7 flex justify-end">
                 <Image
                   src="/images/optimized/microsoft-office/grid4.png"
-                  alt="grid3"
+                  alt="Enhanced Security"
                   width={807}
                   height={387}
                   className="object-cover rounded-lg"

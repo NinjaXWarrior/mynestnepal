@@ -41,18 +41,23 @@ const Solutions = () => {
               <Link
                 href="tel:+977-9815-1111-99"
                 className="flex gap-2 text-[#194589] bg-white rounded-md px-8 py-2 justify-center items-center hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                aria-label="Call us at +977 9815 1111 99"
               >
-                Message Us <ArrowRight size={20} />
+                Message Us <ArrowRight aria-hidden="true" size={20} />
               </Link>
               <div className="min-w-[1px] min-h-[60px] h-full bg-white hidden md:block"></div>
               <div className="min-h-[1px] w-full bg-white block md:hidden"></div>
-              <div className="flex flex-col items-start justify-center text-[#194589] font-[400]">
+              <div
+                role="contentinfo"
+                aria-label="Contact information"
+                className="flex flex-col items-start justify-center text-[#194589] font-[400]"
+              >
                 <div className="flex items-center justify-start gap-1.5">
-                  <Mail size={16} />
+                  <Mail size={16} aria-hidden="true" />
                   support@nestwebhost.com
                 </div>
                 <div className="flex items-center justify-start gap-1">
-                  <Phone size={16} />
+                  <Phone size={16} aria-hidden="true" />
                   +977-9815-1111-99
                 </div>
               </div>

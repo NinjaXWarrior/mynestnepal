@@ -87,6 +87,7 @@ const Why = () => {
               onClick={() => {
                 window?.$chatwoot.toggle();
               }}
+              aria-label="Open or toggle the chat window"
               className={
                 "bg-white px-8 md:px-12 py-2.5 md:py-4 text-black hover:scale-[1.03] duration-300 transition-all ease-in-out rounded-md font-medium text-[15px] " +
                 dmsansfont

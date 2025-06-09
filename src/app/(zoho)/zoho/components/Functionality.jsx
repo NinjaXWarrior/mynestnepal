@@ -23,7 +23,7 @@ const Functionality = () => {
               src="/images/optimized/zoho/grid1.png"
               height={251}
               width={340}
-              alt=""
+              alt="Cross-Device Accessibility"
             />
           </div>
           <p
@@ -52,7 +52,7 @@ const Functionality = () => {
                 src="/images/optimized/zoho/grid2.png"
                 height={159}
                 width={266}
-                alt=""
+                alt="Advanced Security"
               />
             </div>
             <p
@@ -80,7 +80,7 @@ const Functionality = () => {
                 src="/images/optimized/zoho/grid3.png"
                 height={182}
                 width={282}
-                alt=""
+                alt="Seamless Team Collaboration"
               />
             </div>
             <p
@@ -110,7 +110,7 @@ const Functionality = () => {
                 src="/images/optimized/zoho/grid4.png"
                 height={233}
                 width={281}
-                alt=""
+                alt="Online Document Collboration"
               />
             </div>
             <p
@@ -138,7 +138,7 @@ const Functionality = () => {
                 src="/images/optimized/zoho/grid5.png"
                 height={233}
                 width={283}
-                alt=""
+                alt="Cloud Storage & Management"
               />
             </div>
             <p
@@ -167,7 +167,7 @@ const Functionality = () => {
               src="/images/optimized/zoho/grid6.png"
               height={240}
               width={579}
-              alt=""
+              alt="Integrated Communication"
             />
           </div>
           <p

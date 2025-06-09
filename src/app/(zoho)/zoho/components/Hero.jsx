@@ -65,7 +65,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/zoho/zwpic1.svg"
-                      alt="Email Archiving"
+                      alt="Integrated Email Platform"
                     />
                     Integrated Email Platform
                   </li>
@@ -74,7 +74,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/zoho/zwpic2.svg"
-                      alt="Effortless Migration"
+                      alt="Video Conferencing Tool"
                     />
                     Video Conferencing Tool
                   </li>
@@ -85,7 +85,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/zoho/zwpic3.svg"
-                      alt="Fortified"
+                      alt="Collaborative Document Editing"
                     />
                     Collaborative Document Editing
                   </li>
@@ -94,7 +94,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/zoho/zwpic4.svg"
-                      alt="Branded Email"
+                      alt="Secure File Storage"
                     />
                     Secure File Storage
                   </li>
@@ -103,6 +103,7 @@ function Hero() {
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
                 <Link
                   href="#plans"
+                  aria-label="Scroll to plans section"
                   className={
                     "bg-[#DD3535] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
@@ -112,6 +113,7 @@ function Hero() {
                 </Link>
                 <button
                   onClick={() => setIsModalOpen(true)}
+                  aria-label="Open quotation request modal"
                   className={
                     "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
@@ -119,7 +121,7 @@ function Hero() {
                 >
                   Get a quotation
                   <span className="">
-                    <MoveUpRight size={14} />
+                    <MoveUpRight aria-hidden="true" size={14} />
                   </span>
                 </button>
               </div>
@@ -148,6 +150,7 @@ function Hero() {
                 <div className="flex justify-center items-center pt-1.5">
                   <button
                     onClick={() => setIsModalOpen(true)}
+                    aria-label="Open schedule call modal"
                     className="bg-[#DD3535] font-[600] text-xs tracking-wide leading-3 text-[#FFFFFF] px-5 py-3 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300"
                   >
                     Schedule Call

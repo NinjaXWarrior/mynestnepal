@@ -7,7 +7,7 @@ function optimize() {
       <LeftRight
         title="Google Workspace for Smarter Collaboration"
         image="/images/gsuite/leftright.png"
-        alt="Optimized Hosting"
+        alt="Google Workspace"
         des="Give your team the communication tools and seamless collaboration they need. Google Workspace covers it all, from emails to real-time documentation, to keep a team connected and productive from anywhere."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
@@ -34,7 +34,7 @@ function optimize() {
       <RightLeft
         title="Google Workspace for Business Productivity"
         image="/images/gsuite/rightleft.png"
-        alt="Empowering Innovation with Microsoft Azure"
+        alt="Google Workspace for Business Productivity"
         des="One-stop productivity suites to manage the operations of business without any hurdle. Google Workspace keeps businesses of all sizes running efficiently and fast with secure cloud storage, easy administration, and advanced protection."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"

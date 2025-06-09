@@ -137,7 +137,8 @@ const Plan = () => {
                 </span>
                 <div
                   className={
-                    "text-sm sm:text-base leading-6 text-[#494949]/80 " + dmsansfont
+                    "text-sm sm:text-base leading-6 text-[#494949]/80 " +
+                    dmsansfont
                   }
                 >
                   Exclusive of taxes.
@@ -166,10 +167,12 @@ const Plan = () => {
                 <Link
                   href="https://myaccount.nestwebhost.com/store/microsoft-office-365/microsoft-copilot"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className={
                     "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md text-center " +
                     dmsansfont
                   }
+                  aria-label="Buy Microsoft Copilot — opens in a new tab"
                 >
                   Buy Now
                 </Link>

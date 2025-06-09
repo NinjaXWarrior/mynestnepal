@@ -57,6 +57,7 @@ const CodingAssistant = () => {
                   "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
                 }
+                aria-label="Start now — navigate to plans section"
               >
                 Start now
               </Link>
@@ -69,9 +70,12 @@ const CodingAssistant = () => {
                     "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md border border-white px-6 py-3 " +
                     dmsansfont
                   }
+                  aria-label="Open quotation request form"
+                  aria-haspopup="dialog"
+                  aria-expanded={isModalOpen ? "true" : "false"}
                 >
                   Get a quotation
-                  <span className="">
+                  <span aria-hidden="true">
                     <MoveUpRight color="#FFFFFF" size={14} />
                   </span>
                 </button>

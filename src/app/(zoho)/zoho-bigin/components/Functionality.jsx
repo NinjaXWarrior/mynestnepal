@@ -31,7 +31,7 @@ const Functionality = () => {
                 src="/images/optimized/zoho-bigin/grid1.png"
                 height={217}
                 width={333}
-                alt=""
+                alt="Pipeline Management"
                 className="w-full h-full rounded-2xl"
               />
             </div>
@@ -62,7 +62,7 @@ const Functionality = () => {
                 src="/images/optimized/zoho-bigin/grid2.png"
                 height={220}
                 width={296}
-                alt=""
+                alt="Multichannel Communications"
               />
             </div>
             <div className="p-6 flex flex-col justify-end items-center text-center">
@@ -92,7 +92,7 @@ const Functionality = () => {
                 src="/images/optimized/zoho-bigin/grid3.png"
                 height={230}
                 width={366}
-                alt=""
+                alt="Contact & Deal Management"
               />
             </div>
             <div className="p-6 flex flex-col justify-end items-center text-center">
@@ -135,7 +135,6 @@ const Functionality = () => {
             management.
           </p>
         </div>
-
         <div className="grid gap-6 grid-cols-1 md:grid-cols-2">
           <div className="grid lg:grid-cols-2 bg-[#F8F4E8] rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border-[1px] border-[#F5F5F5]">
             <div className="p-6 flex flex-col justify-center  text-center lg:text-left items-center lg:items-start">
@@ -161,7 +160,7 @@ const Functionality = () => {
                 src="/images/optimized/zoho-bigin/grid4.png"
                 height={302}
                 width={240}
-                alt=""
+                alt="Workflow Automation"
               />
             </div>
           </div>
@@ -172,7 +171,7 @@ const Functionality = () => {
                 src="/images/optimized/zoho-bigin/grid5.png"
                 height={253}
                 width={347}
-                alt=""
+                alt="Remote Access"
               />
             </div>
             <div className="p-6 flex flex-col justify-center text-center lg:text-left items-center lg:items-start">

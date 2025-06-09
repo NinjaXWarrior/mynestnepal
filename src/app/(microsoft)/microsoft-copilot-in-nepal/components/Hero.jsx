@@ -64,7 +64,7 @@ const Hero = () => {
                       width={24}
                       height={24}
                       src="/images/optimized/copilot/icon1.svg"
-                      alt="Email Archiving"
+                      alt="Real-time Assistance"
                     />
                     Real-time Assistance
                   </li>
@@ -73,7 +73,7 @@ const Hero = () => {
                       width={24}
                       height={24}
                       src="/images/optimized/copilot/icon3.svg"
-                      alt="Effortless Migration"
+                      alt="Intelligent Debugging"
                     />
                     Intelligent Debugging
                   </li>
@@ -84,7 +84,7 @@ const Hero = () => {
                       width={24}
                       height={24}
                       src="/images/optimized/copilot/icon2.svg"
-                      alt="Fortified"
+                      alt="Automated Documentation"
                     />
                     Automated Documentation
                   </li>
@@ -93,7 +93,7 @@ const Hero = () => {
                       width={24}
                       height={24}
                       src="/images/optimized/copilot/icon4.svg"
-                      alt="Branded Email"
+                      alt="IDE Integration"
                     />
                     IDE Integration
                   </li>
@@ -106,6 +106,7 @@ const Hero = () => {
                     "bg-[linear-gradient(106.05deg,#FFADC5_-13.65%,#8483F1_11.72%,#1638D5_60.74%)] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
+                  aria-label="View available pricing plans"
                 >
                   Check Plans
                 </Link>
@@ -117,9 +118,12 @@ const Hero = () => {
                     "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
                   }
+                  aria-label="Open quotation request form"
+                  aria-haspopup="dialog"
+                  aria-expanded={isModalOpen ? "true" : "false"}
                 >
                   Get a quotation
-                  <span className="">
+                  <span aria-hidden="true" className="">
                     <MoveUpRight size={14} />
                   </span>
                 </button>
@@ -207,6 +211,9 @@ const Hero = () => {
                       "bg-[#3544FB] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
                       dmsansfont
                     }
+                    aria-label="Schedule a call"
+                    aria-haspopup="dialog"
+                    aria-expanded={isModalOpen ? "true" : "false"}
                   >
                     Schedule Call
                   </button>{" "}

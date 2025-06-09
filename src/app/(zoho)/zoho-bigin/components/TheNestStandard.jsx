@@ -18,7 +18,6 @@ function TheNestStandard() {
             >
               Your trusted hosting partner
             </div>
-
             <h2
               className={
                 "text-3xl sm:text-5xl md:text-[64px] font-bold sm:leading-[54px] md:leading-[64px] tracking-wider max-w-[500px] pb-4 " +
@@ -27,7 +26,6 @@ function TheNestStandard() {
             >
               The Nest Standard
             </h2>
-
             <div
               className={
                 "font-dmsans text-[14.5px] font-[600] leading-5 tracking-wider " +
@@ -36,9 +34,9 @@ function TheNestStandard() {
             >
               Scale the summit of hosting excellence.
             </div>
-
             <Link
               href={"tel:+977-9815-1111-99"}
+              aria-label="Call us now at +977-9815-1111-99"
               className={
                 "bg-black text-[14.5px] text-white px-6 py-3 text-sm font-medium leading-5 tracking-wider rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out w-fit mt-6 " +
                 poppinsfont

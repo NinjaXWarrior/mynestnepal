@@ -14,7 +14,7 @@ const ZohoBenefits = () => {
                 src="/images/optimized/zohocrm/grid1.png"
                 height={217}
                 width={333}
-                alt=""
+                alt="AI & Analytics"
               />
             </div>
             <div className="p-6 flex flex-col justify-center gap-2">
@@ -44,7 +44,7 @@ const ZohoBenefits = () => {
                 src="/images/optimized/zohocrm/grid2.png"
                 height={220}
                 width={296}
-                alt=""
+                alt="Sales Force Management"
               />
             </div>
             <div className="p-6 flex flex-col justify-center gap-2">
@@ -74,7 +74,7 @@ const ZohoBenefits = () => {
                 src="/images/optimized/zohocrm/grid3.png"
                 height={230}
                 width={366}
-                alt=""
+                alt="Performance Evaluation"
               />
             </div>
             <div className="p-6 flex flex-col justify-center gap-2">
@@ -106,7 +106,7 @@ const ZohoBenefits = () => {
                 src="/images/optimized/zohocrm/grid4.png"
                 height={302}
                 width={570}
-                alt=""
+                alt="Easy Customization"
               />
             </div>
             <div className="p-6 flex flex-col justify-center gap-2">
@@ -136,7 +136,7 @@ const ZohoBenefits = () => {
                 src="/images/optimized/zohocrm/grid5.png"
                 height={253}
                 width={454}
-                alt=""
+                alt="3rd Party Integrations"
               />
             </div>
             <div className="p-6 flex flex-col justify-center gap-2">

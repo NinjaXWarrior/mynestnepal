@@ -58,6 +58,9 @@ function LeftRight(props) {
             <div className="flex items-center justify-start w-full">
               <Link href={props.link}>
                 <button
+                  role="button"
+                  tabIndex={0}
+                  aria-label={props.buttonName}
                   class={
                     "cta bg-[#2C77F4] text-white rounded-md px-8 py-3 hover:scale-[1.03] text-[14.5px] transition duration-500 flex mt-4 sm:mt-8 font-[500] items-center justify-center " +
                     montserratfont

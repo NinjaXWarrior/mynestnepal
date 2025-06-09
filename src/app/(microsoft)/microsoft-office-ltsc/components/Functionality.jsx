@@ -48,7 +48,7 @@ const Functionality = () => {
               <div className="max-h-[400px]">
                 <Image
                   src="/images/optimized/microsoft-ltsc/grid1.png"
-                  alt="grid1"
+                  alt="One-Time Purchase"
                   width={1000}
                   height={400}
                   className="object-cover max-h-[400px] rounded-b-xl w-full "
@@ -77,7 +77,7 @@ const Functionality = () => {
               <div className="max-h-[400px] rounded-xl flex justify-center">
                 <Image
                   src="/images/optimized/microsoft-ltsc/grid2.png"
-                  alt="grid2"
+                  alt=" Classic Office Applications"
                   width={1100}
                   height={1200}
                   className="object-cover max-h-[400px] rounded-b-xl"
@@ -108,7 +108,7 @@ const Functionality = () => {
               <div className="max-h-[400px]">
                 <Image
                   src="/images/optimized/microsoft-ltsc/grid3.png"
-                  alt="grid3"
+                  alt="Offline Functionality"
                   width={1000}
                   height={1000}
                   className="object-cover rounded-b-xl max-h-[400px]"
@@ -137,7 +137,7 @@ const Functionality = () => {
               <div className="max-h-[400px] flex items-end justify-end rounded-xl">
                 <Image
                   src="/images/optimized/microsoft-ltsc/grid4.png"
-                  alt="grid4"
+                  alt="Enhanced Security"
                   width={1000}
                   height={2500}
                   className="object-cover rounded-b-xl max-h-[400px]"

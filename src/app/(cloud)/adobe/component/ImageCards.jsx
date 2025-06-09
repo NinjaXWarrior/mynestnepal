@@ -7,7 +7,7 @@ function ImageCards() {
       <LeftRight
         title="Unleash Your Creativity with the Power of Adobe"
         image="/images/adobe/leftright.png"
-        alt="Optimized Hosting"
+        alt="Unleash Your Creativity with the Power of Adobe"
         des="At Nest Nepal, accessing major creative tools—whether individually or as a team—has never been easier, thanks to Adobe's powerful suite of creative software. Adobe Creative Cloud empowers you to create everything from attention-grabbing visuals to professional-grade video edits."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
@@ -33,7 +33,7 @@ function ImageCards() {
       <RightLeft
         title="Enhance Productivity with Adobe’s Cutting-Edge Solutions"
         image="/images/adobe/rightleft.png"
-        alt="Empowering Innovation with Microsoft Azure"
+        alt="Enhance Productivity with Adobe’s Cutting-Edge Solutions"
         des="Productivity and collaboration are key to success in the creative industry. That’s why Nest Nepal has partnered with Adobe to enhance workflows and drive innovation in design. Whether you’re working solo or with a team, Adobe’s advanced features and our support help you achieve your creative goals effortlessly."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"

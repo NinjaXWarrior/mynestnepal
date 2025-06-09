@@ -25,7 +25,6 @@ function BiginBenefits() {
           reliability, tailored to your specific needs.
         </h3>
       </div>
-
       <div
         className={
           "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 rounded-xl mt-12 " +
@@ -44,11 +43,10 @@ function BiginBenefits() {
               src="/images/bigin/hand.png"
               height={330}
               width={251}
-              alt="Phone"
+              alt="hand"
             />
           </div>
         </div>
-
         <div className="bg-[#0ECA6D] p-8 rounded-xl flex flex-col">
           <div className="flex flex-col items-center justify-center w-full text-center">
             <p className="text-white font-[700] text-lg sm:text-2xl">
@@ -96,7 +94,6 @@ function BiginBenefits() {
             />
           </div>
         </div>
-
         <div className="col-span-1 sm:col-span-2 bg-[#0ECA6D] rounded-xl flex flex-col md:flex-row">
           <div className="flex flex-col items-center w-full p-8">
             <p className="text-white text-lg sm:text-2xl font-[700]">

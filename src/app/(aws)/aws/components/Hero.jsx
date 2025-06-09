@@ -22,9 +22,9 @@ function Hero() {
         setActiveTab={setActiveTab}
       />
       <div className="container my-3">
-        <div className=" bg-gradient-to-r from-[#FFEADC] via-[#FFFFFF] to-[#FFEADC] bg-cover grid lg:grid-cols-2 relative rounded-md">
+        <div className="bg-gradient-to-r from-[#FFEADC] via-[#FFFFFF] to-[#FFEADC] bg-cover grid lg:grid-cols-2 relative rounded-md">
           <div className="grid w-full p-6">
-            <div className="flex flex-col justify-center ">
+            <div className="flex flex-col justify-center">
               <p className={"pb-5 font-[500] text-xs leading-4 " + poppinsfont}>
                 <span className="bg-gradient-to-r from-[#FFDADA] to-[#FFE3CF] px-3 py-2 rounded-md">
                   Managed AWS Services in Nepal
@@ -61,7 +61,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/aws/awsic1.svg"
-                      alt="Email Archiving"
+                      alt="Effortless Website Operations"
                     />
                     Effortless Website Operations
                   </li>
@@ -70,7 +70,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/aws/awsic2.svg"
-                      alt="Effortless Migration"
+                      alt="Blazing Fast Content Delivery"
                     />
                     Blazing Fast Content Delivery
                   </li>
@@ -81,7 +81,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/aws/awsic3.svg"
-                      alt="Fortified"
+                      alt="Flexible Storage for Growth"
                     />
                     Flexible Storage for Growth
                   </li>
@@ -90,7 +90,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/aws/awsic4.svg"
-                      alt="Branded Email"
+                      alt="Easy Website Scaling"
                     />
                     Easy Website Scaling
                   </li>
@@ -99,6 +99,7 @@ function Hero() {
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
                 <Link
                   href="#plans"
+                  aria-label="Navigate to plans section"
                   className={
                     "bg-[#FA8432] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
@@ -112,10 +113,11 @@ function Hero() {
                     "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
                   }
+                  aria-label="Open quotation request modal"
                 >
                   Get a quotation
                   <span className="">
-                    <MoveUpRight size={14} />
+                    <MoveUpRight aria-hidden="true" size={14} />
                   </span>
                 </button>
               </div>
@@ -137,7 +139,7 @@ function Hero() {
                   src="/images/aws/phone.svg"
                   height={60}
                   width={60}
-                  alt=""
+                  alt="phone"
                 />
               </div>
               <div className={"flex flex-col " + dmsansfont}>
@@ -154,6 +156,7 @@ function Hero() {
                       "bg-[#FA8432] font-[500] text-[14.5px] leading-3 text-[#FFFFFF] px-4 py-3 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300",
                       dmsansfont
                     )}
+                    aria-label="Schedule a call"
                   >
                     Schedule Now
                   </button>

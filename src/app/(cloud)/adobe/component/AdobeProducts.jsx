@@ -293,7 +293,6 @@ export default function AdobeProducts() {
           Presence.
         </h3>
       </div>
-
       <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
         <div
           className={
@@ -399,6 +398,7 @@ export default function AdobeProducts() {
                 <Link
                   href={adobeProducts[product][viewStates[product]].buyLink}
                   className="border rounded-md border-[#000000] flex px-4 py-2 mt-2 justify-between items-center hover:bg-black hover:text-white transition-all ease-in-out duration-300"
+                  aria-label={`Buy now for ${product}`}
                 >
                   <ShoppingCart size={18} />
                   <span

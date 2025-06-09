@@ -72,7 +72,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/bigin/easy.svg"
-                      alt="Email Archiving"
+                      alt="Easy To Use"
                     />
                     Easy To Use
                   </li>
@@ -81,7 +81,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/bigin/affordable.svg"
-                      alt="Effortless Migration"
+                      alt="Affordable"
                     />
                     Affordable
                   </li>
@@ -92,7 +92,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/bigin/seamless.svg"
-                      alt="Fortified"
+                      alt="Seamless Integration"
                     />
                     Seamless Integration
                   </li>
@@ -101,7 +101,7 @@ function Hero() {
                       width={24}
                       height={24}
                       src="/images/bigin/best.svg"
-                      alt="Branded Email"
+                      alt="Best For Startups"
                     />
                     Best For Startups
                   </li>
@@ -114,6 +114,7 @@ function Hero() {
                     "bg-gradient-to-r from-[#0BB360] to-[#0ECA6D] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
+                  aria-label="Navigate to plans section"
                 >
                   Check Plans
                 </Link>
@@ -123,9 +124,12 @@ function Hero() {
                     "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                     dmsansfont
                   }
+                  aria-label="Open quotation modal"
+                  aria-haspopup="dialog"
+                  aria-expanded={isQuotationModalOpen ? "true" : "false"}
                 >
                   Get a quotation
-                  <MoveUpRight className="ms-3" size={18} />
+                  <MoveUpRight className="ms-3" aria-hidden="true" size={18} />
                 </button>
               </div>
             </div>
@@ -159,7 +163,7 @@ function Hero() {
             src="/images/bigin/nextpipe.webp"
             width={2500}
             height={400}
-            alt="pipe "
+            alt="pipe"
           />
         </div>
       </div>
@@ -181,8 +185,10 @@ function Hero() {
           <button
             onClick={() => setIsModalOpen(false)}
             className="absolute top-5 right-5"
+            aria-label="Close modal"
+            type="button"
           >
-            <X className="text-white" size={32} />
+            <X className="text-white" size={32} aria-hidden="true" />
           </button>
         </div>
       )}
