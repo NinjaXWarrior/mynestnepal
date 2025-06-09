@@ -61,7 +61,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/gcc/gccic1.svg"
-                    alt="Email Archiving"
+                    alt="Easy Website Control"
                   />
                   Easy Website Control
                 </li>
@@ -70,7 +70,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/gcc/gccic2.svg"
-                    alt="Effortless Migration"
+                    alt="Clear Cost Tracking"
                   />
                   Clear Cost Tracking
                 </li>
@@ -81,7 +81,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/gcc/gccic3.svg"
-                    alt="Fortified"
+                    alt="Secure Access"
                   />
                   Secure Access
                 </li>
@@ -90,7 +90,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/gcc/gccic4.svg"
-                    alt="Branded Email"
+                    alt="Dynamic Scaling"
                   />
                   Dynamic Scaling
                 </li>
@@ -98,6 +98,8 @@ function NewHero() {
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
               <Link
+                role="link"
+                aria-label="Call now at +977-9815-1111-99"
                 href="tel:+977-9815-1111-99"
                 className={
                   "bg-[#2C77F4] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -107,6 +109,9 @@ function NewHero() {
                 Contact Now
               </Link>
               <button
+                aria-label="Get a quotation"
+                aria-haspopup="dialog"
+                aria-expanded={isModalOpen ? "true" : "false"}
                 onClick={() => setIsModalOpen(true)}
                 className={
                   "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
@@ -114,7 +119,7 @@ function NewHero() {
                 }
               >
                 Get a quotation
-                <span className="">
+                <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
               </button>
@@ -149,6 +154,7 @@ function NewHero() {
                       src="/images/gcc/mail.svg"
                       width={178}
                       height={115}
+                      alt="mail"
                     />
                   </div>
                 </div>
@@ -174,7 +180,7 @@ function NewHero() {
                     src="/images/gcc/text.svg"
                     width={280}
                     height={102}
-                    alt="bg-cover"
+                    alt="text"
                   />
                 </div>
                 <div className="flex absolute justify-center items-end w-full h-full ">
@@ -182,7 +188,7 @@ function NewHero() {
                     src="/images/gcc/googlecloud.png"
                     width={300}
                     height={296}
-                    alt="google girl"
+                    alt="googlecloud girl"
                   />
                 </div>
               </div>
@@ -194,6 +200,7 @@ function NewHero() {
                     src="/images/gcc/consultation.svg"
                     width={400}
                     height={266}
+                    alt="consultation"
                   />
                 </div>
               </div>
@@ -222,6 +229,9 @@ function NewHero() {
                       "bg-[#3779DD] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
                       dmsansfont
                     }
+                    aria-label="Schedule a call"
+                    aria-haspopup="dialog"
+                    aria-expanded={isModalOpen ? "true" : "false"}
                   >
                     Schedule Call
                   </button>{" "}

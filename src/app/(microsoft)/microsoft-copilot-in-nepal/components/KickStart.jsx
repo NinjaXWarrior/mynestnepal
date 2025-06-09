@@ -50,7 +50,7 @@ const KickStart = () => {
               <div className="max-h-[400px]">
                 <Image
                   src="/images/optimized/copilot/grid1.png"
-                  alt="grid1"
+                  alt="Seamless Integration with Developer Tools"
                   width={1000}
                   height={1000}
                   className="max-h-[400px] object-cover rounded-b-xl"
@@ -83,7 +83,7 @@ const KickStart = () => {
               <div className="bg-[linear-gradient(300.73deg,_#FFEEF1_0%,_#E7DEFF_100%)] rounded-b-xl flex justify-center max-h-[400px]">
                 <Image
                   src="/images/optimized/copilot/gridof2.png"
-                  alt="grid2"
+                  alt="Smarter Debugging and Code Optimization"
                   width={440}
                   height={500}
                   className="object-cover max-h-[400px] rounded-b-xl"
@@ -114,7 +114,7 @@ const KickStart = () => {
               <div className="max-h-[400px]">
                 <Image
                   src="/images/optimized/copilot/azuregrid3.png"
-                  alt="grid3"
+                  alt="Cloud-powered & Secure Development"
                   width={1000}
                   height={1000}
                   className="max-h-[400px] rounded-b-2xl"
@@ -143,7 +143,7 @@ const KickStart = () => {
               <div className="bg-[linear-gradient(237.09deg,_#9FE4FF_0%,_#E9AEFC_95.06%)] max-h-[400px] flex items-end justify-end rounded-b-xl">
                 <Image
                   src="/images/optimized/copilot/robothand.png"
-                  alt="grid4"
+                  alt="AI-Powered Code Assistance"
                   width={600}
                   height={250}
                   className="max-h-[400px] rounded-b-xl"

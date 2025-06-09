@@ -60,7 +60,7 @@ function Hero() {
                     width={24}
                     height={24}
                     src="/images/zoho_mail/zmailic1.svg"
-                    alt="Email Archiving"
+                    alt="Email Retention & e-Discovery"
                   />
                   Email Retention & e-Discovery
                 </li>
@@ -69,7 +69,7 @@ function Hero() {
                     width={24}
                     height={24}
                     src="/images/zoho_mail/zmailic2.svg"
-                    alt="Effortless Migration"
+                    alt="Simplified Migration"
                   />
                   Simplified Migration
                 </li>
@@ -80,7 +80,7 @@ function Hero() {
                     width={24}
                     height={24}
                     src="/images/zoho_mail/zmailic3.svg"
-                    alt="Fortified"
+                    alt="Unparalleled Security & Privacy"
                   />
                   Unparalleled Security & Privacy
                 </li>
@@ -89,7 +89,7 @@ function Hero() {
                     width={24}
                     height={24}
                     src="/images/zoho_mail/zmailic4.svg"
-                    alt="Branded Email"
+                    alt="Custom Domain Email Address"
                   />
                   Custom Domain Email Address
                 </li>
@@ -98,6 +98,7 @@ function Hero() {
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
               <Link
                 href="#plans"
+                aria-label="View available plans"
                 className={
                   "bg-[#2E6BC3] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                   dmsansfont
@@ -107,6 +108,7 @@ function Hero() {
               </Link>
               <button
                 onClick={() => setIsModalOpen(true)}
+                aria-label="Open quotation request form"
                 className={
                   "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
                   dmsansfont
@@ -114,7 +116,7 @@ function Hero() {
               >
                 Get a quotation
                 <span className="">
-                  <MoveUpRight size={14} />
+                  <MoveUpRight aria-hidden="true" size={14} />
                 </span>
               </button>
             </div>
@@ -144,7 +146,7 @@ function Hero() {
                   src="/images/zoho_mail/herogirl.png"
                   width={265}
                   height={400}
-                  alt="girl"
+                  alt="hero girl"
                 />
               </div>
             </div>
@@ -184,6 +186,7 @@ function Hero() {
                       {" "}
                       <button
                         onClick={() => setIsModalOpen(true)}
+                        aria-label="Open modal to check available plans"
                         className={cn(
                           "bg-[#2E6BC3] font-[500] text-[12.5px] tracking-wide leading-3 text-[#FFFFFF] px-5 py-3 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 mt-2",
                           dmsansfont

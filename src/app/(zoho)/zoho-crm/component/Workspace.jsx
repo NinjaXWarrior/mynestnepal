@@ -7,7 +7,7 @@ function optimize() {
       <LeftRight
         title="Boost Efficiency and Customer Engagement with Zoho CRM"
         image="/images/optimized/zohocrm/leftright.png"
-        alt="Optimized Hosting"
+        alt="Customer Engagement with Zoho CRM"
         des="Zoho CRM enables smooth business operations and strong customer relations. Key features of this robust tool include task automation, interaction tracking, and lead management. At Nest Nepal, we provide Zoho CRM, customized by our developers to perform at its best for your business."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"

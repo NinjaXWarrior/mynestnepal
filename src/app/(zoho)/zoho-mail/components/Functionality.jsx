@@ -14,7 +14,7 @@ const page = () => {
                 src="/images/optimized/zohomail/grid1.png"
                 height={95}
                 width={106}
-                alt=""
+                alt="Team Collaboration Tools"
               />
               <div className="flex flex-col justify-center">
                 <p
@@ -42,7 +42,7 @@ const page = () => {
                 src="/images/optimized/zohomail/gridd2.png"
                 height={108}
                 width={106}
-                alt=""
+                alt="Advanced Spam Protection"
               />
               <div className="flex flex-col justify-center">
                 <p
@@ -71,7 +71,7 @@ const page = () => {
               src="/images/optimized/zohomail/grid3.png"
               height={253}
               width={224}
-              alt=""
+              alt="Custom Domain Email"
             />
             <div className="flex flex-col justify-center">
               <p
@@ -102,7 +102,7 @@ const page = () => {
                 src="/images/optimized/zohomail/grid4.png"
                 height={363}
                 width={350}
-                alt=""
+                alt="Offline Access & Mobile Support"
               />
               <div className="flex flex-col justify-center">
                 <p
@@ -126,7 +126,6 @@ const page = () => {
             </div>
           </div>
         </div>
-
         <div className="grid grid-rows-2 gap-6">
           <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
             <div className="flex flex-col sm:flex-row gap-6 p-4">
@@ -134,7 +133,7 @@ const page = () => {
                 src="/images/optimized/zohomail/grid5.png"
                 height={101}
                 width={98}
-                alt=""
+                alt="Calendar, Tasks & Notes"
               />
               <div className="flex flex-col justify-center">
                 <p
@@ -162,7 +161,7 @@ const page = () => {
                 src="/images/optimized/zohomail/grid6.png"
                 height={129}
                 width={105}
-                alt=""
+                alt="Ad-Free & Secure Email "
               />
               <div className="flex flex-col justify-center">
                 <p

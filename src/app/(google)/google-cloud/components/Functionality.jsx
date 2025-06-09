@@ -30,7 +30,7 @@ const Functionality = () => {
                 src="/images/optimized/google-cloud-console/grid1.png"
                 height={217}
                 width={333}
-                alt="image1"
+                alt="Innovation Hub"
               />
             </div>
             <div className="p-6 flex flex-col justify-end gap-2">
@@ -60,7 +60,7 @@ const Functionality = () => {
                 src="/images/optimized/google-cloud-console/grid2.png"
                 height={320}
                 width={600}
-                alt="image2"
+                alt="Data-Driven Decisions"
               />
             </div>
             <div className="p-6 flex flex-col justify-end gap-2">
@@ -90,7 +90,7 @@ const Functionality = () => {
                 src="/images/optimized/google-cloud-console/grid3.png"
                 height={230}
                 width={566}
-                alt="image3"
+                alt="Robust Security"
               />
             </div>
             <div className="p-6 flex flex-col justify-end gap-2">
@@ -122,7 +122,7 @@ const Functionality = () => {
                 src="/images/optimized/google-cloud-console/grid4.png"
                 height={302}
                 width={770}
-                alt="image3"
+                alt="Global Reach & Scalability"
                 className="rounded-2xl"
               />
             </div>
@@ -153,7 +153,7 @@ const Functionality = () => {
                 src="/images/optimized/google-cloud-console/grid5.png"
                 height={253}
                 width={854}
-                alt="image5"
+                alt="AI & ML Integration"
                 className="rounded-2xl"
               />
             </div>

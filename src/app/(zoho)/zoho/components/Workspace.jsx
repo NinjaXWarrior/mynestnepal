@@ -7,7 +7,7 @@ function optimize() {
       <LeftRight
         title="Seamless Collaboration with Zoho Meetings"
         image="/images/optimized/zoho/leftright.png"
-        alt="Optimized Hosting"
+        alt="Seamless Collaboration with Zoho Meetings"
         des="Zoho Meetings is an ideal platform for bridging communication and collaboration gaps. It enhances efficiency by offering a rich set of tools to connect users, colleagues, clients, and teams, boosting productivity and ensuring smooth operations."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
@@ -34,7 +34,7 @@ function optimize() {
       <RightLeft
         title="Unleash the Power of Zoho Connect"
         image="/images/optimized/zoho/rightleft.png"
-        alt="Empowering Innovation with Microsoft Azure"
+        alt="Unleash the Power of Zoho Connect"
         des="Zoho Connect is a team collaboration platform that helps keep teams engaged and productive. It combines messaging, task management, and file sharing into one unified space, streamlining communication and collaboration."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"

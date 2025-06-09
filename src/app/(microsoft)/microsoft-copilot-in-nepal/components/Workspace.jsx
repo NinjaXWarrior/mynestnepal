@@ -7,7 +7,7 @@ function optimize() {
       <LeftRight
         title="Talk to Your Code Naturally"
         image="/images/optimized/copilot/leftright.png"
-        alt="Optimized Hosting"
+        alt="Talk to Your Code Naturally"
         des="Let your ideas flow. Copilot turns plain English into production-ready code."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
@@ -33,7 +33,7 @@ function optimize() {
       <RightLeft
         title="Let AI Do the Heavy Lifting"
         image="/images/optimized/copilot/rightleftt.png"
-        alt="Empowering Innovation with Microsoft Azure"
+        alt="Let AI Do the Heavy Lifting"
         des="Stay focused. Copilot automates the tedious parts of coding so you can build faster."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
@@ -56,7 +56,7 @@ function optimize() {
       <LeftRight
         title="Code Together, Smarter & Safer"
         image="/images/optimized/copilot/leftright1.png"
-        alt="Optimized Hosting"
+        alt="Code Together, Smarter & Safer"
         des="Work better as a team. Copilot powers secure, seamless collaboration across your entire workflow."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
@@ -81,7 +81,7 @@ function optimize() {
       <RightLeft
         title="Write. Refactor. Perfect."
         image="/images/optimized/copilot/rightleft1.png"
-        alt="Empowering Innovation with Microsoft Azure"
+        alt="Write. Refactor. Perfect."
         des="Let Copilot clean up the clutter & focus on features while it handles the polish."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"

@@ -66,7 +66,6 @@ const WorkspacePlan = () => {
             </div>
           </div>
         </div>
-
         <div className="grid grid-rows-2 sm:grid-rows-10 gap-6">
           <div className="sm:row-span-4 flex flex-col justify-between items-center bg-[#FCE8E6] p-8 rounded-2xl">
             <Image

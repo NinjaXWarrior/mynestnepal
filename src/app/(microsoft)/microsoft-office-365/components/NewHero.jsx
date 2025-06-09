@@ -63,7 +63,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/microsoft/o365ic1.svg"
-                    alt="Email Archiving"
+                    alt="Cloud-Based Flexibility"
                   />
                   Cloud-Based Flexibility
                 </li>
@@ -72,7 +72,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/microsoft/o365ic2.svg"
-                    alt="Effortless Migration"
+                    alt="Cross-Platform Support"
                   />
                   Cross-Platform Support
                 </li>
@@ -83,7 +83,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/microsoft/o365ic3.svg"
-                    alt="Fortified"
+                    alt="Collaboration Features"
                   />
                   Collaboration Features
                 </li>
@@ -92,7 +92,7 @@ function NewHero() {
                     width={24}
                     height={24}
                     src="/images/microsoft/o365ic4.svg"
-                    alt="Branded Email"
+                    alt="Enhanced AI-Powered Tools"
                   />
                   Enhanced AI-Powered Tools
                 </li>
@@ -100,6 +100,7 @@ function NewHero() {
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
               <Link
+                aria-label="Check our available plans"
                 href="#plans"
                 className={
                   "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap text-center font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -109,6 +110,9 @@ function NewHero() {
                 Check Plans
               </Link>
               <button
+                aria-label="Get a quotation"
+                aria-haspopup="dialog"
+                aria-expanded={isModalOpen ? "true" : "false"}
                 onClick={() => setIsModalOpen(true)}
                 className={
                   "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
@@ -116,7 +120,7 @@ function NewHero() {
                 }
               >
                 Get a quotation
-                <span className="">
+                <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
               </button>
@@ -128,6 +132,7 @@ function NewHero() {
                 src="/images/microsoft/ms365office.png"
                 height={350}
                 width={753}
+                alt="Microsoft Office 365"
               />
             </div>
 
@@ -153,6 +158,9 @@ function NewHero() {
                   <div>
                     {" "}
                     <button
+                      aria-label="Schedule a call"
+                      aria-haspopup="dialog"
+                      aria-expanded={isModalOpen ? "true" : "false"}
                       onClick={() => setIsModalOpen(true)}
                       className={
                         "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
@@ -196,6 +204,7 @@ function NewHero() {
                     "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-md font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                     dmsansfont
                   }
+                  aria-label="Learn more about website hosting plans"
                 >
                   Host Website
                 </Link>

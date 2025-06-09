@@ -42,25 +42,31 @@ const CustomizedSolution = () => {
               <Link
                 href="tel:+977-9815-1111-99"
                 className="flex gap-2 text-[#1F1F1F] bg-white rounded-md px-8 py-2 justify-center items-center hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                aria-label="Call us at +977-9815-1111-99"
               >
-                Call us <ArrowRight size={20} />
+                Call us <ArrowRight size={20} aria-hidden="true" />
               </Link>
               <div className="min-w-[1px] min-h-[60px] h-full bg-white hidden md:block"></div>
               <div className="min-h-[1px] w-full bg-white block md:hidden"></div>
               <div className="flex flex-col items-start justify-center text-white font-[400]">
-                <div className="flex items-center justify-start gap-1.5">
-                  <Mail size={16} />
+                <div
+                  aria-label="Email support at support@nestnepal.com"
+                  className="flex items-center justify-start gap-1.5"
+                >
+                  <Mail size={16} aria-hidden="true" />
                   support@nestnepal.com
                 </div>
-                <div className="flex items-center justify-start gap-1">
-                  <Phone size={16} />
+                <div
+                  aria-label="Call us at +977-9815-1111-99"
+                  className="flex items-center justify-start gap-1"
+                >
+                  <Phone aria-hidden="true" size={16} />
                   +977-9815-1111-99
                 </div>
               </div>
             </div>
           </div>
         </div>
-
         <div className="hidden xl:flex justify-end items-end ">
           <Image
             src="/images/bigin/saleschat.png"
