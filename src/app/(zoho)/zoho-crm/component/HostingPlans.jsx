@@ -302,7 +302,7 @@ function HostingPlans() {
                       ? "annually"
                       : "triennially"
                   }`}
-                  duration="mo"
+                  duration="user/mo"
                   buttonName={"Buy Now"}
                   savings={
                     billingCycle === "monthly"
@@ -349,7 +349,7 @@ function HostingPlans() {
                       ? "annually"
                       : "triennially"
                   }`}
-                  duration="mo"
+                  duration="user/mo"
                   buttonName={"Buy Now"}
                   savings={
                     billingCycle === "monthly"
@@ -397,7 +397,7 @@ function HostingPlans() {
                       ? "annually"
                       : "triennially"
                   }`}
-                  duration="mo"
+                  duration="user/mo"
                   buttonName={"Buy Now"}
                   savings={
                     billingCycle === "monthly"
@@ -444,7 +444,7 @@ function HostingPlans() {
                       ? "annually"
                       : "triennially"
                   }`}
-                  duration="mo"
+                  duration="user/mo"
                   buttonName={"Buy Now"}
                   savings={
                     billingCycle === "monthly"
