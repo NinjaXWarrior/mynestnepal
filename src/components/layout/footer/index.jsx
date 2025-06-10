@@ -175,7 +175,14 @@ function Footer() {
                 <Link href="/microsoft-office-ltsc">Microsoft Office LTSC</Link>
               </li>
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
-                <Link href="/microsoft-copilot-in-nepal">Microsoft Copilot</Link>
+                <Link href="/microsoft-copilot-in-nepal">
+                  Microsoft Copilot
+                </Link>
+              </li>
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
+                <Link href="/power-bi">
+                  Microsoft Power BI
+                </Link>
               </li>
             </ul>
           </aticle>

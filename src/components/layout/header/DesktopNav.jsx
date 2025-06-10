@@ -821,6 +821,23 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Power BI"
+                            menuDesc="Unlock powerful data insights with Power BI"
+                            href="/power-bi"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={
+                                "/images/optimized/power-bi/begin-journey.png"
+                              }
+                              width={32}
+                              height={32}
+                              alt="Power BI"
+                            />
+                          </NavItem>
+                        </li>
                         {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Microsoft Windows"

@@ -1,0 +1,6 @@
+.my-element {
+  border: 5px solid transparent;
+  border-radius: 0.75rem;
+  background: linear-gradient(#1D1F1E, #1D1F1E) padding-box,
+              linear-gradient(231.49deg, #FFD74E 22.19%, #FF9137 143.66%) border-box;
+}

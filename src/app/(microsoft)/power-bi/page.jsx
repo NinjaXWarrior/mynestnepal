@@ -1,0 +1,61 @@
+import Header from "@/components/layout/header/Header";
+import Hero from "./components/Hero";
+import TrustedBy from "@/components/home/TrustedBy";
+import Plans from "./components/Plans";
+import Why from "./components/Why";
+import Data from "./components/Data";
+import Complete from "./components/Complete";
+import Transform from "./components/Transform";
+import Turn from "./components/Turn";
+import Defender from "./components/Defender";
+import Collaborate from "./components/Collaborate";
+import Footer from "@/components/layout/footer";
+import FAQS from "./components/FAQS";
+import BeginJourney from "./components/BeginJourney";
+import Workspace from "./components/Workspace";
+
+export const metadata = {
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "Power BI in Nepal | Official Microsoft Partner – Nest Nepal",
+  keywords:
+    "microsoft fabric, power bi, power bi download, microsoft power bi, nest nepal microsoft partner, microsoft kathmandu, official microsoft partner nepal, power bi dashboard, power bi filter pane., ms power bi, power bi pricing, power bi server, power bi alternatives, power bi architecture, power bi features, power bi premium, power bi consulting, power bi pro, data science applications, data analytics tools, dax queries, power pivot, real-time analytics, sass, risk management, data visualization, data analysis expressions, big data analytics, data visualization dashboard, data analytics tools tableau, data analytics job in nepal, iot data analytics, advanced data analytics, microsoft planner power bi, power bi supply chain dashboard, power bi license cost, power bi microsoft teams, microsoft power bi for mac, power bi report server, power bi custom visuals, power bi workspace, python and data science, python for data analysis, data science in nepal, python and data science, pipeline in data science, health care data analytics, bi and data analytics, sql server analysis as services, project performance monitoring, data management and visualization, best data visualization tools, data analysis and visualization, ai data visualization, excel data visualization, business intelligence vs data analytics, open source data visualization tools like tableau, data visualization in data science",
+  description:
+    "Nest Nepal brings Power BI to your business with official licenses, seamless integration, and expert analytics support. Empower your data journey today.",
+  alternates: {
+    canonical: "power-bi/",
+  },
+
+  openGraph: {
+    title: "Power BI in Nepal | Official Microsoft Partner – Nest Nepal",
+    description:
+      "Nest Nepal brings Power BI to your business with official licenses, seamless integration, and expert analytics support. Empower your data journey today.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "power-bi/",
+  },
+};
+
+const page = () => {
+  return (
+    <div>
+      <Header />
+      <Hero />
+      <TrustedBy />
+      <Plans />
+      <Why />
+      <Data />
+      <BeginJourney />
+      <Complete />
+      <Transform /> 
+      <Workspace />
+      <Defender />
+      <Turn />
+      <FAQS />
+      <Collaborate />
+      <Footer />
+    </div>
+  );
+};
+
+export default page;

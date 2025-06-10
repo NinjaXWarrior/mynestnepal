@@ -686,6 +686,21 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                       />
                     </MenuItem>
                   </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      menuName="Power BI"
+                      menuDesc="Unlock powerful data insights with Power BI"
+                      href="/power-bi"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src={"/images/optimized/power-bi/begin-journey.png"}
+                        width={32}
+                        height={32}
+                        alt="Power BI"
+                      />
+                    </MenuItem>
+                  </li>
                 </ul>
               </div>
               <div>
