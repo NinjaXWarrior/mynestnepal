@@ -94,7 +94,7 @@ const Plans = () => {
                     poppinsfont
                   }
                 >
-                  {plan.price}
+                  {(plan.price / 12).toFixed(2)}
                 </p>
                 <div>
                   <div className="flex items-center gap-2">
