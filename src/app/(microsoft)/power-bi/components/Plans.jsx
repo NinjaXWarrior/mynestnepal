@@ -146,29 +146,28 @@ const Plans = () => {
                 <div className="bg-[#FFD74E] rounded-full p-1 flex-shrink-0 mt-1">
                   <Check size={16} className="text-[#010101]" />
                 </div>
-                Ideal for individual users seeking modern, self-service
-                analytics.
+                Ideal for businesses seeking modern, self-service analytics.
               </li>
               <li className="flex items-start gap-3">
                 <div className="bg-[#FFD74E] rounded-full p-1 flex-shrink-0 mt-1">
                   <Check size={16} className="text-[#010101]" />
                 </div>
-                Perfect for publishing full Power BI reports & viewing content &
-                actionable insights.
+                Full access to Power BI Pro features, including real-time
+                dashboards & interactive reports.
               </li>
               <li className="flex items-start gap-3">
                 <div className="bg-[#FFD74E] rounded-full p-1 flex-shrink-0 mt-1">
                   <Check size={16} className="text-[#010101]" />
                 </div>
-                Included in our Microsoft Office 365 plans to share insights
-                within the tools.
+                Unlimited secure sharing & collaboration
+                across your team and outside your organization.
               </li>
               <li className="flex items-start gap-3">
                 <div className="bg-[#FFD74E] rounded-full p-1 flex-shrink-0 mt-1">
                   <Check size={16} className="text-[#010101]" />
                 </div>
-                Available to buy in NPR with credit cards, as well as payment
-                wallets & e-banking.
+                Instant license activation and VAT invoices for business
+                purchases with local customer support
               </li>
             </ul>
 

@@ -61,7 +61,7 @@ const Why = () => {
   }, [openIndex]);
 
   return (
-    <div className="container my-8 md:my-12">
+    <div className="container my-8 md:py-12">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10">
         <div className="flex justify-center items-end h-full min-h-[300px] md:min-h-[500px]">
           <div
