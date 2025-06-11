@@ -159,15 +159,14 @@ const Plans = () => {
                 <div className="bg-[#FFD74E] rounded-full p-1 flex-shrink-0 mt-1">
                   <Check size={16} className="text-[#010101]" />
                 </div>
-                Unlimited secure sharing & collaboration
-                across your team and outside your organization.
+                Unlimited secure sharing & collaboration across your team and
+                outside your organization.
               </li>
               <li className="flex items-start gap-3">
                 <div className="bg-[#FFD74E] rounded-full p-1 flex-shrink-0 mt-1">
                   <Check size={16} className="text-[#010101]" />
                 </div>
-                Instant license activation and VAT invoices for business
-                purchases with local customer support
+                Local customer support for setup, license, and troubleshooting.
               </li>
             </ul>
 
