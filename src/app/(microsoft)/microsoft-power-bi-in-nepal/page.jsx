@@ -23,7 +23,7 @@ export const metadata = {
   description:
     "Nest Nepal brings Power BI to your business with official licenses, seamless integration, and expert analytics support. Empower your data journey today.",
   alternates: {
-    canonical: "power-bi-in-nepal/",
+    canonical: "microsoft-power-bi-in-nepal/",
   },
 
   openGraph: {
@@ -32,7 +32,7 @@ export const metadata = {
       "Nest Nepal brings Power BI to your business with official licenses, seamless integration, and expert analytics support. Empower your data journey today.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
-    url: "power-bi-in-nepal/",
+    url: "microsoft-power-bi-in-nepal/",
   },
 };
 
