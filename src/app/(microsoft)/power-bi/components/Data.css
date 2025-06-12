@@ -1,5 +1,0 @@
-.data-text-gradient {
-  background: linear-gradient(to right, #303030, #FEBE3A);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}

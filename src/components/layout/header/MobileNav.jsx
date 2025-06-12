@@ -690,7 +690,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                     <MenuItem
                       menuName="Power BI"
                       menuDesc="Unlock powerful data insights with Power BI"
-                      href="/power-bi"
+                      href="/power-bi-in-nepal"
                       handleClick={handleClick}
                     >
                       <Image

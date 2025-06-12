@@ -825,7 +825,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Power BI"
                             menuDesc="Unlock powerful data insights with Power BI"
-                            href="/power-bi"
+                            href="/power-bi-in-nepal"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
