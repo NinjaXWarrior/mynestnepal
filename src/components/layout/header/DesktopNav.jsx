@@ -825,7 +825,7 @@ const DesktopNav = () => {
                           <NavItem
                             menuName="Power BI"
                             menuDesc="Unlock powerful data insights with Power BI"
-                            href="/power-bi-in-nepal"
+                            href="/microsoft-power-bi-in-nepal"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
@@ -846,9 +846,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={
-                                "/images/optimized/defender/shield.png"
-                              }
+                              src={"/images/optimized/defender/shield.png"}
                               width={32}
                               height={32}
                               alt="Microsoft Defender"

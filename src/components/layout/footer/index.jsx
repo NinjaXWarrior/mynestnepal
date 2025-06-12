@@ -180,10 +180,14 @@ function Footer() {
                 </Link>
               </li>
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
-                <Link href="/power-bi-in-nepal">Microsoft Power BI in Nepal</Link>
+                <Link href="/microsoft-power-bi-in-nepal">
+                  Microsoft Power BI in Nepal
+                </Link>
               </li>
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
-                <Link href="/microsoft-defender-in-nepal">Microsoft Defender in Nepal</Link>
+                <Link href="/microsoft-defender-in-nepal">
+                  Microsoft Defender in Nepal
+                </Link>
               </li>
             </ul>
           </aticle>

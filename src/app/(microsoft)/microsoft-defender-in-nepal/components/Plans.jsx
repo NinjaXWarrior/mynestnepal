@@ -312,7 +312,7 @@ const Plans = () => {
             <div className="flex flex-col min-h-[50vh] sm:min-h-[55vh]">
               <div className="flex items-center gap-2 sm:gap-3">
                 <Image
-                  src="/images/optimized/copilot/copilotplan.png"
+                  src="/images/optimized/defender/shield.png"
                   height={35}
                   width={35}
                   alt="Power BI"
