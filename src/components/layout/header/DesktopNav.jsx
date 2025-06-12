@@ -838,6 +838,23 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Microsoft Defender"
+                            menuDesc="Get 360 protection for your business with MS Defender"
+                            href="/microsoft-defender-in-nepal"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={
+                                "/images/optimized/defender/shield.png"
+                              }
+                              width={32}
+                              height={32}
+                              alt="Microsoft Defender"
+                            />
+                          </NavItem>
+                        </li>
                         {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Microsoft Windows"

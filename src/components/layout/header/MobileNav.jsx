@@ -701,6 +701,21 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                       />
                     </MenuItem>
                   </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      menuName="Microsoft Defender"
+                      menuDesc="Get 360 protection for your business with MS Defender"
+                      href="/microsoft-defender-in-nepal"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src={"/images/optimized/defender/shield.png"}
+                        width={32}
+                        height={32}
+                        alt="Microsoft Defender"
+                      />
+                    </MenuItem>
+                  </li>
                 </ul>
               </div>
               <div>
