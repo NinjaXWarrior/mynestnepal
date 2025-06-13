@@ -159,7 +159,7 @@ function Hero() {
                       montserratfont
                     }
                   >
-                    2200
+                    287
                   </span>
                   <span
                     className={
@@ -176,7 +176,7 @@ function Hero() {
                     montserratfont
                   }
                 >
-                  You pay Rs.5400 today.
+                  You pay Rs.3454 today.
                 </p>
                 <p
                   className={

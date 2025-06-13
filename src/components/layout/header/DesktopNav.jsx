@@ -823,7 +823,7 @@ const DesktopNav = () => {
                         </li>
                         <li className="text-sm menu-bold">
                           <NavItem
-                            menuName="Power BI"
+                            menuName="Microsoft Power BI"
                             menuDesc="Unlock powerful data insights with Power BI"
                             href="/microsoft-power-bi-in-nepal"
                             handleNavbarContentState={handleNavbarContentState}
@@ -838,21 +838,7 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
-                        <li className="text-sm menu-bold">
-                          <NavItem
-                            menuName="Microsoft Defender"
-                            menuDesc="Get 360 protection for your business with MS Defender"
-                            href="/microsoft-defender-in-nepal"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src={"/images/optimized/defender/shield.png"}
-                              width={32}
-                              height={32}
-                              alt="Microsoft Defender"
-                            />
-                          </NavItem>
-                        </li>
+
                         {/* <li className="text-sm menu-bold">
                           <NavItem
                             menuName="Microsoft Windows"
@@ -1041,6 +1027,21 @@ const DesktopNav = () => {
                               width={32}
                               height={32}
                               alt="Google Workspace"
+                            />
+                          </NavItem>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Microsoft Defender"
+                            menuDesc="Get 360 protection for your business with MS Defender"
+                            href="/microsoft-defender-in-nepal"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={"/images/optimized/defender/shield.png"}
+                              width={32}
+                              height={32}
+                              alt="Microsoft Defender"
                             />
                           </NavItem>
                         </li>

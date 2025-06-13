@@ -688,7 +688,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                   <li className="text-sm menu-bold">
                     <MenuItem
-                      menuName="Power BI"
+                      menuName="Microsoft Power BI"
                       menuDesc="Unlock powerful data insights with Power BI"
                       href="/microsoft-power-bi-in-nepal"
                       handleClick={handleClick}
@@ -698,21 +698,6 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                         width={32}
                         height={32}
                         alt="Power BI"
-                      />
-                    </MenuItem>
-                  </li>
-                  <li className="text-sm menu-bold">
-                    <MenuItem
-                      menuName="Microsoft Defender"
-                      menuDesc="Get 360 protection for your business with MS Defender"
-                      href="/microsoft-defender-in-nepal"
-                      handleClick={handleClick}
-                    >
-                      <Image
-                        src={"/images/optimized/defender/shield.png"}
-                        width={32}
-                        height={32}
-                        alt="Microsoft Defender"
                       />
                     </MenuItem>
                   </li>
@@ -874,6 +859,21 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                         width={32}
                         height={32}
                         alt="Google Workspace"
+                      />
+                    </MenuItem>
+                  </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      menuName="Microsoft Defender"
+                      menuDesc="Get 360 protection for your business with MS Defender"
+                      href="/microsoft-defender-in-nepal"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src={"/images/optimized/defender/shield.png"}
+                        width={32}
+                        height={32}
+                        alt="Microsoft Defender"
                       />
                     </MenuItem>
                   </li>
