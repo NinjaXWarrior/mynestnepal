@@ -9,14 +9,14 @@ const Started = () => {
     <div className="container my-12">
       <div className="bg-[#162B58] rounded-2xl grid grid-cols-1 md:grid-cols-2">
         <div className="flex flex-col justify-center p-6">
-          <p
+          <h2
             className={
               "font-[800] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:!leading-[120%] text-white max-w-lg " +
               montserratfont
             }
           >
             Get started with Nord VPN today
-          </p>
+          </h2>
           <p
             className={
               "py-4 font-[400] text-sm sm:text-xl sm:leading-[130%] text-[#FFFFFF] max-w-xl " +

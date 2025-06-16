@@ -88,7 +88,6 @@ const Plans = () => {
               >
                 {plan.title}
               </h3>
-
               <p
                 className={
                   "font-[700] text-[42px] leading-[100%] text-[#2C2C2C] pt-5 pb-3 " +
@@ -125,7 +124,6 @@ const Plans = () => {
               </p>
             </div>
             <div className="hidden lg:block absolute top-[10%] left-[40%] h-[80%] w-[2px] bg-gradient-to-b from-[#EBEDFF] via-[#2A72F2] to-[#EBEDFF]"></div>
-
             <div className="md:col-span-4 flex flex-col justify-between py-10 px-4 md:px-8">
               {" "}
               <ul
@@ -144,7 +142,6 @@ const Plans = () => {
                         strokeWidth={2.5}
                       />
                     </div>
-
                     {feature}
                   </li>
                 ))}

@@ -61,7 +61,7 @@ const WhyVPN = () => {
 
   return (
     <div className="container my-8 md:my-12">
-      <div className="pb-10">
+      <div className="sm:pb-10">
         <h2
           className={
             "text-[22px] md:text-3xl lg:text-[40px] text-center text-[#242424] font-[700] sm:leading-10 md:leading-[52px] " +

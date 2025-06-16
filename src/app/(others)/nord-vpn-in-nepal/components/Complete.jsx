@@ -44,7 +44,7 @@ const features = [
 
 const Complete = () => {
   return (
-    <div className="container py-12 ">
+    <div className="container py-12">
       <div className="pb-10 text-center">
         <h2
           className={
@@ -136,7 +136,6 @@ const Complete = () => {
             </div>
           </div>
         </div>
-
         {features.slice(2).map((feature, i) => (
           <div
             key={i}

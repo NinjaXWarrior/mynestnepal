@@ -19,7 +19,7 @@ export default function Secured() {
         setActiveTab={setActiveTab}
       />
       <div className="">
-        <div className="container flex flex-col items-center justify-center my-12 py-12">
+        <div className="container flex flex-col items-center justify-center py-8 sm:py-12">
           <div className="pb-4">
             <Image
               src={"/images/optimized/nord-vpn/himal.png"}

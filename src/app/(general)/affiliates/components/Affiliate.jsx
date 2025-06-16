@@ -61,7 +61,7 @@ const Affiliate = () => {
         {features.map((feature, index) => (
           <div
             key={index}
-            className="bg-white border border-[#E9E9E9] rounded-2xl px-10 py-5 shadow-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
+            className="bg-white border border-[#E9E9E9] rounded-2xl px-6 md:px-8 py-5 shadow-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
           >
             <div className="relative mb-6">
               <div className="rounded-2xl flex items-start justify-start z-10 relative">
@@ -76,7 +76,7 @@ const Affiliate = () => {
             <h3 className={"font-medium text-lg text-black pb-2 "+ poppinsfont}>
               {feature.title}
             </h3>
-            <p className={"text-sm text-[#393939] text-[300] leading-6 max-w-[329px] "+ dmsansfont}>
+            <p className={"text-sm text-[#393939] text-[300] leading-6 max-w-sm "+ dmsansfont}>
               {feature.description}
             </p>
           </div>
