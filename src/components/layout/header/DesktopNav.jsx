@@ -764,6 +764,35 @@ const DesktopNav = () => {
                           </NavItem>
                         </li>
                       </ul>
+                      <div className="w-4/4 col-span-1">
+                        <p
+                          className={cn(
+                            "text-[13px] text-[#5870E1] font-medium mt-4 mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                            poppinsfont
+                          )}
+                        >
+                          VPN
+                        </p>
+                        <ul className="space-y-2">
+                          <li className="text-sm menu-bold">
+                            <NavItem
+                              handleNavbarContentState={
+                                handleNavbarContentState
+                              }
+                              menuName="Nord VPN"
+                              menuDesc="Encrypt and protect your online presence everywhere"
+                              href="/nord-vpn-in-nepal"
+                            >
+                              <Image
+                                src={"/images/optimized/nord-vpn/himal.png"}
+                                width={32}
+                                height={32}
+                                alt="Nord VPN"
+                              />
+                            </NavItem>
+                          </li>
+                        </ul>
+                      </div>
                     </div>
                     <div className="w-4/4 col-span-1">
                       <p

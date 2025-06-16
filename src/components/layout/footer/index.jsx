@@ -136,7 +136,16 @@ function Footer() {
               </li>
             </ul>
           </aticle>
+          <aticle>
+            <header className="text-lg font-bold mb-4 text-white">VPN</header>
+            <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
+                <Link href="/nord-vpn-in-nepal">Nord VPN in Nepal</Link>
+              </li>
+            </ul>
+          </aticle>
         </section>
+
         <section className="w-full flex flex-col items-start justify-center gap-4">
           <aticle>
             <header className="text-lg font-bold mb-4 text-white">

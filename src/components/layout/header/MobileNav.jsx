@@ -638,6 +638,33 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                     poppinsfont
                   )}
                 >
+                  VPN
+                </p>
+                <ul class="space-y-2">
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      menuName="Nord VPN"
+                      menuDesc="Encrypt and protect your online presence everywhere"
+                      href="/nord-vpn-in-nepal"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src={"/images/optimized/nord-vpn/himal.png"}
+                        width={32}
+                        height={32}
+                        alt="Nord VPN"
+                      />
+                    </MenuItem>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <p
+                  className={cn(
+                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                    poppinsfont
+                  )}
+                >
                   Microsoft
                 </p>
                 <ul class="space-y-2">
