@@ -85,7 +85,7 @@ const Hero = () => {
             </div>
             <div className="hidden lg:flex justify-center items-center">
               <Image
-                src="/images/optimized/nord-vpn/herob.png"
+                src="/images/optimized/nord-vpn/newherob.png"
                 alt="Hero background"
                 width={987}
                 height={987}
