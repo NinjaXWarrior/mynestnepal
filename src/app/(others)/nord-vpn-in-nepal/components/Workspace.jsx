@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Stay Private, Secure & Free Online Wherever You Are"
-        image="/images/optimized/nord-vpn/leftright.png"
+        image="/images/optimized/nord-vpn/newleftright.png"
         alt="Stay Private, Secure & Free Online Wherever You Are"
         des="Looking to buy NordVPN in Nepal? You’re in the right place. Whether you're streaming your favorite content, accessing public Wi-Fi, or managing private accounts, NordVPN helps you browse safely with fast, encrypted connections. It’s the ideal VPN for Netflix, gaming, and daily privacy."
         buttonName="WhatsApp Now"
