@@ -14,6 +14,7 @@ import EmpowerTeam from './components/EmpowerTeam'
 import WhyGoogle from './components/WhyGoogle'
 import Why from '@/components/reusables/Why'
 import Functionality from './components/Functionality'
+import SEOSchema from './components/SEOSchema'
 
 
 export const metadata = {
@@ -42,23 +43,23 @@ const page = () => {
   return (
     <div>
       <Header />
-        <Hero />
-        <Services />
-        <AccessResources />
-        <GoogleCloudServices />
-        <Functionality />
-        {/* <Benefits /> */}
-        {/* <OtherServices /> */}
-        <WhyGoogle />
-        <Workspace />
-        <EmpowerTeam />
-        <Testimonials />
-        <Why />
-        <FAQS />
-        <Footer />
-
+      <Hero />
+      <SEOSchema />
+      <Services />
+      <AccessResources />
+      <GoogleCloudServices />
+      <Functionality />
+      {/* <Benefits /> */}
+      {/* <OtherServices /> */}
+      <WhyGoogle />
+      <Workspace />
+      <EmpowerTeam />
+      <Testimonials />
+      <Why />
+      <FAQS />
+      <Footer />
     </div>
-  )
+  );
 }
 
 export default page

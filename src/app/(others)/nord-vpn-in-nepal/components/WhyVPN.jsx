@@ -76,10 +76,10 @@ const WhyVPN = () => {
             dmsansfont
           }
         >
-          Securely access apps, websites, and streaming services, every where.
-          With our flexible monthly and yearly plans, pay easily with NPR
-          payments via eSewa or Khalti. Get a 30-day money-back guarantee to try
-          out NordVPN risk-free and experience true online freedom.
+          Access the internet freely, securely, and without borders to stay
+          connected to your favorite apps and sites. NordVPN protects your
+          online activity from surveillance, data theft, and insecure networks,
+          giving you true digital privacy and peace of mind in Nepal and beyond.
         </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10">
@@ -100,7 +100,7 @@ const WhyVPN = () => {
         </div>
         <div className="flex flex-col justify-center">
           <div>
-              {/* <h2
+            {/* <h2
                 className={
                   "font-[700] text-[22px] md:text-[40px] leading-[130%] text-[#303030] mb-6 md:mb-8 " +
                   montserratfont

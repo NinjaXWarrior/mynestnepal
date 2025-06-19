@@ -11,6 +11,8 @@ import TrustedBy from "@/components/home/TrustedBy";
 import FAQS from "./components/FAQS";
 import BeginJourney from "./components/BeginJourney";
 import Workspace from "./components/Workspace"
+import SEOScript from "./components/SEOScript";
+import SEOSchema from "./components/SEOSchema";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,6 +40,8 @@ const page = () => {
   return (
     <div>
       <Header />
+      <SEOScript />
+      <SEOSchema />
       <Hero />
       <TrustedBy />
       <Plans />

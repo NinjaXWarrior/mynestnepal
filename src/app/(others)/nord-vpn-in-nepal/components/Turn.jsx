@@ -71,11 +71,11 @@ const featureList = [
     other: "No 24/7 Live Support",
     nord: "24/7 Live Support (via Nest Nepal and global)",
   },
-  {
-    feature: "Trial & Refund Policy",
-    other: "Free trial (with ads)",
-    nord: "7-day mobile trial + 30-day refund",
-  },
+  // {
+  //   feature: "Trial & Refund Policy",
+  //   other: "Free trial (with ads)",
+  //   nord: "7-day mobile trial + 30-day refund",
+  // },
 ];
 
 const renderFeatureList = (type) => {

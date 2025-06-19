@@ -12,6 +12,8 @@ import WhyVPN from "./components/WhyVPN";
 import FAQS from "./components/FAQS";
 import Turn from "./components/Turn";
 import Workspace from "./components/Workspace"
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,6 +41,8 @@ const page = () => {
   return (
     <div>
       <Header />
+      <SEOScript />
+      <SEOSchema />
       <Hero />
       <Plans />
       <WhyVPN />

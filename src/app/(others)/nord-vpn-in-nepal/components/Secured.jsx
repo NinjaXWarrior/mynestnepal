@@ -43,8 +43,8 @@ export default function Secured() {
             }
           >
             Stay safe from hackers, trackers, and cyber threats whether you're
-            at home, in the office, or on the go. Try NordVPN today with easy
-            setup and a 30-day money-back guarantee.
+            at home, in the office, or on the go. Try NordVPN today and access
+            the internet without restrictions.
           </p>
           <div className="flex mt-3 gap-3 sm:gap-6">
             <Link

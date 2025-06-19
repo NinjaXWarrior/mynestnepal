@@ -1,17 +1,19 @@
-import Header from "@/components/layout/header/Header";
-import Hero from "./components/Hero";
 import TrustedBy from "@/components/home/TrustedBy";
-import Plans from "./components/Plans";
-import Why from "./components/Why";
-import Data from "./components/Data";
+import Footer from "@/components/layout/footer";
+import Header from "@/components/layout/header/Header";
+import BeginJourney from "./components/BeginJourney";
+import Collaborate from "./components/Collaborate";
 import Complete from "./components/Complete";
+import Data from "./components/Data";
+import Defender from "./components/Defender";
+import FAQS from "./components/FAQS";
+import Hero from "./components/Hero";
+import Plans from "./components/Plans";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
 import Transform from "./components/Transform";
 import Turn from "./components/Turn";
-import Defender from "./components/Defender";
-import Collaborate from "./components/Collaborate";
-import Footer from "@/components/layout/footer";
-import FAQS from "./components/FAQS";
-import BeginJourney from "./components/BeginJourney";
+import Why from "./components/Why";
 import Workspace from "./components/Workspace";
 
 export const metadata = {
@@ -40,6 +42,8 @@ const page = () => {
   return (
     <div>
       <Header />
+      <SEOScript />
+      <SEOSchema />
       <Hero />
       <TrustedBy />
       <Plans />

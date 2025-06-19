@@ -7,7 +7,7 @@ const SEOScript = () => {
   "@type": "Product",
   "name": "Microsoft Defender for Business in Nepal",
   "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
-  "description": "Protect your business in Nepal with Microsoft Defender. Choose from Business Pro or Business Premium for advanced cybersecurity, real-time threat protection, and enterprise-grade endpoint security.",
+  "description": "Protect your business in Nepal with Microsoft Defender, from advanced cybersecurity, real-time threat protection, to enterprise-grade endpoint security.",
   "brand": {
     "@type": "Brand",
     "name": "Microsoft"
@@ -44,10 +44,11 @@ const SEOScript = () => {
       "offers": [
         {
           "@type": "Offer",
-          "name": "MS Defender Business Pro",
-          "description": "Get enterprise-grade security for small and mid-sized businesses with Defender for Business Pro.",
+          "name": "Microsoft Defender for Office 365 (Plan 1)",
+          "description": "Get enterprise-grade security for small and mid-sized businesses with this Defender plan.",
           "price": "3445",
           "priceCurrency": "NPR",
+          "availability": "https://schema.org/InStock",
           "eligibleQuantity": {
             "@type": "QuantitativeValue",
             "value": 1,
@@ -57,10 +58,11 @@ const SEOScript = () => {
         },
         {
           "@type": "Offer",
-          "name": "MS Defender Business Premium",
-          "description": "Unlock advanced endpoint detection, threat analytics, and integration with Microsoft 365 using Defender Business Premium.",
+          "name": "Microsoft Defender for Office 365 (Plan 2)",
+          "description": "Unlock advanced endpoint detection, threat analytics, and integration with Microsoft 365 using this Defender plan.",
           "price": "8490",
           "priceCurrency": "NPR",
+          "availability": "https://schema.org/InStock",
           "eligibleQuantity": {
             "@type": "QuantitativeValue",
             "value": 1,

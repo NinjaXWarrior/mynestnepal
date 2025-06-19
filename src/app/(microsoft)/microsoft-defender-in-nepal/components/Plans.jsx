@@ -21,11 +21,11 @@ const Plans = () => {
 
   const [plan, setPlan] = useState({
     defenderPro: {
-      title: "Microsoft Defender Business Premium",
+      title: "Microsoft Defender for Office 365 (Plan 1)",
       price: 0,
     },
     defenderPremium: {
-      title: "Microsoft Defender Business Pro",
+      title: "Microsoft Defender for Office 365 (Plan 2)",
       price: 0,
     },
   });
@@ -170,7 +170,7 @@ const Plans = () => {
                       poppinsfont
                     }
                   >
-                    MS Defender Business Pro
+                    {plan.defenderPro.title}
                   </h3>
                   <p
                     className={
@@ -183,7 +183,6 @@ const Plans = () => {
                 </div>
               </div>
               <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
-
               <div className="flex flex-wrap items-center gap-2 sm:gap-0 sm:space-x-2">
                 <span className="text-base md:text-2xl lg:text-[40px] font-[600] leading-none">
                   रु.
@@ -234,12 +233,10 @@ const Plans = () => {
                   * Billed annually
                 </p>
               </div>
-
               <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
-
               <ul
                 className={
-                  "mt-4 sm:mt-6 space-y-3 sm:space-y-4 font-[400] text-sm sm:text-base leading-5 sm:leading-6 text-[#202020] " +
+                  "mt-4 sm:mt-6 space-y-3 sm:space-y-4 font-[400] text-sm sm:text-base leading-5 sm:leading-6 text-[#202020] max-w-lg " +
                   dmsansfont
                 }
               >
@@ -247,51 +244,52 @@ const Plans = () => {
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Enterprise-grade device protection{" "}
+                  Protection against email and collaboration-based cyberattacks
+                  across email, Teams, SharePoint, and OneDrive
                 </li>
                 <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Next-generation antivirus software{" "}
+                  Real-time protection for malicious links and QR codes
                 </li>
                 <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  AI-powered Endpoint Detection and Response (EDR){" "}
+                  Protection against zero-day malware and viruses in attachments
                 </li>
                 <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Automated Investigation and Response (AIR)
+                  Language model-based sentiment analysis to protect against
+                  phishing campaigns
                 </li>
                 <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Built-in Vulnerability Management
+                  Protection for internal email
                 </li>
                 <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Monthly security summary reports
+                  Real-time reporting
                 </li>
-                <li className="flex items-start gap-2 sm:gap-3">
+                {/* <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
                   Server protection available as an optional add-on
-                </li>
+                </li> */}
               </ul>
             </div>
-
             <Link
               href="https://myaccount.nestwebhost.com/store/microsoft-office-365/microsoft-defender-for-office-365-plan-1"
               className={
-                "bg-gradient-to-r from-[#4798FE] to-[#2267EE] text-[#FFFFFF] font-medium text-xs sm:text-[14.5px] py-2 sm:py-3 rounded-md px-4 sm:px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 sm:mt-12 " +
+                "bg-gradient-to-r from-[#4798FE] to-[#2267EE] text-[#FFFFFF] font-medium text-[14.5px] py-3 rounded-md px-4 sm:px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 sm:mt-12 " +
                 dmsansfont
               }
             >
@@ -325,7 +323,7 @@ const Plans = () => {
                       poppinsfont
                     }
                   >
-                    MS Defender Business Premuim
+                    {plan.defenderPremium.title}
                   </h3>
                   <p
                     className={
@@ -401,50 +399,52 @@ const Plans = () => {
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Microsoft Defender for Office 365 P1{" "}
+                  Advanced protection for Teams
                 </li>
                 <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Microsoft Intune Plan 1{" "}
+                  Support to open documents in protected view for added security
                 </li>
                 <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Microsoft Entra ID Plan 1{" "}
+                  Attack simulation training
                 </li>
                 <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Microsoft Purview Information Protection & DLP{" "}
+                  Detailed reporting to identify and analyze recent cyberthreats
                 </li>
                 <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Advanced Multifactor Authentication{" "}
+                  Tracking of cyberthreat campaigns that might impact your
+                  organization
                 </li>
                 <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Archiving, e-discovery, and legal hold{" "}
+                  Automated investigation and response
                 </li>
                 <li className="flex items-start gap-2 sm:gap-3">
                   <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
                     <Check size={16} className="text-white" />
                   </div>
-                  Microsoft 365 Copilot (available as an add-on).{" "}
+                  XDR capabilities, such as cross-domain hunting and incident
+                  correlation
                 </li>
               </ul>
             </div>
             <Link
               href="https://myaccount.nestwebhost.com/store/microsoft-office-365/microsoft-defender-for-office-365-plan-2"
               className={
-                "bg-gradient-to-r from-[#4798FE] to-[#2267EE] text-[#FFFFFF] font-medium text-xs sm:text-[14.5px] py-2 sm:py-3 rounded-md px-4 sm:px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 sm:mt-0 " +
+                "bg-gradient-to-r from-[#4798FE] to-[#2267EE] text-[#FFFFFF] font-medium text-[14.5px] py-3 rounded-md px-4 sm:px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 sm:mt-0 " +
                 dmsansfont
               }
             >
