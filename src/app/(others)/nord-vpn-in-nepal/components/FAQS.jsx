@@ -35,10 +35,6 @@ const menuItem = [
     answer: `NordVPN works on all major platforms, including Windows, Mac, and Linux. Smartphone OS like Android and iOS can also enjoy the full-scale services of NordVPN. It is also available as a browser extension for Chrome and Brave. It can also be used for Routers and even IoT devices. Nest Nepal helps with full device setup and multi-device connections.`,
   },
   {
-    question: "Can I get a free trial or demo of NordVPN?",
-    answer: `Yes, NordVPN offers a 7-day free trial on mobile and a 30-day money-back guarantee for all plans. You can test it risk-free. Nest Nepal can help you activate and guide you through the setup.`,
-  },
-  {
     question: "How does NordVPN ensure internet security and privacy?",
     answer: `NordVPN uses military-grade encryption, DNS leak protection, Double VPN, and CyberSec (ad and malware blocker). It ensures your online activity stays private—ideal for professionals, journalists, developers, and businesses in Nepal concerned about data breaches.`,
   },

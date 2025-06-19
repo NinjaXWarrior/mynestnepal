@@ -72,14 +72,6 @@ const SEOSchema = () => {
     },
     {
       "@type": "Question",
-      "name": "Can I get a free trial or demo of NordVPN?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, NordVPN offers a 7-day mobile trial and a 30-day money-back guarantee. Nest Nepal can assist with activation and support."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "How does NordVPN ensure internet security and privacy?",
       "acceptedAnswer": {
         "@type": "Answer",
