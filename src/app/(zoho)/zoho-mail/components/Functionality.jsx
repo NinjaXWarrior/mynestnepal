@@ -1,11 +1,29 @@
 import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
-import React from "react";
 
 const page = () => {
   return (
     <div className="container py-12">
+      <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pb-12">
+        <h2
+          className={
+            "font-[700] text-[22px] sm:text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-4xl " +
+            montserratfont
+          }
+        >
+          What’s so Great about our Zoho Mail Service?
+        </h2>
+        <h3
+          className={
+            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] " +
+            poppinsfont
+          }
+        >
+          Explore these features with every Zoho Mail plan.
+        </h3>
+      </div>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="grid grid-rows-2 gap-6">
           <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
