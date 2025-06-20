@@ -133,7 +133,7 @@ function Hero() {
                       poppinsfont
                     }
                   >
-                    70% off
+                    Best Offer
                   </span>
                 </div>
                 <p
@@ -176,7 +176,7 @@ function Hero() {
                     montserratfont
                   }
                 >
-                  You pay Rs.3454 today.
+                  You pay Rs.3,468 today.
                 </p>
                 <p
                   className={
