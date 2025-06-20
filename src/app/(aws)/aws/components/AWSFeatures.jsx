@@ -29,7 +29,7 @@ const AWSFeatures = () => {
     op2: false,
     op3: false,
     op4: false,
-    p5: false,
+    op5: false,
   });
 
   useEffect(() => {
