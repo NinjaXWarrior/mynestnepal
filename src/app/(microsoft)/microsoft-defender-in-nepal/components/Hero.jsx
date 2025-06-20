@@ -159,7 +159,7 @@ function Hero() {
                       montserratfont
                     }
                   >
-                    287
+                    289
                   </span>
                   <span
                     className={
