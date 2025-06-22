@@ -233,6 +233,14 @@ const Plans = () => {
                   * Billed annually
                 </p>
               </div>
+              <p
+                className={
+                  "font-[400] text-xs sm:text-sm leading-5 text-[#202020]/80 w-full sm:w-auto " +
+                  dmsansfont
+                }
+              >
+                You pay Rs.{plan.defenderPro.price} today.
+              </p>
               <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
               <ul
                 className={
@@ -386,7 +394,14 @@ const Plans = () => {
                   * Billed annually
                 </p>
               </div>
-
+              <p
+                className={
+                  "font-[400] text-xs sm:text-sm leading-5 text-[#202020]/80 w-full sm:w-auto " +
+                  dmsansfont
+                }
+              >
+                You pay Rs.{plan.defenderPremium.price} today.
+              </p>
               <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
 
               <ul
