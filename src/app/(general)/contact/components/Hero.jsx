@@ -2,6 +2,7 @@
 
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
+import Button from "@/components/reusables/Button";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import React from "react";
@@ -22,7 +23,10 @@ function Hero() {
           Round-the-Clock Assistance, Just For You!
         </h1>
         <div
-          className={cn("text-[#183B56] text-sm sm:text-lg max-w-2xl mt-3 sm:mt-6", dmsansfont)}
+          className={cn(
+            "text-[#183B56] text-sm sm:text-lg max-w-2xl mt-3 sm:mt-6",
+            dmsansfont
+          )}
         >
           Empower your business with cutting-edge web hosting and cloud services
           designed to scale with your needs.
@@ -94,7 +98,7 @@ function Hero() {
           </div>
         </div>
         <div className="mt-8">
-          <button
+          {/* <button
             onClick={() => {
               window?.$chatwoot.toggle();
             }}
@@ -104,7 +108,15 @@ function Hero() {
             }
           >
             Contact Support
-          </button>
+          </button> */}
+          <Button
+            onClick={() => {
+              window?.$chatwoot.toggle();
+            }}
+            className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+          >
+            Contact Support
+          </Button>
         </div>
       </div>
     </div>

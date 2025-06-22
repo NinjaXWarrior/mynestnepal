@@ -3,6 +3,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import { cn } from "@/lib/utils";
 import { MoveUpRight } from "lucide-react";
@@ -96,7 +97,7 @@ function Hero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              <Link
+              {/* <Link
                 href="#plans"
                 aria-label="View available plans"
                 className={
@@ -105,8 +106,13 @@ function Hero() {
                 }
               >
                 Check Plans
-              </Link>
-              <button
+              </Link> */}
+              <Button
+                className="bg-[#2E6BC3] text-white"
+                href="#plans"
+                aria-label="View available plans"
+              ></Button>
+              {/* <button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation request form"
                 className={
@@ -118,7 +124,13 @@ function Hero() {
                 <span className="">
                   <MoveUpRight aria-hidden="true" size={14} />
                 </span>
-              </button>
+              </button> */}
+              <Button
+                onClick={() => setIsModalOpen(true)}
+                aria-label="Open quotation request form"
+                className="border border-black"
+                variant="outline"
+              ></Button>
             </div>
           </div>
           <div className="grid grid-cols-2 gap-4">
@@ -184,7 +196,7 @@ function Hero() {
                     </p>
                     <div>
                       {" "}
-                      <button
+                      {/* <button
                         onClick={() => setIsModalOpen(true)}
                         aria-label="Open modal to check available plans"
                         className={cn(
@@ -193,7 +205,14 @@ function Hero() {
                         )}
                       >
                         Check Plans
-                      </button>{" "}
+                      </button>{" "} */}
+                      <Button
+                        onClick={() => setIsModalOpen(true)}
+                        aria-label="Open modal to check available plans"
+                        className="bg-[#2E6BC3] text-white leading-4 !text-[13px] mt-2"
+                      >
+                        Check Plans
+                      </Button>
                     </div>
                   </div>
                   <div className="justify-end items-end hidden xl:flex ">

@@ -10,6 +10,7 @@ import "./NewHero.css";
 import { useEffect } from "react";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
+import Button from "@/components/reusables/Button";
 
 function NewHero() {
   const [isPhone, setIsPhone] = useState(false);
@@ -116,7 +117,7 @@ function NewHero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              <Link
+              {/* <Link
                 role="link"
                 aria-label="Check available plans"
                 href="#plans"
@@ -126,8 +127,15 @@ function NewHero() {
                 }
               >
                 Check Plans
-              </Link>
-              <button
+              </Link> */}
+              <Button
+                className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                aria-label="Check available plans"
+                variant="default"
+                href="#plans"
+              ></Button>
+
+              {/* <button
                 aria-label="Get a quotation"
                 aria-haspopup="dialog"
                 aria-expanded={isModalOpen ? "true" : "false"}
@@ -141,7 +149,14 @@ function NewHero() {
                 <span className="">
                   <MoveUpRight aria-hidden="true" size={14} />
                 </span>
-              </button>
+                
+              </button> */}
+              <Button
+                aria-label="Get a quotation"
+                className="border border-black"
+                variant="outline"
+                onClick={() => setIsModalOpen(true)}
+              ></Button>
             </div>
           </div>
         </div>
@@ -214,7 +229,7 @@ function NewHero() {
                       Speak with our experts about your goals.
                     </p>
                     <div className="mt-3">
-                      <button
+                      {/* <button
                         aria-label="Schedule a session now"
                         aria-haspopup="dialog"
                         aria-expanded={isModalOpen ? "true" : "false"}
@@ -225,7 +240,14 @@ function NewHero() {
                         }
                       >
                         Schedule Now
-                      </button>
+                      </button> */}
+                      <Button
+                        aria-label="Schedule a session now"
+                        onClick={() => setIsModalOpen(true)}
+                        className="leading-4 !text-[13px] text-white bg-[#2C77F4]"
+                      >
+                        Schedule Now
+                      </Button>
                     </div>
                   </div>
                   <div className="hidden xl:flex items-center justify-center">

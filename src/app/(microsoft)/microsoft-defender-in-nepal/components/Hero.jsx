@@ -3,6 +3,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import {
   ChevronRight,
@@ -46,8 +47,8 @@ function Hero() {
                   montserratfont
                 }
               >
-                Next-Gen Threat<br className="hidden lg:block"></br> Protection with Microsoft Defender in
-                Nepal{" "}
+                Next-Gen Threat<br className="hidden lg:block"></br> Protection
+                with Microsoft Defender in Nepal{" "}
               </h1>
               <p
                 className={
@@ -60,7 +61,7 @@ function Hero() {
                 endpoints from Nest Nepal.
               </p>
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-                <Link
+                {/* <Link
                   href="#plans"
                   aria-label="Navigate to plans section"
                   className={
@@ -69,8 +70,13 @@ function Hero() {
                   }
                 >
                   Check Plans
-                </Link>
-                <button
+                </Link> */}
+                <Button
+                  href="#plans"
+                  aria-label="Navigate to plans section"
+                  className="bg-white text-[#0883D9]"
+                ></Button>
+                {/* <button
                   type="button"
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open modal to get a quotation"
@@ -84,7 +90,13 @@ function Hero() {
                   <span className="">
                     <MoveUpRight aria-hidden="true" size={14} />
                   </span>
-                </button>
+                </button> */}
+                <Button
+                  onClick={() => setIsModalOpen(true)}
+                  aria-label="Open modal to get a quotation"
+                  className="border border-white text-white"
+                  variant="outline"
+                ></Button>
               </div>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 grid-rows-2 md:grid-rows-1 gap-6">

@@ -10,6 +10,7 @@ import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
 import React from "react";
 import "./Hero.css";
+import Button from "@/components/reusables/Button";
 const Hero = () => {
     const [isModalOpen, setIsModalOpen] = React.useState(false);
     const [activeTab, setActiveTab] = React.useState("copilot");
@@ -100,7 +101,7 @@ const Hero = () => {
                 </div>
               </ul>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                <Link
+                {/* <Link
                   href="#plans"
                   className={
                     "bg-[linear-gradient(106.05deg,#FFADC5_-13.65%,#8483F1_11.72%,#1638D5_60.74%)] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -109,8 +110,15 @@ const Hero = () => {
                   aria-label="View available pricing plans"
                 >
                   Check Plans
-                </Link>
-                <button
+                </Link> */}
+                <Button
+                  href="#plans"
+                  className="bg-[linear-gradient(106.05deg,#FFADC5_-13.65%,#8483F1_11.72%,#1638D5_60.74%)] text-white"
+                  aria-label="View available pricing plans"
+                >
+                  Check Plans
+                </Button>
+                {/* <button
                   onClick={() => {
                     setIsModalOpen(true);
                   }}
@@ -126,7 +134,15 @@ const Hero = () => {
                   <span aria-hidden="true" className="">
                     <MoveUpRight size={14} />
                   </span>
-                </button>
+                </button> */}
+                <Button
+                  onClick={() => {
+                    setIsModalOpen(true);
+                  }}
+                  variant="outline"
+                  className="border border-black"
+                  aria-label="Open quotation request form"
+                ></Button>
               </div>
             </div>
           </div>
@@ -205,7 +221,7 @@ const Hero = () => {
                 </div> */}
                 <div>
                   {" "}
-                  <button
+                  {/* <button
                     onClick={() => setIsModalOpen(true)}
                     className={
                       "bg-[#3544FB] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
@@ -216,7 +232,14 @@ const Hero = () => {
                     aria-expanded={isModalOpen ? "true" : "false"}
                   >
                     Schedule Call
-                  </button>{" "}
+                  </button>{" "} */}
+                  <Button
+                    aria-label="Schedule a call"
+                    className="bg-[#3544FB] text-white leading-4 !text-[13px] mt-2 "
+                    onClick={() => setIsModalOpen(true)}
+                  >
+                    Schedule Call
+                  </Button>
                 </div>
               </div>
             </div>

@@ -9,6 +9,7 @@ import "./Hero.css";
 import Link from "next/link";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
+import Button from "@/components/reusables/Button";
 
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -99,7 +100,7 @@ function Hero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              <Link
+              {/* <Link
                 href="#plans"
                 aria-label="View our service plans"
                 className={
@@ -108,8 +109,13 @@ function Hero() {
                 }
               >
                 Check Plans
-              </Link>
-              <button
+              </Link> */}
+              <Button
+                href="#plans"
+                aria-label="View our service plans"
+                className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+              ></Button>
+              {/* <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation request form"
@@ -123,7 +129,13 @@ function Hero() {
                 <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
-              </button>
+              </button> */}
+              <Button
+                onClick={() => setIsModalOpen(true)}
+                aria-label="Open quotation request form"
+                className="text-[14.5px] text-[#242424] border border-black"
+                variant="outline"
+              ></Button>
             </div>
           </div>
           <div className="hidden xl:flex items-end justify-end ">
@@ -156,7 +168,7 @@ function Hero() {
               >
                 Starting at only Rs. 1,250 /mo
               </h2>
-              <Link
+              {/* <Link
                 href="#plans"
                 aria-label="View website hosting plans"
                 className={
@@ -165,7 +177,14 @@ function Hero() {
                 }
               >
                 Host Website
-              </Link>
+              </Link> */}
+              <Button
+                href="#plans"
+                aria-label="View website hosting plans"
+                className="text-black bg-white !text-[13px] leading-4 "
+              >
+                Host Website
+              </Button>
             </div>
 
             <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
@@ -188,7 +207,7 @@ function Hero() {
                 </p>
                 <div>
                   {" "}
-                  <button
+                  {/* <button
                     type="button"
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Open the scheduling form to book a call"
@@ -199,7 +218,14 @@ function Hero() {
                     }
                   >
                     Schedule Call
-                  </button>{" "}
+                  </button>{" "} */}
+                  <Button
+                    onClick={() => setIsModalOpen(true)}
+                    aria-label="Open the scheduling form to book a call"
+                    className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] mt-2 !text-[13px] leading-4 text-white"
+                  >
+                    Schedule Call
+                  </Button>
                 </div>
               </div>
               <div className="justify-end items-end hidden xl:flex">

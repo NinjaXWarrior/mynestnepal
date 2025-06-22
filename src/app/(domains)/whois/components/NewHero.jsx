@@ -2,6 +2,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import { WhoisContexts } from "@/context/WhoisContext";
 import { cn } from "@/lib/utils";
 import { Search } from "lucide-react";
@@ -88,7 +89,7 @@ function NewHero() {
               className="w-full py-3 md:py-4 px-3 text-xs md:text-[14.5px] border-none outline-none"
             />
             <div>
-              <button
+              {/* <button
                 type="submit"
                 aria-busy={loading}
                 aria-label="Search domain"
@@ -112,7 +113,30 @@ function NewHero() {
                 ) : (
                   <>{isMobile ? <Search size={20} /> : "Search"}</>
                 )}
-              </button>
+              </button> */}
+              <Button
+                type="submit"
+                aria-busy={loading}
+                aria-label="Search domain"
+                className="bg-gradient-to-r from-[#2044ED] to-[#4969FF] text-white leading-5"
+              >
+                {" "}
+                {loading ? (
+                  <div className="flex items-center justify-center">
+                    {isMobile ? (
+                      <>
+                        <ClipLoader size={20} color="white" />
+                      </>
+                    ) : (
+                      <>
+                        <ClipLoader size={16} color="white" />
+                      </>
+                    )}
+                  </div>
+                ) : (
+                  <>{isMobile ? <Search size={20} /> : "Search"}</>
+                )}
+              </Button>
             </div>
           </form>
         </div>

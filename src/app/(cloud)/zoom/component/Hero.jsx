@@ -7,6 +7,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
+import Button from "@/components/reusables/Button";
 
 export default function Hero() {
     const [isModalOpen, setIsModalOpen] = useState(false);
@@ -95,7 +96,7 @@ export default function Hero() {
             </div>
           </ul>
           <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-            <Link
+            {/* <Link
               href="#plans"
               className={
                 "bg-[#008DFF] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -104,8 +105,13 @@ export default function Hero() {
               aria-label="View pricing plans"
             >
               Check Plans
-            </Link>
-            <button
+            </Link> */}
+            <Button
+              href="#plans"
+              className="bg-[#008DFF] text-white"
+              aria-label="View pricing plans"
+            ></Button>
+            {/* <button
               onClick={() => setIsModalOpen(true)}
               className={
                 "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
@@ -117,7 +123,13 @@ export default function Hero() {
               <span className="">
                 <MoveUpRight aria-hidden="true" size={14} />
               </span>
-            </button>
+            </button> */}
+            <Button
+              onClick={() => setIsModalOpen(true)}
+              className="border border-black"
+              variant="outline"
+              aria-label="Request a quotation"
+            ></Button>
           </div>
         </div>
         <div className="xl:col-span-6 hidden xl:grid grid-cols-1 md:grid-cols-10 gap-8">
@@ -135,13 +147,21 @@ export default function Hero() {
                 <p className="text-[#393939] font-[500] text-xs leading-3 text-center ">
                   Speak with our experts about your goals
                 </p>
-                <button
+                {/* <button
                   onClick={() => setIsModalOpen(true)}
                   className="px-5 py-3 bg-[#008DFF] text-[#FBFCFD] rounded-md font-semibold tracking-wide text-xs hover:scale-[1.03] duration-300 transition-all ease-in-out"
                   aria-label="Schedule a call"
                 >
                   Schedule Now
-                </button>
+                </button> */}
+                <Button
+                  onClick={() => setIsModalOpen(true)}
+                  className="bg-[#008DFF] text-[#FBFCFD] leading-4 !text-[13px]"
+                  aria-label="Schedule a call"
+                >
+                  {" "}
+                  Schedule Now
+                </Button>
                 <div className="absolute -left-20 top-[50%] -translate-y-[50%]">
                   <Image
                     src="/images/zoom/zoomcall.svg"

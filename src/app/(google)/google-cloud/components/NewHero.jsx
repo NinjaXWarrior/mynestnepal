@@ -9,6 +9,7 @@ import Link from "next/link";
 import "./NewHero.css";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
+import Button from "@/components/reusables/Button";
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -97,7 +98,7 @@ function NewHero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              <Link
+              {/* <Link
                 role="link"
                 aria-label="Call now at +977-9815-1111-99"
                 href="tel:+977-9815-1111-99"
@@ -107,8 +108,15 @@ function NewHero() {
                 }
               >
                 Contact Now
-              </Link>
-              <button
+              </Link> */}
+              <Button
+                aria-label="Call now at +977-9815-1111-99"
+                href="tel:+977-9815-1111-99"
+                className="bg-[#2C77F4] text-white"
+              >
+                Contact Now
+              </Button>
+              {/* <button
                 aria-label="Get a quotation"
                 aria-haspopup="dialog"
                 aria-expanded={isModalOpen ? "true" : "false"}
@@ -122,7 +130,15 @@ function NewHero() {
                 <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
-              </button>
+              </button> */}
+              <Button
+                aria-label="Get a quotation"
+                variant="outline"
+                className="border border-black"
+                onClick={() => setIsModalOpen(true)}
+              >
+                Get a quotation
+              </Button>
             </div>
           </div>
         </div>
@@ -223,7 +239,7 @@ function NewHero() {
                 </p>
                 <div>
                   {" "}
-                  <button
+                  {/* <button
                     onClick={() => setIsModalOpen(true)}
                     className={
                       "bg-[#3779DD] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
@@ -234,7 +250,14 @@ function NewHero() {
                     aria-expanded={isModalOpen ? "true" : "false"}
                   >
                     Schedule Call
-                  </button>{" "}
+                  </button>{" "} */}
+                  <Button
+                    onClick={() => setIsModalOpen(true)}
+                    className="bg-[#3779DD] leading-4 !text-[13px] mt-2"
+                    aria-label="Schedule a call"
+                  >
+                    Schedule Call
+                  </Button>
                 </div>
               </div>
             </div>

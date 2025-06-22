@@ -1,6 +1,7 @@
 "use client";
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import gsap from "gsap";
 import { MoveUpRight } from "lucide-react";
@@ -151,13 +152,16 @@ const Hero = () => {
                 dmsansfont
               }
             >
-              <Link
+              {/* <Link
                 href="#whynest"
                 className="px-8 py-3 font-[500] text-[14.5px] bg-[#2C77F4] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
               >
                 Learn More
-              </Link>
-              <button
+              </Link> */}
+              <Button href="#whynest" className="bg-[#2C77F4] text-white">
+                Learn More
+              </Button>
+              {/* <button
                 onClick={() => setIsModalOpen(true)}
                 className=" flex items-center gap-4 px-8 py-3 font-[500] text-[14.5px] justify-center border border-[#EBEBEB] text-[#242424] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
               >
@@ -165,7 +169,12 @@ const Hero = () => {
                 <span className="">
                   <MoveUpRight size={14} />
                 </span>
-              </button>
+              </button> */}
+              <Button
+                variant="outline"
+                onClick={() => setIsModalOpen(true)}
+                className="border border-[#EBEBEB]"
+              ></Button>
             </div>
           </div>
           <div className="hidden lg:flex">

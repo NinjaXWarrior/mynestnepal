@@ -9,6 +9,7 @@ import "./Hero.css";
 import Link from "next/link";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
+import Button from "@/components/reusables/Button";
 
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -101,7 +102,7 @@ function Hero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              <Link
+              {/* <Link
                 href="#plans"
                 aria-label="View our hosting plans"
                 className={
@@ -110,8 +111,12 @@ function Hero() {
                 }
               >
                 Check Plans
-              </Link>
-              <button
+              </Link> */}
+              <Button
+                className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                href="#plans"
+              ></Button>
+              {/* <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation form"
@@ -124,7 +129,13 @@ function Hero() {
                 <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
-              </button>
+              </button> */}
+              <Button
+                className="text-[#242424] border border-black"
+                onClick={() => setIsModalOpen(true)}
+                aria-label="Open quotation form"
+                variant="outline"
+              ></Button>
             </div>
           </div>
           <div className="hidden xl:flex items-center justify-evenly">
@@ -157,7 +168,7 @@ function Hero() {
               >
                 Starting at only Rs. 150 /mo
               </h2>
-              <Link
+              {/* <Link
                 href="#plans"
                 className={
                   "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-md font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
@@ -165,7 +176,13 @@ function Hero() {
                 }
               >
                 Host Website
-              </Link>
+              </Link> */}
+              <Button
+                href="#plans"
+                className="text-black bg-white !text-[13px] leading-4 "
+              >
+                Host Website
+              </Button>
             </div>
 
             <div className="bg-[#F1F5FF] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
@@ -188,7 +205,7 @@ function Hero() {
                 </p>
                 <div>
                   {" "}
-                  <button
+                  {/* <button
                     onClick={() => setIsModalOpen(true)}
                     className={
                       "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
@@ -196,7 +213,13 @@ function Hero() {
                     }
                   >
                     Schedule Call
-                  </button>{" "}
+                  </button>{" "} */}
+                  <Button
+                    onClick={() => setIsModalOpen(true)}
+                    className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] mt-2 !text-[13px] leading-4 text-white"
+                  >
+                    Schedule Call
+                  </Button>
                 </div>
               </div>
               <div className="justify-end items-end hidden xl:flex">

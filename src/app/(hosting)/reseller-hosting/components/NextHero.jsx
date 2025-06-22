@@ -10,6 +10,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { Phone } from "lucide-react";
+import Button from "@/components/reusables/Button";
 
 function NextHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -39,7 +40,6 @@ function NextHero() {
               >
                 Launch & Grow Your Brand Margin With Nest Nepal
               </h1>
-
               <p
                 className={
                   "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
@@ -51,9 +51,8 @@ function NextHero() {
                 their brand, without the need for server maintenance or
                 technical expertise.
               </p>
-
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-                <Link
+                {/* <Link
                   href="#plans"
                   className={
                     "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -61,8 +60,12 @@ function NextHero() {
                   }
                 >
                   Check Plans
-                </Link>
-                <button
+                </Link> */}
+                <Button
+                  href="#plans"
+                  className="bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white"
+                ></Button>
+                {/* <button
                   type="button"
                   onClick={() => setIsModalOpen(true)}
                   className={
@@ -75,7 +78,12 @@ function NextHero() {
                   <span aria-hidden="true" className="">
                     <MoveUpRight size={14} />
                   </span>
-                </button>
+                </button> */}
+                <Button
+                  onClick={() => setIsModalOpen(true)}
+                  className="text-[#242424] border border-black "
+                  variant="outline"
+                ></Button>
               </div>
             </div>
             {/* <div className={" mt-6 " + dmsansfont}>
@@ -124,7 +132,7 @@ function NextHero() {
             </div>
             <div
               className="absolute -left-0 -bottom-6 shadow-[0px_15px_21px_0px_#BDBDBD40] 
-  hidden xl:flex items-center gap-8  z-[1] backdrop-blur-sm"
+  hidden xl:flex items-center gap-8 z-[1] backdrop-blur-sm"
             >
               <div className="bg-[#FFFFFFE5] shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs">
                 <h2

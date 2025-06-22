@@ -8,6 +8,7 @@ import Image from "next/image";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
 import Link from "next/link";
+import Button from "@/components/reusables/Button";
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -95,7 +96,7 @@ function NewHero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              <Link
+              {/* <Link
                 href="#plans"
                 aria-label="Jump to plans section"
                 className={
@@ -104,8 +105,13 @@ function NewHero() {
                 }
               >
                 Check Plans
-              </Link>
-              <button
+              </Link> */}
+              <Button
+                href="#plans"
+                aria-label="Jump to plans section"
+                className="text-[#1F43ED] bg-white"
+              ></Button>
+              {/* <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Request a quotation"
@@ -119,7 +125,13 @@ function NewHero() {
                 <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
-              </button>
+              </button> */}
+              <Button
+                className="border border-white"
+                variant="outline"
+                onClick={() => setIsModalOpen(true)}
+                aria-label="Request a quotation"
+              ></Button>
             </div>
           </div>
           <div className="xl:bg-[url('/images/business/bground.png')] bg-cover bg-center h-full py-4 xl:col-span-7 overflow-hidden rounded-lg">

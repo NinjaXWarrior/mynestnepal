@@ -3,12 +3,11 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import { MoveUpRight } from "lucide-react";
-import Image from "next/image";
-import "./NewHero.css";
-import { useState } from "react";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
-import Link from "next/link";
+import Image from "next/image";
+import { useState } from "react";
+import "./NewHero.css";
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -100,7 +99,7 @@ function NewHero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6 flex-wrap">
-              <Link
+              {/* <Link
                 href="#plans"
                 aria-label="View available pricing and service plans"
                 className={
@@ -109,8 +108,15 @@ function NewHero() {
                 }
               >
                 Check Plans
-              </Link>
-              <button
+              </Link> */}
+              <Button
+                className="bg-black text-white"
+                href="#plans"
+                aria-label="View available pricing and service plans"
+              >
+                Check Plans
+              </Button>
+              {/* <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation request modal"
@@ -124,7 +130,13 @@ function NewHero() {
                 <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
-              </button>
+              </button> */}
+              <Button
+                onClick={() => setIsModalOpen(true)}
+                aria-label="Open quotation request modal"
+                className="text-[#242424] border border-black"
+                variant="outline"
+              ></Button>
             </div>
 
             <div
@@ -179,7 +191,7 @@ function NewHero() {
               <p className="text-[12px] font-medium mt-2 mb-3 text-[#393939]">
                 Speak with our experts about your goals.
               </p>
-              <button
+              {/* <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open scheduling modal to book a call"
@@ -187,7 +199,14 @@ function NewHero() {
                 className="bg-[#749D76] text-white font-[500] px-4 py-2 rounded-md text-xs hover:scale-[1.03] transition-all ease-in-out duration-300"
               >
                 Schedule Now
-              </button>
+              </button> */}
+              <Button
+                onClick={() => setIsModalOpen(true)}
+                aria-label="Open scheduling modal to book a call"
+                className="bg-[#749D76] text-white leading-3 !text-[13px]"
+              >
+                Schedule Now
+              </Button>
             </div>
           </div>
         </div>

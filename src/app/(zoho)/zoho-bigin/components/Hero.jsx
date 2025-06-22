@@ -3,6 +3,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import { cn } from "@/lib/utils";
 import { Play } from "lucide-react";
@@ -108,7 +109,7 @@ function Hero() {
                 </div>
               </ul>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6 z-[1]">
-                <Link
+                {/* <Link
                   href={"#plans"}
                   className={
                     "bg-gradient-to-r from-[#0BB360] to-[#0ECA6D] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -117,8 +118,13 @@ function Hero() {
                   aria-label="Navigate to plans section"
                 >
                   Check Plans
-                </Link>
-                <button
+                </Link> */}
+                <Button
+                  href="#plans"
+                  className="bg-gradient-to-r from-[#0BB360] to-[#0ECA6D] text-white"
+                  aria-label="Navigate to plans section"
+                ></Button>
+                {/* <button
                   onClick={() => setIsQuotationModalOpen(true)}
                   className={
                     "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
@@ -130,7 +136,13 @@ function Hero() {
                 >
                   Get a quotation
                   <MoveUpRight className="ms-3" aria-hidden="true" size={18} />
-                </button>
+                </button> */}
+                <Button
+                  aria-label="Open quotation modal"
+                  onClick={() => setIsQuotationModalOpen(true)}
+                  className="border border-black"
+                  variant="outline"
+                ></Button>
               </div>
             </div>
           </div>

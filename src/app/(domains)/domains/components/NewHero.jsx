@@ -1,6 +1,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import Image from "next/image";
 
 const NewHero = () => {
@@ -95,7 +96,7 @@ const NewHero = () => {
               }
             />
             <div>
-              <button
+              {/* <button
                 type="submit"
                 aria-label="Submit search"
                 className={
@@ -104,7 +105,14 @@ const NewHero = () => {
                 }
               >
                 Search
-              </button>
+              </button> */}
+              <Button
+                className="bg-gradient-to-r from-[#499BFF] to-[#2064ED] text-white leading-5"
+                type="submit"
+                aria-label="Submit search"
+              >
+                Search
+              </Button>
             </div>
           </form>
         </div>

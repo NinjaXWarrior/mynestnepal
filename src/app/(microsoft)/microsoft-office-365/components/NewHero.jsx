@@ -9,6 +9,7 @@ import Link from "next/link";
 import "./NewHero.css";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
+import Button from "@/components/reusables/Button";
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -99,7 +100,7 @@ function NewHero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              <Link
+              {/* <Link
                 aria-label="Check our available plans"
                 href="#plans"
                 className={
@@ -108,8 +109,15 @@ function NewHero() {
                 }
               >
                 Check Plans
-              </Link>
-              <button
+              </Link> */}
+              <Button
+                className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                aria-label="Check our available plans"
+                href="#plans"
+              >
+                Check Plans
+              </Button>
+              {/* <button
                 aria-label="Get a quotation"
                 aria-haspopup="dialog"
                 aria-expanded={isModalOpen ? "true" : "false"}
@@ -123,7 +131,13 @@ function NewHero() {
                 <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
-              </button>
+              </button> */}
+              <Button
+                className="border border-black"
+                aria-label="Get a quotation"
+                onClick={() => setIsModalOpen(true)}
+                variant="outline"
+              ></Button>
             </div>
           </div>
           <div className="grid gap-4">
@@ -157,7 +171,7 @@ function NewHero() {
                   </p>
                   <div>
                     {" "}
-                    <button
+                    {/* <button
                       aria-label="Schedule a call"
                       aria-haspopup="dialog"
                       aria-expanded={isModalOpen ? "true" : "false"}
@@ -168,7 +182,13 @@ function NewHero() {
                       }
                     >
                       Schedule Call
-                    </button>{" "}
+                    </button>{" "} */}
+                    <Button
+                      aria-label="Schedule a call"
+                      className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] leading-4 !text-[13px] text-white mt-2"
+                    >
+                      Schedule Call
+                    </Button>
                   </div>
                 </div>
                 <div className="justify-end items-center hidden xl:flex">
@@ -198,7 +218,7 @@ function NewHero() {
                 >
                   Starting at only Rs. 399 /mo
                 </h2>
-                <Link
+                {/* <Link
                   href="#plans"
                   className={
                     "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-md font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
@@ -207,7 +227,14 @@ function NewHero() {
                   aria-label="Learn more about website hosting plans"
                 >
                   Host Website
-                </Link>
+                </Link> */}
+                <Button
+                  href="#plans"
+                  aria-label="Learn more about website hosting plans"
+                  className="text-black bg-white leading-4 !text-[13px]"
+                >
+                  Host Website
+                </Button>
               </div>
             </div>
           </div>

@@ -9,6 +9,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import "./NextHero.css";
+import Button from "@/components/reusables/Button";
 function NextHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("vps");
@@ -54,7 +55,7 @@ function NextHero() {
                 based in Nepal.
               </p>
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-                <Link
+                {/* <Link
                   href="#plans"
                   aria-label="Navigate to plans section"
                   className={
@@ -63,8 +64,13 @@ function NextHero() {
                   }
                 >
                   Check Plans
-                </Link>
-                <button
+                </Link> */}
+                <Button
+                  href="#plans"
+                  aria-label="Navigate to plans section"
+                  className="bg-gradient-to-r from-[#3F2FF0] via-[#5244F1] to-[#584AF1] text-white"
+                ></Button>
+                {/* <button
                   type="button"
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open modal to get a quotation"
@@ -78,7 +84,13 @@ function NextHero() {
                   <span className="">
                     <MoveUpRight aria-hidden="true" size={14} />
                   </span>
-                </button>
+                </button> */}
+                <Button
+                  onClick={() => setIsModalOpen(true)}
+                  aria-label="Open modal to get a quotation"
+                  className="text-[#242424] border border-black"
+                  variant="outline"
+                ></Button>
               </div>
             </div>
             <div className={"mt-6 sm:mt-10 " + dmsansfont}>

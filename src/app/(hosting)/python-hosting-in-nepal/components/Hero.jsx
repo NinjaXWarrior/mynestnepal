@@ -9,6 +9,7 @@ import "./Hero.css";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
 import Link from "next/link";
+import Button from "@/components/reusables/Button";
 
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -100,7 +101,7 @@ function Hero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6 flex-wrap">
-              <Link
+              {/* <Link
                 href="#plans"
                 aria-label="View available service plans"
                 className={
@@ -109,8 +110,14 @@ function Hero() {
                 }
               >
                 Check Plans
-              </Link>
-              <button
+              </Link> */}
+              <Button
+                href="#plans"
+                aria-label="View available service plans"
+                className="bg-black text-white"
+                variant="default"
+              ></Button>
+              {/* <button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Request a service quotation"
                 aria-haspopup="dialog"
@@ -123,7 +130,12 @@ function Hero() {
                 <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
-              </button>
+              </button> */}
+              <Button
+                className="text-[14.5px] text-[#242424] border border-black"
+                onClick={() => setIsModalOpen(true)}
+                variant="outline"
+              ></Button>
             </div>
             <div
               className={
@@ -177,7 +189,7 @@ function Hero() {
               <p className="text-[12px] font-medium mt-2 mb-3 text-[#393939]">
                 Speak with our experts about your goals.
               </p>
-              <button
+              {/* <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open schedule call modal"
@@ -185,7 +197,14 @@ function Hero() {
                 className="bg-[#2682D2] text-white font-[500] px-4 py-2 rounded-md text-xs hover:scale-[1.03] transition-all ease-in-out duration-300"
               >
                 Schedule Now
-              </button>
+              </button> */}
+              <Button
+                onClick={() => setIsModalOpen(true)}
+                aria-label="Open schedule call modal"
+                className="bg-[#2682D2] text-white leading-3 !text-[13px]"
+              >
+                Schedule Now
+              </Button>
             </div>
           </div>
         </div>

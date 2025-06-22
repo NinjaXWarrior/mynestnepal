@@ -7,6 +7,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
+import Button from "@/components/reusables/Button";
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -42,7 +43,7 @@ function NewHero() {
             </div>
             <div>
               <div className="flex mt-3 gap-3 sm:gap-6">
-                <Link
+                {/* <Link
                   href="tel:+977-9815-1111-99"
                   aria-label="Call us to get started"
                   className={
@@ -51,8 +52,15 @@ function NewHero() {
                   }
                 >
                   Get Started
-                </Link>
-                <div className="flex">
+                </Link> */}
+                <Button
+                  className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                  href="tel:+977-9815-1111-99"
+                  aria-label="Call us to get started"
+                >
+                  Get Started
+                </Button>
+                {/* <div className="flex">
                   <button
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Open quotation request modal"
@@ -66,7 +74,13 @@ function NewHero() {
                       <MoveUpRight size={14} />
                     </span>
                   </button>
-                </div>
+                </div> */}
+                <Button
+                  onClick={() => setIsModalOpen(true)}
+                  aria-label="Open quotation request modal"
+                className="border border-black"
+                variant="outline"
+                 ></Button>
               </div>
             </div>
           </div>

@@ -2,6 +2,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import gsap from "gsap";
 import { MoveUpRight } from "lucide-react";
@@ -108,7 +109,7 @@ const NextHero = () => {
               reliable, future-ready digital solutions.
             </p>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              <Link
+              {/* <Link
                 href="#values"
                 className={
                   "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -116,8 +117,14 @@ const NextHero = () => {
                 }
               >
                 Learn More
-              </Link>
-              <button
+              </Link> */}
+              <Button
+                href="#values"
+                className="bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white"
+              >
+                Learn More
+              </Button>
+              {/* <button
                 onClick={() => setIsModalOpen(true)}
                 className={
                   "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap px-6 py-3 rounded-md border border-black " +
@@ -128,7 +135,10 @@ const NextHero = () => {
                 <span className="">
                   <MoveUpRight size={14} />
                 </span>
-              </button>
+              </button> */}
+              <Button onClick={() => setIsModalOpen(true)}
+                variant="outline"
+                className="border border-black" ></Button>
             </div>
           </div>
         </div>

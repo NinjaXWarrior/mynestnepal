@@ -8,6 +8,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import Link from "next/link";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
+import Button from "@/components/reusables/Button";
 
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -101,7 +102,7 @@ function Hero() {
                   </div>
                 </ul>
                 <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                  <Link
+                  {/* <Link
                     href={"#plans"}
                     className={
                       "bg-white text-black lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -110,8 +111,14 @@ function Hero() {
                     aria-label="View hosting plans"
                   >
                     Check Plans
-                  </Link>
-                  <button
+                  </Link> */}
+                  <Button
+                    href={"#plans"}
+                    className="bg-white text-black"
+                    aria-label="View hosting plans"
+                    variant="default"
+                  ></Button>
+                  {/* <button
                     onClick={() => setIsModalOpen(true)}
                     className={
                       "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-white " +
@@ -123,7 +130,13 @@ function Hero() {
                     <span className="">
                       <MoveUpRight aria-hidden="true" size={14} />
                     </span>
-                  </button>
+                  </button> */}
+                  <Button
+                    onClick={() => setIsModalOpen(true)}
+                    className="text-white border border-white"
+                    aria-label="Get a quotation"
+                    variant="outline"
+                  ></Button>
                 </div>
               </div>
             </div>

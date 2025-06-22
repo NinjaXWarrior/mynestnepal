@@ -3,6 +3,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import { MoveUpRight, Phone } from "lucide-react";
 import Image from "next/image";
@@ -56,7 +57,7 @@ function NextHero() {
               </p>
 
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-                <Link
+                {/* <Link
                   href="#plans"
                   aria-label="Navigate to service plans section"
                   className={
@@ -65,8 +66,13 @@ function NextHero() {
                   }
                 >
                   Check Plans
-                </Link>
-                <button
+                </Link> */}
+                <Button
+                  href="#plans"
+                  aria-label="Navigate to service plans section"
+                  className="bg-gradient-to-r from-[#70A0FC] to-[#8EB1F1] text-white"
+                ></Button>
+                {/* <button
                   type="button"
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open quotation request modal dialog"
@@ -80,7 +86,13 @@ function NextHero() {
                   <span className="">
                     <MoveUpRight aria-hidden="true" size={14} />
                   </span>
-                </button>
+                </button> */}
+                <Button
+                  onClick={() => setIsModalOpen(true)}
+                  aria-label="Open quotation request modal dialog"
+                  className="text-[#242424] border border-black"
+                  variant="outline"
+                ></Button>
               </div>
             </div>
             <div className={"mt-6 sm:mt-10 " + dmsansfont}>
