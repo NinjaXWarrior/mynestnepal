@@ -3,6 +3,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { ArrowRight, Mail, Phone } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import Button from "./Button";
 
 const CustomizedSolution = () => {
   return (
@@ -36,13 +37,20 @@ const CustomizedSolution = () => {
                 poppinsfont
               }
             >
-              <Link
+              {/* <Link
                 href="tel:+977-9815-1111-99"
                 aria-label="Call us at +977-9815-1111-99"
                 className="text-[14.5px] flex gap-2 text-[#1F1F1F] bg-white rounded-md px-8 py-2 justify-center items-center hover:scale-[1.03] transition-all duration-300 ease-in-out"
               >
                 Call us <ArrowRight size={20} />
-              </Link>
+              </Link> */}
+              <Button
+                href="tel:+977-9815-1111-99"
+                aria-label="Call us at +977-9815-1111-99"
+                className="text-[#1F1F1F] bg-white flex justify-center items-center gap-2"
+              >
+                Call us <ArrowRight size={20} />
+              </Button>
               <div className="min-w-[1px] min-h-[60px] h-full bg-white hidden md:block"></div>
               <div className="min-h-[1px] w-full bg-white block md:hidden"></div>
               <div className="flex flex-col items-start justify-center text-white font-[400]">

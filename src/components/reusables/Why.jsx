@@ -8,6 +8,7 @@ import { useState } from "react";
 import { toast } from "react-toastify";
 import { montserratfont } from "../font/montserrat";
 import Link from "next/link";
+import Button from "./Button";
 
 const Why = () => {
   const [knowledgebaseSearch, setKnowledgebaseSearch] = useState("");
@@ -61,7 +62,7 @@ const Why = () => {
                   />
                 </div>
                 <div className="ml-4">
-                  <button
+                  {/* <button
                     type="submit"
                     aria-label="Search"
                     className={
@@ -70,10 +71,17 @@ const Why = () => {
                     }
                   >
                     Search
-                  </button>
+                  </button> */}
+                  <Button
+                    type="submit"
+                    aria-label="Search"
+                    className="bg-gradient-to-r from-[#247CEF] to-[#1057DD] text-white leading-4 text-sm"
+                  >
+                    Search
+                  </Button>
                 </div>
               </form>
-              <button
+              {/* <button
                 aria-label="Open live chat support"
                 type="button"
                 onClick={() => {
@@ -85,7 +93,17 @@ const Why = () => {
                 }
               >
                 Chat Now
-              </button>
+              </button> */}
+              <Button
+                aria-label="Open live chat support"
+                type="button"
+                onClick={() => {
+                  window?.$chatwoot.toggle();
+                }}
+                className="text-[#1057DD] bg-white py-2.5 md:!py-4"
+              >
+                Chat Now
+              </Button>
             </div>
           </div>
         </div>

@@ -4,6 +4,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import Link from "next/link";
+import Button from "../reusables/Button";
 
 const NewOurPlans = () => {
   const plans = [
@@ -153,29 +154,43 @@ const NewOurPlans = () => {
                     }
                   >
                     {plan.dropdown.map((item, idx) => (
-                      <Link
+                      // <Link
+                      //   key={idx}
+                      //   href={item.href}
+                      //   aria-label={`Navigate to ${item.name}`}
+                      //   className="px-5 py-3 text-sm font-medium text-[#2D2D2D] text-left hover:bg-[#41B723] hover:text-white hover:rounded-md "
+                      // >
+                      //   {item.name}
+                      // </Link>
+                      <Button
                         key={idx}
                         href={item.href}
                         aria-label={`Navigate to ${item.name}`}
-                        className="px-5 py-3 text-sm font-medium text-[#2D2D2D] text-left hover:bg-[#41B723] hover:text-white hover:rounded-md "
+                        className="text-[#2D2D2D] !text-left hover:bg-[#41B723] hover:text-white hover:rounded-md"
                       >
                         {item.name}
-                      </Link>
+                      </Button>
                     ))}
                   </div>
                 </div>
               ) : (
-                <Link
-                  href={`/${plan.anchor}`}
-                  role="button"
+                // <Link
+                //   href={`/${plan.anchor}`}
+                //   role="button"
+                //   aria-label={`Check plans for ${plan.name || "this service"}`}
+                //   className={
+                //     `px-6 py-2.5 text-[14.5px] border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 ` +
+                //     poppinsfont
+                //   }
+                // >
+                //   Check Plans
+                // </Link>
+                <Button
                   aria-label={`Check plans for ${plan.name || "this service"}`}
-                  className={
-                    `px-6 py-2.5 text-[14.5px] border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 ` +
-                    poppinsfont
-                  }
-                >
-                  Check Plans
-                </Link>
+                  role="button"
+                  href={`/${plan.anchor}`}
+                  className={`${plan.buttonColor} ${plan.hover} hover:text-white border-[1px]`}
+                ></Button>
               )}
             </div>
           </div>

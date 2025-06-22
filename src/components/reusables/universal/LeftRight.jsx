@@ -4,6 +4,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import Link from "next/link";
+import Button from "../Button";
 
 function LeftRight(props) {
   return (
@@ -56,7 +57,7 @@ function LeftRight(props) {
           )}
           {props.link && props.buttonName && (
             <div className="flex items-center justify-start w-full">
-              <Link href={props.link}>
+              {/* <Link href={props.link}>
                 <button
                   role="button"
                   tabIndex={0}
@@ -68,7 +69,16 @@ function LeftRight(props) {
                 >
                   <span>{props.buttonName}</span>
                 </button>
-              </Link>
+              </Link> */}
+              <Button
+                href={props.link}
+                role="button"
+                tabIndex={0}
+                aria-label={props.buttonName}
+                className="bg-[#2C77F4] text-white mt-4 sm:mt-8"
+              >
+                <span>{props.buttonName}</span>
+              </Button>
             </div>
           )}
         </div>

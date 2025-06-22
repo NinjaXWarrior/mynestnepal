@@ -8,6 +8,7 @@ import React, { useEffect, useRef } from "react";
 import { dmsansfont } from "../font/dmsans";
 import { montserratfont } from "../font/montserrat";
 import { poppinsfont } from "../font/poppins";
+import Button from "../reusables/Button";
 
 const FirstSuggestion = () => {
   const [activeTab, setActiveTab] = React.useState("email");
@@ -161,7 +162,7 @@ const FirstSuggestion = () => {
                   the business solutions your team needs in one place.
                 </p>
                 <div className="flex mt-3 gap-6 ">
-                  <Link
+                  {/* <Link
                     href="/g-suite"
                     className={
                       "bg-white text-[#4388FB] lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-lg hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -169,7 +170,14 @@ const FirstSuggestion = () => {
                     }
                   >
                     Buy Google Workspace
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="/g-suite"
+                    className="bg-white text-[#4388FB]"
+                    aria-label="Navigate to google workspace section"
+                  >
+                    Buy Google Workspace
+                  </Button>
                 </div>
               </div>
               <div className="flex items-end justify-end">
@@ -202,7 +210,7 @@ const FirstSuggestion = () => {
                   apps all in one, intuitive platform.
                 </p>
                 <div className="flex mt-3 gap-6 ">
-                  <Link
+                  {/* <Link
                     href="/microsoft-office-365"
                     className={
                       "bg-[#2C77F4] text-white lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -210,7 +218,14 @@ const FirstSuggestion = () => {
                     }
                   >
                     Buy Microsoft Office 365
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="/microsoft-office-365"
+                    className="bg-[#2C77F4] text-white"
+                    aria-label="Navigate to Microsoft Office 365 section"
+                  >
+                    Buy Microsoft Office 365
+                  </Button>
                 </div>
               </div>
               <div className="flex items-end justify-end">
@@ -242,7 +257,7 @@ const FirstSuggestion = () => {
                   business resiliently.
                 </p>
                 <div className="flex mt-3 gap-6 ">
-                  <Link
+                  {/* <Link
                     href="/zoho"
                     className={
                       "bg-[#2C77F4] text-white lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -250,7 +265,14 @@ const FirstSuggestion = () => {
                     }
                   >
                     Buy Zoho Workplace
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="/zoho"
+                    className="bg-[#2C77F4] text-white"
+                    aria-label="check zoho workplace"
+                  >
+                    Buy Zoho Workplace
+                  </Button>
                 </div>
               </div>
               <div className="md:col-span-3 flex items-center justify-center p-6">
@@ -301,7 +323,7 @@ const FirstSuggestion = () => {
                   white-labeled cloud solutions in Nepal.
                 </p>
                 <div className="flex mt-3 gap-6 ">
-                  <Link
+                  {/* <Link
                     href="/reseller-hosting/#plans"
                     className={
                       "bg-[#5081D2] text-white lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -309,7 +331,14 @@ const FirstSuggestion = () => {
                     }
                   >
                     Check Plans
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="/reseller-hosting/#plans"
+                    className="bg-[#5081D2] text-white"
+                    aria-label="Navigate to reseller hosting plan section"
+                  >
+                    Check Plans
+                  </Button>
                 </div>
               </div>
               <div className="flex items-center justify-center">
@@ -342,7 +371,7 @@ const FirstSuggestion = () => {
                   for performance, uptime, and growth.
                 </p>
                 <div className="flex mt-3 gap-6 ">
-                  <Link
+                  {/* <Link
                     href="/cloud-hosting/#plans"
                     className={
                       "bg-[#FFFFFF] text-[#0641A5] lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -350,7 +379,12 @@ const FirstSuggestion = () => {
                     }
                   >
                     Check Plans
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="/cloud-hosting/#plans"
+                    className="bg-[#FFFFFF] text-[#0641A5]"
+                    aria-label="Navigate to cloud hosting plan section"
+                  ></Button>
                 </div>
               </div>
               <div className="flex items-end justify-end">
@@ -401,7 +435,7 @@ const FirstSuggestion = () => {
                   all sizes.
                 </p>
                 <div className="flex mt-3 gap-6 ">
-                  <Link
+                  {/* <Link
                     href="/zoho-mail/#plans"
                     className={
                       "bg-[#327CF5] text-white lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -409,7 +443,12 @@ const FirstSuggestion = () => {
                     }
                   >
                     Check Plans
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="/zoho-mail/#plans"
+                    className="bg-[#327CF5] text-white"
+                    aria-label="Navigate to Zoho mail plans section"
+                  ></Button>
                 </div>
               </div>
               <div className="flex items-center justify-center">
@@ -442,7 +481,7 @@ const FirstSuggestion = () => {
                   all sizes.
                 </p>
                 <div className="flex mt-3 gap-6 ">
-                  <Link
+                  {/* <Link
                     href="zoom/#plans"
                     className={
                       "bg-[#FFFFFF] text-[#0641A5] lg:text-nowrap font-[600] text-[14.5px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -450,7 +489,12 @@ const FirstSuggestion = () => {
                     }
                   >
                     Check Plans
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="zoom/#plans"
+                    className="bg-[#FFFFFF] text-[#0641A5]"
+                    aria-label="Navigate to zoom plan section"
+                  ></Button>
                 </div>
               </div>
               <div className="flex items-center justify-center">
