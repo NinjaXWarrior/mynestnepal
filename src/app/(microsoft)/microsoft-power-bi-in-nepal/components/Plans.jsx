@@ -184,17 +184,15 @@ const Plans = () => {
                 >
                   * Billed annually
                 </span>
-                <br />
-                <p
-                  className={
-                    "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
-                    dmsansfont
-                  }
-                >
-                  You pay Rs.{plan.powerbiPro.price} today.
-                </p>
               </div>
-
+              <p
+                className={
+                  "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
+                  dmsansfont
+                }
+              >
+                You pay Rs.{plan.powerbiPro.price} today.
+              </p>
               <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
 
               <ul
@@ -323,16 +321,15 @@ const Plans = () => {
                 >
                   * Billed annually
                 </span>
-                <br />
-                <p
-                  className={
-                    "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
-                    dmsansfont
-                  }
-                >
-                  You pay Rs.{plan.powerbiPremium.price} today.
-                </p>
               </div>
+              <p
+                className={
+                  "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
+                  dmsansfont
+                }
+              >
+                You pay Rs.{plan.powerbiPremium.price} today.
+              </p>
               <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
               <ul
                 className={
