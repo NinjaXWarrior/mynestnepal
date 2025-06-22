@@ -36,7 +36,7 @@ const Plans = () => {
     "Get blazing-fast speeds with military-grade encryption",
   ];
   return (
-    <div className="container">
+    <div className="container" id="plans">
       <div className="bg-gradient-to-br from-[#4580FF] to-[#27C3FD] rounded-2xl ">
         <div className="max-w-6xl mx-auto pt-12 my-12 pb-2 ">
           <div className="bg-[#0C1F43] pb-10 sm:pb-12 md:pb-0 pt-10 pl-4 md:pl-10 pr-6 rounded-t-3xl flex justify-between mx-4">

@@ -112,7 +112,7 @@ function Hero() {
                   href="#plans"
                   aria-label="Navigate to plans section"
                   className="bg-[#FA8432] text-white"
-                ></Button>
+                >Check Benefits</Button>
                 {/* <button
                   onClick={() => setIsModalOpen(true)}
                   className={

@@ -129,6 +129,8 @@ function NewHero() {
                 </span>
               </button> */}
               <Button
+                onClick={() => setIsModalOpen(true)}
+                aria-label="Open quotation request form"
                 className="border border-black"
                 variant="outline"
               ></Button>

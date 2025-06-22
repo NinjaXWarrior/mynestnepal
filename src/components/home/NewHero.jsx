@@ -10,6 +10,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Suspense } from "react";
 import { useState } from "react";
+import Button from "../reusables/Button";
 
 const Modal = dynamic(() => import("@/components/reusables/Modal"), {
   ssr: false,
@@ -169,15 +170,22 @@ function NewHero() {
                   dmsansfont
                 }
               >
-                <Link
+                {/* <Link
                   href="#plans"
                   title="See available plans"
                   aria-label="Check available service plans"
                   className="px-6 py-3 font-[600] text-[14.5px] bg-[#2267ee] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
                 >
                   Check Plans
-                </Link>
-                <button
+                </Link> */}
+                <Button
+                  href="#plans"
+                  aria-label="Check available service plans"
+                  className="bg-[#2267ee] text-white"
+                >
+                  Check Plans
+                </Button>
+                {/* <button
                   type="button"
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Get a service quotation"
@@ -187,7 +195,13 @@ function NewHero() {
                   <span aria-hidden="true">
                     <MoveUpRight size={14} />
                   </span>
-                </button>
+                </button> */}
+                <Button
+                  onClick={() => setIsModalOpen(true)}
+                  aria-label="Get a service quotation"
+                  variant="outline"
+                  className="border border-black"
+                ></Button>
               </div>
               {/* <div className="flex mt-6 sm:mt-12 md:mt-16 lg:mt-20  gap-6 ">
                 <div className="flex flex-col gap-2">
