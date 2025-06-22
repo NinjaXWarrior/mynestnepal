@@ -104,7 +104,7 @@ const Plans = () => {
         </h2>
         <div className="z-[-1] absolute -bottom-16 -left-16 h-[483px] w-[365px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_rgba(56,46,12,_1)_0%,_rgba(29,31,30,_0.2)_70%,_rgba(29,31,30,_0.2)_100%)] rounded-full"></div>
         <div className="z-[-1] absolute -top-16 -right-16 h-[483px] w-[365px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_rgba(56,46,12,_1)_0%,_rgba(29,31,30,_0.2)_70%,_rgba(29,31,30,_0.2)_100%)] rounded-full"></div>
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 py-6 sm:py-12 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 py-6 sm:py-12 max-w-6xl mx-auto">
           <div className="bg-[#1d1f1e] sm:bg-[linear-gradient(205.04deg,_rgba(140,140,140,0.2)_-15.77%,_rgba(1,1,1,0.2)_51.46%)] border border-[#FFFFFF1A] rounded-lg sm:rounded-xl p-4 sm:p-6 flex flex-col justify-between">
             <div className="flex flex-col min-h-[40vh] lg:min-h-[65vh]">
               <div className="flex items-center gap-2 sm:gap-3">
