@@ -176,14 +176,15 @@ const Plans = () => {
                     user/month
                   </p>
                 </div>
-                <p
+                <span
                   className={
                     "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
                     dmsansfont
                   }
                 >
                   * Billed annually
-                </p>
+                </span>
+                <br />
                 <p
                   className={
                     "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
@@ -314,14 +315,15 @@ const Plans = () => {
                     user/month
                   </p>
                 </div>
-                <p
+                <span
                   className={
                     "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
                     dmsansfont
                   }
                 >
                   * Billed annually
-                </p>
+                </span>
+                <br />
                 <p
                   className={
                     "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
