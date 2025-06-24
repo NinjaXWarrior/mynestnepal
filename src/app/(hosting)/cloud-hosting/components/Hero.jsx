@@ -115,7 +115,9 @@ function Hero() {
               <Button
                 className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
                 href="#plans"
-              ></Button>
+              >
+                Check Plans
+              </Button>
               {/* <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
@@ -131,11 +133,13 @@ function Hero() {
                 </span>
               </button> */}
               <Button
-                className="text-[#242424] border border-black"
+                className=""
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation form"
                 variant="outline"
-              ></Button>
+              >
+                Get a quotation
+              </Button>
             </div>
           </div>
           <div className="hidden xl:flex items-center justify-evenly">
@@ -179,7 +183,9 @@ function Hero() {
               </Link> */}
               <Button
                 href="#plans"
-                className="text-black bg-white !text-[13px] leading-4 "
+                className=""
+                variant="whitebg"
+                size="md"
               >
                 Host Website
               </Button>
@@ -216,7 +222,8 @@ function Hero() {
                   </button>{" "} */}
                   <Button
                     onClick={() => setIsModalOpen(true)}
-                    className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] mt-2 !text-[13px] leading-4 text-white"
+                    className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                    size="sm"
                   >
                     Schedule Call
                   </Button>

@@ -43,8 +43,8 @@ const page = () => {
   return (
     <div>
       <Header />
-      <Hero />
       <SEOSchema />
+      <Hero />
       <Services />
       <AccessResources />
       <GoogleCloudServices />

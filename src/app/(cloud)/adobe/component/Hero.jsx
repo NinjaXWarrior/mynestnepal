@@ -114,10 +114,12 @@ function Hero() {
                   </Link> */}
                   <Button
                     href={"#plans"}
-                    className="bg-white text-black"
+                    className=""
+                    variant="whitebg"
                     aria-label="View hosting plans"
-                    variant="default"
-                  ></Button>
+                  >
+                    Check Plans
+                  </Button>
                   {/* <button
                     onClick={() => setIsModalOpen(true)}
                     className={
@@ -133,10 +135,12 @@ function Hero() {
                   </button> */}
                   <Button
                     onClick={() => setIsModalOpen(true)}
-                    className="text-white border border-white"
+                    className="text-white "
                     aria-label="Get a quotation"
-                    variant="outline"
-                  ></Button>
+                    variant="whiteoutline"
+                  >
+                    Get a quotation
+                  </Button>
                 </div>
               </div>
             </div>

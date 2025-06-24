@@ -8,6 +8,7 @@ import BenefitCrm from './components/BenefitCrm'
 import FAQS from './components/FAQS'
 import Footer from '@/components/layout/footer'
 import TrustedBy from '@/components/home/TrustedBy'
+import SEOSchema from './components/SEOSchema'
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -35,6 +36,7 @@ const page = () => {
   return (
     <div>
       <Header />
+      <SEOSchema />
       <Hero />
       {/* <ZohoMail /> */}
       <TrustedBy />

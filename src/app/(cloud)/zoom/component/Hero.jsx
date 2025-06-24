@@ -110,7 +110,9 @@ export default function Hero() {
               href="#plans"
               className="bg-[#008DFF] text-white"
               aria-label="View pricing plans"
-            ></Button>
+            >
+              Check Plans
+            </Button>
             {/* <button
               onClick={() => setIsModalOpen(true)}
               className={
@@ -126,10 +128,12 @@ export default function Hero() {
             </button> */}
             <Button
               onClick={() => setIsModalOpen(true)}
-              className="border border-black"
+              className=""
               variant="outline"
               aria-label="Request a quotation"
-            ></Button>
+            >
+              Get a quotation
+            </Button>
           </div>
         </div>
         <div className="xl:col-span-6 hidden xl:grid grid-cols-1 md:grid-cols-10 gap-8">
@@ -156,7 +160,8 @@ export default function Hero() {
                 </button> */}
                 <Button
                   onClick={() => setIsModalOpen(true)}
-                  className="bg-[#008DFF] text-[#FBFCFD] leading-4 !text-[13px]"
+                  className="bg-[#008DFF] text-[#FBFCFD] "
+                  size="md"
                   aria-label="Schedule a call"
                 >
                   {" "}

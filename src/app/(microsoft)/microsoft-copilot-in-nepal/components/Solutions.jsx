@@ -1,5 +1,6 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import { Phone } from "lucide-react";
 import { Mail } from "lucide-react";
 import { ArrowRight } from "lucide-react";
@@ -38,13 +39,21 @@ const Solutions = () => {
                 poppinsfont
               }
             >
-              <Link
+              {/* <Link
                 href="tel:+977-9815-1111-99"
                 className="flex gap-2 text-[#194589] bg-white rounded-md px-8 py-2 justify-center items-center hover:scale-[1.03] transition-all duration-300 ease-in-out"
                 aria-label="Call us at +977 9815 1111 99"
               >
                 Message Us <ArrowRight aria-hidden="true" size={20} />
-              </Link>
+              </Link> */}
+              <Button
+                variant="whitebg"
+                href="tel:+977-9815-1111-99"
+                aria-label="Call us at +977 9815 1111 99"
+                className="flex gap-2 items-center justify-center"
+              >
+                Message Us <ArrowRight aria-hidden="true" size={20} />
+              </Button>
               <div className="min-w-[1px] min-h-[60px] h-full bg-white hidden md:block"></div>
               <div className="min-h-[1px] w-full bg-white block md:hidden"></div>
               <div

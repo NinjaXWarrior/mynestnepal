@@ -108,7 +108,7 @@ function Hero() {
                   </li>
                 </div>
               </ul>
-              <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6 z-[1]">
+              <div className="flex flex-col sm:flex-row w-full sm:w-fit mt-3 gap-3 sm:gap-6 z-[1]">
                 {/* <Link
                   href={"#plans"}
                   className={
@@ -123,7 +123,9 @@ function Hero() {
                   href="#plans"
                   className="bg-gradient-to-r from-[#0BB360] to-[#0ECA6D] text-white"
                   aria-label="Navigate to plans section"
-                ></Button>
+                >
+                  Check Plans
+                </Button>
                 {/* <button
                   onClick={() => setIsQuotationModalOpen(true)}
                   className={
@@ -140,9 +142,11 @@ function Hero() {
                 <Button
                   aria-label="Open quotation modal"
                   onClick={() => setIsQuotationModalOpen(true)}
-                  className="border border-black"
+                  className=""
                   variant="outline"
-                ></Button>
+                >
+                  Get a quotation
+                </Button>
               </div>
             </div>
           </div>

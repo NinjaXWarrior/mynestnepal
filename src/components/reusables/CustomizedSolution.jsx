@@ -47,7 +47,8 @@ const CustomizedSolution = () => {
               <Button
                 href="tel:+977-9815-1111-99"
                 aria-label="Call us at +977-9815-1111-99"
-                className="text-[#1F1F1F] bg-white flex justify-center items-center gap-2"
+                className="flex justify-center items-center gap-2"
+                variant="whitebg"
               >
                 Call us <ArrowRight size={20} />
               </Button>

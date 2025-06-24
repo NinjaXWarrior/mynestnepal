@@ -1,6 +1,7 @@
 "use client";
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
@@ -51,7 +52,7 @@ const CodingAssistant = () => {
               </p>
             </div>
             <div className="flex mt-3 gap-6">
-              <Link
+              {/* <Link
                 href="#plans"
                 className={
                   "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -60,9 +61,16 @@ const CodingAssistant = () => {
                 aria-label="Start now — navigate to plans section"
               >
                 Start now
-              </Link>
+              </Link> */}
+              <Button
+                href="#plans"
+                aria-label="Start now — navigate to plans section"
+                className="bg-[#464FEB] text-white"
+              >
+                Start now
+              </Button>
               <div className="flex">
-                <button
+                {/* <button
                   onClick={() => {
                     setIsModalOpen(true);
                   }}
@@ -78,7 +86,17 @@ const CodingAssistant = () => {
                   <span aria-hidden="true">
                     <MoveUpRight color="#FFFFFF" size={14} />
                   </span>
-                </button>
+                </button> */}
+                <Button
+                  onClick={() => {
+                    setIsModalOpen(true);
+                  }}
+                  aria-label="Open quotation request form"
+                  variant="whiteoutline"
+                  className="text-white"
+                >
+                  Get a quotation
+                </Button>
               </div>
             </div>
           </div>

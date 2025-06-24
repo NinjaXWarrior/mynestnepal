@@ -128,9 +128,12 @@ function Hero() {
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Request a service quotation"
-                className="border border-black"
+                className=""
                 variant="outline"
-              ></Button>
+                
+              >
+                Get a quotation
+              </Button>
             </div>
           </div>
           <div className="hidden xl:flex items-end justify-end">
@@ -143,7 +146,6 @@ function Hero() {
             />
           </div>
         </div>
-
         <div className="w-full lg:col-span-3 h-full">
           <div className="grid rounded-md grid-rows-2 gap-6 h-full">
             <div className="bg-[url(/images/cloud-hosting/linebg.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
@@ -176,7 +178,9 @@ function Hero() {
               <Button
                 href="#plans"
                 aria-label="View hosting plans for hosting your website"
-                className="text-black bg-white !text-[13px] leading-4"
+                className=" "
+                variant="whitebg"
+                size="md"
               >
                 Host Website
               </Button>
@@ -216,7 +220,8 @@ function Hero() {
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Schedule a call with our team"
-                    className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] leading-4 mt-2 text-white !text-[13px]"
+                    className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white "
+                    size="sm"
                   >
                     Schedule Call
                   </Button>

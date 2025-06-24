@@ -1,6 +1,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -34,7 +35,7 @@ function TheNestStandard() {
             >
               Scale the summit of hosting excellence.
             </div>
-            <Link
+            {/* <Link
               href={"tel:+977-9815-1111-99"}
               aria-label="Call us now at +977-9815-1111-99"
               className={
@@ -43,7 +44,15 @@ function TheNestStandard() {
               }
             >
               Contact Now
-            </Link>
+            </Link> */}
+            <Button
+              href={"tel:+977-9815-1111-99"}
+              aria-label="Call us now at +977-9815-1111-99"
+              variant="blackbg"
+              className="w-fit mt-6"
+            >
+              Contact Now
+            </Button>
           </div>
           <div
             className={

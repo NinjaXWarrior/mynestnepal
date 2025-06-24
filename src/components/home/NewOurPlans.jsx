@@ -139,14 +139,19 @@ const NewOurPlans = () => {
               </p>
               {plan.dropdown ? (
                 <div className="relative group">
-                  <button
+                  {/* <button
                     className={
                       `px-6 py-2.5 text-[14.5px] border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 overflow-visible ` +
                       poppinsfont
                     }
                   >
                     Check Plans
-                  </button>
+                  </button> */}
+                  <Button
+                    className={`${plan.buttonColor} ${plan.hover} border-[1px] overflow-visible hover:text-white`}
+                  >
+                    Check Plans
+                  </Button>
                   <div
                     className={
                       "absolute hidden group-hover:flex flex-col bg-white rounded-xl shadow-2xl left-1/2 -translate-x-1/2 min-w-[220px] z-[100] p-2 " +

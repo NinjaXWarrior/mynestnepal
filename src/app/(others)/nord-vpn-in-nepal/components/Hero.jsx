@@ -2,6 +2,7 @@
 
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
@@ -55,7 +56,7 @@ const Hero = () => {
               </p>
               <div>
                 <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                  <Link
+                  {/* <Link
                     href="#plans"
                     aria-label="Check available plans"
                     className={
@@ -64,9 +65,16 @@ const Hero = () => {
                     }
                   >
                     Buy Now
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="#plans"
+                    aria-label="Check available plans"
+                    className="bg-[#4580FF] text-white"
+                  >
+                    Buy Now
+                  </Button>
                   <div className="flex">
-                    <button
+                    {/* <button
                       onClick={() => setIsModalOpen(true)}
                       aria-label="Get a quotation"
                       className={
@@ -78,7 +86,15 @@ const Hero = () => {
                       <span aria-hidden="true" className="">
                         <MoveUpRight size={14} />
                       </span>
-                    </button>
+                    </button> */}
+                    <Button
+                      onClick={() => setIsModalOpen(true)}
+                      aria-label="Get a quotation"
+                      variant="empty"
+                      className="border border-[#4580FF] text-[#4580FF] w-full sm:w-fit"
+                    >
+                      Get a quotation
+                    </Button>
                   </div>
                 </div>
               </div>

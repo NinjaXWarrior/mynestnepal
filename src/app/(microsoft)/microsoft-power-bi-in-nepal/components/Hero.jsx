@@ -69,7 +69,9 @@ function Hero() {
                   href="#plans"
                   aria-label="Navigate to plans section"
                   className="bg-gradient-to-r from-[#FBCD2A] to-[#E9BD05] text-white"
-                ></Button>
+                >
+                  Check Plans
+                </Button>
                 {/* <button
                   type="button"
                   onClick={() => setIsModalOpen(true)}
@@ -88,9 +90,11 @@ function Hero() {
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open modal to get a quotation"
-                  className="border border-black"
+                  className=""
                   variant="outline"
-                ></Button>
+                >
+                  Get a quotation
+                </Button>
               </div>
             </div>
             <div className={"mt-6 sm:mt-10 " + dmsansfont}>

@@ -107,7 +107,8 @@ const NewHero = () => {
                 Search
               </button> */}
               <Button
-                className="bg-gradient-to-r from-[#499BFF] to-[#2064ED] text-white leading-5"
+                className="bg-gradient-to-r from-[#499BFF] to-[#2064ED] text-white "
+                size="lg"
                 type="submit"
                 aria-label="Submit search"
               >

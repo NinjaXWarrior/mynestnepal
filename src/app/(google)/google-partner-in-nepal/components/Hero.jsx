@@ -173,8 +173,10 @@ const Hero = () => {
               <Button
                 variant="outline"
                 onClick={() => setIsModalOpen(true)}
-                className="border border-[#EBEBEB]"
-              ></Button>
+                className=""
+              >
+                Get a quotation
+              </Button>
             </div>
           </div>
           <div className="hidden lg:flex">

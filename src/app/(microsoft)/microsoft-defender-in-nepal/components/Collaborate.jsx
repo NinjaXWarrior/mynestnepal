@@ -1,5 +1,6 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import Link from "next/link";
 import React from "react";
 
@@ -25,7 +26,7 @@ const Collaborate = () => {
               Create,Collaborate & Connect With Microsoft 365
             </p>
             <div className="flex">
-              <Link
+              {/* <Link
                 href="/microsoft-office-365"
                 className={
                   "bg-[#101010] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -33,7 +34,13 @@ const Collaborate = () => {
                 }
               >
                 Start Now
-              </Link>
+              </Link> */}
+              <Button
+                href="/microsoft-office-365"
+                className="bg-[#101010] text-white"
+              >
+                Start Now
+              </Button>
             </div>
           </div>
           <div className="flex flex-col justify-center items-center bg-gradient-to-r from-[#FFFFFF99] to-[#EDECEC99] border-[0.5px] border-[#FFFFFF] shadow-[0px_4px_21px_0px_#00000014;] backdrop-blur-[40px] p-8 rounded-2xl">
@@ -53,7 +60,7 @@ const Collaborate = () => {
               Unlock Your Coding Potential With Copilot{" "}
             </p>
             <div className="flex">
-              <Link
+              {/* <Link
                 href="/microsoft-copilot-in-nepal"
                 className={
                   "border border-[#101010] text-[#000000] lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -61,7 +68,13 @@ const Collaborate = () => {
                 }
               >
                 Check plans
-              </Link>
+              </Link> */}
+              <Button
+                href="/microsoft-copilot-in-nepal"
+                className="border border-[#101010] text-[#000000]"
+              >
+                Check plans
+              </Button>
             </div>
           </div>
         </div>

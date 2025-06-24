@@ -136,9 +136,13 @@ const NextHero = () => {
                   <MoveUpRight size={14} />
                 </span>
               </button> */}
-              <Button onClick={() => setIsModalOpen(true)}
+              <Button
+                onClick={() => setIsModalOpen(true)}
                 variant="outline"
-                className="border border-black" ></Button>
+                className=""
+              >
+                Get a quotation
+              </Button>
             </div>
           </div>
         </div>

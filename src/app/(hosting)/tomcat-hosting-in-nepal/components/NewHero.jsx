@@ -115,8 +115,11 @@ function NewHero() {
               <Button
                 aria-label="View our pricing and service plans"
                 href="#plans"
-                className="bg-black text-white"
-              ></Button>
+                className=""
+                variant="blackbg"
+              >
+                Check Plans
+              </Button>
               {/* <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
@@ -135,9 +138,11 @@ function NewHero() {
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation request form in a modal dialog"
-                className="text-[#242424] border border-black"
+                className=""
                 variant="outline"
-              ></Button>
+              >
+                Get a quotation
+              </Button>
             </div>
 
             <div
@@ -204,8 +209,11 @@ function NewHero() {
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open scheduling modal to book a call"
-                className="bg-[#E9BC34] text-white leading-3 !text-[13px]"
-              ></Button>
+                className="bg-[#E9BC34] text-white"
+                size="md"
+              >
+                Schedule Now
+              </Button>
             </div>
           </div>
         </div>

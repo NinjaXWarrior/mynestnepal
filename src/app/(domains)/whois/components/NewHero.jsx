@@ -118,7 +118,8 @@ function NewHero() {
                 type="submit"
                 aria-busy={loading}
                 aria-label="Search domain"
-                className="bg-gradient-to-r from-[#2044ED] to-[#4969FF] text-white leading-5"
+                className="bg-gradient-to-r from-[#2044ED] to-[#4969FF] text-white "
+                size="lg"
               >
                 {" "}
                 {loading ? (

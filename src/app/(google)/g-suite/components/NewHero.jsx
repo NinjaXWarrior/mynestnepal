@@ -133,7 +133,9 @@ function NewHero() {
                 aria-label="Check available plans"
                 variant="default"
                 href="#plans"
-              ></Button>
+              >
+                Check Plans
+              </Button>
 
               {/* <button
                 aria-label="Get a quotation"
@@ -153,10 +155,12 @@ function NewHero() {
               </button> */}
               <Button
                 aria-label="Get a quotation"
-                className="border border-black"
+                className=""
                 variant="outline"
                 onClick={() => setIsModalOpen(true)}
-              ></Button>
+              >
+                Get a quotation
+              </Button>
             </div>
           </div>
         </div>
@@ -244,7 +248,9 @@ function NewHero() {
                       <Button
                         aria-label="Schedule a session now"
                         onClick={() => setIsModalOpen(true)}
-                        className="leading-4 !text-[13px] text-white bg-[#2C77F4]"
+                        className="text-white bg-[#2C77F4]"
+                        variant=""
+                        size="md"
                       >
                         Schedule Now
                       </Button>

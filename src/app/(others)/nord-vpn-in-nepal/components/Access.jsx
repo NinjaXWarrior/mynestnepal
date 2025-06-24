@@ -1,6 +1,7 @@
 "use client"
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
@@ -46,7 +47,7 @@ export default function Access() {
             team data, and work safely from anywhere.
           </p>
           <div className="flex mt-3 gap-3 sm:gap-6">
-            <Link
+            {/* <Link
               href="#plans"
               className={
                 "bg-[#4580FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -56,9 +57,17 @@ export default function Access() {
               aria-label="Start now by viewing our hosting plans"
             >
               Start Now
-            </Link>
+            </Link> */}
+            <Button
+              role="link"
+              href="#plans"
+              aria-label="Start now by viewing our hosting plans"
+              className="bg-[#4580FF] text-white"
+            >
+              Start Now
+            </Button>
             <div className="flex">
-              <button
+              {/* <button
                 onClick={() => setIsModalOpen(true)}
                 className={
                   "text-[14.5px] text-[#4580FF] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md border border-[#4580FF] px-6 py-3 " +
@@ -70,7 +79,15 @@ export default function Access() {
                 <span aria-hidden="true" className="">
                   <MoveUpRight size={14} />
                 </span>
-              </button>
+              </button> */}
+              <Button
+                onClick={() => setIsModalOpen(true)}
+                aria-label="Open quotation request form"
+                className="text-[#4580FF] !border-[#4580FF]"
+                variant="outline"
+              >
+                Get quotation
+              </Button>
             </div>
           </div>
         </div>

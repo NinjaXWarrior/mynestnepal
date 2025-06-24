@@ -1,6 +1,7 @@
 "use client";
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
@@ -52,7 +53,7 @@ const BeginJourney = () => {
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 md:gap-6">
-              <Link
+              {/* <Link
                 href="#plans"
                 className={
                   "bg-[#0976C8] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap w-full sm:w-fit " +
@@ -60,9 +61,12 @@ const BeginJourney = () => {
                 }
               >
                 Start now
-              </Link>
+              </Link> */}
+              <Button href="#plans" className="bg-[#0976C8] text-white">
+                Start now
+              </Button>
               <div className="flex">
-                <button
+                {/* <button
                   onClick={() => {
                     setIsModalOpen(true);
                   }}
@@ -75,7 +79,16 @@ const BeginJourney = () => {
                   <span className="">
                     <MoveUpRight color="#FFFFFF" size={14} />
                   </span>
-                </button>
+                </button> */}
+                <Button
+                  onClick={() => {
+                    setIsModalOpen(true);
+                  }}
+                  variant="outline"
+                  className="border border-white text-white w-full sm:w-fit"
+                >
+                  Get a quotation
+                </Button>
               </div>
             </div>
           </div>

@@ -8,6 +8,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { dmsansfont } from "@/components/font/dmsans";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
+import Button from "@/components/reusables/Button";
 
 export default function Defender() {
    const [isModalOpen, setIsModalOpen] = useState(false);
@@ -49,7 +50,7 @@ export default function Defender() {
         </p>
 
         <div className="flex flex-col sm:flex-row sm:justify-center sm:items-center my-6 gap-3 sm:gap-6">
-          <Link
+          {/* <Link
             href="#plans"
             className={
               "bg-[#0976C8] text-white lg:text-nowrap text-center font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -57,9 +58,12 @@ export default function Defender() {
             }
           >
             Start Now
-          </Link>
+          </Link> */}
+          <Button href="#plans" className="bg-[#0976C8] text-white">
+            Start Now
+          </Button>
           <div className="flex">
-            <button
+            {/* <button
               onClick={() => setIsModalOpen(true)}
               className={
                 "text-[14.5px] text-[#0976C8] text-center tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md border font-[600] border-[#0976C8] px-6 py-3 w-full sm:w-fit " +
@@ -70,7 +74,14 @@ export default function Defender() {
               <span className="">
                 <MoveUpRight size={14} />
               </span>
-            </button>
+            </button> */}
+            <Button
+              onClick={() => setIsModalOpen(true)}
+              variant="empty"
+              className="text-[#0976C8] border border-[#0976C8] w-full sm:w-fit"
+            >
+              Request Pricing
+            </Button>
           </div>
         </div>
 

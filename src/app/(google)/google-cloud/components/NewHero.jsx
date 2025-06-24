@@ -134,7 +134,7 @@ function NewHero() {
               <Button
                 aria-label="Get a quotation"
                 variant="outline"
-                className="border border-black"
+                className=""
                 onClick={() => setIsModalOpen(true)}
               >
                 Get a quotation
@@ -253,7 +253,8 @@ function NewHero() {
                   </button>{" "} */}
                   <Button
                     onClick={() => setIsModalOpen(true)}
-                    className="bg-[#3779DD] leading-4 !text-[13px] mt-2"
+                    className="bg-[#3779DD] "
+                    size="sm"
                     aria-label="Schedule a call"
                   >
                     Schedule Call

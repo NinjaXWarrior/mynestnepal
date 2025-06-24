@@ -78,9 +78,11 @@ function NewHero() {
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open quotation request modal"
-                className="border border-black"
-                variant="outline"
-                 ></Button>
+                  className="border border-black"
+                  variant="outline"
+                >
+                  Get a quotation
+                </Button>
               </div>
             </div>
           </div>

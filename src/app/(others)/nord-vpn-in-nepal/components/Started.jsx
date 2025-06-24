@@ -1,5 +1,6 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
+import Button from "@/components/reusables/Button";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -27,7 +28,7 @@ const Started = () => {
             across devices, all with one account.
           </p>
           <div className="flex">
-            <Link
+            {/* <Link
               href="#plans"
               className={
                 "bg-[#FFFFFF] font-[600] text-[#162B58] lg:text-nowrap text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -37,7 +38,16 @@ const Started = () => {
               aria-label="Start now by viewing available plans"
             >
               Start Now
-            </Link>
+            </Link> */}
+            <Button
+              href="#plans"
+              role="link"
+              aria-label="Start now by viewing available plans"
+              className="text-[#162B58] mt-2"
+              variant="whitebg"
+            >
+              Start Now
+            </Button>
           </div>
         </div>
         <div className="pt-12">

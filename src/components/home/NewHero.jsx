@@ -147,7 +147,6 @@ function NewHero() {
                       >
                         70% OFF
                       </div>
-
                       <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
                         Rs 150
                       </p>
@@ -182,6 +181,7 @@ function NewHero() {
                   href="#plans"
                   aria-label="Check available service plans"
                   className="bg-[#2267ee] text-white"
+                  variant="default"
                 >
                   Check Plans
                 </Button>
@@ -200,8 +200,10 @@ function NewHero() {
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Get a service quotation"
                   variant="outline"
-                  className="border border-black"
-                ></Button>
+                  className=""
+                >
+                  Get a quotation
+                </Button>
               </div>
               {/* <div className="flex mt-6 sm:mt-12 md:mt-16 lg:mt-20  gap-6 ">
                 <div className="flex flex-col gap-2">

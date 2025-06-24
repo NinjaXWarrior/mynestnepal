@@ -119,7 +119,9 @@ function Hero() {
                 variant="default"
                 className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
                 aria-label="View hosting plans"
-              ></Button>
+              >
+                Check Plans
+              </Button>
               {/* <div className="flex"> */}
               {/* <button
                 type="button"
@@ -141,8 +143,10 @@ function Hero() {
               <Button
                 variant="outline"
                 onClick={() => setIsModalOpen(true)}
-                className="border border-black "
-              ></Button>
+                className=" "
+              >
+                Get a quotation
+              </Button>
             </div>
           </div>
           <div className="hidden xl:flex items-end justify-end">
@@ -189,7 +193,8 @@ function Hero() {
                 href="#plans"
                 variant="default"
                 aria-label="Go to web hosting plans section"
-                className="text-black bg-white leading-4 !text-[13px] "
+                className="text-black bg-white "
+                size="md"
               >
                 Host Website
               </Button>
@@ -226,8 +231,9 @@ function Hero() {
                     Schedule Call
                   </button>{" "} */}
                   <Button
-                    variant="empty"
-                    className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white mt-2 tracking-wide !text-[13px] flex items-center justify-center gap-2 sm:gap-4 leading-4"
+                    variant=""
+                    className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white "
+                    size="sm"
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Schedule a call with our team"
                   >

@@ -110,7 +110,8 @@ function NewHero() {
                 Check Plans
               </Link> */}
               <Button
-                className="bg-black text-white"
+                className=""
+                variant="blackbg"
                 href="#plans"
                 aria-label="View available pricing and service plans"
               >
@@ -134,9 +135,11 @@ function NewHero() {
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation request modal"
-                className="text-[#242424] border border-black"
+                className=""
                 variant="outline"
-              ></Button>
+              >
+                Get a quotation
+              </Button>
             </div>
 
             <div
@@ -203,7 +206,8 @@ function NewHero() {
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open scheduling modal to book a call"
-                className="bg-[#749D76] text-white leading-3 !text-[13px]"
+                className="bg-[#749D76] text-white"
+                size="md"
               >
                 Schedule Now
               </Button>

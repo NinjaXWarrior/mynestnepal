@@ -114,9 +114,11 @@ function Hero() {
               <Button
                 href="#plans"
                 aria-label="View available service plans"
-                className="bg-black text-white"
-                variant="default"
-              ></Button>
+                className=""
+                variant="blackbg"
+              >
+                Check Plans
+              </Button>
               {/* <button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Request a service quotation"
@@ -132,10 +134,12 @@ function Hero() {
                 </span>
               </button> */}
               <Button
-                className="text-[14.5px] text-[#242424] border border-black"
+                className=" "
                 onClick={() => setIsModalOpen(true)}
                 variant="outline"
-              ></Button>
+              >
+                Get a quotation
+              </Button>
             </div>
             <div
               className={
@@ -201,7 +205,8 @@ function Hero() {
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open schedule call modal"
-                className="bg-[#2682D2] text-white leading-3 !text-[13px]"
+                className="bg-[#2682D2] text-white "
+                size="md"
               >
                 Schedule Now
               </Button>

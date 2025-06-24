@@ -8,6 +8,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import Modal from "@/components/reusables/Modal";
+import Button from "@/components/reusables/Button";
 
 const BestPlan = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
@@ -280,7 +281,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                      <div
+                      {/* <div
                         onClick={() => {
                           setActiveProduct(0);
                           setIsModalOpen(true);
@@ -291,7 +292,16 @@ const BestPlan = () => {
                         }
                       >
                         Get A Quote
-                      </div>
+                      </div> */}
+                      <Button
+                        onClick={() => {
+                          setActiveProduct(0);
+                          setIsModalOpen(true);
+                        }}
+                        className="bg-primaryBlue text-white cursor-pointer"
+                      >
+                        Get A Quote
+                      </Button>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -449,7 +459,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                      <div
+                      {/* <div
                         onClick={() => {
                           setActiveProduct(0);
                           setIsModalOpen(true);
@@ -460,7 +470,16 @@ const BestPlan = () => {
                         }
                       >
                         Get A Quote
-                      </div>
+                      </div> */}
+                      <Button
+                        onClick={() => {
+                          setActiveProduct(0);
+                          setIsModalOpen(true);
+                        }}
+                        className="bg-primaryBlue text-white cursor-pointer"
+                      >
+                        Get A Quote
+                      </Button>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -619,7 +638,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                      <div
+                      {/* <div
                         onClick={() => {
                           setActiveProduct(2);
                           setIsModalOpen(true);
@@ -630,7 +649,16 @@ const BestPlan = () => {
                         }
                       >
                         Get A Quote
-                      </div>
+                      </div> */}
+                      <Button
+                        onClick={() => {
+                          setActiveProduct(2);
+                          setIsModalOpen(true);
+                        }}
+                        className="bg-primaryBlue text-white cursor-pointer"
+                      >
+                        Get A Quote
+                      </Button>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -789,7 +817,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                      <div
+                      {/* <div
                         onClick={() => {
                           setActiveProduct(2);
                           setIsModalOpen(true);
@@ -800,7 +828,16 @@ const BestPlan = () => {
                         }
                       >
                         Get A Quote
-                      </div>
+                      </div> */}
+                      <Button
+                        onClick={() => {
+                          setActiveProduct(2);
+                          setIsModalOpen(true);
+                        }}
+                        className="bg-primaryBlue text-white cursor-pointer"
+                      >
+                        Get A Quote
+                      </Button>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -959,7 +996,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                      <div
+                      {/* <div
                         onClick={() => {
                           setActiveProduct(1);
                           setIsModalOpen(true);
@@ -970,7 +1007,16 @@ const BestPlan = () => {
                         }
                       >
                         Get A Quote
-                      </div>
+                      </div> */}
+                      <Button
+                        onClick={() => {
+                          setActiveProduct(1);
+                          setIsModalOpen(true);
+                        }}
+                        className="bg-primaryBlue text-white cursor-pointer"
+                      >
+                        Get A Quote
+                      </Button>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -1128,7 +1174,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                      <div
+                      {/* <div
                         onClick={() => {
                           setActiveProduct(2);
                           setIsModalOpen(true);
@@ -1139,7 +1185,16 @@ const BestPlan = () => {
                         }
                       >
                         Get A Quote
-                      </div>
+                      </div> */}
+                      <Button
+                        onClick={() => {
+                          setActiveProduct(2);
+                          setIsModalOpen(true);
+                        }}
+                        className="bg-primaryBlue text-white cursor-pointer"
+                      >
+                        Get A Quote
+                      </Button>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
@@ -1297,7 +1352,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                      <div
+                      {/* <div
                         onClick={() => {
                           setActiveProduct(3);
                           setIsModalOpen(true);
@@ -1308,7 +1363,16 @@ const BestPlan = () => {
                         }
                       >
                         Get A Quote
-                      </div>
+                      </div> */}
+                      <Button
+                        onClick={() => {
+                          setActiveProduct(3);
+                          setIsModalOpen(true);
+                        }}
+                        className="bg-primaryBlue text-white cursor-pointer"
+                      >
+                        Get A Quote
+                      </Button>
                     </div>
                   </div>
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">

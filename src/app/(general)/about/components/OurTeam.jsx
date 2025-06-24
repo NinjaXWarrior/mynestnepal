@@ -56,9 +56,9 @@ const OurTeam = () => {
       imgSrc: "/images/team/surajp.jpg",
     },
     {
-      name: "Biplab",
-      role: "Content Writer Intern",
-      imgSrc: "/images/team/biplav.jpg",
+      name: "Praptee",
+      role: "Frontend Intern",
+      imgSrc: "/images/team/praptee.jpg",
     },
     {
       name: "Sonam Lama",
@@ -66,9 +66,9 @@ const OurTeam = () => {
       imgSrc: "/images/team/sonam.jpg",
     },
     {
-      name: "Praptee",
-      role: "Frontend Intern",
-      imgSrc: "/images/team/praptee.jpg",
+      name: "Biplab",
+      role: "Content Writer Intern",
+      imgSrc: "/images/team/biplav.jpg",
     },
     {
       name: "Subash Neupane",
@@ -125,11 +125,11 @@ const OurTeam = () => {
       role: "Customer Support",
       imgSrc: "/images/team/sanishan.jpg",
     },
-    {
-      name: "Sahaj Maharjan",
-      role: "Product Manager Intern",
-      imgSrc: "/images/team/sahajm.jpeg",
-    },
+    // {
+    //   name: "Sahaj Maharjan",
+    //   role: "Product Manager Intern",
+    //   imgSrc: "/images/team/sahajm.jpeg",
+    // },
     {
       name: "Bigyan",
       role: "Logistics",

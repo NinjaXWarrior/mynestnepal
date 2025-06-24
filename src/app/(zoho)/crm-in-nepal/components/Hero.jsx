@@ -2,6 +2,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import { ChevronRight, MoveUpRight } from "lucide-react";
 import Image from "next/image";
@@ -34,7 +35,10 @@ const Hero = () => {
                   CRM In Nepal - Automate Your Business Operations Easily
                 </h1>
                 <p
-                  className={"text-sm leading-6 sm:text-lg text-[#404040] font-[400] " + dmsansfont}
+                  className={
+                    "text-sm leading-6 sm:text-lg text-[#404040] font-[400] " +
+                    dmsansfont
+                  }
                 >
                   Transform the way your business operates with Nest Nepal.
                   Convert more leads, build lasting customer relationships, and
@@ -46,13 +50,16 @@ const Hero = () => {
                     dmsansfont
                   }
                 >
-                  <Link
+                  {/* <Link
                     href="#plans"
                     className=" px-8 py-3 font-[500] text-[14.5px] bg-[#EC0318] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
                   >
                     View Benefits
-                  </Link>
-                  <button
+                  </Link> */}
+                  <Button href="#plans" className="bg-[#EC0318] text-white">
+                    View Benefits
+                  </Button>
+                  {/* <button
                     onClick={() => setIsModalOpen(true)}
                     className=" flex items-center gap-4  px-8 py-3 font-[500] text-[14.5px] justify-center border border-[#EBEBEB] text-[#242424] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
                   >
@@ -60,7 +67,14 @@ const Hero = () => {
                     <span className="">
                       <MoveUpRight size={14} />
                     </span>
-                  </button>
+                  </button> */}
+                  <Button
+                    className=""
+                    variant="outline"
+                    onClick={() => setIsModalOpen(true)}
+                  >
+                    Get a quotation
+                  </Button>
                 </div>
               </div>
               <div></div>
@@ -71,7 +85,8 @@ const Hero = () => {
                 <div className="  lg:p-4 bg-white rounded-lg">
                   <h2
                     className={
-                      "text-xl md:text-2xl text-[#242424] font-[500] mb-4  " + dmsansfont
+                      "text-xl md:text-2xl text-[#242424] font-[500] mb-4  " +
+                      dmsansfont
                     }
                   >
                     Featured Apps

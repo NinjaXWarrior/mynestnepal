@@ -69,7 +69,9 @@ function NextHero() {
                   href="#plans"
                   aria-label="Navigate to plans section"
                   className="bg-gradient-to-r from-[#3F2FF0] via-[#5244F1] to-[#584AF1] text-white"
-                ></Button>
+                >
+                  Check Plans
+                </Button>
                 {/* <button
                   type="button"
                   onClick={() => setIsModalOpen(true)}
@@ -88,9 +90,11 @@ function NextHero() {
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open modal to get a quotation"
-                  className="text-[#242424] border border-black"
+                  className=""
                   variant="outline"
-                ></Button>
+                >
+                  Get a quotation
+                </Button>
               </div>
             </div>
             <div className={"mt-6 sm:mt-10 " + dmsansfont}>

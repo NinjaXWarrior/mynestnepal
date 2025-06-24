@@ -5,6 +5,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import vacancyData from "./CurrentVacancy.json";
 import { MoveUpRight } from "lucide-react";
 import Link from "next/link";
+import Button from "@/components/reusables/Button";
 
 const Hero = () => {
   return (
@@ -45,7 +46,7 @@ const Hero = () => {
                   👋 We are Hiring
                 </div>
               )}
-              <Link
+              {/* <Link
                 href="#currentvacancy"
                 className={
                   "font-[400] text-[16px] flex items-center justify-center gap-3 hover:scale-[1.03] w-full sm:w-fit transition-all ease-in-out duration-300 border px-6 py-3 rounded-md " +
@@ -54,7 +55,14 @@ const Hero = () => {
               >
                 View open Positions
                 <MoveUpRight size={18} />
-              </Link>
+              </Link> */}
+              <Button
+                href="#currentvacancy"
+                variant="whiteoutline"
+                className="text-white w-full sm:w-fit"
+              >
+                View open Positions
+              </Button>
             </div>
           </div>
         </div>

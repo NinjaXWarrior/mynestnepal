@@ -64,7 +64,9 @@ function NextHero() {
                 <Button
                   href="#plans"
                   className="bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white"
-                ></Button>
+                >
+                  Check Plans
+                </Button>
                 {/* <button
                   type="button"
                   onClick={() => setIsModalOpen(true)}
@@ -81,9 +83,11 @@ function NextHero() {
                 </button> */}
                 <Button
                   onClick={() => setIsModalOpen(true)}
-                  className="text-[#242424] border border-black "
+                  className=""
                   variant="outline"
-                ></Button>
+                >
+                  Get a quotation
+                </Button>
               </div>
             </div>
             {/* <div className={" mt-6 " + dmsansfont}>

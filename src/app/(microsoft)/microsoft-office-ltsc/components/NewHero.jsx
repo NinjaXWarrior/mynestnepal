@@ -112,7 +112,9 @@ function NewHero() {
                 href="#plans"
                 aria-label="View available pricing plans"
                 className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
-              ></Button>
+              >
+                Check Plans
+              </Button>
               {/* <button
                 onClick={() => setIsModalOpen(true)}
                 className={
@@ -131,9 +133,11 @@ function NewHero() {
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation request form"
-                className="border border-black"
+                className=""
                 variant="outline"
-              ></Button>
+              >
+                Get a quotation
+              </Button>
             </div>
           </div>
           <div className="grid grid-cols-2 gap-4">
@@ -226,7 +230,9 @@ function NewHero() {
                       </button>{" "} */}
                       <Button
                         onClick={() => setIsModalOpen(true)}
-                        className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white leading-4 !text-[13px] mt-2"
+                        className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                        variant=""
+                        size="sm"
                         aria-label="Schedule a call"
                       >
                         Schedule Call

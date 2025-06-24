@@ -1,6 +1,7 @@
 "use client"
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
+import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
@@ -36,7 +37,6 @@ export default function Protection() {
         >
           Smarter Protection Starts with Microsoft Defender{" "}
         </h2>
-
         <p
           className={
             "font-[500] text-[14px] md:text-lg leading-[140%] text-[#202020] max-w-[837px] mx-auto py-4 text-center " +
@@ -47,7 +47,7 @@ export default function Protection() {
           security guidance, backed by Microsoft’s global infrastructure.
         </p>
         <div className="flex mt-3 gap-3 sm:gap-6">
-          <Link
+          {/* <Link
             href="#plans"
             className={
               "bg-[#0976C8] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -55,9 +55,12 @@ export default function Protection() {
             }
           >
             Start Now
-          </Link>
+          </Link> */}
+          <Button href="#plans" className="bg-[#0976C8] text-white">
+            Start Now
+          </Button>
           <div className="flex">
-            <button
+            {/* <button
               onClick={() => setIsModalOpen(true)}
               className={
                 "text-[14.5px] text-[#0976C8] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md border border-[#0976C8] px-6 py-3 " +
@@ -68,7 +71,14 @@ export default function Protection() {
               <span className="">
                 <MoveUpRight size={14} />
               </span>
-            </button>
+            </button> */}
+            <Button
+              onClick={() => setIsModalOpen(true)}
+              className="text-[#0976C8] border border-[#0976C8]"
+              variant="empty"
+            >
+              Request Pricing
+            </Button>
           </div>
         </div>
       </div>

@@ -3,6 +3,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -105,7 +106,7 @@ function NewDomainNames() {
                       /yr
                     </span>
                   </div>
-                  <Link
+                  {/* <Link
                     aria-label="Add domain to cart"
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     className={
@@ -114,7 +115,15 @@ function NewDomainNames() {
                     }
                   >
                     <span>Add to cart</span>
-                  </Link>
+                  </Link> */}
+                  <Button
+                    aria-label="Add domain to cart"
+                    href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                    className="bg-gradient-to-r from-[#4698FE] to-[#4B83F1] text-white"
+                    variant="pricing"
+                  >
+                    Add to cart
+                  </Button>
                   <p
                     className={
                       "text-center text-[#707070] font-[500] text-xs leading-6 mt-2 " +
@@ -180,7 +189,7 @@ function NewDomainNames() {
                       /yr
                     </span>
                   </div>
-                  <Link
+                  {/* <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     aria-label="Add domain to cart"
                     className={
@@ -189,7 +198,15 @@ function NewDomainNames() {
                     }
                   >
                     <span>Add to cart</span>
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                    aria-label="Add domain to cart"
+                    variant="pricing"
+                    className="bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white"
+                  >
+                    Add to cart
+                  </Button>
                   <p
                     className={
                       "text-center text-[#707070] font-[500] text-xs leading-6 mt-2  " +
@@ -267,7 +284,7 @@ function NewDomainNames() {
                         /yr
                       </span>
                     </div>
-                    <Link
+                    {/* <Link
                       href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                       aria-label="Add domain to cart"
                       className={
@@ -276,7 +293,15 @@ function NewDomainNames() {
                       }
                     >
                       <span>Add to cart</span>
-                    </Link>
+                    </Link> */}
+                    <Button
+                      href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                      aria-label="Add domain to cart"
+                      variant="pricing"
+                      className="bg-gradient-to-r from-[#4698FE] to-[#4B83F1] text-white"
+                    >
+                      Add to cart
+                    </Button>
                     <p
                       className={
                         "text-center md:text-left text-[#707070] font-[500] text-[16px] leading-6 mt-4  " +
@@ -347,7 +372,7 @@ function NewDomainNames() {
                       /yr
                     </span>
                   </div>
-                  <Link
+                  {/* <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     aria-label="Add domain to cart"
                     className={
@@ -356,7 +381,15 @@ function NewDomainNames() {
                     }
                   >
                     <span>Add to cart</span>
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                    aria-label="Add domain to cart"
+                    variant="pricing"
+                    className="bg-gradient-to-r from-[#4698FE] to-[#4B83F1]  text-white"
+                  >
+                    Add to cart
+                  </Button>
                   <p
                     className={
                       "text-center text-[#707070] font-[500] text-xs leading-6 mt-2 " +
@@ -424,7 +457,7 @@ function NewDomainNames() {
                       /yr
                     </span>
                   </div>
-                  <Link
+                  {/* <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     aria-label="Add domain to cart"
                     className={
@@ -433,7 +466,15 @@ function NewDomainNames() {
                     }
                   >
                     <span>Add to cart</span>
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                    aria-label="Add domain to cart"
+                    variant="pricing"
+                    className="bg-gradient-to-r from-[#4698FE] to-[#4B83F1] text-white"
+                  >
+                    Add to cart
+                  </Button>
                   <p
                     className={
                       "text-center text-[#707070] font-[500] text-xs leading-6 mt-2  " +
@@ -506,7 +547,7 @@ function NewDomainNames() {
                         /yr
                       </span>
                     </div>
-                    <Link
+                    {/* <Link
                       href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                       aria-label="Add domain to cart"
                       className={
@@ -515,7 +556,15 @@ function NewDomainNames() {
                       }
                     >
                       <span>Add to cart</span>
-                    </Link>
+                    </Link> */}
+                    <Button
+                      href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                      aria-label="Add domain to cart"
+                      variant="pricing"
+                      className="bg-gradient-to-r from-[#4698FE] to-[#4B83F1] text-white"
+                    >
+                      Add to cart
+                    </Button>
                     <p
                       className={
                         "text-center md:text-left  text-[#707070] font-[500] text-base leading-6 mt-4 " +
@@ -584,7 +633,7 @@ function NewDomainNames() {
                       /yr
                     </span>
                   </div>
-                  <Link
+                  {/* <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     aria-label="Add domain to cart"
                     className={
@@ -593,7 +642,15 @@ function NewDomainNames() {
                     }
                   >
                     <span>Add to cart</span>
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                    aria-label="Add domain to cart"
+                    variant="pricing"
+                    className="bg-gradient-to-r from-[#4698FE] to-[#4B83F1] text-white"
+                  >
+                    Add to cart
+                  </Button>
                   <p
                     className={
                       "text-center text-[#707070] font-[500] text-xs leading-6 mt-2 " +
@@ -659,7 +716,7 @@ function NewDomainNames() {
                       /yr
                     </span>
                   </div>
-                  <Link
+                  {/* <Link
                     href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
                     aria-label="Add domain to cart"
                     className={
@@ -668,7 +725,15 @@ function NewDomainNames() {
                     }
                   >
                     <span>Add to cart</span>
-                  </Link>
+                  </Link> */}
+                  <Button
+                    href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=register"
+                    aria-label="Add domain to cart"
+                    variant="pricing"
+                    className="bg-gradient-to-r from-[#4698FE] to-[#4B83F1] text-white"
+                  >
+                    Add to cart
+                  </Button>
                   <p
                     className={
                       "text-center text-[#707070] font-[500] text-xs leading-6 mt-2 " +

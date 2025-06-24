@@ -8,6 +8,7 @@ import Link from "next/link";
 import Modal from "@/components/reusables/Modal";
 
 import { useState } from "react";
+import Button from "@/components/reusables/Button";
 
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -55,7 +56,7 @@ const Hero = () => {
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                <Link
+                {/* <Link
                   href="#program"
                   className={
                     "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
@@ -63,9 +64,15 @@ const Hero = () => {
                   }
                 >
                   Learn More
-                </Link>
+                </Link> */}
+                <Button
+                  href="#program"
+                  className="bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white"
+                >
+                  Learn More
+                </Button>
                 <div className="flex">
-                  <button
+                  {/* <button
                     onClick={() => setIsModalOpen(true)}
                     className={
                       "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] rounded-md transition-all ease-in-out duration-300 w-full sm:w-fit whitespace-nowrap border border-black px-6 py-3  " +
@@ -76,7 +83,14 @@ const Hero = () => {
                     <span className="">
                       <MoveUpRight size={14} />
                     </span>
-                  </button>
+                  </button> */}
+                  <Button
+                    onClick={() => setIsModalOpen(true)}
+                    variant="outline"
+                    className="w-full sm:w-fit"
+                  >
+                    Get a quotation
+                  </Button>
                 </div>
               </div>
               <div className={"mt-3 sm:mt-6 " + dmsansfont}>
@@ -97,7 +111,6 @@ const Hero = () => {
                 </div>
               </div>
             </div>
-
             <div className="hidden lg:flex justify-end items-center rounded-2xl overflow-hidden">
               <Image
                 height={700}

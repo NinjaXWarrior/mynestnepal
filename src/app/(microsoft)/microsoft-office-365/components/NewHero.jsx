@@ -133,11 +133,13 @@ function NewHero() {
                 </span>
               </button> */}
               <Button
-                className="border border-black"
+                className=""
                 aria-label="Get a quotation"
                 onClick={() => setIsModalOpen(true)}
                 variant="outline"
-              ></Button>
+              >
+                Get a quotation
+              </Button>
             </div>
           </div>
           <div className="grid gap-4">
@@ -184,8 +186,12 @@ function NewHero() {
                       Schedule Call
                     </button>{" "} */}
                     <Button
+                      aria-expanded={isModalOpen ? "true" : "false"}
+                      onClick={() => setIsModalOpen(true)}
                       aria-label="Schedule a call"
-                      className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] leading-4 !text-[13px] text-white mt-2"
+                      className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                      variant=""
+                      size="sm"
                     >
                       Schedule Call
                     </Button>
@@ -231,7 +237,9 @@ function NewHero() {
                 <Button
                   href="#plans"
                   aria-label="Learn more about website hosting plans"
-                  className="text-black bg-white leading-4 !text-[13px]"
+                  className=""
+                  variant="whitebg"
+                  size="md"
                 >
                   Host Website
                 </Button>

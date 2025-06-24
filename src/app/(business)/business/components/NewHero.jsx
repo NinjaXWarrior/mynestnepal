@@ -110,7 +110,9 @@ function NewHero() {
                 href="#plans"
                 aria-label="Jump to plans section"
                 className="text-[#1F43ED] bg-white"
-              ></Button>
+              >
+                Check Plans
+              </Button>
               {/* <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
@@ -127,11 +129,13 @@ function NewHero() {
                 </span>
               </button> */}
               <Button
-                className="border border-white text-white"
-                variant="outline"
+                className="text-white"
+                variant="whiteoutline"
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Request a quotation"
-              ></Button>
+              >
+                Get a quotation
+              </Button>
             </div>
           </div>
           <div className="xl:bg-[url('/images/business/bground.png')] bg-cover bg-center h-full py-4 xl:col-span-7 overflow-hidden rounded-lg">

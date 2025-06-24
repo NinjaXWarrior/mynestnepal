@@ -140,9 +140,11 @@ const Hero = () => {
                     setIsModalOpen(true);
                   }}
                   variant="outline"
-                  className="border border-black"
+                  className=""
                   aria-label="Open quotation request form"
-                ></Button>
+                >
+                  Get a quotation
+                </Button>
               </div>
             </div>
           </div>
@@ -235,7 +237,8 @@ const Hero = () => {
                   </button>{" "} */}
                   <Button
                     aria-label="Schedule a call"
-                    className="bg-[#3544FB] text-white leading-4 !text-[13px] mt-2 "
+                    className="bg-[#3544FB] text-white "
+                    size="sm"
                     onClick={() => setIsModalOpen(true)}
                   >
                     Schedule Call
