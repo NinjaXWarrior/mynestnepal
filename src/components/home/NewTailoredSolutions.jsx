@@ -14,7 +14,7 @@ const NewTailoredSolutions = () => {
       <div className="container py-8 sm:py-16 text-white flex items-center justify-center flex-col w-full z-[1]">
         <div
           className={
-            "text-white font-[500] text-sm sm:text-base md:text-lg px-4 py-1 rounded-2xl bg-[#246AEF] z-[1] " +
+            "text-white font-[500] text-sm sm:text-base md:text-lg px-2 sm:px-4 py-1 rounded-2xl bg-[#246AEF] z-[1] " +
             poppinsfont
           }
         >

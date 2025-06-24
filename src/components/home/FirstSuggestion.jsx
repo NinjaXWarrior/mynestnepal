@@ -384,7 +384,9 @@ const FirstSuggestion = () => {
                     href="/cloud-hosting/#plans"
                     className="bg-[#FFFFFF] text-[#0641A5]"
                     aria-label="Navigate to cloud hosting plan section"
-                  ></Button>
+                  >
+                    Check Plans
+                  </Button>
                 </div>
               </div>
               <div className="flex items-end justify-end">
@@ -448,7 +450,9 @@ const FirstSuggestion = () => {
                     href="/zoho-mail/#plans"
                     className="bg-[#327CF5] text-white"
                     aria-label="Navigate to Zoho mail plans section"
-                  ></Button>
+                  >
+                    Check Plans
+                  </Button>
                 </div>
               </div>
               <div className="flex items-center justify-center">
@@ -494,7 +498,9 @@ const FirstSuggestion = () => {
                     href="zoom/#plans"
                     className="bg-[#FFFFFF] text-[#0641A5]"
                     aria-label="Navigate to zoom plan section"
-                  ></Button>
+                  >
+                    Check Plans
+                  </Button>
                 </div>
               </div>
               <div className="flex items-center justify-center">
