@@ -75,31 +75,31 @@ const OurTeam = () => {
       role: "DevOps & Server Admin",
       imgSrc: "/images/team/subash.jpeg",
     },
-    {
-      name: "Himanshu Mahato",
-      role: "Server Admin",
-      imgSrc: "/images/team/himanshu.jpg",
-    },
+    // {
+    //   name: "Himanshu Mahato",
+    //   role: "Server Admin",
+    //   imgSrc: "/images/team/himanshu.jpg",
+    // },
     {
       name: "Rohan KC",
       role: "Server Admin",
       imgSrc: "/images/team/rohan.jpeg",
     },
-    {
-      name: "Ananta",
-      role: "Server Admin",
-      imgSrc: "/images/team/ananta.jpeg",
-    },
+    // {
+    //   name: "Ananta",
+    //   role: "Server Admin",
+    //   imgSrc: "/images/team/ananta.jpeg",
+    // },
     {
       name: "Dipesh",
       role: "Sales Lead",
       imgSrc: "/images/team/dipesh.jpg",
     },
-    {
-      name: "Prasiddha Bogati",
-      role: "Business Development Officer",
-      imgSrc: "/images/team/prasiddha.jpg",
-    },
+    // {
+    //   name: "Prasiddha Bogati",
+    //   role: "Business Development Officer",
+    //   imgSrc: "/images/team/prasiddha.jpg",
+    // },
     {
       name: "Aryan Pal",
       role: "Business Development Officer",

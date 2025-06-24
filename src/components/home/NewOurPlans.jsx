@@ -195,7 +195,9 @@ const NewOurPlans = () => {
                   role="button"
                   href={`/${plan.anchor}`}
                   className={`${plan.buttonColor} ${plan.hover} hover:text-white border-[1px]`}
-                ></Button>
+                >
+                  Check Plans
+                </Button>
               )}
             </div>
           </div>
