@@ -65,7 +65,7 @@ import { cva } from "class-variance-authority";
 import { dmsansfont } from "../font/dmsans";
 
 const buttonVariants = cva(
-  `text-center font-medium py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap ${dmsansfont}`,
+  `text-center font-medium rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap ${dmsansfont}`,
   {
     variants: {
       variant: {
@@ -78,6 +78,8 @@ const buttonVariants = cva(
         whitebg: "bg-white text-black",
         blackbg: "bg-black text-white ",
         pricing: "flex items-center justify-center",
+        comparisionpricing:
+          "mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white ",
       },
       size: {
         default: "py-3 px-6 text-base",
