@@ -56,9 +56,9 @@ const OurTeam = () => {
       imgSrc: "/images/team/surajp.jpg",
     },
     {
-      name: "Praptee",
+      name: "Praptee Paudyal",
       role: "Frontend Intern",
-      imgSrc: "/images/team/praptee.jpg",
+      imgSrc: "/images/team/Praptee-paudyal.png",
     },
     {
       name: "Sonam Lama",
@@ -69,6 +69,11 @@ const OurTeam = () => {
       name: "Biplab",
       role: "Content Writer Intern",
       imgSrc: "/images/team/biplav.jpg",
+    },
+    {
+      name: "Saksham Kafle",
+      role: "Backend Intern",
+      imgSrc: "/images/team/saksham-kafle.jpg",
     },
     {
       name: "Subash Neupane",
@@ -104,6 +109,11 @@ const OurTeam = () => {
       name: "Aryan Pal",
       role: "Business Development Officer",
       imgSrc: "/images/team/aryan.jpg",
+    },
+    {
+      name: "Sadikshya",
+      role: "Business Development Officer",
+      imgSrc: "/images/team/sadikshya.jpg",
     },
     {
       name: "Sashipa G.C",
