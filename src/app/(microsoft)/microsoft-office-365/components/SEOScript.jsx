@@ -21,8 +21,8 @@ const SEOScript = () => {
         "offers": {
             "@type": "AggregateOffer",
             "priceCurrency": "NPR",
-            "lowprice": "399",
-            "highprice": "2799",
+            "lowprice": "420",
+            "highprice": "3099",
 "offercount": "4"
         }
     }
