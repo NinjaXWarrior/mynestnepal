@@ -218,7 +218,7 @@ function NewHero() {
                 </p>
                 <h2
                   className={
-                    "font-[700] text-black max-w-[200px] tracking-wide text-2xl leading-8 mb-2 " +
+                    "font-[700] text-black max-w-[220px] tracking-wide text-2xl leading-8 mb-2 " +
                     poppinsfont
                   }
                 >
