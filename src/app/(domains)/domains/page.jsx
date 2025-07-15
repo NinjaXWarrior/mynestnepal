@@ -16,19 +16,21 @@ import NewHero from './components/NewHero'
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Domain Registration in Nepal | Buy Domains | Nest Nepal",
+  title:
+    "Domain Registration in Nepal | Secure Your .np & Global Domains | Nest Nepal",
   keywords:
     "register a domain, domain registration in nepal, domain registration, domain register, cheap domain registrar, domain in nepal",
   description:
-    "Domain Registration in Nepal now becomes easy at Nepal's best web hosting and Domain Registration Company. Get your Domain registration service today at Nest Nepal.",
+    "Register your .np & global domains in Nepal. DNS and email management, quick approval, and reliable support are all included. Get started with Nest Nepal today!",
   alternates: {
     canonical: "domains/",
   },
 
   openGraph: {
-    title: "Domain Registration in Nepal | Buy Domains | Nest Nepal",
+    title:
+      "Domain Registration in Nepal | Secure Your .np & Global Domains | Nest Nepal",
     description:
-      "Domain Registration in Nepal now becomes easy at Nepal's best web hosting and Domain Registration Company. Get your Domain registration service today at Nest Nepal.",
+      "Register your .np & global domains in Nepal. DNS and email management, quick approval, and reliable support are all included. Get started with Nest Nepal today!",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "domains/",
