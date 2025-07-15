@@ -70,11 +70,11 @@ const OurTeam = () => {
       role: "Content Writer Intern",
       imgSrc: "/images/team/biplav.jpg",
     },
-    {
-      name: "Saksham Kafle",
-      role: "Backend Intern",
-      imgSrc: "/images/team/saksham-kafle.jpg",
-    },
+    // {
+    //   name: "Saksham Kafle",
+    //   role: "Backend Intern",
+    //   imgSrc: "/images/team/saksham-kafle.jpg",
+    // },
     {
       name: "Subash Neupane",
       role: "DevOps & Server Admin",
@@ -90,11 +90,21 @@ const OurTeam = () => {
       role: "Server Admin",
       imgSrc: "/images/team/rohan.jpeg",
     },
+    {
+      name: "Arju Bhatta",
+      role: "Server Admin Intern",
+      imgSrc: "/images/team/arju-bhatta.jpg",
+    },
     // {
     //   name: "Ananta",
     //   role: "Server Admin",
     //   imgSrc: "/images/team/ananta.jpeg",
     // },
+    {
+      name: "Bhargav",
+      role: "Product Manager",
+      imgSrc: "/images/team/bhargav.jpg",
+    },
     {
       name: "Dipesh",
       role: "Sales Lead",
@@ -109,6 +119,11 @@ const OurTeam = () => {
       name: "Aryan Pal",
       role: "Business Development Officer",
       imgSrc: "/images/team/aryan.jpg",
+    },
+    {
+      name: "Reema Shrestha",
+      role: "Business Development Officer",
+      imgSrc: "/images/team/reema-shrestha.jpeg",
     },
     {
       name: "Sadikshya",
@@ -126,14 +141,14 @@ const OurTeam = () => {
       imgSrc: "/images/team/nishant.jpg",
     },
     {
-      name: "Somita Rokaha",
+      name: "Somita Rokha",
       role: "Customer Support",
-      imgSrc: "/images/team/somita.jpg",
+      imgSrc: "/images/team/somita-rokkha.jpeg",
     },
     {
       name: "Sanisha",
       role: "Customer Support",
-      imgSrc: "/images/team/sanishan.jpg",
+      imgSrc: "/images/team/sanisha-sapkota.jpeg",
     },
     // {
     //   name: "Sahaj Maharjan",

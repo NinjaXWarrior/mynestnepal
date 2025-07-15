@@ -38,7 +38,7 @@ const hostingData = {
       title: "Easy migration",
       description:
         "Migrate your site quickly with minimal downtime",
-      image: "/images/reseller-hosting/migrations.svg",
+      image: "/images/reseller-hosting/migration.svg",
     },
   ],
 };
