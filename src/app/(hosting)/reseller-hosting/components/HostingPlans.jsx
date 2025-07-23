@@ -752,6 +752,10 @@ const rh15 = [
     feature: "<b>Hassle-Free Upgrade</b>",
     bg: "",
   },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
+    bg: "",
+  },
 ];
 
 const rh30 = [
@@ -829,6 +833,10 @@ const rh30 = [
   },
   {
     feature: "<b>Hassle-Free Upgrade</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
     bg: "",
   },
 ];
@@ -910,6 +918,10 @@ const rh50 = [
     feature: "<b>Hassle-Free Upgrade</b>",
     bg: "",
   },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
+    bg: "",
+  },
 ];
 
 const rh100 = [
@@ -987,6 +999,10 @@ const rh100 = [
   },
   {
     feature: "<b>Hassle-Free Upgrade</b>",
+    bg: "",
+  },
+  {
+    feature: "<b>Free .COM/.NET/.ORG Domain</b>",
     bg: "",
   },
 ];
