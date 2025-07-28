@@ -6,13 +6,13 @@ const SEOScript = () => {
   "@context": "https://schema.org/",
   "@type": "Product",
   "name": "Microsoft Copilot Yearly Subscription – Nepal",
-  "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
+  "image": "https://nestnepal.com/wp-content/uploads/2024/03/microsoft-copilot-nest-nepal.png",
   "description": "Get Microsoft Copilot with a yearly subscription in Nepal. Boost productivity with AI across Microsoft 365 apps—available through Nest Nepal, a trusted Microsoft Partner in Nepal.",
   "brand": {
     "@type": "Brand",
     "name": "Nest Nepal"
   },
-  "sku": "Microsoft Copilot",
+  "sku": "microsoft-copilot",
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.7",

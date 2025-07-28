@@ -10,11 +10,11 @@ const SEOScript = () => {
   "name": "NordVPN Standard Plan – 1 Year Subscription in Nepal",
   "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
   "description": "Secure your internet with NordVPN's Standard Plan. Enjoy one year of protection against malware, password theft, and online threats. Buy NordVPN in Nepal through Nest Nepal.",
+  "sku": "nordvpn-standard-1yr",
   "brand": {
     "@type": "Brand",
     "name": "NordVPN"
   },
-  "sku": "nordvpn-standard-1yr",
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.8",
@@ -39,13 +39,14 @@ const SEOScript = () => {
     "url": "https://nestnepal.com/nord-vpn-in-nepal",
     "priceCurrency": "NPR",
     "price": "12600",
+    "priceValidUntil": "2026-12-31",
     "priceSpecification": {
       "@type": "UnitPriceSpecification",
       "price": 12600,
       "priceCurrency": "NPR",
       "billingDuration": 12,
       "billingIncrement": 12,
-      "unitText": "month"
+      "unitText": "YEAR"
     },
     "availability": "https://schema.org/InStock",
     "itemCondition": "https://schema.org/NewCondition",
@@ -55,6 +56,7 @@ const SEOScript = () => {
     }
   }
 }
+
    `,
     };
   };
