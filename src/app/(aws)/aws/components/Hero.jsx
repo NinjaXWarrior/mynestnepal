@@ -48,7 +48,7 @@ function Hero() {
                 }
               >
                 Tailored AWS solutions for unparalleled performance, security,
-                and scalability—your roadmap to digital transformation success.
+                and scalability your roadmap to digital transformation success.
               </p>
               <ul
                 className={
