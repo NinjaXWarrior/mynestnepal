@@ -63,7 +63,7 @@ function Hero() {
                 </Button>
               </div>
             </div>
-            <div className="relative mt-2">
+            <div className="relative mt-4">
               <p
                 className={
                   "text-[#0067B8] font-[600] leading-6 sm:leading-7 lg:leading-[100%] text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
@@ -83,17 +83,17 @@ function Hero() {
             </div>
           </div>
           <div className="hidden 2xl:grid 2xl:grid-cols-11 2xl:col-span-6">
-            <div className="col-span-8 hidden 2xl:flex">
+            <div className="col-span-9 hidden 2xl:flex">
               <div className="absolute bottom-0 left-[37%]">
                 <Image
                   src={"/images/optimized/microsoft-partner/center.png"}
                   alt="Hero Image"
-                  width={720}
+                  width={740}
                   height={1000}
                 />
               </div>
             </div>
-            <div className="2xl:col-span-3 hidden 2xl:flex flex-col justify-start">
+            <div className="2xl:col-span-2 hidden 2xl:flex flex-col justify-start items-end w-full">
               <div>
                 <Image
                   src={"/images/optimized/microsoft-partner/logo.png"}
