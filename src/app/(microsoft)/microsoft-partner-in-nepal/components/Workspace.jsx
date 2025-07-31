@@ -1,6 +1,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -80,7 +81,7 @@ function Workspace() {
               </div>
             </div>
             <div className="flex items-center justify-start w-full">
-              <Link
+              {/* <Link
                 href="https://nestnepal.com/microsoft-office-ltsc/#plans"
                 role="button"
                 tabIndex={0}
@@ -93,7 +94,16 @@ function Workspace() {
                 rel="noopener noreferrer"
               >
                 Check Plans
-              </Link>
+              </Link> */}
+              <Button
+                role="button"
+                href="/microsoft-office-ltsc/#plans"
+                aria-label="Navigate to Microsoft Office ltsc"
+                className="bg-[#EB3C00] text-white mt-4 sm:mt-8"
+                target="_blank"
+              >
+                Check Plans
+              </Button>
             </div>
           </div>
           <div className="order-0 md:order-1 right-image rounded-[2px] relative">
@@ -145,7 +155,7 @@ function Workspace() {
             <div
               className={
                 "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 " +
-                poppinsfont
+                dmsansfont
               }
             >
               As a reputable Microsoft partner in Nepal, we present Microsoft
@@ -196,7 +206,7 @@ function Workspace() {
               </div>
             </div>
             <div className="flex items-center justify-start w-full">
-              <Link
+              {/* <Link
                 href="https://nestnepal.com/microsoft-copilot-in-nepal/#plans"
                 role="button"
                 tabIndex={0}
@@ -209,7 +219,16 @@ function Workspace() {
                 rel="noopener noreferrer"
               >
                 Check Plans
-              </Link>
+              </Link> */}
+              <Button
+                role="button"
+                href="/microsoft-copilot-in-nepal/#plans"
+                aria-label="Navigate to Microsoft 365"
+                className="bg-gradient-to-r from-[#1273E1] to-[#A94ADC] text-white mt-4 sm:mt-8"
+                target="_blank"
+              >
+                Check Plans
+              </Button>
             </div>
           </div>
         </div>

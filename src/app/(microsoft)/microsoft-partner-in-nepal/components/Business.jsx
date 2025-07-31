@@ -69,7 +69,7 @@ const sectors = [
 
 const Business = () => {
   return (
-    <div className="container py-12">
+    <div className="container pb-12">
       <div
         className={
           "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#12141D] text-center pb-12 max-w-[841px] mx-auto overflow-hidden " +
