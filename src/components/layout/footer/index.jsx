@@ -213,6 +213,11 @@ function Footer() {
                   Google Partner in Nepal
                 </Link>
               </li>
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
+                <Link href="/microsoft-partner-in-nepal">
+                  Microsoft Partner in Nepal
+                </Link>
+              </li>
             </ul>
           </aticle>
         </section>
