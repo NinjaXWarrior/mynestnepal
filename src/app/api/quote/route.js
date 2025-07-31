@@ -39,7 +39,7 @@ export const POST = async (req, res) => {
     }
 
     if (dataBody.agreeTerms) {
-      const salesUserIds = [25, 28, 8, 23, 12, 4];
+      const salesUserIds = [31, 25, 28, 35, 8, 29];
 
       const activityCreation = await fetch(
         "https://deals.nest.net.np/api/activities",
