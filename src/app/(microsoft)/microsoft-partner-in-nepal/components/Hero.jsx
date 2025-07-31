@@ -82,7 +82,7 @@ function Hero() {
               <div className="absolute -bottom-14 -left-8 h-[129px] w-[129px] lg:min-h-[129px] lg:min-w-[129px] -z-[1] hidden xl:block bg-[radial-gradient(circle,_rgba(199,_228,_251,_1)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"></div>
             </div>
           </div>
-          <div className="hidden 2xl:grid 2xl:grid-cols-11 2xl:col-span-6">
+          <div className="hidden 2xl:grid 2xl:grid-cols-12 2xl:col-span-6">
             <div className="col-span-9 hidden 2xl:flex">
               <div className="absolute bottom-0 left-[37%]">
                 <Image
@@ -93,7 +93,7 @@ function Hero() {
                 />
               </div>
             </div>
-            <div className="2xl:col-span-2 hidden 2xl:flex flex-col justify-start items-end w-full">
+            <div className="2xl:col-span-3 hidden 2xl:flex flex-col justify-start items-end w-full">
               <div>
                 <Image
                   src={"/images/optimized/microsoft-partner/logo.png"}
@@ -118,7 +118,7 @@ function Hero() {
                       Customers Satisfied
                     </span>
                   </div>
-                  <div className="pt-2">
+                  <div className="pt-3">
                     <p className="text-2xl md:text-4xl lg:text-[40px] font-extrabold text-[#0067B8]">
                       10k+
                     </p>

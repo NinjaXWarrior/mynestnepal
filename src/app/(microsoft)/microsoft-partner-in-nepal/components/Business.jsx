@@ -91,7 +91,7 @@ const Business = () => {
           <Button
             className="bg-[#0067B8] text-white"
             aria-label="Check our available plans"
-            href="/microsoft-power-bi-in-nepal"
+            href="/microsoft-power-bi-in-nepal/"
           >
             Get Started Today
           </Button>
