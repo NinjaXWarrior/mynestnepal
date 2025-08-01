@@ -86,8 +86,9 @@ const Benifits = () => {
                   dmsansfont
                 }
               >
-                We are a certified Google Cloud Partner in Nepal, dedicated to
-                enabling businesses harness the power of Google Cloud
+                From localized support to trusted guidance, here’s why
+                partnering with a certified Microsoft partner in Nepal brings
+                lasting value to your business.
               </p>
               <div className="space-y-3 md:space-y-8">
                 {accordionData.map((item, index) => (
