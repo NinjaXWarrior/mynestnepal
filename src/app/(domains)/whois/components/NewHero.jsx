@@ -148,7 +148,7 @@ function NewHero() {
           }}
         >
           <Image
-            src="/images/whois/globe.svg"
+            src="/images/optimized/whois/globe.svg"
             width={50}
             height={50}
             alt="globe icon"
@@ -172,7 +172,7 @@ function NewHero() {
           }}
         >
           <Image
-            src="/images/whois/question.svg"
+            src="/images/optimized/whois/question.svg"
             width={35}
             height={35}
             alt="question icon"
@@ -191,7 +191,7 @@ function NewHero() {
         </div>
         <div className="hidden lg:block">
           <Image
-            src="/images/whois/hero.png"
+            src="/images/optimized/whois/hero.png"
             width={2000}
             height={2000}
             alt="hero image"
@@ -199,7 +199,7 @@ function NewHero() {
         </div>
         <div className="block lg:hidden">
           <Image
-            src="/images/whois/heroblank.png"
+            src="/images/optimized/whois/heroblank.png"
             width={2000}
             height={2000}
             alt="hero blank"
