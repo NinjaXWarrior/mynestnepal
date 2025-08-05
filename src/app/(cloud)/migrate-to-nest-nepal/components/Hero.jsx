@@ -88,7 +88,7 @@ function NewHero() {
           </div>
           <div className="absolute bottom-[50%] translate-y-[50%] left-0 hidden xl:block">
             <Image
-              src="/images/migrate/itemslhero.png"
+              src="/images/optimized/migration/itemslhero.png"
               width={300}
               height={300}
               alt="Items Hero Image"
@@ -96,14 +96,14 @@ function NewHero() {
           </div>
           <div className="absolute bottom-[50%] translate-y-[50%] right-0 hidden xl:block">
             <Image
-              src="/images/migrate/itemsrhero.png"
+              src="/images/optimized/migration/itemsrhero.png"
               width={300}
               height={300}
               alt="Items Hero Image Right"
             />
           </div>
           <Image
-            src="/images/migrate/gridbg.svg"
+            src="/images/optimized/migration/gridbg.svg"
             width={2000}
             height={2000}
             className="hidden md:block"
