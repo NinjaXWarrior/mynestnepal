@@ -16,14 +16,14 @@ const TestimonialsData = [
       "Nest Nepal is one of the best web hosting companies in Nepal. We've relied on their services for months now, and they’ve consistently delivered speed, reliability, and affordability. If you're looking for reliable and affordable web hosting in Nepal, Nest Nepal is the name to trust.",
     name: "Ashok K.C",
     designation: "Founder of ABSSoft",
-    image: "/images/testimonials/ashok.jpeg",
+    image: "/images/optimized/testimonials/ashok.jpeg",
   },
   {
     quote:
       "I’ve been using Nest Nepal as my web hosting provider in Nepal for quite a while now, and I must say, the experience has been exceptional. They’ve proven to be a reliable, affordable, and responsive web hosting company in Nepal, and I genuinely appreciate their dedication.",
     name: "Sunil Yadav",
     designation: "Founder of Bhojmandu",
-    image: "/images/testimonials/sunil.jpeg",
+    image: "/images/optimized/testimonials/sunil.jpeg",
   },
 ];
 

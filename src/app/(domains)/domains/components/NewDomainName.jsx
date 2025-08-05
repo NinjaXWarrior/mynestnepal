@@ -8,18 +8,46 @@ import Image from "next/image";
 import Link from "next/link";
 
 const domainPricing = {
-  xyz: { original: 400, discounted: 300, image: "/images/domains/xyz.png" },
-  net: { original: 2299, discounted: 2099, image: "/images/domains/net.png" },
-  com: { original: 1899, discounted: 1799, image: "/images/domains/com.svg" },
-  in: { original: 1499, discounted: 1199, image: "/images/domains/in.svg" },
-  biz: { original: 999, discounted: 799, image: "/images/domains/biz.svg" },
-  org: { original: 2000, discounted: 1799, image: "/images/domains/org.webp" },
+  xyz: {
+    original: 400,
+    discounted: 300,
+    image: "/images/optimized/domains/xyz.png",
+  },
+  net: {
+    original: 2299,
+    discounted: 2099,
+    image: "/images/optimized/domains/net.png",
+  },
+  com: {
+    original: 1899,
+    discounted: 1799,
+    image: "/images/optimized/domains/com.svg",
+  },
+  in: {
+    original: 1499,
+    discounted: 1199,
+    image: "/images/optimized/domains/in.svg",
+  },
+  biz: {
+    original: 999,
+    discounted: 799,
+    image: "/images/optimized/domains/biz.svg",
+  },
+  org: {
+    original: 2000,
+    discounted: 1799,
+    image: "/images/optimized/domains/org.webp",
+  },
   info: {
     original: 999,
     discounted: 799,
-    image: "/images/domains/info.avif",
+    image: "/images/optimized/domains/info.avif",
   },
-  me: { original: 1499, discounted: 1275, image: "/images/domains/me.avif" },
+  me: {
+    original: 1499,
+    discounted: 1275,
+    image: "/images/optimized/domains/me.avif",
+  },
 };
 
 const calculateSavings = (original, discounted) => {
