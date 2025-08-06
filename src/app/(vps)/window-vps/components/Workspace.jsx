@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Complete Control and Support for Seamless experience"
-        image="/images/windows/leftright.png"
+        image="/images/optimized/window-vps/leftright.png"
         alt="Complete Control and Support"
         des="Gain full root access to customize your VPS as needed. Equipped with fast SSD storage for optimal performance and 24/7 customer support, our VPS plans also support both IPv4 and IPv6 for seamless connectivity and future growth."
         buttonName="See Plans & Pricing"
@@ -32,7 +32,7 @@ function optimize() {
       />
       <RightLeft
         title="Performance and Reliability You Can Trust"
-        image="/images/windows/rightleft.png"
+        image="/images/optimized/window-vps/rightleft.png"
         alt="Performance and Reliability"
         des="Hosted in Nepal-based data centers, our Windows VPS ensures fast, low-latency performance for both local and global traffic. With a 99.99% uptime guarantee and robust DDoS protection, your services will remain secure and always available."
         buttonName="See Plans & Pricing"

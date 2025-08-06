@@ -119,7 +119,7 @@ function NextHero() {
               <Image
                 width={99}
                 height={97}
-                src="/images/windows/window.png"
+                src="/images/optimized/windows-vps/window.png"
                 className="object-contain"
                 alt="window illustration"
               />
