@@ -64,7 +64,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/python/phic1.svg"
+                    src="/images/optimized/python/phic1.svg"
                     alt="1-Click App Deployment"
                   />
                   1-Click App Deployment
@@ -73,7 +73,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/python/phic2.svg"
+                    src="/images/optimized/python/phic2.svg"
                     alt="Daily Automated Backups"
                   />
                   Daily Automated Backups
@@ -84,7 +84,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/python/phic3.svg"
+                    src="/images/optimized/python/phic3.svg"
                     alt="Multi-version Support"
                   />
                   Multi-version Support
@@ -93,7 +93,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/python/phic4.svg"
+                    src="/images/optimized/python/phic4.svg"
                     alt="Free SSL Certificate"
                   />
                   Free SSL Certificate
@@ -173,7 +173,7 @@ function Hero() {
             <Image
               width={800}
               height={600}
-              src={"/images/python/hero.png"}
+              src={"/images/optimized/python/hero.png"}
               alt="hero girl"
               className=""
             />
@@ -183,7 +183,7 @@ function Hero() {
               <Image
                 width={60}
                 height={60}
-                src="/images/python/bluecall.svg"
+                src="/images/optimized/python/bluecall.svg"
                 alt="phone"
               />
             </div>

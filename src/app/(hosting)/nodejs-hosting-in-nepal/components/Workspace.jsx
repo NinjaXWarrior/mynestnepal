@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Scalable and Optimized Node.js Hosting Solutions "
-        image="/images/nodejs/leftright.png"
+        image="/images/optimized/nodejs/leftright.png"
         alt="Scalable and Optimized Node.js Hosting Solutions"
         des="Our Node.js hosting provides pre-configured environments, Git support, and virtual environments for effortless development. Powered by NVMe SSDs, it ensures fast performance and scalable growth to meet the evolving needs of your applications."
         buttonName="WhatsApp Now"
@@ -31,7 +31,7 @@ function optimize() {
       />
       <RightLeft
         title="Reliable Node.js Hosting for Enhanced Security"
-        image="/images/nodejs/rightleft.png"
+        image="/images/optimized/nodejs/rightleft.png"
         alt="Reliable Node.js Hosting for Enhanced Security"
         des="With automatic SSL, real-time backups, and continuous monitoring, your environment remains secure at all times. You can easily customize it to your needs, with expert support available to address any Node.js challenges that may arise."
         buttonName="WhatsApp Now"

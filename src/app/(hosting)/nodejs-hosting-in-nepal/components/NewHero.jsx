@@ -62,7 +62,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/nodejs/nhic1.svg"
+                    src="/images/optimized/nodejs/nhic1.svg"
                     alt="Ultra-Fast Loading"
                   />
                   Ultra-Fast Loading
@@ -71,7 +71,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/nodejs/nhic2.svg"
+                    src="/images/optimized/nodejs/nhic2.svg"
                     alt="Scalable Infrastructure"
                   />
                   Scalable Infrastructure
@@ -82,7 +82,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/nodejs/nhic3.svg"
+                    src="/images/optimized/nodejs/nhic3.svg"
                     alt="Dev-Friendly Tools"
                   />
                   Dev-Friendly Tools
@@ -91,7 +91,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/nodejs/nhic4.svg"
+                    src="/images/optimized/nodejs/nhic4.svg"
                     alt="Cross-Platform Compatibility"
                   />
                   Cross-Platform Compatibility
@@ -174,7 +174,7 @@ function NewHero() {
             <Image
               width={750}
               height={600}
-              src={"/images/nodejs/nodegirl.png"}
+              src={"/images/optimized/nodejs/nodegirl.png"}
               alt="hero girl"
               className=""
             />
@@ -184,7 +184,7 @@ function NewHero() {
               <Image
                 width={60}
                 height={60}
-                src="/images/nodejs/greencall.svg"
+                src="/images/optimized/nodejs/greencall.svg"
                 alt="phone"
               />
             </div>

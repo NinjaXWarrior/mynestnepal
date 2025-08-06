@@ -43,7 +43,7 @@ function NewBenefit({ title }) {
             </div>
             <div className="flex items-center justify-start">
               <Image
-                src="/images/python/box.png"
+                src="/images/optimized/python/box.png"
                 width={577}
                 height={600}
                 alt="Real time collaboration"
@@ -69,7 +69,7 @@ function NewBenefit({ title }) {
               <Image
                 width={500}
                 height={182}
-                src="/images/python/convo.svg"
+                src="/images/optimized/python/convo.svg"
                 alt="Community Support"
               />
             </div>
@@ -93,7 +93,7 @@ function NewBenefit({ title }) {
                 width={400}
                 height={204}
                 alt="staging"
-                src="/images/python/staging.png"
+                src="/images/optimized/python/staging.png"
               />
             </div>
           </div>
@@ -114,7 +114,7 @@ function NewBenefit({ title }) {
             </div>
             <div className="flex justify-center items-center h-full">
               <Image
-                src="/images/python/version.svg"
+                src="/images/optimized/python/version.svg"
                 width={355}
                 height={264}
                 alt="version"
@@ -122,7 +122,7 @@ function NewBenefit({ title }) {
             </div>
           </div>
 
-          <div className="bg-[url('/images/python/bluebg.png')] bg-center bg-cover rounded-2xl overflow-hidden min-h-[400px]">
+          <div className="bg-[url('/images/optimized/python/bluebg.png')] bg-center bg-cover rounded-2xl overflow-hidden min-h-[400px]">
             <div className="p-6">
               <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>
                 Scalability

@@ -65,7 +65,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/tomcat/thic1.svg"
+                    src="/images/optimized/tomcat/thic1.svg"
                     alt="Lightweight"
                   />
                   Lightweight
@@ -74,7 +74,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/tomcat/thic2.svg"
+                    src="/images/optimized/tomcat/thic2.svg"
                     alt="Scalability & Flexibility"
                   />
                   Scalability & Flexibility
@@ -85,7 +85,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/tomcat/thic3.svg"
+                    src="/images/optimized/tomcat/thic3.svg"
                     alt="Robust Security"
                   />
                   Robust Security
@@ -94,7 +94,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/tomcat/thic4.svg"
+                    src="/images/optimized/tomcat/thic4.svg"
                     alt="Open-Source & Affordable"
                   />
                   Open-Source & Affordable
@@ -177,7 +177,7 @@ function NewHero() {
             <Image
               width={900}
               height={800}
-              src={"/images/tomcat/tomcat.png"}
+              src={"/images/optimized/tomcat/tomcat.png"}
               alt="hero girl"
               className=""
             />
@@ -187,7 +187,7 @@ function NewHero() {
               <Image
                 width={60}
                 height={60}
-                src="/images/hosting/phonecall.svg"
+                src="/images/optimized/tomcat/phonecall.svg"
                 alt="phone"
               />
             </div>
