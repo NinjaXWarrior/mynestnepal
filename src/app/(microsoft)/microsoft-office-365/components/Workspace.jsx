@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Comprehensive Suite of Productivity Applications"
-        image="/images/microsoft/leftright1.png"
+        image="/images/optimized/microsoft-office/leftright1.png"
         alt="Comprehensive Suite of Productivity Applications"
         des="Microsoft Office 365 offers a suite of powerful applications designed for every professional need, including Word, Excel, PowerPoint, Outlook, and OneNote. These tools make work flow seamlessly, allowing you to create, edit, and collaborate on documents, spreadsheets, presentations, and emails."
         buttonName="WhatsApp Now"
@@ -33,7 +33,7 @@ function optimize() {
       />
       <RightLeft
         title="Scalable Plans to Fit Businesses of All Sizes"
-        image="/images/microsoft/rightleft1.png"
+        image="/images/optimized/microsoft-office/rightleft1.png"
         alt="Scalable Plans to Fit Businesses of All Sizes"
         des="Office 365 offers plans that allow you to adjust your subscription to best fit your organization's needs. Whether it's a small business or a large enterprise, you can easily modify your plan as your team grows, ensuring you always have the right tools for your business."
         buttonName="WhatsApp Now"

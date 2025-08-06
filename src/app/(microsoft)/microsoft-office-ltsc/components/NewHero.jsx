@@ -61,7 +61,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/microsoft/ltscic1.svg"
+                    src="/images/optimized/microsoft-ltsc/ltscic1.svg"
                     alt="Perpetual License"
                   />
                   Perpetual License
@@ -70,7 +70,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/microsoft/ltscic2.svg"
+                    src="/images/optimized/microsoft-ltsc/ltscic2.svg"
                     alt="Offline Accessibility"
                   />
                   Offline Accessibility
@@ -81,7 +81,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/microsoft/ltscic3.svg"
+                    src="/images/optimized/microsoft-ltsc/ltscic3.svg"
                     alt="No Cloud Dependency"
                   />
                   No Cloud Dependency
@@ -90,7 +90,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/microsoft/ltscic4.svg"
+                    src="/images/optimized/microsoft-ltsc/ltscic4.svg"
                     alt="Long-Term Support"
                   />
                   Long-Term Support
@@ -144,7 +144,7 @@ function NewHero() {
             <div className="bg-gradient-to-br from-[#A0B2E4] to-[#EDF2FF] relative rounded-lg xl:flex hidden  ">
               <div className="flex items-end h-full absolute bottom-0 -left-12">
                 <Image
-                  src="/images/microsoft/msoffice.svg"
+                  src="/images/optimized/microsoft-ltsc/msoffice.svg"
                   width={100}
                   height={400}
                   alt="msoffice"
@@ -152,7 +152,7 @@ function NewHero() {
               </div>
               <div className="flex absolute justify-center w-full top-6">
                 <Image
-                  src="/images/microsoft/text.svg"
+                  src="/images/optimized/microsoft-ltsc/text.svg"
                   width={300}
                   height={108}
                   alt="text"
@@ -160,7 +160,7 @@ function NewHero() {
               </div>
               <div className="flex absolute justify-end items-end w-full h-full right-[50%] translate-x-[50%]">
                 <Image
-                  src="/images/microsoft/girl.png"
+                  src="/images/optimized/microsoft-ltsc/girl.png"
                   width={285}
                   height={308}
                   alt="girl"
@@ -172,7 +172,7 @@ function NewHero() {
                 <div className="bg-[#EDF2FF] h-full w-full grid grid-rows-2 rounded-xl">
                   <div className="pt-6 pl-6">
                     <Image
-                      src="/images/microsoft/officertt.svg"
+                      src="/images/optimized/microsoft-ltsc/officertt.svg"
                       height={24}
                       width={130}
                       alt="hello"
@@ -187,7 +187,7 @@ function NewHero() {
                   </div>
                   <div className="flex justify-end items-end">
                     <Image
-                      src="/images/microsoft/office.png"
+                      src="/images/optimized/microsoft-ltsc/office.png"
                       height={122}
                       width={216}
                       alt=""
@@ -243,7 +243,7 @@ function NewHero() {
                     <Image
                       width={190}
                       height={123}
-                      src="/images/cloud-hosting/consu.svg"
+                      src="/images/optimized/cloud-hosting/consu.svg"
                       alt="obj"
                       className=""
                     />

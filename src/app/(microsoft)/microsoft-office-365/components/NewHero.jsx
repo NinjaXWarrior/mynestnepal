@@ -63,7 +63,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/microsoft/o365ic1.svg"
+                    src="/images/optimized/microsoft-office/o365ic1.svg"
                     alt="Cloud-Based Flexibility"
                   />
                   Cloud-Based Flexibility
@@ -72,7 +72,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/microsoft/o365ic2.svg"
+                    src="/images/optimized/microsoft-office/o365ic2.svg"
                     alt="Cross-Platform Support"
                   />
                   Cross-Platform Support
@@ -83,7 +83,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/microsoft/o365ic3.svg"
+                    src="/images/optimized/microsoft-office/o365ic3.svg"
                     alt="Collaboration Features"
                   />
                   Collaboration Features
@@ -92,7 +92,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/microsoft/o365ic4.svg"
+                    src="/images/optimized/microsoft-office/o365ic4.svg"
                     alt="Enhanced AI-Powered Tools"
                   />
                   Enhanced AI-Powered Tools
@@ -145,7 +145,7 @@ function NewHero() {
           <div className="grid gap-4">
             <div className="hidden xl:flex">
               <Image
-                src="/images/microsoft/ms365office.png"
+                src="/images/optimized/microsoft-office/ms365office.png"
                 height={350}
                 width={753}
                 alt="Microsoft Office 365"
@@ -201,13 +201,13 @@ function NewHero() {
                   <Image
                     width={130}
                     height={123}
-                    src="/images/cloud-hosting/consu.svg"
+                    src="/images/optimized/cloud-hosting/consu.svg"
                     alt="obj"
                     className=""
                   />
                 </div>
               </div>
-              <div className="bg-[url(/images/microsoft/background.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
+              <div className="bg-[url(/images/optimized/microsoft-office/background.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
                 <p
                   className={
                     "font-[500] text-[15px] leading-5 text-[#242424] mb-1 " +
