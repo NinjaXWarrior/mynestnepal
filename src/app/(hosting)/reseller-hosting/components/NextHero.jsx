@@ -129,7 +129,7 @@ function NextHero() {
               <Image
                 width={2000}
                 height={2000}
-                src="/images/reseller-hosting/nexthero.png"
+                src="/images/optimized/reseller-hosting/nexthero.png"
                 alt="hero girl"
                 className="object-contain"
               />
