@@ -8,7 +8,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Reseller Hosting with High Performance and Reliability"
-        image="/images/reseller-hosting/leftright.png"
+        image="/images/optimized/reseller-hosting/leftright.png"
         alt="Reseller Hosting"
         des="Our reseller hosting provides fast, secure, and scalable solutions with NVMe SSD storage, WHM, and cPanel. Enjoy free SSL certificates and advanced security for your clients' sites."
         buttonName="WhatsApp Now"
@@ -35,7 +35,7 @@ function optimize() {
       />
       <RightLeft
         title="Reliable, Secure, and Scalable Hosting Solutions"
-        image="/images/reseller-hosting/rightleft.png"
+        image="/images/optimized/reseller-hosting/rightleft.png"
         alt="Reliable, Secure, and Scalable Hosting Solutions"
         des="As your client base grows, so do your hosting resources. Rely on advanced technology, 24/7 support, seamless website migrations, and automated backups to ensure smooth operations and strong security."
         buttonName="WhatsApp Now"

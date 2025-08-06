@@ -307,7 +307,7 @@ const BestPlan = () => {
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
                     <div className="relative">
                       <Image
-                        src="/images/business/bp1.png"
+                        src="/images/optimized/business/bp1.png"
                         alt="Google Workspace for Business"
                         width={520}
                         height={420}
@@ -485,7 +485,7 @@ const BestPlan = () => {
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
                     <div className="relative">
                       <Image
-                        src="/images/business/bp2.png"
+                        src="/images/optimized/business/bp2.png"
                         alt="Zoho Workplace"
                         width={520}
                         height={420}
@@ -664,7 +664,7 @@ const BestPlan = () => {
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
                     <div className="relative">
                       <Image
-                        src="/images/business/bp3.png"
+                        src="/images/optimized/business/bp3.png"
                         alt="Microsoft 365 for Business"
                         width={520}
                         height={420}
@@ -843,7 +843,7 @@ const BestPlan = () => {
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
                     <div className="relative">
                       <Image
-                        src="/images/business/bp4.png"
+                        src="/images/optimized/business/bp4.png"
                         alt="Business Web Hosting"
                         width={520}
                         height={420}
@@ -1022,7 +1022,7 @@ const BestPlan = () => {
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
                     <div className="relative">
                       <Image
-                        src="/images/business/bp6.png"
+                        src="/images/optimized/business/bp6.png"
                         alt="Ecommerce Hosting"
                         width={520}
                         height={420}
@@ -1200,7 +1200,7 @@ const BestPlan = () => {
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
                     <div className="relative">
                       <Image
-                        src="/images/business/bp8.png"
+                        src="/images/optimized/business/bp8.png"
                         alt="Cloud Hosting for Business"
                         width={520}
                         height={420}
@@ -1378,7 +1378,7 @@ const BestPlan = () => {
                   <div className="w-full flex items-center justify-start md:justify-end md:pe-12 md:order-2">
                     <div className="relative">
                       <Image
-                        src="/images/business/bp9.png"
+                        src="/images/optimized/business/bp9.png"
                         alt="VPS Hosting"
                         width={520}
                         height={420}

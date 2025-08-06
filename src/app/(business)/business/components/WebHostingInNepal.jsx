@@ -19,7 +19,7 @@ function WebHostingInNepal() {
             <span className="text-gradient">Business ?</span>
           </h2>
           <Image
-            src={"/images/business/stroke.png"}
+            src={"/images/optimized/business/stroke.png"}
             width={200}
             height={200}
             alt="stroke"

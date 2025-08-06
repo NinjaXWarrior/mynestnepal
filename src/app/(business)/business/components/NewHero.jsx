@@ -59,7 +59,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/business/bhic1.svg"
+                    src="/images/optimized/business/bhic1.svg"
                     alt="White Labeled Solutions"
                   />
                   White Labeled Solutions
@@ -68,7 +68,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/business/bhic2.svg"
+                    src="/images/optimized/business/bhic2.svg"
                     alt="100%Support Guarantee"
                   />
                   100%Support Guarantee
@@ -79,7 +79,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/business/bhic3.svg"
+                    src="/images/optimized/business/bhic3.svg"
                     alt="Scalable Hosting Plans"
                   />
                   Scalable Hosting Plans
@@ -88,7 +88,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/business/bhic4.svg"
+                    src="/images/optimized/business/bhic4.svg"
                     alt="Advanced Security"
                   />
                   Advanced Security
@@ -143,7 +143,7 @@ function NewHero() {
               <Image
                 width={670}
                 height={443}
-                src={"/images/business/groupgirl.png"}
+                src={"/images/optimized/business/groupgirl.png"}
                 alt="hero girl"
                 className=""
               />
