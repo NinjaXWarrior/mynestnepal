@@ -79,7 +79,7 @@ const WhatIsGCP = () => {
         <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
           <div>
             <Image
-              src="/images/gcc/i1.png"
+              src="/images/optimized/google-cloud-console/i1.png"
               width={40}
               height={40}
               alt="Manage Resources"
@@ -104,7 +104,7 @@ const WhatIsGCP = () => {
         <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
           <div>
             <Image
-              src="/images/gcc/i2.png"
+              src="/images/optimized/google-cloud-console/i2.png"
               width={40}
               height={40}
               alt="Analyze Data"
@@ -129,7 +129,7 @@ const WhatIsGCP = () => {
         <div className="w-full flex flex-col items-center justify-start gap-4 h-full">
           <div>
             <Image
-              src="/images/gcc/i3.png"
+              src="/images/optimized/google-cloud-console/i3.png"
               width={40}
               height={40}
               alt="Monitor Services"
@@ -154,7 +154,7 @@ const WhatIsGCP = () => {
         <div className="w-full flex flex-col items-center justify-start gap-2 sm:gap-4 h-full">
           <div>
             <Image
-              src="/images/gcc/i4.png"
+              src="/images/optimized/google-cloud-console/i4.png"
               width={40}
               height={40}
               alt="Deploy Applications"

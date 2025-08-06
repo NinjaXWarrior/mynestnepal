@@ -50,7 +50,7 @@ function NewHero() {
               Boost your Productivity And Efficiency With{" "}
               {!isPhone ? (
                 <Image
-                  src="/images/gsuite/gws.png"
+                  src="/images/optimized/g-suite/gws.png"
                   width={300}
                   height={300}
                   alt="logo"
@@ -80,7 +80,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/gsuite/gwic1.svg"
+                    src="/images/optimized/g-suite/gwic1.svg"
                     alt="Seamless Collaboration"
                   />
                   Seamless Collaboration
@@ -89,7 +89,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/gsuite/gwic2.svg"
+                    src="/images/optimized/g-suite/gwic2.svg"
                     alt="Enhanced Data Protection"
                   />
                   Enhanced Data Protection
@@ -100,7 +100,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/gsuite/gwic3.svg"
+                    src="/images/optimized/g-suite/gwic3.svg"
                     alt="User-Friendly Management"
                   />
                   User-Friendly Management
@@ -109,7 +109,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/gsuite/gwic4.svg"
+                    src="/images/optimized/g-suite/gwic4.svg"
                     alt="24/7 Expert Support"
                   />
                   24/7 Expert Support
@@ -172,14 +172,14 @@ function NewHero() {
                   width={200}
                   height={200}
                   alt="google title"
-                  src="/images/gsuite/googletitle.png"
+                  src="/images/optimized/g-suite/googletitle.png"
                   className="bg-cover pt-4"
                 />
                 <Image
                   width={420}
                   height={480}
                   alt="google hero girl"
-                  src="/images/gsuite/googlegirl.png"
+                  src="/images/optimized/g-suite/googlegirl.png"
                   className="bg-cover"
                 />
               </div>
@@ -206,7 +206,7 @@ function NewHero() {
                 </div>
                 <div className="flex items-center justify-evenly">
                   <Image
-                    src="/images/gsuite/googlemail.svg"
+                    src="/images/optimized/g-suite/googlemail.svg"
                     width={250}
                     height={250}
                     alt="google email"
@@ -258,7 +258,7 @@ function NewHero() {
                   </div>
                   <div className="hidden xl:flex items-center justify-center">
                     <Image
-                      src="/images/gsuite/logo.png"
+                      src="/images/optimized/g-suite/logo.png"
                       height={100}
                       width={100}
                       alt="logo"
@@ -267,7 +267,7 @@ function NewHero() {
                 </div>
                 <div className="bg-white items-center justify-end h-full rounded-lg shadow-xl col-span-3 flex w-full">
                   <Image
-                    src="/images/gsuite/gemini.png"
+                    src="/images/optimized/g-suite/gemini.png"
                     height={138}
                     width={156}
                     alt="gemini"
@@ -278,7 +278,7 @@ function NewHero() {
           </div>
           <div className="absolute z-[1] left-[50%] -translate-x-[50%] top-[50%] -translate-y-[50%]">
             <Image
-              src="/images/gsuite/rainbowbg.svg"
+              src="/images/optimized/g-suite/rainbowbg.svg"
               alt="ellipse"
               width={700}
               height={700}

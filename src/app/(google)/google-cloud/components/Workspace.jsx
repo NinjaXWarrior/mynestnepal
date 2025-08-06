@@ -6,7 +6,7 @@ function Workspace() {
     <div className="my-12">
       <LeftRight
         title="Streamlined Cloud Management with Google Cloud Console"
-        image="/images/gcc/leftright.png"
+        image="/images/optimized/google-cloud-console/leftright.png"
         alt="Streamlined Cloud Management with Google Cloud Console"
         des="Google Cloud Console simplifies the complexities of cloud management, helping you stay productive and organized. Whether you're working on a small project or managing a large enterprise system, it offers the right tools to ensure your success."
         buttonName="WhatsApp Now"
@@ -33,7 +33,7 @@ function Workspace() {
       />
       <RightLeft
         title="Empower Your Data Strategy with Google Cloud Console"
-        image="/images/gcc/rightleft.png"
+        image="/images/optimized/google-cloud-console/rightleft.png"
         alt="Empower Your Data Strategy with Google Cloud Console"
         des="Revamp the way you manage and consume data with Google Cloud Console's rich tools. This solution will help businesses harness the potential of their data while infusing advanced AI capabilities across operational transactions to data-driven innovation."
         buttonName="WhatsApp Now"

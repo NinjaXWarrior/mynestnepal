@@ -61,7 +61,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/gcc/gccic1.svg"
+                    src="/images/optimized/google-cloud-console/gccic1.svg"
                     alt="Easy Website Control"
                   />
                   Easy Website Control
@@ -70,7 +70,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/gcc/gccic2.svg"
+                    src="/images/optimized/google-cloud-console/gccic2.svg"
                     alt="Clear Cost Tracking"
                   />
                   Clear Cost Tracking
@@ -81,7 +81,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/gcc/gccic3.svg"
+                    src="/images/optimized/google-cloud-console/gccic3.svg"
                     alt="Secure Access"
                   />
                   Secure Access
@@ -90,7 +90,7 @@ function NewHero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/gcc/gccic4.svg"
+                    src="/images/optimized/google-cloud-console/gccic4.svg"
                     alt="Dynamic Scaling"
                   />
                   Dynamic Scaling
@@ -159,7 +159,7 @@ function NewHero() {
                   </div>
                   <div className="absolute px-5 py-5 bg-white rounded-full shadow-lg -left-16 -bottom-16">
                     <Image
-                      src="/images/gcc/google.svg"
+                      src="/images/optimized/google-cloud-console/google.svg"
                       height={77}
                       width={75}
                       alt="google"
@@ -167,7 +167,7 @@ function NewHero() {
                   </div>
                   <div className="flex items-end justify-end  w-full">
                     <Image
-                      src="/images/gcc/mail.svg"
+                      src="/images/optimized/google-cloud-console/mail.svg"
                       width={178}
                       height={115}
                       alt="mail"
@@ -180,7 +180,7 @@ function NewHero() {
                   </div>
                   <div className="flex items-center justify-center w-full h-full">
                     <Image
-                      src="/images/gcc/up.svg"
+                      src="/images/optimized/google-cloud-console/up.svg"
                       width={68}
                       height={81}
                       alt="up"
@@ -193,7 +193,7 @@ function NewHero() {
               <div className=" ">
                 <div className="flex absolute justify-center w-full top-4  ">
                   <Image
-                    src="/images/gcc/text.svg"
+                    src="/images/optimized/google-cloud-console/text.svg"
                     width={280}
                     height={102}
                     alt="text"
@@ -201,7 +201,7 @@ function NewHero() {
                 </div>
                 <div className="flex absolute justify-center items-end w-full h-full ">
                   <Image
-                    src="/images/gcc/googlecloud.png"
+                    src="/images/optimized/google-cloud-console/googlecloud.png"
                     width={300}
                     height={296}
                     alt="googlecloud girl"
@@ -213,7 +213,7 @@ function NewHero() {
               <div className="col-span-7 w-full h-full">
                 <div>
                   <Image
-                    src="/images/gcc/consultation.svg"
+                    src="/images/optimized/google-cloud-console/consultation.svg"
                     width={400}
                     height={266}
                     alt="consultation"
