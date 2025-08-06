@@ -6,7 +6,7 @@ function ImageCards() {
     <div className="my-12">
       <LeftRight
         title="High-Performance Hosting for Your Online Store"
-        image="/images/ecom/leftright.png"
+        image="/images/optimized/ecom-hosting/leftright.png"
         alt="Optimized Hosting"
         des="Boost your store’s performance with fast load times and optimized hosting, ensuring a seamless shopping experience for your customers."
         buttonName="WhatsApp Now"
@@ -29,7 +29,7 @@ function ImageCards() {
       />
       <RightLeft
         title="Optimized Hosting for Seamless eCommerce Growth"
-        image="/images/ecom/rightleft.png"
+        image="/images/optimized/ecom-hosting/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="Our hosting infrastructure adapts to meet the growing demands of your eCommerce business, ensuring smooth operations as your store expands."
         buttonName="WhatsApp Now"

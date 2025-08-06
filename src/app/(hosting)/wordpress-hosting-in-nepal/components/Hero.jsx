@@ -65,7 +65,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/web-hosting/whic1.svg"
+                    src="/images/optimized/webhosting/whic1.svg"
                     alt="High Performance & Speed"
                   />
                   High Performance & Speed
@@ -74,7 +74,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/wordpress/whic2.svg"
+                    src="/images/optimized/wordpress-hosting/whic2.svg"
                     alt="Optimized for WordPress"
                   />
                   Optimized for WordPress
@@ -85,7 +85,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/web-hosting/whic3.svg"
+                    src="/images/optimized/webhosting/whic3.svg"
                     alt="99% Uptime"
                   />
                   99% Uptime
@@ -94,7 +94,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/web-hosting/whic4.svg"
+                    src="/images/optimized/webhosting/whic4.svg"
                     alt="24/7 Expert Support"
                   />
                   24/7 Expert Support
@@ -130,7 +130,6 @@ function Hero() {
                 aria-label="Request a service quotation"
                 className=""
                 variant="outline"
-                
               >
                 Get a quotation
               </Button>
@@ -138,7 +137,7 @@ function Hero() {
           </div>
           <div className="hidden xl:flex items-end justify-end">
             <Image
-              src="/images/wordpress/wordpresshero.png"
+              src="/images/optimized/wordpress-hosting/wordpresshero.png"
               width={400}
               height={490}
               alt="wordpress hero"
@@ -148,7 +147,7 @@ function Hero() {
         </div>
         <div className="w-full lg:col-span-3 h-full">
           <div className="grid rounded-md grid-rows-2 gap-6 h-full">
-            <div className="bg-[url(/images/cloud-hosting/linebg.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
+            <div className="bg-[url(/images/optimized/cloud-hosting/linebg.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
               <p
                 className={
                   "font-[500] text-[15px] leading-5 text-[#EEEEEE] mb-1 " +
@@ -231,7 +230,7 @@ function Hero() {
                 <Image
                   width={190}
                   height={123}
-                  src="/images/cloud-hosting/consu.svg"
+                  src="/images/optimized/cloud-hosting/consu.svg"
                   alt="obj"
                   className=""
                 />

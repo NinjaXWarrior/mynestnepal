@@ -63,7 +63,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/ecom/ehic1.svg"
+                    src="/images/optimized/ecom-hosting/ehic1.svg"
                     alt="High Performance & Speed"
                   />
                   High Performance & Speed
@@ -72,7 +72,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/ecom/ehic2.svg"
+                    src="/images/optimized/ecom-hosting/ehic2.svg"
                     alt="Tailored for eCommerce"
                   />
                   Tailored for eCommerce
@@ -83,7 +83,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/ecom/ehic3.svg"
+                    src="/images/optimized/ecom-hosting/ehic3.svg"
                     alt="Automatic Backups"
                   />
                   Automatic Backups
@@ -92,7 +92,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/ecom/ehic4.svg"
+                    src="/images/optimized/ecom-hosting/ehic4.svg"
                     alt="24/7 Support"
                   />
                   24/7 Support
@@ -144,7 +144,7 @@ function Hero() {
           </div>
           <div className="hidden xl:flex items-end justify-end ">
             <Image
-              src="/images/ecom/bracegirl.png"
+              src="/images/optimized/ecom-hosting/bracegirl.png"
               width={500}
               height={549}
               alt="phone girl"
@@ -155,7 +155,7 @@ function Hero() {
 
         <div className="w-full lg:col-span-3 h-full">
           <div className="grid rounded-md grid-rows-2 gap-6 h-full">
-            <div className="bg-[url(/images/cloud-hosting/linebg.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
+            <div className="bg-[url(/images/optimized/cloud-hosting/linebg.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
               <p
                 className={
                   "font-[500] text-[15px] leading-5 text-[#EEEEEE] mb-1 " +
@@ -238,7 +238,7 @@ function Hero() {
                 <Image
                   width={190}
                   height={123}
-                  src="/images/cloud-hosting/consu.svg"
+                  src="/images/optimized/cloud-hosting/consu.svg"
                   alt="obj"
                   className=""
                 />

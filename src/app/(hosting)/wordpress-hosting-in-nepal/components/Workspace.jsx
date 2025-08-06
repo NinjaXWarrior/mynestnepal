@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="WordPress hosting that’s Fast and Secure"
-        image="/images/wordpress/leftright.png"
+        image="/images/optimized/wordpress-hosting/leftright.png"
         alt="WordPress hosting that’s Fast and Secure"
         des="Get WordPress hosting that is fast, secure, and reliable. With NVMe SSD storage, load your web pages faster, easy one-click install, and advanced features to ensure seamless and secure operation for your site."
         buttonName="WhatsApp Now"
@@ -32,7 +32,7 @@ function optimize() {
       />
       <RightLeft
         title="Reliable WordPress Hosting for Growing Websites"
-        image="/images/wordpress/rightleft.png"
+        image="/images/optimized/wordpress-hosting/rightleft.png"
         alt="Reliable WordPress Hosting for Growing Websites"
         des="Designed for performance and scalability, our wordpress hosting  offers fast load times,seamless resource scaling, and 24/7 fully managed support to help you grow your site without interruption."
         buttonName="WhatsApp Now"
