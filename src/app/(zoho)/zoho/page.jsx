@@ -2,12 +2,10 @@ import FAQS from "./components/FAQS";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
-
 import Workspaces from "./components/Workspace";
 import Testimonials from "@/components/home/Testimonials";
 import TrustedBy from "@/components/home/TrustedBy";

@@ -68,7 +68,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/zohocrm/zcrmic1.svg"
+                      src="/images/optimized/zohocrm/zcrmic1.svg"
                       alt="Easy Setup & Customization"
                     />
                     Easy Setup & Customization
@@ -77,7 +77,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/zohocrm/zcrmic2.svg"
+                      src="/images/optimized/zohocrm/zcrmic2.svg"
                       alt="Multi Channel Communication"
                     />
                     Multi Channel Communication
@@ -88,7 +88,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/zohocrm/zcrmic3.svg"
+                      src="/images/optimized/zohocrm/zcrmic3.svg"
                       alt="Seamless Integration"
                     />
                     Seamless Integration
@@ -97,7 +97,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/zohocrm/zcrmic4.svg"
+                      src="/images/optimized/zohocrm/zcrmic4.svg"
                       alt="Private and Secured"
                     />
                     Private and Secured
@@ -154,7 +154,7 @@ function Hero() {
               <Image
                 width={2000}
                 height={2000}
-                src="/images/zohocrm/hero.png"
+                src="/images/optimized/zohocrm/hero.png"
                 alt="hero girl"
                 className="object-contain"
               />
@@ -164,7 +164,7 @@ function Hero() {
                 <Image
                   width={60}
                   height={60}
-                  src="/images/zohocrm/phone.svg"
+                  src="/images/optimized/zohocrm/phone.svg"
                   alt="phone"
                 />
               </div>

@@ -69,7 +69,7 @@ function OurPlan() {
           </div>
           <div className="hidden xl:flex col-span-3">
             <Image
-              src="/images/bigin/greengirl.png"
+              src="/images/optimized/zoho-bigin/greengirl.png"
               alt="Thumbs up"
               width={500}
               height={500}

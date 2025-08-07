@@ -77,7 +77,7 @@ const CustomizedSolution = () => {
         </div>
         <div className="hidden xl:flex justify-end items-end ">
           <Image
-            src="/images/bigin/saleschat.png"
+            src="/images/optimized/zoho-bigin/saleschat.png"
             height={361}
             width={650}
             alt="Sales Chat"

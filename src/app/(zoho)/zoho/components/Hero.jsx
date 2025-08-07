@@ -65,7 +65,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/zoho/zwpic1.svg"
+                      src="/images/optimized/zoho/zwpic1.svg"
                       alt="Integrated Email Platform"
                     />
                     Integrated Email Platform
@@ -74,7 +74,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/zoho/zwpic2.svg"
+                      src="/images/optimized/zoho/zwpic2.svg"
                       alt="Video Conferencing Tool"
                     />
                     Video Conferencing Tool
@@ -85,7 +85,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/zoho/zwpic3.svg"
+                      src="/images/optimized/zoho/zwpic3.svg"
                       alt="Collaborative Document Editing"
                     />
                     Collaborative Document Editing
@@ -94,7 +94,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/zoho/zwpic4.svg"
+                      src="/images/optimized/zoho/zwpic4.svg"
                       alt="Secure File Storage"
                     />
                     Secure File Storage
@@ -148,7 +148,7 @@ function Hero() {
               <div className="bg-white shadow-lg p-4 absolute right-6 top-[50%] -translate-y-[60%] flex flex-col items-center justify-center gap-y-2 rounded-xl">
                 <div>
                   <Image
-                    src="/images/zoho/consu.png"
+                    src="/images/optimized/zoho/consu.png"
                     height={125}
                     width={125}
                     alt="consu"
@@ -183,7 +183,7 @@ function Hero() {
                 </div>
               </div>
               <Image
-                src="/images/zoho/mainzoho.png"
+                src="/images/optimized/zoho/mainzoho.png"
                 height={900}
                 width={900}
                 alt="zoho image"

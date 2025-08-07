@@ -72,7 +72,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/bigin/easy.svg"
+                      src="/images/optimized/zoho-bigin/easy.svg"
                       alt="Easy To Use"
                     />
                     Easy To Use
@@ -81,7 +81,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/bigin/affordable.svg"
+                      src="/images/optimized/zoho-bigin/affordable.svg"
                       alt="Affordable"
                     />
                     Affordable
@@ -92,7 +92,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/bigin/seamless.svg"
+                      src="/images/optimized/zoho-bigin/seamless.svg"
                       alt="Seamless Integration"
                     />
                     Seamless Integration
@@ -101,7 +101,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/bigin/best.svg"
+                      src="/images/optimized/zoho-bigin/best.svg"
                       alt="Best For Startups"
                     />
                     Best For Startups
@@ -155,7 +155,7 @@ function Hero() {
             className="relative group cursor-pointer"
           >
             <Image
-              src="/images/bigin/thumb.webp"
+              src="/images/optimized/zoho-bigin/thumb.webp"
               width={2500}
               height={400}
               alt="pipe "
@@ -176,7 +176,7 @@ function Hero() {
         </div>
         <div className="-mb-1 hidden xl:flex">
           <Image
-            src="/images/bigin/nextpipe.webp"
+            src="/images/optimized/zoho-bigin/nextpipe.webp"
             width={2500}
             height={400}
             alt="pipe"

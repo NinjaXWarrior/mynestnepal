@@ -60,7 +60,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/zoho_mail/zmailic1.svg"
+                    src="/images/optimized/zohomail/zmailic1.svg"
                     alt="Email Retention & e-Discovery"
                   />
                   Email Retention & e-Discovery
@@ -69,7 +69,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/zoho_mail/zmailic2.svg"
+                    src="/images/optimized/zohomail/zmailic2.svg"
                     alt="Simplified Migration"
                   />
                   Simplified Migration
@@ -80,7 +80,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/zoho_mail/zmailic3.svg"
+                    src="/images/optimized/zohomail/zmailic3.svg"
                     alt="Unparalleled Security & Privacy"
                   />
                   Unparalleled Security & Privacy
@@ -89,7 +89,7 @@ function Hero() {
                   <Image
                     width={24}
                     height={24}
-                    src="/images/zoho_mail/zmailic4.svg"
+                    src="/images/optimized/zohomail/zmailic4.svg"
                     alt="Custom Domain Email Address"
                   />
                   Custom Domain Email Address
@@ -142,7 +142,7 @@ function Hero() {
               <div className="px-3 py-3 rounded-full bg-white absolute shadow-xl -top-12 -left-12">
                 {" "}
                 <Image
-                  src="/images/zoho_mail/ring.svg"
+                  src="/images/optimized/zohomail/ring.svg"
                   height={75}
                   width={75}
                   alt="ring"
@@ -150,7 +150,7 @@ function Hero() {
               </div>
               <div className="flex items-start justify-center absolute top-10 w-full h-full ">
                 <Image
-                  src="/images/zoho_mail/text.svg"
+                  src="/images/optimized/zohomail/text.svg"
                   width={290}
                   height={108}
                   alt="text"
@@ -159,7 +159,7 @@ function Hero() {
               </div>
               <div className="flex  justify-center absolute items-end w-full h-full ">
                 <Image
-                  src="/images/zoho_mail/herogirl.png"
+                  src="/images/optimized/zohomail/herogirl.png"
                   width={265}
                   height={400}
                   alt="hero girl"
@@ -171,7 +171,7 @@ function Hero() {
                 <div className=" h-full w-full rounded-xl">
                   <div className=" flex justify-center">
                     <Image
-                      src="/images/zoho_mail/zoho.png"
+                      src="/images/optimized/zohomail/zoho.png"
                       height={275}
                       width={265}
                       alt="hello"
@@ -224,7 +224,7 @@ function Hero() {
                     <Image
                       width={190}
                       height={123}
-                      src="/images/zoho_mail/consu.png"
+                      src="/images/optimized/zohomail/consu.png"
                       alt="obj"
                       className="bg-blend-normal"
                     />

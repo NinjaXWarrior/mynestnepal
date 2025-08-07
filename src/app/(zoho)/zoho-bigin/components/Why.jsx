@@ -23,7 +23,7 @@ const Why = () => {
         <div className="py-10 flex flex-col items-start justify-center">
           <Image
             className=" object-contain "
-            src="/images/bigin/nest.png"
+            src="/images/optimized/zoho-bigin/nest.png"
             alt="nestlogo"
             height={25.02}
             width={191}

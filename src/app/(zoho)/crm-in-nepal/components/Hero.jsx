@@ -82,7 +82,7 @@ const Hero = () => {
             </div>
             <div className="flex items-center justify-start xl:justify-center  ">
               <div className=" w-full md:w-1/2  ">
-                <div className="  lg:p-4 bg-white rounded-lg">
+                <div className="lg:p-4 bg-white rounded-lg">
                   <h2
                     className={
                       "text-xl md:text-2xl text-[#242424] font-[500] mb-4  " +
