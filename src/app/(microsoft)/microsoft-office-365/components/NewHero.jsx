@@ -206,7 +206,7 @@ function NewHero() {
                     className=""
                   />
                 </div>
-                
+
               </div>
               <div className="bg-[url(/images/optimized/microsoft-office/background.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
                 <p
@@ -225,6 +225,7 @@ function NewHero() {
                 >
                   Starting at only Rs. 420 /mo
                 </h2>
+                
                 {/* <Link
                   href="#plans"
                   className={
