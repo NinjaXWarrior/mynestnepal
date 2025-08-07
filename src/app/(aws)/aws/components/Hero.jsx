@@ -61,7 +61,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/aws/awsic1.svg"
+                      src="/images/optimized/aws/awsic1.svg"
                       alt="Effortless Website Operations"
                     />
                     Effortless Website Operations
@@ -70,7 +70,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/aws/awsic2.svg"
+                      src="/images/optimized/aws/awsic2.svg"
                       alt="Blazing Fast Content Delivery"
                     />
                     Blazing Fast Content Delivery
@@ -81,7 +81,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/aws/awsic3.svg"
+                      src="/images/optimized/aws/awsic3.svg"
                       alt="Flexible Storage for Growth"
                     />
                     Flexible Storage for Growth
@@ -90,7 +90,7 @@ function Hero() {
                     <Image
                       width={24}
                       height={24}
-                      src="/images/aws/awsic4.svg"
+                      src="/images/optimized/aws/awsic4.svg"
                       alt="Easy Website Scaling"
                     />
                     Easy Website Scaling
@@ -144,7 +144,7 @@ function Hero() {
               <Image
                 width={590}
                 height={650}
-                src="/images/aws/awsgirlhero.png"
+                src="/images/optimized/aws/awsgirlhero.png"
                 alt="hero girl"
                 className="object-contain"
               />
@@ -152,7 +152,7 @@ function Hero() {
             <div className="flex flex-row gap-8 justify-start items-center mx-auto rounded-lg space-y-1 absolute z-[1] -left-16 bottom-10 !bg-white/60 backdrop-blur-sm min-w-[340px] p-5">
               <div>
                 <Image
-                  src="/images/aws/phone.svg"
+                  src="/images/optimized/aws/phone.svg"
                   height={60}
                   width={60}
                   alt="phone"

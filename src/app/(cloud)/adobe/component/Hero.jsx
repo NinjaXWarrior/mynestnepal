@@ -22,7 +22,7 @@ function Hero() {
         setActiveTab={setActiveTab}
       />
       <div className="mb-12">
-        <div className='bg-[url("/images/cloud-hosting/adobeplan/adobebg.png")] bg-cover bg-center'>
+        <div className='bg-[url("/images/optimized/adobe/adobebg.png")] bg-cover bg-center'>
           <div className="container grid grid-cols-1 lg:grid-cols-11 gap-6">
             <div className="text-white flex flex-col justify-center items-center w-full col-span-6">
               <div className="w-full flex flex-col py-12 text-left">
@@ -65,7 +65,7 @@ function Hero() {
                       <Image
                         width={24}
                         height={24}
-                        src="/images/adobe/adic1.svg"
+                        src="/images/optimized/adobe/adic1.svg"
                         alt="Power Your Creativity"
                       />
                       Power Your Creativity
@@ -74,7 +74,7 @@ function Hero() {
                       <Image
                         width={24}
                         height={24}
-                        src="/images/adobe/adic2.svg"
+                        src="/images/optimized/adobe/adic2.svg"
                         alt="Smart PDF Management"
                       />
                       Smart PDF Management
@@ -85,7 +85,7 @@ function Hero() {
                       <Image
                         width={24}
                         height={24}
-                        src="/images/adobe/adic3.svg"
+                        src="/images/optimized/adobe/adic3.svg"
                         alt="Cinematographic Videography"
                       />
                       Cinematographic Videography
@@ -94,7 +94,7 @@ function Hero() {
                       <Image
                         width={24}
                         height={24}
-                        src="/images/adobe/adic4.svg"
+                        src="/images/optimized/adobe/adic4.svg"
                         alt="Professional Digital Designs"
                       />
                       Professional Digital Designs
@@ -149,7 +149,7 @@ function Hero() {
                 height={2000}
                 width={2000}
                 alt="photoshop"
-                src="/images/adobe/hero.png"
+                src="/images/optimized/adobe/hero.png"
               />
             </div>
           </div>

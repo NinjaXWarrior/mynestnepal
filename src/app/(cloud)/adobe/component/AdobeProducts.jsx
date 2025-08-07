@@ -15,7 +15,7 @@ export default function AdobeProducts() {
       standard: {
         name: "Adobe Acrobat Standard For Teams",
         price: 0,
-        image: "/images/adobe/aa.png",
+        image: "/images/optimized/adobe/aa.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-standard-for-teams?billingcycle=annually",
         description:
@@ -25,7 +25,7 @@ export default function AdobeProducts() {
       pro: {
         name: "Adobe Acrobat Pro For Teams",
         price: 0,
-        image: "/images/adobe/aapro.png",
+        image: "/images/optimized/adobe/aapro.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-pro-for-teams?billingcycle=annually",
         description:
@@ -36,7 +36,7 @@ export default function AdobeProducts() {
       standard: {
         name: "Adobe Premiere Pro For Teams",
         price: 0,
-        image: "/images/adobe/pr.png",
+        image: "/images/optimized/adobe/pr.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-premiere-pro-for-teams?billingcycle=annually",
         description:
@@ -46,7 +46,7 @@ export default function AdobeProducts() {
       pro: {
         name: "Adobe Premiere Pro - Pro For Teams",
         price: 0,
-        image: "/images/adobe/prpro.png",
+        image: "/images/optimized/adobe/prpro.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-premiere-pro-pro-for-teams?billingcycle=annually",
         description:
@@ -57,7 +57,7 @@ export default function AdobeProducts() {
       standard: {
         name: "Adobe Photoshop For Teams",
         price: 0,
-        image: "/images/adobe/ps.png",
+        image: "/images/optimized/adobe/ps.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-photoshop-for-teams?billingcycle=annually",
         description:
@@ -67,7 +67,7 @@ export default function AdobeProducts() {
       pro: {
         name: "Adobe Photoshop Pro For Teams",
         price: 0,
-        image: "/images/adobe/pspro.png",
+        image: "/images/optimized/adobe/pspro.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-photoshop-pro-for-teams?billingcycle=annually",
         description:
@@ -78,7 +78,7 @@ export default function AdobeProducts() {
       standard: {
         name: "Adobe Illustrator For Teams",
         price: 0,
-        image: "/images/adobe/ai.png",
+        image: "/images/optimized/adobe/ai.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-illustrator-for-teams?billingcycle=annually",
         description:
@@ -88,7 +88,7 @@ export default function AdobeProducts() {
       pro: {
         name: "Adobe Illustrator Pro For Teams",
         price: 0,
-        image: "/images/adobe/aipro.png",
+        image: "/images/optimized/adobe/aipro.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-illustrator-pro-for-teams?billingcycle=annually",
         description:
@@ -99,7 +99,7 @@ export default function AdobeProducts() {
       standard: {
         name: "Adobe InDesign For Teams",
         price: 0,
-        image: "/images/adobe/id.png",
+        image: "/images/optimized/adobe/id.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-indesign-for-teams?billingcycle=annually",
         description:
@@ -109,7 +109,7 @@ export default function AdobeProducts() {
       pro: {
         name: "Adobe InDesign Pro For Teams",
         price: 0,
-        image: "/images/adobe/idpro.png",
+        image: "/images/optimized/adobe/idpro.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-indesign-pro-for-teams?billingcycle=annually",
         description:
@@ -120,7 +120,7 @@ export default function AdobeProducts() {
       standard: {
         name: "Creative Cloud All Apps For Teams",
         price: 0,
-        image: "/images/adobe/cc.png",
+        image: "/images/optimized/adobe/cc.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/creative-cloud-all-apps-for-teams?billingcycle=annually",
         description:

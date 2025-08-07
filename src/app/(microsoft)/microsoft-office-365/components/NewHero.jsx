@@ -201,7 +201,7 @@ function NewHero() {
                   <Image
                     width={130}
                     height={123}
-                    src="/images/optimized/cloud-hosting/consu.svg"
+                    src="/images/optimized/microsoft-office/consu.svg"
                     alt="obj"
                     className=""
                   />

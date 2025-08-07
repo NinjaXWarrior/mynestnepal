@@ -78,7 +78,7 @@ const WhatAreAWS = () => {
         <div className="w-full flex flex-col items-center justify-center gap-4">
           <div>
             <Image
-              src="/images/aws/i7.png"
+              src="/images/optimized/aws/i7.png"
               width={40}
               height={40}
               alt="Assessment & Planning"
@@ -105,7 +105,7 @@ const WhatAreAWS = () => {
         <div className="w-full flex flex-col items-center justify-center gap-4">
           <div>
             <Image
-              src="/images/aws/i8.png"
+              src="/images/optimized/aws/i8.png"
               width={40}
               height={40}
               alt="Toolchain & Automation"
@@ -133,7 +133,7 @@ const WhatAreAWS = () => {
         <div className="w-full flex flex-col items-center justify-center gap-4">
           <div>
             <Image
-              src="/images/aws/i9.png"
+              src="/images/optimized/aws/i9.png"
               width={40}
               height={40}
               alt="Security & Monitoring"
@@ -160,7 +160,7 @@ const WhatAreAWS = () => {
         <div className="w-full flex flex-col items-center justify-center gap-4">
           <div>
             <Image
-              src="/images/aws/i7.png"
+              src="/images/optimized/aws/i7.png"
               width={40}
               height={40}
               alt="Training & Support"

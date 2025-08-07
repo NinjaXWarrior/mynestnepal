@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="AWS Optimization for Performance and Cost Efficiency"
-        image="/images/aws/leftright.png"
+        image="/images/optimized/aws/leftright.png"
         alt="AWS Optimization for Performance and Cost Efficiency"
         des="Specialized optimization services to help you realize the full potential of your AWS environment. Our experts ensure that your infrastructure is running more effectively, delivering better performance while minimizing costs."
         buttonName="Get Started"
@@ -33,7 +33,7 @@ function optimize() {
       />
       <RightLeft
         title="Secure, Scalable AWS Solutions for Enterprise Growth"
-        image="/images/aws/rightleft.png"
+        image="/images/optimized/aws/rightleft.png"
         alt="Secure, Scalable AWS Solutions for Enterprise Growth"
         des="Get the feel of AWS with secure and scalable solutions for businesses. We offer solutions for every need, whether it's a fast-growing startup or a well-established enterprise. We have the right tools and the experience to grow with your business."
         buttonName="Get Started"
