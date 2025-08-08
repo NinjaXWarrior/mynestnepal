@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Empower Your Website with Global VPS Hosting"
-        image="/images/optimized/international-vps/leftright.png"
+        image="/images/vps/leftright.png"
         alt="Global VPS Hosting"
         des="Take your business to the next level with a hosting solution that combines blazing-fast speed, global accessibility, and unmatched scalability. Perfect for businesses aiming for peak performance."
         buttonName="WhatsApp Now"
@@ -32,7 +32,7 @@ function optimize() {
       />
       <RightLeft
         title="Built for Success, Anywhere"
-        image="/images/optimized/international-vps/rightleft.png"
+        image="/images/vps/rightleft.png"
         alt="Built for Success, Anywhere"
         des="Empowering businesses with robust features, advanced security, and expert support to ensure you stay ahead of the competition, no matter where you are."
         buttonName="WhatsApp Now"
