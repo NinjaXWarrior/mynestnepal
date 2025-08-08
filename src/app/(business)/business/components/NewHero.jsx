@@ -138,7 +138,7 @@ function NewHero() {
               </Button>
             </div>
           </div>
-          <div className="xl:bg-[url('/images/business/bground.png')] bg-cover bg-center h-full py-4 xl:col-span-7 overflow-hidden rounded-lg">
+          <div className="xl:bg-[url('/images/optimized/business/bground.png')] bg-cover bg-center h-full py-4 xl:col-span-7 overflow-hidden rounded-lg">
             <div className=" xl:flex hidden justify-center items-center h-full ">
               <Image
                 width={670}

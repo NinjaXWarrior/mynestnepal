@@ -35,7 +35,7 @@ const Star = () => {
                   height={64}
                   width={250}
                   alt="star"
-                  src={`/images/zohocrm/${item.src}.svg`}
+                  src={`/images/optimized/zohocrm/${item.src}.svg`}
                   className="object-contain mb-2 !max-w-[200px] md:!max-w-[190px] w-[150px] md:w-full"
                 />
 
