@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Seamless Virtual Communication with Zoom"
-        image="/images/zoom/leftright.png"
+        image="/images/optimized/zoom/leftright.png"
         alt="Seamless Virtual Communication with Zoom"
         des="Maximize your business's potential with Zoom’s easy-to-use platform for virtual meetings and webinars. Experience clear video and audio, along with smooth collaboration across your team, making every interaction more efficient and productive."
         buttonName="Get Started"
@@ -30,7 +30,7 @@ function optimize() {
       />
       <RightLeft
         title="Boost Collaboration and Productivity with Zoom"
-        image="/images/zoom/rightleft.png"
+        image="/images/optimized/zoom/rightleft.png"
         alt="Boost Collaboration and Productivity with Zoom"
         des="Facilitate your team's productivity with Zoom's intuitive services, enabling seamless collaboration. Enhance organization and connectivity within your business through effortless screen sharing, engaging chat, and smooth coordination, no matter where your team is located."
         buttonName="Get Started"

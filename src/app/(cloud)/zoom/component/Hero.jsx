@@ -59,7 +59,7 @@ export default function Hero() {
                 <Image
                   width={24}
                   height={24}
-                  src="/images/zoom/zoomic1.svg"
+                  src="/images/optimized/zoom/zoomic1.svg"
                   alt="Easy Setup & Integration"
                 />
                 Easy Setup & Integration
@@ -68,7 +68,7 @@ export default function Hero() {
                 <Image
                   width={24}
                   height={24}
-                  src="/images/zoom/zoomic2.svg"
+                  src="/images/optimized/zoom/zoomic2.svg"
                   alt="Multi Channel Communication"
                 />
                 Multi Channel Communication
@@ -79,7 +79,7 @@ export default function Hero() {
                 <Image
                   width={24}
                   height={24}
-                  src="/images/zoom/zoomic3.svg"
+                  src="/images/optimized/zoom/zoomic3.svg"
                   alt="Seamless Integration"
                 />
                 Seamless Integration
@@ -88,7 +88,7 @@ export default function Hero() {
                 <Image
                   width={24}
                   height={24}
-                  src="/images/zoom/zoomic4.svg"
+                  src="/images/optimized/zoom/zoomic4.svg"
                   alt="Private and Secured"
                 />
                 Private and Secured
@@ -169,7 +169,7 @@ export default function Hero() {
                 </Button>
                 <div className="absolute -left-20 top-[50%] -translate-y-[50%]">
                   <Image
-                    src="/images/zoom/zoomcall.svg"
+                    src="/images/optimized/zoom/zoomcall.svg"
                     width={110}
                     height={85}
                     alt="zoomcall"
@@ -179,7 +179,7 @@ export default function Hero() {
             </div>
             <div className="flex justify-end items-end h-full">
               <Image
-                src="/images/zoom/laptopguy.png"
+                src="/images/optimized/zoom/laptopguy.png"
                 width={500}
                 height={500}
                 alt="guy with laptop"
@@ -189,7 +189,7 @@ export default function Hero() {
           <div className="col-span-3">
             <div className="flex items-start pb-4">
               <Image
-                src="/images/zoom/laptopright.png"
+                src="/images/optimized/zoom/laptopright.png"
                 width={400}
                 height={400}
                 alt="laptop all"
@@ -197,7 +197,7 @@ export default function Hero() {
             </div>
             <div className="flex items-center justify-center">
               <Image
-                src="/images/zoom/mettings.svg"
+                src="/images/optimized/zoom/mettings.svg"
                 width={200}
                 height={200}
                 alt="mettings"
