@@ -237,7 +237,7 @@ const BestPlan = () => {
                       </div>
                       <div className="flex items-center justify-start gap-3">
                         <Image
-                          src="/optimized/g-suite/i2.png"
+                          src="/images/optimized/g-suite/i2.png"
                           alt="Gmail"
                           width={24}
                           height={24}
@@ -248,7 +248,7 @@ const BestPlan = () => {
                       </div>
                       <div className="flex items-center justify-start gap-3">
                         <Image
-                          src="/optimized/g-suite/i10.png"
+                          src="/images/optimized/g-suite/i10.png"
                           alt="Enhanced Security"
                           width={24}
                           height={24}
@@ -259,7 +259,7 @@ const BestPlan = () => {
                       </div>
                       <div className="flex items-center justify-start gap-3">
                         <Image
-                          src="/optimized/g-suite/i6.png"
+                          src="/images/optimized/g-suite/i6.png"
                           alt="Google Docs"
                           width={24}
                           height={24}
@@ -270,7 +270,7 @@ const BestPlan = () => {
                       </div>
                       <div className="flex items-center justify-start gap-3">
                         <Image
-                          src="/optimized/g-suite/i4.png"
+                          src="/images/optimized/g-suite/i4.png"
                           alt="Google Meet"
                           width={24}
                           height={24}
