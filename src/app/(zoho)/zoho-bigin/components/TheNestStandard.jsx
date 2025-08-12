@@ -86,7 +86,7 @@ function TheNestStandard() {
                 }
               >
                 <Image
-                  src={`/images/web-hosting/${item.src}`}
+                  src={`/images/optimized/webhosting/${item.src}`}
                   alt="icon"
                   width={20}
                   height={20}

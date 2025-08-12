@@ -321,7 +321,7 @@ function Plans() {
                       <div>
                         <h3 class="font-semibold flex items-center justify-start gap-2">
                           <Image
-                            src={"/images/zoho/zmic.png"}
+                            src={"/images/optimized/zoho/zmic.png"}
                             width={18}
                             height={18}
                             alt="Mail"
@@ -377,7 +377,7 @@ function Plans() {
                       <div>
                         <h3 class="font-semibold flex items-center justify-start gap-2">
                           <Image
-                            src={"/images/zoho/zwsic.avif"}
+                            src={"/images/optimized/zoho/zwsic.avif"}
                             width={18}
                             height={18}
                             alt="Mail"
@@ -406,7 +406,7 @@ function Plans() {
                       <div>
                         <h3 class="font-semibold flex items-center justify-start gap-2">
                           <Image
-                            src={"/images/zoho/zosic.png"}
+                            src={"/images/optimized/zoho/zosic.png"}
                             width={18}
                             height={18}
                             alt="Mail"
@@ -437,7 +437,7 @@ function Plans() {
                       <div>
                         <h3 class="font-semibold flex items-center justify-start gap-2">
                           <Image
-                            src={"/images/zoho/zcic.avif"}
+                            src={"/images/optimized/zoho/zcic.avif"}
                             width={18}
                             height={18}
                             alt="Mail"
@@ -469,7 +469,7 @@ function Plans() {
                       <div>
                         <h3 class="font-semibold flex items-center justify-start gap-2">
                           <Image
-                            src={"/images/zoho/zmtic.png"}
+                            src={"/images/optimized/zoho/zmtic.png"}
                             width={18}
                             height={18}
                             alt="Mail"
@@ -492,7 +492,7 @@ function Plans() {
                       <div>
                         <h3 class="font-semibold flex items-center justify-start gap-2">
                           <Image
-                            src={"/images/zoho/zvic.png"}
+                            src={"/images/optimized/zoho/zvic.png"}
                             width={18}
                             height={18}
                             alt="Mail"
@@ -537,7 +537,7 @@ function Plans() {
                       <div>
                         <h3 class="font-semibold flex items-center justify-start gap-2">
                           <Image
-                            src={"/images/zoho/zmic.png"}
+                            src={"/images/optimized/zoho/zmic.png"}
                             width={18}
                             height={18}
                             alt="Mail"
@@ -576,7 +576,7 @@ function Plans() {
                       <div>
                         <h3 class="font-semibold flex items-center justify-start gap-2">
                           <Image
-                            src={"/images/zoho/zmtic.png"}
+                            src={"/images/optimized/zoho/zmtic.png"}
                             width={18}
                             height={18}
                             alt="Mail"
@@ -599,7 +599,7 @@ function Plans() {
                       <div>
                         <h3 class="font-semibold flex items-center justify-start gap-2">
                           <Image
-                            src={"/images/zoho/zcic.png"}
+                            src={"/images/optimized/zoho/zcic.png"}
                             width={18}
                             height={18}
                             alt="Mail"
@@ -632,7 +632,7 @@ function Plans() {
                       <div>
                         <h3 class="font-semibold flex items-center justify-start gap-2">
                           <Image
-                            src={"/images/zoho/zcic.avif"}
+                            src={"/images/optimized/zoho/zcic.avif"}
                             width={18}
                             height={18}
                             alt="Mail"

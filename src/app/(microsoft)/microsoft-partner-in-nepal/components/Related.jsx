@@ -13,7 +13,7 @@ const Related = () => {
             montserratfont
           }
         >
-          Buy Microsoft 365 in Nepal—Plans for Business & Enterprise{" "}
+          Buy Microsoft 365 in Nepal Plans for Business & Enterprise{" "}
         </h2>
         <div className="my-5 flex">
           <Button

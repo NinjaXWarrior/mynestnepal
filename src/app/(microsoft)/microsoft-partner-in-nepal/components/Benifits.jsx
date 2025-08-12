@@ -13,7 +13,7 @@ const accordionData = [
     title: "Local Expertise with Global Credentials",
     content:
       "Microsoft partners in Nepal provide region-specific solutions by fusing in-depth product knowledge with an awareness of regional business challenges.",
-    image: "/images/optimized/microsoft-partner/image1.png",
+    image: "/images/optimized/microsoft-partner/imageone.png",
   },
   {
     title: "Genuine Microsoft Reseller in Nepal",

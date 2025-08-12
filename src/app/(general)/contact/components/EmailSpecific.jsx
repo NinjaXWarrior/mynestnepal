@@ -29,7 +29,7 @@ const Specific = () => {
           <div className="bg-[#F8F9FA] rounded-xl flex flex-col py-6">
             <div className="hidden lg:flex justify-center items-center">
               <Image
-                src="/images/contact/program.png"
+                src="/images/optimized/contact/program.png"
                 height={251}
                 width={600}
                 alt=""
@@ -97,7 +97,7 @@ const Specific = () => {
               </div>
               <div className=" col-span-4  items-center justify-center hidden lg:flex ">
                 <Image
-                  src="/images/contact/mic.png"
+                  src="/images/optimized/contact/mic.png"
                   height={195}
                   width={200}
                   alt=""
@@ -138,7 +138,7 @@ const Specific = () => {
               </div>
               <div className="hidden lg:flex col-span-5 items-center justify-center">
                 <Image
-                  src="/images/contact/legal.png"
+                  src="/images/optimized/contact/legal.png"
                   height={171}
                   width={300}
                   alt=""

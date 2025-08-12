@@ -59,7 +59,7 @@ const Testimonials = () => {
                 <div className="md:col-span-5 flex flex-col items-start justify-end p-10 relative">
                   <div className="mb-10">
                     <Image
-                      src={"/images/hero/tstqt.png"}
+                      src={"/images/optimized/hero/tstqt.png"}
                       alt="quote"
                       width={60}
                       height={60}
@@ -72,7 +72,7 @@ const Testimonials = () => {
                   </div>
                   <div className="my-10 w-full relative h-[1px]">
                     <Image
-                      src={"/images/hero/tstln.png"}
+                      src={"/images/optimized/hero/tstln.png"}
                       alt="testimonials"
                       fill
                     />

@@ -35,7 +35,7 @@ const ExploreOptions = () => {
         <div className="bg-[#B30B00] rounded-2xl p-14 col-span-2 md:col-span-3 lg:col-span-1">
           <div className="flex items-center gap-4">
             <Image
-              src="/images/cloud-hosting/adobeplan/acro.svg"
+              src="/images/optimized/adobe/acro.svg"
               height={56}
               width={56}
               alt="Acrobat Pro"
@@ -64,7 +64,7 @@ const ExploreOptions = () => {
             <div className="grid flex-col p-14">
               <div className="flex items-center gap-4">
                 <Image
-                  src="/images/cloud-hosting/adobeplan/photos.svg"
+                  src="/images/optimized/adobe/photos.svg"
                   height={56}
                   width={56}
                   alt="Photoshop Pro"
@@ -93,7 +93,7 @@ const ExploreOptions = () => {
           </div>
           <div className="sm:flex hidden ">
             <Image
-              src="/images/adobe/psimg.png"
+              src="/images/optimized/adobe/psimg.png"
               height={381}
               width={496}
               alt="Photoshop image"
@@ -104,7 +104,7 @@ const ExploreOptions = () => {
           <div className="flex flex-col p-14">
             <div className="flex">
               <Image
-                src="/images/cloud-hosting/adobeplan/premierpro.svg"
+                src="/images/optimized/adobe/premierpro.svg"
                 height={56}
                 width={56}
                 alt="Premiere Pro"
@@ -132,7 +132,7 @@ const ExploreOptions = () => {
           </div>
           <div className="sm:flex hidden ">
             <Image
-              src="/images/adobe/ppimg.png"
+              src="/images/optimized/adobe/ppimg.png"
               height={381}
               width={496}
               alt="Premiere Pro image"
@@ -142,7 +142,7 @@ const ExploreOptions = () => {
         <div className="bg-[#FF9500] rounded-2xl p-14 col-span-2 md:col-span-3 lg:col-span-1">
           <div className="flex items-center gap-4">
             <Image
-              src="/images/cloud-hosting/adobeplan/illus.svg"
+              src="/images/optimized/adobe/illus.svg"
               height={56}
               width={56}
               alt="Adobe Illustrator Pro"
@@ -171,7 +171,7 @@ const ExploreOptions = () => {
         <div className="bg-[#A31A42] rounded-2xl p-14 col-span-2 md:col-span-3 lg:col-span-1">
           <div className="flex items-center gap-4">
             <Image
-              src="/images/adobe/idicon.png"
+              src="/images/optimized/adobe/idicon.png"
               height={56}
               width={56}
               alt="Adobe Indesign Pro"
@@ -202,7 +202,7 @@ const ExploreOptions = () => {
             <div className="flex flex-col p-14">
               <div className="flex items-center gap-4">
                 <Image
-                  src="/images/adobe/ccicon.png"
+                  src="/images/optimized/adobe/ccicon.png"
                   height={56}
                   width={56}
                   alt="Creative Cloud"
@@ -231,7 +231,7 @@ const ExploreOptions = () => {
           </div>
           <div className="sm:flex hidden">
             <Image
-              src="/images/adobe/dogimg.png"
+              src="/images/optimized/adobe/dogimg.png"
               height={381}
               width={396}
               alt="dog image"

@@ -39,7 +39,7 @@ const WhyNest = () => {
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image
-                src="/images/career/i1.png"
+                src="/images/optimized/career/i1.png"
                 width={40}
                 height={40}
                 alt="Work-Life Balance"
@@ -68,7 +68,7 @@ const WhyNest = () => {
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image
-                src="/images/career/i2.png"
+                src="/images/optimized/career/i2.png"
                 width={40}
                 height={40}
                 alt="Personal Growth"
@@ -97,7 +97,7 @@ const WhyNest = () => {
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image
-                src="/images/career/i3.png"
+                src="/images/optimized/career/i3.png"
                 width={40}
                 height={40}
                 alt="Meaningful Work"
@@ -126,7 +126,7 @@ const WhyNest = () => {
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image
-                src="/images/career/i4.png"
+                src="/images/optimized/career/i4.png"
                 width={40}
                 height={40}
                 alt="Community Engagement"
@@ -155,7 +155,7 @@ const WhyNest = () => {
           <div className="flex items-center justify-start gap-3">
             <div className="w-[60px] h-[60px] rounded-[6px] bg-[#2C2CFC] flex items-center justify-center">
               <Image
-                src="/images/career/i5.png"
+                src="/images/optimized/career/i5.png"
                 width={40}
                 height={40}
                 alt="Innovating Creatively"

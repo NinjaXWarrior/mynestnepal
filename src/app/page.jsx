@@ -112,7 +112,7 @@ export default function Home() {
           },
           {
             point:
-              " Daily backups & fast recovery. Easy restore points included.",
+              "Daily backups & fast recovery. Easy restore points included.",
           },
           {
             point:

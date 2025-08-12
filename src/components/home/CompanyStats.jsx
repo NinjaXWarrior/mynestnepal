@@ -46,16 +46,32 @@ const CompanyStats = () => {
         </Button>
       </div>
       <div className="absolute bottom-0 right-0 invisible md:visible">
-        <Image src={"/images/stats/brl.png"} width={150} height={150} />
+        <Image
+          src={"/images/optimized/other/brl.png"}
+          width={150}
+          height={150}
+        />
       </div>
       <div className="absolute top-0 left-0 rotate-180 invisible md:visible">
-        <Image src={"/images/stats/brl.png"} width={150} height={150} />
+        <Image
+          src={"/images/optimized/other/brl.png"}
+          width={150}
+          height={150}
+        />
       </div>
       <div className="absolute top-0 left-[50%] right-0 translate-x-[35%] invisible md:visible">
-        <Image src={"/images/stats/par.png"} width={200} height={200} />
+        <Image
+          src={"/images/optimized/other/par.png"}
+          width={200}
+          height={200}
+        />
       </div>
       <div className="absolute bottom-0 right-[50%] left-0 translate-x-[35%] invisible md:visible">
-        <Image src={"/images/stats/par.png"} width={200} height={200} />
+        <Image
+          src={"/images/optimized/other/par.png"}
+          width={200}
+          height={200}
+        />
       </div>
     </div>
   );

@@ -70,7 +70,7 @@ const CustomizedSolution = () => {
 
         <div className="hidden xl:flex justify-end items-end ">
           <Image
-            src="/images/cloud-hosting/adobeplan/saleschat.png"
+            src="/images/optimized/other/saleschat.png"
             height={361}
             width={760}
             alt="Sales Chat girl"

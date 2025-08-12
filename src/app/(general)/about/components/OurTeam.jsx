@@ -8,67 +8,67 @@ const OurTeam = () => {
     {
       name: "Kushal Kafle",
       role: "C.E.O",
-      imgSrc: "/images/team/kushal-kafle.jpeg",
+      imgSrc: "/images/optimized/team/kushal-kafle.jpeg",
     },
     {
       name: "Subash Kandel",
       role: "C.O.O",
-      imgSrc: "/images/team/subash-kandel.jpg",
+      imgSrc: "/images/optimized/team/subash-kandel.jpg",
     },
     {
       name: "Nimesh Pokhrel",
       role: "C.T.O",
-      imgSrc: "/images/team/nimesh-pokhrel.png",
+      imgSrc: "/images/optimized/team/nimesh-pokhrel.png",
     },
     {
       name: "Deepika Tuladhar",
       role: "Human Resource",
-      imgSrc: "/images/team/deepika.jpg",
+      imgSrc: "/images/optimized/team/deepika.jpg",
     },
     {
       name: "Eliza Chaudhary",
       role: "Finance",
-      imgSrc: "/images/team/elizac.jpg",
+      imgSrc: "/images/optimized/team/elizac.jpg",
     },
     {
       name: "Jayesh Rawal",
       role: "Graphics Designer",
-      imgSrc: "/images/team/jayeshr.jpg",
+      imgSrc: "/images/optimized/team/jayeshr.jpg",
     },
     {
       name: "Ayush Raj Shrestha",
       role: "UI/UX Designer",
-      imgSrc: "/images/team/ayushrs.jpg",
+      imgSrc: "/images/optimized/team/ayushrs.jpg",
     },
     {
       name: "Abhishek Shrestha",
       role: "UI / UX Intern",
-      imgSrc: "/images/team/abhishek.jpg",
+      imgSrc: "/images/optimized/team/abhishek.jpg",
     },
     {
       name: "Nishant Neupane",
       role: "Software Developer",
-      imgSrc: "/images/team/nishantn.jpg",
+      imgSrc: "/images/optimized/team/nishantn.jpg",
     },
     {
       name: "Suraj Pandit",
       role: "Software Developer",
-      imgSrc: "/images/team/surajp.jpg",
+      imgSrc: "/images/optimized/team/surajp.jpg",
     },
     {
       name: "Praptee Paudyal",
       role: "Frontend Intern",
-      imgSrc: "/images/team/Praptee-paudyal.png",
+      imgSrc: "/images/optimized/team/Praptee-paudyal.png",
     },
     {
       name: "Sonam Lama",
       role: "SEO Executive",
-      imgSrc: "/images/team/sonam.jpg",
+      imgSrc: "/images/optimized/team/sonam.jpg",
     },
     {
       name: "Biplab",
       role: "Content Writer Intern",
-      imgSrc: "/images/team/biplav.jpg",
+      imgSrc: "/images/optimized/team/biplav.jpg",
     },
     // {
     //   name: "Saksham Kafle",
@@ -78,7 +78,7 @@ const OurTeam = () => {
     {
       name: "Subash Neupane",
       role: "DevOps & Server Admin",
-      imgSrc: "/images/team/subash.jpeg",
+      imgSrc: "/images/optimized/team/subash.jpeg",
     },
     // {
     //   name: "Himanshu Mahato",
@@ -88,12 +88,12 @@ const OurTeam = () => {
     {
       name: "Rohan KC",
       role: "Server Admin",
-      imgSrc: "/images/team/rohan.jpeg",
+      imgSrc: "/images/optimized/team/rohan.jpeg",
     },
     {
       name: "Arju Bhatta",
       role: "Server Admin Intern",
-      imgSrc: "/images/team/arju-bhatta.jpg",
+      imgSrc: "/images/optimized/team/arju-bhatta.jpg",
     },
     // {
     //   name: "Ananta",
@@ -103,12 +103,12 @@ const OurTeam = () => {
     {
       name: "Bhargav",
       role: "Product Manager",
-      imgSrc: "/images/team/bhargav.jpg",
+      imgSrc: "/images/optimized/team/bhargav.jpg",
     },
     {
       name: "Dipesh",
       role: "Sales Lead",
-      imgSrc: "/images/team/dipesh.jpg",
+      imgSrc: "/images/optimized/team/dipesh.jpg",
     },
     // {
     //   name: "Prasiddha Bogati",
@@ -118,37 +118,37 @@ const OurTeam = () => {
     {
       name: "Aryan Pal",
       role: "Business Development Officer",
-      imgSrc: "/images/team/aryan.jpg",
+      imgSrc: "/images/optimized/team/aryan.jpg",
     },
     {
       name: "Reema Shrestha",
       role: "Business Development Officer",
-      imgSrc: "/images/team/reema-shrestha.jpeg",
+      imgSrc: "/images/optimized/team/reema-shrestha.jpeg",
     },
     {
       name: "Sadikshya",
       role: "Business Development Officer",
-      imgSrc: "/images/team/sadikshya.jpg",
+      imgSrc: "/images/optimized/team/sadikshya.jpg",
     },
     {
       name: "Sashipa G.C",
       role: "Business Development Officer",
-      imgSrc: "/images/team/sashipagc.jpg",
+      imgSrc: "/images/optimized/team/sashipagc.jpg",
     },
     {
       name: "Nishant Bohora",
       role: "Business Development Officer",
-      imgSrc: "/images/team/nishant.jpg",
+      imgSrc: "/images/optimized/team/nishant.jpg",
     },
     {
       name: "Somita Rokha",
       role: "Customer Support",
-      imgSrc: "/images/team/somita-rokkha.jpeg",
+      imgSrc: "/images/optimized/team/somita-rokkha.jpeg",
     },
     {
       name: "Sanisha",
       role: "Customer Support",
-      imgSrc: "/images/team/sanisha-sapkota.jpeg",
+      imgSrc: "/images/optimized/team/sanisha-sapkota.jpeg",
     },
     // {
     //   name: "Sahaj Maharjan",
@@ -158,7 +158,7 @@ const OurTeam = () => {
     {
       name: "Bigyan",
       role: "Logistics",
-      imgSrc: "/images/team/bigyan.jpeg",
+      imgSrc: "/images/optimized/team/bigyan.jpeg",
     },
   ];
 

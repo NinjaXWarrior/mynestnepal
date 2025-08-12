@@ -16,7 +16,7 @@ const ContactPlan = () => {
             <div>
               {" "}
               <Image
-                src="/images/contact/live.svg"
+                src="/images/optimized/contact/live.svg"
                 height={60}
                 width={60}
                 alt="live"
@@ -60,7 +60,7 @@ const ContactPlan = () => {
           </div>
           <div className="rounded-xl flex justify-end items-end ">
             <Image
-              src="/images/contact/livebuttom.png"
+              src="/images/optimized/contact/livebuttom.png"
               height={490}
               width={490}
               alt="phone"
@@ -69,7 +69,7 @@ const ContactPlan = () => {
           </div>
         </div>
 
-        <div className="bg-[url('/images/contact/feedback.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
+        <div className="bg-[url('/images/optimized/contact/feedback.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
           <p
             className={
               "font-[600] text-lg sm:text-xl md:text-2xl leading-9 tracking-wide text-center text-[#2F4F2F] pt-10 " +
@@ -79,7 +79,7 @@ const ContactPlan = () => {
             Suggest feedback
           </p>
         </div>
-        <div className="bg-[url('/images/contact/emailus.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
+        <div className="bg-[url('/images/optimized/contact/emailus.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
           <p
             className={
               "font-[600] text-lg sm:text-xl md:text-2xl leading-6 tracking-wide text-center text-[#5A4B00] pt-10 " +
@@ -120,14 +120,20 @@ const ContactPlan = () => {
                 >
                   Call Now
                 </Link> */}
-                <Button href={"tel:+977-981-511-1199"} variant="blackbg" className="">Call Now</Button>
+                <Button
+                  href={"tel:+977-981-511-1199"}
+                  variant="blackbg"
+                  className=""
+                >
+                  Call Now
+                </Button>
               </div>
             </div>
           </div>
           <div className="relative">
             <div className=" absolute h-[95px] w-[95px] hidden lg:flex items-center justify-center rounded-full bg-white shadow-[0px_4px_4px_0px_#00000014] top-5 left-1/2 -translate-x-1/2 sm:-left-[3%]">
               <Image
-                src="/images/contact/cont.png"
+                src="/images/optimized/contact/cont.png"
                 height={65}
                 width={65}
                 alt="icon"
@@ -136,7 +142,7 @@ const ContactPlan = () => {
             </div>
             <div className="lg:flex hidden md:mt-0">
               <Image
-                src="/images/contact/contactbg.png"
+                src="/images/optimized/contact/contactbg.png"
                 height={300}
                 width={350}
                 alt="background"

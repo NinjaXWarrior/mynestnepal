@@ -11,7 +11,11 @@ function Hero() {
   return (
     <div className="grid md:grid-cols-2 gap-6 my-3">
       <div className="bg-gradient-to-r from-[#1818B3] to-[#1565D8] rounded-tr-xl rounded-br-xl hidden md:flex items-center justify-center pt-8 pb-4">
-        <Image src="/images/contact/chero.png" width={600} height={600} />
+        <Image
+          src="/images/optimized/contact/chero.png"
+          width={600}
+          height={600}
+        />
       </div>
       <div className="h-full flex flex-col items-start justify-center container">
         <h1
@@ -38,7 +42,11 @@ function Hero() {
         >
           <div className="flex items-center justify-start gap-3">
             <div>
-              <Image src={"/images/contact/ci5.png"} width={40} height={40} />
+              <Image
+                src={"/images/optimized/contact/ci5.png"}
+                width={40}
+                height={40}
+              />
             </div>
             <div
               className={cn(
@@ -54,7 +62,11 @@ function Hero() {
           </div>
           <div className="flex items-center justify-start gap-3">
             <div>
-              <Image src={"/images/contact/ci6.png"} width={40} height={40} />
+              <Image
+                src={"/images/optimized/contact/ci6.png"}
+                width={40}
+                height={40}
+              />
             </div>
             <div
               className={cn(
@@ -70,7 +82,11 @@ function Hero() {
           </div>
           <div className="flex items-center justify-start gap-3">
             <div>
-              <Image src={"/images/contact/ci2.png"} width={40} height={40} />
+              <Image
+                src={"/images/optimized/contact/ci2.png"}
+                width={40}
+                height={40}
+              />
             </div>
             <div
               className={cn(
@@ -84,7 +100,11 @@ function Hero() {
           </div>
           <div className="flex items-center justify-start gap-3">
             <div>
-              <Image src={"/images/contact/ci3.png"} width={40} height={40} />
+              <Image
+                src={"/images/optimized/contact/ci3.png"}
+                width={40}
+                height={40}
+              />
             </div>
             <div
               className={cn(

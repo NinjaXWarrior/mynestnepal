@@ -50,7 +50,7 @@ function NewHero() {
               Boost your Productivity And Efficiency With{" "}
               {!isPhone ? (
                 <Image
-                  src="/images/optimized/g-suite/gws.png"
+                  src="/images/optimized/g-suite/gwss.png"
                   width={300}
                   height={300}
                   alt="logo"

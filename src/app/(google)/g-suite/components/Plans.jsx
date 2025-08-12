@@ -193,7 +193,7 @@ function Plans() {
             Get{" "}
             {!isPhone ? (
               <Image
-                src="/images/gsuite/gws.png"
+                src="/images/optimized/g-suite/gwss.png"
                 width={325}
                 height={325}
                 alt="logo"
@@ -306,7 +306,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i1.png"
+                            src="/images/optimized/g-suite/i1.png"
                             width={25}
                             height={25}
                             alt="Google drive"
@@ -323,7 +323,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i2.png"
+                            src="/images/optimized/g-suite/i2.png"
                             width={25}
                             height={25}
                             alt="gmail"
@@ -332,7 +332,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i3.png"
+                            src="/images/optimized/g-suite/i3.png"
                             width={25}
                             height={25}
                             alt="google calendar"
@@ -341,7 +341,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i4.png"
+                            src="/images/optimized/g-suite/i4.png"
                             width={25}
                             height={25}
                             alt="google meet"
@@ -353,7 +353,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i5.png"
+                            src="/images/optimized/g-suite/i5.png"
                             width={25}
                             height={25}
                             alt="google chat"
@@ -367,7 +367,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i6.png"
+                            src="/images/optimized/g-suite/i6.png"
                             width={25}
                             height={25}
                             alt="google docs"
@@ -376,7 +376,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i7.png"
+                            src="/images/optimized/g-suite/i7.png"
                             width={25}
                             height={25}
                             alt="google sheets"
@@ -387,7 +387,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i8.png"
+                            src="/images/optimized/g-suite/i8.png"
                             width={25}
                             height={25}
                             alt="google slides"
@@ -396,7 +396,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i9.png"
+                            src="/images/optimized/g-suite/i9.png"
                             width={25}
                             height={25}
                             alt="google surveys"
@@ -411,7 +411,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i10.png"
+                            src="/images/optimized/g-suite/i10.png"
                             width={25}
                             height={25}
                             alt="google admin console"
@@ -423,7 +423,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i11.png"
+                            src="/images/optimized/g-suite/i11.png"
                             width={25}
                             height={25}
                             alt="google endpoint"
@@ -435,7 +435,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i12.png"
+                            src="/images/optimized/g-suite/i12.png"
                             width={25}
                             height={25}
                             alt="smart search"
@@ -444,7 +444,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i13.png"
+                            src="/images/optimized/g-suite/i13.png"
                             width={25}
                             height={25}
                             alt="vault"
@@ -453,7 +453,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i1.png"
+                            src="/images/optimized/g-suite/i1.png"
                             width={25}
                             height={25}
                             alt="google drive"
@@ -497,7 +497,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i1.png"
+                            src="/images/optimized/g-suite/i1.png"
                             width={25}
                             height={25}
                             alt="Google drive"
@@ -514,7 +514,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i2.png"
+                            src="/images/optimized/g-suite/i2.png"
                             width={25}
                             height={25}
                             alt="gmail"
@@ -523,7 +523,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i3.png"
+                            src="/images/optimized/g-suite/i3.png"
                             width={25}
                             height={25}
                             alt="google calendar"
@@ -532,7 +532,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i4.png"
+                            src="/images/optimized/g-suite/i4.png"
                             width={25}
                             height={25}
                             alt="google meet"
@@ -544,7 +544,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i5.png"
+                            src="/images/optimized/g-suite/i5.png"
                             width={25}
                             height={25}
                             alt="google chat"
@@ -558,7 +558,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i6.png"
+                            src="/images/optimized/g-suite/i6.png"
                             width={25}
                             height={25}
                             alt="google docs"
@@ -567,7 +567,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i7.png"
+                            src="/images/optimized/g-suite/i7.png"
                             width={25}
                             height={25}
                             alt="google sheets"
@@ -578,7 +578,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i8.png"
+                            src="/images/optimized/g-suite/i8.png"
                             width={25}
                             height={25}
                             alt="google slides"
@@ -587,7 +587,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i9.png"
+                            src="/images/optimized/g-suite/i9.png"
                             width={25}
                             height={25}
                             alt="google surveys"
@@ -602,7 +602,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i10.png"
+                            src="/images/optimized/g-suite/i10.png"
                             width={25}
                             height={25}
                             alt="google admin console"
@@ -614,7 +614,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i11.png"
+                            src="/images/optimized/g-suite/i11.png"
                             width={25}
                             height={25}
                             alt="google endpoint"
@@ -626,7 +626,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i12.png"
+                            src="/images/optimized/g-suite/i12.png"
                             width={25}
                             height={25}
                             alt="smart search"
@@ -635,7 +635,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i13.png"
+                            src="/images/optimized/g-suite/i13.png"
                             width={25}
                             height={25}
                             alt="vault"
@@ -644,7 +644,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i1.png"
+                            src="/images/optimized/g-suite/i1.png"
                             width={25}
                             height={25}
                             alt="google drive"
@@ -689,7 +689,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i1.png"
+                            src="/images/optimized/g-suite/i1.png"
                             width={25}
                             height={25}
                             alt="Google drive"
@@ -706,7 +706,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i2.png"
+                            src="/images/optimized/g-suite/i2.png"
                             width={25}
                             height={25}
                             alt="gmail"
@@ -715,7 +715,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i3.png"
+                            src="/images/optimized/g-suite/i3.png"
                             width={25}
                             height={25}
                             alt="google calendar"
@@ -724,7 +724,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i4.png"
+                            src="/images/optimized/g-suite/i4.png"
                             width={25}
                             height={25}
                             alt="google meet"
@@ -737,7 +737,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i5.png"
+                            src="/images/optimized/g-suite/i5.png"
                             width={25}
                             height={25}
                             alt="google chat"
@@ -751,7 +751,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i6.png"
+                            src="/images/optimized/g-suite/i6.png"
                             width={25}
                             height={25}
                             alt="google docs"
@@ -760,7 +760,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i7.png"
+                            src="/images/optimized/g-suite/i7.png"
                             width={25}
                             height={25}
                             alt="google sheets"
@@ -771,7 +771,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i8.png"
+                            src="/images/optimized/g-suite/i8.png"
                             width={25}
                             height={25}
                             alt="google slides"
@@ -780,7 +780,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i9.png"
+                            src="/images/optimized/g-suite/i9.png"
                             width={25}
                             height={25}
                             alt="google surveys"
@@ -795,7 +795,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i10.png"
+                            src="/images/optimized/g-suite/i10.png"
                             width={25}
                             height={25}
                             alt="google admin console"
@@ -807,7 +807,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i11.png"
+                            src="/images/optimized/g-suite/i11.png"
                             width={25}
                             height={25}
                             alt="google endpoint"
@@ -819,7 +819,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i12.png"
+                            src="/images/optimized/g-suite/i12.png"
                             width={25}
                             height={25}
                             alt="smart search"
@@ -828,7 +828,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i13.png"
+                            src="/images/optimized/g-suite/i13.png"
                             width={25}
                             height={25}
                             alt="vault"
@@ -837,7 +837,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i1.png"
+                            src="/images/optimized/g-suite/i1.png"
                             width={25}
                             height={25}
                             alt="google drive"
@@ -869,7 +869,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i1.png"
+                            src="/images/optimized/g-suite/i1.png"
                             width={25}
                             height={25}
                             alt="Google drive"
@@ -886,7 +886,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i2.png"
+                            src="/images/optimized/g-suite/i2.png"
                             width={25}
                             height={25}
                             alt="gmail"
@@ -895,7 +895,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i3.png"
+                            src="/images/optimized/g-suite/i3.png"
                             width={25}
                             height={25}
                             alt="google calendar"
@@ -904,7 +904,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i4.png"
+                            src="/images/optimized/g-suite/i4.png"
                             width={25}
                             height={25}
                             alt="google meet"
@@ -917,7 +917,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i5.png"
+                            src="/images/optimized/g-suite/i5.png"
                             width={25}
                             height={25}
                             alt="google chat"
@@ -931,7 +931,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i6.png"
+                            src="/images/optimized/g-suite/i6.png"
                             width={25}
                             height={25}
                             alt="google docs"
@@ -940,7 +940,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i7.png"
+                            src="/images/optimized/g-suite/i7.png"
                             width={25}
                             height={25}
                             alt="google sheets"
@@ -951,7 +951,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i8.png"
+                            src="/images/optimized/g-suite/i8.png"
                             width={25}
                             height={25}
                             alt="google slides"
@@ -960,7 +960,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i9.png"
+                            src="/images/optimized/g-suite/i9.png"
                             width={25}
                             height={25}
                             alt="google surveys"
@@ -975,7 +975,7 @@ function Plans() {
                       <ul class="space-y-3 mt-2">
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i10.png"
+                            src="/images/optimized/g-suite/i10.png"
                             width={25}
                             height={25}
                             alt="google admin console"
@@ -987,7 +987,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i11.png"
+                            src="/images/optimized/g-suite/i11.png"
                             width={25}
                             height={25}
                             alt="google endpoint"
@@ -999,7 +999,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i12.png"
+                            src="/images/optimized/g-suite/i12.png"
                             width={25}
                             height={25}
                             alt="smart search"
@@ -1008,7 +1008,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i13.png"
+                            src="/images/optimized/g-suite/i13.png"
                             width={25}
                             height={25}
                             alt="vault"
@@ -1017,7 +1017,7 @@ function Plans() {
                         </li>
                         <li class="flex items-center gap-3">
                           <Image
-                            src="/images/gsuite/i1.png"
+                            src="/images/optimized/g-suite/i1.png"
                             width={25}
                             height={25}
                             alt="google drive"
