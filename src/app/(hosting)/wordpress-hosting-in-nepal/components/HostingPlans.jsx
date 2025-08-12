@@ -259,7 +259,7 @@ function HostingPlans() {
                 </div>
 
                 <Image
-                  src="/images/other/arrow.png"
+                  src="/images/optimized/other/arrow.png"
                   width={70}
                   height={40}
                   className="hidden lg:block absolute top-[10px] -right-[60px] lg:-right-[65px] h-[30px] lg:h-[40px] object-contain"

@@ -226,7 +226,7 @@ const BestPlan = () => {
                     <div className="mt-8 flex flex-col items-start justify-center gap-4">
                       <div className="flex items-center justify-start gap-3">
                         <Image
-                          src="/images/gsuite/i1.png"
+                          src="/images/optimized/g-suite/i1.png"
                           alt="Google Drive"
                           width={24}
                           height={24}
@@ -237,7 +237,7 @@ const BestPlan = () => {
                       </div>
                       <div className="flex items-center justify-start gap-3">
                         <Image
-                          src="/images/gsuite/i2.png"
+                          src="/optimized/g-suite/i2.png"
                           alt="Gmail"
                           width={24}
                           height={24}
@@ -248,7 +248,7 @@ const BestPlan = () => {
                       </div>
                       <div className="flex items-center justify-start gap-3">
                         <Image
-                          src="/images/gsuite/i10.png"
+                          src="/optimized/g-suite/i10.png"
                           alt="Enhanced Security"
                           width={24}
                           height={24}
@@ -259,7 +259,7 @@ const BestPlan = () => {
                       </div>
                       <div className="flex items-center justify-start gap-3">
                         <Image
-                          src="/images/gsuite/i6.png"
+                          src="/optimized/g-suite/i6.png"
                           alt="Google Docs"
                           width={24}
                           height={24}
@@ -270,7 +270,7 @@ const BestPlan = () => {
                       </div>
                       <div className="flex items-center justify-start gap-3">
                         <Image
-                          src="/images/gsuite/i4.png"
+                          src="/optimized/g-suite/i4.png"
                           alt="Google Meet"
                           width={24}
                           height={24}
@@ -314,7 +314,7 @@ const BestPlan = () => {
                       />
                       <div className="bg-white absolute bottom-28 -left-32 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                         <Image
-                          src="/images/gsuite/i10.png"
+                          src="/images/optimized/g-suite/i10.png"
                           alt="Enhanced Security & Control"
                           width={30}
                           height={30}
@@ -334,7 +334,7 @@ const BestPlan = () => {
                       </div>
                       <div className="bg-white absolute bottom-10 -left-28 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                         <Image
-                          src="/images/gsuite/i11.png"
+                          src="/images/optimized/g-suite/i11.png"
                           alt="Standard Endpoint Management"
                           width={30}
                           height={30}
@@ -492,7 +492,7 @@ const BestPlan = () => {
                       />
                       <div className="bg-white absolute bottom-28 -left-32 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                         <Image
-                          src="/images/gsuite/i10.png"
+                          src="/images/optimized/g-suite/i10.png"
                           alt="Enhanced Security"
                           width={30}
                           height={30}
@@ -512,7 +512,7 @@ const BestPlan = () => {
                       </div>
                       <div className="bg-white absolute bottom-10 -left-28 py-3 px-4 rounded-[8px] items-center justify-start gap-2 hidden md:flex">
                         <Image
-                          src="/images/gsuite/i11.png"
+                          src="/images/optimized/g-suite/i11.png"
                           alt="Standard Endpoint Management"
                           width={30}
                           height={30}
