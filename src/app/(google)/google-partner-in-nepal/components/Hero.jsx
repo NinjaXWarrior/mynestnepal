@@ -84,7 +84,7 @@ const Hero = () => {
         <div className="hidden 2xl:flex">
           <div className="absolute left-[25%] top-8" ref={topImageRef}>
             <Image
-              src="/images/google-partner/circle.png"
+              src="/images/optimized/google-partner/circle.png"
               width={200}
               height={152}
               alt="circle"
@@ -92,7 +92,7 @@ const Hero = () => {
           </div>
           <div className="absolute left-0 top-8" ref={leftImageRef}>
             <Image
-              src="/images/google-partner/zigzag.png"
+              src="/images/optimized/google-partner/zigzag.png"
               width={64}
               height={64}
               alt="b"
@@ -100,7 +100,7 @@ const Hero = () => {
           </div>
           <div className="absolute left-0 bottom-8" ref={rightImageRef}>
             <Image
-              src="/images/google-partner/square.png"
+              src="/images/optimized/google-partner/square.png"
               width={110}
               height={182}
               alt="c"
@@ -108,7 +108,7 @@ const Hero = () => {
           </div>
           <div className="absolute bottom-8 left-[25%]" ref={bottomImageRef}>
             <Image
-              src="/images/google-partner/triangle.png"
+              src="/images/optimized/google-partner/triangle.png"
               width={73}
               height={96}
               alt="d"
@@ -116,7 +116,7 @@ const Hero = () => {
           </div>
           <div className="absolute top-0 right-0" ref={toprightRef}>
             <Image
-              src="/images/google-partner/green.png"
+              src="/images/optimized/google-partner/green.png"
               width={200}
               height={150}
               alt="d"
@@ -181,7 +181,7 @@ const Hero = () => {
           </div>
           <div className="hidden lg:flex">
             <Image
-              src="/images/google-partner/googleheronew.png"
+              src="/images/optimized/google-partner/googleheronew.png"
               height={721}
               width={1003}
               alt="GPR"

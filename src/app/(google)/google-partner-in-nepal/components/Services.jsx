@@ -45,7 +45,7 @@ const Services = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 z-[1] relative w-full max-w-6xl">
           <div className="absolute -top-8 -left-16 z-[-1] hidden md:block">
             <Image
-              src="/images/google-partner/dot.png"
+              src="/images/optimized/google-partner/dot.png"
               height={110}
               width={120}
               alt=""

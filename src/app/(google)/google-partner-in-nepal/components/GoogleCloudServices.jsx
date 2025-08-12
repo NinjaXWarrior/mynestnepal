@@ -9,37 +9,37 @@ const GoogleCloudServices = () => {
       title: "Effortless Cloud Migration",
       description:
         "Seamlessly transition to Google Cloud with minimal disruption, ensuring data integrity and a smooth transfer of services.",
-      image: "/images/google-partner/gp1.png",
+      image: "/images/optimized/google-partner/gp1.png",
     },
     {
       title: "Tailored Cloud Architecture",
       description:
         "Customized cloud infrastructures that are aligned with your business goals, ensuring optimal performance, scalability, and security.",
-      image: "/images/google-partner/gp2.png",
+      image: "/images/optimized/google-partner/gp2.png",
     },
     {
       title: "Data Insights and Analytics",
       description:
         "Unlock the power of your data with advanced analytics, enabling informed decision-making and driving business growth with insights.",
-      image: "/images/google-partner/gp3.png",
+      image: "/images/optimized/google-partner/gp3.png",
     },
     {
       title: "DevOps and Automation",
       description:
         "Best practices to streamline development and operational processes, increasing efficiency and reducing time-to-market with automated solutions.",
-      image: "/images/google-partner/gp4.png",
+      image: "/images/optimized/google-partner/gp4.png",
     },
     {
       title: "Industry-Grade Security",
       description:
         " Protect your data and applications with robust, enterprise-grade security features, including encryption, access control, and threat detection.",
-      image: "/images/google-partner/gp5.png",
+      image: "/images/optimized/google-partner/gp5.png",
     },
     {
       title: "Managed Cloud Services",
       description:
         "Management of your Google Cloud environment, providing proactive monitoring, maintenance, and support to ensure optimal performance.",
-      image: "/images/google-partner/gp6.png",
+      image: "/images/optimized/google-partner/gp6.png",
     },
   ];
 
@@ -58,7 +58,7 @@ const GoogleCloudServices = () => {
         </div>
         <div className="hidden xl:flex absolute left-20 top-32">
           <Image
-            src="/images/google-partner/orange.png"
+            src="/images/optimized/google-partner/orange.png"
             height={100}
             width={70}
             alt=""
@@ -104,7 +104,7 @@ const GoogleCloudServices = () => {
         </div>
         <div className="hidden xl:flex absolute right-[10%] bottom-0">
           <Image
-            src="/images/google-partner/yellow.png"
+            src="/images/optimized/google-partner/yellow.png"
             height={87}
             width={68}
             alt=""
@@ -112,7 +112,7 @@ const GoogleCloudServices = () => {
         </div>
         <div className="hidden xl:flex absolute right-0 top-[20%]">
           <Image
-            src="/images/google-partner/whitecircle.png"
+            src="/images/optimized/google-partner/whitecircle.png"
             height={120}
             width={120}
             alt=""

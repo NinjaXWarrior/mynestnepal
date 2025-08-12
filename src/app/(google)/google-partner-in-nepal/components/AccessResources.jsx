@@ -10,7 +10,7 @@ const AccessResources = () => {
         <div className="grid grid-cols-1 lg:grid-cols-10 gap-10">
           <div className="col-span-5 hidden lg:flex justify-center items-center">
             <Image
-              src="/images/google-partner/accessgirl.png"
+              src="/images/optimized/google-partner/accessgirl.png"
               width={423}
               height={507}
               alt=""
@@ -90,7 +90,7 @@ const AccessResources = () => {
           </div>
           <div className="hidden lg:flex justify-center items-center">
             <Image
-              src="/images/google-partner/tools.png"
+              src="/images/optimized/google-partner/tools.png"
               width={522}
               height={400}
               alt="tools"

@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Welcome to The New Way To Cloud"
-        image="/images/google-partner/leftright.png"
+        image="/images/optimized/google-partner/leftright.png"
         alt="Optimized Hosting"
         des="Step beyond the status quo with Google Cloud Console—your command center for smarter, faster cloud management through Google Cloud Platform:"
         buttonName="WhatsApp Now"
@@ -31,7 +31,7 @@ function optimize() {
       />
       <RightLeft
         title="It’s the Perfect Time to Move Your Business Forward"
-        image="/images/google-partner/rightleft.png"
+        image="/images/optimized/google-partner/rightleft.png"
         alt="Empowering Innovation with Microsoft Azure"
         des="Join the growing number of businesses in Nepal transforming with Google Workspace—powered by Nest Nepal, your trusted Google Cloud Partner in Nepal."
         buttonName="WhatsApp Now"
