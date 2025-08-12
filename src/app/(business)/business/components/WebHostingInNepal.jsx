@@ -36,7 +36,7 @@ function WebHostingInNepal() {
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image
-                src="/images/hero/wh1.png"
+                src="/images/optimized/hero/wh1.png"
                 alt="Priority Support"
                 height={52}
                 width={52}
@@ -63,7 +63,7 @@ function WebHostingInNepal() {
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image
-                src="/images/hero/wh2.png"
+                src="/images/optimized/hero/wh2.png"
                 alt="Light-Speed Web Server"
                 height={52}
                 width={52}
@@ -90,7 +90,7 @@ function WebHostingInNepal() {
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image
-                src="/images/hero/wh3.png"
+                src="/images/optimized/hero/wh3.png"
                 alt="SSl certificate"
                 height={52}
                 width={52}
@@ -116,7 +116,7 @@ function WebHostingInNepal() {
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image
-                src="/images/hero/wh6.png"
+                src="/images/optimized/hero/wh6.png"
                 alt="Scalable solution"
                 height={72}
                 width={72}
@@ -143,7 +143,7 @@ function WebHostingInNepal() {
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image
-                src="/images/hero/wh5.png"
+                src="/images/optimized/hero/wh5.png"
                 alt="Competitive Pricing"
                 height={52}
                 width={52}
@@ -169,7 +169,7 @@ function WebHostingInNepal() {
           >
             <div className="basis-full md:basis-2/12 flex items-center justify-center md:justify-start">
               <Image
-                src="/images/hero/wh4.png"
+                src="/images/optimized/hero/wh4.png"
                 alt=" Daily Backup"
                 height={52}
                 width={52}

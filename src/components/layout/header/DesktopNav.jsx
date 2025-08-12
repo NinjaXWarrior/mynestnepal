@@ -226,7 +226,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/dom.svg"}
+                              src={"/images/optimized/header/dom.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -241,7 +241,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/whois.svg"}
+                              src={"/images/optimized/header/whois.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -269,7 +269,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src="/images/navbar/migrate.png"
+                              src="/images/optimized/header/migrate.png"
                               width={32}
                               height={32}
                               alt="Web Hosting"
@@ -284,7 +284,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src="/images/navbar/transfer.png"
+                              src="/images/optimized/header/transfer.png"
                               width={32}
                               height={32}
                               alt="Web Hosting"
@@ -409,7 +409,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/web.svg"}
+                              src={"/images/optimized/header/web.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -424,7 +424,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src="/images/navbar/cloud.png"
+                              src="/images/optimized/header/cloud.png"
                               width={32}
                               height={32}
                               alt="Web Hosting"
@@ -441,7 +441,7 @@ const DesktopNav = () => {
                             href="/wordpress-hosting-in-nepal"
                           >
                             <Image
-                              src={"/images/header/wp.svg"}
+                              src={"/images/optimized/header/wp.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -456,7 +456,7 @@ const DesktopNav = () => {
                             href="/ecommerce-hosting-in-nepal"
                           >
                             <Image
-                              src={"/images/header/ecom.svg"}
+                              src={"/images/optimized/header/ecom.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -519,7 +519,7 @@ const DesktopNav = () => {
                             href="/python-hosting-in-nepal/"
                           >
                             <Image
-                              src={"/images/header/python.svg"}
+                              src={"/images/optimized/header/python.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -534,7 +534,7 @@ const DesktopNav = () => {
                             href="/nodejs-hosting-in-nepal/"
                           >
                             <Image
-                              src={"/images/header/nodejs.svg"}
+                              src={"/images/optimized/header/nodejs.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -549,7 +549,7 @@ const DesktopNav = () => {
                             href="/tomcat-hosting-in-nepal/"
                           >
                             <Image
-                              src={"/images/header/tomcat.svg"}
+                              src={"/images/optimized/header/tomcat.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -564,7 +564,7 @@ const DesktopNav = () => {
                             href="/python-hosting-in-nepal/"
                           >
                             <Image
-                              src={"/images/header/django.svg"}
+                              src={"/images/optimized/header/django.svg"}
                               width={24}
                               height={24}
                               alt="Google Workspace"
@@ -592,7 +592,7 @@ const DesktopNav = () => {
                             href="/vps-hosting/"
                           >
                             <Image
-                              src="/images/navbar/int.png"
+                              src="/images/optimized/header/int.png"
                               width={32}
                               height={32}
                               alt="Django Hosting"
@@ -617,7 +617,7 @@ const DesktopNav = () => {
                             href="/nepal-based-vps-hosting/"
                           >
                             <Image
-                              src={"/images/header/nep.svg"}
+                              src={"/images/optimized/header/nep.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -632,7 +632,7 @@ const DesktopNav = () => {
                             href="/window-vps/"
                           >
                             <Image
-                              src={"/images/header/nepwin.svg"}
+                              src={"/images/optimized/header/nepwin.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -660,7 +660,7 @@ const DesktopNav = () => {
                             href="/reseller-hosting/"
                           >
                             <Image
-                              src={"/images/header/ress.svg"}
+                              src={"/images/optimized/header/ress.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -675,7 +675,7 @@ const DesktopNav = () => {
                             href="/business/"
                           >
                             <Image
-                              src={"/images/header/bs365.svg"}
+                              src={"/images/optimized/header/bs365.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -726,7 +726,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/google.svg"}
+                              src={"/images/optimized/header/google.svg"}
                               width={28}
                               height={28}
                               alt="Google Workspace"
@@ -756,7 +756,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/googlec.svg"}
+                              src={"/images/optimized/header/googlec.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -813,7 +813,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/365.svg"}
+                              src={"/images/optimized/header/365.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -828,7 +828,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/ltsc.svg"}
+                              src={"/images/optimized/header/ltsc.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -934,7 +934,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/zcrm.svg"}
+                              src={"/images/optimized/header/zcrm.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -949,7 +949,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/zbigin.svg"}
+                              src={"/images/optimized/header/zbigin.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -979,7 +979,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/zmail.svg"}
+                              src={"/images/optimized/header/zmail.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -994,7 +994,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/zws.svg"}
+                              src={"/images/optimized/header/zws.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -1022,7 +1022,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/aws.svg"}
+                              src={"/images/optimized/header/aws.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -1037,7 +1037,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/acc.svg"}
+                              src={"/images/optimized/header/acc.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"
@@ -1052,7 +1052,7 @@ const DesktopNav = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/zoom.svg"}
+                              src={"/images/optimized/header/zoom.svg"}
                               width={32}
                               height={32}
                               alt="Google Workspace"

@@ -10,7 +10,7 @@ const Features = () => {
         <div className="flex flex-col items-center justify-center px-4">
           <div>
             <Image
-              src="/images/home/f1.png"
+              src="/images/optimized/home/f1.png"
               alt="feature1"
               width={45}
               height={45}
@@ -30,7 +30,7 @@ const Features = () => {
         <div className="flex flex-col items-center justify-center px-4">
           <div>
             <Image
-              src="/images/home/f2.png"
+              src="/images/optimized/home/f2.png"
               alt="feature1"
               width={45}
               height={45}
@@ -50,7 +50,7 @@ const Features = () => {
         <div className="flex flex-col items-center justify-center px-4">
           <div>
             <Image
-              src="/images/home/f3.png"
+              src="/images/optimized/home/f3.png"
               alt="feature1"
               width={45}
               height={45}
@@ -59,8 +59,7 @@ const Features = () => {
           <div
             className={`${dmsansfont} text-[#1818B3] font-[700] text-[18px] mt-3 max-w-[200px] text-center`}
           >
-            Click here for a custom
-            solution
+            Click here for a custom solution
           </div>
           {/* <div
             className={`${dmsansfont} text-[14px] font-[500] text-[#393939] mt-1`}

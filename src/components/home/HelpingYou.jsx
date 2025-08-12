@@ -24,7 +24,7 @@ const HelpingYou = () => {
           <div className="grid grid-cols-2 md:grid-cols-3 mt-8">
             <div className="bg-[#F5F5F5] rounded-[12px] p-5 me-4 flex flex-col items-center justify-center">
               <Image
-                src="/images/home/i1.png"
+                src="/images/optimized/home/i1.png"
                 alt="Nest Nepal provides 24/7 support"
                 width={32}
                 height={32}
@@ -47,7 +47,7 @@ const HelpingYou = () => {
             </div>
             <div className="bg-[#F5F5F5] rounded-[12px] p-5 me-4 flex flex-col items-center justify-center">
               <Image
-                src="/images/home/i2.png"
+                src="/images/optimized/home/i2.png"
                 alt="Nest Nepal provides expert guidance"
                 width={32}
                 height={32}
@@ -70,7 +70,7 @@ const HelpingYou = () => {
             </div>
             <div className="bg-[#F5F5F5] rounded-[12px] p-5 me-4 flex flex-col items-center justify-center mt-6 md:mt-0">
               <Image
-                src="/images/home/i3.png"
+                src="/images/optimized/home/i3.png"
                 alt="Nest Nepal provides beyond limits resources and services"
                 width={32}
                 height={32}
@@ -95,7 +95,7 @@ const HelpingYou = () => {
         </div>
         <div className="basis-full md:basis-1/2 w-full flex justify-end">
           <Image
-            src="/images/home/help.png"
+            src="/images/optimized/home/help.png"
             alt="host website in nepal with nest nepal"
             width={600}
             height={600}

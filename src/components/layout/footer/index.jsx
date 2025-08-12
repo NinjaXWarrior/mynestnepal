@@ -304,31 +304,51 @@ function Footer() {
             href={"https://www.facebook.com/nestnepalofficial"}
             className="hover:opacity-50 transition-all ease-in-out duration-300"
           >
-            <Image src="/images/footer/fb.png" width={36} height={36} />
+            <Image
+              src="/images/optimized/footer/fb.png"
+              width={36}
+              height={36}
+            />
           </Link>
           <Link
             href={"https://www.instagram.com/nestnepal"}
             className="hover:opacity-50 transition-all ease-in-out duration-300"
           >
-            <Image src="/images/footer/ig.png" width={36} height={36} />
+            <Image
+              src="/images/optimized/footer/ig.png"
+              width={36}
+              height={36}
+            />
           </Link>
           <Link
             href={"https://www.linkedin.com/company/nestnepalofficial/"}
             className="hover:opacity-50 transition-all ease-in-out duration-300"
           >
-            <Image src="/images/footer/in.png" width={36} height={36} />
+            <Image
+              src="/images/optimized/footer/in.png"
+              width={36}
+              height={36}
+            />
           </Link>
           <Link
             href={"https://x.com/nestnepal"}
             className="hover:opacity-50 transition-all ease-in-out duration-300"
           >
-            <Image src="/images/footer/x.png" width={36} height={36} />
+            <Image
+              src="/images/optimized/footer/x.png"
+              width={36}
+              height={36}
+            />
           </Link>
           <Link
             href={"https://www.youtube.com/@nestnepal5404"}
             className="hover:opacity-50 transition-all ease-in-out duration-300"
           >
-            <Image src="/images/footer/yt.png" width={36} height={36} />
+            <Image
+              src="/images/optimized/footer/yt.png"
+              width={36}
+              height={36}
+            />
           </Link>
         </div>
       </section>
@@ -360,7 +380,11 @@ function Footer() {
             <Link href={"/refund-policy/"}>Refund</Link>
           </div>
           <div>
-            <Image src="/images/footer/iso.png" width={75} height={50} />
+            <Image
+              src="/images/optimized/footer/iso.png"
+              width={75}
+              height={50}
+            />
           </div>
         </div>
       </section>

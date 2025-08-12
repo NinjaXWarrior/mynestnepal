@@ -31,7 +31,7 @@ const Hero = () => {
         <div className="container pt-14 lg:py-0 relative">
           <div className="absolute hidden xl:block bottom-0 left-[50%] -translate-x-[50%]">
             <Image
-              src={"/images/hero/hero_lines.svg"}
+              src={"/images/optimized/hero/hero_lines.svg"}
               width={700}
               height={700}
             />
@@ -90,7 +90,7 @@ const Hero = () => {
               >
                 <div className="flex items-center justify-start gap-2">
                   <Image
-                    src={"/images/global/check.png"}
+                    src={"/images/optimized/hero/check.png"}
                     width={15}
                     height={15}
                   />
@@ -98,7 +98,7 @@ const Hero = () => {
                 </div>
                 <div className="flex items-center justify-start gap-2">
                   <Image
-                    src={"/images/global/check.png"}
+                    src={"/images/optimized/hero/check.png"}
                     width={15}
                     height={15}
                   />
