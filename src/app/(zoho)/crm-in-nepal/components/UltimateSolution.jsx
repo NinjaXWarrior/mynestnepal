@@ -209,7 +209,7 @@ const UltimateSolution = () => {
 
             <div className="z-[1] flex items-end justify-start  w-full ">
               <Image
-                src="/images/nepal-crm/girl1.png"
+                src="/images/optimized/nepal-crm/girl1.png"
                 width={1380}
                 height={791}
                 alt="Dashboard"
@@ -251,7 +251,7 @@ const UltimateSolution = () => {
             <div className="xl:flex hidden justify-center ">
               <div className="absolute left-36  ">
                 <Image
-                  src="/images/nepal-crm/dot.png"
+                  src="/images/optimized/nepal-crm/dot.png"
                   alt="dot"
                   width={150}
                   height={150}
@@ -269,7 +269,7 @@ const UltimateSolution = () => {
                 /> */}
                 <div className="">
                   <Image
-                    src="/images/nepal-crm/girl2.png"
+                    src="/images/optimized/nepal-crm/girl2.png"
                     alt="Girl"
                     width={1345}
                     height={772}

@@ -8,21 +8,21 @@ const BenefitCrm = () => {
     <div className="relative" id="plans">
       <div className="hidden xl:flex absolute right-0 z-[-1]">
         <Image
-          src="/images/nepal-crm/design1.png"
+          src="/images/optimized/nepal-crm/design1.png"
           height={563}
           width={480}
           alt="design1"
         />
       </div>
-      <div className=" hidden xl:flex absolute left-0 bottom-0 z-[-1]">
+      <div className="hidden xl:flex absolute left-0 bottom-0 z-[-1]">
         <Image
-          src="/images/nepal-crm/design2.png"
+          src="/images/optimized/nepal-crm/design2.png"
           height={629}
           width={552}
           alt="design2"
         />
       </div>
-      <div className="container ">
+      <div className="container">
         <h2
           className={
             "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-5xl lg:leading-[50px] text-[#242424] text-center py-12 " +
@@ -57,7 +57,7 @@ const BenefitCrm = () => {
 
               <div className="rounded-xl flex justify-end items-end h-full">
                 <Image
-                  src="/images/nepal-crm/man.png"
+                  src="/images/optimized/nepal-crm/man.png"
                   height={400}
                   width={390}
                   alt="phone"
@@ -92,7 +92,7 @@ const BenefitCrm = () => {
 
             <div className="flex md:mt-0 py-4">
               <Image
-                src="/images/nepal-crm/contactimg.png"
+                src="/images/optimized/nepal-crm/contactimg.png"
                 height={300}
                 width={450}
                 alt="background"
@@ -124,7 +124,7 @@ const BenefitCrm = () => {
                 width={320}
                 height={204}
                 alt="staging"
-                src="/images/nepal-crm/custom.png"
+                src="/images/optimized/nepal-crm/custom.png"
               />
             </div>
           </div>
@@ -152,7 +152,7 @@ const BenefitCrm = () => {
                 width={250}
                 height={200}
                 alt="staging"
-                src="/images/nepal-crm/tool.png"
+                src="/images/optimized/nepal-crm/tool.png"
               />
             </div>
           </div>

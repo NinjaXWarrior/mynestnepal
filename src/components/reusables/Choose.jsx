@@ -8,7 +8,7 @@ function Choose() {
         <div className="grid grid-cols-1 xl:grid-cols-2 py-8 lg:py-14">
           <div className=" hidden xl:flex items-center justify-center">
             <Image
-              src="/images/nepal-vps/earth.svg"
+              src="/images/optimized/nepal-vps/earth.svg"
               width={482}
               height={482}
               alt="earth"

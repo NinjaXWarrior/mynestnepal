@@ -130,7 +130,7 @@ const ExploreOptions = () => {
               </Link>
             </div>
           </div>
-          <div className="sm:flex hidden ">
+          <div className="sm:flex hidden">
             <Image
               src="/images/optimized/adobe/ppimg.png"
               height={381}
@@ -197,7 +197,7 @@ const ExploreOptions = () => {
             </Link>
           </div>
         </div>
-        <div className="col-span-2 md:col-span-3 lg:col-span-2 rounded-2xl grid grid-cols-1 sm:grid-cols-2 bg-[url('/images/cloud-hosting/adobeplan/bgdog.svg')] bg-cover">
+        <div className="col-span-2 md:col-span-3 lg:col-span-2 rounded-2xl grid grid-cols-1 sm:grid-cols-2 bg-[url('/images/optimized/adobe/bgdog.svg')] bg-cover">
           <div>
             <div className="flex flex-col p-14">
               <div className="flex items-center gap-4">

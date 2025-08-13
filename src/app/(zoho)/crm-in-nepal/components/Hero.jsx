@@ -21,7 +21,7 @@ const Hero = () => {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="xl:bg-[url('/images/nepal-crm/herobg.png')] lg:h-[800px] bg-cover container rounded-lg">
+      <div className="xl:bg-[url('/images/optimized/nepal-crm/herobg.png')] lg:h-[800px] bg-cover container rounded-lg">
         <div className="h-full w-full ">
           <div className="grid grid-cols-1 xl:grid-cols-2 h-full w-full justify-center">
             <div className="flex flex-col justify-evenly">
@@ -95,7 +95,7 @@ const Hero = () => {
                     <div className="bg-[#226DB40D] p-4 rounded-lg mb-4 flex justify-between hover:scale-[1.03] transition-all duration-300 ease-in-out ">
                       <div className="flex flex-col   ">
                         <Image
-                          src="/images/nepal-crm/zoho.png"
+                          src="/images/optimized/nepal-crm/zoho.png"
                           alt="Zoho CRM Logo"
                           width={140}
                           height={140}
@@ -119,7 +119,7 @@ const Hero = () => {
                     <div className="bg-[#226DB40D] p-4 rounded-lg  flex justify-between hover:scale-[1.03] transition-all duration-300 ease-in-out  ">
                       <div className="flex flex-col ">
                         <Image
-                          src="/images/nepal-crm/bigin.png"
+                          src="/images/optimized/nepal-crm/bigin.png"
                           alt="bigin logo"
                           width={140}
                           height={140}

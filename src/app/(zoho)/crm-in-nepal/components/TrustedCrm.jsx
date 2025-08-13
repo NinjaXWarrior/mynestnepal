@@ -6,12 +6,12 @@ import Link from "next/link";
 const TrustedCrm = () => {
   return (
     <div className="py-12 ">
-      <div className="bg-[#2C77F4] lg:bg-[url('/images/nepal-crm/trustedbg.png')] bg-cover ">
+      <div className="bg-[#2C77F4] lg:bg-[url('/images/optimized/nepal-crm/trustedbg.png')] bg-cover ">
         <div className="grid grid-cols-1 lg:grid-cols-2 ">
           <div className="hidden lg:flex  items-center justify-end w-full">
             <div className="py-12 flex items-center justify-center ">
               <Image
-                src="/images/nepal-crm/trustedgrid.png"
+                src="/images/optimized/nepal-crm/trustedgrid.png"
                 width={600}
                 height={375}
                 alt="trusted"

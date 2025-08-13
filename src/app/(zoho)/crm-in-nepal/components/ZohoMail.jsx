@@ -9,7 +9,7 @@ const ZohoMail = () => {
       <div className=" relative min-h-[400px] flex flex-col lg:flex-row items-center justify-center  lg:gap-20 px-4 lg:px-0 ">
         <div className="absolute top-0 left-0 xl:flex hidden">
           <Image
-            src="/images/nepal-crm/mail1.png"
+            src="/images/optimized/nepal-crm/mail1.png"
             width={120}
             height={224}
             alt="Mail1"
@@ -17,7 +17,7 @@ const ZohoMail = () => {
         </div>
         <div className="absolute right-0 bottom-0 xl:flex hidden">
           <Image
-            src="/images/nepal-crm/mail2.png"
+            src="/images/optimized/nepal-crm/mail2.png"
             width={200}
             height={224}
             alt="Mail2"
@@ -33,7 +33,7 @@ const ZohoMail = () => {
 
         <div className="relative">
           <div className="space-y-6 container">
-            <div className="items-center justify-center flex flex-col max-w-[600px]  lg:text-left">
+            <div className="items-center justify-center flex flex-col max-w-[600px] lg:text-left">
               <div className="absolute -top-7 -left-2 rotate-180">
                 <Quote
                   size={28}
@@ -50,7 +50,7 @@ const ZohoMail = () => {
                 innovation, scalability, and growth.
               </p>
             </div>
-            <div className="flex flex-col  gap-1 sm:gap-3 items-start">
+            <div className="flex flex-col gap-1 sm:gap-3 items-start">
               <p className="font-bold text-[#000000]">Jayesh Rawal</p>
               <p className="text-[#404040] text-sm">CEO, Torch Bali</p>
             </div>
