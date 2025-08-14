@@ -56,7 +56,7 @@ const GCPFeatures = () => {
         start: "top top",
         end: "bottom bottom",
         pin: ".aws-status-container",
-        pinSpacing: false,
+        pinSpacing: true,
         markers: false,
       });
 
@@ -88,7 +88,7 @@ const GCPFeatures = () => {
   return (
     <div
       id="aws-features-wrapper"
-      className="aws-features-wrapper hidden lg:block bg-white"
+      className="aws-features-wrapper hidden lg:block min-h-[500vh] bg-white"
     >
       <div className="container my-32">
         <div className="aws-features-heading">
@@ -103,7 +103,7 @@ const GCPFeatures = () => {
           </h1>
         </div>
         <div className="flex aws-features">
-          <div className="aws-status-container h-[75vh] justify-center w-1/2">
+          <div className="aws-status-container h-[75vh] w-1/2">
             <div className="h-[75vh] flex flex-col items-center justify-center gap-[4rem] pt-[24rem]">
               <div
                 className={

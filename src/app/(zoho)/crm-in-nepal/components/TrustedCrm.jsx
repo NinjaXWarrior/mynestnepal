@@ -40,7 +40,7 @@ const TrustedCrm = () => {
                   your own CRM with Nest Nepal today.
                 </p>
               </div>
-              <div>
+              <div className="flex">
                 {/* <Link
                   href="#plans"
                   className={
