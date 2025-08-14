@@ -69,7 +69,7 @@ const ContactPlan = () => {
           </div>
         </div>
 
-        <div className="bg-[url('/images/optimized/contact/feedback.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
+        <div className="bg-[url('/images/optimized/contact/newfeedback.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
           <p
             className={
               "font-[600] text-lg sm:text-xl md:text-2xl leading-9 tracking-wide text-center text-[#2F4F2F] pt-10 " +
