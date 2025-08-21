@@ -57,7 +57,7 @@ const OurTeam = () => {
     },
     {
       name: "Biplab",
-      role: "Content Writer Intern",
+      role: "WordPress Developer",
       imgSrc: "/images/optimized/team/biplav.jpg",
     },
     {
