@@ -40,11 +40,11 @@ const OurTeam = () => {
       role: "UI/UX Designer",
       imgSrc: "/images/optimized/team/ayushrs.jpg",
     },
-    {
-      name: "Abhishek Shrestha",
-      role: "UI / UX Intern",
-      imgSrc: "/images/optimized/team/abhishek.jpg",
-    },
+    // {
+    //   name: "Abhishek Shrestha",
+    //   role: "UI / UX Intern",
+    //   imgSrc: "/images/optimized/team/abhishek.jpg",
+    // },
     {
       name: "Nishant Neupane",
       role: "Software Developer",
@@ -56,6 +56,11 @@ const OurTeam = () => {
       imgSrc: "/images/optimized/team/surajp.jpg",
     },
     {
+      name: "Biplab",
+      role: "Content Writer Intern",
+      imgSrc: "/images/optimized/team/biplav.jpg",
+    },
+    {
       name: "Praptee Paudyal",
       role: "Frontend Intern",
       imgSrc: "/images/optimized/team/Praptee-paudyal.png",
@@ -65,11 +70,7 @@ const OurTeam = () => {
       role: "SEO Executive",
       imgSrc: "/images/optimized/team/sonam.jpg",
     },
-    {
-      name: "Biplab",
-      role: "Content Writer Intern",
-      imgSrc: "/images/optimized/team/biplav.jpg",
-    },
+
     // {
     //   name: "Saksham Kafle",
     //   role: "Backend Intern",
@@ -115,10 +116,11 @@ const OurTeam = () => {
     //   role: "Business Development Officer",
     //   imgSrc: "/images/team/prasiddha.jpg",
     // },
+
     {
-      name: "Aryan Pal",
+      name: "Neelayam Kandel",
       role: "Business Development Officer",
-      imgSrc: "/images/optimized/team/aryan.jpg",
+      imgSrc: "/images/optimized/team/neelayam.jpeg",
     },
     {
       name: "Reema Shrestha",
@@ -126,20 +128,21 @@ const OurTeam = () => {
       imgSrc: "/images/optimized/team/reema-shrestha.jpeg",
     },
     {
-      name: "Sadikshya",
+      name: "Aryan Pal",
       role: "Business Development Officer",
-      imgSrc: "/images/optimized/team/sadikshya.jpg",
-    },
-    {
-      name: "Sashipa G.C",
-      role: "Business Development Officer",
-      imgSrc: "/images/optimized/team/sashipagc.jpg",
+      imgSrc: "/images/optimized/team/aryan.jpg",
     },
     {
       name: "Nishant Bohora",
       role: "Business Development Officer",
       imgSrc: "/images/optimized/team/nishant.jpg",
     },
+    {
+      name: "Sadikshya",
+      role: "Business Development Officer",
+      imgSrc: "/images/optimized/team/sadikshya.jpg",
+    },
+
     {
       name: "Somita Rokha",
       role: "Customer Support",
