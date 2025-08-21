@@ -116,7 +116,11 @@ const OurTeam = () => {
     //   role: "Business Development Officer",
     //   imgSrc: "/images/team/prasiddha.jpg",
     // },
-
+    {
+      name: "Adamya Neaupane",
+      role: "Business Development Officer",
+      imgSrc: "/images/optimized/team/adamya.jpg",
+    },
     {
       name: "Neelayam Kandel",
       role: "Business Development Officer",
@@ -133,16 +137,15 @@ const OurTeam = () => {
       imgSrc: "/images/optimized/team/aryan.jpg",
     },
     {
-      name: "Nishant Bohora",
-      role: "Business Development Officer",
-      imgSrc: "/images/optimized/team/nishant.jpg",
-    },
-    {
       name: "Sadikshya",
       role: "Business Development Officer",
       imgSrc: "/images/optimized/team/sadikshya.jpg",
     },
-
+    {
+      name: "Nishant Bohora",
+      role: "Business Development Officer",
+      imgSrc: "/images/optimized/team/nishant.jpg",
+    },
     {
       name: "Somita Rokha",
       role: "Customer Support",
