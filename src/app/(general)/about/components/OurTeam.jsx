@@ -1,7 +1,6 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import Image from "next/image";
-import React from "react";
 
 const OurTeam = () => {
   const people = [
@@ -28,7 +27,7 @@ const OurTeam = () => {
     {
       name: "Eliza Chaudhary",
       role: "Finance",
-      imgSrc: "/images/optimized/team/elizac.jpg",
+      imgSrc: "/images/optimized/team/eliza.jpg",
     },
     {
       name: "Jayesh Rawal",
@@ -50,20 +49,21 @@ const OurTeam = () => {
       role: "Software Developer",
       imgSrc: "/images/optimized/team/nishantn.jpg",
     },
+
     {
       name: "Suraj Pandit",
       role: "Software Developer",
       imgSrc: "/images/optimized/team/surajp.jpg",
     },
     {
-      name: "Biplab",
-      role: "WordPress Developer",
-      imgSrc: "/images/optimized/team/biplav.jpg",
-    },
-    {
       name: "Praptee Paudyal",
       role: "Frontend Intern",
       imgSrc: "/images/optimized/team/Praptee-paudyal.png",
+    },
+    {
+      name: "Biplab",
+      role: "WordPress Developer",
+      imgSrc: "/images/optimized/team/biplav.jpg",
     },
     {
       name: "Sonam Lama",
@@ -89,12 +89,22 @@ const OurTeam = () => {
     {
       name: "Rohan KC",
       role: "Server Admin",
-      imgSrc: "/images/optimized/team/rohan.jpeg",
+      imgSrc: "/images/optimized/team/rohan.png",
     },
+    // {
+    //   name: "Roshan",
+    //   role: "Server Admin",
+    //   imgSrc: "/images/optimized/team/roshan.jpg",
+    // },
     {
       name: "Arju Bhatta",
       role: "Server Admin Intern",
       imgSrc: "/images/optimized/team/arju-bhatta.jpg",
+    },
+    {
+      name: "Arju Bhatta",
+      role: "Server Admin Intern",
+      imgSrc: "/images/optimized/team/upasna.jpg",
     },
     // {
     //   name: "Ananta",
@@ -121,15 +131,16 @@ const OurTeam = () => {
       role: "Business Development Officer",
       imgSrc: "/images/optimized/team/adamya.jpg",
     },
-    {
-      name: "Neelayam Kandel",
-      role: "Business Development Officer",
-      imgSrc: "/images/optimized/team/neelayam.jpeg",
-    },
+
     {
       name: "Reema Shrestha",
       role: "Business Development Officer",
       imgSrc: "/images/optimized/team/reema-shrestha.jpeg",
+    },
+    {
+      name: "Neelayam Kandel",
+      role: "Business Development Officer",
+      imgSrc: "/images/optimized/team/neelayam.jpeg",
     },
     {
       name: "Aryan Pal",
@@ -139,7 +150,7 @@ const OurTeam = () => {
     {
       name: "Sadikshya",
       role: "Business Development Officer",
-      imgSrc: "/images/optimized/team/sadikshya.jpg",
+      imgSrc: "/images/optimized/team/sadikshya-ranabhatta.jpg",
     },
     {
       name: "Nishant Bohora",
