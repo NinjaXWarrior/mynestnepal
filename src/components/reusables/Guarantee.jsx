@@ -1,30 +1,44 @@
 import Image from "next/image";
-import React from "react";
 import { dmsansfont } from "../font/dmsans";
+import { poppinsfont } from "../font/poppins";
 
 const Guarantee = () => {
   return (
-    <div className="bg-[#2347EF]">
-      <div className="container grid md:grid-cols-6 py-8 gap-6">
-        <div className="md:col-span-4 flex flex-col items-start justify-center md:ps-10">
-          <h2 className={`${dmsansfont} font-[700] text-[22px] sm:text-[32px] sm:leading-[44px] text-white`}>
-            14-day money back guarantee
-          </h2>
-          <div
-            className={`${dmsansfont} font-[400] text-sm sm:text-[16px] text-white mt-2 max-w-[800px] leading-7`}
-          >
-            Fully explore the features, performance, and assess our customer
-            support. If we do not meet your expectations, ask for a refund & we
-            will process it promptly with no questions asked.
+    <div className="container">
+      <div className="bg-[linear-gradient(93.9deg,_#D9E9FF_0%,_#E8F3FF_95.6%)] rounded-2xl">
+        <div className="grid lg:grid-cols-7 gap-6">
+          <div className="md:col-span-4 flex flex-col items-start justify-center md:px-10 p-6">
+            <p
+              className={
+                "mb-5 font-[600] leading-4 text-xs text-[#2267ee] " +
+                poppinsfont
+              }
+            >
+              <span className="bg-[#E5EEFF] px-3 py-2 leading-4 rounded-md">
+                Guaranteed Reliability
+              </span>
+            </p>
+            <h2
+              className={`${poppinsfont} font-[700] text-[22px] md:text-[32px] lg:text-[42px] sm:leading-[44px] text-[#00050C]`}
+            >
+              14-day money back guarantee
+            </h2>
+            <div
+              className={`${dmsansfont} font-[400] text-sm sm:text-[16px] text-[#00050C] mt-2 max-w-[680px] leading-7`}
+            >
+              Fully explore the features, performance, and assess our customer
+              support. If we do not meet your expectations, ask for a refund &
+              we will process it promptly with no questions asked.
+            </div>
           </div>
-        </div>
-        <div className="col-span-2 hidden md:flex items-center justify-center">
-          <Image
-            src="/images/optimized/home/mb1.png"
-            alt="moneyback guarantee"
-            width={300}
-            height={300}
-          />
+          <div className="col-span-3 hidden lg:flex items-end justify-end w-full">
+            <Image
+              src="/images/optimized/home/guarantee-girl.png"
+              alt="moneyback guarantee"
+              width={762}
+              height={690}
+            />
+          </div>
         </div>
       </div>
     </div>
