@@ -29,7 +29,7 @@ function TheNestStandard() {
       <div className="bg-[linear-gradient(107.36deg,_#4697FE_2.81%,_#2778F2_58%)] pt-5 xl:pt-16 rounded-2xl">
         <div className="grid grid-cols-1 xl:grid-cols-2 ">
           <div className="flex flex-col justify-center w-full p-6 lg:p-8 relative">
-            <div className="absolute -top-2 -right-5 hidden 2xl:block">
+            <div className="absolute -top-3 -right-5 hidden 2xl:block">
               <Image
                 src="/images/optimized/home/standard-arrow.png"
                 width={216}
@@ -62,8 +62,7 @@ function TheNestStandard() {
                 support you can count on. When you choose Nest Nepal, you get
                 peace of mind.
               </p>
-
-              <div className="flex flex-col gap-4 mt-6">
+              <div className="flex flex-col gap-5 mt-6">
                 {features.map((item, index) => (
                   <div key={index} className="flex items-center gap-3">
                     <div className="bg-[#74B0FF] p-2 rounded-xl flex items-center justify-center">
@@ -87,7 +86,7 @@ function TheNestStandard() {
 
               <div className="mt-6 flex">
                 <Button
-                  className="hover:scale-[1.03] transition-all ease-in-out duration-300 text-[#3C8DFA]"
+                  className="!text-[#3C8DFA]"
                   variant="whitebg"
                   href="#plans"
                 >
