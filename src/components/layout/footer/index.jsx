@@ -198,6 +198,11 @@ function Footer() {
                   Microsoft Defender in Nepal
                 </Link>
               </li>
+              <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
+                <Link href="/microsoft-azure">
+                  Microsoft Azure
+                </Link>
+              </li>
             </ul>
           </aticle>
           <aticle>

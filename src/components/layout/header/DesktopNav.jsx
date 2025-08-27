@@ -867,6 +867,23 @@ const DesktopNav = () => {
                             />
                           </NavItem>
                         </li>
+                        <li className="text-sm menu-bold">
+                          <NavItem
+                            menuName="Microsoft Azure"
+                            menuDesc="Run smarter, faster, and more scalable workloads on Azure"
+                            href="/microsoft-azure"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src={
+                                "/images/optimized/microsoft-azure/azure.png"
+                              }
+                              width={32}
+                              height={32}
+                              alt="Azure"
+                            />
+                          </NavItem>
+                        </li>
 
                         {/* <li className="text-sm menu-bold">
                           <NavItem

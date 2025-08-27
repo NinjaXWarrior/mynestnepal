@@ -18,7 +18,7 @@ const features = [
     text: "From student projects to successful businesses, Nest handles it all.",
   },
   {
-    icon: "/images/optimized/home/standard4.png",
+    icon: "/images/optimized/home/st4.png",
     text: "No bots, no waiting. Just real experts solving your problems fast.",
   },
 ];
@@ -26,19 +26,16 @@ const features = [
 function TheNestStandard() {
   return (
     <div className="container">
-      <div className="bg-[linear-gradient(107.36deg,_#4697FE_2.81%,_#2778F2_58%)] pt-5 xl:pt-16 rounded-2xl">
-        <div className="grid grid-cols-1 xl:grid-cols-2 ">
-          <div className="flex flex-col justify-center w-full p-6 lg:p-8 relative">
-            <div className="absolute -top-3 -right-5 hidden 2xl:block">
-              <Image
-                src="/images/optimized/home/standard-arrow.png"
-                width={216}
-                height={41}
-                alt="neststandard"
-              />
-            </div>
+      <div className="bg-[url(/images/optimized/microsoft-azure/newstandard.png)] bg-cover pt-5 xl:pt-16 rounded-2xl">
+        <div className="grid grid-cols-1 xl:grid-cols-11 ">
+          <div className="flex flex-col justify-center w-full p-6 lg:p-8 xl:col-span-5">
             <div>
-              <p className={"pb-2.5 lg:pb-5 font-[600] leading-4 text-sm md:text-xl" + poppinsfont}>
+              <p
+                className={
+                  "pb-2.5 lg:pb-5 font-[600] leading-4 text-sm md:text-xl" +
+                  poppinsfont
+                }
+              >
                 <span className="text-white py-2 rounded-md">
                   Ready to dive in?
                 </span>
@@ -95,9 +92,9 @@ function TheNestStandard() {
               </div>
             </div>
           </div>
-          <div className="hidden xl:flex items-end justify-end">
+          <div className="hidden xl:flex items-center justify-center xl:col-span-6">
             <Image
-              src="/images/optimized/home/neststandard.png"
+              src="/images/optimized/microsoft-azure/standard-right.png"
               width={700}
               height={532}
               alt="neststandard"

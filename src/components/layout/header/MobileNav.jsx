@@ -728,6 +728,21 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                       />
                     </MenuItem>
                   </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      menuName="Microsoft Azure"
+                      menuDesc="Run smarter, faster, and more scalable workloads on Azure"
+                      href="/microsoft-azure"
+                      handleClick={handleClick}
+                    >
+                      <Image
+                        src={"/images/optimized/microsoft-azure/azure.png"}
+                        width={32}
+                        height={32}
+                        alt="Power BI"
+                      />
+                    </MenuItem>
+                  </li>
                 </ul>
               </div>
               <div>
