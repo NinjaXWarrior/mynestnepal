@@ -15,8 +15,7 @@ const features = [
   },
   {
     title: "Azure SQL Databases",
-    description:
-      "Analyze patient data and hospital operations to enhance care quality and resource allocation.",
+    description: "Store business data, CRM, ERP systems, analytics",
     image: "/images/optimized/microsoft-azure/grid2.png",
     height: 320,
     width: 647,
@@ -24,8 +23,7 @@ const features = [
   },
   {
     title: "Azure Storage",
-    description:
-      "Analyze patient data and hospital operations to enhance care quality and resource allocation.",
+    description: "Protect critical data, ensure business continuity",
     image: "/images/optimized/microsoft-azure/grid3.png",
     height: 230,
     width: 422,
@@ -33,8 +31,7 @@ const features = [
   },
   {
     title: "Azure App Services",
-    description:
-      "Analyze patient data and hospital operations to enhance care quality and resource allocation.",
+    description: "Run websites, custom apps, and enterprise workloads",
     image: "/images/optimized/microsoft-azure/grid4.png",
     height: 302,
     width: 422,
@@ -43,7 +40,7 @@ const features = [
   {
     title: "Azure Monitor",
     description:
-      "Analyze patient data and hospital operations to enhance care quality and resource allocation.",
+      "Integrate cloud with on-premise infrastructure, enable hybrid cloud setups",
     image: "/images/optimized/microsoft-azure/grid5.png",
     height: 253,
     width: 422,

@@ -65,7 +65,7 @@ const CodingAssistant = () => {
               <Button
                 href="#benefits"
                 aria-label="Start now — navigate to plans section"
-                className="text-[#034C4C]"
+                className="!text-[#034C4C]"
                 variant="whitebg"
               >
                 View Benefits

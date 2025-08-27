@@ -50,10 +50,9 @@ function MainHero() {
                   dmsansfont
                 }
               >
-                Unlock the full potential of your business with Azure's
-                cutting-edge cloud solutions. Scale effortlessly, integrate
-                seamlessly, and deliver globally—all while staying ahead in a
-                rapidly evolving digital world.
+                Access Microsoft Azure cloud services in Nepal. Boost
+                productivity, secure your business data, and scale easily with
+                Nest Nepal, Nepal’s trusted cloud platform.
               </p>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
                 <Button
@@ -76,7 +75,8 @@ function MainHero() {
               </div>
               <div
                 className={
-                  "flex mt-6 md:mt-12 gap-6 flex-wrap text-base font-[700] " + dmsansfont
+                  "flex mt-6 md:mt-12 gap-6 flex-wrap text-base font-[700] " +
+                  dmsansfont
                 }
               >
                 <p className="flex gap-2 items-center text-[#0B5BA5] ">
