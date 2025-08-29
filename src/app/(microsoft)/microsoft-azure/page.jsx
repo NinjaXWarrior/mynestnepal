@@ -18,7 +18,7 @@ import Workspace from "./component/Workspace";
 import Secured from "./component/Secured";
 import WhyAzure from "./component/WhyAzure";
 import SEOSchema from "./component/SEOSchema";
-
+import Comparison from "./component/Comparison";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -60,6 +60,7 @@ function page() {
       {/* <Why /> */}
       <Secured />
       <Workspace />
+      <Comparison />
       <FAQS />
       <HostingCompany />
       <Footer />

@@ -79,6 +79,18 @@ function Header() {
       width: 200,
       height: 200,
     },
+    "/microsoft-power-bi-in-nepal/": {
+      src: "/images/optimized/header/microsoft.png",
+      alt: "Google Workspace with nest nepal",
+      width: 200,
+      height: 200,
+    },
+    "/microsoft-defender-in-nepal/": {
+      src: "/images/optimized/header/microsoft.png",
+      alt: "Google Workspace with nest nepal",
+      width: 200,
+      height: 200,
+    },
     "/g-suite/": {
       src: "/images/optimized/header/gcc.png",
       alt: "Google Workspace with nest nepal",
