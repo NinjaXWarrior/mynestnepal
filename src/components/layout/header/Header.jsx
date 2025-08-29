@@ -73,6 +73,12 @@ function Header() {
       width: 200,
       height: 200,
     },
+    "/microsoft-azure/": {
+      src: "/images/optimized/header/microsoft.png",
+      alt: "Google Workspace with nest nepal",
+      width: 200,
+      height: 200,
+    },
     "/g-suite/": {
       src: "/images/optimized/header/gcc.png",
       alt: "Google Workspace with nest nepal",
