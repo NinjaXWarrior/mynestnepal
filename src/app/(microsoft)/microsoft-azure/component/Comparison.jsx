@@ -233,24 +233,26 @@ const Comparison = () => {
   ];
 
   return (
-    <div className="container my-12">
-      <div className="grid grid-cols-4 h-[2px] bg-[#D9D9D9] items-center justify-center">
+    <div className="container my-8 md:my-12">
+      {/* Header divider line */}
+      <div className="hidden md:grid grid-cols-4 h-[2px] bg-[#D9D9D9] items-center justify-center">
         <div></div>
         <div className="h-[4px] relative bottom-[1px] bg-gradient-to-r from-[#006DC1] to-[#2C9DE3] w-full items-center justify-center rounded-xl"></div>
         <div></div>
         <div></div>
       </div>
 
+      {/* Column headers */}
       <div
         className={
-          "grid grid-cols-4 gap-4 bg-white rounded-t-lg pb-8 mt-6 pt-6 " +
+          "hidden md:grid grid-cols-4 gap-4 bg-white rounded-t-lg pb-4 md:pb-8 mt-6 pt-6 " +
           montserratfont
         }
       >
         <div></div>
         <div
           className={
-            "flex justify-center items-center font-bold text-2xl leading-[130%] bg-gradient-to-r from-[#006DC1] to-[#2C9DE3] bg-clip-text text-transparent " +
+            "flex justify-center items-center font-bold text-xl md:text-2xl leading-[130%] bg-gradient-to-r from-[#006DC1] to-[#2C9DE3] bg-clip-text text-transparent " +
             montserratfont
           }
         >
@@ -259,7 +261,7 @@ const Comparison = () => {
 
         <div
           className={
-            "flex justify-center items-center font-bold text-2xl leading-[130%] bg-gradient-to-r from-[#ECAC7E] to-[#E28B11] bg-clip-text text-transparent " +
+            "flex justify-center items-center font-bold text-xl md:text-2xl leading-[130%] bg-gradient-to-r from-[#ECAC7E] to-[#E28B11] bg-clip-text text-transparent " +
             montserratfont
           }
         >
@@ -267,7 +269,7 @@ const Comparison = () => {
         </div>
         <div
           className={
-            "flex justify-center items-center font-bold text-2xl leading-[130%] text-[#75A5FF] " +
+            "flex justify-center items-center font-bold text-xl md:text-2xl leading-[130%] text-[#75A5FF] " +
             montserratfont
           }
         >
@@ -275,28 +277,79 @@ const Comparison = () => {
         </div>
       </div>
 
+      {/* Mobile column headers */}
+      <div className={"md:hidden grid grid-cols-1 gap-4 mt-6 " + montserratfont.className}>
+        <div
+          className={
+            "flex justify-center items-center font-bold text-xl leading-[130%] bg-gradient-to-r from-[#006DC1] to-[#2C9DE3] bg-clip-text text-transparent py-2 " +
+            montserratfont.className
+          }
+        >
+          Microsoft Azure
+        </div>
+      </div>
+
+      {/* Comparison table */}
       <div className={"rounded-b-lg " + poppinsfont}>
         {data.map((row, idx) => (
-          <div
-            key={idx}
-            className={`grid grid-cols-4 gap-4 transition rounded-xl ${
-              idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"
-            } `}
-          >
-            <div className="p-4 font-medium text-[#7D7D7D] flex items-center ">
-              {row.feature}
+          <div key={idx}>
+            {/* Desktop view */}
+            <div
+              className={`hidden md:grid grid-cols-4 gap-4 transition rounded-xl ${
+                idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"
+              } `}
+            >
+              <div className="p-4 font-medium text-[#7D7D7D] flex items-center ">
+                {row.feature}
+              </div>
+              <div className="p-4 text-center text-[#7D7D7D] text-sm">
+                <p>{row.azure.icon}</p>
+                {row.azure.text}
+              </div>
+              <div className="p-4 text-center text-[#7D7D7D] text-sm">
+                <p>{row.aws.icon}</p>
+                {row.aws.text}
+              </div>
+              <div className="p-4 text-center text-[#7D7D7D] text-sm">
+                <p>{row.gcp.icon}</p>
+                {row.gcp.text}
+              </div>
             </div>
-            <div className="p-4 text-center text-[#7D7D7D] text-sm">
-              <p>{row.azure.icon}</p>
-              {row.azure.text}
-            </div>
-            <div className="p-4 text-center text-[#7D7D7D] text-sm">
-              <p>{row.aws.icon}</p>
-              {row.aws.text}
-            </div>
-            <div className="p-4 text-center text-[#7D7D7D] text-sm">
-              <p>{row.gcp.icon}</p>
-              {row.gcp.text}
+
+            <div className="md:hidden">
+              <div className={`p-3 font-medium text-[#7D7D7D] ${idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"} mt-2 rounded-t-lg`}>
+                {row.feature}
+              </div>
+              
+              <div className={`p-4 text-[#7D7D7D] text-sm flex items-start gap-3 ${idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"}`}>
+                <div className="flex-shrink-0 mt-1">
+                  {row.azure.icon}
+                </div>
+                <div>
+                  <span className="font-semibold text-[#006DC1]">Azure: </span>
+                  {row.azure.text}
+                </div>
+              </div>
+              
+              <div className={`p-4 text-[#7D7D7D] text-sm flex items-start gap-3 ${idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"}`}>
+                <div className="flex-shrink-0 mt-1">
+                  {row.aws.icon}
+                </div>
+                <div>
+                  <span className="font-semibold text-[#E28B11]">AWS: </span>
+                  {row.aws.text}
+                </div>
+              </div>
+              
+              <div className={`p-4 text-[#7D7D7D] text-sm flex items-start gap-3 rounded-b-lg ${idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"}`}>
+                <div className="flex-shrink-0 mt-1">
+                  {row.gcp.icon}
+                </div>
+                <div>
+                  <span className="font-semibold text-[#75A5FF]">GCP: </span>
+                  {row.gcp.text}
+                </div>
+              </div>
             </div>
           </div>
         ))}
