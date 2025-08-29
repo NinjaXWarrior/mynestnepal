@@ -289,11 +289,9 @@ const Comparison = () => {
         </div>
       </div>
 
-      {/* Comparison table */}
       <div className={"rounded-b-lg " + poppinsfont}>
         {data.map((row, idx) => (
           <div key={idx}>
-            {/* Desktop view */}
             <div
               className={`hidden md:grid grid-cols-4 gap-4 transition rounded-xl ${
                 idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"
