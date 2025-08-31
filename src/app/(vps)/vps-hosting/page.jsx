@@ -18,6 +18,7 @@ import Testimonials from "@/components/home/Testimonials";
 import Choose from "@/components/reusables/Choose";
 import NextHero from "./components/NextHero";
 import Functionality from "./components/Functionality";
+import GlobalVPS from "./components/GlobalVPS";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -58,9 +59,10 @@ export default async function page() {
       <TheNestStandard />
       <Workspaces />
       <Guarantee />
-      <WebHostingBenefit
+      {/* <WebHostingBenefit
         title={"Benefits of Global VPS Hosting with Nest Nepal"}
-      />
+      /> */}
+      <GlobalVPS />
       <Why />
       <FAQS />
       <Footer />
