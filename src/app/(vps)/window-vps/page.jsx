@@ -19,6 +19,7 @@ import Choose from "@/components/reusables/Choose";
 import NewHero from "./components/NewHero";
 import NextHero from "./components/NextHero";
 import Functionality from "./components/Functionality";
+import WindowVPS from "./components/WindowVPS";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -61,9 +62,10 @@ export default async function page() {
       <TheNestStandard />
       <Workspaces />
       <Guarantee />
-      <WebHostingBenefit
+      {/* <WebHostingBenefit
         title={"Benefits of Windows VPS Hosting with Nest Nepal"}
-      />
+      /> */}
+      <WindowVPS />
       <Why />
       <FAQS />
       <Footer />

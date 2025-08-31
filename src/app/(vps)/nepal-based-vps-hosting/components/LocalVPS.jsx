@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import { dmsansfont } from "@/components/font/dmsans";
 
 export default function LocalVPSHosting() {
   return (
@@ -38,7 +39,7 @@ export default function LocalVPSHosting() {
             </h3>
             <p
               className={
-                "text-sm sm:text-base text-[#0B76C9] max-w-sm " + poppinsfont
+                "text-sm sm:text-base text-[#0B76C9] max-w-sm " + dmsansfont
               }
             >
               Configure your Windows VPS server exactly how you need it with
@@ -68,7 +69,7 @@ export default function LocalVPSHosting() {
             </h3>
             <p
               className={
-                "text-sm sm:text-base text-[#000] mt-2 max-w-sm " + poppinsfont
+                "text-sm sm:text-base text-[#000] mt-2 max-w-sm " + dmsansfont
               }
             >
               Protect your data with robust security measures, firewalls, and
@@ -81,7 +82,7 @@ export default function LocalVPSHosting() {
               alt="Data Protection"
               width={260}
               height={260}
-              className="h-full w-full"
+              className="h-full w-full rounded-b-[20px]"
             />
           </div>
         </div>
@@ -98,7 +99,7 @@ export default function LocalVPSHosting() {
             </h3>
             <p
               className={
-                "text-sm sm:text-base text-[#000] max-w-sm " + poppinsfont
+                "text-sm sm:text-base text-[#000] max-w-sm " + dmsansfont
               }
             >
               Configure your Windows VPS server exactly how you need it with
@@ -128,7 +129,7 @@ export default function LocalVPSHosting() {
             </h3>
             <p
               className={
-                "text-sm sm:text-base text-[#fff] max-w-sm " + poppinsfont
+                "text-sm sm:text-base text-[#fff] max-w-sm " + dmsansfont
               }
             >
               Protect your data with robust security measures, firewalls, and
