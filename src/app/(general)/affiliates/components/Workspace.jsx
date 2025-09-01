@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Join Thousands of Affiliates from Across the Globe"
-        image="/images/optimized/affiliates/leftright.png"
+        image="/images/optimized/affiliates/leftrightt.png"
         alt="Optimized Hosting"
         des="Tap into a powerful global network and gain the tools you need to grow, earn, and succeed as a Nest Nepal affiliate."
         buttonName="WhatsApp Now"

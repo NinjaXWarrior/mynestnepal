@@ -34,7 +34,7 @@ const Affiliate = () => {
         "Earn up to 30% recurring commission for up to a year on every customer you refer. The more they stay, the more you earn.",
     },
     {
-      imgSrc: "/images/optimized/affiliates/aff5.png",
+      imgSrc: "/images/optimized/affiliates/newaff5.png",
       imgAlt: "Support icon",
       title: "Full Support & Clarity",
       description:
