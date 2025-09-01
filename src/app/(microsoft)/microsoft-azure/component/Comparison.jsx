@@ -1,9 +1,28 @@
-import React from "react";
-import { Check, X, Zap, Bot } from "lucide-react";
+"use client";
+import React, { useState, useEffect, useMemo } from "react";
+import { Check, X, Zap, Bot, ArrowLeft, ArrowRight } from "lucide-react";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 
 const Comparison = () => {
+  const [visibleIndex, setVisibleIndex] = useState(0);
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const handleResize = () => setIsMobile(window.innerWidth < 768);
+    handleResize();
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+  const handlePrev = () => setVisibleIndex((prev) => Math.max(0, prev - 1));
+  const handleNext = () => setVisibleIndex((prev) => Math.min(2, prev + 1));
+
+  const visibleColumns = useMemo(() => {
+    if (!isMobile) return [true, true, true];
+    return [visibleIndex === 0, visibleIndex === 1, visibleIndex === 2];
+  }, [isMobile, visibleIndex]);
+
   const data = [
     {
       feature: "Pricing & Billing",
@@ -232,123 +251,95 @@ const Comparison = () => {
     },
   ];
 
-  return (
-    <div className="container my-8 md:my-12">
-      {/* Header divider line */}
-      <div className="hidden md:grid grid-cols-4 h-[2px] bg-[#D9D9D9] items-center justify-center">
-        <div></div>
-        <div className="h-[4px] relative bottom-[1px] bg-gradient-to-r from-[#006DC1] to-[#2C9DE3] w-full items-center justify-center rounded-xl"></div>
-        <div></div>
-        <div></div>
-      </div>
+  const headers = [
+    {
+      name: "Microsoft Azure",
+      color:
+        "bg-gradient-to-r from-[#006DC1] to-[#2C9DE3] bg-clip-text text-transparent",
+    },
+    {
+      name: "Amazon Web Services",
+      color:
+        "bg-gradient-to-r from-[#ECAC7E] to-[#E28B11] bg-clip-text text-transparent",
+    },
+    {
+      name: "Google Cloud (GCP)",
+      color: "text-[#75A5FF]",
+    },
+  ];
 
-      {/* Column headers */}
+  return (
+    <div className="container my-12">
       <div
         className={
-          "hidden md:grid grid-cols-4 gap-4 bg-white rounded-t-lg pb-4 md:pb-8 mt-6 pt-6 " +
-          montserratfont
+          "grid grid-cols-2 md:grid-cols-4 gap-4 pb-6 " + montserratfont
         }
       >
-        <div></div>
-        <div
-          className={
-            "flex justify-center items-center font-bold text-xl md:text-2xl leading-[130%] bg-gradient-to-r from-[#006DC1] to-[#2C9DE3] bg-clip-text text-transparent " +
-            montserratfont
-          }
-        >
-          Microsoft Azure
+        <div>
+          {" "}
+          {isMobile && (
+            <div className="flex justify-center gap-4 mb-4">
+              <button
+                onClick={handlePrev}
+                disabled={visibleIndex === 0}
+                className="p-2 border rounded disabled:opacity-50"
+              >
+                <ArrowLeft size={20} />
+              </button>
+              <button
+                onClick={handleNext}
+                disabled={visibleIndex === 2}
+                className="p-2 border rounded disabled:opacity-50"
+              >
+                <ArrowRight size={20} />
+              </button>
+            </div>
+          )}
         </div>
-
-        <div
-          className={
-            "flex justify-center items-center font-bold text-xl md:text-2xl leading-[130%] bg-gradient-to-r from-[#ECAC7E] to-[#E28B11] bg-clip-text text-transparent " +
-            montserratfont
-          }
-        >
-          Amazon Web Services
-        </div>
-        <div
-          className={
-            "flex justify-center items-center font-bold text-xl md:text-2xl leading-[130%] text-[#75A5FF] " +
-            montserratfont
-          }
-        >
-          Google Cloud (GCP)
-        </div>
-      </div>
-
-      {/* Mobile column headers */}
-      <div className={"md:hidden grid grid-cols-1 gap-4 mt-6 " + montserratfont.className}>
-        <div
-          className={
-            "flex justify-center items-center font-bold text-xl leading-[130%] bg-gradient-to-r from-[#006DC1] to-[#2C9DE3] bg-clip-text text-transparent py-2 " +
-            montserratfont.className
-          }
-        >
-          Microsoft Azure
-        </div>
+        {headers.map((h, i) =>
+          visibleColumns[i] ? (
+            <div
+              key={i}
+              className={`flex justify-center font-bold text-lg md:text-2xl text-center ${h.color}`}
+            >
+              {h.name}
+            </div>
+          ) : null
+        )}
       </div>
 
       <div className={"rounded-b-lg " + poppinsfont}>
         {data.map((row, idx) => (
-          <div key={idx}>
-            <div
-              className={`hidden md:grid grid-cols-4 gap-4 transition rounded-xl ${
-                idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"
-              } `}
-            >
-              <div className="p-4 font-medium text-[#7D7D7D] flex items-center ">
-                {row.feature}
-              </div>
-              <div className="p-4 text-center text-[#7D7D7D] text-sm">
-                <p>{row.azure.icon}</p>
-                {row.azure.text}
-              </div>
-              <div className="p-4 text-center text-[#7D7D7D] text-sm">
-                <p>{row.aws.icon}</p>
-                {row.aws.text}
-              </div>
-              <div className="p-4 text-center text-[#7D7D7D] text-sm">
-                <p>{row.gcp.icon}</p>
-                {row.gcp.text}
-              </div>
+          <div
+            key={idx}
+            className={`grid grid-cols-2 md:grid-cols-4 gap-4 ${
+              idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"
+            }`}
+          >
+            <div className="p-3 font-medium text-[#7D7D7D] flex items-center">
+              {row.feature}
             </div>
 
-            <div className="md:hidden">
-              <div className={`p-3 font-medium text-[#7D7D7D] ${idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"} mt-2 rounded-t-lg`}>
-                {row.feature}
+            {visibleColumns[0] && (
+              <div className="p-3 text-sm text-center text-[#7D7D7D]">
+                <div className="flex justify-center">{row.azure.icon}</div>
+                {row.azure.text}
               </div>
-              
-              <div className={`p-4 text-[#7D7D7D] text-sm flex items-start gap-3 ${idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"}`}>
-                <div className="flex-shrink-0 mt-1">
-                  {row.azure.icon}
-                </div>
-                <div>
-                  <span className="font-semibold text-[#006DC1]">Azure: </span>
-                  {row.azure.text}
-                </div>
+            )}
+
+            {visibleColumns[1] && (
+              <div className="p-3 text-sm text-center text-[#7D7D7D]">
+                <div className="flex justify-center">{row.aws.icon}</div>
+                {row.aws.text}
               </div>
-              
-              <div className={`p-4 text-[#7D7D7D] text-sm flex items-start gap-3 ${idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"}`}>
-                <div className="flex-shrink-0 mt-1">
-                  {row.aws.icon}
-                </div>
-                <div>
-                  <span className="font-semibold text-[#E28B11]">AWS: </span>
-                  {row.aws.text}
-                </div>
+            )}
+
+            {visibleColumns[2] && (
+              <div className="p-3 text-sm text-center text-[#7D7D7D]">
+                <div className="flex justify-center">{row.gcp.icon}</div>
+                {row.gcp.text}
               </div>
-              
-              <div className={`p-4 text-[#7D7D7D] text-sm flex items-start gap-3 rounded-b-lg ${idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"}`}>
-                <div className="flex-shrink-0 mt-1">
-                  {row.gcp.icon}
-                </div>
-                <div>
-                  <span className="font-semibold text-[#75A5FF]">GCP: </span>
-                  {row.gcp.text}
-                </div>
-              </div>
-            </div>
+            )}
           </div>
         ))}
       </div>

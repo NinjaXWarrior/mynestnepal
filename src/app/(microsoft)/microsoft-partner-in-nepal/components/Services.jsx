@@ -5,7 +5,7 @@ import Image from "next/image";
 
 const Services = () => {
   return (
-    <div className="relative my-8 md:my-12">
+    <div className="relative my-8 md:my-12" id="services">
       <div className="container">
         <p
           className={

@@ -4,7 +4,7 @@ import Hero from "./components/Hero";
 import Services from "./components/Services";
 import Why from "./components/Why";
 import Partner from "./components/Partner";
-import Benifits from "./components/Benifits";
+import NewBenefits from "./components/NewBenefits";
 import Related from "./components/Related";
 import Business from "./components/Business";
 import DefenderComparison from "./components/DefenderComparison";
@@ -46,7 +46,7 @@ const page = () => {
       <Services />
       <Partner />
       <Related />
-      <Benifits />
+      <NewBenefits />
       <Workspace />
       <Business />
       <DefenderComparison />
