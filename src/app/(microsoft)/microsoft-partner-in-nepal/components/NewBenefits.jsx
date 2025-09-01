@@ -1,13 +1,14 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
+import Button from "@/components/reusables/Button";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
 export default function NewBenefits() {
   return (
-    <section className="bg-gradient-to-r from-[#0A2A6C] to-[#021B79] text-white py-12 ">
+    <section className="bg-gradient-to-br from-[#0F0F3C] to-[#1757B8] text-white py-12 ">
       <div className="container">
         <div className="mb-10 flex items-end justify-between">
           <div>
@@ -21,10 +22,12 @@ export default function NewBenefits() {
             </p>
             <h2
               className={
-                "text-xl md:text-3xl lg:text-[40px] font-bold mt-2 md:!leading-10 " + poppinsfont
+                "text-xl md:text-3xl lg:text-[40px] font-bold mt-2 md:!leading-10 " +
+                poppinsfont
               }
             >
-              Benefits of Microsoft <br className="hidden md:flex" /> Partner In Nepal
+              Benefits of Microsoft <br className="hidden md:flex" /> Partner In
+              Nepal
             </h2>
           </div>
 
@@ -52,12 +55,13 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[250px] " +
+                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] " +
                 dmsansfont
               }
             >
               Microsoft partners in Nepal provide region-specific solutions by
-              fusing in-depth product knowledge.
+              fusing in-depth product knowledge with an awareness of regional
+              business challenges.
             </p>
           </div>
 
@@ -79,12 +83,12 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[250px] " +
+                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] " +
                 dmsansfont
               }
             >
-              Microsoft partners in Nepal provide region-specific solutions by
-              fusing in-depth product knowledge.
+              Avoid unauthorized sellers; certified partners ensure you receive
+              licensed Microsoft software backed by Microsoft’s ecosystem.
             </p>
           </div>
 
@@ -106,12 +110,13 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[250px] " +
+                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] " +
                 dmsansfont
               }
             >
-              Microsoft partners in Nepal provide region-specific solutions by
-              fusing in-depth product knowledge.
+              Partners have direct connections to Microsoft, allowing faster
+              resolution of technical issues, early access to features, and
+              product roadmap insights.
             </p>
           </div>
 
@@ -133,12 +138,13 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[250px] " +
+                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] " +
                 dmsansfont
               }
             >
-              Microsoft partners in Nepal provide region-specific solutions by
-              fusing in-depth product knowledge.
+              Unlike generic resellers, Microsoft Partners offer you strategic
+              advice that is specific to the size, structure, and level of
+              digital maturity of your company.
             </p>
           </div>
         </div>
@@ -164,7 +170,7 @@ export default function NewBenefits() {
             </div>
           </div>
           <div className="mt-6 md:mt-0 flex items-center gap-4">
-            <Link
+            {/* <Link
               href="#services"
               className="flex items-center gap-3 bg-white text-[#2379F1] font-medium px-6 py-3 rounded-full shadow-md hover:scale-[1.03] transition-all ease-in-out duration-300 "
             >
@@ -176,7 +182,16 @@ export default function NewBenefits() {
               >
                 Check Features
               </span>
-            </Link>
+            </Link> */}
+            <Button
+              href="#services"
+              className="bg-white text-[#2379F1] flex !rounded-full items-center gap-3"
+            >
+              <span className="flex items-center justify-center w-8 h-8 rounded-full bg-[#2379F1]">
+                <ArrowRight size={24} className="text-white" />
+              </span>
+              Check Features
+            </Button>
           </div>
         </div>
       </div>
