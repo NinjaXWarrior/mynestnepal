@@ -1,74 +1,118 @@
 "use client";
 
-import React from "react";
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import vacancyData from "./CurrentVacancy.json";
+import Modal from "@/components/reusables/Modal";
+import { cn } from "@/lib/utils";
 import { MoveUpRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
+import { useState } from "react";
+import { Phone } from "lucide-react";
 import Button from "@/components/reusables/Button";
 
-const Hero = () => {
+function Hero() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("zoho-crm");
   return (
-    <div>
-      <section>
-        <div
-          class={
-            "text-[22px] sm:text-3xl md:text-5xl font-[600] text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center pt-10 pb-16 md:pt-[84px] md:pb-[84px] bg-[url(/images/optimized/career/newjourneybg.webp)] bg-bottom bg-no-repeat bg-contain " +
-            poppinsfont
-          }
-        >
-          <div className="container">
-            <div className="flex w-full items-center justify-center">
-              <h1 className="max-w-[800px] sm:leading-[44px] md:leading-[4rem]">
-                Shaping the Future of Web Hosting Solutions.
-              </h1>
-            </div>
-            <div className="flex w-full items-center justify-center">
-              <div
+    <>
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
+      <div className="container py-3">
+        <div className="grid xl:grid-cols-10 gap-8 relative">
+          <div className="flex flex-col justify-center xl:col-span-4 ">
+            <div>
+              <p
                 className={
-                  "font-[400] text-sm sm:text-[16px] mt-4 md:mt-8 pb-4 sm:leading-6 max-w-[900px] " +
+                  "pb-5 font-[600] leading-9 text-xs lg:text-base " +
                   poppinsfont
                 }
               >
-                Discover exciting career paths with Nest Nepal, where innovation
-                meets excellence in the ever-evolving world of web hosting
-                solutions.
-              </div>
-            </div>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 mt-4">
-              {vacancyData.length > 0 && (
-                <div
+                <span className="border-[2px] border-[#1980FE] text-[#1980FE] rounded-full px-4 py-2 ">
+                  <span className=" ">Careers</span>
+                </span>
+              </p>
+              <h1
+                className={
+                  "font-[800] text-[22px] sm:text-3xl md:text-4xl lg:text-[70px] sm:leading-[44px] md:leading-[120%] " +
+                  montserratfont
+                }
+              >
+                Kickstart Your Career with Nest Nepal
+              </h1>
+              <p
+                className={
+                  "text-[#000] sm:leading-7 text-sm sm:text-base lg:text-[24px] pt-[10px] sm:pt-[18px] lg:leading-[32px] lg:max-w-xl " +
+                  dmsansfont
+                }
+              >
+                We provide fast, secure, and reliable telecom services designed
+                to keep you connected—whether at home, at work, or on the move.
+              </p>
+              <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
+                {/* <Link
+                  href="#plans"
                   className={
-                    "bg-[#242424] text-white py-[12px] md:py-[16px] px-[24px] text-[16px] font-[500] w-full sm:w-fit rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 " +
-                    poppinsfont
+                    "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    dmsansfont
                   }
                 >
-                  👋 We are Hiring
-                </div>
-              )}
-              {/* <Link
-                href="#currentvacancy"
-                className={
-                  "font-[400] text-[16px] flex items-center justify-center gap-3 hover:scale-[1.03] w-full sm:w-fit transition-all ease-in-out duration-300 border px-6 py-3 rounded-md " +
-                  poppinsfont
-                }
-              >
-                View open Positions
-                <MoveUpRight size={18} />
-              </Link> */}
-              <Button
-                href="#currentvacancy"
-                variant="whiteoutline"
-                className="text-white w-full sm:w-fit"
-              >
-                View open Positions
-              </Button>
+                  Check Plans
+                </Link> */}
+                <Button
+                  href="#application"
+                  className="bg-gradient-to-r from-[#0073FF] to-[#4396FB] text-white"
+                >
+                  View Open Positions
+                </Button>
+                {/* <button
+                  type="button"
+                  onClick={() => setIsModalOpen(true)}
+                  className={
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
+                    dmsansfont
+                  }
+                  aria-label="Get a quotation"
+                >
+                  Get a quotation
+                  <span aria-hidden="true" className="">
+                    <MoveUpRight size={14} />
+                  </span>
+                </button> */}
+                {/* <Button
+                  onClick={() => setIsModalOpen(true)}
+                  className=""
+                  variant="outline"
+                >
+                  Get a quotation
+                </Button> */}
+              </div>
             </div>
           </div>
+          <div className="relative xl:col-span-6">
+            <div className="xl:flex hidden items-end h-full w-full">
+              <Image
+                width={900}
+                height={2000}
+                src="/images/optimized/career/newhero.png"
+                alt="hero girl"
+                className="object-contain"
+              />
+            </div>
+            <div
+              className="absolute -left-0 -bottom-6 shadow-[0px_15px_21px_0px_#BDBDBD40] 
+  hidden xl:flex items-center gap-8 z-[1] backdrop-blur-sm"
+            ></div>
+          </div>
         </div>
-      </section>
-    </div>
+      </div>
+    </>
   );
-};
+}
 
-export default Hero;
+export default Hero ;

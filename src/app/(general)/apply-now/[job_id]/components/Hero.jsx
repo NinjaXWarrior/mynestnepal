@@ -4,23 +4,30 @@ import { useRouter } from "next/navigation";
 import React from "react";
 import jobData from "../../../career/components/CurrentVacancy.json";
 import Link from "next/link";
-import { ChevronLeft } from "lucide-react";
-import { poppinsfont } from "@/components/font/poppins";
+import {
+  Briefcase,
+  ChevronLeft,
+  Clock4,
+  IndianRupee,
+  MapPin,
+} from "lucide-react";
 import { useState } from "react";
 import { useRef } from "react";
 import { useEffect } from "react";
 import { toast } from "react-toastify";
+import { poppinsfont } from "@/components/font/poppins";
+import { montserratfont } from "@/components/font/montserrat";
+import { dmsansfont } from "@/components/font/dmsans";
+import Image from "next/image";
 
 const Hero = ({ job_id }) => {
   const jobIndex = jobData.findIndex((job) => job.id === parseInt(job_id));
-
   const router = useRouter();
 
   if (jobIndex === -1) {
     router.push("/career");
+    return null;
   }
-
-  if (jobIndex === -1) return null;
 
   const [selectedFile, setSelectedFile] = useState(null);
   const [selectedCoverFile, setSelectedCoverFile] = useState(null);
@@ -200,7 +207,7 @@ const Hero = ({ job_id }) => {
     }
 
     if (!selectedFile) {
-      toast.error("Please select a cv first.");
+      toast.error("Please select a CV first.");
       return;
     }
 
@@ -240,349 +247,321 @@ const Hero = ({ job_id }) => {
 
   return (
     <div className="container py-10">
-      <div className="grid grid-cols-2 w-full gap-20">
-        <div className="col-span-2 md:col-span-1 flex flex-col items-start justify-center">
+      <div className="grid lg:grid-cols-10 gap-8">
+        <div className="lg:col-span-6">
           <Link
             href="/career"
-            className={`text-[#707070] font-[500] ${poppinsfont} text-[14px] flex items-center justify-start gap-1 group`}
+            className="text-[#707070] font-medium text-sm flex items-center gap-1 group"
           >
-            <ChevronLeft size={20} strokeWidth={1} color={`#707070`} />
-            <span className="group-hover:border-b group-hover:border-b-[#707070] border-b border-b-transparent transition-all ease-in-out duration-300">
+            <ChevronLeft size={20} strokeWidth={1} color="#707070" />
+            <span className="border-b border-transparent group-hover:border-[#707070] transition">
               View all Job Vacancies
             </span>
           </Link>
-          <div
-            className={`text-[#242424] text-4xl font-[600] mt-4 ${poppinsfont}`}
+
+          <div className="mt-4">
+            <Image
+              src="/images/optimized/career/apply.png"
+              alt="Apply"
+              height={284}
+              width={351}
+              className="w-full h-auto"
+            />
+          </div>
+
+          <h1
+            className={`mt-6 text-[22px] sm:text-3xl lg:text-[32px] font-extrabold leading-tight text-black ${montserratfont}`}
           >
             {jobData[jobIndex].post}
+          </h1>
+
+          <div className="mt-4 flex items-center gap-2">
+            <Clock4 />{" "}
+            <p className={`text-base sm:text-lg font-medium ${poppinsfont}`}>
+              {jobData[jobIndex].type} | {jobData[jobIndex].location}
+            </p>
           </div>
-          <div
-            className={`mt-4 text-[#393939] font-[500] text-[16px] leading-7 ${poppinsfont}`}
-          >
-            {jobData[jobIndex].post_desc}
+          <div className="mt-4 flex items-center gap-2">
+            <MapPin />{" "}
+            <p className={`text-base sm:text-lg font-medium ${poppinsfont}`}>
+              {jobData[jobIndex].location}
+            </p>
           </div>
-          <div className="grid grid-cols-2 w-full mt-10">
-            <div className="flex flex-col items-start justify-center gap-2">
-              <div
-                className={`text-[#393939] font-[500] text-[16px] ${poppinsfont}`}
-              >
-                Employment
-              </div>
-              <div
-                className={`text-[#242424] font-[600] text-[24px] ${poppinsfont}`}
-              >
-                {jobData[jobIndex].type}
-              </div>
-            </div>
-            <div className="flex flex-col items-start justify-center gap-2">
-              <div
-                className={`text-[#393939] font-[500] text-[16px] ${poppinsfont}`}
-              >
-                Location
-              </div>
-              <div
-                className={`text-[#242424] font-[600] text-[24px] ${poppinsfont}`}
-              >
-                {jobData[jobIndex].location}
-              </div>
-            </div>
+          <div className="mt-4 flex items-center gap-2">
+            <IndianRupee />
+            <p className={`text-base sm:text-lg font-medium ${poppinsfont}`}>
+              {jobData[jobIndex].salary || "Not specified"}
+            </p>
           </div>
-          <div className="grid grid-cols-2 w-full mt-10">
-            <div className="flex flex-col items-start justify-center gap-2">
-              <div
-                className={`text-[#393939] font-[500] text-[16px] ${poppinsfont}`}
-              >
-                Salary
-              </div>
-              <div
-                className={`text-[#242424] font-[600] text-[24px] ${poppinsfont}`}
-              >
-                {jobData[jobIndex].salary}
-              </div>
-            </div>
-            <div className="flex flex-col items-start justify-center gap-2">
-              <div
-                className={`text-[#393939] font-[500] text-[16px] ${poppinsfont}`}
-              >
-                Start Date
-              </div>
-              <div
-                className={`text-[#242424] font-[600] text-[24px] ${poppinsfont}`}
-              >
-                {jobData[jobIndex].start_date}
-              </div>
-            </div>
-          </div>
-          <div className="mt-12">
-            <div
-              className={`text-[#242424] font-[600] text-[20px] ${poppinsfont}`}
+
+          <div className="mt-10">
+            <p
+              className={
+                "font-bold text-[22px] sm:text-3xl lg:text-[32px] !leading-[130%] text-black " +
+                montserratfont
+              }
             >
-              Job Description
-            </div>
-            <div
-              className={`mt-6 text-[#242424] font-[500] text-[16px] ${poppinsfont}`}
+              About this role
+            </p>
+            <p
+              className={
+                "font-normal text-base sm:text-[20px] leading-[130%] text-black mt-2 " +
+                dmsansfont
+              }
             >
-              About The Role
-            </div>
-            <div
-              className={`mt-4 leading-7 text-[#707070] font-[500] ${poppinsfont}`}
+              {jobData[jobIndex].post_desc}
+            </p>
+          </div>
+
+          <div className="mt-10">
+            <h3
+              className={
+                "font-bold text-[22px] sm:text-3xl lg:text-[32px] leading-[130%] text-black " +
+                montserratfont
+              }
             >
-              {jobData[jobIndex].job_desc}
+              Key Responsibilities
+            </h3>
+            <ul
+              className={
+                "mt-4 list-disc list-inside font-normal text-base sm:text-[20px] leading-[130%] text-black space-y-2 " +
+                dmsansfont
+              }
+            >
+              {jobData[jobIndex].job_requirement.map((req, index) => (
+                <li key={index}>{req}</li>
+              ))}
+            </ul>
+          </div>
+
+          {jobData[jobIndex].other_requirement && (
+            <div className="mt-10">
+              <h3
+                className={
+                  "font-bold text-[22px] sm:text-3xl lg:text-[40px] leading-[130%] text-black " +
+                  montserratfont
+                }
+              >
+                Additional Requirements
+              </h3>
+              <ul
+                className={
+                  "mt-4 list-disc list-inside font-normal text-base sm:text-[22px] leading-[130%] text-black space-y-2 " +
+                  dmsansfont
+                }
+              >
+                {jobData[jobIndex].other_requirement.map((req, index) => (
+                  <li key={index}>{req}</li>
+                ))}
+              </ul>
             </div>
+          )}
+
+          <div className="mt-10">
+            <p
+              className={
+                "font-normal text-base sm:text-[20px] leading-[130%] text-black mt-2 " +
+                dmsansfont
+              }
+            >
+              Or apply via email{" "}
+              <a href="mailto:hr@nestnepal.com.np" className="text-blue-600">
+                hr@nestnepal.com.np
+              </a>{" "}
+              with subject line &ldquo;{jobData[jobIndex]?.post}&rdquo;
+            </p>
           </div>
         </div>
-        <div className="col-span-2 md:col-span-1 bg-[#F5F5F5] px-8 py-5 rounded-lg flex flex-col items-start justify-start">
-          <div
-            className={`text-[#000000] font-[500] text-[32px] ${poppinsfont}`}
-          >
-            Application Form
-          </div>
-          <div className="mt-6 w-full">
-            <div
-              className={`text-[#1A1A1A] font-[500] text-[13px] ${poppinsfont}`}
-            >
+
+        <div className="lg:col-span-4 self-start">
+          <div className="sticky top-10 bg-[#F5F5F5] p-6 rounded-lg">
+            <h2 className={`text-2xl font-bold ${poppinsfont}`}>
+              Apply for this role
+            </h2>
+
+            <label className={`block mt-6 text-sm font-medium ${poppinsfont}`}>
               Full Name *
-            </div>
-            <input
-              value={applicantDetails.fullName}
-              onChange={(e) =>
-                setApplicantDetails({
-                  ...applicantDetails,
-                  fullName: e.target.value,
-                })
-              }
-              type="text"
-              className={`w-full mt-2 border border-[#E6E6E6] p-3 rounded-lg outline-none ${poppinsfont} text-[14px] px-3`}
-            />
-          </div>
-          <div className="mt-6 w-full">
-            <div
-              className={`text-[#1A1A1A] font-[500] text-[13px] ${poppinsfont}`}
-            >
-              Email Adress *
-            </div>
-            <input
-              value={applicantDetails.email}
-              onChange={(e) =>
-                setApplicantDetails({
-                  ...applicantDetails,
-                  email: e.target.value,
-                })
-              }
-              type="email"
-              className={`w-full mt-2 border border-[#E6E6E6] p-3 rounded-lg outline-none ${poppinsfont} text-[14px] px-3`}
-            />
-          </div>
-          <div className="mt-6 w-full">
-            <div
-              className={`text-[#1A1A1A] font-[500] text-[13px] ${poppinsfont}`}
-            >
-              Phone Number
-            </div>
-            <input
-              value={applicantDetails.phoneNumber}
-              onChange={(e) =>
-                setApplicantDetails({
-                  ...applicantDetails,
-                  phoneNumber: e.target.value,
-                })
-              }
-              type="number"
-              className={`w-full mt-2 border border-[#E6E6E6] p-3 rounded-lg outline-none ${poppinsfont} text-[14px] px-3`}
-            />
-          </div>
-          <div className="mt-6 w-full">
-            <div
-              className={`text-[#1A1A1A] font-[500] text-[13px] ${poppinsfont}`}
-            >
-              Country/ Region *
-            </div>
-            <input
-              value={applicantDetails.countryRegion}
-              onChange={(e) =>
-                setApplicantDetails({
-                  ...applicantDetails,
-                  countryRegion: e.target.value,
-                })
-              }
-              type="text"
-              className={`w-full mt-2 border border-[#E6E6E6] p-3 rounded-lg outline-none ${poppinsfont} text-[14px] px-3`}
-            />
-          </div>
-          <div className="mt-6 w-full">
-            <div
-              className={`text-[#1A1A1A] font-[500] text-[13px] ${poppinsfont}`}
-            >
-              Cover Letter*
-            </div>
-            <div
-              onClick={() => coverInputRef.current.click()}
-              ref={coverDropZoneRef}
-              className={`${
-                coverContainerHover &&
-                "!border-primaryBlue !border-2 !border-dashed"
-              } w-full mt-2 border bg-white border-[#E6E6E6] px-2 py-8 rounded-lg outline-none flex flex-col items-center justify-center`}
-            >
               <input
-                type="file"
-                ref={coverInputRef}
-                className="hidden"
-                onChange={(e) => handleCoverUpload(e.target.files)}
+                type="text"
+                value={applicantDetails.fullName}
+                onChange={(e) =>
+                  setApplicantDetails({
+                    ...applicantDetails,
+                    fullName: e.target.value,
+                  })
+                }
+                className="w-full mt-2 border border-[#E6E6E6] p-3 rounded-lg outline-none text-sm"
+                placeholder="Enter your full name"
               />
-              {selectedCoverFile ? (
-                <div className={`text-[#707070] text-[14px] font-[400]`}>
-                  <span className="font-[700] text-primaryBlue">
-                    Selected File:
-                  </span>{" "}
-                  {selectedCoverFile.name}
-                </div>
-              ) : (
-                <>
-                  <div className={`text-[#474747] text-[14px] font-[400]`}>
-                    <span
-                      className="text-[#4352EB] font-[700] cursor-pointer"
-                      onClick={() => coverInputRef.current.click()}
-                    >
-                      Upload a file
-                    </span>{" "}
-                    or drag and drop here.
-                  </div>
-                  <div className={`text-[#707070] text-[14px] font-[400]`}>
-                    Accepted files : jpg, png, pdf upto 20 MB
-                  </div>
-                </>
-              )}
-            </div>
-          </div>
-          <div className="mt-6 w-full">
-            <div
-              className={`text-[#1A1A1A] font-[500] text-[13px] ${poppinsfont}`}
-            >
-              Upload CV*
-            </div>
-            <div
-              onClick={() => cvInputRef.current.click()}
-              ref={cvDropZoneRef}
-              className={`${
-                cvContainerHover &&
-                "!border-primaryBlue !border-2 !border-dashed"
-              } w-full mt-2 border bg-white border-[#E6E6E6] px-2 py-8 rounded-lg outline-none flex flex-col items-center justify-center`}
-            >
+            </label>
+
+            <label className={`block mt-4 text-sm font-medium ${poppinsfont}`}>
+              Email Address *
               <input
-                type="file"
-                ref={cvInputRef}
-                className="hidden"
-                id="cv-input"
-                onChange={(e) => handleCvUpload(e.target.files)}
+                type="email"
+                value={applicantDetails.email}
+                onChange={(e) =>
+                  setApplicantDetails({
+                    ...applicantDetails,
+                    email: e.target.value,
+                  })
+                }
+                className="w-full mt-2 border border-[#E6E6E6] p-3 rounded-lg outline-none text-sm"
+                placeholder="Enter your email"
               />
-              {selectedFile ? (
-                <div className={`text-[#707070] text-[14px] font-[400]`}>
-                  <span className="font-[700] text-primaryBlue">
-                    Selected File:
-                  </span>{" "}
-                  {selectedFile.name}
-                </div>
-              ) : (
-                <>
-                  <div className={`text-[#474747] text-[14px] font-[400]`}>
-                    <span
-                      className="text-[#4352EB] font-[700] cursor-pointer"
-                      onClick={() => cvInputRef.current.click()}
-                    >
-                      Upload a file
-                    </span>{" "}
-                    or drag and drop here.
-                  </div>
-                  <div className={`text-[#707070] text-[14px] font-[400]`}>
-                    Accepted files : jpg, png, pdf upto 20 MB
-                  </div>
-                </>
-              )}
-            </div>
-          </div>
-          <div
-            className={`mt-3 ps-1 text-[#474747] font-[500] text-[12px] flex items-center justify-center gap-1 ${poppinsfont}`}
-          >
-            <input
-              checked={applicantDetails.agreeTerms}
-              onChange={(e) => {
-                setApplicantDetails({
-                  ...applicantDetails,
-                  agreeTerms: e.target.checked,
-                });
-              }}
-              type="checkbox"
-              name=""
-              id=""
-            />
-            I’ve read and agree with{" "}
-            <Link
-              href={"/terms-of-service"}
-              className="text-[#4352EB] underline"
-            >
-              Terms of Service
-            </Link>{" "}
-            and{" "}
-            <Link href={"/privacy-policy"} className="text-[#4352EB] underline">
-              Privacy Policy.
-            </Link>
-          </div>
-          <button
-            onClick={() => handleSubmit()}
-            disabled={loadingApply}
-            className={`mt-6 w-full bg-[#1A1A1A] disabled:bg-[#707070] text-white py-3 rounded-lg font-[500] ${poppinsfont}`}
-          >
-            {loadingApply ? "Loading, please wait..." : "Apply Now"}
-          </button>
-        </div>
-      </div>
-      <div className="mt-10">
-        <div
-          className={`mt-6 text-[#242424] font-[500] text-[16px] ${poppinsfont}`}
-        >
-          Job Requirements
-        </div>
-        <ul
-          className={`mt-4 leading-7 text-[#707070] font-[500] ${poppinsfont}`}
-        >
-          {jobData[jobIndex].job_requirement.map((req, index) => (
-            <li
-              key={index}
-              style={{ listStyleType: "circle", listStyle: "inside" }}
-              className="mt-2"
-            >
-              {req}
-            </li>
-          ))}
-        </ul>
-      </div>
-      {jobData[jobIndex].other_requirement && (
-        <div className="mt-10">
-          <div
-            className={`mt-6 text-[#242424] font-[500] text-[16px] ${poppinsfont}`}
-          >
-            Other Requirements
-          </div>
-          <ul
-            className={`mt-4 leading-7 text-[#707070] font-[500] ${poppinsfont}`}
-          >
-            {jobData[jobIndex].other_requirement.map((req, index) => (
-              <li
-                key={index}
-                style={{ listStyleType: "circle", listStyle: "inside" }}
-                className="mt-2"
+            </label>
+
+            <div className="flex gap-4">
+              <label
+                className={`block mt-4 text-sm font-medium ${poppinsfont} w-full`}
               >
-                {req}
-              </li>
-            ))}
-          </ul>
+                Phone Number
+                <input
+                  type="number"
+                  value={applicantDetails.phoneNumber}
+                  onChange={(e) =>
+                    setApplicantDetails({
+                      ...applicantDetails,
+                      phoneNumber: e.target.value,
+                    })
+                  }
+                  className="w-full mt-2 border border-[#E6E6E6] p-3 rounded-lg outline-none text-sm"
+                  placeholder="Enter your phone"
+                />
+              </label>
+              <label
+                className={`block mt-4 text-sm font-medium ${poppinsfont} w-full`}
+              >
+                Country/Region *
+                <input
+                  type="text"
+                  value={applicantDetails.countryRegion}
+                  onChange={(e) =>
+                    setApplicantDetails({
+                      ...applicantDetails,
+                      countryRegion: e.target.value,
+                    })
+                  }
+                  className="w-full mt-2 border border-[#E6E6E6] p-3 rounded-lg outline-none text-sm"
+                  placeholder="Enter your country"
+                />
+              </label>
+            </div>
+
+            <div className="mt-4">
+              <p className={`text-sm font-medium ${poppinsfont}`}>
+                Cover Letter
+              </p>
+              <div
+                onClick={() => coverInputRef.current.click()}
+                ref={coverDropZoneRef}
+                className={`${
+                  coverContainerHover &&
+                  "!border-blue-500 !border-2 !border-dashed"
+                } mt-2 border bg-white border-[#E6E6E6] px-2 py-8 rounded-lg text-center text-sm text-[#707070] cursor-pointer`}
+              >
+                <input
+                  type="file"
+                  ref={coverInputRef}
+                  className="hidden"
+                  onChange={(e) => handleCoverUpload(e.target.files)}
+                />
+                {selectedCoverFile ? (
+                  <div className="text-[#707070] text-sm">
+                    <span className="font-bold text-blue-600">
+                      Selected File:
+                    </span>{" "}
+                    {selectedCoverFile.name}
+                  </div>
+                ) : (
+                  <>
+                    <span className="text-blue-600 font-bold cursor-pointer">
+                      Upload a file
+                    </span>{" "}
+                    or drag and drop here. <br />
+                    Accepted: jpg, png, pdf up to 20 MB
+                  </>
+                )}
+              </div>
+            </div>
+
+            <div className="mt-4">
+              <p className={`text-sm font-medium ${poppinsfont}`}>
+                Upload CV *
+              </p>
+              <div
+                onClick={() => cvInputRef.current.click()}
+                ref={cvDropZoneRef}
+                className={`${
+                  cvContainerHover &&
+                  "!border-blue-500 !border-2 !border-dashed"
+                } mt-2 border bg-white border-[#E6E6E6] px-2 py-8 rounded-lg text-center text-sm text-[#707070] cursor-pointer`}
+              >
+                <input
+                  type="file"
+                  ref={cvInputRef}
+                  className="hidden"
+                  onChange={(e) => handleCvUpload(e.target.files)}
+                />
+                {selectedFile ? (
+                  <div className="text-[#707070] text-sm">
+                    <span className="font-bold text-blue-600">
+                      Selected File:
+                    </span>{" "}
+                    {selectedFile.name}
+                  </div>
+                ) : (
+                  <>
+                    <span className="text-blue-600 font-bold cursor-pointer">
+                      Upload a file
+                    </span>{" "}
+                    or drag and drop here. <br />
+                    Accepted: jpg, png, pdf up to 20 MB
+                  </>
+                )}
+              </div>
+            </div>
+
+            <div className="mt-4 flex items-center gap-2">
+              <input
+                type="checkbox"
+                checked={applicantDetails.agreeTerms}
+                onChange={(e) =>
+                  setApplicantDetails({
+                    ...applicantDetails,
+                    agreeTerms: e.target.checked,
+                  })
+                }
+                className=""
+              />
+              <p className="text-xs text-[#474747]">
+                I've read and agree with{" "}
+                <Link
+                  href="/terms-of-service"
+                  className="text-blue-600 underline"
+                >
+                  Terms of Service
+                </Link>{" "}
+                and{" "}
+                <Link
+                  href="/privacy-policy"
+                  className="text-blue-600 underline"
+                >
+                  Privacy Policy
+                </Link>
+              </p>
+            </div>
+
+            <button
+              onClick={handleSubmit}
+              disabled={loadingApply}
+              className="w-full mt-6 bg-[#2F7EFF] disabled:bg-gray-400 text-white py-3 rounded-lg font-medium"
+            >
+              {loadingApply ? "Submitting..." : "Submit Application"}
+            </button>
+          </div>
         </div>
-      )}
-       {/* <a href={`mailto:${email}`} className="2xl:text-lg"></a> */}
-      <h1 className={`mt-4 leading-7 text-[#707070] font-[500] ${poppinsfont}`}>
-        Or Apply via email hr@nestnepal.com.np with subject line{" "}&#x201C;
-        {jobData[jobIndex]?.post} &#x201D;
-      </h1>
+      </div>
     </div>
   );
 };
