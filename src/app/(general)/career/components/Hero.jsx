@@ -52,7 +52,7 @@ function Hero() {
                 }
               >
                 We provide fast, secure, and reliable telecom services designed
-                to keep you connected—whether at home, at work, or on the move.
+                to keep you connected whether at home, at work, or on the move.
               </p>
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
                 {/* <Link

@@ -1,6 +1,7 @@
 import Image from "next/image";
-import { dmsansfont, poppinsfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
+import { dmsansfont } from "@/components/font/dmsans";
 
 function GlobalVPS() {
   return (
@@ -10,7 +11,6 @@ function GlobalVPS() {
       >
         Benefits of Global VPS Hosting with Nest Nepal
       </h2>
-
       <p
         className={`text-center text-[14px] md:text-[16px] lg:text-lg font-[400] leading-[24px] max-w-[791px] mx-auto text-black mb-12 ${poppinsfont}`}
       >
