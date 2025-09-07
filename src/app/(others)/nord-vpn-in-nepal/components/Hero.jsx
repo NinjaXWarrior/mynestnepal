@@ -60,9 +60,9 @@ function Hero() {
                   dmsansfont
                 }
               >
-                Grow your enterprise with our scalable hosting plans and
-                software solutions, hand-crafted to uplift your business to the
-                next level.
+                Enjoy one of the fastest VPN experiences on the planet. NordVPN
+                in Nepal is ideal for anyone looking to automatically block any
+                type of cyber threat.
               </p>
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
                 <Button
