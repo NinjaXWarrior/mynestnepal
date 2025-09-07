@@ -40,14 +40,14 @@ function TheNestStandard() {
                   Ready to dive in?
                 </span>
               </p>
-              <h1
+              <h2
                 className={
                   "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] md:leading-[50px] lg:max-w-[499px] text-white " +
                   poppinsfont
                 }
               >
                 The Nest Standard
-              </h1>
+              </h2>
               <p
                 className={
                   "text-white leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +

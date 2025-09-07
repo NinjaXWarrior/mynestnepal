@@ -9,14 +9,14 @@ const FirstLine = () => {
   return (
     <div className="container py-12">
       <div className="text-center pb-6 sm:pb-12">
-        <h1
+        <h2
           className={cn(
             "text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] text-[#141415] font-[700] sm:leading-10 md:leading-[120%] " +
               montserratfont
           )}
         >
            Why Choose Microsoft Defender in Nepal
-        </h1>
+        </h2>
         <div
           className={cn(
             "text-[14px] sm:text-lg text-center font-[500] md:leading-[140%] mt-2 md:mt-5 " +
