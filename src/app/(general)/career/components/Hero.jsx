@@ -3,14 +3,10 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import Modal from "@/components/reusables/Modal";
-import { cn } from "@/lib/utils";
-import { MoveUpRight } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
-import { useState } from "react";
-import { Phone } from "lucide-react";
 import Button from "@/components/reusables/Button";
+import Modal from "@/components/reusables/Modal";
+import Image from "next/image";
+import { useState } from "react";
 
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -51,8 +47,9 @@ function Hero() {
                   dmsansfont
                 }
               >
-                We provide fast, secure, and reliable telecom services designed
-                to keep you connected whether at home, at work, or on the move.
+                At Nest Nepal, we strive to be a catalyst for growth and
+                innovation, empowering curious and like-minded individuals to
+                reach new heights in the digital world.
               </p>
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
                 {/* <Link
@@ -115,4 +112,4 @@ function Hero() {
   );
 }
 
-export default Hero ;
+export default Hero;
