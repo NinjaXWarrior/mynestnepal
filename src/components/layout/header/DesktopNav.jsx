@@ -1,18 +1,17 @@
 "use client";
 
 import { poppinsfont } from "@/components/font/poppins";
-import React from "react";
-import { useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import Link from "next/link";
 import MenuBanner from "@/components/reusables/header/MenuBanner";
-import { useRef } from "react";
-import NavItem from "./NavItem";
-import CommonLinks from "./CommonLinks";
-import Image from "next/image";
-import { useContext } from "react";
 import { OfferContexts } from "@/context/OfferContext";
 import { cn } from "@/lib/utils";
+import { AnimatePresence, motion } from "framer-motion";
+import { Router } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import React, { useContext, useEffect, useRef } from "react";
+import CommonLinks from "./CommonLinks";
+import NavItem from "./NavItem";
+import { montserratfont } from "@/components/font/montserrat";
 
 const DesktopNav = () => {
   const [isDomainOpen, setIsDomainOpen] = React.useState(false);
@@ -127,6 +126,9 @@ const DesktopNav = () => {
   const updatePreviousOrder = () => {
     setPreviousOrder(currentOrder);
   };
+  const vpn = () => {
+    Router.push("/nord-vpn-in-nepal");
+  };
 
   return (
     <div className="items-center justify-end lg:justify-between flex w-full">
@@ -172,6 +174,26 @@ const DesktopNav = () => {
           }}
         >
           Email & Cloud
+        </div>
+        <div className="relative">
+          <Link
+            className={
+              "w-max font-[500] text-[#6b7280] cursor-pointer hover:text-black " +
+              poppinsfont
+            }
+            href="/nord-vpn-in-nepal"
+          >
+            VPN
+          </Link>
+          <Link
+            className={
+              "absolute -top-2 sm:top-3 right-6 sm:-right-8 text-white bg-[#ff000d] font-[700] text-[10px] sm:text-[10px] px-1 sm:px-1.5 py-0.5 sm:py-[3px] rounded-full animate-pulse shadow-lg z-[1] " +
+              montserratfont
+            }
+            href="/nord-vpn-in-nepal"
+          >
+            New
+          </Link>
         </div>
       </div>
       <div ref={focusRef}>
