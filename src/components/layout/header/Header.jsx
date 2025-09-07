@@ -122,7 +122,7 @@ function Header() {
       height: 200,
     },
     "/nord-vpn-in-nepal/": {
-      src: "/images/optimized/nord-vpn/nordlogo.png",
+      src: "/images/optimized/nord-vpn/newnordlogo.png",
       alt: "Google Workspace with nest nepal",
       width: 200,
       height: 200,
