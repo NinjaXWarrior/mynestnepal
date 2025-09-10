@@ -2,7 +2,6 @@ import FAQS from "./components/FAQ";
 import Hero from "./components/Hero";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import Plan from "./components/Plan";
 import Workspace from "./components/Workspace";
 import HostingPlans from "./components/HostingPlans";
 import Comparision from "./components/Comparison";
