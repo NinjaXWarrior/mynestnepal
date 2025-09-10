@@ -102,36 +102,12 @@ function Hero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              {/* <Link
-                href="#plans"
-                aria-label="View our hosting plans"
-                className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                  dmsansfont
-                }
-              >
-                Check Plans
-              </Link> */}
               <Button
                 className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
                 href="#plans"
               >
                 Check Plans
               </Button>
-              {/* <button
-                type="button"
-                onClick={() => setIsModalOpen(true)}
-                aria-label="Open quotation form"
-                className={
-                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                  dmsansfont
-                }
-              >
-                Get a quotation
-                <span aria-hidden="true" className="">
-                  <MoveUpRight size={14} />
-                </span>
-              </button> */}
               <Button
                 className=""
                 onClick={() => setIsModalOpen(true)}
@@ -172,15 +148,6 @@ function Hero() {
               >
                 Starting at only Rs. 150 /mo
               </h2>
-              {/* <Link
-                href="#plans"
-                className={
-                  "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-md font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
-                  dmsansfont
-                }
-              >
-                Host Website
-              </Link> */}
               <Button href="#plans" className="" variant="whitebg" size="md">
                 Host Website
               </Button>
@@ -205,16 +172,6 @@ function Hero() {
                   Speak with our experts about your goals
                 </p>
                 <div>
-                  {" "}
-                  {/* <button
-                    onClick={() => setIsModalOpen(true)}
-                    className={
-                      "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
-                      dmsansfont
-                    }
-                  >
-                    Schedule Call
-                  </button>{" "} */}
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"

@@ -5,7 +5,6 @@ import Plan from "./components/Plan";
 import Workspace from "./components/Workspace";
 import Comparison from "./components/Comparison";
 import HostingPlans from "./components/HostingPlans";
-
 import FAQS from "@/components/home/FAQS";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";

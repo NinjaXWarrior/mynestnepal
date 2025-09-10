@@ -98,16 +98,6 @@ function Hero() {
                 </div>
               </ul>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                {/* <Link
-                  href="#plans"
-                  aria-label="Navigate to plans section"
-                  className={
-                    "bg-[#FA8432] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
-                  }
-                >
-                  Check Plans
-                </Link> */}
                 <Button
                   href="#plans"
                   aria-label="Navigate to plans section"
@@ -115,19 +105,6 @@ function Hero() {
                 >
                   Check Benefits
                 </Button>
-                {/* <button
-                  onClick={() => setIsModalOpen(true)}
-                  className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                    dmsansfont
-                  }
-                  aria-label="Open quotation request modal"
-                >
-                  Get a quotation
-                  <span className="">
-                    <MoveUpRight aria-hidden="true" size={14} />
-                  </span>
-                </button> */}
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   className=""
@@ -166,16 +143,6 @@ function Hero() {
                   Speak with our experts about your goals.
                 </p>
                 <div className="mt-1.5">
-                  {/* <button
-                    onClick={() => setIsModalOpen(true)}
-                    className={cn(
-                      "bg-[#FA8432] font-[500] text-[14.5px] leading-3 text-[#FFFFFF] px-4 py-3 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300",
-                      dmsansfont
-                    )}
-                    aria-label="Schedule a call"
-                  >
-                    Schedule Now
-                  </button> */}
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Schedule a call"

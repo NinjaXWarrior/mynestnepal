@@ -2,11 +2,9 @@ import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import Plan from "./components/Plan";
 import Workspaces from "./components/Workspace";
 import HostingPlans from "./components/HostingPlans";
 import Comparision from "./components/Comparison";
-
 import Testimonials from "@/components/home/Testimonials";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
@@ -21,7 +19,8 @@ import Functionality from "./components/Functionality";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Cloud Hosting in Nepal | Managed Cloud Host - Nest Nepal",
+  title:
+    "#1 Managed Cloud Hosting in Nepal | NVMe SSD & LiteSpeed | Nest Nepal",
   keywords:
     "cloud hosting, managed cloud hosting, nest nepal cloud hosting, nest nepal cloud storage, free cloud hosting, cloud hosting platform, cloud hosting in nepal, cloud web hosting, google cloud hosting, self hosted cloud storage, cloud hosting linux, best cloud website hosting, cheap cloud hosting providers, data center, python cloud hosting, windows cloud hosting , local server in nepal, local web server linux, npm local server, cloud data center, buy cloud hosting, cheap cloud hosting, cloud hosting solutions, enterprise cloud hosting, reseller cloud hosting, secure cloud hosting, cheap cloud vps hosting, cloud application hosting, cloud email hosting, cloud website hosting, cloud vps server hosting, best cloud server hosting company, cloud computing hosting services, google cloud cpanel hosting, data center in nepal, cloud vps server hosting, cpanel cloud hosting, government integrated data center nepal, best cloud hosting for ecommerce, best cloud hosting with cpanel, nepali hosting company, server uptime guarantee, 24/7 hosting support nepal, free cloud hosting with cpanel, host security in cloud computing",
   description:
@@ -31,7 +30,8 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Cloud Hosting in Nepal | Managed Cloud Host - Nest Nepal",
+    title:
+      "#1 Managed Cloud Hosting in Nepal | NVMe SSD & LiteSpeed | Nest Nepal",
     description:
       "Get the best and fastest cloud hosting in Nepal at an affordable. Enjoy free domain name, SSL certification, and 99% guaranteed uptime with each purchase.",
     images:
@@ -53,7 +53,6 @@ export default async function page() {
       <Testimonials />
       <CustomizedSolution />
       <Comparision />
-      {/* <Plan /> */}
       <TheNestStandard />
       <Workspaces />
       <Guarantee />

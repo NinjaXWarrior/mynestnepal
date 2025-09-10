@@ -62,16 +62,6 @@ const Why = () => {
                   />
                 </div>
                 <div className="ml-4">
-                  {/* <button
-                    type="submit"
-                    aria-label="Search"
-                    className={
-                      "bg-gradient-to-r from-[#247CEF] to-[#1057DD] text-white px-4 py-3 rounded-md font-[500] hover:scale-[1.03] transition-all ease-in-out duration-300 text-sm leading-4 whitespace-nowrap " +
-                      dmsansfont
-                    }
-                  >
-                    Search
-                  </button> */}
                   <Button
                     type="submit"
                     aria-label="Search"
@@ -81,19 +71,6 @@ const Why = () => {
                   </Button>
                 </div>
               </form>
-              {/* <button
-                aria-label="Open live chat support"
-                type="button"
-                onClick={() => {
-                  window?.$chatwoot.toggle();
-                }}
-                className={
-                  "bg-white px-8 md:px-6 py-2.5 md:py-4 text-[#1057DD] hover:scale-[1.03] duration-300 transition-all ease-in-out rounded-md font-[600] text-[15px] " +
-                  dmsansfont
-                }
-              >
-                Chat Now
-              </button> */}
               <Button
                 aria-label="Open live chat support"
                 type="button"

@@ -3,18 +3,15 @@ import BestPlan from "./components/BestPlan";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import WebHostingInNepal from "./components/WebHostingInNepal";
-
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
 import Testimonials from "@/components/home/Testimonials";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import TheNestStandard from "@/components/reusables/TheNestStandard";
-
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Workspace from "./components/Workspace";
-
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 

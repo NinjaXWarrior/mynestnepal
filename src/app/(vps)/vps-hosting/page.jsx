@@ -23,19 +23,20 @@ import GlobalVPS from "./components/GlobalVPS";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Cheap Cloud VPS Hosting in Nepal - Nest Nepal",
+  title: "Fast & Secure VPS Hosting Nepal | Global Cloud Servers | Nest Nepal",
   keywords:
-    "vps hosting in nepal, vps in nepal, vps hosting, vps host nepal, buy vps in nepal, buy server in nepal, cloud server nepal, cloud nepal",
+    "vps hosting in nepal, international vps hosting nepal, nest nepal vps hosting, best vps provider in nepal, cheap vps hosting nepal, buy vps server in nepal with dedicated ip, vps with root access nepal, cloud vps hosting nepal, reliable vps hosting, fast and secure nepal based virtual servers, linux vps, nvme vps, ssd vps server, vps ssd, linux cloud vps, cheap vps with cpanel, server uptime guarantee, data center in nepal, cloud data center, nepali hosting company, local server ip, nepal based server price, nepal vps server price, offshore vps hosting nepal, best cloud hosting in nepal, managed vps hosting nepal, unmanaged vps hosting nepal, cheap offshore vps nepal, vps hosting with ddos protection, scalable vps hosting nepal, affordable vps hosting nepal, high performance vps hosting nepal, local web server linux, windows virtual private server hosting",
   description:
-    "Buy VPS hosting in Nepal with Nest Nepal. We provide cheap yet #1 quality VPS hosting in Nepal with full root access, nvme-SSD disks, dedicated IPv4 & free control panel.",
+    "Host globally with Nest Nepal VPS. Access international & Nepal-based servers, Linux & Windows options, root access, uptime guarantee & 24/7 expert support.",
   alternates: {
     canonical: "vps-hosting/",
   },
 
   openGraph: {
-    title: "Buy Cheap Cloud VPS Hosting in Nepal - Nest Nepal",
+    title:
+      "Fast & Secure VPS Hosting Nepal | Global Cloud Servers | Nest Nepal",
     description:
-      "Buy VPS hosting in Nepal with Nest Nepal. We provide cheap yet #1 quality VPS hosting in Nepal with full root access, nvme-SSD disks, dedicated IPv4 & free control panel.",
+      "Host globally with Nest Nepal VPS. Access international & Nepal-based servers, Linux & Windows options, root access, uptime guarantee & 24/7 expert support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "vps-hosting/",

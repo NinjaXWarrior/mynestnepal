@@ -60,52 +60,6 @@ function NewHero() {
               >
                 Faster, Secure & Powerful Web Hosting Services
               </h1>
-              {/* <ul
-                className={
-                  "text-black leading-6 sm:leading-7 text-sm sm:text-base py-2 lg:max-w-xl space-y-2 " +
-                  dmsansfont
-                }
-              >
-                <li className="flex items-center gap-2">
-                  <span className="">
-                    <Check size={16} />
-                  </span>
-                  <div>
-                    <span className="block sm:hidden">
-                      All-in-One Web Services
-                    </span>
-                    <span className="hidden sm:inline">
-                      Reliable web hosting in Nepal to launch your business digitally.
-                    </span>
-                  </div>
-                </li>
-                <li className="flex items-center gap-2">
-                  <span className="">
-                    <Check size={16} />
-                  </span>
-                  <div>
-                    <span className="block sm:hidden ">
-                      Built to Help You Grow
-                    </span>
-                    <span className="hidden sm:inline">
-                      Scalable cloud solutions built to grow with your business
-                      demands.
-                    </span>
-                  </div>
-                </li>
-                <li className="flex items-center gap-2">
-                  <span className="">
-                    <Check size={16} />
-                  </span>
-                  <div>
-                    <span className="block sm:hidden ">Made for Nepal</span>
-                    <span className="hidden sm:inline">
-                      Secure and reliable hosting services trusted by businesses
-                      across Nepal.
-                    </span>
-                  </div>
-                </li>
-              </ul> */}
               <p
                 className={
                   "leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] text-[#393939] max-w-lg " +
@@ -169,14 +123,6 @@ function NewHero() {
                   dmsansfont
                 }
               >
-                {/* <Link
-                  href="#plans"
-                  title="See available plans"
-                  aria-label="Check available service plans"
-                  className="px-6 py-3 font-[600] text-[14.5px] bg-[#2267ee] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
-                >
-                  Check Plans
-                </Link> */}
                 <Button
                   href="#plans"
                   aria-label="Check available service plans"
@@ -185,17 +131,6 @@ function NewHero() {
                 >
                   Check Plans
                 </Button>
-                {/* <button
-                  type="button"
-                  onClick={() => setIsModalOpen(true)}
-                  aria-label="Get a service quotation"
-                  className=" flex items-center gap-4 px-6 py-3 font-[500] text-[14.5px] justify-center rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out border"
-                >
-                  Get a quotation
-                  <span aria-hidden="true">
-                    <MoveUpRight size={14} />
-                  </span>
-                </button> */}
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Get a service quotation"
@@ -205,32 +140,6 @@ function NewHero() {
                   Get a quotation
                 </Button>
               </div>
-              {/* <div className="flex mt-6 sm:mt-12 md:mt-16 lg:mt-20  gap-6 ">
-                <div className="flex flex-col gap-2">
-                  <Image
-                    width={180}
-                    height={75}
-                    src="/images/optimized/home/newtrustpilot.png"
-                    alt="trustpilot"
-                  />
-                  <p className={"text-white font-[400] " + poppinsfont}>
-                    TrustScore <span className="font-[700]">4.9 10,461</span>{" "}
-                    reviews
-                  </p>
-                </div>
-                <div className="flex items-center">
-                  <div class="h-16 w-[2px] bg-white"></div>
-                </div>
-                <div className="text-white flex flex-col gap-4 justify-end ">
-                  <div
-                    className={"text-center flex flex-col gap-2 " + poppinsfont}
-                  >
-                    {" "}
-                    <p className="font-[600] text-xl lg:text-2xl">15,000+</p>
-                    <p className="font-[500] text-base">Happy Customers</p>
-                  </div>
-                </div>
-              </div> */}
               <div
                 className={
                   "flex items-center mt-6 md:mt-12 divide-x-2 divide-black pt-4 md:pt-8 rounded-md" +
