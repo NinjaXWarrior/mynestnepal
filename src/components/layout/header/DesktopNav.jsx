@@ -175,7 +175,7 @@ const DesktopNav = () => {
         >
           Email & Cloud
         </div>
-        <div className="relative">
+        {/* <div className="relative">
           <Link
             className={
               "w-max font-[500] text-[#6b7280] cursor-pointer hover:text-black " +
@@ -194,7 +194,7 @@ const DesktopNav = () => {
           >
             New
           </Link>
-        </div>
+        </div> */}
       </div>
       <div ref={focusRef}>
         <AnimatePresence>
