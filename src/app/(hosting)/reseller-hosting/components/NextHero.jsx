@@ -4,10 +4,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Modal from "@/components/reusables/Modal";
-import { cn } from "@/lib/utils";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
 import { Phone } from "lucide-react";
 import Button from "@/components/reusables/Button";
@@ -52,35 +49,14 @@ function NextHero() {
                 technical expertise.
               </p>
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-                {/* <Link
-                  href="#plans"
-                  className={
-                    "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
-                  }
-                >
-                  Check Plans
-                </Link> */}
+             
                 <Button
                   href="#plans"
                   className="bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white"
                 >
                   Check Plans
                 </Button>
-                {/* <button
-                  type="button"
-                  onClick={() => setIsModalOpen(true)}
-                  className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                    dmsansfont
-                  }
-                  aria-label="Get a quotation"
-                >
-                  Get a quotation
-                  <span aria-hidden="true" className="">
-                    <MoveUpRight size={14} />
-                  </span>
-                </button> */}
+              
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   className=""
@@ -90,23 +66,7 @@ function NextHero() {
                 </Button>
               </div>
             </div>
-            {/* <div className={" mt-6 " + dmsansfont}>
-              <div className=" flex-wrap md:flex gap-16 text-[#547DE2]">
-                <div className=" flex">
-                  <p className="text-[35px] font-[600] tracking-wide">10k+</p>
-                  <p className="text-sm font-[500] flex items-center  justify-center">
-                    Websites Hosted
-                    <br />
-                  </p>
-                </div>
-                <div className=" flex">
-                  <p className="text-[35px] font-[600] tracking-wide">15k+</p>
-                  <p className="text-sm font-[500] flex items-center justify-center">
-                    Customer satisfied
-                  </p>
-                </div>
-              </div>
-            </div> */}
+            
             <div className={"mt-10 " + dmsansfont}>
               <div className="flex-wrap md:flex gap-16 text-[#547DE2]">
                 <div className="flex gap-2">

@@ -2,7 +2,6 @@ import FAQS from "./components/FAQS";
 import HostingPlans from "./components/HostingPlans";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
-import NewHero from "./components/NewHero";
 import Comparision from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
@@ -44,7 +43,6 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      {/* <NewHero /> */}
       <NextHero />
       <Star />
       <HostingPlans />
