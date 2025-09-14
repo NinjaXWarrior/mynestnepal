@@ -158,7 +158,7 @@ const UltimateSolution = () => {
             </h2>
             <p
               className={
-                "font-[400] text-sm sm:text-base leading-7 text-[#12141D] text-center max-w-[910px] sm:py-6  " +
+                "font-[400] text-sm sm:text-base leading-7 text-[#12141D] text-center max-w-[910px] mx-auto sm:py-6  " +
                 dmsansfont
               }
             >

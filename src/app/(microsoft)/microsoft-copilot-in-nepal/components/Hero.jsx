@@ -186,7 +186,7 @@ const Hero = () => {
                 <Image
                   width={111}
                   height={111}
-                  src="/images/copilot/book.png"
+                  src="/images/optimized/copilot/book.png"
                   alt="phone"
                 />
               </div>

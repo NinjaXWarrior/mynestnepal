@@ -61,6 +61,11 @@ const OurTeam = () => {
       imgSrc: "/images/optimized/team/Praptee-paudyal.png",
     },
     {
+      name: "Laxmi Pandey",
+      role: "Frontend Intern",
+      imgSrc: "/images/optimized/team/laxmii.jpg",
+    },
+    {
       name: "Biplab",
       role: "WordPress Developer",
       imgSrc: "/images/optimized/team/biplav.jpg",

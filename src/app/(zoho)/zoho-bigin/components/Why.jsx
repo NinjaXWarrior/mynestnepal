@@ -16,7 +16,7 @@ const Why = () => {
           <Image
             width={700}
             height={400}
-            src="/images/cloud-hosting/azure/asia.png"
+            src="/images/optimized/cloud-hosting/asia.png"
             alt="lt"
           />
         </div>

@@ -1410,7 +1410,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
               <div className="grid md:grid-cols-2">
                 <div className="hidden md:flex items-center justify-center overflow-hidden relative m-10">
                   <Image
-                    src={"/images/home/modalgirl.png"}
+                    src={"/images/optimized/home/modalgirl.png"}
                     fill
                     objectFit="contain"
                     objectPosition="center"
@@ -1550,7 +1550,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
               <div className="p-10 flex flex-col items-center justify-center">
                 <div>
                   <Image
-                    src="/images/home/checktick.jpg"
+                    src="/images/optimized/home/checktick.jpg"
                     width={200}
                     height={200}
                   />
