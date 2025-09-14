@@ -1,8 +1,6 @@
 "use client";
 
-import { sourceserifprofont } from "@/components/font/sourceserifpro";
 import React from "react";
-// import EachPlan from "@/components/reusables/universal/eachPlan";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -19,72 +17,6 @@ import EachPlans from "@/components/reusables/universal/EachPlans";
 import { Check } from "lucide-react";
 import { dmsansfont } from "@/components/font/dmsans";
 import { cn } from "@/lib/utils";
-import { schoolbellFont } from "@/components/font/schoolbell";
-import Image from "next/image";
-// import EachPlanBest from "@/components/reusables/universal/eachPlanBest";
-
-function HostingPlans() {
-  const searchParams = useSearchParams();
-  const refFrom = searchParams.get("offer");
-
-  // const refFrom = "none";
-
-  const activeOffer = "nestraksha";
-
-  const [billingCycle, setBillingCycle] = useState("annually");
-
-  const [updatedPrices, setUpdatedPrices] = useState({
-    "rh-10": {
-      monthly: 0,
-      semiannually: 0,
-      annually: 0,
-    },
-    "rh-15": {
-      monthly: 0,
-      semiannually: 0,
-      annually: 0,
-    },
-    "rh-30": {
-      monthly: 0,
-      semiannually: 0,
-      annually: 0,
-    },
-    "rh-50": {
-      monthly: 0,
-      semiannually: 0,
-      annually: 0,
-    },
-    "rh-100": {
-      monthly: 0,
-      semiannually: 0,
-      annually: 0,
-    },
-  });
-
-  var settings = {
-    dots: true,
-    dotsClass: "custom-dots",
-    infinite: false,
-    speed: 500,
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    autoplay: false,
-    autoplaySpeed: 5000,
-    pauseOnHover: true,
-    adaptiveHeight: true,
-    arrows: false,
-    responsive: [
-      {
-        breakpoint: 768,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        },
-      },
-    ],
-  };
-
-  const ref = useRef(null);
 
   const SliderWrap = styled.div`
     .slick-slider {
@@ -157,6 +89,71 @@ function HostingPlans() {
     }
   `;
 
+function HostingPlans() {
+  const searchParams = useSearchParams();
+  const refFrom = searchParams.get("offer");
+
+  // const refFrom = "none";
+
+  const activeOffer = "nestraksha";
+
+  const [billingCycle, setBillingCycle] = useState("annually");
+
+  const [updatedPrices, setUpdatedPrices] = useState({
+    "rh-10": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "rh-15": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "rh-30": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "rh-50": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+    "rh-100": {
+      monthly: 0,
+      semiannually: 0,
+      annually: 0,
+    },
+  });
+
+  var settings = {
+    dots: true,
+    dotsClass: "custom-dots",
+    infinite: false,
+    speed: 500,
+    slidesToShow: 4,
+    slidesToScroll: 1,
+    autoplay: false,
+    autoplaySpeed: 5000,
+    pauseOnHover: true,
+    adaptiveHeight: true,
+    arrows: false,
+    responsive: [
+      {
+        breakpoint: 768,
+        settings: {
+          slidesToShow: 1,
+          slidesToScroll: 1,
+        },
+      },
+    ],
+  };
+
+  const ref = useRef(null);
+
+
+
   useMemo(() => {
     const getPrices = async () => {
       const data = whmcsData.products.product;
@@ -216,13 +213,13 @@ function HostingPlans() {
   return (
     <>
       <section
-        class="px-4 mt-16 flex justify-between items-start -wfull"
+        className="px-4 mt-16 flex justify-between items-start -wfull"
         id="plans"
       >
-        <div class="container mx-auto w-full">
-          <div class="mx-auto flex flex-col gap-4 items-center">
+        <div className="container mx-auto w-full">
+          <div className="mx-auto flex flex-col gap-4 items-center">
             <h2
-              class={
+              className={
                 "text-center font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
                 poppinsfont
               }
@@ -232,7 +229,7 @@ function HostingPlans() {
               <span className="text-gradient">Brand.</span>
             </h2>
             <h3
-              class={
+              className={
                 "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[800px] sm:mt-2 " +
                 poppinsfont
               }
@@ -587,7 +584,7 @@ function HostingPlans() {
             </SliderWrap>
           </div>
 
-          <div class="grid md:grid-cols-3 mt-16"></div>
+          <div className="grid md:grid-cols-3 mt-16"></div>
         </div>
       </section>
     </>

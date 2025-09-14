@@ -21,6 +21,8 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 
+
+
 const Plans = dynamic(() => import("@/components/home/Plans"), {
   ssr: false,
 });
