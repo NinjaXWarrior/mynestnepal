@@ -43,6 +43,7 @@ jobs:
       - name: Deploy over the vps
         uses: appleboy/ssh-action@v1.0.3
         with:
+
           #host: ${{ secrets.HOST }}
           host: 103.90.86.225
           username: ${{ secrets.USERNAME }}
