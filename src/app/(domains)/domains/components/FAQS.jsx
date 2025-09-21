@@ -5,7 +5,7 @@ const menuItem = [
 	},
 	{
 		question: "What is a domain name?",
-		answer: `A domain name is a unique name that identifies a website. For example, the domain name of Nest Nepal Web Hosting is “nestnepal.com” Each website has a domain name that serves as an address, which is used to access the website.`,
+		answer: `A domain name is basically your website's address on the internet. Take our domain "nestnepal.com" - that's how people find us online. Think of it like your house address, but for websites. Without it, nobody would know where to find you.`,
 	},
 	{
 		question: "How can I change my domain name servers?",

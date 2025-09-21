@@ -4,29 +4,26 @@ function FAQS() {
   const menuItem = [
     {
       question: "What is Cloud Hosting?",
-      answer: `Unlike traditional hosting, which depends on a single server, cloud hosting distributes resources across multiple servers, ensuring high performance, minimal downtime, and seamless traffic handling. With on-demand resource scaling and built-in redundancy, it’s an ideal solution for businesses and websites needing fast, secure, and resilient hosting.
-
-Nest Nepal’s Cloud Hosting uses multiple interconnected servers to provide online scalability, reliability, and flexibility for businesses, e-commerce sites, and even bloggers in Nepal.
-`,
+      answer: `Instead of putting your website on just one server, we spread it across several. So if one server has problems, the others immediately take over. It's way more dependable and won't buckle under pressure when lots of people visit at once.`,
     },
     {
       question:
         "Why is Cloud Hosting preferred compared to other alternative hostings?",
-      answer: `Cloud hosting offers a powerful, secure, and cost-efficient solution for businesses of all sizes. Customers can easily scale resources up or down to handle traffic spikes without downtime. Cloud Hosting also consists of multiple servers to ensure high uptime. It follows a pay-as-you-go pricing model and consists of advanced encryption and even intrusion detection.`,
+      answer: `For companies of all sizes, cloud hosting provides a strong, safe, and affordable option. In order to manage spikes in traffic without experiencing any downtime, customers can effortlessly scale resources up or down. Cloud Hosting also consists of multiple servers to ensure high uptime. It follows a pay-as-you-go pricing model and consists of advanced encryption and even intrusion detection.`,
     },
     {
       question:
         "What is the architecture of Nest Nepal’s cloud hosting services?",
-      answer: ` The architecture consists of the following layers: Physical Layer with both physical and virtual resources, Platform Layer for building, testing, and deploying applications, Application Layer made up of the deployed web & mobile apps, Data Layer for all the storage solutions, and Security Layer for advanced data protection. Nest Nepal’s cloud services are structured into multiple layers for scalability, security, and efficiency.`,
+      answer: `The architecture consists of the following layers: Physical Layer with both physical and virtual resources, Platform Layer for building, testing, and deploying applications, Application Layer made up of the deployed web & mobile apps, Data Layer for all the storage solutions, and Security Layer for advanced data protection. Nest Nepal’s cloud services are structured into multiple layers for scalability, security, and efficiency.`,
     },
     {
       question:
         "What are the major differences between Cloud and Shared Hosting?",
-      answer: `Shared Hosting allows multiple websites to share resources on a single server, leading to performance limitations and less scalability. Cloud Hosting uses a network of servers to dynamically allocate resources, ensuring higher scalability, flexibility, and uptime.<br>Cloud Hosting is considered advantageous over Shared Hosting as users can perform better due to no resource competition. It is also highly reliable as it is not dependent on a single server. Users can also easily upgrade resources based on traffic demand.`,
+      answer: `With shared hosting, several websites can share resources on a single server, which reduces scalability and performance. Cloud hosting ensures greater scalability, flexibility, and uptime by dynamically allocating resources through a network of servers.Cloud Hosting is considered advantageous over Shared Hosting as users can perform better due to no resource competition. It is also highly reliable as it is not dependent on a single server. Users can also easily upgrade resources based on traffic demand.`,
     },
     {
       question: "How secure is cloud hosting?",
-      answer: `Nest Nepal’s cloud hosting is built with robust security measures to protect your data and applications, such as Data Encryption, Intrusion Detection, and Regular Security Audits. We also offer data center access controls & surveillance to prevent breaches, along with automated data backups. While Nest Nepal provides strong security, users are also advised to enable strong passwords, update software, and follow best practices to enhance protection.`,
+      answer: `Nest Nepal’s cloud hosting is built with robust security measures to protect your data and applications, such as Data Encryption, Intrusion Detection, and Regular Security Audits. Along with automated data backups, we also provide data center access controls and surveillance to stop breaches. Although Nest Nepal offers robust security, users are encouraged to improve protection by using best practices, updating software, and creating strong passwords.`,
     },
     {
       question: "How does your cloud hosting handle traffic spikes?",
@@ -34,7 +31,7 @@ Nest Nepal’s Cloud Hosting uses multiple interconnected servers to provide onl
     },
     {
       question: "Can I host multiple websites on your cloud hosting?",
-      answer: ` Nest Nepal’s cloud hosting supports multiple websites, depending on your plan. While our Cloud Thikka plan can host one website, our Cloud Ramro can host up to five websites, and Cloud Babaal has unlimited website hosting capability. However, we advise you to review each plan’s features to choose the best option for your hosting needs.`,
+      answer: `Nest Nepal’s cloud hosting supports multiple websites, depending on your plan. One website can be hosted with our Cloud Thikka plan, five with our Cloud Ramro plan, and an infinite number of websites with our Cloud Babaal plan. To select the best choice for your hosting requirements, we suggest that you examine the features of each plan.`,
     },
     {
       question:
@@ -49,7 +46,7 @@ Nest Nepal’s Cloud Hosting uses multiple interconnected servers to provide onl
     {
       question:
         "Does Nest Nepal provide website migration services for customers switching from another hosting provider?",
-      answer: ` Yes. Nest Nepal offers seamless website migration services, including migration for static websites, WordPress sites, and e-commerce platforms. We securely transfer files, databases, and domain settings. We also assist with email account configuration. We ensure minimal disruption during migration by scheduling the process at a convenient time. But the migration availability and details may vary depending on the hosting plan. So, please contact support for more info.`,
+      answer: `Yes. Nest Nepal offers seamless website migration services, including migration for static websites, WordPress sites, and e-commerce platforms. We securely transfer files, databases, and domain settings. We also assist with email account configuration. We ensure minimal disruption during migration by scheduling the process at a convenient time. But the migration availability and details may vary depending on the hosting plan. So, please contact support for more info.`,
     },
   ];
   return <FAQ menuItem={menuItem} />;
