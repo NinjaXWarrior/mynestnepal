@@ -22,9 +22,9 @@ import { dmsansfont } from "@/components/font/dmsans";
 function HostingPlans() {
   const searchParams = useSearchParams();
 
-  const refFrom = "none";
+  const refFrom = "dashain82";
 
-  const activeOffer = "nestnew81";
+  const activeOffer = "dashain82";
 
   const [billingCycle, setBillingCycle] = useState("triennially");
 

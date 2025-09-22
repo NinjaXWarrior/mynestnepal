@@ -23,9 +23,9 @@ function HostingPlans() {
   const searchParams = useSearchParams();
   // const refFrom = searchParams.get("offer");
 
-  const refFrom = "none";
+  const refFrom = "dashain82";
 
-  const activeOffer = "nestnew81";
+  const activeOffer = "dashain82";
 
   const [billingCycle, setBillingCycle] = useState("triennially");
 

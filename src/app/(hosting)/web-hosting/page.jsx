@@ -1,10 +1,8 @@
 import Hero from "./components/Hero";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
-import Plan from "./components/Plan";
 import Workspace from "./components/Workspace";
 import Comparison from "./components/Comparison";
-import HostingPlans from "./components/HostingPlans";
 import FAQS from "@/components/home/FAQS";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
@@ -17,7 +15,7 @@ import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import CompanyStats from "@/components/home/CompanyStats";
 import Functionality from "./components/Functionality";
-
+import DashainHostingPlans from "./components/DashainHostingPlans"
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -48,12 +46,11 @@ function page() {
       <SEOSchema />
       <Hero />
       <Star />
-      <HostingPlans />
+      <DashainHostingPlans />
       <Functionality />
       <Testimonials />
       <CustomizedSolution />
       <Comparison />
-      {/* <Plan /> */}
       <TheNestStandard />
       <Workspace />
       <Guarantee />

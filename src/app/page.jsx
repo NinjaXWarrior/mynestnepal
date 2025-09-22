@@ -1,16 +1,16 @@
 import CompanyStats from "@/components/home/CompanyStats";
 import DataCenter from "@/components/home/DataCenter";
 import FAQS from "@/components/home/FAQS";
-import FirstSuggestion from "@/components/home/FirstSuggestion";
-import NewHero from "@/components/home/NewHero";
-import NewOurPlans from "@/components/home/NewOurPlans";
-import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
+import FirstSuggestion from "@/components/dashain/FirstSuggestion";
+import NewHero from "@/components/dashain/NewHero";
+import NewOurPlans from "@/components/dashain/NewOurPlans";
+import NewTailoredSolutions from "@/components/dashain/NewTailoredSolutions";
 import RecentBlogs from "@/components/home/RecentBlogs";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
 import Testimonials from "@/components/home/Testimonials";
 import TrustedBy from "@/components/home/TrustedBy";
-import WhyWork from "@/components/home/WhyWork";
+import WhyWork from "@/components/dashain/WhyWork";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
@@ -20,10 +20,10 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
+import New from "@/components/dashain/New";
+import Popup from "@/components/dashain/Popup";
 
-
-
-const Plans = dynamic(() => import("@/components/home/Plans"), {
+const Plans = dynamic(() => import("@/components/dashain/Plans"), {
   ssr: false,
 });
 
@@ -60,7 +60,7 @@ export default function Home() {
         <Plans />
       </Suspense>
       <Testimonials />
-      <CustomizedSolution />
+      <New />
       <NewTailoredSolutions />
       <FirstSuggestion />
       <Guarantee />
@@ -129,7 +129,9 @@ export default function Home() {
       <RecentBlogs />
       <FAQS />
       <CompanyStats />
+      <CustomizedSolution />
       <Footer />
+      <Popup />
     </>
   );
 }

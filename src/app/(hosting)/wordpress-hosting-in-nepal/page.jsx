@@ -6,6 +6,7 @@ import Workspace from "./components/Workspace";
 import HostingPlans from "./components/HostingPlans";
 import Comparision from "./components/Comparison";
 
+import DashainHostingPlans from "./components/DashainHostingPlans"
 import Testimonials from "@/components/home/Testimonials";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
@@ -48,7 +49,8 @@ export default async function page() {
       <SEOSchema />
       <Hero />
       <Star />
-      <HostingPlans />
+      {/* <HostingPlans /> */}
+      <DashainHostingPlans />
       <Functionality />
       <Testimonials />
       <CustomizedSolution />
