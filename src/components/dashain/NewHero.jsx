@@ -148,7 +148,7 @@ function NewHero() {
                         80% OFF
                       </div>
                       <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
-                        Rs 350
+                        Rs 135
                       </p>
                       <div className={"flex items-end " + dmsansfont}>
                         <span className="text-sm sm:text-lg">
