@@ -4,70 +4,68 @@ const SEOSchema = () => {
   const homepageSchema = () => {
     return {
       __html: `
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "What is Nepal Based VPS Hosting ? Is the VPS Present Physically in Nepal ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Nepal Based VPS Hosting is one of our Most Selling VPS Hosting Plans where We have your Virtual Private Server directly provided From Our own Nepal based Datacenters & Architecture. Yes, The VPS is Physically present in Nepal at Kathmandu. This ensures that you have the highest speed possible and minimal latency for your Online Applications."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Do I get the Root Access for the VPS ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, We do Provide Root access for the Nepal based VPS, You’re free to Provision the Web App of your choice without any Permission Limitations. That’s What Nepal Based VPS Hosting is meant for."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "How much is an Average Latency if Pinged ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The Average Latency is Around 5-10ms if pinged even at peak hours."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "Can you Provide us any Example of Site Hosted at Nepal Based VPS?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                  "text": "Yes, Our main Website “nestnepal.com” and our client portal “myaccount.nestnepal.com” are hosted on Nepal Based VPS. This is done to ensure transparency among our clients, That’s how it works at Nest Nepal."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "Do you provide Control Panel along with the VPS ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "We do provide Control Panel with the VPS and a facility of installing it too."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "Can I Put cPanel on it and Resell it to Other Clients ?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "We at Nest Nepal are transparent about any restrictions we have. Thus, we have no restriction regarding usage and consumption."
-                }
-            },
-	{
-                "@type": "Question",
-                "name": "Can I add storage immediately if my website traffic exceeds the storage limit?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, For a very minimal amount, you can add additional storage of your requirements."
-                }
-            }
-
-                ]
+     {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Nepal Based VPS Hosting? Is the VPS physically present in Nepal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nepal Based VPS Hosting is one of our most popular VPS Hosting plans where your Virtual Private Server is provided directly from our own Nepal-based datacenters and architecture. Yes, the VPS is physically present in Kathmandu, Nepal. This ensures the highest speed possible and minimal latency for your online applications."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I get the Root Access for the VPS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we provide full root access for Nepal Based VPS Hosting. You’re free to provision and configure the web applications of your choice without any permission limitations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much is the average latency if pinged?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The average latency is around 5–10ms, even during peak hours."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you provide an example of a site hosted on Nepal Based VPS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, our main website “nestnepal.com” and our client portal “myaccount.nestnepal.com” are both hosted on Nepal Based VPS. We do this to ensure transparency among our clients."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide a Control Panel along with the VPS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we provide a control panel with the VPS and also offer the facility to install it as needed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I put cPanel on it and resell it to other clients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, you can install cPanel and resell it to your own clients. At Nest Nepal, we are transparent and place no restrictions on VPS usage or consumption."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I add additional storage to the Nepal Based VPS Hosting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for a very minimal cost, you can add additional storage based on your requirements."
+      }
     }
-
+  ]
+}
       `,
     };
   };

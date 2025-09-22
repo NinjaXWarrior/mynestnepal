@@ -53,8 +53,8 @@ const page = () => {
       <Started />
       <Complete />
       <Turn />
-      <FAQS />
       <Why />
+      <FAQS />
       <Footer />
     </div>
   );

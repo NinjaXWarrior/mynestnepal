@@ -2,7 +2,7 @@ const SEOSchema = () => {
   const homepageSchema = () => {
     return {
       __html: `
-  {
+ {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
@@ -11,7 +11,7 @@ const SEOSchema = () => {
       "name": "What is Reseller Hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Reseller hosting allows individuals or businesses to start their own web hosting company by purchasing server space from a hosting provider and reselling it under their brand. It enables creating and managing multiple hosting accounts, offering custom packages, and setting pricing—without managing hardware. It's ideal for web developers, agencies, and entrepreneurs seeking recurring revenue."
+        "text": "Reseller hosting allows you to start your own web hosting business without buying servers or managing hardware. You purchase hosting resources from Nest Nepal and resell them under your own brand, creating custom packages and managing client accounts."
       }
     },
     {
@@ -19,7 +19,7 @@ const SEOSchema = () => {
       "name": "Can I brand the hosting services under my own name?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Nest Nepal’s reseller hosting is fully white-labeled, allowing complete branding under your business name. You can customize the control panel, use your logo and domain, and offer tailored hosting plans to your clients for a seamless experience."
+        "text": "Yes, all Nest Nepal reseller hosting plans are fully white-labeled. You can use your own logo, domain, and branding so that clients only see your company name."
       }
     },
     {
@@ -27,7 +27,7 @@ const SEOSchema = () => {
       "name": "What kind of performance can my clients expect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your clients can expect high-performance hosting with fast load times, SSD storage, advanced caching, and reliable uptime. Nest Nepal’s infrastructure ensures smooth user experiences, even during traffic spikes."
+        "text": "Clients get fast and reliable hosting with SSD storage, advanced caching, high uptime, and smooth performance even during traffic spikes."
       }
     },
     {
@@ -35,7 +35,7 @@ const SEOSchema = () => {
       "name": "Why does my website show HTTP instead of HTTPS, and how do I fix it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If your site shows HTTP, it lacks SSL security. To fix this, install an SSL certificate—available through Nest Nepal—and configure your server or CMS to redirect HTTP to HTTPS. This improves security and SEO."
+        "text": "HTTP appears when your site lacks an SSL certificate. You can install a free or premium SSL through Nest Nepal and configure your server or CMS to redirect HTTP traffic to HTTPS for better security and SEO."
       }
     },
     {
@@ -43,7 +43,7 @@ const SEOSchema = () => {
       "name": "Can I change my billing cycle after purchase?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, you can. To switch from an annual to a different billing cycle, contact Nest Nepal’s support team via ticket, chat, email, or phone. They’ll guide you through the billing adjustment process."
+        "text": "Yes, billing cycles can be changed anytime. Contact support via chat, email, or ticketing to update your cycle without affecting your services."
       }
     },
     {
@@ -51,7 +51,7 @@ const SEOSchema = () => {
       "name": "Are there any hidden charges with Nest Nepal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Nest Nepal only applies the mandatory 13% VAT as a VAT-registered company. There are no additional hidden fees, ensuring transparent pricing."
+        "text": "No, Nest Nepal applies only the mandatory 13% VAT. There are no hidden fees, ensuring transparent pricing."
       }
     },
     {
@@ -59,7 +59,7 @@ const SEOSchema = () => {
       "name": "What type of control panel is included?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Every reseller hosting plan includes the cPanel control panel for free. It’s user-friendly and allows easy management of websites, emails, databases, and more."
+        "text": "All reseller hosting plans include cPanel at no extra cost, allowing easy management of websites, emails, databases, and more."
       }
     },
     {
@@ -67,7 +67,7 @@ const SEOSchema = () => {
       "name": "What is the Entry Process (EP) in hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Entry Process (EP) refers to the number of simultaneous processes a hosting account can handle. Each visit or script run uses one EP. If limits are exceeded, new requests may be delayed. Plans should be chosen based on traffic needs."
+        "text": "Entry Process (EP) refers to the number of simultaneous processes a hosting account can handle. Each visitor request uses one EP, and reaching the limit can temporarily delay new requests. Choosing the right plan ensures smooth performance."
       }
     },
     {
@@ -75,7 +75,7 @@ const SEOSchema = () => {
       "name": "Do you provide daily backups for reseller accounts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Nest Nepal provides automated daily backups for website files, emails, and databases. Data can be easily restored in case of loss or emergencies, ensuring peace of mind."
+        "text": "Yes, daily backups are automatically performed for all reseller accounts, covering website files, emails, and databases, enabling quick restoration in case of accidental loss."
       }
     }
   ]

@@ -8,10 +8,10 @@ const SEOSchema = () => {
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is WordPress hosting and how is it different from regular hosting?",
+      "name": "What is WordPress hosting, and how is it different from regular hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "WordPress hosting is optimized for WordPress sites with better speed, security, and ease of use compared to regular hosting. It comes pre-configured with features like auto-updates, backups, and caching."
+        "text": "WordPress hosting is optimized to run WordPress sites efficiently. Unlike regular hosting, it comes with pre-configured WordPress environments, faster performance, and more robust security with automatic updates. This makes it ideal for bloggers, businesses, and developers using WordPress."
       }
     },
     {
@@ -19,7 +19,7 @@ const SEOSchema = () => {
       "name": "Why should you choose Nest Nepal for WordPress Hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nest Nepal offers local support, SSD-powered servers, free SSL, backups, and plans customized for WordPress performance. Our infrastructure is trusted by Nepali businesses and bloggers."
+        "text": "Nest Nepal offers blazing-fast SSD servers, free SSL, local support, one-click WordPress installation, automatic backups, and flexible hosting plans. Trusted by bloggers and businesses across Nepal, we provide reliable WordPress hosting tailored for growth."
       }
     },
     {
@@ -27,63 +27,63 @@ const SEOSchema = () => {
       "name": "Why do I need WordPress hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "WordPress hosting ensures faster loading, easier management, and improved security for WordPress websites. It eliminates the need for manual setup and ensures platform compatibility."
+        "text": "WordPress hosting provides improved speed, stability, and ease of use. It eliminates manual setup, ensures faster loading times, and adds enhanced security measures specific to WordPress websites."
       }
     },
     {
       "@type": "Question",
-      "name": "What are the benefits of using WordPress hosting?",
+      "name": "What are the advantages of WordPress hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Benefits include faster speed, better security, automated backups, and one-click installations. WordPress hosting is built to maximize the performance and reliability of WordPress sites."
+        "text": "WordPress hosting delivers faster page speeds, stronger security, and easier management of WordPress websites. With Nest Nepal, you also benefit from local support and scalable resources for growth."
       }
     },
     {
       "@type": "Question",
-      "name": "Is WordPress hosting suitable for large websites with high traffic?",
+      "name": "Is WordPress hosting good for huge websites with high traffic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Nest Nepal’s scalable WordPress hosting is designed to handle high traffic through resource allocation, cloud infrastructure, and optimized server configurations."
+        "text": "Yes. WordPress hosting, especially when powered by cloud or VPS, is excellent for large or high-traffic websites. Nest Nepal offers scalable plans that handle traffic spikes without downtime."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use WordPress hosting for an eCommerce website?",
+      "name": "Can I use WordPress hosting for an e-commerce website?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Our WordPress hosting supports WooCommerce and is ideal for eCommerce, offering performance, security, and uptime for online stores in Nepal."
+        "text": "Yes. Nest Nepal’s WordPress hosting supports WooCommerce and other eCommerce plugins, providing high performance, SSL security, and reliable uptime for online stores in Nepal."
       }
     },
     {
       "@type": "Question",
-      "name": "How much does WordPress Hosting cost in Nepal at Nest Nepal?",
+      "name": "What is the price of WordPress Hosting in Nepal at Nest Nepal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nest Nepal offers affordable and scalable WordPress hosting plans starting from entry-level packages to high-performance options for large businesses."
+        "text": "Nest Nepal offers budget-friendly WordPress hosting plans designed for everyone from bloggers to businesses. Plans start at an affordable rate with flexible upgrades based on traffic and resource needs."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I buy a domain and WordPress hosting together from Nest Nepal?",
+      "name": "Can I buy a domain name with WordPress hosting at Nest Nepal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. You can register a domain and buy WordPress hosting in Nepal as a bundled package from Nest Nepal for convenience and cost savings."
+        "text": "Yes. Nest Nepal offers bundled plans that include both domain registration and WordPress hosting, saving you time and making setup easier."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you provide cPanel and email with your WordPress hosting plans?",
+      "name": "Do you offer cPanel and email with your WordPress hosting plans?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. All WordPress hosting plans come with cPanel access, custom email creation, and domain management tools."
+        "text": "Yes. All WordPress hosting plans from Nest Nepal come with cPanel access and webmail features, allowing you to create professional email accounts under your domain."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I migrate my existing WordPress website to Nest Nepal?",
+      "name": "Can I move my existing WordPress website to Nest Nepal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer free WordPress website migration with no downtime or data loss, making it easy to switch to Nest Nepal hosting."
+        "text": "Yes. Nest Nepal provides free WordPress website migration, including transferring files, databases, and settings with zero downtime."
       }
     }
   ]
