@@ -119,7 +119,7 @@ export default function Popup() {
                       height={25}
                     />
                   </div>
-                  <div className="grid md:grid-cols-10 md:gap-8 p-6 max-w-[350px] sm:max-w-[400px] md:max-w-[850px]">
+                  <div className="grid md:grid-cols-10 md:gap-8 p-10 max-w-[350px] sm:max-w-[400px] md:max-w-[850px]">
                     <div className="md:col-span-4">
                       <div className="md:absolute bottom-40 left-24 flex justify-center items-center">
                         <div className="rounded-xl overflow-hidden shadow-lg w-fit">
@@ -245,14 +245,14 @@ export default function Popup() {
                       </p>
                       <p
                         className={
-                          "absolute bottom-0 right-5 text-xs font-semibold leading-[120%] text-[#565759] mt-2 mb-4 " +
+                          "absolute bottom-0 right-5 text-xs font-semibold leading-[120%] text-[#565759] mt-2 mb-4 z-[1] " +
                           montserratfont
                         }
                       >
                         *T&C Applied
                       </p>
 
-                      <div>
+                      <div className="flex">
                         <Button
                           href="#plans"
                           className="bg-gradient-to-r from-[#FA3715] to-[#F98313] text-white"
