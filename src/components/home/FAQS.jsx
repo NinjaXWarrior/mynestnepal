@@ -70,6 +70,20 @@ function FAQS() {
         "What other software and cloud services does Nest Nepal provide?",
       answer: `Adobe Creative Cloud, Zoho CRM, Zoom, basically the software your business actually needs. All genuine licenses, no pirated stuff that'll cause you headaches later.`,
     },
+    {
+      question:
+        "Are there special web hosting or VPS discounts for Dashain and Tihar?",
+      answer: `Yes. Nest Nepal offers exclusive Dashain and Tihar discounts on shared hosting, VPS, and cloud hosting plans. Don’t miss the festive deals for Nepali businesses and personal websites.  `,
+    },
+    {
+      question:
+        "How do I claim Dashain or Tihar offers on hosting or software?",
+      answer: `Simply select the plans marked for the festival on our website, or contact our support team to apply the Dashain/Tihar discount to your account.`,
+    },
+    {
+      question: "Will support be available during Dashain and Tihar holidays?",
+      answer: `Yes. Our 24/7 support team ensures your website, VPS, or software services stay online and secure, even during Dashain and Tihar.`,
+    },
   ];
 	return <FAQ menuItem={menuItem} />;
 }

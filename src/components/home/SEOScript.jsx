@@ -2,17 +2,18 @@ const SEOScript = () => {
   const homepageSchema = () => {
     return {
       __html: `
-      {
-  "@context": "http://schema.org",
+    {
+  "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
+      "@id": "https://nestnepal.com/#organization",
       "name": "Nest Nepal | Web Hosting Nepal",
       "url": "https://nestnepal.com/",
       "logo": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Dhobighat",
+        "streetAddress": “Sanepa Marga",
         "addressLocality": "Lalitpur",
         "addressRegion": "Bagmati",
         "postalCode": "44700",
@@ -29,64 +30,98 @@ const SEOScript = () => {
         "https://www.linkedin.com/company/nestnepalofficial/",
         "https://www.instagram.com/nestnepal"
       ],
-      "serviceProvided": [
-        {
-          "@type": "Service",
-          "name": "Hosting in Nepal",
-          "description": "Shared, Cloud, VPS, and Reseller hosting plans with local support and fast performance.",
-          "areaServed": {
-            "@type": "Country",
-            "name": "Nepal"
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Nest Nepal Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hosting in Nepal",
+              "description": "Shared, Cloud, VPS, and Reseller hosting plans with local support and fast performance.",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Nepal"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "WordPress Hosting Nepal",
+              "description": "Managed WordPress hosting with cPanel, automatic updates, and SSD storage."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Domain Registration Nepal",
+              "description": "Register .com, .np, and other domain names with free DNS and WHOIS privacy."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Google Workspace Reseller Nepal",
+              "description": "Official Google Workspace (G Suite) partner in Nepal with setup, support, and billing in NPR."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Microsoft 365 Nepal",
+              "description": "Buy Microsoft 365 Business and Office LTSC with local support and licensing."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRM Software Nepal",
+              "description": "Zoho CRM and Bigin CRM solutions for businesses with automation and integration support."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Adobe Reseller Nepal",
+              "description": "Buy Adobe Creative Cloud, Photoshop, and licenses for teams with local billing and support."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Zoom Reseller Nepal",
+              "description": "Buy Zoom licenses, subscriptions, and plans in Nepal through authorized partnership."
+            }
           }
-        },
-        {
-          "@type": "Service",
-          "name": "WordPress Hosting Nepal",
-          "description": "Managed WordPress hosting with cPanel, automatic updates, and SSD storage."
-        },
-        {
-          "@type": "Service",
-          "name": "Domain Registration Nepal",
-          "description": "Register .com, .np, and other domain names with free DNS and WHOIS privacy."
-        },
-        {
-          "@type": "Service",
-          "name": "Google Workspace Reseller Nepal",
-          "description": "Official Google Workspace (G Suite) partner in Nepal with setup, support, and billing in NPR."
-        },
-        {
-          "@type": "Service",
-          "name": "Microsoft 365 Nepal",
-          "description": "Buy Microsoft 365 Business and Office LTSC with local support and licensing."
-        },
-        {
-          "@type": "Service",
-          "name": "CRM Software Nepal",
-          "description": "Zoho CRM and Bigin CRM solutions for businesses with automation and integration support."
-        },
-        {
-          "@type": "Service",
-          "name": "Adobe Reseller Nepal",
-          "description": "Buy Adobe Creative Cloud, Photoshop, and licenses for teams with local billing and support."
-        },
-        {
-          "@type": "Service",
-          "name": "Zoom Reseller Nepal",
-          "description": "Buy Zoom licenses, subscriptions, and plans in Nepal through authorized partnership."
-        }
-      ]
+        ]
+      }
     },
     {
-      "@type": "Website",
+      "@type": "WebSite",
+      "@id": "https://nestnepal.com/#website",
       "name": "Nest Nepal | Best Web Hosting in Nepal",
-      "url": "https://www.nestnepal.com/"
+      "url": "https://www.nestnepal.com/",
+      "publisher": {
+        "@id": "https://nestnepal.com/#organization"
+      }
     },
     {
       "@type": "Product",
+      "@id": "https://nestnepal.com/#product",
       "name": "Hosting",
+      "url": "https://nestnepal.com/hosting",
       "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
       "description": "Best web hosting in Nepal - Nest Nepal",
-      "sku": "nestnepal",
+      "sku": "nestnepal-hosting",
       "brand": {
         "@type": "Brand",
         "name": "Nest Nepal"
@@ -106,12 +141,40 @@ const SEOScript = () => {
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.7",
-        "reviewCount": "7860"
-      }
+        "reviewCount": "7860",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "url": "https://nestnepal.com/hosting",
+          "availability": "https://schema.org/InStock",
+          "category": "WebHosting",
+          "name": "Dashain & Tihar Hosting Offer",
+          "description": "Celebrate Dashain & Tihar with exclusive 80% discount on all web hosting plans from Nest Nepal. Fast, secure & reliable hosting to power your business.",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+             "price": "1999",            
+             "priceCurrency": "NPR",
+            "discount": "80",
+            "discountCurrency": "PERCENT",
+            "eligibleQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1
+            },
+            "validFrom": "2025-09-04",
+            "validThrough": "2025-10-31"
+          },
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "Nepal"
+          }
+        }
+      ]
     }
   ]
 }
- 
       `,
     };
   };

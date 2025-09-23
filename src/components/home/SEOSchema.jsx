@@ -45,7 +45,7 @@ const SEOSchema = () => {
       "name": "What does 99.9% uptime mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It means your website stays live almost all year, about 8 hours of downtime in 12 months. Most downtime is planned maintenance, not unexpected crashes."
+        "text": "It means your website stays live almost all year; about 8 hours of downtime in 12 months. Most downtime is planned maintenance, not unexpected crashes."
       }
     },
     {
@@ -109,7 +109,7 @@ const SEOSchema = () => {
       "name": "Does Nest Nepal offer Google Workspace or Microsoft 365 setup?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Nest Nepal is an official partner for both Google Workspace and Microsoft 365. We provide genuine licenses, setup, and renewals—no pirated software."
+        "text": "Yes. Nest Nepal is an official partner for both Google Workspace and Microsoft 365. We provide genuine licenses, setup, and renewals; no pirated software."
       }
     },
     {
@@ -118,6 +118,30 @@ const SEOSchema = () => {
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Nest Nepal provides Adobe Creative Cloud, Zoho CRM, Zoom, and other genuine software licenses for businesses in Nepal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a Dashain and Tihar discount on web hosting or VPS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Nest Nepal offers Dashain and Tihar discounts on shared hosting, VPS, and cloud hosting plans. Festive discounts are available for Nepali businesses and personal websites."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I avail of Dashain or Tihar offers on software or hosting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Simply select the plans labeled for the festival on Nest Nepal's website or contact support to have the Dashain/Tihar discount applied to your account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will there be support during Dashain and Tihar holidays?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Nest Nepal's support team operates 24/7, ensuring your website, VPS, or software services remain online and secure even during Dashain and Tihar."
       }
     }
   ]
