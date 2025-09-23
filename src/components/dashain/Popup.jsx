@@ -9,6 +9,9 @@ import Button from "../reusables/Button";
 
 gsap.registerPlugin(ScrollTrigger);
 
+// Global variable to track if popup has been shown
+let popupShown = false;
+
 export default function Popup() {
   const containerRef = useRef(null);
   const popupRef = useRef(null);
@@ -55,14 +58,22 @@ export default function Popup() {
   }, []);
 
   useEffect(() => {
-    const handleMouseLeave = (e) => {
-      if (e.clientY <= 0) {
-        setIsVisible(true);
-      }
-    };
+    // Check if popup has been shown before using the global variable
+    if (!popupShown) {
+      const handleMouseLeave = (e) => {
+        if (e.clientY <= 0) {
+          setIsVisible(true);
+          // Set the global variable to indicate popup has been shown
+          popupShown = true;
+          // Remove the event listener since we only want to show it once
+          document.removeEventListener("mouseleave", handleMouseLeave);
+        }
+      };
 
-    document.addEventListener("mouseleave", handleMouseLeave);
-    return () => document.removeEventListener("mouseleave", handleMouseLeave);
+      document.addEventListener("mouseleave", handleMouseLeave);
+
+      return () => document.removeEventListener("mouseleave", handleMouseLeave);
+    }
   }, []);
 
   useEffect(() => {
