@@ -8,26 +8,26 @@ function optimize() {
         title="Google Workspace for Smarter Collaboration"
         image="/images/optimized/g-suite/leftright.png"
         alt="Google Workspace"
-        des="Give your team the communication tools and seamless collaboration they need. Google Workspace covers it all, from emails to real-time documentation, to keep a team connected and productive from anywhere."
+        des="Give your team the communication tools and seamless collaboration they need. Google Workspace handles everything - from emails to live document editing - keeping your team connected and productive no matter where they're working from."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Streamline Your Team's Workflow"
         points={[
           {
             point:
-              "Manage emails and schedules within a single integrated solution with ease.",
+              "<b>Email and scheduling in one place -</b> manage everything without jumping between apps.",
           },
           {
             point:
-              "Collaborate on documents, spreadsheets, and presentations from anywhere.",
+              "<b>Work together from anywhere -</b> edit docs, sheets, and presentations with your team in real-time.",
           },
           {
             point:
-              "Securely access and share files using cloud-based storage solutions.",
+              "<b>Safe file sharing -</b> store and share files securely in the cloud without worry.",
           },
           {
             point:
-              "Set up virtual meetings using the excellent features of Google Meet.",
+              "<b>Video meetings that work -</b> Google Meet makes virtual meetings actually functional.",
           },
         ]}
       />
@@ -42,19 +42,19 @@ function optimize() {
         points={[
           {
             point:
-              "Easily control user and permission settings using a single admin console.",
+              "<b>Manage users and permissions easily -</b> one admin console controls everything.",
           },
           {
             point:
-              "Protect sensitive data using Google’s advanced encryption technologies.",
+              "<b>Data stays locked down -</b> Google's encryption keeps sensitive information safe.",
           },
           {
             point:
-              "Access emails and files anytime with mobile-friendly applications.",
+              "<b>Work from your phone -</b> access emails and files anywhere with mobile apps.",
           },
           {
             point:
-              "Receive 24/7 expert support for uninterrupted business productivity.",
+              "<b>Get help when you need it -</b> 24/7 support keeps your business running smoothly.",
           },
         ]}
       />
