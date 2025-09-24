@@ -13,7 +13,7 @@ const SEOScript = () => {
       "logo": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": “Sanepa Marga",
+        "streetAddress": "Sanepa Marga",
         "addressLocality": "Lalitpur",
         "addressRegion": "Bagmati",
         "postalCode": "44700",
@@ -109,7 +109,7 @@ const SEOScript = () => {
       "@type": "WebSite",
       "@id": "https://nestnepal.com/#website",
       "name": "Nest Nepal | Best Web Hosting in Nepal",
-      "url": "https://www.nestnepal.com/",
+      "url": "https://nestnepal.com/",
       "publisher": {
         "@id": "https://nestnepal.com/#organization"
       }
@@ -118,7 +118,7 @@ const SEOScript = () => {
       "@type": "Product",
       "@id": "https://nestnepal.com/#product",
       "name": "Hosting",
-      "url": "https://nestnepal.com/hosting",
+      "url": "https://nestnepal.com/web-hosting/",
       "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
       "description": "Best web hosting in Nepal - Nest Nepal",
       "sku": "nestnepal-hosting",
@@ -148,15 +148,15 @@ const SEOScript = () => {
       "offers": [
         {
           "@type": "Offer",
-          "url": "https://nestnepal.com/hosting",
+          "url": "https://nestnepal.com/web-hosting/",
           "availability": "https://schema.org/InStock",
           "category": "WebHosting",
           "name": "Dashain & Tihar Hosting Offer",
           "description": "Celebrate Dashain & Tihar with exclusive 80% discount on all web hosting plans from Nest Nepal. Fast, secure & reliable hosting to power your business.",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-             "price": "1999",            
-             "priceCurrency": "NPR",
+            "price": "351",
+            "priceCurrency": "NPR",
             "discount": "80",
             "discountCurrency": "PERCENT",
             "eligibleQuantity": {
@@ -166,6 +166,7 @@ const SEOScript = () => {
             "validFrom": "2025-09-04",
             "validThrough": "2025-10-31"
           },
+          "validUntil": "2025-10-31",
           "eligibleRegion": {
             "@type": "Country",
             "name": "Nepal"

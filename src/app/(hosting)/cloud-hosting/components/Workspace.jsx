@@ -26,7 +26,7 @@ function optimize() {
               "Your data is secured with in-flight encryption, security features, and daily backups.",
           },
           {
-            point: "One-Click Installations for Cloud Applications",
+            point: "One-Click Installations for Cloud Applications.",
           },
         ]}
       />
@@ -34,7 +34,7 @@ function optimize() {
         title="High-Performance Cloud Hosting for Your Website"
         image="/images/optimized/cloud-hosting/rightleft.png"
         alt="High-Performance Cloud Hosting for Your Website"
-        des="Supercharge your website via Next-Gen Cloud Infrastructure. Our  powerful servers ensure  minimum latency, support for high-traffic, and flexibility under any environment to grow with requirements."
+        des="Supercharge your website via Next-Gen Cloud Infrastructure. Our  powerful servers ensure  minimum latency, support for high-traffic, and flexibility under any environment to grow with requirements."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Next-Gen Cloud Infrastructure"
@@ -45,7 +45,7 @@ function optimize() {
           },
           {
             point:
-              "Powerful cloud server with blazingly fast speed  and  minimal latency.",
+              "Powerful cloud server with blazingly fast speed  and  minimal latency.",
           },
           {
             point:

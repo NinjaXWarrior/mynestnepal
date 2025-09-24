@@ -8,7 +8,7 @@ function ImageCards() {
         title="Move to Nest Nepal with Confidence"
         image="/images/optimized/migration/leftright.png"
         alt="Seamless Migration to Nest Nepal"
-        des="At Nest Nepal, we prioritize a seamless and efficient migration process for all clients. Whether you're transferring a WordPress website or a complete business site, our experts handle everything with care, ensuring zero data loss and minimal downtime."
+        des="At Nest Nepal, we make switching hosting providers as painless as possible. Whether you're moving a WordPress blog or your entire business website, our team takes care of everything carefully so you don't lose any data or deal with your site being down for hours."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Hassle-free transfer"

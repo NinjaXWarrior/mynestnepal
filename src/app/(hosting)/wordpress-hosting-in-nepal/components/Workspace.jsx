@@ -34,22 +34,22 @@ function optimize() {
         title="Reliable WordPress Hosting for Growing Websites"
         image="/images/optimized/wordpress-hosting/rightleft.png"
         alt="Reliable WordPress Hosting for Growing Websites"
-        des="Designed for performance and scalability, our wordpress hosting  offers fast load times,seamless resource scaling, and 24/7 fully managed support to help you grow your site without interruption."
+        des="Our WordPress hosting, designed for performance and scalability, offers smooth resource scaling, fast load times, and 24/7 fully managed support so you can grow your website without any interruptions."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Seamless Performance and Growth"
         points={[
           {
             point:
-              "Optimized servers for the fastest load times and smooth performance.",
+              "Servers that have been optimized for maximum efficiency and speedy load times.",
           },
           {
             point:
-              "Scale your resources up or down with a single click as your website grows, without downtime.",
+              "As your website expands, use a single click to scale your resources up or down without experiencing any downtime.",
           },
           {
             point:
-              "High-performance infrastructure for smooth navigation and a better user experience.",
+              "superior user experience and seamless navigation thanks to high-performance infrastructure.",
           },
           {
             point:

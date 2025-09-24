@@ -15,19 +15,19 @@ function optimize() {
         points={[
           {
             point:
-              "Customizable hosting plans to suit your client’s unique requirements.",
+              "<b>Custom plans that fit -</b> tailor hosting to what your clients actually need.",
           },
           {
             point:
-              "NVMe SSD storage delivers  fastest speed and optimized performance .",
+              "<b>NVMe SSD speed -</b> fastest storage for better performance across the board.",
           },
           {
             point:
-              "Easily manage your client accounts and resources with full WHM and cPanel integration.",
+              "<b>Easy client management -</b> full WHM and cPanel integration without the headaches.",
           },
           {
             point:
-              "Ensures your website security with free SSL certificates, backups, and advanced protection.",
+              "<b>Built-in security -</b> free SSL, backups, and protection that keeps sites safe.",
           },
         ]}
       />
@@ -35,26 +35,26 @@ function optimize() {
         title="Reliable, Secure, and Scalable Hosting Solutions"
         image="/images/optimized/reseller-hosting/rightleft.png"
         alt="Reliable, Secure, and Scalable Hosting Solutions"
-        des="As your client base grows, so do your hosting resources. Rely on advanced technology, 24/7 support, seamless website migrations, and automated backups to ensure smooth operations and strong security."
+        des="As your client base grows, so do your hosting resources. Rely on advanced technology, 24/7 As your client base grows, your hosting grows with you. Count on smart technology, round-the-clock support, smooth website moves, and automatic backups to keep everything running securely and efficiently."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Empower Your Business"
         points={[
           {
             point:
-              "Scale your hosting resources effortlessly as your client base expands.",
+              "<b>Scale effortlessly -</b> add resources as your client base grows.",
           },
           {
             point:
-              "Experience reliable performance with industry leading technology, and 24/7 support.",
+              "<b>Reliable performance -</b> advanced tech with 24/7 support that works.",
           },
           {
             point:
-              "Migrate websites seamlessly without any downtime and with hassle-free transfer options. ",
+              "<b>Smooth website transfers -</b> migrations without downtime or hassle.",
           },
           {
             point:
-              "Protect your clients data with automated backups and robust security protocols",
+              "<b>Keep client data safe -</b> automated backups and security that works.",
           },
         ]}
       />

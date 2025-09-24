@@ -5,53 +5,56 @@ function optimize() {
   return (
     <div className="my-12">
       <LeftRight
-        title="Web Hosting that's Faster — and Smarter"
+        title="Web Hosting that's Actually Fast and Actually Smart "
         image="/images/optimized/webhosting/leftright.png"
-        alt="Web Hosting that's Faster — and Smarter"
-        des="Get WordPress hosting that is fast, secure, and reliable. With NVMe SSD storage, load your web pages faster, easy one-click install, and advanced features to ensure seamless and secure operation for your site."
+        alt="Web Hosting that's Actually Fast and Actually Smart "
+        des="Get WordPress hosting that doesn't mess around. Along with one-click installs and clever features that keep everything operating smoothly and securely, NVMe SSD storage ensures that your pages load before visitors become impatient."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Hosting"
         points={[
           {
             point:
-              "Enjoy lightning-fast load times and smooth user experiences.",
+              "<b>Pages load before you finish blinking -</b> seriously fast speeds that keep visitors happy.",
           },
           {
-            point: " Easily scale your hosting as your business expands.",
+            point:
+              "<b>Scale up without the headache -</b> grow your hosting as your business takes off.",
           },
           {
-            point: "Protect your site with SSL encryption and secure features.",
+            point:
+              "<b>Lock down your site -</b> with SSL encryption and security features that actually work.",
           },
           {
-            point: "Instantly install over 150 apps with just one click.",
+            point:
+              "<b>Install 150+ apps instantly -</b> one click and you're done, no technical know-how is needed.",
           },
         ]}
       />
       <RightLeft
-        title="Powerful Web Hosting for Optimal Website Performance"
+        title="Web Hosting That Actually Delivers on Performance"
         image="/images/optimized/webhosting/rightleft.png"
         alt="Powerful Web Hosting "
-        des="Empower your website with a hosting solution that ensures instant loading speed and maximum reliability. Scale resources according to your demands and fortify your site with advanced features."
+        des="Power up your website with hosting that loads fast and stays online when it matters. When necessary, scale up, and use functional features to safeguard your website."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Boosted Performance"
         points={[
           {
             point:
-              "Deliver instant loading times with servers designed for high performance.",
+              "Servers designed for speed which allow your pages to load instantly.",
           },
           {
             point:
-              "Easily adjust resources to match your website’s evolving needs.",
+              "Without requiring complex upgrades, you can quickly adapt resources as your website expands and changes.",
           },
           {
             point:
-              "Get your site up and running quickly with simple, easy-to-use installation tools. ",
+              "Use installation tools that don't require a computer science degree to get online quickly.",
           },
           {
             point:
-              "Enjoy uninterrupted performance without worrying about traffic limits.",
+              "Manage spikes in traffic without causing your website to crash or slow down.",
           },
         ]}
       />

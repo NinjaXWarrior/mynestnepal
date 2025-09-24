@@ -6,7 +6,7 @@ function optimize() {
     <div className="my-12">
       <LeftRight
         title="Complete Control and Support for Seamless experience"
-        image="/images/optimized/window-vps/leftright.png"
+        image="/images/optimized/window-vps/newleftright.png"
         alt="Complete Control and Support"
         des="Gain full root access to customize your VPS as needed. Equipped with fast SSD storage for optimal performance and 24/7 customer support, our VPS plans also support both IPv4 and IPv6 for seamless connectivity and future growth."
         buttonName="See Plans & Pricing"
@@ -15,45 +15,46 @@ function optimize() {
         points={[
           {
             point:
-              "Full root access gives you complete control over your server's configuration.",
+              "<b>Full root access -</b> complete control over your server setup.",
           },
           {
             point:
-              "High speed SSD storage delivers fast read/write speeds for enhanced server performance.",
+              "<b>High-speed SSD storage -</b> faster performance with quick data access.",
           },
           {
             point:
-              "Full support for IPv4 and IPv6 ensures future-proof, reliable connectivity.",
+              "<b>IPv4 and IPv6 support -</b> future-proof connectivity that works everywhere.",
           },
           {
-            point: "24/7 Customer Support to assist with any technical issues.",
+            point:
+              "<b>24/7 customer support -</b> real help when technical issues pop up.",
           },
         ]}
       />
       <RightLeft
         title="Performance and Reliability You Can Trust"
-        image="/images/optimized/window-vps/rightleft.png"
+        image="/images/optimized/window-vps/newrightleft.png"
         alt="Performance and Reliability"
-        des="Hosted in Nepal-based data centers, our Windows VPS ensures fast, low-latency performance for both local and global traffic. With a 99.99% uptime guarantee and robust DDoS protection, your services will remain secure and always available."
+        des="Our Windows VPS runs from data centers right here in Nepal, so you get blazing-fast speeds whether your users are browsing from Kathmandu or halfway around the world, with 99.99% uptime guarantee and solid DDoS protection that keeps your services online and secure even when hackers try to cause trouble."
         buttonName="See Plans & Pricing"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Unparalleled Performance and Security"
         points={[
           {
             point:
-              "High-performance data centers in Nepal to ensure low latency and reliable connectivity.",
+              "<b>Local data centers for speed -</b> Nepal-based servers for faster connections.",
           },
           {
             point:
-              "Enjoy a 99.99% uptime guarantee, ensuring minimal downtime and uninterrupted service.",
+              "<b>99.99% uptime guarantee -</b> your services stay online when it matters.",
           },
           {
             point:
-              "Protect your VPS from attacks with robust DDoS protection, ensuring secure service. ",
+              "<b>DDoS protection that works -</b> we stop attacks before they hurt you.",
           },
           {
             point:
-              "Fast, reliable connections to improve user experience for both local and global traffic.",
+              "<b>Fast connections everywhere -</b> smooth access for local and global visitors.",
           },
         ]}
       />

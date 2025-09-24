@@ -34,7 +34,7 @@ function optimize() {
       />
       <RightLeft
         title="Performance and Reliability You Can Trust"
-        image="/images/optimized/nepal-vps/rightleft.png"
+        image="/images/optimized/nepal-vps/newrightleft.png"
         alt="Performance and Reliability You Can Trust"
         des="Hosted in Nepal-based data centers, our Windows VPS ensures fast, low-latency performance for both local and global traffic. With a 99.99% uptime guarantee and robust DDoS protection, your services will remain secure and always available."
         buttonName="See Plans & Pricing"
