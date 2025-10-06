@@ -81,7 +81,7 @@ const FirstSuggestion = () => {
             aria-controls="tabpanel-email"
             data-active="email"
             onClick={() => setActiveTab("email")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
               activeTab === "email"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -96,7 +96,7 @@ const FirstSuggestion = () => {
             aria-controls="tabpanel-server"
             data-active="server"
             onClick={() => setActiveTab("server")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
               activeTab === "server"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -111,7 +111,7 @@ const FirstSuggestion = () => {
             aria-controls="tabpanel-recommended"
             data-active="recommended"
             onClick={() => setActiveTab("recommended")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
               activeTab === "recommended"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"

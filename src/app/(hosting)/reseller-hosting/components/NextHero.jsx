@@ -49,7 +49,6 @@ function NextHero() {
                 technical expertise.
               </p>
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-     
                 <Button
                   href="#plans"
                   className="bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white"
@@ -66,7 +65,6 @@ function NextHero() {
                 </Button>
               </div>
             </div>
-     
             <div className={"mt-10 " + dmsansfont}>
               <div className="flex-wrap md:flex gap-16 text-[#547DE2]">
                 <div className="flex gap-2">

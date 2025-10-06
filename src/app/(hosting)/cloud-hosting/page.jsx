@@ -9,7 +9,7 @@ import Comparision from "./components/Comparision";
 import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Workspace from "./components/Workspace";
 import Guarantee from "@/components/reusables/Guarantee";
-// import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
+import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
 import Footer from "@/components/layout/footer";
@@ -33,7 +33,7 @@ const page = () => {
       <TheNestStandard />
       <Workspace />
       <Guarantee />
-      {/* <WebHostingBenefit title={"Benefits of Cloud Hosting"} /> */}
+      <WebHostingBenefit title={"Benefits of Cloud Hosting"} />
       <Why />
       <FAQS />
       <Footer />
