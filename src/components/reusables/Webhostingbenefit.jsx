@@ -5,6 +5,7 @@ import { Check } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
+
 const WebHostingBenefit = ({ title }) => {
   return (
     <div className="container my-14">

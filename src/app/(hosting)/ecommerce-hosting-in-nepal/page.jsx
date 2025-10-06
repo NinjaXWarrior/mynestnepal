@@ -9,7 +9,7 @@ import Comparision from "./components/Comparison";
 import TheNestStandard from "@/components/reusables/TheNestStandard";
 import ImageCards from "./components/ImageCards";
 import Guarantee from "@/components/reusables/Guarantee";
-import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
+// import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
 import Footer from "@/components/layout/footer";
@@ -32,7 +32,7 @@ export default async function page() {
       <TheNestStandard />
       <ImageCards />
       <Guarantee />
-      <WebHostingBenefit title={"Benefits of eCommerce Hosting"} />
+      {/* <WebHostingBenefit title={"Benefits of eCommerce Hosting"} /> */}
       <Why />
       <FAQS />
       <Footer />
