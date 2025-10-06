@@ -1,16 +1,12 @@
 "use client";
-
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-// import Modal from "@/components/reusables/Modal";
-import { MoveUpRight } from "lucide-react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
-import Link from "next/link";
 import { Suspense } from "react";
 import { useState } from "react";
 import Button from "../reusables/Button";
+import { poppinsfont } from "@/components/font/poppins";
+import { montserratfont } from "@/components/font/montserrat";
+import { dmsansfont } from "@/components/font/dmsans";
 
 const Modal = dynamic(() => import("@/components/reusables/Modal"), {
   ssr: false,
@@ -60,6 +56,7 @@ function NewHero() {
               >
                 Faster, Secure & Powerful Web Hosting Services
               </h1>
+
               <p
                 className={
                   "leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] text-[#393939] max-w-lg " +
@@ -131,6 +128,7 @@ function NewHero() {
                 >
                   Check Plans
                 </Button>
+
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Get a service quotation"

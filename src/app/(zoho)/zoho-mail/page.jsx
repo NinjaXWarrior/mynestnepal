@@ -10,7 +10,6 @@ import Footer from "@/components/layout/footer";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
 import TrustedBy from "@/components/home/TrustedBy";
-import RecentBlogs from "@/components/home/RecentBlogs";
 import Functionality from "./components/Functionality"
 
 export const metadata = {
@@ -47,7 +46,6 @@ export default async function page() {
       <Functionality />
       <CustomizedSolution />
       <Workspace />
-      <RecentBlogs />
       <Why />
       <FAQS />
       <Footer />

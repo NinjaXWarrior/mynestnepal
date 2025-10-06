@@ -38,7 +38,6 @@ const Error = () => {
               className=""
             />
           </div>
-          {/* Right Side - Text */}
           <div className="flex flex-col items-center justify-center w-full text-center">
             <h1
               className={

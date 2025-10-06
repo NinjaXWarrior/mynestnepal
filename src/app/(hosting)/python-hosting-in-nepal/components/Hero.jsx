@@ -3,12 +3,10 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import "./Hero.css";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
-import Link from "next/link";
 import Button from "@/components/reusables/Button";
 
 function Hero() {
@@ -41,8 +39,10 @@ function Hero() {
                 montserratfont
               }
             >
-              Reliable and Scalable
-              <span className="text-gradient"> Python Hosting</span>
+              Reliable and Scalable{" "}
+              <span className="bg-gradient-to-r from-[#3773A5] to-[#FFD545] text-transparent bg-clip-text">
+                Python Hosting
+              </span>
             </h1>
             <p
               className={
@@ -101,16 +101,6 @@ function Hero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6 flex-wrap">
-              {/* <Link
-                href="#plans"
-                aria-label="View available service plans"
-                className={
-                  "bg-black text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                  dmsansfont
-                }
-              >
-                Check Plans
-              </Link> */}
               <Button
                 href="#plans"
                 aria-label="View available service plans"
@@ -119,20 +109,7 @@ function Hero() {
               >
                 Check Plans
               </Button>
-              {/* <button
-                onClick={() => setIsModalOpen(true)}
-                aria-label="Request a service quotation"
-                aria-haspopup="dialog"
-                className={
-                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                  dmsansfont
-                }
-              >
-                Get a quotation
-                <span aria-hidden="true" className="">
-                  <MoveUpRight size={14} />
-                </span>
-              </button> */}
+
               <Button
                 className=" "
                 onClick={() => setIsModalOpen(true)}
@@ -193,15 +170,7 @@ function Hero() {
               <p className="text-[12px] font-medium mt-2 mb-3 text-[#393939]">
                 Speak with our experts about your goals.
               </p>
-              {/* <button
-                type="button"
-                onClick={() => setIsModalOpen(true)}
-                aria-label="Open schedule call modal"
-                aria-haspopup="dialog"
-                className="bg-[#2682D2] text-white font-[500] px-4 py-2 rounded-md text-xs hover:scale-[1.03] transition-all ease-in-out duration-300"
-              >
-                Schedule Now
-              </button> */}
+
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open schedule call modal"

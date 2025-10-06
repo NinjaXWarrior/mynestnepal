@@ -3,9 +3,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import "./Hero.css";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
@@ -102,16 +100,7 @@ function Hero() {
                 </div>
               </ul>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                {/* <Link
-                  href="#plans"
-                  aria-label="Scroll to plans section"
-                  className={
-                    "bg-[#DD3535] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
-                  }
-                >
-                  Check Plans
-                </Link> */}
+              
                 <Button
                   href="#plans"
                   aria-label="Scroll to plans section"
@@ -119,19 +108,7 @@ function Hero() {
                 >
                   Check Plans
                 </Button>
-                {/* <button
-                  onClick={() => setIsModalOpen(true)}
-                  aria-label="Open quotation request modal"
-                  className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                    dmsansfont
-                  }
-                >
-                  Get a quotation
-                  <span className="">
-                    <MoveUpRight aria-hidden="true" size={14} />
-                  </span>
-                </button> */}
+            
                 <Button
                   variant="outline"
                   onClick={() => setIsModalOpen(true)}
@@ -164,13 +141,7 @@ function Hero() {
                   Appointment
                 </h2>
                 <div className="flex justify-center items-center pt-1.5">
-                  {/* <button
-                    onClick={() => setIsModalOpen(true)}
-                    aria-label="Open schedule call modal"
-                    className="bg-[#DD3535] font-[600] text-xs tracking-wide leading-3 text-[#FFFFFF] px-5 py-3 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300"
-                  >
-                    Schedule Call
-                  </button> */}
+           
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Open schedule call modal"

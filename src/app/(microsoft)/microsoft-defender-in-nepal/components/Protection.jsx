@@ -3,9 +3,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import React from "react";
 
 export default function Protection() {
@@ -47,31 +45,12 @@ export default function Protection() {
           security guidance, backed by Microsoft’s global infrastructure.
         </p>
         <div className="flex mt-3 gap-3 sm:gap-6">
-          {/* <Link
-            href="#plans"
-            className={
-              "bg-[#0976C8] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-              dmsansfont
-            }
-          >
-            Start Now
-          </Link> */}
+       
           <Button href="#plans" className="bg-[#0976C8] text-white">
             Start Now
           </Button>
           <div className="flex">
-            {/* <button
-              onClick={() => setIsModalOpen(true)}
-              className={
-                "text-[14.5px] text-[#0976C8] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md border border-[#0976C8] px-6 py-3 " +
-                dmsansfont
-              }
-            >
-              Request Pricing
-              <span className="">
-                <MoveUpRight size={14} />
-              </span>
-            </button> */}
+      
             <Button
               onClick={() => setIsModalOpen(true)}
               className="text-[#0976C8] border border-[#0976C8]"

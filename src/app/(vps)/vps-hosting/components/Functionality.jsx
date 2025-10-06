@@ -1,4 +1,3 @@
-//international VPS
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
@@ -187,13 +186,10 @@ const Functionality = () => {
           <div className="rounded-t-2xl flex items-end ">
             <Image
               src="/images/optimized/international-vps/grid6.png"
-              //   fill
-              //   objectFit="cover"
-              //   alt="vCores"
+         
               height={550}
               width={550}
               alt="Optimized for High Traffic"
-              //   className="max-w-[550px] max-h-[500px]"
             />
           </div>
           <div className="p-6 flex flex-col justify-center lg:items-end w-full h-full xl:absolute">

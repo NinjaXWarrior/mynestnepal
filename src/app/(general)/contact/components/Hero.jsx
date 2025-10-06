@@ -15,6 +15,7 @@ function Hero() {
           src="/images/optimized/contact/chero.png"
           width={600}
           height={600}
+          alt=""
         />
       </div>
       <div className="h-full flex flex-col items-start justify-center container">
@@ -46,6 +47,7 @@ function Hero() {
                 src={"/images/optimized/contact/ci5.png"}
                 width={40}
                 height={40}
+                alt=""
               />
             </div>
             <div
@@ -66,6 +68,7 @@ function Hero() {
                 src={"/images/optimized/contact/ci6.png"}
                 width={40}
                 height={40}
+                alt=""
               />
             </div>
             <div
@@ -86,6 +89,7 @@ function Hero() {
                 src={"/images/optimized/contact/ci2.png"}
                 width={40}
                 height={40}
+                alt=""
               />
             </div>
             <div
@@ -104,6 +108,7 @@ function Hero() {
                 src={"/images/optimized/contact/ci3.png"}
                 width={40}
                 height={40}
+                alt=""
               />
             </div>
             <div
@@ -118,17 +123,7 @@ function Hero() {
           </div>
         </div>
         <div className="mt-8">
-          {/* <button
-            onClick={() => {
-              window?.$chatwoot.toggle();
-            }}
-            className={
-              "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-              dmsansfont
-            }
-          >
-            Contact Support
-          </button> */}
+ 
           <Button
             onClick={() => {
               window?.$chatwoot.toggle();

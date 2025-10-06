@@ -7,8 +7,6 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { useRef } from "react";
 import { useState } from "react";
-import { ArrowLeft } from "lucide-react";
-import { ArrowRight } from "lucide-react";
 import ClipLoader from "react-spinners/ClipLoader";
 
 const Hero = () => {
@@ -73,55 +71,7 @@ const Hero = () => {
           <div className="basis-full md:basis-8/12 mt-8 md:mt-0">
             {currentIndex !== null ? (
               <div>
-                {/* <div className=" grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-0 w-full">
-                  {currentIndex < tosData.length - 1 ? (
-                    <div
-                      className={
-                        "font-[500] text-[12px] text-[#707070] hover:text-[#1818B3] cursor-pointer transition-all ease-in-out duration-300 flex items-center justify-start " +
-                        poppinsfont
-                      }
-                      onClick={() => setCurrentIndex(currentIndex + 1)}
-                    >
-                      <ArrowLeft size={12} className="me-2" />
-                      prev:{" "}
-                      {new Date(
-                        tosData[currentIndex + 1].updatedDate
-                      ).toDateString()}
-                    </div>
-                  ) : (
-                    <div></div>
-                  )}
-                  {currentIndex !== null && (
-                    <div
-                      className={
-                        "font-[500] text-[12px] text-[#707070] flex items-center justify-center underline " +
-                        poppinsfont
-                      }
-                    >
-                      Effective from:{" "}
-                      {new Date(
-                        tosData[currentIndex].updatedDate 
-                      ).toDateString()}
-                    </div>
-                  )}
-                  {currentIndex > 0 ? (
-                    <div
-                      className={
-                        "font-[500] text-[12px] text-[#707070] hover:text-[#1818B3] cursor-pointer transition-all ease-in-out duration-300 flex items-center justify-start md:justify-end " +
-                        poppinsfont
-                      }
-                      onClick={() => setCurrentIndex(currentIndex - 1)}
-                    >
-                      next:{" "}
-                      {new Date(
-                        tosData[currentIndex - 1].updatedDate
-                      ).toDateString()}
-                      <ArrowRight size={12} className="ms-2" />
-                    </div>
-                  ) : (
-                    <div></div>
-                  )}
-                </div> */}
+               
                 {currentIndex !== null &&
                   tosData[currentIndex].data.map((data, index) => (
                     <div key={index}>

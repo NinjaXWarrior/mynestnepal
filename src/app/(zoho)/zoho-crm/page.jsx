@@ -4,13 +4,11 @@ import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
 import FAQS from "./component/FAQS";
 import Hero from "./component/Hero";
-import Plan from "./component/Plan";
 import Workspace from "./component/Workspace";
 import TrustedBy from "@/components/home/TrustedBy";
 import HostingPlans from "./component/HostingPlans";
 import SEOScript from "./component/SEOScript";
 import SEOSchema from "./component/SEOSchema";
-import RecentBlogs from "@/components/home/RecentBlogs";
 import ZohoBenefits from "./component/ZohoBenefits";
 
 export const metadata = {
@@ -44,11 +42,9 @@ function page() {
       <Hero />
       <TrustedBy />
       <HostingPlans />
-      {/* <Plan /> */}
       <ZohoBenefits />
       <CustomizedSolution />
       <Workspace />
-      <RecentBlogs />
       <Why />
       <FAQS />
       <Footer />

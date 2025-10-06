@@ -1,7 +1,0 @@
-.wordpress-hosting-text-gradient {
-  background: linear-gradient(to right, #1F43ED, #4969FF);
-  background-clip: text; /* Standard property */
-  -webkit-background-clip: text; /* Vendor-prefixed for WebKit-based browsers */
-  -webkit-text-fill-color: transparent;
-
-}

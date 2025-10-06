@@ -1,19 +1,12 @@
 "use client";
 
 import EachPlans from "@/components/reusables/universal/EachPlans";
-import Slider from "react-slick";
-import "slick-carousel/slick/slick.css";
-import "slick-carousel/slick/slick-theme.css";
-import styled from "styled-components";
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { useState } from "react";
 import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
-import onWheelSlider from "@/lib/plansScroll";
 import whmcsData from "../../../../../data/whmcs.json";
 import { useMemo } from "react";
 import { useSearchParams } from "next/navigation";
-import { schoolbellFont } from "@/components/font/schoolbell";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { dmsansfont } from "@/components/font/dmsans";
@@ -53,105 +46,47 @@ function HostingPlans() {
     },
   });
 
-  var settings = {
-    dots: true,
-    dotsClass: "custom-dots",
-    infinite: false,
-    speed: 500,
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    autoplay: false,
-    autoplaySpeed: 5000,
-    pauseOnHover: true,
-    adaptiveHeight: true,
-    arrows: false,
-    responsive: [
-      {
-        breakpoint: 1024,
-        settings: {
-          slidesToShow: 2,
-          slidesToScroll: 1,
-        },
-      },
-      {
-        breakpoint: 768,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        },
-      },
-    ],
-  };
+  
 
   const ref = useRef(null);
 
-  const SliderWrap = styled.div`
-    .slick-slider {
-      margin-top: 3.5rem;
-      -webkit-user-select: text;
-      -khtml-user-select: text;
-      -moz-user-select: text;
-      -ms-user-select: text;
-      user-select: text;
+  const [pageCount, setPageCount] = useState(0);
+  const [activeIndex, setActiveIndex] = useState(0);
 
-      .slick-list {
-        overflow: visible !important;
-        .slick-track {
-          display: flex !important;
-          .slick-slide {
-            height: inherit !important;
-            color: #393939 !important;
-          }
-          .slick-slide > div:first-child {
-            height: 100% !important;
-          }
-        }
-      }
+  useEffect(() => {
+    const container = ref.current;
+    if (!container) return;
 
-      .custom-dots {
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        margin-top: 1rem !important;
-        position: absolute !important;
-        left: calc(50%);
-      }
+    const updatePageCount = () => {
+      const pages = Math.ceil(container.scrollWidth / container.clientWidth);
+      setPageCount(pages);
+    };
 
-      @media only screen and (max-width: 768px) {
-        .custom-dots {
-          top: 0;
-          left: 0;
-          right: 0;
-          margin-top: -3.5rem !important;
-        }
-      }
+    const handleScroll = () => {
+      if (!container) return;
+      const index = Math.round(container.scrollLeft / container.clientWidth);
+      setActiveIndex(index);
+    };
 
-      .custom-dots li:not(.slick-active) {
-        width: 60px !important;
-      }
+    updatePageCount();
+    container.addEventListener("scroll", handleScroll);
+    window.addEventListener("resize", updatePageCount);
 
-      .custom-dots li {
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-      }
+    return () => {
+      container.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", updatePageCount);
+    };
+  }, []);
 
-      .custom-dots li button {
-        width: 35px !important;
-        height: 7px !important;
-        padding: 0 !important;
-        background-color: black !important;
-        border-radius: 10px !important;
-        opacity: 0.25 !important;
-        text-indent: -9999px;
-      }
-
-      .custom-dots li.slick-active button {
-        width: 60px !important;
-        opacity: 1 !important;
-      }
+  const scrollToSlide = (index) => {
+    if (ref.current) {
+      const width = ref.current.clientWidth;
+      ref.current.scrollTo({
+        left: width * index,
+        behavior: "smooth",
+      });
     }
-  `;
+  };
 
   useMemo(() => {
     const getPrices = async () => {
@@ -202,11 +137,14 @@ function HostingPlans() {
 
   return (
     <>
-      <section ref={reference} class="mt-16 flex justify-between items-start">
-        <div class="container mx-auto">
-          <div class="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
+      <section
+        ref={reference}
+        className="mt-16 flex justify-between items-start"
+      >
+        <div className="container mx-auto">
+          <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
             <h2
-              class={
+              className={
                 "text-center font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl md:leading-[44px] sm:items-center mb-0 " +
                 poppinsfont
               }
@@ -219,7 +157,7 @@ function HostingPlans() {
               plan !
             </h2>
             <h3
-              class={
+              className={
                 "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] sm:mt-2 " +
                 poppinsfont
               }
@@ -228,7 +166,34 @@ function HostingPlans() {
               Presence.
             </h3>
           </div>
-
+         <div className="flex justify-center my-8 gap-4">
+            {pageCount > 1 && (
+              <div
+                className="flex justify-center my-8 gap-4"
+                role="tablist"
+                aria-label="Hosting plan pages"
+              >
+                {Array.from({ length: pageCount }, (_, i) => (
+                  <button
+                    key={i}
+                    onClick={() => scrollToSlide(i)}
+                    aria-label={`Go to page ${i + 1}`}
+                    aria-current={activeIndex === i ? "page" : undefined}
+                    role="tab"
+                    className={`h-2 rounded-full transition-all ${
+                      activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
+                    }`}
+                  >
+                    <span className="sr-only">
+                      {activeIndex === i
+                        ? `Current page, ${i + 1}`
+                        : `Page ${i + 1}`}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
           <div
             onMouseOver={() => {
               const html = document.querySelector("html");
@@ -252,157 +217,50 @@ function HostingPlans() {
               body.style.overscrollBehaviorX = "auto";
             }}
           >
-            <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
-              <Slider {...settings} ref={ref}>
-                <EachPlans
-                  productTitle="eCommerce Basic"
-                  productMoto="For New Online Stores Seeking Stability and Reliability."
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["ecommerce-basic"].monthly
-                      : billingCycle === "annually"
-                      ? updatedPrices["ecommerce-basic"].annually
-                      : updatedPrices["ecommerce-basic"].triennially
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-basic?billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  duration="mo"
-                  buttonName={"Buy Now"}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (50% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                  }
-                >
-                  <>
-                    {ecommerceBasic?.map((item, index) => (
-                      <ul key={index} className="space-y-1 mt-4">
-                        {item.divider ? (
-                          <div className="min-h-[1px] w-full bg-gray-200"></div>
-                        ) : (
-                          <li className="flex items-center justify-start gap-1">
-                            <Check size={18} color="#00A871" strokeWidth={2} />
-
-                            <div
-                              className={cn(item.bg, "text-sm", dmsansfont)}
-                              dangerouslySetInnerHTML={{
-                                __html: item.feature,
-                              }}
-                            ></div>
-                          </li>
-                        )}
-                      </ul>
-                    ))}
-                  </>
-                </EachPlans>
-                <EachPlans
-                  productTitle="eCommerce Starter"
-                  productMoto="For Growing Businesses That Need Performance and Security."
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["ecommerce-starter"].monthly
-                      : billingCycle === "annually"
-                      ? updatedPrices["ecommerce-starter"].annually
-                      : updatedPrices["ecommerce-starter"].triennially
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-starter?billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  duration="mo"
-                  buttonName={"Buy Now"}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (50% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                  }
-                >
-                  <>
-                    {ecommerceStarter?.map((item, index) => (
-                      <ul key={index} className="space-y-1 mt-4">
-                        {item.divider ? (
-                          <div className="min-h-[1px] w-full bg-gray-200"></div>
-                        ) : (
-                          <li className="flex items-center justify-start gap-1">
-                            <Check size={18} color="#00A871" strokeWidth={2} />
-
-                            <div
-                              className={cn(item.bg, "text-sm", dmsansfont)}
-                              dangerouslySetInnerHTML={{
-                                __html: item.feature,
-                              }}
-                            ></div>
-                          </li>
-                        )}
-                      </ul>
-                    ))}
-                  </>
-                </EachPlans>
-                <EachPlans
-                  productTitle="eCommerce Extreme"
-                  productMoto="For High-Traffic Stores Requiring Speed and Scalability."
-                  featured={true}
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["ecommerce-extreme"].monthly
-                      : billingCycle === "annually"
-                      ? updatedPrices["ecommerce-extreme"].annually
-                      : updatedPrices["ecommerce-extreme"].triennially
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-extreme?billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  duration="mo"
-                  buttonName={"Buy Now"}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (50% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                  }
-                >
-                  {ecommerceExtreme?.map((item, index) => (
+            <div
+              className="w-full h-full flex mx-auto overflow-x-scroll"
+              ref={ref}
+              style={{ scrollbarWidth: "none" }}
+            >
+              <EachPlans
+                height={"min-h-[1000px]"}
+                border="border-[2px] border-[#e5e7eb]"
+                productTitle="eCommerce Basic"
+                productMoto="For New Online Stores Seeking Stability and Reliability."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["ecommerce-basic"].monthly
+                    : billingCycle === "annually"
+                    ? updatedPrices["ecommerce-basic"].annually
+                    : updatedPrices["ecommerce-basic"].triennially
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-basic?billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                    ? "annually"
+                    : "triennially"
+                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={
+                  billingCycle === "monthly"
+                    ? refFrom === activeOffer
+                      ? "with a 1-mo term (10% Savings)"
+                      : "with a 1-mo term (No Savings)"
+                    : billingCycle === "annually"
+                    ? refFrom === activeOffer
+                      ? "with a 1-yr term (60% Savings)"
+                      : "with a 1-yr term (50% Savings)"
+                    : refFrom === activeOffer
+                    ? "with a 3-yr term (80% Savings)"
+                    : "with a 3-yr term (70% Savings)"
+                }
+              >
+                <>
+                  {ecommerceBasic?.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
                       {item.divider ? (
                         <div className="min-h-[1px] w-full bg-gray-200"></div>
@@ -420,43 +278,47 @@ function HostingPlans() {
                       )}
                     </ul>
                   ))}
-                </EachPlans>
-                <EachPlans
-                  productTitle="VPS 4C/8G"
-                  productMoto="For Enterprise-Level eCommerce with Maximum Power and Control."
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["vps-4c-8g-eu-in"].monthly
-                      : billingCycle === "annually"
-                      ? updatedPrices["vps-4c-8g-eu-in"].annually
-                      : updatedPrices["vps-4c-8g-eu-in"].triennially
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-4c-8g-eu-in?billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "annually"
-                      ? "annually"
-                      : "triennially"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  duration="mo"
-                  buttonName={"Buy Now"}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "with a 1-yr term (60% Savings)"
-                        : "with a 1-yr term (50% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 3-yr term (80% Savings)"
-                      : "with a 3-yr term (70% Savings)"
-                  }
-                >
-                  {vps?.map((item, index) => (
+                </>
+              </EachPlans>
+              <EachPlans
+                border="border-y-[2px] border-[#e5e7eb]"
+                height={"min-h-[1000px]"}
+                productTitle="eCommerce Starter"
+                productMoto="For Growing Businesses That Need Performance and Security."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["ecommerce-starter"].monthly
+                    : billingCycle === "annually"
+                    ? updatedPrices["ecommerce-starter"].annually
+                    : updatedPrices["ecommerce-starter"].triennially
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-starter?billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                    ? "annually"
+                    : "triennially"
+                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={
+                  billingCycle === "monthly"
+                    ? refFrom === activeOffer
+                      ? "with a 1-mo term (10% Savings)"
+                      : "with a 1-mo term (No Savings)"
+                    : billingCycle === "annually"
+                    ? refFrom === activeOffer
+                      ? "with a 1-yr term (60% Savings)"
+                      : "with a 1-yr term (50% Savings)"
+                    : refFrom === activeOffer
+                    ? "with a 3-yr term (80% Savings)"
+                    : "with a 3-yr term (70% Savings)"
+                }
+              >
+                <>
+                  {ecommerceStarter?.map((item, index) => (
                     <ul key={index} className="space-y-1 mt-4">
                       {item.divider ? (
                         <div className="min-h-[1px] w-full bg-gray-200"></div>
@@ -474,9 +336,122 @@ function HostingPlans() {
                       )}
                     </ul>
                   ))}
-                </EachPlans>
-              </Slider>
-            </SliderWrap>
+                </>
+              </EachPlans>
+              <EachPlans
+                border="border-[2px] border-[#e5e7eb]"
+                height={"min-h-[1000px]"}
+                productTitle="eCommerce Extreme"
+                productMoto="For High-Traffic Stores Requiring Speed and Scalability."
+                featured={true}
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["ecommerce-extreme"].monthly
+                    : billingCycle === "annually"
+                    ? updatedPrices["ecommerce-extreme"].annually
+                    : updatedPrices["ecommerce-extreme"].triennially
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/store/ecommerce-hosting/ecommerce-extreme?billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                    ? "annually"
+                    : "triennially"
+                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={
+                  billingCycle === "monthly"
+                    ? refFrom === activeOffer
+                      ? "with a 1-mo term (10% Savings)"
+                      : "with a 1-mo term (No Savings)"
+                    : billingCycle === "annually"
+                    ? refFrom === activeOffer
+                      ? "with a 1-yr term (60% Savings)"
+                      : "with a 1-yr term (50% Savings)"
+                    : refFrom === activeOffer
+                    ? "with a 3-yr term (80% Savings)"
+                    : "with a 3-yr term (70% Savings)"
+                }
+              >
+                {ecommerceExtreme?.map((item, index) => (
+                  <ul key={index} className="space-y-1 mt-4">
+                    {item.divider ? (
+                      <div className="min-h-[1px] w-full bg-gray-200"></div>
+                    ) : (
+                      <li className="flex items-center justify-start gap-1">
+                        <Check size={18} color="#00A871" strokeWidth={2} />
+
+                        <div
+                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          dangerouslySetInnerHTML={{
+                            __html: item.feature,
+                          }}
+                        ></div>
+                      </li>
+                    )}
+                  </ul>
+                ))}
+              </EachPlans>
+              <EachPlans
+                height={"min-h-[1000px]"}
+                border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
+                productTitle="VPS 4C/8G"
+                productMoto="For Enterprise-Level eCommerce with Maximum Power and Control."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["vps-4c-8g-eu-in"].monthly
+                    : billingCycle === "annually"
+                    ? updatedPrices["vps-4c-8g-eu-in"].annually
+                    : updatedPrices["vps-4c-8g-eu-in"].triennially
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-4c-8g-eu-in?billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                    ? "annually"
+                    : "triennially"
+                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={
+                  billingCycle === "monthly"
+                    ? refFrom === activeOffer
+                      ? "with a 1-mo term (10% Savings)"
+                      : "with a 1-mo term (No Savings)"
+                    : billingCycle === "annually"
+                    ? refFrom === activeOffer
+                      ? "with a 1-yr term (60% Savings)"
+                      : "with a 1-yr term (50% Savings)"
+                    : refFrom === activeOffer
+                    ? "with a 3-yr term (80% Savings)"
+                    : "with a 3-yr term (70% Savings)"
+                }
+              >
+                {vps?.map((item, index) => (
+                  <ul key={index} className="space-y-1 mt-4">
+                    {item.divider ? (
+                      <div className="min-h-[1px] w-full bg-gray-200"></div>
+                    ) : (
+                      <li className="flex items-center justify-start gap-1">
+                        <Check size={18} color="#00A871" strokeWidth={2} />
+
+                        <div
+                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          dangerouslySetInnerHTML={{
+                            __html: item.feature,
+                          }}
+                        ></div>
+                      </li>
+                    )}
+                  </ul>
+                ))}
+              </EachPlans>
+            </div>
           </div>
         </div>
       </section>

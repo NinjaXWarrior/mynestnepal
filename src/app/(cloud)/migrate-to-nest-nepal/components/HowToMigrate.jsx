@@ -108,44 +108,11 @@ const steps = [
 ];
 
 export default function HowToMigrate() {
-  const loadingRef = useRef(null); // Ref to the animated progress bar
-  const contentRef = useRef(null); // Ref to the content panel for entrance/exit animations
-  const [currentStep, setCurrentStep] = useState(0); // Currently active step index
-  const timelineRef = useRef(null); // GSAP timeline stored for external control
+  const loadingRef = useRef(null);
+  const contentRef = useRef(null);
+  const [currentStep, setCurrentStep] = useState(0);
+  const timelineRef = useRef(null);
 
-  // useEffect(() => {
-  //   // Create an infinite repeating timeline, start paused until fully built
-  //   const tl = gsap.timeline({ repeat: -1, paused: true });
-  //   timelineRef.current = tl;
-
-  //   // For each step, add a label then the animations
-  //   steps.forEach((_, index) => {
-  //     tl.addLabel(`step${index}`);
-
-  //     // set the data - no animation, just change content
-  //     tl.call(() => setCurrentStep(index));
-
-  //     // progress bar fill (keep this animation)
-  //     tl.to(loadingRef.current, {
-  //       width: `${((index + 2) / steps.length) * 100}%`,
-  //       duration: 5,
-  //       ease: "none",
-  //     });
-
-  //     // Add a small delay before next step
-  //     tl.call(() => {}, null, "+=0.2");
-  //   });
-
-  //   // loop fallback: reset to step 0
-  //   // tl.addLabel("loopEnd");
-  //   // tl.call(() => setCurrentStep(0));
-  //   // tl.to(loadingRef.current, { width: "0%", duration: 0.5 });
-
-  //   // now start playback
-  //   // tl.play();
-
-  //   return () => tl.kill();
-  // }, []);
   useEffect(() => {
     const tl = gsap.timeline({ paused: true });
     timelineRef.current = tl;
@@ -154,21 +121,7 @@ export default function HowToMigrate() {
     gsap.set(loadingRef.current, { width: `${widthPercentage}%` });
     return () => tl.kill();
   }, []);
-  //   const tl = timelineRef.current;
-  //   if (!tl) return;
 
-  //   // immediately show the correct content without animation
-  //   setCurrentStep(index);
-
-  //   // tween the timeline (and bar) to the clicked label, then resume
-  //   tl.pause();
-  //   tl.tweenTo(`step${index}`, {
-  //     duration: 0.2,
-  //     onComplete: () => {
-  //       // tl.play();
-  //     },
-  //   });
-  // };
   const handleStepClick = (index) => {
     setCurrentStep(index);
     const widthPercentage = ((index + 1) / steps.length) * 100;
@@ -236,7 +189,8 @@ export default function HowToMigrate() {
               </h3>
               <p
                 className={
-                  "text-[#646464] font-[400] text-sm sm:text-base max-w-md " + dmsansfont
+                  "text-[#646464] font-[400] text-sm sm:text-base max-w-md " +
+                  dmsansfont
                 }
               >
                 {steps[currentStep].content}
@@ -244,38 +198,36 @@ export default function HowToMigrate() {
 
               <ul className="mt-4 space-y-8">
                 {steps[currentStep].points?.map((point, idx) => (
-                  <>
-                    <div key={idx} className="flex gap-4 items-center">
-                      <div className="min-h-10 min-w-10 bg-[#E9F1FF] rounded-xl flex items-center justify-center p-2">
-                        <Image
-                          src={point.icon}
-                          alt={point.title}
-                          width={24}
-                          height={24}
-                          className="object-contain"
-                        />
-                      </div>
-                      <div>
-                        <li key={idx} className="">
-                          <p
-                            className={
-                              "font-semibold text-[#242424] " + poppinsfont
-                            }
-                          >
-                            {point.title}
-                          </p>
-                          <p
-                            className={
-                              "text-[#646464] text-sm max-w-[340px] mt-1 " +
-                              dmsansfont
-                            }
-                          >
-                            {point.description}
-                          </p>
-                        </li>
-                      </div>
+                  <div key={idx} className="flex gap-4 items-center">
+                    <div className="min-h-10 min-w-10 bg-[#E9F1FF] rounded-xl flex items-center justify-center p-2">
+                      <Image
+                        src={point.icon}
+                        alt={point.title}
+                        width={24}
+                        height={24}
+                        className="object-contain"
+                      />
                     </div>
-                  </>
+                    <div>
+                      <li key={idx} className="">
+                        <p
+                          className={
+                            "font-semibold text-[#242424] " + poppinsfont
+                          }
+                        >
+                          {point.title}
+                        </p>
+                        <p
+                          className={
+                            "text-[#646464] text-sm max-w-[340px] mt-1 " +
+                            dmsansfont
+                          }
+                        >
+                          {point.description}
+                        </p>
+                      </li>
+                    </div>
+                  </div>
                 ))}
               </ul>
             </div>

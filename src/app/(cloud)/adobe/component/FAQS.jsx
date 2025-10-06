@@ -11,21 +11,12 @@ const menuItem = [
     question: "Do you provide a lifetime license for Adobe software in Nepal?",
     answer: `Adobe primarily offers subscription-based plans, but some versions like Adobe Acrobat Pro and specific enterprise solutions may have one-time purchase options. Contact Nest Nepal to check available licensing options.`,
   },
-  // {
-  //   question:
-  //     "Can I get a discount on Adobe software in Nepal?",
-  //   answer: `Yes, Nest Nepal frequently offers discounts and special deals on Adobe products for businesses, students, and professionals in Nepal. Visit our website or contact us for current offers.`,
-  // },
+ 
   {
     question:
       "How do I activate Adobe products after purchase?",
     answer: `Once you purchase Adobe software from Nest Nepal, you will receive an official license key and activation instructions. We also provide free installation support if needed.`,
   },
-  // {
-  //   question:
-  //     "Is Adobe Creative Cloud available for students in Nepal?",
-  //   answer: `Yes, Adobe offers special student pricing for Creative Cloud. If you are a student or educator in Nepal, contact Nest Nepal to check eligibility and get the best deal on Adobe software.`,
-  // },
   {
     question:
       "Do I need an internet connection to use Adobe software?",

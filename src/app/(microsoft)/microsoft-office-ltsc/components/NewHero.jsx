@@ -3,10 +3,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import { MoveUpRight } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
-import "./NewHero.css";
+import Image from "next/image";import "./NewHero.css";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
 import Button from "@/components/reusables/Button";
@@ -98,16 +95,7 @@ function NewHero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              {/* <Link
-                href="#plans"
-                aria-label="View available pricing plans"
-                className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap text-center font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                  dmsansfont
-                }
-              >
-                Check Plans
-              </Link> */}
+        
               <Button
                 href="#plans"
                 aria-label="View available pricing plans"
@@ -115,21 +103,7 @@ function NewHero() {
               >
                 Check Plans
               </Button>
-              {/* <button
-                onClick={() => setIsModalOpen(true)}
-                className={
-                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                  dmsansfont
-                }
-                aria-label="Open quotation request form"
-                aria-haspopup="dialog"
-                aria-expanded={isModalOpen ? "true" : "false"}
-              >
-                Get a quotation
-                <span aria-hidden="true" className="">
-                  <MoveUpRight size={14} />
-                </span>
-              </button> */}
+              
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation request form"
@@ -215,19 +189,7 @@ function NewHero() {
                       Speak with our experts about your goals
                     </p>
                     <div>
-                      {" "}
-                      {/* <button
-                        onClick={() => setIsModalOpen(true)}
-                        className={
-                          "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
-                          dmsansfont
-                        }
-                        aria-label="Schedule a call"
-                        aria-haspopup="dialog"
-                        aria-expanded={isModalOpen ? "true" : "false"}
-                      >
-                        Schedule Call
-                      </button>{" "} */}
+          
                       <Button
                         onClick={() => setIsModalOpen(true)}
                         className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"

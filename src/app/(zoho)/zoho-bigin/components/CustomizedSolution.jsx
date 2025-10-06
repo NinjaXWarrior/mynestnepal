@@ -5,7 +5,6 @@ import { Phone } from "lucide-react";
 import { Mail } from "lucide-react";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import React from "react";
 
 const CustomizedSolution = () => {
@@ -40,13 +39,7 @@ const CustomizedSolution = () => {
                 poppinsfont
               }
             >
-              {/* <Link
-                href="tel:+977-9815-1111-99"
-                className="flex gap-2 text-[#1F1F1F] bg-white rounded-md px-8 py-2 justify-center items-center hover:scale-[1.03] transition-all duration-300 ease-in-out"
-                aria-label="Call us at +977-9815-1111-99"
-              >
-                Call us <ArrowRight size={20} aria-hidden="true" />
-              </Link> */}
+      
               <Button
                 href="tel:+977-9815-1111-99"
                 className="flex gap-2 items-center justify-center"

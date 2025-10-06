@@ -2,18 +2,14 @@ import FAQS from "./components/FAQS";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-
 import Comparison from "./components/Comparison";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
-
 import Workspaces from "./components/Workspace";
 import TrustedBy from "@/components/home/TrustedBy";
-import Testimonials from "@/components/home/Testimonials";
-import RecentBlogs from "@/components/home/RecentBlogs";
 import WorkspacePlan from "./components/WorkspacePlan";
 
 export const metadata = {
@@ -47,12 +43,10 @@ export default async function page() {
       <NewHero />
       <TrustedBy />
       <Plans />
-      {/* <Testimonials /> */}
       <WorkspacePlan />
       <CustomizedSolution />
       <Comparison />
       <Workspaces />
-      <RecentBlogs />
       <Why />
       <FAQS />
       <Footer />

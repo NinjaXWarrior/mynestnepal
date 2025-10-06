@@ -5,9 +5,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
-import { MoveUpRight, Phone } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
 
 function NextHero() {
@@ -57,16 +55,7 @@ function NextHero() {
               </p>
 
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-                {/* <Link
-                  href="#plans"
-                  aria-label="Navigate to service plans section"
-                  className={
-                    "bg-gradient-to-r from-[#70A0FC] to-[#8EB1F1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
-                  }
-                >
-                  Check Plans
-                </Link> */}
+           
                 <Button
                   href="#plans"
                   aria-label="Navigate to service plans section"
@@ -74,21 +63,7 @@ function NextHero() {
                 >
                   Check Plans
                 </Button>
-                {/* <button
-                  type="button"
-                  onClick={() => setIsModalOpen(true)}
-                  aria-label="Open quotation request modal dialog"
-                  aria-haspopup="dialog"
-                  className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-2 sm:gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                    dmsansfont
-                  }
-                >
-                  Get a quotation
-                  <span className="">
-                    <MoveUpRight aria-hidden="true" size={14} />
-                  </span>
-                </button> */}
+            
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open quotation request modal dialog"

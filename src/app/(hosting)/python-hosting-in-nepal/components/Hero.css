@@ -7,10 +7,3 @@
     linear-gradient(to bottom , #BBD9BE , #F9FFF8); 
 }
 
-.text-gradient {
-  background: linear-gradient(to right, #3773A5, #FFD545);
-  background-clip: text; 
-  -webkit-background-clip: text; 
-  -webkit-text-fill-color: transparent;
-
-}

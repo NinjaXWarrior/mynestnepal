@@ -3,15 +3,12 @@ import React, { useState } from "react";
 import { poppinsfont } from "../font/poppins";
 
 export default function Notice() {
-  // State to manage visibility of the notice
   const [isVisible, setIsVisible] = useState(true);
 
-  // Hide the notice on click
   const handleClose = () => {
     setIsVisible(false);
   };
 
-  // Render nothing if the notice is dismissed
   if (!isVisible) return null;
 
   return (

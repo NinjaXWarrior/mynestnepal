@@ -41,47 +41,7 @@ const Plans = () => {
     };
     getPrices();
   }, []);
-  // const containerRef = useRef(null);
-  // const leftCircleRef = useRef(null);
-  // const rightCircleRef = useRef(null);
-
-  // useEffect(() => {
-  //   let ctx = gsap.context(() => {
-  //     gsap.to(leftCircleRef.current, {
-  //       motionPath: {
-  //         path: [
-  //           { x: 0, y: 0 },
-  //           { x: 200, y: -200 },
-  //           { x: 400, y: 0 },
-  //           { x: 200, y: 200 },
-  //           { x: 0, y: 0 },
-  //         ],
-  //         curviness: 1.5,
-  //       },
-  //       duration: 10,
-  //       repeat: -1,
-  //       ease: "sine.inOut",
-  //     });
-
-  //     gsap.to(rightCircleRef.current, {
-  //       motionPath: {
-  //         path: [
-  //           { x: 0, y: 0 },
-  //           { x: -200, y: 200 },
-  //           { x: -400, y: 0 },
-  //           { x: -200, y: -200 },
-  //           { x: 0, y: 0 },
-  //         ],
-  //         curviness: 1.5,
-  //       },
-  //       duration: 12,
-  //       repeat: -1,
-  //       ease: "sine.inOut",
-  //     });
-  //   }, containerRef);
-
-  //   return () => ctx.revert();
-  // }, []);
+  
 
   return (
     <div className="container my-8 sm:my-12" id="plans">

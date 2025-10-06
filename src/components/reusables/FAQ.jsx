@@ -6,16 +6,16 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { poppinsfont } from "../font/poppins";
+import { poppinsfont } from "@/components/font/poppins";
 import { cn } from "@/lib/utils";
 
 function FAQ({ menuItem, primaryColor = "#2246EE" }) {
   return (
-    <section class="px-4 lg:px-16 my-14 w-full md:w-1/2 mx-auto">
-      <div class="container mx-auto md:4/4">
+    <section className="px-4 lg:px-16 my-14 w-full md:w-1/2 mx-auto">
+      <div className="container mx-auto md:4/4">
         <h2
-          class={
-            "text-[22px] sm:text-3xl md:text-4xl font-bold capitalize pb-12 border-b border-grey-300 text-center " +
+          className={
+            "text-[22px] sm:text-3xl md:text-4xl font-bold capitalize pb-12 border-b border-[#e5e7eb] text-center " +
             poppinsfont
           }
           id="faqs"
@@ -45,7 +45,10 @@ function FAQ({ menuItem, primaryColor = "#2246EE" }) {
                 {item.question}
               </AccordionTrigger>
               <AccordionContent
-                className={cn("text-sm sm:text-[16px] leading-6 sm:leading-8", poppinsfont)}
+                className={cn(
+                  "text-sm sm:text-[16px] leading-6 sm:leading-8",
+                  poppinsfont
+                )}
               >
                 <div dangerouslySetInnerHTML={{ __html: item.answer }}></div>
               </AccordionContent>

@@ -4,7 +4,6 @@ import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
 import FAQS from "./component/FAQS";
 import Hero from "./component/Hero";
-import Plan from "./component/Plan";
 import Workspace from "./component/Workspace";
 import TrustedBy from "@/components/home/TrustedBy";
 import HostingPlans from "./component/HostingPlans";
@@ -12,7 +11,6 @@ import Testimonials from "@/components/home/Testimonials";
 import { Suspense } from "react";
 import SEOSchema from "./component/SEOSchema";
 import SEOScript from "./component/SEOScript";
-import RecentBlogs from "@/components/home/RecentBlogs";
 import Functionality from "./component/Functionality";
 
 export const metadata = {
@@ -48,10 +46,8 @@ function page() {
       <HostingPlans />
       <Functionality />
       <Testimonials />
-      {/* <Plan /> */}
       <CustomizedSolution />
       <Workspace />
-      <RecentBlogs />
       <Why />
       <FAQS />
       <Footer />

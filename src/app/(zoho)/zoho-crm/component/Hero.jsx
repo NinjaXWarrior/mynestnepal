@@ -5,10 +5,8 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
-import { cn } from "@/lib/utils";
-import { MoveUpRight } from "lucide-react";
+
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
 
 function Hero() {
@@ -106,16 +104,7 @@ function Hero() {
               </ul>
 
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                {/* <Link
-                  href="#plans"
-                  className={
-                    "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap text-center font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
-                  }
-                  aria-label="Navigate to plans section"
-                >
-                  Check Plans
-                </Link> */}
+              
                 <Button
                   href="#plans"
                   className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
@@ -123,21 +112,7 @@ function Hero() {
                 >
                   Check Plans
                 </Button>
-                {/* <button
-                  onClick={() => setIsModalOpen(true)}
-                  className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                    dmsansfont
-                  }
-                  aria-label="Open quotation modal"
-                  aria-haspopup="dialog"
-                  aria-expanded={isModalOpen ? "true" : "false"}
-                >
-                  Get a quotation
-                  <span aria-hidden="true" className="">
-                    <MoveUpRight size={14} />
-                  </span>
-                </button> */}
+                
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   className=""
@@ -176,18 +151,7 @@ function Hero() {
                   Speak with our experts about your goals
                 </p>
                 <div className="mt-1.5">
-                  {/* <button
-                    onClick={() => setIsModalOpen(true)}
-                    className={cn(
-                      "bg-[#0067FF] font-[500] text-[13px] leading-3 text-[#FBFCFD] px-4 py-2.5 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300",
-                      dmsansfont
-                    )}
-                    aria-label="Schedule a call"
-                    aria-haspopup="dialog"
-                    aria-expanded={isModalOpen ? "true" : "false"}
-                  >
-                    Schedule Now
-                  </button> */}
+                
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Schedule a call"

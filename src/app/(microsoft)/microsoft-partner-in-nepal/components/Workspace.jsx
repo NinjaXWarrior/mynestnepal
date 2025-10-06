@@ -1,9 +1,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
-import Link from "next/link";
 
 function Workspace() {
   return (
@@ -11,14 +9,7 @@ function Workspace() {
       <section className="container flex lg:w-full my-24">
         <div className="flex flex-col lg:flex-row justify-around gap-6 items-center w-full">
           <div className="order-1 md:order-0 left-text lg:w-[50%] flex flex-col justify-center items-start lg:me-10 xl:me-0">
-            {/* <div
-              className={cn(
-                "font-[500] text-base sm:text-[18px] ps-0.5 text-left w-full text-[#EB3C00]",
-                poppinsfont
-              )}
-            >
-              Office LTSC
-            </div> */}
+           
             <h3
               className={
                 "title text-[22px] sm:text-4xl font-[700] sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 " +
@@ -81,20 +72,7 @@ function Workspace() {
               </div>
             </div>
             <div className="flex items-center justify-start w-full">
-              {/* <Link
-                href="https://nestnepal.com/microsoft-office-ltsc/#plans"
-                role="button"
-                tabIndex={0}
-                aria-label="Check Plans"
-                className={
-                  "bg-[#EB3C00] text-white mt-4 sm:mt-8 rounded-md px-8 py-3 hover:scale-[1.03] text-[16px] transition duration-500 flex font-[500] items-center justify-center " +
-                  montserratfont
-                }
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Check Plans
-              </Link> */}
+           
               <Button
                 role="button"
                 href="/microsoft-office-ltsc/#plans"
@@ -132,14 +110,7 @@ function Workspace() {
             />
           </div>
           <div className="mt-6 lg:mt-0 lg:ms-10 xl:ms-10 left-text lg:w-[50%] flex flex-col justify-center items-start">
-            {/* <div
-              className={cn(
-                "font-[500] text-base sm:text-[18px] ps-0.5 text-left w-full bg-gradient-to-r from-[#A94ADC] to-[#1273E1] text-transparent bg-clip-text",
-                poppinsfont
-              )}
-            >
-              Microsoft Copilot
-            </div> */}
+        
             <h3
               className={
                 "title text-[22px] sm:text-4xl font-[700] sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 " +
@@ -206,20 +177,7 @@ function Workspace() {
               </div>
             </div>
             <div className="flex items-center justify-start w-full">
-              {/* <Link
-                href="https://nestnepal.com/microsoft-copilot-in-nepal/#plans"
-                role="button"
-                tabIndex={0}
-                aria-label="Check Plans"
-                className={
-                  "bg-gradient-to-r from-[#1273E1] to-[#A94ADC] text-white mt-4 sm:mt-8 rounded-md px-8 py-3 hover:scale-[1.03] text-[16px] transition duration-500 flex font-[500] items-center justify-center " +
-                  montserratfont
-                }
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Check Plans
-              </Link> */}
+            
               <Button
                 role="button"
                 href="/microsoft-copilot-in-nepal/#plans"

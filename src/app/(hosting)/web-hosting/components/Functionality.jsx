@@ -3,7 +3,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import React from "react";
 
-const page = () => {
+const Functionality = () => {
   return (
     <div className="container py-12">
       <h2
@@ -202,4 +202,4 @@ const page = () => {
   );
 };
 
-export default page;
+export default Functionality;

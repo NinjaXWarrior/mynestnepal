@@ -203,9 +203,7 @@ const DesktopNavReverse = () => {
                         : { x: "100vw" }
                       : { y: "-100vh" }
                   }
-                  // initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
                   animate={buttonRef.current ? { x: 0 } : { y: 0 }}
-                  // exit={buttonRef.current ? { x: "-100vw" } : { y: "-100vh" }}
                   transition={
                     buttonRef.current
                       ? { duration: 0.25, origin: 1 }
@@ -300,7 +298,6 @@ const DesktopNavReverse = () => {
                       </ul>
                     </div>
 
-                    {/* <div></div> */}
                     <div></div>
 
                     <div className="space-y-4">
@@ -315,7 +312,7 @@ const DesktopNavReverse = () => {
                           fill="none"
                           xmlns="http://www.w3.org/2000/svg"
                         >
-                          <g clip-path="url(#clip0_225_4661)">
+                          <g clipPath="url(#clip0_225_4661)">
                             <path
                               d="M48.7344 95.3604C47.3203 95.3604 46.1738 96.25 46.1738 97.6641C46.1738 99.0781 47.3203 100.224 48.7344 100.224C50.1475 100.224 51.2939 99.0781 51.2939 97.6641C51.2939 96.25 50.1475 95.3604 48.7344 95.3604Z"
                               fill="#3166C2"
@@ -386,9 +383,7 @@ const DesktopNavReverse = () => {
                         : { x: "100vw" }
                       : { y: "-100vh" }
                   }
-                  // initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
                   animate={buttonRef.current ? { x: 0 } : { y: 0 }}
-                  // exit={buttonRef.current ? { x: "-100vw" } : { y: "-100vh" }}
                   transition={
                     buttonRef.current
                       ? { duration: 0.25, origin: 1 }
@@ -469,41 +464,7 @@ const DesktopNavReverse = () => {
                             />
                           </NavItemReverse>
                         </li>
-                        {/* <li className="text-sm menu-bold">
-                          <Link
-                            href="/hosting"
-                            onClick={() => handleNavbarContentState("child")}
-                          >
-                            <button
-                              type="button"
-                              className="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
-                            >
-                              <div
-                                type="button"
-                                className="mr-5 inline-flex items-center rounded-lg py-2.5 text-sm font-medium"
-                              >
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  fill="none"
-                                  viewBox="0 0 24 24"
-                                  strokeWidth="1.5"
-                                  stroke="currentColor"
-                                  className="w-6 h-6"
-                                >
-                                  <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
-                                    className="view-all-options"
-                                  ></path>
-                                </svg>
-                              </div>
-                              <div className="text-left">
-                                <p>All Hosting Options</p>
-                              </div>
-                            </button>
-                          </Link>
-                        </li> */}
+                      
                       </ul>
                     </div>
                     <div>
@@ -703,9 +664,9 @@ const DesktopNavReverse = () => {
                         : { x: "100vw" }
                       : { y: "-100vh" }
                   }
-                  // initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
+                 
                   animate={buttonRef.current ? { x: 0 } : { y: 0 }}
-                  // exit={buttonRef.current ? { x: "-100vw" } : { y: "-100vh" }}
+                  
                   transition={
                     buttonRef.current
                       ? { duration: 0.25, origin: 1 }
@@ -739,21 +700,7 @@ const DesktopNavReverse = () => {
                             />
                           </NavItemReverse>
                         </li>
-                        {/* <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="Google for Education"
-                            menuDesc="Streamlined Google Workspace Solutions for Efficient Collaboration"
-                            href="/g-suite"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src={"/images/header/google.svg"}
-                              width={28}
-                              height={28}
-                              alt="Google Workspace"
-                            />
-                          </NavItemReverse>
-                        </li> */}
+                     
                         <li className="text-sm menu-bold">
                           <NavItemReverse
                             menuName="Google Cloud Console"
@@ -827,51 +774,7 @@ const DesktopNavReverse = () => {
                             />
                           </NavItemReverse>
                         </li>
-                        {/* <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="Microsoft Windows"
-                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
-                            href="/microsoft-windows"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src={"/images/header/windows.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
-                            />
-                          </NavItemReverse>
-                        </li>
-                        <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="Microsoft Azure"
-                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
-                            href="/microsoft-azure"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src={"/images/header/az.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
-                            />
-                          </NavItemReverse>
-                        </li>
-                        <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="Microsoft Copilot"
-                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
-                            href="/zoho-mail"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src={"/images/header/cp.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
-                            />
-                          </NavItemReverse>
-                        </li> */}
+                     
                       </ul>
                     </div>
                     <div className="w-4/4 col-span-1">
@@ -915,21 +818,7 @@ const DesktopNavReverse = () => {
                             />
                           </NavItemReverse>
                         </li>
-                        {/* <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="Zoho Bigin"
-                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
-                            href="/google-cloud/"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src={"/images/header/zbigin.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
-                            />
-                          </NavItemReverse>
-                        </li> */}
+                       
                         <li className="text-sm menu-bold">
                           <NavItemReverse
                             menuName="Zoho Mail"
@@ -1018,21 +907,7 @@ const DesktopNavReverse = () => {
                             />
                           </NavItemReverse>
                         </li>
-                        {/* <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="Visual Studio"
-                            menuDesc="Manage and scale your applications effortlessly with our intuitive Google Cloud Console"
-                            href="/microsoft-visual-studio/"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src={"/images/header/vs.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
-                            />
-                          </NavItemReverse>
-                        </li> */}
+                      
                       </ul>
                     </div>
                   </div>
@@ -1048,59 +923,42 @@ const DesktopNavReverse = () => {
                         : { x: "100vw" }
                       : { y: "-100vh" }
                   }
-                  // initial={buttonRef.current ? { x: "100vw" } : { y: "-100vh" }}
+                 
                   animate={buttonRef.current ? { x: 0 } : { y: 0 }}
-                  // exit={buttonRef.current ? { x: "-100vw" } : { y: "-100vh" }}
+                  
                   transition={
                     buttonRef.current
                       ? { duration: 0.25, origin: 1 }
                       : { duration: 0.5, origin: 1 }
                   }
                 >
-                  <div class="grid sm:grid-cols-2 gap-16 container mx-auto">
+                  <div className="grid sm:grid-cols-2 gap-16 container mx-auto">
                     <div>
-                      <p class="text-lg font-medium">Call Us</p>
-                      <p class="mt-3 mb-4">
+                      <p className="text-lg font-medium">Call Us</p>
+                      <p className="mt-3 mb-4">
                         Call Our Award Winning Support 24/7
                       </p>
 
-                      <ul class="space-y-2">
+                      <ul className="space-y-2">
                         <li>
                           <Link
-                            class="underline text-[#09757a]"
+                            className="underline text-[#09757a]"
                             href="tel:+9779815111199"
                           >
                             +977-9815111199
                           </Link>
                         </li>
-                        {/* <li>
-                          <Link
-                            class="underline text-[#09757a]"
-                            href="tel:+977015917627"
-                          >
-                            +977-01-5917627
-                          </Link>{" "}
-                          (Sunday to Friday 8 AM to 5 PM NPT)
-                        </li>
-                        <li>
-                          <Link
-                            class="underline text-[#09757a]"
-                            href="tel:+977015917927"
-                          >
-                            +977-01-5917927
-                          </Link>{" "}
-                          (Sunday to Friday 8 AM to 5 PM NPT)
-                        </li> */}
+                      
                       </ul>
                     </div>
                     <div>
-                      <p class="text-3xl font-medium mb-4">Chat Now</p>
+                      <p className="text-3xl font-medium mb-4">Chat Now</p>
                       <p>
                         Chat with our sales & support team for quick answers on
                         product features, pricing and more.
                       </p>
-                      <p class="mt-4">Hours: 24x7 Chat</p>
-                      <p class="mt-4">
+                      <p className="mt-4">Hours: 24x7 Chat</p>
+                      <p className="mt-4">
                         For further queries, mail us at:{" "}
                         <Link
                           href={"mailto://sales@nestnepal.com.np"}

@@ -1,19 +1,17 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
-import Link from "next/link";
 import Button from "../Button";
+import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
 
 function LeftRight(props) {
   return (
     <section
-      class="container flex lg:w-full my-24"
+      className="container flex lg:w-full my-24"
       style={props.style ? props.style : null}
     >
-      <div class="flex flex-col lg:flex-row justify-around gap-6 items-center w-full">
-        <div class="order-1 md:order-0 left-text lg:w-[50%] flex flex-col justify-center items-start lg:me-10 xl:me-0">
+      <div className="flex flex-col lg:flex-row justify-around gap-6 items-center w-full">
+        <div className="order-1 md:order-0 left-text lg:w-[50%] flex flex-col justify-center items-start lg:me-10 xl:me-0">
           {props.subtitle && (
             <div
               className={cn(
@@ -26,7 +24,7 @@ function LeftRight(props) {
             </div>
           )}
           <h3
-            class={
+            className={
               "title text-[22px] sm:text-4xl font-[700] sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 " +
               poppinsfont
             }
@@ -34,7 +32,7 @@ function LeftRight(props) {
             {props.title}
           </h3>
           <div
-            class={
+            className={
               "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 " +
               dmsansfont
             }
@@ -43,8 +41,8 @@ function LeftRight(props) {
           </div>
           {props.points && (
             <div className=" text-[14px] sm:text-[16px] mt-4 sm:mt-8 pl-4">
-              {props.points.map((point) => (
-                <div className="mt-6 first:mt-0">
+              {props.points.map((point, index) => (
+                <div key={index} className="mt-6 first:mt-0">
                   <ul>
                     <li
                       className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
@@ -57,19 +55,7 @@ function LeftRight(props) {
           )}
           {props.link && props.buttonName && (
             <div className="flex items-center justify-start w-full">
-              {/* <Link href={props.link}>
-                <button
-                  role="button"
-                  tabIndex={0}
-                  aria-label={props.buttonName}
-                  class={
-                    "cta bg-[#2C77F4] text-white rounded-md px-8 py-3 hover:scale-[1.03] text-[14.5px] transition duration-500 flex mt-4 sm:mt-8 font-[500] items-center justify-center " +
-                    montserratfont
-                  }
-                >
-                  <span>{props.buttonName}</span>
-                </button>
-              </Link> */}
+           
               <Button
                 href={props.link}
                 role="button"
@@ -82,12 +68,12 @@ function LeftRight(props) {
             </div>
           )}
         </div>
-        <div class="order-0 md:order-1 right-image rounded-[2px] relative">
+        <div className="order-0 md:order-1 right-image rounded-[2px] relative">
           <Image
             width={700}
             height={700}
             src={props.image}
-            class="rounded-[2px]"
+            className="rounded-[2px]"
             alt={props.alt}
             loading="lazy"
           />

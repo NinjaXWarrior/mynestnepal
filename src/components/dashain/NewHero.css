@@ -1,8 +1,0 @@
-.cloud-hosting-text-gradient {
-  /* background: linear-gradient(to right, #1F43ED, #4969FF); */
-  background: #2267ee;
-  background-clip: text; /* Standard property */
-  -webkit-background-clip: text; /* Vendor-prefixed for WebKit-based browsers */
-  -webkit-text-fill-color: transparent;
-
-}

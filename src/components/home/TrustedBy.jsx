@@ -1,7 +1,7 @@
+import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
-import { poppinsfont } from "../font/poppins";
 
 const TrustedBy = () => {
   return (
@@ -15,44 +15,6 @@ const TrustedBy = () => {
               Trusted by the Best Clientele List
             </div>
             <div className="md:ps-8 md:max-w-[85%] w-full">
-              {/* <div className="flex overflow-hidden w-full group">
-          <Link href={"/about/?side=clients"}>
-            <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll">
-              {trustedLogos.map((logo) => (
-                <div
-                  className={`max-h-[${logo.height}px}] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max`}
-                  key={logo.title}
-                >
-                  <Image
-                    src={logo.src}
-                    alt={logo.alt}
-                    height={logo.height}
-                    width={logo.height}
-                    title={logo.title}
-                  />
-                </div>
-              ))}
-            </div>
-          </Link>
-          <Link href={"/about/?side=clients"}>
-            <div className="flex animate-loop-scroll items-center justify-center group-hover:pause-loop-scroll">
-              {trustedLogos.map((logo) => (
-                <div
-                  className={`max-h-[${logo.height}px}] grayscale hover:grayscale-0 duration-300 transition-all ease-in-out min-w-max`}
-                  key={logo.title}
-                >
-                  <Image
-                    src={logo.src}
-                    alt={logo.alt}
-                    height={logo.height}
-                    width={logo.height}
-                    title={logo.title}
-                  />
-                </div>
-              ))}
-            </div>
-          </Link>
-        </div> */}
               <div className="flex items-center justify-around gap-8 w-full flex-shrink-[2] content-stretch">
                 <div className="">
                   <Image
@@ -197,8 +159,6 @@ const trustedLogos = [
     title: "D.A.V College",
     height: 130,
   },
-
-  // change
   {
     src: "/images/optimized/trusted/tl12.png",
     alt: "IMS Group logo",

@@ -4,7 +4,6 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
-import Link from "next/link";
 import React from "react";
 
 const ContactPlan = () => {
@@ -39,14 +38,7 @@ const ContactPlan = () => {
                 or AI chat.
               </p>
               <div className={"flex mt-4 " + poppinsfont}>
-                {/* <button
-                  onClick={() => {
-                    window?.$chatwoot.toggle();
-                  }}
-                  className="font-[600] text-base leading-5 text-center bg-black text-white px-10 sm:px-14 py-3 rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out "
-                >
-                  Chat Now
-                </button> */}
+         
                 <Button
                   onClick={() => {
                     window?.$chatwoot.toggle();
@@ -111,15 +103,7 @@ const ContactPlan = () => {
                 Support and Solutions.
               </p>
               <div className="flex mt-3">
-                {/* <Link
-                  href={"tel:+977-981-511-1199"}
-                  className={
-                    "font-[600] text-sm leading-5 tracking-wide text-center bg-black text-white px-10 sm:px-14 py-3 rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out " +
-                    poppinsfont
-                  }
-                >
-                  Call Now
-                </Link> */}
+              
                 <Button
                   href={"tel:+977-981-511-1199"}
                   variant="blackbg"

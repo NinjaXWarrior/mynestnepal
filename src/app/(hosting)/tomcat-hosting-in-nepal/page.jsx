@@ -7,7 +7,6 @@ import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Guarantee from "@/components/reusables/Guarantee";
-import Plan from "./components/Plan";
 import Testimonials from "@/components/home/Testimonials";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
@@ -48,7 +47,6 @@ export default async function page() {
       <HostingPlans />
       <Functionality />
       <Testimonials />
-      {/* <Plan /> */}
       <CustomizedSolution />
       <Workspace />
       <Guarantee />

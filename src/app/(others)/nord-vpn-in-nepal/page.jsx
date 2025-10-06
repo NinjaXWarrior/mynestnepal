@@ -18,19 +18,19 @@ import SEOScript from "./components/SEOScript";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "NordVPN in Nepal | Fast, Private & Reliable VPN Service ",
+  title: "NordVPN – Fast, Private & Reliable VPN Service in Nepal ",
   keywords:
     "nordvpn, nord vpn in nepal, nord vpn free, nepal vpn, vpn, dns, business vpn, vpn website, super vpn, turbo vpn, vpn download, secure vpn, vpn for pc, vpn chrome, express vpn, private vpn, surfshark vpn, vpn pro, gaming vpn, google vpn, opera mini vpn, vpn and proxy, vpn dns, vpn access, vpn market, vpn security, avast vpn, opera vpn windows, nordvpn mac, nordvpn pc, nordvpn cost, nordvpn extension, nordvpn features, nordvpn free key, secure vpn, cheap vpn, buy vpn, buy vpn in nepal, large business vpn, nepal vpn server free, remote access vpn, antivirus with vpn, secure vpn for pc, vpn free online, vpn proxy master, free vpn for india server, best vpn for pc, fastest free vpn, vpn for laptop, vpn for pc, vpn for windows, free vpn for mac, vpn free trial no credit card, best free vpn for linux, free vpn for netflix, use vpn in chrome, vpn client chrome, best vpn for torrenting, brave vpn browser, nord vpn free trial 7 days, nord vpn login, nord vpn premium, create nord vpn account, nordvpn price nepal, nordvpn free premium account, secure vpn for laptop, secure vpn pro, internet security vpn, secure vpn for pc, avast secure vpn, best vpn for gaming, best free vpn for gaming, free vpn for netflix, buy vpn accounts, fast vpn download, fast and free vpn for pc, vpn for companies in nepal, secure vpn for office use, remote work vpn nepal, enterprise vpn solution nepal, vpn for it firms nepal, vpn for netflix nepal, best vpn for youtube, vpn for gaming nepal, buy nordvpn in nepal, vpn with eSewa payment, affordable vpn in nepal, vpn for pc nepal, vpn for router nepal, dns 1.1.1.1, best free vpn app for windows",
   description:
-    "Protect your data with NordVPN, officially licensed by Nest Nepal. Enjoy fast, private connections and access, easy local payments, and 24/7 support. Start now!",
+    "Protect your data with NordVPN in Nepal. Official licenses from Nest Nepal, optimized with local payment options for streaming, remote work, and cybersecurity.",
   alternates: {
     canonical: "nord-vpn-in-nepal/",
   },
 
   openGraph: {
-    title: "NordVPN in Nepal | Fast, Private & Reliable VPN Service ",
+    title: "NordVPN – Fast, Private & Reliable VPN Service in Nepal ",
     description:
-      "Protect your data with NordVPN, officially licensed by Nest Nepal. Enjoy fast, private connections and access, easy local payments, and 24/7 support. Start now!",
+      "Protect your data with NordVPN in Nepal. Official licenses from Nest Nepal, optimized with local payment options for streaming, remote work, and cybersecurity.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "nord-vpn-in-nepal/",
@@ -53,8 +53,8 @@ const page = () => {
       <Started />
       <Complete />
       <Turn />
-      <Why />
       <FAQS />
+      <Why />
       <Footer />
     </div>
   );

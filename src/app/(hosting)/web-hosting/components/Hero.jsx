@@ -1,15 +1,12 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import "./Hero.css";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
-import Link from "next/link";
 import Button from "@/components/reusables/Button";
+import { poppinsfont } from "@/components/font/poppins";
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
 
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -28,7 +25,7 @@ function Hero() {
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md">
-                <span className="web-hosting-text-gradient">
+                <span className="bg-gradient-to-r from-[#1f43ed] to-[#4969ff] bg-clip-text text-transparent">
                   Web Hosting in Nepal
                 </span>
               </span>
@@ -40,7 +37,10 @@ function Hero() {
               }
             >
               Soar High and Secure with our
-              <span className="web-hosting-text-gradient"> Web Hosting</span>
+              <span className="bg-gradient-to-r from-[#1f43ed] to-[#4969ff] bg-clip-text text-transparent">
+                {" "}
+                Web Hosting
+              </span>
             </h1>
             <p
               className={
@@ -111,6 +111,7 @@ function Hero() {
               >
                 Check Plans
               </Button>
+
               <Button
                 variant="outline"
                 onClick={() => setIsModalOpen(true)}
@@ -150,6 +151,7 @@ function Hero() {
               >
                 Starting at only Rs. 90/mo
               </h2>
+
               <Button
                 href="#plans"
                 variant="default"
@@ -179,7 +181,6 @@ function Hero() {
                   Speak with our experts about your goals
                 </p>
                 <div>
-                  {" "}
                   <Button
                     variant=""
                     className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white "

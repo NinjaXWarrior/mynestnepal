@@ -3,7 +3,6 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
-import Link from "next/link";
 
 function TheNestStandard() {
   return (
@@ -35,16 +34,7 @@ function TheNestStandard() {
             >
               Scale the summit of hosting excellence.
             </div>
-            {/* <Link
-              href={"tel:+977-9815-1111-99"}
-              aria-label="Call us now at +977-9815-1111-99"
-              className={
-                "bg-black text-[14.5px] text-white px-6 py-3 text-sm font-medium leading-5 tracking-wider rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out w-fit mt-6 " +
-                poppinsfont
-              }
-            >
-              Contact Now
-            </Link> */}
+        
             <Button
               href={"tel:+977-9815-1111-99"}
               aria-label="Call us now at +977-9815-1111-99"

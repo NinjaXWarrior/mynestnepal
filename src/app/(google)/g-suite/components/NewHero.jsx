@@ -3,9 +3,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import "./NewHero.css";
 import { useEffect } from "react";
 import { useState } from "react";
@@ -117,17 +115,7 @@ function NewHero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              {/* <Link
-                role="link"
-                aria-label="Check available plans"
-                href="#plans"
-                className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                  dmsansfont
-                }
-              >
-                Check Plans
-              </Link> */}
+       
               <Button
                 className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
                 aria-label="Check available plans"
@@ -137,22 +125,6 @@ function NewHero() {
                 Check Plans
               </Button>
 
-              {/* <button
-                aria-label="Get a quotation"
-                aria-haspopup="dialog"
-                aria-expanded={isModalOpen ? "true" : "false"}
-                onClick={() => setIsModalOpen(true)}
-                className={
-                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                  dmsansfont
-                }
-              >
-                Get a quotation
-                <span className="">
-                  <MoveUpRight aria-hidden="true" size={14} />
-                </span>
-                
-              </button> */}
               <Button
                 aria-label="Get a quotation"
                 className=""
@@ -233,18 +205,7 @@ function NewHero() {
                       Speak with our experts about your goals.
                     </p>
                     <div className="mt-3">
-                      {/* <button
-                        aria-label="Schedule a session now"
-                        aria-haspopup="dialog"
-                        aria-expanded={isModalOpen ? "true" : "false"}
-                        onClick={() => setIsModalOpen(true)}
-                        className={
-                          "font-[600] text-xs leading-4 text-white bg-[#2C77F4] px-3 py-2 rounded-md hover:scale-[1.03] duration-300 transition-all ease-in-out " +
-                          dmsansfont
-                        }
-                      >
-                        Schedule Now
-                      </button> */}
+             
                       <Button
                         aria-label="Schedule a session now"
                         onClick={() => setIsModalOpen(true)}

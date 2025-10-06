@@ -10,11 +10,11 @@ import Guarantee from "@/components/reusables/Guarantee";
 import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Plan from "./components/Plan";
 import Testimonials from "@/components/home/Testimonials";
-import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Workspace from "./components/Workspace";
 import NextHero from "./components/NextHero";
+import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 

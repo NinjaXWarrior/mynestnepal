@@ -1,11 +1,8 @@
 import FAQS from "./components/FAQS";
-import WhatWeDo from "./components/WhatWeDo";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import WhyNest from "./components/WhyNest";
 import NewHero from "./components/Hero";
 import ImageCards from "./components/ImageCards";
-import MigrationProcess from "./components/MigrationProcess";
 
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
@@ -48,13 +45,10 @@ export default async function page() {
       <SEOScript />
       <NewHero />
       <TrustedBy />
-      {/* <WhatWeDo /> */}
       <YourWebsite />
       <WeDoHosting />
       <ImageCards />
-      {/* <MigrationProcess /> */}
       <HowToMigrate />
-      {/* <WhyNest /> */}
       <BestChoice />
       <Guarantee />
       <Testimonials />

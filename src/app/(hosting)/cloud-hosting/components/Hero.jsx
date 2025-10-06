@@ -1,15 +1,13 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import "./Hero.css";
-import Link from "next/link";
+
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
 import Button from "@/components/reusables/Button";
+import { poppinsfont } from "@/components/font/poppins";
+import { montserratfont } from "@/components/font/montserrat";
+import { dmsansfont } from "@/components/font/dmsans";
 
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -27,7 +25,7 @@ function Hero() {
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 leading-4 rounded-md ">
-                <span className="cloud-hosting-text-gradient">
+                <span className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-transparent bg-clip-text">
                   Managed Cloud Hosting in Nepal
                 </span>
               </span>
@@ -39,7 +37,7 @@ function Hero() {
               }
             >
               Unleash the power of
-              <span className="cloud-hosting-text-gradient">
+              <span className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-transparent bg-clip-text">
                 {" "}
                 Cloud Hosting
               </span>
@@ -108,6 +106,7 @@ function Hero() {
               >
                 Check Plans
               </Button>
+
               <Button
                 className=""
                 onClick={() => setIsModalOpen(true)}
@@ -148,6 +147,7 @@ function Hero() {
               >
                 Starting at only Rs. 150 /mo
               </h2>
+
               <Button href="#plans" className="" variant="whitebg" size="md">
                 Host Website
               </Button>
@@ -172,6 +172,7 @@ function Hero() {
                   Speak with our experts about your goals
                 </p>
                 <div>
+                  {" "}
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"

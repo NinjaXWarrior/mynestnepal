@@ -5,121 +5,73 @@ const SEOSchema = () => {
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is Web Hosting?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Web hosting is the service that stores your website's files and makes them accessible online. Nest Nepal provides dependable hosting on SSD-powered servers tuned for speed and performance throughout Nepal."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What types of web hosting are available at Nest Nepal?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nest Nepal offers shared hosting, reseller hosting, cloud hosting, and VPS hosting in Nepal, which are perfect for startups, bloggers, companies, and enterprises needing dependable and scalable solutions."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is VPS Hosting?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "VPS hosting gives you your own dedicated chunk of server power. Instead of sharing a cramped dorm room with roommates, you get your own apartment with better performance, tighter security, and full control."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is Cloud Hosting?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Cloud hosting spreads your website across multiple servers. If one server fails, others immediately take over. It's more reliable and handles heavy traffic without crashing."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What does 99.9% uptime mean?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It means your website stays live almost all year, about 8 hours of downtime in 12 months. Most downtime is planned maintenance, not unexpected crashes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why should I choose Nest Nepal for web hosting in Nepal?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nest Nepal is local, fast, affordable, and reliable. Plus, we provide real human support, something international companies often fail to deliver."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is cloud hosting better than traditional hosting for businesses in Nepal?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, for most growing businesses. Cloud hosting scales with you and won’t crash under sudden traffic spikes. The small extra cost is worth it for long-term growth."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I host my Nepali business website with a .com.np domain on Nest Nepal?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, Nest Nepal fully supports .com.np domains. Local domains help improve search rankings in Nepal and build customer trust. We handle domain registration and setup for you."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How fast is Nest Nepal's web hosting for visitors inside Nepal?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nest Nepal uses SSDs and smart caching, ensuring fast website loading speeds across Nepal, whether your visitors are in Kathmandu, Pokhara, or anywhere else."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I migrate my existing website to Nest Nepal's hosting?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Website migration is free, and our team ensures a smooth transfer so your visitors won’t even notice the switch."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What factors should I consider when choosing a web hosting provider?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The key factors are uptime reliability, website loading speed, and responsive customer support. Everything else is just marketing fluff."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I create a custom business email (e.g., info@yourbusiness.com)?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Every plan includes free business email. A professional email address improves credibility compared to using personal accounts like Gmail."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does Nest Nepal offer Google Workspace or Microsoft 365 setup?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Nest Nepal is an official partner for both Google Workspace and Microsoft 365. We provide genuine licenses, setup, and renewals—no pirated software."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What other software and cloud services does Nest Nepal provide?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nest Nepal provides Adobe Creative Cloud, Zoho CRM, Zoom, and other genuine software licenses for businesses in Nepal."
-      }
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "What is web hosting and why is it important?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Web hosting is a service that allows individuals and businesses to store website files on a server, making them accessible to users worldwide.
+
+Web Hosting is important as it ensures your site is available online 24/7 and supports its growth and traffic increases. It even affects loading times, which contributes to the overall user experience. Web Hosting also provides the added layer of security against cyber threats and offers good reliability."
     }
-  ]
+  },{
+    "@type": "Question",
+    "name": "What factors should I consider when choosing a web hosting provider?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "When selecting a web hosting provider, Nest Nepal recommends choosing providers that guarantee 99% uptime, speed, and reliability. We also advise users to look for security features such as SSL, firewalls, and malware protection. Providers who can offer user-friendly control panels like cPanel are highly recommended.
+
+Aside from these, choose a provider that assists with future growth and offers 24/7 customer support. Don’t forget to compare costs, features, and hidden fees as well as look for backup and recovery options before choosing. Selecting the right web hosting provider like Nest Nepal, ensures a secure, fast, and scalable website experience."
+    }
+  },{
+    "@type": "Question",
+    "name": "Should I pick shared hosting for my website?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Shared hosting is a popular hosting option where a provider hosts multiple websites on one physical web server. And because you're sharing resources, say employees in an office building, you spend less but have fewer options and less control. 
+
+If your website is new or small, shared hosting is a budget-friendly and easy-to-manage option. But if you expect growth or are thinking about scaling your site in the future, consider VPS or Cloud Hosting for scalability."
+    }
+  },{
+    "@type": "Question",
+    "name": "What does 99.9% Uptime mean?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Uptime is a term used to describe the amount of time that a web server is fully functional and online. When a server crashes or goes offline, all of the websites hosted on it are also rendered useless until the problem is repaired. Thus, server uptime is a direct indicator of the reliability and consistency of a web hosting provider. 
+
+If a hosting provider boasts 99.9% uptime, you can rest assured that your websites will have little to no downtime."
+    }
+  },{
+    "@type": "Question",
+    "name": "What types of web hosting plans does Nest Nepal offer?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nest Nepal offers various web hosting services, including shared hosting, Virtual Private Server (VPS) hosting, dedicated hosting, cloud web hosting, E-commerce Hosting, Managed WordPress Hosting, and reseller Hosting. Each hosting type differs regarding resources assigned, specialty, control, configuration, and scalability."
+    }
+  },{
+    "@type": "Question",
+    "name": "Can I change my web hosting plan if my website grows in the future?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, you can transition to a new web hosting plan when you are ready to scale your website or increase your storage capacity and processing power. It’s recommended to upgrade your hosting solution once your traffic increases as it makes your website faster and more resilient."
+    }
+  },{
+    "@type": "Question",
+    "name": "Is there any service available to migrate my existing website to Nest Nepal’s web hosting?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, we offer free website migration for new customers. Moving your current website to Nest Nepal Web Hosting is a simple process. As part of the new account onboarding process, we recommend using our free Website Migration Tool. Just answer a few simple questions and we'll move your site."
+    }
+  },{
+    "@type": "Question",
+    "name": "Is my website secure on your hosting?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, we provide SSL certificates, daily backups, firewalls, and DDoS protection for security."
+    }
+  }]
 }
+
       `,
     };
   };

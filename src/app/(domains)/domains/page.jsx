@@ -2,9 +2,7 @@ import FAQS from "./components/FAQS";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import Workspace from "./components/Workspace";
-import Hero from "./components/Hero";
 import NewDomainName from "./components/NewDomainName";
-import DomainRegistration from "./components/DomainRegistration";
 
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
@@ -44,9 +42,7 @@ export default async function page() {
       <SEOSchema />
       <SEOScript />
       <NewHero />
-      {/* <Hero /> */}
       <NewDomainName />
-      {/* <DomainRegistration /> */}
       <Functionality />
       <CustomizedSolution />
       <Workspace />

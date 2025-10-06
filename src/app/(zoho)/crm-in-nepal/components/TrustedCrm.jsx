@@ -1,8 +1,6 @@
-import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
-import Link from "next/link";
 const TrustedCrm = () => {
   return (
     <div className="py-12 ">
@@ -41,15 +39,7 @@ const TrustedCrm = () => {
                 </p>
               </div>
               <div className="flex">
-                {/* <Link
-                  href="#plans"
-                  className={
-                    "text-[#186BFE] px-4 py-2 bg-white font-[600] text-[14.5px] rounded-md inline-block hover:scale-[1.03] transform duration-300 transition-all ease-in-out " +
-                    dmsansfont
-                  }
-                >
-                  View all Zoho products
-                </Link> */}
+           
                 <Button href="#plans" className="text-[#186BFE] bg-white">
                   View all Zoho products
                 </Button>

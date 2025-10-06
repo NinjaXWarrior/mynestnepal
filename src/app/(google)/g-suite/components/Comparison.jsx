@@ -275,25 +275,7 @@ function Comparison() {
                       </span>
                     </p>
                   </div>
-                  {/* <div className="mt-4 bg-[#BBFFAA] px-2 py-1">
-                    <span
-                      className={`text-[#00A871] font-[500] text-[14px] ${poppinsfont}`}
-                    >
-                      save{" "}
-                      {billingCycle === "monthly"
-                        ? "nothing"
-                        : billingCycle === "annually"
-                        ? "50%"
-                        : "70%"}{" "}
-                      with{" "}
-                      {billingCycle === "monthly"
-                        ? "monthly"
-                        : billingCycle === "annually"
-                        ? "1 Year"
-                        : "3 Year"}{" "}
-                      Term
-                    </span>
-                  </div> */}
+
                   <p
                     className={`text-[14px] font-[400] text-[#707070] mt-4 ${montserratfont}`}
                   >
@@ -331,12 +313,7 @@ function Comparison() {
                         : dateAfter3Years.getFullYear()
                     }.`}
                   </p>
-                  {/* <Link
-                    href={plan.planLink}
-                    className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded-md font-[500] py-2.5 ${poppinsfont} hover:scale-105 transition-all ease-in-out duration-300`}
-                  >
-                    Select Plan
-                  </Link> */}
+
                   <Button href={plan.planLink} variant="comparisionpricing">
                     Select Plan
                   </Button>
@@ -350,34 +327,27 @@ function Comparison() {
           </span>
         </div>
         <div
-          className={`w-full gap-5 divide-y text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
+          className={`w-full gap-5 divide-y divide-[#e5e7eb] text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
         >
           {features.map((feature, feature_index) => (
-            <div className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3.5 ">
+            <div
+              key={feature_index}
+              className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3.5 "
+            >
               <div>{features[feature_index]}</div>
               {planData
                 .slice(indexState.initialIndex, indexState.finalIndex)
                 .map((plan, plan_index) => (
-                  <div className="w-full text-center font-medium">
+                  <div
+                    key={plan_index}
+                    className="w-full text-center font-medium"
+                  >
                     {plan.feaures[feature_index]}
                   </div>
                 ))}
             </div>
           ))}
         </div>
-        {/* <div className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3 lg:gap-10">
-            <div></div>
-            {planData
-              .slice(indexState.initialIndex, indexState.finalIndex)
-              .map((plan, index) => (
-                <Link
-                  href={plan.planLink + `?billingcycle=${billingCycle}`}
-                  className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded font-[500] py-2.5 ${poppinsfont}`}
-                >
-                  Select Plan
-                </Link>
-              ))}
-          </div> */}
       </div>
     </div>
   );

@@ -7,16 +7,12 @@ import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import WebHostingBenefit from "@/components/reusables/Webhostingbenefit";
 import Guarantee from "@/components/reusables/Guarantee";
 import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
-import Plan from "./components/Plan";
 import Workspaces from "./components/Workspace";
 import Testimonials from "@/components/home/Testimonials";
-import Choose from "@/components/reusables/Choose";
-import NewHero from "./components/NewHero";
 import NextHero from "./components/NextHero";
 import Functionality from "./components/Functionality";
 import WindowVPS from "./components/WindowVPS";
@@ -49,22 +45,15 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      {/* <NewHero /> */}
       <NextHero />
       <Star />
       <HostingPlans />
       <Functionality />
       <Testimonials />
       <CustomizedSolution />
-      {/* <Plan /> */}
-
-      {/* <Choose /> */}
       <TheNestStandard />
       <Workspaces />
       <Guarantee />
-      {/* <WebHostingBenefit
-        title={"Benefits of Windows VPS Hosting with Nest Nepal"}
-      /> */}
       <WindowVPS />
       <Why />
       <FAQS />

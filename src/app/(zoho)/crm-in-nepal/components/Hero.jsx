@@ -4,7 +4,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
-import { ChevronRight, MoveUpRight } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -50,24 +50,11 @@ const Hero = () => {
                     dmsansfont
                   }
                 >
-                  {/* <Link
-                    href="#plans"
-                    className=" px-8 py-3 font-[500] text-[14.5px] bg-[#EC0318] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
-                  >
-                    View Benefits
-                  </Link> */}
+              
                   <Button href="#plans" className="bg-[#EC0318] text-white">
                     View Benefits
                   </Button>
-                  {/* <button
-                    onClick={() => setIsModalOpen(true)}
-                    className=" flex items-center gap-4  px-8 py-3 font-[500] text-[14.5px] justify-center border border-[#EBEBEB] text-[#242424] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
-                  >
-                    Get a quotation
-                    <span className="">
-                      <MoveUpRight size={14} />
-                    </span>
-                  </button> */}
+             
                   <Button
                     className=""
                     variant="outline"
@@ -139,19 +126,7 @@ const Hero = () => {
                       </div>
                     </div>
                   </Link>
-                  {/* <div
-                    className={
-                      "mt-6 border-[#EBEBEB] border-t-[1px] flex items-center justify-between w-full p-4 hover:scale-[1.03] transition-all duration-300 ease-in-out  " +
-                      dmsansfont
-                    }
-                  >
-                    <p className="text-[#147ADB] font-medium text-lg">
-                      Explore all products
-                    </p>
-                    <div className=" text-[#5A85AE] ">
-                      <ChevronRight size={34} strokeWidth={2.5} />
-                    </div>
-                  </div> */}
+             
                 </div>
               </div>
             </div>

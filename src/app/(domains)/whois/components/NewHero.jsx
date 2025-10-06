@@ -89,31 +89,7 @@ function NewHero() {
               className="w-full py-3 md:py-4 px-3 text-xs md:text-[14.5px] border-none outline-none"
             />
             <div>
-              {/* <button
-                type="submit"
-                aria-busy={loading}
-                aria-label="Search domain"
-                className={cn(
-                  "bg-gradient-to-r from-[#2044ED] to-[#4969FF] text-white px-5 py-2 md:py-3 rounded-md font-[500] text-xs md:text-[14.5px] hover:scale-[1.03] transition-all ease-in-out duration-300",
-                  dmsansfont
-                )}
-              >
-                {loading ? (
-                  <div className="flex items-center justify-center">
-                    {isMobile ? (
-                      <>
-                        <ClipLoader size={20} color="white" />
-                      </>
-                    ) : (
-                      <>
-                        <ClipLoader size={16} color="white" />
-                      </>
-                    )}
-                  </div>
-                ) : (
-                  <>{isMobile ? <Search size={20} /> : "Search"}</>
-                )}
-              </button> */}
+             
               <Button
                 type="submit"
                 aria-busy={loading}

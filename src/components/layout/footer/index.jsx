@@ -11,7 +11,7 @@ function Footer() {
     >
       <section className="container py-3 grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 justify-between items-start flex-wrap gap-5 xl:gap-0">
         <section className="w-full flex flex-col items-start justify-center gap-4">
-          <aticle>
+          <article>
             <header className="text-lg font-bold mb-4 text-white">
               About Nest Nepal
             </header>
@@ -19,9 +19,7 @@ function Footer() {
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/about">About Us</Link>
               </li>
-              {/* <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
-                <Link href="/support">Support</Link>
-              </li> */}
+
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/career">Careers</Link>
               </li>
@@ -32,8 +30,8 @@ function Footer() {
                 <Link href="/blog">Nest Nepal Blog</Link>
               </li>
             </ul>
-          </aticle>
-          <aticle>
+          </article>
+          <article>
             <header className="text-lg font-bold mb-4 text-white">
               Affiliate Program
             </header>
@@ -41,14 +39,11 @@ function Footer() {
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/affiliates">Join Now</Link>
               </li>
-              {/* <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
-                <Link href="/affiliates/resources">Resources</Link>
-              </li> */}
             </ul>
-          </aticle>
+          </article>
         </section>
         <section className="w-full flex flex-col items-start justify-center gap-4">
-          <aticle>
+          <article>
             <header className="text-lg font-bold mb-4 text-white">
               Cloud Services
             </header>
@@ -80,14 +75,11 @@ function Footer() {
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/zoom">Zoom</Link>
               </li>
-              {/* <li className="mb-3 text-sm">
-                <Link href="/adobe">Adobe</Link>
-              </li> */}
             </ul>
-          </aticle>
+          </article>
         </section>
         <section className="w-full flex flex-col items-start justify-center gap-4">
-          <aticle>
+          <article>
             <header className="text-lg font-bold mb-4 text-white">
               Hosting
             </header>
@@ -135,19 +127,19 @@ function Footer() {
                 <Link href="/reseller-hosting">Reseller Hosting in Nepal</Link>
               </li>
             </ul>
-          </aticle>
-          <aticle>
+          </article>
+          <article>
             <header className="text-lg font-bold mb-4 text-white">VPN</header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
                 <Link href="/nord-vpn-in-nepal">Nord VPN in Nepal</Link>
               </li>
             </ul>
-          </aticle>
+          </article>
         </section>
 
         <section className="w-full flex flex-col items-start justify-center gap-4">
-          <aticle>
+          <article>
             <header className="text-lg font-bold mb-4 text-white">
               Domain
             </header>
@@ -171,8 +163,8 @@ function Footer() {
                 </Link>
               </li>
             </ul>
-          </aticle>
-          <aticle>
+          </article>
+          <article>
             <header className="text-lg font-bold mb-4 text-white">
               Microsoft
             </header>
@@ -199,13 +191,11 @@ function Footer() {
                 </Link>
               </li>
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
-                <Link href="/microsoft-azure">
-                  Microsoft Azure
-                </Link>
+                <Link href="/microsoft-azure">Microsoft Azure</Link>
               </li>
             </ul>
-          </aticle>
-          <aticle>
+          </article>
+          <article>
             <header className="text-lg font-bold mb-4 text-white">
               Others
             </header>
@@ -224,10 +214,10 @@ function Footer() {
                 </Link>
               </li>
             </ul>
-          </aticle>
+          </article>
         </section>
         <section className="w-full flex flex-col items-start justify-center gap-4">
-          <aticle>
+          <article>
             <header className="text-lg font-bold mb-4 text-white">
               Account
             </header>
@@ -248,8 +238,8 @@ function Footer() {
                 </Link>
               </li>
             </ul>
-          </aticle>
-          <aticle>
+          </article>
+          <article>
             <header className="text-lg font-bold mb-4 text-white">VPS</header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
@@ -264,10 +254,10 @@ function Footer() {
                 <Link href="/window-vps">Windows VPS Hosting</Link>
               </li>
             </ul>
-          </aticle>
+          </article>
         </section>
         <section className="w-full flex flex-col items-start justify-center gap-4">
-          <aticle>
+          <article>
             <header className="text-lg font-bold mb-4 text-white">Help</header>
             <ul className="text-[#BAC0C3] flex flex-col items-start justify-center gap-2">
               <li className="mb-3 text-sm hover:text-white transition-all ease-in-out duration-300">
@@ -292,67 +282,80 @@ function Footer() {
                 </Link>
               </li>
             </ul>
-          </aticle>
+          </article>
         </section>
       </section>
       <section className="container pt-10 lg:pt-20 pb-8 grid gap-10 lg:grid-cols-2 border-b border-gray-700">
         <div>
           <img
             src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/fa263730-6b61-4c65-6f27-d1c4ea53ce00/public"
-            alt="logo"
+            alt="Nest Nepal logo"
             className="w-56 min-w-56 h-auto object-contain"
             loading="lazy"
+            width="224"
+            height="auto"
           />
         </div>
         <div className="flex items-center justify-start lg:justify-end w-full gap-4">
+          <h2 className="sr-only">Follow us on social media</h2>
           <Link
-            href={"https://www.facebook.com/nestnepalofficial"}
-            className="hover:opacity-50 transition-all ease-in-out duration-300"
+            href="https://www.facebook.com/nestnepalofficial"
+            className="hover:opacity-50 transition-all ease-in-out duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 rounded"
+            aria-label="Follow us on Facebook"
           >
             <Image
               src="/images/optimized/footer/fb.png"
               width={36}
               height={36}
+              alt="Facebook icon"
             />
           </Link>
           <Link
-            href={"https://www.instagram.com/nestnepal"}
-            className="hover:opacity-50 transition-all ease-in-out duration-300"
+            href="https://www.instagram.com/nestnepal"
+            className="hover:opacity-50 transition-all ease-in-out duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-pink-500 rounded"
+            aria-label="Follow us on Instagram"
           >
             <Image
               src="/images/optimized/footer/ig.png"
               width={36}
               height={36}
+              alt="Instagram icon"
             />
           </Link>
           <Link
-            href={"https://www.linkedin.com/company/nestnepalofficial/"}
-            className="hover:opacity-50 transition-all ease-in-out duration-300"
+            href="https://www.linkedin.com/company/nestnepalofficial/"
+            className="hover:opacity-50 transition-all ease-in-out duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-600 rounded"
+            aria-label="Follow us on LinkedIn"
           >
             <Image
               src="/images/optimized/footer/in.png"
               width={36}
               height={36}
+              alt="LinkedIn icon"
             />
           </Link>
           <Link
-            href={"https://x.com/nestnepal"}
-            className="hover:opacity-50 transition-all ease-in-out duration-300"
+            href="https://x.com/nestnepal"
+            className="hover:opacity-50 transition-all ease-in-out duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-black rounded"
+            aria-label="Follow us on X (formerly Twitter)"
           >
             <Image
               src="/images/optimized/footer/x.png"
               width={36}
               height={36}
+              alt="X (formerly Twitter) icon"
             />
           </Link>
           <Link
-            href={"https://www.youtube.com/@nestnepal5404"}
-            className="hover:opacity-50 transition-all ease-in-out duration-300"
+            href="https://www.youtube.com/@nestnepal5404"
+            className="hover:opacity-50 transition-all ease-in-out duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-600 rounded"
+            aria-label="Follow us on YouTube"
           >
             <Image
               src="/images/optimized/footer/yt.png"
               width={36}
               height={36}
+              alt="YouTube icon"
             />
           </Link>
         </div>
@@ -389,6 +392,7 @@ function Footer() {
               src="/images/optimized/footer/iso.png"
               width={75}
               height={50}
+              alt="iso"
             />
           </div>
         </div>

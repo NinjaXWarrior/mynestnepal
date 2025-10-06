@@ -10,7 +10,6 @@ import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import ImageCards from "./components/ImageCards";
 import OurPlan from "./components/OurPlan";
-import Plan from "./components/Plan";
 import TheNestStandard from "./components/TheNestStandard";
 import Why from "./components/Why";
 import SEOSchema from "./components/SEOSchema";
@@ -54,7 +53,6 @@ function page() {
       </div>
       <Functionality />
       <Testimonials />
-      {/* <Plan /> */}
       <TheNestStandard />
       <ImageCards />
       <BiginBenefits />

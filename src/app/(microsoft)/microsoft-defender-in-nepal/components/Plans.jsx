@@ -286,12 +286,7 @@ const Plans = () => {
                   </div>
                   Real-time reporting
                 </li>
-                {/* <li className="flex items-start gap-2 sm:gap-3">
-                  <div className="bg-gradient-to-b from-[#3661F0] to-[#4A83F1] rounded-full p-0.5 flex-shrink-0 mt-0.5">
-                    <Check size={16} className="text-white" />
-                  </div>
-                  Server protection available as an optional add-on
-                </li> */}
+             
               </ul>
             </div>
             <Link

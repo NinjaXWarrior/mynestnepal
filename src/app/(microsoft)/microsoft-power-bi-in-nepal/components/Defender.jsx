@@ -1,7 +1,5 @@
 "use client"
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import "./Defender.css";
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
@@ -50,31 +48,12 @@ export default function Defender() {
         </p>
 
         <div className="flex flex-col sm:flex-row sm:justify-center sm:items-center my-6 gap-3 sm:gap-6">
-          {/* <Link
-            href="#plans"
-            className={
-              "bg-[#0976C8] text-white lg:text-nowrap text-center font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-              dmsansfont
-            }
-          >
-            Start Now
-          </Link> */}
+        
           <Button href="#plans" className="bg-[#0976C8] text-white">
             Start Now
           </Button>
           <div className="flex">
-            {/* <button
-              onClick={() => setIsModalOpen(true)}
-              className={
-                "text-[14.5px] text-[#0976C8] text-center tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md border font-[600] border-[#0976C8] px-6 py-3 w-full sm:w-fit " +
-                dmsansfont
-              }
-            >
-              Request Pricing
-              <span className="">
-                <MoveUpRight size={14} />
-              </span>
-            </button> */}
+       
             <Button
               onClick={() => setIsModalOpen(true)}
               variant="empty"

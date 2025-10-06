@@ -13,7 +13,6 @@ import NavbarMenuContext from "@/context/NavbarMenuContext";
 import OfferContext from "@/context/OfferContext";
 import OfferBar from "@/components/layout/OfferBar";
 
-
 const SendToTop = dynamic(() => import("@/components/layout/SendToTop"), {
   ssr: false,
 });
@@ -21,11 +20,6 @@ const SendToTop = dynamic(() => import("@/components/layout/SendToTop"), {
 const OfferModal = dynamic(() => import("@/components/reusables/OfferModal"), {
   ssr: false,
 });
-
-// const OfferBar = dynamic(() => import("@/components/layout/OfferBar"), {
-//   ssr: false,
-// });
-
 
 const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
@@ -47,7 +41,6 @@ const PixelAnalytics = dynamic(() => import("./PixelAnalytics"), {
   ssr: false,
 });
 export default function RootLayout({ children }) {
-
   return (
     <html lang="en">
       <head>
@@ -58,6 +51,7 @@ export default function RootLayout({ children }) {
           rel="icon"
           href="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9b06f7ef-f8a7-4341-aad6-88fdb2896f00/public"
         />
+
         <meta name="copyright" content="Nest Nepal" />
         <meta property="og:type" content="product" />
         <meta httpEquiv="Permissions-Policy" content="interest-cohort=()" />
@@ -90,18 +84,14 @@ export default function RootLayout({ children }) {
             <AdContext>
               <NavbarMenuContext>
                 <main>
-                  {/* <BusinessModal /> */}
                   <OfferModal />
                   {children}
-                  {/* <StartJourney /> */}
-                  {/* <Testimonials /> */}
                 </main>
               </NavbarMenuContext>
             </AdContext>
           </WhoisContext>
         </OfferContext>
 
-        {/* <SendToTopOffer /> */}
         <SendToTop />
         <Chatwoot />
         <ToastContainer

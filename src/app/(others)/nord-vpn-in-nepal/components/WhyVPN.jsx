@@ -26,12 +26,7 @@ const accordionData = [
       "NordVPN hides your IP address and browsing activity from trackers, ISPs, and potential threats. Stay anonymous and secure, wherever you are: at home, work, or on the go.",
     image: "/images/optimized/nord-vpn/whyvpn3.png",
   },
-  //   {
-  //     title: "Microsoft 365 & Teams Integration",
-  //     content:
-  //       "Collaborate on insights using Teams and Excel. Share reports and dashboards directly in your Microsoft ecosystem to keep everyone aligned and data-driven.",
-  //     image: "/images/optimized/power-bi/newleft4.png",
-  //   },
+
 ];
 
 const WhyVPN = () => {
@@ -100,14 +95,7 @@ const WhyVPN = () => {
         </div>
         <div className="flex flex-col justify-center">
           <div>
-            {/* <h2
-                className={
-                  "font-[700] text-[22px] md:text-[40px] leading-[130%] text-[#303030] mb-6 md:mb-8 " +
-                  montserratfont
-                }
-              >
-                Why You Should Use A VPN in Nepal?
-              </h2> */}
+           
             <div className="space-y-3 md:space-y-6">
               {accordionData.map((item, index) => (
                 <div

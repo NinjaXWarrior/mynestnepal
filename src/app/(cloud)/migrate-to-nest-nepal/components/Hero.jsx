@@ -2,9 +2,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { cn } from "@/lib/utils";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
 import Button from "@/components/reusables/Button";
@@ -43,16 +41,7 @@ function NewHero() {
             </div>
             <div>
               <div className="flex mt-3 gap-3 sm:gap-6">
-                {/* <Link
-                  href="tel:+977-9815-1111-99"
-                  aria-label="Call us to get started"
-                  className={
-                    "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
-                  }
-                >
-                  Get Started
-                </Link> */}
+            
                 <Button
                   className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
                   href="tel:+977-9815-1111-99"
@@ -60,21 +49,7 @@ function NewHero() {
                 >
                   Get Started
                 </Button>
-                {/* <div className="flex">
-                  <button
-                    onClick={() => setIsModalOpen(true)}
-                    aria-label="Open quotation request modal"
-                    className={
-                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md border px-6 py-3 " +
-                      dmsansfont
-                    }
-                  >
-                    Get a quotation
-                    <span className="">
-                      <MoveUpRight size={14} />
-                    </span>
-                  </button>
-                </div> */}
+              
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open quotation request modal"

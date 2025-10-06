@@ -4,7 +4,6 @@ import { ArrowUpRight, MapPin, Clock, Frown, FrownIcon } from "lucide-react";
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
 import { dmsansfont } from "@/components/font/dmsans";
-
 import jobsData from "./CurrentVacancy.json";
 import Link from "next/link";
 

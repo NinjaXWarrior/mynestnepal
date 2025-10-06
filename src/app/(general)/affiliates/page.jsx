@@ -1,10 +1,6 @@
 import React from 'react'
 import Hero from './components/Hero'
-import Join from './components/Join'
-import Program from './components/Program'
 import Affiliate from './components/Affiliate'
-import Commit from './components/Commit'
-import Started from './components/Started'
 import FAQ from './components/FAQS'
 import Header from '@/components/layout/header/Header'
 import Footer from '@/components/layout/footer'
@@ -41,12 +37,8 @@ const page = () => {
         <Header />
         <SEOSchema />
         <Hero />
-        {/* <Join /> */}
         <Affiliate />
         <Workspace />
-        {/* <Commit /> */}
-        {/* <Started />
-        <Program /> */}
         <Testimonials />
         <Why />
         <FAQ />

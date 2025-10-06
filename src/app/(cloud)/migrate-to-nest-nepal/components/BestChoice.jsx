@@ -16,14 +16,6 @@ const BestChoice = () => {
           What makes Nest Nepal the <span className="text-[#49A2FA]">#1</span>{" "}
           Choice for You?
         </h2>
-        {/* <p
-          className={
-            "font-[400] text-xl leading-[100%] text-[#242424] mt-5 " +
-            dmsansfont
-          }
-        >
-          All of our Nepali VPS Hosting plans have the following features
-        </p> */}
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
         <div className="lg:col-span-4 bg-gradient-to-r from-[#D4E6FF] to-[#F5F9FF] rounded-2xl flex flex-col lg:flex-row justify-between items-center">
@@ -80,14 +72,6 @@ const BestChoice = () => {
               </p>
             </div>
           </div>
-          {/* <div className="flex justify-center items-center ">
-            <Image
-              src="/images/optimized/migration/choice2.png"
-              height={246}
-              width={246}
-              alt="image2"
-            />
-          </div> */}
         </div>
         <div className="lg:col-span-3 bg-[#FFF0C0] rounded-2xl flex justify-between flex-col-reverse lg:flex-row">
           {" "}

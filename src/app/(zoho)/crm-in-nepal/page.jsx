@@ -1,6 +1,5 @@
 import React from 'react'
 import Hero from './components/Hero'
-import ZohoMail from './components/ZohoMail'
 import Header from '@/components/layout/header/Header'
 import UltimateSolution from './components/UltimateSolution'
 import TrustedCrm from './components/TrustedCrm'
@@ -38,7 +37,6 @@ const page = () => {
       <Header />
       <SEOSchema />
       <Hero />
-      {/* <ZohoMail /> */}
       <TrustedBy />
       <UltimateSolution />
       <BenefitCrm />

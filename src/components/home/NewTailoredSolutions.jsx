@@ -1,11 +1,8 @@
 import React from "react";
-import { poppinsfont } from "../font/poppins";
-import { sourceserifprofont } from "../font/sourceserifpro";
 import Image from "next/image";
-import { MoveUpRight } from "lucide-react";
-import Link from "next/link";
-import { dmsansfont } from "../font/dmsans";
-import { montserratfont } from "../font/montserrat";
+import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
+import { montserratfont } from "@/components/font/montserrat";
 
 const NewTailoredSolutions = () => {
   return (

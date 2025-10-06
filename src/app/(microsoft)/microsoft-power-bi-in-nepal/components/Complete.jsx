@@ -1,7 +1,6 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import { Plus } from "lucide-react";
 import Image from "next/image";
 import React from "react";
 
@@ -9,14 +8,14 @@ const Complete = () => {
   return (
     <div className="container py-12">
       <div className="pb-6 sm:pb-12">
-        <h2
+        <h1
           className={
             "font-[700] text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center " +
             montserratfont
           }
         >
           Drive Data-Led Growth with Power BI In Nepal
-        </h2>
+        </h1>
         <p
           className={
             "text-sm md:text-lg font-[500] text-[#202020] sm:leading-[140%] text-center py-2 md:py-4 " +
@@ -99,9 +98,7 @@ const Complete = () => {
               Power BI’s built-in enterprise security features.
             </p>
           </div>
-          {/* <div className="absolute bottom-4 right-4 bg-white h-8 w-8 rounded-full flex justify-center items-center">
-            <Plus strokeWidth={3} />
-          </div> */}
+      
           <div className="flex items-end justify-end">
             <Image
               src="/images/optimized/power-bi/completebg.png"

@@ -2,10 +2,8 @@
 
 import { dmsansfont } from "@/components/font/dmsans";
 import Image from "next/image";
-import { MoveUpRight } from "lucide-react";
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
-import Link from "next/link";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
 import Button from "@/components/reusables/Button";
@@ -102,16 +100,7 @@ function Hero() {
                   </div>
                 </ul>
                 <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                  {/* <Link
-                    href={"#plans"}
-                    className={
-                      "bg-white text-black lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                      dmsansfont
-                    }
-                    aria-label="View hosting plans"
-                  >
-                    Check Plans
-                  </Link> */}
+               
                   <Button
                     href={"#plans"}
                     className=""
@@ -120,19 +109,7 @@ function Hero() {
                   >
                     Check Plans
                   </Button>
-                  {/* <button
-                    onClick={() => setIsModalOpen(true)}
-                    className={
-                      "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-white " +
-                      dmsansfont
-                    }
-                    aria-label="Get a quotation"
-                  >
-                    Get a quotation
-                    <span className="">
-                      <MoveUpRight aria-hidden="true" size={14} />
-                    </span>
-                  </button> */}
+              
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     className="text-white "

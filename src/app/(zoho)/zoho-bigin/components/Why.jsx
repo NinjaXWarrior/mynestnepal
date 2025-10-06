@@ -2,7 +2,6 @@
 
 import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
-import { Search } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 import { toast } from "react-toastify";

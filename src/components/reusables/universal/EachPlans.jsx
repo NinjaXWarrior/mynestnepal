@@ -17,6 +17,8 @@ function EachPlans({
   savings,
   renews,
   children,
+  border,
+  height
 }) {
   const currentDate = new Date();
 
@@ -68,7 +70,7 @@ function EachPlans({
     <>
       <div
         className={
-          `border-[2px] md:mb-8 flex flex-col w-auto transition-all duration-500 ease-in-out -ms-0.5 h-full ` +
+          ` ${border} md:mb-8 flex flex-col w-auto min-w-[330px] md:min-w-[350px] ${height} transition-all duration-500 ease-in-out h-full ` +
           poppinsfont
         }
       >
@@ -80,7 +82,7 @@ function EachPlans({
           )}
         >
           Recommended
-          <div class="w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent border-b-[20px] border-[#5D6DFF] absolute right-[50%] left-[50%] -bottom-3 -translate-x-[50%] rotate-180"></div>
+          <div className="w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent border-b-[20px] border-[#5D6DFF] absolute right-[50%] left-[50%] -bottom-3 -translate-x-[50%] rotate-180"></div>
         </div>
         <div
           className={

@@ -3,9 +3,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
 
 export default function Secured() {
@@ -48,17 +46,7 @@ export default function Secured() {
             the internet without restrictions.
           </p>
           <div className="flex mt-3 gap-3 sm:gap-6">
-            {/* <Link
-              href="#plans"
-              className={
-                "bg-[#4580FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                dmsansfont
-              }
-              role="link"
-              aria-label="Start now by exploring our plans"
-            >
-              Start Now
-            </Link> */}
+        
             <Button
               href="#plans"
               role="link"
@@ -68,19 +56,7 @@ export default function Secured() {
               Start Now
             </Button>
             <div className="flex">
-              {/* <button
-                onClick={() => setIsModalOpen(true)}
-                className={
-                  "text-[14.5px] text-[#4580FF] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md border border-[#4580FF] px-6 py-3 " +
-                  dmsansfont
-                }
-                aria-label="Request a custom pricing quote"
-              >
-                Request Pricing
-                <span aria-hidden="true" className="">
-                  <MoveUpRight size={14} />
-                </span>
-              </button> */}
+             
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Request a custom pricing quote"

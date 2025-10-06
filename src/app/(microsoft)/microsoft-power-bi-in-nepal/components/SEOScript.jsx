@@ -7,7 +7,7 @@ const SEOScript = () => {
   "@type": "Product",
   "name": "Microsoft Power BI in Nepal",
   "image": "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public",
-  "description": "Get Power BI Pro and Premium subscriptions in Nepal from Nest Nepal. Visualize and analyze your data with Microsoft's leading Business Intelligence tool. Prices are shown per month, billed annually.",
+  "description": "Get Power BI Pro and Premium annual subscriptions in Nepal from Nest Nepal. Visualize and analyze your data with Microsoft's leading Business Intelligence tool.",
   "brand": {
     "@type": "Brand",
     "name": "Microsoft"
@@ -22,42 +22,75 @@ const SEOScript = () => {
     "name": "Microsoft 365",
     "url": "https://nestnepal.com/microsoft-office-365/"
   },
-  "offers": [
+"review": [
     {
-      "@type": "Offer",
-      "name": "Power BI Pro",
-      "description": "Self-service business intelligence with collaboration, sharing, and visualization tools. Billed annually at monthly rate.",
-      "url": "https://nestnepal.com/microsoft-power-bi-in-nepal/",
-      "priceCurrency": "NPR",
-      "price": "1950",
-      "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-31",
-      "eligibleQuantity": {
-        "@type": "QuantitativeValue",
-        "value": 1,
-        "unitCode": "MON",
-        "description": "1 license per month, billed annually"
-      }
-    },
-    {
-      "@type": "Offer",
-      "name": "Power BI Premium",
-      "description": "Advanced analytics with AI, large-scale data models, and enterprise-level performance. Billed annually at monthly rate.",
-      "url": "https://nestnepal.com/microsoft-power-bi-in-nepal/",
-      "priceCurrency": "NPR",
-      "price": "3340",
-      "availability": "https://schema.org/InStock",
-      "priceValidUntil": "2026-12-31",
-      "eligibleQuantity": {
-        "@type": "QuantitativeValue",
-        "value": 1,
-        "unitCode": "MON",
-        "description": "1 license per month, billed annually"
+      "@type": "Review",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "4.7",
+        "bestRating": "5"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Nest Nepal"
       }
     }
-  ]
-}
-      `,
+  ],
+
+  "offers": {
+    "@type": "AggregateOffer",
+    "name": "Power BI Annual Plans (Billed Monthly)",
+    "url": "https://nestnepal.com/microsoft-power-bi-in-nepal/",
+    "priceCurrency": "NPR",
+    "lowPrice": "1950",
+    "highPrice": "3340",
+    "offerCount": "2",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Power BI Pro",
+        "description": "Self-service business intelligence with collaboration, sharing, and visualization tools.",
+        "price": "23400",
+        "priceCurrency": "NPR",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": 1950,
+          "priceCurrency": "NPR",
+          "billingDuration": 12,
+          "billingIncrement": 12,
+          "unitText": "month"
+        },
+        "eligibleDuration": {
+          "@type": "QuantitativeValue",
+          "value": 12,
+          "unitCode": "MON"
+        },
+        "url": "https://nestnepal.com/microsoft-power-bi-in-nepal/"
+      },
+      {
+        "@type": "Offer",
+        "name": "Power BI Premium",
+        "description": "Advanced analytics with AI, large-scale data models, and enterprise-level performance.",
+        "price": "40080",
+        "priceCurrency": "NPR",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": 3340,
+          "priceCurrency": "NPR",
+          "billingDuration": 12,
+          "billingIncrement": 12,
+          "unitText": "month"
+        },
+        "eligibleDuration": {
+          "@type": "QuantitativeValue",
+          "value": 12,
+          "unitCode": "MON"
+        },
+        "url": "https://nestnepal.com/microsoft-power-bi-in-nepal/"
+      }
+    ]
+  }
+}      `,
     };
   };
 

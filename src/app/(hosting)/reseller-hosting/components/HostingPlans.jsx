@@ -1,15 +1,10 @@
 "use client";
 
-import React from "react";
-import Slider from "react-slick";
-import "slick-carousel/slick/slick.css";
-import "slick-carousel/slick/slick-theme.css";
-import styled from "styled-components";
+import React, { useEffect } from "react";
 import { useRef } from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import "./style.css";
 import { useState } from "react";
-import onWheelSlider from "@/lib/plansScroll";
 import { useMemo } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
 import { useSearchParams } from "next/navigation";
@@ -18,82 +13,9 @@ import { Check } from "lucide-react";
 import { dmsansfont } from "@/components/font/dmsans";
 import { cn } from "@/lib/utils";
 
-  const SliderWrap = styled.div`
-    .slick-slider {
-      margin-top: 5rem !important;
-      -webkit-user-select: text;
-      -khtml-user-select: text;
-      -moz-user-select: text;
-      -ms-user-select: text;
-      user-select: text;
-
-      .slick-list {
-        overflow: visible !important;
-        .slick-track {
-          display: flex !important;
-          .slick-slide {
-            height: inherit !important;
-          }
-          .slick-slide > div:first-child {
-            height: 100% !important;
-          }
-        }
-      }
-
-      .custom-dots {
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        position: absolute !important;
-        top: 0;
-        left: 0;
-        right: 0;
-        margin-top: -2.5rem !important;
-      }
-
-      @media only screen and (max-width: 768px) {
-        .custom-dots {
-          margin-top: -3.5rem !important;
-        }
-      }
-
-      .custom-dots li:not(.slick-active) {
-        width: 60px !important;
-      }
-
-      .custom-dots li {
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-      }
-
-      .custom-dots li button {
-        width: 35px !important;
-        height: 7px !important;
-        padding: 0 !important;
-        background-color: black !important;
-        border-radius: 10px !important;
-        opacity: 0.25 !important;
-        text-indent: -9999px;
-      }
-
-      .custom-dots li.slick-active button {
-        width: 60px !important;
-        opacity: 1 !important;
-      }
-    }
-    @media only screen and (max-width: 768px) {
-      .slick-slider {
-        margin-top: 3.5rem !important;
-      }
-    }
-  `;
-
 function HostingPlans() {
   const searchParams = useSearchParams();
   const refFrom = searchParams.get("offer");
-
-  // const refFrom = "none";
 
   const activeOffer = "nestraksha";
 
@@ -127,32 +49,44 @@ function HostingPlans() {
     },
   });
 
-  var settings = {
-    dots: true,
-    dotsClass: "custom-dots",
-    infinite: false,
-    speed: 500,
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    autoplay: false,
-    autoplaySpeed: 5000,
-    pauseOnHover: true,
-    adaptiveHeight: true,
-    arrows: false,
-    responsive: [
-      {
-        breakpoint: 768,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        },
-      },
-    ],
-  };
-
   const ref = useRef(null);
+  const [pageCount, setPageCount] = useState(0);
+  const [activeIndex, setActiveIndex] = useState(0);
 
+  useEffect(() => {
+    const container = ref.current;
+    if (!container) return;
 
+    const updatePageCount = () => {
+      const pages = Math.ceil(container.scrollWidth / container.clientWidth);
+      setPageCount(pages);
+    };
+
+    const handleScroll = () => {
+      if (!container) return;
+      const index = Math.round(container.scrollLeft / container.clientWidth);
+      setActiveIndex(index);
+    };
+
+    updatePageCount();
+    container.addEventListener("scroll", handleScroll);
+    window.addEventListener("resize", updatePageCount);
+
+    return () => {
+      container.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", updatePageCount);
+    };
+  }, []);
+
+  const scrollToSlide = (index) => {
+    if (ref.current) {
+      const width = ref.current.clientWidth;
+      ref.current.scrollTo({
+        left: width * index,
+        behavior: "smooth",
+      });
+    }
+  };
 
   useMemo(() => {
     const getPrices = async () => {
@@ -274,7 +208,34 @@ function HostingPlans() {
               </div>
             </div>
           </div>
-
+          <div className="flex justify-center my-8 gap-4">
+            {pageCount > 1 && (
+              <div
+                className="flex justify-center my-8 gap-4"
+                role="tablist"
+                aria-label="Hosting plan pages"
+              >
+                {Array.from({ length: pageCount }, (_, i) => (
+                  <button
+                    key={i}
+                    onClick={() => scrollToSlide(i)}
+                    aria-label={`Go to page ${i + 1}`}
+                    aria-current={activeIndex === i ? "page" : undefined}
+                    role="tab"
+                    className={`h-2 rounded-full transition-all ${
+                      activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
+                    }`}
+                  >
+                    <span className="sr-only">
+                      {activeIndex === i
+                        ? `Current page, ${i + 1}`
+                        : `Page ${i + 1}`}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
           <div
             onMouseOver={() => {
               const html = document.querySelector("html");
@@ -298,290 +259,303 @@ function HostingPlans() {
               body.style.overscrollBehaviorX = "auto";
             }}
           >
-            <SliderWrap onWheel={(e) => onWheelSlider(e, ref)}>
-              <Slider {...settings} ref={ref}>
-                <EachPlans
-                  productTitle="Rh-10"
-                  productMoto="Start your reseller journey with starter pack."
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["rh-10"].monthly
-                      : billingCycle === "semiannually"
-                      ? updatedPrices["rh-10"].semiannually
-                      : updatedPrices["rh-10"].annually
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-10&billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "semiannually"
-                      ? "semiannually"
-                      : "annually"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  duration="mo"
-                  buttonName={"Buy Now"}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "semiannually"
-                      ? refFrom === activeOffer
-                        ? "with a 6-mo term (35% Savings)"
-                        : "with a 6-mo term (25% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 1-yr term (60% savings)"
-                      : "with a 1-yr term (50% savings)"
-                  }
-                >
-                  <>
-                    {rh10?.map((item, index) => (
-                      <ul key={index} className="space-y-1 mt-4">
-                        {item.divider ? (
-                          <div className="min-h-[1px] w-full bg-gray-200"></div>
-                        ) : (
-                          <li className="flex items-center justify-start gap-1">
-                            <Check size={18} color="#00A871" strokeWidth={2} />
+            <div
+              className="w-full h-full flex mx-auto overflow-x-scroll"
+              ref={ref}
+              style={{ scrollbarWidth: "none" }}
+            >
+              {" "}
+              <EachPlans
+                height={"min-h-[1150px]"}
+                border="border-[2px] border-[#e5e7eb]"
+                productTitle="Rh-10"
+                productMoto="Start your reseller journey with starter pack."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["rh-10"].monthly
+                    : billingCycle === "semiannually"
+                    ? updatedPrices["rh-10"].semiannually
+                    : updatedPrices["rh-10"].annually
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-10&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={
+                  billingCycle === "monthly"
+                    ? refFrom === activeOffer
+                      ? "with a 1-mo term (10% Savings)"
+                      : "with a 1-mo term (No Savings)"
+                    : billingCycle === "semiannually"
+                    ? refFrom === activeOffer
+                      ? "with a 6-mo term (35% Savings)"
+                      : "with a 6-mo term (25% Savings)"
+                    : refFrom === activeOffer
+                    ? "with a 1-yr term (60% savings)"
+                    : "with a 1-yr term (50% savings)"
+                }
+              >
+                <>
+                  {rh10?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
 
-                            <div
-                              className={cn(item.bg, "text-sm", dmsansfont)}
-                              dangerouslySetInnerHTML={{
-                                __html: item.feature,
-                              }}
-                            ></div>
-                          </li>
-                        )}
-                      </ul>
-                    ))}
-                  </>
-                </EachPlans>
-                <EachPlans
-                  productTitle="Rh-15"
-                  productMoto="Power up your reselling journey effortlessly."
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["rh-15"].monthly
-                      : billingCycle === "semiannually"
-                      ? updatedPrices["rh-15"].semiannually
-                      : updatedPrices["rh-15"].annually
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-15&billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "semiannually"
-                      ? "semiannually"
-                      : "annually"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  duration="mo"
-                  buttonName={"Buy Now"}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "semiannually"
-                      ? refFrom === activeOffer
-                        ? "with a 6-mo term (35% Savings)"
-                        : "with a 6-mo term (25% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 1-yr term (60% savings)"
-                      : "with a 1-yr term (50% savings)"
-                  }
-                >
-                  <>
-                    {rh15?.map((item, index) => (
-                      <ul key={index} className="space-y-1 mt-4">
-                        {item.divider ? (
-                          <div className="min-h-[1px] w-full bg-gray-200"></div>
-                        ) : (
-                          <li className="flex items-center justify-start gap-1">
-                            <Check size={18} color="#00A871" strokeWidth={2} />
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
+                    </ul>
+                  ))}
+                </>
+              </EachPlans>
+              <EachPlans
+                border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
+                height={"min-h-[1150px]"}
+                productTitle="Rh-15"
+                productMoto="Power up your reselling journey effortlessly."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["rh-15"].monthly
+                    : billingCycle === "semiannually"
+                    ? updatedPrices["rh-15"].semiannually
+                    : updatedPrices["rh-15"].annually
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-15&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={
+                  billingCycle === "monthly"
+                    ? refFrom === activeOffer
+                      ? "with a 1-mo term (10% Savings)"
+                      : "with a 1-mo term (No Savings)"
+                    : billingCycle === "semiannually"
+                    ? refFrom === activeOffer
+                      ? "with a 6-mo term (35% Savings)"
+                      : "with a 6-mo term (25% Savings)"
+                    : refFrom === activeOffer
+                    ? "with a 1-yr term (60% savings)"
+                    : "with a 1-yr term (50% savings)"
+                }
+              >
+                <>
+                  {rh15?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
 
-                            <div
-                              className={cn(item.bg, "text-sm", dmsansfont)}
-                              dangerouslySetInnerHTML={{
-                                __html: item.feature,
-                              }}
-                            ></div>
-                          </li>
-                        )}
-                      </ul>
-                    ))}
-                  </>
-                </EachPlans>
-                <EachPlans
-                  productTitle="Rh-30"
-                  productMoto="Unlock the next level of reseller success."
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["rh-30"].monthly
-                      : billingCycle === "semiannually"
-                      ? updatedPrices["rh-30"].semiannually
-                      : updatedPrices["rh-30"].annually
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-30&billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "semiannually"
-                      ? "semiannually"
-                      : "annually"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  duration="mo"
-                  buttonName={"Buy Now"}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "semiannually"
-                      ? refFrom === activeOffer
-                        ? "with a 6-mo term (35% Savings)"
-                        : "with a 6-mo term (25% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 1-yr term (60% savings)"
-                      : "with a 1-yr term (50% savings)"
-                  }
-                >
-                  <>
-                    {rh30?.map((item, index) => (
-                      <ul key={index} className="space-y-1 mt-4">
-                        {item.divider ? (
-                          <div className="min-h-[1px] w-full bg-gray-200"></div>
-                        ) : (
-                          <li className="flex items-center justify-start gap-1">
-                            <Check size={18} color="#00A871" strokeWidth={2} />
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
+                    </ul>
+                  ))}
+                </>
+              </EachPlans>
+              <EachPlans
+                border="border-y-[2px] border-[#e5e7eb]"
+                height={"min-h-[1150px]"}
+                productTitle="Rh-30"
+                productMoto="Unlock the next level of reseller success."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["rh-30"].monthly
+                    : billingCycle === "semiannually"
+                    ? updatedPrices["rh-30"].semiannually
+                    : updatedPrices["rh-30"].annually
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-30&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={
+                  billingCycle === "monthly"
+                    ? refFrom === activeOffer
+                      ? "with a 1-mo term (10% Savings)"
+                      : "with a 1-mo term (No Savings)"
+                    : billingCycle === "semiannually"
+                    ? refFrom === activeOffer
+                      ? "with a 6-mo term (35% Savings)"
+                      : "with a 6-mo term (25% Savings)"
+                    : refFrom === activeOffer
+                    ? "with a 1-yr term (60% savings)"
+                    : "with a 1-yr term (50% savings)"
+                }
+              >
+                <>
+                  {rh30?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
 
-                            <div
-                              className={cn(item.bg, "text-sm", dmsansfont)}
-                              dangerouslySetInnerHTML={{
-                                __html: item.feature,
-                              }}
-                            ></div>
-                          </li>
-                        )}
-                      </ul>
-                    ))}
-                  </>
-                </EachPlans>
-                <EachPlans
-                  productTitle="Rh-50"
-                  productMoto="Dominate reseller market with unparalled performance."
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["rh-50"].monthly
-                      : billingCycle === "semiannually"
-                      ? updatedPrices["rh-50"].semiannually
-                      : updatedPrices["rh-50"].annually
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-50&billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "semiannually"
-                      ? "semiannually"
-                      : "annually"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  duration="mo"
-                  buttonName={"Buy Now"}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "semiannually"
-                      ? refFrom === activeOffer
-                        ? "with a 6-mo term (35% Savings)"
-                        : "with a 6-mo term (25% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 1-yr term (60% savings)"
-                      : "with a 1-yr term (50% savings)"
-                  }
-                >
-                  <>
-                    {rh50?.map((item, index) => (
-                      <ul key={index} className="space-y-1 mt-4">
-                        {item.divider ? (
-                          <div className="min-h-[1px] w-full bg-gray-200"></div>
-                        ) : (
-                          <li className="flex items-center justify-start gap-1">
-                            <Check size={18} color="#00A871" strokeWidth={2} />
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
+                    </ul>
+                  ))}
+                </>
+              </EachPlans>
+              <EachPlans
+                border="border-[2px] border-[#e5e7eb]"
+                height={"min-h-[1150px]"}
+                productTitle="Rh-50"
+                productMoto="Dominate reseller market with unparalled performance."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["rh-50"].monthly
+                    : billingCycle === "semiannually"
+                    ? updatedPrices["rh-50"].semiannually
+                    : updatedPrices["rh-50"].annually
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-50&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={
+                  billingCycle === "monthly"
+                    ? refFrom === activeOffer
+                      ? "with a 1-mo term (10% Savings)"
+                      : "with a 1-mo term (No Savings)"
+                    : billingCycle === "semiannually"
+                    ? refFrom === activeOffer
+                      ? "with a 6-mo term (35% Savings)"
+                      : "with a 6-mo term (25% Savings)"
+                    : refFrom === activeOffer
+                    ? "with a 1-yr term (60% savings)"
+                    : "with a 1-yr term (50% savings)"
+                }
+              >
+                <>
+                  {rh50?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
 
-                            <div
-                              className={cn(item.bg, "text-sm", dmsansfont)}
-                              dangerouslySetInnerHTML={{
-                                __html: item.feature,
-                              }}
-                            ></div>
-                          </li>
-                        )}
-                      </ul>
-                    ))}
-                  </>
-                </EachPlans>
-                <EachPlans
-                  productTitle="Rh-100"
-                  productMoto="Unlimited possibilities for unstoppable reseller growth."
-                  offer={refFrom === activeOffer ? "active" : "inactive"}
-                  price={
-                    billingCycle === "monthly"
-                      ? updatedPrices["rh-100"].monthly
-                      : billingCycle === "semiannually"
-                      ? updatedPrices["rh-100"].semiannually
-                      : updatedPrices["rh-100"].annually
-                  }
-                  billingCycle={billingCycle}
-                  buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-100&billingcycle=${
-                    billingCycle === "monthly"
-                      ? "monthly"
-                      : billingCycle === "semiannually"
-                      ? "semiannually"
-                      : "annually"
-                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
-                  duration="mo"
-                  buttonName={"Buy Now"}
-                  savings={
-                    billingCycle === "monthly"
-                      ? refFrom === activeOffer
-                        ? "with a 1-mo term (10% Savings)"
-                        : "with a 1-mo term (No Savings)"
-                      : billingCycle === "semiannually"
-                      ? refFrom === activeOffer
-                        ? "with a 6-mo term (35% Savings)"
-                        : "with a 6-mo term (25% Savings)"
-                      : refFrom === activeOffer
-                      ? "with a 1-yr term (60% savings)"
-                      : "with a 1-yr term (50% savings)"
-                  }
-                >
-                  <>
-                    {rh100?.map((item, index) => (
-                      <ul key={index} className="space-y-1 mt-4">
-                        {item.divider ? (
-                          <div className="min-h-[1px] w-full bg-gray-200"></div>
-                        ) : (
-                          <li className="flex items-center justify-start gap-1">
-                            <Check size={18} color="#00A871" strokeWidth={2} />
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
+                    </ul>
+                  ))}
+                </>
+              </EachPlans>
+              <EachPlans
+                height={"min-h-[1150px]"}
+                border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
+                productTitle="Rh-100"
+                productMoto="Unlimited possibilities for unstoppable reseller growth."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["rh-100"].monthly
+                    : billingCycle === "semiannually"
+                    ? updatedPrices["rh-100"].semiannually
+                    : updatedPrices["rh-100"].annually
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/reseller-hosting/rh-100&billingcycle=${
+                  billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "semiannually"
+                    ? "semiannually"
+                    : "annually"
+                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={
+                  billingCycle === "monthly"
+                    ? refFrom === activeOffer
+                      ? "with a 1-mo term (10% Savings)"
+                      : "with a 1-mo term (No Savings)"
+                    : billingCycle === "semiannually"
+                    ? refFrom === activeOffer
+                      ? "with a 6-mo term (35% Savings)"
+                      : "with a 6-mo term (25% Savings)"
+                    : refFrom === activeOffer
+                    ? "with a 1-yr term (60% savings)"
+                    : "with a 1-yr term (50% savings)"
+                }
+              >
+                <>
+                  {rh100?.map((item, index) => (
+                    <ul key={index} className="space-y-1 mt-4">
+                      {item.divider ? (
+                        <div className="min-h-[1px] w-full bg-gray-200"></div>
+                      ) : (
+                        <li className="flex items-center justify-start gap-1">
+                          <Check size={18} color="#00A871" strokeWidth={2} />
 
-                            <div
-                              className={cn(item.bg, "text-sm", dmsansfont)}
-                              dangerouslySetInnerHTML={{
-                                __html: item.feature,
-                              }}
-                            ></div>
-                          </li>
-                        )}
-                      </ul>
-                    ))}
-                  </>
-                </EachPlans>
-              </Slider>
-            </SliderWrap>
+                          <div
+                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            dangerouslySetInnerHTML={{
+                              __html: item.feature,
+                            }}
+                          ></div>
+                        </li>
+                      )}
+                    </ul>
+                  ))}
+                </>
+              </EachPlans>
+            </div>
           </div>
 
           <div className="grid md:grid-cols-3 mt-16"></div>

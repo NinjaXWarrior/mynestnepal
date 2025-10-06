@@ -6,7 +6,6 @@ import FAQS from "./component/FAQS";
 import SEOScript from "./component/SEOScript";
 import SEOSchema from "./component/SEOSchema";
 
-import RecentBlogs from "@/components/home/RecentBlogs";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import CustomizedSolution from "../../../components/reusables/CustomizedSolution";
@@ -47,7 +46,6 @@ function page() {
       <CustomizedSolution />
       <ExploreOptions />
       <ImageCards />
-      <RecentBlogs hiddenTitle={true} />
       <Why />
       <FAQS />
       <Footer />

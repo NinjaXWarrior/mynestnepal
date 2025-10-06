@@ -3,9 +3,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import React from "react";
 
 const BeginJourney = () => {
@@ -53,33 +51,12 @@ const BeginJourney = () => {
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 md:gap-6">
-              {/* <Link
-                href="#plans"
-                className={
-                  "bg-[#0976C8] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap w-full sm:w-fit " +
-                  dmsansfont
-                }
-              >
-                Start now
-              </Link> */}
+           
               <Button href="#plans" className="bg-[#0976C8] text-white">
                 Start now
               </Button>
               <div className="flex">
-                {/* <button
-                  onClick={() => {
-                    setIsModalOpen(true);
-                  }}
-                  className={
-                    "text-[14.5px] text-white tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md border border-white px-6 py-3 w-full sm:w-fit " +
-                    dmsansfont
-                  }
-                >
-                  Get a quotation
-                  <span className="">
-                    <MoveUpRight color="#FFFFFF" size={14} />
-                  </span>
-                </button> */}
+        
                 <Button
                   onClick={() => {
                     setIsModalOpen(true);
@@ -105,9 +82,3 @@ const BeginJourney = () => {
 };
 
 export default BeginJourney;
-{
-  /* <div className="absolute -bottom-96 -left-48 h-[683px] w-[683px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_#312B10_0%,_rgba(0,0,0,0.01)_70%,_rgba(0,0,0,0.01)_100%)] rounded-full"></div>
-<div className="absolute -bottom-96 -left-48 h-[683px] w-[683px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_#382E0C_0%,_rgba(0,0,0,0.01)_70%,_rgba(0,0,0,0.01)_100%)] rounded-full"></div>
-<div className="absolute -bottom-96 -left-48 h-[683px] w-[683px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_#312502_0%,_rgba(0,0,0,0.01)_70%,_rgba(0,0,0,0.01)_100%)] rounded-full"></div>
-<div className="absolute -bottom-96 -left-48 h-[683px] w-[683px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_#302002_0%,_rgba(0,0,0,0.01)_70%,_rgba(0,0,0,0.01)_100%)] rounded-full"></div> */
-}

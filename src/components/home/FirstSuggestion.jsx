@@ -3,12 +3,11 @@
 import { AnimatePresence, motion } from "framer-motion";
 import gsap from "gsap";
 import Image from "next/image";
-import Link from "next/link";
 import React, { useEffect, useRef } from "react";
-import { dmsansfont } from "../font/dmsans";
-import { montserratfont } from "../font/montserrat";
-import { poppinsfont } from "../font/poppins";
 import Button from "../reusables/Button";
+import { dmsansfont } from "@/components/font/dmsans";
+import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
 
 const FirstSuggestion = () => {
   const [activeTab, setActiveTab] = React.useState("email");
@@ -93,7 +92,7 @@ const FirstSuggestion = () => {
           <button
             role="tab"
             id="tab-server"
-            aria-selected={activeTab === "server"}
+            aria-selected={activeTab === "server" ? "true" : "false"}
             aria-controls="tabpanel-server"
             data-active="server"
             onClick={() => setActiveTab("server")}
@@ -108,7 +107,7 @@ const FirstSuggestion = () => {
           <button
             role="tab"
             id="tab-recommended"
-            aria-selected={activeTab === "recommended"}
+            aria-selected={activeTab === "recommended" ? "true" : "false"}
             aria-controls="tabpanel-recommended"
             data-active="recommended"
             onClick={() => setActiveTab("recommended")}
@@ -135,9 +134,6 @@ const FirstSuggestion = () => {
             }}
             key={`email_${Math.random()}`}
             className="grid md:grid-cols-2 gap-8 mt-8 sm:mt-16"
-            // initial={{ opacity: 0, x: 100 }}
-            // animate={{ opacity: 1, x: 0 }}
-            // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#4388FB] rounded-2xl flex flex-col justify-between">
               <div className="text-white flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8 max-w-2xl">
@@ -269,9 +265,6 @@ const FirstSuggestion = () => {
             }}
             key={`server_${Math.random()}`}
             className="grid md:grid-cols-2 gap-8 mt-8 sm:mt-16 w-full"
-            // initial={{ opacity: 0, x: 100 }}
-            // animate={{ opacity: 1, x: 0 }}
-            // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#DDE9FF] rounded-2xl">
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8  max-w-xl">
@@ -365,9 +358,6 @@ const FirstSuggestion = () => {
             }}
             key={`recommended_${Math.random()}`}
             className="grid md:grid-cols-2 gap-8 mt-8 sm:mt-16 w-full"
-            // initial={{ opacity: 0, x: 100 }}
-            // animate={{ opacity: 1, x: 0 }}
-            // transition={{ duration: 0.5 }}
           >
             <div className="bg-[#FDF2CC] rounded-2xl">
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8 max-w-lg">

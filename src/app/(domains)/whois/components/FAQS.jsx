@@ -8,11 +8,15 @@ function FAQS() {
     },
     {
       question: "What does the Whois domain database contain?",
-      answer: `The Whois database holds all the basic info about a domain - stuff like when it was first registered, when it's set to expire, who owns it and how to contact them, which nameservers it's using, and which registrar sold it. It's basically like a public phonebook for websites.`,
+      answer: `The Whois database contains details such as the registration date of the domain name, when it expires, ownership and contact information, nameserver information of the domain, the registrar via which the domain was purchased, etc.`,
     },
     {
       question: "What is a Whois IP lookup?",
-      answer: `An IP is a unique address of a server on the internet. Similar to how a telephone number allows you to connect to a specific phone on the telecom network, similarly, an IP address allows your computer to connect to a specific server on the internet. Domain names and IP numbers are the framework upon which the entire world wide web is built. IP numbers are assigned to networking organisations with a record maintained by governing bodies for each IP number and the organisation to which it has been assigned. A whois IP lookup allows you track the above mentioned details for a domain.`,
+      answer: `An IP is a unique address of a server on the internet. Similar to how a telephone number allows you to connect to a specific phone on the telecom network, similarly, an IP address allows your computer to connect to a specific server on the internet.
+
+      Domain names and IP numbers are the framework upon which the entire world wide web is built.
+      
+      IP numbers are assigned to networking organisations with a record maintained by governing bodies for each IP number and the organisation to which it has been assigned. A whois IP lookup allows you track the above mentioned details for a domain.`,
     },
     {
       question: "How do I conduct a Whois search?",
@@ -20,7 +24,7 @@ function FAQS() {
     },
     {
       question: "How do I keep my Whois information updated?",
-      answer: `If you have purchased a domain, the information stored with your Domain registrar is what is passed on to the Registry for the Whois database. Get in touch with your Registrar to make changes to the Whois contact information for each of your domains. `,
+      answer: `If you have purchased a domain, the information stored with your Domain registrar is what is passed on to the Registry for the Whois database. Get in touch with your Registrar to make changes to the Whois contact information for each of your domains.      `,
     },
     {
       question:
@@ -34,11 +38,15 @@ function FAQS() {
     {
       question:
         "My information doesn't match the Whois results, how do I change my Whois information?",
-      answer: `According to the rules established by ICANN, Registrars are expected to maintain the accuracy of the domain name owner's contact details in the Whois database. Most Registrars use the details provided by the buyer at the time the Domain was registered. In case your information does not match the Whois results, you can change this information by getting in touch with your Registrar who will be able to assist you in updating your information. Once this information is updated, the Whois record will also update accordingly. On an average, it can take 24-24 hours for this change to reflect in the Whois database.`,
+      answer: `According to the rules established by ICANN, Registrars are expected to maintain the accuracy of the domain name owner's contact details in the Whois database. Most Registrars use the details provided by the buyer at the time the Domain was registered.
+
+      In case your information does not match the Whois results, you can change this information by getting in touch with your Registrar who will be able to assist you in updating your information. Once this information is updated, the Whois record will also update accordingly. On an average, it can take 24-24 hours for this change to reflect in the Whois database.`,
     },
     {
       question: "Can I register for new domains via Whois domain lookup?",
-      answer: `You can use the Whois lookup service to find the registration status of a domain name. If the domain has not been registered and is available, you can use Whois.com to register the domain name. Alternatively, if the domain name has already been registered, you can either register similar available domain names that we suggest, or use the contact information provided in order to get in touch with the owner and respectfully negotiate a sale. Do note that unsolicited contact is forbidden using the information provided via the Whois lookup service.`,
+      answer: `You can use the Whois lookup service to find the registration status of a domain name. If the domain has not been registered and is available, you can use Whois.com to register the domain name.
+
+      Alternatively, if the domain name has already been registered, you can either register similar available domain names that we suggest, or use the contact information provided in order to get in touch with the owner and respectfully negotiate a sale. Do note that unsolicited contact is forbidden using the information provided via the Whois lookup service.`,
     },
     {
       question: "How do I find available domains through the Whois database?",

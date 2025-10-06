@@ -176,7 +176,10 @@ const OurClient = () => {
         </h3>
         <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 p-8 justify-center items-center w-full">
           {clients.map((client, index) => (
-            <div className="flex justify-center items-center bg-[#FDFDFD] shadow h-[150px] w-full rounded-lg overflow-hidden">
+            <div
+              key={index}
+              className="flex justify-center items-center bg-[#FDFDFD] shadow h-[150px] w-full rounded-lg overflow-hidden"
+            >
               <div
                 className={cn(
                   "max-w-[150px] h-[130px] w-full relative",

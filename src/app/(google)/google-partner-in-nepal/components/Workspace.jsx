@@ -11,7 +11,6 @@ function optimize() {
         des="Step beyond the status quo with Google Cloud Console—your command center for smarter, faster cloud management through Google Cloud Platform:"
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        // subtitle="Effortless Scalability and Security"
         points={[
           {
             point:
@@ -36,7 +35,6 @@ function optimize() {
         des="Join the growing number of businesses in Nepal transforming with Google Workspace—powered by Nest Nepal, your trusted Google Cloud Partner in Nepal."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        // subtitle="Next-Gen Cloud Infrastructure"
         points={[
           {
             point:

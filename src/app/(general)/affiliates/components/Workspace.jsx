@@ -11,7 +11,6 @@ function optimize() {
         des="Tap into a powerful global network and gain the tools you need to grow, earn, and succeed as a Nest Nepal affiliate."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        // subtitle="Effortless Scalability and Security"
         points={[
           {
             point:
@@ -37,7 +36,6 @@ function optimize() {
         des="Gain access to a complete affiliate toolkit designed to help you grow faster and earn more:"
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        // subtitle="Next-Gen Cloud Infrastructure"
         points={[
           {
             point:

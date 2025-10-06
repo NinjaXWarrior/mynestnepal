@@ -14,14 +14,14 @@ const Opening = () => {
         <div className="absolute -top-64 -left-52 h-[700px] w-[700px] lg:min-h-[700px] lg:min-w-[700px] -z-[1] hidden xl:block bg-[radial-gradient(circle,_rgba(65,_150,_255,_0.8)_0%,_rgba(0,_115,_200,_0.1)_70%,_rgba(0,_115,_200,_0.1)_100%)] rounded-full" />
 
         <div>
-          <h2
+          <h1
             className={
               "font-extrabold text-[22px] sm:text-2xl md:text-4xl lg:text-[60px] text-[#ffffff] !leading-[130%] text-center " +
               montserratfont
             }
           >
             Stay Updated on openings
-          </h2>
+          </h1>
           <p
             className={
               "text-sm md:text-base text-[#ffffff] py-4 !leading-[27px] max-w-3xl text-center " +

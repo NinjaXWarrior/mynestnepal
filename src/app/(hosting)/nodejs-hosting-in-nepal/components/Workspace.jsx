@@ -5,29 +5,27 @@ function optimize() {
   return (
     <div className="my-12">
       <LeftRight
-        title="Scalable and Optimized Node.js Hosting Solutions"
+        title="Scalable and Optimized Node.js Hosting Solutions "
         image="/images/optimized/nodejs/leftright.png"
         alt="Scalable and Optimized Node.js Hosting Solutions"
-        des="Our Node.js hosting comes with pre-configured environments. You get Git support too. And virtual environments that make development pretty much effortless. Thing is, it's all powered by NVMe SSDs for really fast performance. That way, you can scale up as your apps grow and change. You know, to handle whatever comes next."
+        des="Our Node.js hosting provides pre-configured environments, Git support, and virtual environments for effortless development. Powered by NVMe SSDs, it ensures fast performance and scalable growth to meet the evolving needs of your applications."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Enhanced Security and Reliability"
         points={[
           {
             point:
-              "Pre-configured Node.js setups come ready with Git, SSH, and virtual environments.",
+              "Pre-configured Node.js environments, with support for Git, SSH, and virtual environments.",
           },
           {
             point:
-              "You get smooth development, especially for JavaScript frameworks, you know.",
+              " Enjoy seamless development with support for JavaScript frameworks.",
           },
           {
-            point:
-              "Those NVMe SSDs power everything, so apps just fly along at top speeds.",
+            point: "Powered by NVMe SSDs, ensuring your apps run at top speed.",
           },
           {
-            point:
-              "Scaling resources is easy, keeps things running nice and even.",
+            point: "Scale resources effortlessly to keep performance smooth.",
           },
         ]}
       />
@@ -49,7 +47,8 @@ function optimize() {
               "Full environment customization to install needed libraries and tools",
           },
           {
-            point: "24/7 expert support for Node.js setup and troubleshooting.",
+            point:
+              "24/7 expert support for Node.js setup and troubleshooting. ",
           },
           {
             point:

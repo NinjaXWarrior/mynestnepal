@@ -87,10 +87,19 @@ const Functionality = () => {
               className="bg-gradient-to-b from-[#FFFFFFE5] to-[#FFFFFF00] border-[1px] border-[#E9E9E9] p-6 rounded-2xl flex flex-col justify-between"
             >
               <div className="">
-                <p className={"font-[600] text-lg sm:text-xl leading-8 "+ poppinsfont}>
+                <p
+                  className={
+                    "font-[600] text-lg sm:text-xl leading-8 " + poppinsfont
+                  }
+                >
                   {feature.title}
                 </p>
-                <p className={"font-[300] text-sm sm:text-base leading-6 text-[#393939] max-w-[320px] mt-2 "+ dmsansfont}>
+                <p
+                  className={
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] max-w-[320px] mt-2 " +
+                    dmsansfont
+                  }
+                >
                   {feature.description}
                 </p>
               </div>

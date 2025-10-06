@@ -1,4 +1,4 @@
-import { interfont } from "@/components/font/inter";
+import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
@@ -29,7 +29,7 @@ const ExploreOptions = () => {
       <div
         className={
           "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 " +
-          interfont
+          dmsansfont
         }
       >
         <div className="bg-[#B30B00] rounded-2xl p-14 col-span-2 md:col-span-3 lg:col-span-1">

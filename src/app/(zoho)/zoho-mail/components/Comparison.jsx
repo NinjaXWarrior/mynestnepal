@@ -220,35 +220,7 @@ function Comparison() {
   return (
     <div className="container pb-10">
       <ComparisonHeader />
-      {/* <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
-        <div
-          className={
-            "flex bg-[#F4F4F4] rounded-[2px] px-2 md:px-3 py-2 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-            poppinsfont
-          }
-        >
-          <div
-            className={
-              billingCycle === "monthly"
-                ? "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-2 md:py-3 px-2 md:px-4 me-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-            }
-            onClick={() => setBillingCycle("monthly")}
-          >
-            Monthly
-          </div>
-          <div
-            className={
-              billingCycle === "annually"
-                ? "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[2px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer"
-                : "py-2 md:py-3 px-2 md:px-4 ms-[8px] rounded-[2px] hover:bg-[#1D2A3B] hover:text-white transition-all duration-300 ease-in-out cursor-pointer"
-            }
-            onClick={() => setBillingCycle("annually")}
-          >
-            Annually
-          </div>
-        </div>
-      </div> */}
+
       <div className="mt-16 flex flex-col">
         <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
           <div className="flex flex-col">
@@ -327,25 +299,7 @@ function Comparison() {
                       </span>
                     </p>
                   </div>
-                  {/* <div className="mt-4 bg-[#BBFFAA] px-2 py-1">
-                    <span
-                      className={`text-[#00A871] font-[500] text-[14px] ${poppinsfont}`}
-                    >
-                      save{" "}
-                      {billingCycle === "monthly"
-                        ? "nothing"
-                        : billingCycle === "annually"
-                        ? "50%"
-                        : "70%"}{" "}
-                      with{" "}
-                      {billingCycle === "monthly"
-                        ? "monthly"
-                        : billingCycle === "annually"
-                        ? "1 Year"
-                        : "3 Year"}{" "}
-                      Term
-                    </span>
-                  </div> */}
+
                   <p
                     className={`text-[14px] font-[400] text-[#707070] mt-4 ${montserratfont}`}
                   >
@@ -414,19 +368,6 @@ function Comparison() {
             </div>
           ))}
         </div>
-        {/* <div className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3 lg:gap-10">
-            <div></div>
-            {planData
-              .slice(indexState.initialIndex, indexState.finalIndex)
-              .map((plan, index) => (
-                <Link
-                  href={plan.planLink + `?billingcycle=${billingCycle}`}
-                  className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded font-[500] py-2.5 ${poppinsfont}`}
-                >
-                  Select Plan
-                </Link>
-              ))}
-          </div> */}
       </div>
     </div>
   );

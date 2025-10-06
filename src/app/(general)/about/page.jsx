@@ -1,14 +1,9 @@
 import React from "react";
-import Hero from "./components/Hero";
-import TrustedBy from "./components/TrustedBy";
-import Toggler from "./components/Toggler";
 import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
 import { Suspense } from "react";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-import NewHero from "./components/NewHero"
-import Mission from "./components/Mission";
 import OurClient from "./components/OurClient";
 
 import OurTeam from "./components/OurTeam"
@@ -52,15 +47,10 @@ const About = () => {
       <Fuel />
       <Workspace />
       <Core />
-      {/* <Hero /> */}
-      {/* <NewHero />
-      <Mission /> */}
       <OurClient />
       <Testimonials />
       <OurTeam />
       <Why />
-      {/* <TrustedBy />
-      <Toggler /> */}
       <FAQS />
       <Footer />
     </Suspense>

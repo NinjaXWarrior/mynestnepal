@@ -1,11 +1,9 @@
 import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 
 const ratingData = [
   { src: "trust", score: "4.5", reviews: "150+", isTrustpilot: true },
   { src: "Google", score: "4.5", reviews: "300+" },
-  // { src: "advice", score: "4.7", reviews: "19" },
   { src: "facebook", score: "4.5", reviews: "200+" },
 ];
 
@@ -30,7 +28,10 @@ const Star = () => {
 
           <div className="flex flex-wrap items-center justify-center md:grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-10 px-4 lg:pl-16 py-4 overflow-y-auto w-full snap-start scrollbar-hide">
             {ratingData.map((item, index) => (
-              <div key={index} className="leading-4 flex flex-col items-center md:items-start justify-center">
+              <div
+                key={index}
+                className="leading-4 flex flex-col items-center md:items-start justify-center"
+              >
                 <Image
                   height={64}
                   width={250}
@@ -45,8 +46,6 @@ const Star = () => {
                       " text-sm leading-4 text-[#191919]  " + dmsansfont
                     }
                   >
-                    {/* {item.reviews} TrustScore{" "}|{" "}
-                  <span className="font-bold">{item.score} / 5</span> */}
                     TrustScore <span className="font-bold">{item.score}</span> |{" "}
                     <span className="font-bold">{item.reviews}</span> Reviews
                   </p>

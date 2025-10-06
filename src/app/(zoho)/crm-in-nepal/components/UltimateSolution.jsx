@@ -13,20 +13,18 @@ const UltimateSolution = () => {
   useEffect(() => {
     gsap.to(marqueeRef1.current, {
       xPercent: -100,
-      repeat: -1, // Infinite loop
-      yoyo: false, // Avoid reversing the animation (just continue forward)
+      repeat: -1,
+      yoyo: false,
       duration: 20,
-      ease: "none", // Keep constant speed for smoothness
+      ease: "none",
       delay: 1,
       modifiers: {
         xPercent: gsap.utils.unitize((xPercent) => {
-          // Keep the movement continuous by modifying position directly
-          return xPercent % 100; // Create smooth continuous loop
+          return xPercent % 100;
         }),
       },
     });
 
-    // Second marquee line (with reversed order)
     gsap.to(marqueeRef2.current, {
       xPercent: -100,
       repeat: -1,
@@ -214,14 +212,6 @@ const UltimateSolution = () => {
                 height={791}
                 alt="Dashboard"
               />
-              {/* <div className="absolute bottom-0 left-0 ">
-                <Image
-                  src="/images/nepal-crm/laptopgirl.png"
-                  width={681}
-                  height={682}
-                  alt="Dashboard Overlay"
-                />
-              </div> */}
             </div>
           </div>
         </div>
@@ -238,7 +228,7 @@ const UltimateSolution = () => {
               </h2>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base leading-7 text-white text-center max-w-[910px] sm:py-6 " +
+                  "font-[400] text-sm sm:text-base leading-7 text-white text-center max-w-[910px] mx-auto sm:py-6 " +
                   dmsansfont
                 }
               >
@@ -260,13 +250,6 @@ const UltimateSolution = () => {
               </div>
 
               <div className="mt-10 flex justify-end items-end w-full z-[1] ">
-                {/* <Image
-                  src="/images/nepal-crm/dashboard.png"
-                  alt="Dashboard"
-                  width={1090}
-                  height={620}
-                  className=""
-                /> */}
                 <div className="">
                   <Image
                     src="/images/optimized/nepal-crm/girl2.png"

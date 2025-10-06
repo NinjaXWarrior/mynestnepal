@@ -1,6 +1,6 @@
+import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
-import { dmsansfont } from "../font/dmsans";
-import { poppinsfont } from "../font/poppins";
 
 const Guarantee = () => {
   return (

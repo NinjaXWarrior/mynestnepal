@@ -2,7 +2,6 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
-import Link from "next/link";
 
 export default function Transform() {
   return (
@@ -33,15 +32,7 @@ export default function Transform() {
         team. Pay for what you need. When you need it.
       </p>
 
-      {/* <Link
-        href="#plans"
-        className={
-          "bg-gradient-to-r from-[#000000] to-[#6F4F10] text-white font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-          dmsansfont
-        }
-      >
-        See Pricing Details
-      </Link> */}
+   
       <Button
         href="#plans"
         className="bg-gradient-to-r from-[#000000] to-[#6F4F10] text-white"

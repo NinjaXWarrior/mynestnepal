@@ -1,5 +1,3 @@
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 
@@ -34,7 +32,7 @@ function optimize() {
       />
       <RightLeft
         title="Performance and Reliability You Can Trust"
-        image="/images/optimized/nepal-vps/newrightleft.png"
+        image="/images/optimized/nepal-vps/rightleft.png"
         alt="Performance and Reliability You Can Trust"
         des="Hosted in Nepal-based data centers, our Windows VPS ensures fast, low-latency performance for both local and global traffic. With a 99.99% uptime guarantee and robust DDoS protection, your services will remain secure and always available."
         buttonName="See Plans & Pricing"

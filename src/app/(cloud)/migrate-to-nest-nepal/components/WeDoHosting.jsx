@@ -1,9 +1,7 @@
-import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
-import Link from "next/link";
 
 const WeDoHosting = () => {
   return (
@@ -39,16 +37,7 @@ const WeDoHosting = () => {
               99.9% uptime and daily backups and DDoS protection.
             </p>
             <div className="flex mt-4 gap-6 ">
-              {/* <Link
-                href="/cloud-hosting/#plans"
-                aria-label="View cloud hosting plans"
-                className={
-                  "bg-white text-[#276EF0] lg:text-nowrap font-[600] text-[16px] py-3 px-6 rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                  dmsansfont
-                }
-              >
-                Check Hosting Plans
-              </Link> */}
+          
               <Button
                 href="/cloud-hosting/#plans"
                 aria-label="View cloud hosting plans"

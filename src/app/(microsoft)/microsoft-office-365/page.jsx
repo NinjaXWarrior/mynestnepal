@@ -6,13 +6,9 @@ import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
 import NewHero from "./components/NewHero";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Guarantee from "@/components/reusables/Guarantee";
-import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
-import Blogs from "@/components/reusables/Blogs";
 
 import Workspaces from "./components/Workspace";
-import Plan from "./components/Plan";
 import TrustedBy from "@/components/home/TrustedBy";
 import Plans from "./components/Plans";
 import OfficePlan from "./components/OfficePlan";
@@ -48,11 +44,9 @@ export default async function page() {
       <NewHero />
       <TrustedBy />
       <Plans />
-      {/* <Plan /> */}
       <OfficePlan />
       <CustomizedSolution />
       <Workspaces />
-      {/* <Blogs /> */}
       <Why />
       <FAQS />
       <Footer />

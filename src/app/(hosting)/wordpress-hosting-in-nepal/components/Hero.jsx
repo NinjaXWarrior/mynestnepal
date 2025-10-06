@@ -4,10 +4,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Modal from "@/components/reusables/Modal";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import "./Hero.css";
-import Link from "next/link";
 import { useState } from "react";
 import Button from "@/components/reusables/Button";
 
@@ -27,7 +24,7 @@ function Hero() {
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md ">
-                <span className="wordpress-hosting-text-gradient">
+                <span className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] bg-clip-text text-transparent">
                   Wordpress Hosting in Nepal
                 </span>
               </span>
@@ -38,7 +35,7 @@ function Hero() {
                 montserratfont
               }
             >
-              <span className="wordpress-hosting-text-gradient">
+              <span className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] bg-clip-text text-transparent">
                 WordPress Hosting
               </span>{" "}
               for Seamless Performance
@@ -110,21 +107,7 @@ function Hero() {
               >
                 Check Plans
               </Button>
-              {/* <button
-                type="button"
-                onClick={() => setIsModalOpen(true)}
-                aria-label="Request a service quotation"
-                aria-haspopup="dialog"
-                className={
-                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                  dmsansfont
-                }
-              >
-                Get a quotation
-                <span aria-hidden="true" className="">
-                  <MoveUpRight size={14} />
-                </span>
-              </button> */}
+  
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Request a service quotation"
@@ -164,16 +147,7 @@ function Hero() {
               >
                 Starting at only Rs. 120 /mo
               </h2>
-              {/* <Link
-                href="#plans"
-                aria-label="View hosting plans for hosting your website"
-                className={
-                  "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-md font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
-                  dmsansfont
-                }
-              >
-                Host Website
-              </Link> */}
+           
               <Button
                 href="#plans"
                 aria-label="View hosting plans for hosting your website"
@@ -204,18 +178,7 @@ function Hero() {
                 </p>
                 <div>
                   {" "}
-                  {/* <button
-                    type="button"
-                    onClick={() => setIsModalOpen(true)}
-                    aria-label="Schedule a call with our team"
-                    aria-haspopup="dialog"
-                    className={
-                      "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
-                      dmsansfont
-                    }
-                  >
-                    Schedule Call
-                  </button>{" "} */}
+    
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Schedule a call with our team"

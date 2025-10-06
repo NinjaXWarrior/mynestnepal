@@ -1,5 +1,4 @@
 import Header from "@/components/layout/header/Header";
-import AfterHero from "./components/AfterHero";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 import Footer from "@/components/layout/footer";
@@ -35,7 +34,6 @@ export default async function page() {
       <Header />
       <Hero />
       <ContactPlan />
-      {/* <AfterHero /> */}
       <EmailSpecific />
       <Address />
       <CompanyStats />

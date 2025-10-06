@@ -5,7 +5,7 @@ export async function sendMail(mailData, attachments, subject, mailTo) {
   var transporter = nodemailer.createTransport({
     host: process.env.NODEMAILER_HOST,
     port: process.env.NODEMAILER_PORT,
-    secure: false, // testing
+    secure: false, 
     auth: {
       user: process.env.NODEMAILER_EMAIL,
       pass: process.env.NODEMAILER_PW,
@@ -29,7 +29,7 @@ export async function sendMail(mailData, attachments, subject, mailTo) {
     console.log("Success");
   } catch (error) {
     logger.emailLogger(error, mailOptions.from, mailOptions.to);
-    console.error("Error sending email:", error); // testing
+    console.error("Error sending email:", error);
     throw new Error(error);
   }
 }

@@ -5,22 +5,22 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import Image from "next/image";
-import { dmsansfont } from "../font/dmsans";
 import { ChevronLeft } from "lucide-react";
 import { ChevronRight } from "lucide-react";
 import { useRef } from "react";
+import { dmsansfont } from "@/components/font/dmsans";
 
 const TestimonialsData = [
   {
     quote:
-      "Nest Nepal is one of the best web hosting companies in Nepal. We've relied on their services for months now, and they’ve consistently delivered speed, reliability, and affordability. If you're looking for reliable and affordable web hosting in Nepal, Nest Nepal is the name to trust.",
+      "Nest Nepal is one of the best web hosting companies in Nepal. We've relied on their services for months now, and they've consistently delivered speed, reliability, and affordability. If you're looking for reliable and affordable web hosting in Nepal, Nest Nepal is the name to trust.",
     name: "Ashok K.C",
     designation: "Founder of ABSSoft",
     image: "/images/optimized/testimonials/ashok.jpeg",
   },
   {
     quote:
-      "I’ve been using Nest Nepal as my web hosting provider in Nepal for quite a while now, and I must say, the experience has been exceptional. They’ve proven to be a reliable, affordable, and responsive web hosting company in Nepal, and I genuinely appreciate their dedication.",
+      "I've been using Nest Nepal as my web hosting provider in Nepal for quite a while now, and I must say, the experience has been exceptional. They've proven to be a reliable, affordable, and responsive web hosting company in Nepal, and I genuinely appreciate their dedication.",
     name: "Sunil Yadav",
     designation: "Founder of Bhojmandu",
     image: "/images/optimized/testimonials/sunil.jpeg",
@@ -41,17 +41,29 @@ const Testimonials = () => {
     adaptiveHeight: true,
     arrows: false,
   };
+
   return (
-    <div className="container flex items-center justify-center my-12">
+    <section
+      aria-labelledby="testimonials-heading"
+      className="container flex items-center justify-center my-12"
+    >
+      <h2 id="testimonials-heading" className="sr-only">
+        Customer Testimonials
+      </h2>
       <div className="w-full relative">
         <Slider {...settings} ref={testimonialsSlider}>
           {TestimonialsData.map((item, index) => (
-            <div key={index}>
+            <div
+              key={index}
+              role="group"
+              aria-roledescription="slide"
+              aria-label={`${index + 1} of ${TestimonialsData.length}`}
+            >
               <div className="grid md:grid-cols-7 gap-8 w-full min-h-[500px] md:max-h-[500px]">
                 <div className="min-h-[500px] max-h-[500px] relative col-span-2 w-full rounded-2xl overflow-hidden hidden md:block">
                   <Image
                     src={item.image}
-                    alt="testimonials"
+                    alt={`Portrait of ${item.name}, ${item.designation}`}
                     fill
                     objectFit="cover"
                   />
@@ -60,21 +72,26 @@ const Testimonials = () => {
                   <div className="mb-10">
                     <Image
                       src={"/images/optimized/hero/tstqt.png"}
-                      alt="quote"
+                      alt=""
                       width={60}
                       height={60}
+                      aria-hidden="true"
                     />
                   </div>
-                  <div
+                  <blockquote
                     className={`${dmsansfont} text-[20px] md:text-[28px] font-[500] md:max-w-[800px] w-full md:line-clamp-5`}
                   >
                     {item.quote}
-                  </div>
-                  <div className="my-10 w-full relative h-[1px]">
+                  </blockquote>
+                  <div
+                    className="my-10 w-full relative h-[1px]"
+                    aria-hidden="true"
+                  >
                     <Image
                       src={"/images/optimized/hero/tstln.png"}
-                      alt="testimonials"
+                      alt=""
                       fill
+                      aria-hidden="true"
                     />
                   </div>
                   <div className="relative w-full">
@@ -95,21 +112,23 @@ const Testimonials = () => {
             onClick={() => {
               testimonialsSlider.current?.slickPrev();
             }}
-            className="bg-[#F5F8FF] rounded-[50%] h-[45px] w-[45px] flex items-center justify-center"
+            className="bg-[#F5F8FF] rounded-[50%] h-[45px] w-[45px] flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2"
+            aria-label="Previous testimonial"
           >
-            <ChevronLeft size={24} color="#1818B3" />
+            <ChevronLeft size={24} color="#1818B3" aria-hidden="true" />
           </button>
           <button
             onClick={() => {
               testimonialsSlider.current?.slickNext();
             }}
-            className="bg-[#F5F8FF] rounded-[50%] h-[45px] w-[45px] flex items-center justify-center"
+            className="bg-[#F5F8FF] rounded-[50%] h-[45px] w-[45px] flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2"
+            aria-label="Next testimonial"
           >
-            <ChevronRight size={24} color="#1818B3" />
+            <ChevronRight size={24} color="#1818B3" aria-hidden="true" />
           </button>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

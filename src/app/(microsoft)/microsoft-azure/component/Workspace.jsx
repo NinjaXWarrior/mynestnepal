@@ -11,7 +11,6 @@ function optimize() {
         des="With Microsoft Azure in Nepal, businesses can run sensitive workloads with confidence. Azure provides enterprise-grade security and automated backup solutions, ensuring your data is always safe and compliant with international standards. With Azure, you don’t just get hosting; your business meets global compliance while enjoying 99.9% uptime and bulletproof backup protection."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        // subtitle="Say It. Code It."
         points={[
           {
             point:
@@ -42,7 +41,6 @@ function optimize() {
         des="Azure AI in Nepal helps organizations innovate faster, whether it’s chatbots for customer service, AI agents for fintech automation, or document analysis for education and healthcare. Azure’s AI services are also deeply integrated with Microsoft products, making it easier to use without extra complexity."
         buttonName="Get Started"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        // subtitle="Code Smart, Not Hard."
         points={[
           {
             point:

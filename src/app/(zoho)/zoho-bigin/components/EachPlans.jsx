@@ -1,5 +1,4 @@
 import { dmsansfont } from "@/components/font/dmsans";
-import { interfont } from "@/components/font/inter";
 import { poppinsfont } from "@/components/font/poppins";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
@@ -16,12 +15,13 @@ function EachPlans({
   buttonName,
   savings,
   children,
+  height,
 }) {
   return (
     <>
       <div
         className={
-          `md:mb-8 mx-3 flex flex-col items-start justify-start w-auto transition-all duration-500 ease-in-out h-full bg-white rounded-2xl relative overflow-hidden ` +
+          `md:mb-8 mx-3 flex flex-col items-start ${height} justify-start w-auto transition-all duration-500 ease-in-out h-full bg-white rounded-2xl relative overflow-hidden ` +
           poppinsfont
         }
       >
@@ -32,7 +32,7 @@ function EachPlans({
             <div
               className={cn(
                 "absolute top-4 right-4 bg-red-600 px-3 py-1.5 text-xs text-white rounded-full",
-                interfont
+                dmsansfont
               )}
             >
               Most Popular

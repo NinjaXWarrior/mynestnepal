@@ -76,7 +76,7 @@ const Affiliate = () => {
             <h3 className={"font-medium text-lg text-black pb-2 "+ poppinsfont}>
               {feature.title}
             </h3>
-            <p className={"text-sm text-[#393939] text-[300] leading-6 max-w-sm "+ dmsansfont}>
+            <p className={"text-sm text-[#393939] font-[300] leading-6 max-w-sm "+ dmsansfont}>
               {feature.description}
             </p>
           </div>

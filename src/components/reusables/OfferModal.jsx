@@ -15,7 +15,6 @@ import { Phone } from "lucide-react";
 import { ArrowUpRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { montserratfont } from "../font/montserrat";
-import "./OfferModal.css";
 import { useRouter } from "next/navigation";
 
 const OfferModal = () => {
@@ -39,8 +38,7 @@ const OfferModal = () => {
     setIsModalOpen(true);
 
     setClosable(true);
-    // setTimeout(() => {
-    // }, 3500);
+ 
   }, [setIsModalOpen]);
 
   useEffect(() => {
@@ -163,7 +161,7 @@ const OfferModal = () => {
                   </div>
                   <div
                     className={cn(
-                      "mt-6 offer-modal-text-gradient font-black text-4xl",
+                      "mt-6 bg-gradient-to-r from-[#1f43ed] to-[#4969ff] text-transparent bg-clip-text font-black text-4xl",
                       montserratfont
                     )}
                   >

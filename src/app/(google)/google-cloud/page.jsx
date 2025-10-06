@@ -11,7 +11,6 @@ import Workspaces from "./components/Workspace";
 import Star from "@/components/reusables/Star";
 import Testimonials from "@/components/home/Testimonials";
 import Why from "@/components/reusables/Why";
-import Plan from "./components/Plan";
 import Functionality from "./components/Functionality";
 
 export const metadata = {
@@ -46,7 +45,6 @@ export default async function page() {
       <Star />
       <WhatIsGCP />
       <Functionality />
-      {/* <Plan /> */}
       <Workspaces />
       <GCPFeatures />
       <Testimonials />

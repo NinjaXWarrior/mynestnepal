@@ -1,7 +1,5 @@
-import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
-import Link from "next/link";
 import React from "react";
 
 const Collaborate = () => {
@@ -26,15 +24,7 @@ const Collaborate = () => {
               Create,Collaborate & Connect With Microsoft 365
             </p>
             <div className="flex">
-              {/* <Link
-                href="/microsoft-office-365"
-                className={
-                  "bg-[#101010] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                  dmsansfont
-                }
-              >
-                Start Now
-              </Link> */}
+          
               <Button
                 href="/microsoft-office-365"
                 className="bg-[#101010] text-white"
@@ -60,15 +50,7 @@ const Collaborate = () => {
               Unlock Your Coding Potential With Copilot{" "}
             </p>
             <div className="flex">
-              {/* <Link
-                href="/microsoft-copilot-in-nepal"
-                className={
-                  "border border-[#101010] text-[#000000] lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                  dmsansfont
-                }
-              >
-                Check plans
-              </Link> */}
+          
               <Button
                 href="/microsoft-copilot-in-nepal"
                 className="border border-[#101010] text-[#000000]"

@@ -8,9 +8,7 @@ import Modal from "@/components/reusables/Modal";
 import { cn } from "@/lib/utils";
 import { Play } from "lucide-react";
 import { X } from "lucide-react";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import { useEffect } from "react";
 import { useState } from "react";
 
@@ -109,16 +107,7 @@ function Hero() {
                 </div>
               </ul>
               <div className="flex flex-col sm:flex-row w-full sm:w-fit mt-3 gap-3 sm:gap-6 z-[1]">
-                {/* <Link
-                  href={"#plans"}
-                  className={
-                    "bg-gradient-to-r from-[#0BB360] to-[#0ECA6D] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
-                  }
-                  aria-label="Navigate to plans section"
-                >
-                  Check Plans
-                </Link> */}
+            
                 <Button
                   href="#plans"
                   className="bg-gradient-to-r from-[#0BB360] to-[#0ECA6D] text-white"
@@ -126,19 +115,7 @@ function Hero() {
                 >
                   Check Plans
                 </Button>
-                {/* <button
-                  onClick={() => setIsQuotationModalOpen(true)}
-                  className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                    dmsansfont
-                  }
-                  aria-label="Open quotation modal"
-                  aria-haspopup="dialog"
-                  aria-expanded={isQuotationModalOpen ? "true" : "false"}
-                >
-                  Get a quotation
-                  <MoveUpRight className="ms-3" aria-hidden="true" size={18} />
-                </button> */}
+            
                 <Button
                   aria-label="Open quotation modal"
                   onClick={() => setIsQuotationModalOpen(true)}

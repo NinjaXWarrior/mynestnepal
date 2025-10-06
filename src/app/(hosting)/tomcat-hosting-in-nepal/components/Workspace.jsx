@@ -1,5 +1,3 @@
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 
@@ -10,26 +8,24 @@ function optimize() {
         title="Tomcat Hosting that's Faster and Smarter"
         image="/images/optimized/tomcat/leftright.png"
         alt="Tomcat Hosting that's Faster and Smarter"
-        des="Get Tomcat hosting that doesn't mess around - fast, secure, and actually reliable. High-performance servers, simple deployment, and smart features keep your Java applications running smoothly and safely."
+        des="Get Tomcat hosting that is fast, secure, and reliable. With high-performance servers, easy deployment, and advanced features, ensure seamless and secure operation for your Java applications."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Experience Unmatched Speed and Reliability"
         points={[
           {
             point:
-              "<b>Your Java apps run lightning-fast -</b> no more waiting around for sluggish performance.",
+              "Enjoy lightning-fast performance for your Java applications.",
+          },
+          {
+            point: "Easily scale your hosting as your business expands.",
           },
           {
             point:
-              "<b>Scale up without the headache -</b> grow your hosting as your business takes off.",
+              "Protect your applications with SSL encryption and secure features.",
           },
           {
-            point:
-              "<b>Lock down your applications -</b> with SSL encryption and security that actually works.",
-          },
-          {
-            point:
-              "<b>Deploy and manage easily -</b> get your Tomcat apps running without pulling your hair out.",
+            point: "Deploy and manage your Tomcat applications effortlessly.",
           },
         ]}
       />
@@ -37,26 +33,23 @@ function optimize() {
         title="High-Performance Hosting for Java Applications"
         image="/images/optimized/tomcat/rightleft.png"
         alt="High-Performance Hosting for Java Applications"
-        des="Power your Java applications with hosting that's built for speed, growth, and keeping hackers out. Deploy without the drama and get performance that doesn't quit, backed by infrastructure that actually works."
+        des="Power your Java applications with a hosting solution designed for speed, scalability, and security. Deploy with ease and enjoy seamless performance backed by robust infrastructure."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Optimized Tomcat Hosting"
         points={[
           {
-            point:
-              "<b>Java apps that fly -</b> lightning-fast performance that keeps users happy.",
+            point: "Deliver lightning-fast performance for Java applications.",
+          },
+          {
+            point: "Scale resources effortlessly as your application grows.",
+          },
+          {
+            point: "Easily deploy and manage your Tomcat applications.",
           },
           {
             point:
-              "<b>Scale without breaking things -</b> add resources as your app grows bigger.",
-          },
-          {
-            point:
-              "<b>Deploy like a pro -</b> get your Tomcat applications running without the technical headaches.",
-          },
-          {
-            point:
-              "<b>Stay online when it matters -</b> rock-solid uptime in a secure environment that doesn't fold under pressure.",
+              "Enjoy uninterrupted uptime with a secure and stable environment.",
           },
         ]}
       />

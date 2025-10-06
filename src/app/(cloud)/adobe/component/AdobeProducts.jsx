@@ -273,9 +273,9 @@ export default function AdobeProducts() {
 
   return (
     <div id="plans" className="container min-h-screen my-12">
-      <div class="mx-auto flex flex-col gap-4 items-center">
+      <div className="mx-auto flex flex-col gap-4 items-center">
         <h2
-          class={
+          className={
             "text-center font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] sm:items-center mb-0 " +
             poppinsfont
           }
@@ -284,7 +284,7 @@ export default function AdobeProducts() {
           Choose your <span className="text-[#77362C]">Adobe</span> product
         </h2>
         <h3
-          class={
+          className={
             "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] sm:mt-2 " +
             poppinsfont
           }
@@ -352,7 +352,7 @@ export default function AdobeProducts() {
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12 mt-12">
         {Object.keys(adobeProducts).map((product, index) => (
-          <>
+          <div key={product}>
             {index === 4 && <div className="w-full h-0 hidden lg:block" />}
             <div
               key={index}
@@ -411,7 +411,7 @@ export default function AdobeProducts() {
                 </Link>
               </div>
             </div>
-          </>
+          </div>
         ))}
       </div>
     </div>

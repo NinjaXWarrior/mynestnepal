@@ -1,24 +1,22 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
-import Link from "next/link";
 import Button from "../Button";
+import { poppinsfont } from "@/components/font/poppins";
+import { dmsansfont } from "@/components/font/dmsans";
 
 function RightLeft(props) {
   return (
     <section
-      class="container flex lg:w-full my-24"
+      className="container flex lg:w-full my-24"
       style={props.style ? props.style : null}
     >
-      <div class="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center w-full">
-        <div class="right-image rounded-[2px] relative">
+      <div className="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center w-full">
+        <div className="right-image rounded-[2px] relative">
           <Image
             width={700}
             height={700}
             src={props.image}
-            class="rounded-[2px]"
+            className="rounded-[2px]"
             alt={props.alt}
             loading="lazy"
           />
@@ -36,7 +34,7 @@ function RightLeft(props) {
             </div>
           )}
         </div>
-        <div class="mt-6 lg:mt-0 lg:ms-10 xl:ms-10 left-text lg:w-[50%] flex flex-col justify-center items-start">
+        <div className="mt-6 lg:mt-0 lg:ms-10 xl:ms-10 left-text lg:w-[50%] flex flex-col justify-center items-start">
           {props.subtitle && (
             <div
               className={cn(
@@ -44,15 +42,13 @@ function RightLeft(props) {
                 poppinsfont,
                 props.subtitleClass
               )}
-              // style={{
-              //   color: props.subtitleColor ? props.subtitleColor : "#2347EF",
-              // }}
+            
             >
               {props.subtitle}
             </div>
           )}
           <h3
-            class={
+            className={
               "title text-[22px] sm:text-4xl font-[700] sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 " +
               poppinsfont
             }
@@ -60,7 +56,7 @@ function RightLeft(props) {
             {props.title}
           </h3>
           <div
-            class={
+            className={
               "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 " +
               poppinsfont
             }
@@ -69,8 +65,8 @@ function RightLeft(props) {
           </div>
           {props.points && (
             <div className="text-[14px] sm:text-[16px] mt-8 pl-4">
-              {props.points.map((point) => (
-                <div className="mt-6 first:mt-0">
+              {props.points.map((point, index) => (
+                <div key={index} className="mt-6 first:mt-0">
                   <ul>
                     <li
                       className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
@@ -83,19 +79,7 @@ function RightLeft(props) {
           )}
           {props.link && props.buttonName && (
             <div className="flex items-center justify-start w-full">
-              {/* <Link href={props.link}>
-                <button
-                  role="button"
-                  tabIndex={0}
-                  aria-label={props.buttonName}
-                  class={
-                    "cta bg-[#2C77F4] text-white px-8 py-3 hover:scale-[1.03] text-[14.5px] rounded-md transition duration-500 flex mt-4 sm:mt-8 font-[500] items-center justify-center " +
-                    montserratfont
-                  }
-                >
-                  <span>{props.buttonName}</span>
-                </button>
-              </Link> */}
+         
               <Button
                 href={props.link}
                 role="button"

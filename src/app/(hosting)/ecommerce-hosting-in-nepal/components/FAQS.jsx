@@ -1,33 +1,34 @@
 const menuItem = [
   {
     question: "What is eCommerce Hosting?",
-    answer: `eCommerce hosting is web hosting built specifically for online stores. It gives you the scalability, security, and speed you need to create a shopping experience customers can trust. You get SSL certificates, secure payment processing, shopping cart functionality, inventory management, and fast loading times - basically everything needed to handle transactions safely and keep customers happy.`,
+    answer: ` eCommerce hosting is a specialized web hosting solution built for online stores. It offers the performance, security, and scalability required to run a reliable shopping experience. Features typically include SSL certificates, secure payment gateways, shopping cart support, inventory management, and fast-loading speeds, everything needed to ensure safe and smooth transactions for your customers.`,
   },
   {
     question: "What features does Nest Nepal offer for e-commerce hosting?",
-    answer: `Nest Nepal's eCommerce hosting gives you everything needed to run a successful online store in Nepal. Get free SSL certificates, DDoS protection, NVMe SSD storage, and dedicated LVE RAM for secure cPanel hosting. We also throw in load balancers, unlimited bandwidth, white labeled nameservers, and guarantee 100% uptime. Every plan comes with free website migration and priority support so your business keeps running smoothly.`,
+    answer: ` Nest Nepal’s eCommerce hosting provides everything you need to run a successful online store in Nepal. Enjoy secure cPanel hosting with NVMe SSD storage, free SSL certificates, DDoS protection, and dedicated LVE RAM. We also offer white labelled nameservers, unmetered bandwidth, load balancers, and a 100% uptime guarantee. Every plan includes free website migration and priority support to help your business run without interruption.`,
   },
   {
     question: "How much does eCommerce hosting cost at Nest Nepal?",
-    answer: `At Nest Nepal, our e-commerce hosting plans are designed to be affordable and scalable based on your business needs. Pricing starts at रू. 1,250 per month for the Basic Plan, which includes essential resources like 2GB LVE RAM, SSD storage, and unmetered bandwidth. For larger or more demanding websites, the Extreme Plan is available at रू. 4,000 per month, offering greater performance and advanced features. Every plan comes with free SSL, some solid professional support, and even website migration thrown in. That setup pretty much guarantees you're getting good value, no matter if your company's small or big, right here in Nepal.At Nest Nepal, our e-commerce hosting plans are designed to be affordable and scalable based on your business needs. Pricing starts at रू. 1,250 per month for the Basic Plan, which includes essential resources like 2GB LVE RAM, SSD storage, and unmetered bandwidth. For larger or more demanding websites, the Extreme Plan is available at रू. 4,000 per month, offering greater performance and advanced features. Every plan comes with free SSL, some solid professional support, and even website migration thrown in. That setup pretty much guarantees you're getting good value, no matter if your company's small or big, right here in Nepal.`,
+    answer: `At Nest Nepal, our e-commerce hosting plans are designed to be affordable and scalable based on your business needs. Pricing starts at रू. 1,250 per month for the Basic Plan, which includes essential resources like 2GB LVE RAM, SSD storage, and unmetered bandwidth. For larger or more demanding websites, the Extreme Plan is available at रू. 4,000 per month, offering greater performance and advanced features. All plans come with free SSL, expert support, and website migration, ensuring great value for businesses of all sizes in Nepal.`,
   },
   {
     question: "Can I use my own domain name with eCommerce hosting?",
-    answer: `Yes, connecting your existing domain or grabbing a new one through Nest Nepal is easy. Our eCommerce hosting keeps your store looking sharp and professional. Customers can easily spot it online too. We handle custom domain names just fine. And we guide you step by step through that DNS setup. You won't get tangled up in all the technical bits, you know.`,
+    answer: ` Yes. You can easily connect an existing domain or purchase a new one directly from Nest Nepal. Our eCommerce hosting fully supports custom domain names and includes step-by-step guidance for DNS setup—ensuring your store appears professional and is easily accessible online.`,
   },
   {
     question: "How can I keep my eCommerce website and customer data secure? ",
-    answer: `Security matters a lot at Nest Nepal. We make sure our eCommerce hosting includes free SSL encryption. It also has DDoS protection. And regular security updates are built right in. You know, for even more safety, it's smart to set up firewalls. Use strong passwords too. Turn on two-factor authentication. Oh and, keep your platform updated. Same goes for plugins. We handle automated backups. So yeah, if something messes up, you can get your data back pretty quick.`,
+    answer: ` Security is a top priority at Nest Nepal. Our eCommerce hosting includes free SSL encryption, DDoS protection, and regular security patches. For additional safety, we recommend using complex passwords, enabling two-factor authentication (2FA), installing firewalls, and keeping your platform and plugins up to date. We also offer automated backups to help you recover data in case of emergencies.`,
   },
   {
     question:
       "Does Nest Nepal offer migration support for e-commerce websites?",
-    answer: `Yeah, we do handle those eCommerce website migrations for free. Our tech folks take over the entire process. They move files, databases, all the settings, everything you need. And there's basically no downtime at all. You could be switching from shared hosting or a VPS, or even some other provider. We'll get your store running smooth on our setup. No real issues along the way.`,
+    answer: ` Yes, we provide free eCommerce website migration. Our technical team handles the full transfer, including files, databases, settings, and configurations, with minimal or zero downtime. Whether you're moving from shared hosting, VPS, or another provider, we’ll ensure your store is live and operational on our platform without any hassle.
+`,
   },
   {
     question:
-      "Is it possible to modify the nameservers for my e-commerce website at Nest Nepal?",
-    answer: `Yeah, you can switch your nameservers whenever you want. We're hosting your eCommerce site, so that flexibility is there. You know, it lets you tweak your domain just the way you like it. That way, you keep control over your online store setup. Everything integrates nice and smooth, basically. No big issues with that at all.`,
+      "Can I customize the nameservers for my e-commerce website at Nest Nepal?",
+    answer: `When you host your eCommerce website with Nest Nepal, you have the freedom to customize the nameservers. This flexibility allows you to align your domain configuration according to your specific needs, ensuring seamless integration and control over your online store's web presence.`,
   },
 ];
 
@@ -35,7 +36,7 @@ import FAQ from "@/components/reusables/FAQ";
 import React from "react";
 
 function FAQS() {
-	return <FAQ menuItem={menuItem} />;
+  return <FAQ menuItem={menuItem} />;
 }
 
 export default FAQS;

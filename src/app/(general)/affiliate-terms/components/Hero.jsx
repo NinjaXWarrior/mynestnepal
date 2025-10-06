@@ -33,7 +33,7 @@ const Hero = () => {
     <div>
       <section>
         <div
-          class={
+          className={
             "text-3xl md:text-5xl font-[600] text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center py-10 md:py-[84px] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain " +
             poppinsfont
           }
@@ -122,11 +122,11 @@ const Hero = () => {
                   atData[currentIndex].data.map((data, index) => (
                     <div key={index}>
                       <h2
-                        class="font-semibold text-lg text-[#242424] mt-6"
+                        className="font-semibold text-lg text-[#242424] mt-6"
                         dangerouslySetInnerHTML={{ __html: data.title }}
                       ></h2>
                       <p
-                        class="font-light text-[#212529] text-sm mt-2"
+                        className="font-light text-[#212529] text-sm mt-2"
                         dangerouslySetInnerHTML={{ __html: data.description }}
                       ></p>
                     </div>

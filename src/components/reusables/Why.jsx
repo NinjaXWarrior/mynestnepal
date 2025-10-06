@@ -1,14 +1,12 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
-import { Search } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 import { toast } from "react-toastify";
-import { montserratfont } from "../font/montserrat";
-import Link from "next/link";
 import Button from "./Button";
+import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
+import { dmsansfont } from "@/components/font/dmsans";
 
 const Why = () => {
   const [knowledgebaseSearch, setKnowledgebaseSearch] = useState("");
@@ -71,6 +69,7 @@ const Why = () => {
                   </Button>
                 </div>
               </form>
+
               <Button
                 aria-label="Open live chat support"
                 type="button"

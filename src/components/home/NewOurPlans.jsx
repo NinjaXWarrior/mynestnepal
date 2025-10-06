@@ -179,6 +179,17 @@ const NewOurPlans = () => {
                   </div>
                 </div>
               ) : (
+                // <Link
+                //   href={`/${plan.anchor}`}
+                //   role="button"
+                //   aria-label={`Check plans for ${plan.name || "this service"}`}
+                //   className={
+                //     `px-6 py-2.5 text-[14.5px] border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 ` +
+                //     poppinsfont
+                //   }
+                // >
+                //   Check Plans
+                // </Link>
                 <Button
                   aria-label={`Check plans for ${plan.name || "this service"}`}
                   role="button"

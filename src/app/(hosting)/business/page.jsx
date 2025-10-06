@@ -1,0 +1,59 @@
+import FAQS from "./components/FAQS";
+import BestPlan from "./components/BestPlan";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
+import WebHostingInNepal from "./components/WebHostingInNepal";
+
+import Header from "@/components/layout/header/Header";
+import Footer from "@/components/layout/footer";
+import NewHero from "./components/NewHero";
+import Testimonials from "@/components/home/Testimonials";
+import CustomizedSolution from "@/components/reusables/CustomizedSolution";
+import TheNestStandard from "@/components/reusables/TheNestStandard";
+
+import Star from "@/components/reusables/Star";
+import Why from "@/components/reusables/Why";
+import Workspace from "./components/Workspace";
+
+export const metadata = {
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "Best Hosting for Business in Nepal | Business Hosting - Nest Nepal",
+  keywords:
+    "hosting in nepal, nepal web hosting, web host nepal, web hosting in nepal, Web Hosting Nepal, free domain, nepal domain, best hosting in nepal,  best web hosting in nepal, web hosting services in nepal, reseller hosting, SSL security, reseller hosting, free hosting linux, web hosting company, litespeed hosting, best web hosting company in nepal, google workspace in nepal, g-suite in nepal, google workspace, Microsoft office 365, ms 365 in nepal, ms 365, microsoft 365 in nepal, zoho, zoho mail in nepal, zoho workplace, zoho workplace in nepal, wordpress hosting in nepal, cloud hosting in nepal, business hosting, cloud solutions, best hosting provider in nepal, hosting company in nepal, ecommerce hosting, email hosting, businesss solutions",
+  description:
+    "Explore top-tier hosting solutions for businesses and enterprises at Nest Nepal. Enhance your online presence with premium hosting customized for your business needs.",
+  alternates: {
+    canonical: "business/",
+  },
+
+  openGraph: {
+    title: "Best Hosting for Business in Nepal | Business Hosting - Nest Nepal",
+    description:
+      "Explore top-tier hosting solutions for businesses and enterprises at Nest Nepal. Enhance your online presence with premium hosting customized for your business needs. Join Nest Nepal and enjoy reliable, secure, and personalized hosting services, where your success is our mission.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    url: "business/",
+  },
+};
+
+export default async function page() {
+  return (
+    <>
+      <Header />
+      <SEOScript />
+      <SEOSchema />
+      <NewHero />
+      <Star />
+      <BestPlan />
+      <WebHostingInNepal />
+      <CustomizedSolution />
+      <Testimonials />
+      <TheNestStandard />
+      <Workspace />
+      <Why />
+      <FAQS />
+      <Footer />
+    </>
+  );
+}

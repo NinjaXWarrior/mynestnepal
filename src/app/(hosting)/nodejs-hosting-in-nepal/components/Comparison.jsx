@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo, useEffect, useState } from "react";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 
@@ -390,12 +389,7 @@ function Comparision() {
                         : dateAfter3Years.getFullYear()
                     }.`}
                   </p>
-                  {/* <Link
-                    href={plan.planLink}
-                    className={`mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white rounded-md font-[500] py-2.5 ${poppinsfont} hover:scale-105 transition-all ease-in-out duration-300`}
-                  >
-                    Select Plan
-                  </Link> */}
+            
                   <Button href={plan.planLink} variant="comparisionpricing">
                     Select Plan
                   </Button>
@@ -409,15 +403,21 @@ function Comparision() {
           </span>
         </div>
         <div
-          className={`w-full gap-5 divide-y text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
+          className={`w-full gap-5 divide-y divide-[#e5e7eb] text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
         >
           {features.map((feature, feature_index) => (
-            <div className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3.5 ">
+            <div
+              key={feature_index}
+              className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3.5 "
+            >
               <div>{features[feature_index]}</div>
               {planData
                 .slice(indexState.initialIndex, indexState.finalIndex)
                 .map((plan, plan_index) => (
-                  <div className="w-full text-center font-medium">
+                  <div
+                    key={plan_index}
+                    className="w-full text-center font-medium"
+                  >
                     {plan.feaures[feature_index]}
                   </div>
                 ))}

@@ -10,9 +10,7 @@ import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 
 import Workspaces from "./components/Workspace";
-import Plan from "./components/Plan";
 import Testimonials from "@/components/home/Testimonials";
-import RecentBlogs from "@/components/home/RecentBlogs";
 import Functionality from "./components/Functionality";
 
 export const metadata = {
@@ -48,10 +46,8 @@ export default async function page() {
       <Plans />
       <Functionality />
       <Testimonials />
-      {/* <Plan /> */}
       <CustomizedSolution />
       <Workspaces />
-      <RecentBlogs />
       <Why />
       <FAQS />
       <Footer />

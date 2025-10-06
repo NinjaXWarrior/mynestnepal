@@ -7,9 +7,7 @@ import Footer from "@/components/layout/footer";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
 import Workspaces from "./components/Workspace";
-import Testimonials from "@/components/home/Testimonials";
 import TrustedBy from "@/components/home/TrustedBy";
-import RecentBlogs from "@/components/home/RecentBlogs";
 import Hero from "./components/Hero";
 import Functionality from "./components/Functionality";
 
@@ -45,10 +43,8 @@ export default async function page() {
       <TrustedBy />
       <Plans />
       <Functionality />
-      {/* <Testimonials /> */}
       <CustomizedSolution />
       <Workspaces />
-      <RecentBlogs />
       <Why />
       <FAQS />
       <Footer />

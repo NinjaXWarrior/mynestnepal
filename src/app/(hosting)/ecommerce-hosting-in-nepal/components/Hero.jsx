@@ -3,10 +3,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
-import "./Hero.css";
-import Link from "next/link";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
 import Button from "@/components/reusables/Button";
@@ -27,7 +24,7 @@ function Hero() {
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md">
-                <span className="ecom-hosting-text-gradient">
+                <span className="bg-gradient-to-r from-[#2044ED] to-[#4868FF] text-transparent bg-clip-text">
                   eCommerce Hosting in Nepal
                 </span>
               </span>
@@ -38,8 +35,13 @@ function Hero() {
                 montserratfont
               }
             >
-              <span className="ecom-hosting-text-gradient">Managed</span> &{" "}
-              <span className="ecom-hosting-text-gradient">Optimized </span>
+              <span className="bg-gradient-to-r from-[#2044ED] to-[#4868FF] text-transparent bg-clip-text">
+                Managed
+              </span>{" "}
+              &{" "}
+              <span className="bg-gradient-to-r from-[#2044ED] to-[#4868FF] text-transparent bg-clip-text">
+                Optimized{" "}
+              </span>
               for your Online store.
             </h1>
             <p
@@ -100,16 +102,6 @@ function Hero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              {/* <Link
-                href="#plans"
-                aria-label="View our service plans"
-                className={
-                  "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap text-center font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                  dmsansfont
-                }
-              >
-                Check Plans
-              </Link> */}
               <Button
                 href="#plans"
                 aria-label="View our service plans"
@@ -117,21 +109,7 @@ function Hero() {
               >
                 Check Plans
               </Button>
-              {/* <button
-                type="button"
-                onClick={() => setIsModalOpen(true)}
-                aria-label="Open quotation request form"
-                aria-haspopup="dialog"
-                className={
-                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                  dmsansfont
-                }
-              >
-                Get a quotation
-                <span aria-hidden="true" className="">
-                  <MoveUpRight size={14} />
-                </span>
-              </button> */}
+
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation request form"
@@ -172,16 +150,7 @@ function Hero() {
               >
                 Starting at only Rs. 1,250 /mo
               </h2>
-              {/* <Link
-                href="#plans"
-                aria-label="View website hosting plans"
-                className={
-                  "text-black bg-white px-6 py-3 text-[13px] leading-4 rounded-md font-semibold hover:scale-[1.03] transition-all ease-in-out duration-300 " +
-                  dmsansfont
-                }
-              >
-                Host Website
-              </Link> */}
+
               <Button
                 href="#plans"
                 aria-label="View website hosting plans"
@@ -211,19 +180,6 @@ function Hero() {
                   Speak with our experts about your goals
                 </p>
                 <div>
-                  {" "}
-                  {/* <button
-                    type="button"
-                    onClick={() => setIsModalOpen(true)}
-                    aria-label="Open the scheduling form to book a call"
-                    aria-haspopup="dialog"
-                    className={
-                      "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
-                      dmsansfont
-                    }
-                  >
-                    Schedule Call
-                  </button>{" "} */}
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Open the scheduling form to book a call"

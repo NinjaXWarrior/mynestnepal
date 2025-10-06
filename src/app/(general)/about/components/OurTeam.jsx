@@ -39,11 +39,7 @@ const OurTeam = () => {
       role: "UI/UX Designer",
       imgSrc: "/images/optimized/team/ayushrs.jpg",
     },
-    // {
-    //   name: "Abhishek Shrestha",
-    //   role: "UI / UX Intern",
-    //   imgSrc: "/images/optimized/team/abhishek.jpg",
-    // },
+  
     {
       name: "Nishant Neupane",
       role: "Software Developer",
@@ -76,31 +72,19 @@ const OurTeam = () => {
       imgSrc: "/images/optimized/team/sonam.jpg",
     },
 
-    // {
-    //   name: "Saksham Kafle",
-    //   role: "Backend Intern",
-    //   imgSrc: "/images/team/saksham-kafle.jpg",
-    // },
+ 
     {
       name: "Subash Neupane",
       role: "DevOps & Server Admin",
       imgSrc: "/images/optimized/team/subash.jpeg",
     },
-    // {
-    //   name: "Himanshu Mahato",
-    //   role: "Server Admin",
-    //   imgSrc: "/images/team/himanshu.jpg",
-    // },
+
     {
       name: "Rohan KC",
       role: "Server Admin",
       imgSrc: "/images/optimized/team/rohan.png",
     },
-    // {
-    //   name: "Roshan",
-    //   role: "Server Admin",
-    //   imgSrc: "/images/optimized/team/roshan.jpg",
-    // },
+  
     {
       name: "Arju Bhatta",
       role: "Server Admin Intern",
@@ -111,11 +95,7 @@ const OurTeam = () => {
       role: "Server Admin Intern",
       imgSrc: "/images/optimized/team/upasna.jpg",
     },
-    // {
-    //   name: "Ananta",
-    //   role: "Server Admin",
-    //   imgSrc: "/images/team/ananta.jpeg",
-    // },
+
     {
       name: "Bhargav",
       role: "Product Manager",
@@ -126,11 +106,7 @@ const OurTeam = () => {
       role: "Sales Lead",
       imgSrc: "/images/optimized/team/dipesh.jpg",
     },
-    // {
-    //   name: "Prasiddha Bogati",
-    //   role: "Business Development Officer",
-    //   imgSrc: "/images/team/prasiddha.jpg",
-    // },
+ 
     {
       name: "Adamya Neaupane",
       role: "Business Development Officer",
@@ -172,11 +148,7 @@ const OurTeam = () => {
       role: "Customer Support",
       imgSrc: "/images/optimized/team/sanisha-sapkota.jpeg",
     },
-    // {
-    //   name: "Sahaj Maharjan",
-    //   role: "Product Manager Intern",
-    //   imgSrc: "/images/team/sahajm.jpeg",
-    // },
+    
     {
       name: "Bigyan",
       role: "Logistics",

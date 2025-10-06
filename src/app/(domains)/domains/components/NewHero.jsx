@@ -96,16 +96,7 @@ const NewHero = () => {
               }
             />
             <div>
-              {/* <button
-                type="submit"
-                aria-label="Submit search"
-                className={
-                  "bg-gradient-to-r from-[#499BFF] to-[#2064ED] text-white px-8 py-2 md:py-3 rounded-md font-[500] text-xs md:text-[14.5px] hover:scale-[1.03] transition-all ease-in-out duration-300 " +
-                  dmsansfont
-                }
-              >
-                Search
-              </button> */}
+          
               <Button
                 className="bg-gradient-to-r from-[#499BFF] to-[#2064ED] text-white "
                 size="lg"

@@ -304,7 +304,7 @@ function Comparison() {
   return (
     <div className="container pb-10">
       <ComparisonHeader />
-   
+    
       <div className="mt-16 flex flex-col">
         <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
           <div className="flex flex-col">
@@ -443,7 +443,7 @@ function Comparison() {
                         : dateAfter3Years.getFullYear()
                     }.`}
                   </p>
-               
+              
                   <Button href={plan.planLink} variant="comparisionpricing">
                     Select Plan
                   </Button>
@@ -457,22 +457,28 @@ function Comparison() {
           </span>
         </div>
         <div
-          className={`w-full gap-5 divide-y text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
+          className={`w-full gap-5 divide-y divide-[#e5e7eb] text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
         >
           {features.map((feature, feature_index) => (
-            <div className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3.5 ">
+            <div
+              key={feature_index}
+              className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3.5 "
+            >
               <div>{features[feature_index]}</div>
               {planData
                 .slice(indexState.initialIndex, indexState.finalIndex)
                 .map((plan, plan_index) => (
-                  <div className="w-full text-center font-medium">
+                  <div
+                    key={plan_index}
+                    className="w-full text-center font-medium"
+                  >
                     {plan.feaures[feature_index]}
                   </div>
                 ))}
             </div>
           ))}
         </div>
-      
+     
       </div>
     </div>
   );

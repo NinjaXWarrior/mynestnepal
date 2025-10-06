@@ -1,21 +1,18 @@
-import React from 'react'
-import Hero from './components/Hero'
-import Services from './components/Services'
-import AccessResources from './components/AccessResources'
-import GoogleCloudServices from './components/GoogleCloudServices'
-import Benefits from "./components/Benefits"
-import OtherServices from './components/OtherServices'
-import Testimonials from '@/components/home/Testimonials'
-import FAQS from './components/FAQS'
-import Header from '@/components/layout/header/Header'
-import Footer from '@/components/layout/footer'
-import Workspace from './components/Workspace'
-import EmpowerTeam from './components/EmpowerTeam'
-import WhyGoogle from './components/WhyGoogle'
-import Why from '@/components/reusables/Why'
-import Functionality from './components/Functionality'
-import SEOSchema from './components/SEOSchema'
-
+import React from "react";
+import Hero from "./components/Hero";
+import Services from "./components/Services";
+import AccessResources from "./components/AccessResources";
+import GoogleCloudServices from "./components/GoogleCloudServices";
+import Testimonials from "@/components/home/Testimonials";
+import FAQS from "./components/FAQS";
+import Header from "@/components/layout/header/Header";
+import Footer from "@/components/layout/footer";
+import Workspace from "./components/Workspace";
+import EmpowerTeam from "./components/EmpowerTeam";
+import WhyGoogle from "./components/WhyGoogle";
+import Why from "@/components/reusables/Why";
+import Functionality from "./components/Functionality";
+import SEOSchema from "./components/SEOSchema";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,8 +46,6 @@ const page = () => {
       <AccessResources />
       <GoogleCloudServices />
       <Functionality />
-      {/* <Benefits /> */}
-      {/* <OtherServices /> */}
       <WhyGoogle />
       <Workspace />
       <EmpowerTeam />
@@ -60,6 +55,6 @@ const page = () => {
       <Footer />
     </div>
   );
-}
+};
 
-export default page
+export default page;

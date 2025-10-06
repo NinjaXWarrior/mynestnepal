@@ -56,15 +56,7 @@ const Hero = () => {
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                {/* <Link
-                  href="#program"
-                  className={
-                    "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
-                  }
-                >
-                  Learn More
-                </Link> */}
+             
                 <Button
                   href="#program"
                   className="bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white"
@@ -72,18 +64,7 @@ const Hero = () => {
                   Learn More
                 </Button>
                 <div className="flex">
-                  {/* <button
-                    onClick={() => setIsModalOpen(true)}
-                    className={
-                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] rounded-md transition-all ease-in-out duration-300 w-full sm:w-fit whitespace-nowrap border border-black px-6 py-3  " +
-                      dmsansfont
-                    }
-                  >
-                    Get a quotation
-                    <span className="">
-                      <MoveUpRight size={14} />
-                    </span>
-                  </button> */}
+               
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     variant="outline"
