@@ -97,7 +97,7 @@ const WhyWork = () => {
               poppinsfont
             }
           >
-            <p className=" md:p-6 lg:max-w-[210px]">
+            <p className="md:p-6 lg:max-w-[210px]">
               Your trusted partner for websites, emails & more.
             </p>
           </div>
@@ -122,10 +122,17 @@ const WhyWork = () => {
             />
           </div>
         </div>
-        <div className="col-span-1 sm:col-span-2 lg:col-span-2 bg-[#4697FE] lg:bg-[url('/images/optimized/home/why6.png')] min-h-[200px] lg:min-h-[390px] bg-cover rounded-2xl h-full w-full shadow-[0px_4px_21px_2px_#00000014]">
+        <div className="col-span-1 sm:col-span-2 lg:col-span-2 relative min-h-[200px] lg:min-h-[390px] rounded-2xl h-full w-full shadow-[0px_4px_21px_2px_#00000014] bg-[#4697FE] overflow-hidden">
+          <Image
+            src="/images/optimized/home/why6.png"
+            alt="Cloud solutions and VPS illustration"
+            fill
+            loading="lazy"
+            className="hidden lg:block object-cover"
+          />
           <p
             className={
-              "font-[600] text-lg md:text-xl leading-[130%] text-white flex items-center h-full max-w-[350px] md:mx-auto w-full p-6 " +
+              "font-[600] text-lg md:text-xl leading-[130%] text-white flex items-center h-full max-w-[350px] md:mx-auto w-full p-6 relative z-[1] " +
               poppinsfont
             }
           >
@@ -133,6 +140,7 @@ const WhyWork = () => {
             and more.
           </p>
         </div>
+
         <div className="col-span-1 sm:col-span-2 lg:col-span-4 relative bg-[#FCFDFD] shadow-[0px_4px_21px_2px_#00000014] rounded-2xl flex flex-col md:flex-row sm:p-4 md:p-6">
           <div>
             <p

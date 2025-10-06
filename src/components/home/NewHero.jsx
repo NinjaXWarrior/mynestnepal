@@ -170,6 +170,7 @@ function NewHero() {
                 className="object-cover"
                 priority
                 loading="eager"
+                fetchPriority="high"
               />
             </div>
           </div>
