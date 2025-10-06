@@ -92,7 +92,7 @@ function NewHero() {
                     <div className="relative flex items-baseline gap-1 sm:gap-2">
                       <div
                         className={
-                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 text-white bg-[#2267ee] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full animate-pulse shadow-lg z-[1] " +
+                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 text-white bg-[#2267ee] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full motion-safe:animate-pulse shadow-lg z-[1] " +
                           montserratfont
                         }
                       >
@@ -122,13 +122,12 @@ function NewHero() {
               >
                 <Button
                   href="#plans"
-                  aria-label="Check available service plans"
+                  aria-label="View available web hosting plans"
                   className="bg-[#2267ee] text-white"
                   variant="default"
                 >
                   Check Plans
                 </Button>
-
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Get a service quotation"
@@ -139,6 +138,8 @@ function NewHero() {
                 </Button>
               </div>
               <div
+                role="group"
+                aria-label="Company statistics"
                 className={
                   "flex items-center mt-6 md:mt-12 divide-x-2 divide-black pt-4 md:pt-8 rounded-md" +
                   dmsansfont
@@ -165,7 +166,7 @@ function NewHero() {
                 width={900}
                 height={900}
                 src="/images/optimized/home/newwhero.png"
-                alt="hero girl"
+                alt="Illustration of a woman showcasing web hosting services"
                 className="object-cover"
                 priority
                 loading="eager"

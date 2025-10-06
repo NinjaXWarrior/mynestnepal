@@ -77,7 +77,7 @@ const FirstSuggestion = () => {
           <button
             id="tab-email"
             role="tab"
-            ria-selected={activeTab === "email" ? "true" : "false"}
+            aria-selected={activeTab === "email" ? "true" : "false"}
             aria-controls="tabpanel-email"
             data-active="email"
             onClick={() => setActiveTab("email")}
