@@ -1,87 +1,85 @@
-import React from "react";
-
 const SEOSchema = () => {
   const homepageSchema = () => {
     return {
       __html: `
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How can I get domain name in Nepal ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Register a Domain for the Most Affordable rate in Nepal with Nest Nepal. Domain Registration in Nepal with 1-click payment & Automatic Registration."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is a domain name?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A domain name is a unique name that identifies a website. For example, the domain name of Nest Nepal Web Hosting is “nestnepal.com” Each website has a domain name that serves as an address, which is used to access the website."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can I change my domain name servers?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We provide full DNS control for our domain client. You can change the nameserver in your account and select the domain you want to change. There you can see the “Manage nameservers” section and you can manage your nameservers from there."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What will happen if I don't renew my domain names?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "After 21 days before the domain’s expiration date, the domain name cannot be renewed at the regular price. The domain will go up for auction and anyone can buy that domain."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "I cannot register the domain name despite its availability. What should I do?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can contact us via live chat or generate a support ticket on our Customer Portal. We will be helping you with the problem."
-            }
-          }, 
-          {
-            "@type": "Question",
-            "name": "Are there any fees for transferring a domain to Nest Nepal ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, a transfer fee (same amount as the domain registration fee) will be applied when you request the domain to be transferred. For all that we will add one year to the current expiry date of your domain name for no additional cost."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can you change my DNS for me?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If you have purchased your domain name from us, yes we can do this for you upon request? If you didn’t purchase your domain from us, we are not able to change your nameservers since we don’t have access to the control where you have registered your domain. Please contact the place you bought it from and provide them with the name servers in your welcome email and they should be able to make the changes for you. From most domain registrars, you can do this yourself using the company’s control panel."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you have any money back guarantee for domain transfers or what will happen if the transfer fails?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If you have purchased your domain name from us, yes we can do this for you upon request? If for any reason, your domain transfer fails or is cancelled, we will instantly credit your customer advance account with the complete amount that you paid for such transfer, no questions asked."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you host international domain names?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We offer hosting for ALL international domain names. Any kind of domain name can be hosted on our servers."
-            }
-          }
-        ]
-      }       
+     {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How can I get a domain name in Nepal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Register a domain for the most affordable rate in Nepal with Nest Nepal. Domain registration in Nepal with 1-click payment and automatic registration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a domain name?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A domain name is basically your website's address on the internet. For example, our domain “nestnepal.com” is how people find us online. Think of it like your house address, but for websites. Without it, nobody would know where to find you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I change my domain name servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide full DNS control for our domain clients. You can change the nameservers in your account by selecting the domain you want to update. Under the “Manage Nameservers” section, you can modify your nameservers easily from there."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What will happen if I don't renew my domain name?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "After 21 days from the domain’s expiration date, the domain name cannot be renewed at the regular price. It will go up for auction and anyone can purchase that domain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I cannot register the domain name despite its availability. What should I do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can contact us via live chat or generate a support ticket in our Customer Portal. We’ll help you resolve the issue."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there any fees for transferring a domain to Nest Nepal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, a transfer fee (same as the domain registration fee) applies when you request a transfer. We’ll also add one extra year to your current expiry date at no additional cost."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you change my DNS for me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you purchased your domain from us, yes, we can change your DNS upon request. If your domain is registered elsewhere, please contact your registrar with the nameservers provided in your welcome email. Most registrars also allow you to make these changes through their control panel."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have a money-back guarantee for domain transfers, or what happens if the transfer fails?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If your domain transfer fails or is cancelled for any reason, we’ll instantly credit your customer advance account with the full amount you paid; no questions asked."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you host international domain names?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we host all international domain names. Any domain extension can be hosted on our servers."
+      }
+    }
+  ]
+}
       `,
     };
   };
