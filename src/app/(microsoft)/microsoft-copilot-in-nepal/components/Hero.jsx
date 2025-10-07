@@ -6,7 +6,6 @@ import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import Modal from "@/components/reusables/Modal";
 import React from "react";
-import "./Hero.css";
 import Button from "@/components/reusables/Button";
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
@@ -26,8 +25,10 @@ const Hero = () => {
               <p
                 className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}
               >
-                <span className="bg-[linear-gradient(85.78deg,rgba(194,80,99,0.3)_4.87%,rgba(211,114,246,0.3)_25.16%,rgba(35,66,212,0.3)_96.68%)]  px-3 py-2 rounded-md">
-                  <span className="copilot-text-gradient">Copilot</span>
+                <span className="bg-[linear-gradient(85.78deg,rgba(194,80,99,0.3)_4.87%,rgba(211,114,246,0.3)_25.16%,rgba(35,66,212,0.3)_96.68%)] px-3 py-2 rounded-md">
+                  <span className="bg-[linear-gradient(90deg,_#EF4455_0%,_#C250C0_31.1%,_#1739D5_100%)] bg-clip-text text-transparent">
+                    Copilot
+                  </span>
                 </span>
               </p>
               <h1
@@ -36,7 +37,9 @@ const Hero = () => {
                   montserratfont
                 }
               >
-                <span className="text-gradient">Microsoft Copilot</span>{" "}
+                <span className="bg-[linear-gradient(89.61deg,_#E94563_0.56%,_#A84DC3_20.19%,_#273BD3_65.97%)] bg-clip-text text-transparent">
+                  Microsoft Copilot
+                </span>{" "}
                 Solutions in Nepal - Smarter Coding with AI
               </h1>
               <p
