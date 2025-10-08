@@ -181,11 +181,12 @@ function Plans() {
               id="plans"
             >
               Choose the Best{" "}
-              <span className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-transparent bg-clip-text">
+              <span className="bg-[#2267ee] text-transparent bg-clip-text">
                 Cloud Hosting
               </span>{" "}
               Plan
             </h2>
+            {/* bg-gradient-to-r from-[#1F43ED] to-[#4969FF] */}
             <h3
               className={
                 "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] md:mt-2 " +

@@ -40,7 +40,7 @@ function NewHero() {
             <div>
               <p
                 className={
-                  "mb-5 font-[600] leading-4 text-xs text-[#2267ee] " +
+                  "mb-5 font-[600] leading-4 text-xs text-[#1E56D9] " +
                   poppinsfont
                 }
               >
@@ -92,7 +92,7 @@ function NewHero() {
                     <div className="relative flex items-baseline gap-1 sm:gap-2">
                       <div
                         className={
-                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 text-white bg-[#2267ee] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full motion-safe:animate-pulse shadow-lg z-[1] " +
+                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 text-white bg-[#1E56D9] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full motion-safe:animate-pulse shadow-lg z-[1] " +
                           montserratfont
                         }
                       >

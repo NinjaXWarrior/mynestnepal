@@ -25,7 +25,7 @@ export const metadata = {
   description:
     "Nest Nepal is an authorized Zoho Bigin CRM partner in Nepal. Get local support, expertise, and scalable CRM solutions for your growing business today.",
   alternates: {
-    canonical: "zoho- bigin/",
+    canonical: "zoho-bigin/",
   },
 
   openGraph: {
@@ -34,7 +34,7 @@ export const metadata = {
       "Nest Nepal is an authorized Zoho Bigin CRM partner in Nepal. Get local support, expertise, and scalable CRM solutions for your growing business today.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
-    url: "zoho- bigin/",
+    url: "zoho-bigin/",
   },
 };
 

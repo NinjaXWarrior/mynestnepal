@@ -192,7 +192,6 @@ const NewOurPlans = () => {
                 // </Link>
                 <Button
                   aria-label={`Check plans for ${plan.name || "this service"}`}
-                  role="button"
                   href={`/${plan.anchor}`}
                   className={`${plan.buttonColor} ${plan.hover} hover:text-white border-[1px]`}
                 >

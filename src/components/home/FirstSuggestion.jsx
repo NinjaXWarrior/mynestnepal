@@ -72,16 +72,18 @@ const FirstSuggestion = () => {
         >
           <div
             ref={sliderRef}
+            aria-hidden="true"
             className="absolute bottom-0 left-0 h-full bg-[#2E76F3] rounded-3xl z-0"
           />
           <button
             id="tab-email"
             role="tab"
-            aria-selected={activeTab === "email" ? "true" : "false"}
+            aria-selected={activeTab === "email"}
             aria-controls="tabpanel-email"
+            tabIndex={activeTab === "email" ? 0 : -1}
             data-active="email"
             onClick={() => setActiveTab("email")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap relative z-10 transition-colors duration-150 cursor-pointer ${
               activeTab === "email"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -89,14 +91,16 @@ const FirstSuggestion = () => {
           >
             Email & Cloud
           </button>
+
           <button
-            role="tab"
             id="tab-server"
-            aria-selected={activeTab === "server" ? "true" : "false"}
+            role="tab"
+            aria-selected={activeTab === "server"}
             aria-controls="tabpanel-server"
+            tabIndex={activeTab === "server" ? 0 : -1}
             data-active="server"
             onClick={() => setActiveTab("server")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap relative z-10 transition-colors duration-150 cursor-pointer ${
               activeTab === "server"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -104,14 +108,16 @@ const FirstSuggestion = () => {
           >
             Servers & Hosting
           </button>
+
           <button
-            role="tab"
             id="tab-recommended"
-            aria-selected={activeTab === "recommended" ? "true" : "false"}
+            role="tab"
+            aria-selected={activeTab === "recommended"}
             aria-controls="tabpanel-recommended"
+            tabIndex={activeTab === "recommended" ? 0 : -1}
             data-active="recommended"
             onClick={() => setActiveTab("recommended")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap relative z-10 transition-colors duration-150 cursor-pointer ${
               activeTab === "recommended"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -158,7 +164,7 @@ const FirstSuggestion = () => {
                   <Button
                     href="/g-suite"
                     className="bg-white text-[#4388FB]"
-                    aria-label="Navigate to google workspace section"
+                    aria-label="Buy Google Workspace – navigate to Google Workspace section"
                   >
                     Buy Google Workspace
                   </Button>
@@ -170,6 +176,7 @@ const FirstSuggestion = () => {
                   width={610}
                   height={380}
                   alt="Google Workspace"
+                  loading="lazy"
                   className=""
                 />
               </div>
@@ -197,7 +204,7 @@ const FirstSuggestion = () => {
                   <Button
                     href="/microsoft-office-365"
                     className="bg-[#2C77F4] text-white"
-                    aria-label="Navigate to Microsoft Office 365 section"
+                    aria-label="Buy Microsoft Office 365 – navigate to Microsoft Office 365 section"
                   >
                     Buy Microsoft Office 365
                   </Button>
@@ -209,6 +216,7 @@ const FirstSuggestion = () => {
                   width={661}
                   height={380}
                   alt="microsoft 365"
+                  loading="lazy"
                   className="rounded-b-2xl"
                 />
               </div>
@@ -235,7 +243,7 @@ const FirstSuggestion = () => {
                   <Button
                     href="/zoho"
                     className="bg-[#2C77F4] text-white"
-                    aria-label="check zoho workplace"
+                    aria-label="Buy Zoho Workplace – navigate to Zoho Workplace section"
                   >
                     Buy Zoho Workplace
                   </Button>
@@ -247,6 +255,7 @@ const FirstSuggestion = () => {
                   width={770}
                   height={550}
                   alt="zoho workplace"
+                  loading="lazy"
                   className="rounded-b-2xl"
                 />
               </div>
@@ -289,7 +298,7 @@ const FirstSuggestion = () => {
                   <Button
                     href="/reseller-hosting/#plans"
                     className="bg-[#5081D2] text-white"
-                    aria-label="Navigate to reseller hosting plan section"
+                    aria-label="Check reseller hosting plans – navigate to plans section"
                   >
                     Check Plans
                   </Button>
@@ -301,6 +310,7 @@ const FirstSuggestion = () => {
                   width={641}
                   height={380}
                   alt="reseller hosting"
+                  loading="lazy"
                   className="rounded-b-2xl"
                 />
               </div>
@@ -328,7 +338,7 @@ const FirstSuggestion = () => {
                   <Button
                     href="/cloud-hosting/#plans"
                     className="bg-[#FFFFFF] text-[#0641A5]"
-                    aria-label="Navigate to cloud hosting plan section"
+                    aria-label="Check cloud hosting plans – navigate to plans section"
                   >
                     Check Plans
                   </Button>
@@ -340,6 +350,7 @@ const FirstSuggestion = () => {
                   width={690}
                   height={380}
                   alt="cloud hosting"
+                  loading="lazy"
                   className="rounded-b-2xl"
                 />
               </div>
@@ -382,7 +393,7 @@ const FirstSuggestion = () => {
                   <Button
                     href="/zoho-mail/#plans"
                     className="bg-[#327CF5] text-white"
-                    aria-label="Navigate to Zoho mail plans section"
+                    aria-label="Check Zoho Mail plans – navigate to plans section"
                   >
                     Check Plans
                   </Button>
@@ -394,6 +405,7 @@ const FirstSuggestion = () => {
                   width={690}
                   height={380}
                   alt="zoho mail"
+                  loading="lazy"
                   className="rounded-b-2xl"
                 />
               </div>
@@ -421,7 +433,7 @@ const FirstSuggestion = () => {
                   <Button
                     href="zoom/#plans"
                     className="bg-[#FFFFFF] text-[#0641A5]"
-                    aria-label="Navigate to zoom plan section"
+                    aria-label="Check Zoom plans – navigate to plans section"
                   >
                     Check Plans
                   </Button>
@@ -433,6 +445,7 @@ const FirstSuggestion = () => {
                   width={690}
                   height={380}
                   alt="zoom"
+                  loading="lazy"
                   className="rounded-b-2xl"
                 />
               </div>

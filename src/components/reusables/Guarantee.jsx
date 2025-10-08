@@ -14,7 +14,11 @@ const Guarantee = () => {
                 poppinsfont
               }
             >
-              <span className="bg-[#E5EEFF] px-3 py-2 leading-4 rounded-md">
+              <span
+                role="status"
+                aria-label="Guaranteed Reliability badge"
+                className="bg-[#E5EEFF] px-3 py-2 leading-4 rounded-md"
+              >
                 Guaranteed Reliability
               </span>
             </p>

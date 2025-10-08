@@ -76,13 +76,13 @@ function EachPlans({
       >
         <div
           className={cn(
-            "bg-[#5D6DFF] w-full uppercase font-medium text-white text-[12.5px] px-4 py-2 text-center relative",
+            "bg-[#2267ee] w-full uppercase font-medium text-white text-[12.5px] px-4 py-2 text-center relative",
             dmsansfont,
             featured ? "visible" : "invisible"
           )}
         >
           Recommended
-          <div className="w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent border-b-[20px] border-[#5D6DFF] absolute right-[50%] left-[50%] -bottom-3 -translate-x-[50%] rotate-180"></div>
+          <div className="w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent border-b-[20px] border-[#2267ee] absolute right-[50%] left-[50%] -bottom-3 -translate-x-[50%] rotate-180"></div>
         </div>
         <div
           className={

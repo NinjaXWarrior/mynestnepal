@@ -27,7 +27,7 @@ const NewTailoredSolutions = () => {
         </h2>
         <h3
           className={
-            "mt-2 sm:mt-5 text-[#707070] font-[500] max-w-2xl text-sm sm:text-base md:text-lg sm:text-center w-full leading-7 " +
+            "mt-2 sm:mt-4 text-[#999CB2] font-[500] max-w-2xl text-sm sm:text-base md:text-lg sm:text-center w-full leading-7 " +
             dmsansfont
           }
         >
