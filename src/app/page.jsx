@@ -62,32 +62,32 @@ export default function Home() {
         title="Fast, Secure and Reliable Hosting in Nepal for Every Business Need"
         image="/images/optimized/home/newleftright.png"
         alt="get easily migrated to nest nepal"
-        des="Whether you need web hosting, cloud hosting, WordPress hosting, VPS hosting, or reseller hosting, we’ve got you covered with fast infrastructure, local support, and unmatched reliability. With our NVMe-powered servers and optimized environments, your website gets the performance it deserves, no matter the size or traffic."
+        des="Look, we get it. You've probably been burned by slow hosting before. From simple websites to complex online stores, we handle it all. Web hosting, cloud solutions, WordPress sites, VPS setups, reseller packages, whatever your business needs, we've got the tech and the local team to back it up. Our NVMe-powered servers don't mess around, and neither do we."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Empower Your Digital Presence"
         points={[
           {
             point:
-              "<b>NVMe Solid State Drives (SSDs)</b> Benefit from up to 7x faster throughput² with NVMe SSDs, ideal for handling resource-intensive websites effortlessly.",
+              "<b>NVMe Solid State Drives (SSDs)</b> Get up to 7x faster speeds with NVMe storage that are perfect for handling those resource-heavy sites that slow others down.",
           },
           {
             point:
-              "<b>PHP OPCache</b> Optimize performance with PHP scripts executed once and cached in memory, enabling up to 33% faster server response times.",
+              "<b>PHP OPCache</b> Your PHP scripts run once, then get cached in memory. The result? Server response times that are roughly 33% faster.",
           },
           {
             point:
-              "<b>Enhanced I/O Capabilities</b> Achieve quicker database queries and minimize website load delays with 10MB/s of I/O resources.",
+              "<b>Enhanced I/O Capabilities</b> Database queries happen quicker and pages load without those annoying delays, thanks to 10MB/s dedicated I/O resources.",
           },
           {
             point:
-              "<b>99.9% Uptime Guarantee</b> Your website stays online and accessible, backed by our reliable server infrastructure.",
+              "<b>99.9% Uptime Guarantee</b> Your site stays live when it matters most, backed by infrastructure that doesn't quit on you.",
           },
         ]}
       />
       <RightLeft
         title="Advanced Security Measures to Protect Your Cloud Hosted Data."
-        des="Protect your digital assets with next-gen cloud security built for reliability, trust, and peace of mind. From encryption to disaster recovery, we’ve got every angle covered."
+        des="Keep your digital assets safe with cutting-edge cloud security which is built for reliability, trust, and real peace of mind. From encryption to disaster recovery, we've got every angle covered."
         image="/images/optimized/home/rightleft.png"
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="/wordpress-hosting-in-nepal"
@@ -96,23 +96,23 @@ export default function Home() {
         points={[
           {
             point:
-              "Your data is protected at every step; encrypted during transfer and storage.",
+              "<b>We keep your data locked down tight -</b> Everything gets encrypted whether it's moving between servers or just sitting in storage.",
           },
           {
             point:
-              "Enterprise-grade firewalls actively prevent unauthorized access to your environment.",
+              "<b>Heavy-duty firewalls -</b> Stand guard around the clock, blocking anyone who shouldn't be poking around your stuff.",
           },
           {
             point:
-              "Restrict access with precision. Only the right people can reach sensitive data or settings.",
+              "<b>Restrict access with precision -</b> Only the right people can reach sensitive data or settings.",
           },
           {
             point:
-              "Daily backups & fast recovery. Easy restore points included.",
+              "<b>Daily backups & fast recovery -</b> Easy restore points included.",
           },
           {
             point:
-              "We align with top standards like ISO 27001, GDPR, and SOC 2.",
+              "<b>We follow the rulebook -</b> ISO 27001, GDPR, SOC 2, all the standards that matter for keeping your business compliant.",
           },
         ]}
       />
