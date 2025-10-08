@@ -63,7 +63,6 @@ const FirstSuggestion = () => {
         >
           Helping thousands of Nepali businesses work smarter every day!
         </h3>
-
         <div
           role="tablist"
           aria-label="Service tabs"
@@ -72,20 +71,16 @@ const FirstSuggestion = () => {
         >
           <div
             ref={sliderRef}
-            aria-hidden="true"
             className="absolute bottom-0 left-0 h-full bg-[#2E76F3] rounded-3xl z-0"
           />
           <button
-            id="panel-email"
-            role="tabpanel"
-            aria-selected={activeTab === "email"}
-            aria-labelledby="tab-email"
-            aria-controls="panel-email"
-            key="email"
-            tabIndex={activeTab === "email" ? 0 : -1}
+            id="tab-email"
+            role="tab"
+            aria-selected={activeTab === "email" ? "true" : "false"}
+            aria-controls="tabpanel-email"
             data-active="email"
             onClick={() => setActiveTab("email")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap relative z-10 transition-colors duration-150 cursor-pointer ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
               activeTab === "email"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -93,18 +88,14 @@ const FirstSuggestion = () => {
           >
             Email & Cloud
           </button>
-
           <button
-            id="panel-server"
-            role="tabpanel"
-            aria-labelledby="tab-server"
-            aria-selected={activeTab === "server"}
-            aria-controls="panel-server"
-            key="server"
-            tabIndex={activeTab === "server" ? 0 : -1}
+            role="tab"
+            id="tab-server"
+            aria-selected={activeTab === "server" ? "true" : "false"}
+            aria-controls="tabpanel-server"
             data-active="server"
             onClick={() => setActiveTab("server")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap relative z-10 transition-colors duration-150 cursor-pointer ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
               activeTab === "server"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
@@ -112,18 +103,14 @@ const FirstSuggestion = () => {
           >
             Servers & Hosting
           </button>
-
           <button
-            id="panel-recommended"
-            role="tabpanel"
-            aria-labelledby="tab-recommended"
-            key="recommended"
-            aria-selected={activeTab === "recommended"}
-            aria-controls="panel-recommended"
-            tabIndex={activeTab === "recommended" ? 0 : -1}
+            role="tab"
+            id="tab-recommended"
+            aria-selected={activeTab === "recommended" ? "true" : "false"}
+            aria-controls="tabpanel-recommended"
             data-active="recommended"
             onClick={() => setActiveTab("recommended")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap relative z-10 transition-colors duration-150 cursor-pointer ${
+            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
               activeTab === "recommended"
                 ? "text-white"
                 : "text-[#2E76F3] bg-[#F2F7FF]"
