@@ -76,10 +76,12 @@ const FirstSuggestion = () => {
             className="absolute bottom-0 left-0 h-full bg-[#2E76F3] rounded-3xl z-0"
           />
           <button
-            id="tab-email"
-            role="tab"
+            id="panel-email"
+            role="tabpanel"
             aria-selected={activeTab === "email"}
-            aria-controls="tabpanel-email"
+            aria-labelledby="tab-email"
+            aria-controls="panel-email"
+            key="email"
             tabIndex={activeTab === "email" ? 0 : -1}
             data-active="email"
             onClick={() => setActiveTab("email")}
@@ -93,10 +95,12 @@ const FirstSuggestion = () => {
           </button>
 
           <button
-            id="tab-server"
-            role="tab"
+            id="panel-server"
+            role="tabpanel"
+            aria-labelledby="tab-server"
             aria-selected={activeTab === "server"}
-            aria-controls="tabpanel-server"
+            aria-controls="panel-server"
+            key="server"
             tabIndex={activeTab === "server" ? 0 : -1}
             data-active="server"
             onClick={() => setActiveTab("server")}
@@ -110,10 +114,12 @@ const FirstSuggestion = () => {
           </button>
 
           <button
-            id="tab-recommended"
-            role="tab"
+            id="panel-recommended"
+            role="tabpanel"
+            aria-labelledby="tab-recommended"
+            key="recommended"
             aria-selected={activeTab === "recommended"}
-            aria-controls="tabpanel-recommended"
+            aria-controls="panel-recommended"
             tabIndex={activeTab === "recommended" ? 0 : -1}
             data-active="recommended"
             onClick={() => setActiveTab("recommended")}
