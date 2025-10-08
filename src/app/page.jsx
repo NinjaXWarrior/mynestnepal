@@ -56,7 +56,7 @@ export default function Home() {
       <Testimonials />
       <CustomizedSolution />
       <NewTailoredSolutions />
-      <FirstSuggestion />
+      {/* <FirstSuggestion /> */}
       <Guarantee />
       <LeftRight
         title="Fast, Secure and Reliable Hosting in Nepal for Every Business Need"
