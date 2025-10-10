@@ -27,14 +27,14 @@ export const metadata = {
   keywords:
     "domain registration nepal, nepal web hosting, domain registration, hosting in nepal, nepal web hosting, web host nepal, web hosting in nepal, Web Hosting Nepal, free domain, nepal domain, best hosting in nepal,  best web hosting in nepal, web hosting services in nepal, reseller hosting, SSL security, reseller hosting, free hosting linux, web hosting company, litespeed hosting, top web hosting company in nepal, cloud nepal, domain reseller, shared hosting, web server nepal, website hosting nepal, eCommerce hosting, cloud Hosting, cloud nepal, domain reseller, shared hosting, vps hosting in nepal, web server nepal,  website hosting nepal, wordpress hosting, wordpress hosting provider, cheapest web hosting in nepal, ecommerce hosting in nepal, reseller hosting in nepal, google cloud cpanel, laravel hosting nepal, linux hosting nepal, affordable web hosting nepal, cheap domain provider, cheap SSD hosting in nepal, cpanel hosting nepal, domain reselling business, google cloud cpanel, laravel hosting nepal, linux hosting nepal, unlimited hosting in nepal, cheap reseller hosting in nepal,",
   description:
-    "Nest Nepal is your trusted partner for web hosting, domain & cloud platform in Nepal, offering fast service & expert support. Build your online presence today!",
+    "Experience the best web hosting in Nepal with lightning-fast NVMe SSD speed, 99.9% uptime, free domain, emails, & SSL, with 24/7 expert support from Nest Nepal.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Nest Nepal: Best Web Hosting in Nepal | Fast, Reliable & Secure",
     description:
-      "Nest Nepal is your trusted partner for web hosting, domain & cloud platform in Nepal, offering fast service & expert support. Build your online presence today!",
+      "Experience the best web hosting in Nepal with lightning-fast NVMe SSD speed, 99.9% uptime, free domain, emails, & SSL, with 24/7 expert support from Nest Nepal.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "/",
