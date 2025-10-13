@@ -38,7 +38,7 @@ function FAQ({ menuItem, primaryColor = "#2246EE" }) {
             >
               <AccordionTrigger
                 className={cn(
-                  "text-start font-medium text-[#111111] text-lg sm:text-[20px]",
+                  "text-start font-medium text-[#111111] text-lg sm:text-[20px] cursor-pointer",
                   poppinsfont
                 )}
               >

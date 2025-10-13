@@ -5,7 +5,7 @@ import { cva } from "class-variance-authority";
 import { dmsansfont } from "@/components/font/dmsans";
 
 const buttonVariants = cva(
-  `text-center font-medium rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap ${dmsansfont}`,
+  `text-center font-medium rounded-md hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap cursor-pointer ${dmsansfont}`,
   {
     variants: {
       variant: {

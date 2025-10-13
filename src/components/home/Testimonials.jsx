@@ -112,7 +112,7 @@ const Testimonials = () => {
             onClick={() => {
               testimonialsSlider.current?.slickPrev();
             }}
-            className="bg-[#F5F8FF] rounded-[50%] h-[45px] w-[45px] flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2"
+            className="bg-[#F5F8FF] rounded-[50%] h-[45px] w-[45px] flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2 cursor-pointer"
             aria-label="Previous testimonial"
           >
             <ChevronLeft size={24} color="#1818B3" aria-hidden="true" />
@@ -121,7 +121,7 @@ const Testimonials = () => {
             onClick={() => {
               testimonialsSlider.current?.slickNext();
             }}
-            className="bg-[#F5F8FF] rounded-[50%] h-[45px] w-[45px] flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2"
+            className="bg-[#F5F8FF] rounded-[50%] h-[45px] w-[45px] flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2 cursor-pointer"
             aria-label="Next testimonial"
           >
             <ChevronRight size={24} color="#1818B3" aria-hidden="true" />
