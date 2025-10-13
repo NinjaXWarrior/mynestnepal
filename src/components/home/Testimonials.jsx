@@ -76,6 +76,8 @@ const Testimonials = () => {
                       width={60}
                       height={60}
                       aria-hidden="true"
+                      loading="lazy"
+                      fetchPriority="low"
                     />
                   </div>
                   <blockquote
