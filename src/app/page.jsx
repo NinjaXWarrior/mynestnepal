@@ -1,14 +1,15 @@
 import CompanyStats from "@/components/home/CompanyStats";
 import DataCenter from "@/components/home/DataCenter";
 import FAQS from "@/components/home/FAQS";
-import FirstSuggestion from "@/components/home/FirstSuggestion";
+// import FirstSuggestion from "@/components/home/FirstSuggestion";
 import NewHero from "@/components/home/NewHero";
 import NewOurPlans from "@/components/home/NewOurPlans";
 import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Plans from "@/components/home/Plans";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
-import Testimonials from "@/components/home/Testimonials";
+// import Testimonials from "@/components/home/Testimonials";
 import TrustedBy from "@/components/home/TrustedBy";
 import WhyWork from "@/components/home/WhyWork";
 import Footer from "@/components/layout/footer";
@@ -53,7 +54,8 @@ export default function Home() {
       <Suspense fallback={null}>
         <Plans />
       </Suspense>
-      <Testimonials />
+      {/* <Testimonials /> */}
+      <PeoplesChoice />
       <CustomizedSolution />
       <NewTailoredSolutions />
       {/* <FirstSuggestion /> */}
