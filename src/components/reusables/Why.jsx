@@ -44,7 +44,7 @@ const Why = () => {
 
                   window.location.href = `https://myaccount.nestwebhost.com/knowledgebase/search/${knowledgebaseSearch}`;
                 }}
-                className="flex ps-3 pe-2.5 py-2 bg-white rounded-md items-center justify-between w-full md:w-8/12"
+                className="flex ps-3 pe-2.5 py-2 bg-white rounded-md items-center justify-between w-full"
               >
                 <div
                   className={
@@ -70,7 +70,7 @@ const Why = () => {
                 </div>
               </form>
 
-              <Button
+              {/* <Button
                 aria-label="Open live chat support"
                 type="button"
                 onClick={() => {
@@ -79,7 +79,7 @@ const Why = () => {
                 className="text-[#1057DD] bg-white py-2.5 md:!py-4"
               >
                 Chat Now
-              </Button>
+              </Button> */}
             </div>
           </div>
         </div>
