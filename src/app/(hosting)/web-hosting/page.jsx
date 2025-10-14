@@ -16,6 +16,7 @@ import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import WebBenefit from "@/components/reusables/WebBenefit";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -56,6 +57,7 @@ const page = () => {
       <Workspace />
       <Guarantee />
       {/* <WebHostingBenefit title={"Benefits of Web Hosting"} /> */}
+      <WebBenefit title={"Benefits of Web Hosting"} />
       <Why />
       <FAQS />
       <Footer />

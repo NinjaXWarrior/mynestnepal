@@ -15,6 +15,7 @@ import FAQS from "./components/FAQS";
 import Footer from "@/components/layout/footer";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import WebBenefit from "@/components/reusables/WebBenefit";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -55,6 +56,7 @@ export default async function page() {
       <ImageCards />
       <Guarantee />
       {/* <WebHostingBenefit title={"Benefits of eCommerce Hosting"} /> */}
+      <WebBenefit title={"Benefits of eCommerce Hosting"} />
       <Why />
       <FAQS />
       <Footer />

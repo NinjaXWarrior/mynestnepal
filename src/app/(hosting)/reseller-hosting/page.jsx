@@ -14,6 +14,7 @@ import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
 import Workspace from "./components/Workspace";
 import NextHero from "./components/NextHero";
+import WebBenefit from "@/components/reusables/WebBenefit";
 // import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -54,6 +55,7 @@ export default async function page() {
       <Workspace />
       <Guarantee />
       {/* <WebHostingBenefit title={"Benefits of Reseller Hosting"} /> */}
+      <WebBenefit title={"Benefits of Reseller Hosting"} />
       <Why />
       <FAQS />
       <Footer />
