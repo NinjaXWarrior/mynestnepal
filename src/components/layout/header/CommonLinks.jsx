@@ -179,7 +179,7 @@ function CommonLinks({
                 className="outline-none"
                 onClick={toggleMenu}
               >
-                <span className="hidden xl:block">Sign In</span>
+                <span className="hidden xl:block cursor-pointer">Sign In</span>
                 <div
                   className="cursor-pointer"
                   id="menu-opener"
