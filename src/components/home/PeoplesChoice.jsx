@@ -1,286 +1,24 @@
-// "use client";
-
-// // import { sourceserifprofont } from "../font/sourceserifpro";
-// import Slider from "react-slick";
-// import "slick-carousel/slick/slick.css";
-// import "slick-carousel/slick/slick-theme.css";
-// import styled from "styled-components";
-// import { useRef } from "react";
-// import { ArrowLeft, ArrowRight } from "lucide-react";
-// import Link from "next/link";
-// import { poppinsfont } from "../font/poppins";
-// import { dmsansfont } from "../font/dmsans";
-
-// function PeoplesChoice(children) {
-//   var settings = {
-//     dots: false,
-//     infinite: true,
-//     speed: 500,
-//     slidesToShow: 4,
-//     slidesToScroll: 1,
-//     autoplay: true,
-//     autoplaySpeed: 5000,
-//     pauseOnHover: true,
-//     adaptiveHeight: true,
-//     arrows: false,
-//     responsive: [
-//       {
-//         breakpoint: 1280,
-//         settings: {
-//           slidesToShow: 3,
-//           slidesToScroll: 1,
-//         },
-//       },
-//       {
-//         breakpoint: 768,
-//         settings: {
-//           slidesToShow: 1,
-//           slidesToScroll: 1,
-//         },
-//       },
-//     ],
-//   };
-
-//   const ref = useRef(null);
-
-//   const handleNextSlide = () => {
-//     ref.current.slickNext();
-//   };
-
-//   const handlePrevSlide = () => {
-//     ref.current.slickPrev();
-//   };
-
-//   const SliderWrap = styled.div`
-//     .slick-slider {
-//       -webkit-user-select: text;
-//       -khtml-user-select: text;
-//       -moz-user-select: text;
-//       -ms-user-select: text;
-//       user-select: text;
-//       .slick-list {
-//         .slick-track {
-//           display: flex !important;
-//           .slick-slide {
-//             height: inherit !important;
-//             background-color: #f5f7f8 !important;
-//             padding: 2rem !important;
-//             border-radius: 0.25rem !important;
-//             margin-left: 1.25rem !important;
-//             margin-right: 1.25rem !important;
-//           }
-//         }
-//       }
-//     }
-//   `;
-
-//   return (
-//     <>
-//       <section className="px-4 my-10 container mx-auto">
-//         <p className={"text-center text-xl text-[#1d2a3b] font-[500] "+ poppinsfont}>
-//           Tens of Five Star Ratings.{" "}
-//           <span className="text-[#00b67a]">Every Day.</span>
-//         </p>
-
-//         <h2
-//           className={
-//             "text-center text-[#1D2A3B] font-bold text-4xl md:text-5xl mt-5 mb-12 " + poppinsfont
-//           }
-//         >
-//           The Reason Behind{" "}
-//           <span className="text-primaryBlue">People's Choice...</span>
-//         </h2>
-
-//         <SliderWrap>
-//           <Slider {...settings} ref={ref}>
-//             <div>
-//               <img
-//                 className="mx-auto sm:mx-0 h-[20px] w-[100px] object-contain "
-//                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-//                 alt="5-star-rating"
-//                 loading="lazy"
-//               />
-
-//               <p className={"text-lg my-5 font-[300] "+ dmsansfont}>
-//                 They have good hosting in Nepal as well as very responsive
-//                 customer service. They provide wide variety and range of hosting
-//                 plans curated according to customer requirement.
-//               </p>
-
-//               <div>
-//                 <p className={"font-medium "+ poppinsfont}>Basanta Thapaliya</p>
-//                 <p className={" "+ dmsansfont}>Nest Nepal Customer</p>
-//               </div>
-//             </div>
-//             <div>
-//               <img
-//                 className="mx-auto sm:mx-0 h-[20px] w-[100px] object-contain "
-//                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-//                 alt="5-star-rating"
-//                 loading="lazy"
-//               />
-
-//               <p className={"text-lg my-5 font-[300] "+ dmsansfont}>
-//                 I have been using Nest Nepal as my hosting provider in Nepal for
-//                 quite a while now and to my surprise the support team is always
-//                 there even in the midnight to assist if anything goes out of
-//                 track.
-//               </p>
-
-//               <div>
-//                 <p className={"font-medium "+ poppinsfont}>Yuvraj Timalsina</p>
-//                 <p className={" "+ dmsansfont}>Nest Nepal Customer</p>
-//               </div>
-//             </div>
-//             <div>
-//               <img
-//                 className="mx-auto sm:mx-0 h-[20px] w-[100px] object-contain "
-//                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-//                 alt="5-star-rating"
-//                 loading="lazy"
-//               />
-
-//               <p className="text-lg my-5 font-[300]">
-//                 Nest Nepal is great at its work. Their hosting packages is ideal
-//                 for any type of works. I have been using their hosting for a
-//                 year and it's best web hosting in Nepal. Customer Support is
-//                 also great.
-//               </p>
-
-//               <div>
-//                 <p className="font-medium">Sulav Parajuli</p>
-//                 <p>Nest Nepal Customer</p>
-//               </div>
-//             </div>
-//             <div>
-//               <img
-//                 className="mx-auto sm:mx-0 h-[20px] w-[100px] object-contain "
-//                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-//                 alt="5-star-rating"
-//                 loading="lazy"
-//               />
-
-//               <p className="text-lg my-5 font-[300]">
-//                 NestNepal.com is one of the best web hosting in Nepal. They've
-//                 been without fail being the affordable and quickest webhosting
-//                 company around.
-//               </p>
-
-//               <div>
-//                 <p className="font-medium">Dinesh Jung Rana</p>
-//                 <p>Nest Nepal Customer</p>
-//               </div>
-//             </div>
-//             <div>
-//               <img
-//                 className="mx-auto sm:mx-0 h-[20px] w-[100px] object-contain "
-//                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-//                 alt="5-star-rating"
-//                 loading="lazy"
-//               />
-
-//               <p className="text-lg my-5 font-[300]">
-//                 If you're looking for a top-notch web hosting provider in Nepal,
-//                 then Nest Nepal is the right choice for you. They offer quality
-//                 services and have the best 24/7 support team in the industry.
-//               </p>
-
-//               <div>
-//                 <p className="font-medium">Kushal Timalsina</p>
-//                 <p>Nest Nepal Customer</p>
-//               </div>
-//             </div>
-//           </Slider>
-//         </SliderWrap>
-
-//         <div className="flex flex-col md:flex-row items-center justify-between mt-10 px-4">
-//           <div>
-//             <div className="hidden md:flex flex-col gap-4 w-full items-center justify-center">
-//               <img
-//                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
-//                 alt="trustpilot"
-//                 className="  h-full w-full "
-//                 loading="lazy"
-//               />
-
-//               <img
-//                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-//                 alt="5 star rating"
-//                 className="w-[150px] h-[28px] object-contain"
-//                 loading="lazy"
-//               />
-//             </div>
-//           </div>
-//           <div className="text-center text-2xl font-['source_serif_pro'] text-[#1d2a3b] my-5">
-//             Our customers rate us
-//             <span className="font-bold"> Excellent</span>
-//             <img
-//               className="inline mx-1 w-[150px] h-[28px] object-contain"
-//               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-//               alt="trustpilot"
-//               loading="lazy"
-//             />{" "}
-//             with{" "}
-//             <Link
-//               href="https://www.trustpilot.com/review/nestnepal.com"
-//               className="font-bold underline"
-//             >
-//               Trustscore 4.6
-//             </Link>{" "}
-//             out of 5
-//           </div>
-//           <div className="flex">
-//             <button
-//               className="flex items-center justify-center w-[55px] h-[55px] rounded-[50%] border-[2px] border-black hover:bg-black hover:text-white duration-300 transition-all ease-in-out"
-//               onClick={() => {
-//                 handlePrevSlide();
-//               }}
-//               aria-label="Previous slide"
-//             >
-//               <ArrowLeft />
-//             </button>
-//             <button
-//               className="flex items-center justify-center w-[55px] h-[55px] rounded-[50%] border-[2px] border-black hover:bg-black hover:text-white duration-300 transition-all ease-in-out ms-6"
-//               onClick={() => {
-//                 handleNextSlide();
-//               }}
-//               aria-label="Next slide"
-//             >
-//               <ArrowRight />
-//             </button>
-//           </div>
-//         </div>
-//       </section>
-//     </>
-//   );
-// }
-
-// export default PeoplesChoice;
 "use client";
 
-import Slider from "react-slick";
-import "slick-carousel/slick/slick.css";
-import "slick-carousel/slick/slick-theme.css";
-import styled from "styled-components";
-import { useRef } from "react";
+import { useRef, useState, useEffect } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { poppinsfont } from "../font/poppins";
 import { dmsansfont } from "../font/dmsans";
 
-function PeoplesChoice(children) {
+function PeoplesChoice() {
   const testimonials = [
     {
       id: 1,
       name: "Fantech Nepal",
       role: "Nest Nepal Customer",
-      text: "Nest Nepal provides the best ecommerce hosting in Nepal. Running multiple eCommerce sites without reliable hosting was always a tough task. So, we are amazed by Nest Nepal’s hosting after our recent cloud migration. We will say that Nest Nepal is one of the best web hosting companies in Nepal.",
+      text: "Nest Nepal provides the best ecommerce hosting in Nepal. Running multiple eCommerce sites without reliable hosting was always a tough task. So, we are amazed by Nest Nepal's hosting after our recent cloud migration. We will say that Nest Nepal is one of the best web hosting companies in Nepal.",
     },
     {
       id: 2,
       name: "Sushant Raya",
       role: "Nest Nepal Customer",
-      text: "Your best option for hosting in Nepal and more! I’ve been with Nest Nepal for several months now, and I couldn’t be happier. Their customer support is top-notch and ready to help. They also offer a variety of services, from domain registration in Nepal to website building tools, all at very competitive prices. A fantastic all-in-one digital solution.",
+      text: "Your best option for hosting in Nepal and more! I've been with Nest Nepal for several months now, and I couldn't be happier. Their customer support is top-notch and ready to help. They also offer a variety of services, from domain registration in Nepal to website building tools, all at very competitive prices. A fantastic all-in-one digital solution.",
     },
     {
       id: 3,
@@ -304,7 +42,7 @@ function PeoplesChoice(children) {
       id: 6,
       name: "Sabina Chaudhary",
       role: "Nest Nepal Customer",
-      text: "I recently chose Nest Nepal to host my website, and I am very satisfied with their service! From the seamless setup to their reliable uptime, Nest Nepal has exceeded my expectations. Whether you’re a business owner or running a personal blog, I highly recommend Nest Nepal for high-quality web hosting in Nepal.",
+      text: "I recently chose Nest Nepal to host my website, and I am very satisfied with their service! From the seamless setup to their reliable uptime, Nest Nepal has exceeded my expectations. Whether you're a business owner or running a personal blog, I highly recommend Nest Nepal for high-quality web hosting in Nepal.",
     },
     {
       id: 7,
@@ -328,13 +66,13 @@ function PeoplesChoice(children) {
       id: 10,
       name: "Raju Rai",
       role: "Nest Nepal Customer",
-      text: "Amazing service from the team at Nest Nepal! I had an issue with my Microsoft Office 365 setup, and the support team helped me resolve it quickly. Highly recommended if you’re looking for the best place to buy Microsoft Office 365 in Nepal!",
+      text: "Amazing service from the team at Nest Nepal! I had an issue with my Microsoft Office 365 setup, and the support team helped me resolve it quickly. Highly recommended if you're looking for the best place to buy Microsoft Office 365 in Nepal!",
     },
     {
       id: 11,
       name: "Alex Tamang",
       role: "Nest Nepal Customer",
-      text: "The team at Nest Nepal helped me with my Zoom integration. The setup was quick and simple, and I’m very satisfied with their customer service. I’d recommend Nest Nepal for everyone searching for an affordable Zoom license & subscription in Nepal.",
+      text: "The team at Nest Nepal helped me with my Zoom integration. The setup was quick and simple, and I'm very satisfied with their customer service. I'd recommend Nest Nepal for everyone searching for an affordable Zoom license & subscription in Nepal.",
     },
     {
       id: 12,
@@ -344,178 +82,230 @@ function PeoplesChoice(children) {
     },
   ];
 
-  const sliderSettings = {
-    dots: false,
-    infinite: true,
-    speed: 500,
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    autoplay: true,
-    autoplaySpeed: 4000,
-    pauseOnHover: true,
-    adaptiveHeight: true,
-    arrows: false,
-    responsive: [
-      {
-        breakpoint: 1280,
-        settings: {
-          slidesToShow: 3,
-          slidesToScroll: 1,
-        },
-      },
-      {
-        breakpoint: 768,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        },
-      },
-    ],
+  const ref = useRef(null);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [cardsPerView, setCardsPerView] = useState(4);
+
+  // Calculate cards per view based on screen size
+  useEffect(() => {
+    const updateCardsPerView = () => {
+      const width = window.innerWidth;
+      if (width < 768) {
+        setCardsPerView(1);
+      } else if (width < 1024) {
+        setCardsPerView(2);
+      } else if (width < 1280) {
+        setCardsPerView(3);
+      } else {
+        setCardsPerView(4);
+      }
+    };
+
+    updateCardsPerView();
+    window.addEventListener("resize", updateCardsPerView);
+    return () => window.removeEventListener("resize", updateCardsPerView);
+  }, []);
+
+  const scrollToSlide = (index) => {
+    if (ref.current) {
+      const card = ref.current.children[0];
+      const cardWidth = card.offsetWidth + 24; // card width + margin
+      ref.current.scrollTo({
+        left: cardWidth * index,
+        behavior: "smooth",
+      });
+      setCurrentIndex(index);
+    }
   };
 
-  const ref = useRef(null);
-
   const handleNextSlide = () => {
-    ref.current.slickNext();
+    const maxIndex = testimonials.length - cardsPerView;
+    const nextIndex = currentIndex >= maxIndex ? 0 : currentIndex + 1;
+    scrollToSlide(nextIndex);
   };
 
   const handlePrevSlide = () => {
-    ref.current.slickPrev();
+    const maxIndex = testimonials.length - cardsPerView;
+    const prevIndex = currentIndex <= 0 ? maxIndex : currentIndex - 1;
+    scrollToSlide(prevIndex);
   };
 
-  const SliderWrap = styled.div`
-    .slick-slider {
-      -webkit-user-select: text;
-      -khtml-user-select: text;
-      -moz-user-select: text;
-      -ms-user-select: text;
-      user-select: text;
-      .slick-list {
-        .slick-track {
-          display: flex !important;
-          .slick-slide {
-            height: inherit !important;
-            background-color: #f5f7f8 !important;
-            padding: 2rem !important;
-            border-radius: 0.25rem !important;
-            margin-left: 0.75rem !important;
-            margin-right: 0.75rem !important;
-          }
-        }
-      }
-    }
-  `;
+  useEffect(() => {
+    const interval = setInterval(() => {
+      handleNextSlide();
+    }, 4000);
+
+    return () => clearInterval(interval);
+  }, [currentIndex, cardsPerView]);
 
   return (
     <>
-      <section className="px-4 my-10 container mx-auto">
-        <p
-          className={
-            "text-center text-xl text-[#1d2a3b] font-[500] " + poppinsfont
-          }
-        >
-          Tens of Five Star Ratings. <span className="">Every Day.</span>
-        </p>
+      <section className="px-4 md:px-6 my-10 container mx-auto">
+        <div className="text-center mb-8 md:mb-12">
+          <p
+            className={`text-center text-lg md:text-xl text-[#1d2a3b] font-[500] ${poppinsfont}`}
+          >
+            Tens of Five Star Ratings.{" "}
+            <span className="">Every Day.</span>
+          </p>
 
-        <h2
-          className={
-            "text-center text-[#1D2A3B] font-bold text-4xl md:text-5xl mt-5 mb-12 " +
-            poppinsfont
-          }
-        >
-          The Reason Behind <span className="">People's Choice...</span>
-        </h2>
+          <h2
+            className={`text-center text-[#1D2A3B] font-bold text-3xl md:text-4xl lg:text-5xl mt-4 md:mt-5 ${poppinsfont}`}
+          >
+            The Reason Behind{" "}
+            <span className="">People's Choice...</span>
+          </h2>
+        </div>
 
-        <SliderWrap>
-          <Slider {...sliderSettings} ref={ref}>
+        {/* Testimonials Scroll Container */}
+        <div className="relative">
+          <div
+            ref={ref}
+            className="flex overflow-x-auto scrollbar-hide snap-x snap-mandatory gap-6 pb-4"
+            style={{
+              scrollbarWidth: "none",
+              msOverflowStyle: "none",
+            }}
+          >
             {testimonials.map((testimonial) => (
-              <div key={testimonial.id}>
-                <img
-                  className="mx-auto sm:mx-0 h-[20px] w-[100px] object-contain"
-                  src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-                  alt="5-star-rating"
-                  loading="lazy"
-                />
+              <div
+                key={testimonial.id}
+                className="flex-shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] xl:w-[calc(25%-18px)] snap-start"
+              >
+                <div className="bg-[#f5f7f8] p-6 md:p-8 rounded-lg h-full flex flex-col">
+                  <img
+                    className="mx-auto md:mx-0 h-[18px] md:h-[20px] w-[90px] md:w-[100px] object-contain"
+                    src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
+                    alt="5-star-rating"
+                    loading="lazy"
+                  />
 
-                <p className={"text-lg my-5 font-[300] " + dmsansfont}>
-                  {testimonial.text}
-                </p>
-
-                <div>
-                  <p className={"font-medium " + poppinsfont}>
-                    {testimonial.name}
+                  <p
+                    className={`text-base md:text-lg my-4 md:my-5 font-[300] leading-relaxed flex-grow ${dmsansfont}`}
+                  >
+                    {testimonial.text}
                   </p>
-                  <p className={" " + dmsansfont}>{testimonial.role}</p>
+
+                  <div className="mt-auto">
+                    <p
+                      className={`font-medium text-sm md:text-base ${poppinsfont}`}
+                    >
+                      {testimonial.name}
+                    </p>
+                    <p className={`text-sm md:text-base ${dmsansfont}`}>
+                      {testimonial.role}
+                    </p>
+                  </div>
                 </div>
               </div>
             ))}
-          </Slider>
-        </SliderWrap>
+          </div>
 
-        <div className="flex flex-col md:flex-row items-center justify-between mt-10 px-4">
-          <div>
-            <div className="hidden md:flex flex-col gap-4 w-full items-center justify-center">
-              <img
-                src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
-                alt="trustpilot"
-                className="h-full w-full"
-                loading="lazy"
-              />
+          {/* Scroll bar indicator */}
+          <div className="flex justify-center mt-6 gap-2">
+            {Array.from({ length: testimonials.length - cardsPerView + 1 }).map(
+              (_, index) => (
+                <button
+                  key={index}
+                  onClick={() => scrollToSlide(index)}
+                  className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                    index === currentIndex ? "bg-primaryBlue" : "bg-gray-300"
+                  }`}
+                  aria-label={`Go to slide ${index + 1}`}
+                />
+              )
+            )}
+          </div>
+        </div>
 
+        {/* Bottom Section */}
+        <div className="flex flex-col lg:flex-row items-center justify-between gap-6 md:gap-8 mt-8 md:mt-12 px-2 md:px-4">
+          {/* Trust Logos - Hidden on mobile, visible on md and up */}
+          <div className="hidden md:flex flex-col gap-3 lg:gap-4 items-center justify-center lg:w-1/4">
+            <img
+              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
+              alt="trustpilot"
+              className="h-auto w-[120px] lg:w-[140px]"
+              loading="lazy"
+            />
+            <img
+              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
+              alt="5 star rating"
+              className="w-[120px] lg:w-[150px] h-[22px] lg:h-[28px] object-contain"
+              loading="lazy"
+            />
+          </div>
+
+          {/* Rating Text - Responsive layout */}
+          <div className="text-center lg:text-center lg:w-2/4">
+            <div
+              className={`flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 text-lg md:text-xl lg:text-2xl text-[#1d2a3b] ${poppinsfont}`}
+            >
+              <span>Our customers rate us</span>
+              <span className="font-bold">Excellent</span>
               <img
+                className="inline-block w-[100px] sm:w-[120px] md:w-[150px] h-[18px] sm:h-[22px] md:h-[28px] object-contain mx-1"
                 src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-                alt="5 star rating"
-                className="w-[150px] h-[28px] object-contain"
+                alt="trustpilot"
                 loading="lazy"
               />
+              <span>with</span>
+            </div>
+            <div
+              className={`text-lg md:text-xl lg:text-2xl font-bold ${poppinsfont}`}
+            >
+              <Link
+                href="https://www.trustpilot.com/review/nestnepal.com"
+                className=""
+              >
+                Trustscore 4.6 out of 5
+              </Link>
             </div>
           </div>
-          <div
-            className={
-              "text-center flex text-2xl font-['source_serif_pro'] text-[#1d2a3b] my-5 " +
-              poppinsfont
-            }
-          >
-            <p>
-              Our customers rate us
-              <span className="font-bold"> Excellent</span>
-            </p>
-            <img
-              className="inline mx-1 w-[150px] h-[28px] object-contain"
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
-              alt="trustpilot"
-              loading="lazy"
-            />{" "}
-            <span></span>
-            <p
-              // href="https://www.trustpilot.com/review/nestnepal.com"
-              className=""
-            >
-              with <span className="font-bold">Trustscore 4.6</span> out of 5
-            </p>
-          </div>
-          <div className="flex">
+
+          <div className="flex justify-center lg:justify-end lg:w-1/4 gap-4 md:gap-6">
             <button
-              className="flex items-center justify-center w-[55px] h-[55px] rounded-[50%] border-[2px] border-black hover:bg-black hover:text-white duration-300 transition-all ease-in-out cursor-pointer"
-              onClick={() => {
-                handlePrevSlide();
-              }}
+              className="flex items-center justify-center w-[45px] h-[45px] md:w-[55px] md:h-[55px] rounded-[50%] border-[2px] border-black hover:bg-black hover:text-white duration-300 transition-all ease-in-out cursor-pointer"
+              onClick={handlePrevSlide}
               aria-label="Previous slide"
             >
-              <ArrowLeft />
+              <ArrowLeft className="w-5 h-5 md:w-6 md:h-6" />
             </button>
             <button
-              className="flex items-center justify-center w-[55px] h-[55px] rounded-[50%] border-[2px] border-black hover:bg-black hover:text-white duration-300 transition-all ease-in-out ms-6 cursor-pointer"
-              onClick={() => {
-                handleNextSlide();
-              }}
+              className="flex items-center justify-center w-[45px] h-[45px] md:w-[55px] md:h-[55px] rounded-[50%] border-[2px] border-black hover:bg-black hover:text-white duration-300 transition-all ease-in-out cursor-pointer"
+              onClick={handleNextSlide}
               aria-label="Next slide"
             >
-              <ArrowRight />
+              <ArrowRight className="w-5 h-5 md:w-6 md:h-6" />
             </button>
           </div>
         </div>
+
+        <div className="flex md:hidden flex-col gap-3 items-center justify-center mt-6">
+          <img
+            src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
+            alt="trustpilot"
+            className="h-auto w-[100px]"
+            loading="lazy"
+          />
+          <img
+            src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/8c15e762-1d8b-44d5-7612-27ce7d605500/public"
+            alt="5 star rating"
+            className="w-[100px] h-[18px] object-contain"
+            loading="lazy"
+          />
+        </div>
       </section>
+
+      <style jsx>{`
+        .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+        }
+      `}</style>
     </>
   );
 }
