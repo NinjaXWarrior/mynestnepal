@@ -85,7 +85,7 @@ const WebBenefit = ({ title }) => {
               </p>
               <Link
                 href={"/ecommerce-hosting-in-nepal"}
-                className="bg-[#0D0D0D] text-[#FFFFFF] font-[500] leading-4 sm:leading-5 items-center text-center px-6 py-3 text-sm rounded-lg my-5"
+                className="bg-[#0D0D0D] text-[#FFFFFF] font-[500] leading-4 sm:leading-5 items-center text-center px-6 py-3 text-sm rounded-lg my-5 hover:scale-[1.03] ease-in-out duration-300 transition-all "
               >
                 Activate Now
               </Link>
