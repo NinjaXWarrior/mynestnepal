@@ -44,9 +44,6 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <GoogleTag />
-        <BingAnalytics />
-        <PixelAnalytics />
         <link
           rel="icon"
           href="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/9b06f7ef-f8a7-4341-aad6-88fdb2896f00/public"
@@ -55,7 +52,6 @@ export default function RootLayout({ children }) {
         <meta name="copyright" content="Nest Nepal" />
         <meta property="og:type" content="product" />
         <meta httpEquiv="Permissions-Policy" content="interest-cohort=()" />
-        <Survicate />
       </head>
       <body className={"max-w-[100vw] overflow-x-hidden " + montserratfont}>
         <noscript>
@@ -94,6 +90,11 @@ export default function RootLayout({ children }) {
 
         <SendToTop />
         <Chatwoot />
+        <Survicate />
+
+        <GoogleTag />
+        <BingAnalytics />
+        <PixelAnalytics />
         <ToastContainer
           position="top-right"
           autoClose={5000}
