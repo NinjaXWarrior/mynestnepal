@@ -2,17 +2,32 @@
 
 import "./globals.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
-import { montserratfont } from "@/components/font/montserrat";
-import NextTopLoader from "nextjs-toploader";
-import dynamic from "next/dynamic";
-import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import WhoisContext from "@/context/WhoisContext";
-import AdContext from "@/context/AdContext";
-import NavbarMenuContext from "@/context/NavbarMenuContext";
-import OfferContext from "@/context/OfferContext";
-import OfferBar from "@/components/layout/OfferBar";
+import dynamic from "next/dynamic";
+import NextTopLoader from "nextjs-toploader";
+import { montserratfont } from "@/components/font/montserrat";
 
+const WhoisContext = dynamic(() => import("@/context/WhoisContext"), {
+  ssr: false,
+});
+const AdContext = dynamic(() => import("@/context/AdContext"), {
+  ssr: false,
+});
+const NavbarMenuContext = dynamic(() => import("@/context/NavbarMenuContext"), {
+  ssr: false,
+});
+const OfferContext = dynamic(() => import("@/context/OfferContext"), {
+  ssr: false,
+});
+
+const ToastContainer = dynamic(
+  () => import("react-toastify").then((mod) => mod.ToastContainer),
+  { ssr: false }
+);
+
+const OfferBar = dynamic(() => import("@/components/layout/OfferBar"), {
+  ssr: false,
+});
 const SendToTop = dynamic(() => import("@/components/layout/SendToTop"), {
   ssr: false,
 });
