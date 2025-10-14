@@ -25,21 +25,21 @@ const Chatwoot = dynamic(() => import("./Chatwoot"), {
   ssr: false,
 });
 
-const Survicate = dynamic(() => import("./Survicate"), {
-  ssr: false,
-});
+// const Survicate = dynamic(() => import("./Survicate"), {
+//   ssr: false,
+// });
 
-const GoogleTag = dynamic(() => import("./GoogleTag"), {
-  ssr: false,
-});
+// const GoogleTag = dynamic(() => import("./GoogleTag"), {
+//   ssr: false,
+// });
 
-const BingAnalytics = dynamic(() => import("./BingAnalytics"), {
-  ssr: false,
-});
+// const BingAnalytics = dynamic(() => import("./BingAnalytics"), {
+//   ssr: false,
+// });
 
-const PixelAnalytics = dynamic(() => import("./PixelAnalytics"), {
-  ssr: false,
-});
+// const PixelAnalytics = dynamic(() => import("./PixelAnalytics"), {
+//   ssr: false,
+// });
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
@@ -90,11 +90,10 @@ export default function RootLayout({ children }) {
 
         <SendToTop />
         <Chatwoot />
-        <Survicate />
-
+        {/* <Survicate />
         <GoogleTag />
         <BingAnalytics />
-        <PixelAnalytics />
+        <PixelAnalytics /> */}
         <ToastContainer
           position="top-right"
           autoClose={5000}
