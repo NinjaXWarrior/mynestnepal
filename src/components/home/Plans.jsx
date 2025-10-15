@@ -236,7 +236,7 @@ function Plans() {
                   {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
 
-                <Image
+                {/* <Image
                   src="/images/optimized/other/arrow.png"
                   width={70}
                   height={40}
@@ -252,7 +252,7 @@ function Plans() {
                   Flat{" "}
                   {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}{" "}
                   on <br /> Tri-annually Plan
-                </div>
+                </div> */}
               </div>
             </div>
           </div>
