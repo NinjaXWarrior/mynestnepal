@@ -10,7 +10,8 @@ import Plans from "@/components/home/Plans";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
 // import Testimonials from "@/components/home/Testimonials";
-import TrustedBy from "@/components/home/TrustedBy";
+const TrustedBy = dynamic(() => import("@/components/home/TrustedBy"));
+// import TrustedBy from "@/components/home/TrustedBy";
 import WhyWork from "@/components/home/WhyWork";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
@@ -19,6 +20,7 @@ import Guarantee from "@/components/reusables/Guarantee";
 import Why from "@/components/reusables/Why";
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
+import dynamic from "next/dynamic";
 import { Suspense } from "react";
 
 export const metadata = {
@@ -41,7 +43,6 @@ export const metadata = {
     url: "/",
   },
 };
-
 
 export default function Home() {
   return (
