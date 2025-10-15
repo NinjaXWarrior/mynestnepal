@@ -1,5 +1,6 @@
 import React from "react";
-import Image from "next/image";
+// import Image from "next/image";
+import Image from "../CloudflareImage";
 import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
@@ -59,7 +60,7 @@ const NewTailoredSolutions = () => {
                 <Image
                   width={590}
                   height={282}
-                  src="/images/optimized/home/ts1.png"
+                  src="images/optimized/home/ts1.png"
                   alt="first grid"
                 />
               </div>
@@ -69,7 +70,7 @@ const NewTailoredSolutions = () => {
                 <Image
                   width={700}
                   height={282}
-                  src="/images/optimized/home/ts2.png"
+                  src="images/optimized/home/ts2.png"
                   alt="second grid"
                   className="w-full"
                 />
@@ -116,7 +117,7 @@ const NewTailoredSolutions = () => {
                 <Image
                   width={500}
                   height={282}
-                  src="/images/optimized/home/newts3.png"
+                  src="images/optimized/home/newts3.png"
                   alt="third grid"
                   className="w-full"
                 />
@@ -127,7 +128,7 @@ const NewTailoredSolutions = () => {
                 <Image
                   width={550}
                   height={282}
-                  src="/images/optimized/home/ts4.png"
+                  src="images/optimized/home/ts4.png"
                   alt="fouth grid"
                 />
               </div>

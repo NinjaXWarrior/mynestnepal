@@ -1,5 +1,6 @@
 import { cn } from "@/lib/utils";
-import Image from "next/image";
+// import Image from "next/image";
+import Image from "../../CloudflareImage";
 import Button from "../Button";
 import { poppinsfont } from "@/components/font/poppins";
 import { dmsansfont } from "@/components/font/dmsans";

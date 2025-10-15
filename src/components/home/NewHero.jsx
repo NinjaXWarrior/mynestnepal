@@ -1,8 +1,8 @@
 "use client";
 import dynamic from "next/dynamic";
-import Image from "next/image";
-import { Suspense } from "react";
-import { useState } from "react";
+// import Image from "next/image";
+import Image from "../CloudflareImage";
+import { Suspense, useState } from "react";
 import Button from "../reusables/Button";
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
@@ -31,7 +31,7 @@ function NewHero() {
           <Image
             width={88}
             height={35}
-            src="/images/optimized/home/arrow.png"
+            src="images/optimized/home/arrow.png"
             alt="arrow"
           />
         </div>
@@ -165,7 +165,7 @@ function NewHero() {
               <Image
                 width={900}
                 height={900}
-                src="/images/optimized/home/newwhero.png"
+                src="images/optimized/home/newwhero.png"
                 alt="Illustration of a woman showcasing web hosting services"
                 className="object-cover"
                 priority

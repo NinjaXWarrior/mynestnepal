@@ -1,4 +1,5 @@
-import Image from "next/image";
+// import Image from "next/image";
+import Image from "../CloudflareImage";
 import { dmsansfont } from "../font/dmsans";
 import { montserratfont } from "../font/montserrat";
 import { poppinsfont } from "../font/poppins";
@@ -39,7 +40,7 @@ const WhyWork = () => {
           </div>
           <div className="flex items-center justify-center h-full p-4 lg:p-0">
             <Image
-              src="/images/optimized/home/why1.png"
+              src="images/optimized/home/why1.png"
               width={600}
               height={324}
               alt="Local Partner"
@@ -68,7 +69,7 @@ const WhyWork = () => {
                 </div>
                 <div className="flex items-start justify-end">
                   <Image
-                    src="/images/optimized/home/why2.png"
+                    src="images/optimized/home/why2.png"
                     width={140}
                     height={124}
                     alt="website hosted"
@@ -80,7 +81,7 @@ const WhyWork = () => {
             <div className="lg:row-span-9 bg-[#4697FE] rounded-2xl shadow-[0px_4px_21px_2px_#00000014] flex items-center justify-center">
               <div className="flex items-end h-full">
                 <Image
-                  src="/images/optimized/home/why3.png"
+                  src="images/optimized/home/why3.png"
                   width={400}
                   height={524}
                   alt="girl"
@@ -103,7 +104,7 @@ const WhyWork = () => {
           </div>
           <div className="flex items-end justify-end w-full overflow-hidden">
             <Image
-              src="/images/optimized/home/why4.png"
+              src="images/optimized/home/why4.png"
               width={230}
               height={524}
               alt="trusted partner"
@@ -114,7 +115,7 @@ const WhyWork = () => {
         <div className="col-span-1 sm:col-span-1 lg:col-span-2 min-h-[250px] lg:min-h-[350px] bg-[linear-gradient(131.88deg,_#2368EF_32.21%,_#274AF0_99.96%)] shadow-[0px_4px_21px_2px_#00000014] rounded-2xl p-4 md:p-6">
           <div className="flex items-center justify-center h-full w-full">
             <Image
-              src="/images/optimized/home/why5.png"
+              src="images/optimized/home/why5.png"
               width={250}
               height={524}
               alt="nestnepal"
@@ -124,7 +125,7 @@ const WhyWork = () => {
         </div>
         <div className="col-span-1 sm:col-span-2 lg:col-span-2 relative min-h-[200px] lg:min-h-[390px] rounded-2xl h-full w-full shadow-[0px_4px_21px_2px_#00000014] bg-[#4697FE] overflow-hidden">
           <Image
-            src="/images/optimized/home/why6.png"
+            src="images/optimized/home/why6.png"
             alt="Cloud solutions and VPS illustration"
             fill
             loading="lazy"
@@ -155,7 +156,7 @@ const WhyWork = () => {
           </div>
           <div className="flex items-center justify-center">
             <Image
-              src="/images/optimized/home/why7.png"
+              src="images/optimized/home/why7.png"
               width={600}
               height={324}
               alt="Free SSL"

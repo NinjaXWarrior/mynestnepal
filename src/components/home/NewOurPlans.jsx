@@ -2,15 +2,16 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
+// import Image from "next/image";
+import Image from "../CloudflareImage";
 import Link from "next/link";
 import Button from "../reusables/Button";
 
 const NewOurPlans = () => {
   const plans = [
     {
-      bgImage: "/images/optimized/home/background1.png",
-      icon: "/images/optimized/home/plan1.png",
+      bgImage: "images/optimized/home/background1.png",
+      icon: "images/optimized/home/plan1.png",
       title: "Reseller Solutions",
       description:
         "Launch your brand with customizable white-labeled reseller hosting packages.",
@@ -19,8 +20,8 @@ const NewOurPlans = () => {
       anchor: "reseller-hosting/#plans",
     },
     {
-      bgImage: "/images/optimized/home/background2.png",
-      icon: "/images/optimized/home/plan2.png",
+      bgImage: "images/optimized/home/background2.png",
+      icon: "images/optimized/home/plan2.png",
       title: "Cloud Solutions",
       description:
         "Empower your business with advanced cloud solutions suited to your needs.",
@@ -33,8 +34,8 @@ const NewOurPlans = () => {
       ],
     },
     {
-      bgImage: "/images/optimized/home/background3.png",
-      icon: "/images/optimized/home/plan3.png",
+      bgImage: "images/optimized/home/background3.png",
+      icon: "images/optimized/home/plan3.png",
       title: "Web Hosting",
       description:
         "Get robust and affordable web hosting services to run your business seamlessly.",
@@ -43,8 +44,8 @@ const NewOurPlans = () => {
       anchor: "web-hosting/#plans",
     },
     {
-      bgImage: "/images/optimized/home/background4.png",
-      icon: "/images/optimized/home/plan4.png",
+      bgImage: "images/optimized/home/background4.png",
+      icon: "images/optimized/home/plan4.png",
       title: "Cloud Hosting",
       description:
         "Power your business with reliable domain registration & cloud hosting.",
@@ -53,8 +54,8 @@ const NewOurPlans = () => {
       anchor: "cloud-hosting/#plans",
     },
     {
-      bgImage: "/images/optimized/home/background5.png",
-      icon: "/images/optimized/home/plan5.png",
+      bgImage: "images/optimized/home/background5.png",
+      icon: "images/optimized/home/plan5.png",
       title: "VPS Hosting",
       description:
         "Achieve superior performance with our dedicated VPS hosting plans.",
@@ -63,8 +64,8 @@ const NewOurPlans = () => {
       anchor: "nepal-based-vps-hosting/#plans",
     },
     {
-      bgImage: "/images/optimized/home/background6.png",
-      icon: "/images/optimized/home/plan6.png",
+      bgImage: "images/optimized/home/background6.png",
+      icon: "images/optimized/home/plan6.png",
       title: "WordPress Hosting",
       description:
         "Optimize your WordPress website with fast and secure hosting services.",

@@ -1,6 +1,7 @@
 import { poppinsfont } from "@/components/font/poppins";
 import { cn } from "@/lib/utils";
-import Image from "next/image";
+// import Image from "next/image";
+import Image from "../../CloudflareImage";
 import Link from "next/link";
 
 function Footer() {
@@ -304,7 +305,7 @@ function Footer() {
             aria-label="Follow us on Facebook"
           >
             <Image
-              src="/images/optimized/footer/fb.png"
+              src="images/optimized/footer/fb.png"
               width={36}
               height={36}
               alt="Facebook icon"
@@ -316,7 +317,7 @@ function Footer() {
             aria-label="Follow us on Instagram"
           >
             <Image
-              src="/images/optimized/footer/ig.png"
+              src="images/optimized/footer/ig.png"
               width={36}
               height={36}
               alt="Instagram icon"
@@ -328,7 +329,7 @@ function Footer() {
             aria-label="Follow us on LinkedIn"
           >
             <Image
-              src="/images/optimized/footer/in.png"
+              src="images/optimized/footer/in.png"
               width={36}
               height={36}
               alt="LinkedIn icon"
@@ -340,7 +341,7 @@ function Footer() {
             aria-label="Follow us on X (formerly Twitter)"
           >
             <Image
-              src="/images/optimized/footer/x.png"
+              src="images/optimized/footer/x.png"
               width={36}
               height={36}
               alt="X (formerly Twitter) icon"
@@ -352,7 +353,7 @@ function Footer() {
             aria-label="Follow us on YouTube"
           >
             <Image
-              src="/images/optimized/footer/yt.png"
+              src="images/optimized/footer/yt.png"
               width={36}
               height={36}
               alt="YouTube icon"
@@ -389,7 +390,7 @@ function Footer() {
           </div>
           <div>
             <Image
-              src="/images/optimized/footer/iso.png"
+              src="images/optimized/footer/iso.png"
               width={75}
               height={50}
               alt="iso"

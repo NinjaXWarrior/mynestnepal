@@ -32,6 +32,7 @@ const nextConfig = {
       {
         protocol: "https",
         hostname: "imagedelivery.net",
+        // Allow all Cloudflare Image Delivery paths
       },
     ],
   },
@@ -47,6 +48,9 @@ const nextConfig = {
     NODEMAILER_HOST: process.env.NODEMAILER_HOST,
     RECAPTCHA_SECRET_KEY: process.env.RECAPTCHA_SECRET_KEY,
     DEALS_AUTH_TOKEN: process.env.DEALS_AUTH_TOKEN,
+    // Optional: Add Cloudflare credentials here if needed for server-side operations
+    // CLOUDFLARE_ACCOUNT_ID: process.env.CLOUDFLARE_ACCOUNT_ID,
+    // CLOUDFLARE_API_TOKEN: process.env.CLOUDFLARE_API_TOKEN,
   },
 };
 
