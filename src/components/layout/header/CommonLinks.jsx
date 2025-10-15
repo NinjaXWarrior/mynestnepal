@@ -171,7 +171,9 @@ function CommonLinks({
             </div>
 
             <li className={"hidden xl:block font-[400] " + poppinsfont}>
-              <Link href="/blog">blog</Link>
+              <Link href="/blog" prefetch={false}>
+                blog
+              </Link>
             </li>
 
             <DropdownMenu>
@@ -209,7 +211,6 @@ function CommonLinks({
          0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"
                     />
                   </svg>
-
                 </div>
               </DropdownMenuTrigger>
               {menuOpen && (
