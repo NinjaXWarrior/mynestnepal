@@ -86,7 +86,6 @@ function PeoplesChoice() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [cardsPerView, setCardsPerView] = useState(4);
 
-  // Calculate cards per view based on screen size
   useEffect(() => {
     const updateCardsPerView = () => {
       const width = window.innerWidth;
@@ -157,7 +156,6 @@ function PeoplesChoice() {
           </h2>
         </div>
 
-        {/* Testimonials Scroll Container */}
         <div className="relative">
           <div
             ref={ref}
@@ -218,9 +216,7 @@ function PeoplesChoice() {
           </div>
         </div>
 
-        {/* Bottom Section */}
         <div className="flex flex-col lg:flex-row items-center justify-between gap-6 md:gap-8 mt-8 md:mt-12 px-2 md:px-4">
-          {/* Trust Logos - Hidden on mobile, visible on md and up */}
           <div className="hidden md:flex flex-col gap-3 lg:gap-4 items-center justify-center lg:w-1/4">
             <img
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/2a129794-477f-4fac-4e4f-5aead76f9300/public"
@@ -236,7 +232,6 @@ function PeoplesChoice() {
             />
           </div>
 
-          {/* Rating Text - Responsive layout */}
           <div className="text-center lg:text-center lg:w-2/4">
             <div
               className={`flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 text-lg md:text-xl lg:text-2xl text-[#1d2a3b] ${poppinsfont}`}
