@@ -1,7 +1,7 @@
 "use client";
 
-// import Image from "next/image";
-import Image from "../CloudflareImage";
+import Image from "next/image";
+// import Image from "../CloudflareImage";
 import { useState } from "react";
 import { toast } from "react-toastify";
 import Button from "./Button";
@@ -88,7 +88,7 @@ const Why = () => {
           <Image
             width={900}
             height={400}
-            src="images/optimized/home/latestwhy.png"
+            src="/images/optimized/home/latestwhy.png"
             alt="Team working together with technology to illustrate services"
             aria-hidden="true"
           />

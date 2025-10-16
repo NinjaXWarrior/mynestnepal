@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 import { MessageCircle } from "lucide-react";
-// import Image from "next/image";
-import Image from "../CloudflareImage";
+import Image from "next/image";
+// import Image from "../CloudflareImage";
 import React from "react";
 import { dmsansfont } from "../font/dmsans";
 import Button from "../reusables/Button";
@@ -39,7 +39,7 @@ const CompanyStats = () => {
       </div>
       <div className="absolute bottom-0 right-0 invisible md:visible">
         <Image
-          src={"images/optimized/other/brl.png"}
+          src={"/images/optimized/other/brl.png"}
           width={150}
           height={150}
           alt=""
@@ -47,7 +47,7 @@ const CompanyStats = () => {
       </div>
       <div className="absolute top-0 left-0 rotate-180 invisible md:visible">
         <Image
-          src={"images/optimized/other/brl.png"}
+          src={"/images/optimized/other/brl.png"}
           width={150}
           height={150}
           alt=""
@@ -55,7 +55,7 @@ const CompanyStats = () => {
       </div>
       <div className="absolute top-0 left-[50%] right-0 translate-x-[35%] invisible md:visible">
         <Image
-          src={"images/optimized/other/par.png"}
+          src={"/images/optimized/other/par.png"}
           width={200}
           height={200}
           alt=""
@@ -63,7 +63,7 @@ const CompanyStats = () => {
       </div>
       <div className="absolute bottom-0 right-[50%] left-0 translate-x-[35%] invisible md:visible">
         <Image
-          src={"images/optimized/other/par.png"}
+          src={"/images/optimized/other/par.png"}
           width={200}
           height={200}
           alt=""

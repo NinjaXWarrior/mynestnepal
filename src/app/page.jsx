@@ -48,7 +48,7 @@ export default function Home() {
   return (
     <>
       <Header />
-      <SEOScript />
+      <SEOScript /> 
       <SEOSchema />
       <NewHero />
       <TrustedBy />
@@ -63,7 +63,7 @@ export default function Home() {
       <Guarantee />
       <LeftRight
         title="Fast, Secure and Reliable Hosting in Nepal for Every Business Need"
-        image="images/optimized/home/newleftright.png"
+        image="/images/optimized/home/newleftright.png"
         alt="get easily migrated to nest nepal"
         des="Look, we get it. You've probably been burned by slow hosting before. From simple websites to complex online stores, we handle it all. Web hosting, cloud solutions, WordPress sites, VPS setups, reseller packages, whatever your business needs, we've got the tech and the local team to back it up. Our NVMe-powered servers don't mess around, and neither do we."
         buttonName="WhatsApp Now"
@@ -91,7 +91,7 @@ export default function Home() {
       <RightLeft
         title="Advanced Security Measures to Protect Your Cloud Hosted Data."
         des="Keep your digital assets safe with cutting-edge cloud security which is built for reliability, trust, and real peace of mind. From encryption to disaster recovery, we've got every angle covered."
-        image="images/optimized/home/rightleft.png"
+        image="/images/optimized/home/rightleft.png"
         alt="wordpress based sites are very fast with nest nepal hosting"
         link="/wordpress-hosting-in-nepal"
         buttonName="Get Started"

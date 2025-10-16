@@ -1,6 +1,6 @@
 import { ArrowRight, Mail, Phone } from "lucide-react";
-// import Image from "next/image";
-import Image from "../CloudflareImage";
+import Image from "next/image";
+// import Image from "../CloudflareImage";
 import Link from "next/link";
 import Button from "./Button";
 import { poppinsfont } from "@/components/font/poppins";
@@ -64,7 +64,7 @@ const CustomizedSolution = () => {
 
         <div className="hidden xl:flex justify-end items-end ">
           <Image
-            src="images/optimized/other/saleschat.png"
+            src="/images/optimized/other/saleschat.png"
             height={361}
             width={760}
             alt="Sales Chat girl"

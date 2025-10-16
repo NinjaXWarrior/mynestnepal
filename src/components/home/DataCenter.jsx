@@ -1,5 +1,5 @@
-// import Image from "next/image";
-import Image from "../CloudflareImage";
+import Image from "next/image";
+// import Image from "../CloudflareImage";
 import React from "react";
 import { poppinsfont } from "../font/poppins";
 import { dmsansfont } from "../font/dmsans";
@@ -10,7 +10,7 @@ const DataCenter = () => {
       <div className="container grid md:grid-cols-2 gap-8 md:gap-0 py-8">
         <div className="flex items-center justify-center">
           <Image
-            src="images/optimized/home/dc1.png"
+            src="/images/optimized/home/dc1.png"
             alt="datacenter"
             width={450}
             height={450}
