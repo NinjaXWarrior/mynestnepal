@@ -15,7 +15,7 @@ export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
   title:
-    "Domain Registration in Nepal | Secure Your .np & Global Domains | Nest Nepal",
+    "Domain Registration in Nepal | Secure Your .np & Global Domains",
   keywords:
     "register a domain, domain registration in nepal, domain registration, domain register, cheap domain registrar, domain in nepal",
   description:
@@ -26,7 +26,7 @@ export const metadata = {
 
   openGraph: {
     title:
-      "Domain Registration in Nepal | Secure Your .np & Global Domains | Nest Nepal",
+      "Domain Registration in Nepal | Secure Your .np & Global Domains",
     description:
       "Register your .np & global domains in Nepal. DNS and email management, quick approval, and reliable support are all included. Get started with Nest Nepal today!",
     images:
