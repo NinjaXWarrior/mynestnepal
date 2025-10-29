@@ -57,7 +57,7 @@ function FAQS() {
     },
     {
       question:
-        "Can I create a custom business email (e.g., info@yourbusiness.com)?",
+        "Can I create a custom business email?",
       answer: `Absolutely - it's included with every plan. Seriously, using Gmail for business makes you look like you're running things from your basement. Get a proper email address that matches your website.`,
     },
     {
