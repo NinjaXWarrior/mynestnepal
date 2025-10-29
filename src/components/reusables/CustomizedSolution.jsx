@@ -50,7 +50,7 @@ const CustomizedSolution = () => {
               <div className="flex flex-col items-start justify-center text-white font-[400]">
                 <div className="flex items-center justify-start gap-1.5">
                   <Mail size={16} />
-                  <a href="mailto:support@nestwebhost.com">Email Us</a>
+                  <a>Email Us</a>
                 </div>
                 <div className="flex items-center justify-start gap-1.5">
                   <Phone size={16} />
