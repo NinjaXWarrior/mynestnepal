@@ -114,7 +114,7 @@ function Plans() {
 
   return (
     <section
-      className="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden"
+      className="mt-16 max-w-[100vw] overflow-hidden"
       id="plans"
     >
       <div className="container mx-auto">
