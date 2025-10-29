@@ -1,9 +1,9 @@
 import { ArrowRight, Mail, Phone } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
-import Button from "./Button";
-import { poppinsfont } from "@/components/font/poppins";
+// import Image from "../CloudflareImage";
 import { dmsansfont } from "@/components/font/dmsans";
+import { poppinsfont } from "@/components/font/poppins";
+import Button from "./Button";
 
 const CustomizedSolution = () => {
   return (
@@ -50,11 +50,13 @@ const CustomizedSolution = () => {
               <div className="flex flex-col items-start justify-center text-white font-[400]">
                 <div className="flex items-center justify-start gap-1.5">
                   <Mail size={16} />
-                  support@nestwebhost.com
+                  <a>Email Us</a>
                 </div>
-                <div className="flex items-center justify-start gap-1">
+                <div className="flex items-center justify-start gap-1.5">
                   <Phone size={16} />
-                  +977-9815-1111-99
+                  <a href="tel:+9779815111199">
+                    +977-9815-1111-99
+                  </a>{" "}
                 </div>
               </div>
             </div>

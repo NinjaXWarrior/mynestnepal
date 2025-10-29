@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+// import Image from "../CloudflareImage";
 import { useState } from "react";
 import { toast } from "react-toastify";
 import Button from "./Button";

@@ -2,7 +2,7 @@ const SEOScript = () => {
   const adobeSchema = () => {
     return {
       __html: `
- {
+{
   "@context": "https://schema.org/",
   "@type": "Product",
   "name": "Adobe Products in Nepal",
@@ -26,8 +26,8 @@ const SEOScript = () => {
       "bestRating": "5"
     },
     "author": {
-      "@type": "Organization",
-      "name": "Nest Nepal"
+      "@type": "Person",
+      "name": "Verified Customer"
     }
   },
   "offers": [
@@ -108,7 +108,24 @@ const SEOScript = () => {
       "itemCondition": "https://schema.org/NewCondition",
       "url": "https://nestnepal.com/adobe/"
     }
-  ]
+  ],
+  "seller": {
+    "@type": "Organization",
+    "name": "Nest Nepal",
+    "url": "https://www.nestnepal.com",
+    "sameAs": [
+      "https://www.facebook.com/nestnepal",
+       "https://www.linkedin.com/company/nestnepal"
+    ],
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 14,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "applicableCountry": "NP",
+      "returnFees": "https://schema.org/FreeReturn"
+    }
+  }
 }
       `,
     };

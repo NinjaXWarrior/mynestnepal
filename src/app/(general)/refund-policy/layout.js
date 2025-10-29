@@ -1,11 +1,13 @@
 import Footer from "@/components/layout/footer";
-import HeaderReverse from "@/components/layout/headerReverse/HeaderReverse";
+import Header from "@/components/layout/header/Header";
+// import HeaderReverse from "@/components/layout/headerReverse/HeaderReverse";
 import React from "react";
 
 const Layout = ({ children }) => {
   return (
     <div>
-      <HeaderReverse />
+      {/* <HeaderReverse /> */}
+      <Header />
       {children}
       <Footer />
     </div>

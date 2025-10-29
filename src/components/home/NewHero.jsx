@@ -1,8 +1,8 @@
 "use client";
 import dynamic from "next/dynamic";
 import Image from "next/image";
-import { Suspense } from "react";
-import { useState } from "react";
+// import Image from "../CloudflareImage";
+import { Suspense, useState } from "react";
 import Button from "../reusables/Button";
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";

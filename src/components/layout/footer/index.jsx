@@ -1,6 +1,7 @@
 import { poppinsfont } from "@/components/font/poppins";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
+// import Image from "../../CloudflareImage";
 import Link from "next/link";
 
 function Footer() {

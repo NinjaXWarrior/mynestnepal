@@ -48,7 +48,7 @@ export default function Home() {
   return (
     <>
       <Header />
-      <SEOScript />
+      <SEOScript /> 
       <SEOSchema />
       <NewHero />
       <TrustedBy />

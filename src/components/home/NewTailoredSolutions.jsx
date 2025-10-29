@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+// import Image from "../CloudflareImage";
 import { dmsansfont } from "@/components/font/dmsans";
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";

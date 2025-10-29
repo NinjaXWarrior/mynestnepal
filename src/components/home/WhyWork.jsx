@@ -1,4 +1,5 @@
 import Image from "next/image";
+// import Image from "../CloudflareImage";
 import { dmsansfont } from "../font/dmsans";
 import { montserratfont } from "../font/montserrat";
 import { poppinsfont } from "../font/poppins";

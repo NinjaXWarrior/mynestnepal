@@ -1,6 +1,7 @@
 import { cn } from "@/lib/utils";
 import { MessageCircle } from "lucide-react";
 import Image from "next/image";
+// import Image from "../CloudflareImage";
 import React from "react";
 import { dmsansfont } from "../font/dmsans";
 import Button from "../reusables/Button";

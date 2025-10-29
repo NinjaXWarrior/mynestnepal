@@ -3,6 +3,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
+// import Image from "../CloudflareImage";
 import Link from "next/link";
 import Button from "../reusables/Button";
 
