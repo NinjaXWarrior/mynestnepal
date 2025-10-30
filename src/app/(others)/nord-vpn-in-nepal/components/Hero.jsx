@@ -38,7 +38,7 @@ const Hero = () => {
                 }
               >
                 Stream, Browse & Work{" "}
-                <span className="bg-[linear-gradient(90deg,#394151_0%,#4580FF_61.37%);] text-transparent bg-clip-text">
+                <span className="bg-[linear-gradient(90deg,#394151_0%,#4580FF_61.37%)] text-transparent bg-clip-text">
                   Securely with NordVPN
                 </span>
               </h1>

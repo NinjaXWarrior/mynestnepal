@@ -8,14 +8,14 @@ const Complete = () => {
   return (
     <div className="container py-12">
       <div className="pb-6 sm:pb-12">
-        <h1
+        <h2
           className={
             "font-[700] text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center " +
             montserratfont
           }
         >
           Drive Data-Led Growth with Power BI In Nepal
-        </h1>
+        </h2>
         <p
           className={
             "text-sm md:text-lg font-[500] text-[#202020] sm:leading-[140%] text-center py-2 md:py-4 " +

@@ -54,8 +54,8 @@ const CustomizedSolution = () => {
                   aria-label="Email support at support@nestnepal.com"
                   className="flex items-center justify-start gap-1.5"
                 >
-                  <Mail size={16} aria-hidden="true" />
-                  support@nestnepal.com
+                  <Mail size={16} aria-hidden="true" /> 
+                  <a href="mailto:support@nestnepal.com">Email Us</a>
                 </div>
                 <div
                   aria-label="Call us at +977-9815-1111-99"
