@@ -62,7 +62,7 @@ function Links() {
           </h1>
           <h1>
             {" "}
-            <Link href="/django-hosting-in-nepal">Django Hosting</Link>{" "}
+            <Link href="/python-hosting-in-nepal">Django Hosting</Link>{" "}
           </h1>
           <h1>
             {" "}
@@ -95,20 +95,12 @@ function Links() {
             {" "}
             <Link href="/g-suite">Google Workspace</Link>{" "}
           </h1>
-          <h1>
-            {" "}
-            <Link href="/ox-app-suite">OX App Suite</Link>{" "}
-          </h1>
         </div>
         <div className="flex flex-col gap-y-4">
           <h1 className="text-blue-500 mb-4 mt-8">Affiliate Program</h1>
           <h1>
             {" "}
             <Link href="/affiliates">Join Now</Link>{" "}
-          </h1>
-          <h1>
-            {" "}
-            <Link href="/affiliates/resources">Resources</Link>{" "}
           </h1>
         </div>
       </div>
@@ -141,15 +133,11 @@ function Links() {
           <h1 className="text-blue-500 mb-4 mt-8">Company</h1>
           <h1 className="">
             {" "}
-            <Link href="/about-us/team"> Our Team </Link>{" "}
+            <Link href="/about"> Our Team </Link>{" "}
           </h1>
           <h1 className="">
             {" "}
             <Link href="/career"> Careers </Link>{" "}
-          </h1>
-          <h1 className="">
-            {" "}
-            <Link href="/support"> Support </Link>{" "}
           </h1>
           <h1 className="">
             {" "}

@@ -173,7 +173,7 @@ function HostingPlans() {
 
   return (
     <>
-      <section className="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
+      <section className="mt-16 max-w-[100vw] overflow-hidden">
         <div className="container mx-auto">
           <div className="mx-auto flex flex-col gap-4 items-center">
             <h2
@@ -285,7 +285,7 @@ function HostingPlans() {
                   height={"min-h-[780px]"}
                   border="border-[2px] border-[#e5e7eb]"
                   productTitle="2C / 4G"
-                  productMoto="Affordable web hosting for individuals and small businesses."
+                  productMoto="Suitable for small web applications & blogs that have outgrown shared hosting."
                   price={updatedPrices["vps-2c-4g-eu-in"].annually}
                   billingCycle={billingCycle}
                   buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-2c-4g-eu-in?billingcycle=annually`}
@@ -317,7 +317,7 @@ function HostingPlans() {
                   height={"min-h-[780px]"}
                   featured={true}
                   productTitle="4C / 8G"
-                  productMoto="Affordable web hosting for individuals and small businesses."
+                  productMoto="Scalable resources for growing traffic of small to mid-sized websites and SaaS applications."
                   price={updatedPrices["vps-4c-8g-eu-in"].annually}
                   billingCycle={billingCycle}
                   buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-4c-8g-eu-in?billingcycle=annually`}
@@ -348,7 +348,7 @@ function HostingPlans() {
                   border="border-[2px] border-[#e5e7eb]"
                   height={"min-h-[780px]"}
                   productTitle="8C / 16G"
-                  productMoto="Affordable web hosting for individuals and small businesses."
+                  productMoto="Designed for advanced web applications and CRM software with fast loading speeds & resources."
                   price={updatedPrices["vps-8c-16g-eu-in"].annually}
                   billingCycle={billingCycle}
                   buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-8c-16g-eu-in?billingcycle=annually`}
@@ -379,7 +379,7 @@ function HostingPlans() {
                   height={"min-h-[780px]"}
                   border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
                   productTitle="16C / 32G"
-                  productMoto="Affordable web hosting for individuals and small businesses."
+                  productMoto="High-speed performance for big eCommerce platforms, AI/ML, and streaming services."
                   price={updatedPrices["vps-16c-32g-eu-in"].annually}
                   billingCycle={billingCycle}
                   buyLink={`https://myaccount.nestwebhost.com/store/vps-eu-region-intel/vps-16c-32g-eu-in?billingcycle=annually`}
