@@ -118,9 +118,10 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                 ? "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow- overflow-y-scroll fixed bg-white max-w-[90%] w-full md:w-auto md:max-w-[1200px]"
                 : "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow-hidden overflow-y-scroll fixed bg-white max-w-[90%] w-full md:max-w-[1200px]"
             }
+            style={{scrollbarWidth:"none"}}
           >
             <div className="absolute top-6 right-6 w-[30px] h-[30px] bg-[#1919B3] rounded-[50%] text-white flex items-center justify-center z-[102]">
-              <button
+              <button className="cursor-pointer"
                 onClick={() => {
                   setSent(false);
                   setIsModalOpen(false);
@@ -133,7 +134,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
               <div className="grid md:grid-cols-2">
                 <div className="hidden md:flex items-center justify-center overflow-hidden relative m-10">
                   <Image
-                    src={"/images/optimized/home/modalgirl.png"}
+                    src={"/images/optimized/home/newmodalgirl.png"}
                     fill
                     objectFit="contain"
                     objectPosition="center"
