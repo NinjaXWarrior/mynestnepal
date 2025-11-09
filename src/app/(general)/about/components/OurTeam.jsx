@@ -14,21 +14,21 @@ const OurTeam = () => {
       role: "C.O.O",
       imgSrc: "/images/optimized/team/subash-kandel.jpg",
     },
-    {
-      name: "Nimesh Pokhrel",
-      role: "C.T.O",
-      imgSrc: "/images/optimized/team/nimesh-pokhrel.png",
-    },
+    // {
+    //   name: "Nimesh Pokhrel",
+    //   role: "C.T.O",
+    //   imgSrc: "/images/optimized/team/nimesh-pokhrel.png",
+    // },
     {
       name: "Deepika Tuladhar",
       role: "Human Resource",
       imgSrc: "/images/optimized/team/deepika.jpg",
     },
-    {
-      name: "Eliza Chaudhary",
-      role: "Finance",
-      imgSrc: "/images/optimized/team/eliza.jpg",
-    },
+    // {
+    //   name: "Eliza Chaudhary",
+    //   role: "Finance",
+    //   imgSrc: "/images/optimized/team/eliza.jpg",
+    // },
     {
       name: "Jayesh Rawal",
       role: "Graphics Designer",
@@ -51,11 +51,11 @@ const OurTeam = () => {
       role: "Software Developer",
       imgSrc: "/images/optimized/team/surajp.jpg",
     },
-    {
-      name: "Praptee Paudyal",
-      role: "Frontend Intern",
-      imgSrc: "/images/optimized/team/Praptee-paudyal.png",
-    },
+    // {
+    //   name: "Praptee Paudyal",
+    //   role: "Frontend Intern",
+    //   imgSrc: "/images/optimized/team/Praptee-paudyal.png",
+    // },
     {
       name: "Laxmi Pandey",
       role: "Frontend Intern",
@@ -63,14 +63,14 @@ const OurTeam = () => {
     },
     {
       name: "Biplab",
-      role: "WordPress Developer",
+      role: "Backend Developer",
       imgSrc: "/images/optimized/team/biplav.jpg",
     },
-    {
-      name: "Sonam Lama",
-      role: "SEO Executive",
-      imgSrc: "/images/optimized/team/sonam.jpg",
-    },
+    // {
+    //   name: "Sonam Lama",
+    //   role: "SEO Executive",
+    //   imgSrc: "/images/optimized/team/sonam.jpg",
+    // },
 
  
     {
@@ -88,19 +88,24 @@ const OurTeam = () => {
     {
       name: "Arju Bhatta",
       role: "Server Admin Intern",
-      imgSrc: "/images/optimized/team/arju-bhatta.jpg",
+      imgSrc: "/images/optimized/team/anusha.jpg",
     },
     {
-      name: "Arju Bhatta",
-      role: "Server Admin Intern",
-      imgSrc: "/images/optimized/team/upasna.jpg",
+      name: "Ananta",
+      role: "Server Admin ",
+      imgSrc: "/images/optimized/team/ananta.jpeg",
+    },
+    {
+      name: "roshan",
+      role: "Server Admin ",
+      imgSrc: "/images/optimized/team/roshan.jpg",
     },
 
-    {
-      name: "Bhargav",
-      role: "Product Manager",
-      imgSrc: "/images/optimized/team/bhargav.jpg",
-    },
+    // {
+    //   name: "Bhargav",
+    //   role: "Product Manager",
+    //   imgSrc: "/images/optimized/team/bhargav.jpg",
+    // },
     {
       name: "Dipesh",
       role: "Sales Lead",
@@ -134,9 +139,14 @@ const OurTeam = () => {
       imgSrc: "/images/optimized/team/sadikshya-ranabhatta.jpg",
     },
     {
-      name: "Nishant Bohora",
+      name: "safalta",
       role: "Business Development Officer",
-      imgSrc: "/images/optimized/team/nishant.jpg",
+      imgSrc: "/images/optimized/team/safalta.png",
+    },
+    {
+      name: "Gaurav",
+      role: "BDO intern",
+      imgSrc: "/images/optimized/team/gaurav.jpg",
     },
     {
       name: "Somita Rokha",
@@ -152,7 +162,7 @@ const OurTeam = () => {
     {
       name: "Bigyan",
       role: "Logistics",
-      imgSrc: "/images/optimized/team/bigyan.jpeg",
+      imgSrc: "/images/optimized/team/janak.jpg",
     },
   ];
 
