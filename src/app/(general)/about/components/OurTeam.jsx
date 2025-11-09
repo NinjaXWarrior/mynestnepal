@@ -39,7 +39,7 @@ const OurTeam = () => {
       role: "UI/UX Designer",
       imgSrc: "/images/optimized/team/ayushrs.jpg",
     },
-  
+
     {
       name: "Nishant Neupane",
       role: "Software Developer",
@@ -72,7 +72,6 @@ const OurTeam = () => {
     //   imgSrc: "/images/optimized/team/sonam.jpg",
     // },
 
- 
     {
       name: "Subash Neupane",
       role: "DevOps & Server Admin",
@@ -84,7 +83,7 @@ const OurTeam = () => {
       role: "Server Admin",
       imgSrc: "/images/optimized/team/rohan.png",
     },
-  
+
     {
       name: "Arju Bhatta",
       role: "Server Admin Intern",
@@ -111,7 +110,7 @@ const OurTeam = () => {
       role: "Sales Lead",
       imgSrc: "/images/optimized/team/dipesh.jpg",
     },
- 
+
     {
       name: "Adamya Neaupane",
       role: "Business Development Officer",
@@ -158,12 +157,16 @@ const OurTeam = () => {
       role: "Customer Support",
       imgSrc: "/images/optimized/team/sanisha-sapkota.jpeg",
     },
-    
     {
-      name: "Bigyan",
+      name: "Janak",
       role: "Logistics",
-      imgSrc: "/images/optimized/team/janak.jpg",
+      imgSrc: "/images/optimized/team/janakkk.jpg",
     },
+    // {
+    //   name: "Janak",
+    //   role: "Logistics",
+    //   imgSrc: "/images/optimized/team/janak.jpg",
+    // },
   ];
 
   return (
