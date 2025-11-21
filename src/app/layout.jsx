@@ -37,9 +37,9 @@ const Chatwoot = dynamic(() => import("./Chatwoot"), {
 //   ssr: false,
 // });
 
-// const PixelAnalytics = dynamic(() => import("./PixelAnalytics"), {
-//   ssr: false,
-// });
+const PixelAnalytics = dynamic(() => import("./PixelAnalytics"), {
+  ssr: false,
+});
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
@@ -92,8 +92,8 @@ export default function RootLayout({ children }) {
         <Chatwoot />
         {/* <Survicate />
         <GoogleTag />
-        <BingAnalytics />
-        <PixelAnalytics /> */}
+        <BingAnalytics /> */}
+        <PixelAnalytics />
         <ToastContainer
           position="top-right"
           autoClose={5000}
