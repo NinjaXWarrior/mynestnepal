@@ -47,8 +47,6 @@ function HostingPlans() {
     },
   });
 
- 
-
   const ref = useRef(null);
 
   const [pageCount, setPageCount] = useState(0);
@@ -225,7 +223,7 @@ function HostingPlans() {
               </div>
             </div>
           </div>
-        <div className="flex justify-center my-8 gap-4">
+          <div className="flex justify-center my-8 gap-4">
             {pageCount > 1 && (
               <div
                 className="flex justify-center my-8 gap-4"
@@ -468,7 +466,7 @@ function HostingPlans() {
                     : updatedPrices["cloud-mazzako"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-mazzako?billingcycle=${
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-mazzako&billingcycle=${
                   billingCycle === "monthly"
                     ? "monthly"
                     : billingCycle === "annually"
