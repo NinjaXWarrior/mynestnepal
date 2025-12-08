@@ -57,7 +57,7 @@ const page = () => {
       <Workspace />
       <Guarantee />
       {/* <WebHostingBenefit title={"Benefits of Web Hosting"} /> */}
-      <WebBenefit title={"Benefits of Web Hosting"} />
+      <WebBenefit title={"Benefits of Web Hosting"} /> 
       <Why />
       <FAQS />
       <Footer />
