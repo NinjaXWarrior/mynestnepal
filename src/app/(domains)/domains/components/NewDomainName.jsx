@@ -8,33 +8,33 @@ import Image from "next/image";
 
 const domainPricing = {
   xyz: {
-    original: 400,
-    discounted: 300,
+    original: 3000,
+    discounted: 500,
     image: "/images/optimized/domains/xyz.png",
   },
   net: {
-    original: 2299,
-    discounted: 2099,
+    original: 3299,
+    discounted: 3000,
     image: "/images/optimized/domains/net.png",
   },
   com: {
-    original: 1899,
-    discounted: 1799,
+    original: 3000,
+    discounted: 2500,
     image: "/images/optimized/domains/com.svg",
   },
   in: {
-    original: 1499,
-    discounted: 1199,
+    original: 1600,
+    discounted: 1500,
     image: "/images/optimized/domains/in.svg",
   },
   biz: {
-    original: 999,
-    discounted: 799,
+    original: 1500,
+    discounted: 1299,
     image: "/images/optimized/domains/biz.svg",
   },
   org: {
-    original: 2000,
-    discounted: 1799,
+    original: 3200,
+    discounted: 3000,
     image: "/images/optimized/domains/org.webp",
   },
   info: {
@@ -43,8 +43,8 @@ const domainPricing = {
     image: "/images/optimized/domains/info.avif",
   },
   me: {
-    original: 1499,
-    discounted: 1275,
+    original: 3600,
+    discounted: 3500,
     image: "/images/optimized/domains/me.avif",
   },
 };
@@ -148,7 +148,7 @@ function NewDomainNames() {
                       dmsansfont
                     }
                   >
-                    Renews at <span className="font-[700]">Rs.1999/year</span>
+                    Renews at <span className="font-[700]">Rs.3000/year</span>
                   </p>
                 </div>
               </div>
@@ -463,7 +463,7 @@ function NewDomainNames() {
                       dmsansfont
                     }
                   >
-                    Renews at <span className="font-[700]">Rs.2250/year</span>
+                    Renews at <span className="font-[700]">Rs.3000/year</span>
                   </p>
                 </div>
               </div>
@@ -621,7 +621,7 @@ function NewDomainNames() {
                       dmsansfont
                     }
                   >
-                    Renews at <span className="font-[700]">Rs.3500/year</span>
+                    Renews at <span className="font-[700]">Rs.4000/year</span>
                   </p>
                 </div>
               </div>
@@ -695,7 +695,7 @@ function NewDomainNames() {
                       dmsansfont
                     }
                   >
-                    Renews at <span className="font-[700]">Rs.2,499/year</span>
+                    Renews at <span className="font-[700]">Rs.3,500/year</span>
                   </p>
                 </div>
               </div>
