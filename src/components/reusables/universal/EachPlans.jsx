@@ -251,7 +251,7 @@ function EachPlans({
 
           <Link
             href={buyLink}
-            className="py-2 border-2 px-12 text-center mt-1 hover:shadow-lg hover:text-white hover:bg-black border-black transition-all duration-300 ease-in-out w-full"
+            className={`py-2 border-2 px-12 rounded-md text-center mt-1 hover:shadow-lg hover:text-white hover:bg-[#0062CA] hover:border-[#0062CA] border-black transition-all duration-300 ease-in-out w-full ${featured ? 'bg-[#0062CA] text-white border-[#0062CA]!' : 'bg-transparent text-black'}`}
           >
             <div className={" font-semibold " + dmsansfont}>{buttonName}</div>
           </Link>

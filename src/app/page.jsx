@@ -1,3 +1,4 @@
+import HostingCards from "@/components/home/CardsSection";
 import CompanyStats from "@/components/home/CompanyStats";
 import DataCenter from "@/components/home/DataCenter";
 import FAQS from "@/components/home/FAQS";
@@ -51,12 +52,13 @@ export default function Home() {
       <SEOScript /> 
       <SEOSchema />
       <NewHero />
-      <TrustedBy />
+      <TrustedBy className="mt-0!" />
+      <HostingCards/>
       <Suspense fallback={null}>
         <Plans />
       </Suspense>
       {/* <Testimonials /> */}
-      <PeoplesChoice />
+      <PeoplesChoice bgColor="#F2F7FF"/>
       <CustomizedSolution />
       <NewTailoredSolutions />
       {/* <FirstSuggestion /> */}

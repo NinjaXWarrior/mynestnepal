@@ -4,18 +4,16 @@ import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
-const TrustedBy = () => {
+const TrustedBy = ({className}) => {
   return (
-    <div className="my-12 container">
-      <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50 mt-12"></div>
+    <div className={`my-12 container ${className}`}>
+      <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50 "></div>
 
       <div>
         <div className="pt-6 pb-6 xl:py-6">
           <div className="flex flex-col gap-8 md:gap-0 md:flex-row flex-nowrap items-center justify-center md:divide-x-4 md:divide-gray-700">
-            <div className={`w-auto pe-8 ${poppinsfont} text-[18px]`}>
-              Trusted by the Best Clientele List
-            </div>
-            <div className="md:ps-8 md:max-w-[85%] w-full">
+           
+            <div className=" w-full">
               <div className="flex items-center justify-around gap-8 w-full flex-shrink-[2] content-stretch">
                 <div className="">
                   <Image

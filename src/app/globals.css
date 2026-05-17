@@ -166,3 +166,31 @@ body {
 .animate-loop-scroll {
   animation: loop-scroll 200s linear infinite;
 }
+
+
+.shine-bg {
+  background: linear-gradient(
+    120deg,
+    #1d4ed8 0%,
+    #1d4ed8 40%,
+    #2c5fecdc 50%,
+    #1d4ed8 60%,
+    #1d4ed8 100%
+  );
+  background-size: 200% 100%;
+  animation: shineBgMove 4s linear infinite;
+}
+
+@keyframes shineBgMove {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.button-gradient {
+  
+background:linear-gradient(15deg, #1A326D 28.83%,#045DC3 118.14%), #242424;
+}

@@ -1,12 +1,11 @@
 "use client";
 import dynamic from "next/dynamic";
 import Image from "next/image";
-// import Image from "../CloudflareImage";
+import Link from "next/link";
 import { Suspense, useState } from "react";
+import CountUp from "react-countup";
 import Button from "../reusables/Button";
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
+import HostingCards from "./CardsSection";
 
 const Modal = dynamic(() => import("@/components/reusables/Modal"), {
   ssr: false,
@@ -26,82 +25,46 @@ function NewHero() {
           setActiveTab={setActiveTab}
         />
       </Suspense>
-      <div className="bg-white py-3 relative">
-        <div className="hidden xl:block absolute bottom-[150px] invert">
-          <Image
-            width={88}
-            height={35}
-            src="/images/optimized/home/arrow.png"
-            alt="arrow"
-          />
-        </div>
-        <div className="container grid xl:grid-cols-10">
-          <div className="xl:col-span-4 flex flex-col justify-center">
+      <div className="bg-white py-3  ">
+        <div className="container grid xl:grid-cols-10 xl:max-h-[550px] min-[1900px]:h-[560px]!">
+          <div className="xl:col-span-4  h-fit flex flex-col pt-8  lg:pr-8">
             <div>
-              <p
-                className={
-                  "mb-5 font-[600] leading-4 text-xs text-[#1E56D9] " +
-                  poppinsfont
-                }
-              >
-                <span className="bg-[#E5EEFF] px-3 py-2 leading-4 rounded-md">
-                  Web Hosting
-                </span>
-              </p>
               <h1
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] md:leading-[120%] lg:max-w-[600px] " +
-                  montserratfont
+                  "font-bold text-[36px] sm:text-3xl md:text-4xl lg:text-[48px] leading-tight sm:leading-[44px] md:leading-[120%] lg:max-w-175 "
                 }
               >
-                Faster, Secure & Powerful Web Hosting Services
+                Fast, Secure & Powerful Web Hosting in Nepal
               </h1>
-
-              <p
-                className={
-                  "leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] text-[#393939] max-w-lg " +
-                  dmsansfont
-                }
-              >
-                Experience lightning-fast page load times, rock-solid security,
-                and round-the-clock friendly support. Join 10,000+ satisfied
-                customers with Best Web Hosting in Nepal, Nest Nepal.
+              <p className="leading-6 sm:leading-7 text-sm sm:text-lg pt-[10px] sm:pt-[18px] text-[#393939] text-left">
+                Fast, secure, and reliable web hosting in Nepal starting at just
+                Rs. 1800/year (annually). Get unlimited bandwidth, unlimited nvme-SSD
+                storage, free SSL, and 24/7 support. Join 12,000+ happy
+                customers today.
               </p>
               <div className="py-5">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
-                  <div className="flex items-start sm:items-center gap-4 sm:gap-4">
-                    <div className="relative flex flex-col items-start sm:items-center justify-center">
+                  <div className="flex items-center gap-4 sm:gap-4">
+                    <div className="relative flex flex-col items-center justify-center">
                       <p
                         className={
-                          "text-sm sm:text-base lg:text-lg leading-5 sm:leading-6 tracking-wide font-[500] " +
-                          dmsansfont
+                          "text-sm sm:text-base lg:text-lg leading-5 sm:leading-6 tracking-wide  "
                         }
                       >
                         Starting At
-                      </p>
-                      <p
-                        className={
-                          "text-xs sm:text-sm line-through leading-5 sm:leading-6 tracking-wide font-[500] " +
-                          dmsansfont
-                        }
-                      >
-                        Rs. 250/mo
                       </p>
                     </div>
 
                     <div className="relative flex items-baseline gap-1 sm:gap-2">
                       <div
-                        className={
-                          "absolute -top-2 sm:-top-3 right-8 sm:right-11 text-white bg-[#1E56D9] font-[700] text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full motion-safe:animate-pulse shadow-lg z-[1] " +
-                          montserratfont
-                        }
+                        className="shine-bg absolute -top-2 sm:-top-3 right-8 sm:right-9 text-white font-bold text-[10px] sm:text-xs px-1.5 sm:px-2.5 py-0.5 sm:py-1.5 rounded-full shadow-md z-[1]"
                       >
                         70% OFF
                       </div>
                       <p className="text-3xl sm:text-4xl lg:text-5xl font-bold">
-                        Rs 150
+                        Rs 90
                       </p>
-                      <div className={"flex items-end " + dmsansfont}>
+                      <div className={"flex items-end "}>
                         <span className="text-sm sm:text-lg">
                           /mo{" "}
                           <span className="text-[10px] sm:text-xs">
@@ -116,8 +79,7 @@ function NewHero() {
               </div>
               <div
                 className={
-                  "flex flex-col sm:flex-row text-center gap-3 sm:gap-6 font-[600] text-base mt-3 " +
-                  dmsansfont
+                  "flex flex-row text-center gap-4 sm:gap-6 font-semibold text-base mt-3 items-center justify-start"
                 }
               >
                 <Button
@@ -129,45 +91,74 @@ function NewHero() {
                   Check Plans
                 </Button>
                 <Button
-                  onClick={() => setIsModalOpen(true)}
                   aria-label="Get a service quotation"
                   variant="outline"
-                  className=""
+                  className="w-full sm:w-auto"
+                  onClick={() => setIsModalOpen(true)}
                 >
                   Get a quotation
                 </Button>
               </div>
-              <div
-                role="group"
-                aria-label="Company statistics"
-                className={
-                  "flex items-center mt-6 md:mt-12 divide-x-2 divide-black pt-4 md:pt-8 rounded-md" +
-                  dmsansfont
-                }
-              >
-                <div className={"text-center pe-6 " + dmsansfont}>
-                  <p className="text-2xl md:text-4xl font-bold">15k+</p>
-                  <span className="text-xs md:text-sm">Clients Served</span>
+            </div>
+          </div>
+          <div className="xl:col-span-6 h-fit! lg:ps-5 overflow-hidden   relative">
+            <div className="absolute hidden xl:flex top-26 left-6 2xl:top-16 2xl:left-25">
+              <div className="flex gap-4">
+                <div className="text-center pl-6 space-y-2">
+                  <div className="flex items-baseline">
+                    <span className="text-2xl lg:text-4xl 2xl:text-[42px] font-bold w-[2ch] text-right">
+                      <CountUp
+                        start={0}
+                        end={15}
+                        duration={1}
+                        preserveValue
+                        easingFn={(t, b, c, d) => {
+                          return (c * t) / d + b;
+                        }}
+                      />
+                    </span>
+
+                    <span className="text-2xl lg:text-4xl 2xl:text-[42px] font-bold">
+                      k+
+                    </span>
+                  </div>
+                  <span className="text-xs md:text-base leading-tight text-[#2A2A2A] font-medium">
+                    <p>Clients</p>
+                    <p>Served</p>
+                  </span>
                 </div>
-                <div className={"text-center px-6 " + dmsansfont}>
-                  <p className="text-2xl md:text-4xl font-bold">10k+</p>
-                  <span className="text-xs md:text-sm">Websites Hosted</span>
-                </div>
-                <div className={"text-center ps-6 " + dmsansfont}>
-                  <p className="text-2xl md:text-4xl font-bold">24/7</p>
-                  <span className="text-xs md:text-sm">Expert Support</span>
+                <div className="text-center pr-6 space-y-2">
+                  <div className="flex items-baseline">
+                    <span className="text-2xl lg:text-4xl 2xl:text-[42px] font-bold w-[2ch] text-right">
+                      <CountUp
+                        start={0}
+                        end={10}
+                        duration={1}
+                        preserveValue
+                        easingFn={(t, b, c, d) => {
+                          return (c * t) / d + b;
+                        }}
+                      />
+                    </span>
+
+                    <span className="text-2xl lg:text-4xl 2xl:text-[42px] font-bold">
+                      k+
+                    </span>
+                  </div>
+                  <span className="text-xs md:text-base leading-tight text-[#2A2A2A] font-medium">
+                    <p>Websites</p>
+                    <p>Hosted</p>
+                  </span>
                 </div>
               </div>
             </div>
-          </div>
-          <div className="xl:col-span-6">
-            <div className="xl:flex hidden items-center h-full w-full">
+            <div className="xl:flex hidden  justify-center  h-full lg:h-[650px] min-[1900px]:h-[650px]! w-full">
               <Image
-                width={900}
-                height={900}
-                src="/images/optimized/home/newwhero.png"
+                width={1290}
+                height={987}
+                src="/revamp/home/hero.webp"
                 alt="Illustration of a woman showcasing web hosting services"
-                className="object-cover"
+                className="object-contain h-[85%] "
                 priority
                 loading="eager"
                 fetchPriority="high"
