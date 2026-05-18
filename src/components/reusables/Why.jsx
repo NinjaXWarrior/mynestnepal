@@ -1,38 +1,45 @@
 "use client";
-
 import Image from "next/image";
-// import Image from "../CloudflareImage";
 import { useState } from "react";
-import { toast } from "react-toastify";
 import Button from "./Button";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import { dmsansfont } from "@/components/font/dmsans";
 
-const Why = () => {
+const Why = ({
+  content = "We believe the best technology is only as effective as the team behind it. That's why we provide expert support and so much more.",
+  title = "Why go with Nest Nepal?",
+}) => {
   const [knowledgebaseSearch, setKnowledgebaseSearch] = useState("");
+
   return (
-    <div className="container my-12">
-      <div className="bg-gradient-to-r from-[#247CEF] to-[#1057DD] grid grid-cols-1 xl:grid-cols-10 gap-8 rounded-2xl">
-        <div className="lg:col-span-4 px-6 py-10 p flex flex-col items-center justify-center">
-          <div>
-            <h2
-              className={
-                "font-[700] text-[22px] sm:text-4xl lg:text-[50px] sm:leading-[44px] lg:leading-[60px] pb-2 sm:pb-4 text-white  lg:max-w-[400px] " +
-                montserratfont
-              }
-            >
-              Why go with Nest Nepal?
+    <div className="container p-8 lg:p-10">
+      <div className="relative w-full min-h-153.75 rounded-2xl sm:rounded-none sm:min-h-75 md:min-h-112.5 lg:min-h-[450px] 2xl:min-h-[500px] py-7 md:py-10 lg:py-12  overflow-hidden px-4 content-start sm:content-center ">
+        {/* Background Image */}
+        <Image
+          src="/images/optimized/why/why_bg.png"
+          alt="Home banner background"
+          fill
+          priority={95}
+          className="object-cover object-center sm:block hidden rounded-2xl"
+        />
+
+        <Image
+          src="/images/optimized/why/search_mobile.png"
+          alt="Home banner background"
+          fill
+          priority={95}
+          className="object-cover object-center block sm:hidden"
+        />
+
+        {/* Content */}
+        <section>
+          <div className="relative z-10 w-full sm:w-[60%] xl:w-[40%] 2xl:w-[35%] space-y-6 px-2 lg:px-6">
+            <h2 className="text-[24px] sm:text-[32px] lg:text-[48px] font-semibold leading-[110%] text-white sm:w-[75%] 2xl:w-[80%]">
+              {title}
             </h2>
-            <p
-              className={
-                "text-sm sm:text-base leading-7 pb-5 w-full lg:max-w-[460px] text-white " +
-                poppinsfont
-              }
-            >
-              We believe the best technology is only as effective as the team
-              behind it. That's why we provide expert support and so much more.
+            <p className="font-normal text-[16px] leading-[130%] tracking-normal text-white lg:text-justify">
+              Ready to grow? With fast and secure web hosting in Nepal, your
+              business can reach more customers and perform better every day.
             </p>
+
             <div className="w-full flex items-center justify-start gap-4 flex-wrap">
               <form
                 onSubmit={(e) => {
@@ -45,17 +52,16 @@ const Why = () => {
 
                   window.location.href = `https://myaccount.nestwebhost.com/knowledgebase/search/${knowledgebaseSearch}`;
                 }}
-                className="flex ps-3 pe-2.5 py-2 bg-white rounded-md items-center justify-between w-full"
+                className="flex pl-2.5 sm:pl-4 pr-0.5 sm:pr-2 py-0.5 sm:py-2 bg-white rounded-lg md:rounded-xl items-center justify-between w-full"
               >
                 <div
-                  className={
-                    "py-2 flex justify-between w-full outline-none " +
-                    dmsansfont
-                  }
+                  className={"py-2 flex justify-between w-full outline-none "}
                 >
                   <input
                     placeholder="Search Knowledgebase"
-                    className={"outline-none w-full " + dmsansfont}
+                    className={
+                      "outline-none w-full text-[14px] sm:text-[15px] "
+                    }
                     value={knowledgebaseSearch}
                     onChange={(e) => setKnowledgebaseSearch(e.target.value)}
                   />
@@ -64,35 +70,15 @@ const Why = () => {
                   <Button
                     type="submit"
                     aria-label="Search"
-                    className="bg-gradient-to-r from-[#247CEF] to-[#1057DD] text-white leading-4 text-sm"
+                    className="bg-linear-to-r from-[#247CEF] to-[#1057DD] text-white leading-4 text-sm"
                   >
                     Search
                   </Button>
                 </div>
               </form>
-
-              {/* <Button
-                aria-label="Open live chat support"
-                type="button"
-                onClick={() => {
-                  window?.$chatwoot.toggle();
-                }}
-                className="text-[#1057DD] bg-white py-2.5 md:!py-4"
-              >
-                Chat Now
-              </Button> */}
             </div>
           </div>
-        </div>
-        <div className="lg:col-span-6 hidden xl:flex justify-evenly items-end h-full">
-          <Image
-            width={900}
-            height={400}
-            src="/images/optimized/home/latestwhy.png"
-            alt="Team working together with technology to illustrate services"
-            aria-hidden="true"
-          />
-        </div>
+        </section>
       </div>
     </div>
   );

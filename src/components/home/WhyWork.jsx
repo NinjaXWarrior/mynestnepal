@@ -71,7 +71,7 @@ export default function WhatMakesDifferent() {
         {/* Header row */}
         <div className="relative z-10 mb-[58px] flex flex-col gap-14 md:flex-row md:items-end md:justify-between consistent">
           <div className=" ">
-            <h2 className="text-3xl font-bold leading-[110%] text-white sm:text-4xl md:text-[56px] max-w-2xl">
+            <h2 className="text-3xl font-bold leading-[110%] text-white sm:text-4xl md:text-[40px] max-w-lg">
               What Makes Nest Nepal So Different?
             </h2>
             <p className="mt-4 text-lg  text-white font-medium max-w-xl">

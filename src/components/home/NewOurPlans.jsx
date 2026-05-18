@@ -1,209 +1,209 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
-// import Image from "../CloudflareImage";
-import Link from "next/link";
-import Button from "../reusables/Button";
 
-const NewOurPlans = () => {
-  const plans = [
-    {
-      bgImage: "/images/optimized/home/background1.png",
-      icon: "/images/optimized/home/plan1.png",
-      title: "Reseller Solutions",
-      description:
-        "Launch your brand with customizable white-labeled reseller hosting packages.",
-      buttonColor: "text-[#F58B37] border-[#F68C38]",
-      hover: "hover:bg-[#F68C38]",
-      anchor: "reseller-hosting/#plans",
-    },
-    {
-      bgImage: "/images/optimized/home/background2.png",
-      icon: "/images/optimized/home/plan2.png",
-      title: "Cloud Solutions",
-      description:
-        "Empower your business with advanced cloud solutions suited to your needs.",
-      buttonColor: "text-[#41B723] border-[#41B723]",
-      hover: "hover:bg-[#41B723]",
-      dropdown: [
-        { name: "Google Workspace", href: "/g-suite" },
-        { name: "Zoho", href: "/zoho" },
-        { name: "Microsoft Office 365", href: "/microsoft-office-365" },
-      ],
-    },
-    {
-      bgImage: "/images/optimized/home/background3.png",
-      icon: "/images/optimized/home/plan3.png",
-      title: "Web Hosting",
-      description:
-        "Get robust and affordable web hosting services to run your business seamlessly.",
-      buttonColor: "text-[#F6BA3A] border-[#F6BA3A] ",
-      hover: "hover:bg-[#F6BA3A]",
-      anchor: "web-hosting/#plans",
-    },
-    {
-      bgImage: "/images/optimized/home/background4.png",
-      icon: "/images/optimized/home/plan4.png",
-      title: "Cloud Hosting",
-      description:
-        "Power your business with reliable domain registration & cloud hosting.",
-      buttonColor: "text-[#529CFC] border-[#529CFC]",
-      hover: "hover:bg-[#529CFC]",
-      anchor: "cloud-hosting/#plans",
-    },
-    {
-      bgImage: "/images/optimized/home/background5.png",
-      icon: "/images/optimized/home/plan5.png",
-      title: "VPS Hosting",
-      description:
-        "Achieve superior performance with our dedicated VPS hosting plans.",
-      buttonColor: "text-[#D946EF] border-[#D946EF]",
-      hover: "hover:bg-[#D946EF]",
-      anchor: "nepal-based-vps-hosting/#plans",
-    },
-    {
-      bgImage: "/images/optimized/home/background6.png",
-      icon: "/images/optimized/home/plan6.png",
-      title: "WordPress Hosting",
-      description:
-        "Optimize your WordPress website with fast and secure hosting services.",
-      buttonColor: "text-[#475CD8] border-[#475CD8] ",
-      hover: "hover:bg-[#475CD8]",
-      anchor: "wordpress-hosting-in-nepal/#plans",
-    },
-  ];
+import { ArrowRight, ChevronDown } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import { useState, useRef, useEffect } from "react";
+
+const hostingServices = [
+  {
+    title: "Reseller Solutions",
+    description:
+      "Launch your hosting business with simple management & scalable resources.",
+    anchor: "reseller-hosting",
+    bgImage: "/images/optimized/newourplans/grid_image4.png",
+    imageClassName:
+      "w-full h-auto bottom-6 2xl:w-[510px] 2xl:mx-auto 2xl:bottom-[4rem]",
+  },
+  {
+    title: "Cloud Solution",
+    description:
+      "Power your business with flexible and high-performance cloud infrastructure built to scale.",
+    anchor: "cloud-solution",
+    bgImage: "/images/optimized/newourplans/grid_image1.png",
+    imageClassName:
+      "w-full 2xl:w-[450px] h-auto bottom-11 2xl:bottom-[6.5rem] 2xl:mx-auto",
+    dropdownLinks: [
+      { label: "Google Workspace", href: "/g-suite" },
+      { label: "Zoho", href: "/zoho" },
+      { label: "Ms office 365", href: "/microsoft-office-365" },
+    ],
+  },
+  {
+    title: "Web Hosting",
+    description:
+      "Fast, secure, and affordable web hosting for personal websites, blogs, and businesses.",
+    anchor: "web-hosting",
+    bgImage: "/images/optimized/newourplans/grid_image2.png",
+    imageClassName: "w-[304px] h-auto bottom-14 ml-auto",
+  },
+  {
+    title: "Cloud Hosting",
+    description:
+      "Scalable cloud hosting with better uptime, speed, and resources for growing websites and apps.",
+    anchor: "cloud-hosting",
+    bgImage: "/images/optimized/newourplans/grid_image3.png",
+    imageClassName: "w-[270px] h-auto bottom-8 right-0 ml-auto mr-8",
+  },
+  {
+    title: "VPS Hosting",
+    description:
+      "Dedicated resources, full control, and powerful performance for advanced projects and businesses.",
+    anchor: "vps-hosting",
+    bgImage: "/images/optimized/newourplans/grid_image5.png",
+    imageClassName: "w-[330px] h-auto ml-auto bottom-14 2xl:w-[335px]",
+  },
+  {
+    title: "WordPress Hosting",
+    description:
+      "Optimized WordPress hosting with fast speed, strong security, and hassle-free management.",
+    anchor: "wordpress-hosting-in-nepal",
+    bgImage: "/images/optimized/newourplans/grid_image6.png",
+    imageClassName: "w-full h-auto xl:bottom-2 md:mt-auto",
+  },
+];
+
+const DropdownButton = ({ plan }) => {
+  const [isOpen, setIsOpen] = useState(false);
+  const dropdownRef = useRef(null);
+  const closeTimeoutRef = useRef(null);
+
+  const openDropdown = () => {
+    if (closeTimeoutRef.current) {
+      clearTimeout(closeTimeoutRef.current);
+      closeTimeoutRef.current = null;
+    }
+    setIsOpen(true);
+  };
+
+  const closeDropdown = () => {
+    closeTimeoutRef.current = setTimeout(() => {
+      setIsOpen(false);
+    }, 180);
+  };
+
+  useEffect(() => {
+    return () => {
+      if (closeTimeoutRef.current) {
+        clearTimeout(closeTimeoutRef.current);
+      }
+    };
+  }, []);
+
+  // Close on outside click
+  useEffect(() => {
+    const handleOutsideClick = (e) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
+        setIsOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", handleOutsideClick);
+    return () => document.removeEventListener("mousedown", handleOutsideClick);
+  }, []);
 
   return (
-    <div className="container py-12">
-      <div
-        className={
-          "font-[700] text-[22px] md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
-          montserratfont
-        }
+    <div
+      ref={dropdownRef}
+      className="relative w-fit"
+      // Hover for desktop
+      onMouseEnter={openDropdown}
+      onMouseLeave={closeDropdown}
+    >
+      <button
+        // Toggle for mobile
+        onClick={() => setIsOpen((prev) => !prev)}
+        className="flex items-center gap-1.5 border px-4 py-3 border-white text-white text-[16px] font-medium rounded-md hover:bg-white hover:text-[#1e56d4] transition-all duration-200 ease-in-out cursor-pointer"
       >
-        <h2>
-          Nest Nepal: <span className="text-[#2267ee]">Best Web Hosting </span>
-          in Nepal to Ever Exist
-        </h2>
-        <h3
-          className={
-            "font-[400] text-base lg:text-xl text-center leading-[22px] text-[#393939] pt-3 md:pt-5 " +
-            dmsansfont
-          }
+        Check Plans
+        <ChevronDown
+          size={14}
+          strokeWidth={2.5}
+          className={`transition-transform duration-200 ${isOpen ? "rotate-180" : "rotate-0"}`}
+        />
+      </button>
+
+      {/* Dropdown — rendered in a portal-like fixed position to escape overflow:hidden */}
+      {isOpen && (
+        <div
+          className="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-lg overflow-hidden z-[999] animate-in fade-in slide-in-from-top-1 duration-200"
+          onMouseEnter={openDropdown}
+          onMouseLeave={closeDropdown}
         >
-          Get fast, secure, and affordable solutions to launch & grow your
+          {plan.dropdownLinks.map((item, i) => (
+            <Link
+              key={i}
+              href={item.href}
+              onClick={() => setIsOpen(false)}
+              className="flex items-center justify-between px-4 py-2.5 text-[14px] text-[#1e56d4] font-medium hover:bg-blue-50 transition-colors duration-150 border-b border-gray-100 last:border-none cursor-pointer"
+            >
+              {item.label}
+              <ArrowRight size={13} strokeWidth={2} />
+            </Link>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+};
+
+const NewOurPlans = () => {
+  return (
+    <section className="container py-12">
+      {/* Header */}
+      <div className="text-center mb-12">
+        <h2 className="font-[650] text-[28px] md:text-[32px] lg:text-[40px] max-w-3xl mx-auto leading-[120%] text-[#242424]">
+          Nest Nepal: Quality services with affordable pricing
+        </h2>
+        <p className="font-normal text-base lg:text-xl text-center leading-[1.375] text-[#393939] pt-5 max-w-4xl mx-auto">
+          Get fast, secure, and affordable solutions to launch &amp; grow your
           business digitally.
-        </h3>
+        </p>
       </div>
 
+      {/* Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {plans.map((plan, index) => (
+        {hostingServices.map((plan, index) => (
           <div
             key={index}
-            className="bg-white rounded-2xl shadow-[0px_4px_21px_2px_#00000014] transition-all duration-300 ease-in-out flex flex-col h-full"
+            className="relative rounded-2xl max-h-[442px] overflow-hidden bg-linear-to-br from-[#084182] via-[#0A4D9B] to-[#1E83F8] flex flex-col gap-4 group transition-transform duration-300 hover:shadow-xl"
           >
-            <div className="relative h-[250px] w-full">
-              <Image
-                src={plan.bgImage}
-                alt={plan.title}
-                layout="fill"
-                objectFit="cover"
-                className="object-cover"
-              />
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
-                <Image
-                  width={100}
-                  height={100}
-                  src={plan.icon}
-                  alt={plan.title}
-                />
-              </div>
-            </div>
-
-            <div className="p-6 text-center flex flex-col justify-end items-center flex-grow">
-              <h3
-                className={
-                  "font-[600] text-lg sm:text-xl leading-[130%] " + poppinsfont
-                }
-              >
+            {/* Text content */}
+            <div className="relative z-10 flex flex-col justify-start p-7">
+              <h3 className="font-semibold text-white text-[18px] mb-3">
                 {plan.title}
               </h3>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base sm:leading-[130%] text-[#393939] pt-2 pb-5 max-w-sm " +
-                  dmsansfont
-                }
-              >
+              <p className="text-white/80 text-[16px] font-[300] leading-[20px] mb-[18px]">
                 {plan.description}
               </p>
-              {plan.dropdown ? (
-                <div className="relative group">
-                  {/* <button
-                    className={
-                      `px-6 py-2.5 text-[14.5px] border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 overflow-visible ` +
-                      poppinsfont
-                    }
-                  >
-                    Check Plans
-                  </button> */}
-                  <Button
-                    className={`${plan.buttonColor} ${plan.hover} border-[1px] overflow-visible hover:text-white`}
-                  >
-                    Check Plans
-                  </Button>
-                  <div
-                    className={
-                      "absolute hidden group-hover:flex flex-col bg-white rounded-xl shadow-2xl left-1/2 -translate-x-1/2 min-w-[220px] z-[100] p-2 " +
-                      poppinsfont
-                    }
-                  >
-                    {plan.dropdown.map((item, idx) => (
-                      // <Link
-                      //   key={idx}
-                      //   href={item.href}
-                      //   aria-label={`Navigate to ${item.name}`}
-                      //   className="px-5 py-3 text-sm font-medium text-[#2D2D2D] text-left hover:bg-[#41B723] hover:text-white hover:rounded-md "
-                      // >
-                      //   {item.name}
-                      // </Link>
-                      <Button
-                        key={idx}
-                        href={item.href}
-                        aria-label={`Navigate to ${item.name}`}
-                        className="text-[#2D2D2D] !text-left hover:bg-[#41B723] hover:text-white hover:rounded-md"
-                      >
-                        {item.name}
-                      </Button>
-                    ))}
-                  </div>
-                </div>
+
+              {plan.dropdownLinks ? (
+                <DropdownButton plan={plan} />
               ) : (
-                // <Link
-                //   href={`/${plan.anchor}`}
-                //   role="button"
-                //   aria-label={`Check plans for ${plan.name || "this service"}`}
-                //   className={
-                //     `px-6 py-2.5 text-[14.5px] border-[1px] rounded-md font-[600] ${plan.buttonColor} ${plan.hover} hover:text-white transition-all ease-in-out duration-300 ` +
-                //     poppinsfont
-                //   }
-                // >
-                //   Check Plans
-                // </Link>
-                <Button
-                  aria-label={`Check plans for ${plan.name || "this service"}`}
+                <Link
                   href={`/${plan.anchor}`}
-                  className={`${plan.buttonColor} ${plan.hover} hover:text-white border-[1px]`}
+                  aria-label={`Check plans for ${plan.title}`}
                 >
-                  Check Plans
-                </Button>
+                  <button className="flex items-center gap-1.5 border px-4 py-3 border-white text-white text-[16px] font-medium rounded-md w-fit hover:bg-white hover:text-[#1e56d4] transition-all duration-200 ease-in-out cursor-pointer">
+                    Check Plans
+                    <ArrowRight size={14} strokeWidth={2.5} />
+                  </button>
+                </Link>
               )}
             </div>
+
+            {/* Background image */}
+            <Image
+              quality={90}
+              src={plan.bgImage}
+              alt={plan.title}
+              height={396}
+              width={352}
+              className={`object-contain relative z-[2] ${plan.imageClassName}`}
+            />
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 };
 
