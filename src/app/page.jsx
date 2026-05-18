@@ -59,6 +59,7 @@ export default function Home() {
       </Suspense>
       {/* <Testimonials /> */}
       <PeoplesChoice bgColor="#F2F7FF"/>
+       <WhyWork />
       <CustomizedSolution />
       <NewTailoredSolutions />
       {/* <FirstSuggestion /> */}
@@ -123,7 +124,7 @@ export default function Home() {
       />
       <DataCenter />
       <NewOurPlans />
-      <WhyWork />
+     
       <Why />
       <FAQS />
       <CompanyStats />

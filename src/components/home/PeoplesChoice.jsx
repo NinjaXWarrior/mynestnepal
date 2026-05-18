@@ -193,7 +193,7 @@ function PeoplesChoice({
           {list?.map((testimonial) => (
             <div
               key={testimonial.id}
-              className="shrink-0 w-full md:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-4rem)/3)] pb-2 min-[2560px]:w-[calc((100%-3rem)/4)]"
+              className="shrink-0 w-full md:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-4rem)/3)] 2xl:w-[calc((100%-4rem)/3.2)] pb-2 "
             >
               <div className="bg-white border rounded-xl border-gray-200 p-6 h-full flex flex-col">
                 <section className=" flex justify-between gap-3 items-center mb-3.5 ">
