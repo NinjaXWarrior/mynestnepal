@@ -1,21 +1,19 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import React from "react";
 
 const clients = [
   {
-    src: "/images/optimized/clients/golchha.png",
-    alt: "golchha",
+    src: "/images/optimized/clients/gap.png",
+    alt: "gap",
   },
   {
     src: "/images/optimized/clients/golyan.png",
     alt: "golyan",
   },
   {
-    src: "/images/optimized/clients/sitaair.png",
-    alt: "sitaair",
+    src: "/images/optimized/clients/nron.png",
+    alt: "nron",
     class: "max-w-[175px]",
   },
   {
@@ -66,8 +64,8 @@ const clients = [
     alt: "nimbus",
   },
   {
-    src: "/images/optimized/clients/tundi.png",
-    alt: "tundi",
+    src: "/images/optimized/clients/bizbazar.png",
+    alt: "bizbazar",
     class: "max-w-[175px]",
   },
   {
@@ -114,8 +112,8 @@ const clients = [
     alt: "aayulogic",
   },
   {
-    src: "/images/optimized/clients/cloudtech.png",
-    alt: "cloudtech",
+    src: "/images/optimized/clients/cg.png",
+    alt: "choudhary group",
   },
   {
     src: "/images/optimized/clients/internnepal.png",
@@ -123,8 +121,8 @@ const clients = [
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/musicnepal.png",
-    alt: "musicnepal",
+    src: "/images/optimized/clients/raifn.jpg",
+    alt: "raifn",
     class: "max-w-[100px]",
   },
   {
@@ -147,38 +145,36 @@ const clients = [
     class: "max-w-[125px]",
   },
   {
-    src: "/images/optimized/clients/crepha.png",
-    alt: "crepha",
+    src: "/images/optimized/clients/triveni.png",
+    alt: "triveni",
     class: "max-w-[125px]",
   },
 ];
 
 const OurClient = () => {
   return (
-    <div className="container my-12">
+    <div className="container ">
       <div className="flex flex-col items-center justify-center">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-4xl md:text-5xl lg:text-6xl leading-[44px] md:leading-[65px] text-center text-[#393939] " +
-            montserratfont
+            "font-bold text-[28px] sm:text-4xl  lg:text-[44px] leading-[44px] md:leading-[65px] text-center text-[#393939] "
           }
         >
           Our Client
         </h2>
         <h3
           className={
-            "font-normal text-sm sm:text-base leading-6 sm:leading-7 tracking-wide text-center text-[#393939] pb-16 pt-2 sm:pt-4 max-w-[600px] " +
-            dmsansfont
+            "font-normal text-sm sm:text-base lg:text-[18px] leading-6 sm:leading-7 tracking-wide text-center text-[#393939] pb-16 pt-2 sm:pt-4 max-w-[600px] "
           }
         >
           Get to know the remarkable clients who inspire us and discover how
           their collaboration and trust drive our company forward.
         </h3>
         <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 p-8 justify-center items-center w-full">
-          {clients.map((client, index) => (
+          {clients?.map((client, index) => (
             <div
               key={index}
-              className="flex justify-center items-center bg-[#FDFDFD] shadow h-[150px] w-full rounded-lg overflow-hidden"
+              className="flex justify-center group hover:shadow-lg items-center  sm:shadow h-[150px] w-full rounded-lg overflow-hidden"
             >
               <div
                 className={cn(
@@ -191,6 +187,7 @@ const OurClient = () => {
                   alt={client.alt}
                   fill
                   objectFit="contain"
+                  className="group-hover:scale-105 transition-all duration-300"
                 />
               </div>
             </div>

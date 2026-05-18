@@ -1,196 +1,222 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import Button from "@/components/reusables/Button";
+import CustomButton from "@/components/reusables/CustomButton";
 import Modal from "@/components/reusables/Modal";
-import gsap from "gsap";
-import { MoveUpRight } from "lucide-react";
+import useEmblaCarousel from "embla-carousel-react";
 import Image from "next/image";
-import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import AutoScroll from "embla-carousel-auto-scroll";
 
-const NextHero = () => {
+const images = [
+  "/revamp/about/one.webp",
+  "/revamp/about/two.webp",
+  "/revamp/about/three.webp",
+  "/revamp/about/four.webp",
+  "/revamp/about/five.webp",
+  "/revamp/about/six.webp",
+];
+
+export default function HeroSection() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("about");
+  const cursorButtonRef = useRef(null);
+  const cursorIconRef = useRef(null);
+  const cursorRafRef = useRef(null);
+  const cursorStateRef = useRef({
+    x: 0,
+    y: 0,
+    isVisible: false,
+    isRightSide: true,
+  });
 
-  const topImageRef = useRef(null);
-  const bottomImageRef = useRef(null);
-  const leftImageRef = useRef(null);
-  const rightImageRef = useRef(null);
+  const emblaOptions = useMemo(
+    () => ({
+      loop: true,
+      align: "start",
+      slidesToScroll: 1,
+    }),
+    [],
+  );
+
+  const [emblaRef, emblaApi] = useEmblaCarousel(emblaOptions, [
+    AutoScroll({
+      delay: 0,
+      speed: 1,
+      disableOnInteraction: false,
+    }),
+  ]);
+
+  const slideItems = useMemo(
+    () =>
+      images.map((img, index) => ({
+        id: img,
+        src: img,
+        alt: `Carousel ${index + 1}`,
+      })),
+    [],
+  );
 
   useEffect(() => {
-    gsap.to(topImageRef.current, {
-      y: -20,
-      rotation: -10,
-      duration: 2,
-      repeat: -1,
-      yoyo: true,
-      ease: "sine.inOut",
-    });
-
-    gsap.to(bottomImageRef.current, {
-      y: 20,
-      rotation: 10,
-      duration: 2,
-      repeat: -1,
-      yoyo: true,
-      ease: "sine.inOut",
-      delay: 0.5,
-    });
-
-    gsap.to(leftImageRef.current, {
-      x: -20,
-      y: 20,
-      rotation: 10,
-      duration: 2,
-      repeat: -1,
-      yoyo: true,
-      ease: "sine.inOut",
-      delay: 0.3,
-    });
-
-    gsap.to(rightImageRef.current, {
-      x: 20,
-      y: -20,
-      rotation: -10,
-      duration: 2,
-      repeat: -1,
-      yoyo: true,
-      ease: "sine.inOut",
-      delay: 0.7,
-    });
+    return () => {
+      if (cursorRafRef.current) {
+        cancelAnimationFrame(cursorRafRef.current);
+      }
+    };
   }, []);
+
+  const renderCursor = () => {
+    const buttonElement = cursorButtonRef.current;
+    const iconElement = cursorIconRef.current;
+
+    if (!buttonElement || !iconElement) {
+      return;
+    }
+
+    const { x, y, isVisible, isRightSide } = cursorStateRef.current;
+
+    buttonElement.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%)`;
+    buttonElement.style.opacity = isVisible ? "1" : "0";
+    buttonElement.setAttribute(
+      "aria-label",
+      isRightSide ? "Next slide" : "Previous slide",
+    );
+
+    if (isRightSide) {
+      iconElement.classList.remove("rotate-180");
+      return;
+    }
+
+    iconElement.classList.add("rotate-180");
+  };
+
+  const scheduleCursorRender = () => {
+    if (cursorRafRef.current) {
+      return;
+    }
+
+    cursorRafRef.current = requestAnimationFrame(() => {
+      renderCursor();
+      cursorRafRef.current = null;
+    });
+  };
 
   return (
     <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
-      <div className="relative">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 container">
-          <div className="flex items-end justify-center">
-            <Image
-              src="/images/optimized/about/hero.png"
-              alt="hero"
-              width={654}
-              height={630}
-              className="hidden lg:flex"
-            />
-          </div>
-          <div className="flex flex-col justify-center">
-            <div>
-              <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
-                <span className="bg-[#EFF3FF] px-3 py-2 leading-4 rounded-md">
-                  <span className="text-[#577DC5]">About us</span>
-                </span>
+      <Modal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
+      <section className="relative z-10 w-full pt-6 lg:pt-12  bg-white overflow-hidden ">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-80 text-center flex flex-col items-center">
+          {/* Floating Elements */}
+
+          {/* Left Testimonial Capsule */}
+          <div className="hidden md:flex absolute left-6 2xl:left-1 top-50 lg:top-60 2xl:top-32 bg-[#2563EB] text-white text-sm 2xl:text-base px-4 lg:px-6 py-2 lg:py-3 rounded-full items-center gap-3 shadow-lg shadow-blue-500/20 z-20 animate-float-diagonal">
+            <div className="bg-white text-blue-600 font-bold  w-8 h-8 flex text-xs lg:text-base items-center justify-center rounded-full">
+              BK
+            </div>
+            <div className="text-left">
+              <p className=" font-semibold text-xs lg:text-base leading-tight capitalize">
+                sabina chaudhary
+              </p>
+              <p className=" text-blue-100  text-xs lg:text-base leading-tight">
+                Super fast and reliable!
               </p>
             </div>
-            <h1
-              className={
-                "font-[700] text-[22px] sm:text-4xl lg:text-5xl sm:leading-[44px] md:leading-[120%] text-[#2F2F2F] pb-2 sm:pb-4 " +
-                montserratfont
-              }
+          </div>
+
+          {/* Right Badge Capsule */}
+          <div className="hidden text-xs lg:text-base md:inline-flex absolute right-12 lg:right-8 top-40 lg:top-48 bg-[#2563EB] text-white px-4 lg:px-6 py-2 lg:py-3 rounded-full font-medium  shadow-lg shadow-blue-500/20 z-20 animate-float-diagonal-reverse">
+            Tested & Trusted
+          </div>
+
+          {/* Floating Cursors */}
+          <div className="absolute hidden md:block top-34 left-50 lg:top-45 lg:left-70 2xl:left-66 2xl:top-16 not-only:text-[#3B82F6] animate-float-diagonal">
+            <Image
+              height={100}
+              width={100}
+              src="/images/optimized/about/elipse.svg"
+              alt="float1"
+              className="size-24 object-contain "
+            />
+            {/* <Navigation className="w-8 h-8 -rotate-30 fill-[#3B82F6] opacity-80" strokeWidth={1} /> */}
+          </div>
+
+          <div className="absolute hidden md:block top-24 right-35 lg:right-48 lg:top-30 text-[#3B82F6] z-10 animate-float-diagonal-reverse">
+            <Image
+              height={100}
+              width={100}
+              src="/images/optimized/about/elipse.svg"
+              alt="float1"
+              className="size-24 -rotate-100 object-contain "
+            />
+          </div>
+
+          {/* Header Content */}
+          <h1 className="heading1 sm:max-w-md md:max-w-2xl lg:max-w-4xl z-25">
+            Redefining Digital Standards, One Click at a Time
+          </h1>
+
+          <p className="mt-6 text-base md:text-lg text-gray-600 max-w-2xl font-medium leading-relaxed">
+            Fueling your vision in the digital age, fast, secure, and
+            future-ready web and cloud solutions from Nepal’s leading hosting
+            provider.
+          </p>
+
+          <div className="mt-8">
+            <CustomButton type="button" onClick={() => setIsModalOpen(true)}>
+              Contact Us
+            </CustomButton>
+          </div>
+        </div>
+
+        {/* Embla Slider */}
+        <div className="relative mt-6 mb-10 select-none">
+          <div className="absolute z-40 hidden md:block   pointer-events-none -top-5 left-1/2 -translate-x-1/2 -translate-y-1/2">
+            <svg
+              width="2289"
+              height="218"
+              viewBox="0 0 2289 218"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-[130vw] "
             >
-              Redefining Digital Standards, One Click at a Time
-            </h1>
-            <p
-              className={
-                "font-[500] text-sm sm:text-base lg:text-lg leading-6 sm:leading-[150%] text-[#2F2F2F] max-w-[630px] pb-6 " +
-                dmsansfont
-              }
+              <ellipse cx="1144.5" cy="109" rx="1144.5" ry="109" fill="white" />
+            </svg>
+          </div>
+          <div className="absolute z-60  hidden md:block -bottom-5 left-1/2 -translate-x-1/2 translate-y-1/2">
+            <svg
+              width="2324"
+              height="218"
+              viewBox="0 0 2324 218"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-[130vw] "
             >
-              Discover exciting career paths with Nest Nepal, where innovation
-              meets excellence in the ever-evolving world of digital business
-              solutions. From startups to enterprises, we empower growth with
-              reliable, future-ready digital solutions.
-            </p>
-            <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              {/* <Link
-                href="#values"
-                className={
-                  "bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                  dmsansfont
-                }
-              >
-                Learn More
-              </Link> */}
-              <Button
-                href="#values"
-                className="bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white"
-              >
-                Learn More
-              </Button>
-              {/* <button
-                onClick={() => setIsModalOpen(true)}
-                className={
-                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap px-6 py-3 rounded-md border border-black " +
-                  dmsansfont
-                }
-              >
-                Get a quotation
-                <span className="">
-                  <MoveUpRight size={14} />
-                </span>
-              </button> */}
-              <Button
-                onClick={() => setIsModalOpen(true)}
-                variant="outline"
-                className=""
-              >
-                Get a quotation
-              </Button>
+              <path
+                d="M2323.6 151.281C2323.6 91.0822 1786.78 0 1154.69 0C522.598 0 0 91.0822 0 151.281C0 211.48 522.598 218 1154.69 218C1786.78 218 2323.6 211.48 2323.6 151.281Z"
+                fill="white"
+              />
+            </svg>
+          </div>
+
+          <div className="group relative">
+            <div ref={emblaRef} className="overflow-hidden relative ">
+              <div className="flex gap-4 px-4">
+                {slideItems.map((slide) => (
+                  <div
+                    key={slide.id}
+                    className="min-w-0 flex-[0_0_88%] sm:flex-[0_0_70%] md:flex-[0_0_56%] lg:flex-[0_0_25%] "
+                  >
+                    <div className="relative aspect-300/280 lg:min-h-[70vh] w-full overflow-hidden bg-gray-100">
+                      <img
+                        src={slide.src}
+                        alt={slide.alt}
+                        className="h-full w-full object-cover object-center pointer-events-none"
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>
-        <div
-          className="absolute -top-10 left-1/2 transform -translate-x-1/2"
-          ref={topImageRef}
-        >
-          <Image
-            src="/images/optimized/about/aboutt.png"
-            width={93}
-            height={93}
-            alt=""
-            className="hidden 2xl:block"
-          />
-        </div>
-        <div
-          className="absolute -bottom-24 right-36 transform -translate-x-1/2 -z-[1]"
-          ref={bottomImageRef}
-        >
-          <Image
-            src="/images/optimized/about/aboutb.png"
-            width={150}
-            height={93}
-            alt=""
-            className="hidden 2xl:block"
-          />
-        </div>
-        <div className="absolute top-32 left-0 transform" ref={leftImageRef}>
-          <Image
-            src="/images/optimized/about/aboutl.png"
-            width={93}
-            height={93}
-            alt=""
-            className="hidden 2xl:block"
-          />
-        </div>
-        <div className="absolute top-32 right-0 transform" ref={rightImageRef}>
-          <Image
-            src="/images/optimized/about/aboutr.png"
-            width={93}
-            height={93}
-            alt=""
-            className="hidden 2xl:block"
-          />
-        </div>
-      </div>
+      </section>
     </>
   );
-};
-
-export default NextHero;
+}
