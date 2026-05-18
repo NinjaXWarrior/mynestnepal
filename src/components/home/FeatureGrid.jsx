@@ -1,185 +1,164 @@
-"use client";
-
-import { Star, Check, ZapIcon } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
+// import Image from "../CloudflareImage";
+import { poppinsfont } from "../font/poppins";
 
-export default function FeatureGrid() {
+const WhyWork = () => {
   return (
-    <section className="container py-10 lg:py-20">
-      <div className="space-y-5 text-center mb-[3rem] md:mb-[4rem] px-5">
-        <h3 className="heading3 font-semibold leading-[100%]">
-          We’re Not Just Another Hosting Company
+    <div className="container py-12">
+      <div
+        className={
+          "font-[700] text-[21px] md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " 
+        }
+      >
+        <h2>We’re Not Just Another Hosting Company</h2>
+        <h3
+          className={
+            "font-[400] text-sm sm:text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-3 sm:pt-5 max-w-4xl mx-auto " 
+          }
+        >
+          Trusted by 15,000+ customers and powering 10,000+ websites, we drive
+          business growth with reliable hosting, email, and security solutions.
         </h3>
-        <p className=" text-[14px] md:text-[18px] paragraph text-center max-w-4xl mx-auto">
-          We don’t just host your website, We support your growth. With fast
-          servers, secure platforms, and a team that actually cares, Nest Nepal
-          helps your business stay online and ahead.
-        </p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-5 lg:gap-6">
-        {/* ── Card 1: */}
-        <div className="relative  rounded-3xl w-full p-5 lg:p-7 flex flex-col justify-between  min-h-[400px] lg:min-h-[450px] col-span-1 bg-linear-to-br from-[#044191] to-[#2F80FF]">
-          <Image
-            className=" object-cover rounded-3xl"
-            src="/images/optimized/featuregrid/blue_flash.png"
-            alt="Cost Effective Efficiency"
-            fill
-          />
-          <div className="relative z-10 flex flex-col gap-4 justify-between h-full w-full">
-            <section>
-              <ZapIcon className="text-white" />
-
-              <h3 className="text-white text-[24px] font-medium  my-3">
-                Free SSL Certificates
-              </h3>
-              <p className="text-white text-[17px] leading-relaxed tracking-[-0.5px] ">
-                Keep your website secure and build visitor trust with free web
-                hosting in Nepal that includes SSL certificates in every plan.
-              </p>
-            </section>
-            <Link href={"https://myaccount.nestwebhost.com/register.php"}>
-              <button className="bg-white rounded-full px-6 py-2.5  text-[#2F80FF] w-fit font-bold  scale-95 hover:scale-100 duration-200 cursor-pointer">
-                Get Started
-              </button>
-            </Link>
-          </div>
-          <Image
-            width={320}
-            height={320}
-            className=" object-contain absolute bottom-5 right-5 2xl:right-7 2xl:bottom-7 w-[130px] h-auto"
-            src="/images/optimized/featuregrid/flash_icon.png"
-            alt="Cost Effective Efficiency"
-          />
-        </div>
-
-        {/* ── Card 2 */}
-        <div className="bg-gray-100 rounded-3xl grid grid-cols-1 lg:grid-cols-2 min-h-fit md:min-h-[400px] lg:min-h-[450px] col-span-1 lg:col-span-2 relative">
-          <section className="flex flex-col gap-4 p-5 lg:p-7 col-span-1">
+      <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4 md:gap-6 lg:gap-8 rounded-2xl">
+        <div className="col-span-1 sm:col-span-2 lg:col-span-4 grid grid-cols-1 md:grid-cols-2 p-6 bg-[#FCFDFD] rounded-2xl shadow-[0px_4px_21px_2px_#00000014] overflow-hidden">
+          <div className="flex items-center md:justify-center h-full w-full">
             <div>
-              <Image
-                width={25}
-                height={25}
-                src="/images/optimized/featuregrid/meter.png"
-                className="h-auto w-[25px] z-[2]"
-                alt="Chart"
-              />
-              <h3 className="text-[24px] font-medium leading-[100%] my-3">
-                One-Click App Installations
-              </h3>
-              <p className="text-[#878787] text-[16px] leading-[150%]">
-                Easily install WordPress, Joomla, or other popular apps with a
-                single click, saving time and effort, offered by a top hosting
-                provider in Nepal.
+              <p
+                className={
+                  "font-[600] text-lg md:text-xl leading-[130%] max-w-[300px] " +
+                  poppinsfont
+                }
+              >
+                Local Partner for Google, Microsoft, Zoho, Zoom & Adobe.
               </p>
             </div>
-            <CheckList
-              data={[
-                "Install WordPress and more",
-                "Save time and effort",
-                "Simple one-click setup",
-              ]}
-            />
-          </section>
-
-          <div className="relative col-span-1 h-[280px] md:h-[235px] lg:h-auto">
+          </div>
+          <div className="flex items-center justify-center h-full p-4 lg:p-0">
             <Image
-              width={418}
-              height={382}
-              src="/images/optimized/featuregrid/performance.png"
-              className="absolute right-0 bottom-0 h-auto w-[250px] md:w-[220px] lg:w-[382px] z-[2]"
-              alt="Cost Effective Efficiency"
+              src="/images/optimized/home/why1.png"
+              width={600}
+              height={324}
+              alt="Local Partner"
+              className="w-full"
             />
           </div>
         </div>
-
-        {/* ── Card 3 */}
-        <div className="bg-[#f4f4f5] rounded-3xl  gap-4 grid grid-cols-1 lg:grid-cols-2 min-h-[450px] col-span-1 lg:col-span-2 relative">
-          <div className="col-span-1 flex flex-col gap-4 p-5 lg:p-7">
-            <Image
-              width={25}
-              height={25}
-              src="/images/optimized/featuregrid/chart.png"
-              className="h-auto w-[25px] z-[2]"
-              alt="Chart"
-            />
-            <h3 className="text-gray-900 text-[24px] font-medium leading-tight my-3">
-              Easy Control Panel
-            </h3>
-            <p className="text-gray-500 text-[16px] leading-[150%] xl:max-w-[310px]">
-              Manage your hosting, domains, emails, and databases effortlessly
-              with an intuitive control panel, ideal for domain hosting in
-              Nepal.{" "}
-            </p>
-            <CheckList
-              data={[
-                "Manage hosting and domains",
-                "Control emails and databases",
-                "User-friendly interface",
-              ]}
-            />
+        <div className="col-span-1 sm:col-span-2 lg:col-span-2 lg:row-span-2 grid">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 lg:grid-rows-12 gap-4 md:gap-6 lg:gap-8">
+            <div
+              className={
+                "lg:row-span-3 rounded-2xl primary-gradient border-[1px] border-[#F0F0F0] shadow-[0px_4px_21px_2px_#00000014] items-center justify-center " 
+              }
+            >
+              <div className="flex items-center justify-between h-full ">
+                <div className="p-6 flex flex-col items-center justify-center">
+                  <div>
+                    <p className="font-[700] text-lg sm:text-3xl md:text-4xl text-white">
+                      10,000 +
+                    </p>
+                    <p className="text-white font-[500] text-base md:text-lg ">
+                      Websites Hosted
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-start justify-end">
+                  <Image
+                    src="/images/optimized/home/why2.png"
+                    width={140}
+                    height={124}
+                    alt="website hosted"
+                    className="w-full max-w-[100px] md:max-w-[170px]"
+                  />
+                </div>
+              </div>
+            </div>
+            <div className="lg:row-span-9 primary-gradient rounded-2xl shadow-[0px_4px_21px_2px_#00000014] flex items-center justify-center">
+              <div className="flex items-end h-full">
+                <Image
+                  src="/images/optimized/home/why3.png"
+                  width={400}
+                  height={524}
+                  alt="girl"
+                  className="w-full"
+                />
+              </div>
+            </div>
           </div>
-
-          <div className="col-span-1 relative h-[280px] lg:h-auto">
+        </div>
+        <div className="col-span-1 sm:col-span-1 lg:col-span-2 primary-gradient shadow-[0px_4px_21px_2px_#00000014] rounded-2xl flex">
+          <div
+            className={
+              "flex items-end h-full w-full justify-center text-white p-6 lg:min-h-[350px] font-[600] text-lg md:text-xl leading-[130%] " 
+            }
+          >
+            <p className="md:p-6 lg:max-w-[210px]">
+              Your trusted partner for websites, emails & more.
+            </p>
+          </div>
+          <div className="flex items-end justify-end w-full overflow-hidden">
             <Image
-              width={380}
-              height={431}
-              src="/images/optimized/featuregrid/growth.png"
-              className="absolute right-0 bottom-0 h-auto w-[270px] lg:w-[380px] z-[2]"
-              alt="Cost Effective Efficiency"
+              src="/images/optimized/home/why4.png"
+              width={230}
+              height={524}
+              alt="trusted partner"
+              className="rounded-2xl max-w-[120px] md:max-w-[230px] overflow-hidden"
             />
           </div>
         </div>
-
-        {/* ── Card 4 */}
-        <div className="relative  min-h-[428px] rounded-3xl   flex flex-col justify-between overflow-hidden col-span-1 bg-[#001329] ">
+        <div className="col-span-1 sm:col-span-1 lg:col-span-2 min-h-[250px] lg:min-h-[350px] primary-gradient shadow-[0px_4px_21px_2px_#00000014] rounded-2xl p-4 md:p-6">
+          <div className="flex items-center justify-center h-full w-full">
+            <Image
+              src="/images/optimized/home/why5.png"
+              width={250}
+              height={524}
+              alt="nestnepal"
+              className="max-w-[150px] md:max-w-[250px]"
+            />
+          </div>
+        </div>
+        <div className="col-span-1 sm:col-span-2 lg:col-span-2 relative min-h-[200px] lg:min-h-[390px] rounded-2xl h-full w-full shadow-[0px_4px_21px_2px_#00000014] bg-[#0b2d55] overflow-hidden">
           <Image
-            className="object-cover"
-            src="/images/optimized/featuregrid/rev_bg.png"
-            alt="Cost Effective Efficiency"
-            fill
+            src="/revamp/home/Frame.webp"
+            alt="Cloud solutions and VPS illustration"
+           fill
+            loading="lazy"
+            className="hidden h-full  w-full lg:flex object-cover!"
           />
+          <p
+            className={
+              "font-[600] text-lg md:text-xl leading-[130%] text-white flex items-center h-full max-w-[350px] md:mx-auto w-full p-6 relative z-[1] " 
+            }
+          >
+            Everything your business needs first — cloud solutions, domains, VPS
+            and more.
+          </p>
+        </div>
 
-          <div className="relative z-10 p-5 lg:p-7">
-            <Star className=" text-white" />
-
-            <h3 className="text-white text-[24px] font-medium leading-tight my-4">
-              Daily Backups
-            </h3>
-            <p className="text-[#D6D6D6] text-[16px] leading-[150%] ">
-              Automatic daily backups ensure your website data is safe and can
-              be quickly restored in case of issues, making us one of the best
-              hosting company in Nepal.
+        <div className="col-span-1 sm:col-span-2 lg:col-span-4 relative bg-[#FCFDFD] shadow-[0px_4px_21px_2px_#00000014] rounded-2xl flex flex-col md:flex-row sm:p-4 md:p-6">
+          <div>
+            <p
+              className={
+                "font-[600] text-lg md:text-xl leading-[130%] text-[#060606] p-6 max-w-md flex items-center " 
+              }
+            >
+              Free SSL, daily backups, DDoS protection, and industry-grade
+              security measures to keep your data safe.
             </p>
           </div>
-          <Image
-            width={355}
-            height={192}
-            className="object-contain mx-auto w-[300px] xl:w-[345px] h-auto z-10 2xl:w-[375px]"
-            src="/images/optimized/featuregrid/rev.png"
-            alt="Cost Effective Efficiency"
-          />
+          <div className="flex items-center justify-center">
+            <Image
+              src="/images/optimized/home/why7.png"
+              width={600}
+              height={324}
+              alt="Free SSL"
+              className="w-full max-w-[300px] md:max-w-none"
+            />
+          </div>
         </div>
       </div>
-    </section>
-  );
-}
-
-const CheckList = ({ data }) => {
-  return (
-    <ul className="space-y-2">
-      {data?.map((item) => (
-        <li
-          key={item}
-          className="flex items-center gap-2.5 text-[16px]  font-[400]"
-        >
-          <Check
-            className="w-4 h-4  flex-shrink-0 text-green-400"
-            strokeWidth={2.5}
-          />
-          {item}
-        </li>
-      ))}
-    </ul>
+    </div>
   );
 };
+
+export default WhyWork;

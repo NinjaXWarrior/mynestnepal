@@ -194,3 +194,11 @@ body {
   
 background:linear-gradient(15deg, #1A326D 28.83%,#045DC3 118.14%), #242424;
 }
+
+
+.primary-gradient {
+  border-radius: 22px;
+border: 1px solid #F0F0F0;
+background: radial-gradient(217.29% 151.81% at 50% 50%, #0953A8 22.03%, #042142 86.66%);
+box-shadow: 0 4px 21px 0 rgba(0, 0, 0, 0.03);
+}
