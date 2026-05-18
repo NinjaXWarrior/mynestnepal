@@ -1,5 +1,4 @@
 import "./globals.css";
-import "bootstrap-icons/font/bootstrap-icons.css";
 import "react-toastify/dist/ReactToastify.css";
 import { montserrat } from "./fonts";
 
