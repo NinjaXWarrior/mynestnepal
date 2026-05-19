@@ -1,52 +1,10 @@
-"use client";
+import { Poppins } from "next/font/google";
 
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
-import { cn } from "@/lib/utils";
+const poppins = Poppins({
+  subsets: ["latin"],
+  display: 'swap',
+  variable: 'font-family',
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+});
 
-function FAQ({ menuItem, primaryColor = "#2246EE" }) {
-  return (
-    <section className="px-4 lg:px-16 my-14 w-full md:w-[75%] mx-auto">
-      <div className="container mx-auto md:4/4">
-        <h2
-          className={
-            "text-[22px] sm:text-3xl md:text-4xl lg:text-5xl font-semibold capitalize pb-12 border-b border-[#e5e7eb] text-center "
-          }
-          id="faqs"
-        >
-          frequently asked questions (FAQ):
-        </h2>
-        <Accordion type="single" collapsible>
-          {menuItem.map((item, index) => (
-            <AccordionItem
-              value={item.question}
-              key={index}
-              className="text-start"
-            >
-              <AccordionTrigger
-                className={cn(
-                  "text-start font-normal text-[#111111] text-lg sm:text-[22px] cursor-pointer"
-                )}
-              >
-                {item.question}
-              </AccordionTrigger>
-              <AccordionContent
-                className={cn(
-                  "text-sm sm:text-[18px] leading-6 sm:leading-8"
-                )}
-              >
-                <div dangerouslySetInnerHTML={{ __html: item.answer }}></div>
-              </AccordionContent>
-            </AccordionItem>
-          ))}
-        </Accordion>
-      </div>
-    </section>
-  );
-}
-
-export default FAQ;
+export const poppinsfont = poppins.variable;
