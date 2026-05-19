@@ -5,12 +5,18 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Modal from "@/components/reusables/Modal";
 import { cn } from "@/lib/utils";
-import { MoveUpRight } from "lucide-react";
+import { Check, MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { Phone } from "lucide-react";
 import Button from "@/components/reusables/Button";
+
+const checkItems = [
+  "Seamless OnBoarding",
+  "Business Inquiries",
+  "Inclusive & Collabor",
+];
 
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -38,22 +44,33 @@ function Hero() {
                 </span>
               </p>
               <h1
-                className={
-                  "font-[800] text-[22px] sm:text-3xl md:text-4xl lg:text-[70px] sm:leading-[44px] md:leading-[120%] " +
-                  montserratfont
-                }
+                className="heading1 leading-7 tracking-[-0.02em] max-w-lg"
               >
                 Kickstart Your Career with Nest Nepal
               </h1>
               <p
-                className={
-                  "text-[#000] sm:leading-7 text-sm sm:text-base lg:text-[24px] pt-[10px] sm:pt-[18px] lg:leading-[32px] lg:max-w-xl " +
-                  dmsansfont
-                }
+                className="text-lg lg:max-w-xl mt-5"
               >
                 We provide fast, secure, and reliable telecom services designed
                 to keep you connected whether at home, at work, or on the move.
               </p>
+
+              <ul className="space-y-3 mt-5">
+                {checkItems.map((item, index) => (
+                  <li
+                    key={index}
+                    className="flex gap-x-3 items-center font-[400] text-[16px]  "
+                  >
+                    <button className=" bg-black rounded-full text-white  p-1 ">
+                      <Check className="size-[11px] stroke-3" />
+                    </button>
+
+                    <span className="">{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
             
                 <Button
