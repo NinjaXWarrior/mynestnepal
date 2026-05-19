@@ -13,6 +13,7 @@ import FAQS from "./components/FAQS";
 import NextHero from "./components/NextHero";
 import RootedTrust from "./components/RootedTrust";
 import Stats from "./components/Stats";
+import AboutStats from "@/components/home/AboutStats";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -51,6 +52,7 @@ const About = () => {
       <Core />
       {/* <AboutWeWork /> */}
       <PeoplesChoice />
+      <AboutStats />
       <OurClient />
       {/* <Testimonials /> */}
       {/* <OurTeam /> */}

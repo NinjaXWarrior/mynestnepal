@@ -106,27 +106,17 @@ export default function HeroSection() {
           {/* Floating Elements */}
 
           {/* Left Testimonial Capsule */}
-          <div className="hidden md:flex absolute left-6 2xl:left-1 top-50 lg:top-60 2xl:top-32 bg-[#2563EB] text-white text-sm 2xl:text-base px-4 lg:px-6 py-2 lg:py-3 rounded-full items-center gap-3 shadow-lg shadow-blue-500/20 z-20 animate-float-diagonal">
-            <div className="bg-white text-blue-600 font-bold  w-8 h-8 flex text-xs lg:text-base items-center justify-center rounded-full">
-              BK
-            </div>
-            <div className="text-left">
-              <p className=" font-semibold text-xs lg:text-base leading-tight capitalize">
-                sabina chaudhary
-              </p>
-              <p className=" text-blue-100  text-xs lg:text-base leading-tight">
-                Super fast and reliable!
-              </p>
-            </div>
+          <div className="hidden lg:flex absolute left-6 2xl:left-1 top-50 lg:top-60 2xl:top-40 bg-[#2563EB] text-white text-sm 2xl:text-base px-4 lg:px-6 py-2 lg:py-3 rounded-full items-center gap-3 shadow-lg shadow-blue-500/20 z-20 animate-float-diagonal">
+            Super fast and reliable!
           </div>
 
           {/* Right Badge Capsule */}
-          <div className="hidden text-xs lg:text-base md:inline-flex absolute right-12 lg:right-8 top-40 lg:top-48 bg-[#2563EB] text-white px-4 lg:px-6 py-2 lg:py-3 rounded-full font-medium  shadow-lg shadow-blue-500/20 z-20 animate-float-diagonal-reverse">
+          <div className="hidden text-xs lg:text-base lg:inline-flex absolute right-12 lg:right-8 top-40 lg:top-48 bg-[#2563EB] text-white px-4 lg:px-6 py-2 lg:py-3 rounded-full font-medium  shadow-lg shadow-blue-500/20 z-20 animate-float-diagonal-reverse">
             Tested & Trusted
           </div>
 
           {/* Floating Cursors */}
-          <div className="absolute hidden md:block top-34 left-50 lg:top-45 lg:left-70 2xl:left-66 2xl:top-16 not-only:text-[#3B82F6] animate-float-diagonal">
+          <div className="absolute hidden lg:block top-34 left-50 lg:top-45 lg:left-70 2xl:left-55 2xl:top-25 not-only:text-[#3B82F6] animate-float-diagonal">
             <Image
               height={100}
               width={100}
@@ -134,10 +124,9 @@ export default function HeroSection() {
               alt="float1"
               className="size-24 object-contain "
             />
-            {/* <Navigation className="w-8 h-8 -rotate-30 fill-[#3B82F6] opacity-80" strokeWidth={1} /> */}
           </div>
 
-          <div className="absolute hidden md:block top-24 right-35 lg:right-48 lg:top-30 text-[#3B82F6] z-10 animate-float-diagonal-reverse">
+          <div className="absolute hidden lg:block top-24 right-35 lg:right-48 lg:top-30 text-[#3B82F6] z-10 animate-float-diagonal-reverse">
             <Image
               height={100}
               width={100}
@@ -148,11 +137,11 @@ export default function HeroSection() {
           </div>
 
           {/* Header Content */}
-          <h1 className="heading1 sm:max-w-md md:max-w-2xl lg:max-w-4xl z-25">
+          <h1 className="heading1 sm:max-w-md md:max-w-2xl lg:max-w-3xl z-25">
             Redefining Digital Standards, One Click at a Time
           </h1>
 
-          <p className="mt-6 text-base md:text-lg text-gray-600 max-w-2xl font-medium leading-relaxed">
+          <p className="mt-6 text-base md:text-lg text-[#202020] max-w-2xl leading-relaxed">
             Fueling your vision in the digital age, fast, secure, and
             future-ready web and cloud solutions from Nepal’s leading hosting
             provider.

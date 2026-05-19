@@ -49,7 +49,7 @@ const testimonials = [
   {
     id: 1,
     name: "WebX Nepal",
-    image: "/images/optimized/user/newuser1.png",
+    image: "/revamp/user/newuser1.png",
     role: "Nest Nepal Customer",
     star: 5,
     text: "Our website traffic keeps increasing, and Nest Nepal’s hosting keeps up without a hassle. With SSD cloud speed, free website migrations, daily backups, and 24/7 Nepal-based support, running our site has become completely stress-free. We never have to worry about downtime, and their team is always ready to help, making it feel like we have our own IT department.",
@@ -58,7 +58,7 @@ const testimonials = [
     id: 2,
     name: "Raju Maharjan",
     role: "Nest Nepal Customer",
-    image: "/images/optimized/user/user1.png",
+    image: "/revamp/user/user1.png",
     star: 5,
     text: "We recently hopped to Nest Nepal for domain registration along with SSL service , the pricing was very optimal. The prompt support very appreciable coupled with highly technical experts. We are very grateful. Thank you Nest Nepal",
   },
@@ -66,7 +66,7 @@ const testimonials = [
     id: 3,
     name: "Rajan Rai",
     role: "Nest Nepal Customer",
-    image: "/images/optimized/user/user4.png",
+    image: "/revamp/user/user4.png",
     star: 4,
     text: "NestNepal provides exceptional service with reliable hosting and great customer support. I am fully satisfied with their performance, speed, and uptime. Highly recommended for anyone seeking quality web hosting solutions in Nepal!",
   },
@@ -74,7 +74,7 @@ const testimonials = [
     id: 4,
     name: "Sadichhya Pradhanang",
     role: "Nest Nepal Customer",
-    image: "/images/optimized/user/user3.png",
+    image: "/revamp/user/user3.png",
     star: 5,
     text: "They have an excellent support team that always addresses issues promptly and professionally. They know their system well, and even when problems arise, they acknowledge them and work efficiently to find a solution. I hope their service continues to remain this good and keeps getting even better.",
   },
@@ -82,7 +82,7 @@ const testimonials = [
     id: 5,
     name: "Suraj Thakuri",
     role: "Nest Nepal Customer",
-    image: "/images/optimized/user/user2.png",
+    image: "/revamp/user/user2.png",
     star: 4,
     text: "Great Support and Quick Solutions! I recently faced an issue with my website, and the team at Nest Nepal was extremely quick and helpful in resolving it. Their support team responded promptly, provided clear guidance, and ensured everything was fixed smoothly. I truly appreciate their efficiency and excellent service. Highly recommended!",
   },
@@ -179,7 +179,7 @@ function PeoplesChoice({
             alt="trustpilot"
             height={20}
             width={80}
-            src="/images/optimized/user/google.png"
+            src="/revamp/user/google.png"
             className="object-contain size-4.25 md:size-6"
           />
 
@@ -217,7 +217,7 @@ function PeoplesChoice({
                     alt="stars"
                     height={42}
                     width={42}
-                    src="/images/optimized/user/google.png"
+                    src="/revamp/user/google.png"
                     className="object-contain w-[42px] h-auto"
                   />
                 </section>

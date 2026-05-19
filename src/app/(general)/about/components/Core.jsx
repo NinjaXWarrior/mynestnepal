@@ -5,7 +5,7 @@ import React from "react";
 
 const Core = () => {
   return (
-    <div className="container my-12 pb-12 " id="values">
+    <div className="container my-12" id="values">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="grid lg:grid-rows-12 gap-6">
           <div className="lg:row-span-2">
@@ -101,7 +101,7 @@ const Core = () => {
             <div className="bg-[#D3E5FF] grid grid-cols-1  relative rounded-lg">
               <div className="absolute -left-0 hidden lg:block">
                 <Image
-                src="/revamp/about/search.webp"
+                  src="/revamp/about/search.webp"
                   width={380}
                   height={275}
                   alt="paper"
@@ -132,7 +132,7 @@ const Core = () => {
             <div className="bg-[#FFE4E4] rounded-lg relative">
               <div className="absolute bottom-0 -left-5 hidden lg:block">
                 <Image
-                src="/revamp/about/aboutgirl.webp"
+                  src="/revamp/about/aboutgirl.webp"
                   width={258}
                   height={356}
                   alt="About nest nepal"

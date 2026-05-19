@@ -7,10 +7,10 @@ const defaultStats = [
   {
     num: 95,
     suffix: "%",
-    description: "Of our customers would recommend us to a friend ",
+    description: "Of our customers would recommend us to a friend",
   },
   {
-    num: 15000,
+    num: 20000,
     suffix: "+",
     description: "Clients served through pure dedication and support",
   },
@@ -28,7 +28,7 @@ const AboutStats = ({
   stats = defaultStats,
 }) => {
   const [isVisible, setIsVisible] = useState(false);
-  const containerRef = useRef(null); // Fixed: Added missing ref
+  const containerRef = useRef(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -38,7 +38,7 @@ const AboutStats = ({
           observer.unobserve(entry.target);
         }
       },
-      { threshold: 0.1 }, // Trigger a bit earlier for better UX
+      { threshold: 0.1 },
     );
 
     if (containerRef.current) {
@@ -48,11 +48,19 @@ const AboutStats = ({
     return () => observer.disconnect();
   }, []);
 
+  const formatStatValue = (value, suffix) => {
+    if (value >= 1000) {
+      return `${Math.round(value / 1000)}k${suffix}`;
+    }
+    return `${Math.round(value)}${suffix}`;
+  };
+
   return (
     <div
-      ref={containerRef} // Fixed: Attached the ref here
-      className={`relative ${gradient || "bg-linear-to-r from-[#042c50] via-[#072e53] to-[#083256]"
-        }`}
+      ref={containerRef}
+      className={`relative ${
+        gradient || "bg-linear-to-r from-[#042c50] via-[#072e53] to-[#083256]"
+      }`}
     >
       <Image
         fill
@@ -68,23 +76,19 @@ const AboutStats = ({
         className="object-cover block md:hidden"
       />
 
-      <div className="container relative z-[2] px-4 sm:px-8 lg:px-10 xl:px-8  2xl:max-w-[1650px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 2xl:gap-20 py-10 lg:py-20">
+      <div className="container relative z-[2] px-4 sm:px-8 lg:px-10 xl:px-8 2xl:max-w-[1650px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 2xl:gap-20 py-10 lg:py-20">
         {stats.map((stat, index) => (
           <div
             key={index}
             className="text-white border-b-2 border-white pb-[30px] flex flex-col gap-4"
           >
-            <h2 className="!font-bold  text-[28px] sm:text-[40px] 2xl:text-[50px] leading-[100%] tracking-normal md:tracking-[-0.8px]">
+            <h2 className="!font-bold text-[28px] sm:text-[40px] 2xl:text-[50px] leading-[100%] tracking-normal md:tracking-[-0.8px]">
               {isVisible ? (
                 <CountUp
                   end={stat.num}
-                  suffix={stat.suffix}
-                  duration={3}
-                  separator=","
-                  useEasing={true}
-                  easingFn={(t, b, c, d) => {
-                    return c * (-Math.pow(2, (-10 * t) / d) + 1) + b;
-                  }}
+                  duration={1.2} // Fast, unified runtime across all properties
+                  useEasing={false} // FORCED LINEAR: Ensures 95%, 20k, and 10k terminate at the identical millisecond frame
+                  formattingFn={(value) => formatStatValue(value, stat.suffix)}
                   className="inline-block tabular-nums"
                 />
               ) : (
