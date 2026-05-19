@@ -60,10 +60,9 @@ export default function WhatMakesDifferent() {
 
   return (
     <section className="relative w-full overflow-hidden bg-[#0a2a6e] py-[4.5rem] mb-[6rem]">
-      {/* Decorative background curve */}
       <Image
         fill
-        src="/images/home/blue_frame.png"
+        src="/revamp/home/bg-banner.webp"
         alt="curve"
         className="object-cover"
       />
@@ -71,10 +70,10 @@ export default function WhatMakesDifferent() {
         {/* Header row */}
         <div className="relative z-10 mb-[58px] flex flex-col gap-14 md:flex-row md:items-end md:justify-between consistent">
           <div className=" ">
-            <h2 className="text-3xl font-bold leading-[110%] text-white sm:text-4xl md:text-[40px] max-w-lg">
+            <h2 className="text-white! max-w-4xl">
               What Makes Nest Nepal So Different?
             </h2>
-            <p className="mt-4 text-lg  text-white font-medium max-w-xl">
+            <p className="mt-4 text-lg  text-white font-medium max-w-3xl">
               With over 20 years of hosting experience, we focus on successful
               sites for web designers, developers, bloggers and online
               businesses.

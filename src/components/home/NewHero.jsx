@@ -1,15 +1,10 @@
 "use client";
 import dynamic from "next/dynamic";
 import Image from "next/image";
-import Link from "next/link";
 import { Suspense, useState } from "react";
 import CountUp from "react-countup";
 import Button from "../reusables/Button";
-import HostingCards from "./CardsSection";
-
-const Modal = dynamic(() => import("@/components/reusables/Modal"), {
-  ssr: false,
-});
+const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false});
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -26,23 +21,24 @@ function NewHero() {
         />
       </Suspense>
       <div className="bg-white py-3  ">
-        <div className="container grid xl:grid-cols-10 xl:max-h-[550px] min-[1900px]:h-[560px]!">
-          <div className="xl:col-span-4  h-fit flex flex-col pt-8  lg:pr-8">
+        <div className="container grid xl:grid-cols-10 gap-10 xl:max-h-[550px] min-[1900px]:h-[560px]!">
+          <div className="xl:col-span-5 h-fit flex flex-col pt-8  ">
             <div>
+              <span className="bg-[#4385F3]/20   font-medium px-3 py-1 rounded-full flex w-fit mb-4">Web Hosting</span>
               <h1
                 className={
-                  "font-bold text-[36px] sm:text-3xl md:text-4xl lg:text-[48px] leading-tight sm:leading-[44px] md:leading-[120%] lg:max-w-175 "
+                  "font-bold text-[36px]  sm:text-3xl md:text-4xl lg:text-[48px] leading-tight sm:leading-[44px] md:leading-[120%]  "
                 }
               >
                 Fast, Secure & Powerful Web Hosting in Nepal
               </h1>
-              <p className="leading-6 sm:leading-7 text-sm sm:text-lg pt-[10px] sm:pt-[18px] text-[#393939] text-left">
+              <p className="leading-6 sm:leading-relaxed text-sm sm:text-lg pt-[10px] sm:pt-[18px] text-[#393939] text-left">
                 Fast, secure, and reliable web hosting in Nepal starting at just
                 Rs. 1800/year (annually). Get unlimited bandwidth, unlimited nvme-SSD
                 storage, free SSL, and 24/7 support. Join 12,000+ happy
                 customers today.
               </p>
-              <div className="py-5">
+              <div className="py-5 my-4">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
                   <div className="flex items-center gap-4 sm:gap-4">
                     <div className="relative flex flex-col items-center justify-center">
@@ -101,7 +97,7 @@ function NewHero() {
               </div>
             </div>
           </div>
-          <div className="xl:col-span-6 h-fit! lg:ps-5 overflow-hidden   relative">
+          <div className="xl:col-span-5 h-fit! lg:ps-5 overflow-hidden   relative">
             <div className="absolute hidden xl:flex top-26 left-6 2xl:top-16 2xl:left-25">
               <div className="flex gap-4">
                 <div className="text-center pl-6 space-y-2">

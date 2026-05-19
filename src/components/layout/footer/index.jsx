@@ -291,9 +291,9 @@ function Footer() {
           />
         </Link>
         <div className="flex items-center justify-start lg:justify-end gap-4">
-          <h2 className="text-white tracking-[0.6px] text-[15px] hidden md:block">
+          <h3 className="text-white tracking-[0.6px] text-[16px] hidden md:block">
             Social links
-          </h2>
+          </h3>
           {socialLinks?.map(({ href, src, label, ring }) => (
             <Link
               key={label}

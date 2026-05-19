@@ -151,10 +151,10 @@ const NewOurPlans = () => {
     <section className="container py-12">
       {/* Header */}
       <div className="text-center mb-12">
-        <h2 className="font-[650] text-[28px] md:text-[32px] lg:text-[40px] max-w-3xl mx-auto leading-[120%] text-[#242424]">
+        <h2 className=" max-w-7xl mx-auto ">
           Nest Nepal: Quality services with affordable pricing
         </h2>
-        <p className="font-normal text-base lg:text-xl text-center leading-[1.375] text-[#393939] pt-5 max-w-4xl mx-auto">
+        <p className="font-normal text-base lg:text-xl text-center leading-snug text-[#393939] pt-5 max-w-4xl mx-auto">
           Get fast, secure, and affordable solutions to launch &amp; grow your
           business digitally.
         </p>

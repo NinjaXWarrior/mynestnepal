@@ -32,7 +32,7 @@ const Why = ({
         {/* Content */}
         <section>
           <div className="relative z-10 w-full sm:w-[60%] xl:w-[40%] 2xl:w-[35%] space-y-6 px-2 lg:px-6">
-            <h2 className="text-[24px] sm:text-[32px] lg:text-[48px] font-semibold leading-[110%] text-white sm:w-[75%] 2xl:w-[80%]">
+            <h2 className=" text-white! sm:w-[75%] 2xl:w-[80%]">
               {title}
             </h2>
             <p className="font-normal text-[16px] leading-[130%] tracking-normal text-white lg:text-justify">

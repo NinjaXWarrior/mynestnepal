@@ -202,3 +202,9 @@ border: 1px solid #F0F0F0;
 background: radial-gradient(217.29% 151.81% at 50% 50%, #0953A8 22.03%, #042142 86.66%);
 box-shadow: 0 4px 21px 0 rgba(0, 0, 0, 0.03);
 }
+
+
+
+h2 {
+  @apply text-[28px] md:text-[40px] font-bold tracking-[-0.8px] text-[#242424]
+}

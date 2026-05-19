@@ -15,7 +15,7 @@ function FAQ({ menuItem, primaryColor = "#2246EE" }) {
       <div className="container mx-auto md:4/4">
         <h2
           className={
-            "text-[22px] sm:text-3xl md:text-4xl font-bold capitalize pb-12 border-b border-[#e5e7eb] text-center " +
+            "capitalize pb-12 border-b border-[#e5e7eb] text-center " +
             poppinsfont
           }
           id="faqs"

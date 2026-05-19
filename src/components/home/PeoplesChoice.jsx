@@ -161,9 +161,9 @@ function PeoplesChoice({
         >
           {tag}
         </p>
-        <h3 className="font-semibold  text-[28px] sm:text-[32px] md:text-[40px] lg:text-[48px] max-w-2xl text-center leading-tight md:-tracking-[1.5px]  mx-auto">
+        <h2 className=" max-w-2xl text-center   mx-auto">
           {title}
-        </h3>
+        </h2>
         <div className="mx-auto hidden md:flex gap-2 font-medium items-center justify-center mt-5">
           <p>Excellent</p>
           <Image

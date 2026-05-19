@@ -1,8 +1,4 @@
 import Image from "next/image";
-// import Image from "../CloudflareImage";
-import React from "react";
-import { poppinsfont } from "../font/poppins";
-import { dmsansfont } from "../font/dmsans";
 
 const DataCenter = () => {
   return (
@@ -18,12 +14,12 @@ const DataCenter = () => {
         </div>
         <div className="flex flex-col items-start justify-center">
           <h2
-            className={`${poppinsfont} font-[700] text-[22px] sm:text-4xl sm:leading-[52px] max-w-[600px]`}
+            className={` max-w-[700px]`}
           >
-            The Best Data Center for Optimal Hosting Performance
+            The Best Data Center for <br className="hidden lg:block"/> Optimal Hosting Performance
           </h2>
           <div
-            className={`${dmsansfont} text-[#707070] font-[400] text-sm sm:text-base max-w-[600px] mt-3 sm:mt-4`}
+            className={` text-[#707070] font-[400] text-sm sm:text-lg max-w-[700px] mt-3 sm:mt-4`}
           >
             Enjoy faster load times and a smoother user experience with Nest
             Nepal’s strategically placed global and local data centers. Whether

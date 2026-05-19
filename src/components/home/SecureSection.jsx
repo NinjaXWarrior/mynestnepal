@@ -25,14 +25,6 @@ const SecureSection = () => {
     },
   ];
 
-  const services = [
-    {
-      title: "DDoS Protection",
-      desc: "Our hosting includes robust DDoS protection to keep your website safe from malicious traffic and attacks, ensuring uninterrupted service for your visitors.",
-      img: "/images/secure/ddos.png",
-      link: "#",
-    },
-  ];
   return (
     <div className="container flex flex-col gap-16 lg:gap-20 my-16 lg:my-20">
       <SecureSectionReusable
@@ -47,6 +39,7 @@ const SecureSection = () => {
         btnShow={true}
         btn_link={"/web-hosting/#plans"}
         btnText="Explore Web Hosting Plans"
+        tag={"Empower Your Digital Presence"}
       />
       <SecureSectionReusable
         reverse=" flex-col lg:flex-row-reverse"
@@ -61,6 +54,7 @@ const SecureSection = () => {
         btnShow={true}
         btn_link={"/cloud-hosting/#plans"}
         btnText="View Cloud Hosting Plans"
+        tag={"Reliable Cloud Solutions"}
       />
     </div>
   );
