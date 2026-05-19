@@ -17,13 +17,18 @@ const SecureSectionReusable = ({
   btnText = "Buy a domain",
   btnClass = "bg-[#3174F0] text-white ",
   iconClass,
+  tag
 }) => {
   return (
     <div
       className={` flex justify-between items-center flex-col gap-8 lg:gap-10 2xl:gap-16  ${reverse || " lg:flex-row"}  `}
     >
+
       <div className="w-full lg:w-[50%]  flex flex-col gap-5">
-        <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[48px] leading-[110%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-2xl">
+        {tag && (
+          <p className="text-[#2267EE] font-medium">{tag}</p>
+        )}
+        <h3 className="font-semibold text-[28px] sm:text-[32px] 2xl:text-[36px] leading-tight  tracking-[0px] xl:max-w-[500px] 2xl:max-w-2xl">
           {title}
         </h3>
         <p className=" font-[400] text-[14px] md:text-[17px] 2xl:text-[18px] leading-[130%] md:leading-[140%] xl:leading-[145%] 2xl:leading-[155%] tracking-[0px] xl:max-w-xl 2xl:max-w-3xl text-justify md:text-left lg:text-justify xl:text-left">

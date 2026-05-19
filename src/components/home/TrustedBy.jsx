@@ -10,7 +10,8 @@ const TrustedBy = ({className}) => {
       <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50 "></div>
 
       <div>
-        <div className="pt-6 pb-6 xl:py-6">
+        <div className=" pb-6 py-6">
+        <h3 className="text-xl text-center pb-4">Already helping <span className="font-semibold">1000+ brands.</span> Why not yours?</h3>
           <div className="flex flex-col gap-8 md:gap-0 md:flex-row flex-nowrap items-center justify-center md:divide-x-4 md:divide-gray-700">
            
             <div className=" w-full">

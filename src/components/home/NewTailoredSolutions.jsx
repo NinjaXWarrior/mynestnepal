@@ -1,161 +1,97 @@
-import React from "react";
+"use client";
+import { ArrowRight } from "lucide-react";
 import Image from "next/image";
-// import Image from "../CloudflareImage";
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
+import Link from "next/link";
+import { useRef } from "react";
 
-const NewTailoredSolutions = () => {
+const GrowBusiness = () => {
+  const sectionsRef = useRef([]);
+  const slutionssectionRef = useRef(null);
+
   return (
-    <div className="bg-[rgb(6,0,22)] my-20 relative overflow-hidden">
-      <div className="absolute left-1/2 transform -translate-x-1/2 -top-28 h-[200px] w-[600px] lg:min-h-[260px] lg:min-w-[1400px] z-[] hidden xl:block bg-[radial-gradient(circle,_rgba(16,_83,_211,_0.4)_0%,_rgba(6,_0,_22,_0.1)_50%,_rgba(6,_0,_22,_0.1)_100%)] rounded-full"></div>
-      <div className="container py-8 sm:py-16 text-white flex items-center justify-center flex-col w-full z-[1]">
-        <div
-          className={
-            "text-white font-[500] text-sm sm:text-base md:text-lg px-2 sm:px-4 py-1 rounded-2xl bg-[#246AEF] z-[1] " +
-            poppinsfont
-          }
-        >
-          Everything You Need. All from Nest Nepal.
-        </div>
-        <h2
-          className={
-            "sm:text-center font-[700] text-[22px] sm:text-4xl lg:text-5xl mt-3 sm:mt-5 text-white sm:leading-[42px] md:leading-[72px] max-w-[1200px] z-[1] " +
-            montserratfont
-          }
-        >
-          Tailored Solutions for Every Need
+    <section className=" container">
+      <div className="relative   z-[1] pt-12   h-full">
+        <p className="bg-[#286EF124] mb-3 text-[#286EF1] text-center w-fit mx-auto px-4 py-1.5 rounded-[50px] text-[14px] font-bold tracking-[0%]">
+          Work Smarter with Business Email
+        </p>
+        <h2 className="text-center px-5 font-semibold text-[32px] leading-[110%] sm:text-[44px] lg:text-[40px] tracking-[-1px] lg:leading-tight mx-auto w-full md:w-[80%] xl:w-max-w-3xl">
+          From Startup to Success <br /> Let Nest Nepal Power Your Growth
         </h2>
-        <h3
-          className={
-            "mt-2 sm:mt-4 text-[#999CB2] font-[500] max-w-2xl text-sm sm:text-base md:text-lg sm:text-center w-full leading-7 " +
-            dmsansfont
-          }
-        >
-          Whether you're a blogger, a developer, or a business owner, our
-          digital solutions are designed to meet your unique needs.
-        </h3>
-        <div className="">
-          <div className="mt-8 md:mt-16 grid grid-cols-1 lg:grid-cols-5 w-full gap-y-8 md:gap-8 md:px-10">
-            <div className="col-span-3 md:col-span-2 border-[1px] border-[#181729] bg-[#11101E99] shadow-[0px_1px_7px_0px_#0F1C350A] backdrop-blur-[24px] flex flex-col justify-between rounded-2xl">
-              <div className="p-6">
-                <p
-                  className={
-                    "font-[600] text-lg md:text-xl leading-7 " + poppinsfont
-                  }
-                >
-                  For Bloggers
-                </p>
-                <p
-                  className={
-                    "text-[#999CB2] font-[500] text-sm sm:text-base leading-6 mt-2 max-w-lg " +
-                    dmsansfont
-                  }
-                >
-                  Empower Your Blogging Journey with easy Management and SEO
-                  Tools
-                </p>
-              </div>
-              <div className="flex justify-end items-end">
+
+        <div ref={slutionssectionRef} className="space-y-2">
+          {businessList?.map((item, index) => (
+            <div
+              key={index}
+              ref={(el) => (sectionsRef.current[index] = el)}
+              className={`w-full bg-white sticky lg:top-0 h-auto pt-8 lg:pt-16 ${index === 1 || index === 2 ? "box" : ""}`}
+            >
+              <div className=" mx-auto  flex flex-col lg:flex-row items-center gap-6 md:gap-9 lg:gap-20">
                 <Image
-                  width={590}
-                  height={282}
-                  src="/images/optimized/home/ts1.png"
-                  alt="first grid"
+                  quality={100}
+                  width={600}
+                  height={604}
+                  src={item.image}
+                  alt={item.tag}
+                  className="w-full h-[250px] md:h-[300px] lg:w-[400px] lg:h-auto object-cover rounded-lg flex-shrink-0"
                 />
+
+                <div className="flex flex-col lg:gap-5 flex-1 min-w-0">
+                  <p className="bg-[#E8F0FF] px-4 py-1 rounded-[52px] w-fit text-[14px] font-medium text-[#3174F0]">
+                    {item.tag}
+                  </p>
+                  <p className="font-medium text-[28px] sm:text-[32px] lg:text-[36px] leading-[110%] xl:text-[38px] tracking-[-1px] text-left">
+                    {item.title}
+                  </p>
+                  <p className="font-[400] text-[15px] sm:text-[16px] lg:text-[18px]   tracking-[0px] break-words whitespace-normal text-left">
+                    {item.content}
+                  </p>
+                  <Link href={item.link} className="self-start w-full  mt-4">
+                    <button
+                      className="flex w-full justify-between items-center gap-4 group border-b-2 border-black py-2 lg:py-3 cursor-pointer"
+                      role="button"
+                    >
+                      <p className="font-[400] text-[18px] sm:text-[20px] lg:text-[24px]">
+                        Learn More
+                      </p>
+                      <ArrowRight className="group-hover:-translate-x-2 transition-transform duration-300" />
+                    </button>
+                  </Link>
+                </div>
               </div>
             </div>
-            <div className="col-span-3 border-[1px] border-[#181729] bg-[#11101E99] shadow-[0px_1px_7px_0px_#0F1C350A] backdrop-blur-[24px] flex flex-col-reverse lg:flex-col rounded-2xl">
-              <div className="flex w-full">
-                <Image
-                  width={700}
-                  height={282}
-                  src="/images/optimized/home/ts2.png"
-                  alt="second grid"
-                  className="w-full"
-                />
-              </div>
-              <div className="p-6">
-                <p
-                  className={
-                    "font-[600] text-lg md:text-xl leading-7 " + poppinsfont
-                  }
-                >
-                  For Developers
-                </p>
-                <p
-                  className={
-                    "text-[#999CB2] font-[500] text-sm sm:text-base leading-6 mt-2 max-w-md " +
-                    dmsansfont
-                  }
-                >
-                  Streamline Your Workflow with Powerful Development Tools and
-                  Staging Environments
-                </p>
-              </div>
-            </div>
-            <div className="col-span-3 border-[1px] border-[#181729] bg-[#11101E99] shadow-[0px_1px_7px_0px_#0F1C350A] backdrop-blur-[24px] flex flex-col justify-between rounded-2xl">
-              <div className="p-6">
-                <p
-                  className={
-                    "font-[600] text-lg md:text-xl leading-7 " + poppinsfont
-                  }
-                >
-                  For Businesses
-                </p>
-                <p
-                  className={
-                    "text-[#999CB2] font-[500] text-sm sm:text-base leading-6 mt-2 max-w-lg " +
-                    dmsansfont
-                  }
-                >
-                  We make going digital simple, so your business can focus on
-                  what matters most.
-                </p>
-              </div>
-              <div className="">
-                <Image
-                  width={500}
-                  height={282}
-                  src="/images/optimized/home/newts3.png"
-                  alt="third grid"
-                  className="w-full"
-                />
-              </div>
-            </div>
-            <div className="col-span-2 border-[1px] border-[#181729] bg-[#11101E99] shadow-[0px_1px_7px_0px_#0F1C350A] backdrop-blur-[24px] flex flex-col-reverse lg:flex-col rounded-2xl">
-              <div className="flex items-end justify-center h-full">
-                <Image
-                  width={550}
-                  height={282}
-                  src="/images/optimized/home/ts4.png"
-                  alt="fouth grid"
-                />
-              </div>
-              <div className="flex flex-col justify-end-end h-full p-6">
-                <p
-                  className={
-                    "font-[600] text-lg md:text-xl leading-7 " + poppinsfont
-                  }
-                >
-                  Website Migration
-                </p>
-                <p
-                  className={
-                    "text-[#999CB2] font-[500] text-sm sm:text-base leading-6 mt-2 max-w-lg " +
-                    dmsansfont
-                  }
-                >
-                  Transition Your Website with ease using Our Services,
-                  Guaranteeing a Seamless Migration
-                </p>
-              </div>
-            </div>
-          </div>
+          ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 
-export default NewTailoredSolutions;
+export default GrowBusiness;
+
+const businessList = [
+  {
+    tag: "Google Workspace",
+    image: "/images/optimized/home/one.png",
+    title: "Shape your vision with Google Workspace",
+    content:
+      "Collaborate seamlessly with Gmail, Docs, Drive, and Calendar. Keep your team productive and secure with Nest Nepal’s Google Workspace plans.",
+    link: "/g-suite/#plans",
+  },
+
+  {
+    tag: "Zoho Mail",
+    image: "/images/optimized/home/two.png",
+    title: "Streamline communication with Zoho Mail",
+    content:
+      "Professional email, calendars, and collaboration tools to keep your business organized. Nest Nepal offers reliable, secure, and easy-to-manage communication for businesses in Nepal.",
+    link: "/zoho-mail/#plans",
+  },
+  {
+    tag: "Microsoft 365",
+    image: "/images/optimized/home/three.png",
+    title: "Boost productivity with Microsoft 365",
+    content:
+      "Access Word, Excel, Teams, and Outlook anywhere, anytime. Nest Nepal brings you official Microsoft 365 plans with local support and billing in NPR.",
+    link: "/microsoft-office-365/#plans",
+  },
+];

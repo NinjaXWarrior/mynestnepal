@@ -1,30 +1,19 @@
 "use client";
 
 import EachPlans from "@/components/reusables/universal/EachPlans";
-import { useEffect, useRef } from "react";
-import { useState } from "react";
-import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
-import whmcsData from "../../../data/whmcs.json";
-import { useMemo } from "react";
-import { useSearchParams } from "next/navigation";
-import { schoolbellFont } from "@/components/font/schoolbell";
-import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { Check } from "lucide-react";
+import { useSearchParams } from "next/navigation";
+import { useEffect, useMemo, useRef, useState } from "react";
+import whmcsData from "../../../data/whmcs.json";
 import { dmsansfont } from "../font/dmsans";
 
-function Plans() {
-  const searchParams = useSearchParams();
-  // const refFrom = searchParams.get("offer");
+function Plans() {;
 
   const refFrom = "none";
-
   const activeOffer = "nestnew81";
-
   const [billingCycle, setBillingCycle] = useState("triennially");
-
   const reference = useRef(null);
-
   const [updatedPrices, setUpdatedPrices] = useState({
     "cloud-thikka": {
       monthly: 0,
@@ -175,8 +164,7 @@ function Plans() {
           <div className="mx-auto flex flex-col gap-2 sm:gap-4 items-center">
             <h2
               className={
-                "text-center font-[700] md:font-bold text-[22px] sm:text-4xl md:text-[40px] sm:items-center mb-0 " +
-                poppinsfont
+                " " 
               }
               id="plans"
             >
@@ -186,11 +174,9 @@ function Plans() {
               </span>{" "}
               Plan
             </h2>
-            {/* bg-gradient-to-r from-[#1F43ED] to-[#4969FF] */}
             <h3
               className={
-                "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] md:mt-2 " +
-                poppinsfont
+                "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] md:mt-2 " 
               }
             >
               Plans crafted to meet every need – from startups to enterprises.
@@ -200,8 +186,7 @@ function Plans() {
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
             <div
               className={
-                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-                poppinsfont
+                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " 
               }
             >
               <div
@@ -235,24 +220,6 @@ function Plans() {
                 <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-[500] z-[1] md:hidden">
                   {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
-
-                {/* <Image
-                  src="/images/optimized/other/arrow.png"
-                  width={70}
-                  height={40}
-                  className="hidden lg:block absolute top-[10px] -right-[60px] lg:-right-[65px] h-[30px] lg:h-[40px] object-contain"
-                  alt="70% off"
-                />
-                <div
-                  className={
-                    `hidden lg:block absolute top-0 -right-[140px] lg:-right-[175px] h-[40px] object-contain text-[#707070] lg:text-[18px] ` +
-                    schoolbellFont
-                  }
-                >
-                  Flat{" "}
-                  {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}{" "}
-                  on <br /> Tri-annually Plan
-                </div> */}
               </div>
             </div>
           </div>

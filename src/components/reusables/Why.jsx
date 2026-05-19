@@ -14,7 +14,7 @@ const Why = ({
       <div className="relative w-full min-h-153.75 rounded-2xl sm:rounded-none sm:min-h-75 md:min-h-112.5 lg:min-h-[450px] 2xl:min-h-[500px] py-7 md:py-10 lg:py-12  overflow-hidden px-4 content-start sm:content-center ">
         {/* Background Image */}
         <Image
-          src="/revamp/why/why_bg.png"
+          src="/images/optimized/why/why_bg.png"
           alt="Home banner background"
           fill
           priority={95}
@@ -22,7 +22,7 @@ const Why = ({
         />
 
         <Image
-          src="/revamp/why/search_mobile.png"
+          src="/images/optimized/why/search_mobile.png"
           alt="Home banner background"
           fill
           priority={95}
@@ -32,7 +32,7 @@ const Why = ({
         {/* Content */}
         <section>
           <div className="relative z-10 w-full sm:w-[60%] xl:w-[40%] 2xl:w-[35%] space-y-6 px-2 lg:px-6">
-            <h2 className="text-[24px] sm:text-[32px] lg:text-[48px] font-semibold leading-[110%] text-white sm:w-[75%] 2xl:w-[80%]">
+            <h2 className=" text-white! sm:w-[75%] 2xl:w-[80%]">
               {title}
             </h2>
             <p className="font-normal text-[16px] leading-[130%] tracking-normal text-white lg:text-justify">

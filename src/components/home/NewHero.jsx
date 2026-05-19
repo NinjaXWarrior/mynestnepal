@@ -1,15 +1,10 @@
 "use client";
 import dynamic from "next/dynamic";
 import Image from "next/image";
-import Link from "next/link";
 import { Suspense, useState } from "react";
 import CountUp from "react-countup";
 import Button from "../reusables/Button";
-import HostingCards from "./CardsSection";
-
-const Modal = dynamic(() => import("@/components/reusables/Modal"), {
-  ssr: false,
-});
+const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false});
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -25,24 +20,25 @@ function NewHero() {
           setActiveTab={setActiveTab}
         />
       </Suspense>
-      <div className="bg-white py-3  ">
-        <div className="container grid xl:grid-cols-10 xl:max-h-[550px] min-[1900px]:h-[560px]!">
-          <div className="xl:col-span-4  h-fit flex flex-col pt-8  lg:pr-8">
+      <div className="bg-white 2xl:py-3  mb-12 lg:mb-0">
+        <div className="container grid lg:grid-cols-10 2xl:gap-10 xl:max-h-[550px] min-[1900px]:h-[560px]!">
+          <div className="lg:col-span-5 h-fit flex flex-col pt-8  ">
             <div>
+              <span className="bg-[#4385F3]/20   font-medium px-3 py-1 rounded-full flex w-fit mb-4">Web Hosting</span>
               <h1
                 className={
-                  "font-bold text-[36px] sm:text-3xl md:text-4xl lg:text-[48px] leading-tight sm:leading-[44px] md:leading-[120%] lg:max-w-175 "
+                  "font-bold text-[36px]   sm:text-3xl md:text-4xl lg:text-[40px] 2xl:text-[48px] leading-tight sm:leading-[44px] md:leading-[120%]  "
                 }
               >
                 Fast, Secure & Powerful Web Hosting in Nepal
               </h1>
-              <p className="leading-6 sm:leading-7 text-sm sm:text-lg pt-[10px] sm:pt-[18px] text-[#393939] text-left">
+              <p className="leading-tight lg:max-w-[650px] sm:leading-relaxed text-sm sm:text-lg pt-[10px] sm:pt-[18px] text-[#393939] text-left">
                 Fast, secure, and reliable web hosting in Nepal starting at just
                 Rs. 1800/year (annually). Get unlimited bandwidth, unlimited nvme-SSD
                 storage, free SSL, and 24/7 support. Join 12,000+ happy
                 customers today.
               </p>
-              <div className="py-5">
+              <div className="py-5 2xl:my-4">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
                   <div className="flex items-center gap-4 sm:gap-4">
                     <div className="relative flex flex-col items-center justify-center">
@@ -101,12 +97,12 @@ function NewHero() {
               </div>
             </div>
           </div>
-          <div className="xl:col-span-6 h-fit! lg:ps-5 overflow-hidden   relative">
-            <div className="absolute hidden xl:flex top-26 left-6 2xl:top-16 2xl:left-25">
+          <div className="lg:col-span-5   lg:ps-5 overflow-hidden   relative">
+            <div className="absolute hidden lg:flex top-34 left-1 xl:top-28 xl:left-10 2xl:top-16 2xl:left-7">
               <div className="flex gap-4">
-                <div className="text-center pl-6 space-y-2">
+                <div className="text-center pl-6 space-y-1 2xl:space-y-2">
                   <div className="flex items-baseline">
-                    <span className="text-2xl lg:text-4xl 2xl:text-[42px] font-bold w-[2ch] text-right">
+                    <span className="text-2xl lg:text-2xl 2xl:text-[42px] font-bold w-[2ch] text-right">
                       <CountUp
                         start={0}
                         end={15}
@@ -118,18 +114,18 @@ function NewHero() {
                       />
                     </span>
 
-                    <span className="text-2xl lg:text-4xl 2xl:text-[42px] font-bold">
+                    <span className="text-2xl lg:text-2xl 2xl:text-[42px] font-bold">
                       k+
                     </span>
                   </div>
-                  <span className="text-xs md:text-base leading-tight text-[#2A2A2A] font-medium">
+                  <span className="text-xs sm:text-sm 2xl:text-base leading-tight text-[#2A2A2A] font-medium">
                     <p>Clients</p>
                     <p>Served</p>
                   </span>
                 </div>
-                <div className="text-center pr-6 space-y-2">
+                <div className="text-center pr-6 space-y-1 2xl:space-y-2">
                   <div className="flex items-baseline">
-                    <span className="text-2xl lg:text-4xl 2xl:text-[42px] font-bold w-[2ch] text-right">
+                      <span className="text-2xl lg:text-2xl 2xl:text-[42px] font-bold w-[2ch] text-right">
                       <CountUp
                         start={0}
                         end={10}
@@ -141,18 +137,18 @@ function NewHero() {
                       />
                     </span>
 
-                    <span className="text-2xl lg:text-4xl 2xl:text-[42px] font-bold">
+                    <span className="text-2xl lg:text-2xl 2xl:text-[42px] font-bold">
                       k+
                     </span>
                   </div>
-                  <span className="text-xs md:text-base leading-tight text-[#2A2A2A] font-medium">
+                  <span className="text-xs sm:text-sm 2xl:text-base leading-tight text-[#2A2A2A] font-medium">
                     <p>Websites</p>
                     <p>Hosted</p>
                   </span>
                 </div>
               </div>
             </div>
-            <div className="xl:flex hidden  justify-center  h-full lg:h-[650px] min-[1900px]:h-[650px]! w-full">
+            <div className="lg:flex hidden  justify-center  h-full lg:h-[650px] min-[1900px]:h-[650px]! w-full">
               <Image
                 width={1290}
                 height={987}
