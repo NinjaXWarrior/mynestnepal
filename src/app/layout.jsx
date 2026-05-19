@@ -12,6 +12,7 @@ import AdContext from "@/context/AdContext";
 import NavbarMenuContext from "@/context/NavbarMenuContext";
 import OfferContext from "@/context/OfferContext";
 import OfferBar from "@/components/layout/OfferBar";
+import TopHeader from "@/components/TopHeader";
 
 const SendToTop = dynamic(() => import("@/components/layout/SendToTop"), {
   ssr: false,
@@ -74,11 +75,13 @@ export default function RootLayout({ children }) {
           speed={200}
           shadow="0 0 10px #2563eb,0 0 5px #2563eb"
         />
+        
         <OfferContext>
           <OfferBar />
           <WhoisContext>
             <AdContext>
               <NavbarMenuContext>
+                <TopHeader/>
                 <main>
                   <OfferModal />
                   {children}
