@@ -240,7 +240,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px]">
                                 <Image
-                                  src="/images/domain/search.svg"
+                                  src="/images/optimized/header/search.svg"
                                   width={40}
                                   height={40}
                                   alt="Web Hosting"
@@ -260,7 +260,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px]">
                                 <Image
-                                  src="/images/domain/whois.svg"
+                                  src="/images/optimized/header/whois.svg"
                                   width={40}
                                   height={40}
                                   alt="Web Hosting"
@@ -287,7 +287,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px]">
                                 <Image
-                                  src="/images/domain/websitemigration.webp"
+                                  src="/images/optimized/header/migrate.png"
                                   width={40}
                                   height={40}
                                   alt="Web Hosting"
@@ -306,7 +306,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px]">
                                 <Image
-                                  src="/images/domain/transferdomai.webp"
+                                  src="/images/optimized/header/transfer.png"
                                   width={40}
                                   height={40}
                                   alt="Web Hosting"
@@ -434,7 +434,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] p-1">
                                 <Image
-                                  src="/images/server/web.svg"
+                                  src="/images/optimized/header/web.svg"
                                   width={40}
                                   height={40}
                                   alt="Web Hosting"
@@ -453,7 +453,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] p-1">
                                 <Image
-                                  src="/images/server/cloud.webp"
+                                  src="/images/optimized/header/cloud.png"
                                   width={40}
                                   height={40}
                                   alt="Web Hosting"
@@ -474,7 +474,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] p-1">
                                 <Image
-                                  src="/images/server/wp.svg"
+                                  src="/images/optimized/header/wp.svg"
                                   width={40}
                                   height={40}
                                   alt="Web Hosting"
@@ -493,7 +493,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] p-1">
                                 <Image
-                                  src="/images/server/ecom.svg"
+                                  src="/images/optimized/header/ecom.svg"
                                   width={40}
                                   height={40}
                                   alt="Web Hosting"
@@ -524,7 +524,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] p-1">
                                 <Image
-                                  src="/images/codebase/python.svg"
+                                  src="/images/optimized/header/python.svg"
                                   width={40}
                                   height={40}
                                   alt="Web Hosting"
@@ -543,7 +543,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] flex justify-center items-center  p-1">
                                 <Image
-                                  src="/images/codebase/nodejs.svg"
+                                  src="/images/optimized/header/nodejs.svg"
                                   width={40}
                                   height={40}
                                   alt="Web Hosting"
@@ -562,7 +562,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] flex justify-center items-center p-1">
                                 <Image
-                                  src="/images/codebase/tomcat.svg"
+                                  src="/images/optimized/header/tomcat.svg"
                                   width={40}
                                   height={40}
                                   alt="Web Hosting"
@@ -581,7 +581,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] flex justify-center items-center p-1">
                                 <Image
-                                  src="/images/codebase/django.svg"
+                                  src="/images/optimized/header/django.svg"
                                   width={40}
                                   height={40}
                                   alt="Django Hosting"
@@ -608,7 +608,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] p-1">
                                 <Image
-                                  src="/images/vps/int.webp"
+                                  src="/images/optimized/header/int.png"
                                   width={40}
                                   height={40}
                                   alt="Django Hosting"
@@ -630,7 +630,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] p-1">
                                 <Image
-                                  src="/images/vps/nep.svg"
+                                  src="/images/optimized/header/nep.svg"
                                   width={40}
                                   height={40}
                                   alt="Nepal VPS Hosting"
@@ -649,7 +649,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] p-1">
                                 <Image
-                                  src="/images/vps/nepwin.svg"
+                                  src="/images/optimized/header/nepwin.svg"
                                   width={40}
                                   height={40}
                                   alt="Window Vps"
@@ -680,7 +680,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] p-1">
                                 <Image
-                                  src="/images/vps/ress.svg"
+                                  src="/images/optimized/header/ress.svg"
                                   width={40}
                                   height={40}
                                   alt="Django Hosting"
@@ -699,7 +699,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px] p-1">
                                 <Image
-                                  src="/images/vps/bs365.svg"
+                                  src="/images/optimized/header/bs365.svg"
                                   width={40}
                                   height={40}
                                   alt="Django Hosting"
@@ -751,7 +751,7 @@ const DesktopNav = () => {
                             >
                               <div className="h-[40px] w-[40px]">
                                 <Image
-                                  src="/images/email/google.svg"
+                                  src="/images/optimized/header/google.svg"
                                   width={40}
                                   height={40}
                                   alt="Google Workspace"
@@ -1070,7 +1070,7 @@ const DesktopNav = () => {
                               />
                             </NavItem>
                           </li>
-                          <li className="text-sm menu-bold">
+                          {/* <li className="text-sm menu-bold">
                             <NavItem
                               menuName="Hexnode"
                               menuDesc="Lightning-fast, secure, and scalable hosting solutions for your business with Hexnode"
@@ -1080,13 +1080,13 @@ const DesktopNav = () => {
                               }
                             >
                               <Image
-                                src={"/images/hexnode/hex.png"}
+                                src={"/images/optimized/header/hex.png"}
                                 width={32}
                                 height={32}
                                 alt="Hexnode"
                               />
                             </NavItem>
-                          </li>
+                          </li> */}
                         </ul>
                       </div>
                     </div>

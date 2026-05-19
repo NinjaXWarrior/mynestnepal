@@ -81,7 +81,6 @@ const footerSections = [
           },
           { label: "Business Hosting in Nepal", href: "/business" },
           { label: "Reseller Hosting in Nepal", href: "/reseller-hosting" },
-          { label: "Hexnode ", href: "/hexnode-hosting" },
         ],
       },
     ],
