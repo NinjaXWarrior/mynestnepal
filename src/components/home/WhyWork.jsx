@@ -105,7 +105,7 @@ export default function WhatMakesDifferent() {
             {features?.map((feature, idx) => (
               <div
                 key={idx}
-                className="min-w-0 flex-[0_0_85%] sm:flex-[0_0_60%] md:flex-[0_0_45%] lg:flex-[0_0_28%] 2xl:flex-[0_0_28%]"
+                className="min-w-0 flex-[0_0_85%] sm:flex-[0_0_60%] md:flex-[0_0_65%] lg:flex-[0_0_28%] 2xl:flex-[0_0_28%]"
               >
                 <div className="h-full rounded-2xl bg-white p-6 shadow-lg transition-transform duration-300 ">
                   {/* Icon */}

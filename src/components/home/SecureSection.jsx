@@ -38,7 +38,7 @@ const SecureSection = () => {
         }
         btnShow={true}
         btn_link={"/web-hosting/#plans"}
-        btnText="Explore Web Hosting Plans"
+        btnText="Whatsapp Now"
         tag={"Empower Your Digital Presence"}
       />
       <SecureSectionReusable
@@ -53,7 +53,7 @@ const SecureSection = () => {
         linkShow={false}
         btnShow={true}
         btn_link={"/cloud-hosting/#plans"}
-        btnText="View Cloud Hosting Plans"
+        btnText="Whatsapp Now"
         tag={"Reliable Cloud Solutions"}
       />
     </div>

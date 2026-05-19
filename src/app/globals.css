@@ -206,5 +206,5 @@ box-shadow: 0 4px 21px 0 rgba(0, 0, 0, 0.03);
 
 
 h2 {
-  @apply text-[28px] md:text-[40px] font-bold tracking-[-0.8px] text-[#242424]
+  @apply text-[28px] md:text-[40px] font-[600] tracking-[-0.8px] text-[#242424]
 }
