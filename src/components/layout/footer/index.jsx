@@ -21,7 +21,6 @@ const footerSections = [
         heading: "Affiliate Program",
         links: [
           { label: "Join Now", href: "/affiliates" },
-          // { label: "Resources", href: "/resources" },
         ],
       },
       {
