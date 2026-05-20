@@ -81,7 +81,7 @@ export default function RootLayout({ children }) {
           <WhoisContext>
             <AdContext>
               <NavbarMenuContext>
-                {/* <TopHeader/> */}
+                <TopHeader/>
                 <main>
                   <OfferModal />
                   {children}
