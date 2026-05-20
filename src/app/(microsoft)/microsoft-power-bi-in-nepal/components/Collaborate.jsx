@@ -7,24 +7,23 @@ const Collaborate = () => {
     <div className="container py-12">
       <div className="lg:bg-[url('/images/optimized/power-bi/Collaborate.png')] bg-cover bg-bottom lg:h-[70vh] rounded-2xl shadow-[0px_4px_21px_0px_#00000014]">
         <div className="flex justify-center items-center h-full">
-          <div className="flex flex-col justify-center items-center bg-gradient-to-r from-[#FFFFFF99] to-[#EDECEC99] border-[0.5px] border-[#FFFFFF] shadow-[0px_4px_21px_0px_#00000014;] backdrop-blur-[40px] p-8 rounded-2xl">
+          <div className="flex flex-col justify-center items-center bg-linear-to-r from-[#FFFFFF99] to-[#EDECEC99] border-[0.5px] border-[#FFFFFF] shadow-[0px_4px_21px_0px_#00000014;] backdrop-blur-[40px] p-8 rounded-2xl">
             <p
               className={
-                "font-[600] text-base leading-7 text-[#1F8FFF] " + poppinsfont
+                "font-semibold text-base leading-7 text-[#1F8FFF] " + poppinsfont
               }
             >
               Microsoft Office 365
             </p>
             <p
               className={
-                "font-[700] text-[22px] md:text-[30px] leading-[130%] text-[#2B2B2B] max-w-[430px] text-center py-4 " +
-                poppinsfont
+                "font-bold text-[22px] md:text-[30px] leading-[130%] text-[#2B2B2B] max-w-[430px] text-center py-4 "
               }
             >
               Collaborate, Create & Connect With Microsoft 365
             </p>
             <div className="flex">
-           
+
               <Button href="#plans" className="" variant="blackbg">Check plans</Button>
             </div>
           </div>

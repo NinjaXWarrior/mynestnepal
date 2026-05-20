@@ -3,18 +3,18 @@ import React from "react";
 
 const WorkSpaceCarousel = () => {
   const GoogleWorkspaceWord = () => (
-     <span className="">
-       <span className="px-">
-         <span className="g">G</span>
-         <span className="o">o</span>
-         <span className="o2">o</span>
-         <span className="g">g</span>
-         <span className="l">l</span>
-         <span className="e">e</span>
-       </span>
-       <span className="workspace pl-2">Workspace</span>
-     </span>
-   ); 
+    <span className="">
+      <span className="px-">
+        <span className="g">G</span>
+        <span className="o">o</span>
+        <span className="o2">o</span>
+        <span className="g">g</span>
+        <span className="l">l</span>
+        <span className="e">e</span>
+      </span>
+      <span className="workspace pl-2">Workspace</span>
+    </span>
+  );
   const slides = [
     {
       id: 1,
@@ -46,7 +46,7 @@ const WorkSpaceCarousel = () => {
       body: (
         <>
           Leverage AI-powered features, automation, and integrations in{" "}
-          <GoogleWorkspaceWord /> to streamline workflows, save time, and boost
+          Google Workspace to streamline workflows, save time, and boost
           business productivity in Nepal.
         </>
       ),
@@ -59,9 +59,9 @@ const WorkSpaceCarousel = () => {
     <div>
       <CustomCarousel
         title={
-          <>
-            <GoogleWorkspaceWord /> for Smarter Collaboration
-          </>
+          <div className="g-suite-gradient">
+            Google Workspace for Smarter Collaboration
+          </div>
         }
         content={
           <>

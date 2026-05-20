@@ -1,7 +1,4 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import { WhoisContexts } from "@/context/WhoisContext";
 import { cn } from "@/lib/utils";
@@ -59,42 +56,56 @@ function NewHero() {
   }, []);
 
   return (
-    <div className="container my-3">
-      <div className="relative">
-        <div className="absolute top-2 md:top-10 right-[50%] translate-x-[50%] flex flex-col items-center justify-center gap-5 w-full xl:w-auto max-w-3xl p-5 xl:p-0">
-          <h1
-            className={cn(
-              "text-[22px] sm:text-3xl md:text-4xl text-[#141415] font-[700] max-w-xs md:max-w-sm text-center leading-10 md:leading-[48px]",
-              montserratfont
-            )}
-          >
-            WHOIS Lookup By Nest Nepal
-          </h1>
+    <div className="relative  container mx-auto ">
+      <div className="relative  flex flex-col items-center justify-center gap-5 w-full  rounded-none md:rounded-3xl pb-8 md:pb-0 pt-8 px-5 md:px-0 ">
+        <Image
+          src="/images/optimized/whois/whois_cover.png"
+          className=" md:rounded-2xl"
+          fill
+          alt="whois"
+        />
+        <div className=" relative z-2 space-y-8 ">
+          <div className="space-y-2.5 mb-7.5">
+            <p
+              className={cn(
+                "text-[14px] text-white bg-white/10 rounded-full px-3 py-1 font-medium w-fit md:mx-auto leading-6",
+              )}
+            >
+              WHOIS Lookup By Nest Nepal
+            </p>
+            <h2 className="font-bold text-white text-[36px] md:text-[50px] leading-[110%]  tracking-[-3%] text-left md:text-center">
+              WHOIS Lookup By Nest Nepal
+            </h2>
+            <p className=" paragraph text-white text-left md:text-center">
+              Discover Your Domain's Details with Nest Nepal's Whois Lookup!
+            </p>
+          </div>
           <form
             onSubmit={(e) => {
               e.preventDefault();
               handleGetWhoisData();
             }}
-            className="w-full flex items-center justify-between bg-white px-2 py-1 rounded-md md:min-w-[450px]"
+            className="w-full pt-8 md:max-w-[600px] mx-auto flex items-center justify-between bg-white pl-3 pr-2 py-1 md:py-0.5  rounded-full  md:min-w-[420px]"
             style={{
               boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
             }}
           >
+            <Search className="text-gray-500" />
+
             <input
               type="text"
               value={domain}
               onChange={(e) => setDomain(e.target.value)}
               placeholder="Enter a domain name"
               aria-label="Domain name input"
-              className="w-full py-3 md:py-4 px-3 text-xs md:text-[14.5px] border-none outline-none"
+              className="w-full py-3 md:py-3.5 px-3 md:px-3.4 text-xs md:text-[14.5px] border-none outline-none rounded-full"
             />
             <div>
-             
               <Button
                 type="submit"
                 aria-busy={loading}
                 aria-label="Search domain"
-                className="bg-gradient-to-r from-[#2044ED] to-[#4969FF] text-white "
+                className="bg-linear-to-r from-[#2044ED] to-[#4969FF]  text-white rounded-full!"
                 size="lg"
               >
                 {" "}
@@ -111,74 +122,27 @@ function NewHero() {
                     )}
                   </div>
                 ) : (
-                  <>{isMobile ? <Search size={20} /> : "Search"}</>
+                  <>{"Search"}</>
                 )}
               </Button>
             </div>
           </form>
         </div>
-        <div
-          className="hidden xl:flex items-center justify-start gap-4 bg-white rounded-md absolute bottom-[35%] left-56 p-4"
-          style={{
-            boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
-          }}
-        >
+
+        <div className=" relative mt-12 md:mt-16 ">
           <Image
-            src="/images/optimized/whois/globe.svg"
-            width={50}
-            height={50}
-            alt="globe icon"
+            src="/images/optimized/whois/whois.png"
+            className=" h-auto w-[370px] md:w-[600px] lg:w-[1167px] hidden md:block"
+            height={384}
+            width={674}
+            alt="whois"
           />
-          <div
-            className={cn(
-              "flex flex-col items-start justify-center",
-              poppinsfont
-            )}
-          >
-            <div className="font-[600]">Global System</div>
-            <div className="text-[#A3A3A3] text-xs">
-              Search for domain registrations worldwide
-            </div>
-          </div>
-        </div>
-        <div
-          className="hidden xl:flex items-center justify-start gap-4 bg-white rounded-md absolute bottom-[25%] right-56 p-4"
-          style={{
-            boxShadow: "0px 5px 10px rgba(0, 0, 0, 0.05)",
-          }}
-        >
           <Image
-            src="/images/optimized/whois/question.svg"
-            width={35}
-            height={35}
-            alt="question icon"
-          />
-          <div
-            className={cn(
-              "flex flex-col items-start justify-center",
-              poppinsfont
-            )}
-          >
-            <div className="font-[600]">Which Domain</div>
-            <div className="text-[#A3A3A3] text-xs">
-              Check domain availability, ownership, and status
-            </div>
-          </div>
-        </div>
-        <div className="hidden lg:block">
-          <Image
-            src="/images/optimized/whois/hero.png"
-            width={2000}
-            height={2000}
-            alt="hero image"
-          />
-        </div>
-        <div className="block lg:hidden">
-          <Image
-            src="/images/optimized/whois/heroblank.png"
-            width={2000}
-            height={2000}
-            alt="hero blank"
+            src="/images/optimized/whois/mobile_desktop.png"
+            className=" h-auto w-[300px] block md:hidden"
+            height={384}
+            width={300}
+            alt="whois"
           />
         </div>
       </div>

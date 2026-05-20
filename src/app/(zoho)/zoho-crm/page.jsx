@@ -10,6 +10,7 @@ import HostingPlans from "./component/HostingPlans";
 import SEOScript from "./component/SEOScript";
 import SEOSchema from "./component/SEOSchema";
 import ZohoBenefits from "./component/ZohoBenefits";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,6 +46,7 @@ function page() {
       <ZohoBenefits />
       <CustomizedSolution />
       <Workspace />
+      <PeoplesChoice />
       <Why />
       <FAQS />
       <Footer />

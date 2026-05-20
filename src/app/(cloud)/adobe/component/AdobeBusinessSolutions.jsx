@@ -10,7 +10,7 @@ const solutions = [
     learnMoreHref: "https://nestnepal.com/blog/",
     bg: "bg-[#1B2A4A]",
     textColor: "text-white",
-    image: "/images/optimized/adobe/Container.png",
+    image: "/images/optimized/adobe/container.png",
     imageAlt: "Acrobat Pro - Professional PDF Solutions in Nepal",
   },
   {
@@ -120,7 +120,7 @@ export default function AdobeBusinessSolutions() {
     <section className="w-full bg-white   ">
       <div className=" mx-auto ">
         {/* Heading */}
-        <div className="text-left md:text-center mb-[3rem] md:mb-[4rem] consistent">
+        <div className="text-left md:text-center mb-12 md:mb-[4rem] container">
           <h2 className="heading2 mb-4 max-w-5xl mx-auto">
             Explore our most popular apps for creating anything you can imagine.
 
@@ -131,7 +131,7 @@ export default function AdobeBusinessSolutions() {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 consistent">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 container">
           {solutions.map((solution) => (
             <SolutionCard key={solution.id} solution={solution} />
           ))}

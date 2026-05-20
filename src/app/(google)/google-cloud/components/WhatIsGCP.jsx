@@ -12,7 +12,7 @@ const WhatIsGCP = () => {
         <div className="col-span-12 lg:col-span-3">
           <div
             className={
-              "font-[700] text-[22px] sm:text-4xl text-center lg:text-start sm:leading-[44px] md:leading-[48px] " +
+              "font-bold text-[22px] sm:text-4xl text-center lg:text-start sm:leading-[44px] md:leading-[48px] " +
               montserratfont
             }
           >
@@ -25,8 +25,7 @@ const WhatIsGCP = () => {
         <div className="col-span-12 lg:col-span-2"></div>
         <div
           className={
-            "col-span-12 lg:col-span-7 font-[400] text-sm sm:text-[16px] text-[#424B57] sm:leading-[28px] text-center lg:text-start " +
-            dmsansfont
+            "col-span-12 lg:col-span-7 font-[400] text-sm sm:text-[16px] text-[#424B57] sm:leading-[28px] text-center lg:text-start "
           }
         >
           Google Cloud Console provides the robust capabilities that streamline
@@ -39,7 +38,7 @@ const WhatIsGCP = () => {
       <div className="mt-20 w-full hidden lg:grid grid-cols-4 gap-8 items-center justify-center relative">
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
             poppinsfont
           }
         >
@@ -48,7 +47,7 @@ const WhatIsGCP = () => {
         </div>
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
             poppinsfont
           }
         >
@@ -57,7 +56,7 @@ const WhatIsGCP = () => {
         </div>
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
             poppinsfont
           }
         >
@@ -66,7 +65,7 @@ const WhatIsGCP = () => {
         </div>
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
             poppinsfont
           }
         >
@@ -86,7 +85,7 @@ const WhatIsGCP = () => {
             />
           </div>
           <div
-            className={"text-center font-[600] text-[20px] " + montserratfont}
+            className={"text-center font-semibold text-[20px] " + montserratfont}
           >
             Manage Resources
           </div>
@@ -111,7 +110,7 @@ const WhatIsGCP = () => {
             />
           </div>
           <div
-            className={"text-center font-[600] text-[20px] " + montserratfont}
+            className={"text-center font-semibold text-[20px] " + montserratfont}
           >
             Analyze Data
           </div>
@@ -136,7 +135,7 @@ const WhatIsGCP = () => {
             />
           </div>
           <div
-            className={"text-center font-[600] text-[20px] " + montserratfont}
+            className={"text-center font-semibold text-[20px] " + montserratfont}
           >
             Monitor Services
           </div>
@@ -161,7 +160,7 @@ const WhatIsGCP = () => {
             />
           </div>
           <div
-            className={"text-center font-[600] text-[20px] " + montserratfont}
+            className={"text-center font-semibold text-[20px] " + montserratfont}
           >
             Deploy Applications
           </div>

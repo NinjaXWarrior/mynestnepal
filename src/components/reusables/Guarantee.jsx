@@ -11,20 +11,19 @@ const Guarantee = () => {
           <div className="md:col-span-4 flex flex-col items-start justify-center md:px-10 p-6">
             <p
               className={
-                "mb-5 font-[600] leading-4 text-xs text-[#2267ee] " +
-                poppinsfont
+                "mb-5 font-semibold leading-4 text-xs text-[#1D4ED8] "
               }
             >
               <span
                 role="status"
                 aria-label="Guaranteed Reliability badge"
-                className="bg-[#E5EEFF] px-3 py-2 leading-4 rounded-md"
+                className="bg-[#DBEAFE] px-3 py-2 leading-4 rounded-md"
               >
                 Guaranteed Reliability
               </span>
             </p>
             <h2
-              className={`${poppinsfont} font-[700] text-[22px] md:text-[32px] lg:text-[42px] sm:leading-[44px] text-[#00050C]`}
+              className={`${poppinsfont} font-bold text-[22px] md:text-[32px] lg:text-[42px] sm:leading-[44px] text-[#00050C]`}
             >
               14-day money back guarantee
             </h2>
@@ -42,6 +41,7 @@ const Guarantee = () => {
               alt="moneyback guarantee"
               width={762}
               height={690}
+              loading="lazy"
             />
           </div>
         </div>

@@ -1,7 +1,7 @@
 import Image from "next/image";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import { dmsansfont } from "@/components/font/dmsans";
+
+
+
 
 export default function LocalVPSHosting() {
   return (
@@ -9,16 +9,14 @@ export default function LocalVPSHosting() {
       <div className="text-center">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl leading-tight tracking-wide " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl leading-tight tracking-wide "
           }
         >
           Benefits of Local VPS Hosting with Nest Nepal
         </h2>
         <p
           className={
-            "mt-3 sm:mt-4 text-sm sm:text-base md:text-lg text-[#707070] max-w-3xl mx-auto " +
-            poppinsfont
+            "mt-3 sm:mt-4 text-sm sm:text-base md:text-lg text-[#707070] max-w-3xl mx-auto "
           }
         >
           Exclusive access to locally allocated resources and more for better
@@ -31,15 +29,14 @@ export default function LocalVPSHosting() {
           <div className="flex-1">
             <h3
               className={
-                "text-[#0B76C9] font-bold text-lg sm:text-xl lg:text-2xl mb-2 " +
-                poppinsfont
+                "text-[#0B76C9] font-bold text-lg sm:text-xl lg:text-2xl mb-2 "
               }
             >
               Full Control & Customization
             </h3>
             <p
               className={
-                "text-sm sm:text-base text-[#0B76C9] max-w-sm " + dmsansfont
+                "text-sm sm:text-base text-[#0B76C9] max-w-sm "
               }
             >
               Configure your Windows VPS server exactly how you need it with
@@ -61,15 +58,14 @@ export default function LocalVPSHosting() {
           <div className="p-6">
             <h3
               className={
-                "text-[#000] font-bold text-lg sm:text-xl lg:text-2xl mb-2 " +
-                poppinsfont
+                "text-[#000] font-bold text-lg sm:text-xl lg:text-2xl mb-2 "
               }
             >
               Automatic Data Protection
             </h3>
             <p
               className={
-                "text-sm sm:text-base text-[#000] mt-2 max-w-sm " + dmsansfont
+                "text-sm sm:text-base text-[#000] mt-2 max-w-sm "
               }
             >
               Protect your data with robust security measures, firewalls, and
@@ -91,15 +87,14 @@ export default function LocalVPSHosting() {
           <div className="p-6">
             <h3
               className={
-                "text-[#000] font-bold text-lg sm:text-xl lg:text-2xl mb-2 " +
-                poppinsfont
+                "text-[#000] font-bold text-lg sm:text-xl lg:text-2xl mb-2 "
               }
             >
               Cost Effective Solution
             </h3>
             <p
               className={
-                "text-sm sm:text-base text-[#000] max-w-sm " + dmsansfont
+                "text-sm sm:text-base text-[#000] max-w-sm "
               }
             >
               Configure your Windows VPS server exactly how you need it with
@@ -121,15 +116,14 @@ export default function LocalVPSHosting() {
           <div className="p-6 ">
             <h3
               className={
-                "text-[#fff] font-bold text-lg sm:text-xl lg:text-2xl mb-2 " +
-                poppinsfont
+                "text-[#fff] font-bold text-lg sm:text-xl lg:text-2xl mb-2 "
               }
             >
               Windows Compatibility
             </h3>
             <p
               className={
-                "text-sm sm:text-base text-[#fff] max-w-sm " + dmsansfont
+                "text-sm sm:text-base text-[#fff] max-w-sm "
               }
             >
               Protect your data with robust security measures, firewalls, and

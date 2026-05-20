@@ -9,7 +9,7 @@ const Services = () => {
       <div className="container">
         <p
           className={
-            "font-[600] text-base bg-[linear-gradient(90deg,_#90C6F0_7.94%,_#0067B8_100%)] text-transparent bg-clip-text text-center " +
+            "font-semibold text-base bg-[linear-gradient(90deg,_#90C6F0_7.94%,_#0067B8_100%)] text-transparent bg-clip-text text-center " +
             poppinsfont
           }
         >
@@ -18,7 +18,7 @@ const Services = () => {
         <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pt-2 pb-8">
           <h2
             className={
-              "font-[700] text-[22px] sm:text-2xl lg:text-[44px] md:leading-[44px] lg:leading-[50px] text-[#12141D] text-center " +
+              "font-bold text-[22px] sm:text-2xl lg:text-[44px] md:leading-[44px] lg:leading-[50px] text-[#12141D] text-center " +
               montserratfont
             }
           >
@@ -36,16 +36,14 @@ const Services = () => {
               />
               <p
                 className={
-                  "font-[700] text-[18px] sm:text-2xl lg:text-4xl leading-[44px] lg:leading-[100%] bg-gradient-to-r from-[#2567ED] via-[#7767BC] to-[#2F71C9] text-transparent bg-clip-text pt-4 " +
-                  poppinsfont
+                  "font-bold text-[18px] sm:text-2xl lg:text-4xl leading-[44px] lg:leading-[100%] bg-linear-to-r from-[#2567ED] via-[#7767BC] to-[#2F71C9] text-transparent bg-clip-text pt-4 "
                 }
               >
                 Microsoft Office 365{" "}
               </p>
               <p
                 className={
-                  "text-sm md:text-lg leading-6 lg:leading-7 text-[#404040] max-w-[600px] mt-2 " +
-                  dmsansfont
+                  "text-sm md:text-lg leading-6 lg:leading-7 text-[#404040] max-w-[600px] mt-2 "
                 }
               >
                 Microsoft 365 is an all-in-one productivity suite that combines
@@ -77,16 +75,14 @@ const Services = () => {
               />
               <p
                 className={
-                  "font-[700] text-[18px] sm:text-2xl lg:text-4xl leading-[44px] lg:leading-[100%] text-[#0370C8] pt-4 " +
-                  poppinsfont
+                  "font-bold text-[18px] sm:text-2xl lg:text-4xl leading-[44px] lg:leading-[100%] text-[#0370C8] pt-4 "
                 }
               >
                 Microsoft Defender{" "}
               </p>
               <p
                 className={
-                  "text-sm md:text-lg leading-6 lg:leading-7 text-[#404040] max-w-[600px] mt-2 " +
-                  dmsansfont
+                  "text-sm md:text-lg leading-6 lg:leading-7 text-[#404040] max-w-[600px] mt-2 "
                 }
               >
                 Office LTSC (Long-Term Servicing Channel) is the offline version
@@ -118,8 +114,7 @@ const Services = () => {
               />
               <p
                 className={
-                  "font-[700] text-[18px] sm:text-2xl lg:text-4xl leading-[44px] lg:leading-[100%] text-[#EFC535] pt-4 " +
-                  poppinsfont
+                  "font-bold text-[18px] sm:text-2xl lg:text-4xl leading-[44px] lg:leading-[100%] text-[#EFC535] pt-4 "
                 }
               >
                 Power BI{" "}
@@ -149,8 +144,7 @@ const Services = () => {
               />
               <p
                 className={
-                  "font-[700] text-[18px] sm:text-2xl lg:text-4xl leading-[44px] lg:leading-[100%]  bg-gradient-to-r from-[#2567ED] via-[#7767BC] to-[#2F71C9] text-transparent bg-clip-text pt-4 " +
-                  poppinsfont
+                  "font-bold text-[18px] sm:text-2xl lg:text-4xl leading-[44px] lg:leading-[100%]  bg-linear-to-r from-[#2567ED] via-[#7767BC] to-[#2F71C9] text-transparent bg-clip-text pt-4 "
                 }
               >
                 Microsoft Copilot{" "}
@@ -178,8 +172,7 @@ const Services = () => {
               />
               <p
                 className={
-                  "font-[700] text-[18px] sm:text-2xl lg:text-4xl leading-[44px] lg:leading-[100%] text-[#EB3C00] pt-4 " +
-                  poppinsfont
+                  "font-bold text-[18px] sm:text-2xl lg:text-4xl leading-[44px] lg:leading-[100%] text-[#EB3C00] pt-4 "
                 }
               >
                 Office LTSC 2024{" "}

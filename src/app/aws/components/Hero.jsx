@@ -21,17 +21,17 @@ function Hero() {
         setActiveTab={setActiveTab}
       />
       <div className="container my-3">
-        <div className="bg-gradient-to-r from-[#FFEADC] via-[#FFFFFF] to-[#FFEADC] bg-cover grid lg:grid-cols-2 relative rounded-md">
+        <div className="bg-linear-to-r from-[#FFEADC] via-[#FFFFFF] to-[#FFEADC] bg-cover grid lg:grid-cols-2 relative rounded-md">
           <div className="grid w-full p-6">
             <div className="flex flex-col justify-center">
-              <p className={"pb-5 font-[500] text-xs leading-4 " + poppinsfont}>
-                <span className="bg-gradient-to-r from-[#FFDADA] to-[#FFE3CF] px-3 py-2 rounded-md">
+              <p className={"pb-5 font-medium text-xs leading-4 " + poppinsfont}>
+                <span className="bg-linear-to-r from-[#FFDADA] to-[#FFE3CF] px-3 py-2 rounded-md">
                   Managed AWS Services in Nepal
                 </span>
               </p>
               <h1
                 className={
-                  "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-xl " +
+                  "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-xl " +
                   montserratfont
                 }
               >
@@ -41,8 +41,7 @@ function Hero() {
 
               <p
                 className={
-                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                  dmsansfont
+                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
                 Tailored AWS solutions for unparalleled performance, security,
@@ -50,8 +49,7 @@ function Hero() {
               </p>
               <ul
                 className={
-                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                  dmsansfont
+                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
                 }
               >
                 <div className="flex flex-col gap-4 sm:gap-6">
@@ -96,7 +94,7 @@ function Hero() {
                 </div>
               </ul>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-           
+
                 <Button
                   href="#plans"
                   aria-label="Navigate to plans section"
@@ -104,7 +102,7 @@ function Hero() {
                 >
                   Check Benefits
                 </Button>
-          
+
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   className=""
@@ -136,14 +134,14 @@ function Hero() {
                 />
               </div>
               <div className={"flex flex-col " + dmsansfont}>
-                <h2 className="font-[700] text-sm leading-4 text-[#393939]">
+                <h2 className="font-bold text-sm leading-4 text-[#393939]">
                   Book Appointment
                 </h2>
-                <p className="font-[500] text-xs leading-5 text-[#6D6969] py-1 mt-1 max-w-[200px]">
+                <p className="font-medium text-xs leading-5 text-[#6D6969] py-1 mt-1 max-w-[200px]">
                   Speak with our experts about your goals.
                 </p>
                 <div className="mt-1.5">
-         
+
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Schedule a call"

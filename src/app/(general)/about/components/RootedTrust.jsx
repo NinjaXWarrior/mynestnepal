@@ -62,7 +62,7 @@ const RootedTrust = () => {
             height={348}
             width={540}
             alt="phone"
-            src={"/revamp/about/phone_call.webp"}
+            src={"/images/optimized/about/phone_call.png"}
           />
           <p className="font-[400] text-[16px] sm:text-[18px] text-[#6F6F6F] leading-6 tracking-normal ">
             Turn your words into a new website or web app with Nest Nepal. All

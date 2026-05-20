@@ -11,7 +11,7 @@ const KickStart = () => {
         <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pb-12">
           <h2
             className={
-              "font-[700] text-[22px] sm:text-3xl lg:text-4xl sm:leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-3xl " +
+              "font-bold text-[22px] sm:text-3xl lg:text-4xl sm:leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-3xl " +
               montserratfont
             }
           >
@@ -32,7 +32,7 @@ const KickStart = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                    "font-medium text-lg sm:text-xl text-black " + poppinsfont
                   }
                 >
                   Seamless Integration with Developer Tools
@@ -66,7 +66,7 @@ const KickStart = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                    "font-medium text-lg sm:text-xl text-black " + poppinsfont
                   }
                 >
                   Smarter Debugging and Code Optimization{" "}
@@ -96,7 +96,7 @@ const KickStart = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                    "font-medium text-lg sm:text-xl text-black " + poppinsfont
                   }
                 >
                   Cloud-powered & Secure Development{" "}
@@ -125,7 +125,7 @@ const KickStart = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                    "font-medium text-lg sm:text-xl text-black " + poppinsfont
                   }
                 >
                   AI-Powered Code Assistance{" "}

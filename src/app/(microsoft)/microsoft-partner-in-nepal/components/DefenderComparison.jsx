@@ -48,7 +48,7 @@ const DefenderComparison = () => {
           <div className="p-4 sm:py-8">
             <h2
               className={
-                "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:!leading-[130%] text-[#0370C8] " +
+                "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:!leading-[130%] text-[#0370C8] " +
                 montserratfont
               }
             >
@@ -57,8 +57,7 @@ const DefenderComparison = () => {
             </h2>
             <p
               className={
-                "font-[300] text-sm sm:text-base lg:text-lg sm:!leading-[150%] text-[#03406B] max-w-full sm:max-w-[630px] mt-3 sm:mt-4 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base lg:text-lg sm:!leading-[150%] text-[#03406B] max-w-full sm:max-w-[630px] mt-3 sm:mt-4 "
               }
             >
               Traditional antivirus tools almost always miss advanced threats,
@@ -123,7 +122,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "h-full md:h-auto col-span-6 md:col-span-3 md:mt-6 py-3 sm:py-5 px-1 sm:px-3 text-center font-bold text-base md:text-lg sm:text-2xl leading-[100%] text-[#0370C8] border-t border-l border-[#A8D8FF] rounded-tl-2xl rounded-tr-2xl md:rounded-tr-none flex justify-center items-center " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 0 ? " border-r" : "")
                 }
               >
@@ -172,8 +170,7 @@ const DefenderComparison = () => {
           <div className="grid grid-cols-12">
             <div
               className={
-                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] rounded-tl-2xl flex items-center " +
-                poppinsfont
+                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] rounded-tl-2xl flex items-center "
               }
             >
               Included with Windows
@@ -182,7 +179,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-[#A8D8FF] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 0 ? " border-r" : "")
                 }
               >
@@ -193,7 +189,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-r border-[#A8D8FF] bg-[#0370C8] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 1 ? " border-r" : "")
                 }
               >
@@ -205,8 +200,7 @@ const DefenderComparison = () => {
           <div className="grid grid-cols-12">
             <div
               className={
-                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center " +
-                poppinsfont
+                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center "
               }
             >
               Real-Time Protection
@@ -215,7 +209,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-[#A8D8FF] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 0 ? " border-r" : "")
                 }
               >
@@ -226,7 +219,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-r border-[#A8D8FF] bg-[#0370C8] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 1 ? " border-r" : "")
                 }
               >
@@ -238,8 +230,7 @@ const DefenderComparison = () => {
           <div className="grid grid-cols-12">
             <div
               className={
-                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center " +
-                poppinsfont
+                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center "
               }
             >
               Firewall & Ransomware Protection
@@ -248,7 +239,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-[#A8D8FF] flex justify-center items-center " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 0 ? " border-r" : "")
                 }
               >
@@ -259,7 +249,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-r border-[#A8D8FF] bg-[#0370C8] flex justify-center items-center " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 1 ? " border-r" : "")
                 }
               >
@@ -271,8 +260,7 @@ const DefenderComparison = () => {
           <div className="grid grid-cols-12">
             <div
               className={
-                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center " +
-                poppinsfont
+                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center "
               }
             >
               Cloud-Based Threat Detection
@@ -281,7 +269,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-[#A8D8FF] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 0 ? " border-r" : "")
                 }
               >
@@ -292,7 +279,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-r border-[#A8D8FF] bg-[#0370C8] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 1 ? " border-r" : "")
                 }
               >
@@ -304,8 +290,7 @@ const DefenderComparison = () => {
           <div className="grid grid-cols-12">
             <div
               className={
-                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center " +
-                poppinsfont
+                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center "
               }
             >
               Performance Impact
@@ -314,7 +299,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-[#A8D8FF] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 0 ? " border-r" : "")
                 }
               >
@@ -333,7 +317,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-r border-[#A8D8FF] bg-[#0370C8] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 1 ? " border-r" : "")
                 }
               >
@@ -353,8 +336,7 @@ const DefenderComparison = () => {
           <div className="grid grid-cols-12">
             <div
               className={
-                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center " +
-                poppinsfont
+                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center "
               }
             >
               Ease of Use
@@ -363,7 +345,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-[#A8D8FF] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 0 ? " border-r" : "")
                 }
               >
@@ -382,7 +363,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-r border-[#A8D8FF] bg-[#0370C8] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 1 ? " border-r" : "")
                 }
               >
@@ -402,8 +382,7 @@ const DefenderComparison = () => {
           <div className="grid grid-cols-12">
             <div
               className={
-                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center " +
-                poppinsfont
+                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center "
               }
             >
               Integration with Microsoft 365
@@ -412,7 +391,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-[#A8D8FF] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 0 ? " border-r" : "")
                 }
               >
@@ -423,7 +401,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-r border-[#A8D8FF] bg-[#0370C8] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 1 ? " border-r" : "")
                 }
               >
@@ -435,8 +412,7 @@ const DefenderComparison = () => {
           <div className="grid grid-cols-12">
             <div
               className={
-                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center " +
-                poppinsfont
+                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-l border-[#A8D8FF] flex items-center "
               }
             >
               Best For
@@ -445,7 +421,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-[#A8D8FF] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 0 ? " border-r" : "")
                 }
               >
@@ -458,7 +433,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-r border-[#A8D8FF] bg-[#0370C8] " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 1 ? " border-r" : "")
                 }
               >
@@ -472,8 +446,7 @@ const DefenderComparison = () => {
           <div className="grid grid-cols-12">
             <div
               className={
-                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-b border-l border-[#A8D8FF] rounded-bl-2xl flex items-center " +
-                poppinsfont
+                "col-span-6 py-3 sm:py-5 px-2 sm:px-3 text-sm sm:text-base md:text-lg leading-[110%] font-medium text-[#0370C8] border-t border-b border-l border-[#A8D8FF] rounded-bl-2xl flex items-center "
               }
             >
               Price in Nepal
@@ -482,7 +455,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-b border-l border-[#A8D8FF] rounded-br-2xl md:rounded-br-none " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 0 ? " border-r" : "")
                 }
               >
@@ -501,7 +473,6 @@ const DefenderComparison = () => {
               <div
                 className={
                   "col-span-6 md:col-span-3 py-3 sm:py-5 px-2 sm:px-3 text-center border-t border-l border-r border-[#A8D8FF] bg-[#0370C8] rounded-br-2xl " +
-                  poppinsfont +
                   (isMobile && visibleIndex === 1 ? " border-r" : "")
                 }
               >

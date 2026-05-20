@@ -20,8 +20,7 @@ const WhyAzure = () => {
             </p>
             <p
               className={
-                "pb-6 font-normal text-sm sm:text-base md:text-lg leading-[140%] text-[#202020] " +
-                poppinsfont
+                "pb-6 font-normal text-sm sm:text-base md:text-lg leading-[140%] text-[#202020] "
               }
             >
               Transforming how Nepali businesses operate
@@ -40,16 +39,14 @@ const WhyAzure = () => {
             <div className="space-y-2 p-6">
               <p
                 className={
-                  "font-semibold text-lg sm:text-xl md:text-2xl leading-[100%] text-[#303030] " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl md:text-2xl leading-[100%] text-[#303030] "
                 }
               >
                 Startups & SMEs in Nepal
               </p>
               <p
                 className={
-                  "font-medium text-sm md:text-base leading-[140%] text-[#565656] " +
-                  dmsansfont
+                  "font-medium text-sm md:text-base leading-[140%] text-[#565656] "
                 }
               >
                 Launch your business with affordable Azure hosting in Nepal,
@@ -74,16 +71,14 @@ const WhyAzure = () => {
             <div className="space-y-2 p-6">
               <p
                 className={
-                  "font-semibold text-lg sm:text-xl md:text-2xl leading-[100%] text-[#303030] " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl md:text-2xl leading-[100%] text-[#303030] "
                 }
               >
                 Enterprises in Nepal
               </p>
               <p
                 className={
-                  "font-medium text-sm sm:text-base leading-[140%] text-[#565656] " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base leading-[140%] text-[#565656] "
                 }
               >
                 Connect on-premises systems with the Azure Hybrid Cloud and
@@ -104,16 +99,14 @@ const WhyAzure = () => {
             <div className="space-y-2 p-6">
               <p
                 className={
-                  "font-semibold text-lg sm:text-xl md:text-2xl leading-[100%] text-[#303030] " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl md:text-2xl leading-[100%] text-[#303030] "
                 }
               >
                 E-commerce Businesses
               </p>
               <p
                 className={
-                  "font-medium text-sm sm:text-base leading-[140%] text-[#565656] " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base leading-[140%] text-[#565656] "
                 }
               >
                 Deliver seamless shopping experiences to your customers with
@@ -149,16 +142,14 @@ const WhyAzure = () => {
             <div className="space-y-2 p-6">
               <p
                 className={
-                  "font-semibold text-lg sm:text-xl md:text-2xl leading-[100%] text-[#303030] " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl md:text-2xl leading-[100%] text-[#303030] "
                 }
               >
                 Fintech & Digital Payments
               </p>
               <p
                 className={
-                  "font-medium text-sm sm:text-base leading-[140%] text-[#565656] " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base leading-[140%] text-[#565656] "
                 }
               >
                 Safeguard transactions with Azure advanced security and
@@ -193,16 +184,14 @@ const WhyAzure = () => {
             <div className="space-y-2 p-6">
               <p
                 className={
-                  "font-semibold text-lg sm:text-xl md:text-2xl leading-[100%] text-[#303030] " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl md:text-2xl leading-[100%] text-[#303030] "
                 }
               >
                 NGOs & INGOs
               </p>
               <p
                 className={
-                  "font-medium text-sm sm:text-base leading-[140%] text-[#565656] " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base leading-[140%] text-[#565656] "
                 }
               >
                 Protect critical data with Azure backup and recovery to provide

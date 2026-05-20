@@ -8,7 +8,6 @@ import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Comparision from "./components/Comparison";
 import TheNestStandard from "@/components/reusables/TheNestStandard";
 import Workspace from "./components/Workspace";
-import Guarantee from "@/components/reusables/Guarantee";
 // import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQ";
@@ -17,6 +16,10 @@ import Header from "@/components/layout/header/Header";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import WebBenefit from "@/components/reusables/WebBenefit";
+import Guarantee from "@/components/reusables/Guarantee";
+import TrustedBy from "@/components/home/TrustedBy";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import AboutStats from "@/components/home/AboutStats";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,15 +51,18 @@ const page = () => {
       <SEOSchema />
       <SEOScript />
       <Hero />
+      <TrustedBy />
       <Star />
       <HostingPlans />
+      <AboutStats />
+      <PeoplesChoice />
       <Functionality />
       <Testimonials />
       <CustomizedSolution />
-      <Comparision />
+    <Comparision />
       <TheNestStandard />
       <Workspace />
-      <Guarantee />{" "}
+      <Guarantee />
       {/* <WebHostingBenefit title={"Benefits of WordPress Hosting"} /> */}
       <WebBenefit title={"Benefits of WordPress Hosting"} />
       <Why />

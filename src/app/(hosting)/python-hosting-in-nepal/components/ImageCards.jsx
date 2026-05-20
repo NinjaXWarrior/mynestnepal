@@ -54,7 +54,7 @@ function ImageCards() {
           },
           {
             point:
-              "High-quality infrastructure with fast load times and consistent performance.",
+              "High-quality infrastructure with fast load times and container performance.",
           },
         ]}
       />

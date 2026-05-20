@@ -10,16 +10,14 @@ const EmpowerTeam = () => {
       <div className="flex flex-col items-center justify-center text-center">
         <h2
           className={
-            "text-[22px] sm:text-3xl lg:text-4xl lg:leading-[50px] font-[700] max-w-3xl text-[#242424] " +
-            montserratfont
+            "text-[22px] sm:text-3xl lg:text-4xl lg:leading-[50px] font-bold max-w-3xl text-[#242424] "
           }
         >
           Empower your Team to Collaborate, Create, and Succeed
         </h2>
         <p
           className={
-            "max-w-[800px] text-[#000000] text-sm sm:text-base leading-7 py-6 " +
-            dmsansfont
+            "max-w-[800px] text-[#000000] text-sm sm:text-base leading-7 py-6 "
           }
         >
           Google Workspace in Nepal—featuring Gmail, Docs, Drive, Calendar, and
@@ -29,7 +27,7 @@ const EmpowerTeam = () => {
         </p>
         <p
           className={
-            "font-[600] text-base sm:text-lg text-[#595959] mb-8 " + poppinsfont
+            "font-semibold text-base sm:text-lg text-[#595959] mb-8 " + poppinsfont
           }
         >
           Google Workspace includes:

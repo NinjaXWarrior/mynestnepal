@@ -25,8 +25,7 @@ const BenefitCrm = () => {
       <div className="container">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-5xl lg:leading-[50px] text-[#242424] text-center py-12 " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl lg:leading-[50px] text-[#242424] text-center py-12 "
           }
         >
           Benefits of CRM In Nepal
@@ -38,7 +37,7 @@ const BenefitCrm = () => {
               <div className="p-8">
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl md:text-2xl leading-9 " +
+                    "font-semibold text-lg sm:text-xl md:text-2xl leading-9 " +
                     poppinsfont
                   }
                 >
@@ -72,7 +71,7 @@ const BenefitCrm = () => {
               <div>
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl md:text-2xl leading-9 text-black " +
+                    "font-semibold text-lg sm:text-xl md:text-2xl leading-9 text-black " +
                     poppinsfont
                   }
                 >

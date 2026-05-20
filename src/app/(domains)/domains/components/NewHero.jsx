@@ -5,12 +5,11 @@ import Button from "@/components/reusables/Button";
 import Image from "next/image";
 
 const NewHero = () => {
- 
   return (
     <div className="container py-12">
       <div className="grid grid-cols-1 lg:grid-cols-2">
         <div className="flex flex-col justify-center">
-          <p className={"pb-5 font-[500] text-xs leading-4 " + poppinsfont}>
+          <p className={"pb-5  text-xs leading-4 " + poppinsfont}>
             <span className="bg-[#E5EEFF] text-[#2E76F3] px-3 py-2 rounded-md">
               Best Domains in Nepal
             </span>
@@ -96,7 +95,6 @@ const NewHero = () => {
               }
             />
             <div>
-          
               <Button
                 className="bg-gradient-to-r from-[#499BFF] to-[#2064ED] text-white "
                 size="lg"

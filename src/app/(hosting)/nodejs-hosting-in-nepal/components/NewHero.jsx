@@ -7,7 +7,7 @@ import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import Image from "next/image";
 import { useState } from "react";
-import "./NewHero.css";
+import "@/components/css/main.css";
 
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -26,8 +26,7 @@ function NewHero() {
             <div className="pb-5 font-medium leading-4 text-xs">
               <span
                 className={
-                  "bg-[#ECFFE6CC] text-[#728F68] px-3 py-2 rounded-md " +
-                  poppinsfont
+                  "bg-[#ECFFE6CC] text-[#728F68] px-3 py-2 rounded-md "
                 }
               >
                 NodeJS Hosting in Nepal
@@ -35,7 +34,7 @@ function NewHero() {
             </div>
             <h1
               className={
-                "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] lg:leading-[56px] " +
+                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] lg:leading-[56px] " +
                 montserratfont
               }
             >
@@ -44,8 +43,7 @@ function NewHero() {
             </h1>
             <p
               className={
-                "leading-6 sm:leading-7 text-[#242424] text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                dmsansfont
+                "leading-6 sm:leading-7 text-[#242424] text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
               }
             >
               Get blazing-fast Node.js hosting for scalable web apps. Expert
@@ -53,8 +51,7 @@ function NewHero() {
             </p>
             <ul
               className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                dmsansfont
+                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
               }
             >
               <div className="flex flex-col gap-4 sm:gap-6">
@@ -99,7 +96,7 @@ function NewHero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6 flex-wrap">
-            
+
               <Button
                 className=""
                 variant="blackbg"
@@ -108,7 +105,7 @@ function NewHero() {
               >
                 Check Plans
               </Button>
-           
+
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation request modal"
@@ -121,8 +118,7 @@ function NewHero() {
 
             <div
               className={
-                "flex items-center divide-x-2 divide-black pt-8 rounded-md" +
-                dmsansfont
+                "flex items-center divide-x-2 divide-black pt-8 rounded-md"
               }
             >
               <div className="text-center pe-6">
@@ -156,7 +152,7 @@ function NewHero() {
               className=""
             />
           </div>
-          <div className="absolute left-[88px] bottom-10 bg-[#F8FFF8B2] rounded-lg p-4 hidden xl:flex items-center space-x-6 max-w-72 gradient-border">
+          <div className="absolute left-[88px] bottom-10 bg-[#F8FFF8B2] rounded-lg p-4 hidden xl:flex items-center space-x-6 max-w-72 gradient-border2">
             <div className="object-contain px-1">
               <Image
                 width={60}
@@ -171,7 +167,7 @@ function NewHero() {
               <p className="text-[12px] font-medium mt-2 mb-3 text-[#393939]">
                 Speak with our experts about your goals.
               </p>
-            
+
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open scheduling modal to book a call"

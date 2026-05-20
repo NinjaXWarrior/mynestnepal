@@ -32,8 +32,7 @@ function TheNestStandard() {
             <div>
               <p
                 className={
-                  "pb-2.5 lg:pb-5 font-[600] leading-4 text-sm md:text-xl" +
-                  poppinsfont
+                  "pb-2.5 lg:pb-5 font-semibold leading-4 text-sm md:text-xl"
                 }
               >
                 <span className="text-white py-2 rounded-md">
@@ -42,16 +41,14 @@ function TheNestStandard() {
               </p>
               <h2
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] md:leading-[50px] lg:max-w-[499px] text-white " +
-                  poppinsfont
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] md:leading-[50px] lg:max-w-[499px] text-white "
                 }
               >
                 The Nest Standard
               </h2>
               <p
                 className={
-                  "text-white leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                  dmsansfont
+                  "text-white leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
                 The Nest Standard is our commitment to every customer: fast

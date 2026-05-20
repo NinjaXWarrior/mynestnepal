@@ -1,6 +1,6 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+
+
+
 import Image from "next/image";
 
 const Functionality = () => {
@@ -9,16 +9,14 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-2xl sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
-            montserratfont
+            "font-bold text-2xl sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] "
           }
         >
           Why Choose our Nepali VPS Hosting?
         </h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base md:text-xl leading-6 sm:leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
-            dmsansfont
+            "font-normal text-sm sm:text-base md:text-xl leading-6 sm:leading-[100%] text-[#242424] mt-3 sm:mt-5 "
           }
         >
           All of our Nepali VPS Hosting plans have the following features
@@ -38,16 +36,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0146AB] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0146AB] leading-6 "
                 }
               >
                 Effortless Migration{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#0146AB] leading-6 lg:max-w-[219px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#0146AB] leading-6 lg:max-w-[219px] pt-2 "
                 }
               >
                 Assistance with migrating your existing website or application
@@ -61,16 +57,14 @@ const Functionality = () => {
             <div className="flex flex-col p-6 lg:p-0 lg:pb-6">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#CD8907] lg:text-center leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#CD8907] lg:text-center leading-6 "
                 }
               >
                 Linux Operating Systems{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#CD8907] leading-6 lg:text-center pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#CD8907] leading-6 lg:text-center pt-2 "
                 }
               >
                 Support various Linux distributions, catering to different
@@ -92,16 +86,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col justify-center">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#2B2B2B] leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#2B2B2B] leading-6 "
               }
             >
               Branded Email Services{" "}
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 max-w-[266px] pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 max-w-[266px] pt-2 "
               }
             >
               Options to set up professional email addresses associated with
@@ -130,16 +122,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col justify-center">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#2B2B2B] lg:text-right leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#2B2B2B] lg:text-right leading-6 "
               }
             >
               Scalable Plans & Resources{" "}
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:text-right max-w-[278px] pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:text-right max-w-[278px] pt-2 "
               }
             >
               Offers a range of plans to accommodate varying resource needs,
@@ -161,16 +151,14 @@ const Functionality = () => {
             <div>
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#FFFFFF] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#FFFFFF] leading-6 "
                 }
               >
                 Local Data Centers{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#FFFFFF] leading-6 lg:max-w-[219px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#FFFFFF] leading-6 lg:max-w-[219px] pt-2 "
                 }
               >
                 Nepal-based servers to ensure low latency and faster access for
@@ -185,16 +173,14 @@ const Functionality = () => {
             <div className="flex flex-col lg:pb-6">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#2B2B2B] lg:text-center leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#2B2B2B] lg:text-center leading-6 "
                 }
               >
                 Generous Bandwidth{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:text-center pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:text-center pt-2 "
                 }
               >
                 20TB Bandwidth per month, suitable for websites with moderate to

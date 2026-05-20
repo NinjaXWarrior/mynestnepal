@@ -325,8 +325,8 @@ function Comparision() {
                         (billingCycle === "monthly"
                           ? 1
                           : billingCycle === "annually"
-                          ? 12
-                          : 36)}
+                            ? 12
+                            : 36)}
                       <span className={"text-lg font-[300] " + poppinsfont}>
                         /mo
                       </span>
@@ -334,59 +334,55 @@ function Comparision() {
                   </div>
                   <div className="mt-4 bg-[#BBFFAA] px-2 py-1">
                     <span
-                      className={`text-[#00A871] font-[500] text-[14px] ${poppinsfont}`}
+                      className={`text-[#00A871] font-medium text-[14px] ${poppinsfont}`}
                     >
                       save{" "}
                       {billingCycle === "monthly"
                         ? "nothing"
                         : billingCycle === "annually"
-                        ? "50%"
-                        : "70%"}{" "}
+                          ? "50%"
+                          : "70%"}{" "}
                       with{" "}
                       {billingCycle === "monthly"
                         ? "monthly"
                         : billingCycle === "annually"
-                        ? "1 Year"
-                        : "3 Year"}{" "}
+                          ? "1 Year"
+                          : "3 Year"}{" "}
                       Term
                     </span>
                   </div>
                   <p
                     className={`text-[14px] font-[400] text-[#707070] mt-4 ${montserratfont}`}
                   >
-                    {`You pay Rs. ${
-                      plan.price[billingCycle]
-                    } today. Renews at same price on ${
-                      billingCycle === "monthly"
+                    {`You pay Rs. ${plan.price[billingCycle]
+                      } today. Renews at same price on ${billingCycle === "monthly"
                         ? dateAfter1Month.getDate()
                         : billingCycle === "semiannually"
-                        ? dateAfter6Months.getDate()
-                        : billingCycle === "annually"
-                        ? dateAfter1Year.getDate()
-                        : billingCycle === "biennially"
-                        ? dateAfter2Years.getDate()
-                        : dateAfter3Years.getDate()
-                    } ${
-                      billingCycle === "monthly"
+                          ? dateAfter6Months.getDate()
+                          : billingCycle === "annually"
+                            ? dateAfter1Year.getDate()
+                            : billingCycle === "biennially"
+                              ? dateAfter2Years.getDate()
+                              : dateAfter3Years.getDate()
+                      } ${billingCycle === "monthly"
                         ? months[dateAfter1Month.getMonth()]
                         : billingCycle === "semiannually"
-                        ? months[dateAfter6Months.getMonth()]
-                        : billingCycle === "annually"
-                        ? months[dateAfter1Year.getMonth()]
-                        : billingCycle === "biennially"
-                        ? months[dateAfter2Years.getMonth()]
-                        : months[dateAfter3Years.getMonth()]
-                    }, ${
-                      billingCycle === "monthly"
+                          ? months[dateAfter6Months.getMonth()]
+                          : billingCycle === "annually"
+                            ? months[dateAfter1Year.getMonth()]
+                            : billingCycle === "biennially"
+                              ? months[dateAfter2Years.getMonth()]
+                              : months[dateAfter3Years.getMonth()]
+                      }, ${billingCycle === "monthly"
                         ? dateAfter1Month.getFullYear()
                         : billingCycle === "semiannually"
-                        ? dateAfter6Months.getFullYear()
-                        : billingCycle === "annually"
-                        ? dateAfter1Year.getFullYear()
-                        : billingCycle === "biennially"
-                        ? dateAfter2Years.getFullYear()
-                        : dateAfter3Years.getFullYear()
-                    }.`}
+                          ? dateAfter6Months.getFullYear()
+                          : billingCycle === "annually"
+                            ? dateAfter1Year.getFullYear()
+                            : billingCycle === "biennially"
+                              ? dateAfter2Years.getFullYear()
+                              : dateAfter3Years.getFullYear()
+                      }.`}
                   </p>
 
                   <Button

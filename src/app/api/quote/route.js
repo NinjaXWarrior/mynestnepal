@@ -6,7 +6,6 @@ import path from "path";
 export const POST = async (req, res) => {
   try {
     const dataBody = await req.json();
-
     if (dataBody.recaptcha === null || dataBody.recaptcha === undefined) {
       return NextResponse.json(
         { error: "Captcha is required!" },
@@ -15,10 +14,8 @@ export const POST = async (req, res) => {
     }
 
     const secretKey = process.env.RECAPTCHA_SECRET_KEY;
-
     try {
       const verificationUrl = `https://www.google.com/recaptcha/api/siteverify?secret=${secretKey}&response=${dataBody.recaptcha}`;
-
       const response = await fetch(verificationUrl, {
         method: "POST",
       });
@@ -39,7 +36,7 @@ export const POST = async (req, res) => {
     }
 
     if (dataBody.agreeTerms) {
-      const salesUserIds = [31, 25, 35, 36, 37];
+      const salesUserIds = [41, 42, 25, 35, 31];
 
       const activityCreation = await fetch(
         "https://deals.nest.net.np/api/activities",
@@ -67,7 +64,6 @@ export const POST = async (req, res) => {
       );
 
       const response = await activityCreation.json();
-
       const attachment = [
         {
           filename: "Nest Nepal Business Solutions Pvt Ltd.pdf",

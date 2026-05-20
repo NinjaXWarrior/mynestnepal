@@ -43,22 +43,22 @@ export default function CustomCarousel({ gradient, title, content, slides }) {
   }, [emblaApi, onSelect]);
 
   return (
-    <section className=" bg-[#fff8dd] flex flex-col items-center justify-center px-6 py-[3rem] md:py-16 ">
-      <div className="text-center mb-[2.5rem] xl:mb-[3rem]  max-w-3xl">
-        <h2 className="text-[32px] lg:text-[56px] font-[500] leading-[110%] lg:leading-[60px] mb-5 max-w-3xl">
+    <section className=" bg-[#fff8dd] flex flex-col items-center justify-center px-6 py-12 md:py-16 ">
+      <div className="text-center mb-[2.5rem] xl:mb-12  ">
+        <h2 className="text-[32px] lg:text-[48px] font-semibold leading-[110%] lg:leading-15 mb-5 max-w-3xl">
           <span className=" py-2 ">{title}</span>
         </h2>
-        <p className="text-[#000000] text-base md:text-[20px] max-w-3xl mx-auto leading-[120%] lg:leading-[30px] font-[400]">
+        <p className="text-[#000000] text-base md:text-[20px] max-w-3xl mx-auto leading-[120%] lg:leading-7.5 ">
           {content}
         </p>
       </div>
 
       {/* Carousel Wrapper */}
-      <div className="relative w-full max-w-5xl flex items-center">
+      <div className="relative w-full max-w-6xl mx-auto flex items-center">
         <button
           onClick={scrollPrev}
           aria-label="Previous slide"
-          className="absolute -left-10 hidden z-20 w-10 h-10 md:flex items-center justify-center text-gray-500 hover:text-gray-800 transition-colors text-2xl select-none"
+          className="absolute  -left-10 hidden z-20 w-10 h-10 md:flex items-center justify-center text-gray-500 hover:text-gray-800 transition-colors text-2xl select-none"
         >
           <ChevronLeft />
         </button>
@@ -71,7 +71,7 @@ export default function CustomCarousel({ gradient, title, content, slides }) {
                 <div className="flex flex-col md:flex-row rounded-3xl overflow-hidden shadow-sm  md:h-[440px] ">
                   {/* Left: Text panel */}
                   <div className="w-full lg:w-1/2 bg-white flex flex-col justify-center px-6 lg:px-10 lg:px-12 py-6 md:py-10 lg:py-14">
-                    <h2 className="text-[24px] sm:text-[32px] lg:text-[44px] font-[500] text-[#1e74e8] leading-[100%] mb-5">
+                    <h2 className="text-[24px] sm:text-[32px] lg:text-[44px] font-medium text-[#1e74e8] leading-[100%] mb-5">
                       {slide.heading}
                     </h2>
                     <p className="text-gray-600 text-[16px] md:text-[18px] mb-5 md:mb-7">
@@ -123,9 +123,8 @@ export default function CustomCarousel({ gradient, title, content, slides }) {
             key={index}
             onClick={() => scrollTo(index)}
             aria-label={`Go to slide ${index + 1}`}
-            className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${
-              index === selectedIndex ? "bg-gray-700 scale-110" : "bg-gray-300"
-            }`}
+            className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${index === selectedIndex ? "bg-gray-700 scale-110" : "bg-gray-300"
+              }`}
           />
         ))}
       </div>
@@ -136,7 +135,7 @@ export default function CustomCarousel({ gradient, title, content, slides }) {
 export const GradientTitle = ({ title, content, gradient }) => {
   return (
     <div className="text-center mb-10 max-w-3xl">
-      <h1 className="text-5xl font-[500] leading-[50px] mb-4 max-w-3xl">
+      <h1 className="text-5xl font-medium leading-[50px] mb-4 max-w-3xl">
         <span
           className="bg-clip-text text-transparent"
           style={{

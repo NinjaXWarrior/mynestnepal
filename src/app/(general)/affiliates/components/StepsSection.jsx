@@ -27,7 +27,7 @@ const steps = [
 
 const StepsSection = () => {
     return (
-        <section className="consistent px-6 py-12 md:py-16">
+        <section className="container px-6 py-12 md:py-16">
             {/* Header */}
             <div className="text-center mb-10 md:mb-14">
                 <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
@@ -39,7 +39,7 @@ const StepsSection = () => {
                 </p>
             </div>
 
-            {/* Steps Container */}
+            {/* Steps container */}
             <div className="flex flex-col gap-6 ">
                 {steps.map((step, index) => {
                     const isEven = index % 2 !== 0;
@@ -49,7 +49,7 @@ const StepsSection = () => {
                             className={`flex flex-col md:items-center gap-4 md:gap-10 rounded-xl bg-[#1A326D1A] sm:bg-white p-4 ${isEven ? "md:flex-row-reverse" : "md:flex-row"
                                 }`}
                         >
-                            {/* Image Container - Centered on mobile, sized for desktop */}
+                            {/* Image container - Centered on mobile, sized for desktop */}
                             <div className="flex w-full md:w-1/2 justify-center hidden md:flex">
                                 <Image
                                     quality={90}
@@ -57,11 +57,11 @@ const StepsSection = () => {
                                     alt={step.title}
                                     width={400}
                                     height={400}
-                                    className={`h-auto w-full max-w-[280px] ${isEven ? "md:max-w-[650px]" : "md:max-w-[450px]"} object-contain`}
+                                    className={`h-auto w-full max-w-[280px] ${isEven ? "md:max-w-[650px]" : "md:max-w-[550px]"} object-contain`}
                                 />
                             </div>
 
-                            {/* Text Container */}
+                            {/* Text container */}
                             <div className="flex flex-col md:flex-row items-start justify-center gap-4 md:w-1/2">
                                 {/* Number Badge */}
                                 <div className="flex-shrink-0 bg-[#F2F9FF] rounded-2xl md:rounded-full w-12 h-12 md:w-[3rem] md:h-[3rem] lg:size-[74px] flex items-center justify-center">

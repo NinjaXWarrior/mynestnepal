@@ -35,8 +35,7 @@ function Hero() {
               </h1>
               <p
                 className={
-                  "text-[#404040] leading-6 sm:leading-7 text-sm sm:text-base py-[10px] sm:py-[18px] lg:max-w-lg " +
-                  dmsansfont
+                  "text-[#404040] leading-6 sm:leading-7 text-sm sm:text-base py-[10px] sm:py-[18px] lg:max-w-lg "
                 }
               >
                 Nest Nepal is a certified Microsoft Partner based in Kathmandu,
@@ -66,8 +65,7 @@ function Hero() {
             <div className="relative mt-4">
               <p
                 className={
-                  "text-[#0067B8] font-[600] leading-6 sm:leading-7 lg:leading-[100%] text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                  poppinsfont
+                  "text-[#0067B8] font-semibold leading-6 sm:leading-7 lg:leading-[100%] text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
                 All of our Microsoft Products
@@ -103,7 +101,7 @@ function Hero() {
                 />
                 <p
                   className={
-                    "text-[#0067B8] font-[700] leading-6 sm:leading-7 lg:leading-[50%] text-sm sm:text-base lg:text-2xl pt-[10px] sm:pt-[18px] lg:max-w-xl " +
+                    "text-[#0067B8] font-bold leading-6 sm:leading-7 lg:leading-[50%] text-sm sm:text-base lg:text-2xl pt-[10px] sm:pt-[18px] lg:max-w-xl " +
                     poppinsfont
                   }
                 >

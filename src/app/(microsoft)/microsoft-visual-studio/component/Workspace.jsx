@@ -17,11 +17,10 @@ function optimize() {
             Navigating The Perks
           </h2>
         </div> */}
-{/* 
+        {/* 
         <h1
           className={
-            "font-montserrat font-bold text-4xl py-4 text-center  " +
-            montserratfont
+            "font-montserrat font-bold text-4xl py-4 text-center  " 
           }
         >
           <span className="text-[#1818B3]">Adobe</span> Product with Nest Nepal
@@ -58,8 +57,8 @@ function optimize() {
               "Debug and troubleshoot efficiently using advanced debugging features.",
           },
           {
-            point: 
-            "Build cross-platform applications with ease and flexibility.",
+            point:
+              "Build cross-platform applications with ease and flexibility.",
           },
         ]}
       />

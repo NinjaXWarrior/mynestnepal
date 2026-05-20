@@ -31,7 +31,7 @@ const accordionData = [
 
 const WhyVPN = () => {
   const [openIndex, setOpenIndex] = useState(0);
-  const imageContainerRef = useRef(null);
+  const imagecontainerRef = useRef(null);
   const prevIndexRef = useRef(0);
 
   const toggleAccordion = useCallback((index) => {
@@ -41,7 +41,7 @@ const WhyVPN = () => {
   useEffect(() => {
     if (prevIndexRef.current !== openIndex && prevIndexRef.current !== null) {
       gsap.fromTo(
-        imageContainerRef.current,
+        imagecontainerRef.current,
         { x: -50, opacity: 0 },
         {
           x: 0,
@@ -59,16 +59,14 @@ const WhyVPN = () => {
       <div className="sm:pb-10">
         <h2
           className={
-            "text-[22px] md:text-3xl lg:text-[40px] text-center text-[#242424] font-[700] sm:leading-10 md:leading-[52px] " +
-            montserratfont
+            "text-[22px] md:text-3xl lg:text-[40px] text-center text-[#242424] font-bold sm:leading-10 md:leading-[52px] "
           }
         >
           Why You Should Use A VPN in Nepal?
         </h2>
         <p
           className={
-            "text-[14px] sm:text-lg text-center font-[500] text-[#393939] sm:leading-[44px] md:leading-[140%] pt-5 max-w-5xl mx-auto " +
-            dmsansfont
+            "text-[14px] sm:text-lg text-center font-medium text-[#393939] sm:leading-[44px] md:leading-[140%] pt-5 max-w-5xl mx-auto "
           }
         >
           Access the internet freely, securely, and without borders to stay
@@ -80,7 +78,7 @@ const WhyVPN = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10">
         <div className="flex justify-center items-end h-full min-h-[300px] md:min-h-[500px]">
           <div
-            ref={imageContainerRef}
+            ref={imagecontainerRef}
             className="relative w-full h-[300px] md:h-full"
           >
             <Image
@@ -95,7 +93,7 @@ const WhyVPN = () => {
         </div>
         <div className="flex flex-col justify-center">
           <div>
-           
+
             <div className="space-y-3 md:space-y-6">
               {accordionData.map((item, index) => (
                 <div
@@ -109,7 +107,7 @@ const WhyVPN = () => {
                   >
                     <h3
                       className={
-                        "font-[600] text-lg md:text-[28px] sm:leading-[42px] text-[#303030] text-left " +
+                        "font-semibold text-lg md:text-[28px] sm:leading-[42px] text-[#303030] text-left " +
                         montserratfont
                       }
                     >
@@ -135,7 +133,7 @@ const WhyVPN = () => {
                       >
                         <p
                           className={
-                            "font-[500] text-[14px] md:text-base leading-[140%] text-[#565656] max-w-2xl " +
+                            "font-medium text-[14px] md:text-base leading-[140%] text-[#565656] max-w-2xl " +
                             dmsansfont
                           }
                         >

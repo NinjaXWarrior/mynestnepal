@@ -9,16 +9,14 @@ const Unlock = () => {
       <div className="pb-8">
         <h2
           className={
-            "font-[700] text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center " +
-            montserratfont
+            "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center "
           }
         >
           Why Choose NordVPN With Nest Nepal?
         </h2>
         <p
           className={
-            "text-sm md:text-lg font-[500] text-[#202020] sm:leading-[140%] text-center py-2 md:py-4 " +
-            dmsansfont
+            "text-sm md:text-lg font-medium text-[#202020] sm:leading-[140%] text-center py-2 md:py-4 "
           }
         >
           Get all these powerful features with our NordVPN plans.
@@ -29,16 +27,14 @@ const Unlock = () => {
           <div className="p-6">
             <p
               className={
-                "font-semibold text-lg md::text-xl lg:text-[22px] sm:leading-[100%] text-[#FFFFFF] " +
-                poppinsfont
+                "font-semibold text-lg md::text-xl lg:text-[22px] sm:leading-[100%] text-[#FFFFFF] "
               }
             >
               Enterprise-Grade Security Made Simple{" "}
             </p>
             <p
               className={
-                "font-normal text-sm sm:text-base sm:leading-6 text-[#FFFFFF] pt-2 " +
-                dmsansfont
+                "font-normal text-sm sm:text-base sm:leading-6 text-[#FFFFFF] pt-2 "
               }
             >
               NordVPN protects your data with powerful encryption and advanced
@@ -59,16 +55,14 @@ const Unlock = () => {
           <div className="p-6 border-b border-[#EFEFEF]">
             <p
               className={
-                "font-semibold text-lg md::text-xl lg:text-[22px] sm:leading-[100%] text-[#4288FF] " +
-                poppinsfont
+                "font-semibold text-lg md::text-xl lg:text-[22px] sm:leading-[100%] text-[#4288FF] "
               }
             >
               Optimized Server Performance{" "}
             </p>
             <p
               className={
-                "font-normal text-sm sm:text-base sm:leading-6 text-[##091329CC] pt-2 " +
-                dmsansfont
+                "font-normal text-sm sm:text-base sm:leading-6 text-[##091329CC] pt-2 "
               }
             >
               Enjoy ultra-low latency and fast connection times across a global
@@ -89,16 +83,14 @@ const Unlock = () => {
           <div className="p-6 border-b border-[#EFEFEF]">
             <p
               className={
-                "font-semibold text-lg md::text-xl lg:text-[22px] sm:leading-[100%] text-[#4288FF] " +
-                poppinsfont
+                "font-semibold text-lg md::text-xl lg:text-[22px] sm:leading-[100%] text-[#4288FF] "
               }
             >
               Fast, Reliable, and Private
             </p>
             <p
               className={
-                "font-normal text-sm sm:text-base sm:leading-6 text-[##091329CC] pt-2 " +
-                dmsansfont
+                "font-normal text-sm sm:text-base sm:leading-6 text-[##091329CC] pt-2 "
               }
             >
               Reliable and efficient email communication for businesses of all
@@ -119,16 +111,14 @@ const Unlock = () => {
           <div className="p-6 border-b border-[#EFEFEF]">
             <p
               className={
-                "font-semibold text-lg md:text-xl lg:text-[22px] sm:leading-[100%] text-[#4288FF] " +
-                poppinsfont
+                "font-semibold text-lg md:text-xl lg:text-[22px] sm:leading-[100%] text-[#4288FF] "
               }
             >
               One Account. Total Protection.
             </p>
             <p
               className={
-                "font-normal text-sm sm:text-base sm:leading-6 text-[##091329CC] pt-2 " +
-                dmsansfont
+                "font-normal text-sm sm:text-base sm:leading-6 text-[##091329CC] pt-2 "
               }
             >
               Whether you're traveling, working remotely, or managing a global
@@ -150,16 +140,14 @@ const Unlock = () => {
           <div className="p-6">
             <p
               className={
-                "font-semibold text-lg md::text-xl lg:text-[22px] sm:leading-[100%] text-[#FFFFFF] " +
-                poppinsfont
+                "font-semibold text-lg md::text-xl lg:text-[22px] sm:leading-[100%] text-[#FFFFFF] "
               }
             >
               Freedom to Work and Browse From Anywhere
             </p>
             <p
               className={
-                "font-normal text-sm sm:text-base sm:leading-6 text-[#FFFFFF] pt-2 " +
-                dmsansfont
+                "font-normal text-sm sm:text-base sm:leading-6 text-[#FFFFFF] pt-2 "
               }
             >
               Whether you're traveling, working remotely, or managing a global
@@ -180,16 +168,14 @@ const Unlock = () => {
           <div className="p-6 border-b border-[#EFEFEF]">
             <p
               className={
-                "font-semibold text-lg md::text-xl lg:text-[22px] sm:leading-[100%] text-[#4288FF] " +
-                poppinsfont
+                "font-semibold text-lg md::text-xl lg:text-[22px] sm:leading-[100%] text-[#4288FF] "
               }
             >
               Built for Modern Threats
             </p>
             <p
               className={
-                "font-normal text-sm sm:text-base sm:leading-6 text-[##091329CC] pt-2 " +
-                dmsansfont
+                "font-normal text-sm sm:text-base sm:leading-6 text-[##091329CC] pt-2 "
               }
             >
               Get Threat Protection, Meshnet features, and more to guard against

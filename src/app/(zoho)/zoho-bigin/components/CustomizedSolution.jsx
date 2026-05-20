@@ -10,21 +10,19 @@ import React from "react";
 const CustomizedSolution = () => {
   return (
     <div className="my-12 container">
-      <div className="bg-gradient-to-r from-[#0EC56A] to-[#0B9953] grid grid-cols-1 xl:grid-cols-2 rounded-xl">
+      <div className="bg-linear-to-r from-[#0EC56A] to-[#0B9953] grid grid-cols-1 xl:grid-cols-2 rounded-xl">
         <div className="flex flex-col justify-center items-start p-10">
           <div>
             <h2
               className={
-                " font-semibold text-[22px] sm:text-4xl sm:leading-[44px] md:leading-[60px] text-white py-2 " +
-                poppinsfont
+                " font-semibold text-[22px] sm:text-4xl sm:leading-[44px] md:leading-[60px] text-white py-2 "
               }
             >
               Need a customized solution ?
             </h2>
             <p
               className={
-                "text-sm sm:text-base leading-8 text-white pt-2 pb-4 max-w-[600px] font-[300] " +
-                dmsansfont
+                "text-sm sm:text-base leading-8 text-white pt-2 pb-4 max-w-[600px] font-[300] "
               }
             >
               Every business has unique needs, and we’re here to help! Whether
@@ -35,11 +33,10 @@ const CustomizedSolution = () => {
 
             <div
               className={
-                "my-4 flex gap-6 font-semibold text-sm leading-7 text-center items-center whitespace-nowrap flex-wrap " +
-                poppinsfont
+                "my-4 flex gap-6 font-semibold text-sm leading-7 text-center items-center whitespace-nowrap flex-wrap "
               }
             >
-      
+
               <Button
                 href="tel:+977-9815-1111-99"
                 className="flex gap-2 items-center justify-center"
@@ -54,7 +51,7 @@ const CustomizedSolution = () => {
                   aria-label="Email support at support@nestnepal.com"
                   className="flex items-center justify-start gap-1.5"
                 >
-                  <Mail size={16} aria-hidden="true" /> 
+                  <Mail size={16} aria-hidden="true" />
                   <a>Email Us</a>
                 </div>
                 <div

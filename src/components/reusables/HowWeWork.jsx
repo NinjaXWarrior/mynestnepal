@@ -2,11 +2,11 @@ import Image from "next/image";
 import React from "react";
 
 const HowWeWork = ({ tag, title, content, list }) => {
-    const icons = [
-      "/images/optimized/about/num1.png",
-      "/images/optimized/about/num2.png",
-      "/images/optimized/about/num3.png",
-    ];
+  const icons = [
+    "/images/optimized/about/num1.png",
+    "/images/optimized/about/num2.png",
+    "/images/optimized/about/num3.png",
+  ];
   return (
     <section className="bg-linear-to-t from-[#0c1a33] to-[#244d99] relative ">
       <div className="container pt-[4rem] md:pt-[5rem] relative z-10 pb-[3.5rem] md:pb-[4rem] space-y-4">
@@ -33,7 +33,7 @@ border border-white/20 `}
                 className="object-contain h-auto  w-[40px] mr-auto "
               />
               <h6 className=" text-white heading6">{step.title}</h6>
-              <p className=" font-[400] text-[16px] leading-[24px] text-[#D2D2D2]">
+              <p className=" font-[400] text-[16px] leading-6 text-[#D2D2D2]">
                 {step.description}
               </p>
             </div>

@@ -12,15 +12,14 @@ const WebHostingBenefit = ({ title }) => {
       <div className="text-center">
         <h2
           className={
-            "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[48.76px] tracking-wide items-center mt-8 " +
-            montserratfont
+            "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[48.76px] tracking-wide items-center mt-8 "
           }
         >
           {title}
         </h2>
         <h3
           className={
-            "sm:leading-[24px] items-center text-sm sm:text-base md:text-lg text-[#707070] sm:mt-[20px] mt-3 lg:px-36 " +
+            "sm:leading-6 items-center text-sm sm:text-base md:text-lg text-[#707070] sm:mt-[20px] mt-3 lg:px-36 " +
             poppinsfont
           }
         >
@@ -52,8 +51,7 @@ const WebHostingBenefit = ({ title }) => {
             <div className="absolute top-[50px] sm:top-[80px] w-full h-full flex justify-center ">
               <p
                 className={
-                  "text-[18px] sm:text-[20px] text-[#2F4F2F] font-[500] " +
-                  dmsansfont
+                  "text-[18px] sm:text-[20px] text-[#2F4F2F] font-medium "
                 }
               >
                 Cost-Effective Efficiency
@@ -64,7 +62,7 @@ const WebHostingBenefit = ({ title }) => {
         <div className="bg-[#FFF9E6] rounded-lg h-full overflow-hidden min-h-auto">
           <div
             className={
-              "font-[500] text-[18px] sm:text-[20px] leading-[25px] tracking-wide text-[#5A4B00] p-10 text-center " +
+              "font-medium text-[18px] sm:text-[20px] leading-[25px] tracking-wide text-[#5A4B00] p-10 text-center " +
               dmsansfont
             }
           >
@@ -85,11 +83,11 @@ const WebHostingBenefit = ({ title }) => {
               </p>
               <Link
                 href={"/ecommerce-hosting-in-nepal"}
-                className="bg-[#0D0D0D] text-[#FFFFFF] font-[500] leading-4 sm:leading-5 items-center text-center px-6 py-3 text-sm rounded-lg my-5"
+                className="bg-[#0D0D0D] text-[#FFFFFF] font-medium leading-4 sm:leading-5 items-center text-center px-6 py-3 text-sm rounded-lg my-5"
               >
                 Activate Now
               </Link>
-              <p className="leading-4 sm:leading-5 font-[500]">Our Services:</p>
+              <p className="leading-4 sm:leading-5 font-medium">Our Services:</p>
               <div className="py-3 leading-4 sm:leading-5">
                 <p className="py-1 flex items-center justify-start gap-1 text-sm">
                   <Check size={18} />
@@ -116,8 +114,7 @@ const WebHostingBenefit = ({ title }) => {
               </div>
               <div
                 className={
-                  "text-[#2F4F2F] font-medium text-[18px] sm:text-[20px] sm:leading-6 items-center tracking-wide " +
-                  dmsansfont
+                  "text-[#2F4F2F] font-medium text-[18px] sm:text-[20px] sm:leading-6 items-center tracking-wide "
                 }
               >
                 <span>Optimized </span>
@@ -126,7 +123,7 @@ const WebHostingBenefit = ({ title }) => {
             </div>
           </div>
         </div>
-        <div className="col-span-1 sm:col-span-2 bg-gradient-to-r from-[#B4CCE7] to-[#E4F1FF] grid grid-cols-1 sm:grid-cols-2 rounded-lg">
+        <div className="col-span-1 sm:col-span-2 bg-linear-to-r from-[#B4CCE7] to-[#E4F1FF] grid grid-cols-1 sm:grid-cols-2 rounded-lg">
           <div
             className={
               "text-[#000076] font-semibold sm:text-xl leading-5 sm:leading-6 tracking-wide flex justify-center items-center px-10 sm:px-20 py-6 lg:max-w-7" +

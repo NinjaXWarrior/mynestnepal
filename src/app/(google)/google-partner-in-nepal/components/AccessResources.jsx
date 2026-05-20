@@ -20,16 +20,14 @@ const AccessResources = () => {
           <div className="col-span-5 flex flex-col justify-center items-start lg:text-left">
             <h2
               className={
-                "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[44px] sm:leading-[40px] md:leading-[52px] text-[#12141D] max-w-[656px] " +
-                poppinsfont
+                "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[44px] sm:leading-[40px] md:leading-[52px] text-[#12141D] max-w-[656px] "
               }
             >
               Access Resources housed by Google around the world
             </h2>
             <div
               className={
-                "font-[400] text-sm sm:text-base leading-6 sm:leading-7 text-[#12141D] max-w-[556px] " +
-                dmsansfont
+                "font-[400] text-sm sm:text-base leading-6 sm:leading-7 text-[#12141D] max-w-[556px] "
               }
             >
               <p className="py-6 md:py-8">
@@ -54,16 +52,14 @@ const AccessResources = () => {
             <div>
               <h2
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[44px] leading-[40px] md:leading-[52px] text-[#12141D] max-w-[656px] " +
-                  poppinsfont
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[44px] leading-[40px] md:leading-[52px] text-[#12141D] max-w-[656px] "
                 }
               >
                 Tools to Enhance your Workflow Efficiency
               </h2>
               <div
                 className={
-                  " font-[400] text-sm sm:text-base leading-7 text-[#12141D] max-w-[556px] " +
-                  dmsansfont
+                  " font-[400] text-sm sm:text-base leading-7 text-[#12141D] max-w-[556px] "
                 }
               >
                 <p className="py-6 md:py-8">
@@ -78,7 +74,7 @@ const AccessResources = () => {
                 <Link href="/g-suite">
                   <div
                     className={
-                      "inline-block bg-[#2C77F4] px-8 py-3 font-[500] text-[14.5px] text-base leading-5 text-white rounded-md transform hover:scale-[1.03] transition-all duration-300 ease-in-out " +
+                      "inline-block bg-[#1D4ED8] px-5 py-3 font-medium text-[14.5px] text-base leading-5 text-white rounded-md transform hover:scale-[1.03] transition-all duration-300 ease-in-out " +
                       poppinsfont
                     }
                   >

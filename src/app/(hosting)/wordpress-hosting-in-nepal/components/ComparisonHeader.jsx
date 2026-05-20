@@ -8,7 +8,7 @@ const ComparisonHeader = () => {
 
       <h2
         className={
-          "text-center font-[700] text-[22px] sm:text-4xl mt-3 text-[#242424] leading-[42px] md:leading-[72px] max-w-[1200px] " +
+          "text-center font-bold text-[22px] sm:text-4xl mt-3 text-[#242424] leading-[42px] md:leading-[72px] max-w-[1200px] " +
           montserratfont
         }
       >

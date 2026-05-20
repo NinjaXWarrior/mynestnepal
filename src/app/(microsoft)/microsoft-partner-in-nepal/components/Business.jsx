@@ -72,15 +72,14 @@ const Business = () => {
     <div className="container pb-12">
       <div
         className={
-          "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#12141D] text-center pb-12 max-w-[841px] mx-auto overflow-hidden " +
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#12141D] text-center pb-12 max-w-[841px] mx-auto overflow-hidden " +
           montserratfont
         }
       >
         <h2>How Power BI Helps Nepali Businesses Make Smarter Decisions</h2>
         <h3
           className={
-            "font-[500] text-sm sm:text-base lg:text-lg text-center leading-[22px] lg:leading-[140%] text-[#202020] py-5 " +
-            dmsansfont
+            "font-medium text-sm sm:text-base lg:text-lg text-center leading-[22px] lg:leading-[140%] text-[#202020] py-5 "
           }
         >
           Give life to your data-driven insights with the Ultimate tool you need
@@ -120,16 +119,14 @@ const Business = () => {
             <div className="p-6 flex flex-col justify-end items-center text-center">
               <p
                 className={
-                  "font-[600] text-lg md:text-xl lg:text-2xl text-[#303030] leading-[100%] " +
-                  poppinsfont
+                  "font-semibold text-lg md:text-xl lg:text-2xl text-[#303030] leading-[100%] "
                 }
               >
                 {sector.title}
               </p>
               <p
                 className={
-                  "font-[500] text-sm sm:text-base text-[#565656] leading-[140%] max-w-[368px] pt-2 " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base text-[#565656] leading-[140%] max-w-[368px] pt-2 "
                 }
               >
                 {sector.description}

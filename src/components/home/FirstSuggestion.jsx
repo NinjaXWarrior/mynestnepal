@@ -48,8 +48,7 @@ const FirstSuggestion = () => {
       <div className="w-full flex flex-col items-center justify-center">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center " +
-            montserratfont
+            "font-bold text-[22px] sm:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center "
           }
         >
           Empower Your
@@ -57,8 +56,7 @@ const FirstSuggestion = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-2 sm:pt-5 " +
-            dmsansfont
+            "font-[400] text-sm sm:text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-2 sm:pt-5 "
           }
         >
           Helping thousands of Nepali businesses work smarter every day!
@@ -80,11 +78,10 @@ const FirstSuggestion = () => {
             aria-controls="tabpanel-email"
             data-active="email"
             onClick={() => setActiveTab("email")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
-              activeTab === "email"
-                ? "text-white"
-                : "text-[#2E76F3] bg-[#F2F7FF]"
-            }`}
+            className={`${dmsansfont} font-semibold text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${activeTab === "email"
+              ? "text-white"
+              : "text-[#2E76F3] bg-[#F2F7FF]"
+              }`}
           >
             Email & Cloud
           </button>
@@ -95,11 +92,10 @@ const FirstSuggestion = () => {
             aria-controls="tabpanel-server"
             data-active="server"
             onClick={() => setActiveTab("server")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
-              activeTab === "server"
-                ? "text-white"
-                : "text-[#2E76F3] bg-[#F2F7FF]"
-            }`}
+            className={`${dmsansfont} font-semibold text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${activeTab === "server"
+              ? "text-white"
+              : "text-[#2E76F3] bg-[#F2F7FF]"
+              }`}
           >
             Servers & Hosting
           </button>
@@ -110,11 +106,10 @@ const FirstSuggestion = () => {
             aria-controls="tabpanel-recommended"
             data-active="recommended"
             onClick={() => setActiveTab("recommended")}
-            className={`${dmsansfont} font-[600] text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${
-              activeTab === "recommended"
-                ? "text-white"
-                : "text-[#2E76F3] bg-[#F2F7FF]"
-            }`}
+            className={`${dmsansfont} font-semibold text-sm sm:text-[16px] rounded-3xl px-4 md:px-8 py-2.5 whitespace-nowrap max-w-[150px] truncate md:max-w-max relative z-10 transition-colors duration-150 cursor-pointer ${activeTab === "recommended"
+              ? "text-white"
+              : "text-[#2E76F3] bg-[#F2F7FF]"
+              }`}
           >
             Recommended
           </button>
@@ -138,7 +133,7 @@ const FirstSuggestion = () => {
               <div className="text-white flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8 max-w-2xl">
                 <h2
                   className={
-                    "font-[600] text-lg sm:text-xl md:text-2xl lg:text-[30px] md:leading-9 " +
+                    "font-semibold text-lg sm:text-xl md:text-2xl lg:text-[30px] md:leading-9 " +
                     poppinsfont
                   }
                 >
@@ -146,7 +141,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-sm sm:text-base leading-6 " + dmsansfont
+                    "font-medium text-sm sm:text-base leading-6 " + dmsansfont
                   }
                 >
                   Productivity and collaboration tools for all the ways we work
@@ -178,7 +173,7 @@ const FirstSuggestion = () => {
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8">
                 <h2
                   className={
-                    "font-[600] text-lg sm:text-xl  lg:text-[30px] text-[#091329] leading-9 " +
+                    "font-semibold text-lg sm:text-xl  lg:text-[30px] text-[#091329] leading-9 " +
                     poppinsfont
                   }
                 >
@@ -186,7 +181,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-sm sm:text-base leading-6  max-w-[350px] " +
+                    "font-medium text-sm sm:text-base leading-6  max-w-[350px] " +
                     dmsansfont
                   }
                 >
@@ -218,7 +213,7 @@ const FirstSuggestion = () => {
               <div className="md:col-span-2 flex flex-col justify-center h-full gap-1 sm:gap-2 p-6 md:p-8 max-w-md ">
                 <h2
                   className={
-                    "font-[600] text-lg sm:text-xl lg:text-[30px] leading-9 " +
+                    "font-semibold text-lg sm:text-xl lg:text-[30px] leading-9 " +
                     poppinsfont
                   }
                 >
@@ -226,7 +221,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-sm sm:text-base leading-6 " + dmsansfont
+                    "font-medium text-sm sm:text-base leading-6 " + dmsansfont
                   }
                 >
                   Convert more, build lasting relationships, and grow your
@@ -272,7 +267,7 @@ const FirstSuggestion = () => {
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8  max-w-xl">
                 <h2
                   className={
-                    "font-[600] text-lg sm:text-xl lg:text-[30px] text-[#091329] leading-9 " +
+                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-[#091329] leading-9 " +
                     poppinsfont
                   }
                 >
@@ -280,7 +275,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 " +
+                    "font-medium text-sm sm:text-base text-[#091329CC] leading-6 " +
                     dmsansfont
                   }
                 >
@@ -312,7 +307,7 @@ const FirstSuggestion = () => {
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8  max-w-xl">
                 <h2
                   className={
-                    "font-[600] text-lg sm:text-xl lg:text-[30px] text-white leading-9 " +
+                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-white leading-9 " +
                     poppinsfont
                   }
                 >
@@ -320,7 +315,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-sm sm:text-base text-white leading-6 " +
+                    "font-medium text-sm sm:text-base text-white leading-6 " +
                     dmsansfont
                   }
                 >
@@ -367,7 +362,7 @@ const FirstSuggestion = () => {
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8 max-w-lg">
                 <h2
                   className={
-                    "font-[600] text-lg sm:text-xl lg:text-[30px] text-[#091329] leading-9 " +
+                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-[#091329] leading-9 " +
                     poppinsfont
                   }
                 >
@@ -375,7 +370,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 " +
+                    "font-medium text-sm sm:text-base text-[#091329CC] leading-6 " +
                     dmsansfont
                   }
                 >
@@ -407,7 +402,7 @@ const FirstSuggestion = () => {
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8 max-w-lg">
                 <h2
                   className={
-                    "font-[600] text-lg sm:text-xl lg:text-[30px] text-white leading-9 " +
+                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-white leading-9 " +
                     poppinsfont
                   }
                 >
@@ -415,7 +410,7 @@ const FirstSuggestion = () => {
                 </h2>
                 <p
                   className={
-                    "font-[500] text-sm sm:text-base text-white leading-6 " +
+                    "font-medium text-sm sm:text-base text-white leading-6 " +
                     dmsansfont
                   }
                 >

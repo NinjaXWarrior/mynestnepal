@@ -1,133 +1,124 @@
 "use client";
 
-import useEmblaCarousel from "embla-carousel-react";
-import { useCallback } from "react";
-import {
-  User,
-  EyeOff,
-  Code2,
-  ShieldCheck,
-  ChevronLeft,
-  ChevronRight,
-} from "lucide-react";
-import Image from "next/image";
+import { ShieldCheck, User } from "lucide-react";
+import FeatureCarousel from "../reusables/FeatureCarousal";
 
-const features = [
-  {
-    icon: <User size={24} className="text-white" />,
-    title: "Employee Owned",
-    description:
-      "Being employee-owned keeps us focused on the unique needs of our users, and we wouldn't have it any other way. We're committed to helping everyone find success online.",
-  },
-  {
-    icon: <EyeOff size={24} className="text-white" />,
-    title: "Passion for Privacy",
-    description:
-      "We believe in everyone's right to privacy, and we back that with a strong anti-spam policy and free Domain Privacy Protection.",
-  },
-  {
-    icon: <Code2 size={24} className="text-white" />,
-    title: "Embrace Open Source",
-    description:
-      "We strongly believe in providing open source solutions to our customers whenever possible.",
-  },
-  {
-    icon: <ShieldCheck size={24} className="text-white" />,
-    title: "Commitment to Security",
-    description:
-      "Our many security features include Multi Factor Authentication, enabled sFTP and free secure hosting with Let's Encrypt.",
-  },
-  {
-    icon: <ShieldCheck size={24} className="text-white" />,
-    title: "Commitment to Security",
-    description:
-      "Our many security features include Multi Factor Authentication, enabled sFTP and free secure hosting with Let's Encrypt.",
-  },
-];
-
-export default function WhatMakesDifferent() {
-  const [emblaRef, emblaApi] = useEmblaCarousel({
-    align: "start",
-    slidesToScroll: 1,
-    breakpoints: {
-      "(min-width: 768px)": { slidesToScroll: 2 },
-      "(min-width: 1280px)": { slidesToScroll: 4 },
+const featuresData = {
+  title: (
+    <>
+      Why Thousands <br /> Trust Nest Nepal
+    </>
+  ),
+  subtitle:
+    "Reliable and secure hosting backed by happy customers across Nepal.",
+  bgImage: "/images/optimized/home/blue_frame.png",
+  features: [
+    {
+      icon: <User size={24} className="text-white" />,
+      title: "10K+ Happy Customers",
+      description:
+        "From small startups to established businesses, thousands trust Nest Nepal to power their websites reliably every day.",
     },
-  });
+    {
+      icon: (
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width={16}
+          height={16}
+          viewBox="0 0 16 16"
+          className="size-7 text-white"
+        >
+          <path
+            fill="currentColor"
+            d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09zM4.157 8.5H7a.5.5 0 0 1 .478.647L6.11 13.59l5.732-6.09H9a.5.5 0 0 1-.478-.647L9.89 2.41z"
+          ></path>
+        </svg>
+      ),
+      title: "Ultra-Fast SSD Cloud Servers",
+      description:
+        "Our NVMe SSD cloud servers ensure your website loads in seconds, giving visitors a smooth, seamless experience.",
+    },
+    {
+      icon: (
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width={24}
+          height={24}
+          viewBox="0 0 24 24"
+          className="size-7 text-white"
+        >
+          <path
+            fill="currentColor"
+            d="M12 2C6.49 2 2 6.49 2 12v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-5c0-.55-.45-1-1-1H4.07C4.56 7.06 7.93 4 12 4s7.44 3.06 7.93 7H18c-.55 0-1 .45-1 1v5c0 .55.45 1 1 1h2v1c0 .55-.45 1-1 1h-4c0-.55-.45-1-1-1h-4c-.55 0-1 .45-1 1v1c0 .55.45 1 1 1h9c1.65 0 3-1.35 3-3v-7c0-5.51-4.49-10-10-10"
+          ></path>
+        </svg>
+      ),
+      title: "24/7 Nepal-Based Support",
+      description:
+        "Our friendly local support team is always available to guide you, solve issues, or assist with migrations anytime you need help.",
+    },
+    {
+      icon: (
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width={24}
+          height={24}
+          viewBox="0 0 24 24"
+          className="size-7 text-white"
+        >
+          <g fill="none" stroke="currentColor" strokeWidth={1}>
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              d="M3.75 15a8.25 8.25 0 1 0 16.5 0a8.25 8.25 0 0 0-16.5 0"
+            ></path>
+            <path d="M9.75 15a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 0 0-4.5 0Z"></path>
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              d="M6.75 8.635V6a5.25 5.25 0 1 1 10.5 0v2.635"
+            ></path>
+          </g>
+        </svg>
+      ),
+      title: "Free SSL & Daily Backups",
+      description:
+        "Keep your site secure with free SSL certificates and automatic daily backups, so you never lose important data.",
+    },
+    {
+      icon: <ShieldCheck size={24} className="text-white" />,
+      title: "99.99% Uptime Guarantee",
+      description:
+        "Enjoy peace of mind knowing your website is online almost all the time, with minimal planned downtime.",
+    },
+    {
+      icon: (
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width={24}
+          height={24}
+          viewBox="0 0 24 24"
+          className="size-7 text-white"
+        >
+          <path
+            fill="currentColor"
+            d="m8.243 7.34l-6.38.925l-.113.023a1 1 0 0 0-.44 1.684l4.622 4.499l-1.09 6.355l-.013.11a1 1 0 0 0 1.464.944l5.706-3l5.693 3l.1.046a1 1 0 0 0 1.352-1.1l-1.091-6.355l4.624-4.5l.078-.085a1 1 0 0 0-.633-1.62l-6.38-.926l-2.852-5.78a1 1 0 0 0-1.794 0z"
+          ></path>
+        </svg>
+      ),
+      title: "Trusted Across Nepal",
+      description:
+        "We understand local needs and regulations, providing hosting solutions tailored to Nepali companies and entrepreneurs",
+    },
+  ],
+};
 
-  const scrollPrev = useCallback(() => emblaApi?.scrollPrev(), [emblaApi]);
-  const scrollNext = useCallback(() => emblaApi?.scrollNext(), [emblaApi]);
-
+const WhyWork = () => {
   return (
-    <section className="relative w-full overflow-hidden bg-[#0a2a6e] py-[4.5rem] mb-[6rem]">
-      <Image
-        fill
-        src="/revamp/home/bg-banner.webp"
-        alt="curve"
-        className="object-cover"
-      />
-      <div className=" relative container z-[2]">
-        {/* Header row */}
-        <div className="relative z-10 mb-[58px] flex flex-col gap-14 md:flex-row md:items-end md:justify-between consistent">
-          <div className=" ">
-            <h2 className="text-white! max-w-4xl">
-              What Makes Nest Nepal So Different?
-            </h2>
-            <p className="mt-4 text-lg  text-white font-medium max-w-3xl">
-              With over 20 years of hosting experience, we focus on successful
-              sites for web designers, developers, bloggers and online
-              businesses.
-            </p>
-          </div>
-
-          {/* Navigation buttons */}
-          <div className="flex shrink-0 gap-3">
-            <button
-              onClick={scrollPrev}
-              aria-label="Previous"
-              className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border-2 border-white/40 text-white transition-all duration-200 hover:border-white hover:bg-white/10 active:scale-95"
-            >
-              <ChevronLeft size={20} />
-            </button>
-            <button
-              onClick={scrollNext}
-              aria-label="Next"
-              className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border-2 border-white/40 text-white transition-all duration-200 hover:border-white hover:bg-white/10 active:scale-95"
-            >
-              <ChevronRight size={20} />
-            </button>
-          </div>
-        </div>
-
-        {/* Embla Carousel */}
-        <div className="relative z-10  consistent " ref={emblaRef}>
-          <div className="flex gap-4">
-            {features?.map((feature, idx) => (
-              <div
-                key={idx}
-                className="min-w-0 flex-[0_0_85%] sm:flex-[0_0_60%] md:flex-[0_0_65%] lg:flex-[0_0_28%] 2xl:flex-[0_0_28%]"
-              >
-                <div className="h-full rounded-2xl bg-white p-6 shadow-lg transition-transform duration-300 ">
-                  {/* Icon */}
-                  <div className="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#0a2a6e]">
-                    {feature.icon}
-                  </div>
-
-                  {/* Title */}
-                  <h3 className="mb-5 text-2xl font-bold text-[#000000]">
-                    {feature.title}
-                  </h3>
-
-                  {/* Description */}
-                  <p className="text-lg leading-[24px] text-[#222]">
-                    {feature.description}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
+    <div>
+      <FeatureCarousel {...featuresData} />
+    </div>
   );
-}
+};
+
+export default WhyWork;

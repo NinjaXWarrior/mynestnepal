@@ -1,17 +1,18 @@
 "use client";
-
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import Button from "@/components/reusables/Button";
-import Modal from "@/components/reusables/Modal";
 import Image from "next/image";
 import { useState } from "react";
+import Modal from "@/components/reusables/Modal";
+import Button from "@/components/reusables/Button";
+import { Check } from "lucide-react";
 
+const checkItems = [
+  "Email Retention & e-Discovery",
+  "Simplified Migration",
+  "Unparalleled Security & Privacy",
+];
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("zoho-mail");
-
+  const [activeTab, setActiveTab] = useState("cloud-hosting");
   return (
     <>
       <Modal
@@ -20,96 +21,70 @@ function Hero() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container my-3">
-        <div className="grid grid-cols-1 xl:grid-cols-2">
-          <div className="flex flex-col justify-center w-full">
-            <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
-              <span className="bg-[#CBE2F8] px-3 py-2 rounded-md  ">
-                <span className=" text-[#2E6BC3]">Zoho Mail for Business</span>
-              </span>
-            </p>
+      <section className=" relative  flex flex-col justify-center items-center">
+        <Image
+          quality={90}
+          className="w-full h-full object-cover z-[1] "
+          fill
+          src="/images/optimized/zohomail/hero_cover.webp"
+          alt="cover"
+        />
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 xl:gap-14 container items-center pt-8 pb-12 lg:pb-10 lg:pt-10 overflow-clip lg:min-h-[90vh] 2xl:min-h-[75vh] relative z-[2]  ">
+          <div className="flex flex-col justify-center w-full col-span-1 gap-4">
             <h1
               className={
-                "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-2xl " +
-                montserratfont
+                "font-[700] text-[32px] md:text-[46px] xl:text-[56px] leading-[110%] tracking-[-3%]   "
               }
             >
-              Effortless Email Handling for{" "}
-              <span className="text-[#2E6BC3]">Business Success.</span>
+              {/* Reliable and Scalable Python Hosting in Nepal */}
+              Fast. Ad-Free. Secure Zoho Mail in Nepal
             </h1>
+
             <p
               className={
-                "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                dmsansfont
+                " text-[14px] md:text-[18px] leading-[150%] tracking-normal font-[400] "
               }
             >
-              Fast, secure, and reliable email solutions designed to streamline
-              your business communication effortlessly.
+              Fast, secure and ad-free business email hosting with Zoho Mail.
+              Streamline team communication, protect your data, and manage your
+              professional domain effortlessly.
             </p>
-            <ul
-              className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                dmsansfont
-              }
-            >
-              <div className="flex flex-col gap-4 sm:gap-6">
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/zohomail/zmailic1.svg"
-                    alt="Email Retention & e-Discovery"
-                  />
-                  Email Retention & e-Discovery
+
+            <ul className=" space-y-4">
+              {checkItems.map((item, index) => (
+                <li
+                  key={index}
+                  className="flex gap-x-3 items-center font-[400] text-[16px]  "
+                >
+                  <button className=" bg-[#3269BB] text-white rounded-full text-black  p-1 ">
+                    <Check className="size-[11px] stroke-3" />
+                  </button>
+
+                  <span className=" ">{item}</span>
                 </li>
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/zohomail/zmailic2.svg"
-                    alt="Simplified Migration"
-                  />
-                  Simplified Migration
-                </li>
-              </div>
-              <div className="flex flex-col gap-4 sm:gap-6">
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/zohomail/zmailic3.svg"
-                    alt="Unparalleled Security & Privacy"
-                  />
-                  Unparalleled Security & Privacy
-                </li>
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/zohomail/zmailic4.svg"
-                    alt="Custom Domain Email Address"
-                  />
-                  Custom Domain Email Address
-                </li>
-              </div>
+              ))}
             </ul>
-            <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-          
+
+            <div className="flex  flex-row mt-3 gap-3 sm:gap-6">
               <Button
-                className="bg-[#2E6BC3] text-white"
+                className="bg-[#3269BB] text-white  font-medium "
+                aria-label="Check available plans"
+                variant="default"
                 href="#plans"
-                aria-label="View available plans"
               >
+                {/* Check Plans */}
+                {/* Check Plans */}
                 Check Plans
               </Button>
-            
+
               <Button
-                onClick={() => setIsModalOpen(true)}
-                aria-label="Open quotation request form"
-                className=""
+                aria-label="Get a quotation"
+                className=" border-0   font-medium"
                 variant="outline"
+                onClick={() => setIsModalOpen(true)}
               >
-                Get a quotation
+                Get a Quotation
               </Button>
             </div>
           </div>
@@ -158,25 +133,19 @@ function Hero() {
               <div>
                 <div className="bg-[#FFF6D9] w-full pl-6 rounded-md grid md:grid-cols-2 gap-2 row-span-1 h-full">
                   <div className="lg:max-w-45 py-4 flex flex-col items-start justify-center">
-                    <h2
-                      className={
-                        "font-semibold text-lg leading-6 " + montserratfont
-                      }
-                    >
+                    <h2 className={"font-semibold text-lg leading-6 "}>
                       Book an{" "}
                       <span className="font-bold text-2xl">Appointment</span>
                     </h2>
                     <p
                       className={
-                        "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
-                        dmsansfont
+                        "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium "
                       }
                     >
                       Speak with our experts about your goals
                     </p>
                     <div>
                       {" "}
-                    
                       <Button
                         onClick={() => setIsModalOpen(true)}
                         aria-label="Open modal to check available plans"
@@ -201,7 +170,7 @@ function Hero() {
             </div>
           </div>
         </div>
-      </div>
+      </section>
     </>
   );
 }

@@ -10,7 +10,7 @@ import React from "react";
 function Hero() {
   return (
     <div className="grid md:grid-cols-2 gap-6 my-3">
-      <div className="bg-gradient-to-r from-[#1818B3] to-[#1565D8] rounded-tr-xl rounded-br-xl hidden md:flex items-center justify-center pt-8 pb-4">
+      <div className="bg-linear-to-r from-[#1818B3] to-[#1565D8] rounded-tr-xl rounded-br-xl hidden md:flex items-center justify-center pt-8 pb-4">
         <Image
           src="/images/optimized/contact/chero.png"
           width={600}
@@ -21,7 +21,7 @@ function Hero() {
       <div className="h-full flex flex-col items-start justify-center container">
         <h1
           className={cn(
-            "text-[#123455] font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] md:leading-[50px] lg:leading-[56px] max-w-2xl",
+            "text-[#123455] font-bold sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] md:leading-[50px] lg:leading-[56px] max-w-2xl",
             montserratfont
           )}
         >
@@ -123,12 +123,12 @@ function Hero() {
           </div>
         </div>
         <div className="mt-8">
- 
+
           <Button
             onClick={() => {
               window?.$chatwoot.toggle();
             }}
-            className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+            className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white"
           >
             Contact Support
           </Button>

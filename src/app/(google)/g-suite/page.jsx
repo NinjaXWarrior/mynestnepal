@@ -1,15 +1,15 @@
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import TrustedBy from "@/components/home/TrustedBy";
+import Footer from "@/components/layout/footer";
+import Header from "@/components/layout/header/Header";
+import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
+import NewHero from "./components/NewHero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import Comparison from "./components/Comparison";
-import Header from "@/components/layout/header/Header";
-import Footer from "@/components/layout/footer";
-import NewHero from "./components/NewHero";
-import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Why from "@/components/reusables/Why";
 import Workspaces from "./components/Workspace";
-import TrustedBy from "@/components/home/TrustedBy";
+import WorkspaceCarousel from "./components/WorkSpaceCarousel";
 import WorkspacePlan from "./components/WorkspacePlan";
 
 export const metadata = {
@@ -44,8 +44,8 @@ export default async function page() {
       <TrustedBy />
       <Plans />
       <WorkspacePlan />
-      <CustomizedSolution />
-      <Comparison />
+      <PeoplesChoice />
+      <WorkspaceCarousel />
       <Workspaces />
       <Why />
       <FAQS />

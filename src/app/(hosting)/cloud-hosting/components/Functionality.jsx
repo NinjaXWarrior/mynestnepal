@@ -61,12 +61,12 @@ const Functionality = () => {
         <div className="text-center pb-12">
           <h2
             className={
-              "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center" +
+              "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center" +
               montserratfont
             }
           >
             All{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#2246EE] to-[#4969FF]">
+            <span className="text-transparent bg-clip-text bg-linear-to-r from-[#2246EE] to-[#4969FF]">
               Cloud Hosting
             </span>{" "}
             plans consist of
@@ -89,7 +89,7 @@ const Functionality = () => {
               <div className="">
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl leading-8 " + poppinsfont
+                    "font-semibold text-lg sm:text-xl leading-8 " + poppinsfont
                   }
                 >
                   {feature.title}

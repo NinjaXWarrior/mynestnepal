@@ -8,7 +8,7 @@ const Functionality = () => {
     <div className="container py-12">
       <h2
         className={
-          "text-center font-[700] text-[22px] sm:text-3xl md:text-4xl leading-[44px] md:leading-[50.4px] text-[#242424] pb-12 " +
+          "text-center font-bold text-[22px] sm:text-3xl md:text-4xl leading-[44px] md:leading-[50.4px] text-[#242424] pb-12 " +
           dmsansfont
         }
       >
@@ -27,7 +27,7 @@ const Functionality = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
                     poppinsfont
                   }
                 >
@@ -56,7 +56,7 @@ const Functionality = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
                     poppinsfont
                   }
                 >
@@ -88,16 +88,14 @@ const Functionality = () => {
             <div className="flex flex-col justify-center">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left sm:text-center " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left sm:text-center "
                 }
               >
                 User-Friendly Tools
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] mt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] mt-2 "
                 }
               >
                 Get cPanel, SitePad website builder, and one-click installers
@@ -118,7 +116,7 @@ const Functionality = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left sm:text-center " +
+                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left sm:text-center " +
                     poppinsfont
                   }
                 >
@@ -149,7 +147,7 @@ const Functionality = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
                     poppinsfont
                   }
                 >
@@ -178,7 +176,7 @@ const Functionality = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
+                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
                     poppinsfont
                   }
                 >

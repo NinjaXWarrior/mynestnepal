@@ -8,7 +8,7 @@ const Functionality = () => {
     <div className="container py-12" id="plans">
       <div
         className={
-          "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
@@ -28,15 +28,14 @@ const Functionality = () => {
             <div className="">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl leading-[130%] " + poppinsfont
+                  "font-semibold text-lg sm:text-xl leading-[130%] " + poppinsfont
                 }
               >
                 World’s Largest Cloud Community
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[381px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[381px] pt-2 "
                 }
               >
                 Tap into a global network of customers, partners, and experts to
@@ -56,16 +55,14 @@ const Functionality = () => {
             <div className="">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl leading-[130%] lg:text-nowrap " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl leading-[130%] lg:text-nowrap "
                 }
               >
                 Built-In Security You Can Rely On{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[381px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[381px] pt-2 "
                 }
               >
                 Protect your data with industry-leading security, trusted by the
@@ -88,7 +85,7 @@ const Functionality = () => {
               <div className="">
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl leading-[130%] " +
+                    "font-semibold text-lg sm:text-xl leading-[130%] " +
                     poppinsfont
                   }
                 >
@@ -118,7 +115,7 @@ const Functionality = () => {
               <div className="">
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl leading-[130%] " +
+                    "font-semibold text-lg sm:text-xl leading-[130%] " +
                     poppinsfont
                   }
                 >
@@ -148,15 +145,14 @@ const Functionality = () => {
             <div className="">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl leading-[130%] " + poppinsfont
+                  "font-semibold text-lg sm:text-xl leading-[130%] " + poppinsfont
                 }
               >
                 Unmatched Cloud Capabilities{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[321px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[321px] pt-2 "
                 }
               >
                 Access the widest range of services to build, scale, optimize

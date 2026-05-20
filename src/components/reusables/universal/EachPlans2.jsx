@@ -7,7 +7,6 @@ function EachPlans2({
   productTitle,
   productMoto,
   featured,
-  themeColor,
   renewOption,
   offer,
   price,
@@ -67,36 +66,24 @@ function EachPlans2({
     "Nov",
     "Dec",
   ];
-
-  const color = themeColor ?? "#007BFF";
-  const borderColorValue = featured ? themeColor || "#007BFF" : "#e5e7eb";
-
   return (
     <>
-      <section className={`relative my-10`}>
+      <section className="relative my-10">
         {featured && (
           <div
             className={cn(
-              "w-full uppercase font-bold rounded-t-2xl text-white text-sm px-6 pt-2 pb-6 text-center absolute left-1/2 -translate-x-1/2 z-0 -top-8",
+              "bg-[#007BFF] w-full uppercase font-medium rounded-t-2xl text-white text-[12.5px] px-6 pt-2 pb-6 text-center absolute left-1/2 -translate-x-1/2 z-0 -top-7",
               dmsansfont,
             )}
-            style={{
-              backgroundColor: color,
-            }}
           >
             Most Popular
           </div>
         )}
         <div
-          className={cn(
-            "border-[2px] bg-white relative rounded-2xl md:mb-8 flex flex-col w-auto min-w-[330px] md:min-w-[350px] transition-all duration-500 ease-in-out h-full z-10",
-            height,
-            poppinsfont,
-            border,
-          )}
-          style={{
-            borderColor: borderColorValue,
-          }}
+          className={
+            `${featured ? "border-[#007BFF]" : " border-[#e5e7eb]"} ${border} border-[2px] bg-white relative rounded-2xl md:mb-8 flex flex-col w-auto min-w-[330px] md:min-w-[350px] ${height} transition-all duration-500 ease-in-out h-full z-10` +
+            poppinsfont
+          }
         >
           <div
             className={
@@ -187,7 +174,7 @@ function EachPlans2({
                 </div>
 
                 <span
-                  className={"text-lg font-[500] text-[#707070] " + dmsansfont}
+                  className={"text-lg font-medium text-[#707070] " + dmsansfont}
                 >
                   /{duration}
                 </span>
@@ -270,19 +257,9 @@ function EachPlans2({
 
             <Link
               href={buyLink}
-              className={cn(
-                "py-2 px-12 text-center mt-1 border w-full rounded-full transition-all duration-300 ease-in-out hover:shadow-lg hover:text-white! hover:bg-(--btn-color)",
-                dmsansfont,
-              )}
-              style={{
-                "--btn-color": color,
-                color,
-                borderColor: color,
-              }}
+              className="py-2 border px-12 text-center mt-1 hover:shadow-lg text-[#007BFF] hover:text-white hover:bg-[#007BFF] border-[#007BFF] transition-all duration-300 ease-in-out w-full rounded-full"
             >
-              <div className="font-light hover:text-white">
-                {buttonName}
-              </div>
+              <div className={" font-light " + dmsansfont}>{buttonName}</div>
             </Link>
 
             <div className="w-full mt-2 flex flex-col">{children}</div>

@@ -13,64 +13,64 @@ const Hero = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("google-partner");
 
-    const topImageRef = useRef(null);
-    const bottomImageRef = useRef(null);
-    const leftImageRef = useRef(null);
-    const rightImageRef = useRef(null);
-    const toprightRef = useRef(null);
+  const topImageRef = useRef(null);
+  const bottomImageRef = useRef(null);
+  const leftImageRef = useRef(null);
+  const rightImageRef = useRef(null);
+  const toprightRef = useRef(null);
 
-    useEffect(() => {
-      gsap.to(topImageRef.current, {
-        y: -20,
-        rotation: -10,
-        duration: 2,
-        repeat: -1,
-        yoyo: true,
-        ease: "sine.inOut",
-      });
+  useEffect(() => {
+    gsap.to(topImageRef.current, {
+      y: -20,
+      rotation: -10,
+      duration: 2,
+      repeat: -1,
+      yoyo: true,
+      ease: "sine.inOut",
+    });
 
-      gsap.to(bottomImageRef.current, {
-        y: 20,
-        rotation: 10,
-        duration: 2,
-        repeat: -1,
-        yoyo: true,
-        ease: "sine.inOut",
-        delay: 0.5,
-      });
+    gsap.to(bottomImageRef.current, {
+      y: 20,
+      rotation: 10,
+      duration: 2,
+      repeat: -1,
+      yoyo: true,
+      ease: "sine.inOut",
+      delay: 0.5,
+    });
 
-      gsap.to(toprightRef.current, {
-        y: 20,
-        // rotation: -10,
-        duration: 2,
-        repeat: -1,
-        yoyo: true,
-        ease: "sine.inOut",
-        delay: 0.5,
-      });
+    gsap.to(toprightRef.current, {
+      y: 20,
+      // rotation: -10,
+      duration: 2,
+      repeat: -1,
+      yoyo: true,
+      ease: "sine.inOut",
+      delay: 0.5,
+    });
 
-      gsap.to(leftImageRef.current, {
-        x: -20,
-        y: 20,
-        rotation: 10,
-        duration: 2,
-        repeat: -1,
-        yoyo: true,
-        ease: "sine.inOut",
-        delay: 0.3,
-      });
+    gsap.to(leftImageRef.current, {
+      x: -20,
+      y: 20,
+      rotation: 10,
+      duration: 2,
+      repeat: -1,
+      yoyo: true,
+      ease: "sine.inOut",
+      delay: 0.3,
+    });
 
-      gsap.to(rightImageRef.current, {
-        // x: 20,
-        y: -20,
-        // rotation: -10,
-        duration: 2,
-        repeat: -1,
-        yoyo: true,
-        ease: "sine.inOut",
-        delay: 0.7,
-      });
-    }, []);
+    gsap.to(rightImageRef.current, {
+      // x: 20,
+      y: -20,
+      // rotation: -10,
+      duration: 2,
+      repeat: -1,
+      yoyo: true,
+      ease: "sine.inOut",
+      delay: 0.7,
+    });
+  }, []);
 
   return (
     <>
@@ -136,8 +136,7 @@ const Hero = () => {
               </h1>
               <p
                 className={
-                  "font-[400] text-sm sm:text-lg leading-6 sm:leading-7 text-[#404040] max-w-2xl pb-6 " +
-                  dmsansfont
+                  "font-[400] text-sm sm:text-lg leading-6 sm:leading-7 text-[#404040] max-w-2xl pb-6 "
                 }
               >
                 We are your trusted Google Cloud Partner in Nepal, dedicated to
@@ -148,13 +147,12 @@ const Hero = () => {
             </div>
             <div
               className={
-                "flex flex-col sm:flex-row text-center gap-4 font-[600] text-base " +
-                dmsansfont
+                "flex flex-col sm:flex-row text-center gap-4 font-semibold text-base "
               }
             >
               {/* <Link
                 href="#whynest"
-                className="px-8 py-3 font-[500] text-[14.5px] bg-[#2C77F4] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                className="px-8 py-3 font-medium text-[14.5px] bg-[#2C77F4] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
               >
                 Learn More
               </Link> */}
@@ -163,7 +161,7 @@ const Hero = () => {
               </Button>
               {/* <button
                 onClick={() => setIsModalOpen(true)}
-                className=" flex items-center gap-4 px-8 py-3 font-[500] text-[14.5px] justify-center border border-[#EBEBEB] text-[#242424] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
+                className=" flex items-center gap-4 px-8 py-3 font-medium text-[14.5px] justify-center border border-[#EBEBEB] text-[#242424] rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out"
               >
                 Get a quotation
                 <span className="">

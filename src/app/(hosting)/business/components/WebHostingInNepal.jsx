@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 import { poppinsfont } from "@/components/font/poppins";
-import "./NewHero.css";
+import "@/components/css/main.css";
 
 function WebHostingInNepal() {
   return (
@@ -10,13 +10,13 @@ function WebHostingInNepal() {
         <div className="relative">
           <h2
             className={
-              "text-center font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 max-w-[650px] sm:leading-[44px] md:leading-[72px] " +
+              "text-center font-bold sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 max-w-[650px] sm:leading-[44px] md:leading-[72px] " +
               poppinsfont
             }
           >
             How will Nest Nepal Help you{" "}
-            <span className="text-gradient">Grow</span> your{" "}
-            <span className="text-gradient">Business ?</span>
+            <span className="text-gradient-hosting">Grow</span> your{" "}
+            <span className="text-gradient-hosting">Business ?</span>
           </h2>
           <Image
             src={"/images/optimized/business/stroke.png"}
@@ -44,7 +44,7 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <p className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-semibold text-[18px] text-[#242424]">
                   Priority Support
                 </p>
                 <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">
@@ -71,7 +71,7 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <p className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-semibold text-[18px] text-[#242424]">
                   Light-Speed Web Server
                 </p>
                 <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">
@@ -98,7 +98,7 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <p className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-semibold text-[18px] text-[#242424]">
                   Free SSL Certificate
                 </p>
                 <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">
@@ -124,7 +124,7 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <p className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-semibold text-[18px] text-[#242424]">
                   Scalable Solutions
                 </p>
                 <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">
@@ -151,7 +151,7 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <p className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-semibold text-[18px] text-[#242424]">
                   Competitive Pricing
                 </p>
                 <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">
@@ -177,7 +177,7 @@ function WebHostingInNepal() {
             </div>
             <div className="basis-full md:basis-10/12">
               <div className="w-full flex flex-col items-center text-center md:text-start md:items-start justify-center">
-                <p className="font-[600] text-[18px] text-[#242424]">
+                <p className="font-semibold text-[18px] text-[#242424]">
                   Daily Backup
                 </p>
                 <div className="text-[#393939] font-[400] text-sm sm:text-base mt-3">

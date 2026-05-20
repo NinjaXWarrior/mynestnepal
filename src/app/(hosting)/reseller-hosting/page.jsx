@@ -15,6 +15,9 @@ import Why from "@/components/reusables/Why";
 import Workspace from "./components/Workspace";
 import NextHero from "./components/NextHero";
 import WebBenefit from "@/components/reusables/WebBenefit";
+import TrustedBy from "@/components/home/TrustedBy";
+import AboutStats from "@/components/home/AboutStats";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 // import WebHostingBenefit from "@/components/reusables/WebHostingBenefit";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,8 +48,11 @@ export default async function page() {
       <SEOScript />
       <SEOSchema />
       <NextHero />
+      <TrustedBy />
       <Star />
       <HostingPlans />
+      <AboutStats />
+      <PeoplesChoice />
       <Testimonials />
       <CustomizedSolution />
       <Comparision />

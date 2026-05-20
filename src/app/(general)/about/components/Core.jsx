@@ -1,11 +1,12 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
+import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import React from "react";
 
 const Core = () => {
   return (
-    <div className="container my-12" id="values">
+    <div className="container my-12 pb-12 " id="values">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="grid lg:grid-rows-12 gap-6">
           <div className="lg:row-span-2">
@@ -46,9 +47,9 @@ const Core = () => {
                 inclusive, empowering, and accessible to everyone.
               </p>
             </div>
-            <div className=" lg:h-[329px]  pointer-events-none absolute bottom-0 right-8 max-h-full justify-end items-end ">
+            <div className=" lg:h-[329px]  pointer-events-none absolute bottom-0 xl:bottom-25 right-8 max-h-full justify-end items-end ">
               <Image
-                src="/revamp/about/aboutus.webp"
+                src="/images/optimized/about/aboutus.png"
                 alt="values"
                 width={538}
                 height={329}
@@ -61,7 +62,7 @@ const Core = () => {
           <div className="bg-[#EAFFE2] rounded-lg  relative lg:row-span-4">
             <div className="absolute top-20 right-0 hidden xl:block">
               <Image
-                src="/revamp/about/hand.webp"
+                src="/images/optimized/about/hand.png"
                 width={333}
                 height={117}
                 alt=""
@@ -69,7 +70,7 @@ const Core = () => {
             </div>
             <div className="absolute top-4 left-1/3 lg:block hidden">
               <Image
-                src="/revamp/about/lock.webp"
+                src="/images/optimized/about/lock.png"
                 width={105}
                 height={105}
                 alt=""
@@ -101,7 +102,7 @@ const Core = () => {
             <div className="bg-[#D3E5FF] grid grid-cols-1  relative rounded-lg">
               <div className="absolute -left-0 hidden lg:block">
                 <Image
-                  src="/revamp/about/search.webp"
+                  src="/images/optimized/about/search.png"
                   width={380}
                   height={275}
                   alt="paper"
@@ -132,7 +133,7 @@ const Core = () => {
             <div className="bg-[#FFE4E4] rounded-lg relative">
               <div className="absolute bottom-0 -left-5 hidden lg:block">
                 <Image
-                  src="/revamp/about/aboutgirl.webp"
+                  src="/images/optimized/about/aboutgirl.png"
                   width={258}
                   height={356}
                   alt="About nest nepal"
@@ -163,7 +164,7 @@ const Core = () => {
           <div className="bg-[#E1DEFF] rounded-lg relative h-fit lg:h-full">
             <div className="absolute bottom-0 right-0 hidden lg:block">
               <Image
-                src="/revamp/about/us.webp"
+                src="/images/optimized/about/us.png"
                 width={650}
                 height={340}
                 alt=""

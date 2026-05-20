@@ -4,7 +4,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
-import "./Hero.css";
+import "@/components/css/main.css";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
 import Button from "@/components/reusables/Button";
@@ -26,8 +26,7 @@ function Hero() {
             <div className="pb-5 font-medium leading-4 text-xs">
               <span
                 className={
-                  "bg-[#D5EEFD] text-[#3774A6] px-3 py-2 rounded-md " +
-                  poppinsfont
+                  "bg-[#D5EEFD] text-[#3774A6] px-3 py-2 rounded-md "
                 }
               >
                 Python Hosting in Nepal
@@ -35,19 +34,18 @@ function Hero() {
             </div>
             <h1
               className={
-                "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] lg:leading-[56px] " +
+                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] lg:leading-[56px] " +
                 montserratfont
               }
             >
               Reliable and Scalable{" "}
-              <span className="bg-gradient-to-r from-[#3773A5] to-[#FFD545] text-transparent bg-clip-text">
+              <span className="bg-linear-to-r from-[#3773A5] to-[#FFD545] text-transparent bg-clip-text">
                 Python Hosting
               </span>
             </h1>
             <p
               className={
-                "leading-6 sm:leading-7 text-[#242424] text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                dmsansfont
+                "leading-6 sm:leading-7 text-[#242424] text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
               }
             >
               Unleash the Power of Python and Django Hosting with Our Hosting
@@ -55,8 +53,7 @@ function Hero() {
             </p>
             <ul
               className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                dmsansfont
+                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
               }
             >
               <div className="flex flex-col gap-4 sm:gap-6">
@@ -120,8 +117,7 @@ function Hero() {
             </div>
             <div
               className={
-                "flex items-center divide-x-2 divide-black pt-8 rounded-lg" +
-                dmsansfont
+                "flex items-center divide-x-2 divide-black pt-8 rounded-lg"
               }
             >
               <div className="text-center pe-6">

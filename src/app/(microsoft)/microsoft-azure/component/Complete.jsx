@@ -42,7 +42,7 @@ const accordionData = [
 
 const Complete = () => {
   const [openIndex, setOpenIndex] = useState(0);
-  const imageContainerRef = useRef(null);
+  const imagecontainerRef = useRef(null);
   const prevIndexRef = useRef(0);
 
   const toggleAccordion = useCallback((index) => {
@@ -52,7 +52,7 @@ const Complete = () => {
   useEffect(() => {
     if (prevIndexRef.current !== openIndex && prevIndexRef.current !== null) {
       gsap.fromTo(
-        imageContainerRef.current,
+        imagecontainerRef.current,
         { x: -50, opacity: 0 },
         {
           x: 0,
@@ -69,7 +69,7 @@ const Complete = () => {
     <div className="container my-12">
       <h2
         className={
-          "font-[700] text-[22px] md:text-[40px] text-center leading-[130%] text-[#303030] mb-6 md:mb-8 " +
+          "font-bold text-[22px] md:text-[40px] text-center leading-[130%] text-[#303030] mb-6 md:mb-8 " +
           montserratfont
         }
       >
@@ -91,7 +91,7 @@ const Complete = () => {
                   >
                     <h3
                       className={
-                        "font-[600] text-lg md:text-[28px] sm:leading-[42px] text-[#303030] text-left " +
+                        "font-semibold text-lg md:text-[28px] sm:leading-[42px] text-[#303030] text-left " +
                         montserratfont
                       }
                     >
@@ -117,7 +117,7 @@ const Complete = () => {
                       >
                         <p
                           className={
-                            "font-[500] text-[14px] md:text-base leading-[140%] text-[#565656] max-w-2xl " +
+                            "font-medium text-[14px] md:text-base leading-[140%] text-[#565656] max-w-2xl " +
                             dmsansfont
                           }
                         >
@@ -133,7 +133,7 @@ const Complete = () => {
         </div>
         <div className="flex justify-center items-end h-full min-h-[300px] md:min-h-[500px]">
           <div
-            ref={imageContainerRef}
+            ref={imagecontainerRef}
             className="relative w-full h-[300px] md:h-full"
           >
             <Image

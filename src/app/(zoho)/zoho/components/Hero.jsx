@@ -4,7 +4,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
-import "./Hero.css";
+import "@/components/css/main.css";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
 import Button from "@/components/reusables/Button";
@@ -36,7 +36,7 @@ function Hero() {
               </p>
               <h1
                 className={
-                  "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-2xl " +
+                  "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-2xl " +
                   montserratfont
                 }
               >
@@ -45,8 +45,7 @@ function Hero() {
               </h1>
               <p
                 className={
-                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                  dmsansfont
+                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
                 Streamline communication, collaborate in real-time, boost
@@ -54,8 +53,7 @@ function Hero() {
               </p>
               <ul
                 className={
-                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                  dmsansfont
+                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
                 }
               >
                 <div className="flex flex-col gap-4 sm:gap-6">
@@ -100,7 +98,7 @@ function Hero() {
                 </div>
               </ul>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              
+
                 <Button
                   href="#plans"
                   aria-label="Scroll to plans section"
@@ -108,7 +106,7 @@ function Hero() {
                 >
                   Check Plans
                 </Button>
-            
+
                 <Button
                   variant="outline"
                   onClick={() => setIsModalOpen(true)}
@@ -133,15 +131,15 @@ function Hero() {
                 </div>
                 <h2
                   className={
-                    "font-[700] text-lg leading-5 text-[#000000] text-center max-w-36 mt-1 " +
+                    "font-bold text-lg leading-5 text-[#000000] text-center max-w-36 mt-1 " +
                     montserratfont
                   }
                 >
-                  <span className="font-[600] text-[#2B2B2B]">Book an</span>{" "}
+                  <span className="font-semibold text-[#2B2B2B]">Book an</span>{" "}
                   Appointment
                 </h2>
                 <div className="flex justify-center items-center pt-1.5">
-           
+
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Open schedule call modal"

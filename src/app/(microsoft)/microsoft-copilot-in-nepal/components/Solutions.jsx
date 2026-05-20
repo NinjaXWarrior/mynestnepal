@@ -15,16 +15,14 @@ const Solutions = () => {
           <div>
             <h2
               className={
-                "font-semibold text-[22px] sm:text-4xl lg:text-[52px] sm:leading-[44px] md:leading-[60px] text-[#194589] py-2 " +
-                poppinsfont
+                "font-semibold text-[22px] sm:text-4xl lg:text-[52px] sm:leading-[44px] md:leading-[60px] text-[#194589] py-2 "
               }
             >
               Let’s work together
             </h2>
             <p
               className={
-                "text-sm sm:text-base lg:text-lg text-[#194589] leading-8 sm:pt-2 pb-4 max-w-[600px] font-[300] " +
-                dmsansfont
+                "text-sm sm:text-base lg:text-lg text-[#194589] leading-8 sm:pt-2 pb-4 max-w-[600px] font-[300] "
               }
             >
               Our expert support team is available 24/7 to assist you—guiding
@@ -34,11 +32,10 @@ const Solutions = () => {
 
             <div
               className={
-                "my-4 flex gap-6 font-semibold text-sm leading-7 text-center items-center whitespace-nowrap flex-wrap " +
-                poppinsfont
+                "my-4 flex gap-6 font-semibold text-sm leading-7 text-center items-center whitespace-nowrap flex-wrap "
               }
             >
-        
+
               <Button
                 variant="whitebg"
                 href="tel:+977-9815-1111-99"

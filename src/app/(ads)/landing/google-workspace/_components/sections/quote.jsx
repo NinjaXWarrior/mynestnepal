@@ -2,17 +2,17 @@
 
 import Image from "next/image";
 import React, { useRef, useState } from "react";
-import { toast, ToastContainer } from "react-toastify";
+import { toast, Toastcontainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import { PulseLoader } from "react-spinners";
 import { XCircle } from "lucide-react";
 
 
 export default function Quotemodel({ onClose }) {
-  const [loading, setLoading] = useState<boolean>(false);
-  const [reCaptchaToken, setReCaptchaToken] = useState<string | null>(null);
+  const [loading, setLoading] = useState < boolean > (false);
+  const [reCaptchaToken, setReCaptchaToken] = useState < string | null > (null);
 
-  const [formData, setFormData] = useState<FormData>({
+  const [formData, setFormData] = useState < FormData > ({
     fullName: "",
     email: "",
     phoneNumber: "",
@@ -103,7 +103,7 @@ export default function Quotemodel({ onClose }) {
           productInterested: "",
         });
 
-      
+
 
         setReCaptchaToken(null);
         toast.success("Quote request sent successfully!");
@@ -162,8 +162,8 @@ export default function Quotemodel({ onClose }) {
             handleGetQuote();
           }}
         >
-          <ToastContainer />
-          
+          <Toastcontainer />
+
           <div className="space-y-2 sm:space-y-4">
             <div>
               <h2 className="text-2xl font-semibold lg:text-3xl">
@@ -242,7 +242,7 @@ export default function Quotemodel({ onClose }) {
               </div>
             </div>
 
-         
+
             <div>
               <label className="block ml-2 mb-1 text-left font-bold">Requirement</label>
               <textarea
@@ -259,7 +259,7 @@ export default function Quotemodel({ onClose }) {
           </div>
 
           <div className="mt-6 flex flex-col gap-4">
-            
+
             <button
               type="submit"
               disabled={loading}

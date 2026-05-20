@@ -36,7 +36,7 @@ const Services = () => {
       <div className="flex flex-col justify-center items-center container mx-auto">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] sm:leading-[40px] md:leading-[52px] pb-10 md:pb-14 text-center text-[#12141D] max-w-2xl " +
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] sm:leading-[40px] md:leading-[52px] pb-10 md:pb-14 text-center text-[#12141D] max-w-2xl " +
             poppinsfont
           }
         >
@@ -57,13 +57,13 @@ const Services = () => {
               <div className="bg-white p-6 md:p-8 shadow-md rounded-lg">
                 <p
                   className={
-                    " font-[600] text-lg leading-6 text-[#12141D] pb-3 " +
+                    " font-semibold text-lg leading-6 text-[#12141D] pb-3 " +
                     poppinsfont
                   }
                 >
                   {service.title}
                 </p>
-                <div className="font-dmsans font-[500] text-base leading-7 text-[#5a5b61] py-2">
+                <div className="font-dmsans font-medium text-base leading-7 text-[#5a5b61] py-2">
                   {service.points.map((point, idx) => (
                     <div key={idx} className="flex items-start gap-4 pb-2">
                       <div
@@ -73,7 +73,7 @@ const Services = () => {
                       </div>
                       <p
                         className={
-                          "max-w-[263px] font-[500] text-sm sm:text-base text-[#5A5B61] " +
+                          "max-w-[263px] font-medium text-sm sm:text-base text-[#5A5B61] " +
                           dmsansfont
                         }
                       >

@@ -26,14 +26,14 @@ const PerformanceSectionReusable = ({
 
   return (
     <div
-      className={`flex justify-between 2xl:justify-center items-center sm:items-start lg:items-center flex-col gap-8 md:gap-10 2xl:gap-[6rem] consistent ${reverse || "lg:flex-row"
+      className={`flex justify-between 2xl:justify-center items-center sm:items-start lg:items-center flex-col gap-8 md:gap-10 2xl:gap-24 container ${reverse || "lg:flex-row"
         }`}
     >
       <div className="w-full lg:w-[49%] 2xl:w-[50%] flex flex-col gap-5 justify-start">
         <h3 className="font-bold text-[28px] sm:text-[32px] lg:text-[36px] 2xl:text-[48px] leading-[125%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-3xl">
           {title}
         </h3>
-        <p className="font-[400] text-[14px] lg:text-[16px] xl:text-[18px] leading-[150%] md:leading-[24px] 2xl:leading-[28px] tracking-[0px] text-justify sm:text-left xl:max-w-[540px] 2xl:max-w-3xl">
+        <p className="font-[400] text-[14px] lg:text-[16px] xl:text-[18px] leading-[150%] md:leading-6 2xl:leading-[28px] tracking-[0px] text-justify sm:text-left xl:max-w-[540px] 2xl:max-w-3xl">
           {content}
         </p>
 

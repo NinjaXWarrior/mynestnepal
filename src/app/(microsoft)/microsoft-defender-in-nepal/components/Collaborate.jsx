@@ -7,24 +7,23 @@ const Collaborate = () => {
     <div className="container py-12">
       <div className="bg-[url('/images/optimized/power-bi/Collaborate.png')] bg-cover bg-center md:h-[60vh] rounded-2xl">
         <div className="flex flex-col md:flex-row justify-evenly items-center h-full gap-8">
-          <div className="flex flex-col justify-center items-center bg-gradient-to-r from-[#FFFFFF99] to-[#EDECEC99] border-[0.5px] border-[#FFFFFF] shadow-[0px_4px_21px_0px_#00000014;] backdrop-blur-[40px] p-8 rounded-2xl">
+          <div className="flex flex-col justify-center items-center bg-linear-to-r from-[#FFFFFF99] to-[#EDECEC99] border-[0.5px] border-[#FFFFFF] shadow-[0px_4px_21px_0px_#00000014;] backdrop-blur-[40px] p-8 rounded-2xl">
             <p
               className={
-                "font-[600] text-base leading-7 text-[#1F8FFF] " + poppinsfont
+                "font-semibold text-base leading-7 text-[#1F8FFF] " + poppinsfont
               }
             >
               Microsoft Office 365
             </p>
             <p
               className={
-                "font-[700] text-[22px] sm:text-[30px] leading-[130%] max-w-[430px] text-center py-6 " +
-                poppinsfont
+                "font-bold text-[22px] sm:text-[30px] leading-[130%] max-w-[430px] text-center py-6 "
               }
             >
               Create,Collaborate & Connect With Microsoft 365
             </p>
             <div className="flex">
-          
+
               <Button
                 href="/microsoft-office-365"
                 className="bg-[#101010] text-white"
@@ -33,24 +32,23 @@ const Collaborate = () => {
               </Button>
             </div>
           </div>
-          <div className="flex flex-col justify-center items-center bg-gradient-to-r from-[#FFFFFF99] to-[#EDECEC99] border-[0.5px] border-[#FFFFFF] shadow-[0px_4px_21px_0px_#00000014;] backdrop-blur-[40px] p-8 rounded-2xl">
+          <div className="flex flex-col justify-center items-center bg-linear-to-r from-[#FFFFFF99] to-[#EDECEC99] border-[0.5px] border-[#FFFFFF] shadow-[0px_4px_21px_0px_#00000014;] backdrop-blur-[40px] p-8 rounded-2xl">
             <p
               className={
-                "font-[600] text-base leading-7 text-[#1F8FFF] " + poppinsfont
+                "font-semibold text-base leading-7 text-[#1F8FFF] " + poppinsfont
               }
             >
               Copilot{" "}
             </p>
             <p
               className={
-                "font-[700] text-[22px] sm:text-[30px] leading-[130%] max-w-[430px] text-center py-6 " +
-                poppinsfont
+                "font-bold text-[22px] sm:text-[30px] leading-[130%] max-w-[430px] text-center py-6 "
               }
             >
               Unlock Your Coding Potential With Copilot{" "}
             </p>
             <div className="flex">
-          
+
               <Button
                 href="/microsoft-copilot-in-nepal"
                 className="border border-[#101010] text-[#000000]"

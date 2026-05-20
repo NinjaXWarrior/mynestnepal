@@ -41,15 +41,15 @@ function NewHero() {
             </div>
             <div>
               <div className="flex mt-3 gap-3 sm:gap-6">
-            
+
                 <Button
-                  className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                  className="bg-[#1D4ED8] text-white px-5 py-3"
                   href="tel:+977-9815-1111-99"
                   aria-label="Call us to get started"
                 >
                   Get Started
                 </Button>
-              
+
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open quotation request modal"

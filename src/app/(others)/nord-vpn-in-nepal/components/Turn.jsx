@@ -71,7 +71,7 @@ const featureList = [
     other: "No 24/7 Live Support",
     nord: "24/7 Live Support (via Nest Nepal and global)",
   },
- 
+
 ];
 
 const renderFeatureList = (type) => {
@@ -84,7 +84,7 @@ const renderFeatureList = (type) => {
     return (
       <div
         key={idx}
-        className={"flex items-center gap-3 text-sm sm:text-lg text-[#2C2C2C] font-[500] "+ dmsansfont}
+        className={"flex items-center gap-3 text-sm sm:text-lg text-[#2C2C2C] font-medium " + dmsansfont}
       >
         <Icon size={20} color={color} strokeWidth={3} />
         <span>{value}</span>
@@ -97,15 +97,15 @@ const Turn = () => {
   return (
     <section className="container my-12">
       <div className="text-center pb-12">
-        <p className={"text-sm sm:text-base font-semibold text-[#303030] "+ poppinsfont}>
+        <p className={"text-sm sm:text-base font-semibold text-[#303030] " + poppinsfont}>
           What’s the Difference and{" "}
-          <span className="bg-gradient-to-r from-[#303030] to-[#4580FF] text-transparent bg-clip-text">
+          <span className="bg-linear-to-r from-[#303030] to-[#4580FF] text-transparent bg-clip-text">
             Why It Matters
           </span>
         </p>
-        <h2 className={"text-[22px] sm:text-3xl md:text-[40px] font-bold text-[#303030] !leading-[130%] mt-5 max-w-[897px] mx-auto "+ montserratfont}>
+        <h2 className={"text-[22px] sm:text-3xl md:text-[40px] font-bold text-[#303030] !leading-[130%] mt-5 max-w-[897px] mx-auto " + montserratfont}>
           Antivirus Blocks Viruses.{" "}
-          <span className="bg-gradient-to-r from-[#303030] to-[#4580FF] text-transparent bg-clip-text">
+          <span className="bg-linear-to-r from-[#303030] to-[#4580FF] text-transparent bg-clip-text">
             NordVPN Blocks
           </span>{" "}
           Everything Else.
@@ -123,10 +123,10 @@ const Turn = () => {
             />
           </div>
           <div className="hidden md:flex items-center justify-center gap-4">
-            <div className="h-[1.5px] w-1/3 bg-gradient-to-r from-[#EBEBEB] to-[#B5B5B5] relative">
+            <div className="h-[1.5px] w-1/3 bg-linear-to-r from-[#EBEBEB] to-[#B5B5B5] relative">
               <div className="absolute right-0 top-1/2 -translate-y-1/2 h-2 w-2 bg-[#B5B5B5] rounded-full" />
             </div>
-            <div className={"w-1/3 py-1 border-[1.5px] border-[#EBEBEB] rounded-full text-center text-[#B5B5B5] text-[22px] font-medium "+ poppinsfont}>
+            <div className={"w-1/3 py-1 border-[1.5px] border-[#EBEBEB] rounded-full text-center text-[#B5B5B5] text-[22px] font-medium " + poppinsfont}>
               Others VPNs
             </div>
             <div className="h-[1.5px] w-1/3 bg-gradient-to-l from-[#EBEBEB] to-[#B5B5B5] relative">
@@ -146,10 +146,10 @@ const Turn = () => {
             />
           </div>
           <div className="hidden md:flex items-center justify-center gap-4">
-            <div className="h-[1.5px] w-1/3 bg-gradient-to-r from-[#E6E6FF] to-[#2971F1] relative">
+            <div className="h-[1.5px] w-1/3 bg-linear-to-r from-[#E6E6FF] to-[#2971F1] relative">
               <div className="absolute right-0 top-1/2 -translate-y-1/2 h-2 w-2 bg-[#2971F1] rounded-full" />
             </div>
-            <div className={"w-1/3 py-1 border-[1.5px] border-[#2971F1] rounded-full text-center text-[#2971F1] text-[22px] font-medium "+ poppinsfont}>
+            <div className={"w-1/3 py-1 border-[1.5px] border-[#2971F1] rounded-full text-center text-[#2971F1] text-[22px] font-medium " + poppinsfont}>
               Nord VPN
             </div>
             <div className="h-[1.5px] w-1/3 bg-gradient-to-l from-[#E6E6FF] to-[#2971F1] relative">

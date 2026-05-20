@@ -2,7 +2,7 @@
 
 import { Play, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import "./Data.css";
+import "@/components/css/main.css";
 import Image from "next/image";
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
@@ -25,14 +25,14 @@ const Turn = () => {
         <div className="text-center">
           <p
             className={
-              "font-[600] text-base sm:leading-7 text-[#FEBE3A] " + poppinsfont
+              "font-semibold text-base sm:leading-7 text-[#FEBE3A] " + poppinsfont
             }
           >
             Data Visualization
           </p>
           <div
             className={
-              "font-[700] text-[22px] sm:text-[40px] sm:leading-[130%] text-[#303030] " +
+              "font-bold text-[22px] sm:text-[40px] sm:leading-[130%] text-[#303030] " +
               montserratfont
             }
           >
@@ -62,8 +62,7 @@ const Turn = () => {
           <div className="absolute inset-0 flex items-center justify-center">
             <button
               className={
-                "bg-gradient-to-r from-[#FFAF0F] to-[#FF7605] text-[#FFFFFF] font-medium text-[14.5px] py-3 rounded-md px-6 group-hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center flex justify-center items-center gap-2 " +
-                dmsansfont
+                "bg-linear-to-r from-[#FFAF0F] to-[#FF7605] text-[#FFFFFF] font-medium text-[14.5px] py-3 rounded-md px-6 group-hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center flex justify-center items-center gap-2 "
               }
             >
               <Play size={18} />

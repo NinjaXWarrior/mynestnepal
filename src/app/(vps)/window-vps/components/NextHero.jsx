@@ -28,16 +28,14 @@ function NextHero() {
             <div className="">
               <div
                 className={
-                  "mb-5 font-[600] leading-4 text-xs bg-[linear-gradient(90deg,_rgba(39,74,240,0.2)_0%,_rgba(161,128,243,0.2)_100%)] px-3 py-2 rounded-md w-fit " +
-                  poppinsfont
+                  "mb-5 font-semibold leading-4 text-xs bg-[linear-gradient(90deg,_rgba(39,74,240,0.2)_0%,_rgba(161,128,243,0.2)_100%)] px-3 py-2 rounded-md w-fit "
                 }
               >
                 <span className="te-gradient">Windows VPS in Nepal</span>
               </div>
               <h1
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-[500px] " +
-                  montserratfont
+                  "font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-[500px] "
                 }
               >
                 Windows VPS in Nepal - Built for Speed, Control, and Scale
@@ -45,8 +43,7 @@ function NextHero() {
 
               <p
                 className={
-                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                  dmsansfont
+                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
                 Whether you're running enterprise apps, remote desktops, or
@@ -59,8 +56,7 @@ function NextHero() {
                   href="#plans"
                   aria-label="Navigate to plans section"
                   className={
-                    "bg-gradient-to-r from-[#3F2FF0] via-[#5244F1] to-[#584AF1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
+                    "bg-gradient-to-r from-[#3F2FF0] via-[#5244F1] to-[#584AF1] text-white text-center lg:text-nowrap font-medium text-[14.5px] py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " 
                   }
                 >
                   Check Plans
@@ -78,8 +74,7 @@ function NextHero() {
                   aria-label="Open modal to get a quotation"
                   aria-haspopup="dialog"
                   className={
-                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-2 sm:gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                    dmsansfont
+                    "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-2 sm:gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " 
                   }
                 >
                   Get a quotation
@@ -97,17 +92,17 @@ function NextHero() {
                 </Button>
               </div>
             </div>
-            <div className={"mt-6 sm:mt-10 " + dmsansfont}>
+            <div className={"mt-6 sm:mt-10 "}>
               <div className="flex-wrap md:flex gap-16 text-[#444444]">
                 <div className="flex gap-2">
-                  <p className="text-[35px] font-[600] tracking-wide">10k+</p>
-                  <p className="text-sm font-[500] flex items-center  justify-center max-w-44">
+                  <p className="text-[35px] font-semibold tracking-wide">10k+</p>
+                  <p className="text-sm  flex items-center  justify-center max-w-44">
                     Websites Hosted <br></br>for scalable businesses
                   </p>
                 </div>
                 <div className=" flex gap-2">
-                  <p className="text-[35px] font-[600] tracking-wide">15k+</p>
-                  <p className="text-sm font-[500] flex items-center justify-center  max-w-40">
+                  <p className="text-[35px] font-semibold tracking-wide">15k+</p>
+                  <p className="text-sm  flex items-center justify-center  max-w-40">
                     Customer Satisfied happy & fulfilled
                   </p>
                 </div>
@@ -139,14 +134,13 @@ function NextHero() {
             >
               <div className="bg-[#FFFFFF99] shadow-md rounded-2xl p-3 flex flex-col items-center text-center max-w-xs border-[1px] border-white ">
                 <h2
-                  className={" font-[700] text-lg text-[#3D4979] " + dmsansfont}
+                  className={" font-[700] text-lg text-[#3D4979] "}
                 >
                   Book a call
                 </h2>
                 <p
                   className={
-                    " font-[400] text-sm text-[#000000] py-1 mt-1 max-w-[230px] " +
-                    dmsansfont
+                    " font-[400] text-sm text-[#000000] py-1 mt-1 max-w-[230px] "
                   }
                 >
                   Talk to our experts and find the perfect solution you need
@@ -157,8 +151,7 @@ function NextHero() {
                   aria-label="Schedule an appointment by opening a dialog"
                   aria-haspopup="dialog"
                   className={
-                    "bg-gradient-to-r from-[#4435F0] to-[#4850F1] font-[600] text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
-                    dmsansfont
+                    "bg-gradient-to-r from-[#4435F0] to-[#4850F1] font-semibold text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 "
                   }
                 >
                   <span

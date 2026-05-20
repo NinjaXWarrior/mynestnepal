@@ -7,12 +7,12 @@ function GlobalVPS() {
   return (
     <div className="container my-12">
       <h2
-        className={`text-center text-[28px] md:text-[36px] lg:text-[40px] font-[700] leading-[36px] md:leading-[44px] mb-4 text-black ${montserratfont}`}
+        className={`text-center text-[28px] md:text-[36px] lg:text-[40px] font-bold leading-[36px] md:leading-[44px] mb-4 text-black ${montserratfont}`}
       >
         Benefits of Global VPS Hosting with Nest Nepal
       </h2>
       <p
-        className={`text-center text-[14px] md:text-[16px] lg:text-lg font-[400] leading-[24px] max-w-[791px] mx-auto text-black mb-12 ${poppinsfont}`}
+        className={`text-center text-[14px] md:text-[16px] lg:text-lg font-[400] leading-6 max-w-[791px] mx-auto text-black mb-12 ${poppinsfont}`}
       >
         Exclusive access to allocated resources and more for better performance,
         security, and scalability of your website or application.
@@ -22,7 +22,7 @@ function GlobalVPS() {
         <div className="lg:col-span-6 bg-[#E3EFFF] rounded-[20px] grid grid-cols-1 lg:grid-cols-8">
           <div className="py-6 px-6 lg:col-span-5 flex flex-col justify-center">
             <h3
-              className={`text-lg md:text-[24px] lg:text-[40px] font-[700] leading-[140%] text-[#3481E6] mb-2 ${poppinsfont}`}
+              className={`text-lg md:text-[24px] lg:text-[40px] font-bold leading-[140%] text-[#3481E6] mb-2 ${poppinsfont}`}
             >
               Reliable Global Support
             </h3>
@@ -55,7 +55,7 @@ function GlobalVPS() {
         <div className="lg:col-span-6 bg-[#237BEE] rounded-[20px] grid grid-cols-1 lg:grid-cols-2 gap-4">
           <div className="p-6 flex flex-col justify-center">
             <h3
-              className={`text-lg md:text-[24px] lg:text-[50px] font-[700] leading-[140%] text-white mb-2 ${poppinsfont}`}
+              className={`text-lg md:text-[24px] lg:text-[50px] font-bold leading-[140%] text-white mb-2 ${poppinsfont}`}
             >
               Enhanced Security
             </h3>
@@ -82,7 +82,7 @@ function GlobalVPS() {
           <div className="bg-[#6AB2FF] rounded-[20px] p-6 flex flex-col justify-between">
             <div>
               <h3
-                className={`text-lg md:text-[24px] lg:text-[40px] font-[700] leading-[140%] text-white mb-2 ${poppinsfont}`}
+                className={`text-lg md:text-[24px] lg:text-[40px] font-bold leading-[140%] text-white mb-2 ${poppinsfont}`}
               >
                 Dedicated Resources
               </h3>
@@ -105,7 +105,7 @@ function GlobalVPS() {
           <div className="bg-[#ECF4FF] rounded-[20px] flex flex-col justify-between">
             <div className="p-6">
               <h3
-                className={`text-lg md:text-[24px] lg:text-[40px] font-[700] leading-[140%] text-[#267BE9] mb-2 ${poppinsfont}`}
+                className={`text-lg md:text-[24px] lg:text-[40px] font-bold leading-[140%] text-[#267BE9] mb-2 ${poppinsfont}`}
               >
                 Lite-Speed Performance
               </h3>
@@ -124,7 +124,7 @@ function GlobalVPS() {
         <div className="lg:col-span-3 bg-[#2362B3] rounded-[20px]">
           <div className="p-6">
             <h3
-              className={`text-lg md:text-[24px]  xl:text-[40px] font-[700] leading-[140%] text-white mb-2 ${poppinsfont}`}
+              className={`text-lg md:text-[24px]  xl:text-[40px] font-bold leading-[140%] text-white mb-2 ${poppinsfont}`}
             >
               Scalability
             </h3>
@@ -148,7 +148,7 @@ function GlobalVPS() {
         <div className="lg:col-span-4 bg-[#E3EFFF] rounded-[20px]">
           <div className="p-6">
             <h3
-              className={`text-lg md:text-[24px] lg:text-[40px] font-[700] leading-[140%] text-[#3481E6] mb-2 ${poppinsfont}`}
+              className={`text-lg md:text-[24px] lg:text-[40px] font-bold leading-[140%] text-[#3481E6] mb-2 ${poppinsfont}`}
             >
               OS Choices
             </h3>

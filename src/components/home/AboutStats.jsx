@@ -3,32 +3,32 @@ import Image from "next/image";
 import React, { useEffect, useState, useRef } from "react";
 import CountUp from "react-countup";
 
-const defaultStats = [
-  {
-    num: 95,
-    suffix: "%",
-    description: "Of our customers would recommend us to a friend",
-  },
-  {
-    num: 20000,
-    suffix: "+",
-    description: "Clients served through pure dedication and support",
-  },
-  {
-    num: 10000,
-    suffix: "+",
-    description: "Websites have been hosted using our services",
-  },
-];
-
 const AboutStats = ({
   desktop_cover = "/images/optimized/about/cover_desktop.png",
   mobile_cover = "/images/optimized/about/mobile_cover.png",
   gradient,
-  stats = defaultStats,
 }) => {
   const [isVisible, setIsVisible] = useState(false);
-  const containerRef = useRef(null);
+  const containerRef = useRef(null); // Fixed: Added missing ref
+
+  // Updated stats: CountUp needs 'end' to be a Number, not a string with % or +
+  const stats = [
+    {
+      num: 95,
+      suffix: "%",
+      description: "Nepal-Hosted Infrastructure",
+    },
+    {
+      num: 10000,
+      suffix: "",
+      description: "ISP-Optimized Connectivity",
+    },
+    {
+      num: 10000,
+      suffix: "+",
+      description: "Optimized Bandwidth for Local Use",
+    },
+  ];
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -48,19 +48,11 @@ const AboutStats = ({
     return () => observer.disconnect();
   }, []);
 
-  const formatStatValue = (value, suffix) => {
-    if (value >= 1000) {
-      return `${Math.round(value / 1000)}k${suffix}`;
-    }
-    return `${Math.round(value)}${suffix}`;
-  };
-
   return (
     <div
       ref={containerRef}
-      className={`relative ${
-        gradient || "bg-linear-to-r from-[#042c50] via-[#072e53] to-[#083256]"
-      }`}
+      className={`relative ${gradient || "bg-linear-to-r from-[#042c50] via-[#072e53] to-[#083256]"
+        }`}
     >
       <Image
         fill
@@ -76,20 +68,23 @@ const AboutStats = ({
         className="object-cover block md:hidden"
       />
 
-      <div className="container relative z-[2] px-4 sm:px-8 lg:px-10 xl:px-8 2xl:max-w-[1650px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 2xl:gap-20 py-10 lg:py-20">
+      <div className="relative z-[2] px-4 sm:px-8 lg:px-10 xl:px-8  2xl:max-w-[1650px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 2xl:gap-20 py-16  ">
         {stats.map((stat, index) => (
           <div
             key={index}
             className="text-white border-b-2 border-white pb-[30px] flex flex-col gap-4"
           >
-            <h2 className="!font-bold text-[28px] sm:text-[40px] 2xl:text-[50px] leading-[100%] tracking-normal md:tracking-[-0.8px] text-white!">
+            <h2 className="!font-[700]  text-[28px] sm:text-[40px] 2xl:text-[50px] leading-[100%] tracking-normal md:tracking-[-0.8px]">
               {isVisible ? (
                 <CountUp
                   end={stat.num}
-                  duration={1.2} // Fast, unified runtime across all properties
-                  useEasing={false} // FORCED LINEAR: Ensures 95%, 20k, and 10k terminate at the identical millisecond frame
-                  formattingFn={(value) => formatStatValue(value, stat.suffix)}
-                  className="inline-block tabular-nums"
+                  suffix={stat.suffix}
+                  decimals={0}
+                  duration={3}
+                  separator=""
+                  useEasing={true}
+                  smartEasingThreshold={1000000}
+                  className="inline-block tabular"
                 />
               ) : (
                 "0"

@@ -18,15 +18,14 @@ function OurPlan() {
           <div className="col-span-7">
             <h2
               className={
-                "text-[22px] md:text-[30px] font-[600] sm:leading-[44px] mb-5 " + poppinsfont
+                "text-[22px] md:text-[30px] font-semibold sm:leading-[44px] mb-5 " + poppinsfont
               }
             >
               All our paid plans include:
             </h2>
             <ul
               className={
-                "space-y-5 text-[#222222] font-[400] text-sm sm:text-lg leading-6 " +
-                dmsansfont
+                "space-y-5 text-[#222222] font-[400] text-sm sm:text-lg leading-6 "
               }
             >
               <li className="flex items-center gap-2">

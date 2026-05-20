@@ -46,8 +46,7 @@ function MainHero() {
 
               <p
                 className={
-                  "leading-7 text-[#242424] text-base py-[18px] lg:max-w-[590px] " +
-                  dmsansfont
+                  "leading-7 text-[#242424] text-base py-[18px] lg:max-w-[590px] "
                 }
               >
                 Access Microsoft Azure cloud services in Nepal. Boost
@@ -75,8 +74,7 @@ function MainHero() {
               </div>
               <div
                 className={
-                  "flex mt-6 md:mt-12 gap-6 flex-wrap text-base font-[700] " +
-                  dmsansfont
+                  "flex mt-6 md:mt-12 gap-6 flex-wrap text-base font-bold "
                 }
               >
                 <p className="flex gap-2 items-center text-[#0B5BA5] ">

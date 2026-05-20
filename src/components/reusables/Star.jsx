@@ -11,13 +11,12 @@ const Star = () => {
   return (
     <div className="bg-white">
       <div className="container my-12">
-        <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50"></div>
+        <div className="h-[1.5px] bg-linear-to-r from-gray-50/50 via-gray-200 to-gray-50/50"></div>
         <div className="flex flex-col lg:flex-row py-1">
           <div className="flex justify-center items-center px-4 lg:px-8 py-4 lg:py-0">
             <p
               className={
-                " text-xl leading-7 text-[#242424] max-w-sm text-center sm:text-start " +
-                dmsansfont
+                " text-xl leading-7 text-[#242424] max-w-sm text-center sm:text-start "
               }
             >
               Trusted and Recommended over
@@ -62,7 +61,7 @@ const Star = () => {
             ))}
           </div>
         </div>
-        <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50"></div>
+        <div className="h-[1.5px] bg-linear-to-r from-gray-50/50 via-gray-200 to-gray-50/50"></div>
       </div>
     </div>
   );

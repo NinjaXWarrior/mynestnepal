@@ -10,7 +10,7 @@ const Functionality = () => {
         <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pb-12">
           <h2
             className={
-              "font-[700] text-[22px] sm:text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-4xl " +
+              "font-bold text-[22px] sm:text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-4xl " +
               montserratfont
             }
           >
@@ -31,7 +31,7 @@ const Functionality = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-[500] text-lg lg:text-xl text-black " + poppinsfont
+                    "font-medium text-lg lg:text-xl text-black " + poppinsfont
                   }
                 >
                   One-Time Purchase
@@ -59,7 +59,7 @@ const Functionality = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-[500] text-lg lg:text-xl text-black " + poppinsfont
+                    "font-medium text-lg lg:text-xl text-black " + poppinsfont
                   }
                 >
                   Classic Office Applications
@@ -90,7 +90,7 @@ const Functionality = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-[500] text-lg lg:text-xl text-black " + poppinsfont
+                    "font-medium text-lg lg:text-xl text-black " + poppinsfont
                   }
                 >
                   Offline Functionality
@@ -119,7 +119,7 @@ const Functionality = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-[500] text-lg lg:text-xl text-black " + poppinsfont
+                    "font-medium text-lg lg:text-xl text-black " + poppinsfont
                   }
                 >
                   Enhanced Security

@@ -14,7 +14,7 @@ const Survicate = () => {
   };
 
   return (
-    <script type="text/javascript" dangerouslySetInnerHTML={SurvicateCode()} />
+    <script type="text/javascript" dangerouslySetInnerHTML={SurvicateCode()} defer/>
   );
 };
 

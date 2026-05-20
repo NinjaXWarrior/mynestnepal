@@ -12,7 +12,7 @@ const WhatAreAWS = () => {
         <div className="col-span-12 lg:col-span-4">
           <div
             className={
-              "font-[700] text-[22px] sm:text-4xl text-center lg:text-start sm:leading-[44px] md:leading-[48px] max-w-sm" +
+              "font-bold text-[22px] sm:text-4xl text-center lg:text-start sm:leading-[44px] md:leading-[48px] max-w-sm" +
               montserratfont
             }
           >
@@ -25,8 +25,7 @@ const WhatAreAWS = () => {
         <div className="col-span-12 lg:col-span-1"></div>
         <div
           className={
-            "col-span-12 lg:col-span-7 font-[400] text-sm sm:text-[16px] text-[#424B57] leading-[28px] text-center lg:text-start " +
-            dmsansfont
+            "col-span-12 lg:col-span-7 font-[400] text-sm sm:text-[16px] text-[#424B57] leading-[28px] text-center lg:text-start "
           }
         >
           AWS Managed Services is a collection of tools and services related to
@@ -38,7 +37,7 @@ const WhatAreAWS = () => {
       <div className="mt-20 w-full hidden lg:grid grid-cols-4 gap-8 items-center justify-center relative">
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
             poppinsfont
           }
         >
@@ -47,7 +46,7 @@ const WhatAreAWS = () => {
         </div>
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
             poppinsfont
           }
         >
@@ -56,7 +55,7 @@ const WhatAreAWS = () => {
         </div>
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
             poppinsfont
           }
         >
@@ -65,7 +64,7 @@ const WhatAreAWS = () => {
         </div>
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-[700] relative " +
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
             poppinsfont
           }
         >
@@ -86,7 +85,7 @@ const WhatAreAWS = () => {
           </div>
           <h3
             className={
-              "text-center font-[500] text-lg sm:text-[20px] text-[#242424] " +
+              "text-center font-medium text-lg sm:text-[20px] text-[#242424] " +
               montserratfont
             }
           >
@@ -113,7 +112,7 @@ const WhatAreAWS = () => {
           </div>
           <h3
             className={
-              "text-center font-[500] text-lg sm:text-[20px] text-[#242424] " +
+              "text-center font-medium text-lg sm:text-[20px] text-[#242424] " +
               montserratfont
             }
           >
@@ -141,7 +140,7 @@ const WhatAreAWS = () => {
           </div>
           <h3
             className={
-              "text-center font-[500] text-lg sm:text-[20px] text-[#242424] " +
+              "text-center font-medium text-lg sm:text-[20px] text-[#242424] " +
               montserratfont
             }
           >
@@ -168,7 +167,7 @@ const WhatAreAWS = () => {
           </div>
           <h3
             className={
-              "text-center font-[500] text-lg sm:text-[20px] text-[#242424] " +
+              "text-center font-medium text-lg sm:text-[20px] text-[#242424] " +
               montserratfont
             }
           >

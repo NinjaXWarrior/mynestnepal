@@ -48,16 +48,14 @@ const Complete = () => {
       <div className="pb-10 text-center">
         <h2
           className={
-            "font-bold text-[22px] md:text-3xl lg:text-[40px] sm:leading-[130%] text-[#303030] " +
-            montserratfont
+            "font-bold text-[22px] md:text-3xl lg:text-[40px] sm:leading-[130%] text-[#303030] "
           }
         >
           Nord VPN in Nepal: Robust Protection, Powerful Features
         </h2>
         <p
           className={
-            "text-sm md:text-base lg:text-lg font-medium text-[#202020] sm:leading-[140%] py-2 pt-5 " +
-            dmsansfont
+            "text-sm md:text-base lg:text-lg font-medium text-[#202020] sm:leading-[140%] py-2 pt-5 "
           }
         >
           Learn Why NordVPN is one of the most popular VPN in the world.
@@ -117,16 +115,14 @@ const Complete = () => {
             <div className="max-w-lg mx-auto">
               <p
                 className={
-                  "font-semibold text-lg md::text-xl lg:text-[30px] sm:leading-[100%] text-[#2C2C2C] " +
-                  poppinsfont
+                  "font-semibold text-lg md::text-xl lg:text-[30px] sm:leading-[100%] text-[#2C2C2C] "
                 }
               >
                 Global Server Network, Local Advantage
               </p>
               <p
                 className={
-                  "font-normal text-sm sm:text-base sm:leading-6 text-[#070707] pt-2 " +
-                  dmsansfont
+                  "font-normal text-sm sm:text-base sm:leading-6 text-[#070707] pt-2 "
                 }
               >
                 Connect to over 7,800 VPN servers across 60+ countries,

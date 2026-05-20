@@ -13,7 +13,7 @@ import { dmsansfont } from "@/components/font/dmsans";
 const TestimonialsData = [
   {
     quote:
-      "Nest Nepal is one of the best web hosting companies in Nepal. We've relied on their services for months now, and they’ve consistently delivered speed, reliability, and affordability. If you're looking for reliable and affordable web hosting in Nepal, Nest Nepal is the name to trust.",
+      "Nest Nepal is one of the best web hosting companies in Nepal. We've relied on their services for months now, and they’ve containerly delivered speed, reliability, and affordability. If you're looking for reliable and affordable web hosting in Nepal, Nest Nepal is the name to trust.",
     name: "Ashok K.C",
     designation: "Founder of ABSSoft",
     image: "/images/optimized/testimonials/ashok.jpeg",
@@ -45,7 +45,7 @@ const Testimonials = () => {
     <div className="container flex items-center justify-center my-12">
       <div className="w-full relative">
         <Slider {...settings} ref={testimonialsSlider}>
-          {TestimonialsData.map((item, index) => (
+          {TestimonialsData?.map((item, index) => (
             <div key={index}>
               <div className="grid md:grid-cols-7 gap-8 w-full min-h-[500px] md:max-h-[500px]">
                 <div className="min-h-[500px] max-h-[500px] relative col-span-2 w-full rounded-2xl overflow-hidden hidden md:block">
@@ -66,7 +66,7 @@ const Testimonials = () => {
                     />
                   </div>
                   <div
-                    className={`${dmsansfont} text-[20px] md:text-[28px] font-[500] md:max-w-[800px] w-full md:line-clamp-5`}
+                    className={`${dmsansfont} text-[20px] md:text-[28px] font-medium md:max-w-[800px] w-full md:line-clamp-5`}
                   >
                     {item.quote}
                   </div>
@@ -81,7 +81,7 @@ const Testimonials = () => {
                     <div className={`${dmsansfont} text-[19px] font-[700]`}>
                       {item.name}
                     </div>
-                    <div className={`${dmsansfont} text-[18px] font-[500]`}>
+                    <div className={`${dmsansfont} text-[18px] font-medium`}>
                       {item.designation}
                     </div>
                   </div>

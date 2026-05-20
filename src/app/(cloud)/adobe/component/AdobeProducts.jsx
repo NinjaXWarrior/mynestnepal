@@ -1,21 +1,28 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
-import { ShoppingCart } from "lucide-react";
 import Image from "next/image";
-import whmcsData from "../../../../../data/whmcs.json";
-import { useState } from "react";
-import { useMemo } from "react";
 import Link from "next/link";
+import { useMemo, useState } from "react";
+import whmcsData from "../../../../../data/whmcs.json";
 
 export default function AdobeProducts() {
   const [adobeProducts, setAdobeProducts] = useState({
+    "creative-cloud-all-apps": {
+      standard: {
+        name: "Creative Cloud All Apps For Teams",
+        price: 0,
+        image: "/images/optimized/adobe/ccicon.png",
+        buyLink:
+          "https://myaccount.nestwebhost.com/store/adobe/creative-cloud-all-apps-for-teams?billingcycle=annually",
+        description:
+          "Full access to Adobe's creative apps, including Photoshop, Illustrator, and more.",
+      },
+    },
     "adobe-acrobat": {
       standard: {
         name: "Adobe Acrobat Standard For Teams",
         price: 0,
-        image: "/images/optimized/adobe/aa.png",
+        image: "/images/optimized/adobe/acrobat.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-standard-for-teams?billingcycle=annually",
         description:
@@ -36,7 +43,7 @@ export default function AdobeProducts() {
       standard: {
         name: "Adobe Premiere Pro For Teams",
         price: 0,
-        image: "/images/optimized/adobe/pr.png",
+        image: "/images/optimized/adobe/pr2.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-premiere-pro-for-teams?billingcycle=annually",
         description:
@@ -78,7 +85,7 @@ export default function AdobeProducts() {
       standard: {
         name: "Adobe Illustrator For Teams",
         price: 0,
-        image: "/images/optimized/adobe/ai.png",
+        image: "/images/optimized/adobe/illustrator.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-illustrator-for-teams?billingcycle=annually",
         description:
@@ -99,7 +106,7 @@ export default function AdobeProducts() {
       standard: {
         name: "Adobe InDesign For Teams",
         price: 0,
-        image: "/images/optimized/adobe/id.png",
+        image: "/images/optimized/adobe/indesign.png",
         buyLink:
           "https://myaccount.nestwebhost.com/store/adobe/adobe-indesign-for-teams?billingcycle=annually",
         description:
@@ -116,17 +123,6 @@ export default function AdobeProducts() {
           "Advanced tools for professional publishing, interactive PDFs, and eBooks.",
       },
     },
-    "creative-cloud-all-apps": {
-      standard: {
-        name: "Creative Cloud All Apps For Teams",
-        price: 0,
-        image: "/images/optimized/adobe/cc.png",
-        buyLink:
-          "https://myaccount.nestwebhost.com/store/adobe/creative-cloud-all-apps-for-teams?billingcycle=annually",
-        description:
-          "Full access to Adobe's creative apps, including Photoshop, Illustrator, and more.",
-      },
-    },
   });
 
   const [viewStates, setViewStates] = useState({
@@ -140,9 +136,9 @@ export default function AdobeProducts() {
 
   useMemo(() => {
     const getPrices = () => {
-      const data = whmcsData.products.product;
-
-      data.forEach((item) => {
+      const data = whmcsData?.products?.product;
+      data?.forEach((item) => {
+        // ... (Price mapping logic remains identical to your original code)
         if (item.slug === "adobe-acrobat-standard-for-teams") {
           setAdobeProducts((prev) => ({
             ...prev,
@@ -267,153 +263,125 @@ export default function AdobeProducts() {
         }
       });
     };
-
     getPrices();
   }, []);
 
   return (
-    <div id="plans" className="container min-h-screen my-12">
-      <div className="mx-auto flex flex-col gap-4 items-center">
-        <h2
-          className={
-            "text-center font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] sm:items-center mb-0 " +
-            poppinsfont
-          }
-          id="plans"
-        >
-          Choose your <span className="text-[#77362C]">Adobe</span> product
-        </h2>
-        <h3
-          className={
-            "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] sm:mt-2 " +
-            poppinsfont
-          }
-        >
-          Tailored Plans to Elevate and Empower Every Aspect of Your Online
-          Presence.
-        </h3>
-      </div>
-      <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
-        <div
-          className={
-            "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-            poppinsfont
-          }
-        >
-          <div
-            className={
-              Object.keys(viewStates).every(
-                (key) => viewStates[key] === "standard"
-              )
-                ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-            }
-            onClick={() => {
-              const newViewStates = {};
-              for (const key in viewStates) {
-                newViewStates[key] = "standard";
-              }
-              setViewStates(newViewStates);
-            }}
-          >
-            Standard
-            <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-              Great for short-term use & quick solutions
-            </span>
-          </div>
-          <div
-            className={
-              Object.keys(viewStates).every((key) => {
-                return adobeProducts[key].hasPro
-                  ? viewStates[key] === "pro"
-                  : true;
-              })
-                ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-            }
-            onClick={() => {
-              const newViewStates = {};
-              for (const key in viewStates) {
-                if (adobeProducts[key].hasPro) {
-                  newViewStates[key] = "pro";
-                } else {
-                  newViewStates[key] = "standard";
-                }
-              }
-              setViewStates(newViewStates);
-            }}
-          >
-            Professional
-            <span className="text-[14.5px] font-[300] hidden md:flex text-center">
-              Ideal for long-term use & advanced features
-            </span>
-          </div>
+    <div id="plans" className="min-h-screen mb-12 py-[4rem] bg-[#F5F5F5]">
+      <section className="container">
+        <div className="mx-auto flex flex-col gap-4 items-center">
+          <h2 className="text-center font-bold sm:font-bold text-[28px] leading-[115%] sm:text-4xl md:text-5xl sm:leading-[44px] mb-0">
+            Choose your Adobe product
+          </h2>
+          <h3 className="text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-175 sm:mt-2">
+            Choose Nepal's Most Reliable and Transparent Adobe Plan designed to
+            empower business growth and website creativity .
+          </h3>
         </div>
-      </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12 mt-12">
-        {Object.keys(adobeProducts).map((product, index) => (
-          <div key={product}>
-            {index === 4 && <div className="w-full h-0 hidden lg:block" />}
+
+        {/* Toggle Buttons Section */}
+        <div className="flex items-center justify-center w-full mt-7 md:mt-12 pb-3 md:pb-0 relative">
+          <div className="flex bg-white rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center shadow-sm">
             <div
-              key={index}
-              className="bg-white border border-gray-200/75 rounded-lg flex flex-col justify-between w-full"
+              className={`whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold ${Object.keys(viewStates).every(
+                (key) => viewStates[key] === "standard",
+              )
+                ? "bg-[#274DEA] text-white"
+                : "hover:bg-gray-100/75"
+                }`}
+              onClick={() => {
+                const newViewStates = {};
+                for (const key in viewStates) newViewStates[key] = "standard";
+                setViewStates(newViewStates);
+              }}
             >
-              <div className="p-2">
-                <div className="flex items-center justify-center w-full relative rounded-md overflow-hidden">
-                  <Image
-                    src={adobeProducts[product][viewStates[product]].image}
-                    alt={adobeProducts[product][viewStates[product]].name}
-                    layout="responsive"
-                    width={1000}
-                    height={1000}
-                    objectFit="cover"
-                  />
-                </div>
-              </div>
-
-              <div className="px-4 py-3">
-                <p
-                  className={
-                    "text-xl font-semibold leading-7 md:max-w-[250px] " +
-                    poppinsfont
-                  }
-                >
-                  {adobeProducts[product][viewStates[product]].name}
-                </p>
-                <p
-                  className={
-                    "mt-2 text-3xl font-medium leading-10 " + poppinsfont
-                  }
-                >
-                  Rs.
-                  {Math.ceil(adobeProducts[product][viewStates[product]].price)}
-                  /yr
-                </p>
-                <p className={"mt-3 leading-6 text-sm " + dmsansfont}>
-                  {adobeProducts[product][viewStates[product]].description}
-                </p>
-              </div>
-
-              <div className="flex justify-end items-center border-t border-t-gray-200/75 m-2">
-                <Link
-                  href={adobeProducts[product][viewStates[product]].buyLink}
-                  className="border rounded-md border-[#000000] flex px-4 py-2 mt-2 justify-between items-center hover:bg-black hover:text-white transition-all ease-in-out duration-300"
-                  aria-label={`Buy now for ${product}`}
-                >
-                  <ShoppingCart size={18} />
-                  <span
-                    className={
-                      "font-[500] text-sm leading-5 pl-2 " + dmsansfont
-                    }
-                  >
-                    Buy Now
-                  </span>
-                </Link>
-              </div>
+              Standard
+              <span className="text-[12px] md:text-[14.5px] font-[300] hidden md:flex text-center">
+                Great for short-term use & quick solutions
+              </span>
+            </div>
+            <div
+              className={`whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold ${Object.keys(viewStates).every((key) =>
+                adobeProducts[key].hasPro ? viewStates[key] === "pro" : true,
+              )
+                ? "bg-[#274DEA] text-white"
+                : "hover:bg-gray-100/75"
+                }`}
+              onClick={() => {
+                const newViewStates = {};
+                for (const key in viewStates) {
+                  newViewStates[key] = adobeProducts[key].hasPro
+                    ? "pro"
+                    : "standard";
+                }
+                setViewStates(newViewStates);
+              }}
+            >
+              Professional
+              <span className="text-[12px] md:text-[14.5px] font-[300] hidden md:flex text-center">
+                Ideal for long-term use & advanced features
+              </span>
             </div>
           </div>
-        ))}
-      </div>
+        </div>
+
+        {/* Grid Section */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+          {Object.keys(adobeProducts).map((product, index) => (
+            <div key={product} className="flex flex-col h-full">
+              <div className="bg-white border border-gray-200/75 rounded-xl flex flex-col w-full relative h-full p-10 transition-all hover:shadow-md">
+                {viewStates[product] === "pro" && (
+                  <span className="absolute top-4 right-4 bg-[#274DEA] text-white text-[10px] font-bold px-3 py-1 uppercase rounded-full z-[3]">
+                    Pro
+                  </span>
+                )}
+
+                {/* 1. Image Section */}
+                <div className="mb-6">
+                  <Image
+                    src={adobeProducts[product]["standard"].image}
+                    alt={adobeProducts[product][viewStates[product]].name}
+                    width={60}
+                    height={60}
+                    className="object-contain"
+                  />
+                </div>
+
+                {/* 2. Content Section (Flex-grow keeps button at bottom) */}
+                <div className="flex flex-col ">
+                  <p className="text-[16px] sm:text-[20px] font-bold text-gray-900 leading-tight">
+                    {adobeProducts[product][viewStates[product]].name}
+                  </p>
+                  <p className="mt-3 text-[35px] font-bold text-gray-900">
+                    Rs.
+                    {" "}
+                    {Math.ceil(
+                      adobeProducts[product][viewStates[product]].price,
+                    )}
+                    <span className="text- text-black">
+                      /yr
+                    </span>
+                  </p>
+                  <p className="mt-4 leading-relaxed text-sm sm:text-lg text-black sm:w-sm">
+                    {adobeProducts[product][viewStates[product]].description}
+                  </p>
+                </div>
+
+                {/* 3. Button Section */}
+                <div className="mt-[25px] pt-2 border-t border-gray-50">
+                  <Link
+                    href={adobeProducts[product][viewStates[product]].buyLink}
+                    className="rounded-full bg-[#274DEA] px-6 py-4 justify-center items-center text-white transition-all hover:bg-blue-700 font-medium text-sm"
+                    aria-label={`Buy now for ${product}`}
+                  >
+                    Buy Now
+                  </Link>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

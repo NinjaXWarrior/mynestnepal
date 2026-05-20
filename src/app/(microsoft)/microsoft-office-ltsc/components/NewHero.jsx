@@ -3,7 +3,8 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";import "./NewHero.css";
+import Image from "next/image";
+import "@/components/css/main.css";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
 import Button from "@/components/reusables/Button";
@@ -25,12 +26,12 @@ function NewHero() {
           <div className="flex flex-col justify-center w-full h-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="text-container px-3 py-2 rounded-md">
-                <span className="text-gradient">Office LTSC in Nepal</span>
+                <span className="text-gradient-lts">Office LTSC in Nepal</span>
               </span>
             </p>
             <h1
               className={
-                "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-lg " +
+                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-lg " +
                 montserratfont
               }
             >
@@ -39,8 +40,7 @@ function NewHero() {
             </h1>
             <p
               className={
-                "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-lg " +
-                dmsansfont
+                "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-lg "
               }
             >
               Upgrade to Microsoft Office LTSC. For a one-time purchase, you can
@@ -49,8 +49,7 @@ function NewHero() {
             </p>
             <ul
               className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                dmsansfont
+                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
               }
             >
               <div className="flex flex-col gap-4 sm:gap-6">
@@ -95,15 +94,15 @@ function NewHero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-        
+
               <Button
                 href="#plans"
                 aria-label="View available pricing plans"
-                className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white"
               >
                 Check Plans
               </Button>
-              
+
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation request form"
@@ -152,11 +151,11 @@ function NewHero() {
                       alt="hello"
                     />
                     <div className={"pt-6 " + montserratfont}>
-                      <p className=" font-[700] text-xl leading-6">Office</p>
-                      <p className=" font-[600] text-xl leading-6 text-[#1164AA]">
+                      <p className=" font-bold text-xl leading-6">Office</p>
+                      <p className=" font-semibold text-xl leading-6 text-[#1164AA]">
                         Home
                       </p>
-                      <p className=" font-[600] text-sm leading-5 ">2024</p>
+                      <p className=" font-semibold text-sm leading-5 ">2024</p>
                     </div>
                   </div>
                   <div className="flex justify-end items-end">
@@ -189,10 +188,10 @@ function NewHero() {
                       Speak with our experts about your goals
                     </p>
                     <div>
-          
+
                       <Button
                         onClick={() => setIsModalOpen(true)}
-                        className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                        className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white"
                         variant=""
                         size="sm"
                         aria-label="Schedule a call"

@@ -4,8 +4,11 @@ import Hero from "./components/Hero";
 import Footer from "@/components/layout/footer";
 import CompanyStats from "@/components/home/CompanyStats";
 import ContactPlan from "./components/ContactPlan";
-import EmailSpecific from "./components/EmailSpecific"
+import EmailSpecific from "./components/EmailSpecific";
 import Address from "./components/Address";
+import TrustedBy from "@/components/home/TrustedBy";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import AboutStats from "@/components/home/AboutStats";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -33,10 +36,13 @@ export default async function page() {
     <>
       <Header />
       <Hero />
+      <TrustedBy />
       <ContactPlan />
       <EmailSpecific />
-      <Address />
-      <CompanyStats />
+      {/* <Address /> */}
+      {/* <CompanyStats /> */}
+      <AboutStats />
+      <PeoplesChoice />
       <FAQS />
       <Footer />
     </>

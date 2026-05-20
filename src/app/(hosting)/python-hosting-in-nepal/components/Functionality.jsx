@@ -9,8 +9,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] "
           }
         >
           All <span className="text-[#FFC33F]">Python</span>{" "}
@@ -18,8 +17,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base md:text-xl leading-6 sm:leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
-            dmsansfont
+            "font-[400] text-sm sm:text-base md:text-xl leading-6 sm:leading-[100%] text-[#242424] mt-3 sm:mt-5 "
           }
         >
           Customized specifically for developers to take on any project you want
@@ -40,15 +38,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col text-white justify-end h-full">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl leading-6 " + poppinsfont
+                  "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
                 }
               >
                 Multiple Python Versions
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base leading-6 pt-2 md:max-w-[350px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base leading-6 pt-2 md:max-w-[350px] "
                 }
               >
                 Seamlessly transfer your existing website to our platform at no
@@ -73,8 +70,7 @@ const Functionality = () => {
             <div className="flex flex-col justify-center h-full text-white sm:max-w-[300px]">
               <p
                 className={
-                  "font-[600] text-lg md:text-[20px] lg:text-[40px] leading-[100%] " +
-                  poppinsfont
+                  "font-semibold text-lg md:text-[20px] lg:text-[40px] leading-[100%] "
                 }
               >
                 One-Click Application Deployment
@@ -95,16 +91,14 @@ const Functionality = () => {
           <div className="flex flex-col justify-center text-white py-6">
             <p
               className={
-                "font-[600] text-lg md:text-[20px] lg:text-[40px] max-w-[300px] leading-[100%] " +
-                poppinsfont
+                "font-semibold text-lg md:text-[20px] lg:text-[40px] max-w-[300px] leading-[100%] "
               }
             >
               Free Migration
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[300px] pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[300px] pt-2 "
               }
             >
               Assistance with migrating your existing website or application to
@@ -133,15 +127,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col text-white">
             <p
               className={
-                "font-[600] text-lg lg:text-xl leading-6 " + poppinsfont
+                "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
               }
             >
               Free SSL Certificate
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[350px] pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[350px] pt-2 "
               }
             >
               Seamlessly transfer your existing website to our platform at no
@@ -163,16 +156,14 @@ const Functionality = () => {
             <div>
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#FFFFFF] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#FFFFFF] leading-6 "
                 }
               >
                 24/7 Network Security
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#FFFFFF] leading-6 pt-2 md:max-w-[370px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#FFFFFF] leading-6 pt-2 md:max-w-[370px] "
                 }
               >
                 Nest Nepal's easy upgrade option offers seamless, user-friendly
@@ -187,16 +178,14 @@ const Functionality = () => {
             <div className="flex flex-col justify-center h-full text-white">
               <p
                 className={
-                  "font-[600] text-lg md:text-[20px] lg:text-[40px] leading-[100%]  " +
-                  poppinsfont
+                  "font-semibold text-lg md:text-[20px] lg:text-[40px] leading-[100%]  "
                 }
               >
                 Git Access
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base pt-2 max-w-[350px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base pt-2 max-w-[350px] "
                 }
               >
                 Seamlessly transfer your existing website to our platform at no

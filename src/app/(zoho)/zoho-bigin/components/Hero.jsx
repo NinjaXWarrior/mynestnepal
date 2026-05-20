@@ -39,7 +39,7 @@ function Hero() {
             <div className={"flex flex-col " + poppinsfont}>
               <h1
                 className={
-                  "font-[700] sm:font-[800] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-2xl " +
+                  "font-bold sm:font-[800] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-2xl " +
                   montserratfont
                 }
               >
@@ -48,8 +48,7 @@ function Hero() {
               </h1>
               <p
                 className={
-                  "text-[#242424] leading-6 sm:leading-7 text-base pt-[10px] sm:pt-[18px] lg:max-w-2xl " +
-                  dmsansfont
+                  "text-[#242424] leading-6 sm:leading-7 text-base pt-[10px] sm:pt-[18px] lg:max-w-2xl "
                 }
               >
                 Looking for a simple CRM setup in Nepal? Bigin by Zoho is
@@ -61,8 +60,7 @@ function Hero() {
             <div className="flex flex-col items-start xl:items-end justify-center w-full">
               <ul
                 className={
-                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                  dmsansfont
+                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
                 }
               >
                 <div className="flex flex-col gap-4 sm:gap-6">
@@ -107,15 +105,15 @@ function Hero() {
                 </div>
               </ul>
               <div className="flex flex-col sm:flex-row w-full sm:w-fit mt-3 gap-3 sm:gap-6 z-[1]">
-            
+
                 <Button
                   href="#plans"
-                  className="bg-gradient-to-r from-[#0BB360] to-[#0ECA6D] text-white"
+                  className="bg-linear-to-r from-[#0BB360] to-[#0ECA6D] text-white"
                   aria-label="Navigate to plans section"
                 >
                   Check Plans
                 </Button>
-            
+
                 <Button
                   aria-label="Open quotation modal"
                   onClick={() => setIsQuotationModalOpen(true)}
@@ -141,7 +139,7 @@ function Hero() {
             <div className="absolute bottom-5 right-[50%] translate-x-[50%]">
               <button
                 className={cn(
-                  "bg-red-600 px-5 py-2.5 rounded-full text-white flex items-center justify-start gap-1.5 font-[500] group-hover:bg-white group-hover:text-red-600 transition-all ease-in-out duration-300",
+                  "bg-red-600 px-5 py-2.5 rounded-full text-white flex items-center justify-start gap-1.5 font-medium group-hover:bg-white group-hover:text-red-600 transition-all ease-in-out duration-300",
                   poppinsfont
                 )}
               >

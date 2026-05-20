@@ -15,17 +15,17 @@ const WordPressSite = () => {
     {
       title: "For Bloggers",
       content:
-        "Empower your blogging journey with easy site management, SEO tools, fast loading, and reliable backups. Build and scale your content smoothly while keeping your site secure, stable, and ready for growth.",
+        "Empower your blogging journey with easy site management, SEO tools, fast loading, and reliable backups. Build and scale your content smoothly while keeping your site secure, stable, and ready for growth with our wordpress hosting.",
     },
     {
       title: " For Developers",
       content:
-        "Streamline your workflow with powerful tools, staging environments, Git-friendly setups, and flexible deployment options. Test safely, ship confidently, and move from development to production with speed, control, and fewer blockers.",
+        "Streamline your workflow with powerful tools, staging environments, Git-friendly setups, and flexible deployment options with our most reliable wordpress hosting. Test safely, ship confidently, and move from development to production with speed, control, and fewer blockers.",
     },
     {
       title: "For Businesses",
       content:
-        "We make going online simple with reliable hosting in Nepal, 24/7 support, strong uptime, and scalable performance. Keep your website running smoothly, build trust with your customers, and focus on growing your business without technical worries.",
+        "We make going online simple with affordable wordpress hosting in Nepal - 24/7 support, strong uptime, and scalable performance. Keep your website running smoothly, build trust with your customers, and focus on growing your business without technical worries.",
     },
     {
       title: "Website Migration",
@@ -62,19 +62,19 @@ const WordPressSite = () => {
 
   return (
     <div className="bg-[#141414]">
-      <div className="container py-[4rem] sm:py-[5rem] lg:py-[6rem]">
-        <h1 className="heading1 mb-[24px]  capitalize max-w-[705px] text-white w-full lg:w-[75%] 2xl:w-[60%] leading-tight">
+      <div className="container py-16 sm:py-20 lg:py-24">
+        <h2 className="font-semibold text-[28px] sm:text-[32px] md:text-[40px] lg:text-[48px]  lg:leading-13.75 md:-tracking-[1.5px] mb-6  capitalize max-w-176.25 text-white w-full lg:w-[60%] 2xl:w-[40%] leading-tight">
           Build your WordPress site effortlessly and quickly for online success
-        </h1>
+        </h2>
         <section className="grid grid-cols-1 lg:flex justify-between gap-10 xl:gap-14">
           <div className=" space-y-10 md:space-y-6 lg:flex-1">
             <p className="leading-[130%] paragraph text-white">
               Empower your blogging journey with intuitive site management,
-              powerful SEO tools, and reliable performance, All backed by the
-              best web hosting in Nepal for small businesses, so you can focus
+              powerful SEO tools, and reliable performance, all backed by the
+              best wordpress hosting in Nepal for small businesses, so you can focus
               on creating content that truly shines
             </p>
-            <div className="flex items-center gap-8 mt-[32px]">
+            <div className="flex items-center gap-8 mt-8">
               <CustomButton
                 py={"py-2.5 md:py-3"}
                 rounded={"rounded-lg"}
@@ -92,7 +92,7 @@ const WordPressSite = () => {
               </Link>
             </div>
             <Image
-              className="rounded-xl w-full md:w-fit lg:w-full block lg:hidden h-auto sm:h-[350px] object-contain md:mr-auto lg:mr-0"
+              className="rounded-xl w-full md:w-fit lg:w-full block lg:hidden h-auto sm:h-87.5 object-contain md:mr-auto lg:mr-0"
               src="/images/optimized/home/blog_cover.png"
               alt="wordpress_site"
               height={610}
@@ -100,17 +100,17 @@ const WordPressSite = () => {
             />
 
             {/* FAQs */}
-            <div className="mt-[38px] space-y-4 w-full lg:w-[85%]">
+            <div className="mt-9.5 space-y-4 w-full lg:w-[85%]">
               {faqs.map((faq, index) => (
                 <div
                   key={index}
-                  className=" overflow-hidden border-b-[1.5px] border-gray-200 pb-[18px] pr-5 md:pr-10 "
+                  className=" overflow-hidden border-b-[1.5px] border-gray-200 pb-4.5 pr-5 md:pr-10 "
                 >
                   <button
                     onClick={() => toggleFAQ(index)}
                     className="w-full flex justify-between items-center   text-left text-white cursor-pointer transition-colors"
                   >
-                    <span className="font-medium sm:font-bold text-[24px] leading-[36px] tracking-normal ">
+                    <span className="font-medium sm:font-bold text-[24px] leading-9 tracking-normal ">
                       {faq.title}
                     </span>
                   </button>
@@ -119,7 +119,7 @@ const WordPressSite = () => {
                     className="overflow-hidden"
                     style={{ height: 0, opacity: 0 }}
                   >
-                    <div className="text-white text-[14px] sm:text-[18px] mt-4 leading-[24px] tracking-normal font-[400]">
+                    <div className="text-white text-[14px] sm:text-[18px] mt-4 leading-6 tracking-normal font-normal">
                       {faq.content}
                     </div>
                   </div>
@@ -130,7 +130,7 @@ const WordPressSite = () => {
 
           <Image
             quality={100}
-            className="rounded-xl h-auto sm:h-[420px]  xl:h-[620px] w-full lg:w-[50%] xl:w-[716px] hidden lg:block "
+            className="rounded-xl h-auto sm:h-105  xl:h-155 w-full lg:w-[50%] xl:w-179 hidden lg:block "
             src="/images/optimized/home/wp.png"
             alt="wordpress_site"
             height={620}

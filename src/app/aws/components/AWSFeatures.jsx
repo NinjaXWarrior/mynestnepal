@@ -76,7 +76,7 @@ const AWSFeatures = () => {
         <div className="aws-features-heading">
           <h2
             className={
-              "font-[500] text-[#242424] text-[36px] leading-[54px] bg-white z-[99] pt-[7rem] pb-[4rem] " +
+              "font-medium text-[#242424] text-[36px] leading-[54px] bg-white z-[99] pt-[7rem] pb-[4rem] " +
               montserratfont
             }
           >
@@ -90,10 +90,10 @@ const AWSFeatures = () => {
               <div
                 className={
                   inView.op1
-                    ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-[600] text-[20px] " +
-                      dmsansfont
-                    : "flex items-center justify-start gap-3 w-full text-[#707070] font-[500] text-[20px] " +
-                      dmsansfont
+                    ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-semibold text-[20px] " +
+                    dmsansfont
+                    : "flex items-center justify-start gap-3 w-full text-[#707070] font-medium text-[20px] " +
+                    dmsansfont
                 }
               >
                 <div
@@ -108,10 +108,10 @@ const AWSFeatures = () => {
               <div
                 className={
                   inView.op2
-                    ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-[600] text-[20px] " +
-                      dmsansfont
-                    : "flex items-center justify-start gap-3 w-full text-[#707070] font-[500] text-[20px] " +
-                      dmsansfont
+                    ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-semibold text-[20px] " +
+                    dmsansfont
+                    : "flex items-center justify-start gap-3 w-full text-[#707070] font-medium text-[20px] " +
+                    dmsansfont
                 }
               >
                 <div
@@ -126,10 +126,10 @@ const AWSFeatures = () => {
               <div
                 className={
                   inView.op3
-                    ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-[600] text-[20px] " +
-                      dmsansfont
-                    : "flex items-center justify-start gap-3 w-full text-[#707070] font-[500] text-[20px] " +
-                      dmsansfont
+                    ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-semibold text-[20px] " +
+                    dmsansfont
+                    : "flex items-center justify-start gap-3 w-full text-[#707070] font-medium text-[20px] " +
+                    dmsansfont
                 }
               >
                 <div
@@ -144,10 +144,10 @@ const AWSFeatures = () => {
               <div
                 className={
                   inView.op4
-                    ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-[600] text-[20px] " +
-                      dmsansfont
-                    : "flex items-center justify-start gap-3 w-full text-[#707070] font-[500] text-[20px] " +
-                      dmsansfont
+                    ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-semibold text-[20px] " +
+                    dmsansfont
+                    : "flex items-center justify-start gap-3 w-full text-[#707070] font-medium text-[20px] " +
+                    dmsansfont
                 }
               >
                 <div
@@ -162,10 +162,10 @@ const AWSFeatures = () => {
               <div
                 className={
                   inView.op5
-                    ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-[600] text-[20px] " +
-                      dmsansfont
-                    : "flex items-center justify-start gap-3 w-full text-[#707070] font-[500] text-[20px] " +
-                      dmsansfont
+                    ? "flex items-center justify-start gap-3 w-full text-[#F68536] font-semibold text-[20px] " +
+                    dmsansfont
+                    : "flex items-center justify-start gap-3 w-full text-[#707070] font-medium text-[20px] " +
+                    dmsansfont
                 }
               >
                 <div
@@ -184,7 +184,7 @@ const AWSFeatures = () => {
               <div ref={op1}>
                 <div
                   className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                    "font-medium text-[#393939] text-[36px] leading-[54px] " +
                     dmsansfont
                   }
                 >
@@ -206,7 +206,7 @@ const AWSFeatures = () => {
               <div ref={op2}>
                 <div
                   className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                    "font-medium text-[#393939] text-[36px] leading-[54px] " +
                     dmsansfont
                   }
                 >
@@ -228,7 +228,7 @@ const AWSFeatures = () => {
               <div ref={op3}>
                 <div
                   className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                    "font-medium text-[#393939] text-[36px] leading-[54px] " +
                     dmsansfont
                   }
                 >
@@ -250,7 +250,7 @@ const AWSFeatures = () => {
               <div ref={op4}>
                 <div
                   className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                    "font-medium text-[#393939] text-[36px] leading-[54px] " +
                     dmsansfont
                   }
                 >
@@ -272,7 +272,7 @@ const AWSFeatures = () => {
               <div ref={op5}>
                 <div
                   className={
-                    "font-[500] text-[#393939] text-[36px] leading-[54px] " +
+                    "font-medium text-[#393939] text-[36px] leading-[54px] " +
                     dmsansfont
                   }
                 >

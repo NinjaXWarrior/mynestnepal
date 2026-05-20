@@ -1,288 +1,100 @@
-import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
-// import Image from "../CloudflareImage";
-import Link from "next/link";
+"use client";
 import React from "react";
+import Image from "next/image";
+import useEmblaCarousel from "embla-carousel-react";
+import AutoScroll from "embla-carousel-auto-scroll";
 
-const TrustedBy = ({className}) => {
+const logos = [
+  {
+    src: "/images/optimized/trusted/tl1.png",
+    alt: "Government of Nepal logo",
+    className: "lg:py-8",
+  },
+  {
+    src: "/images/optimized/trusted/logo2.png",
+    alt: "CAN logo",
+    className: "py-4 lg:py-8",
+  },
+  {
+    src: "/images/optimized/trusted/logo3.png",
+    alt: "Bizbazar",
+  },
+  { src: "/images/optimized/trusted/logo4.png", alt: "Chaudhary Group", className: "py-2" },
+  { src: "/images/optimized/trusted/logo5.png", alt: "Nagarik logo" },
+  { src: "/images/optimized/trusted/logo6.png", alt: "IMS Group logo" },
+  {
+    src: "/images/optimized/trusted/logo7.png",
+    alt: "DHI happier logo",
+    className: "py-4 lg:py-8",
+  },
+  {
+    src: "/images/optimized/trusted/logo8.png",
+    alt: "ing logo",
+    className: "py-4 lg:py-8",
+  },
+  {
+    src: "/images/optimized/trusted/logo9.png",
+    alt: "triveni logo",
+    className: "py-4 lg:py-8",
+  },
+];
+
+const TrustedBy = () => {
+  const [emblaRef] = useEmblaCarousel({ loop: true }, [
+    AutoScroll({ speed: 1, stopOnInteraction: false, stopOnMouseEnter: true }),
+  ]);
+
+  const validLogos = logos.filter((logo) => logo?.src && logo?.alt);
+
   return (
-    <div className={`my-12 container ${className}`}>
-      <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50 "></div>
-
-      <div>
-        <div className=" pb-6 py-6">
-        <h3 className="text-xl text-center pb-4">Already helping <span className="font-semibold">1000+ brands.</span> Why not yours?</h3>
-          <div className="flex flex-col gap-8 md:gap-0 md:flex-row flex-nowrap items-center justify-center md:divide-x-4 md:divide-gray-700">
-           
-            <div className=" w-full">
-              <div className="flex items-center justify-around gap-8 w-full flex-shrink-[2] content-stretch">
-                <div className="">
-                  <Image
-                    src="/images/optimized/trusted/tl1.png"
-                    alt="Government of Nepal logo"
-                    height={175}
-                    width={175}
-                  />
+    <div className=" pt-4 container">
+      <div className="py-5 flex justify-center">
+        <div className="w-full">
+          {/* mobile */}
+          <div className="lg:hidden overflow-hidden" ref={emblaRef}>
+            <div className="flex items-center">
+              {validLogos.map(({ src, alt, className }, index) => (
+                <div
+                  className="flex-[0_0_40%] md:flex-[0_0_25%] min-w-0 px-4"
+                  key={`${src}-${index}`}
+                >
+                  <div className="relative flex items-center justify-center h-20">
+                    <Image
+                      width={200}
+                      height={100}
+                      className={`object-contain pointer-events-none h-full w-full ${className || ""}`}
+                      src={src}
+                      alt={alt}
+                      priority
+                    />
+                  </div>
                 </div>
-                <div className="">
-                  <Image
-                    src="/images/optimized/trusted/tl6.png"
-                    alt="CAN logo"
-                    height={100}
-                    width={100}
-                  />
-                </div>
-                <div className="">
-                  <Image
-                    src="/images/optimized/trusted/tl33.png"
-                    alt="Music Nepal logo"
-                    height={70}
-                    width={70}
-                  />
-                </div>
-                <div className="hidden md:block">
-                  <Image
-                    src="/images/optimized/trusted/newtl34.png"
-                    alt="Sita air logo"
-                    height={130}
-                    width={130}
-                  />
-                </div>
-                <div className="hidden md:block">
-                  <Image
-                    src="/images/optimized/trusted/tl4.png"
-                    alt="Dish home logo"
-                    height={130}
-                    width={130}
-                  />
-                </div>
-                <div className="hidden md:block">
-                  <Image
-                    src="/images/optimized/trusted/tl12.png"
-                    alt="Ims Group logo"
-                    height={130}
-                    width={130}
-                  />
-                </div>
-                <div className="hidden md:block">
-                  <Image
-                    src="/images/optimized/trusted/tl35.png"
-                    alt="Key Stone logo"
-                    height={130}
-                    width={130}
-                  />
-                </div>
-                <div className="hidden md:block">
-                  <Image
-                    src="/images/optimized/trusted/tl2.png"
-                    alt="Nagarik logo"
-                    height={130}
-                    width={130}
-                  />
-                </div>
-              </div>
+              ))}
             </div>
+          </div>
+
+          {/* desktop */}
+          <div className="hidden lg:flex items-center justify-between gap-x-8 w-full">
+            {validLogos.map(({ src, alt, className }, index) => (
+              <div
+                className="shrink-0 relative flex items-center justify-center h-24"
+                key={src}
+              >
+                <Image
+                  width={500}
+                  height={500}
+                  className={`object-contain pointer-events-none h-full w-[7vw] ${className || ""}`}
+                  src={src}
+                  alt={alt}
+                  priority
+                />
+              </div>
+            ))}
           </div>
         </div>
       </div>
-      <div className="h-[1.5px] bg-gradient-to-r from-gray-50/50 via-gray-200 to-gray-50/50"></div>
     </div>
   );
 };
 
 export default TrustedBy;
-
-const trustedLogos = [
-  {
-    src: "/images/optimized/trusted/tl8.png",
-    alt: "Code Himalaya logo",
-    title: "Code Himalaya",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl2.png",
-    alt: "Nagarik Dainik logo",
-    title: "Nagarik Dainik",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl3.png",
-    alt: "Lumbini Province logo",
-    title: "Lumbini Province",
-    height: 70,
-  },
-  {
-    src: "/images/optimized/trusted/tl4.png",
-    alt: "DHI Home Appliances logo",
-    title: "DHI Home Appliances",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl1.png",
-    alt: "Ministry of Health (NHRC) logo",
-    title: "Ministry of Health (NHRC)",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl6.png",
-    alt: "Cricket Association of Nepal (CAN) logo",
-    title: "Cricket Association of Nepal (CAN)",
-    height: 90,
-  },
-  {
-    src: "/images/optimized/trusted/tl7.png",
-    alt: "AP1 HD logo",
-    title: "AP1 HD",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl5.png",
-    alt: "Rajdhani National Daily logo",
-    title: "Rajdhani National Daily",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl9.png",
-    alt: "Bhojmandu logo",
-    title: "Bhojmandu",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl10.png",
-    alt: "SkillSewa logo",
-    title: "SkillSewa",
-    height: 100,
-  },
-  {
-    src: "/images/optimized/trusted/tl11.png",
-    alt: "D.A.V College logo",
-    title: "D.A.V College",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl12.png",
-    alt: "IMS Group logo",
-    title: "IMS Group",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl13.png",
-    alt: "ING Group logo",
-    title: "ING Group",
-    height: 100,
-  },
-  {
-    src: "/images/optimized/trusted/tl14.png",
-    alt: "Nimbus Holdings logo",
-    title: "Nimbus Holdings",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl15.png",
-    alt: "Tundi Group logo",
-    title: "Tundi Group",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl16.png",
-    alt: "Center for Entrepreneurship & Innovation logo",
-    title: "Center for Entrepreneurship & Innovation",
-    height: 90,
-  },
-  {
-    src: "/images/optimized/trusted/tl17.png",
-    alt: "RealHRSoft (AayuLogic) logo",
-    title: "RealHRSoft (AayuLogic)",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl18.png",
-    alt: "CloudTech Services logo",
-    title: "CloudTech Services",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl19.png",
-    alt: "Lavie Hospitality Group logo",
-    title: "Lavie Hospitality Group",
-    height: 110,
-  },
-  {
-    src: "/images/optimized/trusted/tl20.png",
-    alt: "Association for Craft Producers logo",
-    title: "Association for Craft Producers",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl21.png",
-    alt: "Natraj Tours & Travels logo",
-    title: "Natraj Tours & Travels",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl22.png",
-    alt: "KIST College logo",
-    title: "KIST College",
-    height: 90,
-  },
-  {
-    src: "/images/optimized/trusted/tl23.png",
-    alt: "Twisting Scoops (ft. Shark Tank India) logo",
-    title: "Twisting Scoops (ft. Shark Tank India)",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl24.png",
-    alt: "ICTByte logo",
-    title: "ICTByte",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl25.png",
-    alt: "Theme Nepal logo",
-    title: "Theme Nepal",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl26.png",
-    alt: "Keystone Global Network logo",
-    title: "Keystone Global Network",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl27.png",
-    alt: "Tech Minds Network logo",
-    title: "Tech Minds Network",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl28.png",
-    alt: "CREHPA logo",
-    title: "CREHPA",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl29.png",
-    alt: "Sharecast Initiative Nepal logo",
-    title: "Sharecast Initiative Nepal",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl30.png",
-    alt: "Artus Systems logo",
-    title: "Artus Systems",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl31.png",
-    alt: "InternSathi logo",
-    title: "InternSathi",
-    height: 130,
-  },
-  {
-    src: "/images/optimized/trusted/tl32.png",
-    alt: "Intern Nepal | Recruit Nepal logo",
-    title: "Intern Nepal | Recruit Nepal",
-    height: 130,
-  },
-];

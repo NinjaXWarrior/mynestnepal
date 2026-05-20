@@ -8,7 +8,7 @@ const Functionality = () => {
     <div className="container py-12">
       <div
         className={
-          "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
@@ -36,16 +36,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end gap-2">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Innovation Hub
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg "
                 }
               >
                 Automate your sales workflow to close deals faster and focus on
@@ -66,16 +64,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end gap-2">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Data-Driven Decisions
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg "
                 }
               >
                 Automate your sales workflow to close deals faster and focus on
@@ -96,16 +92,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end gap-2">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Robust Security
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg "
                 }
               >
                 Track goals and boost productivity with sales forecasting and
@@ -129,16 +123,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end gap-2">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Global Reach & Scalability
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg "
                 }
               >
                 Tailor Zoho CRM to your business with flexible modules, layouts,
@@ -160,16 +152,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end gap-2">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 AI & ML Integration
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-lg "
                 }
               >
                 Connect seamlessly with your favorite tools through powerful

@@ -116,7 +116,7 @@ function Header() {
   };
 
   return (
-    <div className="w-full z-[999] py-4 bg-white top-0 header">
+    <div className="w-full z-[999]  py-3 bg-white top-0 header">
       <header className="container">
         <div className="flex items-center gap-4 sm:gap-12 mx-auto">
           <Link href="/">
@@ -165,6 +165,8 @@ function Header() {
           <MobileNav isActive={isActive} handleClick={handleClick} />
           <DesktopNav />
         </div>
+
+
       </header>
     </div>
   );

@@ -12,7 +12,7 @@ const AWSProduct = () => {
       description:
         "Launch flexible virtual machines to run apps, host sites, or process data.",
       imageSrc: "/images/optimized/aws/grid11.png",
- 
+
     },
     {
       id: 2,
@@ -57,7 +57,7 @@ const AWSProduct = () => {
     <div className="container py-12">
       <div
         className={
-          "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
@@ -87,14 +87,13 @@ const AWSProduct = () => {
             </div>
             <div className="p-6">
               <p
-                className={"font-[600] text-lg sm:text-xl leading-[130%] " + poppinsfont}
+                className={"font-semibold text-lg sm:text-xl leading-[130%] " + poppinsfont}
               >
                 {product.title}
               </p>
               <p
                 className={
-                  "max-w-[341px] font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 " +
-                  dmsansfont
+                  "max-w-[341px] font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 "
                 }
               >
                 {product.description}

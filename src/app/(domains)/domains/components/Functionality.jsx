@@ -9,16 +9,14 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] "
           }
         >
           Domain Registration Made Easy.
         </h2>
         <h3
           className={
-            "font-[400] text-base md:text-xl md:leading-[100%] text-[#242424] mt-2 sm:mt-5 " +
-            dmsansfont
+            "font-[400] text-base md:text-xl md:leading-[100%] text-[#242424] mt-2 sm:mt-5 "
           }
         >
           Choose the perfect domain name for your business and stand out online!
@@ -38,16 +36,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end items-center">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Easy Registration Process{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 text-center " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 text-center "
                 }
               >
                 Register your domain in minutes with our fast, hassle-free
@@ -68,16 +64,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end items-center">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6  " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6  "
                 }
               >
                 Diverse Domain Extensions{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[330px] pt-2 text-center " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[330px] pt-2 text-center "
                 }
               >
                 Register a domain in Nepal with top extensions like .com, .net,
@@ -98,16 +92,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end items-center ">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 DNS Management Tools
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[330px] pt-2 text-center " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[330px] pt-2 text-center "
                 }
               >
                 Manage your domain easily with powerful DNS tools: set up MX
@@ -120,7 +112,7 @@ const Functionality = () => {
               <div className="flex flex-col text-center sm:text-left">
                 <p
                   className={
-                    "font-[600] text-lg lg:text-xl leading-8 text-[#0E0E0E] max-w-[275px] " +
+                    "font-semibold text-lg lg:text-xl leading-8 text-[#0E0E0E] max-w-[275px] " +
                     poppinsfont
                   }
                 >
@@ -161,16 +153,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end items-center ">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Domain Privacy Protection{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] max-w-[341px] leading-6 pt-2 text-center " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] max-w-[341px] leading-6 pt-2 text-center "
                 }
               >
                 Protect your details with WHOIS privacy to safeguard your domain
@@ -191,16 +181,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end items-center ">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Expert Customer Support{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 pt-2 max-w-[341px] text-center " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 pt-2 max-w-[341px] text-center "
                 }
               >
                 Get round-the-clock support for any domain issue as we’re always

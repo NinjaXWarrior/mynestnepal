@@ -1,0 +1,14 @@
+/* Hide horizontal scrollbar completely */
+.no-scrollbar-x {
+  overflow-x: hidden;
+}
+
+/* Optional: hide scrollbar UI (cross-browser) */
+.no-scrollbar-x::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.no-scrollbar-x {
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none;     /* Firefox */
+}

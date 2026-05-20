@@ -43,8 +43,7 @@ const Turn = () => {
         )}
         <p
           className={
-            "text-sm sm:text-base font-medium text-[#2C2C2C] leading-[130%] " +
-            dmsansfont
+            "text-sm sm:text-base font-medium text-[#2C2C2C] leading-[130%] "
           }
         >
           {item.title}
@@ -64,12 +63,11 @@ const Turn = () => {
         </p>
         <h2
           className={
-            "text-[22px] sm:text-3xl md:text-[40px] font-bold text-[#303030] !leading-[120%] mt-5 max-w-[850px] mx-auto " +
-            montserratfont
+            "text-[22px] sm:text-3xl md:text-[40px] font-bold text-[#303030] !leading-[120%] mt-5 max-w-[850px] mx-auto "
           }
         >
           Microsoft Defender: Smarter{" "}
-          <span className="bg-gradient-to-r from-[#303030] to-[#4580FF] text-transparent bg-clip-text">
+          <span className="bg-linear-to-r from-[#303030] to-[#4580FF] text-transparent bg-clip-text">
             Alternative
           </span>{" "}
           to Other Antiviruses
@@ -89,13 +87,12 @@ const Turn = () => {
           </div>
 
           <div className="hidden md:flex items-center justify-center gap-4">
-            <div className="h-[1.5px] w-1/3 bg-gradient-to-r from-[#EBEBEB] to-[#B5B5B5] relative">
+            <div className="h-[1.5px] w-1/3 bg-linear-to-r from-[#EBEBEB] to-[#B5B5B5] relative">
               <div className="absolute right-0 top-1/2 -translate-y-1/2 h-2 w-2 bg-[#B5B5B5] rounded-full" />
             </div>
             <div
               className={
-                "w-1/3 py-1 border-[1.5px] border-[#EBEBEB] rounded-full text-center text-[#B5B5B5] text-[22px] font-medium " +
-                poppinsfont
+                "w-1/3 py-1 border-[1.5px] border-[#EBEBEB] rounded-full text-center text-[#B5B5B5] text-[22px] font-medium "
               }
             >
               Other
@@ -118,13 +115,12 @@ const Turn = () => {
           </div>
 
           <div className="hidden md:flex items-center justify-center gap-4">
-            <div className="h-[1.5px] w-1/3 bg-gradient-to-r from-[#E6E6FF] to-[#2971F1] relative">
+            <div className="h-[1.5px] w-1/3 bg-linear-to-r from-[#E6E6FF] to-[#2971F1] relative">
               <div className="absolute right-0 top-1/2 -translate-y-1/2 h-2 w-2 bg-[#2971F1] rounded-full" />
             </div>
             <div
               className={
-                "w-1/3 py-1 border-[1.5px] border-[#2971F1] rounded-full text-center text-[#2971F1] text-[22px] font-medium " +
-                poppinsfont
+                "w-1/3 py-1 border-[1.5px] border-[#2971F1] rounded-full text-center text-[#2971F1] text-[22px] font-medium "
               }
             >
               MS Defender

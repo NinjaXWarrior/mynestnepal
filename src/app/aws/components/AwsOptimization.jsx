@@ -29,7 +29,7 @@ export default function AwsOptimization({
   return (
     <section className="w-full bg-white ">
       <div
-        className={` consistent flex flex-col sm:flex-col-reverse ${reverse ? "lg:flex-row-reverse" : "lg:flex-row"}  gap-8 md:gap-10 xl:gap-14 2xl:gap-20 items-start xl:items-center `}
+        className={` container flex flex-col sm:flex-col-reverse ${reverse ? "lg:flex-row-reverse" : "lg:flex-row"}  gap-8 md:gap-10 xl:gap-14 2xl:gap-20 items-start xl:items-center `}
       >
         <Image
           quality={90}
@@ -46,7 +46,7 @@ export default function AwsOptimization({
             {title}
           </h2>
 
-          <p className=" text-[16px] leading-[24px] font-[400] text-justify sm:text-left 2xl:max-w-3xl">
+          <p className=" text-[16px] leading-6 font-[400] text-justify sm:text-left 2xl:max-w-3xl">
             {content}
           </p>
 

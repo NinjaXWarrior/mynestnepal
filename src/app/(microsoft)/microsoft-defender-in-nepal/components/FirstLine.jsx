@@ -11,16 +11,14 @@ const FirstLine = () => {
       <div className="text-center pb-6 sm:pb-12">
         <h2
           className={cn(
-            "text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] text-[#141415] font-[700] sm:leading-10 md:leading-[120%] " +
-              montserratfont
+            "text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] text-[#141415] font-bold sm:leading-10 md:leading-[120%] "
           )}
         >
           Why Choose Microsoft Defender in Nepal
         </h2>
         <div
           className={cn(
-            "text-[14px] sm:text-lg text-center font-[500] md:leading-[140%] mt-2 md:mt-5 " +
-              dmsansfont
+            "text-[14px] sm:text-lg text-center font-medium md:leading-[140%] mt-2 md:mt-5 "
           )}
         >
           Get all these Features and more with Microsoft Defender from Nest
@@ -41,16 +39,14 @@ const FirstLine = () => {
           <div className="p-6">
             <p
               className={
-                "font-[700] text-[18px] md:text-[28px] leading-[100%] text-white " +
-                poppinsfont
+                "font-bold text-[18px] md:text-[28px] leading-[100%] text-white "
               }
             >
               All-in-One Threat Protection{" "}
             </p>
             <p
               className={
-                "text-sm md:text-base font-[500] text-[#FFFFFF] leading-6 pt-2 " +
-                dmsansfont
+                "text-sm md:text-base font-medium text-[#FFFFFF] leading-6 pt-2 "
               }
             >
               Get comprehensive protection against malware, ransomware,
@@ -71,16 +67,14 @@ const FirstLine = () => {
           <div className="p-6">
             <p
               className={
-                "font-[700] text-[18px] md:text-[28px] leading-[100%] text-white " +
-                poppinsfont
+                "font-bold text-[18px] md:text-[28px] leading-[100%] text-white "
               }
             >
               AI-Powered Detection and Response{" "}
             </p>
             <p
               className={
-                "text-sm md:text-base font-[500] text-[#FFFFFF] leading-6 pt-2 " +
-                dmsansfont
+                "text-sm md:text-base font-medium text-[#FFFFFF] leading-6 pt-2 "
               }
             >
               Detect threats early, disrupt ransomware in progress, and get
@@ -101,16 +95,14 @@ const FirstLine = () => {
           <div className="p-6">
             <p
               className={
-                "font-[700] text-[18px] md:text-[28px] leading-[100%] text-white " +
-                poppinsfont
+                "font-bold text-[18px] md:text-[28px] leading-[100%] text-white "
               }
             >
               Seamless Cross-Device Coverage{" "}
             </p>
             <p
               className={
-                "text-sm md:text-base font-[500] text-[#FFFFFF] leading-6 pt-2 " +
-                dmsansfont
+                "text-sm md:text-base font-medium text-[#FFFFFF] leading-6 pt-2 "
               }
             >
               Protect every endpoint including Windows, macOS, iOS, and Android,
@@ -130,16 +122,14 @@ const FirstLine = () => {
           <div className="p-6">
             <p
               className={
-                "font-[700] text-[18px] md:text-[28px] leading-[100%] text-white " +
-                poppinsfont
+                "font-bold text-[18px] md:text-[28px] leading-[100%] text-white "
               }
             >
               Tailored Security for Growing Businesses{" "}
             </p>
             <p
               className={
-                "text-sm md:text-base font-[500] text-[#FFFFFF] leading-6 pt-2 " +
-                dmsansfont
+                "text-sm md:text-base font-medium text-[#FFFFFF] leading-6 pt-2 "
               }
             >
               Deploy scalable security with cloud-integrated threat management

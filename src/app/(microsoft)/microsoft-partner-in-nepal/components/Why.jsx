@@ -19,7 +19,7 @@ const Why = () => {
         <div className="flex flex-col justify-center">
           <h2
             className={
-              "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[44px] sm:!leading-[130%] text-[#12141D] " +
+              "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[44px] sm:!leading-[130%] text-[#12141D] " +
               montserratfont
             }
           >
@@ -39,16 +39,14 @@ const Why = () => {
             <div className="flex flex-col">
               <h3
                 className={
-                  "font-[600] text-lg sm:text-xl lg:text-2xl sm:leading-[100%] text-[#434343] " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl lg:text-2xl sm:leading-[100%] text-[#434343] "
                 }
               >
                 Microsoft-Certified Expertise
               </h3>
               <p
                 className={
-                  "text-sm sm:text-base lg:text-lg sm:leading-7 text-[#404040] max-w-[488px] pt-2 " +
-                  dmsansfont
+                  "text-sm sm:text-base lg:text-lg sm:leading-7 text-[#404040] max-w-[488px] pt-2 "
                 }
               >
                 Team of Microsoft-certified professionals with expertise across
@@ -69,16 +67,14 @@ const Why = () => {
             <div className="flex flex-col">
               <h3
                 className={
-                  "font-[600] text-lg sm:text-xl lg:text-2xl sm:leading-[100%] text-[#434343] " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl lg:text-2xl sm:leading-[100%] text-[#434343] "
                 }
               >
                 Complete Microsoft Solutions{" "}
               </h3>
               <p
                 className={
-                  "text-sm sm:text-base lg:text-lg sm:leading-7 text-[#404040] max-w-[488px] pt-2 " +
-                  dmsansfont
+                  "text-sm sm:text-base lg:text-lg sm:leading-7 text-[#404040] max-w-[488px] pt-2 "
                 }
               >
                 End-to-end deployment from setup to licensing, including
@@ -99,16 +95,14 @@ const Why = () => {
             <div className="flex flex-col">
               <h3
                 className={
-                  "font-[600] text-lg sm:text-xl lg:text-2xl sm:leading-[100%] text-[#434343] " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl lg:text-2xl sm:leading-[100%] text-[#434343] "
                 }
               >
                 Local Support, Microsoft Standards{" "}
               </h3>
               <p
                 className={
-                  "text-sm sm:text-base lg:text-lg sm:leading-7 text-[#404040] max-w-[488px] pt-2 " +
-                  dmsansfont
+                  "text-sm sm:text-base lg:text-lg sm:leading-7 text-[#404040] max-w-[488px] pt-2 "
                 }
               >
                 Nepal-based priority support with quick response times and

@@ -148,16 +148,14 @@ const UltimateSolution = () => {
           <div className="container mx-auto max-w-[900px]">
             <h2
               className={
-                " font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#12141D] text-center flex items-center justify-center pb-4 " +
-                poppinsfont
+                " font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#12141D] text-center flex items-center justify-center pb-4 "
               }
             >
               Automate the Busywork. Focus on What Matters.
             </h2>
             <p
               className={
-                "font-[400] text-sm sm:text-base leading-7 text-[#12141D] text-center max-w-[910px] mx-auto sm:py-6  " +
-                dmsansfont
+                "font-[400] text-sm sm:text-base leading-7 text-[#12141D] text-center max-w-[910px] mx-auto sm:py-6  "
               }
             >
               Automate repetitive tasks and streamline business operations
@@ -178,7 +176,7 @@ const UltimateSolution = () => {
                   {duplicatedItems.map((item, index) => (
                     <span
                       key={`line1-${index}`}
-                      className={`px-6 py-3 rounded-full font-poppins font-[700] text-[30px] leading-[30px] ${item.bgColor} ${item.textColor}`}
+                      className={`px-6 py-3 rounded-full font-poppins font-bold text-[30px] leading-[30px] ${item.bgColor} ${item.textColor}`}
                     >
                       {item.text}
                     </span>
@@ -196,7 +194,7 @@ const UltimateSolution = () => {
                   {[...duplicatedItems].reverse().map((item, index) => (
                     <span
                       key={`line2-${index}`}
-                      className={`px-6 py-3 rounded-full font-poppins font-[700] text-[30px] leading-[30px] ${item.bgColor} ${item.textColor}`}
+                      className={`px-6 py-3 rounded-full font-poppins font-bold text-[30px] leading-[30px] ${item.bgColor} ${item.textColor}`}
                     >
                       {item.text}
                     </span>
@@ -220,16 +218,14 @@ const UltimateSolution = () => {
             <div className="container mx-auto max-w-[900px]">
               <h2
                 className={
-                  " font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#FFF] text-center flex items-center justify-center pb-4 " +
-                  poppinsfont
+                  " font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] text-[#FFF] text-center flex items-center justify-center pb-4 "
                 }
               >
                 Build Processes That Work as Hard as You Do.
               </h2>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base leading-7 text-white text-center max-w-[910px] mx-auto sm:py-6 " +
-                  dmsansfont
+                  "font-[400] text-sm sm:text-base leading-7 text-white text-center max-w-[910px] mx-auto sm:py-6 "
                 }
               >
                 Design, track, and optimize your business processes in a

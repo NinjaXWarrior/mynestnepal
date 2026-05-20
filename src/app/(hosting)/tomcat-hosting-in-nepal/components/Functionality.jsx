@@ -9,8 +9,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] "
           }
         >
           All <span className="text-[#E4BB24]">Tomcat Hosting</span> plan
@@ -18,8 +17,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base leading-6 md:text-xl md:leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
-            dmsansfont
+            "font-[400] text-sm sm:text-base leading-6 md:text-xl md:leading-[100%] text-[#242424] mt-3 sm:mt-5 "
           }
         >
           Flexible and scalable features to power your project, regardless of
@@ -40,7 +38,7 @@ const Functionality = () => {
             <div className="p-6 flex flex-col text-white">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl leading-6 " + poppinsfont
+                  "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
                 }
               >
                 Installation of 150+ apps.
@@ -73,8 +71,7 @@ const Functionality = () => {
             <div className="flex flex-col lg:p-0 lg:pb-6 justify-center h-full text-white sm:max-w-[300px]">
               <p
                 className={
-                  "font-[600] text-lg md:text-[20px] lg:text-[40px] leading-[100%] " +
-                  poppinsfont
+                  "font-semibold text-lg md:text-[20px] lg:text-[40px] leading-[100%] "
                 }
               >
                 Light-Speed Network Server
@@ -103,16 +100,14 @@ const Functionality = () => {
           <div className="flex flex-col justify-center text-white">
             <p
               className={
-                "font-[600] text-lg md:text-[20px] lg:text-[40px] max-w-[300px] leading-[100%] " +
-                poppinsfont
+                "font-semibold text-lg md:text-[20px] lg:text-[40px] max-w-[300px] leading-[100%] "
               }
             >
               Daily-Automated Backups.
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[266px] pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[266px] pt-2 "
               }
             >
               Daily automated backups to guarantee data security, providing
@@ -125,15 +120,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col text-white">
             <p
               className={
-                "font-[600] text-lg lg:text-xl leading-6 " + poppinsfont
+                "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
               }
             >
               Easy Uprgrade Option.
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[350px] pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[350px] pt-2 "
               }
             >
               Ensure seamless performance enhancements, giving your Tomcat
@@ -163,16 +157,14 @@ const Functionality = () => {
             <div>
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#FFFFFF] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#FFFFFF] leading-6 "
                 }
               >
                 24/7 Network Security
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#FFFFFF] leading-6 pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#FFFFFF] leading-6 pt-2 "
                 }
               >
                 Nest Nepal ensures 24/7 network security for robust protection
@@ -187,8 +179,7 @@ const Functionality = () => {
             <div className="flex flex-col justify-center h-full lg:pb-6 text-white">
               <p
                 className={
-                  "font-[600] text-lg md:text-[20px] lg:text-[40px] leading-[100%]  " +
-                  poppinsfont
+                  "font-semibold text-lg md:text-[20px] lg:text-[40px] leading-[100%]  "
                 }
               >
                 Free SSL Certificate

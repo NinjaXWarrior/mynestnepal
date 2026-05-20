@@ -44,8 +44,7 @@ const BestPlan = () => {
             </h2>
             <h3
               className={
-                "text-[#393939] font-[500] text-sm sm:text-[18px] mt-2 " +
-                poppinsfont
+                "text-[#393939] font-medium text-sm sm:text-[18px] mt-2 "
               }
             >
               Whether you’re just starting your business or ready to level up,
@@ -55,8 +54,7 @@ const BestPlan = () => {
           <div className="md:max-w-[100%] w-full mt-4 px-10">
             <div
               className={
-                "bg-[#fafaff] py-2 px-2 mt-6 w-full shadow-md grid grid-col-1 md:grid-cols-7 items-center justify-between gap-4 rounded-full " +
-                poppinsfont
+                "bg-[#fafaff] py-2 px-2 mt-6 w-full shadow-md grid grid-col-1 md:grid-cols-7 items-center justify-between gap-4 rounded-full "
               }
               role="tablist"
               aria-label="Workspace and Hosting Options"
@@ -280,7 +278,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                  
+
                       <Button
                         onClick={() => {
                           setActiveProduct(0);
@@ -309,7 +307,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             Enhanced
                           </div>
@@ -329,7 +327,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             Standard
                           </div>
@@ -343,7 +341,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-[700] text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
                             montserratfont
                           }
                         >
@@ -353,7 +351,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-[500] text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
                             poppinsfont
                           }
                         >
@@ -372,8 +370,8 @@ const BestPlan = () => {
                   previousOrder === 2
                     ? { y: "100vh" }
                     : previousOrder > 2
-                    ? { x: "-100vw" }
-                    : { x: "100vw" }
+                      ? { x: "-100vw" }
+                      : { x: "100vw" }
                 }
                 animate={{ x: 0, y: 0 }}
                 transition={{ duration: 0.25, origin: 1 }}
@@ -447,7 +445,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                  
+
                       <Button
                         onClick={() => {
                           setActiveProduct(0);
@@ -476,7 +474,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             Enhanced
                           </div>
@@ -496,7 +494,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             Standard
                           </div>
@@ -510,7 +508,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-[700] text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
                             montserratfont
                           }
                         >
@@ -520,7 +518,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-[500] text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
                             poppinsfont
                           }
                         >
@@ -539,8 +537,8 @@ const BestPlan = () => {
                   previousOrder === 3
                     ? { y: "100vh" }
                     : previousOrder > 3
-                    ? { x: "-100vw" }
-                    : { x: "100vw" }
+                      ? { x: "-100vw" }
+                      : { x: "100vw" }
                 }
                 animate={{ x: 0, y: 0 }}
                 transition={{ duration: 0.25, origin: 1 }}
@@ -615,7 +613,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                
+
                       <Button
                         onClick={() => {
                           setActiveProduct(2);
@@ -644,7 +642,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             Access & Data
                           </div>
@@ -664,7 +662,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             Advanced
                           </div>
@@ -678,7 +676,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-[700] text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
                             montserratfont
                           }
                         >
@@ -688,7 +686,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-[500] text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
                             poppinsfont
                           }
                         >
@@ -707,8 +705,8 @@ const BestPlan = () => {
                   previousOrder === 4
                     ? { y: "100vh" }
                     : previousOrder > 4
-                    ? { x: "-100vw" }
-                    : { x: "100vw" }
+                      ? { x: "-100vw" }
+                      : { x: "100vw" }
                 }
                 animate={{ x: 0, y: 0 }}
                 transition={{ duration: 0.25, origin: 1 }}
@@ -783,7 +781,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                   
+
                       <Button
                         onClick={() => {
                           setActiveProduct(2);
@@ -812,7 +810,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             Free
                           </div>
@@ -832,7 +830,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             24/7
                           </div>
@@ -846,7 +844,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-[700] text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
                             montserratfont
                           }
                         >
@@ -856,7 +854,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-[500] text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
                             poppinsfont
                           }
                         >
@@ -875,8 +873,8 @@ const BestPlan = () => {
                   previousOrder === 5
                     ? { y: "100vh" }
                     : previousOrder > 5
-                    ? { x: "-100vw" }
-                    : { x: "100vw" }
+                      ? { x: "-100vw" }
+                      : { x: "100vw" }
                 }
                 animate={{ x: 0, y: 0 }}
                 transition={{ duration: 0.25, origin: 1 }}
@@ -951,7 +949,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                  
+
                       <Button
                         onClick={() => {
                           setActiveProduct(1);
@@ -980,7 +978,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             Free
                           </div>
@@ -1000,7 +998,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             24/7
                           </div>
@@ -1014,7 +1012,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-[700] text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
                             montserratfont
                           }
                         >
@@ -1024,7 +1022,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-[500] text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
                             poppinsfont
                           }
                         >
@@ -1043,8 +1041,8 @@ const BestPlan = () => {
                   previousOrder === 6
                     ? { y: "100vh" }
                     : previousOrder > 6
-                    ? { x: "-100vw" }
-                    : { x: "100vw" }
+                      ? { x: "-100vw" }
+                      : { x: "100vw" }
                 }
                 animate={{ x: 0, y: 0 }}
                 transition={{ duration: 0.25, origin: 1 }}
@@ -1118,7 +1116,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                    
+
                       <Button
                         onClick={() => {
                           setActiveProduct(2);
@@ -1147,7 +1145,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             99.99 %
                           </div>
@@ -1167,7 +1165,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             24/7
                           </div>
@@ -1181,7 +1179,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-[700] text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
                             montserratfont
                           }
                         >
@@ -1191,7 +1189,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-[500] text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
                             poppinsfont
                           }
                         >
@@ -1210,8 +1208,8 @@ const BestPlan = () => {
                   previousOrder === 7
                     ? { y: "100vh" }
                     : previousOrder > 7
-                    ? { x: "-100vw" }
-                    : { x: "100vw" }
+                      ? { x: "-100vw" }
+                      : { x: "100vw" }
                 }
                 animate={{ x: 0, y: 0 }}
                 transition={{ duration: 0.25, origin: 1 }}
@@ -1285,7 +1283,7 @@ const BestPlan = () => {
                       </div>
                     </div>
                     <div className="mt-12">
-                  
+
                       <Button
                         onClick={() => {
                           setActiveProduct(3);
@@ -1314,7 +1312,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             Unmetered
                           </div>
@@ -1334,7 +1332,7 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-[500] text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] " + poppinsfont}
                           >
                             Firewall and
                           </div>
@@ -1348,7 +1346,7 @@ const BestPlan = () => {
                       <div>
                         <span
                           className={
-                            "font-[700] text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
+                            "font-bold text-[40px] md:text-[48px] text-white absolute left-28 md:left-32 bottom-14 md:bottom-16 " +
                             montserratfont
                           }
                         >
@@ -1358,7 +1356,7 @@ const BestPlan = () => {
                         </span>
                         <span
                           className={
-                            "font-[500] text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
+                            "font-medium text-[12px] md:text-[14px] text-[#30C296] absolute left-28 md:left-32 bottom-10 md:bottom-12 " +
                             poppinsfont
                           }
                         >

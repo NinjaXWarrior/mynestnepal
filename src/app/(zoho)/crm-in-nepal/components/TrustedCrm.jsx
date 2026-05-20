@@ -21,7 +21,7 @@ const TrustedCrm = () => {
               <div className="space-y-6 lg:max-w-[520px]">
                 <h2
                   className={
-                    "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] " +
+                    "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] " +
                     poppinsfont
                   }
                 >
@@ -39,7 +39,7 @@ const TrustedCrm = () => {
                 </p>
               </div>
               <div className="flex">
-           
+
                 <Button href="#plans" className="text-[#186BFE] bg-white">
                   View all Zoho products
                 </Button>

@@ -28,7 +28,7 @@ const Hero = () => {
               <div className="flex flex-col gap-6 max-w-2xl py-12 xl:pt-0 ">
                 <h1
                   className={
-                    "font-[700] lg:text-[45px] md:text-[50px] sm:text-[45px] text-[22px] lg:leading-[48px] text-[#0B0D0F] " +
+                    "font-bold lg:text-[45px] md:text-[50px] sm:text-[45px] text-[22px] lg:leading-[48px] text-[#0B0D0F] " +
                     montserratfont
                   }
                 >
@@ -46,15 +46,15 @@ const Hero = () => {
                 </p>
                 <div
                   className={
-                    "flex flex-col sm:flex-row text-center gap-3 sm:gap-6 font-[600] text-base " +
+                    "flex flex-col sm:flex-row text-center gap-3 sm:gap-6 font-semibold text-base " +
                     dmsansfont
                   }
                 >
-              
+
                   <Button href="#plans" className="bg-[#EC0318] text-white">
                     View Benefits
                   </Button>
-             
+
                   <Button
                     className=""
                     variant="outline"
@@ -72,7 +72,7 @@ const Hero = () => {
                 <div className="lg:p-4 bg-white rounded-lg">
                   <h2
                     className={
-                      "text-xl md:text-2xl text-[#242424] font-[500] mb-4  " +
+                      "text-xl md:text-2xl text-[#242424] font-medium mb-4  " +
                       dmsansfont
                     }
                   >
@@ -126,7 +126,7 @@ const Hero = () => {
                       </div>
                     </div>
                   </Link>
-             
+
                 </div>
               </div>
             </div>

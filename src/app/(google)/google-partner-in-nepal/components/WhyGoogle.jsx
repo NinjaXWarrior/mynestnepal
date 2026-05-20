@@ -7,7 +7,7 @@ const WhyGoogle = () => {
     <div className="container text-center pt-12">
       <h2
         className={
-          "text-[22px] sm:text-3xl lg:text-4xl leading-[50px] text-[#242424] font-[700] " +
+          "text-[22px] sm:text-3xl lg:text-4xl leading-[50px] text-[#242424] font-bold " +
           montserratfont
         }
       >
@@ -30,7 +30,7 @@ const WhyGoogle = () => {
           window?.$chatwoot.toggle();
         }}
         className={
-          "bg-[#2C77F4] px-8 py-3 font-[500] text-[14.5px] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out " +
+          "bg-[#2C77F4] px-8 py-3 font-medium text-[14.5px] text-white rounded-md hover:scale-[1.03] transition-all duration-300 ease-in-out " +
           dmsansfont
         }
       >

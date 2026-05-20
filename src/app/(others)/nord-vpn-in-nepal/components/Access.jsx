@@ -7,8 +7,8 @@ import Image from "next/image";
 import { useState } from "react";
 
 export default function Access() {
-   const [isModalOpen, setIsModalOpen] = useState(false);
-    const [activeTab, setActiveTab] = useState("nord-vpn");
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("nord-vpn");
   return (
     <>
       <Modal
@@ -29,7 +29,7 @@ export default function Access() {
           </div>
           <h2
             className={
-              "font-[700] text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center max-w-[750px] mx-auto " +
+              "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center max-w-[750px] mx-auto " +
               montserratfont
             }
           >
@@ -37,7 +37,7 @@ export default function Access() {
           </h2>
           <p
             className={
-              "font-[500] text-[14px] md:text-lg sm:leading-[140%] text-[#202020] max-w-[750px] mx-auto py-4 text-center " +
+              "font-medium text-[14px] md:text-lg sm:leading-[140%] text-[#202020] max-w-[750px] mx-auto py-4 text-center " +
               dmsansfont
             }
           >
@@ -45,7 +45,7 @@ export default function Access() {
             team data, and work safely from anywhere.
           </p>
           <div className="flex mt-3 gap-3 sm:gap-6">
-          
+
             <Button
               role="link"
               href="#plans"
@@ -55,7 +55,7 @@ export default function Access() {
               Start Now
             </Button>
             <div className="flex">
-          
+
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Open quotation request form"

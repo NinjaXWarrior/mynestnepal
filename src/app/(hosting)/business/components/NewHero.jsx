@@ -3,7 +3,7 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
-  import Image from "next/image";
+import Image from "next/image";
 import Modal from "@/components/reusables/Modal";
 import { useState } from "react";
 import Button from "@/components/reusables/Button";
@@ -30,7 +30,7 @@ function NewHero() {
             </p>
             <h1
               className={
-                "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " +
+                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " +
                 montserratfont
               }
             >
@@ -38,8 +38,7 @@ function NewHero() {
             </h1>
             <p
               className={
-                "text-white leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-2xl " +
-                dmsansfont
+                "text-white leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-2xl "
               }
             >
               Enhance Workflow Efficiency: Google Workspace Hosting Solutions
@@ -48,8 +47,7 @@ function NewHero() {
             </p>
             <ul
               className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-white pt-6 pb-5 lg:max-w-2xl " +
-                dmsansfont
+                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-white pt-6 pb-5 lg:max-w-2xl "
               }
             >
               <div className="flex flex-col gap-4 sm:gap-6">
@@ -94,7 +92,7 @@ function NewHero() {
               </div>
             </ul>
             <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-           
+
               <Button
                 href="#plans"
                 aria-label="Jump to plans section"
@@ -102,7 +100,7 @@ function NewHero() {
               >
                 Check Plans
               </Button>
-       
+
               <Button
                 className="text-white"
                 variant="whiteoutline"

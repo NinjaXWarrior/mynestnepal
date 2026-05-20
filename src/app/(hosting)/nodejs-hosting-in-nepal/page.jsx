@@ -15,6 +15,10 @@ import Workspace from "./components/Workspace";
 import Testimonials from "@/components/home/Testimonials";
 import NewBenefit from "./components/NewBenefit";
 import Functionality from "./components/Functionality";
+import TrustedBy from "@/components/home/TrustedBy";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import AboutStats from "./components/AboutStats";
+import NodeAccordion from "./components/NodeAccordion";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,15 +49,19 @@ export default async function page() {
       <SEOScript />
       <SEOSchema />
       <NewHero />
-      <Star />
+      <TrustedBy />
+      {/* <Star /> */}
       <HostingPlans />
-      <Functionality />
-      <Testimonials />
-      <CustomizedSolution />
-      <Comparison />
+      <AboutStats />
+      <PeoplesChoice />
+      <NodeAccordion />
       <Workspace />
-      <Guarantee />
-      <NewBenefit title={"Benefits of NodeJS Hosting"} />
+      <Functionality />
+      {/* <Testimonials /> */}
+      {/* <CustomizedSolution /> */}
+      {/* <Comparison /> */}
+      {/* <Guarantee /> */}
+      {/* <NewBenefit title={"Benefits of NodeJS Hosting"} /> */}
       <Why />
       <FAQS />
       <Footer />

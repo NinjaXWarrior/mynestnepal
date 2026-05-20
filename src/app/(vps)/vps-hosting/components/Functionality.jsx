@@ -9,16 +9,14 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] "
           }
         >
           All International VPS plan consists of
         </h2>
         <h3
           className={
-            "font-[400] sm:text-xl text-sm sm:leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
-            dmsansfont
+            "font-[400] sm:text-xl text-sm sm:leading-[100%] text-[#242424] mt-3 "
           }
         >
           All of our International VPS Hosting plans have the following
@@ -39,16 +37,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#242424] leading-6 lg:text-center " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#242424] leading-6 lg:text-center "
                 }
               >
                 Global Data Centers
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center "
                 }
               >
                 Deploy your VPS in strategically located data centers across
@@ -70,16 +66,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col lg:items-center justify-end">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#242424] leading-6 lg:text-center " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#242424] leading-6 lg:text-center "
                 }
               >
                 Resources
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center "
                 }
               >
                 VPS hosting allocates exclusive resources like RAM, CPU, and
@@ -102,16 +96,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col lg:items-center justify-end">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#242424] leading-6 lg:text-center " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#242424] leading-6 lg:text-center "
                 }
               >
                 Root Access
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 lg:text-center "
                 }
               >
                 VPS hosting grants server control, letting you manage and
@@ -133,16 +125,14 @@ const Functionality = () => {
             <div className="flex flex-col w-full">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#242424] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#242424] leading-6 "
                 }
               >
                 Backups and Recovery
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 pt-2 max-w-xs " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 pt-2 max-w-xs "
                 }
               >
                 Keep your data safe with regular automated backups and one-click
@@ -164,16 +154,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col  justify-center h-full">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#242424] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#242424] leading-6 "
                 }
               >
                 vCores
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#242424] leading-6 max-w-md pt-2 "
                 }
               >
                 Allocate virtual CPU cores (vCores) with VPS hosting for
@@ -186,7 +174,7 @@ const Functionality = () => {
           <div className="rounded-t-2xl flex items-end ">
             <Image
               src="/images/optimized/international-vps/grid6.png"
-         
+
               height={550}
               width={550}
               alt="Optimized for High Traffic"
@@ -196,16 +184,14 @@ const Functionality = () => {
             <div className="">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-white leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-white leading-6 "
                 }
               >
                 Optimized for High Traffic
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-white leading-6 pt-2 max-w-xs " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-white leading-6 pt-2 max-w-xs "
                 }
               >
                 Effortlessly handles sudden traffic surges to ensure websites or

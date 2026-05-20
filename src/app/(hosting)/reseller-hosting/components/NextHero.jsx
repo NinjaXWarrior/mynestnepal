@@ -24,14 +24,14 @@ function NextHero() {
         <div className="grid xl:grid-cols-2 relative">
           <div className="flex flex-col justify-center">
             <div>
-              <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
-                <span className="bg-gradient-to-r from-[#D3E1FF] to-[#EEEFFFE5] text-[#577DC5] px-3 py-2 rounded-md">
+              <p className={"pb-5 font-semibold leading-4 text-xs " + poppinsfont}>
+                <span className="bg-linear-to-r from-[#D3E1FF] to-[#EEEFFFE5] text-[#577DC5] px-3 py-2 rounded-md">
                   <span className=" ">Reseller Hosting in Nepal</span>
                 </span>
               </p>
               <h1
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-[420px] " +
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-[420px] " +
                   montserratfont
                 }
               >
@@ -39,8 +39,7 @@ function NextHero() {
               </h1>
               <p
                 className={
-                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                  dmsansfont
+                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
                 Perfect reseller solutions for web designers, developers, and
@@ -51,11 +50,11 @@ function NextHero() {
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
                 <Button
                   href="#plans"
-                  className="bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white"
+                  className="bg-linear-to-r from-[#3160F0] to-[#4A84F1] text-white"
                 >
                   Check Plans
                 </Button>
-    
+
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   className=""
@@ -68,14 +67,14 @@ function NextHero() {
             <div className={"mt-10 " + dmsansfont}>
               <div className="flex-wrap md:flex gap-16 text-[#547DE2]">
                 <div className="flex gap-2">
-                  <p className="text-[35px] font-[600] tracking-wide">10k+</p>
-                  <p className="text-sm font-[500] flex items-center  justify-center max-w-44">
+                  <p className="text-[35px] font-semibold tracking-wide">10k+</p>
+                  <p className="text-sm font-medium flex items-center  justify-center max-w-44">
                     Websites Hosted <br></br>for scalable businesses
                   </p>
                 </div>
                 <div className=" flex gap-2">
-                  <p className="text-[35px] font-[600] tracking-wide">15k+</p>
-                  <p className="text-sm font-[500] flex items-center justify-center  max-w-40">
+                  <p className="text-[35px] font-semibold tracking-wide">15k+</p>
+                  <p className="text-sm font-medium flex items-center justify-center  max-w-40">
                     Customer Satisfied happy & fulfilled
                   </p>
                 </div>
@@ -98,7 +97,7 @@ function NextHero() {
             >
               <div className="bg-[#FFFFFFE5] shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs">
                 <h2
-                  className={" font-[700] text-lg text-[#3D4979] " + dmsansfont}
+                  className={" font-bold text-lg text-[#3D4979] " + dmsansfont}
                 >
                   Book a call
                 </h2>
@@ -115,7 +114,7 @@ function NextHero() {
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Schedule an appointment"
                   className={
-                    "bg-gradient-to-r from-[#3161F0] to-[#4883F1] font-[600] text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                    "bg-linear-to-r from-[#3161F0] to-[#4883F1] font-semibold text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                     dmsansfont
                   }
                 >
@@ -137,4 +136,4 @@ function NextHero() {
   );
 }
 
-export default NextHero ;
+export default NextHero;

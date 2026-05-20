@@ -255,12 +255,12 @@ const Comparison = () => {
     {
       name: "Microsoft Azure",
       color:
-        "bg-gradient-to-r from-[#006DC1] to-[#2C9DE3] bg-clip-text text-transparent",
+        "bg-linear-to-r from-[#006DC1] to-[#2C9DE3] bg-clip-text text-transparent",
     },
     {
       name: "Amazon Web Services",
       color:
-        "bg-gradient-to-r from-[#ECAC7E] to-[#E28B11] bg-clip-text text-transparent",
+        "bg-linear-to-r from-[#ECAC7E] to-[#E28B11] bg-clip-text text-transparent",
     },
     {
       name: "Google Cloud (GCP)",
@@ -312,9 +312,8 @@ const Comparison = () => {
         {data.map((row, idx) => (
           <div
             key={idx}
-            className={`grid grid-cols-2 md:grid-cols-4 gap-4 ${
-              idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"
-            }`}
+            className={`grid grid-cols-2 md:grid-cols-4 gap-4 ${idx % 2 === 0 ? "bg-[#F3F3F3]" : "bg-white"
+              }`}
           >
             <div className="p-3 font-medium text-[#7D7D7D] flex items-center">
               {row.feature}

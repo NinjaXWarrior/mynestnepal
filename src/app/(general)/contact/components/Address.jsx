@@ -19,10 +19,10 @@ const Address = () => {
             "flex flex-col justify-center gap-2 sm:gap-3 py-5 " + dmsansfont
           }
         >
-          <h2 className="font-[700] text-3xl sm:text-4xl sm:leading-[44px] md:leading-[50.4px] text-[#242424] ">
+          <h2 className="font-bold text-3xl sm:text-4xl sm:leading-[44px] md:leading-[50.4px] text-[#242424] ">
             Address for correspondence
           </h2>
-          <h3 className="font-[700] text-base sm:text-xl leading-7 text-[#1818B3] ">
+          <h3 className="font-bold text-base sm:text-xl leading-7 text-[#1818B3] ">
             Nest Nepal Business Solution Pvt. Ltd.
           </h3>
           <h4 className="font-[400] text-base leading-5 text-[#394E63]">

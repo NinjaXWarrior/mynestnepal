@@ -179,16 +179,14 @@ const OurTeam = () => {
       <div className="text-center pb-10 ">
         <h2
           className={
-            "font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-6xl leading-[44px] md:leading-tight tracking-wider " +
-            montserratfont
+            "font-bold sm:font-bold text-[22px] sm:text-4xl md:text-6xl leading-[44px] md:leading-tight tracking-wider "
           }
         >
           Meet Our Team
         </h2>
         <h3
           className={
-            "text-sm sm:text-base md:text-lg leading-6 tracking-wide py-2 text-[#393939] " +
-            dmsansfont
+            "text-sm sm:text-base md:text-lg leading-6 tracking-wide py-2 text-[#393939] "
           }
         >
           Get to know the faces behind the services and discover the expertise

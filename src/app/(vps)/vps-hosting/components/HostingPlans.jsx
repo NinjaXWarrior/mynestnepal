@@ -8,12 +8,12 @@ import { Check } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import whmcsData from "../../../../../data/whmcs.json";
-import "./NewHero.css";
+import "@/components/css/main.css";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = useState("annually");
 
-  const [selectedRegion, setSelectedRegion] = useState("eu-intel");
+  const [selectedRegion, setSelectedRegion] = useState("eu-us-amd");
 
   const [updatedPrices, setUpdatedPrices] = useState({
     "vps-2c-4g-eu-in": {
@@ -173,24 +173,22 @@ function HostingPlans() {
 
   return (
     <>
-      <section className="mt-16 max-w-[100vw] overflow-hidden">
+      <section className="py-16 bg-[#EBF3FF] max-w-[100vw]  overflow-hidden">
         <div className="container mx-auto">
-          <div className="mx-auto flex flex-col gap-4 items-center">
+          <div className="mx-auto flex flex-col gap-2 items-center">
             <h2
               className={
-                "text-center font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
-                poppinsfont
+                "text-center font-bold sm:font-[650] text-[22px] sm:text-4xl md:text-5xl lg:text-[48px] sm:items-center mb-0 "
               }
               id="plans"
             >
               Choose your{" "}
-              <span className="int-vps-text-gradient">International VPS</span>{" "}
+              International VPS
               plan !
             </h2>
             <h3
               className={
-                "text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-[700px] sm:mt-2 " +
-                poppinsfont
+                "text-center text-[#424B57] font-normal text-sm sm:text-lg leading-6 md:text-lg max-w-175 sm:mt-2 "
               }
             >
               Tailored Plans to Elevate and Empower Every Aspect of Your Online
@@ -201,25 +199,14 @@ function HostingPlans() {
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
             <div
               className={
-                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-                poppinsfont
+                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center "
               }
             >
               <div
                 className={
-                  selectedRegion === "eu-intel"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
-                }
-                onClick={() => setSelectedRegion("eu-intel")}
-              >
-                Europe (Intel)
-              </div>
-              <div
-                className={
                   selectedRegion === "eu-us-amd"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10  rounded-[36px] bg-[#2267EE] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-medium"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10  rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-medium"
                 }
                 onClick={() => setSelectedRegion("eu-us-amd")}
               >
@@ -228,8 +215,8 @@ function HostingPlans() {
               <div
                 className={
                   selectedRegion === "ap-amd"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-[500]"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#2267EE] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-medium"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] font-medium"
                 }
                 onClick={() => setSelectedRegion("ap-amd")}
               >
@@ -244,9 +231,8 @@ function HostingPlans() {
                   <button
                     key={i}
                     onClick={() => scrollToSlide(i)}
-                    className={`h-2 rounded-full transition-all ${
-                      activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                    }`}
+                    className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
+                      }`}
                   />
                 ))}
               </div>
@@ -282,8 +268,8 @@ function HostingPlans() {
                 style={{ scrollbarWidth: "none" }}
               >
                 <EachPlans
-                  height={"min-h-[780px]"}
-                  border="border-[2px] border-[#e5e7eb]"
+                  height={"min-h-[780px] bg-white"}
+                  border="border-[2px] bg-white border-[#e5e7eb]"
                   productTitle="2C / 4G"
                   productMoto="Suitable for small web applications & blogs that have outgrown shared hosting."
                   price={updatedPrices["vps-2c-4g-eu-in"].annually}

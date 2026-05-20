@@ -8,9 +8,9 @@ import { useState } from "react";
 import Button from "@/components/reusables/Button";
 
 export default function Hero() {
-    const [isModalOpen, setIsModalOpen] = useState(false);
-    const [activeTab, setActiveTab] = useState("migration");
-  
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("migration");
+
   return (
     <>
       <Modal
@@ -30,7 +30,7 @@ export default function Hero() {
           </p>
           <h1
             className={
-              "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " +
+              "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " +
               montserratfont
             }
           >
@@ -94,7 +94,7 @@ export default function Hero() {
             </div>
           </ul>
           <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-     
+
             <Button
               href="#plans"
               className="bg-[#008DFF] text-white"
@@ -102,7 +102,7 @@ export default function Hero() {
             >
               Check Plans
             </Button>
-       
+
             <Button
               onClick={() => setIsModalOpen(true)}
               className=""
@@ -117,18 +117,17 @@ export default function Hero() {
           <div className="col-span-7 relative">
             <div
               className={
-                "absolute right-0 top-12 p-6 rounded-2xl bg-gradient-to-tl from-[rgba(118,152,254,0.15)] to-[rgba(147,126,255,0.15)] " +
-                dmsansfont
+                "absolute right-0 top-12 p-6 rounded-2xl bg-gradient-to-tl from-[rgba(118,152,254,0.15)] to-[rgba(147,126,255,0.15)] "
               }
             >
               <div className="bg-white/70 p-4 shadow-lg flex flex-col items-center justify-center rounded-lg backdrop-blur-[57.6px] gap-4">
-                <h2 className="text-[#393939] font-[700]  leading-5 text-base">
+                <h2 className="text-[#393939] font-bold  leading-5 text-base">
                   Book appointment
                 </h2>
-                <p className="text-[#393939] font-[500] text-xs leading-3 text-center ">
+                <p className="text-[#393939] font-medium text-xs leading-3 text-center ">
                   Speak with our experts about your goals
                 </p>
-              
+
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   className="bg-[#008DFF] text-[#FBFCFD] "

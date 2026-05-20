@@ -1,8 +1,5 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import Image from "next/image";
@@ -26,16 +23,14 @@ function NextHero() {
             <div>
               <div
                 className={
-                  "mb-5 font-medium leading-4 text-xs bg-gradient-to-r from-[#D3E1FF] to-[#EEEFFFE5] text-[#577DC5] px-3 py-2 rounded-md w-fit " +
-                  poppinsfont
+                  "mb-5 font-medium leading-4 text-sm bg-gradient-to-r from-[#D3E1FF] to-[#EEEFFFE5] text-[#577DC5] px-3 py-2 rounded-md w-fit "
                 }
               >
                 International VPS In Nepal
               </div>
               <h1
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl " +
-                  montserratfont
+                  "font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl "
                 }
               >
                 Power Your Digital Growth with International VPS Hosting in
@@ -44,8 +39,7 @@ function NextHero() {
 
               <p
                 className={
-                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                  dmsansfont
+                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
                 Set the stage for your digital excellence and growth with
@@ -55,7 +49,7 @@ function NextHero() {
               </p>
 
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-           
+
                 <Button
                   href="#plans"
                   aria-label="Navigate to service plans section"
@@ -63,7 +57,7 @@ function NextHero() {
                 >
                   Check Plans
                 </Button>
-            
+
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open quotation request modal dialog"
@@ -74,17 +68,17 @@ function NextHero() {
                 </Button>
               </div>
             </div>
-            <div className={"mt-6 sm:mt-10 " + dmsansfont}>
+            <div className={"mt-6 sm:mt-10 "}>
               <div className="flex-wrap md:flex gap-16 text-[#444444]">
                 <div className="flex gap-2">
-                  <p className="text-[35px] font-[600] tracking-wide">10k+</p>
-                  <p className="text-sm font-[500] flex items-center  justify-center max-w-44">
+                  <p className="text-[35px] font-semibold tracking-wide">10k+</p>
+                  <p className="text-sm  flex items-center  justify-center max-w-44">
                     Websites Hosted <br></br>for scalable businesses
                   </p>
                 </div>
                 <div className=" flex gap-2">
-                  <p className="text-[35px] font-[600] tracking-wide">15k+</p>
-                  <p className="text-sm font-[500] flex items-center justify-center  max-w-40">
+                  <p className="text-[35px] font-semibold tracking-wide">15k+</p>
+                  <p className="text-sm  flex items-center justify-center  max-w-40">
                     Customer Satisfied happy & fulfilled
                   </p>
                 </div>
@@ -125,12 +119,12 @@ function NextHero() {
                     width={190}
                   />
                   <div className="text-[#5871A6] px-6">
-                    <h2 className={"text-2xl font-bold mt-2 " + poppinsfont}>
+                    <h2 className={"text-2xl font-bold mt-2 "}>
                       Scalability
                     </h2>
                     <p
                       className={
-                        "text-base my-2 font-[500] max-w-60 " + dmsansfont
+                        "text-base my-2  max-w-60 "
                       }
                     >
                       Scalable Plans Fit For Your Business.
@@ -139,10 +133,10 @@ function NextHero() {
                 </div>
                 <div className=" bg-[#E4ECFF] rounded-3xl">
                   <div className="p-6 text-[#667FB5]">
-                    <h2 className={"text-2xl font-bold " + poppinsfont}>
+                    <h2 className={"text-2xl font-bold "}>
                       Configuration
                     </h2>
-                    <p className={"text-base font-[500] mt-1  " + dmsansfont}>
+                    <p className={"text-base  mt-1  "}>
                       Check Plans Based On Your Needs.
                     </p>
                   </div>

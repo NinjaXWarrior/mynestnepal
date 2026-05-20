@@ -16,8 +16,7 @@ export default function Hero() {
         </p>
         <h1
           className={
-            "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-xl " +
-            montserratfont
+            "font-bold text-3xl md:text-4xl leading-[44px] md:leading-[50px] max-w-xl "
           }
         >
           <span className="text-[#7166D7]">Visual Studio:</span> The Complete
@@ -25,8 +24,7 @@ export default function Hero() {
         </h1>
         <p
           className={
-            "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl " +
-            dmsansfont
+            "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-2xl "
           }
         >
           Unlock your coding potential with Visual Studio: multi-platform tools,
@@ -35,8 +33,7 @@ export default function Hero() {
         </p>
         <ul
           className={
-            "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-            dmsansfont
+            "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
           }
         >
           <div className="flex flex-col gap-6">
@@ -84,7 +81,7 @@ export default function Hero() {
           <Link
             href="#plans"
             className={
-              "bg-gradient-to-r from-[#7267D8] to-[#9980FC] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+              "bg-linear-to-r from-[#7267D8] to-[#9980FC] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
               dmsansfont
             }
           >
@@ -93,8 +90,7 @@ export default function Hero() {
           <div className="flex">
             <button
               className={
-                "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                dmsansfont
+                "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap "
               }
             >
               Get a quotation
@@ -183,7 +179,7 @@ export default function Hero() {
                   {" "}
                   <button
                     className={
-                      "bg-gradient-to-r from-[#6F65D5] to-[#9C81FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-5 rounded-sm mt-2 text-[13px] " +
+                      "bg-linear-to-r from-[#6F65D5] to-[#9C81FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-medium tracking-wide text-white py-3 px-5 rounded-sm mt-2 text-[13px] " +
                       dmsansfont
                     }
                   >

@@ -20,7 +20,7 @@ export default function Notice() {
             poppinsfont
           }
         >
-        </div> 
+        </div>
         <div className="flex justify-end">
           <button onClick={handleClose} aria-label="Close notice">
             <X />

@@ -61,7 +61,7 @@ const SEOSchema = () => {
       "name": "Is cloud hosting better than traditional hosting for businesses in Nepal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, for most growing businesses. Cloud hosting scales with you and won’t crash under sudden traffic spikes. The small extra cost is worth it for long-term growth."
+        "text": "Yes, for most growing businesses. Cloud hosting scales with you and won't crash under sudden traffic spikes. The small extra cost is worth it for long-term growth."
       }
     },
     {
@@ -85,7 +85,7 @@ const SEOSchema = () => {
       "name": "Can I migrate my existing website to Nest Nepal's hosting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Website migration is free, and our team ensures a smooth transfer so your visitors won’t even notice the switch."
+        "text": "Yes. Website migration is free, and our team ensures a smooth transfer so your visitors won't even notice the switch."
       }
     },
     {
@@ -126,12 +126,134 @@ const SEOSchema = () => {
     };
   };
 
+  const productSchema = () => {
+    return {
+      __html: `[
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Cloud Thikka",
+    "description": "1 Website, 5GB nvme-SSD Storage, Weekly Backups, Free SSL, 10 Emails, Managed WordPress, 24/7 Support.",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "NPR",
+      "price": "150",
+      "url": "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=triennially&promocode=NONE"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.4",
+      "reviewCount": "297"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Cloud Ramro",
+    "description": "5 Websites, Unlimited nvme-SSD Storage, Daily Backups, Unlimited Free SSL, 50 Emails, SSH Access, Managed WordPress.",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "NPR",
+      "price": "210",
+      "url": "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=triennially&promocode=NONE"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.4",
+      "reviewCount": "297"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Cloud Babaal",
+    "description": "Unlimited Websites, Unlimited nvme-SSD Storage, Daily Backups, Free Domain, Multiple Data Centers, Managed WordPress.",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "NPR",
+      "price": "390",
+      "url": "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=triennially&promocode=NONE"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.4",
+      "reviewCount": "297"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Cloud Mazzako",
+    "description": "Unlimited Websites, Free Google Workspace, Free Domain, 4GB RAM, Multiple Data Centers, Managed WordPress.",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "NPR",
+      "price": "720",
+      "url": "https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-mazzako&billingcycle=triennially&promocode=NONE"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.4",
+      "reviewCount": "297"
+    }
+  }
+]`,
+    };
+  };
+
+  const cloudFaqSchema = () => {
+    return {
+      __html: `{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do Cloud Hosting plans use fast SSD storage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely! All Cloud Hosting plans come with NVMe SSD storage for lightning-fast website speed and improved performance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is support available 24/7 in Nepal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes! Our dedicated Nepal-based support team is available 24/7 to help you with setup, migration, or any technical issues."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I get free SSL and backups with my plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every plan includes free SSL certificates and regular backups to keep your website secure and safe."
+      }
+    }
+  ]
+}`,
+    };
+  };
+
   return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={homepageSchema()}
-      key="product-jsonld"
-    />
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={homepageSchema()}
+        key="homepage-faq-jsonld"
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={productSchema()}
+        key="product-jsonld"
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={cloudFaqSchema()}
+        key="cloud-faq-jsonld"
+      />
+    </>
   );
 };
 

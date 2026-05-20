@@ -9,7 +9,7 @@ import { toast } from "react-toastify";
 const Why = () => {
   const [knowledgebaseSearch, setKnowledgebaseSearch] = useState("");
   return (
-    <div className="bg-gradient-to-r from-[#0B9C51] from-40% to-[#33D277] my-10">
+    <div className="bg-linear-to-r from-[#0B9C51] from-40% to-[#33D277] my-10">
       <div className="grid grid-cols-1 lg:grid-cols-2 container gap-8">
         <div className="hidden lg:flex justify-evenly items-end h-full pt-10">
           <Image
@@ -29,7 +29,7 @@ const Why = () => {
           />
           <h2
             className={
-              "font-[700] sm:font-bold text-[22px] sm:text-4xl lg:text-5xl sm:leading-[48px] lg:leading-[60px] pt-6 md:pt-10 pb-2 sm:pb-4 text-white lg:max-w-[500px] " +
+              "font-bold sm:font-bold text-[22px] sm:text-4xl lg:text-5xl sm:leading-[48px] lg:leading-[60px] pt-6 md:pt-10 pb-2 sm:pb-4 text-white lg:max-w-[500px] " +
               poppinsfont
             }
           >
@@ -74,7 +74,7 @@ const Why = () => {
                 <button
                   type="submit"
                   className={
-                    "bg-black text-white px-4 py-3 rounded-md font-[500] hover:scale-[1.03] transition-all ease-in-out duration-300 text-sm leading-4 whitespace-nowrap " +
+                    "bg-black text-white px-4 py-3 rounded-md font-medium hover:scale-[1.03] transition-all ease-in-out duration-300 text-sm leading-4 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
@@ -88,8 +88,7 @@ const Why = () => {
               }}
               aria-label="Open or toggle the chat window"
               className={
-                "bg-white px-8 md:px-12 py-2.5 md:py-4 text-black hover:scale-[1.03] duration-300 transition-all ease-in-out rounded-md font-medium text-[15px] " +
-                dmsansfont
+                "bg-white px-8 md:px-12 py-2.5 md:py-4 text-black hover:scale-[1.03] duration-300 transition-all ease-in-out rounded-md font-medium text-[15px] "
               }
             >
               Chat Now

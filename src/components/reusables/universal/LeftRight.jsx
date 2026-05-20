@@ -16,8 +16,7 @@ function LeftRight(props) {
           {props.subtitle && (
             <div
               className={cn(
-                "font-[500] text-base sm:text-[18px] ps-0.5 text-left w-full text-[#2347EF]",
-                poppinsfont,
+                "font-medium text-base sm:text-[18px] ps-0.5 text-left w-full text-[#2347EF]",
                 props.subtitleClass
               )}
             >
@@ -26,16 +25,14 @@ function LeftRight(props) {
           )}
           <h3
             className={
-              "title text-[22px] sm:text-4xl font-[700] sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 " +
-              poppinsfont
+              "title text-[22px] sm:text-4xl font-bold sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 "
             }
           >
             {props.title}
           </h3>
           <div
             className={
-              "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 " +
-              dmsansfont
+              "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 "
             }
           >
             {props.des}
@@ -46,7 +43,7 @@ function LeftRight(props) {
                 <div key={index} className="mt-6 first:mt-0">
                   <ul>
                     <li
-                      className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
+                      className={`list-disc list-outside text-gray-800 max-w-[600px]`}
                       dangerouslySetInnerHTML={{ __html: point.point }}
                     ></li>
                   </ul>
@@ -56,13 +53,13 @@ function LeftRight(props) {
           )}
           {props.link && props.buttonName && (
             <div className="flex items-center justify-start w-full">
-           
+
               <Button
                 href={props.link}
                 role="button"
                 tabIndex={0}
                 aria-label={props.buttonName}
-                className="bg-[#2C77F4] text-white mt-4 sm:mt-8"
+                className={` ${props.buttonBg || "bg-[#2C77F4]"}  text-white mt-4 sm:mt-8`}
               >
                 <span>{props.buttonName}</span>
               </Button>

@@ -1,210 +1,77 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
+"use client";
+import GsapFaq from "@/components/reusables/GsapFaq";
 import Image from "next/image";
+import { useRef, useState } from "react";
 
-const page = () => {
+const Functionality = ({ bgColor = "#FFF8DD" }) => {
+  const features = [
+    {
+      question: "Team Collaboration Tools",
+      answer:
+        "Use Zoho Mail Streams for seamless email-based team communication and collaboration.",
+    },
+    {
+      question: "Advanced Spam Protection",
+      answer:
+        "Keep your business emails safe in Nepal with advanced spam and phishing protection.",
+    },
+    {
+      question: "Custom Domain Email",
+      answer:
+        "Create professional business email addresses with your domain to enhance credibility.",
+    },
+    {
+      question: "Offline Access & Mobile Support",
+      answer:
+        "Stay connected with Zoho Mail mobile apps and offline email access anytime, anywhere.",
+    },
+    {
+      question: "Calendar, Tasks & Notes",
+      answer:
+        "Manage emails, events, tasks, and notes from a unified platform for smoother business workflow.",
+    },
+  ];
+
+  const [activeIndex, setActiveIndex] = useState(0);
+  const contentRefs = useRef([]);
   return (
-    <div className="container py-12">
-      <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pb-12">
-        <h2
-          className={
-            "font-[700] text-[22px] sm:text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-4xl " +
-            montserratfont
-          }
+    <div className="container flex flex-col lg:flex-row gap-12.5 2xl:gap-30 justify-between items-start mb-16 md:mb-20">
+      <div className=" lg:flex-1 space-y-4">
+        <p
+          className="  text-[#3174f0] px-3 py-1 text-[14px]  w-fit rounded-full"
+          style={{ background: `${bgColor}` }}
         >
-          What’s so Great about our Zoho Mail Service?
-        </h2>
-        <h3
-          className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] " +
-            poppinsfont
-          }
-        >
-          Explore these features with every Zoho Mail plan.
-        </h3>
-      </div>
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="grid grid-rows-2 gap-6">
-          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
-            <div className="flex flex-col sm:flex-row gap-6 p-4">
-              <Image
-                src="/images/optimized/zohomail/grid1.png"
-                height={95}
-                width={106}
-                alt="Team Collaboration Tools"
-              />
-              <div className="flex flex-col justify-center">
-                <p
-                  className={
-                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
-                    poppinsfont
-                  }
-                >
-                  Team Collaboration Tools
-                </p>
-                <p
-                  className={
-                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] " +
-                    dmsansfont
-                  }
-                >
-                  Use Streams for email-based discussions.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
-            <div className="flex flex-col sm:flex-row gap-6 p-4">
-              <Image
-                src="/images/optimized/zohomail/gridd2.png"
-                height={108}
-                width={106}
-                alt="Advanced Spam Protection"
-              />
-              <div className="flex flex-col justify-center">
-                <p
-                  className={
-                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
-                    poppinsfont
-                  }
-                >
-                  Advanced Spam Protection{" "}
-                </p>
-                <p
-                  className={
-                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] " +
-                    dmsansfont
-                  }
-                >
-                  Manage emails, events, and tasks from one unified platform.{" "}
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
-          <div className="flex flex-col justify-center items-start sm:items-center p-6">
-            <Image
-              src="/images/optimized/zohomail/grid3.png"
-              height={253}
-              width={224}
-              alt="Custom Domain Email"
-            />
-            <div className="flex flex-col justify-center">
-              <p
-                className={
-                  "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left  sm:text-center pt-1 " +
-                  poppinsfont
-                }
-              >
-                Custom Domain Email{" "}
-              </p>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] " +
-                  dmsansfont
-                }
-              >
-                Create professional business email addresses using your domain
-                name.{" "}
-              </p>
-            </div>
-          </div>
+          Zoho Mail Services
+        </p>
+        <div className="space-y-4 2xl:w-[80%]">
+          <h2 className="heading2">Secure Your Business Email</h2>
+          <p className=" paragraph">
+            Boost productivity with Zoho Mail - secure, ad-free email with
+            collaboration tools, custom domains, and cloud access.
+          </p>
         </div>
 
-        <div className="">
-          <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
-            <div className="flex flex-col justify-center items-start sm:items-center p-6">
-              <Image
-                src="/images/optimized/zohomail/grid4.png"
-                height={363}
-                width={350}
-                alt="Offline Access & Mobile Support"
-              />
-              <div className="flex flex-col justify-center">
-                <p
-                  className={
-                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left sm:text-center pt-1 " +
-                    poppinsfont
-                  }
-                >
-                  Offline Access & Mobile Support{" "}
-                </p>
-                <p
-                  className={
-                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px] " +
-                    dmsansfont
-                  }
-                >
-                  Stay connected with Zoho Mail’s mobile apps and offline email
-                  access.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div className="grid grid-rows-2 gap-6">
-          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
-            <div className="flex flex-col sm:flex-row gap-6 p-4">
-              <Image
-                src="/images/optimized/zohomail/grid5.png"
-                height={101}
-                width={98}
-                alt="Calendar, Tasks & Notes"
-              />
-              <div className="flex flex-col justify-center">
-                <p
-                  className={
-                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
-                    poppinsfont
-                  }
-                >
-                  Calendar, Tasks & Notes
-                </p>
-                <p
-                  className={
-                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] " +
-                    dmsansfont
-                  }
-                >
-                  Manage emails, events, and tasks from one unified platform.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div className="flex flex-col justify-center bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114] border border-[#F3F3F3]">
-            <div className="flex flex-col sm:flex-row gap-6 p-4">
-              <Image
-                src="/images/optimized/zohomail/grid6.png"
-                height={129}
-                width={105}
-                alt="Ad-Free & Secure Email "
-              />
-              <div className="flex flex-col justify-center">
-                <p
-                  className={
-                    "font-[600] text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
-                    poppinsfont
-                  }
-                >
-                  Ad-Free & Secure Email 
-                </p>
-                <p
-                  className={
-                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] " +
-                    dmsansfont
-                  }
-                >
-                  Manage emails, events, and tasks from one unified platform.
-                </p>
-              </div>
-            </div>
-          </div>
+        <div className=" mt-10">
+          <GsapFaq
+            py={"py-0"}
+            pr={"pr-0"}
+            data={features}
+            contentRefs={contentRefs}
+            activeIndex={activeIndex}
+            setActiveIndex={setActiveIndex}
+          />
         </div>
       </div>
+
+      <Image
+        className="object-contain h-auto w-full md:w-[60%] lg:w-120 xl:w-150.5 z-0"
+        src={"/images/optimized/zohomail/mail.png"}
+        alt="numbers"
+        height={656}
+        width={602}
+      />
     </div>
   );
 };
 
-export default page;
+export default Functionality;

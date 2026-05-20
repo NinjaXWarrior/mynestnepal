@@ -15,7 +15,7 @@
 //           password: "XnSp6ePEj5XVEWzaaiKOD9kLNGGa3lMQ",
 //           responsetype: "json",
 //         }),
-//       }
+//       },
 //     ).catch((error) => {
 //       console.error("Error:", error);
 //     });

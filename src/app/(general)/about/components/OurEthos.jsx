@@ -4,7 +4,7 @@ import Image from "next/image";
 
 const Core = () => {
   return (
-    <div className="consistent my-8 lg:mb-18" id="values">
+    <div className="container my-8 lg:mb-18" id="values">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 sm:gap-6">
         <div className="grid lg:grid-rows-12 gap-3 sm:gap-6">
           <div className="lg:row-span-2">
@@ -13,8 +13,7 @@ const Core = () => {
             </h2>
             <h3
               className={
-                "font-[400] sm:font-[500] text-xs sm:text-base leading-5 sm:leading-6 text-[#282828] mt-2 md:pt-4 max-w-[610px] " +
-                dmsansfont
+                "font-[400] sm:font-medium text-xs sm:text-base leading-5 sm:leading-6 text-[#282828] mt-2 md:pt-4 max-w-[610px] "
               }
             >
               At Nest Nepal, we're all about honesty, trustworthiness, and
@@ -151,16 +150,14 @@ const Core = () => {
             <div className="relative z-[10] flex flex-col justify-center p-4 sm:p-6 lg:block w-full">
               <p
                 className={
-                  "font-bold text-base sm:text-xl md:text-2xl lg:text-[30px] " +
-                  poppinsfont
+                  "font-bold text-base sm:text-xl md:text-2xl lg:text-[30px] "
                 }
               >
                 Innovation and Growth
               </p>
               <p
                 className={
-                  "font-[400] text-xs sm:text-base lg:max-w-[240px] pt-1 sm:pt-2 " +
-                  dmsansfont
+                  "font-[400] text-xs sm:text-base lg:max-w-[240px] pt-1 sm:pt-2 "
                 }
               >
                 We embrace change and push boundaries to unlock new

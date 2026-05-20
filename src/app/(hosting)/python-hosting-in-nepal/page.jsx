@@ -14,6 +14,9 @@ import Header from "@/components/layout/header/Header";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import Comparision from "./components/Comparison";
+import TrustedBy from "@/components/home/TrustedBy";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import AboutStats from "@/components/home/AboutStats";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -44,8 +47,11 @@ export default async function page() {
       <SEOSchema />
       <SEOScript />
       <Hero />
+      <TrustedBy />
       <Star />
       <HostingPlans />
+      <AboutStats />
+      <PeoplesChoice />
       <Functionality />
       <Testimonials />
       <CustomizedSolution />

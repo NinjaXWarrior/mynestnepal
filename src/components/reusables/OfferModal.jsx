@@ -38,7 +38,7 @@ const OfferModal = () => {
     setIsModalOpen(true);
 
     setClosable(true);
- 
+
   }, [setIsModalOpen]);
 
   useEffect(() => {
@@ -88,7 +88,7 @@ const OfferModal = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-xl fixed overflow-visible bg-gradient-to-r from-[#4740E5] to-[#4364FD] max-w-[90%] w-full md:w-[65%] md:max-w-[65%] p-4 lg:p-20 2xl:py-24 2xl:px-48"
+            className="top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-xl fixed overflow-visible bg-linear-to-r from-[#4740E5] to-[#4364FD] max-w-[90%] w-full md:w-[65%] md:max-w-[65%] p-4 lg:p-20 2xl:py-24 2xl:px-48"
           >
             <div className="absolute -top-4 -right-4 w-[30px] h-[30px] text-black bg-white rounded-full flex items-center justify-center z-[102]">
               <button
@@ -153,7 +153,7 @@ const OfferModal = () => {
                 <div className="p-10 xl:p-14 h-full flex flex-col items-center justify-start text-center xl:col-span-3">
                   <div
                     className={cn(
-                      "font-[600] text-[#222121] text-xl",
+                      "font-semibold text-[#222121] text-xl",
                       montserratfont
                     )}
                   >
@@ -161,7 +161,7 @@ const OfferModal = () => {
                   </div>
                   <div
                     className={cn(
-                      "mt-6 bg-gradient-to-r from-[#1f43ed] to-[#4969ff] text-transparent bg-clip-text font-black text-4xl",
+                      "mt-6 bg-linear-to-r from-[#1f43ed] to-[#4969ff] text-transparent bg-clip-text font-black text-4xl",
                       montserratfont
                     )}
                   >
@@ -169,7 +169,7 @@ const OfferModal = () => {
                   </div>
                   <div className={cn("text-[#667394] mt-6", dmsansfont)}>
                     Get{" "}
-                    <span className="text-[#2D6EE2] font-[600]">70% off</span>{" "}
+                    <span className="text-[#2D6EE2] font-semibold">70% off</span>{" "}
                     on Web Hosting for limited time only. Free SSL and other
                     benefits await.
                   </div>
@@ -191,7 +191,7 @@ const OfferModal = () => {
                     <Link
                       href="tel:+977-9815111199"
                       className={
-                        "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap w-full flex items-center justify-center gap-2 " +
+                        "bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap w-full flex items-center justify-center gap-2 " +
                         dmsansfont
                       }
                     >

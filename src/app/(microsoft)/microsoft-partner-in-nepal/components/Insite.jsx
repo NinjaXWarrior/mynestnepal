@@ -21,26 +21,24 @@ export default function Insite() {
       <div className="container py-8 md:py-12">
         <div
           className={
-            "font-[600] text-base leading-7 text-center " + poppinsfont
+            "font-semibold text-base leading-7 text-center " + poppinsfont
           }
         >
-          <span className="bg-gradient-to-r from-[#1395D2] via-[#156CDC] to-[#BB4FC8] text-transparent bg-clip-text">
+          <span className="bg-linear-to-r from-[#1395D2] via-[#156CDC] to-[#BB4FC8] text-transparent bg-clip-text">
             Microsoft Office 365
           </span>
         </div>
 
         <h2
           className={
-            "font-[700] text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] max-w-4xl mx-auto text-center pb-4 pt-2 " +
-            montserratfont
+            "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] max-w-4xl mx-auto text-center pb-4 pt-2 "
           }
         >
           Ultimate Data Insight With Microsoft 365
         </h2>
         <p
           className={
-            "font-[500] text-[14px] md:text-lg leading-6 sm:leading-[140%] text-[#202020] max-w-[837px] mx-auto text-center " +
-            dmsansfont
+            "font-medium text-[14px] md:text-lg leading-6 sm:leading-[140%] text-[#202020] max-w-[837px] mx-auto text-center "
           }
         >
           Whether your business is new or expanding, Nest Nepal provides

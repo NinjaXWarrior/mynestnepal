@@ -6,7 +6,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import "./NewHero.css";
+import "@/components/css/main.css";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
 import Button from "@/components/reusables/Button";
@@ -25,7 +25,7 @@ function NewHero() {
       <div className="grid grid-cols-1 xl:grid-cols-10 gap-6 container my-3">
         <div className="xl:col-span-5">
           <div className="flex flex-col justify-center w-full h-full">
-            <p className={"pb-5 font-[500] leading-4 text-xs " + poppinsfont}>
+            <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
               <span className="gcc-text-container px-3 py-2 rounded-md">
                 <span className="text-[#393939]">
                   Managed GCC Services in Nepal
@@ -34,7 +34,7 @@ function NewHero() {
             </p>
             <h1
               className={
-                "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-xl " +
+                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-xl " +
                 montserratfont
               }
             >
@@ -43,8 +43,7 @@ function NewHero() {
             </h1>
             <p
               className={
-                "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                dmsansfont
+                "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
               }
             >
               Build with generative AI, deploy apps fast, and analyze data in
@@ -52,8 +51,7 @@ function NewHero() {
             </p>
             <ul
               className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                dmsansfont
+                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
               }
             >
               <div className="flex flex-col gap-4 sm:gap-6">
@@ -103,8 +101,7 @@ function NewHero() {
                 aria-label="Call now at +977-9815-1111-99"
                 href="tel:+977-9815-1111-99"
                 className={
-                  "bg-[#2C77F4] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                  dmsansfont
+                  "bg-[#2C77F4] text-white lg:text-nowrap font-medium text-[14.5px] text-center py-3 rounded-md px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " 
                 }
               >
                 Contact Now
@@ -122,8 +119,7 @@ function NewHero() {
                 aria-expanded={isModalOpen ? "true" : "false"}
                 onClick={() => setIsModalOpen(true)}
                 className={
-                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " +
-                  dmsansfont
+                  "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center justify-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap py-3 rounded-md px-6 border border-black " 
                 }
               >
                 Get a quotation
@@ -149,11 +145,11 @@ function NewHero() {
                 <div className="bg-gradient-to-br  from-[#EC5030] to-[#FF8268] relative rounded-lg">
                   <div className="text-white flex flex-col p-4">
                     <h2
-                      className={"font-[600] text-xl leading-6 " + poppinsfont}
+                      className={"font-semibold text-xl leading-6 " + poppinsfont}
                     >
                       Google Mail
                     </h2>
-                    <p className={"font-[600] text-xs leading-6 " + dmsansfont}>
+                    <p className={"font-semibold text-xs leading-6 " + dmsansfont}>
                       Secure and Efficient Communication
                     </p>
                   </div>
@@ -175,7 +171,7 @@ function NewHero() {
                   </div>
                 </div>
                 <div className=" grid grid-cols-2 bg-gradient-to-br from-[#34A850] to-[#5DE17D] rounded-lg px-8 ">
-                  <div className=" flex items-center font-[600] text-xl leading-6 text-white">
+                  <div className=" flex items-center font-semibold text-xl leading-6 text-white">
                     <h2>Big Query Analytics</h2>
                   </div>
                   <div className="flex items-center justify-center w-full h-full">
@@ -242,7 +238,7 @@ function NewHero() {
                   {/* <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "bg-[#3779DD] hover:scale-[1.03] transition-all ease-in-out duration-300 font-[500] tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
+                      "bg-[#3779DD] hover:scale-[1.03] transition-all ease-in-out duration-300 font-medium tracking-wide text-white py-3 px-6 rounded-md mt-2 text-[13px] " +
                       dmsansfont
                     }
                     aria-label="Schedule a call"

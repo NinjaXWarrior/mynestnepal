@@ -6,7 +6,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import "./Hero.css";
+import "@/components/css/main.css";
 import { useState } from "react";
 import Modal from "@/components/reusables/Modal";
 
@@ -29,7 +29,7 @@ function Hero() {
               <p
                 className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}
               >
-                <span className="bg-gradient-to-r from-[#EBC9FF] to-[#B4C3FF] px-3 py-2 rounded-md">
+                <span className="bg-linear-to-r from-[#EBC9FF] to-[#B4C3FF] px-3 py-2 rounded-md">
                   <span className="windows-text-gradient">
                     Microsoft Windows
                   </span>
@@ -45,8 +45,7 @@ function Hero() {
               </h1>
               <p
                 className={
-                  "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl " +
-                  dmsansfont
+                  "text-[#242424] leading-7 text-base pt-[18px] lg:max-w-xl "
                 }
               >
                 Empower your business with Windows Server solutions: tailored
@@ -55,8 +54,7 @@ function Hero() {
               </p>
               <ul
                 className={
-                  "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                  dmsansfont
+                  "flex gap-x-8 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
                 }
               >
                 <div className="flex flex-col gap-6">
@@ -104,7 +102,7 @@ function Hero() {
                 <Link
                   href="#plans"
                   className={
-                    "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                    "bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                     dmsansfont
                   }
                 >
@@ -200,7 +198,7 @@ function Hero() {
                       <button
                         onClick={() => setIsModalOpen(true)}
                         className={
-                          "bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
+                          "bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
                           dmsansfont
                         }
                       >

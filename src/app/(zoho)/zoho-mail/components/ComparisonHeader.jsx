@@ -25,7 +25,7 @@ const ComparisonHeader = () => {
 
       <div
         className={
-          "mt-2 text-[#707070] font-[500] text-[16px] max-w-[1000px] text-center w-full leading-7 " +
+          "mt-2 text-[#707070] font-medium text-[16px] max-w-[1000px] text-center w-full leading-7 " +
           poppinsfont
         }
       >

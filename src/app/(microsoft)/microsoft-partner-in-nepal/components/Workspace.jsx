@@ -9,11 +9,10 @@ function Workspace() {
       <section className="container flex lg:w-full my-24">
         <div className="flex flex-col lg:flex-row justify-around gap-6 items-center w-full">
           <div className="order-1 md:order-0 left-text lg:w-[50%] flex flex-col justify-center items-start lg:me-10 xl:me-0">
-           
+
             <h3
               className={
-                "title text-[22px] sm:text-4xl font-[700] sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 " +
-                poppinsfont
+                "title text-[22px] sm:text-4xl font-bold sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 "
               }
             >
               Offline Productivity and Maximum Control With{" "}
@@ -21,8 +20,7 @@ function Workspace() {
             </h3>
             <div
               className={
-                "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 " +
-                dmsansfont
+                "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 "
               }
             >
               As an authorized Microsoft Partner in Nepal, we provide access to
@@ -46,7 +44,7 @@ function Workspace() {
                     className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
                   >
                     5+ years of support with no feature updates for a
-                    consistent, disruption-free experience.
+                    container, disruption-free experience.
                   </li>
                 </ul>
               </div>
@@ -72,7 +70,7 @@ function Workspace() {
               </div>
             </div>
             <div className="flex items-center justify-start w-full">
-           
+
               <Button
                 role="button"
                 href="/microsoft-office-ltsc/#plans"
@@ -110,23 +108,21 @@ function Workspace() {
             />
           </div>
           <div className="mt-6 lg:mt-0 lg:ms-10 xl:ms-10 left-text lg:w-[50%] flex flex-col justify-center items-start">
-        
+
             <h3
               className={
-                "title text-[22px] sm:text-4xl font-[700] sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 " +
-                poppinsfont
+                "title text-[22px] sm:text-4xl font-bold sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 "
               }
             >
               Unlock Intelligent Productivity with{" "}
-              <span className="bg-gradient-to-r from-[#A94ADC] to-[#1273E1] text-transparent bg-clip-text">
+              <span className="bg-linear-to-r from-[#A94ADC] to-[#1273E1] text-transparent bg-clip-text">
                 Microsoft Copilot
               </span>{" "}
               in Nepal
             </h3>
             <div
               className={
-                "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 " +
-                dmsansfont
+                "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 "
               }
             >
               As a reputable Microsoft partner in Nepal, we present Microsoft
@@ -177,12 +173,12 @@ function Workspace() {
               </div>
             </div>
             <div className="flex items-center justify-start w-full">
-            
+
               <Button
                 role="button"
                 href="/microsoft-copilot-in-nepal/#plans"
                 aria-label="Navigate to Microsoft 365"
-                className="bg-gradient-to-r from-[#1273E1] to-[#A94ADC] text-white mt-4 sm:mt-8"
+                className="bg-linear-to-r from-[#1273E1] to-[#A94ADC] text-white mt-4 sm:mt-8"
                 target="_blank"
               >
                 Check Plans

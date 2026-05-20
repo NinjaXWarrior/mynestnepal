@@ -24,28 +24,27 @@ function Hero() {
         <div className="grid w-full lg:col-span-7 xl:grid-cols-2 bg-gradient-to-tl from-[#F3F2FF] via-[#F3F8FC] to-[#F6FBFF] rounded-lg">
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
-              <span className="bg-gradient-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md">
-                <span className="bg-gradient-to-r from-[#1f43ed] to-[#4969ff] bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 rounded-md">
+                <span className="bg-linear-to-r from-[#1f43ed] to-[#4969ff] bg-clip-text text-transparent">
                   Web Hosting in Nepal
                 </span>
               </span>
             </p>
             <h1
               className={
-                "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " +
+                "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] " +
                 montserratfont
               }
             >
               Soar High and Secure with our
-              <span className="bg-gradient-to-r from-[#1f43ed] to-[#4969ff] bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-[#1f43ed] to-[#4969ff] bg-clip-text text-transparent">
                 {" "}
                 Web Hosting
               </span>
             </h1>
             <p
               className={
-                "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-2xl " +
-                dmsansfont
+                "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-2xl "
               }
             >
               Experience Unmatched Website Performance and Reliability with Our
@@ -54,8 +53,7 @@ function Hero() {
             </p>
             <ul
               className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                dmsansfont
+                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
               }
             >
               <div className="flex flex-col gap-4 sm:gap-6">
@@ -106,7 +104,7 @@ function Hero() {
               <Button
                 href="#plans"
                 variant="default"
-                className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white"
                 aria-label="View hosting plans"
               >
                 Check Plans
@@ -137,16 +135,14 @@ function Hero() {
             <div className="bg-[url(/images/optimized/cloud-hosting/linebg.svg)] bg-cover text-center text-white flex flex-col items-center justify-center py-8 gap-2 rounded-md text-[16px] row-span-1 h-full w-full">
               <p
                 className={
-                  "font-[500] text-[15px] leading-5 text-[#EEEEEE] mb-1 " +
-                  dmsansfont
+                  "font-medium text-[15px] leading-5 text-[#EEEEEE] mb-1 "
                 }
               >
                 3-year purchase required.
               </p>
               <h2
                 className={
-                  "font-[600] max-w-[200px] tracking-wide text-2xl leading-8 mb-2 " +
-                  poppinsfont
+                  "font-semibold max-w-[200px] tracking-wide text-2xl leading-8 mb-2 "
                 }
               >
                 Starting at only Rs. 90/mo
@@ -183,7 +179,7 @@ function Hero() {
                 <div>
                   <Button
                     variant=""
-                    className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white "
+                    className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white "
                     size="sm"
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Schedule a call with our team"

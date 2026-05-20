@@ -9,8 +9,7 @@ const WorkspacePlan = () => {
     <div className="container my-12">
       <div
         className={
-          "text-center font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50.4px] text-[#242424] py-12 max-w-3xl mx-auto " +
-          montserratfont
+          "text-center font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] md:leading-[50.4px] text-[#242424] py-12 max-w-3xl mx-auto "
         }
       >
         <h2>What’s So Great About Our Google Workspace Plans?</h2>
@@ -26,14 +25,13 @@ const WorkspacePlan = () => {
             />
             <div className="flex flex-col justify-center items-center text-center">
               <p
-                className={"font-medium text-lg sm:text-xl py-3 " + poppinsfont}
+                className={"font-medium text-lg sm:text-xl py-3 "}
               >
                 Smart Calendars & Scheduling
               </p>
               <p
                 className={
-                  "font-light text-sm sm:text-base text-[#393939] max-w-xl " +
-                  dmsansfont
+                  "font-light text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
                 Coordinate meetings with smart calendar suggestions, room
@@ -50,14 +48,13 @@ const WorkspacePlan = () => {
             />
             <div className="flex flex-col justify-between items-center text-center">
               <p
-                className={"font-medium text-lg sm:text-xl py-4 " + poppinsfont}
+                className={"font-medium text-lg sm:text-xl py-4 "}
               >
                 Enterprise-Grade Compliance
               </p>
               <p
                 className={
-                  "font-light text-sm sm:text-base text-[#393939] max-w-xl " +
-                  dmsansfont
+                  "font-light text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
                 Compliant with GDPR, ISO/IEC 27001, HIPAA, and more to
@@ -76,14 +73,13 @@ const WorkspacePlan = () => {
             />
             <div className="flex flex-col justify-center items-center text-center">
               <p
-                className={"font-medium text-lg sm:text-xl py-4 " + poppinsfont}
+                className={"font-medium text-lg sm:text-xl py-4 "}
               >
                 Flexible Plans for Any Business Size
               </p>
               <p
                 className={
-                  "font-light text-sm sm:text-base text-[#393939] max-w-xl " +
-                  dmsansfont
+                  "font-light text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
                 From startups to enterprises, choose the right plan tailored to
@@ -106,8 +102,7 @@ const WorkspacePlan = () => {
               </p>
               <p
                 className={
-                  "font-light text-sm sm:text-base text-[#393939] max-w-xl " +
-                  dmsansfont
+                  "font-light text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
                 Advanced admin panel to manage users, permissions, 2FA, data

@@ -56,8 +56,7 @@ export default function ApplicationJourney() {
       <div className="text-center mb-12">
         <h2
           className={
-            "text-3xl lg:text-[50px] font-extrabold !leading-[120%] " +
-            montserratfont
+            "text-3xl lg:text-[50px] font-extrabold !leading-[120%] "
           }
         >
           Your application <span className="text-[#0073FF]">journey</span>
@@ -72,7 +71,7 @@ export default function ApplicationJourney() {
       </div>
 
       <div className="space-y-8">
-        {steps.map((item, index) => (
+        {steps?.map((item, index) => (
           <div
             key={index}
             className="flex flex-col sm:flex-row items-start gap-6 sm:gap-8 bg-white rounded-2xl p-6 shadow-sm border-b-[1px] border-[#EFEFEF]"
@@ -88,8 +87,7 @@ export default function ApplicationJourney() {
             <div className="text-center sm:text-left">
               <h3
                 className={
-                  "font-[500] text-base md:text-lg lg:text-[24px] text-[#12141D] " +
-                  poppinsfont
+                  "font-medium text-base md:text-lg lg:text-[24px] text-[#12141D] "
                 }
               >
                 {item.step} |{" "}
@@ -103,8 +101,7 @@ export default function ApplicationJourney() {
               </h3>
               <p
                 className={
-                  "text-[#000000CC]/80 mt-2 text-sm md:text-base lg:text-lg leading-relaxed font-[500] " +
-                  dmsansfont
+                  "text-[#000000CC]/80 mt-2 text-sm md:text-base lg:text-lg leading-relaxed font-medium "
                 }
               >
                 {item.description}

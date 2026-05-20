@@ -53,7 +53,7 @@ const Benefits = () => {
     <div className="container py-12" id="benefits">
       <div
         className={
-          "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
@@ -79,7 +79,7 @@ const Benefits = () => {
               <div className="pt-6 flex flex-col justify-end gap-2">
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl text-[#303030] leading-6 " +
+                    "font-semibold text-lg sm:text-xl text-[#303030] leading-6 " +
                     poppinsfont
                   }
                 >
@@ -115,7 +115,7 @@ const Benefits = () => {
               <div className="flex flex-col justify-end gap-2">
                 <p
                   className={
-                    "font-[600] text-lg sm:text-xl text-[#303030] leading-6 " +
+                    "font-semibold text-lg sm:text-xl text-[#303030] leading-6 " +
                     poppinsfont
                   }
                 >

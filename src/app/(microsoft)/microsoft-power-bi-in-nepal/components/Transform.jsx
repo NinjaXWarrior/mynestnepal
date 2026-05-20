@@ -16,7 +16,7 @@ export default function Transform() {
       </div>
       <h2
         className={
-          "font-[700] text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center " +
+          "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center " +
           montserratfont
         }
       >
@@ -24,7 +24,7 @@ export default function Transform() {
       </h2>
       <p
         className={
-          "font-[500] text-[14px] md:text-lg leading-[140%] text-[#202020] max-w-[837px] mx-auto py-4 text-center " +
+          "font-medium text-[14px] md:text-lg leading-[140%] text-[#202020] max-w-[837px] mx-auto py-4 text-center " +
           dmsansfont
         }
       >
@@ -32,10 +32,10 @@ export default function Transform() {
         team. Pay for what you need. When you need it.
       </p>
 
-   
+
       <Button
         href="#plans"
-        className="bg-gradient-to-r from-[#000000] to-[#6F4F10] text-white"
+        className="bg-linear-to-r from-[#000000] to-[#6F4F10] text-white"
       >
         See Pricing Details
       </Button>

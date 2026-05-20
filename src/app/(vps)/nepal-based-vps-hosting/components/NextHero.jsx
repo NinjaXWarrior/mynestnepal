@@ -5,7 +5,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
-import {  Phone } from "lucide-react";
+import { Phone } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 function NextHero() {
@@ -26,7 +26,7 @@ function NextHero() {
             <div>
               <div
                 className={
-                  "mb-5 font-[600] leading-4 text-xs bg-[#BED5FF] text-[#345EF0] px-3 py-2 rounded-md w-fit " +
+                  "mb-5 font-semibold leading-4 text-xs bg-[#BED5FF] text-[#345EF0] px-3 py-2 rounded-md w-fit " +
                   poppinsfont
                 }
               >
@@ -35,8 +35,7 @@ function NextHero() {
 
               <h1
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl " +
-                  montserratfont
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl "
                 }
               >
                 Reliable VPS Solutions - Optimized for Nepal’s Digital Ecosystem
@@ -44,8 +43,7 @@ function NextHero() {
 
               <p
                 className={
-                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                  dmsansfont
+                  "text-[#393939] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
                 Elevate your website’s performance with Nest Nepal’s fast,
@@ -54,15 +52,15 @@ function NextHero() {
               </p>
 
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-             
+
                 <Button
                   href="#plans"
                   aria-label="View available service plans"
-                  className="bg-gradient-to-r from-[#325BF0] to-[#4C87F1] text-white"
+                  className="bg-linear-to-r from-[#325BF0] to-[#4C87F1] text-white"
                 >
                   Check Plans
                 </Button>
-             
+
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   className=""
@@ -76,14 +74,14 @@ function NextHero() {
             <div className={"mt-6 sm:mt-10 " + dmsansfont}>
               <div className="flex-wrap md:flex gap-16 text-[#444444]">
                 <div className="flex gap-2">
-                  <p className="text-[35px] font-[600] tracking-wide">10k+</p>
-                  <p className="text-sm font-[500] flex items-center  justify-center max-w-44">
+                  <p className="text-[35px] font-semibold tracking-wide">10k+</p>
+                  <p className="text-sm  flex items-center  justify-center max-w-44">
                     Websites Hosted <br></br>for scalable businesses
                   </p>
                 </div>
                 <div className=" flex gap-2">
-                  <p className="text-[35px] font-[600] tracking-wide">15k+</p>
-                  <p className="text-sm font-[500] flex items-center justify-center  max-w-40">
+                  <p className="text-[35px] font-semibold tracking-wide">15k+</p>
+                  <p className="text-sm  flex items-center justify-center  max-w-40">
                     Customer Satisfied happy & fulfilled
                   </p>
                 </div>
@@ -106,7 +104,7 @@ function NextHero() {
             >
               <div className="bg-[#FFFFFF]/60 shadow-md rounded-2xl p-4 flex flex-col items-center text-center max-w-xs border-[1px] border-white backdrop-blur-[16px]">
                 <h2
-                  className={" font-[700] text-lg text-[#3D4979] " + dmsansfont}
+                  className={" font-bold text-lg text-[#3D4979] " + dmsansfont}
                 >
                   Book a call
                 </h2>
@@ -124,7 +122,7 @@ function NextHero() {
                   aria-label="Open modal to schedule an appointment"
                   aria-haspopup="dialog"
                   className={
-                    "bg-gradient-to-r from-[#3161F0] to-[#4883F1] font-[600] text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
+                    "bg-linear-to-r from-[#3161F0] to-[#4883F1] font-semibold text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
                     dmsansfont
                   }
                 >

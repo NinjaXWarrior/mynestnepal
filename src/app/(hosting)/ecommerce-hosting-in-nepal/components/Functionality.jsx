@@ -10,8 +10,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] sm:leading-[44px] " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] sm:leading-[44px] "
           }
         >
           All <span className="text-[#3759F7]">eCommerce Hosting</span> plans
@@ -19,28 +18,25 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-xl leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
-            dmsansfont
+            "font-[400] text-sm sm:text-xl leading-[100%] text-[#242424] mt-3 sm:mt-5 "
           }
         >
           Get all these features with our eCommerce hosting plans.
         </h3>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
-        <div className="lg:col-span-6 bg-gradient-to-r from-[#E2EBFF80] to-[#F0F4FF66] flex flex-col lg:flex-row justify-between rounded-2xl">
+        <div className="lg:col-span-6 bg-linear-to-r from-[#E2EBFF80] to-[#F0F4FF66] flex flex-col lg:flex-row justify-between rounded-2xl">
           <div className="p-6 flex flex-col justify-center">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#091329] leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#091329] leading-6 "
               }
             >
               Scalable Storage and Bandwidth{" "}
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#091329CC] leading-6 max-w-xs pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#091329CC] leading-6 max-w-xs pt-2 "
               }
             >
               Easily handle traffic spikes and grow your business without
@@ -60,16 +56,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col justify-center">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#091329] leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#091329] leading-6 "
               }
             >
               Fast Loading Speeds{" "}
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#091329CC] leading-6 pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#091329CC] leading-6 pt-2 "
               }
             >
               Optimized server performance for quick page load times, enhancing
@@ -91,16 +85,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col justify-center">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#091329] leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#091329] leading-6 "
               }
             >
               24/7 Customer Support{" "}
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#091329CC] leading-6 pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#091329CC] leading-6 pt-2 "
               }
             >
               Round-the-clock customer support to address any technical issues
@@ -122,16 +114,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col justify-center">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#091329] leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#091329] leading-6 "
               }
             >
               Daily backups{" "}
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#091329CC] leading-6 pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#091329CC] leading-6 pt-2 "
               }
             >
               Nest Nepal's daily automated backups guarantee data security,
@@ -161,16 +151,14 @@ const Functionality = () => {
             <div className="flex flex-col justify-center w-full">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#091329] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#091329] leading-6 "
                 }
               >
                 Advanced Security{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#091329CC] max-w-lg leading-6 pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#091329CC] max-w-lg leading-6 pt-2 "
                 }
               >
                 Security measures including SSL certificates, firewalls, and
@@ -182,16 +170,14 @@ const Functionality = () => {
             <div className="flex flex-col justify-center w-full">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#091329] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#091329] leading-6 "
                 }
               >
                 99% Uptime Guaranteed{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#091329CC] max-w-lg leading-6 pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#091329CC] max-w-lg leading-6 pt-2 "
                 }
               >
                 Reliable hosting infrastructure with a high uptime guarantee.

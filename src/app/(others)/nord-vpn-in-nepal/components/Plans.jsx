@@ -9,24 +9,24 @@ import { useMemo, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
 
 const Plans = () => {
-    const [plan, setPlan] = useState({
-      title: "Standard ",
-      price: 0,
-    });
-    useMemo(() => {
-      const getPrices = async () => {
-        const data = whmcsData.products.product;
-        data.map((item) => {
-          if (item.slug === "nordvpn-standard") {
-            setPlan({
-              ...plan,
-              price: item.pricing.NPR.annually,
-            });
-          }
-        });
-      };
-      getPrices();
-    }, []);
+  const [plan, setPlan] = useState({
+    title: "Standard ",
+    price: 0,
+  });
+  useMemo(() => {
+    const getPrices = async () => {
+      const data = whmcsData.products.product;
+      data.map((item) => {
+        if (item.slug === "nordvpn-standard") {
+          setPlan({
+            ...plan,
+            price: item.pricing.NPR.annually,
+          });
+        }
+      });
+    };
+    getPrices();
+  }, []);
 
   const features = [
     "Browse, stream, and download content with a secure and private connection",
@@ -43,12 +43,12 @@ const Plans = () => {
             <div className="flex flex-col space-y-6">
               <h2
                 className={
-                  "font-[700] text-[22px] sm:text-2xl md:text-3xl lg:text-[36px] sm:!leading-[120%] text-white max-w-[486px] " +
+                  "font-bold text-[22px] sm:text-2xl md:text-3xl lg:text-[36px] sm:!leading-[120%] text-white max-w-[486px] " +
                   montserratfont
                 }
               >
                 Start your online protection with{" "}
-                <span className="bg-gradient-to-r from-[#6B9AFF] to-[#125CFD] bg-clip-text text-transparent">
+                <span className="bg-linear-to-r from-[#6B9AFF] to-[#125CFD] bg-clip-text text-transparent">
                   NordVPN
                 </span>{" "}
               </h2>
@@ -82,16 +82,14 @@ const Plans = () => {
               </div>
               <h3
                 className={
-                  "font-[700] text-[22px] sm:text-2xl md:text-3xl lg:text-[40px] leading-[100%] text-[#4580FF] pt-3 " +
-                  poppinsfont
+                  "font-bold text-[22px] sm:text-2xl md:text-3xl lg:text-[40px] leading-[100%] text-[#4580FF] pt-3 "
                 }
               >
                 {plan.title}
               </h3>
               <p
                 className={
-                  "font-[700] text-[42px] leading-[100%] text-[#2C2C2C] pt-5 pb-3 " +
-                  dmsansfont
+                  "font-bold text-[42px] leading-[100%] text-[#2C2C2C] pt-5 pb-3 "
                 }
               >
                 <span className="relative">
@@ -109,24 +107,21 @@ const Plans = () => {
               </p>
               <p
                 className={
-                  "font-[500] text-base sm:text-lg leading-[130%] text-[#565656] " +
-                  dmsansfont
+                  "font-medium text-base sm:text-lg leading-[130%] text-[#565656] "
                 }
               >
                 per user/month, billed annually
               </p>
               <p
                 className={
-                  "font-[400] text-xs sm:text-sm leading-5 text-[#565656] w-full sm:w-auto pt-2 " +
-                  dmsansfont
+                  "font-[400] text-xs sm:text-sm leading-5 text-[#565656] w-full sm:w-auto pt-2 "
                 }
               >
                 *You pay Rs.{plan.price} today.*
               </p>
               <p
                 className={
-                  "font-[400] text-sm leading-[130%] text-[#565656] max-w-[268px]  " +
-                  dmsansfont
+                  "font-[400] text-sm leading-[130%] text-[#565656] max-w-[268px]  "
                 }
               >
                 *Exclusive of taxes. Terms & conditions applied.*
@@ -137,8 +132,7 @@ const Plans = () => {
               {" "}
               <ul
                 className={
-                  "font-[500] text-sm sm:text-base lg:text-[17px] leading-5 sm:leading-6 text-[#2C2C2C] space-y-4 max-w-xl " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base lg:text-[17px] leading-5 sm:leading-6 text-[#2C2C2C] space-y-4 max-w-xl "
                 }
               >
                 {features.map((feature, i) => (
@@ -160,8 +154,7 @@ const Plans = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className={
-                  "bg-gradient-to-r from-[#4798FE] to-[#2267EE] text-[#FFFFFF] font-medium text-[14.5px] py-2 sm:py-3 rounded-md px-4 sm:px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 sm:mt-6  " +
-                  dmsansfont
+                  "bg-[#1D4ED8 text-[#FFFFFF] font-medium text-[14.5px] py-2 sm:py-3 rounded-md sm:px-6 hover:scale-[1.03] px-5 transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 sm:mt-6  "
                 }
               >
                 Get started

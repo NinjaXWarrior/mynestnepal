@@ -32,7 +32,7 @@ const CodingAssistant = () => {
             <div className="text-center mb-2">
               <h2
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[120%] text-white max-w-[735px] mx-auto pt-10 " +
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[120%] text-white max-w-[735px] mx-auto pt-10 " +
                   montserratfont
                 }
               >
@@ -40,8 +40,7 @@ const CodingAssistant = () => {
               </h2>
               <p
                 className={
-                  "font-[400] text-base lg:text-xl lg:!leading-[130%] text-white max-w-[925px] mx-auto py-6 " +
-                  dmsansfont
+                  "font-[400] text-base lg:text-xl lg:!leading-[130%] text-white max-w-[925px] mx-auto py-6 "
                 }
               >
                 Boost productivity, write better codes, and accelerate your
@@ -50,7 +49,7 @@ const CodingAssistant = () => {
               </p>
             </div>
             <div className="flex mt-3 gap-6">
-            
+
               <Button
                 href="#plans"
                 aria-label="Start now — navigate to plans section"
@@ -59,7 +58,7 @@ const CodingAssistant = () => {
                 Start now
               </Button>
               <div className="flex">
-   
+
                 <Button
                   onClick={() => {
                     setIsModalOpen(true);

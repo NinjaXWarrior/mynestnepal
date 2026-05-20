@@ -27,7 +27,7 @@ const Started = () => {
             across devices, all with one account.
           </p>
           <div className="flex">
-        
+
             <Button
               href="#plans"
               role="link"

@@ -61,7 +61,7 @@ const HostingCompany = () => {
                 type="submit"
                 aria-label="Search"
                 className="bg-[#2C77F4] text-white"
-                
+
               >
                 <span className="hidden md:inline">Search</span>
                 <Search className="md:hidden w-5 h-5" />

@@ -41,15 +41,14 @@ const Error = () => {
           <div className="flex flex-col items-center justify-center w-full text-center">
             <h1
               className={
-                "text-[150px] lg:text-[200px] font-[800] bg-[linear-gradient(183.1deg,_#5495F1_8.16%,_#2649F0_79.94%)] bg-clip-text text-transparent leading-none " +
-                poppinsfont
+                "text-[150px] lg:text-[200px] font-[800] bg-[linear-gradient(183.1deg,_#5495F1_8.16%,_#2649F0_79.94%)] bg-clip-text text-transparent leading-none "
               }
             >
               4<span className="text-[#5265AE]">0</span>4
             </h1>
             <p
               className={
-                "text-xl md:text-2xl lg:text-3xl font-[500] text-[#6E82B7] max-w-xl " +
+                "text-xl md:text-2xl lg:text-3xl font-medium text-[#6E82B7] max-w-xl " +
                 montserratfont
               }
             >
@@ -59,8 +58,7 @@ const Error = () => {
             <button
               onClick={() => router.push("/")}
               className={
-                "bg-[linear-gradient(90deg,_#2447EF_0%,_#4868FF_100%)] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-lg px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap mt-4 " +
-                dmsansfont
+                "bg-[linear-gradient(90deg,_#2447EF_0%,_#4868FF_100%)] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-lg px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap mt-4 "
               }
             >
               Back to homepage

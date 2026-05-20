@@ -4,7 +4,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 function optimize() {
   return (
     <div className="my-12">
-      <LeftRight
+      {/* <LeftRight
         title="Join Thousands of Affiliates from Across the Globe"
         image="/images/optimized/affiliates/leftrightt.png"
         alt="Optimized Hosting"
@@ -28,7 +28,7 @@ function optimize() {
             point: "One-Click Installations for Cloud Applications.",
           },
         ]}
-      />
+      /> */}
       <RightLeft
         title="We’re Committed to your Success"
         image="/images/optimized/affiliates/rightleft.png"

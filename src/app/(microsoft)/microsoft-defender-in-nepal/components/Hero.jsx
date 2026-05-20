@@ -7,7 +7,7 @@ import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import {
   ChevronRight,
- 
+
 } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useState } from "react";
@@ -39,7 +39,7 @@ function Hero() {
             <div className="bg-[#0883D9] rounded-2xl p-6">
               <h1
                 className={
-                  "font-[700] text-[22px] sm:text-3xl lg:text-[50px] sm:leading-6 md:leading-[110%] text-[#FFFFFF] max-w-[740px] " +
+                  "font-bold text-[22px] sm:text-3xl lg:text-[50px] sm:leading-6 md:leading-[110%] text-[#FFFFFF] max-w-[740px] " +
                   montserratfont
                 }
               >
@@ -48,8 +48,7 @@ function Hero() {
               </h1>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base sm:leading-[150%] text-[#FFFFFF] pt-[10px] sm:pt-[18px] max-w-[640px] " +
-                  poppinsfont
+                  "font-[400] text-sm sm:text-base sm:leading-[150%] text-[#FFFFFF] pt-[10px] sm:pt-[18px] max-w-[640px] "
                 }
               >
                 Protect your business, data, and devices with Microsoft Defender
@@ -57,7 +56,7 @@ function Hero() {
                 endpoints from Nest Nepal.
               </p>
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-           
+
                 <Button
                   href="#plans"
                   aria-label="Navigate to plans section"
@@ -65,7 +64,7 @@ function Hero() {
                 >
                   Check Plans
                 </Button>
-             
+
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open modal to get a quotation"

@@ -1,3 +1,4 @@
+// import HostingCards from "@/components/home/CardsSection";
 import HostingCards from "@/components/home/CardsSection";
 import DataCenter from "@/components/home/DataCenter";
 import FAQS from "@/components/home/FAQS";

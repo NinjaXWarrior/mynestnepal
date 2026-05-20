@@ -1,6 +1,6 @@
 "use client"
 import Image from "next/image";
-import "./Defender.css";
+import "@/components/css/main.css";
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
 import { dmsansfont } from "@/components/font/dmsans";
@@ -9,8 +9,8 @@ import { useState } from "react";
 import Button from "@/components/reusables/Button";
 
 export default function Defender() {
-   const [isModalOpen, setIsModalOpen] = useState(false);
-    const [activeTab, setActiveTab] = useState("powerbi");
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("powerbi");
   return (
     <>
       <Modal
@@ -22,24 +22,22 @@ export default function Defender() {
       <div className="container my-12">
         <div
           className={
-            "font-[600] text-base leading-7 text-center " + poppinsfont
+            "font-semibold text-base leading-7 text-center " + poppinsfont
           }
         >
-          <span className="text-gradient">Microsoft Office 365</span>
+          <span className="text-gradient-defender">Microsoft Office 365</span>
         </div>
 
         <h2
           className={
-            "font-[700] text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] max-w-4xl mx-auto text-center pb-4 pt-2 " +
-            montserratfont
+            "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] max-w-4xl mx-auto text-center pb-4 pt-2 "
           }
         >
           Ultimate Data Insight With Microsoft 365 and Power BI
         </h2>
         <p
           className={
-            "font-[500] text-[14px] md:text-lg leading-6 sm:leading-[140%] text-[#202020] max-w-[837px] mx-auto text-center " +
-            dmsansfont
+            "font-medium text-[14px] md:text-lg leading-6 sm:leading-[140%] text-[#202020] max-w-[837px] mx-auto text-center "
           }
         >
           Give life to your data-driven insights with the Ultimate tool you need
@@ -48,12 +46,12 @@ export default function Defender() {
         </p>
 
         <div className="flex flex-col sm:flex-row sm:justify-center sm:items-center my-6 gap-3 sm:gap-6">
-        
+
           <Button href="#plans" className="bg-[#0976C8] text-white">
             Start Now
           </Button>
           <div className="flex">
-       
+
             <Button
               onClick={() => setIsModalOpen(true)}
               variant="empty"

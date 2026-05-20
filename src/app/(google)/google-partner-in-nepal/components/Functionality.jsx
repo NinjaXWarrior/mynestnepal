@@ -10,8 +10,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] max-w-[706px] " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] max-w-[706px] "
           }
         >
           What’s So Great about our Google Cloud plans?
@@ -31,16 +30,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-center">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Drive Digital Transformation
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 "
                 }
               >
                 Empower your business with innovative cloud solutions to
@@ -62,16 +59,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Unmatched Security and Reliability
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 "
                 }
               >
                 Robust protection for your critical cloud infrastructure.
@@ -92,16 +87,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end ">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Custom Cloud Solutions
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 "
                 }
               >
                 Cloud architectures specifically tailored to meet your unique
@@ -124,16 +117,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end ">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Foster Innovation and Growth
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] max-w-[500px] leading-6 pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] max-w-[500px] leading-6 pt-2 "
                 }
               >
                 Leverage cutting-edge cloud solutions to spark innovation and
@@ -155,16 +146,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end ">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Efficient Cost Optimization
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 pt-2 max-w-[500px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 pt-2 max-w-[500px] "
                 }
               >
                 Optimize cloud spending without sacrificing your performance and
@@ -177,16 +166,14 @@ const Functionality = () => {
           <div className="lg:col-span-4 flex flex-col justify-center p-6">
             <p
               className={
-                "font-[600] text-lg lg:text-xl leading-8 text-[#0E0E0E] " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl leading-8 text-[#0E0E0E] "
               }
             >
               Expert Support and Strategic Guidance
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#393939] max-w-[345px] pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#393939] max-w-[345px] pt-2 "
               }
             >
               Gain access to specialized expertise and tailored advice to guide

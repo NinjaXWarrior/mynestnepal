@@ -33,7 +33,7 @@ const Hero = () => {
       <section>
         <div
           className={
-            "text-3xl md:text-5xl font-[600] text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center py-10 md:py-[84px] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain " +
+            "text-3xl md:text-5xl font-semibold text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center py-10 md:py-[84px] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain " +
             poppinsfont
           }
         >
@@ -58,7 +58,7 @@ const Hero = () => {
           >
             <Link
               href="/terms-of-service"
-              className="font-[600] text-[#1818B3]"
+              className="font-semibold text-[#1818B3]"
             >
               Terms of Services
             </Link>
@@ -71,7 +71,7 @@ const Hero = () => {
           <div className="basis-full md:basis-8/12 mt-8 md:mt-0">
             {currentIndex !== null ? (
               <div>
-               
+
                 {currentIndex !== null &&
                   tosData[currentIndex].data.map((data, index) => (
                     <div key={index}>

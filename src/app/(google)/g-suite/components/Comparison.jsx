@@ -6,8 +6,8 @@ import { ArrowRight, ArrowLeft } from "lucide-react";
 
 import whmcsData from "../../../../../data/whmcs.json";
 
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
+
+
 import {
   dateAfter1Month,
   dateAfter1Year,
@@ -159,9 +159,9 @@ function Comparison() {
 
   useMemo(() => {
     const getPrices = async () => {
-      const data = whmcsData.products.product;
+      const data = whmcsData?.products?.product;
 
-      data.map((item) => {
+      data?.map((item) => {
         if (item.slug === "gsuite-business-standard") {
           setPlanData((prev) => [
             prev[0],
@@ -200,7 +200,7 @@ function Comparison() {
       <div className="mt-16 flex flex-col">
         <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
           <div className="flex flex-col">
-            <span className={`text-[#707070] text-[18px] ${poppinsfont}`}>
+            <span className={`text-[#707070] text-[18px] `}>
               Plan
             </span>
             <div className="flex items-center justify-start gap-4 mt-3">
@@ -246,14 +246,14 @@ function Comparison() {
           </div>
           {planData
             .slice(indexState.initialIndex, indexState.finalIndex)
-            .map((plan, index) => (
+            ?.map((plan, index) => (
               <div
                 key={index}
                 className="flex flex-col items-center justify-start"
               >
                 <div className="flex flex-col items-start justify-center">
                   <span
-                    className={`text-[#707070] text-[18px] font-[400] ${poppinsfont}`}
+                    className={`text-[#707070] text-[18px] font-normal `}
                   >
                     {plan.planName}
                   </span>
@@ -263,55 +263,51 @@ function Comparison() {
                       {plan.forcePrice
                         ? plan.price[billingCycle]
                         : plan.price[billingCycle] /
-                          (billingCycle === "monthly"
-                            ? 1
-                            : billingCycle === "annually"
+                        (billingCycle === "monthly"
+                          ? 1
+                          : billingCycle === "annually"
                             ? 12
                             : billingCycle === "semiannually"
-                            ? 6
-                            : 36)}
-                      <span className={"text-lg font-[300] " + poppinsfont}>
+                              ? 6
+                              : 36)}
+                      <span className={"text-lg font-[300] "}>
                         /mo
                       </span>
                     </p>
                   </div>
 
                   <p
-                    className={`text-[14px] font-[400] text-[#707070] mt-4 ${montserratfont}`}
+                    className={`text-[14px] font-normal text-[#707070] mt-4 `}
                   >
-                    {`You pay Rs. ${
-                      plan.price[billingCycle]
-                    } today. Renews at different price on ${
-                      billingCycle === "monthly"
+                    {`You pay Rs. ${plan.price[billingCycle]
+                      } today. Renews at different price on ${billingCycle === "monthly"
                         ? dateAfter1Month.getDate()
                         : billingCycle === "semiannually"
-                        ? dateAfter6Months.getDate()
-                        : billingCycle === "annually"
-                        ? dateAfter1Year.getDate()
-                        : billingCycle === "biennially"
-                        ? dateAfter2Years.getDate()
-                        : dateAfter3Years.getDate()
-                    } ${
-                      billingCycle === "monthly"
+                          ? dateAfter6Months.getDate()
+                          : billingCycle === "annually"
+                            ? dateAfter1Year.getDate()
+                            : billingCycle === "biennially"
+                              ? dateAfter2Years.getDate()
+                              : dateAfter3Years.getDate()
+                      } ${billingCycle === "monthly"
                         ? months[dateAfter1Month.getMonth()]
                         : billingCycle === "semiannually"
-                        ? months[dateAfter6Months.getMonth()]
-                        : billingCycle === "annually"
-                        ? months[dateAfter1Year.getMonth()]
-                        : billingCycle === "biennially"
-                        ? months[dateAfter2Years.getMonth()]
-                        : months[dateAfter3Years.getMonth()]
-                    }, ${
-                      billingCycle === "monthly"
+                          ? months[dateAfter6Months.getMonth()]
+                          : billingCycle === "annually"
+                            ? months[dateAfter1Year.getMonth()]
+                            : billingCycle === "biennially"
+                              ? months[dateAfter2Years.getMonth()]
+                              : months[dateAfter3Years.getMonth()]
+                      }, ${billingCycle === "monthly"
                         ? dateAfter1Month.getFullYear()
                         : billingCycle === "semiannually"
-                        ? dateAfter6Months.getFullYear()
-                        : billingCycle === "annually"
-                        ? dateAfter1Year.getFullYear()
-                        : billingCycle === "biennially"
-                        ? dateAfter2Years.getFullYear()
-                        : dateAfter3Years.getFullYear()
-                    }.`}
+                          ? dateAfter6Months.getFullYear()
+                          : billingCycle === "annually"
+                            ? dateAfter1Year.getFullYear()
+                            : billingCycle === "biennially"
+                              ? dateAfter2Years.getFullYear()
+                              : dateAfter3Years.getFullYear()
+                      }.`}
                   </p>
 
                   <Button href={plan.planLink} variant="comparisionpricing">
@@ -322,14 +318,14 @@ function Comparison() {
             ))}
         </div>
         <div className="w-full bg-[#FAFAFA] py-3 px-4 mt-6">
-          <span className={`text-[#707070] text-[18px] ${poppinsfont}`}>
+          <span className={`text-[#707070] text-[18px] `}>
             Features
           </span>
         </div>
         <div
-          className={`w-full gap-5 divide-y divide-[#e5e7eb] text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
+          className={`w-full gap-5 divide-y divide-[#e5e7eb] text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll `}
         >
-          {features.map((feature, feature_index) => (
+          {features?.map((feature, feature_index) => (
             <div
               key={feature_index}
               className="grid grid-cols-2 lg:grid-cols-4 px-4 py-3.5 "
@@ -337,7 +333,7 @@ function Comparison() {
               <div>{features[feature_index]}</div>
               {planData
                 .slice(indexState.initialIndex, indexState.finalIndex)
-                .map((plan, plan_index) => (
+                ?.map((plan, plan_index) => (
                   <div
                     key={plan_index}
                     className="w-full text-center font-medium"
@@ -348,8 +344,8 @@ function Comparison() {
             </div>
           ))}
         </div>
-      </div>
-    </div>
+      </div >
+    </div >
   );
 }
 

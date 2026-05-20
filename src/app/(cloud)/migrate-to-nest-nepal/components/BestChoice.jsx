@@ -9,8 +9,7 @@ const BestChoice = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] lg:leading-[130%] text-[#242424] max-w-3xl " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[50px] sm:leading-[44px] lg:leading-[130%] text-[#242424] max-w-3xl "
           }
         >
           What makes Nest Nepal the <span className="text-[#49A2FA]">#1</span>{" "}
@@ -18,7 +17,7 @@ const BestChoice = () => {
         </h2>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
-        <div className="lg:col-span-4 bg-gradient-to-r from-[#D4E6FF] to-[#F5F9FF] rounded-2xl flex flex-col lg:flex-row justify-between items-center">
+        <div className="lg:col-span-4 bg-linear-to-r from-[#D4E6FF] to-[#F5F9FF] rounded-2xl flex flex-col lg:flex-row justify-between items-center">
           <div className="flex justify-center items-end">
             <Image
               src="/images/optimized/migration/choice1.png"
@@ -32,16 +31,14 @@ const BestChoice = () => {
             <div className="p-6 flex flex-col">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#2B2B2B] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#2B2B2B] leading-6 "
                 }
               >
                 Priority Support
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:max-w-[219px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:max-w-[219px] pt-2 "
                 }
               >
                 Assistance with migrating your existing website or application
@@ -55,16 +52,14 @@ const BestChoice = () => {
             <div className="flex flex-col p-6 lg:p-0 lg:pb-6 lg:items-center h-full">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#3AA323] lg:text-center leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#3AA323] lg:text-center leading-6 "
                 }
               >
                 Competitive Pricing
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#3AA323] leading-6 lg:text-center pt-2 max-w-xs " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#3AA323] leading-6 lg:text-center pt-2 max-w-xs "
                 }
               >
                 While offering premium hosting services, I would strive to
@@ -78,16 +73,14 @@ const BestChoice = () => {
           <div className="p-6 md:p-8 flex flex-col justify-center">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#2B2B2B] leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#2B2B2B] leading-6 "
               }
             >
               Free SSL Certificate
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 max-w-md pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 max-w-md pt-2 "
               }
             >
               Options to set up professional email addresses associated with
@@ -117,16 +110,14 @@ const BestChoice = () => {
           <div className="flex flex-col justify-center">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#2B2B2B] lg:text-right leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#2B2B2B] lg:text-right leading-6 "
               }
             >
               Daily Backup
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:text-right lg:max-w-[258px] pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#2B2B2B] leading-6 lg:text-right lg:max-w-[258px] pt-2 "
               }
             >
               Offers a range of plans to accommodate varying resource needs,
@@ -140,16 +131,14 @@ const BestChoice = () => {
             <div className="p-6 text-[#2B2B2B]">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#2B2B2B] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#2B2B2B] leading-6 "
                 }
               >
                 Easy Migration
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base leading-6 text-[#2B2B2B] lg:max-w-xs pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base leading-6 text-[#2B2B2B] lg:max-w-xs pt-2 "
                 }
               >
                 Assistance with migrating your existing website or application
@@ -167,7 +156,7 @@ const BestChoice = () => {
             </div>
           </div>
         </div>
-        <div className="lg:col-span-4 bg-gradient-to-r from-[#A4C9FF] to-[#6D9FE5] rounded-2xl flex lg:flex-col flex-col-reverse justify-between">
+        <div className="lg:col-span-4 bg-linear-to-r from-[#A4C9FF] to-[#6D9FE5] rounded-2xl flex lg:flex-col flex-col-reverse justify-between">
           {" "}
           <div className="flex lg:flex-row flex-col-reverse">
             <div className="flex justify-start items-center w-full">
@@ -181,16 +170,14 @@ const BestChoice = () => {
             <div className="flex flex-col justify-center p-6 lg:pb-6">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-white lg:text-start leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-white lg:text-start leading-6 "
                 }
               >
                 Scalable Solutions
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-white leading-6 lg:text-start pt-2 max-w-xs " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-white leading-6 lg:text-start pt-2 max-w-xs "
                 }
               >
                 Nepal-based servers to ensure low latency and faster access for

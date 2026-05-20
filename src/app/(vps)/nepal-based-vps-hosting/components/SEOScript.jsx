@@ -35,6 +35,7 @@ const SEOScript = () => {
       type="application/ld+json"
       dangerouslySetInnerHTML={nepalVpsHostingSchema()}
       key="product-jsonld"
+      defer
     />
   );
 };

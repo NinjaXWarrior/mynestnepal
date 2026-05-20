@@ -8,8 +8,7 @@ function BiginBenefits() {
       <div className="text-center">
         <h2
           className={
-            "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl tracking-wide mt-8 " +
-            montserratfont
+            "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl tracking-wide mt-8 "
           }
         >
           Benefits of Bigin
@@ -49,7 +48,7 @@ function BiginBenefits() {
         </div>
         <div className="bg-[#0ECA6D] p-8 rounded-xl flex flex-col">
           <div className="flex flex-col items-center justify-center w-full text-center">
-            <p className="text-white font-[700] text-lg sm:text-2xl">
+            <p className="text-white font-bold text-lg sm:text-2xl">
               Seamless Integration.
             </p>
           </div>
@@ -65,7 +64,7 @@ function BiginBenefits() {
 
         <div className="bg-[#0ECA6D] rounded-xl flex flex-col overflow-hidden">
           <div className="flex flex-col items-center justify-center w-full pt-8 px-8 text-center">
-            <p className="text-white font-[700] text-lg sm:text-2xl">
+            <p className="text-white font-bold text-lg sm:text-2xl">
               Automation & Workflow Efficiency
             </p>
           </div>
@@ -81,7 +80,7 @@ function BiginBenefits() {
 
         <div className="bg-[#0ECA6D] rounded-xl flex flex-col items-center justify-center text-center overflow-hidden">
           <div className="flex flex-col items-center w-full text-center justify-center pt-8 px-8">
-            <p className="text-white text-lg sm:text-2xl font-[700]">
+            <p className="text-white text-lg sm:text-2xl font-bold">
               Mobile CRM Access
             </p>
           </div>
@@ -96,10 +95,10 @@ function BiginBenefits() {
         </div>
         <div className="col-span-1 sm:col-span-2 bg-[#0ECA6D] rounded-xl flex flex-col md:flex-row">
           <div className="flex flex-col items-center w-full p-8">
-            <p className="text-white text-lg sm:text-2xl font-[700]">
+            <p className="text-white text-lg sm:text-2xl font-bold">
               Synergize via built-in integrations with third-party apps
             </p>
-            <p className="text-white font-[500] text-sm sm:text-base mt-2 sm:mt-4">
+            <p className="text-white font-medium text-sm sm:text-base mt-2 sm:mt-4">
               You can also pair up with 5,000+ apps through Zapier and Zoho
               Flow.
             </p>

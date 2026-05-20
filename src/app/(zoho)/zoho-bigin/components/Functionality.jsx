@@ -9,7 +9,7 @@ const Functionality = () => {
     <div className="container py-12">
       <div
         className={
-          "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
@@ -38,16 +38,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end items-center text-center">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Pipeline Management{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 "
                 }
               >
                 Easy deal tracking with drag-and-drop, multi-sales pipeline
@@ -68,16 +66,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end items-center text-center">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Multichannel Communications{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 "
                 }
               >
                 Communicate with customers directly from the CRM & various
@@ -98,16 +94,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-end items-center text-center">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Contact & Deal Management{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] pt-2 "
                 }
               >
                 Store & manage all customer interactions and their customization
@@ -119,7 +113,7 @@ const Functionality = () => {
         <div className="bg-[#2CF984] xl:bg-[url('/images/optimized/zoho-bigin/greenbg.png')] bg-cover border-[1px] p-6 sm:p-8 border-[#F5F5F5] rounded-2xl shadow-[0px_15px_21px_3px_#91919114] flex flex-col justify-center items-center">
           <p
             className={
-              "font-[600] text-lg lg:text-xl leading-8 text-[#0E0E0E] " +
+              "font-semibold text-lg lg:text-xl leading-8 text-[#0E0E0E] " +
               poppinsfont
             }
           >
@@ -140,16 +134,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-center  text-center lg:text-left items-center lg:items-start">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Workflow Automation{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 md:max-w-[245px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 md:max-w-[245px] pt-2 "
                 }
               >
                 Reduce manual work with predefined workflows & follow-ups
@@ -177,16 +169,14 @@ const Functionality = () => {
             <div className="p-6 flex flex-col justify-center text-center lg:text-left items-center lg:items-start">
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Remote Access{" "}
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 md:max-w-[204px] pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 md:max-w-[204px] pt-2 "
                 }
               >
                 Manage deals and contacts anywhere with our Cloud-Based Access

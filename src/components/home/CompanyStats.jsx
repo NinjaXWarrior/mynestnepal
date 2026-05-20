@@ -10,7 +10,7 @@ const CompanyStats = () => {
   return (
     <div
       className={cn(
-        "bg-gradient-to-r from-[#1818B3] to-[#1818B3] mt-12 relative overflow-hidden ",
+        "bg-linear-to-r from-[#1818B3] to-[#1818B3] mt-12 relative overflow-hidden ",
         dmsansfont
       )}
     >
@@ -27,7 +27,7 @@ const CompanyStats = () => {
         <div className="text-sm sm:text-base font-[400] text-white">
           We’re only missing yours!
         </div>
-        <div className="bg-gradient-to-r from-transparent via-[#fff] to-transparent min-h-[1px] w-full max-w-[200px] mt-2"></div>
+        <div className="bg-linear-to-r from-transparent via-[#fff] to-transparent min-h-[1px] w-full max-w-[200px] mt-2"></div>
 
         <Button
           href="tel:+977-9815-1111-99"
@@ -38,7 +38,7 @@ const CompanyStats = () => {
         </Button>
       </div>
       <div className="absolute bottom-0 right-0 invisible md:visible">
-        <Image
+        <Image loading="lazy"
           src={"/images/optimized/other/brl.png"}
           width={150}
           height={150}
@@ -46,7 +46,7 @@ const CompanyStats = () => {
         />
       </div>
       <div className="absolute top-0 left-0 rotate-180 invisible md:visible">
-        <Image
+        <Image loading="lazy"
           src={"/images/optimized/other/brl.png"}
           width={150}
           height={150}
@@ -54,7 +54,7 @@ const CompanyStats = () => {
         />
       </div>
       <div className="absolute top-0 left-[50%] right-0 translate-x-[35%] invisible md:visible">
-        <Image
+        <Image loading="lazy"
           src={"/images/optimized/other/par.png"}
           width={200}
           height={200}
@@ -62,7 +62,7 @@ const CompanyStats = () => {
         />
       </div>
       <div className="absolute bottom-0 right-[50%] left-0 translate-x-[35%] invisible md:visible">
-        <Image
+        <Image loading="lazy"
           src={"/images/optimized/other/par.png"}
           width={200}
           height={200}

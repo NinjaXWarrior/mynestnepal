@@ -10,8 +10,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pb-12">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-5xl " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-5xl "
           }
         >
           What’s So Great about our Zoho Workplace plans?
@@ -30,8 +29,7 @@ const Functionality = () => {
           <div className="flex justify-center items-center pt-6">
             <p
               className={
-                "text-center px-4 py-1 bg-[#F35D50] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
-                poppinsfont
+                "text-center px-4 py-1 bg-[#F35D50] rounded-full font-bold text-sm sm:text-base leading-8 text-white "
               }
             >
               Cross-Device Accessibility
@@ -59,8 +57,7 @@ const Functionality = () => {
             <div className="flex justify-center items-center pt-6">
               <p
                 className={
-                  "text-center px-4 py-1 bg-[#41A536] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
-                  poppinsfont
+                  "text-center px-4 py-1 bg-[#41A536] rounded-full font-bold text-sm sm:text-base leading-8 text-white "
                 }
               >
                 Advanced Security
@@ -76,8 +73,7 @@ const Functionality = () => {
             </div>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 "
               }
             >
               Enterprise-grade security with role-based access and encryption.
@@ -87,8 +83,7 @@ const Functionality = () => {
             <div className="flex justify-center items-center pt-6">
               <p
                 className={
-                  "text-center px-4 py-1 bg-[#4799EC] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
-                  poppinsfont
+                  "text-center px-4 py-1 bg-[#4799EC] rounded-full font-bold text-sm sm:text-base leading-8 text-white "
                 }
               >
                 Seamless Team Collaboration
@@ -104,8 +99,7 @@ const Functionality = () => {
             </div>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 "
               }
             >
               Real-time co-editing and task management for smooth workflow.
@@ -117,8 +111,7 @@ const Functionality = () => {
             <div className="flex justify-center items-center pt-6">
               <p
                 className={
-                  "text-center px-4 py-1 bg-[#E8B66C] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
-                  poppinsfont
+                  "text-center px-4 py-1 bg-[#E8B66C] rounded-full font-bold text-sm sm:text-base leading-8 text-white "
                 }
               >
                 Online Document Collboration
@@ -134,8 +127,7 @@ const Functionality = () => {
             </div>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 "
               }
             >
               Create, edit, and share files seamlessly with the Zoho ecosystem.
@@ -145,8 +137,7 @@ const Functionality = () => {
             <div className="flex justify-center items-center pt-6">
               <p
                 className={
-                  "text-center px-4 py-1 bg-[#4799EC] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
-                  poppinsfont
+                  "text-center px-4 py-1 bg-[#4799EC] rounded-full font-bold text-sm sm:text-base leading-8 text-white "
                 }
               >
                 Cloud Storage & Management
@@ -162,8 +153,7 @@ const Functionality = () => {
             </div>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#393939] text-center py-6 px-4 "
               }
             >
               Store and manage business files securely with Zoho WorkDrive.
@@ -174,8 +164,7 @@ const Functionality = () => {
           <div className="flex justify-center items-center pt-6">
             <p
               className={
-                "text-center px-4 py-1 bg-[#41A536] rounded-full font-[700] text-sm sm:text-base leading-8 text-white " +
-                poppinsfont
+                "text-center px-4 py-1 bg-[#41A536] rounded-full font-bold text-sm sm:text-base leading-8 text-white "
               }
             >
               Integrated Communication

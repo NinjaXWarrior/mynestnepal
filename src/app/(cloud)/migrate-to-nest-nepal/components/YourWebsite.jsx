@@ -9,7 +9,7 @@ const YourWebsite = () => {
     <div className="container my-12">
       <div
         className={
-          "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
           montserratfont
         }
       >
@@ -38,16 +38,14 @@ const YourWebsite = () => {
             <div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 " +
-                  poppinsfont
+                  "text-[#091329] font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 "
                 }
               >
                 Your WordPress Site, Fully Preserved
               </p>
               <p
                 className={
-                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-2xl " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-2xl "
                 }
               >
                 Whether its from host to host or domain to domain, we handle
@@ -71,16 +69,14 @@ const YourWebsite = () => {
             <div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 " +
-                  poppinsfont
+                  "text-[#091329] font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 "
                 }
               >
                 Flawless Transfers, Every Time
               </p>
               <p
                 className={
-                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-2xl " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-2xl "
                 }
               >
                 We transition your site between platforms — preserving every bit
@@ -105,8 +101,7 @@ const YourWebsite = () => {
               </div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[250px] " +
-                  poppinsfont
+                  "text-[#091329] font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[250px] "
                 }
               >
                 Your Data, Safely Delivered
@@ -115,8 +110,7 @@ const YourWebsite = () => {
             <div className="sm:mt-3">
               <p
                 className={
-                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[540px] " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[540px] "
                 }
               >
                 Whether it’s MySQL or beyond, we ensure secure, error-free
@@ -138,8 +132,7 @@ const YourWebsite = () => {
               </div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[290px] " +
-                  poppinsfont
+                  "text-[#091329] font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[290px] "
                 }
               >
                 Changing Hosts? No Problem
@@ -148,8 +141,7 @@ const YourWebsite = () => {
             <div className="sm:mt-3">
               <p
                 className={
-                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[540px] " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[540px] "
                 }
               >
                 We migrate everything from one cPanel to another — files,
@@ -174,16 +166,14 @@ const YourWebsite = () => {
             <div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 " +
-                  poppinsfont
+                  "text-[#091329] font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 "
                 }
               >
                 Scale Up, Stress Down
               </p>
               <p
                 className={
-                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-xl " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-xl "
                 }
               >
                 Upgrade your hosting, not your headaches. Move to a faster, more
@@ -207,16 +197,14 @@ const YourWebsite = () => {
             <div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 " +
-                  poppinsfont
+                  "text-[#091329] font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl sm:leading-9 "
                 }
               >
                 Redesign. Rebuild. Reimagine.
               </p>
               <p
                 className={
-                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-xl " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-xl "
                 }
               >
                 From WordPress to any platform or server, we handle full CMS
@@ -241,8 +229,7 @@ const YourWebsite = () => {
               </div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[270px] " +
-                  poppinsfont
+                  "text-[#091329] font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[270px] "
                 }
               >
                 Stress-free Server Switching
@@ -251,8 +238,7 @@ const YourWebsite = () => {
             <div className="sm:mt-3">
               <p
                 className={
-                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[500px] " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[500px] "
                 }
               >
                 We’ll move your entire website — files, databases, and
@@ -274,8 +260,7 @@ const YourWebsite = () => {
               </div>
               <p
                 className={
-                  "text-[#091329] font-[600] text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[250px] " +
-                  poppinsfont
+                  "text-[#091329] font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl mt-3 sm:mt-0 sm:leading-10 sm:max-w-[250px] "
                 }
               >
                 Keep Your SEO & Traffic Intact
@@ -284,8 +269,7 @@ const YourWebsite = () => {
             <div className="sm:mt-3">
               <p
                 className={
-                  "font-[500] text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[500px] " +
-                  dmsansfont
+                  "font-medium text-sm sm:text-base text-[#091329CC] leading-6 mt-2 max-w-[500px] "
                 }
               >
                 Changing domains? We’ll redirect everything the right way —

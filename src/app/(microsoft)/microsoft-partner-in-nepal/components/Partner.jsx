@@ -10,7 +10,7 @@ const Partner = () => {
         <div>
           <h2
             className={
-              "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[44px] sm:!leading-[130%] text-[#12141D] " +
+              "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[44px] sm:!leading-[130%] text-[#12141D] " +
               montserratfont
             }
           >
@@ -27,7 +27,7 @@ const Partner = () => {
             solutions, and professional services. The Microsoft Partner Program
             gives partners access to training, support, and tools to help them
             sell authentic Microsoft software to companies, developers, and
-            organizations. 
+            organizations.
             <br /> <br /> Nest Nepal assists local organizations with the
             purchase, implementation, and administration of these tools through
             official Microsoft licensing as a Microsoft Partner in Nepal.

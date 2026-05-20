@@ -22,8 +22,7 @@ export default function NewBenefits() {
             </p>
             <h2
               className={
-                "text-xl md:text-3xl lg:text-[40px] font-bold mt-2 md:!leading-10 " +
-                poppinsfont
+                "text-xl md:text-3xl lg:text-[40px] font-bold mt-2 md:!leading-10 "
               }
             >
               Benefits of Microsoft <br className="hidden md:flex" /> Partner In
@@ -55,8 +54,7 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] " +
-                dmsansfont
+                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] "
               }
             >
               Microsoft partners in Nepal provide region-specific solutions by
@@ -83,8 +81,7 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] " +
-                dmsansfont
+                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] "
               }
             >
               Avoid unauthorized sellers; certified partners ensure you receive
@@ -110,8 +107,7 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] " +
-                dmsansfont
+                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] "
               }
             >
               Partners have direct connections to Microsoft, allowing faster
@@ -138,8 +134,7 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] " +
-                dmsansfont
+                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] "
               }
             >
               Unlike generic resellers, Microsoft Partners offer you strategic

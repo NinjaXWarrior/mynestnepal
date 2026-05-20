@@ -1,19 +1,57 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
-import "./NewHero.css";
-import { useEffect } from "react";
-import { useState } from "react";
-import Modal from "@/components/reusables/Modal";
 import Button from "@/components/reusables/Button";
+import Modal from "@/components/reusables/Modal";
+import { Check } from "lucide-react";
+import Image from "next/image";
+import { useEffect, useRef, useState } from "react";
 
+export const GoogleWorkspaceWord = ({ className = " ", workspaceClassName = "workspace " }) => (
+  <>
+    <span className={className}>
+      <span className="g">G</span>
+      <span className="o">o</span>
+      <span className="o2">o</span>
+      <span className="g">g</span>
+      <span className="l">l</span>
+      <span className="e">e</span>
+    </span>
+    &nbsp;
+    <span className={workspaceClassName}>Workspace</span>
+    &nbsp;
+  </>
+);
+
+const featureList = [
+  {
+    title: "Easy Setup & Customization",
+  },
+  {
+    title: "Seamless Integration",
+  },
+  {
+    title: "Multi Channel Communication",
+  },
+];
 function NewHero() {
   const [isPhone, setIsPhone] = useState(false);
+  const [showThumbnail, setShowThumbnail] = useState(true);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("gsuite");
+  const [isPlaying, setIsPlaying] = useState(false);
+  const videoRef = useRef(null);
+  const isSeeking = useRef(false);
+
+  const handlePlay = () => {
+    setIsPlaying(true);
+    videoRef.current?.play();
+  };
+
+  const handlePause = () => {
+    if (!isSeeking.current) {
+      setIsPlaying(false);
+    }
+  };
 
   useEffect(() => {
     if (window?.innerWidth <= 768) {
@@ -22,102 +60,68 @@ function NewHero() {
   }, []);
 
   return (
-    <>
+    <div className="relative min-h-[95vh]">
+      <div className="absolute inset-0 ">
+        <div className="h-full w-full relative">
+          <Image src="/images/optimized/g-suite/bg.svg" alt="hero background" fill className="object-cover" />
+        </div>
+      </div>
       <Modal
         isModalOpen={isModalOpen}
         setIsModalOpen={setIsModalOpen}
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="grid grid-cols-1 xl:grid-cols-10 gap-6 container my-12">
-        <div className="xl:col-span-4">
-          <div className="flex flex-col justify-center w-full">
-            <p className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}>
-              <span className="gsuite-text-container px-3 py-2 rounded-md">
-                <span className=" text-[#393939]">
-                  GOOGLE WORKSPACE IN NEPAL
-                </span>
-              </span>
-            </p>
-            <h1
-              className={
-                "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-lg " +
-                montserratfont
-              }
-            >
-              Boost your Productivity And Efficiency With{" "}
-              {!isPhone ? (
-                <Image
-                  src="/images/optimized/g-suite/gwss.png"
-                  width={300}
-                  height={300}
-                  alt="logo"
-                  className="py-2 inline-block"
-                />
-              ) : (
-                <span className="gsuite-text-gradient">Google Workspace</span>
-              )}
+      <section className="  relative">
+        {/* <Image
+          className=" absolute z-[1] left-0 top-0 object-contain h-auto w-[332px]"
+          src="/images/google_partners/left_gradient.png"
+          height={570}
+          width={648}
+          alt="gradeint left"
+        />
+        <Image
+          className=" absolute z-[1] right-0 top-8 object-contain h-auto w-[332px]"
+          src="/images/google_partners/right_gradient.png"
+          height={446}
+          width={532}
+          alt="gradient left"
+        /> */}
+        <div className="relative z-3 h-full!  lg:min-h-[90vh] flex flex-col lg:flex-row gap-8  2xl:gap-14 container items-center py-8    overflow-clip ">
+          <div className="flex flex-col justify-center w-full lg:flex-1 gap-4">
+            <span className="  bg-white/20  py-1 rounded-full font-semibold w-fit">
+              Google Workspace
+            </span>
+            <h1 className={"heading1 max-w-lg "}>
+              Transform and Grow your Business with <GoogleWorkspaceWord />
             </h1>
+
             <p
               className={
-                "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-lg " +
-                dmsansfont
+                "text-[14px] md:text-[18px] leading-[150%] tracking-normal font-[400] max-w-lg 2xl:max-w-xl"
               }
             >
-              Enhance Workflow Efficiency: Google Workspace for Seamless
-              Collaboration and Productivity Boost in Every Business
+              Enhance Workflow Efficiency: Google Workspace for Seamless Collaboration and Productivity Boost in Every Business
             </p>
-            <ul
-              className={
-                "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                dmsansfont
-              }
-            >
-              <div className="flex flex-col gap-4 sm:gap-6">
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/g-suite/gwic1.svg"
-                    alt="Seamless Collaboration"
-                  />
-                  Seamless Collaboration
+
+            <ul className=" space-y-4">
+              {featureList.map((item, index) => (
+                <li
+                  key={index}
+                  className="flex gap-x-1.5 items-center font-[400] text-[16px]  "
+                >
+                  <button className=" bg-[#4285f4] rounded-full text-white p-1 ">
+                    <Check className="size-[12px]" />
+                  </button>
+
+                  <span className="">{item.title}</span>
                 </li>
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/g-suite/gwic2.svg"
-                    alt="Enhanced Data Protection"
-                  />
-                  Enhanced Data Protection
-                </li>
-              </div>
-              <div className="flex flex-col gap-4 sm:gap-6">
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/g-suite/gwic3.svg"
-                    alt="User-Friendly Management"
-                  />
-                  User-Friendly Management
-                </li>
-                <li className="flex gap-x-1.5 items-center">
-                  <Image
-                    width={24}
-                    height={24}
-                    src="/images/optimized/g-suite/gwic4.svg"
-                    alt="24/7 Expert Support"
-                  />
-                  24/7 Expert Support
-                </li>
-              </div>
+              ))}
             </ul>
-            <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-       
+
+            <div className="flex flex-row mt-3 gap-3 sm:gap-6">
               <Button
-                className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                className="bg-[#4285f4]  text-white  "
                 aria-label="Check available plans"
                 variant="default"
                 href="#plans"
@@ -127,7 +131,7 @@ function NewHero() {
 
               <Button
                 aria-label="Get a quotation"
-                className=""
+                className=" "
                 variant="outline"
                 onClick={() => setIsModalOpen(true)}
               >
@@ -135,120 +139,118 @@ function NewHero() {
               </Button>
             </div>
           </div>
-        </div>
-        <div className="hidden xl:flex items-center col-span-6 relative">
-          <div className="grid grid-cols-10 gap-4 z-[2]">
-            <div className="col-span-3 bg-white rounded-xl">
-              <div className="shadow-lg hidden xl:flex flex-col justify-between items-center h-full overflow-hidden rounded-lg">
-                <Image
-                  width={200}
-                  height={200}
-                  alt="google title"
-                  src="/images/optimized/g-suite/googletitle.png"
-                  className="bg-cover pt-4"
-                />
-                <Image
-                  width={420}
-                  height={480}
-                  alt="google hero girl"
-                  src="/images/optimized/g-suite/googlegirl.png"
-                  className="bg-cover"
-                />
-              </div>
-            </div>
-            <div className="col-span-7 grid grid-rows-2 gap-4">
-              <div className="bg-white grid grid-cols-2 shadow-lg items-center rounded-lg">
-                <div className="flex flex-col items-start justify-center p-4">
-                  <h2
-                    className={
-                      "text-[#0B0B0B] font-[600] text-xl pb-1 " + poppinsfont
-                    }
-                  >
-                    Google Mail
-                  </h2>
-                  <p
-                    className={
-                      "font-[500] text-sm text-[#595858] mt-1 leading-5 " +
-                      dmsansfont
-                    }
-                  >
-                    Fast, secure, and intelligent email for seamless
-                    communication.
-                  </p>
-                </div>
-                <div className="flex items-center justify-evenly">
+          <div className="hidden lg:flex items-center lg:w-[55%] relative">
+            <div className="flex gap-4 items-center gap-4 z-[2]">
+              <div className=" bg-white rounded-xl flex-1 ">
+                <div className="shadow-lg hidden lg:flex flex-col justify-between items-center h-full overflow-hidden rounded-lg min-h-[250px] xl:min-h-[300px] px-2">
                   <Image
-                    src="/images/optimized/g-suite/googlemail.svg"
-                    width={250}
-                    height={250}
-                    alt="google email"
+                    width={200}
+                    height={200}
+                    alt="google title"
+                    src="/images/optimized/g-suite/googletitle.png"
+                    className="bg-cover pt-4"
+                  />
+                  <Image
+                    width={420}
+                    height={480}
+                    alt="google hero girl"
+                    src="/images/optimized/g-suite/googlegirl.png"
+                    className="bg-cover"
                   />
                 </div>
               </div>
-              <div className="grid grid-cols-10 gap-4">
-                <div className="col-span-7 grid grid-cols-2 bg-white shadow-lg rounded-lg items-center justify-center">
-                  <div className="flex flex-col items-start justify-center px-6 py-4">
+              <div className="w-[70%] grid grid-rows-2 gap-4">
+                <div className="bg-white grid grid-cols-2 shadow-lg items-center rounded-lg">
+                  <div className="flex flex-col items-start justify-center p-4">
                     <h2
                       className={
-                        "text-[#0B0B0B] font-[500] text-xl pb-1 " + poppinsfont
+                        "text-[#0B0B0B] font-semibold text-xl pb-1 "
                       }
                     >
-                      Book an{" "}
-                      <span className="font-[700] text-xl">Appointment</span>
+                      Google Mail
                     </h2>
                     <p
                       className={
-                        "font-[500] text-sm text-[#595858] mt-1 leading-5 " +
-                        dmsansfont
+                        " text-sm text-[#595858] mt-1 leading-5 "
                       }
                     >
-                      Speak with our experts about your goals.
+                      Fast, secure, and intelligent email for seamless
+                      communication.
                     </p>
-                    <div className="mt-3">
-             
-                      <Button
-                        aria-label="Schedule a session now"
-                        onClick={() => setIsModalOpen(true)}
-                        className="text-white bg-[#2C77F4]"
-                        variant=""
-                        size="md"
-                      >
-                        Schedule Now
-                      </Button>
-                    </div>
                   </div>
-                  <div className="hidden xl:flex items-center justify-center">
+                  <div className="flex items-center justify-evenly">
                     <Image
-                      src="/images/optimized/g-suite/logo.png"
-                      height={100}
-                      width={100}
-                      alt="logo"
+                      src="/images/optimized/g-suite/googlemail.svg"
+                      width={250}
+                      height={250}
+                      alt="google email"
                     />
                   </div>
                 </div>
-                <div className="bg-white items-center justify-end h-full rounded-lg shadow-xl col-span-3 flex w-full">
-                  <Image
-                    src="/images/optimized/g-suite/gemini.png"
-                    height={138}
-                    width={156}
-                    alt="gemini"
-                  />
-                </div>
+                <section className="grid grid-cols-10 gap-4">
+                  <div className="col-span-7 grid grid-cols-2 bg-white shadow-lg rounded-lg items-center justify-center">
+                    <div className="flex flex-col items-start justify-center px-4 py-4">
+                      <h2
+                        className={
+                          "text-[#0B0B0B]  text-xl pb-1 "
+                        }
+                      >
+                        Book an{" "}
+                        <span className="font-[700] text-xl">Appointment</span>
+                      </h2>
+                      <p
+                        className={
+                          " text-xs text-[#595858] mt-1 leading-[120%] "
+                        }
+                      >
+                        Speak with our experts about your goals.
+                      </p>
+                      <div className="mt-3">
+
+                        <Button
+                          aria-label="Schedule a session now"
+                          onClick={() => setIsModalOpen(true)}
+                          className="text-white bg-[#2C77F4]"
+                          variant=""
+                          size="md"
+                        >
+                          Schedule Now
+                        </Button>
+                      </div>
+                    </div>
+                    <div className="hidden xl:flex items-center justify-center ">
+                      <Image
+                        src="/images/optimized/g-suite/logo.png"
+                        height={100}
+                        width={100}
+                        alt="logo"
+                      />
+                    </div>
+                  </div>
+                  <div className="bg-white items-center justify-end h-full rounded-lg shadow-xl col-span-3 flex w-full pl-2.5">
+                    <Image
+                      src="/images/optimized/g-suite/gemini.png"
+                      height={138}
+                      width={156}
+                      alt="gemini"
+                    />
+                  </div>
+                </section>
               </div>
             </div>
-          </div>
-          <div className="absolute z-[1] left-[50%] -translate-x-[50%] top-[50%] -translate-y-[50%]">
-            <Image
-              src="/images/optimized/g-suite/rainbowbg.svg"
-              alt="ellipse"
-              width={700}
-              height={700}
-              className="min-h-[700px] min-w-[700px]"
-            />
+            <div className="absolute z-[1] left-[50%] -translate-x-[50%] top-[50%] -translate-y-[50%]">
+              <Image
+                src="/images/optimized/g-suite/rainbowbg.svg"
+                alt="ellipse"
+                width={700}
+                height={700}
+                className="min-h-[700px] min-w-[650px]"
+              />
+            </div>
           </div>
         </div>
-      </div>
-    </>
+      </section>
+    </div>
   );
 }
 

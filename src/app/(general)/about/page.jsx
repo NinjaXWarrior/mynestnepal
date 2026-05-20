@@ -12,8 +12,6 @@ import Core from "./components/Core";
 import FAQS from "./components/FAQS";
 import NextHero from "./components/NextHero";
 import RootedTrust from "./components/RootedTrust";
-import AboutStats from "@/components/home/AboutStats";
-import Fuel from "./components/Fuel";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -44,15 +42,13 @@ const About = () => {
       <SEOScript />
       <SEOSchema />
       <NextHero />
-      {/* <Stats /> */}
       {/* <ReviewTab /> */}
-      {/* <RootedTrust /> */}
-      <Fuel />
+      <RootedTrust />
+      {/* <Fuel /> */}
       {/* <Workspace /> */}
       <Core />
-      {/* <AboutWeWork /> */}
+      <AboutWeWork />
       <PeoplesChoice />
-      <AboutStats />
       <OurClient />
       {/* <Testimonials /> */}
       {/* <OurTeam /> */}

@@ -9,8 +9,7 @@ const ZohoBenefits = () => {
       <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pb-12">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-4xl " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-4xl "
           }
         >
           What’s So Great about our Zoho CRM plans?
@@ -38,16 +37,14 @@ const ZohoBenefits = () => {
             <div className="p-6 flex flex-col justify-center gap-2">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 AI & Analytics
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] "
                 }
               >
                 Uncover trends and predict outcomes with Zia's AI-powered
@@ -68,16 +65,14 @@ const ZohoBenefits = () => {
             <div className="p-6 flex flex-col justify-center gap-2">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Sales Force Management
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] "
                 }
               >
                 Automate your sales workflow to close deals faster and focus on
@@ -98,16 +93,14 @@ const ZohoBenefits = () => {
             <div className="p-6 flex flex-col justify-center gap-2">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Performance Evaluation
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] "
                 }
               >
                 Track goals and boost productivity with sales forecasting and
@@ -130,16 +123,14 @@ const ZohoBenefits = () => {
             <div className="p-6 flex flex-col justify-center gap-2">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 Easy Customization
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] "
                 }
               >
                 Tailor Zoho CRM to your business with flexible modules, layouts,
@@ -160,16 +151,14 @@ const ZohoBenefits = () => {
             <div className="p-6 flex flex-col justify-center gap-2">
               <p
                 className={
-                  "font-[600] text-lg sm:text-xl text-[#0E0E0E] leading-6 " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
                 }
               >
                 3rd Party Integrations
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] "
                 }
               >
                 Connect seamlessly with your favorite tools through powerful

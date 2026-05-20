@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
@@ -12,7 +12,7 @@ import Button from "@/components/reusables/Button";
 
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
-    const [activeTab, setActiveTab] = useState("affiliates");
+  const [activeTab, setActiveTab] = useState("affiliates");
 
   return (
     <>
@@ -28,7 +28,7 @@ const Hero = () => {
             <div className="flex flex-col justify-center">
               <div>
                 <p
-                  className={"pb-5 font-[600] leading-4 text-xs " + poppinsfont}
+                  className={"pb-5 font-semibold leading-4 text-xs " + poppinsfont}
                 >
                   <span className="bg-gradient-to-r from-[#D3E1FF] to-[#EEEFFFE5] backdrop-[40px] px-3 py-2 leading-4 rounded-md">
                     <span className="text-[#577DC5]">Affiliate Program</span>
@@ -41,7 +41,7 @@ const Hero = () => {
                   montserratfont
                 }
               >
-                Nepal’s Top Affiliate Program With Nest Nepal 
+                Nepal’s Top Affiliate Program With Nest Nepal
               </h1>
               <div className="">
                 <p
@@ -56,7 +56,6 @@ const Hero = () => {
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-             
                 <Button
                   href="#program"
                   className="bg-gradient-to-r from-[#3160F0] to-[#4A84F1] text-white"
@@ -64,7 +63,6 @@ const Hero = () => {
                   Learn More
                 </Button>
                 <div className="flex">
-               
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     variant="outline"
@@ -77,15 +75,15 @@ const Hero = () => {
               <div className={"mt-3 sm:mt-6 " + dmsansfont}>
                 <div className="flex-wrap md:flex gap-16 text-[#0166FF]">
                   <div className=" flex gap-2">
-                    <p className="text-[35px] font-[600] tracking-wide">10k+</p>
-                    <p className="text-sm font-[500] flex items-center justify-center">
+                    <p className="text-[35px] font-semibold tracking-wide">10k+</p>
+                    <p className="text-sm  flex items-center justify-center">
                       Websites Hosted
                       <br />
                     </p>
                   </div>
                   <div className="flex gap-2">
-                    <p className="text-[35px] font-[600] tracking-wide">15k+</p>
-                    <p className="text-sm font-[500] flex items-center justify-center">
+                    <p className="text-[35px] font-semibold tracking-wide">15k+</p>
+                    <p className="text-sm  flex items-center justify-center">
                       Customer satisfied
                     </p>
                   </div>

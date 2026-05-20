@@ -9,16 +9,14 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] "
           }
         >
           What’s so great about our Node.js Hosting Plans?
         </h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-xl leading-6 sm:leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
-            dmsansfont
+            "font-[400] text-sm sm:text-xl leading-6 sm:leading-[100%] text-[#242424] mt-3 sm:mt-5 "
           }
         >
           Enjoy these features with our scalable Node.js hosting plans.
@@ -37,16 +35,14 @@ const Functionality = () => {
           <div className="flex flex-col justify-center text-white">
             <p
               className={
-                "font-[600] text-lg md:text-[20px] lg:text-[40px] max-w-[350px] leading-[100%] " +
-                poppinsfont
+                "font-semibold text-lg md:text-[20px] lg:text-[40px] max-w-[350px] leading-[100%] "
               }
             >
               Daily-Automated Backups.
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[266px] pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[266px] pt-2 "
               }
             >
               Daily automated backups to guarantee data security, providing
@@ -58,15 +54,14 @@ const Functionality = () => {
           <div className="flex flex-col text-white">
             <p
               className={
-                "font-[600] text-lg lg:text-xl leading-6 " + poppinsfont
+                "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
               }
             >
               24/7 Support
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[350px] pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[350px] pt-2 "
               }
             >
               Ensuring 24/7 availability for robust productivity and
@@ -87,15 +82,14 @@ const Functionality = () => {
           <div className="flex flex-col text-white p-6 ">
             <p
               className={
-                "font-[600] text-lg lg:text-xl leading-6 " + poppinsfont
+                "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
               }
             >
               Git Access
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[350px] pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base leading-6 sm:max-w-[350px] pt-2 "
               }
             >
               Ease the process of work collaboration and version control by
@@ -117,16 +111,14 @@ const Functionality = () => {
             <div className="flex flex-col justify-center h-full lg:pb-6 text-white">
               <p
                 className={
-                  "font-[600] text-lg md:text-[20px] lg:text-[40px] leading-[100%]  " +
-                  poppinsfont
+                  "font-semibold text-lg md:text-[20px] lg:text-[40px] leading-[100%]  "
                 }
               >
                 Free SSL Certificate
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base pt-2 md:max-w-[290px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base pt-2 md:max-w-[290px] "
                 }
               >
                 Assistance with migrating your existing website or application
@@ -149,16 +141,14 @@ const Functionality = () => {
             <div className="flex flex-col justify-center h-full lg:pb-6 text-white">
               <p
                 className={
-                  "font-[600] text-lg md:text-[20px] lg:text-[40px] leading-[100%]  " +
-                  poppinsfont
+                  "font-semibold text-lg md:text-[20px] lg:text-[40px] leading-[100%]  "
                 }
               >
                 Free Migration
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base  pt-2 md:max-w-[300px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base  pt-2 md:max-w-[300px] "
                 }
               >
                 Assistance with migrating your existing website or application
@@ -189,15 +179,14 @@ const Functionality = () => {
             <div className="flex flex-col justify-center h-full text-white pt-4 md:pt-0">
               <p
                 className={
-                  "font-[600] text-lg md:text-xl leading-[100%]  " + poppinsfont
+                  "font-semibold text-lg md:text-xl leading-[100%]  " + poppinsfont
                 }
               >
                 NVMe Storage
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base pt-2 md:max-w-[340px] " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base pt-2 md:max-w-[340px] "
                 }
               >
                 Enjoy lightning-fast performance and data retrieval for your

@@ -8,21 +8,19 @@ import Button from "./Button";
 const CustomizedSolution = () => {
   return (
     <div className="my-12 container">
-      <div className="bg-gradient-to-r from-[#2548EF] to-[#4566FE] grid grid-cols-1 xl:grid-cols-2 rounded-xl">
+      <div className="bg-linear-to-r from-[#2548EF] to-[#4566FE] grid grid-cols-1 xl:grid-cols-2 rounded-xl">
         <div className="flex flex-col justify-center items-start p-10">
           <div>
             <h2
               className={
-                "font-semibold text-[22px] sm:text-4xl md:leading-[60px] text-white py-2 " +
-                poppinsfont
+                "font-semibold text-[22px] sm:text-4xl md:leading-[60px] text-white py-2 "
               }
             >
               Need a customized solution?
             </h2>
             <p
               className={
-                "text-sm sm:text-base leading-6 sm:leading-8 text-white sm:pt-2 sm:pb-4 max-w-[600px] font-[300] " +
-                dmsansfont
+                "text-sm sm:text-base leading-6 sm:leading-8 text-white sm:pt-2 sm:pb-4 max-w-[600px] font-[300] "
               }
             >
               Every business has unique needs, and we’re here to help! Whether
@@ -33,8 +31,7 @@ const CustomizedSolution = () => {
 
             <div
               className={
-                "my-4 flex gap-6 font-semibold text-sm leading-7 text-center items-center whitespace-nowrap flex-wrap " +
-                poppinsfont
+                "my-4 flex gap-6 font-semibold text-sm leading-7 text-center items-center whitespace-nowrap flex-wrap "
               }
             >
               <Button
@@ -70,6 +67,7 @@ const CustomizedSolution = () => {
             width={760}
             alt="Sales Chat girl"
             className="object-contain"
+            loading="lazy"
           />
         </div>
       </div>

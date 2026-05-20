@@ -6,12 +6,12 @@ import Image from "next/image";
 const WeDoHosting = () => {
   return (
     <div className="container py-12 ">
-      <div className="bg-gradient-to-r from-[#247CEF] to-[#1057DD] rounded-2xl">
+      <div className="bg-linear-to-r from-[#247CEF] to-[#1057DD] rounded-2xl">
         <div className="grid grid-cols-1 xl:grid-cols-2 lg:min-h-[420px]">
           <div className="text-white flex flex-col justify-center p-6 sm:p-14">
             <p
               className={
-                "pb-5 font-[500] text-xs md:text-sm leading-4 " + poppinsfont
+                "pb-5 font-medium text-xs md:text-sm leading-4 " + poppinsfont
               }
             >
               <span className="bg-[#4695FF] text-[#F3F3F3] px-3 py-2 rounded-md ">
@@ -20,7 +20,7 @@ const WeDoHosting = () => {
             </p>
             <h2
               className={
-                "font-[700] text-3xl md:text-4xl lg:text-[50px] leading-[44px] md:leading-[50px] max-w-xl " +
+                "font-bold text-3xl md:text-4xl lg:text-[50px] leading-[44px] md:leading-[50px] max-w-xl " +
                 montserratfont
               }
             >
@@ -28,8 +28,7 @@ const WeDoHosting = () => {
             </h2>
             <p
               className={
-                "font-[400] leading-7 text-base pt-[18px] lg:max-w-xl " +
-                poppinsfont
+                "font-[400] leading-7 text-base pt-[18px] lg:max-w-xl "
               }
             >
               Choose Nest Nepal, the best web hosting in Nepal to go with your
@@ -37,7 +36,7 @@ const WeDoHosting = () => {
               99.9% uptime and daily backups and DDoS protection.
             </p>
             <div className="flex mt-4 gap-6 ">
-          
+
               <Button
                 href="/cloud-hosting/#plans"
                 aria-label="View cloud hosting plans"

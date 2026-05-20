@@ -1,16 +1,17 @@
 import AdobeProducts from "./component/AdobeProducts";
-import Hero from "./component/Hero";
-import ImageCards from "./component/ImageCards";
 import ExploreOptions from "./component/ExploreOptions";
 import FAQS from "./component/FAQS";
-import SEOScript from "./component/SEOScript";
+import Hero from "./component/Hero";
+import ImageCards from "./component/ImageCards";
 import SEOSchema from "./component/SEOSchema";
+import SEOScript from "./component/SEOScript";
 
+import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import CustomizedSolution from "../../../components/reusables/CustomizedSolution";
-import TrustedBy from "@/components/home/TrustedBy";
 import Why from "@/components/reusables/Why";
+import Features from "./component/Features";
+import AdobeBusinessSolutions from "./component/AdobeBusinessSolutions";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -43,9 +44,8 @@ function page() {
       <Hero />
       <TrustedBy />
       <AdobeProducts />
-      <CustomizedSolution />
-      <ExploreOptions />
-      <ImageCards />
+      <Features />
+      <AdobeBusinessSolutions />
       <Why />
       <FAQS />
       <Footer />

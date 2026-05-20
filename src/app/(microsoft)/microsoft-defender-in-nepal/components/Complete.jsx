@@ -38,7 +38,7 @@ const Complete = () => {
 
   return (
     <div className="container py-12">
-      <h2 className={"font-bold text-[22px] md:text-[40px] leading-[130%] text-[#303030] mb-6 "+ montserratfont}>
+      <h2 className={"font-bold text-[22px] md:text-[40px] leading-[130%] text-[#303030] mb-6 " + montserratfont}>
         Complete Online Protection Package{" "}
       </h2>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10">
@@ -55,7 +55,7 @@ const Complete = () => {
                   aria-expanded={openIndex === index}
                   aria-controls={`accordion-content-${index}`}
                 >
-                  <h3 className={"font-semibold text-lg md:text-[28px] leading-[1.3] md:leading-[42px] text-[#303030] text-left "+ montserratfont}>
+                  <h3 className={"font-semibold text-lg md:text-[28px] leading-[1.3] md:leading-[42px] text-[#303030] text-left " + montserratfont}>
                     {item.title}
                   </h3>
                   <span className="ml-4">
@@ -76,7 +76,7 @@ const Complete = () => {
                       exit={{ height: 0, opacity: 0 }}
                       transition={{ duration: 0.3, ease: "easeInOut" }}
                     >
-                      <p className={"font-medium text-[14px] md:text-base leading-[160%] text-[#565656] "+ dmsansfont}>
+                      <p className={"font-medium text-[14px] md:text-base leading-[160%] text-[#565656] " + dmsansfont}>
                         {item.content}
                       </p>
                     </motion.div>

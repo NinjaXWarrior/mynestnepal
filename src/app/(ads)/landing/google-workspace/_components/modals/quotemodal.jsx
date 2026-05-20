@@ -12,7 +12,7 @@ import { useRouter } from "next/navigation";
 
 const Modal = ({ isModalOpen, setIsModalOpen }) => {
   const [reCaptchaToken, setReCaptchaToken] = React.useState(null);
-    const router = useRouter();
+  const router = useRouter();
   const [loading, setLoading] = React.useState(false);
   const [sent, setSent] = React.useState(false);
   const recaptcha = useRef(null);
@@ -93,7 +93,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
       });
       recaptcha.current.reset();
       true;
-        router.push("/landing/google-workspace/thank-you");
+      router.push("/landing/google-workspace/thank-you");
     }
 
     setLoading(false);
@@ -120,7 +120,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                 ? "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow- overflow-y-scroll fixed bg-white max-w-[90%] w-full md:w-auto md:max-w-[1200px]"
                 : "top-[50%] left-[50%] right-[auto] bottom-[auto] z-[101] max-h-[85vh] shadow-md rounded-2xl overflow-hidden overflow-y-scroll fixed bg-white max-w-[90%] w-full md:max-w-[1200px]"
             }
-            style={{scrollbarWidth:"none"}}
+            style={{ scrollbarWidth: "none" }}
           >
             <div className="absolute top-6 right-6 w-[30px] h-[30px] bg-[#1919B3] rounded-[50%] text-white flex items-center justify-center z-[102]">
               <button className="cursor-pointer"
@@ -250,7 +250,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                         handleGetQuote();
                       }}
                       className={
-                        "bg-blue-600 text-white font-[500] text-[13px] py-[12px] px-[15px] rounded-[8px] w-fit mt-6 disabled:bg-[#1D4ED8] " +
+                        "bg-blue-600 text-white font-medium text-[13px] py-[12px] px-[15px] rounded-[8px] w-fit mt-6 disabled:bg-[#1D4ED8] " +
                         poppinsfont
                       }
                     >

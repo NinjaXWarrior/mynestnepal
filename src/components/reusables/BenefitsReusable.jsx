@@ -14,7 +14,7 @@ const BenefitsReusable = ({
       <div
         className={"flex flex-col items-center justify-center " + dmsansfont}
       >
-        <div className="text-center font-montserrat font-[700] text-[22px] sm:text-4xl md:leading-[50.4px] text-[#242424]">
+        <div className="text-center font-montserrat font-bold text-[22px] sm:text-4xl md:leading-[50.4px] text-[#242424]">
           <div>
             All{" "}
             <span
@@ -41,7 +41,7 @@ const BenefitsReusable = ({
           <div
             key={index}
             style={{ boxShadow: "0px 0px 40px 3px #F2F2F2" }}
-            className="flex flex-col items-start justify-center bg-gradient-to-r from-[#FFFFFFE5] to-[#FFFFFF00] border-[1.1px] border-[#E9E9E9] transition-all duration-300 hover:translate-y-[-5px] ease-in-out px-10 py-5 rounded-2xl"
+            className="flex flex-col items-start justify-center bg-linear-to-r from-[#FFFFFFE5] to-[#FFFFFF00] border-[1.1px] border-[#E9E9E9] transition-all duration-300 hover:translate-y-[-5px] ease-in-out px-10 py-5 rounded-2xl"
           >
             <div className="relative">
               <div
@@ -69,16 +69,14 @@ const BenefitsReusable = ({
             </div>
             <div
               className={
-                " font-medium text-lg sm:text-xl leading-7 text-[#000000] tracking-tighter pt-8 pb-1 capitalize " +
-                poppinsfont
+                " font-medium text-lg sm:text-xl leading-7 text-[#000000] tracking-tighter pt-8 pb-1 capitalize "
               }
             >
               {features.title}
             </div>
             <div
               className={
-                "font-[400] text-[15px] leading-6 tracking-wide text-[#393939] pt-2 pb-4 max-w-[350px]  " +
-                dmsansfont
+                "font-[400] text-[15px] leading-6 tracking-wide text-[#393939] pt-2 pb-4 max-w-[350px]  "
               }
             >
               {features.description}

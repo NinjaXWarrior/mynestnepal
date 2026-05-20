@@ -27,15 +27,14 @@ function Hero() {
             <div className="">
               <div
                 className={
-                  "mb-5 font-[600] leading-4 text-xs bg-[#FFF7D3] px-3 py-2 rounded-md w-fit " +
-                  poppinsfont
+                  "mb-5 font-semibold leading-4 text-xs bg-[#FFF7D3] px-3 py-2 rounded-md w-fit "
                 }
               >
                 <span className="text-[#E9BD05]">Power BI</span>
               </div>
               <h1
                 className={
-                  "font-[700] text-[22px] text-black sm:text-3xl md:text-4xl lg:text-[50px] lg:leading-[120%] md:leading-[50px] max-w-2xl  " +
+                  "font-bold text-[22px] text-black sm:text-3xl md:text-4xl lg:text-[50px] lg:leading-[120%] md:leading-[50px] max-w-2xl  " +
                   montserratfont
                 }
               >
@@ -45,8 +44,7 @@ function Hero() {
 
               <p
                 className={
-                  "text-[#000000] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                  dmsansfont
+                  "text-[#000000] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
                 Grow your enterprise with our scalable hosting plans and
@@ -54,15 +52,15 @@ function Hero() {
                 next level.
               </p>
               <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-              
+
                 <Button
                   href="#plans"
                   aria-label="Navigate to plans section"
-                  className="bg-gradient-to-r from-[#FBCD2A] to-[#E9BD05] text-white"
+                  className="bg-linear-to-r from-[#FBCD2A] to-[#E9BD05] text-white"
                 >
                   Check Plans
                 </Button>
-             
+
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Open modal to get a quotation"
@@ -77,19 +75,19 @@ function Hero() {
               <div className="grid grid-cols-1 md:grid-cols-2  md:pr-8 gap-4 md:gap-8 text-[#444444]">
                 <div className="flex flex-col gap-1 sm:gap-2 bg-[#FFF5D2] border-[2px] border-[#FFF5D2] p-4 rounded-xl font-montserrat items-start">
                   <LineChart size={40} color="#FBCD2A" strokeWidth={2.5} />
-                  <p className="text-lg md:text-[24px] font-[700] tracking-wide text-[#473700]">
+                  <p className="text-lg md:text-[24px] font-bold tracking-wide text-[#473700]">
                     321%
                   </p>
-                  <p className="text-sm font-[500] text-[#473700]">
+                  <p className="text-sm font-medium text-[#473700]">
                     Return On Investment
                   </p>
                 </div>
                 <div className="flex flex-col gap-1 sm:gap-2 bg-[#FFF5D2] border-[2px] border-[#FFF5D2] p-4 rounded-xl font-montserrat items-start">
                   <RefreshCw size={40} color="#FBCD2A" strokeWidth={2.5} />
-                  <p className="text-lg md:text-[24px] font-[700] tracking-wide text-[#473700]">
+                  <p className="text-lg md:text-[24px] font-bold tracking-wide text-[#473700]">
                     $38.48M
                   </p>
-                  <p className="text-sm font-[500] text-[#473700]">
+                  <p className="text-sm font-medium text-[#473700]">
                     Total Benefit Over 3 Years
                   </p>
                 </div>

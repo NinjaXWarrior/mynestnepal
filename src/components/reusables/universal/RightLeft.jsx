@@ -1,16 +1,33 @@
+"use client";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 // import Image from "../../CloudflareImage";
 import Button from "../Button";
 import { poppinsfont } from "@/components/font/poppins";
 import { dmsansfont } from "@/components/font/dmsans";
+import dynamic from "next/dynamic";
+import { Suspense, useState } from "react";
+
+const Modal = dynamic(() => import("@/components/reusables/Modal"), {
+  ssr: false,
+});
 
 function RightLeft(props) {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("/");
   return (
     <section
-      className="container flex lg:w-full my-24"
+      className="container flex lg:w-full my-12"
       style={props.style ? props.style : null}
     >
+      <Suspense fallback={null}>
+        <Modal
+          isModalOpen={isModalOpen}
+          setIsModalOpen={setIsModalOpen}
+          activeTab={activeTab}
+          setActiveTab={setActiveTab}
+        />
+      </Suspense>
       <div className="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center w-full">
         <div className="right-image rounded-[2px] relative">
           <Image
@@ -39,18 +56,17 @@ function RightLeft(props) {
           {props.subtitle && (
             <div
               className={cn(
-                "font-[500] text-base sm:text-[18px] ps-0.5 text-left w-full text-[#2347EF]",
+                "font-medium text-base sm:text-[18px] ps-0.5 text-left w-full text-[#2347EF]",
                 poppinsfont,
-                props.subtitleClass
+                props.subtitleClass,
               )}
-            
             >
               {props.subtitle}
             </div>
           )}
           <h3
             className={
-              "title text-[22px] sm:text-4xl font-[700] sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 " +
+              "title text-[22px] sm:text-4xl font-bold sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 min-w-xl" +
               poppinsfont
             }
           >
@@ -78,19 +94,27 @@ function RightLeft(props) {
               ))}
             </div>
           )}
-          {props.link && props.buttonName && (
+          {props.link && props.buttonName ? (
             <div className="flex items-center justify-start w-full">
-         
               <Button
                 href={props.link}
                 role="button"
                 tabIndex={0}
                 aria-label={props.buttonName}
-                className="bg-[#2C77F4] text-white mt-4 sm:mt-8"
+                className="bg-[#1D4ED8] text-white mt-4 sm:mt-8"
               >
                 <span>{props.buttonName}</span>
               </Button>
             </div>
+          ) : (
+            <Button
+              onClick={() => setIsModalOpen(true)}
+              aria-label="Get a service quotation"
+              variant="outline"
+              className="bg-[#1D4ED8] text-white mt-4 sm:mt-8 border-none"
+            >
+              <span>Get a quotation</span>
+            </Button>
           )}
         </div>
       </div>

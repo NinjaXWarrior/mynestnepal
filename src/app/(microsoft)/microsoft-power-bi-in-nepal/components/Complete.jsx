@@ -10,16 +10,14 @@ const Complete = () => {
       <div className="pb-6 sm:pb-12">
         <h2
           className={
-            "font-[700] text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center " +
-            montserratfont
+            "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center "
           }
         >
           Drive Data-Led Growth with Power BI In Nepal
         </h2>
         <p
           className={
-            "text-sm md:text-lg font-[500] text-[#202020] sm:leading-[140%] text-center py-2 md:py-4 " +
-            dmsansfont
+            "text-sm md:text-lg font-medium text-[#202020] sm:leading-[140%] text-center py-2 md:py-4 "
           }
         >
           All the Following Features And more with Microsoft Power BI from Nest
@@ -32,16 +30,14 @@ const Complete = () => {
             <div className="flex flex-col justify-center items-start p-6">
               <p
                 className={
-                  "font-[700] text-lg md:text-[40px] sm:leading-[100%] text-white " +
-                  poppinsfont
+                  "font-bold text-lg md:text-[40px] sm:leading-[100%] text-white "
                 }
               >
                 Enable Innovation Through Insight
               </p>
               <p
                 className={
-                  "text-sm md:text-base font-[500] text-white leading-6 max-w-[377px] pt-2 md:pt-4 " +
-                  dmsansfont
+                  "text-sm md:text-base font-medium text-white leading-6 max-w-[377px] pt-2 md:pt-4 "
                 }
               >
                 Turn raw data into powerful stories and unlock opportunities
@@ -61,8 +57,7 @@ const Complete = () => {
           <div className="bg-gradient-to-tr from-[#47C1AE] to-[#3A8491] rounded-2xl">
             <div
               className={
-                "font-[700] text-lg md:text-[40px] sm:leading-[100%] text-white p-6 " +
-                poppinsfont
+                "font-bold text-lg md:text-[40px] sm:leading-[100%] text-white p-6 "
               }
             >
               Accelerate Data-Driven Transformation
@@ -82,23 +77,21 @@ const Complete = () => {
           <div className="p-6">
             <p
               className={
-                "font-[700] text-[18px] md:text-[40px] sm:leading-[100%] text-white max-w-lg " +
-                poppinsfont
+                "font-bold text-[18px] md:text-[40px] sm:leading-[100%] text-white max-w-lg "
               }
             >
               Enterprise-Grade Data Security
             </p>
             <p
               className={
-                "text-sm md:text-base font-[500] text-white leading-6 max-w-xl pt-2 md:pt-4 " +
-                dmsansfont
+                "text-sm md:text-base font-medium text-white leading-6 max-w-xl pt-2 md:pt-4 "
               }
             >
               Ensure secure data handling, compliance, and access control with
               Power BI’s built-in enterprise security features.
             </p>
           </div>
-      
+
           <div className="flex items-end justify-end">
             <Image
               src="/images/optimized/power-bi/completebg.png"
@@ -122,16 +115,14 @@ const Complete = () => {
           <div className="flex flex-col justify-center items-start order-1 md:order-2 mb-4 md:mb-0">
             <p
               className={
-                "font-[700] text-[18px] md:text-[40px] sm:leading-[100%] text-white " +
-                poppinsfont
+                "font-bold text-[18px] md:text-[40px] sm:leading-[100%] text-white "
               }
             >
               Tailored BI Implementations{" "}
             </p>
             <p
               className={
-                "text-sm md:text-base font-[500] text-[#D1D1D1] leading-6 pt-2 md:pt-4 max-w-[345px] " +
-                dmsansfont
+                "text-sm md:text-base font-medium text-[#D1D1D1] leading-6 pt-2 md:pt-4 max-w-[345px] "
               }
             >
               Custom Power BI dashboards and setups aligned with your business
@@ -144,8 +135,7 @@ const Complete = () => {
           <div>
             <p
               className={
-                "font-[700] text-[18px] md:text-[40px] sm:leading-[100%] text-white p-6 " +
-                poppinsfont
+                "font-bold text-[18px] md:text-[40px] sm:leading-[100%] text-white p-6 "
               }
             >
               Uncover insights with AI

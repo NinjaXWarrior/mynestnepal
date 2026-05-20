@@ -9,8 +9,7 @@ const Related = () => {
       <div className="flex flex-col md:flex-row justify-between md:items-center">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:!leading-[130%] text-[#12141D] max-w-[850px] pt-3 sm:pt-0 " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:!leading-[130%] text-[#12141D] max-w-[850px] pt-3 sm:pt-0 "
           }
         >
           Buy Microsoft 365 in Nepal Plans for Business & Enterprise{" "}
@@ -19,7 +18,7 @@ const Related = () => {
           <Button
             href="/microsoft-office-365"
             aria-label="Navigate to Microsoft 365"
-            className="bg-gradient-to-r from-[#7171F8] to-[#233EDD] text-white"
+            className="bg-linear-to-r from-[#7171F8] to-[#233EDD] text-white"
           >
             Go to Microsoft Office 365{" "}
           </Button>

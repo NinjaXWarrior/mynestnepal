@@ -10,8 +10,7 @@ const Functionality = () => {
       <div className="flex flex-col items-center justify-center text-center pb-12">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] "
           }
         >
           All <span className="text-[#3759F7]">WordPress Hosting</span> plans
@@ -19,8 +18,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base md:text-xl leading-[100%] text-[#242424] mt-3 sm:mt-5 " +
-            dmsansfont
+            "font-[400] text-sm sm:text-base md:text-xl leading-[100%] text-[#242424] mt-3 sm:mt-5 "
           }
         >
           Get all these features with our wordPress hosting plans.
@@ -31,16 +29,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
               }
             >
               Uninterrupted Performance
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-sm pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-sm pt-2 "
               }
             >
               Ensure zero downtime with a guaranteed 99.9% uptime for a smooth
@@ -61,16 +57,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
               }
             >
               High-Performing Websites
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-sm pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-sm pt-2 "
               }
             >
               Blazing-fast page speed with NVMe SSD storage, LiteSpeed web
@@ -91,16 +85,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
               }
             >
               1 Click Wordpress Installation
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-sm pt-2 " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-sm pt-2 "
               }
             >
               WordPress hosting features a user-friendly one-click installation
@@ -121,16 +113,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col ">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
               }
             >
               WordPress Specific Support
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#393939] max-w-lg leading-6 pt-2  " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#393939] max-w-lg leading-6 pt-2  "
               }
             >
               Focus on growing your site while we handle the technical side with
@@ -151,16 +141,14 @@ const Functionality = () => {
           <div className="p-6 flex flex-col ">
             <p
               className={
-                "font-[600] text-lg lg:text-xl text-[#0E0E0E] leading-6 " +
-                poppinsfont
+                "font-semibold text-lg lg:text-xl text-[#0E0E0E] leading-6 "
               }
             >
               Enhanced Site Security
             </p>
             <p
               className={
-                "font-[300] text-sm sm:text-base text-[#393939] leading-6 pt-2 max-w-lg " +
-                dmsansfont
+                "font-[300] text-sm sm:text-base text-[#393939] leading-6 pt-2 max-w-lg "
               }
             >
               Data safety and worry-free website management with free SSL
@@ -182,16 +170,14 @@ const Functionality = () => {
             <div>
               <p
                 className={
-                  "font-[600] text-lg lg:text-xl leading-8 text-[#0E0E0E] max-w-[275px] " +
-                  poppinsfont
+                  "font-semibold text-lg lg:text-xl leading-8 text-[#0E0E0E] max-w-[275px] "
                 }
               >
                 Scalable For Anyone
               </p>
               <p
                 className={
-                  "font-[300] text-sm sm:text-base text-[#393939] max-w-sm pt-2 " +
-                  dmsansfont
+                  "font-[300] text-sm sm:text-base text-[#393939] max-w-sm pt-2 "
                 }
               >
                 Keep your website performing at its best, whether you’re a

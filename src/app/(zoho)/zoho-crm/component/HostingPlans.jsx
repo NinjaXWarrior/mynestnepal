@@ -7,7 +7,6 @@ import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
-import "./Hero.css";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = React.useState("annually");
@@ -37,7 +36,6 @@ function HostingPlans() {
     },
   });
 
- 
   const ref = useRef(null);
 
   useMemo(() => {
@@ -129,8 +127,7 @@ function HostingPlans() {
           <div className="mx-auto flex flex-col gap-4 items-center">
             <h2
               className={
-                "text-center font-[700] sm:leading-[44px] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
-                poppinsfont
+                "text-center font-[700] sm:leading-[44px] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 "
               }
               id="plans"
             >
@@ -139,8 +136,7 @@ function HostingPlans() {
             </h2>
             <h3
               className={
-                "text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-[700px] sm:mt-2 " +
-                poppinsfont
+                "text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-175 sm:mt-2 "
               }
             >
               Tailored Plans to Elevate and Empower Every Aspect of Your Online
@@ -151,15 +147,14 @@ function HostingPlans() {
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
             <div
               className={
-                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-                poppinsfont
+                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center "
               }
             >
               <div
                 className={
                   billingCycle === "monthly"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-[700]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-[700]"
                 }
                 onClick={() => setBillingCycle("monthly")}
               >
@@ -171,8 +166,8 @@ function HostingPlans() {
               <div
                 className={
                   billingCycle === "annually"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-[700]"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-[700]"
                 }
                 onClick={() => setBillingCycle("annually")}
               >
@@ -190,9 +185,8 @@ function HostingPlans() {
                   <button
                     key={i}
                     onClick={() => scrollToSlide(i)}
-                    className={`h-2 rounded-full transition-all ${
-                      activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                    }`}
+                    className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
+                      }`}
                   />
                 ))}
               </div>
@@ -237,25 +231,24 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["zoho-crm-standard"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["zoho-crm-standard"].annually
-                    : updatedPrices["zoho-crm-standard"].triennially
+                      ? updatedPrices["zoho-crm-standard"].annually
+                      : updatedPrices["zoho-crm-standard"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-standard?billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-standard?billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }`}
+                  }`}
                 duration="user/mo"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (upto 34% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? "with a 1-yr term (upto 34% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                 }
               >
                 {zohoCRMStandard?.map((item, index) => (
@@ -286,25 +279,24 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["zoho-crm-professional"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["zoho-crm-professional"].annually
-                    : updatedPrices["zoho-crm-professional"].triennially
+                      ? updatedPrices["zoho-crm-professional"].annually
+                      : updatedPrices["zoho-crm-professional"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-professional?billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-professional?billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }`}
+                  }`}
                 duration="user/mo"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (upto 34% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? "with a 1-yr term (upto 34% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                 }
               >
                 {zohoCRMProfessional?.map((item, index) => (
@@ -336,25 +328,24 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["zoho-crm-enterprise"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["zoho-crm-enterprise"].annually
-                    : updatedPrices["zoho-crm-enterprise"].triennially
+                      ? updatedPrices["zoho-crm-enterprise"].annually
+                      : updatedPrices["zoho-crm-enterprise"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-enterprise?billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-enterprise?billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }`}
+                  }`}
                 duration="user/mo"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (upto 34% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? "with a 1-yr term (upto 34% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                 }
               >
                 {zohoCRMEnterprise?.map((item, index) => (
@@ -385,25 +376,24 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["zoho-crm-ultimate"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["zoho-crm-ultimate"].annually
-                    : updatedPrices["zoho-crm-ultimate"].triennially
+                      ? updatedPrices["zoho-crm-ultimate"].annually
+                      : updatedPrices["zoho-crm-ultimate"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-ultimate?billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/store/zoho-crm/zoho-crm-ultimate?billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }`}
+                  }`}
                 duration="user/mo"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (upto 34% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? "with a 1-yr term (upto 34% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                 }
               >
                 {zohoCRMUltimate?.map((item, index) => (

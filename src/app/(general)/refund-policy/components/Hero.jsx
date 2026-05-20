@@ -34,7 +34,7 @@ const Hero = () => {
       <section>
         <div
           className={
-            "text-3xl md:text-5xl font-[600] text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center py-10 md:py-[84px] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain " +
+            "text-3xl md:text-5xl font-semibold text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center py-10 md:py-[84px] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain " +
             poppinsfont
           }
         >
@@ -59,7 +59,7 @@ const Hero = () => {
           >
             <Link href="/terms-of-service">Terms of Services</Link>
             <Link href="/privacy-policy">Privacy Policy</Link>
-            <Link href="/refund-policy" className="font-[600] text-[#1818B3]">
+            <Link href="/refund-policy" className="font-semibold text-[#1818B3]">
               Refund Policy
             </Link>
             <Link href="/moneyback">MoneyBack Policy</Link>
@@ -73,7 +73,7 @@ const Hero = () => {
                   {currentIndex < rpData.length - 1 ? (
                     <div
                       className={
-                        "font-[500] text-[12px] text-[#707070] hover:text-[#1818B3] cursor-pointer transition-all ease-in-out duration-300 flex items-center justify-start " +
+                        "font-medium text-[12px] text-[#707070] hover:text-[#1818B3] cursor-pointer transition-all ease-in-out duration-300 flex items-center justify-start " +
                         poppinsfont
                       }
                       onClick={() => setCurrentIndex(currentIndex + 1)}
@@ -90,7 +90,7 @@ const Hero = () => {
                   {currentIndex !== null && (
                     <div
                       className={
-                        "font-[500] text-[12px] text-[#707070] flex items-center justify-center underline " +
+                        "font-medium text-[12px] text-[#707070] flex items-center justify-center underline " +
                         poppinsfont
                       }
                     >
@@ -103,7 +103,7 @@ const Hero = () => {
                   {currentIndex > 0 ? (
                     <div
                       className={
-                        "font-[500] text-[12px] text-[#707070] hover:text-[#1818B3] cursor-pointer transition-all ease-in-out duration-300 flex items-center justify-start md:justify-end " +
+                        "font-medium text-[12px] text-[#707070] hover:text-[#1818B3] cursor-pointer transition-all ease-in-out duration-300 flex items-center justify-start md:justify-end " +
                         poppinsfont
                       }
                       onClick={() => setCurrentIndex(currentIndex - 1)}

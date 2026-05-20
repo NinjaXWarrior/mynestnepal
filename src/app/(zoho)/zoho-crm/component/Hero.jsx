@@ -5,6 +5,7 @@ import { montserratfont } from "@/components/font/montserrat";
 import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
+import "@/components/css/main.css";
 
 import Image from "next/image";
 import { useState } from "react";
@@ -36,7 +37,7 @@ function Hero() {
               </p>
               <h1
                 className={
-                  "font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl " +
+                  "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl " +
                   montserratfont
                 }
               >
@@ -47,8 +48,7 @@ function Hero() {
 
               <p
                 className={
-                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                  dmsansfont
+                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
                 Take control with Zoho CRM and Nest Nepal: track performance,
@@ -57,8 +57,7 @@ function Hero() {
               </p>
               <ul
                 className={
-                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                  dmsansfont
+                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
                 }
               >
                 <div className="flex flex-col gap-4 sm:gap-6">
@@ -104,15 +103,15 @@ function Hero() {
               </ul>
 
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-              
+
                 <Button
                   href="#plans"
-                  className="bg-gradient-to-r from-[#1F43ED] to-[#4969FF] text-white"
+                  className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white"
                   aria-label="Navigate to plans section"
                 >
                   Check Plans
                 </Button>
-                
+
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   className=""
@@ -144,14 +143,14 @@ function Hero() {
                 />
               </div>
               <div className="flex flex-col">
-                <h2 className="font-dmsans font-[700] text-sm leading-4 text-[#393939]">
+                <h2 className="font-dmsans font-bold text-sm leading-4 text-[#393939]">
                   Book appointment
                 </h2>
-                <p className="font-dmsans font-[500] text-xs leading-5 text-[#6D6969] py-1 mt-1 max-w-[200px]">
+                <p className="font-dmsans font-medium text-xs leading-5 text-[#6D6969] py-1 mt-1 max-w-[200px]">
                   Speak with our experts about your goals
                 </p>
                 <div className="mt-1.5">
-                
+
                   <Button
                     onClick={() => setIsModalOpen(true)}
                     aria-label="Schedule a call"

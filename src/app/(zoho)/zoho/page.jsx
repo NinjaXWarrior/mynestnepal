@@ -10,6 +10,9 @@ import Workspaces from "./components/Workspace";
 import TrustedBy from "@/components/home/TrustedBy";
 import Hero from "./components/Hero";
 import Functionality from "./components/Functionality";
+import NewWorkspace from "./components/NewWorkspace";
+import SecureSection from "./components/SecureSection";
+import ZohoAccordian from "./components/ZohoAccordian";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,9 +45,12 @@ export default async function page() {
       <Hero />
       <TrustedBy />
       <Plans />
-      <Functionality />
-      <CustomizedSolution />
-      <Workspaces />
+      <NewWorkspace />
+      <SecureSection />
+      {/* <Functionality /> */}
+      {/* <CustomizedSolution /> */}
+      {/* <Workspaces /> */}
+      <ZohoAccordian />
       <Why />
       <FAQS />
       <Footer />

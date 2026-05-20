@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import FAQS from "./components/FAQS";
 import WhatIsGCP from "./components/WhatIsGCP";
 import GCPFeatures from "./components/GCPFeatures";
@@ -12,6 +13,10 @@ import Star from "@/components/reusables/Star";
 import Testimonials from "@/components/home/Testimonials";
 import Why from "@/components/reusables/Why";
 import Functionality from "./components/Functionality";
+import TrustedBy from "@/components/home/TrustedBy";
+import ReviewTab from "@/components/reusables/ReviewTab";
+import Plans from "./components/Plans";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,9 +47,15 @@ export default async function page() {
       <SEOSchema />
       <SEOScript />
       <NewHero />
-      <Star />
+      {/* <Star /> */}
+      <TrustedBy />
+      {/* <ReviewTab /> */}
+      <Suspense fallback={null}>
+        <Plans />
+      </Suspense>
       <WhatIsGCP />
       <Functionality />
+      <PeoplesChoice />
       <Workspaces />
       <GCPFeatures />
       <Testimonials />

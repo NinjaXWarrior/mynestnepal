@@ -11,6 +11,7 @@ import EachPlans from "@/components/reusables/universal/EachPlans";
 import { dmsansfont } from "@/components/font/dmsans";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
+import EachPlans2 from "@/components/reusables/universal/EachPlans2";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = React.useState("triennially");
@@ -76,7 +77,7 @@ function HostingPlans() {
     }
   };
 
- 
+
 
   const ref = useRef(null);
 
@@ -137,40 +138,37 @@ function HostingPlans() {
           <div className="mx-auto flex flex-col gap-4 items-center">
             <h2
               className={
-                "text-center font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:items-center mb-0 " +
-                poppinsfont
+                "text-center font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:items-center mb-0 "
               }
               id="plans"
             >
-              Choose your{" "}
+              Choose the Perfect{" "}
               <span className="wordpress-hosting-text-gradient">
                 Wordpress Hosting
               </span>{" "}
-              plan !
+              Plan
             </h2>
             <h3
               className={
-                "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] sm:mt-2 " +
-                poppinsfont
+                "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-175 sm:mt-2 "
               }
             >
-              Tailored Plans to Elevate and Empower Every Aspect of Your Online
-              Presence.
+              Get fast, secure, and optimized WordPress hosting, perfect for
+              blogs, business websites, and growing eCommerce sites.
             </h3>
           </div>
 
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
             <div
               className={
-                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-                poppinsfont
+                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center "
               }
             >
               <div
                 className={
                   billingCycle === "annually"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
                 }
                 onClick={() => setBillingCycle("annually")}
               >
@@ -182,8 +180,8 @@ function HostingPlans() {
               <div
                 className={
                   billingCycle === "triennially"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
                 }
                 onClick={() => setBillingCycle("triennially")}
               >
@@ -192,9 +190,9 @@ function HostingPlans() {
                   Great for long-term value and growth
                 </span>
               </div>
-              <div>
-                <div className="w-[100px] bg-blue-500 absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden rounded-t-md" />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-[500] z-[1] md:hidden">
+              {/* <div>
+                <div className="w-[100px] bg-[#1D4ED8] absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden rounded-t-md" />
+                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-medium z-[1] md:hidden">
                   70% off
                 </div>
 
@@ -213,7 +211,7 @@ function HostingPlans() {
                 >
                   Flat 70% off on <br /> Tri-annually Plan
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
           <div className="flex justify-center my-8 gap-4">
@@ -230,9 +228,8 @@ function HostingPlans() {
                     aria-label={`Go to page ${i + 1}`}
                     aria-current={activeIndex === i ? "page" : undefined}
                     role="tab"
-                    className={`h-2 rounded-full transition-all ${
-                      activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                    }`}
+                    className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
+                      }`}
                   >
                     <span className="sr-only">
                       {activeIndex === i
@@ -268,13 +265,13 @@ function HostingPlans() {
             }}
           >
             <div
-              className="w-full h-full flex mx-auto overflow-x-scroll"
+              className="w-full h-full flex mx-auto overflow-x-scroll gap-4"
               ref={ref}
               style={{ scrollbarWidth: "none" }}
             >
               {" "}
-              <EachPlans
-                height={"min-h-[1070px]"}
+              <EachPlans2
+                height={"min-h-[1000px]"}
                 border="border-[2px] border-[#e5e7eb]"
                 productTitle="WordPress Basic"
                 productMoto="For a Seamless Start and Reliable Performance of Small Business Websites."
@@ -282,25 +279,24 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["wordpress-basic"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["wordpress-basic"].annually
-                    : updatedPrices["wordpress-basic"].triennially
+                      ? updatedPrices["wordpress-basic"].annually
+                      : updatedPrices["wordpress-basic"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/wordpress-cloud-hosting/wordpress-basic&billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }`}
+                  }`}
                 duration="mo"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (50% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? "with a 1-yr term (50% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                 }
               >
                 {wordpressBasic?.map((item, index) => (
@@ -321,35 +317,34 @@ function HostingPlans() {
                     )}
                   </ul>
                 ))}
-              </EachPlans>
-              <EachPlans
+              </EachPlans2>
+              <EachPlans2
                 border="border-y-[2px] border-[#e5e7eb]"
-                height={"min-h-[1070px]"}
+                height={"min-h-[1000px]"}
                 productTitle="WordPress Regular"
-                productMoto="For Growing Websites That Need Stability, Security, and Consistent Speed."
+                productMoto="For Growing Websites That Need Stability, Security, and container Speed."
                 price={
                   billingCycle === "monthly"
                     ? updatedPrices["wordpress-regular"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["wordpress-regular"].annually
-                    : updatedPrices["wordpress-regular"].triennially
+                      ? updatedPrices["wordpress-regular"].annually
+                      : updatedPrices["wordpress-regular"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-regular?billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }`}
+                  }`}
                 duration="mo"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (50% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? "with a 1-yr term (50% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                 }
               >
                 {wordpressRegular?.map((item, index) => (
@@ -370,10 +365,10 @@ function HostingPlans() {
                     )}
                   </ul>
                 ))}
-              </EachPlans>
-              <EachPlans
+              </EachPlans2>
+              <EachPlans2
                 border="border-[2px] border-[#e5e7eb]"
-                height={"min-h-[1070px]"}
+                height={"min-h-[1000px]"}
                 productTitle="WordPress Ideal"
                 productMoto="For High-Performance Websites Requiring Speed, Security, and Scalability."
                 featured={true}
@@ -381,25 +376,24 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["wordpress-ideal"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["wordpress-ideal"].annually
-                    : updatedPrices["wordpress-ideal"].triennially
+                      ? updatedPrices["wordpress-ideal"].annually
+                      : updatedPrices["wordpress-ideal"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }`}
+                  }`}
                 duration="mo"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (50% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? "with a 1-yr term (50% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                 }
               >
                 {wordpressIdeal?.map((item, index) => (
@@ -420,9 +414,9 @@ function HostingPlans() {
                     )}
                   </ul>
                 ))}
-              </EachPlans>
-              <EachPlans
-                height={"min-h-[1070px]"}
+              </EachPlans2>
+              <EachPlans2
+                height={"min-h-[1000px]"}
                 border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
                 productTitle="WordPress Ultimate"
                 productMoto="For the Optimal Performance of eCommerce Sites with High Loads."
@@ -430,25 +424,24 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["wordpress-ultimate"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["wordpress-ultimate"].annually
-                    : updatedPrices["wordpress-ultimate"].triennially
+                      ? updatedPrices["wordpress-ultimate"].annually
+                      : updatedPrices["wordpress-ultimate"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/store/wordpress-cloud-hosting/wordpress-ideal?billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }`}
+                  }`}
                 duration="mo"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (50% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? "with a 1-yr term (50% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                 }
               >
                 {wordpressUltimate?.map((item, index) => (
@@ -469,7 +462,7 @@ function HostingPlans() {
                     )}
                   </ul>
                 ))}
-              </EachPlans>
+              </EachPlans2>
             </div>
           </div>
         </div>

@@ -137,8 +137,7 @@ export default function HowToMigrate() {
       <div className="py-12">
         <div
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-6 sm:pb-12 " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-6 sm:pb-12 "
           }
         >
           <h2>How it works</h2>
@@ -146,7 +145,7 @@ export default function HowToMigrate() {
         <div className="relative w-full max-w-[1200px] mx-auto mb-12">
           <div
             className={
-              "flex justify-between text-sm md:text-base text-[#2B80EB] leading-6 pb-6 font-[700] " +
+              "flex justify-between text-sm md:text-base text-[#2B80EB] leading-6 pb-6 font-bold " +
               poppinsfont
             }
           >
@@ -175,13 +174,13 @@ export default function HowToMigrate() {
               className="transition-opacity duration-300 flex flex-col gap-2 sm:gap-4 transform-none"
             >
               <p
-                className={"text-[#737582] text-base font-[500] " + poppinsfont}
+                className={"text-[#737582] text-base font-medium " + poppinsfont}
               >
                 {steps[currentStep].stepLabel}
               </p>
               <h3
                 className={
-                  "text-[22px] sm:text-3xl leading-10 lg:text-[38px] text-black font-[700] " +
+                  "text-[22px] sm:text-3xl leading-10 lg:text-[38px] text-black font-bold " +
                   montserratfont
                 }
               >
@@ -189,8 +188,7 @@ export default function HowToMigrate() {
               </h3>
               <p
                 className={
-                  "text-[#646464] font-[400] text-sm sm:text-base max-w-md " +
-                  dmsansfont
+                  "text-[#646464] font-[400] text-sm sm:text-base max-w-md "
                 }
               >
                 {steps[currentStep].content}

@@ -53,36 +53,36 @@ function EachPlans({
                 <>
                   {price && !isNaN(price)
                     ? parseInt(
-                        billingCycle === "monthly"
-                          ? parseInt(price) - parseInt(price) * 0.1
-                          : billingCycle === "semiannually"
+                      billingCycle === "monthly"
+                        ? parseInt(price) - parseInt(price) * 0.1
+                        : billingCycle === "semiannually"
                           ? (parseInt(price) - parseInt(price) * 0.1) / 6
                           : billingCycle === "annually"
-                          ? (parseInt(price) - parseInt(price) * 0.1) / 12
-                          : billingCycle === "biennially"
-                          ? (parseInt(price) - parseInt(price) * 0.1) / 24
-                          : billingCycle === "triennially"
-                          ? (parseInt(price) - parseInt(price) * 0.1) / 36
-                          : parseInt(price) - parseInt(price) * 0.1
-                      )
+                            ? (parseInt(price) - parseInt(price) * 0.1) / 12
+                            : billingCycle === "biennially"
+                              ? (parseInt(price) - parseInt(price) * 0.1) / 24
+                              : billingCycle === "triennially"
+                                ? (parseInt(price) - parseInt(price) * 0.1) / 36
+                                : parseInt(price) - parseInt(price) * 0.1
+                    )
                     : price}
                 </>
               ) : (
                 <>
                   {price && !isNaN(price)
                     ? parseInt(
-                        billingCycle === "monthly"
-                          ? parseInt(price)
-                          : billingCycle === "semiannually"
+                      billingCycle === "monthly"
+                        ? parseInt(price)
+                        : billingCycle === "semiannually"
                           ? parseInt(price) / 6
                           : billingCycle === "annually"
-                          ? parseInt(price) / 12
-                          : billingCycle === "biennially"
-                          ? parseInt(price) / 24
-                          : billingCycle === "triennially"
-                          ? parseInt(price) / 36
-                          : parseInt(price)
-                      )
+                            ? parseInt(price) / 12
+                            : billingCycle === "biennially"
+                              ? parseInt(price) / 24
+                              : billingCycle === "triennially"
+                                ? parseInt(price) / 36
+                                : parseInt(price)
+                    )
                     : price}
                 </>
               )}
@@ -91,25 +91,25 @@ function EachPlans({
                   <s>
                     {price && !isNaN(price)
                       ? parseInt(
-                          billingCycle === "monthly"
-                            ? parseInt(price)
-                            : billingCycle === "semiannually"
+                        billingCycle === "monthly"
+                          ? parseInt(price)
+                          : billingCycle === "semiannually"
                             ? parseInt(price) / 6
                             : billingCycle === "annually"
-                            ? parseInt(price) / 12
-                            : billingCycle === "biennially"
-                            ? parseInt(price) / 24
-                            : billingCycle === "triennially"
-                            ? parseInt(price) / 36
-                            : parseInt(price)
-                        )
+                              ? parseInt(price) / 12
+                              : billingCycle === "biennially"
+                                ? parseInt(price) / 24
+                                : billingCycle === "triennially"
+                                  ? parseInt(price) / 36
+                                  : parseInt(price)
+                      )
                       : price}
                   </s>
                 )}
               </span>
             </div>
 
-            <span className={"text-lg font-[500] text-[#707070] " + dmsansfont}>
+            <span className={"text-lg font-medium text-[#707070] " + dmsansfont}>
               /{duration}
             </span>
           </div>

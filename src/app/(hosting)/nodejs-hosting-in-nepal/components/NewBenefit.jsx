@@ -10,7 +10,7 @@ function NewBenefit({ title }) {
         <div className="text-center">
           <h2
             className={
-              "text-[22px] sm:text-4xl font-[700] sm:leading-[44px] md:leading-[48px] " +
+              "text-[22px] sm:text-4xl font-bold sm:leading-[44px] md:leading-[48px] " +
               montserratfont
             }
           >

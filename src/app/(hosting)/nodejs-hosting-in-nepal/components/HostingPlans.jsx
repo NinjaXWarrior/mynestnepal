@@ -48,7 +48,7 @@ function HostingPlans() {
     },
   });
 
-  
+
 
   const ref = useRef(null);
 
@@ -147,8 +147,7 @@ function HostingPlans() {
           <div className="mx-auto flex flex-col gap-4 items-center">
             <h2
               className={
-                "text-center font-[700] sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] sm:items-center mb-0 " +
-                poppinsfont
+                "text-center font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] sm:items-center mb-0 "
               }
               id="plans"
             >
@@ -157,8 +156,7 @@ function HostingPlans() {
             </h2>
             <h3
               className={
-                "text-center text-[#424B57] font-normal text-sm sm:text-lg max-w-[700px] sm:mt-2 " +
-                poppinsfont
+                "text-center text-[#424B57] font-normal text-sm sm:text-lg max-w-175 sm:mt-2 "
               }
             >
               Tailored Plans to Elevate and Empower Every Aspect of Your Online
@@ -169,15 +167,14 @@ function HostingPlans() {
           <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
             <div
               className={
-                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-                poppinsfont
+                "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center "
               }
             >
               <div
                 className={
                   billingCycle === "annually"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
                 }
                 onClick={() => setBillingCycle("annually")}
               >
@@ -189,8 +186,8 @@ function HostingPlans() {
               <div
                 className={
                   billingCycle === "triennially"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] bg-[#1D2A3B] text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold"
                 }
                 onClick={() => setBillingCycle("triennially")}
               >
@@ -200,8 +197,8 @@ function HostingPlans() {
                 </span>
               </div>
               <div>
-                <div className="w-[100px] bg-blue-500 absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden rounded-t-md" />
-                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-[500] z-[1] md:hidden">
+                <div className="w-[100px] bg-[#1D4ED8] absolute md:-top-[26px] md:right-[24px] -top-[27px] right-[32px] h-[26px] md:hidden rounded-t-md" />
+                <div className="absolute text-white md:-top-[23px] md:right-[45px] -top-[23px] right-[58px] font-medium z-[1] md:hidden">
                   {refFrom && refFrom === activeOffer ? "80% off" : "70% off"}
                 </div>
 
@@ -239,9 +236,8 @@ function HostingPlans() {
                     aria-label={`Go to page ${i + 1}`}
                     aria-current={activeIndex === i ? "page" : undefined}
                     role="tab"
-                    className={`h-2 rounded-full transition-all ${
-                      activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                    }`}
+                    className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
+                      }`}
                   >
                     <span className="sr-only">
                       {activeIndex === i
@@ -292,17 +288,16 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["cloud-thikka"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["cloud-thikka"].annually
-                    : updatedPrices["cloud-thikka"].triennially
+                      ? updatedPrices["cloud-thikka"].annually
+                      : updatedPrices["cloud-thikka"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-thikka&billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 duration="mo"
                 buttonName={"Buy Now"}
                 savings={
@@ -311,12 +306,12 @@ function HostingPlans() {
                       ? "with a 1-mo term (10% Savings)"
                       : "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? refFrom === activeOffer
-                      ? "with a 1-yr term (60% Savings)"
-                      : "with a 1-yr term (50% Savings)"
-                    : refFrom === activeOffer
-                    ? "with a 3-yr term (80% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                        ? "with a 3-yr term (80% Savings)"
+                        : "with a 3-yr term (70% Savings)"
                 }
               >
                 <>
@@ -350,17 +345,16 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["cloud-ramro"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["cloud-ramro"].annually
-                    : updatedPrices["cloud-ramro"].triennially
+                      ? updatedPrices["cloud-ramro"].annually
+                      : updatedPrices["cloud-ramro"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-ramro&billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 duration="mo"
                 buttonName={"Buy Now"}
                 savings={
@@ -369,12 +363,12 @@ function HostingPlans() {
                       ? "with a 1-mo term (10% Savings)"
                       : "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? refFrom === activeOffer
-                      ? "with a 1-yr term (60% Savings)"
-                      : "with a 1-yr term (50% Savings)"
-                    : refFrom === activeOffer
-                    ? "with a 3-yr term (80% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                        ? "with a 3-yr term (80% Savings)"
+                        : "with a 3-yr term (70% Savings)"
                 }
               >
                 <>
@@ -409,17 +403,16 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["cloud-babaal"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["cloud-babaal"].annually
-                    : updatedPrices["cloud-babaal"].triennially
+                      ? updatedPrices["cloud-babaal"].annually
+                      : updatedPrices["cloud-babaal"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-babaal&billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 duration="mo"
                 buttonName={"Buy Now"}
                 savings={
@@ -428,12 +421,12 @@ function HostingPlans() {
                       ? "with a 1-mo term (10% Savings)"
                       : "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? refFrom === activeOffer
-                      ? "with a 1-yr term (60% Savings)"
-                      : "with a 1-yr term (50% Savings)"
-                    : refFrom === activeOffer
-                    ? "with a 3-yr term (80% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                        ? "with a 3-yr term (80% Savings)"
+                        : "with a 3-yr term (70% Savings)"
                 }
               >
                 {cloudBabaal?.map((item, index) => (
@@ -465,17 +458,16 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["cloud-mazzako"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["cloud-mazzako"].annually
-                    : updatedPrices["cloud-mazzako"].triennially
+                      ? updatedPrices["cloud-mazzako"].annually
+                      : updatedPrices["cloud-mazzako"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-mazzako&billingcycle=${
-                  billingCycle === "monthly"
-                    ? "monthly"
-                    : billingCycle === "annually"
+                buyLink={`https://myaccount.nestwebhost.com/index.php?rp=/store/cloud-hosting/cloud-mazzako&billingcycle=${billingCycle === "monthly"
+                  ? "monthly"
+                  : billingCycle === "annually"
                     ? "annually"
                     : "triennially"
-                }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 duration="mo"
                 buttonName={"Buy Now"}
                 savings={
@@ -484,12 +476,12 @@ function HostingPlans() {
                       ? "with a 1-mo term (10% Savings)"
                       : "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? refFrom === activeOffer
-                      ? "with a 1-yr term (60% Savings)"
-                      : "with a 1-yr term (50% Savings)"
-                    : refFrom === activeOffer
-                    ? "with a 3-yr term (80% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? refFrom === activeOffer
+                        ? "with a 1-yr term (60% Savings)"
+                        : "with a 1-yr term (50% Savings)"
+                      : refFrom === activeOffer
+                        ? "with a 3-yr term (80% Savings)"
+                        : "with a 3-yr term (70% Savings)"
                 }
               >
                 {cloudMazzako?.map((item, index) => (

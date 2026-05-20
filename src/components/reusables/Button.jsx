@@ -22,7 +22,7 @@ const buttonVariants = cva(
           "mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white ",
       },
       size: {
-        default: "py-3 px-6 text-base",
+        default: "py-3 px-4 text-base",
         sm: "py-2 px-4 text-[13px] leading-4 mt-2 ",
         md: "py-2 px-4 text-[13px] leading-4 ",
         lg: "py-2 px-6 text-base leading-5",

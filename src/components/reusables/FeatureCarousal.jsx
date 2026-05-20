@@ -26,9 +26,8 @@ export default function FeatureCarousel({
 
   return (
     <section
-      className={`relative w-full overflow-hidden py-[4.5rem] ${
-        bgImage ? "" : "bg-[#EBF3FF]"
-      }`}
+      className={`relative w-full overflow-hidden py-[4.5rem] ${bgImage ? "" : "bg-[#EBF3FF]"
+        }`}
     >
       <div className="container">
         {bgImage && (
@@ -46,10 +45,10 @@ export default function FeatureCarousel({
             <div>
               <h2
                 className={cn(
-                  "text-3xl font-[500] leading-[110%]",
-                  "sm:text-4xl md:text-[48px] xl:text-[56px]",
+                  "text-3xl font-semibold leading-[110%]",
+                  "sm:text-4xl md:text-[48px] ",
                   "max-w-5xl",
-                  bgImage ? "text-white" : "text-black",
+                  bgImage ? "text-white!" : "text-black",
                 )}
               >
                 {title}
@@ -104,7 +103,7 @@ export default function FeatureCarousel({
                   className="min-w-0 flex-[0_0_85%] sm:flex-[0_0_60%] md:flex-[0_0_45%] lg:flex-[0_0_28%] 2xl:flex-[0_0_28%]"
                 >
                   <div className="h-full rounded-2xl bg-white p-6 shadow-lg transition-transform duration-300">
-                    {/* Icon Container */}
+                    {/* Icon container */}
                     <div
                       className={cn(
                         "mb-6 inline-flex h-12 w-12 items-center justify-center rounded-xl",
@@ -120,7 +119,7 @@ export default function FeatureCarousel({
                     </h3>
 
                     {/* Description */}
-                    <p className="text-sm leading-[24px] text-[#222] font-medium">
+                    <p className="text-sm leading-6 text-[#222] font-medium max-w-[90%]">
                       {feature.description}
                     </p>
                   </div>

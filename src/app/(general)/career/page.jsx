@@ -1,12 +1,15 @@
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import TrustedBy from "@/components/home/TrustedBy";
+import Benefits from "./components/Benefits";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
+import Opening from "./components/Opening";
+import "./components/Scrollbar.css";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import CoreValues from "./components/CoreValue";
-import Application from "./components/Application";
-import Testimonials from "./components/Testimonials";
-import Opening from "./components/Opening";
 import Vacancy from "./components/Vacancy";
+import AboutStats from "@/components/home/AboutStats";
+
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -27,20 +30,47 @@ export const metadata = {
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "career/",
   },
+
+  twitter: {
+    title: "Nest Nepal Careers | Jobs, Vacancies & Internships in Nepal",
+    description:
+      "Explore career advancement at Nest Nepal with exciting job Prospects. Join our skilled team for a fulfilling work environment, competitive perks, and growth opportunities.",
+    images:
+      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
+    card: "summary_large_image",
+  },
 };
+
+const stats = [
+  {
+    num: "15000+",
+    description: "Website hosted",
+  },
+  {
+    num: "10,000",
+    description: "Clients served",
+  },
+  {
+    num: "24/7",
+    description: "Expert Support",
+  },
+];
 
 export default async function page() {
   return (
-    <>
+    <div className=" overflow-x-hidden no-scrollbar-x space-y-16  mb-10 ">
       <SEOSchema />
       <SEOScript />
-      <Hero />
-      <CoreValues />
-      <Vacancy/>
+      <div className="">
+        <Hero />
+        <TrustedBy />
+        <Vacancy />
+      </div>
+      <Benefits />
+      <AboutStats stats={stats} />
       <Opening />
-      <Testimonials />
-      <Application />
+      <PeoplesChoice padding="py-[1rem]" />
       <FAQS />
-    </>
+    </div>
   );
 }

@@ -49,7 +49,7 @@ const testimonials = [
   {
     id: 1,
     name: "WebX Nepal",
-    image: "/revamp/user/newuser1.png",
+    image: "/images/optimized/user/newuser1.png",
     role: "Nest Nepal Customer",
     star: 5,
     text: "Our website traffic keeps increasing, and Nest Nepal’s hosting keeps up without a hassle. With SSD cloud speed, free website migrations, daily backups, and 24/7 Nepal-based support, running our site has become completely stress-free. We never have to worry about downtime, and their team is always ready to help, making it feel like we have our own IT department.",
@@ -58,7 +58,7 @@ const testimonials = [
     id: 2,
     name: "Raju Maharjan",
     role: "Nest Nepal Customer",
-    image: "/revamp/user/user1.png",
+    image: "/images/optimized/user/user1.png",
     star: 5,
     text: "We recently hopped to Nest Nepal for domain registration along with SSL service , the pricing was very optimal. The prompt support very appreciable coupled with highly technical experts. We are very grateful. Thank you Nest Nepal",
   },
@@ -66,7 +66,7 @@ const testimonials = [
     id: 3,
     name: "Rajan Rai",
     role: "Nest Nepal Customer",
-    image: "/revamp/user/user4.png",
+    image: "/images/optimized/user/user4.png",
     star: 4,
     text: "NestNepal provides exceptional service with reliable hosting and great customer support. I am fully satisfied with their performance, speed, and uptime. Highly recommended for anyone seeking quality web hosting solutions in Nepal!",
   },
@@ -74,7 +74,7 @@ const testimonials = [
     id: 4,
     name: "Sadichhya Pradhanang",
     role: "Nest Nepal Customer",
-    image: "/revamp/user/user3.png",
+    image: "/images/optimized/user/user3.png",
     star: 5,
     text: "They have an excellent support team that always addresses issues promptly and professionally. They know their system well, and even when problems arise, they acknowledge them and work efficiently to find a solution. I hope their service continues to remain this good and keeps getting even better.",
   },
@@ -82,7 +82,7 @@ const testimonials = [
     id: 5,
     name: "Suraj Thakuri",
     role: "Nest Nepal Customer",
-    image: "/revamp/user/user2.png",
+    image: "/images/optimized/user/user2.png",
     star: 4,
     text: "Great Support and Quick Solutions! I recently faced an issue with my website, and the team at Nest Nepal was extremely quick and helpful in resolving it. Their support team responded promptly, provided clear guidance, and ensured everything was fixed smoothly. I truly appreciate their efficiency and excellent service. Highly recommended!",
   },
@@ -161,9 +161,9 @@ function PeoplesChoice({
         >
           {tag}
         </p>
-        <h2 className=" max-w-2xl text-center   mx-auto">
+        <h3 className="font-semibold  text-[28px] sm:text-[32px] md:text-[40px] lg:text-[48px] max-w-2xl text-center leading-tight md:-tracking-[1.5px]  mx-auto">
           {title}
-        </h2>
+        </h3>
         <div className="mx-auto hidden md:flex gap-2 font-medium items-center justify-center mt-5">
           <p>Excellent</p>
           <Image
@@ -179,7 +179,7 @@ function PeoplesChoice({
             alt="trustpilot"
             height={20}
             width={80}
-            src="/revamp/user/google.png"
+            src="/images/optimized/user/google.png"
             className="object-contain size-4.25 md:size-6"
           />
 
@@ -193,7 +193,7 @@ function PeoplesChoice({
           {list?.map((testimonial) => (
             <div
               key={testimonial.id}
-              className="shrink-0 w-full md:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-4rem)/3)] 2xl:w-[calc((100%-4rem)/3.2)] pb-2 "
+              className="shrink-0 w-full md:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-4rem)/3)] pb-2 min-[2560px]:w-[calc((100%-3rem)/4)]"
             >
               <div className="bg-white border rounded-xl border-gray-200 p-6 h-full flex flex-col">
                 <section className=" flex justify-between gap-3 items-center mb-3.5 ">
@@ -217,7 +217,7 @@ function PeoplesChoice({
                     alt="stars"
                     height={42}
                     width={42}
-                    src="/revamp/user/google.png"
+                    src="/images/optimized/user/google.png"
                     className="object-contain w-[42px] h-auto"
                   />
                 </section>

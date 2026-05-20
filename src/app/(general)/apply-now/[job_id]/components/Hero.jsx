@@ -31,8 +31,8 @@ const Hero = ({ job_id }) => {
 
   const [selectedFile, setSelectedFile] = useState(null);
   const [selectedCoverFile, setSelectedCoverFile] = useState(null);
-  const [cvContainerHover, setCvContainerHover] = useState(false);
-  const [coverContainerHover, setCoverContainerHover] = useState(false);
+  const [cvcontainerHover, setCvcontainerHover] = useState(false);
+  const [covercontainerHover, setCovercontainerHover] = useState(false);
   const [loadingApply, setLoadingApply] = useState(false);
   const [errorApply, setErrorApply] = useState(null);
   const [responseApply, setResponseApply] = useState(null);
@@ -81,10 +81,10 @@ const Hero = ({ job_id }) => {
       e.stopPropagation();
     };
 
-    const handleDragEnter = () => setCvContainerHover(true);
-    const handleDragLeave = () => setCvContainerHover(false);
+    const handleDragEnter = () => setCvcontainerHover(true);
+    const handleDragLeave = () => setCvcontainerHover(false);
     const handleDrop = (e) => {
-      setCvContainerHover(false);
+      setCvcontainerHover(false);
       const files = e.dataTransfer.files;
       if (files.length > 1) {
         toast.error("Please upload only one file.");
@@ -119,10 +119,10 @@ const Hero = ({ job_id }) => {
       e.stopPropagation();
     };
 
-    const handleDragEnter = () => setCoverContainerHover(true);
-    const handleDragLeave = () => setCoverContainerHover(false);
+    const handleDragEnter = () => setCovercontainerHover(true);
+    const handleDragLeave = () => setCovercontainerHover(false);
     const handleDrop = (e) => {
-      setCoverContainerHover(false);
+      setCovercontainerHover(false);
       const files = e.dataTransfer.files;
       if (files.length > 1) {
         toast.error("Please upload only one file.");
@@ -305,8 +305,7 @@ const Hero = ({ job_id }) => {
             </p>
             <p
               className={
-                "font-normal text-base sm:text-[20px] leading-[130%] text-black mt-2 " +
-                dmsansfont
+                "font-normal text-base sm:text-[20px] leading-[130%] text-black mt-2 "
               }
             >
               {jobData[jobIndex].post_desc}
@@ -324,8 +323,7 @@ const Hero = ({ job_id }) => {
             </h3>
             <ul
               className={
-                "mt-4 list-disc list-inside font-normal text-base sm:text-[20px] leading-[130%] text-black space-y-2 " +
-                dmsansfont
+                "mt-4 list-disc list-inside font-normal text-base sm:text-[20px] leading-[130%] text-black space-y-2 "
               }
             >
               {jobData[jobIndex].job_requirement.map((req, index) => (
@@ -346,8 +344,7 @@ const Hero = ({ job_id }) => {
               </h3>
               <ul
                 className={
-                  "mt-4 list-disc list-inside font-normal text-base sm:text-[22px] leading-[130%] text-black space-y-2 " +
-                  dmsansfont
+                  "mt-4 list-disc list-inside font-normal text-base sm:text-[22px] leading-[130%] text-black space-y-2 "
                 }
               >
                 {jobData[jobIndex].other_requirement.map((req, index) => (
@@ -360,8 +357,7 @@ const Hero = ({ job_id }) => {
           <div className="mt-10">
             <p
               className={
-                "font-normal text-base sm:text-[20px] leading-[130%] text-black mt-2 " +
-                dmsansfont
+                "font-normal text-base sm:text-[20px] leading-[130%] text-black mt-2 "
               }
             >
               Or apply via email{" "}
@@ -455,10 +451,9 @@ const Hero = ({ job_id }) => {
               <div
                 onClick={() => coverInputRef.current.click()}
                 ref={coverDropZoneRef}
-                className={`${
-                  coverContainerHover &&
+                className={`${covercontainerHover &&
                   "!border-blue-500 !border-2 !border-dashed"
-                } mt-2 border bg-white border-[#E6E6E6] px-2 py-8 rounded-lg text-center text-sm text-[#707070] cursor-pointer`}
+                  } mt-2 border bg-white border-[#E6E6E6] px-2 py-8 rounded-lg text-center text-sm text-[#707070] cursor-pointer`}
               >
                 <input
                   type="file"
@@ -492,10 +487,9 @@ const Hero = ({ job_id }) => {
               <div
                 onClick={() => cvInputRef.current.click()}
                 ref={cvDropZoneRef}
-                className={`${
-                  cvContainerHover &&
+                className={`${cvcontainerHover &&
                   "!border-blue-500 !border-2 !border-dashed"
-                } mt-2 border bg-white border-[#E6E6E6] px-2 py-8 rounded-lg text-center text-sm text-[#707070] cursor-pointer`}
+                  } mt-2 border bg-white border-[#E6E6E6] px-2 py-8 rounded-lg text-center text-sm text-[#707070] cursor-pointer`}
               >
                 <input
                   type="file"

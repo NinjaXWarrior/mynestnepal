@@ -33,7 +33,7 @@ const Hero = () => {
               </p>
               <h1
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[50px] lg:max-w-xl " +
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[50px] lg:max-w-xl " +
                   montserratfont
                 }
               >
@@ -44,8 +44,7 @@ const Hero = () => {
               </h1>
               <p
                 className={
-                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl " +
-                  dmsansfont
+                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
                 Unlock your coding potential with Copilot: multi-platform tools,
@@ -54,8 +53,7 @@ const Hero = () => {
               </p>
               <ul
                 className={
-                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl " +
-                  dmsansfont
+                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
                 }
               >
                 <div className="flex flex-col gap-4 sm:gap-6">
@@ -146,7 +144,7 @@ const Hero = () => {
               <div className="flex flex-col gap-1.5">
                 <h2
                   className={
-                    " font-[700] text-base leading-6 text-[#6378FF] tracking-wide " +
+                    " font-bold text-base leading-6 text-[#6378FF] tracking-wide " +
                     montserratfont
                   }
                 >
@@ -154,7 +152,7 @@ const Hero = () => {
                 </h2>
                 <p
                   className={
-                    " font-[500] text-xs leading-5 text-[#8597E9] max-w-[150px] " +
+                    " font-medium text-xs leading-5 text-[#8597E9] max-w-[150px] " +
                     dmsansfont
                   }
                 >

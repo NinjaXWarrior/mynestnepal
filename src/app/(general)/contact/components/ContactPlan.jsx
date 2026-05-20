@@ -22,23 +22,21 @@ const ContactPlan = () => {
               />
               <p
                 className={
-                  "font-[600] text-lg sm:text-2xl leading-9 pt-6  " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-2xl leading-9 pt-6  "
                 }
               >
                 Live Chat
               </p>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base leading-6 text-[#393939] sm:py-2 max-w-[280px] " +
-                  dmsansfont
+                  "font-[400] text-sm sm:text-base leading-6 text-[#393939] sm:py-2 max-w-[280px] "
                 }
               >
                 Don't hesitate to reach out to us - whether by email, WhatsApp,
                 or AI chat.
               </p>
               <div className={"flex mt-4 " + poppinsfont}>
-         
+
                 <Button
                   onClick={() => {
                     window?.$chatwoot.toggle();
@@ -64,7 +62,7 @@ const ContactPlan = () => {
         <div className="bg-[url('/images/optimized/contact/newfeedback.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
           <p
             className={
-              "font-[600] text-lg sm:text-xl md:text-2xl leading-9 tracking-wide text-center text-[#2F4F2F] pt-10 " +
+              "font-semibold text-lg sm:text-xl md:text-2xl leading-9 tracking-wide text-center text-[#2F4F2F] pt-10 " +
               poppinsfont
             }
           >
@@ -74,7 +72,7 @@ const ContactPlan = () => {
         <div className="bg-[url('/images/optimized/contact/emailus.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
           <p
             className={
-              "font-[600] text-lg sm:text-xl md:text-2xl leading-6 tracking-wide text-center text-[#5A4B00] pt-10 " +
+              "font-semibold text-lg sm:text-xl md:text-2xl leading-6 tracking-wide text-center text-[#5A4B00] pt-10 " +
               poppinsfont
             }
           >
@@ -82,28 +80,26 @@ const ContactPlan = () => {
           </p>
         </div>
 
-        <div className="col-span-1 lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 bg-gradient-to-r from-[#EFF8F7] to-[#F7F8FA33] to-20% rounded-xl ">
+        <div className="col-span-1 lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 bg-linear-to-r from-[#EFF8F7] to-[#F7F8FA33] to-20% rounded-xl ">
           <div className=" flex flex-col justify-center py-10 pl-10">
             <div>
               <p
                 className={
-                  "font-[600] text-lg sm:text-2xl leading-9 text-black " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-2xl leading-9 text-black "
                 }
               >
                 Contact Us
               </p>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base leading-6 text-[#393939] py-2 max-w-[261px] " +
-                  dmsansfont
+                  "font-[400] text-sm sm:text-base leading-6 text-[#393939] py-2 max-w-[261px] "
                 }
               >
                 Our Team is Ready to Assist You - Dial Our Number for Instant
                 Support and Solutions.
               </p>
               <div className="flex mt-3">
-              
+
                 <Button
                   href={"tel:+977-981-511-1199"}
                   variant="blackbg"

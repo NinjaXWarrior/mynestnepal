@@ -56,19 +56,16 @@ function FAQS() {
       answer: `Skip the flashy sales pitches. What actually matters? Will your site stay online? Does it load fast? Can you get help when you need it? That's it. Everything else is marketing fluff.`,
     },
     {
-      question:
-        "Can I create a custom business email?",
-      answer: `Absolutely - it's included with every plan. Seriously, using Gmail for business makes you look like you're running things from your basement. Get a proper email address that matches your website.`,
+      question: "Do Cloud Hosting plans use fast SSD storage?",
+      answer: `Absolutely! All Cloud Hosting plans come with NVMe SSD storage for lightning-fast website speed and improved performance.`,
     },
     {
-      question:
-        "Does Nest Nepal offer Google Workspace or Microsoft 365 setup?",
-      answer: `We're official partners for both, so you get legitimate licenses, not some sketchy discount versions. We'll set everything up and handle renewals too.`,
+      question: "Is support available 24/7 in Nepal?",
+      answer: `Yes! Our dedicated Nepal-based support team is available 24/7 to help you with setup, migration, or any technical issues.`,
     },
     {
-      question:
-        "What other software and cloud services does Nest Nepal provide?",
-      answer: `Adobe Creative Cloud, Zoho CRM, Zoom, basically the software your business actually needs. All genuine licenses, no pirated stuff that'll cause you headaches later.`,
+      question: "Do I get free SSL and backups with my plan?",
+      answer: `Every plan includes free SSL certificates and regular backups to keep your website secure and safe.`,
     },
   ];
   return <FAQ menuItem={menuItem} />;

@@ -92,7 +92,7 @@ function CommonLinks({
     <nav>
       <NavigationMenu className="container">
         <NavigationMenuList>
-          <ul className="flex gap-4 sm:gap-8 items-center capitalize">
+          <ul className="flex gap-4 sm:gap-8 items-center capitalize  text-[#111827]">
             <NavigationMenuItem>
               <div
                 onClick={() => {
@@ -139,7 +139,7 @@ function CommonLinks({
                 </div>
               </div>
             </NavigationMenuItem>
-            <div>
+            <li>
               <Link
                 href="https://myaccount.nestwebhost.com/knowledgebase"
                 aria-label="Help center"
@@ -168,83 +168,84 @@ function CommonLinks({
                   help
                 </div>
               </Link>
-            </div>
+            </li>
 
             <li className={"hidden xl:block font-[400] " + poppinsfont}>
               <Link href="/blog" prefetch={false}>
                 blog
               </Link>
             </li>
-
-            <DropdownMenu>
-              <DropdownMenuTrigger
-                className="outline-none"
-                onClick={toggleMenu}
-              >
-                <span className="hidden xl:block cursor-pointer">Sign In</span>
-                <div
-                  className="cursor-pointer"
-                  id="menu-opener"
-                  data-name="signin"
-                  role="button"
-                  aria-label="Sign in"
-                  aria-haspopup="true"
-                  aria-expanded="false"
-                  tabIndex={0}
+            <li>
+              <DropdownMenu>
+                <DropdownMenuTrigger
+                  className="outline-none"
+                  onClick={toggleMenu}
                 >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    strokeWidth="1.5"
-                    stroke="currentColor"
-                    className="w-6 h-6 xl:hidden"
-                    aria-hidden="true"
-                    focusable="false"
+                  <span className="hidden xl:block cursor-pointer font-[400] text-[#111827]">Sign In</span>
+                  <div
+                    className="cursor-pointer"
+                    id="menu-opener"
+                    data-name="signin"
+                    role="button"
+                    aria-label="Sign in"
+                    aria-haspopup="true"
+                    aria-expanded="false"
+                    tabIndex={0}
                   >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M15.75 6a3.75 3.75 0 11-7.5 0 
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      strokeWidth="1.5"
+                      stroke="currentColor"
+                      className="w-6 h-6 xl:hidden"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M15.75 6a3.75 3.75 0 11-7.5 0 
          3.75 3.75 0 017.5 0zM4.501 20.118a7.5 
          7.5 0 0114.998 0A17.933 17.933 0 
          0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"
-                    />
-                  </svg>
-                </div>
-              </DropdownMenuTrigger>
-              {menuOpen && (
-                <DropdownMenuContent className="bg-white">
-                  <DropdownMenuLabel>Registered Users</DropdownMenuLabel>
-                  <p className="ml-2 text-[12px]">
-                    Have An Account? Sign In Now.
-                  </p>
-                  <Link href="https://myaccount.nestwebhost.com/clientarea.php">
-                    <DropdownMenuItem>Sign In</DropdownMenuItem>
-                  </Link>
-                  <DropdownMenuSeparator />
-                  <DropdownMenuLabel>New Customer</DropdownMenuLabel>
-                  <p className="ml-2 text-[12px]">
-                    New To Nest Nepal? Create An Account
-                    <br /> To Get Started Today.
-                  </p>
-                  <Link href="https://myaccount.nestwebhost.com/register.php">
-                    <DropdownMenuItem>Create An Account</DropdownMenuItem>
-                  </Link>
-                  <DropdownMenuSeparator />
-                  <DropdownMenuLabel>CONTROL PANEL LINKS</DropdownMenuLabel>
-                  <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=services">
-                    <DropdownMenuItem>Manage Hostings</DropdownMenuItem>
-                  </Link>
-                  <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=domains">
-                    <DropdownMenuItem>Manage Domains</DropdownMenuItem>
-                  </Link>
-                  <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=invoices">
-                    <DropdownMenuItem>Manage Invoices</DropdownMenuItem>
-                  </Link>
-                </DropdownMenuContent>
-              )}
-            </DropdownMenu>
+                      />
+                    </svg>
+                  </div>
+                </DropdownMenuTrigger>
+                {menuOpen && (
+                  <DropdownMenuContent className="bg-white">
+                    <DropdownMenuLabel>Registered Users</DropdownMenuLabel>
+                    <p className="ml-2 text-[12px]">
+                      Have An Account? Sign In Now.
+                    </p>
+                    <Link href="https://myaccount.nestwebhost.com/clientarea.php">
+                      <DropdownMenuItem>Sign In</DropdownMenuItem>
+                    </Link>
+                    <DropdownMenuSeparator />
+                    <DropdownMenuLabel>New Customer</DropdownMenuLabel>
+                    <p className="ml-2 text-[12px]">
+                      New To Nest Nepal? Create An Account
+                      <br /> To Get Started Today.
+                    </p>
+                    <Link href="https://myaccount.nestwebhost.com/register.php">
+                      <DropdownMenuItem>Create An Account</DropdownMenuItem>
+                    </Link>
+                    <DropdownMenuSeparator />
+                    <DropdownMenuLabel>CONTROL PANEL LINKS</DropdownMenuLabel>
+                    <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=services">
+                      <DropdownMenuItem>Manage Hostings</DropdownMenuItem>
+                    </Link>
+                    <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=domains">
+                      <DropdownMenuItem>Manage Domains</DropdownMenuItem>
+                    </Link>
+                    <Link href="https://myaccount.nestwebhost.com/clientarea.php?action=invoices">
+                      <DropdownMenuItem>Manage Invoices</DropdownMenuItem>
+                    </Link>
+                  </DropdownMenuContent>
+                )}
+              </DropdownMenu>
+            </li>
             <li>
               <div className="hidden xl:block">
                 <Link href="tel:+9779815111199">

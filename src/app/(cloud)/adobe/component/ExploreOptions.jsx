@@ -11,8 +11,7 @@ const ExploreOptions = () => {
       <div>
         <h2
           className={
-            "font-[700] text-[22px] sm:text-4xl sm:leading-[44px] text-center text-[#242424] pt-10 max-w-[822px] mx-auto " +
-            montserratfont
+            "font-bold text-[22px] sm:text-4xl sm:leading-[44px] text-center text-[#242424] pt-10 max-w-[822px] mx-auto "
           }
         >
           Explore our most popular apps for creating anything you can imagine.
@@ -40,9 +39,9 @@ const ExploreOptions = () => {
               width={56}
               alt="Acrobat Pro"
             />
-            <p className=" font-[700] leading-5 text-white">Acrobat Pro</p>
+            <p className=" font-bold leading-5 text-white">Acrobat Pro</p>
           </div>
-          <p className="font-inter font-[700] text-2xl leading-9 text-white py-6">
+          <p className="font-inter font-bold text-2xl leading-9 text-white py-6">
             Create, edit, review, and sign PDFs.
           </p>
           <div className="mt-2">
@@ -50,7 +49,7 @@ const ExploreOptions = () => {
               href={
                 "https://myaccount.nestwebhost.com/store/adobe/adobe-acrobat-pro-for-teams?billingcycle=annually"
               }
-              className="font-inter font-[700] text-sm leading-5 text-white border-2 border-white hover:text-black hover:border-black px-8 py-3 rounded-md"
+              className="font-inter font-bold text-sm leading-5 text-white border-2 border-white hover:text-black hover:border-black px-8 py-3 rounded-md"
               aria-label="Buy Adobe Acrobat Pro for Teams annually"
               target="_blank"
               rel="noopener noreferrer"
@@ -69,11 +68,11 @@ const ExploreOptions = () => {
                   width={56}
                   alt="Photoshop Pro"
                 />
-                <p className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C]">
+                <p className="font-inter font-bold text-sm leading-5 text-[#2C2C2C]">
                   Photoshop Pro
                 </p>
               </div>
-              <p className="font-inter font-[700] text-2xl leading-9 text-[#2C2C2C] py-6">
+              <p className="font-inter font-bold text-2xl leading-9 text-[#2C2C2C] py-6">
                 Combine, retouch, and remix your pics.
               </p>
               <div className="mt-2">
@@ -81,7 +80,7 @@ const ExploreOptions = () => {
                   href={
                     "https://myaccount.nestwebhost.com/store/adobe/adobe-photoshop-pro-for-teams?billingcycle=annually"
                   }
-                  className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
+                  className="font-inter font-bold text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
                   aria-label="Buy Adobe Acrobat Pro for Teams annually"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -109,11 +108,11 @@ const ExploreOptions = () => {
                 width={56}
                 alt="Premiere Pro"
               />
-              <p className="font-inter font-[700] flex items-center px-3 text-sm leading-5 text-[#2C2C2C]">
+              <p className="font-inter font-bold flex items-center px-3 text-sm leading-5 text-[#2C2C2C]">
                 Premiere Pro
               </p>
             </div>
-            <p className="font-inter font-[700] text-2xl leading-9 text-[#2C2C2C] py-6">
+            <p className="font-inter font-bold text-2xl leading-9 text-[#2C2C2C] py-6">
               Edit, trim, and craft your videos.
             </p>
             <div className="mt-2">
@@ -121,7 +120,7 @@ const ExploreOptions = () => {
                 href={
                   "https://myaccount.nestwebhost.com/store/adobe/adobe-premiere-pro-pro-for-teams?billingcycle=annually"
                 }
-                className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
+                className="font-inter font-bold text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
                 aria-label="Buy Adobe Acrobat Pro for Teams annually"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -147,11 +146,11 @@ const ExploreOptions = () => {
               width={56}
               alt="Adobe Illustrator Pro"
             />
-            <p className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C]">
+            <p className="font-inter font-bold text-sm leading-5 text-[#2C2C2C]">
               Adobe Illustrator Pro
             </p>
           </div>
-          <p className="font-inter font-[700] text-2xl leading-9 text-[#2C2C2C] py-6">
+          <p className="font-inter font-bold text-2xl leading-9 text-[#2C2C2C] py-6">
             Create logos, designs, graphics, and more.{" "}
           </p>
           <div className="mt-2">
@@ -159,7 +158,7 @@ const ExploreOptions = () => {
               href={
                 "https://myaccount.nestwebhost.com/store/adobe/adobe-illustrator-pro-for-teams?billingcycle=annually"
               }
-              className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
+              className="font-inter font-bold text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
               aria-label="Buy Adobe Acrobat Pro for Teams annually"
               target="_blank"
               rel="noopener noreferrer"
@@ -176,11 +175,11 @@ const ExploreOptions = () => {
               width={56}
               alt="Adobe Indesign Pro"
             />
-            <p className="font-inter font-[700] text-sm leading-5 text-white">
+            <p className="font-inter font-bold text-sm leading-5 text-white">
               Adobe Indesign Pro
             </p>
           </div>
-          <p className="font-inter font-[700] text-2xl leading-9 text-white py-6">
+          <p className="font-inter font-bold text-2xl leading-9 text-white py-6">
             Design, layout, publish, bring ideas to life!
           </p>
           <div className="mt-2">
@@ -188,7 +187,7 @@ const ExploreOptions = () => {
               href={
                 "https://myaccount.nestwebhost.com/store/adobe/adobe-indesign-pro-for-teams?billingcycle=annually"
               }
-              className="font-inter font-[700] text-sm leading-5 text-white border-2 border-white hover:text-black hover:border-black px-8 py-3 rounded-md"
+              className="font-inter font-bold text-sm leading-5 text-white border-2 border-white hover:text-black hover:border-black px-8 py-3 rounded-md"
               aria-label="Buy Adobe Acrobat Pro for Teams annually"
               target="_blank"
               rel="noopener noreferrer"
@@ -207,11 +206,11 @@ const ExploreOptions = () => {
                   width={56}
                   alt="Creative Cloud"
                 />
-                <p className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C]">
+                <p className="font-inter font-bold text-sm leading-5 text-[#2C2C2C]">
                   Creative Cloud
                 </p>
               </div>
-              <p className="font-inter font-[700] text-2xl leading-9 text-[#2C2C2C] py-6">
+              <p className="font-inter font-bold text-2xl leading-9 text-[#2C2C2C] py-6">
                 Your Creative Toolkit, All in One Place!
               </p>
               <div className="mt-2">
@@ -219,7 +218,7 @@ const ExploreOptions = () => {
                   href={
                     "https://myaccount.nestwebhost.com/store/adobe/creative-cloud-all-apps-for-teams?billingcycle=annually"
                   }
-                  className="font-inter font-[700] text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
+                  className="font-inter font-bold text-sm leading-5 text-[#2C2C2C] border-2 border-[#2C2C2C] hover:text-white hover:border-white px-8 py-3 rounded-md"
                   aria-label="Buy Adobe Acrobat Pro for Teams annually"
                   target="_blank"
                   rel="noopener noreferrer"

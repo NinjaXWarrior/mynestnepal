@@ -3,7 +3,7 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 
 function optimize() {
   return (
-    <div className="my-12">
+    <div className="mt-12">
       <LeftRight
         title="Boost Efficiency and Customer Engagement with Zoho CRM"
         image="/images/optimized/zohocrm/leftright.png"

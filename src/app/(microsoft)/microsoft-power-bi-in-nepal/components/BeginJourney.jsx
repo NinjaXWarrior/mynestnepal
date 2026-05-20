@@ -32,7 +32,7 @@ const BeginJourney = () => {
             <div className="text-center mb-2">
               <h2
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[120%] text-white max-w-[735px] mx-auto pt-4 " +
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[120%] text-white max-w-[735px] mx-auto pt-4 " +
                   montserratfont
                 }
               >
@@ -40,8 +40,7 @@ const BeginJourney = () => {
               </h2>
               <p
                 className={
-                  "font-[400] leading-6 text-sm sm:text-base lg:text-xl lg:!leading-[130%] text-white max-w-[850px] mx-auto py-4 sm:py-6 " +
-                  dmsansfont
+                  "font-[400] leading-6 text-sm sm:text-base lg:text-xl lg:!leading-[130%] text-white max-w-[850px] mx-auto py-4 sm:py-6 "
                 }
               >
                 Unlock smarter business decisions with Power BI in Nepal. From
@@ -51,12 +50,12 @@ const BeginJourney = () => {
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 md:gap-6">
-           
+
               <Button href="#plans" className="bg-[#0976C8] text-white">
                 Start now
               </Button>
               <div className="flex">
-        
+
                 <Button
                   onClick={() => {
                     setIsModalOpen(true);

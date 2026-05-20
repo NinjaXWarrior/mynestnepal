@@ -1,13 +1,13 @@
-import React from 'react'
-import Hero from './components/Hero'
-import Affiliate from './components/Affiliate'
-import FAQ from './components/FAQS'
-import Header from '@/components/layout/header/Header'
+import PeoplesChoice from '@/components/home/PeoplesChoice'
+import TrustedBy from '@/components/home/TrustedBy'
 import Footer from '@/components/layout/footer'
-import Testimonials from '@/components/home/Testimonials'
+import Header from '@/components/layout/header/Header'
+import WhyPromote from './components/Affiliate'
+import FAQ from './components/FAQS'
+import Hero from './components/Hero'
 import SEOSchema from './components/SEOSchema'
+import StepsSection from './components/StepsSection'
 import Workspace from './components/Workspace'
-import Why from '@/components/reusables/Why'
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -34,15 +34,16 @@ export const metadata = {
 const page = () => {
   return (
     <div>
-        <Header />
-        <SEOSchema />
-        <Hero />
-        <Affiliate />
-        <Workspace />
-        <Testimonials />
-        <Why />
-        <FAQ />
-        <Footer />
+      <Header />
+      <SEOSchema />
+      <Hero />
+      <TrustedBy />
+      <StepsSection />
+      <WhyPromote />
+      <Workspace />
+      <PeoplesChoice />
+      <FAQ />
+      <Footer />
     </div>
   )
 }

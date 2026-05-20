@@ -51,7 +51,7 @@ const SEOSchema = () => {
       "name": "How does your cloud hosting handle traffic spikes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our cloud hosting auto-scales resources such as CPU and bandwidth to manage sudden traffic surges, ensuring zero downtime and consistent performance across Nepal."
+        "text": "Our cloud hosting auto-scales resources such as CPU and bandwidth to manage sudden traffic surges, ensuring zero downtime and container performance across Nepal."
       }
     },
     {

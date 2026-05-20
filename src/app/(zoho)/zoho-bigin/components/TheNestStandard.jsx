@@ -7,13 +7,12 @@ import Image from "next/image";
 function TheNestStandard() {
   return (
     <div className="container my-12">
-      <div className="bg-gradient-to-r from-[#FAE1B6] to-[#FAE1B6] p-7 md:p-14 rounded-md">
+      <div className="bg-linear-to-r from-[#FAE1B6] to-[#FAE1B6] p-7 md:p-14 rounded-md">
         <div className="grid grid-cols-1 md:grid-cols-2">
           <div className="flex flex-col justify-center w-full">
             <div
               className={
-                "text-[14.5px] pb-4 font-[600] leading-5 tracking-wider text-[#393939] " +
-                poppinsfont
+                "text-[14.5px] pb-4 font-semibold leading-5 tracking-wider text-[#393939] "
               }
             >
               Your trusted hosting partner
@@ -28,13 +27,12 @@ function TheNestStandard() {
             </h2>
             <div
               className={
-                "font-dmsans text-[14.5px] font-[600] leading-5 tracking-wider " +
-                poppinsfont
+                "font-dmsans text-[14.5px] font-semibold leading-5 tracking-wider "
               }
             >
               Scale the summit of hosting excellence.
             </div>
-        
+
             <Button
               href={"tel:+977-9815-1111-99"}
               aria-label="Call us now at +977-9815-1111-99"
@@ -46,7 +44,7 @@ function TheNestStandard() {
           </div>
           <div
             className={
-              "flex flex-col justify-center text-sm leading-5 tracking-wider divide-y divide-[#BBAF9B] max-w-[700px] " +
+              "flex flex-col justify-center text-sm leading-5 tracking-wider divide-y divide-[#BBAF9B] max-w-175 " +
               dmsansfont
             }
           >
@@ -71,8 +69,7 @@ function TheNestStandard() {
               <div
                 key={index}
                 className={
-                  "py-6 flex items-center text-sm sm:text-base justify-start gap-2 space-x-2 text-[14.5px] leading-5 text-[#393939] w-full " +
-                  dmsansfont
+                  "py-6 flex items-center text-sm sm:text-base justify-start gap-2 space-x-2 text-[14.5px] leading-5 text-[#393939] w-full "
                 }
               >
                 <Image

@@ -9,6 +9,7 @@ import EachPlans from "@/components/reusables/universal/EachPlans";
 import { cn } from "@/lib/utils";
 import { dmsansfont } from "@/components/font/dmsans";
 import { useEffect } from "react";
+import { GoogleWorkspaceWord } from "./NewHero";
 
 function Plans() {
   const [isPhone, setIsPhone] = useState(false);
@@ -114,35 +115,30 @@ function Plans() {
 
   return (
     <section
-      className="mt-16 max-w-[100vw] overflow-hidden"
+      className="py-16 relative max-w-[100vw] overflow-hidden"
+
       id="plans"
     >
-      <div className="container mx-auto">
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="h-full w-full relative">
+          <Image src="/images/optimized/g-suite/plansbg.svg" alt="background" fill className="object-cover object-center" />
+        </div>
+      </div>
+      <div className="container relative z-30 mx-auto">
         <div className="mx-auto flex flex-col gap-4 items-center">
           <h2
             className={
-              "text-center font-[700] sm:font-bold md:font-[500] sm:leading-[44px] text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
+              "text-center font-bold sm:font-bold md:font-medium sm:leading-11 text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
               poppinsfont
             }
             id="plans"
           >
             Get{" "}
-            {!isPhone ? (
-              <Image
-                src="/images/optimized/g-suite/gwss.png"
-                width={325}
-                height={325}
-                alt="logo"
-                className="py-2 inline-block"
-              />
-            ) : (
-              <span className="gsuite-text-gradient">Google Workspace</span>
-            )}{" "}
-            with Nest Nepal
+            <GoogleWorkspaceWord />with Nest Nepal
           </h2>
           <h3
             className={
-              "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] sm:mt-2" +
+              "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-175 sm:mt-2" +
               poppinsfont
             }
           >
@@ -157,9 +153,8 @@ function Plans() {
                 <button
                   key={i}
                   onClick={() => scrollToSlide(i)}
-                  className={`h-2 rounded-full transition-all ${
-                    activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                  }`}
+                  className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
+                    }`}
                 />
               ))}
             </div>
@@ -194,7 +189,7 @@ function Plans() {
             style={{ scrollbarWidth: "none" }}
           >
             <EachPlans
-              height={"min-h-[1150px]"}
+              height={"min-h-[1150px] bg-white!"}
               border="border-[2px] border-[#e5e7eb]"
               productTitle="Business Starter"
               productMoto="Look professional with a personalised email"
@@ -203,8 +198,8 @@ function Plans() {
                 billingCycle === "monthly"
                   ? updatedPrices["business-starter"].monthly
                   : billingCycle === "annually"
-                  ? 5988
-                  : 0
+                    ? 5988
+                    : 0
               }
               billingCycle={billingCycle}
               buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-starter&billingcycle=annually&promocode=GOOGLENEW"
@@ -214,8 +209,8 @@ function Plans() {
                 billingCycle === "monthly"
                   ? "with a 1-mo term (No Savings)"
                   : billingCycle === "annually"
-                  ? "with a 1-yr term (25% savings)"
-                  : ""
+                    ? "with a 1-yr term (25% savings)"
+                    : ""
               }
             >
               <div className={cn(dmsansfont)}>
@@ -390,7 +385,7 @@ function Plans() {
             </EachPlans>
             <EachPlans
               border="border-y-[2px] border-[#e5e7eb]"
-              height={"min-h-[1150px]"}
+              height={"min-h-[1150px] bg-white!"}
               productTitle="Business Standard"
               productMoto="Get all the tools your team needs to collaborate"
               renewOption={"different"}
@@ -398,8 +393,8 @@ function Plans() {
                 billingCycle === "monthly"
                   ? updatedPrices["business-standard"].monthly
                   : billingCycle === "annually"
-                  ? updatedPrices["business-standard"].annually
-                  : 0
+                    ? updatedPrices["business-standard"].annually
+                    : 0
               }
               billingCycle={billingCycle}
               buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-standard&billingcycle=annually&promocode=GOOGLENEW"
@@ -409,8 +404,8 @@ function Plans() {
                 billingCycle === "monthly"
                   ? "with a 1-mo term (No Savings)"
                   : billingCycle === "annually"
-                  ? "with a 1-yr term (25% savings)"
-                  : ""
+                    ? "with a 1-yr term (25% savings)"
+                    : ""
               }
             >
               <div className={cn(dmsansfont)}>
@@ -585,7 +580,7 @@ function Plans() {
             </EachPlans>
             <EachPlans
               border="border-[2px] border-[#e5e7eb]"
-              height={"min-h-[1150px]"}
+              height={"min-h-[1150px] bg-white!"}
               productTitle="Business Plus"
               productMoto="Get the right set of tools for your growing online business"
               renewOption={"different"}
@@ -593,8 +588,8 @@ function Plans() {
                 billingCycle === "monthly"
                   ? updatedPrices["business-plus"].monthly
                   : billingCycle === "annually"
-                  ? updatedPrices["business-plus"].annually
-                  : 0
+                    ? updatedPrices["business-plus"].annually
+                    : 0
               }
               billingCycle={billingCycle}
               buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/gsuite/gsuite-business-plus&billingcycle=annually&promocode=GOOGLENEW"
@@ -605,8 +600,8 @@ function Plans() {
                 billingCycle === "monthly"
                   ? "with a 1-mo term (No Savings)"
                   : billingCycle === "annually"
-                  ? "with a 1-yr term (25% savings)"
-                  : ""
+                    ? "with a 1-yr term (25% savings)"
+                    : ""
               }
             >
               <div className={cn(dmsansfont)}>
@@ -780,7 +775,7 @@ function Plans() {
               </div>
             </EachPlans>
             <EachPlans
-              height={"min-h-[1150px]"}
+              height={"min-h-[1150px] bg-white!"}
               border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
               productTitle="Enterprise"
               productMoto="Use intelligent, cloud-based apps to collaborate"
@@ -842,7 +837,7 @@ function Plans() {
                           alt="google meet"
                         />
                         <p className="text-sm">
-                          HD Video Calls with recording, attendance tracking and
+                          HD Video Calls with recording, <br /> attendance tracking and
                           in-domain live streaming{" "}
                           <span className="font-semibold">(250/500 Users)</span>
                         </p>
