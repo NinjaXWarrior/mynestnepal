@@ -5,6 +5,8 @@ import useEmblaCarousel from "embla-carousel-react";
 import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import AutoScroll from "embla-carousel-auto-scroll";
+import TrustedBy from "@/components/home/TrustedBy";
+import AboutTrustedBy from "./AboutTrustedBy";
 
 const images = [
   "/revamp/about/one.webp",
@@ -101,8 +103,8 @@ export default function HeroSection() {
   return (
     <>
       <Modal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
-      <section className="relative z-10 w-full pt-6 lg:pt-12  bg-white overflow-hidden ">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-80 text-center flex flex-col items-center">
+      <section className="relative z-10 w-full pt-6 lg:pt-12 bg-white overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-40 text-center flex flex-col items-center">
           {/* Floating Elements */}
 
           {/* Left Testimonial Capsule */}
@@ -111,7 +113,7 @@ export default function HeroSection() {
           </div>
 
           {/* Right Badge Capsule */}
-          <div className="hidden text-xs lg:text-base lg:inline-flex absolute right-12 lg:right-8 top-40 lg:top-48 bg-[#2563EB] text-white px-4 lg:px-6 py-2 lg:py-3 rounded-full font-medium  shadow-lg shadow-blue-500/20 z-20 animate-float-diagonal-reverse">
+          <div className="hidden text-xs lg:text-base lg:inline-flex absolute right-12 lg:right-8 top-40 lg:top-48 bg-[#2563EB] text-white px-4 lg:px-6 py-2 lg:py-3 rounded-full font-medium shadow-lg shadow-blue-500/20 z-20 animate-float-diagonal-reverse">
             Tested & Trusted
           </div>
 
@@ -122,7 +124,7 @@ export default function HeroSection() {
               width={100}
               src="/images/optimized/about/elipse.svg"
               alt="float1"
-              className="size-24 object-contain "
+              className="size-24 object-contain"
             />
           </div>
 
@@ -132,7 +134,7 @@ export default function HeroSection() {
               width={100}
               src="/images/optimized/about/elipse.svg"
               alt="float1"
-              className="size-24 -rotate-100 object-contain "
+              className="size-24 -rotate-100 object-contain"
             />
           </div>
 
@@ -154,28 +156,28 @@ export default function HeroSection() {
           </div>
         </div>
 
-        {/* Embla Slider */}
-        <div className="relative mt-6 mb-10 select-none">
-          <div className="absolute z-40 hidden md:block   pointer-events-none -top-5 left-1/2 -translate-x-1/2 -translate-y-1/2">
+        {/* Embla Slider Block */}
+        <div className="relative mt-6 mb-2 select-none z-20">
+          <div className="absolute z-30 hidden md:block pointer-events-none -top-5 left-1/2 -translate-x-1/2 -translate-y-1/2">
             <svg
               width="2289"
               height="218"
               viewBox="0 0 2289 218"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
-              className="w-[130vw] "
+              className="w-[130vw]"
             >
               <ellipse cx="1144.5" cy="109" rx="1144.5" ry="109" fill="white" />
             </svg>
           </div>
-          <div className="absolute z-60  hidden md:block -bottom-5 left-1/2 -translate-x-1/2 translate-y-1/2">
+          <div className="absolute z-30 hidden md:block pointer-events-none -bottom-5 left-1/2 -translate-x-1/2 translate-y-1/2">
             <svg
               width="2324"
               height="218"
               viewBox="0 0 2324 218"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
-              className="w-[130vw] "
+              className="w-[130vw]"
             >
               <path
                 d="M2323.6 151.281C2323.6 91.0822 1786.78 0 1154.69 0C522.598 0 0 91.0822 0 151.281C0 211.48 522.598 218 1154.69 218C1786.78 218 2323.6 211.48 2323.6 151.281Z"
@@ -185,12 +187,12 @@ export default function HeroSection() {
           </div>
 
           <div className="group relative">
-            <div ref={emblaRef} className="overflow-hidden relative ">
+            <div ref={emblaRef} className="overflow-hidden relative">
               <div className="flex gap-4 px-4">
                 {slideItems.map((slide) => (
                   <div
                     key={slide.id}
-                    className="min-w-0 flex-[0_0_88%] sm:flex-[0_0_70%] md:flex-[0_0_56%] lg:flex-[0_0_25%] "
+                    className="min-w-0 flex-[0_0_88%] sm:flex-[0_0_70%] md:flex-[0_0_56%] lg:flex-[0_0_25%]"
                   >
                     <div className="relative aspect-300/280 lg:min-h-[70vh] w-full overflow-hidden bg-gray-100">
                       <img
@@ -205,6 +207,9 @@ export default function HeroSection() {
             </div>
           </div>
         </div>
+
+        {/* Positioned cleanly below the slider overflow space */}
+        <AboutTrustedBy className="relative z-40 -mt-6" />
       </section>
     </>
   );
