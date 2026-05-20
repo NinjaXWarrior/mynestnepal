@@ -1,184 +1,180 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import React from "react";
 
 const clients = [
   {
-    src: "/images/optimized/clients/golchha.png",
-    alt: "golchha",
+    src: "/revamp/clients/gap.png",
+    alt: "gap",
   },
   {
-    src: "/images/optimized/clients/golyan.png",
+    src: "/revamp/clients/golyan.png",
     alt: "golyan",
   },
   {
-    src: "/images/optimized/clients/sitaair.png",
-    alt: "sitaair",
+    src: "/revamp/clients/nron.png",
+    alt: "nron",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/can.png",
+    src: "/revamp/clients/can.png",
     alt: "can",
   },
   {
-    src: "/images/optimized/clients/anfa.png",
+    src: "/revamp/clients/anfa.png",
     alt: "anfa",
   },
   {
-    src: "/images/optimized/clients/ing.png",
+    src: "/revamp/clients/ing.png",
     alt: "ing",
     class: "max-w-[125px]",
   },
   {
-    src: "/images/optimized/clients/imsgroup.png",
+    src: "/revamp/clients/imsgroup.png",
     alt: "imsgroup",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/government.png",
+    src: "/revamp/clients/government.png",
     alt: "government",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/nagarik.png",
+    src: "/revamp/clients/nagarik.png",
     alt: "nagarik",
   },
   {
-    src: "/images/optimized/clients/dhi.png",
+    src: "/revamp/clients/dhi.png",
     alt: "dhi",
   },
   {
-    src: "/images/optimized/clients/keystone.png",
+    src: "/revamp/clients/keystone.png",
     alt: "keystone",
   },
   {
-    src: "/images/optimized/clients/rajdhani.png",
+    src: "/revamp/clients/rajdhani.png",
     alt: "rajdhani",
   },
   {
-    src: "/images/optimized/clients/icranepal.png",
+    src: "/revamp/clients/icranepal.png",
     alt: "icranepal",
   },
   {
-    src: "/images/optimized/clients/nimbus.png",
+    src: "/revamp/clients/nimbus.png",
     alt: "nimbus",
   },
   {
-    src: "/images/optimized/clients/tundi.png",
-    alt: "tundi",
+    src: "/revamp/clients/bizbazar.png",
+    alt: "bizbazar",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/lumbini.png",
+    src: "/revamp/clients/lumbini.png",
     alt: "lumbini",
     class: "max-w-[125px]",
   },
   {
-    src: "/images/optimized/clients/davcollege.png",
+    src: "/revamp/clients/davcollege.png",
     alt: "davcollege",
   },
   {
-    src: "/images/optimized/clients/godawari.png",
+    src: "/revamp/clients/godawari.png",
     alt: "godawari",
     class: "max-w-[100px]",
   },
   {
-    src: "/images/optimized/clients/skillsewa.png",
+    src: "/revamp/clients/skillsewa.png",
     alt: "skillsewa",
     class: "max-w-[100px]",
   },
   {
-    src: "/images/optimized/clients/goreto.png",
+    src: "/revamp/clients/goreto.png",
     alt: "goreto",
     class: "max-w-[100px]",
   },
   {
-    src: "/images/optimized/clients/ictbyte.png",
+    src: "/revamp/clients/ictbyte.png",
     alt: "ictbyte",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/tripturbo.png",
+    src: "/revamp/clients/tripturbo.png",
     alt: "tripturbo",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/themenepal.png",
+    src: "/revamp/clients/themenepal.png",
     alt: "themenepal",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/aayulogic.png",
+    src: "/revamp/clients/aayulogic.png",
     alt: "aayulogic",
   },
   {
-    src: "/images/optimized/clients/cloudtech.png",
-    alt: "cloudtech",
+    src: "/revamp/clients/cg.png",
+    alt: "choudhary group",
   },
   {
-    src: "/images/optimized/clients/internnepal.png",
+    src: "/revamp/clients/internnepal.png",
     alt: "internnepal",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/musicnepal.png",
-    alt: "musicnepal",
+    src: "/revamp/clients/raifn.jpg",
+    alt: "raifn",
     class: "max-w-[100px]",
   },
   {
-    src: "/images/optimized/clients/imepay.png",
+    src: "/revamp/clients/imepay.png",
     alt: "imepay",
   },
   {
-    src: "/images/optimized/clients/techmind.png",
+    src: "/revamp/clients/techmind.png",
     alt: "techmind",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/bhojmandu.png",
+    src: "/revamp/clients/bhojmandu.png",
     alt: "bhojmandu",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/codehimalaya.png",
+    src: "/revamp/clients/codehimalaya.png",
     alt: "codehimalaya",
     class: "max-w-[125px]",
   },
   {
-    src: "/images/optimized/clients/crepha.png",
-    alt: "crepha",
+    src: "/revamp/clients/triveni.png",
+    alt: "triveni",
     class: "max-w-[125px]",
   },
 ];
 
 const OurClient = () => {
   return (
-    <div className="container my-12">
+    <div className="container mt-15">
       <div className="flex flex-col items-center justify-center">
         <h2
           className={
-            "font-[700] text-[22px] sm:text-4xl md:text-5xl lg:text-6xl leading-[44px] md:leading-[65px] text-center text-[#393939] " +
-            montserratfont
+            "font-bold text-[28px] sm:text-4xl  lg:text-[44px] leading-[44px] md:leading-[65px] text-center text-[#393939] "
           }
         >
           Our Client
         </h2>
         <h3
           className={
-            "font-normal text-sm sm:text-base leading-6 sm:leading-7 tracking-wide text-center text-[#393939] pb-16 pt-2 sm:pt-4 max-w-[600px] " +
-            dmsansfont
+            "font-normal text-sm sm:text-base lg:text-[18px] leading-6 sm:leading-7 tracking-wide text-center text-[#393939] pb-16 pt-2 sm:pt-4 max-w-[600px] "
           }
         >
           Get to know the remarkable clients who inspire us and discover how
           their collaboration and trust drive our company forward.
         </h3>
-        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 p-8 justify-center items-center w-full">
-          {clients.map((client, index) => (
+        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 py-8 justify-center items-center w-full">
+          {clients?.map((client, index) => (
             <div
               key={index}
-              className="flex justify-center items-center bg-[#FDFDFD] shadow h-[150px] w-full rounded-lg overflow-hidden"
+              className="flex justify-center group hover:shadow-lg items-center  sm:shadow h-[150px] w-full rounded-lg overflow-hidden"
             >
               <div
                 className={cn(
@@ -191,6 +187,7 @@ const OurClient = () => {
                   alt={client.alt}
                   fill
                   objectFit="contain"
+                  className="group-hover:scale-105 transition-all duration-300"
                 />
               </div>
             </div>

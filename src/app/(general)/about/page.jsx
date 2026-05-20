@@ -1,19 +1,19 @@
-import React from "react";
-import SEOScript from "./components/SEOScript";
-import SEOSchema from "./components/SEOSchema";
-import { Suspense } from "react";
-import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
+import Header from "@/components/layout/header/Header";
+import { Suspense } from "react";
 import OurClient from "./components/OurClient";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
 
-import OurTeam from "./components/OurTeam"
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Why from "@/components/reusables/Why";
-import FAQS from "./components/FAQS";
-import Testimonials from "@/components/home/Testimonials";
-import NextHero from "./components/NextHero";
-import Fuel from "./components/Fuel";
+import AboutWeWork from "./components/AboutWeWork";
 import Core from "./components/Core";
-import Workspace from "./components/Workspace"
+import FAQS from "./components/FAQS";
+import NextHero from "./components/NextHero";
+import RootedTrust from "./components/RootedTrust";
+import AboutStats from "@/components/home/AboutStats";
+import Fuel from "./components/Fuel";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -44,12 +44,18 @@ const About = () => {
       <SEOScript />
       <SEOSchema />
       <NextHero />
+      {/* <Stats /> */}
+      {/* <ReviewTab /> */}
+      {/* <RootedTrust /> */}
       <Fuel />
-      <Workspace />
+      {/* <Workspace /> */}
       <Core />
+      {/* <AboutWeWork /> */}
+      <PeoplesChoice />
+      <AboutStats />
       <OurClient />
-      <Testimonials />
-      <OurTeam />
+      {/* <Testimonials /> */}
+      {/* <OurTeam /> */}
       <Why />
       <FAQS />
       <Footer />

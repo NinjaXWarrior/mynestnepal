@@ -1,6 +1,5 @@
 import { dmsansfont } from "@/components/font/dmsans";
 import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 import React from "react";
 
@@ -12,7 +11,7 @@ const Core = () => {
           <div className="lg:row-span-2">
             <h2
               className={
-                "font-[700] text-[22px] sm:text-3xl md:text-4xl lg:text-5xl leading-[44px] text-[#2F2F2F] " +
+                "font-semibold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl leading-[44px] text-[#2F2F2F] " +
                 montserratfont
               }
             >
@@ -20,8 +19,7 @@ const Core = () => {
             </h2>
             <h3
               className={
-                "font-[400] sm:font-[500] text-sm sm:text-base leading-6 text-[#282828] md:pt-4 max-w-[610px] " +
-                dmsansfont
+                "font-[400] sm:font-medium text-sm sm:text-lg leading-6 text-[#282828] md:pt-4 max-w-[610px] "
               }
             >
               At Nest Nepal, we're all about honesty, trustworthiness, and
@@ -30,38 +28,40 @@ const Core = () => {
             </h3>
           </div>
 
-          <div className="bg-[#FFF9E0] lg:row-span-6 rounded-lg">
-            <div className="p-6 flex flex-col gap-2">
+          <div className="bg-[#FFF9E0] relative  xl:h-112! lg:overflow-hidden lg:row-span-6 rounded-lg">
+            <div className="p-6 pb-0 flex flex-col gap-2 ">
               <p
                 className={
-                  "font-[700] text-lg sm:text-xl md:text-2xl lg:text-3xl leading-8 text-[#BA8736] " +
-                  poppinsfont
+                  "font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl leading-8  "
                 }
               >
                 A Better Place For All
               </p>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base text-[#BA8736] " + dmsansfont
+                  "font-[400] text-sm max-w-[300px] sm:text-base  "
                 }
               >
                 We’re committed to building a digital ecosystem that’s
                 inclusive, empowering, and accessible to everyone.
               </p>
             </div>
-            <div className="hidden lg:block">
+            <div className=" lg:h-[329px]  pointer-events-none absolute bottom-0 right-8 max-h-full justify-end items-end ">
               <Image
-                src="/images/optimized/about/value1.png"
+                src="/revamp/about/aboutus.webp"
                 alt="values"
-                width={720}
+                width={538}
                 height={329}
+                className="lg:scale-115 hidden lg:block"
               />
             </div>
           </div>
-          <div className="bg-[#EAFFE2] rounded-lg relative lg:row-span-4">
+
+
+          <div className="bg-[#EAFFE2] rounded-lg  relative lg:row-span-4">
             <div className="absolute top-20 right-0 hidden xl:block">
               <Image
-                src="/images/optimized/about/hand.png"
+                src="/revamp/about/hand.webp"
                 width={333}
                 height={117}
                 alt=""
@@ -69,24 +69,23 @@ const Core = () => {
             </div>
             <div className="absolute top-4 left-1/3 lg:block hidden">
               <Image
-                src="/images/optimized/about/lock.png"
+                src="/revamp/about/lock.webp"
                 width={105}
                 height={105}
                 alt=""
               />
             </div>
-            <div className="flex flex-col items-start justify-end h-full gap-2 p-6">
+            <div className="flex flex-col  items-start justify-end h-full gap-2 p-6">
               <p
                 className={
-                  "font-[700] text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] text-[#28741D] " +
-                  poppinsfont
+                  "font-bold text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] "
                 }
               >
                 Reliability and Security
               </p>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base text-[#28741D] " + dmsansfont
+                  "font-[400] text-sm sm:text-base max-w-[383px]"
                 }
               >
                 We provide rock-solid digital secure infrastructure you can
@@ -95,30 +94,32 @@ const Core = () => {
             </div>
           </div>
         </div>
-        <div className="grid lg:grid-rows-2 gap-6">
+
+
+        <div className="grid  gap-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-[#D3E5FF] grid grid-cols-1 lg:grid-rows-2 relative rounded-lg">
-              <div className="absolute -left-12 hidden lg:block">
+            <div className="bg-[#D3E5FF] grid grid-cols-1  relative rounded-lg">
+              <div className="absolute -left-0 hidden lg:block">
                 <Image
-                  src="/images/optimized/about/question.png"
+                  src="/revamp/about/search.webp"
                   width={380}
                   height={275}
                   alt="paper"
+                  className=""
                 />
               </div>
               <div className="hidden lg:block"></div>
-              <div className="flex flex-col justify-end p-6">
+              <div className="flex flex-col justify-end p-6 pt-0">
                 <p
                   className={
-                    "font-[700] text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] text-[#23497F] " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] "
                   }
                 >
                   Create Clarity
                 </p>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-base text-[#23497F] pt-2 " +
+                    "font-[400] text-sm sm:text-base pt-2 " +
                     dmsansfont
                   }
                 >
@@ -131,24 +132,24 @@ const Core = () => {
             <div className="bg-[#FFE4E4] rounded-lg relative">
               <div className="absolute bottom-0 -left-5 hidden lg:block">
                 <Image
-                  src="/images/optimized/about/aboutgirl.png"
-                  width={280}
+                  src="/revamp/about/aboutgirl.webp"
+                  width={258}
                   height={356}
-                  alt=""
+                  alt="About nest nepal"
+                  className="xl:w-[258px] xl:h-[356px] lg:w-[200px] lg:h-[275px] object-contain"
                 />
               </div>
               <div className="flex flex-col justify-center lg:items-end p-6 w-full lg:text-right">
                 <p
                   className={
-                    "font-[700] text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] text-[#A22C1C] " +
-                    poppinsfont
+                    "font-bold text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] "
                   }
                 >
                   Stay Curious
                 </p>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-base text-[#A22C1C] lg:max-w-[140px] pt-2 " +
+                    "font-[400] text-sm sm:text-base  lg:max-w-[140px] pt-2 " +
                     dmsansfont
                   }
                 >
@@ -162,8 +163,8 @@ const Core = () => {
           <div className="bg-[#E1DEFF] rounded-lg relative h-fit lg:h-full">
             <div className="absolute bottom-0 right-0 hidden lg:block">
               <Image
-                src="/images/optimized/about/rocket.png"
-                width={514}
+                src="/revamp/about/us.webp"
+                width={650}
                 height={340}
                 alt=""
               />
@@ -171,16 +172,14 @@ const Core = () => {
             <div className="flex flex-col justify-center p-6 lg:block w-full">
               <p
                 className={
-                  "font-[700] text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] text-[#574EAC] " +
-                  poppinsfont
+                  "font-bold text-lg sm:text-xl md:text-2xl lg:text-3xl lg:text-[30px] "
                 }
               >
                 Innovation and Growth
               </p>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base text-[#574EAC] lg:max-w-[240px] pt-2 " +
-                  dmsansfont
+                  "font-[400] text-sm sm:text-base  lg:max-w-[240px] pt-2 "
                 }
               >
                 We embrace change and push boundaries to unlock new

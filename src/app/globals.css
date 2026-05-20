@@ -24,6 +24,10 @@
   --radius: 0.5rem;
 }
 
+@theme {
+--breakpoint-3xl: 113rem;
+}
+
 /* ---------- Base Styles ---------- */
 body {
   background: var(--background);
@@ -151,6 +155,29 @@ body {
   }
 }
 
+@keyframes float-diagonal {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-24px, 24px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes float-diagonal-reverse {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-24px, -24px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
 .animate-accordion-down {
   animation: accordion-down 0.2s ease-out;
 }
@@ -166,7 +193,15 @@ body {
 .animate-loop-scroll {
   animation: loop-scroll 200s linear infinite;
 }
+.animate-float-diagonal {
+  animation: float-diagonal 4s ease-in-out infinite;
+  will-change: transform;
+}
 
+.animate-float-diagonal-reverse {
+  animation: float-diagonal-reverse 4s ease-in-out infinite;
+  will-change: transform;
+}
 
 .shine-bg {
   background: linear-gradient(
@@ -191,9 +226,21 @@ body {
 }
 
 .button-gradient {
-  
-background:linear-gradient(15deg, #1A326D 28.83%,#045DC3 118.14%), #242424;
+  background: linear-gradient(15deg, #1a326d 28.83%, #045dc3 118.14%), #242424;
 }
+
+.heading1 {
+  @apply font-bold text-[32px] md:text-[48px] leading-[110%] sm:leading-[120%] md:leading-[100%] tracking-[-0.01em];
+}
+
+.heading2 {
+  @apply text-[28px] sm:text-[32px] md:text-[38px] lg:text-[48px] leading-[115%] lg:leading-[122%] tracking-normal font-bold;
+}
+
+.paragraph {
+    @apply font-[500] text-[16px] leading-[150%] tracking-normal;
+  }
+  
 
 
 .primary-gradient {

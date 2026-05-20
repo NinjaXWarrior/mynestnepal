@@ -26,14 +26,14 @@ const RootedTrust = () => {
     },
   ];
   return (
-    <section className="container py-10 lg:py-20 lg:pt-20">
-      <h3 className="font-medium text-[36px] leading-[110%] tracking-normal block md:hidden mb-8">
+    <section className="container py-10 lg:py-20 lg:pt-0">
+      <h3 className="font-semibold text-[36px] lg:text-[48px] leading-[110%] tracking-normal block md:hidden mb-8">
         Rooted in Trust, <br />
         Crafted for the World
       </h3>
       <section className="  gap-8 sm:gap-10 lg:gap-14 2xl:gap-22 flex flex-col-reverse xl:flex-row justify-between items-end  ">
         <div className=" flex-1 space-y-10">
-          <h3 className=" font-medium text-[44px] leading-[110%] tracking-normal hidden  md:block">
+          <h3 className=" font-semibold text-[36px] lg:text-[48px]  leading-[110%] tracking-normal hidden  md:block">
             Rooted in Trust, <br />
             Crafted for the World
           </h3>
@@ -62,9 +62,9 @@ const RootedTrust = () => {
             height={348}
             width={540}
             alt="phone"
-            src={"/images/optimized/about/phone_call.png"}
+            src={"/revamp/about/phone_call.webp"}
           />
-          <p className="font-[400] text-[16px] sm:text-[18px] text-[#6F6F6F] leading-[24px] tracking-normal ">
+          <p className="font-[400] text-[16px] sm:text-[18px] text-[#6F6F6F] leading-6 tracking-normal ">
             Turn your words into a new website or web app with Nest Nepal. All
             it takes is a simple AI prompt. No code, no technical jargon –
             instant results.
