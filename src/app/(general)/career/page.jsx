@@ -1,6 +1,8 @@
+import AboutStats from "@/components/home/AboutStats";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
-import Benefits from "./components/Benefits";
+import CoreValues from "./components/CoreValue";
+import StayUpdatedBanner from "./components/CTA";
 import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 import Opening from "./components/Opening";
@@ -8,7 +10,6 @@ import "./components/Scrollbar.css";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import Vacancy from "./components/Vacancy";
-import AboutStats from "@/components/home/AboutStats";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -64,12 +65,14 @@ export default async function page() {
       <div className="">
         <Hero />
         <TrustedBy />
+        <CoreValues/>
+          <AboutStats stats={stats} />
         <Vacancy />
       </div>
-      <Benefits />
-      <AboutStats stats={stats} />
+      <StayUpdatedBanner/>
+    
       <Opening />
-      <PeoplesChoice padding="py-[1rem]" />
+      <PeoplesChoice bgColor="#F2F7FF" padding="py-[4rem]" />
       <FAQS />
     </div>
   );

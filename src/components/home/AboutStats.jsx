@@ -94,7 +94,7 @@ const AboutStats = ({
         className="object-cover block md:hidden"
       />
 
-      <div className="container relative z-[2] px-4 sm:px-8 lg:px-10 xl:px-8 2xl:max-w-[1650px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 2xl:gap-20 py-10 lg:py-20">
+      <div className="container relative z-[2] px-4  mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 2xl:gap-20 py-10 lg:py-20">
         {stats.map((stat, index) => (
           <div
             key={index}

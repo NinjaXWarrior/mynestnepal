@@ -93,7 +93,7 @@ export default function Vacancy() {
   };
 
   return (
-    <div className="container pt-5" id="openings">
+    <div className="container pt-16" id="openings">
       <h1 className="text-[40px] leading-[110%] md:text-[44px] lg:text-[48px] font-semibold! text-center">
         Our Hiring Process
       </h1>
@@ -104,7 +104,7 @@ export default function Vacancy() {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 mt-6 md:mt-12">
         <div className="">
           <Image
-            src="/images/optimized/career/Hiring.png"
+            src="/revamp/career/process.webp"
             height={702}
             width={756}
             alt="security"

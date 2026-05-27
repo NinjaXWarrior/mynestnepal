@@ -4,32 +4,32 @@ import Link from "next/link";
 const data = [
   {
     title: "Career Growth & Learning",
-    src: "/images/optimized/career/career1.webp",
+    src: "/revamp/career/ananta.webp",
     desc: "We encourage continuous learning with opportunities for skill development, training, and professional advancement.",
   },
   {
     title: "Meaningful Work",
-    src: "/images/optimized/career/career2.webp",
+    src: "/revamp/career/nest_females.webp",
     desc: "Contribute to projects that make an impact - from supporting clients to shaping Nepal’s web hosting and tech ecosystem.",
   },
   {
     title: "Collaborative Culture",
-    src: "/images/optimized/career/career3.webp",
+    src: "/revamp/career/nest_celebration.webp",
     desc: "Work in an inclusive, supportive, and teamwork-focused environment where your voice is heard and ideas matter.",
   },
   {
     title: "Flexible Work Environment",
-    src: "/images/optimized/career/career4.webp",
+    src: "/revamp/career/boat.jpg",
     desc: "Enjoy flexible hours and a healthy work-life balance that supports personal and professional well-being.",
   },
   {
     title: "Innovation-Driven Projects",
-    src: "/images/optimized/career/career5.webp",
+    src: "/revamp/career/swim.webp",
     desc: "Be part of forward-thinking initiatives and cutting-edge solutions in cloud, hosting, and digital services.",
   },
   {
     title: "Recognition & Appreciation",
-    src: "/images/optimized/career/career6.webp",
+    src: "/revamp/about/surendra.jpeg",
     desc: "We value contributions big and small - celebrating achievements and recognizing effort across the team.",
   },
 ];
@@ -48,7 +48,7 @@ export default function Opening() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-12">
           {data.map((item, i) => (
-            <div key={i} className="  rounded-lg ">
+            <div key={i} className="overflow-hidden  rounded-lg ">
               <Image
                 src={item.src}
                 width={430}
@@ -60,7 +60,7 @@ export default function Opening() {
           ))}
         </div>
         <Link href={"https://www.instagram.com/nestnepal/"}>
-          <button className="border-[1.5px] border-[#3174F0] text-[#007BFF] px-6 py-2 rounded-2xl hover:bg-blue-600 hover:text-white transition duration-300 font-bold">
+          <button className="border-[1.5px] border-[#3174F0] text-[#007BFF] px-6 py-2 rounded-xl hover:bg-blue-600 hover:text-white transition duration-300 font-bold">
             See more on our Instagram
           </button>
         </Link>
