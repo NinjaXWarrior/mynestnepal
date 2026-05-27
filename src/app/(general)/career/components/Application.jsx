@@ -93,7 +93,7 @@ export default function ApplicationJourney() {
                 {item.step} |{" "}
                 <span
                   className={
-                    "!text-black font-[700] text-lg sm:text-xl md:text-2xl " + poppinsfont
+                    "!text-black font-bold text-lg sm:text-xl md:text-2xl " + poppinsfont
                   }
                 >
                   {item.title}

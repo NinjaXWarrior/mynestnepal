@@ -68,7 +68,7 @@ export default function FeaturesCarousel({
                   className="h-auto w-[284px] object-contain 2xl:w-full 2xl:object-cover"
                 />
                 <div className="mt-[22px] ">
-                  <h3 className="font-[700] paragraph mb-[24px]">
+                  <h3 className="font-bold paragraph mb-[24px]">
                     {feature.title}
                   </h3>
                   <p className="text-[16px] font-[400] text-[#0A1616] leading-[24px]">

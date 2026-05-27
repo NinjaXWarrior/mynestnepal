@@ -196,7 +196,7 @@ function NewHero() {
                         }
                       >
                         Book an{" "}
-                        <span className="font-[700] text-xl">Appointment</span>
+                        <span className="font-bold text-xl">Appointment</span>
                       </h2>
                       <p
                         className={

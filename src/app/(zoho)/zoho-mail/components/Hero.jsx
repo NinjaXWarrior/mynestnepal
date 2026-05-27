@@ -34,7 +34,7 @@ function Hero() {
           <div className="flex flex-col justify-center w-full col-span-1 gap-4">
             <h1
               className={
-                "font-[700] text-[32px] md:text-[46px] xl:text-[56px] leading-[110%] tracking-[-3%]   "
+                "font-bold text-[32px] md:text-[46px] xl:text-[56px] leading-[110%] tracking-[-3%]   "
               }
             >
               {/* Reliable and Scalable Python Hosting in Nepal */}

@@ -129,7 +129,7 @@ const Plans = () => {
         </p>
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-[40px] !leading-[120%] text-[#242424] text-center pb-8 sm:pb-12 px-4 max-w-[690px] mx-auto " +
+            "font-bold text-[22px] sm:text-3xl md:text-[40px] !leading-[120%] text-[#242424] text-center pb-8 sm:pb-12 px-4 max-w-[690px] mx-auto " +
             montserratfont
           }
         >
@@ -303,7 +303,7 @@ const Plans = () => {
             <div className="absolute -top-2 -right-2 md:-top-6 md:-right-6 md:rotate-12">
               <p
                 className={
-                  "font-[700] text-sm sm:text-base leading-6 text-white md:border-[10px] bg-[#FFD74E] border-white rounded-full p-1 sm:p-3 " +
+                  "font-bold text-sm sm:text-base leading-6 text-white md:border-[10px] bg-[#FFD74E] border-white rounded-full p-1 sm:p-3 " +
                   poppinsfont
                 }
               >

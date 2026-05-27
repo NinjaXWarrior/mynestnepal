@@ -35,7 +35,7 @@ function Hero() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center pt-8 pb-12 lg:pb-10 lg:pt-10 overflow-clip lg:min-h-[88vh] relative z-[2]">
             {/* Left Column */}
             <div className="flex flex-col justify-center w-full col-span-1 gap-4">
-              <h1 className="font-[700] text-[32px] md:text-[56px] leading-[110%] tracking-[-3%]   text-white max-w-xl ">
+              <h1 className="font-bold text-[32px] md:text-[56px] leading-[110%] tracking-[-3%]   text-white max-w-xl ">
                 Build Your Career  with Nest Nepal
               </h1>
               <p className="text-[14px] md:text-[18px] leading-[150%] tracking-normal font-[400] text-white max-w-2xl">

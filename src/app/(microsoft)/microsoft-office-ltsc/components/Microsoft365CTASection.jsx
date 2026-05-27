@@ -19,7 +19,7 @@ export default function Microsoft365CTASection({
             {tag || "Microsoft Office LTSC 2024"}
           </p>
 
-          <h1 className="text-[28px]  md:text-left  lg:text-[40px]  md:font-[700] leading-tight mb-6 xl:max-w-lg 2xl:max-w-fit">
+          <h1 className="text-[28px]  md:text-left  lg:text-[40px]  md:font-bold leading-tight mb-6 xl:max-w-lg 2xl:max-w-fit">
             {title ||
               "Get Office LTSC 2024 Today - Lifetime Access, No Subscription"}
           </h1>

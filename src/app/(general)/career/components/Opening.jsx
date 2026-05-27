@@ -60,7 +60,7 @@ export default function Opening() {
           ))}
         </div>
         <Link href={"https://www.instagram.com/nestnepal/"}>
-          <button className="border-[1.5px] border-[#3174F0] text-[#007BFF] px-6 py-2 rounded-2xl hover:bg-blue-600 hover:text-white transition duration-300 font-[700]">
+          <button className="border-[1.5px] border-[#3174F0] text-[#007BFF] px-6 py-2 rounded-2xl hover:bg-blue-600 hover:text-white transition duration-300 font-bold">
             See more on our Instagram
           </button>
         </Link>

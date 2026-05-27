@@ -192,8 +192,8 @@ function Plans() {;
               <div
                 className={
                   billingCycle === "annually"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] button-gradient text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px]  transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] button-gradient text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-bold"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px]  transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-bold"
                 }
                 onClick={() => setBillingCycle("annually")}
               >
@@ -205,8 +205,8 @@ function Plans() {;
               <div
                 className={
                   billingCycle === "triennially"
-                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] button-gradient text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
-                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-[700]"
+                    ? "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] button-gradient text-white transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-bold"
+                    : "whitespace-nowrap py-2.5 px-4 md:px-10 ms-[8px] rounded-[36px] hover:bg-gray-100/75 transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-[500] md:font-bold"
                 }
                 onClick={() => setBillingCycle("triennially")}
               >

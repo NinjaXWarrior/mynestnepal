@@ -56,7 +56,7 @@ const Plans = () => {
         </p>
         <h2
           className={
-            "font-[700] text-[22px] sm:text-3xl md:text-[40px] !leading-[120%] text-black lg:text-[#FFFFFF] text-center max-w-2xl mx-auto " +
+            "font-bold text-[22px] sm:text-3xl md:text-[40px] !leading-[120%] text-black lg:text-[#FFFFFF] text-center max-w-2xl mx-auto " +
             montserratfont
           }
         >

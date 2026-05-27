@@ -81,7 +81,7 @@ const MicrosoftStats = ({
               key={index}
               className="lg:text-[#01395C] lg:p-6 lg:rounded-xl border-b-2 pb-3 lg:border-b-0 flex flex-col gap-4 md:gap-6 lg:bg-white/10 lg:backdrop-blur-xs"
             >
-              <h2 className="heading2 !font-[700]">
+              <h2 className="heading2 font-bold!">
                 {isVisible ? (
                   <CountUp
                     end={stat.num}

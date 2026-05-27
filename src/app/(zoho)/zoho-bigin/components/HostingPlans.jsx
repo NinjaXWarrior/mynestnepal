@@ -114,7 +114,7 @@ function HostingPlans() {
           <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
             <h2
               className={
-                "text-center font-[700] sm:font-bold leading-[44px] text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
+                "text-center font-bold sm:font-bold leading-[44px] text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
                 poppinsfont
               }
               id="plans"

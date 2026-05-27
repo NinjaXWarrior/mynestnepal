@@ -8,7 +8,7 @@ function WindowVPS() {
     <>
       <div className="container my-12">
         <h2
-          className={`text-center text-[28px] md:text-[36px] lg:text-[40px] font-[700] leading-[36px] md:leading-[44px] mb-4 text-black ${montserratfont}`}
+          className={`text-center text-[28px] md:text-[36px] lg:text-[40px] font-bold leading-[36px] md:leading-[44px] mb-4 text-black ${montserratfont}`}
         >
           Benefits of Windows VPS Hosting with Nest Nepal
         </h2>
@@ -24,7 +24,7 @@ function WindowVPS() {
           <div className="bg-[#D5D5FF] rounded-[20px] grid xl:grid-cols-2 relative">
             <div className="p-6">
               <h3
-                className={`text-lg md:text-[24px] font-[700] leading-[140%] text-black mb-2 ${poppinsfont}`}
+                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 ${poppinsfont}`}
               >
                 Reliable Infrastructure & Support
               </h3>
@@ -49,7 +49,7 @@ function WindowVPS() {
           <div className="bg-[#FFF5E6] rounded-[20px] flex flex-col">
             <div className="p-6">
               <h3
-                className={`text-lg md:text-[24px] font-[700] leading-[140%] text-black mb-2 ${poppinsfont}`}
+                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 ${poppinsfont}`}
               >
                 Full Control and Customization
               </h3>
@@ -74,7 +74,7 @@ function WindowVPS() {
           <div className="bg-[#E6F3FF] rounded-[20px] flex flex-col">
             <div className="p-6">
               <h3
-                className={`text-lg md:text-[24px] font-[700] leading-[140%] text-black mb-2 ${poppinsfont}`}
+                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 ${poppinsfont}`}
               >
                 Affordable & Scalable Options
               </h3>
@@ -99,7 +99,7 @@ function WindowVPS() {
           <div className="bg-[#D5F6C2] rounded-[20px] grid xl:grid-cols-2 relative">
             <div className="p-6">
               <h3
-                className={`text-lg md:text-[24px] font-[700] leading-[140%] text-black mb-2 ${poppinsfont}`}
+                className={`text-lg md:text-[24px] font-bold leading-[140%] text-black mb-2 ${poppinsfont}`}
               >
                 Enhanced Security and Data Protection
               </h3>

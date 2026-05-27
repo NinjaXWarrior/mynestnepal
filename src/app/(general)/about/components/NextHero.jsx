@@ -11,9 +11,15 @@ const images = [
   "/images/optimized/about/three.jpeg",
   "/images/optimized/about/four.jpeg",
   "/images/optimized/about/five.jpeg",
-  "/images/optimized/about/23.jpeg",
-  "/images/optimized/about/cup.jpeg",
-  // "/images/optimized/about/about.png",
+  "/revamp/about/boating.jpg",
+  "/revamp/about/ladies.jpg",
+  "/revamp/about/pokhara.jpg",
+  "/revamp/about/pool.jpg",
+  "/revamp/about/surendra.jpeg",
+
+
+
+
 ];
 
 export default function HeroSection() {
@@ -102,7 +108,7 @@ export default function HeroSection() {
   return (
     <>
       <Modal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
-      <section className="relative z-10 w-full pt-16 lg:pt-30  bg-white overflow-hidden ">
+      <section className="relative z-10 w-full pt-12  bg-white overflow-hidden ">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-80 text-center flex flex-col items-center">
           {/* Floating Elements */}
 

@@ -98,9 +98,9 @@ const AboutStats = ({
         {stats.map((stat, index) => (
           <div
             key={index}
-            className="text-white border-b-2 border-white pb-[30px] flex flex-col gap-4"
+            className="text-white! border-b-2 border-white pb-[30px] flex flex-col gap-4"
           >
-            <h2 className="!font-bold text-[28px] sm:text-[40px] 2xl:text-[50px] leading-[100%] tracking-normal md:tracking-[-0.8px]">
+            <h2 className="font-bold! text-[28px] sm:text-[40px] 2xl:text-[50px] leading-[100%] tracking-normal md:tracking-[-0.8px] text-white!">
               {isVisible ? (
                 <CountUp
                   end={stat.num}

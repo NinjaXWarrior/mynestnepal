@@ -20,7 +20,7 @@ const SecureSectionReusable = ({
       className={` flex justify-between items-center flex-col gap-8 xl:gap-0 2xl:gap-6  ${reverse || " lg:flex-row"}  `}
     >
       <div className="w-full lg:w-[50%] xl:w-[50%] 2xl:w-[55%] flex flex-col gap-5">
-        <h3 className="font-[700] text-[28px] sm:text-[32px] 2xl:text-[40px] leading-[110%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-2xl">
+        <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[40px] leading-[110%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-2xl">
           {title}
         </h3>
         <p className=" font-[400] text-[14px] md:text-[17px] 2xl:text-[18px] leading-[130%] md:leading-[140%] xl:leading-[145%] 2xl:leading-[155%] tracking-[0px] xl:max-w-xl 2xl:max-w-3xl text-justify md:text-left lg:text-justify xl:text-left">

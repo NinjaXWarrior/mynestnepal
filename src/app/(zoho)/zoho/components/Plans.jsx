@@ -117,7 +117,7 @@ function Plans() {
           <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
             <h2
               className={
-                "text-center font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] sm:items-center mb-0 " +
+                "text-center font-bold sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] sm:items-center mb-0 " +
                 poppinsfont
               }
               id="plans"
@@ -643,7 +643,7 @@ function Plans() {
                       </ul>
                     </div>
                     <div className="min-h-[1px] w-full bg-gray-200"></div>
-                    <div className="font-[700] bg-[#BBFFAA] w-fit px-2 py-0.5 text-[14px]">
+                    <div className="font-bold bg-[#BBFFAA] w-fit px-2 py-0.5 text-[14px]">
                       + Everything in Standard
                     </div>
                   </div>

@@ -78,7 +78,7 @@ const Testimonials = () => {
                     />
                   </div>
                   <div className="relative w-full">
-                    <div className={`${dmsansfont} text-[19px] font-[700]`}>
+                    <div className={`${dmsansfont} text-[19px] font-bold`}>
                       {item.name}
                     </div>
                     <div className={`${dmsansfont} text-[18px] font-medium`}>

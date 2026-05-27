@@ -7,7 +7,7 @@ const WhyWork = () => {
     <div className="container py-12">
       <div
         className={
-          "font-[700] text-[21px] md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " 
+          "font-bold text-[21px] md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " 
         }
       >
         <h2>We’re Not Just Another Hosting Company</h2>
@@ -54,7 +54,7 @@ const WhyWork = () => {
               <div className="flex items-center justify-between h-full ">
                 <div className="p-6 flex flex-col items-center justify-center">
                   <div>
-                    <p className="font-[700] text-lg sm:text-3xl md:text-4xl text-white">
+                    <p className="font-bold text-lg sm:text-3xl md:text-4xl text-white">
                       10,000 +
                     </p>
                     <p className="text-white font-[500] text-base md:text-lg ">

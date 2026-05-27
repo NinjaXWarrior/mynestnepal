@@ -30,7 +30,7 @@ function NextHero() {
               </div>
               <h1
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl "
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-xl "
                 }
               >
                 Power Your Digital Growth with International VPS Hosting in

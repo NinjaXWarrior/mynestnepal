@@ -56,7 +56,7 @@ export default function WordPressHostFeatures({ list, title, content }) {
                   className="h-auto w-[284px] object-contain 2xl:w-full 2xl:object-cover"
                 />
                 <div className="mt-5 space-y-5">
-                  <h3 className="font-[700] heading6">{feature.title}</h3>
+                  <h3 className="font-bold heading6">{feature.title}</h3>
                   <p className="text-[16px] font-[400] text-[#0A1616] leading-[24px]">
                     {feature.description}
                   </p>

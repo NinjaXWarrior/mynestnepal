@@ -35,7 +35,7 @@ function NextHero() {
               </div>
               <h1
                 className={
-                  "font-[700] text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-[500px] "
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] lg:max-w-[500px] "
                 }
               >
                 Windows VPS in Nepal - Built for Speed, Control, and Scale
@@ -134,7 +134,7 @@ function NextHero() {
             >
               <div className="bg-[#FFFFFF99] shadow-md rounded-2xl p-3 flex flex-col items-center text-center max-w-xs border-[1px] border-white ">
                 <h2
-                  className={" font-[700] text-lg text-[#3D4979] "}
+                  className={" font-bold text-lg text-[#3D4979] "}
                 >
                   Book a call
                 </h2>
