@@ -13,7 +13,7 @@ const HowWeWork = ({ tag, title, content, list }) => {
         <p className=" bg-transparent px-3 py-1 rounded-full border-2 border-white text-white w-fit">
           {tag}
         </p>
-        <h2 className=" heading2 text-white">{title}</h2>
+        <h2 className=" heading2 text-white!">{title}</h2>
         <p className=" paragraph text-white max-w-2xl"> {content}</p>
 
         <div className=" grid grid-cols-1 lg:grid-cols-3 gap-5 mt-12 ">

@@ -22,7 +22,7 @@ const WhyWork = () => {
       </div>
       <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4 md:gap-6 lg:gap-8 rounded-2xl">
         <div className="col-span-1 sm:col-span-2 lg:col-span-4 grid grid-cols-1 md:grid-cols-2 p-6 bg-[#FCFDFD] rounded-2xl shadow-[0px_4px_21px_2px_#00000014] overflow-hidden">
-          <div className="flex items-center md:justify-center h-full w-full">
+          <div className="flex items-center  md:justify-center h-full w-full">
             <div>
               <p
                 className={
@@ -48,7 +48,7 @@ const WhyWork = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 lg:grid-rows-12 gap-4 md:gap-6 lg:gap-8">
             <div
               className={
-                "lg:row-span-3 rounded-2xl primary-gradient border-[1px] border-[#F0F0F0] shadow-[0px_4px_21px_2px_#00000014] items-center justify-center " 
+                "lg:row-span-3 rounded-2xl whywork-gradient border-[1px] border-[#F0F0F0] shadow-[0px_4px_21px_2px_#00000014] items-center justify-center " 
               }
             >
               <div className="flex items-center justify-between h-full ">
@@ -73,7 +73,7 @@ const WhyWork = () => {
                 </div>
               </div>
             </div>
-            <div className="lg:row-span-9 primary-gradient rounded-2xl shadow-[0px_4px_21px_2px_#00000014] flex items-center justify-center">
+            <div className="lg:row-span-9 whywork-gradient rounded-2xl shadow-[0px_4px_21px_2px_#00000014] flex items-center justify-center">
               <div className="flex items-end h-full">
                 <Image
                   src="/images/optimized/home/why3.png"
@@ -86,7 +86,7 @@ const WhyWork = () => {
             </div>
           </div>
         </div>
-        <div className="col-span-1 sm:col-span-1 lg:col-span-2 primary-gradient shadow-[0px_4px_21px_2px_#00000014] rounded-2xl flex">
+        <div className="col-span-1  sm:col-span-1 lg:col-span-2 whywork-gradient shadow-[0px_4px_21px_2px_#00000014] rounded-2xl flex">
           <div
             className={
               "flex items-end h-full w-full justify-center text-white p-6 lg:min-h-[350px] font-[600] text-lg md:text-xl leading-[130%] " 
@@ -106,7 +106,7 @@ const WhyWork = () => {
             />
           </div>
         </div>
-        <div className="col-span-1 sm:col-span-1 lg:col-span-2 min-h-[250px] lg:min-h-[350px] primary-gradient shadow-[0px_4px_21px_2px_#00000014] rounded-2xl p-4 md:p-6">
+        <div className="col-span-1 sm:col-span-1 lg:col-span-2 min-h-[250px] lg:min-h-[350px] whywork-gradient shadow-[0px_4px_21px_2px_#00000014] rounded-2xl p-4 md:p-6">
           <div className="flex items-center justify-center h-full w-full">
             <Image
               src="/images/optimized/home/why5.png"

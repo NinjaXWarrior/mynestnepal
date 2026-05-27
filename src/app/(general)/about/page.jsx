@@ -5,6 +5,7 @@ import OurClient from "./components/OurClient";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 
+import AboutStats from "@/components/home/AboutStats";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Why from "@/components/reusables/Why";
 import AboutWeWork from "./components/AboutWeWork";
@@ -49,6 +50,7 @@ const About = () => {
       <Core />
       <AboutWeWork />
       <PeoplesChoice />
+      <AboutStats />
       <OurClient />
       {/* <Testimonials /> */}
       {/* <OurTeam /> */}

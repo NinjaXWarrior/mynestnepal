@@ -6,148 +6,148 @@ import React from "react";
 
 const clients = [
   {
-    src: "/images/optimized/clients/gap.png",
+    src: "/revamp/clients/gap.png",
     alt: "gap",
   },
   {
-    src: "/images/optimized/clients/golyan.png",
+    src: "/revamp/clients/golyan.png",
     alt: "golyan",
   },
   {
-    src: "/images/optimized/clients/nron.png",
+    src: "/revamp/clients/nron.png",
     alt: "nron",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/can.png",
+    src: "/revamp/clients/can.png",
     alt: "can",
   },
   {
-    src: "/images/optimized/clients/anfa.png",
+    src: "/revamp/clients/anfa.png",
     alt: "anfa",
   },
   {
-    src: "/images/optimized/clients/ing.png",
+    src: "/revamp/clients/ing.png",
     alt: "ing",
     class: "max-w-[125px]",
   },
   {
-    src: "/images/optimized/clients/imsgroup.png",
+    src: "/revamp/clients/imsgroup.png",
     alt: "imsgroup",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/government.png",
+    src: "/revamp/clients/government.png",
     alt: "government",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/nagarik.png",
+    src: "/revamp/clients/nagarik.png",
     alt: "nagarik",
   },
   {
-    src: "/images/optimized/clients/dhi.png",
+    src: "/revamp/clients/dhi.png",
     alt: "dhi",
   },
   {
-    src: "/images/optimized/clients/keystone.png",
+    src: "/revamp/clients/keystone.png",
     alt: "keystone",
   },
   {
-    src: "/images/optimized/clients/rajdhani.png",
+    src: "/revamp/clients/rajdhani.png",
     alt: "rajdhani",
   },
   {
-    src: "/images/optimized/clients/icranepal.png",
+    src: "/revamp/clients/icranepal.png",
     alt: "icranepal",
   },
   {
-    src: "/images/optimized/clients/nimbus.png",
+    src: "/revamp/clients/nimbus.png",
     alt: "nimbus",
   },
   {
-    src: "/images/optimized/clients/bizbazar.png",
+    src: "/revamp/clients/bizbazar.png",
     alt: "bizbazar",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/lumbini.png",
+    src: "/revamp/clients/lumbini.png",
     alt: "lumbini",
     class: "max-w-[125px]",
   },
   {
-    src: "/images/optimized/clients/davcollege.png",
+    src: "/revamp/clients/davcollege.png",
     alt: "davcollege",
   },
   {
-    src: "/images/optimized/clients/godawari.png",
+    src: "/revamp/clients/godawari.png",
     alt: "godawari",
     class: "max-w-[100px]",
   },
   {
-    src: "/images/optimized/clients/skillsewa.png",
+    src: "/revamp/clients/skillsewa.png",
     alt: "skillsewa",
     class: "max-w-[100px]",
   },
   {
-    src: "/images/optimized/clients/goreto.png",
+    src: "/revamp/clients/goreto.png",
     alt: "goreto",
     class: "max-w-[100px]",
   },
   {
-    src: "/images/optimized/clients/ictbyte.png",
+    src: "/revamp/clients/ictbyte.png",
     alt: "ictbyte",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/tripturbo.png",
+    src: "/revamp/clients/tripturbo.png",
     alt: "tripturbo",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/themenepal.png",
+    src: "/revamp/clients/themenepal.png",
     alt: "themenepal",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/aayulogic.png",
+    src: "/revamp/clients/aayulogic.png",
     alt: "aayulogic",
   },
   {
-    src: "/images/optimized/clients/cg.png",
+    src: "/revamp/clients/cg.png",
     alt: "choudhary group",
   },
   {
-    src: "/images/optimized/clients/internnepal.png",
+    src: "/revamp/clients/internnepal.png",
     alt: "internnepal",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/raifn.jpg",
+    src: "/revamp/clients/raifn.jpg",
     alt: "raifn",
     class: "max-w-[100px]",
   },
   {
-    src: "/images/optimized/clients/imepay.png",
+    src: "/revamp/clients/imepay.png",
     alt: "imepay",
   },
   {
-    src: "/images/optimized/clients/techmind.png",
+    src: "/revamp/clients/techmind.png",
     alt: "techmind",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/bhojmandu.png",
+    src: "/revamp/clients/bhojmandu.png",
     alt: "bhojmandu",
     class: "max-w-[175px]",
   },
   {
-    src: "/images/optimized/clients/codehimalaya.png",
+    src: "/revamp/clients/codehimalaya.png",
     alt: "codehimalaya",
     class: "max-w-[125px]",
   },
   {
-    src: "/images/optimized/clients/triveni.png",
+    src: "/revamp/clients/triveni.png",
     alt: "triveni",
     class: "max-w-[125px]",
   },
@@ -155,7 +155,7 @@ const clients = [
 
 const OurClient = () => {
   return (
-    <div className="container ">
+    <div className="container mt-15">
       <div className="flex flex-col items-center justify-center">
         <h2
           className={
@@ -172,7 +172,7 @@ const OurClient = () => {
           Get to know the remarkable clients who inspire us and discover how
           their collaboration and trust drive our company forward.
         </h3>
-        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 p-8 justify-center items-center w-full">
+        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 py-8 justify-center items-center w-full">
           {clients?.map((client, index) => (
             <div
               key={index}
