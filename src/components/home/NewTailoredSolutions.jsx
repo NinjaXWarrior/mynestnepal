@@ -20,17 +20,16 @@ const GrowBusiness = () => {
         scrollTrigger: {
           trigger: slutionssectionRef.current,
           start: "top 0%",
-          end: "+=200%",
+          end: "+=100%",
           scrub: true,
         },
       });
       sectionsRef.current.forEach((section, index) => {
-        if (index === 0 || index === 1) {
+        if (index !== 2) {
           timeline.fromTo(
             section,
             { filter: "brightness(1)" },
             { filter: "brightness(0.4)", ease: "linear", delay: 0.2 },
-            "+=0",
           );
         }
       });
