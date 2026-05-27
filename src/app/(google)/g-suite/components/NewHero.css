@@ -1,13 +1,61 @@
-.gsuite-text-container {
-  background: linear-gradient(to right, #D5E6FF, #FFCACA, #FFF2C6, #BDD8FF, #C6FFCD, #FFD6D6);
-
-  display: inline-block; 
- 
+.left-gradient {
+  width: 454.62px;
+  height: 413.732px;
+  transform: rotate(-73.766deg);
+  border-radius: 648px;
+  background: linear-gradient(90deg, rgba(33, 123, 254, 0.30) 5.18%, rgba(7, 142, 251, 0.30) 31.68%, rgba(172, 135, 235, 0.30) 54.88%, rgba(238, 77, 93, 0.30) 96.92%);
+  filter: blur(150px);
 }
-.gsuite-text-gradient {
-  background: linear-gradient(to right, #4285F4, #EA4335, #FBBC05, #4285F4, #34A853, #EA4335);
+
+.right-gradient {
+  width: 456.478px;
+  height: 382.446px;
+  transform: rotate(15.25deg);
+  border-radius: 532.8px;
+  opacity: 0.89;
+  background: linear-gradient(90deg, rgba(33, 123, 254, 0.40) 5.18%, rgba(7, 142, 251, 0.40) 31.68%, rgba(172, 135, 235, 0.40) 54.88%, rgba(238, 77, 93, 0.40) 96.92%);
+  filter: blur(200px);
+}
+
+.google-text {
+  background: linear-gradient(
+    90deg,
+    #4285f4 12.02%,
+    #ea4335 20.19%,
+    #4285f4 62.02%,
+    #fbbc05 77.4%,
+    #34a853 100%
+  );
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  
+
+  line-height: 100%;
+}
+
+.g {
+  color: #0086f8;
+ 
+}
+
+.o {
+  color: #ff4131;
+
+}
+.o2 {
+  color: #ffbd00;
+ 
+}
+.l {
+  color: #00aa4b;
+
+}
+
+.e {
+  color: #ff4131;
+
+}
+
+.workspace {
+  color:#666666
 }

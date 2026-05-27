@@ -11,6 +11,7 @@ import SEOScript from "./components/SEOScript";
 import Workspaces from "./components/Workspace";
 import WorkspaceCarousel from "./components/WorkSpaceCarousel";
 import WorkspacePlan from "./components/WorkspacePlan";
+import Comparison from "./components/Comparison";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,6 +46,7 @@ export default async function page() {
       <Plans />
       <WorkspacePlan />
       <PeoplesChoice />
+      <Comparison/>
       <WorkspaceCarousel />
       <Workspaces />
       <Why />

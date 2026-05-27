@@ -115,15 +115,11 @@ function Plans() {
 
   return (
     <section
-      className="py-16 relative max-w-[100vw] overflow-hidden"
+      className="pt-16 relative max-w-[100vw] overflow-hidden"
 
       id="plans"
     >
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="h-full w-full relative">
-          <Image src="/images/optimized/g-suite/plansbg.svg" alt="background" fill className="object-cover object-center" />
-        </div>
-      </div>
+
       <div className="container relative z-30 mx-auto">
         <div className="mx-auto flex flex-col gap-4 items-center">
           <h2

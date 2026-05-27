@@ -30,9 +30,9 @@ function NewHero() {
                   "font-bold text-[36px]   sm:text-3xl md:text-4xl lg:text-[40px] 2xl:text-[48px] leading-tight sm:leading-[44px] md:leading-[120%]  "
                 }
               >
-                Fast, Secure & Powerful Web Hosting in Nepal
+                Fast, Secure & Powerful <br className="hidden lg:block"/>Web Hosting in Nepal
               </h1>
-              <p className="leading-tight lg:max-w-[650px] sm:leading-relaxed text-sm sm:text-lg pt-[10px] sm:pt-[18px] text-[#393939] text-left">
+              <p className="leading-tight lg:max-w-[550px] sm:leading-relaxed text-sm sm:text-lg pt-[10px] sm:pt-[18px] text-[#393939] text-left">
                 Fast, secure, and reliable web hosting in Nepal starting at just
                 Rs. 1800/year (annually). Get unlimited bandwidth, unlimited nvme-SSD
                 storage, free SSL, and 24/7 support. Join 12,000+ happy

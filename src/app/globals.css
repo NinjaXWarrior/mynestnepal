@@ -139,7 +139,7 @@ body {
   }
 
   .heading1 {
-    @apply font-bold text-[32px] md:text-[48px] 2xl:text-[56px] leading-[110%] sm:leading-[120%] md:leading-[100%] tracking-[-0.01em];
+    @apply font-bold text-[32px] md:text-[48px]  leading-[110%] sm:leading-[120%] md:leading-[100%] tracking-[-0.01em];
   }
   .heading2 {
     @apply font-semibold text-[28px] sm:text-[32px] md:text-[38px] lg:text-[48px]  leading-[115%] lg:leading-[115%] md:leading-12 2xl:leading-[110%] tracking-normal  md:tracking-[-1px];
@@ -294,76 +294,7 @@ html ::-webkit-scrollbar {
   display: none; /* Chrome/Safari */
 }
 
-.google-text {
-  background: linear-gradient(
-    90deg,
-    #4285f4 12.02%,
-    #ea4335 20.19%,
-    #4285f4 62.02%,
-    #fbbc05 77.4%,
-    #34a853 100%
-  );
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  font-size: 56px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 100%;
-}
 
-.g {
-  color: #0086f8;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 100%;
-}
-
-.o {
-  color: #ff4131;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 100%;
-}
-.o2 {
-  color: #ffbd00;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 100%;
-}
-.l {
-  color: #00aa4b;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 100%;
-}
-
-.e {
-  color: #ff4131;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 100%;
-}
-
-.workspace {
-  background: linear-gradient(
-    90deg,
-    #4285f4 12.02%,
-    #ea4335 20.19%,
-    #4285f4 62.02%,
-    #fbbc05 77.4%,
-    #34a853 100%
-  );
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 100%;
-  background-size: 40vw;
-  background-position: center;
-  display: inline-block;
-}
 
 .zoho-crm-text-gradient {
   background: linear-gradient(to right, #1f43ed, #4969ff);

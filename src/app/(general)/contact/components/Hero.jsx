@@ -1,140 +1,80 @@
 "use client";
-
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import Button from "@/components/reusables/Button";
-import { cn } from "@/lib/utils";
+import Modal from "@/components/reusables/Modal";
+import { Check } from "lucide-react";
 import Image from "next/image";
-import React from "react";
+import Link from "next/link";
+import { useState } from "react";
+
+const checkItems = [
+  "Competitive Salary & Benefits",
+  "Career Growth Opportunities",
+  "Inclusive & Collaborative Culture",
+];
 
 function Hero() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("zoho-crm");
   return (
-    <div className="grid md:grid-cols-2 gap-6 my-3">
-      <div className="bg-linear-to-r from-[#1818B3] to-[#1565D8] rounded-tr-xl rounded-br-xl hidden md:flex items-center justify-center pt-8 pb-4">
-        <Image
-          src="/images/optimized/contact/chero.png"
-          width={600}
-          height={600}
-          alt=""
-        />
-      </div>
-      <div className="h-full flex flex-col items-start justify-center container">
-        <h1
-          className={cn(
-            "text-[#123455] font-bold sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] md:leading-[50px] lg:leading-[56px] max-w-2xl",
-            montserratfont
-          )}
-        >
-          Round-the-Clock Assistance, Just For You!
-        </h1>
-        <div
-          className={cn(
-            "text-[#183B56] text-sm sm:text-lg max-w-2xl mt-3 sm:mt-6",
-            dmsansfont
-          )}
-        >
-          Empower your business with cutting-edge web hosting and cloud services
-          designed to scale with your needs.
-        </div>
-        <div
-          className={cn(
-            "mt-8 grid md:grid-cols-2 gap-4 sm:gap-8 md:gap-x-10 md:gap-y-8"
-          )}
-        >
-          <div className="flex items-center justify-start gap-3">
-            <div>
-              <Image
-                src={"/images/optimized/contact/ci5.png"}
-                width={40}
-                height={40}
-                alt=""
-              />
-            </div>
-            <div
-              className={cn(
-                "flex flex-col items-start justify-center gap-0.5",
-                dmsansfont
-              )}
-            >
-              <div className="text-[#183B56] font-bold">
-                Seamless Onboarding
-              </div>
-              <div className="text-[#5A7184] text-sm">Easy Service Setup</div>
-            </div>
-          </div>
-          <div className="flex items-center justify-start gap-3">
-            <div>
-              <Image
-                src={"/images/optimized/contact/ci6.png"}
-                width={40}
-                height={40}
-                alt=""
-              />
-            </div>
-            <div
-              className={cn(
-                "flex flex-col items-start justify-center gap-0.5",
-                dmsansfont
-              )}
-            >
-              <div className="text-[#183B56] font-bold">
-                Dedicated Account Assistance
-              </div>
-              <div className="text-[#5A7184] text-sm">From Setup to Launch</div>
-            </div>
-          </div>
-          <div className="flex items-center justify-start gap-3">
-            <div>
-              <Image
-                src={"/images/optimized/contact/ci2.png"}
-                width={40}
-                height={40}
-                alt=""
-              />
-            </div>
-            <div
-              className={cn(
-                "flex flex-col items-start justify-center gap-0.5",
-                dmsansfont
-              )}
-            >
-              <div className="text-[#183B56] font-bold">Business Inquiries</div>
-              <div className="text-[#5A7184] text-sm">Get in Touch with Us</div>
-            </div>
-          </div>
-          <div className="flex items-center justify-start gap-3">
-            <div>
-              <Image
-                src={"/images/optimized/contact/ci3.png"}
-                width={40}
-                height={40}
-                alt=""
-              />
-            </div>
-            <div
-              className={cn(
-                "flex flex-col items-start justify-center gap-0.5",
-                dmsansfont
-              )}
-            >
-              <div className="text-[#183B56] font-bold">Support Team</div>
-              <div className="text-[#5A7184] text-sm">24/7 Expert Support</div>
-            </div>
-          </div>
-        </div>
-        <div className="mt-8">
+    <>
+      <Modal
+        isModalOpen={isModalOpen}
+        setIsModalOpen={setIsModalOpen}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+      />
 
-          <Button
-            onClick={() => {
-              window?.$chatwoot.toggle();
-            }}
-            className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white"
-          >
-            Contact Support
-          </Button>
+      <div className=" relative">
+
+        <div className="container relative z-[2]">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center pt-4 overflow-clip  relative z-[2]">
+            {/* Left Column */}
+            <div className="flex flex-col justify-center w-full col-span-1 gap-4">
+              <h1 className="font-bold text-[32px] md:text-[48px] leading-[110%] tracking-[-3%]    max-w-[600px] ">
+                Round-the-Clock <br className="hidden lg:block" /> Assistance, Just For You!
+              </h1>
+              <p className="text-[14px] md:text-[18px] leading-[150%] tracking-normal font-[400]  max-w-[600px]">
+                Empower your business with cutting-edge web hosting and cloud services designed to scale with your needs.
+              </p>
+
+              <ul className=" space-y-4">
+                {checkItems.map((item, index) => (
+                  <li
+                    key={index}
+                    className="flex gap-x-3 items-center font-[400] text-[16px]  "
+                  >
+                    <button className=" bg-white rounded-full text-black  p-1 ">
+                      <Check className="size-[11px] stroke-3" />
+                    </button>
+
+                    <span className=" ">{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-3 ">
+                <Link href="#openings">
+                  <button className="bg-[#0062CA] text-white hover:brightness-120 transition-all duration-200 rounded-md px-6 py-3 text-[16px]  font-medium">
+                    Join Our Team
+                  </button>
+                </Link>
+              </div>
+            </div>
+
+            {/* Right Column - Three Images Grid */}
+            <div className=" relative col-span-1 lg:justify-self-end">
+              <Image
+                quality={90}
+                className="h-auto object-contain mx-auto lg:mx-0 w-[340px] md:w-[455px] lg:w-[630px]"
+                height={531}
+                width={630}
+                src="/temp/temp.png"
+                alt="cover"
+              />
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </>
   );
 }
 
