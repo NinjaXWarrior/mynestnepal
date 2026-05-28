@@ -38,23 +38,12 @@ const featureList = [
 ];
 function NewHero() {
   const [isPhone, setIsPhone] = useState(false);
-  const [showThumbnail, setShowThumbnail] = useState(true);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("gsuite");
   const [isPlaying, setIsPlaying] = useState(false);
   const videoRef = useRef(null);
   const isSeeking = useRef(false);
 
-  const handlePlay = () => {
-    setIsPlaying(true);
-    videoRef.current?.play();
-  };
-
-  const handlePause = () => {
-    if (!isSeeking.current) {
-      setIsPlaying(false);
-    }
-  };
 
   useEffect(() => {
     if (window?.innerWidth <= 768) {

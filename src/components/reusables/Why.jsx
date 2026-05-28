@@ -10,7 +10,7 @@ const Why = ({
   const [knowledgebaseSearch, setKnowledgebaseSearch] = useState("");
 
   return (
-    <div className="container p-8 lg:p-10">
+    <div className="container sm:p-8 lg:p-10">
       <div className="relative w-full min-h-153.75 rounded-2xl sm:rounded-none sm:min-h-75 md:min-h-112.5 lg:min-h-[450px] 2xl:min-h-[500px] py-7 md:py-10 lg:py-12  overflow-hidden px-4 content-start sm:content-center ">
         {/* Background Image */}
         <Image

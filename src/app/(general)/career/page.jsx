@@ -65,12 +65,12 @@ export default async function page() {
       <div className="">
         <Hero />
         <TrustedBy />
-        <CoreValues/>
-          <AboutStats stats={stats} />
+        <CoreValues />
+        <AboutStats stats={stats} />
         <Vacancy />
       </div>
-      <StayUpdatedBanner/>
-    
+      <StayUpdatedBanner />
+
       <Opening />
       <PeoplesChoice bgColor="#F2F7FF" padding="py-[4rem]" />
       <FAQS />

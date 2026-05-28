@@ -158,18 +158,16 @@ function Plans() {;
     <>
       <section
         ref={reference}
-        className="mt-16 flex justify-between items-start"
+        className="my-16 sm:mb-0 flex justify-between items-start"
       >
         <div className="container mx-auto">
           <div className="mx-auto flex flex-col gap-2 sm:gap-4 items-center">
             <h2
-              className={
-                " " 
-              }
+              className={"text-center "}
               id="plans"
             >
               Choose the Best{" "}
-              <span className="bg-[#2267ee] text-transparent bg-clip-text">
+              <span className="text-[#2267ee] ">
                 Cloud Hosting
               </span>{" "}
               Plan
@@ -223,7 +221,10 @@ function Plans() {;
               </div>
             </div>
           </div>
-          <div className="flex justify-center my-8 gap-4">
+
+
+
+          <div className="flex justify-center sm:my-8 gap-4">
             {pageCount > 1 && (
               <div
                 className="flex justify-center my-8 gap-4"

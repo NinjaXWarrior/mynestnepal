@@ -117,9 +117,9 @@ function Header() {
 
   return (
     <div className="w-full z-[999]  py-3 bg-white top-0 header">
-      <header className="container">
-        <div className="flex items-center gap-4 sm:gap-12 mx-auto">
-          <Link href="/">
+      <header className="container"> 
+        <div className="flex items-center  justify-between  gap-4 sm:gap-12 mx-auto">
+          <Link href="/" className="shrink-0">
             <Image
               src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/4c2f68d4-02fc-4d38-3a34-e48555ecbb00/public"
               width={50}
@@ -146,24 +146,27 @@ function Header() {
               />
             )}
           </Link>
-
-          <svg
-            onClick={handleClick}
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24"
-            fill="currentColor"
-            className="w-8 h-8 lg:hidden mr-auto"
-            id="nav-open-btn"
-          >
-            <path
-              fillRule="evenodd"
-              d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zm0 5.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z"
-              clipRule="evenodd"
-            ></path>
-          </svg>
+         
 
           <MobileNav isActive={isActive} handleClick={handleClick} />
           <DesktopNav />
+
+           <div className="">
+            <svg
+              onClick={handleClick}
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              className="w-8 h-8 lg:hidden ml-auto!  "
+              id="nav-open-btn"
+            >
+              <path
+                fillRule="evenodd"
+                d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zm0 5.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z"
+                clipRule="evenodd"
+              ></path>
+            </svg>
+          </div>
         </div>
 
 

@@ -1,12 +1,9 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
-import Modal from "@/components/reusables/Modal";
-import React from "react";
 import Button from "@/components/reusables/Button";
+import Modal from "@/components/reusables/Modal";
+import Image from "next/image";
+import React from "react";
 const Hero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
   const [activeTab, setActiveTab] = React.useState("copilot");

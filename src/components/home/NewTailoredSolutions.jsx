@@ -10,8 +10,8 @@ const GrowBusiness = () => {
   const sectionsRef = useRef([]);
   const slutionssectionRef = useRef(null);
   useLayoutEffect(() => {
-    // Only run animation if window width is 800px or above
-    if (window.innerWidth < 800) return;
+    // Only run animation if window width is 1024px or above
+    if (window.innerWidth < 1024) return;
 
     ScrollTrigger.refresh();
     const ctx = gsap.context(() => {

@@ -1,3 +1,4 @@
+import { cn } from "@/lib/utils";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -39,11 +40,14 @@ const HostingCards = () => {
                 <Image src="/revamp/home/cards.webp" alt="card_bg" fill className="object-cover"/>
             </div>
         </div>
-      <div className="grid grid-cols-1 divide-x md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mx-auto">
+      <div className="grid grid-cols-1 md:divide-x divide-gray-500/20! divide-y lg:divide-y-0 md:grid-cols-2 lg:grid-cols-4  lg:gap-6 mx-auto">
         {plans.map((plan, index) => (
           <div
             key={index}
-            className="relative text-white p-6  flex flex-col justify-between bg-center bg-cover overflow-hidden"
+            className={cn(
+              "relative text-white! p-6  flex flex-col justify-between bg-center bg-cover overflow-hidden",
+              index === 1 ? "md:border-r-0 lg:border-r-1" : index === 2 ? "md:border-b-0" : ""
+            )}
             style={{
               backgroundImage: `url(${plan.bg})`,
             }}

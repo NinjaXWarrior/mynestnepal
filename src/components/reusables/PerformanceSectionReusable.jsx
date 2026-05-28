@@ -39,9 +39,9 @@ const PerformanceSectionReusable = ({
 
         <div className="space-y-3.5 md:space-y-3">
           {list.map((feature, index) => (
-            <div key={index} className="flex gap-3 items-center">
+            <div key={index} className="flex gap-3 sm:items-center">
               <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 24 24"
-                className="size-[16px] text-[#3174F0] lg:size-5"
+                className="size-[20px] mt-1 sm:mt-0 text-[#3174F0] lg:size-5 shrink-0"
               ><path fill="currentColor" d="m10.6 13.8l-2.15-2.15q-.275-.275-.7-.275t-.7.275t-.275.7t.275.7L9.9 15.9q.3.3.7.3t.7-.3l5.65-5.65q.275-.275.275-.7t-.275-.7t-.7-.275t-.7.275zM12 22q-2.075 0-3.9-.788t-3.175-2.137T2.788 15.9T2 12t.788-3.9t2.137-3.175T8.1 2.788T12 2t3.9.788t3.175 2.137T21.213 8.1T22 12t-.788 3.9t-2.137 3.175t-3.175 2.138T12 22"></path></svg>
               <p className="font-[400] text-[15px] xl:text-[16px] leading-[130%] tracking-[0px]">
                 {feature}

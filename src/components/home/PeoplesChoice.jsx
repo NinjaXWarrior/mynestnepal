@@ -183,8 +183,6 @@ function PeoplesChoice({
             className="object-contain size-4.25 md:size-6"
           />
 
-
-
         </div>
       </div>
       {/* Embla Carousel */}

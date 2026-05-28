@@ -8,7 +8,7 @@ import { GoogleWorkspaceWord } from "../../g-suite/components/NewHero";
 
 const WhatIsGCP = () => {
   return (
-    <div className="container my-20">
+    <div className="container my-8 sm:my-20">
       <div className="w-full grid grid-cols-12 gap-4 lg:gap-0 items-center justify-center">
         <div className="col-span-12 lg:col-span-3">
           <div

@@ -12,13 +12,7 @@ import { useEffect } from "react";
 import { GoogleWorkspaceWord } from "./NewHero";
 
 function Plans() {
-  const [isPhone, setIsPhone] = useState(false);
 
-  useEffect(() => {
-    if (window?.innerWidth <= 768) {
-      setIsPhone(true);
-    }
-  }, []);
   const [billingCycle, setBillingCycle] = useState("annually");
 
   const [updatedPrices, setUpdatedPrices] = useState({
@@ -115,7 +109,7 @@ function Plans() {
 
   return (
     <section
-      className="pt-16 relative max-w-[100vw] overflow-hidden"
+      className="pt-6 sm:pt-16 relative max-w-[100vw] overflow-hidden"
 
       id="plans"
     >
@@ -130,7 +124,7 @@ function Plans() {
             id="plans"
           >
             Get{" "}
-            <GoogleWorkspaceWord />with Nest Nepal
+            <GoogleWorkspaceWord /> with Nest Nepal
           </h2>
           <h3
             className={

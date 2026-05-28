@@ -32,7 +32,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
         id="nav"
         ref={ref}
       >
-        <div className="flex items-center">
+        <div className="flex  items-center">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             fill="none"
