@@ -12,3 +12,11 @@
   
 }
 
+.green-gradient {
+  width: 81.026px;
+height: 79px;
+transform: rotate(-10.299deg);
+  border-radius: 68.872px;
+background: linear-gradient(104deg, #34A850 0%, #5DE17D 100%);
+backdrop-filter: blur(7.022222518920898px);
+}

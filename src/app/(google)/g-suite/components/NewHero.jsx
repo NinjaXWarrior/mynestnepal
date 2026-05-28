@@ -7,7 +7,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import "./NewHero.css";
 
-export const GoogleWorkspaceWord = ({ className = " ", workspaceClassName = "workspace " }) => (
+export const GoogleWorkspaceWord = ({ className = " ", workspaceClassName = "workspace " , showWorkspace = true }) => (
   <>
     <span className={className}>
       <span className="g">G</span>
@@ -18,7 +18,9 @@ export const GoogleWorkspaceWord = ({ className = " ", workspaceClassName = "wor
       <span className="e">e</span>
     </span>
     &nbsp;
-    <span className={workspaceClassName}>Workspace</span>
+    {showWorkspace && (
+      <span className={workspaceClassName}>Workspace</span>
+    )}
     &nbsp;
   </>
 );

@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import { gsap } from "gsap";
 import { ChevronDown, ChevronUp } from "lucide-react";
 
-const GsapFaq = ({ setActiveIndex, activeIndex, contentRefs, data, py, pr }) => {
+const GsapFaq = ({ setActiveIndex, activeIndex, contentRefs, data, py, pr , titleClassName="text-[#111111]"}) => {
   useEffect(() => {
     contentRefs.current.forEach((content, index) => {
       if (content) {
@@ -39,11 +39,11 @@ const GsapFaq = ({ setActiveIndex, activeIndex, contentRefs, data, py, pr }) => 
             onClick={() => toggleFAQ(index)}
             className={`w-full flex justify-between items-center  transition-colors cursor-pointer ${py || "py-1.5 sm:py-2"} `}
           >
-            <span className="text-start  text-[#111111] text-lg md:text-[24px] leading-[125%] sm:leading-9 cursor-pointer tracking-[0px] ">
+            <span className={`text-start   text-lg md:text-[24px] leading-[125%] sm:leading-9 cursor-pointer tracking-[0px] ${titleClassName || ""}`}>
               {faq.question}
             </span>
             <ChevronUp
-              className={` h-6 text-right  ml-auto transition-all duration-200 ease-out text-gray-700 ${activeIndex === index ? "" : "rotate-180"}`}
+              className={` h-6 text-right  ml-auto transition-all duration-200 ease-out  ${activeIndex === index ? "" : "rotate-180"} ${titleClassName || ""}`}
             />
           </div>
           <div

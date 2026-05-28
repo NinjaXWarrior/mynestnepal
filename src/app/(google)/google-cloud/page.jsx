@@ -1,22 +1,18 @@
-import { Suspense } from "react";
 import FAQS from "./components/FAQS";
-import WhatIsGCP from "./components/WhatIsGCP";
 import GCPFeatures from "./components/GCPFeatures";
-
-import SEOSchema from "./components/SEOSchema";
-import SEOScript from "./components/SEOScript";
-import Header from "@/components/layout/header/Header";
-import Footer from "@/components/layout/footer";
-import NewHero from "./components/NewHero";
-import Workspaces from "./components/Workspace";
-import Star from "@/components/reusables/Star";
+import WhatIsGCP from "./components/WhatIsGCP";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Testimonials from "@/components/home/Testimonials";
+import TrustedBy from "@/components/home/TrustedBy";
+import Footer from "@/components/layout/footer";
+import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import Functionality from "./components/Functionality";
-import TrustedBy from "@/components/home/TrustedBy";
-import ReviewTab from "@/components/reusables/ReviewTab";
-import Plans from "./components/Plans";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
+import NewHero from "./components/NewHero";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
+import Workspaces from "./components/Workspace";
+import "@/app/(google)/g-suite/components/NewHero.css";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,18 +43,12 @@ export default async function page() {
       <SEOSchema />
       <SEOScript />
       <NewHero />
-      {/* <Star /> */}
       <TrustedBy />
-      {/* <ReviewTab /> */}
-      <Suspense fallback={null}>
-        <Plans />
-      </Suspense>
       <WhatIsGCP />
       <Functionality />
-      <PeoplesChoice />
       <Workspaces />
       <GCPFeatures />
-      <Testimonials />
+      <PeoplesChoice bgColor="#F2F7FF" />
       <Why />
       <FAQS />
       <Footer />

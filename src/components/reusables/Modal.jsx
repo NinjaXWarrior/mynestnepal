@@ -111,7 +111,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.2 }}
+            transition={{ duration: 0.1 }}
             className="fixed inset-0 bg-black/50 z-[100]"
             onClick={closeModal}
           />
@@ -125,7 +125,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
             transition={{ duration: 0.2, ease: "easeOut" }}
             className={cn(
               "fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2",
-              "z-[101] max-h-[85vh] w-[90%] md:max-w-[1200px]",
+              "z-[101] max-h-[85vh] w-[90%] md:max-w-[1100px]",
               "bg-white shadow-md rounded-xl overflow-y-auto",
             )}
             style={{ scrollbarWidth: "none" }}

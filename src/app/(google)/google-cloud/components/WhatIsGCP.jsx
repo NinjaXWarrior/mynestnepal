@@ -4,6 +4,7 @@ import React from "react";
 import { poppinsfont } from "@/components/font/poppins";
 import { montserratfont } from "@/components/font/montserrat";
 import { dmsansfont } from "@/components/font/dmsans";
+import { GoogleWorkspaceWord } from "../../g-suite/components/NewHero";
 
 const WhatIsGCP = () => {
   return (
@@ -18,7 +19,7 @@ const WhatIsGCP = () => {
           >
             <h2>
               What is{" "}
-              <span className="gcc-text-gradient">Google Cloud Console ?</span>
+              <span className=""><GoogleWorkspaceWord showWorkspace={false} /> <span className="text-[#1A73E8]">Cloud</span> Console ?</span>
             </h2>
           </div>
         </div>

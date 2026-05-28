@@ -13,6 +13,15 @@ const DEFAULT_PROPS = {
    */
   layout: "split",
 
+  /** Number of grid columns for split/reversed layouts. */
+  grids: 2,
+
+  /** Grid span for the visual left column in split/reversed layouts. */
+  leftSpan: 1,
+
+  /** Grid span for the visual right column in split/reversed layouts. */
+  rightSpan: 1,
+
   features: ["Seamless Onboarding", "99.9% Uptime Guarantee", "24/7 Expert Support"],
 
   /** Any Tailwind min-height class, e.g. "min-h-screen" | "min-h-[600px]" */
@@ -101,6 +110,10 @@ const DEFAULT_PROPS = {
     alt: "Hero illustration",
     width: 1060,
     height: 1060,
+    /** Optional JSX rendered on top of the image wrapper */
+    overlays: null,
+    /** Extra Tailwind classes on the image wrapper */
+    wrapperClassName: "",
     /** Extra Tailwind classes on the <Image> element */
     imgClassName: "object-contain drop-shadow-xl 2xl:min-w-[700px] ",
   },
@@ -128,6 +141,49 @@ function merge(defaults, overrides = {}) {
     }
   });
   return result;
+}
+
+function parsePositiveNumber(value) {
+  const numericValue = typeof value === "string" ? Number(value) : value;
+  if (Number.isFinite(numericValue) && numericValue > 0) {
+    return numericValue;
+  }
+  return null;
+}
+
+function getGridProps(grids) {
+  const numericGrids = parsePositiveNumber(grids);
+  if (numericGrids !== null) {
+    return {
+      className: "",
+      style: { gridTemplateColumns: `repeat(${numericGrids}, minmax(0, 1fr))` },
+    };
+  }
+
+  if (typeof grids === "string" && grids.trim()) {
+    return { className: grids, style: undefined };
+  }
+
+  return {
+    className: "lg:grid-cols-2",
+    style: undefined,
+  };
+}
+
+function getSpanProps(span, fallbackClass, cssVariableName) {
+  const numericSpan = parsePositiveNumber(span);
+  if (numericSpan !== null) {
+    return {
+      className: "",
+      style: { gridColumn: `span ${numericSpan} / span ${numericSpan}` },
+    };
+  }
+
+  if (typeof span === "string" && span.trim()) {
+    return { className: span, style: undefined };
+  }
+
+  return { className: fallbackClass, style: undefined };
 }
 
 // ─────────────────────────────────────────────────────────────
@@ -194,7 +250,7 @@ function Buttons({ primaryBtn, secondaryBtn }) {
         <Link
           href={primaryBtn.href}
           aria-label={primaryBtn.ariaLabel}
-          className={`inline-flex items-center justify-center font-semibold text-sm sm:text-base ${primaryBtn.className}`}
+          className={`inline-flex items-center px-4 py-2 rounded-md justify-center font-semibold text-sm sm:text-base ${primaryBtn.className}`}
         >
           {primaryBtn.text}
         </Link>
@@ -203,7 +259,7 @@ function Buttons({ primaryBtn, secondaryBtn }) {
         <Link
           href={secondaryBtn.href}
           aria-label={secondaryBtn.ariaLabel}
-          className={`inline-flex items-center justify-center font-semibold text-sm sm:text-base ${secondaryBtn.className}`}
+          className={`inline-flex items-center px-4 py-2 rounded-md justify-center font-semibold text-sm sm:text-base ${secondaryBtn.className}`}
         >
           {secondaryBtn.text}
         </Link>
@@ -231,15 +287,16 @@ function Stats({ stats }) {
 function HeroImage({ image }) {
   if (!image?.show) return null;
   return (
-    <div className={`items-center justify-center ${image.showClass}`}>
+    <div className={`relative  h-full items-center justify-center ${image.showClass} ${image.wrapperClassName}`}>
       <Image
         src={image.src}
         alt={image.alt}
         width={image.width}
         height={image.height}
         priority
-        className={`w-full max-w-lg h-auto ${image.imgClassName}`}
+        className={`w-full  h-full ${image.imgClassName} object-cover`}
       />
+      {image.overlays}
     </div>
   );
 }
@@ -253,7 +310,7 @@ function ContentBlock({ p, centered = false }) {
       <Badge badge={p.badge} />
 
       <h1
-        className={`font-extrabold leading-tight mb-4 ${p.h1Color} ${p.h1Size} ${centered ? "text-center" : ""
+        className={`font-bold leading-tight mb-4 ${p.h1Color} ${p.h1Size} ${centered ? "text-center" : ""
           }`}
       >
         {p.h1}
@@ -290,6 +347,9 @@ function ContentBlock({ p, centered = false }) {
  * @example — override select props (deep-merged with defaults)
  * <ReusableHero
  *   layout="reversed"
+ *   grids={5}
+ *   leftSpan={2}
+ *   rightSpan={3}
  *   h1="Cloud Hosting for Everyone"
  *   bgClass="bg-slate-950"
  *   h1Color="text-white"
@@ -297,7 +357,12 @@ function ContentBlock({ p, centered = false }) {
  *   primaryBtn={{ text: "Start Free Trial", href: "/signup", className: "bg-emerald-500 text-white hover:bg-emerald-600 rounded-full px-8 py-3 transition-colors" }}
  *   secondaryBtn={{ show: false }}
  *   stats={{ show: false }}
- *   image={{ showClass: "hidden md:flex", src: "/server-art.png", alt: "Cloud server" }}
+ *   image={{
+ *     showClass: "hidden md:flex",
+ *     src: "/server-art.png",
+ *     alt: "Cloud server",
+ *     overlays: <div className="absolute -top-4 right-6 rounded-2xl bg-white px-4 py-2 shadow-lg">New</div>,
+ *   }}
  * />
  *
  * @example — centered layout
@@ -313,17 +378,17 @@ export default function ReusableHero(userProps = {}) {
         className={`w-full ${p.bgClass} ${p.minHeight} flex items-center`}
         aria-label="Hero section"
       >
-        <div className="container mx-auto px-6 py-20 flex flex-col items-center gap-10">
+        <div className="container mx-auto  py-20 flex flex-col items-center gap-10">
           <ContentBlock p={p} centered />
           {p.image?.show && (
-            <div className="w-full flex justify-center">
+            <div className="w-full  flex justify-center">
               <Image
                 src={p.image.src}
                 alt={p.image.alt}
                 width={p.image.width}
                 height={p.image.height}
                 priority
-                className={`w-full max-w-lg h-auto ${p.image.imgClassName}`}
+                className={`w-full bg-black  h-auto ${p.image.imgClassName}`}
               />
             </div>
           )}
@@ -334,18 +399,33 @@ export default function ReusableHero(userProps = {}) {
 
   // ── Split / Reversed ──────────────────────────────────────
   const isReversed = p.layout === "reversed";
+  const gridProps = getGridProps(p.grids);
+  const leftSpanProps = getSpanProps(p.leftSpan, "lg:col-span-1");
+  const rightSpanProps = getSpanProps(p.rightSpan, "lg:col-span-1");
+  const contentProps = isReversed ? rightSpanProps : leftSpanProps;
+  const imageProps = isReversed ? leftSpanProps : rightSpanProps;
 
   return (
     <section
-      className={`w-full container ${p.bgClass} ${p.minHeight} flex items-center`}
+      className={`w-full  ${p.bgClass} ${p.minHeight} flex items-center`}
       aria-label="Hero section"
     >
       <div
-        className={`container mx-auto px-6 py-16 grid lg:grid-cols-2 gap-12 items-center ${isReversed ? "direction-rtl lg:[&>*:first-child]:order-2 lg:[&>*:last-child]:order-1" : ""
-          }`}
+        className={`mx-auto grid gap-12 items-center grid-cols-1 ${gridProps.className}`}
+        style={gridProps.style}
       >
-        <ContentBlock p={p} />
-        <HeroImage image={p.image} />
+        <div
+          className={`${contentProps.className} ${isReversed ? "lg:order-2" : "lg:order-1"}`}
+          style={contentProps.style}
+        >
+          <ContentBlock p={p} />
+        </div>
+        <div
+          className={`${imageProps.className} ${isReversed ? "lg:order-1" : "lg:order-2"}`}
+          style={imageProps.style}
+        >
+          <HeroImage image={p.image} />
+        </div>
       </div>
     </section>
   );
