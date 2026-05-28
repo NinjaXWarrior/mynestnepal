@@ -1,16 +1,16 @@
-import React from "react";
-import Hero from "./components/Hero";
-import Testimonials from "@/components/home/Testimonials";
-import Workspace from "./components/Workspace";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import FAQ from "./components/FAQS";
+import GetCopilot from "./components/GetCopilot";
+import CopilotHealth from "./components/HealthAtGlance";
+import Hero from "./components/Hero";
 import Plan from "./components/Plan";
-import KickStart from "./components/KickStart";
-import CodingAssistant from "./components/CodingAssistant";
-import Solutions from "./components/Solutions";
-import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
+import SmartCopilot from "./components/SmartCopilot";
+import Solutions from "./components/Solutions";
+import CopilotFeaturesDark from "./components/CopilotFeatures";
+import TrustedBy from "@/components/home/TrustedBy";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -40,12 +40,17 @@ function page() {
       <SEOScript />
       <SEOSchema />
       <Hero />
+      <TrustedBy/>
       <Plan />
-      <KickStart />
-      <Workspace />
-      <CodingAssistant />
-      <Testimonials />
+      <CopilotFeaturesDark/>
+      <SmartCopilot/>
+      {/* <KickStart />
+      <Workspace /> */}
+      <GetCopilot/>
+      {/* <CodingAssistant /> */}
+      {/* <Testimonials /> */}
       <Solutions />
+      <CopilotHealth/>
       <FAQ />
       <Footer />
     </>

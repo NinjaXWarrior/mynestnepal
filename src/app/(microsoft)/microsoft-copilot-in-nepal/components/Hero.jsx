@@ -11,19 +11,19 @@ const Hero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
   const [activeTab, setActiveTab] = React.useState("copilot");
   return (
-    <>
+    <section className=" py-12 bg-[#FFF8F3]">
       <Modal
         isModalOpen={isModalOpen}
         setIsModalOpen={setIsModalOpen}
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container py-12">
+      <div className="container ">
         <div className="grid xl:grid-cols-2">
           <div className="flex flex-col justify-center">
             <div>
               <p
-                className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}
+                className={"pb-5 font-medium leading-4 text-xs "}
               >
                 <span className="bg-[linear-gradient(85.78deg,rgba(194,80,99,0.3)_4.87%,rgba(211,114,246,0.3)_25.16%,rgba(35,66,212,0.3)_96.68%)] px-3 py-2 rounded-md">
                   <span className="bg-[linear-gradient(90deg,_#EF4455_0%,_#C250C0_31.1%,_#1739D5_100%)] bg-clip-text text-transparent">
@@ -33,11 +33,10 @@ const Hero = () => {
               </p>
               <h1
                 className={
-                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] md:leading-[50px] lg:max-w-xl " +
-                  montserratfont
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[48px] sm:leading-[44px] md:leading-[50px] lg:max-w-xl "
                 }
               >
-                <span className="bg-[linear-gradient(89.61deg,_#E94563_0.56%,_#A84DC3_20.19%,_#273BD3_65.97%)] bg-clip-text text-transparent">
+                <span >
                   Microsoft Copilot
                 </span>{" "}
                 Solutions in Nepal - Smarter Coding with AI
@@ -53,49 +52,29 @@ const Hero = () => {
               </p>
               <ul
                 className={
-                  "flex flex-col md:flex-row gap-x-8 gap-y-4 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
+                  "flex flex-col  gap-x-8 gap-y-2 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
                 }
               >
-                <div className="flex flex-col gap-4 sm:gap-6">
+                <>
                   <li className="flex gap-x-1.5 items-center">
-                    <Image
-                      width={24}
-                      height={24}
-                      src="/images/optimized/copilot/icon1.svg"
-                      alt="Real-time Assistance"
-                    />
+                    <CheckIcon />
                     Real-time Assistance
                   </li>
                   <li className="flex gap-x-1.5 items-center">
-                    <Image
-                      width={24}
-                      height={24}
-                      src="/images/optimized/copilot/icon3.svg"
-                      alt="Intelligent Debugging"
-                    />
+                    <CheckIcon />
                     Intelligent Debugging
                   </li>
-                </div>
-                <div className="flex flex-col gap-4 sm:gap-6">
+                </>
+                <>
                   <li className="flex gap-x-1.5 items-center">
-                    <Image
-                      width={24}
-                      height={24}
-                      src="/images/optimized/copilot/icon2.svg"
-                      alt="Automated Documentation"
-                    />
+                    <CheckIcon />
                     Automated Documentation
                   </li>
                   <li className="flex gap-x-1.5 items-center">
-                    <Image
-                      width={24}
-                      height={24}
-                      src="/images/optimized/copilot/icon4.svg"
-                      alt="IDE Integration"
-                    />
+                    <CheckIcon />
                     IDE Integration
                   </li>
-                </div>
+                </>
               </ul>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
                 <Button
@@ -123,59 +102,23 @@ const Hero = () => {
             <Image
               width={2000}
               height={2000}
-              src="/images/optimized/copilot/copilothero.png"
+              src="/revamp/microsoft/copilot-hero.webp"
               alt="hero girl"
               className="object-contain"
             />
-            <div className="absolute bottom-[-60px] -left-[40px] h-0 w-0 lg:min-h-[400px] lg:min-w-[400px] z-[-1] hidden xl:block bg-[radial-gradient(circle,_rgba(66,_133,_244,_0.3)_0%,_rgba(255,_255,_255,_0.3)_70%,_rgba(87,_150,_224,_0.3)_100%)] rounded-full"></div>
-            <div className="absolute top-[-50px] right-[-20px] h-0 w-0 lg:min-h-[500px] lg:min-w-[500px] z-[-1] hidden xl:block bg-[radial-gradient(circle,_rgba(99,_73,_229,_0.4)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"></div>
-            <div className="absolute top-[-50px] left-[90px] h-0 w-0 lg:min-h-[450px] lg:min-w-[450px] z-[-1] hidden xl:block bg-[radial-gradient(circle,_rgba(99,_73,_229,_0.3)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(99,_73,_229,_0.2)_100%)] rounded-full"></div>
-
-            <div className="absolute -bottom-6 right-36 bg-white/70 backdrop-blur-lg rounded-xl p-4 hidden xl:flex items-center justify-center gap-6 shadow-lg z-[1]">
-              <div className="flex-shrink-0">
-                <Image
-                  width={111}
-                  height={111}
-                  src="/images/optimized/copilot/book.png"
-                  alt="phone"
-                />
-              </div>
-
-              <div className="flex flex-col gap-1.5">
-                <h2
-                  className={
-                    " font-bold text-base leading-6 text-[#6378FF] tracking-wide " +
-                    montserratfont
-                  }
-                >
-                  Book Appointment
-                </h2>
-                <p
-                  className={
-                    " font-medium text-xs leading-5 text-[#8597E9] max-w-[150px] " +
-                    dmsansfont
-                  }
-                >
-                  Speak with our experts about your goals
-                </p>
-
-                <div>
-                  <Button
-                    aria-label="Schedule a call"
-                    className="bg-[#3544FB] text-white "
-                    size="sm"
-                    onClick={() => setIsModalOpen(true)}
-                  >
-                    Schedule Call
-                  </Button>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
-    </>
+    </section>
   );
 };
 
 export default Hero;
+
+const CheckIcon = () => {
+  return (
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M10 18C12.1217 18 14.1566 17.1571 15.6569 15.6569C17.1571 14.1566 18 12.1217 18 10C18 7.87827 17.1571 5.84344 15.6569 4.34315C14.1566 2.84285 12.1217 2 10 2C7.87827 2 5.84344 2.84285 4.34315 4.34315C2.84285 5.84344 2 7.87827 2 10C2 12.1217 2.84285 14.1566 4.34315 15.6569C5.84344 17.1571 7.87827 18 10 18ZM13.707 8.707C13.8892 8.5184 13.99 8.2658 13.9877 8.0036C13.9854 7.7414 13.8802 7.49059 13.6948 7.30518C13.5094 7.11977 13.2586 7.0146 12.9964 7.01233C12.7342 7.01005 12.4816 7.11084 12.293 7.293L9 10.586L7.707 9.293C7.5184 9.11084 7.2658 9.01005 7.0036 9.01233C6.7414 9.0146 6.49059 9.11977 6.30518 9.30518C6.11977 9.49059 6.0146 9.7414 6.01233 10.0036C6.01005 10.2658 6.11084 10.5184 6.293 10.707L8.293 12.707C8.48053 12.8945 8.73484 12.9998 9 12.9998C9.26516 12.9998 9.51947 12.8945 9.707 12.707L13.707 8.707Z" fill="#311F10" />
+    </svg>
+  )
+}
