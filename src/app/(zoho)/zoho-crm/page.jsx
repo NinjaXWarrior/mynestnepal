@@ -11,6 +11,8 @@ import SEOSchema from "./component/SEOSchema";
 import SEOScript from "./component/SEOScript";
 import Workspace from "./component/Workspace";
 import GCPFeaturesAccordion from "./component/ZohoBenefits";
+import Comparision from "./component/Comparison";
+import { BillingCycleProvider } from "@/context/BillingCycleContext";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -37,19 +39,22 @@ export const metadata = {
 function page() {
   return (
     <>
-      <Header />
-      <SEOScript />
-      <SEOSchema />
-      <Hero />
-      <TrustedBy />
-      <HostingPlans />
-      <GCPFeaturesAccordion />
-      <CustomizedSolution />
-      <Workspace />
-      <PeoplesChoice />
-      <Why />
-      <FAQS />
-      <Footer />
+      <BillingCycleProvider initialCycle="annually">
+        <Header />
+        <SEOScript />
+        <SEOSchema />
+        <Hero />
+        <TrustedBy />
+        <HostingPlans />
+        <GCPFeaturesAccordion />
+        {/* <CustomizedSolution /> */}
+        <Comparision />
+        <Workspace />
+        <PeoplesChoice />
+        <Why />
+        <FAQS />
+        <Footer />
+      </BillingCycleProvider>
     </>
   );
 }

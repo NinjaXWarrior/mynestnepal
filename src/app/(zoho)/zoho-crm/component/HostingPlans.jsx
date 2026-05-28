@@ -5,9 +5,11 @@ import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
+import { useBillingCycle } from "@/context/BillingCycleContext";
 
 function HostingPlans() {
-  const [billingCycle, setBillingCycle] = React.useState("annually");
+  // const [billingCycle, setBillingCycle] = React.useState("annually");
+  const { billingCycle, setBillingCycle } = useBillingCycle();
   const [pageCount, setPageCount] = useState(0);
   const [activeIndex, setActiveIndex] = useState(0);
 

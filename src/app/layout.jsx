@@ -87,7 +87,7 @@ export default function RootLayout({ children }) {
             <AdContext>
               <NavbarMenuContext>
                 <ClientProviders />
-          <TopHeader/>
+                <TopHeader/>
                 <main>{children}</main>
               </NavbarMenuContext>
             </AdContext>
