@@ -1,16 +1,16 @@
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
 import FAQS from "./component/FAQS";
 import Hero from "./component/Hero";
-import Workspace from "./component/Workspace";
-import TrustedBy from "@/components/home/TrustedBy";
 import HostingPlans from "./component/HostingPlans";
-import SEOScript from "./component/SEOScript";
 import SEOSchema from "./component/SEOSchema";
-import ZohoBenefits from "./component/ZohoBenefits";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
+import SEOScript from "./component/SEOScript";
+import Workspace from "./component/Workspace";
+import GCPFeaturesAccordion from "./component/ZohoBenefits";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -43,7 +43,7 @@ function page() {
       <Hero />
       <TrustedBy />
       <HostingPlans />
-      <ZohoBenefits />
+      <GCPFeaturesAccordion />
       <CustomizedSolution />
       <Workspace />
       <PeoplesChoice />

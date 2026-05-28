@@ -1,7 +1,27 @@
-.zoho-crm-text-gradient {
-  background: linear-gradient(to right, #1F43ED, #4969FF);
-  background-clip: text; /* Standard property */
-  -webkit-background-clip: text; /* Vendor-prefixed for WebKit-based browsers */
-  -webkit-text-fill-color: transparent;
+.gcc-text-container {
+  background: linear-gradient(to right, #D5E6FF, #FFCACA, #FFF2C6, #BDD8FF, #C6FFCD, #FFD6D6);
 
+  display: inline-block; 
+ 
+}
+.gcc-text-gradient {
+  background: linear-gradient(to right, #4285F4, #EA4335, #FBBC05, #4285F4, #34A853, #EA4335);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+}
+
+.green-gradient {
+  width: 81.026px;
+height: 79px;
+transform: rotate(-10.299deg);
+  border-radius: 68.872px;
+background: linear-gradient(104deg, #34A850 0%, #5DE17D 100%);
+backdrop-filter: blur(7.022222518920898px);
+}
+
+.plans-gradient {
+  border-radius: 4.5px;
+background: linear-gradient(0deg, rgba(255, 255, 255, 0.00) 72.1%, #FFF 99.79%), linear-gradient(180deg, rgba(255, 255, 255, 0.00) 75.43%, #FFF 100%), #FFF8DD;
 }

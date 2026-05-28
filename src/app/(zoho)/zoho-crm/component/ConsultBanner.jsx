@@ -47,7 +47,7 @@ const ConsultBanner = ({
             style={{ color: `${contentColor || "black"}` }}
           >
             <h2
-              className={` text-[32px] sm:text-[36px] md:text-[48px] leading-[110%] md:leading-[105%] tracking-[-3%] ${maxWidth} `}
+              className={` text-[32px] text-white! sm:text-[36px] md:text-[48px] leading-[110%] md:leading-[105%] tracking-[-3%] ${maxWidth} `}
             >
               {title}
             </h2>

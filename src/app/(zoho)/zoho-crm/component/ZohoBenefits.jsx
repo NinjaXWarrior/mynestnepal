@@ -1,175 +1,90 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
+import React from 'react';
 
-const ZohoBenefits = () => {
+export default function ZohoFeatures() {
+  const features = [
+    {
+      title: "AI & Analytics",
+      description: "Uncover trends and predict outcomes with Zia's Al-powered insights and analytics.",
+      // Mocking the "Quote Discount Agent" UI style
+      bgGradient: "from-blue-50 to-indigo-50",
+      element: "/revamp/zoho/ai.webp"
+    },
+    {
+      title: "Sales Force Management",
+      description: "Automate your sales workflow to close deals faster and focus on building relationships.",
+      // Mocking the "Pipelines" UI style
+      bgGradient: "from-cyan-50 to-blue-50",
+      element:       "/revamp/zoho/analytics.webp"
+
+    },
+    {
+      title: "Performance Evaluation",
+      description: "Track goals and boost productivity with sales forecasting and territory management",
+      // Mocking the "Data Enrichment" table UI style
+      bgGradient: "from-blue-50/60 to-purple-50/60",
+  element:       "/revamp/zoho/performance.webp"
+    },
+    {
+      title: "Easy Customization",
+      description: "Tailor Zoho CRM to your business with flexible modules, layouts, and workflows.",
+      // Mocking the CRM Record Details UI style
+      bgGradient: "from-sky-50 to-blue-50",
+element:       "/revamp/zoho/easy.webp"
+    },
+    {
+      title: "3rd Party Integrations",
+      description: "Connect seamlessly with your favorite tools through powerful integrations with various tools.",
+      // Mocking the App Marketplace grid UI style
+      bgGradient: "from-indigo-50 to-cyan-50",
+      element:    "/revamp/zoho/3rd.webp"
+    },
+    {
+      title: "Omni Channel Communication",
+      description: "Stand out with a professional email at your company domain. Create branded layouts and personalize messaging with mail-merge.",
+      // Mocking the Mail / Message Feed UI style
+      bgGradient: "from-sky-50/70 to-indigo-50/70",
+      element:       "/revamp/zoho/omni.webp"
+    }
+  ];
+
   return (
-    <div className="container py-12">
-      <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pb-12">
-        <h2
-          className={
-            "font-bold text-[22px] sm:text-3xl lg:text-4xl leading-[44px] lg:leading-[50px] text-[#242424] text-center max-w-4xl "
-          }
-        >
+    <section className="py-16 px-4 container mx-auto  bg-white">
+      {/* Header Section */}
+      <div className="text-center mb-14">
+        <h2 className=" mb-3">
           What’s So Great about our Zoho CRM plans?
         </h2>
-        <h3
-          className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] " +
-            poppinsfont
-          }
-        >
-          Get all these features with every Zoho CRM Plan.
-        </h3>
+        <p className="text-gray-600 text-base sm:text-lg max-w-2xl mx-auto">
+          Easily track suggestions and revisions for seamless collaboration.
+        </p>
       </div>
-      <div className="grid gap-6 grid-cols-1 lg:grid-rows-2 lg:grid-cols-1">
-        <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-          <div className="grid bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
-            <div className="bg-[#DBFFCD] flex justify-center items-center rounded-t-2xl">
-              <Image
-                src="/images/optimized/zohocrm/grid1.png"
-                height={217}
-                width={333}
-                alt="AI & Analytics"
-              />
-            </div>
-            <div className="p-6 flex flex-col justify-center gap-2">
-              <p
-                className={
-                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
-                }
-              >
-                AI & Analytics
-              </p>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] "
-                }
-              >
-                Uncover trends and predict outcomes with Zia's AI-powered
-                insights and analytics.
-              </p>
-            </div>
-          </div>
 
-          <div className="grid bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
-            <div className="bg-[#FFD4D4] flex justify-center items-center rounded-t-2xl">
-              <Image
-                src="/images/optimized/zohocrm/grid2.png"
-                height={220}
-                width={296}
-                alt="Sales Force Management"
-              />
+      {/* Responsive Grid Layout */}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        {features.map((feature, index) => (
+          <div 
+            key={index} 
+            className="flex flex-col bg-white border border-gray-200/80 rounded-2xl p-6 transition-all duration-300 hover:shadow-lg hover:border-gray-300/80"
+          >
+            {/* Top Aspect Ratio Box for UI Mockup Graphics */}
+            <div className="w-full   mb-6 flex items-center justify-center select-none ">
+              <div className={`w-full h-full rounded-lg  flex items-center justify-center relative`}>
+                <img src={feature.element} alt={feature.title} className="w-full h-full object-contain" />
+              </div>
             </div>
-            <div className="p-6 flex flex-col justify-center gap-2">
-              <p
-                className={
-                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
-                }
-              >
-                Sales Force Management
-              </p>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] "
-                }
-              >
-                Automate your sales workflow to close deals faster and focus on
-                building relationships.
-              </p>
-            </div>
-          </div>
 
-          <div className="grid bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
-            <div className="bg-[#D7D4FF] flex justify-center items-center rounded-t-2xl">
-              <Image
-                src="/images/optimized/zohocrm/grid3.png"
-                height={230}
-                width={366}
-                alt="Performance Evaluation"
-              />
-            </div>
-            <div className="p-6 flex flex-col justify-center gap-2">
-              <p
-                className={
-                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
-                }
-              >
-                Performance Evaluation
-              </p>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] "
-                }
-              >
-                Track goals and boost productivity with sales forecasting and
-                territory management
+            {/* Content Area - Column Layout matching your specifications */}
+            <div className="flex flex-col flex-grow">
+              <h3 className="text-lg font-bold text-gray-900 mb-2 tracking-tight">
+                {feature.title}
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                {feature.description}
               </p>
             </div>
           </div>
-        </div>
-
-        <div className="grid gap-6 grid-cols-1 md:grid-cols-2">
-          <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
-            <div className="bg-[#C0EAFF] flex justify-center items-center rounded-t-2xl">
-              <Image
-                src="/images/optimized/zohocrm/grid4.png"
-                height={302}
-                width={570}
-                alt="Easy Customization"
-              />
-            </div>
-            <div className="p-6 flex flex-col justify-center gap-2">
-              <p
-                className={
-                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
-                }
-              >
-                Easy Customization
-              </p>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] "
-                }
-              >
-                Tailor Zoho CRM to your business with flexible modules, layouts,
-                and workflows.
-              </p>
-            </div>
-          </div>
-
-          <div className="flex flex-col bg-white rounded-2xl shadow-[0px_15px_21px_3px_#91919114]">
-            <div className="bg-[#FFF5D3] flex justify-center md:justify-end items-center rounded-t-2xl">
-              <Image
-                src="/images/optimized/zohocrm/grid5.png"
-                height={253}
-                width={454}
-                alt="3rd Party Integrations"
-              />
-            </div>
-            <div className="p-6 flex flex-col justify-center gap-2">
-              <p
-                className={
-                  "font-semibold text-lg sm:text-xl text-[#0E0E0E] leading-6 "
-                }
-              >
-                3rd Party Integrations
-              </p>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base text-[#393939] leading-6 max-w-[345px] "
-                }
-              >
-                Connect seamlessly with your favorite tools through powerful
-                integrations with various tools.
-              </p>
-            </div>
-          </div>
-        </div>
+        ))}
       </div>
-    </div>
+    </section>
   );
-};
-
-export default ZohoBenefits;
+}

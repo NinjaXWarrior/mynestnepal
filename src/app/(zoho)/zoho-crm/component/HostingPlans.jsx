@@ -1,7 +1,5 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
@@ -122,8 +120,8 @@ function HostingPlans() {
 
   return (
     <>
-      <section className="mt-16" id="plans">
-        <div className="container">
+      <section className="mt-16 plans-gradient" id="plans">
+        <div className="container ">
           <div className="mx-auto flex flex-col gap-4 items-center">
             <h2
               className={
@@ -223,7 +221,7 @@ function HostingPlans() {
             >
               {" "}
               <EachPlans
-                height={"min-h-[830px]"}
+                height={"min-h-[830px] bg-white"}
                 border="border-[2px] border-[#e5e7eb]"
                 productTitle="CRM Standard"
                 productMoto="Streamline your business with Zoho CRM Standard."
@@ -260,7 +258,7 @@ function HostingPlans() {
                         <Check size={18} color="#00A871" strokeWidth={2} />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -272,7 +270,7 @@ function HostingPlans() {
               </EachPlans>
               <EachPlans
                 border="border-y-[2px] border-[#e5e7eb]"
-                height={"min-h-[830px]"}
+                height={"min-h-[830px] bg-white"}
                 productTitle="CRM Professional"
                 productMoto="Maximize growth and profit with Zoho CRM Professional."
                 price={
@@ -308,7 +306,7 @@ function HostingPlans() {
                         <Check size={18} color="#00A871" strokeWidth={2} />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -320,7 +318,7 @@ function HostingPlans() {
               </EachPlans>
               <EachPlans
                 border="border-[2px] border-[#e5e7eb]"
-                height={"min-h-[830px]"}
+                height={"min-h-[830px] bg-white"}
                 productTitle="CRM Enterprise"
                 productMoto="Boost efficiency and growth with Zoho CRM Enterprise."
                 featured={true}
@@ -357,7 +355,7 @@ function HostingPlans() {
                         <Check size={18} color="#00A871" strokeWidth={2} />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -368,7 +366,7 @@ function HostingPlans() {
                 ))}
               </EachPlans>
               <EachPlans
-                height={"min-h-[830px]"}
+                height={"min-h-[830px] bg-white"}
                 border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
                 productTitle="CRM Ultimate"
                 productMoto="Achieve peak potential with Zoho CRM Ultimate."
@@ -405,7 +403,7 @@ function HostingPlans() {
                         <Check size={18} color="#00A871" strokeWidth={2} />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}

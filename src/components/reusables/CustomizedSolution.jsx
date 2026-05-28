@@ -13,7 +13,7 @@ const CustomizedSolution = () => {
           <div>
             <h2
               className={
-                "font-semibold text-[22px] sm:text-4xl md:leading-[60px] text-white py-2 "
+                "font-semibold text-[22px] sm:text-4xl md:leading-[60px] text-white! py-2 "
               }
             >
               Need a customized solution?
