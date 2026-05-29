@@ -11,6 +11,8 @@ import SmartCopilot from "./components/SmartCopilot";
 import Solutions from "./components/Solutions";
 import CopilotFeaturesDark from "./components/CopilotFeatures";
 import TrustedBy from "@/components/home/TrustedBy";
+import Comparision from "./components/Comparison";
+
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -44,6 +46,7 @@ function page() {
       <Plan />
       <CopilotFeaturesDark/>
       <SmartCopilot/>
+      <Comparision />
       {/* <KickStart />
       <Workspace /> */}
       <GetCopilot/>

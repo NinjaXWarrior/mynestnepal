@@ -19,7 +19,7 @@ const buttonVariants = cva(
         blackbg: "bg-black text-white ",
         pricing: "flex items-center justify-center",
         comparisionpricing:
-          "mt-5 text-center flex items-center justify-center w-full bg-[#242424] text-white ",
+          "mt-5 text-center flex items-center justify-center w-full hover:bg-black hover:text-white rounded-lg text-black border-2",
       },
       size: {
         default: "py-3 px-4 text-base",

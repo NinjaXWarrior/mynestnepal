@@ -286,15 +286,14 @@ body {
   will-change: transform;
 }
 
+/* 
 html {
-  scrollbar-width: none; /* Firefox */
+  scrollbar-width: none; 
 }
 
 html ::-webkit-scrollbar {
-  display: none; /* Chrome/Safari */
-}
-
-
+  display: none;
+} */
 
 .zoho-crm-text-gradient {
   background: linear-gradient(to right, #1f43ed, #4969ff);

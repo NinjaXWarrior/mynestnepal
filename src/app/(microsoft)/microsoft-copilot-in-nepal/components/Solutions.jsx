@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function Solutions() {
   return (
-    <section className="relative w-full overflow-hidden bg-gradient-to-br from-[#ffefd6] via-[#fffbf4] to-white py-16 px-6 sm:px-12 md:py-24 lg:px-20">
+    <section className="relative w-full overflow-hidden bg-gradient-to-br from-[#ffefd6] via-[#fffbf4] to-white py-10! px-6 sm:px-12 md:py-24 lg:px-20">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-12 md:flex-row md:gap-8">
         
         {/* Left Side: Content Box */}
@@ -21,7 +21,7 @@ export default function Solutions() {
         </div>
 
         {/* Right Side: Shield Icon Container */}
-        <div className="relative flex flex-1 items-center justify-center w-full md:w-auto">
+        <div className="relative flex-1 items-center justify-center w-full md:w-auto hidden md:flex">
           {/* Decorative soft glow behind the shield */}
           <div className="absolute w-72 h-72 bg-blue-400/20 rounded-full blur-3xl -z-10 pointer-events-none"></div>
           
