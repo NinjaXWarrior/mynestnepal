@@ -32,9 +32,7 @@ function NewHero() {
           <div className="lg:col-span-5 h-fit flex flex-col pt-8  ">
             <div>
               <span className="bg-[#4385F3]/20   font-medium px-3 py-1 rounded-full flex w-fit mb-4">{HeroData.hero.badge}</span>
-              <h1
-                className={
-                  "font-bold text-[36px]   sm:text-3xl md:text-4xl lg:text-[40px] 2xl:text-[48px] leading-tight sm:leading-[44px] md:leading-[120%]  lg:max-w-xl"}>
+              <h1>
                 {HeroData.hero.title}
               </h1>
               <p className="leading-tight lg:max-w-[525px] sm:leading-relaxed text-sm sm:text-lg pt-[10px] sm:pt-[18px] text-[#393939] text-left">

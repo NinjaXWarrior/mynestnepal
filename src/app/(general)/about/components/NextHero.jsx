@@ -16,10 +16,6 @@ const images = [
   "/revamp/about/pokhara.jpg",
   "/revamp/about/pool.jpg",
   "/revamp/about/surendra.jpeg",
-
-
-
-
 ];
 
 export default function HeroSection() {
@@ -144,7 +140,7 @@ export default function HeroSection() {
           </div>
 
           {/* Header Content */}
-          <h1 className="heading1 sm:max-w-md md:max-w-2xl lg:max-w-3xl z-25">
+          <h1 className=" sm:max-w-md md:max-w-2xl lg:max-w-3xl z-25">
             Redefining Digital Standards, One Click at a Time
           </h1>
 

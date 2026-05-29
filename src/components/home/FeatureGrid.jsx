@@ -26,7 +26,7 @@ const WhyWork = () => {
             <div>
               <p
                 className={
-                  "font-[600] text-lg md:text-xl leading-[130%] max-w-[300px] " +
+                  "font-semibold text-lg md:text-xl leading-[130%] max-w-[300px] " +
                   poppinsfont
                 }
               >
@@ -89,7 +89,7 @@ const WhyWork = () => {
         <div className="col-span-1  sm:col-span-1 lg:col-span-2 whywork-gradient shadow-[0px_4px_21px_2px_#00000014] rounded-2xl flex">
           <div
             className={
-              "flex items-end h-full w-full justify-center text-white p-6 lg:min-h-[350px] font-[600] text-lg md:text-xl leading-[130%] " 
+              "flex items-end h-full w-full justify-center text-white p-6 lg:min-h-[350px] font-semibold text-lg md:text-xl leading-[130%] " 
             }
           >
             <p className="md:p-6 lg:max-w-[210px]">
@@ -127,7 +127,7 @@ const WhyWork = () => {
           />
           <p
             className={
-              "font-[600] text-lg md:text-xl leading-[130%] text-white flex items-center h-full max-w-[350px] md:mx-auto w-full p-6 relative z-[1] " 
+              "font-semibold text-lg md:text-xl leading-[130%] text-white flex items-center h-full max-w-[350px] md:mx-auto w-full p-6 relative z-[1] " 
             }
           >
             Everything your business needs first — cloud solutions, domains, VPS
@@ -139,7 +139,7 @@ const WhyWork = () => {
           <div>
             <p
               className={
-                "font-[600] text-lg md:text-xl leading-[130%] text-[#060606] p-6 max-w-md flex items-center " 
+                "font-semibold text-lg md:text-xl leading-[130%] text-[#060606] p-6 max-w-md flex items-center " 
               }
             >
               Free SSL, daily backups, DDoS protection, and industry-grade

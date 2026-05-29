@@ -13,5 +13,68 @@
             }
         },
         "badge":"Web Hosting"
-    }
+    },
+    "why":{
+        "title":"Why Thousands\nTrust Nest Nepal",
+        "subtitle":"Reliable and secure hosting backed by happy customers across Nepal.",
+        "bgImage":"/images/optimized/home/blue_frame.png",
+        "features":[
+            {
+                "icon":"user",
+                "title":"10K+ Happy Customers",
+                "description":"From small startups to established businesses, thousands trust Nest Nepal to power their websites reliably every day."
+            },
+            {
+                "icon":"check",
+                "title":"Ultra-Fast SSD Cloud Servers",
+                "description":"Our NVMe SSD cloud servers ensure your website loads in seconds, giving visitors a smooth, seamless experience."
+            },
+            {
+                "icon":"support",
+                "title":"24/7 Nepal-Based Support",
+                "description":"Our friendly local support team is always available to guide you, solve issues, or assist with migrations anytime you need help."
+            },
+            {
+                "icon":"backup",
+                "title":"Free SSL & Daily Backups",
+                "description":"Keep your site secure with free SSL certificates and automatic daily backups, so you never lose important data."
+            },
+            {
+                "icon":"shield",
+                "title":"99.99% Uptime Guarantee",
+                "description":"Enjoy peace of mind knowing your website is online almost all the time, with minimal planned downtime."
+            },
+            {
+                "icon":"star",
+                "title":"Trusted Across Nepal",
+                "description":"We understand local needs and regulations, providing hosting solutions tailored to Nepali companies and entrepreneurs"
+            }
+        ]
+    },
+    "cards": [
+        {
+            "title": "Cloud Hosting",
+            "price": "150",
+            "url": "cloud-hosting#plans",
+            "bg": "/images/optimized/home/card1.png"
+        },
+        {
+            "title": "Wordpress Hosting",
+            "price": "120",
+            "url": "wordpress-hosting-in-nepal#plans",
+            "bg": "/images/optimized/home/card2.png"
+        },
+        {
+            "title": "VPS Hosting",
+            "price": "849",
+            "url": "vps-hosting#plans",
+            "bg": "/images/optimized/home/card3.png"
+        },
+        {
+            "title": "Reseller Hosting",
+            "price": "1260",
+            "url": "reseller-hosting#plans",
+            "bg": "/images/optimized/home/card4.png"
+        }
+    ]
 }

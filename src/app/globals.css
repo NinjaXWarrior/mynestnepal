@@ -342,8 +342,13 @@ background-position: center;
 
 
 h2 {
-  @apply text-[28px] md:text-[40px] font-[600] tracking-[-0.8px] text-[#242424]
+  @apply text-[28px] md:text-[40px] font-semibold tracking-[-0.8px] text-[#242424]
 }
+
+
+h1 {
+    @apply font-bold text-[30px] md:text-[48px]  leading-[110%] sm:leading-[120%] md:leading-[100%] tracking-[-0.01em];
+  }
 
 
 

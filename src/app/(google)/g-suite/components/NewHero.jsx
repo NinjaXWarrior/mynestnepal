@@ -72,7 +72,7 @@ function NewHero() {
             <span className="  bg-[#4385F324] px-4  py-1 rounded-full font-semibold w-fit">
               Google Workspace
             </span>
-            <h1 className={"heading1 max-w-lg leading-[110%]! "}>
+            <h1 className={" max-w-lg leading-[110%]! "}>
               Transform and Grow your Business with <GoogleWorkspaceWord />
             </h1>
 

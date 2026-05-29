@@ -73,7 +73,7 @@ const TopHeader = ({ bgColor = "#0F265E", textColor = "#FFFFFF" }) => {
               <path d="M4.41142 10.6614L4.3086 9.82848L4.97852 10.334" fill="white" />
               <path d="M6.20153 12.4499L6.30434 13.2828L5.63443 12.7773" fill="white" />
             </svg>
-            <select className="outline-none bg-transparent font-[600] text-[14px]">
+            <select className="outline-none bg-transparent font-semibold text-[14px]">
               <option>NP</option>
             </select>
           </span>

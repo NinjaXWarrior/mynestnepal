@@ -121,7 +121,7 @@ const Plans = () => {
       <div className="bg-[#F4F4F4] rounded-xl sm:rounded-2xl relative overflow-hidden z-[1]">
         <p
           className={
-            "font-[600] text-[14px] sm:text-base leading-6 sm:leading-7 text-[#3782F7] text-center pt-6 sm:pt-8 pb-3 sm:pb-4 px-4 " +
+            "font-semibold text-[14px] sm:text-base leading-6 sm:leading-7 text-[#3782F7] text-center pt-6 sm:pt-8 pb-3 sm:pb-4 px-4 " +
             poppinsfont
           }
         >
@@ -166,7 +166,7 @@ const Plans = () => {
                 <div>
                   <h3
                     className={
-                      "font-[600] text-[18px] sm:text-[28px] leading-7 sm:leading-[42px] text-[#202020] " +
+                      "font-semibold text-[18px] sm:text-[28px] leading-7 sm:leading-[42px] text-[#202020] " +
                       poppinsfont
                     }
                   >
@@ -184,12 +184,12 @@ const Plans = () => {
               </div>
               <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
               <div className="flex flex-wrap items-center gap-2 sm:gap-0 sm:space-x-2">
-                <span className="text-base md:text-2xl lg:text-[40px] font-[600] leading-none">
+                <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none">
                   रु.
                 </span>{" "}
                 <p
                   className={
-                    "font-[600] text-3xl sm:text-[44px] leading-5 text-[#000000] " +
+                    "font-semibold text-3xl sm:text-[44px] leading-5 text-[#000000] " +
                     poppinsfont
                   }
                 >
@@ -217,7 +217,7 @@ const Plans = () => {
 
                   <p
                     className={
-                      "font-[600] text-sm sm:text-base leading-5 text-[#18181F99] mt-1 " +
+                      "font-semibold text-sm sm:text-base leading-5 text-[#18181F99] mt-1 " +
                       poppinsfont
                     }
                   >
@@ -322,7 +322,7 @@ const Plans = () => {
                 <div>
                   <h3
                     className={
-                      "font-[600] text-[18px] sm:text-[28px] leading-7 sm:leading-[42px] text-[#202020] " +
+                      "font-semibold text-[18px] sm:text-[28px] leading-7 sm:leading-[42px] text-[#202020] " +
                       poppinsfont
                     }
                   >
@@ -340,12 +340,12 @@ const Plans = () => {
               </div>
               <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
               <div className="flex flex-wrap items-center gap-2 sm:gap-0 sm:space-x-2">
-                <span className="text-base md:text-2xl lg:text-[40px] font-[600] leading-none">
+                <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none">
                   रु.
                 </span>{" "}
                 <p
                   className={
-                    "font-[600] text-3xl sm:text-[44px] leading-5 text-[#202020] " +
+                    "font-semibold text-3xl sm:text-[44px] leading-5 text-[#202020] " +
                     poppinsfont
                   }
                 >
@@ -373,7 +373,7 @@ const Plans = () => {
 
                   <p
                     className={
-                      "font-[600] text-sm sm:text-base leading-5 text-[#202020]/60 mt-1 " +
+                      "font-semibold text-sm sm:text-base leading-5 text-[#202020]/60 mt-1 " +
                       poppinsfont
                     }
                   >
