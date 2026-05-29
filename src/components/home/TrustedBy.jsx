@@ -43,7 +43,8 @@ const logos = [
   },
 ];
 
-const TrustedBy = () => {
+
+const TrustedBy = ({ bgColor = "bg-white" }) => {
   const [emblaRef] = useEmblaCarousel({ loop: true }, [
     AutoScroll({ speed: 1, stopOnInteraction: false, stopOnMouseEnter: true }),
   ]);
@@ -51,13 +52,13 @@ const TrustedBy = () => {
   const validLogos = logos.filter((logo) => logo?.src && logo?.alt);
 
   return (
-    <section className="bg-[#FFF8F3]">
-      <div className=" pt-4 container">
+    <section className={`${bgColor}`}>
+      <div className=" p-2 lg:p-4 container">
         <div className=" flex justify-center">
           <div className="w-full">
             <div
               className={
-                "text-center font-normal text-[22px] sm:text-3xl md:text-xl text-black w-full leading-none pb-4"
+                "text-center font-normal text-[16px] sm:text-3xl md:text-xl text-black w-full leading-none pb-4"
               }
             >
               Already helping{" "}

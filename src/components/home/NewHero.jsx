@@ -7,6 +7,7 @@ import Button from "../reusables/Button";
 import HeroData from "@/data/home.json";
 const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
 
+
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("web-hosting");
@@ -129,16 +130,19 @@ export  function StatCard() {
 
   return (
     <div className="p-2 sm:p-4 lg:p-1 xl:p-4 2xl:pt-8 bg-[#FAFAFA] rounded-2xl  border border-gray-100 flex flex-col gap-3 sm:gap-6 items-center text-center mr-9 sm:mr-16 lg:mr-10">
-      
       {/* Stats Grid */}
       <div className="grid grid-cols-2 gap-8 w-full xl:mb-2 2xl:mb-6">
         {/* Clients Served */}
         <div className="flex flex-col text-center items-center">
           <span className="text-[4vw] lg:text-[2.2vw]  font-bold text-gray-800 tracking-tight">
-            <CountUp end={HeroData.hero.stats["clients-served"].value} duration={2} />{HeroData.hero.stats["clients-served"].unit}+
+            <CountUp
+              end={HeroData.hero.stats["clients-served"].value}
+              duration={2}
+            />
+            {HeroData.hero.stats["clients-served"].unit}+
           </span>
           <span className="text-[8px] sm:text-sm lg:text-xs xl:text-sm font-medium text-gray-600 xl:mt-2 leading-tight max-w-[100px]">
-            Clients <br /> 
+            Clients <br />
             Served
           </span>
         </div>
@@ -146,7 +150,11 @@ export  function StatCard() {
         {/* Service Delivered */}
         <div className="flex flex-col items-center">
           <span className="text-[4vw] lg:text-[2.2vw] font-bold text-gray-800 tracking-tight">
-            <CountUp end={HeroData.hero.stats["websites-hosted"].value} duration={2} />{HeroData.hero.stats["websites-hosted"].unit}+
+            <CountUp
+              end={HeroData.hero.stats["websites-hosted"].value}
+              duration={2}
+            />
+            {HeroData.hero.stats["websites-hosted"].unit}+
           </span>
           <span className="text-[8px] sm:text-sm lg:text-xs xl:text-sm font-medium text-gray-600 xl:mt-2 leading-tight max-w-[100px]">
             Service <br /> Delivered
@@ -156,7 +164,6 @@ export  function StatCard() {
 
       {/* Reviews & Avatars Section */}
       <div className="relative pt-3 sm:pt-3 pb-1 sm:pb-2 xl:pb-2 px-2 sm:px-4 2xl:px-6 bg-white border border-gray-100 rounded-full  flex items-center justify-center ">
-        
         {/* Google Rating Floating Badge */}
         <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-white border border-gray-100 rounded-full px-2 sm:px-3 sm;py-0.5 flex items-center gap-1.5 shadow-sm whitespace-nowrap">
           {/* Google Logo Icon */}
@@ -180,7 +187,7 @@ export  function StatCard() {
           </svg>
           {/* 5 Stars */}
           <div className="flex text-amber-400 text-xs">
-            {"★★★★★".split("").map((star, i) => (
+            {"★★★★⯨".split("").map((star, i) => (
               <span key={i}>{star}</span>
             ))}
           </div>
@@ -189,7 +196,10 @@ export  function StatCard() {
         {/* Avatar Group Layout */}
         <div className="flex -space-x-3 items-center">
           {avatars.map((avatar) => (
-            <div key={avatar.id} className="relative size-6  sm:size-10 lg:size-7 xl:size-10 rounded-full border-2 border-white overflow-hidden shadow-sm flex-shrink-0">
+            <div
+              key={avatar.id}
+              className="relative size-6  sm:size-10 lg:size-7 xl:size-10 rounded-full border-2 border-white overflow-hidden shadow-sm flex-shrink-0"
+            >
               {avatar.src ? (
                 <img
                   src={avatar.src}
@@ -197,7 +207,9 @@ export  function StatCard() {
                   className="w-full h-full object-cover"
                 />
               ) : (
-                <div className={`w-full h-full flex items-center justify-center text-white text-sm font-bold ${avatar.bgColor}`}>
+                <div
+                  className={`w-full h-full flex items-center justify-center text-white text-sm font-bold ${avatar.bgColor}`}
+                >
                   {avatar.label}
                 </div>
               )}
@@ -206,13 +218,108 @@ export  function StatCard() {
 
           {/* Final Rating Bubble */}
           <div className="size-6 sm:size-7 xl:size-11 bg-[#1570EF] rounded-full border-2 border-white flex items-center justify-center shadow-sm z-10 flex-shrink-0  sm:-ml-2">
-            <span className="text-white text-[8px] sm:text-sm font-semibold">4.5</span>
+            <span className="text-white text-[8px] sm:text-sm font-semibold">
+              4.5
+            </span>
           </div>
         </div>
-
       </div>
     </div>
   );
 }
 
 export default NewHero;
+
+// const NewHero = () => {
+//   const HERO_LEFT_CONTENT_PROPS = {
+//     // ── Badge Pill ────────────────────────────────────────────
+//     badge: {
+//       show: true,
+//       text: "Web Hosting",
+//       /** Tailwind classes for styling the pill's background, padding, and text color */
+//       className: "bg-blue-100 text-blue-600",
+//     },
+
+//     // ── Main Heading (H1) ─────────────────────────────────────
+//     h1: "Fast, Secure & Powerful Web Hosting in Nepal",
+//     /** Tailwind text color utility */
+//     h1Color: "text-gray-900",
+//     /** Responsive text size utility */
+//     h1Size: "text-4xl lg:text-[48px]",
+
+//     // ── Description Paragraph ─────────────────────────────────
+//     description:
+//       "Fast, secure, and reliable web hosting in Nepal starting at just Rs. 1,800/year. Get unlimited bandwidth, unlimited NVMe-SSD storage, free SSL, and 24/7 support. Join 12,000+ happy customers today.",
+//     /** Tailwind color utility for body text */
+//     descColor: "text-gray-500",
+//     /** Tailwind text size utilities */
+//     descSize: "text-base sm:text-lg",
+
+//     // ── Feature Checklist ─────────────────────────────────────
+//     /** Array of strings rendered as an inline bulleted list with checkmarks */
+//     features: [
+//       "Seamless Onboarding",
+//       "99.9% Uptime Guarantee",
+//       "24/7 Expert Support",
+//     ],
+
+//     // ── Pricing Meta Block ────────────────────────────────────
+//     pricing: {
+//       show: false,
+//       label: "Starting At",
+//       labelColor: "text-gray-400",
+//       price: "Rs 90",
+//       priceColor: "text-gray-900",
+//       cycle: "mo", // E.g., 'mo', 'yr'
+//       duration: "(tri-annually)",
+//       discount: {
+//         show: true,
+//         text: "70% OFF",
+//         /** Tailwind classes for the small badge floating right above the price */
+//         className: "bg-red-500 text-white",
+//       },
+//     },
+
+//     // ── Primary Call-to-Action Button ─────────────────────────
+//     primaryBtn: {
+//       show: true,
+//       text: "Check Plans",
+//       href: "#plans",
+//       ariaLabel: "View available web hosting plans",
+//       /** Complete Tailwind class string applying layout, style, shapes, animations, and hover behaviors */
+//       className:
+//         "bg-blue-600 text-white hover:bg-blue-700 active:scale-95 rounded-lg px-6 py-3 shadow-sm transition-all duration-200",
+//     },
+
+//     // ── Secondary Call-to-Action Button ───────────────────────
+//     secondaryBtn: {
+//       show: true,
+//       text: "Get a quotation",
+//       href: "#contact",
+//       ariaLabel: "Get a service quotation",
+//       /** Complete Tailwind class string applying outline styling and hover-state transitions */
+//       className:
+//         "border-2 border-blue-600 text-blue-600 hover:bg-blue-50 active:scale-95 rounded-lg px-6 py-3 transition-all duration-200",
+//     },
+
+//     // ── Metric / Stats Counter Row ────────────────────────────
+//     stats: {
+//       show: true,
+//       valueColor: "text-gray-900",
+//       labelColor: "text-gray-500",
+//       /** Dynamic key-value metrics map displayed below buttons */
+//       items: [
+//         { value: "12K+", label: "Happy Clients" },
+//         { value: "99.9%", label: "Uptime Tracked" },
+//         { value: "10-Min", label: "Avg Response Time" },
+//       ],
+//     },
+//   };
+//   return (
+//     <div>
+//       <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
+//     </div>
+//   );
+// }
+
+// export default NewHero

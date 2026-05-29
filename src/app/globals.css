@@ -362,3 +362,22 @@ border: 1px solid #F0F0F0;
 background: radial-gradient(217.29% 151.81% at 50% 50%, #0953A8 22.03%, #042142 86.66%);
 box-shadow: 0 4px 21px 0 rgba(0, 0, 0, 0.03);
 }
+
+.container {
+    width: 100%;
+    @media (width >= 40rem /* 640px */) {
+        max-width: 40rem /* 640px */;
+    }
+    @media (width >= 48rem /* 768px */) {
+        max-width: 48rem /* 768px */;
+    }
+    @media (width >= 64rem /* 1024px */) {
+        max-width: 64rem /* 1024px */;
+    }
+    @media (width >= 80rem /* 1280px */) {
+        max-width: 80rem /* 1280px */;
+    }
+    @media (width >= 90rem /* 1536px */) {
+        max-width: 88rem /* 1408px */;
+    }
+}
