@@ -15,6 +15,8 @@ import Transform from "./components/Transform";
 import Turn from "./components/Turn";
 import Why from "./components/Why";
 import Workspace from "./components/Workspace";
+import FeaturesList from "./components/FeaturesList";
+
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,6 +50,7 @@ const page = () => {
       <TrustedBy />
       <Plans />
       <Why />
+      <FeaturesList />
       <Data />
       <BeginJourney />
       <Complete />

@@ -168,7 +168,7 @@ function Plans() {;
             >
               Choose the Best{" "}
               <span className="text-[#2267ee] ">
-                Cloud Hosting
+                Web Hosting
               </span>{" "}
               Plan
             </h2>
@@ -177,7 +177,7 @@ function Plans() {;
                 "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] md:mt-2 " 
               }
             >
-              Plans crafted to meet every need – from startups to enterprises.
+              Launch and grow with reliable web hosting in Nepal optimized for uptime, security, and seamless performance. 
             </h3>
           </div>
 

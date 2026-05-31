@@ -60,9 +60,8 @@ const TrustedBy = () => {
                 "text-center font-normal text-[22px] sm:text-3xl md:text-xl text-black w-full leading-none pb-4"
               }
             >
-              Already helping{" "}
-              <span className="font-semibold">1000+ brands.</span> Why not
-              yours?
+             Trusted by 1,000+ startups, agencies, and growing businesses across Nepal. 
+
             </div>
             {/* mobile */}
             <div className="lg:hidden overflow-hidden" ref={emblaRef}>

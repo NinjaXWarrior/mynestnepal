@@ -5,10 +5,13 @@ import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useLayoutEffect, useRef } from "react";
+import HeroData from "@/data/home.json"
 
 const GrowBusiness = () => {
   const sectionsRef = useRef([]);
   const slutionssectionRef = useRef(null);
+  const { badge, title, list } = HeroData.grow_business;
+
   useLayoutEffect(() => {
     // Only run animation if window width is 1024px or above
     if (window.innerWidth < 1024) return;
@@ -40,14 +43,14 @@ const GrowBusiness = () => {
   return (
     <div className="relative  z-[1] pt-12   h-full ">
       <p className="bg-[#286EF124] mb-3 text-[#286EF1] text-center w-fit mx-auto px-4 py-1.5 rounded-[50px] text-[14px] font-bold tracking-[0%]">
-        Work Smarter with Business Email
+        {badge}
       </p>
       <h2 className="text-center px-5 font-semibold text-[32px] leading-[110%] sm:text-[44px] lg:text-[48px] tracking-[-1px] lg:leading-16 mx-auto w-full md:w-[80%] xl:w-max-w-3xl">
-        From Startup to Success <br /> Let Nest Nepal Power Your Growth
+        {title}
       </h2>
 
       <div ref={slutionssectionRef} className="gap-[3rem] sm:gap-[2rem]">
-        {businessList?.map((item, index) => (
+        {list?.map((item, index) => (
           <div
             key={index}
             ref={(el) => (sectionsRef.current[index] = el)}
@@ -95,31 +98,3 @@ const GrowBusiness = () => {
 };
 
 export default GrowBusiness;
-
-const businessList = [
-  {
-    tag: "Google Workspace",
-    image: "/images/optimized/home/one.png",
-    title: "Shape Your Vision with Google Workspace",
-    content:
-      "Collaborate seamlessly with Gmail, Docs, Drive, and Calendar. Keep your team productive and secure with Nest Nepal’s Google Workspace plans.",
-    link: "/g-suite/#plans",
-  },
-
-  {
-    tag: "Zoho Mail",
-    image: "/images/optimized/home/two.png",
-    title: "Streamline Communication with Zoho Mail",
-    content:
-      "Professional email, calendars, and collaboration tools to keep your business organized. Nest Nepal offers reliable, secure, and easy-to-manage communication for businesses in Nepal.",
-    link: "/zoho-mail/#plans",
-  },
-  {
-    tag: "Microsoft 365",
-    image: "/images/optimized/home/three.png",
-    title: "Boost Productivity with Microsoft 365",
-    content:
-      "Access Word, Excel, Teams, and Outlook anywhere, anytime. Nest Nepal brings you official Microsoft 365 plans with local support and billing in NPR.",
-    link: "/microsoft-office-365/#plans",
-  },
-];

@@ -1,80 +1,337 @@
 {
-    "hero":{
-        "title":"Fast, Secure & Powerful Web Hosting in Nepal",
-        "description":"Experience lightning-fast page load times, rock-solid security, and round-the-clock friendly support. Join 10,000+ satisfied customers with Best Web Hosting in Nepal, Nest Nepal.",
-        "stats":{
-            "clients-served":{
-                "value":"15",
-                "unit":"k"
-            },
-            "websites-hosted":{
-                "value":"10",
-                "unit":"k"
-            }
-        },
-        "badge":"Web Hosting"
+  "hero": {
+    "title": "Fast, Secure & Powerful Web Hosting in Nepal",
+    "description": "Experience high-performance web hosting in Nepal with Nest Nepal, featuring free SSL, free domain, and daily backups. Pay easily in NPR using eSewa, Khalti, or Fonepay with dedicated 24/7 Nepali support.",
+    "stats": {
+      "clients-served": {
+        "value": "15",
+        "unit": "k"
+      },
+      "websites-hosted": {
+        "value": "10",
+        "unit": "k"
+      }
     },
-    "why":{
-        "title":"Why Thousands\nTrust Nest Nepal",
-        "subtitle":"Reliable and secure hosting backed by happy customers across Nepal.",
-        "bgImage":"/images/optimized/home/blue_frame.png",
-        "features":[
-            {
-                "icon":"user",
-                "title":"10K+ Happy Customers",
-                "description":"From small startups to established businesses, thousands trust Nest Nepal to power their websites reliably every day."
-            },
-            {
-                "icon":"check",
-                "title":"Ultra-Fast SSD Cloud Servers",
-                "description":"Our NVMe SSD cloud servers ensure your website loads in seconds, giving visitors a smooth, seamless experience."
-            },
-            {
-                "icon":"support",
-                "title":"24/7 Nepal-Based Support",
-                "description":"Our friendly local support team is always available to guide you, solve issues, or assist with migrations anytime you need help."
-            },
-            {
-                "icon":"backup",
-                "title":"Free SSL & Daily Backups",
-                "description":"Keep your site secure with free SSL certificates and automatic daily backups, so you never lose important data."
-            },
-            {
-                "icon":"shield",
-                "title":"99.99% Uptime Guarantee",
-                "description":"Enjoy peace of mind knowing your website is online almost all the time, with minimal planned downtime."
-            },
-            {
-                "icon":"star",
-                "title":"Trusted Across Nepal",
-                "description":"We understand local needs and regulations, providing hosting solutions tailored to Nepali companies and entrepreneurs"
-            }
-        ]
+    "badge": "Web Hosting"
+  },
+  "cards": [
+    {
+      "title": "Cloud Hosting",
+      "price": "150",
+      "url": "cloud-hosting#plans",
+      "bg": "/images/optimized/home/card1.png"
     },
-    "cards": [
-        {
-            "title": "Cloud Hosting",
-            "price": "150",
-            "url": "cloud-hosting#plans",
-            "bg": "/images/optimized/home/card1.png"
-        },
-        {
-            "title": "Wordpress Hosting",
-            "price": "120",
-            "url": "wordpress-hosting-in-nepal#plans",
-            "bg": "/images/optimized/home/card2.png"
-        },
-        {
-            "title": "VPS Hosting",
-            "price": "849",
-            "url": "vps-hosting#plans",
-            "bg": "/images/optimized/home/card3.png"
-        },
-        {
-            "title": "Reseller Hosting",
-            "price": "1260",
-            "url": "reseller-hosting#plans",
-            "bg": "/images/optimized/home/card4.png"
-        }
+    {
+      "title": "Wordpress Hosting",
+      "price": "120",
+      "url": "wordpress-hosting-in-nepal#plans",
+      "bg": "/images/optimized/home/card2.png"
+    },
+    {
+      "title": "VPS Hosting",
+      "price": "849",
+      "url": "vps-hosting#plans",
+      "bg": "/images/optimized/home/card3.png"
+    },
+    {
+      "title": "Reseller Hosting",
+      "price": "1260",
+      "url": "reseller-hosting#plans",
+      "bg": "/images/optimized/home/card4.png"
+    }
+  ],
+  "why": {
+    "title": "Tailored Solutions for Every Need",
+    "subtitle": "Whether you're a blogger, developer, or business owner, our locally optimized servers deliver speed, security, and peace of mind.",
+    "bgImage": "/images/optimized/home/blue_frame.png",
+    "features": [
+  {
+    "icon": "pen-line",
+    "title": "For Bloggers",
+    "description": "Enhance Your Blogging Experience with SEO Tools and Simplified Management"
+  },
+  {
+    "icon": "code-2",
+    "title": "For Developers",
+    "description": "Streamline Development Workflows with Advanced Tools and Staging Environments"
+  },
+  {
+    "icon": "building-2",
+    "title": "For Businesses",
+    "description": "Drive Business Growth with Secure and High-Performance Hosting Solutions"
+  },
+  {
+    "icon": "layout-dashboard",
+    "title": "For Digital Agencies",
+    "description": "Simplify Client Website Management with Scalable Agency Hosting Infrastructure"
+  }
+]
+  },
+  },
+  "grow_business": {
+    "badge": "Work Smarter with Business Email",
+    "title": "All-in-One Cloud & Business Email Hosting in Nepal",
+    "list": [
+      {
+        "tag": "Google Workspace",
+        "image": "/images/optimized/home/one.png",
+        "title": "Elevate teamwork with Google Workspace",
+        "content": "Elevate your teamwork with Google Workspace. Access professional Gmail, Google Drive, and collaborative tools backed by Nest Nepal's dedicated local expertise. ",
+        "link": "/g-suite/#plans"
+      },
+      {
+        "tag": "Zoho Mail",
+        "image": "/images/optimized/home/two.png",
+        "title": "Secure communication with Zoho Mail",
+        "content": "Professional email, calendars, and collaboration tools to keep your business organized. Nest Nepal offers reliable, secure, and easy-to-manage communication for businesses in Nepal.",
+        "link": "/zoho-mail/#plans"
+      },
+      {
+        "tag": "Microsoft 365",
+        "image": "/images/optimized/home/three.png",
+        "title": "Transform productivity with Microsoft 365",
+        "content": "Access Word, Excel, Teams, and Outlook anywhere, anytime. Nest Nepal brings you official Microsoft 365 plans with local support and billing in NPR.",
+        "link": "/microsoft-office-365/#plans"
+      }
     ]
+  },
+  "secure_section": {
+    "sections": [
+      {
+        "tag": "Empower Your Digital Presence",
+        "title": "99.99% Uptime Guarantee for Web Hosting in Nepal",
+        "content": "Your website stays online around the clock with our rock-solid 99.99% uptime hosting, powered by secure cloud infrastructure in Nepal. No interruptions, no lost customers, just smooth performance every day.",
+        "image": "/revamp/home/uptime-gurantee.webp",
+        "btn_link": "/web-hosting/#plans",
+        "btnText": "Whatsapp Now",
+        "reverse": false,
+        "features": [
+          { "title": "Our website stays online with minimal downtime." },
+          { "title": "Stable and protected hosting infrastructure." },
+          { "title": "Keep visitors connected 24/7." }
+        ]
+      },
+      {
+        "tag": "Reliable Cloud Solutions",
+        "title": "Free SSL Certificates on All Cloud Hosting Plans",
+        "content": "Every Nest Nepal cloud-hosting plan includes a trusted SSL certificate to keep your data secure and build confidence with customers. Safe browsing, better rankings, and stronger protection automatically included.",
+        "image": "/revamp/home/ddos-protection.webp",
+        "btn_link": "/cloud-hosting/#plans",
+        "btnText": "Whatsapp Now",
+        "reverse": true,
+        "features": [
+          { "title": "SSL certificate with every cloud hosting plan." },
+          { "title": "Protect data with HTTPS encryption." },
+          { "title": "Improve trust and search visibility." }
+        ]
+      }
+    ]
+  },
+  "data_center": {
+    "image": "/images/optimized/home/dc1.png",
+    "title": "The Best Data Center for Optimal Hosting Performance",
+    "paragraphs": [
+      "Enjoy faster load times and a smoother user experience with Nest Nepal's strategically placed global and local data centers. Whether you're hosting a personal website or running a business platform, selecting a server location closer to your audience ensures low latency and high availability.",
+      "We offer reliable web hosting in Nepal with access to local infrastructure, as well as global data centers in the USA, UK, Singapore, Canada, and more, so you can deliver the best performance no matter where your users are."
+    ]
+  },
+  "our_best_plans": {
+    "title": "Nest Nepal: Best Web Hosting in Nepal to Ever Exist",
+    "subtitle": "Get fast, secure, and affordable solutions to launch & grow your business digitally.",
+    "cards": [
+      {
+        "discount": "70% OFF",
+        "title": "Code Based",
+        "description": "Launch your brand with customizable white-labeled reseller hosting packages.",
+        "link": "/reseller-hosting#plans",
+        "icons": {
+          "src": "/images/optimized/home/code_based.svg",
+          "alt": "Joomla",
+          "width": 120
+        },
+         "dropdownLinks": [
+      { "label": "Web Hosting", "href": "/web-hosting#plans", "imgUrl": "/images/hostingSolutions/globe.svg" },
+      { "label": "Cloud Hosting", "href": "/cloud-hosting#plans", "imgUrl": "/images/hostingSolutions/globe.svg" },
+      { "label": "NodeJS Hosting", "href": "/nodejs-hosting#plans", "imgUrl": "/images/HostingPlans/node.svg" },
+      { "label": "Python Hosting", "href": "/python-hosting#plans", "imgUrl": "/images/hostingSolutions/python 3.svg" },
+      { "label": "Django Hosting", "href": "/django-hosting#plans", "imgUrl": "/images/hostingSolutions/globe.svg" },
+      { "label": "Reseller Hosting", "href": "/reseller-hosting#plans", "imgUrl": "/images/hostingSolutions/reseller 2.svg" }
+    ]
+      },
+      {
+        "discount": "70% OFF",
+        "title": "WordPress Hosting",
+        "description": "Launch your brand with customizable white-labeled reseller hosting packages.",
+        "link": "/wordpress-hosting-in-nepal#plans",
+        "icons": {
+          "src": "/images/optimized/home/wordpress.svg",
+          "alt": "Joomla",
+          "width": 90
+        }
+      },
+      {
+        "discount": "70% OFF",
+        "title": "International VPS Hosting",
+        "description": "Launch your brand with customizable white-labeled reseller hosting packages.",
+        "link": "/vps-hosting#plans",
+        "icons": {
+          "src": "/images/optimized/home/international_vps.svg",
+          "alt": "Joomla",
+          "width": 120
+        },
+          "dropdownLinks": [
+      { "label": "Nepal Based VPS Hosting", "href": "/nepal-based-vps#plans", "imgUrl": "/images/HostingPlans/np.png" },
+      { "label": "International VPS Hosting", "href": "/vps-hosting#plans", "imgUrl": "/images/HostingPlans/eu.png" },
+      { "label": "Windows VPS Hosting", "href": "/windows-vps#plans", "imgUrl": "/images/HostingPlans/us.png" }
+    ]
+      },
+      {
+        "discount": "70% OFF",
+        "title": "Zoho Solutions",
+        "description": "Launch your brand with customizable white-labeled reseller hosting packages.",
+        "link": "/zoho-mail#plans",
+        "icons": { "src": "/images/optimized/home/zoho.svg", "alt": "Joomla", "width": 120 },
+          "dropdownLinks": [
+      { "label": "Zoho Mail", "href": "/zoho-mail#plans", "imgUrl": "/images/hostingSolutions/zohomail.svg" },
+      { "label": "Google Workspace", "href": "/google-workspace#plans", "imgUrl": "/images/hostingSolutions/google.svg" },
+      { "label": "Microsoft 365", "href": "/microsoft-365#plans", "imgUrl": "/images/hostingSolutions/microsoft.svg" },
+      { "label": "Zoho Workplace", "href": "/zoho-workplace#plans", "imgUrl": "/images/hostingSolutions/zohomail.svg" },
+      { "label": "Zoho CRM", "href": "/zoho-crm#plans", "imgUrl": "/images/hostingSolutions/zohomail.svg" }
+    ]
+      }
+    ]
+  },
+  "why_work": {
+    "title": "We're Not Just Another Hosting Company",
+    "subtitle": "Trusted by 15,000+ customers and powering 10,000+ websites, we drive business growth with reliable hosting, email, and security solutions.",
+    "cards": {
+      "local_partner": {
+        "title": "Local Partner for Google, Microsoft, Zoho, Zoom & Adobe.",
+        "image": {
+          "src": "/images/optimized/home/why1.png",
+          "width": 600,
+          "height": 324,
+          "alt": "Local Partner"
+        }
+      },
+      "websites_hosted": {
+        "stat": "10,000 +",
+        "label": "Websites Hosted",
+        "image": {
+          "src": "/images/optimized/home/why2.png",
+          "width": 140,
+          "height": 124,
+          "alt": "website hosted"
+        }
+      },
+      "girl": {
+        "image": {
+          "src": "/images/optimized/home/why3.png",
+          "width": 400,
+          "height": 524,
+          "alt": "girl"
+        }
+      },
+      "trusted_partner": {
+        "title": "Your trusted partner for websites, emails & more.",
+        "image": {
+          "src": "/images/optimized/home/why4.png",
+          "width": 230,
+          "height": 524,
+          "alt": "trusted partner"
+        }
+      },
+      "logo": {
+        "image": {
+          "src": "/images/optimized/home/why5.png",
+          "width": 250,
+          "height": 524,
+          "alt": "nestnepal"
+        }
+      },
+      "cloud_solutions": {
+        "title": "Everything your business needs first — cloud solutions, domains, VPS and more.",
+        "bgImage": {
+          "src": "/revamp/home/Frame.webp",
+          "alt": "Cloud solutions and VPS illustration"
+        }
+      },
+      "security": {
+        "title": "Free SSL, daily backups, DDoS protection, and industry-grade security measures to keep your data safe.",
+        "image": {
+          "src": "/images/optimized/home/why7.png",
+          "width": 600,
+          "height": 324,
+          "alt": "Free SSL"
+        }
+      }
+    }
+  },
+  "why_nest_nepal": {
+    "title": "Why go with Nest Nepal?",
+    "content": "We believe the best technology is only as effective as the team behind it. That's why we provide expert support and so much more.",
+    "description": "Ready to grow? With fast and secure web hosting in Nepal, your business can reach more customers and perform better every day.",
+    "search_placeholder": "Search Knowledgebase",
+    "search_btn": "Search",
+    "bg_desktop": "/revamp/why/why_bg.png",
+    "bg_mobile": "/revamp/why/search_mobile.png"
+  },
+  "faqs": [
+    {
+      "question": "What is Web Hosting?",
+      "answer": "Web hosting is basically renting a spot on the internet where your website lives. We keep your files on our servers and make sure anyone can find your site when they type in your address. Without hosting, your website is just files sitting on your computer that nobody else can see."
+    },
+    {
+      "question": "What types of web hosting are available at Nest Nepal?",
+      "answer": "We offer four different types: shared hosting (perfect if you're just starting out), reseller hosting (great if you want to start your own hosting business), cloud hosting (your site lives across several servers), and VPS hosting (you get your own dedicated space). Just pick whatever fits your situation."
+    },
+    {
+      "question": "What is VPS Hosting?",
+      "answer": "VPS hosting gives you your own dedicated chunk of server power. Think of it like this - instead of sharing a cramped dorm room with three roommates, you get your own apartment with better performance, tighter security, and you're in control of everything."
+    },
+    {
+      "question": "What is Cloud Hosting?",
+      "answer": "Instead of putting your website on just one server, we spread it across several. So if one server has problems, the others immediately take over. It's way more dependable and won't buckle under pressure when lots of people visit at once."
+    },
+    {
+      "question": "What does 99.9% uptime mean?",
+      "answer": "Your website stays live almost all year - we're talking maybe 8 hours total downtime in 12 months. And most of that is planned maintenance, not unexpected crashes."
+    },
+    {
+      "question": "Why should I choose Nest Nepal for web hosting in Nepal?",
+      "answer": "We're local, we're fast, and we won't break your budget. Plus, we actually answer our phones when something goes wrong. Try getting that kind of support from those big international companies."
+    },
+    {
+      "question": "Is cloud hosting better than traditional hosting for businesses in Nepal?",
+      "answer": "For most growing businesses? Definitely. Cloud hosting scales with you and won't collapse when you suddenly get popular. If your business matters to you online, the extra few bucks is totally worth it."
+    },
+    {
+      "question": "Can I host my Nepali business website with a .com.np domain on Nest Nepal?",
+      "answer": "Of course! Local domains actually help you rank better in local searches, plus customers trust you more when they see you're genuinely Nepali. We take care of all the boring paperwork and setup."
+    },
+    {
+      "question": "How fast is Nest Nepal's web hosting for visitors inside Nepal?",
+      "answer": "Pretty darn fast. We use SSDs and smart caching, so pages load quickly whether someone's browsing from Pokhara or anywhere else. Speed matters and nobody waits around for slow websites anymore."
+    },
+    {
+      "question": "Can I migrate my existing website to Nest Nepal's hosting?",
+      "answer": "Yep, and it won't cost you anything. We handle the whole transfer so smoothly that your visitors won't even realize anything happened."
+    },
+    {
+      "question": "What factors should I consider when choosing a web hosting provider?",
+      "answer": "Skip the flashy sales pitches. What actually matters? Will your site stay online? Does it load fast? Can you get help when you need it? That's it. Everything else is marketing fluff."
+    },
+    {
+      "question": "Do Cloud Hosting plans use fast SSD storage?",
+      "answer": "Absolutely! All Cloud Hosting plans come with NVMe SSD storage for lightning-fast website speed and improved performance."
+    },
+    {
+      "question": "Is support available 24/7 in Nepal?",
+      "answer": "Yes! Our dedicated Nepal-based support team is available 24/7 to help you with setup, migration, or any technical issues."
+    },
+    {
+      "question": "Do I get free SSL and backups with my plan?",
+      "answer": "Every plan includes free SSL certificates and regular backups to keep your website secure and safe."
+    }
+  ]
 }

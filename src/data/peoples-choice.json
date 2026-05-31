@@ -1,0 +1,49 @@
+{
+  "tag": "Why Thousands Trust Nest Nepal",
+  "title": "They succeeded online - Now it's your turn",
+  "rating_label": "Excellent",
+  "review_count": "300+",
+  "review_link": "https://www.google.com/search?sxsrf=ANbL-n4ygjLU5bRyu3-iqcCXtsbS_hx5Sg:1777019497904&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qORiOi8bGTQtkp4drLfX2It18s-vMMYEzqMW2G25mT4R2xriXLkk1Kzs1tL3fLKcV1ko-Q8uaf645alVdsGH5iWEkp8Ez&q=Nest+Nepal+Reviews&cshid=1777019504625244",
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "WebX Nepal",
+      "image": "/revamp/user/newuser1.png",
+      "role": "Nest Nepal Customer",
+      "star": 5,
+      "text": "Our website traffic keeps increasing, and Nest Nepal's hosting keeps up without a hassle. With SSD cloud speed, free website migrations, daily backups, and 24/7 Nepal-based support, running our site has become completely stress-free. We never have to worry about downtime, and their team is always ready to help, making it feel like we have our own IT department."
+    },
+    {
+      "id": 2,
+      "name": "Raju Maharjan",
+      "image": "/revamp/user/user1.png",
+      "role": "Nest Nepal Customer",
+      "star": 5,
+      "text": "We recently hopped to Nest Nepal for domain registration along with SSL service , the pricing was very optimal. The prompt support very appreciable coupled with highly technical experts. We are very grateful. Thank you Nest Nepal"
+    },
+    {
+      "id": 3,
+      "name": "Rajan Rai",
+      "image": "/revamp/user/user4.png",
+      "role": "Nest Nepal Customer",
+      "star": 4,
+      "text": "NestNepal provides exceptional service with reliable hosting and great customer support. I am fully satisfied with their performance, speed, and uptime. Highly recommended for anyone seeking quality web hosting solutions in Nepal!"
+    },
+    {
+      "id": 4,
+      "name": "Sadichhya Pradhanang",
+      "image": "/revamp/user/user3.png",
+      "role": "Nest Nepal Customer",
+      "star": 5,
+      "text": "They have an excellent support team that always addresses issues promptly and professionally. They know their system well, and even when problems arise, they acknowledge them and work efficiently to find a solution. I hope their service continues to remain this good and keeps getting even better."
+    },
+    {
+      "id": 5,
+      "name": "Suraj Thakuri",
+      "image": "/revamp/user/user2.png",
+      "role": "Nest Nepal Customer",
+      "star": 4,
+      "text": "Great Support and Quick Solutions! I recently faced an issue with my website, and the team at Nest Nepal was extremely quick and helpful in resolving it. Their support team responded promptly, provided clear guidance, and ensured everything was fixed smoothly. I truly appreciate their efficiency and excellent service. Highly recommended!"
+    }
+  ]
+}

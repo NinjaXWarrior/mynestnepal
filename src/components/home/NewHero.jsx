@@ -78,14 +78,14 @@ function NewHero() {
                   aria-label="View available web hosting plans"
                   className="bg-[#2267ee] text-white"
                   variant="default">
-                  Check Plans
+                  View Plans
                 </Button>
                 <Button
                   aria-label="Get a service quotation"
                   variant="outline"
                   className=" sm:w-auto"
                   onClick={() => setIsModalOpen(true)}>
-                  Get a quotation
+                  Get a Quote
                 </Button>
               </div>
             </div>
@@ -93,10 +93,10 @@ function NewHero() {
 
 
           <div className="lg:col-span-5   lg:ps-5 overflow-hidden   relative">
-          
+
             <div className="flex   justify-center items-center 2xl:items-start h-fit  w-full">
               <div className="absolute inset-0 top-8 md:top-18 lg:top-0 lg:p-4 grid grid-cols-2 gap-y-10 md:gap-y-18 xl:gap-1  grid-rows-2">
-              <StatCard/>
+                <StatCard />
               </div>
               <Image
                 width={1290}
@@ -118,7 +118,7 @@ function NewHero() {
   );
 }
 
-export  function StatCard() {
+export function StatCard() {
   // Mock data for the avatar stack
   const avatars = [
     { id: 1, src: "/revamp/home/review1.png", alt: "User 1" },
@@ -129,7 +129,7 @@ export  function StatCard() {
 
   return (
     <div className="p-2 sm:p-4 lg:p-1 xl:p-4 2xl:pt-8 bg-[#FAFAFA] rounded-2xl  border border-gray-100 flex flex-col gap-3 sm:gap-6 items-center text-center mr-9 sm:mr-16 lg:mr-10">
-      
+
       {/* Stats Grid */}
       <div className="grid grid-cols-2 gap-8 w-full xl:mb-2 2xl:mb-6">
         {/* Clients Served */}
@@ -138,7 +138,7 @@ export  function StatCard() {
             <CountUp end={HeroData.hero.stats["clients-served"].value} duration={2} />{HeroData.hero.stats["clients-served"].unit}+
           </span>
           <span className="text-[8px] sm:text-sm lg:text-xs xl:text-sm font-medium text-gray-600 xl:mt-2 leading-tight max-w-[100px]">
-            Clients <br /> 
+            Clients <br />
             Served
           </span>
         </div>
@@ -156,7 +156,7 @@ export  function StatCard() {
 
       {/* Reviews & Avatars Section */}
       <div className="relative pt-3 sm:pt-3 pb-1 sm:pb-2 xl:pb-2 px-2 sm:px-4 2xl:px-6 bg-white border border-gray-100 rounded-full  flex items-center justify-center ">
-        
+
         {/* Google Rating Floating Badge */}
         <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-white border border-gray-100 rounded-full px-2 sm:px-3 sm;py-0.5 flex items-center gap-1.5 shadow-sm whitespace-nowrap">
           {/* Google Logo Icon */}

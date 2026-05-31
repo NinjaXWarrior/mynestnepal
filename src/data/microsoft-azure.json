@@ -1,0 +1,25 @@
+{
+  "microsoft_azure_features_elements": {
+    "badge": "Get Microsoft Azure",
+    "items": [
+      {
+        "id": 1,
+        "image": "/revamp/microsoft-azure/azure1.png",
+        "title": "Enterprises in Nepal",
+        "description": "Get real-time help with Copilot online, from small tasks to big asks and so much in between."
+      },
+      {
+        "id": 2,
+        "image": "/revamp/microsoft-azure/azure2.png",
+        "title": "On your phone",
+        "description": "Take Copilot with you wherever you go to get quick support with the power of AI."
+      },
+      {
+        "id": 3,
+        "image": "/revamp/microsoft-azure/azure3.png",
+        "title": "Try Copilot online",
+        "description": "Start using Copilot free and get fast answers, fresh ideas, and AI support anytime."
+      }
+    ]
+  }
+}
