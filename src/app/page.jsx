@@ -52,13 +52,13 @@ export default function Home() {
       <Suspense fallback={null}>
         <Plans />
       </Suspense>
-      <PeoplesChoice bgColor="#F2F7FF" />
-      <WhyWork />
       <NewTailoredSolutions />
-      <SecureSection />
       <DataCenter />
-      {/* <NewOurPlans /> */}
+      <SecureSection />
       <OurBestPlans />
+      <WhyWork />
+      <PeoplesChoice bgColor="#F2F7FF" />
+      {/* <NewOurPlans /> */}
       <FeatureGrid />
       <Why />
       <FAQS />

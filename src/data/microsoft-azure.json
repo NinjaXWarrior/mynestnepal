@@ -21,5 +21,72 @@
         "description": "Start using Copilot free and get fast answers, fresh ideas, and AI support anytime."
       }
     ]
-  }
+  },
+  "solutions_section": {
+  "tag": "Solutions",
+  "title": "Find solutions for putting your ideas into action",
+  "image": "/images/optimized/microsoft-azure/solutions.png",
+  "items": [
+    {
+      "title": "Application and data modernization",
+      "content": "Expedite innovation and discover new revenue opportunities. Empower everyone with robust self-service analytics tools to facilitate near-real-time insights."
+    },
+    {
+      "title": "Azure AI apps and AI agents",
+      "content": "Build intelligent apps and agents powered by Azure OpenAI Service, Copilot, and other AI tools to automate and enhance your business processes."
+    },
+    {
+      "title": "Azure application platform",
+      "content": "Develop, deploy, and scale apps with a comprehensive set of cloud services including App Service, Kubernetes, and serverless computing."
+    },
+    {
+      "title": "Azure AI infrastructure",
+      "content": "Run AI workloads at scale with purpose-built infrastructure, high-performance computing, and GPU-optimized virtual machines."
+    }
+  ]
+},
+  "products_section": {
+  "tag": "Products and Service",
+  "title": "Learn about tools for bringing your vision to life",
+  "gradient": "linear-gradient(135deg, #e8f4ff 0%, #f0f7ff 50%, #e8f0ff 100%)",
+  "featured": {
+        "image": "/revamp/microsoft-azure/cloud-databases.webp",
+    "title": "Cloud databases",
+    "description": "Find the right databases for your needs—including relational, NoSQL, and caching.",
+    "btn_text": "Get A Quote",
+    "btn_link": "/contact"
+  },
+  "items": [
+    {
+      "icon": "/revamp/microsoft-azure/product1.svg",
+      "title": "Azure Arc",
+      "description": "Unify on-premises, hybrid, and cross-cloud infrastructure."
+    },
+    {
+      "icon": "/revamp/microsoft-azure/product2.svg",
+      "title": "Azure Copilot",
+      "description": "Get help to design, operate, optimize, and troubleshoot apps and infrastructure from cloud to edge."
+    },
+    {
+      "icon": "/revamp/microsoft-azure/product3.svg",
+      "title": "Azure Migrate",
+      "description": "Simplify and accelerate cloud transformation with the new Azure Copilot migration agent."
+    },
+    {
+      "icon": "/revamp/microsoft-azure/product4.svg",
+      "title": "GitHub Copilot",
+      "description": "Increase software development velocity and inspire continuous innovation."
+    },
+    {
+      "icon": "/revamp/microsoft-azure/product5.svg",
+      "title": "Azure Local",
+      "description": "Build apps across on-premises, cloud, and the edge."
+    },
+    {
+      "icon": "/revamp/microsoft-azure/product6.svg",
+      "title": "Azure Database for PostgreSQL",
+      "description": "Innovate with a fully managed, AI-ready PostgreSQL database."
+    }
+  ]
+}
 }
