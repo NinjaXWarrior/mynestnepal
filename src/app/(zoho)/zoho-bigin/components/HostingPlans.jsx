@@ -147,7 +147,6 @@ function HostingPlans() {
             onMouseOver={() => {
               const html = document.querySelector("html");
               html.style.overscrollBehaviorX = "none";
-
               const body = document.querySelector("body");
               body.style.overscrollBehaviorX = "none";
 
@@ -165,14 +164,13 @@ function HostingPlans() {
               const body = document.querySelector("body");
               body.style.overscrollBehaviorX = "auto";
             }}
-            className="max-w-7xl mx-auto"
+            className=" mx-auto"
           >
             <div
               className="w-full h-full flex mx-auto overflow-x-scroll"
               ref={ref}
               style={{ scrollbarWidth: "none" }}
             >
-              {" "}
               <EachPlans
                 height={"min-h-[850px] border border-[#CDCDCD] h-full"}
                 productTitle="Bigin Express"

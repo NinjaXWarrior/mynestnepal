@@ -1,22 +1,19 @@
-import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
+import { BillingCycleProvider } from "@/context/BillingCycleContext";
+import FullDegree from "./component/360Degree";
+import Comparision from "./component/Comparison";
 import FAQS from "./component/FAQS";
+import FeatureFAQ from "./component/FeatureFAQ";
+import Features from "./component/Features";
 import Hero from "./component/Hero";
 import HostingPlans from "./component/HostingPlans";
 import SEOSchema from "./component/SEOSchema";
 import SEOScript from "./component/SEOScript";
-import Workspace from "./component/Workspace";
-import GCPFeaturesAccordion from "./component/ZohoBenefits";
-import Comparision from "./component/Comparison";
-import { BillingCycleProvider } from "@/context/BillingCycleContext";
-import FullDegree from "./component/360Degree";
-import Features from "./component/Features";
-import ZiaAgentsSection from "./component/ZiaAgents";
 import TeamsSection from "./component/WorkTogether";
+import ZiaAgentsSection from "./component/ZiaAgents";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -51,14 +48,14 @@ function page() {
         <TrustedBy bgColor="bg-[#FFF2E0] pt-10"/>
         <HostingPlans />
         <TeamsSection/>
+        <Features />
         {/* <GCPFeaturesAccordion /> */}
         {/* <CustomizedSolution /> */}
         <Comparision />
         {/* <Workspace /> */}
-        <PeoplesChoice />
         <ZiaAgentsSection />
-        <Features />
-        <FullDegree />
+        <FullDegree />|
+        <FeatureFAQ/>
         <Why />
         <FAQS />
         <Footer />

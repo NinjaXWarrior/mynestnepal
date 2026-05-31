@@ -123,7 +123,7 @@ function HostingPlans() {
   return (
     <>
       <section className="mt-16 plans-gradient" id="plans">
-        <div className="container ">
+        <div className="container lg:px-0">
           <div className="mx-auto flex flex-col gap-4 items-center">
             <h2
               className={
@@ -215,13 +215,14 @@ function HostingPlans() {
               const body = document.querySelector("body");
               body.style.overscrollBehaviorX = "auto";
             }}
+
+            className="w-full "
           >
             <div
-              className="w-full h-full flex mx-auto overflow-x-scroll"
+              className="w-full h-full  flex mx-auto overflow-x-scroll"
               ref={ref}
               style={{ scrollbarWidth: "none" }}
             >
-              {" "}
               <EachPlans
                 height={"min-h-[830px] bg-white"}
                 border="border-[2px] border-[#e5e7eb]"
