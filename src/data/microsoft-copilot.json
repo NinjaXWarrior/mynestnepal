@@ -1,0 +1,48 @@
+{
+  "microsoft_copilot_features_elements": {
+    "badge": "Get Copilot",
+    "items": [
+      {
+        "id": 1,
+        "image": "/revamp/microsoft-copilot/copilot1.png",
+        "title": "On your PC or Mac",
+        "description": "Get real-time help with Copilot online, from small tasks to big asks and so much in between."
+      },
+      {
+        "id": 2,
+        "image": "/revamp/microsoft-copilot/copilot2.png",
+        "title": "On your phone",
+        "description": "Take Copilot with you wherever you go to get quick support with the power of AI."
+      },
+      {
+        "id": 3,
+        "image": "/revamp/microsoft-copilot/copilot3.png",
+        "title": "Try Copilot online",
+        "description": "Start using Copilot free and get fast answers, fresh ideas, and AI support anytime."
+      }
+    ]
+  },
+  "microsoft_copilot_health_features_elements": {
+    "badge": "Copilot for health at a glance",
+    "items": [
+      {
+        "id": 1,
+        "image": "/revamp/microsoft-copilot/copilot-health1.png",
+        "title": "Ask freely and confidently",
+        "description": "Get answers to support you and your family's health journey in private chats."
+      },
+      {
+        "id": 2,
+        "image": "/revamp/microsoft-copilot/copilot-health2.png",
+        "title": "Find the right care",
+        "description": "Look for nearby doctors, dentists, and specialties by gender, language, and other preferences."
+      },
+      {
+        "id": 3,
+        "image": "/revamp/microsoft-copilot/copilot-health3.png",
+        "title": "Sources you can trust",
+        "description": "Get answers from credible sources like government agencies, academic institutions, and peer-reviewed journals."
+      }
+    ]
+  }
+}

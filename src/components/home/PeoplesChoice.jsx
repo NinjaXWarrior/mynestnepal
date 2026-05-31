@@ -4,13 +4,14 @@ import Autoplay from "embla-carousel-autoplay";
 import useEmblaCarousel from "embla-carousel-react";
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
+import Data from "@/data/peoples-choice.json";
 
 function StarRating({ count }) {
   const totalStars = 5;
   const filledCount = Math.floor(count ?? 0);
 
   return (
-    <div className="flex gap-[4px] ">
+    <div className="flex gap-[4px]">
       {Array.from({ length: totalStars })?.map((_, i) => (
         <span
           key={i}
@@ -45,60 +46,13 @@ function Avatar({ image, name }) {
   );
 }
 
-const testimonials = [
-  {
-    id: 1,
-    name: "WebX Nepal",
-    image: "/revamp/user/newuser1.png",
-    role: "Nest Nepal Customer",
-    star: 5,
-    text: "Our website traffic keeps increasing, and Nest Nepal’s hosting keeps up without a hassle. With SSD cloud speed, free website migrations, daily backups, and 24/7 Nepal-based support, running our site has become completely stress-free. We never have to worry about downtime, and their team is always ready to help, making it feel like we have our own IT department.",
-  },
-  {
-    id: 2,
-    name: "Raju Maharjan",
-    role: "Nest Nepal Customer",
-    image: "/revamp/user/user1.png",
-    star: 5,
-    text: "We recently hopped to Nest Nepal for domain registration along with SSL service , the pricing was very optimal. The prompt support very appreciable coupled with highly technical experts. We are very grateful. Thank you Nest Nepal",
-  },
-  {
-    id: 3,
-    name: "Rajan Rai",
-    role: "Nest Nepal Customer",
-    image: "/revamp/user/user4.png",
-    star: 4,
-    text: "NestNepal provides exceptional service with reliable hosting and great customer support. I am fully satisfied with their performance, speed, and uptime. Highly recommended for anyone seeking quality web hosting solutions in Nepal!",
-  },
-  {
-    id: 4,
-    name: "Sadichhya Pradhanang",
-    role: "Nest Nepal Customer",
-    image: "/revamp/user/user3.png",
-    star: 5,
-    text: "They have an excellent support team that always addresses issues promptly and professionally. They know their system well, and even when problems arise, they acknowledge them and work efficiently to find a solution. I hope their service continues to remain this good and keeps getting even better.",
-  },
-  {
-    id: 5,
-    name: "Suraj Thakuri",
-    role: "Nest Nepal Customer",
-    image: "/revamp/user/user2.png",
-    star: 4,
-    text: "Great Support and Quick Solutions! I recently faced an issue with my website, and the team at Nest Nepal was extremely quick and helpful in resolving it. Their support team responded promptly, provided clear guidance, and ensured everything was fixed smoothly. I truly appreciate their efficiency and excellent service. Highly recommended!",
-  },
-];
-
 function PeoplesChoice({
   bgColor = "",
   trustedText = "rgba(40, 110, 241, 1)",
   trustedBg = "rgba(40, 110, 241, 0.14)",
-  list = testimonials,
-  title = (
-    <>
-      They succeeded online - <br /> Now it’s your turn
-    </>
-  ),
-  tag = "Why Thousands Trust Nest Nepal",
+  list = Data.testimonials,
+  title = Data.title,
+  tag = Data.tag,
   padding = "py-[2rem] lg:py-[4rem]",
 }) {
   const autoplayPlugin = useRef(
@@ -161,11 +115,12 @@ function PeoplesChoice({
         >
           {tag}
         </p>
-        <h3 className="font-semibold  text-[28px] sm:text-[32px] md:text-[40px] lg:text-[48px] max-w-2xl text-center leading-tight md:-tracking-[1.5px]  mx-auto">
+
+        <h3 className="font-semibold  text-[28px] sm:text-[32px] md:text-[40px] lg:text-[48px] max-w-xl text-center leading-tight md:-tracking-[1.5px]  mx-auto">
           {title}
         </h3>
         <div className="mx-auto hidden md:flex gap-2 font-medium items-center justify-center mt-5">
-          <p>Excellent</p>
+          <p>{Data.rating_label}</p>
           <Image
             alt="stars"
             height={200}
@@ -173,18 +128,20 @@ function PeoplesChoice({
             src="/images/optimized/home/reviews.png"
             className="object-contain mb-px h-5 w-auto"
           />
-          <p>300+</p>
-          <a href="https://www.google.com/search?sxsrf=ANbL-n4ygjLU5bRyu3-iqcCXtsbS_hx5Sg:1777019497904&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qORiOi8bGTQtkp4drLfX2It18s-vMMYEzqMW2G25mT4R2xriXLkk1Kzs1tL3fLKcV1ko-Q8uaf645alVdsGH5iWEkp8Ez&q=Nest+Nepal+Reviews&cshid=1777019504625244" className="underline" target="blank">reviews on</a>
+          <p>{Data.review_count}</p>
+          <a href={Data.review_link} className="underline" target="_blank" rel="noreferrer">
+            reviews on
+          </a>
           <Image
-            alt="trustpilot"
+            alt="google"
             height={20}
             width={80}
             src="/revamp/user/google.png"
             className="object-contain size-4.25 md:size-6"
           />
-
         </div>
       </div>
+
       {/* Embla Carousel */}
       <div className="overflow-hidden" ref={emblaRef}>
         <div className="flex gap-4 px-4">
@@ -194,25 +151,18 @@ function PeoplesChoice({
               className="shrink-0 w-full md:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-4rem)/3)] pb-2 min-[2560px]:w-[calc((100%-3rem)/4)]"
             >
               <div className="bg-white border rounded-xl border-gray-200 p-6 h-full flex flex-col">
-                <section className=" flex justify-between gap-3 items-center mb-3.5 ">
+                <section className="flex justify-between gap-3 items-center mb-3.5">
                   <div className="flex gap-4 items-center">
                     <div className="size-[2.8rem] shrink-0">
-                      <Avatar
-                        image={testimonial.image}
-                        name={testimonial.name}
-                      />
+                      <Avatar image={testimonial.image} name={testimonial.name} />
                     </div>
                     <div>
-                      <p className="font-medium text-[16px]">
-                        {testimonial.name}
-                      </p>
-                      <p className="text-[16px] text-gray-500">
-                        {testimonial.role}
-                      </p>
+                      <p className="font-medium text-[16px]">{testimonial.name}</p>
+                      <p className="text-[16px] text-gray-500">{testimonial.role}</p>
                     </div>
                   </div>
                   <Image
-                    alt="stars"
+                    alt="google"
                     height={42}
                     width={42}
                     src="/revamp/user/google.png"
@@ -234,3 +184,4 @@ function PeoplesChoice({
 }
 
 export default PeoplesChoice;
+

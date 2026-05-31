@@ -13,6 +13,9 @@ import Secured from "./component/Secured";
 import WhyAzure from "./component/WhyAzure";
 import SEOSchema from "./component/SEOSchema";
 import Comparison from "./component/Comparison";
+import Why from "@/components/reusables/Why";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import ProductsAndServices from "./component/ProductsAndServices";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -43,15 +46,18 @@ function page() {
       <MainHero />
       <TrustedBy />
       <Complete />
-      <CodingAssistant />
+      <ProductsAndServices />
+      {/* <CodingAssistant /> */}
+      {/* <TheNestStandard /> */}
+      {/* <WhyAzure /> */}
+      {/* <Workspace /> */}
+      {/* <Comparison /> */}
       <Benefits />
-      <TheNestStandard />
-      <WhyAzure />
       <Secured />
-      <Workspace />
-      <Comparison />
+      <PeoplesChoice />
+      <Why />
       <FAQS />
-      <HostingCompany />
+      {/* <HostingCompany /> */}
       <Footer />
     </>
   );

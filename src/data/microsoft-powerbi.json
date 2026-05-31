@@ -1,0 +1,25 @@
+{
+  "powerbi_features_elements": {
+    "badge": "Why Power BI",
+    "items": [
+      {
+        "id": 1,
+        "image": "/revamp/microsoft-powerbi/powerbi1.png",
+        "title": "Scale as needed",
+        "description": "Transform petabytes with enterprise-grade ingestion and semantic modeling in a tool that can scale across thousands of users."
+      },
+      {
+        "id": 2,
+        "image": "/revamp/microsoft-powerbi/powerbi2.png",
+        "title": "Share Insights Everywhere",
+        "description": "Easily embed and share reports in your other Microsoft services, including Teams, PowerPoint, Excel, and Power Platform."
+      },
+      {
+        "id": 3,
+        "image": "/revamp/microsoft-powerbi/powerbi3.png",
+        "title": "Get More done by AI",
+        "description": "Meet your requirements and gain end-to-end visibility with Microsoft governance, security, and compliance."
+      }
+    ]
+  }
+}

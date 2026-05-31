@@ -79,14 +79,14 @@ function NewHero() {
                   aria-label="View available web hosting plans"
                   className="bg-[#2267ee] text-white"
                   variant="default">
-                  Check Plans
+                  View Plans
                 </Button>
                 <Button
                   aria-label="Get a service quotation"
                   variant="outline"
                   className=" sm:w-auto"
                   onClick={() => setIsModalOpen(true)}>
-                  Get a quotation
+                  Get a Quote
                 </Button>
               </div>
             </div>
@@ -94,10 +94,10 @@ function NewHero() {
 
 
           <div className="lg:col-span-5   lg:ps-5 overflow-hidden   relative">
-          
+
             <div className="flex   justify-center items-center 2xl:items-start h-fit  w-full">
               <div className="absolute inset-0 top-8 md:top-18 lg:top-0 lg:p-4 grid grid-cols-2 gap-y-10 md:gap-y-18 xl:gap-1  grid-rows-2">
-              <StatCard/>
+                <StatCard />
               </div>
               <Image
                 width={1290}
@@ -119,7 +119,7 @@ function NewHero() {
   );
 }
 
-export  function StatCard() {
+export function StatCard() {
   // Mock data for the avatar stack
   const avatars = [
     { id: 1, src: "/revamp/home/review1.png", alt: "User 1" },

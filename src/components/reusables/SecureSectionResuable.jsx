@@ -6,6 +6,7 @@ import React from "react";
 const SecureSectionReusable = ({
   title,
   content,
+  tag,
   link,
   list,
   image,
@@ -24,11 +25,11 @@ const SecureSectionReusable = ({
     >
       {/* Text content — always row 1 on mobile, col 1 or col 2 on desktop via order */}
       <div
-        className={`w-full flex flex-col gap-5 row-start-1 ${
-          reverse ? "lg:col-start-2" : "lg:col-start-1"
-        }`}
+        className={`w-full flex flex-col gap-5 row-start-1 ${reverse ? "lg:col-start-2" : "lg:col-start-1"
+          }`}
       >
-        <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[48px] leading-[110%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-2xl">
+        <p className="text-[#2267EE] -mb-2">{tag}</p>
+        <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[40px] leading-[110%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-2xl">
           {title}
         </h3>
         <p className="font-[400] text-[14px] md:text-[17px] 2xl:text-[18px] leading-[130%] md:leading-[140%] xl:leading-[145%] 2xl:leading-[155%] tracking-[0px] xl:max-w-xl 2xl:max-w-3xl text-justify md:text-left lg:text-justify xl:text-left">
@@ -38,14 +39,22 @@ const SecureSectionReusable = ({
           {list?.map((feature, index) => (
             <div key={index} className="flex gap-2.5 items-center">
               <div
-                className={`text-white rounded-full p-0.5 flex justify-center items-center ${
-                  checkBg ? checkBg : "bg-[#3174F0]"
-                }`}
+                className={`text-white rounded-full p-0.5 flex justify-center items-center ${checkBg ? checkBg : "bg-[#3174F0]"
+                  }`}
               >
                 <Check className="size-[9px] mx-auto" />
               </div>
               <p className="font-[400] text-[14px] md:text-[15px] 2xl:text-[16px] leading-[120%] 2xl:leading-[115%] tracking-[0px] 2xl:text-justify">
-                {feature.title}
+                {feature.title.includes(":") ? (
+                  <>
+                    <span className="font-semibold text-[#111]">
+                      {feature.title.split(":")[0]}:
+                    </span>
+                    {feature.title.split(":").slice(1).join(":")}
+                  </>
+                ) : (
+                  feature.title
+                )}
               </p>
             </div>
           ))}
@@ -62,9 +71,8 @@ const SecureSectionReusable = ({
       </div>
 
       <div
-        className={`row-start-2 lg:row-start-1 ${
-          reverse ? "lg:col-start-1" : "lg:col-start-2"
-        }`}
+        className={`row-start-2 lg:row-start-1 ${reverse ? "lg:col-start-1" : "lg:col-start-2"
+          }`}
       >
         <Image
           quality={95}
