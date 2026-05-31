@@ -43,23 +43,20 @@ function page() {
   return (
     <main className="bg-[#FFF2E0]">
       <BillingCycleProvider initialCycle="annually">
-        <Header />
-        <SEOScript />
-        <SEOSchema />
-        <Hero />
+          <Header />
+          <SEOScript />
+          <SEOSchema />
+          <Hero />
         <TrustedBy />
-        <HostingPlans />
-        {/* <GCPFeaturesAccordion /> */}
-        <ZiaAgentsSection />
-        <Features />
-        {/* <CustomizedSolution /> */}
-        <Comparision />
-        <Workspace />
-        <FullDegree/>
-        {/* <PeoplesChoice /> */}
-        <Why />
-        <FAQS />
-        <Footer />
+          <HostingPlans />
+          <GCPFeaturesAccordion />
+          {/* <CustomizedSolution /> */}
+          <Comparision />
+          <Workspace />
+          <PeoplesChoice />
+          <Why />
+          <FAQS />
+          <Footer />
       </BillingCycleProvider>
     </main>
   );

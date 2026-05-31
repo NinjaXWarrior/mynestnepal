@@ -2,6 +2,7 @@
 
 import HeroContentLeft from "@/components/reusables/HeroContentLeft";
 import Image from "next/image";
+import { features } from "node:process";
 
 // import "@/components/css/main.css";
 // import { poppinsfont } from "@/components/font/poppins";
@@ -129,19 +130,24 @@ const Hero = () => {
     badge: {
       show: true,
       text: "Zoho CRM in Nepal",
-      className: "bg-blue-100 text-blue-600",
+      className: "bg-[#0067FF29] text-[#1C1C1C]",
     },
 
     // ── Main Heading (H1) ─────────────────────────────────────
-    h1: "Transform Your Business With Zoho CRM Solutions",
+    // Updated from string to structured array for breaking and highlighting
+    h1: [
+      { text: "Transform Your Business", br: true },
+      { text: "With " },
+      { text: "Zoho CRM ", className: "text-[#0067FF]" }, // Matching your badge color / image accent
+      { text: "Solutions" },
+    ],
     h1Color: "text-gray-900",
-    // Fluid responsive text sizing moving up to original size on larger displays
     h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[40px]!",
 
     // ── Description Paragraph ─────────────────────────────────
     description:
       "Take control with Zoho CRM and Nest Nepal: track performance, automate tasks, engage customers, and make data-driven decisions effortlessly.",
-    descColor: "text-gray-500",
+    descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
       "Easy Setup & Customization",
@@ -149,6 +155,7 @@ const Hero = () => {
       "Multi Channel Communication",
       "Private and Secured",
     ],
+    featureIconColor: "#0067FF",
 
     // ── Primary Call-to-Action Button ─────────────────────────
     primaryBtn: {
@@ -172,27 +179,33 @@ const Hero = () => {
   };
 
   return (
-    // Adjusted container layout grid padding and gaps responsively
-    <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-5">
-      {/* Left Content Column */}
-      <div className="order-2 lg:order-1 lg:col-span-2">
-        <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
-      </div>
+    <section
+      className="bg-cover bg-center bg-no-repeat rounded-b-4xl"
+      style={{
+        backgroundImage: "url('/revamp/zoho/zoho-crm-hero-bg.webp')",
+      }}
+    >
+      <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-5 md:py-4 xl:py-8">
+        {/* Left Content Column */}
+        <div className="lg:col-span-2">
+          <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
+        </div>
 
-      {/* Right Image Column */}
-      <div className="order-1 lg:order-2 relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
-        <div className="w-full max-w-md mx-auto sm:max-w-xl md:max-w-2xl lg:max-w-none">
-          <Image
-            src="/revamp/zoho/zoho-crm-hero.webp"
-            width={1400}
-            height={745}
-            alt="Zoho CRM Hero Illustration"
-            priority
-            className="h-full w-full object-contain"
-          />
+        {/* Right Image Column */}
+        <div className="relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
+          <div className="w-full max-w-md mx-auto sm:max-w-xl md:max-w-2xl lg:max-w-none">
+            <Image
+              src="/revamp/zoho/zoho-crm-hero.webp"
+              width={1400}
+              height={745}
+              alt="Zoho CRM Hero Illustration"
+              priority
+              className="h-full w-full object-contain"
+            />
+          </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

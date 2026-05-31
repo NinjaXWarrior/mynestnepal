@@ -53,7 +53,7 @@ const TrustedBy = ({ bgColor = "bg-white" }) => {
 
   return (
     <section className={`${bgColor}`}>
-      <div className=" p-2 lg:p-4 container">
+      <div className=" p-2 lg:p-4 mt-4 container">
         <div className=" flex justify-center">
           <div className="w-full">
             <div
