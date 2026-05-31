@@ -1,12 +1,10 @@
 "use client";
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
-import EachPlans from "./EachPlans";
 import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
+import EachPlans from "@/components/reusables/universal/EachPlans";
 
 function HostingPlans() {
   const [billingCycle, setBillingCycle] = React.useState("annually");
@@ -30,7 +28,7 @@ function HostingPlans() {
     },
   });
 
- 
+
 
   const ref = useRef(null);
 
@@ -114,17 +112,15 @@ function HostingPlans() {
           <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
             <h2
               className={
-                "text-center font-bold sm:font-bold leading-[44px] text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
-                poppinsfont
+                "text-center font-bold sm:font-bold leading-[44px] text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 "
               }
               id="plans"
             >
-              Choose Your <span className="text-white">Bigin</span> Plan
+              Choose Your <span className="">Bigin</span> Plan
             </h2>
             <h3
               className={
-                "text-center text-[#393939] font-normal text-sm sm:text-lg max-w-[700px] sm:mt-2 " +
-                poppinsfont
+                "text-center text-[#393939] font-normal text-sm sm:text-lg max-w-[700px] sm:mt-2 "
               }
             >
               Boost productivity with Bigin by Zoho - the ultimate CRM for small
@@ -139,9 +135,8 @@ function HostingPlans() {
                   <button
                     key={i}
                     onClick={() => scrollToSlide(i)}
-                    className={`h-2 rounded-full transition-all ${
-                      activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                    }`}
+                    className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
+                      }`}
                   />
                 ))}
               </div>
@@ -170,7 +165,7 @@ function HostingPlans() {
               const body = document.querySelector("body");
               body.style.overscrollBehaviorX = "auto";
             }}
-            className="max-w-screen-xl mx-auto"
+            className="max-w-7xl mx-auto"
           >
             <div
               className="w-full h-full flex mx-auto overflow-x-scroll"
@@ -179,32 +174,31 @@ function HostingPlans() {
             >
               {" "}
               <EachPlans
-                height={"min-h-[800px]"}
+                height={"min-h-[850px] border border-[#CDCDCD] h-full"}
                 productTitle="Bigin Express"
                 productMoto="Affordable CRM solution for small teams and growing businesses."
                 price={
                   billingCycle === "monthly"
                     ? updatedPrices["bigin-crm-express"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["bigin-crm-express"].annually
-                    : updatedPrices["bigin-crm-express"].triennially
+                      ? updatedPrices["bigin-crm-express"].annually
+                      : updatedPrices["bigin-crm-express"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/bigin-crm/bigin-crm-express?billingcycle=${
-                  billingCycle === "monthly"
+                buyLink={`https://myaccount.nestwebhost.com/store/bigin-crm/bigin-crm-express?billingcycle=${billingCycle === "monthly"
                     ? "monthly"
                     : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
-                }`}
+                      ? "annually"
+                      : "triennially"
+                  }`}
                 duration="user/mo"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (50% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? "with a 1-yr term (50% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                 }
               >
                 {biginExpress?.map((item, index) => (
@@ -221,7 +215,7 @@ function HostingPlans() {
                         />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -232,7 +226,7 @@ function HostingPlans() {
                 ))}
               </EachPlans>
               <EachPlans
-                height={"min-h-[800px]"}
+                height={"min-h-[850px] border border-[#CDCDCD] h-full"}
                 productTitle="Bigin Premier"
                 productMoto="Advanced CRM solution for scaling businesses with automation and customization."
                 featured={true}
@@ -240,25 +234,24 @@ function HostingPlans() {
                   billingCycle === "monthly"
                     ? updatedPrices["bigin-crm-premier"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["bigin-crm-premier"].annually
-                    : updatedPrices["bigin-crm-premier"].triennially
+                      ? updatedPrices["bigin-crm-premier"].annually
+                      : updatedPrices["bigin-crm-premier"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/bigin-crm/bigin-crm-premier?billingcycle=${
-                  billingCycle === "monthly"
+                buyLink={`https://myaccount.nestwebhost.com/store/bigin-crm/bigin-crm-premier?billingcycle=${billingCycle === "monthly"
                     ? "monthly"
                     : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
-                }`}
+                      ? "annually"
+                      : "triennially"
+                  }`}
                 duration="user/mo"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (50% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? "with a 1-yr term (50% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                 }
               >
                 {biginPremier?.map((item, index) => (
@@ -275,7 +268,7 @@ function HostingPlans() {
                         />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -286,32 +279,31 @@ function HostingPlans() {
                 ))}
               </EachPlans>
               <EachPlans
-                height={"min-h-[800px]"}
+                height={"min-h-[850px] border border-[#CDCDCD] h-full"}
                 productTitle="Bigin 360"
                 productMoto="Enterprise-grade CRM with premium features for large teams and high-volume operations."
                 price={
                   billingCycle === "monthly"
                     ? updatedPrices["bigin-crm-360"].monthly
                     : billingCycle === "annually"
-                    ? updatedPrices["bigin-crm-360"].annually
-                    : updatedPrices["bigin-crm-360"].triennially
+                      ? updatedPrices["bigin-crm-360"].annually
+                      : updatedPrices["bigin-crm-360"].triennially
                 }
                 billingCycle={billingCycle}
-                buyLink={`https://myaccount.nestwebhost.com/store/bigin-crm/bigin-360?billingcycle=${
-                  billingCycle === "monthly"
+                buyLink={`https://myaccount.nestwebhost.com/store/bigin-crm/bigin-360?billingcycle=${billingCycle === "monthly"
                     ? "monthly"
                     : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
-                }`}
+                      ? "annually"
+                      : "triennially"
+                  }`}
                 duration="user/mo"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (50% Savings)"
-                    : "with a 3-yr term (70% Savings)"
+                      ? "with a 1-yr term (50% Savings)"
+                      : "with a 3-yr term (70% Savings)"
                 }
               >
                 {bigin360?.map((item, index) => (
@@ -328,7 +320,7 @@ function HostingPlans() {
                         />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}

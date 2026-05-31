@@ -22,9 +22,9 @@ const Hero = () => {
               <p
                 className={"pb-5 font-medium leading-4 text-xs "}
               >
-                <span className="bg-[linear-gradient(85.78deg,rgba(194,80,99,0.3)_4.87%,rgba(211,114,246,0.3)_25.16%,rgba(35,66,212,0.3)_96.68%)] px-3 py-2 rounded-md">
-                  <span className="bg-[linear-gradient(90deg,_#EF4455_0%,_#C250C0_31.1%,_#1739D5_100%)] bg-clip-text text-transparent">
-                    Copilot
+                <span className="bg-[#F9C779] px-3 py-2 rounded-full">
+                  <span className="  ">
+                    Managed Copilot in Nepal
                   </span>
                 </span>
               </p>
@@ -76,7 +76,7 @@ const Hero = () => {
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
                 <Button
                   href="#plans"
-                  className="bg-[linear-gradient(106.05deg,#FFADC5_-13.65%,#8483F1_11.72%,#1638D5_60.74%)] text-white"
+                  className="bg-[#37482D] text-white"
                   aria-label="View available pricing plans"
                 >
                   Check Plans
@@ -87,7 +87,7 @@ const Hero = () => {
                     setIsModalOpen(true);
                   }}
                   variant="outline"
-                  className=""
+                  className="border-[#37482D] text-[#37482D]"
                   aria-label="Open quotation request form"
                 >
                   Get a quotation

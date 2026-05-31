@@ -151,7 +151,6 @@ function Comparision() {
       ],
     },
   ]);
-//   const [billingCycle, setBillingCycle] = useState("annually");
   const { billingCycle, setBillingCycle } = useBillingCycle();
 
   const [indexState, setIndexState] = useState({
@@ -262,7 +261,7 @@ function Comparision() {
   return (
     <div className="container pb-10">
       <ComparisonHeader />
-      <div className="mt-16 flex flex-col">
+      <div className="mt-16 flex flex-col ">
         <div className="grid grid-cols-2 lg:grid-cols-4 lg:gap-10">
           <div className="flex flex-col">
             <span className={`text-[#707070] text-[18px] ${poppinsfont}`}>
@@ -408,7 +407,7 @@ function Comparision() {
           </span>
         </div>
         <div
-          className={`w-full gap-5 divide-y divide-[#e5e7eb] text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
+          className={`w-full gap-5 divide-y bg-white divide-[#e5e7eb] text-[#242424] text-[16px] max-h-[480px] overflow-y-scroll ${poppinsfont}`}
         >
           {features.map((feature, feature_index) => (
             <div

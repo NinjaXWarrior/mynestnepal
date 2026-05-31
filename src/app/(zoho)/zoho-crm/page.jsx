@@ -16,6 +16,7 @@ import { BillingCycleProvider } from "@/context/BillingCycleContext";
 import FullDegree from "./component/360Degree";
 import Features from "./component/Features";
 import ZiaAgentsSection from "./component/ZiaAgents";
+import TeamsSection from "./component/WorkTogether";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -43,20 +44,24 @@ function page() {
   return (
     <main className="bg-[#FFF2E0]">
       <BillingCycleProvider initialCycle="annually">
-          <Header />
-          <SEOScript />
-          <SEOSchema />
-          <Hero />
-        <TrustedBy />
-          <HostingPlans />
-          <GCPFeaturesAccordion />
-          {/* <CustomizedSolution /> */}
-          <Comparision />
-          <Workspace />
-          <PeoplesChoice />
-          <Why />
-          <FAQS />
-          <Footer />
+        <Header />
+        <SEOScript />
+        <SEOSchema />
+        <Hero />
+        <TrustedBy bgColor="bg-[#FFF2E0] pt-10"/>
+        <HostingPlans />
+        <TeamsSection/>
+        {/* <GCPFeaturesAccordion /> */}
+        {/* <CustomizedSolution /> */}
+        <Comparision />
+        {/* <Workspace /> */}
+        <PeoplesChoice />
+        <ZiaAgentsSection />
+        <Features />
+        <FullDegree />
+        <Why />
+        <FAQS />
+        <Footer />
       </BillingCycleProvider>
     </main>
   );

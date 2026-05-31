@@ -1,0 +1,132 @@
+{
+  "tabsData": [
+    {
+      "label": "Featured solutions",
+      "accordion": [
+        {
+          "title": "Cloud Productivity Suite",
+          "content": "Access Word, Excel, PowerPoint, Outlook, and more from anywhere with cloud-powered Microsoft 365 apps for seamless productivity across devices.",
+          "image": "/revamp/microsoft/research.avif"
+        },
+        {
+          "title": "Collaboration & Communication",
+          "content": "Enhance teamwork with Teams, SharePoint, and OneDrive integration for real-time collaboration, file sharing, and communication.",
+          "image": "/revamp/microsoft/protect.avif"
+        },
+        {
+          "title": "Advanced Security & Compliance",
+          "content": " Protect sensitive business data with Office 365 enterprise security tools, compliance features, and identity management across your environment.",
+          "image": "/revamp/microsoft/plans.avif"
+        },
+        {
+          "title": "AI & Automation Tools",
+          "content": "Leverage Microsoft 365 AI features like Editor, Designer, and Power Automate to streamline workflows and improve productivity.",
+          "image": "/revamp/microsoft/planit.avif"
+        }
+      ]
+    },
+    {
+      "label": "Office 365 Applications",
+      "accordion": [
+        {
+          "title": "Microsoft Word",
+          "content": "Create, edit, and share documents with Microsoft Word, advanced formatting, collaboration, and AI-assisted editing tools.",
+          "image": "/images/ltsc/cora.png"
+        },
+        {
+          "title": "Microsoft Excel",
+          "content": "Analyze data, build complex spreadsheets, and visualize insights with Microsoft Excel formulas and AI enhancements.",
+          "image": "/images/ltsc/cora.png"
+        },
+        {
+          "title": "Microsoft PowerPoint",
+          "content": "Design professional presentations with PowerPoint templates, design suggestions, and real-time collaboration features.",
+          "image": "/images/ltsc/cora.png"
+        },
+        {
+          "title": "Microsoft Outlook",
+          "content": "Manage emails, calendars, and contacts efficiently with Microsoft Outlook, integrating AI tools to save time and prioritize tasks.",
+          "image": "/images/ltsc/cora.png"
+        }
+      ]
+    },
+    {
+      "label": "Collaboration & Productivity",
+      "accordion": [
+        {
+          "title": "Microsoft Teams",
+          "content": "Chat, host meetings, and collaborate on files in real time with Teams integration, enhancing productivity across your Office 365 environment.",
+          "image": "/images/365/blue_office.png"
+        },
+        {
+          "title": "OneDrive & SharePoint",
+          "content": "Store, access, and share files securely across devices and teams with OneDrive and SharePoint for seamless teamwork.",
+          "image": "/images/365/blue_office.png"
+        },
+        {
+          "title": "Power Automate",
+          "content": "Automate repetitive tasks and workflows with Power Automate to boost efficiency and reduce manual effort.",
+          "image": "/images/365/blue_office.png"
+        },
+        {
+          "title": "Planner & To Do",
+          "content": "Organize tasks, track project progress, and manage priorities with Planner and To Do smart planning tools.",
+          "image": "/images/ltsc/cora.png"
+        }
+      ]
+    },
+    {
+      "label": "Office 365 Implementation Services",
+      "accordion": [
+        {
+          "title": "Deployment & Setup",
+          "content": "Implement Microsoft 365 deployment across your organization with proper configurations for secure and scalable usage.",
+          "image": "/images/ltsc/cora.png"
+        },
+        {
+          "title": "Workflow Integration",
+          "content": "Integrate Office 365 apps into business workflows to improve efficiency, productivity, and collaboration.",
+          "image": "/images/ltsc/cora.png"
+        },
+        {
+          "title": "Security & Compliance",
+          "content": " Ensure your Office 365 environment meets organizational security policies, data governance, and compliance standards.",
+          "image": "/images/ltsc/cora.png"
+        },
+        {
+          "title": "Training & Adoption Support",
+          "content": "Provide hands-on Microsoft 365 training and adoption guidance to help employees maximize productivity using Office 365 tools.",
+          "image": "/images/ltsc/cora.png"
+        }
+      ]
+    }
+  ],
+  "features1": [
+    {
+      "title": "Access essential tools for writing, data analysis, and presentations."
+    },
+    {
+      "title": "Work together in real-time with your team on shared documents and projects."
+    },
+    {
+      "title": "Seamlessly integrate with Teams, SharePoint, and other apps for smoother workflows."
+    },
+    {
+      "title": "Stay productive by accessing your files on any device with cloud storage and syncing."
+    }
+  ],
+  "features": [
+    {
+      "title": "Select from a variety of plans to suit your team's size and needs."
+    },
+    {
+      "title": "Easily add or remove users as your business evolves."
+    },
+    {
+      "title": "Enjoy cost-effective solutions for teams of all sizes."
+    },
+    {
+      "title": "Access advanced enterprise tools as your business grows."
+    }
+  ]
+}

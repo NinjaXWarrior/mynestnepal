@@ -6,7 +6,7 @@ export default function ZiaAgentsSection() {
     <section className="w-full bg-[#FCF5E9] py-16 px-4 md:py-24 md:px-8 flex flex-col items-center justify-center font-sans">
       
       {/* --- Header / Content Container --- */}
-      <div className="max-w-3xl w-full text-center mb-12 md:mb-16 flex flex-col items-center">
+      <div className="max-w-5xl w-full text-center mb-12 md:mb-16 flex flex-col items-center">
         
         {/* Icon & Title */}
         <div className="mb-6">

@@ -5,8 +5,6 @@ import whmcsData from "../../../../../data/whmcs.json";
 import Image from "next/image";
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { cn } from "@/lib/utils";
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
 
 function Plans() {
   const [billingCycle, setBillingCycle] = useState("annually");
@@ -116,8 +114,7 @@ function Plans() {
         <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
           <h2
             className={
-              "text-center font-bold sm:font-bold sm:leading-[44px] text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
-              poppinsfont
+              "text-center font-bold sm:font-bold sm:leading-[44px] text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " 
             }
             id="plans"
           >
@@ -197,7 +194,7 @@ function Plans() {
               buttonName={"Buy Now"}
               savings="Receive Quotation in Your Mail"
             >
-              <div className={cn(dmsansfont)}>
+              <div className={""}>
                 <div className="mt-8 space-y-4">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
@@ -355,7 +352,7 @@ function Plans() {
               buttonName="Buy Now"
               savings="Receive Quotation in Your Mail"
             >
-              <div className={cn(dmsansfont)}>
+              <div className={""}>
                 <div className="mt-8 space-y-4">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
@@ -549,7 +546,7 @@ function Plans() {
               buttonName="Buy Now"
               savings="Receive Quotation in Your Mail"
             >
-              <div className={cn(dmsansfont)}>
+              <div className={""}>
                 <div className="mt-8 space-y-4">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
@@ -765,7 +762,7 @@ function Plans() {
               buttonName="Buy Now"
               savings="Receive Quotation in Your Mail"
             >
-              <div className={cn(dmsansfont)}>
+              <div className={""}>
                 <div className="mt-8 space-y-4">
                   <div>
                     <h3 className="font-semibold">Storage</h3>
