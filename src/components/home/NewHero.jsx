@@ -7,6 +7,7 @@ import Button from "../reusables/Button";
 import HeroData from "@/data/home.json";
 const Modal = dynamic(() => import("@/components/reusables/Modal"), { ssr: false });
 
+
 function NewHero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("web-hosting");
@@ -129,13 +130,16 @@ export function StatCard() {
 
   return (
     <div className="p-2 sm:p-4 lg:p-1 xl:p-4 2xl:pt-8 bg-[#FAFAFA] rounded-2xl  border border-gray-100 flex flex-col gap-3 sm:gap-6 items-center text-center mr-9 sm:mr-16 lg:mr-10">
-
       {/* Stats Grid */}
       <div className="grid grid-cols-2 gap-8 w-full xl:mb-2 2xl:mb-6">
         {/* Clients Served */}
         <div className="flex flex-col text-center items-center">
           <span className="text-[4vw] lg:text-[2.2vw]  font-bold text-gray-800 tracking-tight">
-            <CountUp end={HeroData.hero.stats["clients-served"].value} duration={2} />{HeroData.hero.stats["clients-served"].unit}+
+            <CountUp
+              end={HeroData.hero.stats["clients-served"].value}
+              duration={2}
+            />
+            {HeroData.hero.stats["clients-served"].unit}+
           </span>
           <span className="text-[8px] sm:text-sm lg:text-xs xl:text-sm font-medium text-gray-600 xl:mt-2 leading-tight max-w-[100px]">
             Clients <br />
@@ -146,7 +150,11 @@ export function StatCard() {
         {/* Service Delivered */}
         <div className="flex flex-col items-center">
           <span className="text-[4vw] lg:text-[2.2vw] font-bold text-gray-800 tracking-tight">
-            <CountUp end={HeroData.hero.stats["websites-hosted"].value} duration={2} />{HeroData.hero.stats["websites-hosted"].unit}+
+            <CountUp
+              end={HeroData.hero.stats["websites-hosted"].value}
+              duration={2}
+            />
+            {HeroData.hero.stats["websites-hosted"].unit}+
           </span>
           <span className="text-[8px] sm:text-sm lg:text-xs xl:text-sm font-medium text-gray-600 xl:mt-2 leading-tight max-w-[100px]">
             Service <br /> Delivered
@@ -156,7 +164,6 @@ export function StatCard() {
 
       {/* Reviews & Avatars Section */}
       <div className="relative pt-3 sm:pt-3 pb-1 sm:pb-2 xl:pb-2 px-2 sm:px-4 2xl:px-6 bg-white border border-gray-100 rounded-full  flex items-center justify-center ">
-
         {/* Google Rating Floating Badge */}
         <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-white border border-gray-100 rounded-full px-2 sm:px-3 sm;py-0.5 flex items-center gap-1.5 shadow-sm whitespace-nowrap">
           {/* Google Logo Icon */}
@@ -180,7 +187,7 @@ export function StatCard() {
           </svg>
           {/* 5 Stars */}
           <div className="flex text-amber-400 text-xs">
-            {"★★★★★".split("").map((star, i) => (
+            {"★★★★⯨".split("").map((star, i) => (
               <span key={i}>{star}</span>
             ))}
           </div>
@@ -189,7 +196,10 @@ export function StatCard() {
         {/* Avatar Group Layout */}
         <div className="flex -space-x-3 items-center">
           {avatars.map((avatar) => (
-            <div key={avatar.id} className="relative size-6  sm:size-10 lg:size-7 xl:size-10 rounded-full border-2 border-white overflow-hidden shadow-sm flex-shrink-0">
+            <div
+              key={avatar.id}
+              className="relative size-6  sm:size-10 lg:size-7 xl:size-10 rounded-full border-2 border-white overflow-hidden shadow-sm flex-shrink-0"
+            >
               {avatar.src ? (
                 <img
                   src={avatar.src}
@@ -197,7 +207,9 @@ export function StatCard() {
                   className="w-full h-full object-cover"
                 />
               ) : (
-                <div className={`w-full h-full flex items-center justify-center text-white text-sm font-bold ${avatar.bgColor}`}>
+                <div
+                  className={`w-full h-full flex items-center justify-center text-white text-sm font-bold ${avatar.bgColor}`}
+                >
                   {avatar.label}
                 </div>
               )}
@@ -206,10 +218,11 @@ export function StatCard() {
 
           {/* Final Rating Bubble */}
           <div className="size-6 sm:size-7 xl:size-11 bg-[#1570EF] rounded-full border-2 border-white flex items-center justify-center shadow-sm z-10 flex-shrink-0  sm:-ml-2">
-            <span className="text-white text-[8px] sm:text-sm font-semibold">4.5</span>
+            <span className="text-white text-[8px] sm:text-sm font-semibold">
+              4.5
+            </span>
           </div>
         </div>
-
       </div>
     </div>
   );

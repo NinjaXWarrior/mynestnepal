@@ -43,12 +43,12 @@ element:       "/revamp/zoho/easy.webp"
       description: "Stand out with a professional email at your company domain. Create branded layouts and personalize messaging with mail-merge.",
       // Mocking the Mail / Message Feed UI style
       bgGradient: "from-sky-50/70 to-indigo-50/70",
-      element:       "/revamp/zoho/omni.webp"
+      element: "/revamp/zoho/omni.webp"
     }
   ];
 
   return (
-    <section className="py-16 px-4 container mx-auto  bg-white">
+    <section className="py-16 px-4 container mx-auto  ">
       {/* Header Section */}
       <div className="text-center mb-14">
         <h2 className=" mb-3">

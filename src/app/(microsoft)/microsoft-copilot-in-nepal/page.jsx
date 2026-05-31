@@ -42,7 +42,7 @@ function page() {
       <SEOScript />
       <SEOSchema />
       <Hero />
-      <TrustedBy/>
+      <TrustedBy bgColor={"bg-[#FFF8F3]"} />
       <Plan />
       <CopilotFeaturesDark/>
       <SmartCopilot/>

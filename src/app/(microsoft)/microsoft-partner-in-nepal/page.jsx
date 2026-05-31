@@ -38,7 +38,7 @@ export const metadata = {
 
 const page = () => {
   return (
-    <div>
+    <main className="bg-[#FFF8F3]">
       <Header />
       <SEOSchema />
       <Hero />
@@ -54,7 +54,7 @@ const page = () => {
       <Testimonials />
       <FAQS />
       <Footer />
-    </div>
+    </main>
   );
 };
 
