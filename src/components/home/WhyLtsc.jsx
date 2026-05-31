@@ -194,41 +194,45 @@ const Accordion = ({ accordionData }) => {
 const WhyLtsc = ({
   tabsData,
   title = " Discover how Microsoft 365 can transform your Nepali business",
+  customBg = true,
 }) => {
   const [activeTab, setActiveTab] = useState(0);
 
   return (
-    <div className="container mt-[1rem] sm:mt-[2rem] lg:mt-[3rem] md:mb-[5rem]">
-      {/* Heading */}
-      <div className="pb-8">
-        <h2 className="heading2 text-center max-w-4xl mx-auto">{title}</h2>
-      </div>
+    <section className="relative overflow-hidden">
+      {customBg && (
+        <div className="absolute inset-0">
+          {/* <div className="w-full h-full relative">
+            <Image
+              src="/revamp/microsoft/gradient.webp"
+              alt="Background"
+              fill
+              className="object-cover object-center scale-150 blur-xl opacity-10"
+              priority
+            />
+          </div> */}
+        </div>
+      )}
 
-      {/* Tab Bar */}
-      <div className="flex flex-nowrap overflow-x-scroll lg:overflow-x-clip gap-2 mb-[4rem]  ">
-        {tabsData.map((tab, index) => (
-          <button
-            key={index}
-            onClick={() => setActiveTab(index)}
-            className={`
-              px-5 py-2.5 rounded-full text-[12px] md:text-sm  transition-all duration-200 cursor-pointer whitespace-nowrap
-              ${activeTab === index
-                ? "bg-[#005597] text-white shadow-sm"
-                : "bg-[#E8EEF6] text-[#005597] hover:bg-[#d5e0ee]"
-              }
-            `}
-          >
-            {tab.label}
-          </button>
-        ))}
-      </div>
+      <div className="container mp-4 sm:mp-8 lg:p-12 md:pb-20 relative">
 
-      {/* Accordion — key={activeTab} resets accordion state cleanly on tab switch */}
-      <Accordion
-        key={activeTab}
-        accordionData={tabsData[activeTab].accordion}
-      />
-    </div>
+
+        {/* Heading */}
+        <div className="pb-16">
+          <span className="badge">Solutions</span>
+          <h2 className="">{title}</h2>
+        </div>
+
+
+
+        {/* Accordion — key={activeTab} resets accordion state cleanly on tab switch */}
+        <Accordion
+          key={activeTab}
+          accordionData={tabsData[activeTab].accordion}
+        />
+      </div>
+    </section>
+
   );
 };
 

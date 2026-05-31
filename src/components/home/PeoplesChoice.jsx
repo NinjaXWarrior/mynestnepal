@@ -47,7 +47,7 @@ function Avatar({ image, name }) {
 }
 
 function PeoplesChoice({
-  bgColor = "white",
+  bgColor = "",
   trustedText = "rgba(40, 110, 241, 1)",
   trustedBg = "rgba(40, 110, 241, 0.14)",
   list = Data.testimonials,

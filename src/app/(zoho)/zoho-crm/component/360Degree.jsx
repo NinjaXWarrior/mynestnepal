@@ -5,7 +5,7 @@ import React from 'react'
 export default function FullDegree() {
   return (
     <div >
-      <div className="h-[65vh] overflow-hidden flex justify-center items-center relative">
+      <div className="min-h-[65vh] overflow-hidden flex justify-center items-center relative">
         <AnimatedRadar/>
       </div>
 

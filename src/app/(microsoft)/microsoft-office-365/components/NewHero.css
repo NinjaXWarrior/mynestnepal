@@ -1,21 +1,41 @@
 .ms-office-365-text-container {
-  background: linear-gradient(
-    90deg,
-    rgba(255, 217, 217, 0.7) 0%,
-    rgba(242, 197, 255, 0.7) 24.41%,
-    rgba(195, 207, 255, 0.7) 94.6%
-  );
+  background: linear-gradient(90deg,
+      rgba(255, 217, 217, 0.7) 0%,
+      rgba(242, 197, 255, 0.7) 24.41%,
+      rgba(195, 207, 255, 0.7) 94.6%);
 
   display: inline-block;
 }
+
 .ms-office-365-text-gradient {
-  background: linear-gradient(
-    89.97deg,
-    #ffa3c4 0.03%,
-    #8530f4 26.95%,
-    #163cf0 59.19%
-  );
+  background: linear-gradient(89.97deg,
+      #ffa3c4 0.03%,
+      #8530f4 26.95%,
+      #163cf0 59.19%);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+
+.badge {
+  border-radius: 20px;
+  background: linear-gradient(90deg, rgba(0, 120, 212, 0.12) 0%, rgba(189, 117, 253, 0.12) 95.67%);
+  display: flex;
+  padding: 6px 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+}
+
+.custom-whatsapp-button {
+  display: flex;
+  height: 44px;
+  padding: 6px 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 6px;
+  background: linear-gradient(254deg, #8176F0 1.73%, #0078D4 64.45%), #2267EE;
 }
