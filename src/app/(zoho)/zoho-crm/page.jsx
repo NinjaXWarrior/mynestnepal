@@ -13,6 +13,9 @@ import Workspace from "./component/Workspace";
 import GCPFeaturesAccordion from "./component/ZohoBenefits";
 import Comparision from "./component/Comparison";
 import { BillingCycleProvider } from "@/context/BillingCycleContext";
+import FullDegree from "./component/360Degree";
+import Features from "./component/Features";
+import ZiaAgentsSection from "./component/ZiaAgents";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,7 +41,7 @@ export const metadata = {
 
 function page() {
   return (
-    <>
+    <main className="bg-[#FFF2E0]">
       <BillingCycleProvider initialCycle="annually">
         <Header />
         <SEOScript />
@@ -46,16 +49,19 @@ function page() {
         <Hero />
         <TrustedBy />
         <HostingPlans />
-        <GCPFeaturesAccordion />
+        {/* <GCPFeaturesAccordion /> */}
+        <ZiaAgentsSection />
+        <Features />
         {/* <CustomizedSolution /> */}
         <Comparision />
         <Workspace />
-        <PeoplesChoice />
+        <FullDegree/>
+        {/* <PeoplesChoice /> */}
         <Why />
         <FAQS />
         <Footer />
       </BillingCycleProvider>
-    </>
+    </main>
   );
 }
 

@@ -1,7 +1,4 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 
 const AWSProduct = () => {
@@ -57,17 +54,12 @@ const AWSProduct = () => {
     <div className="container py-12">
       <div
         className={
-          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
-          montserratfont
-        }
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " }
       >
         <h2>Access the Full Range of AWS Products</h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-5 " +
-            poppinsfont
-          }
-        >
+            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-5 "}>
           Supercharge your Amazon Cloud Experience — now just a click away!
         </h3>
       </div>
@@ -75,8 +67,7 @@ const AWSProduct = () => {
         {awsProducts.map((product) => (
           <div
             key={product.id}
-            className="bg-white rounded-2xl shadow-[0px_4px_21px_2px_#00000014;] flex flex-col justify-between items-center text-center hover:scale-[1.03] transition-all duration-300 ease-in-out"
-          >
+            className="bg-white  rounded-2xl shadow-[0px_4px_21px_2px_#00000014] flex flex-col justify-between items-center text-center hover:scale-[1.03] transition-all duration-300 ease-in-out">
             <div>
               <Image
                 width={400}
@@ -87,15 +78,13 @@ const AWSProduct = () => {
             </div>
             <div className="p-6">
               <p
-                className={"font-semibold text-lg sm:text-xl leading-[130%] " + poppinsfont}
-              >
+                className={"font-semibold text-lg sm:text-xl leading-[130%] " }>
                 {product.title}
               </p>
               <p
                 className={
                   "max-w-[341px] font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 "
-                }
-              >
+                }>
                 {product.description}
               </p>
             </div>

@@ -1,9 +1,7 @@
 import { cn } from "@/lib/utils";
 import Image from "next/image";
-// import Image from "../../CloudflareImage";
 import Button from "../Button";
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
+import { CheckIcon } from "@/icons/CheckIcon";
 
 function LeftRight(props) {
   return (
@@ -29,6 +27,7 @@ function LeftRight(props) {
             }
           >
             {props.title}
+           
           </h3>
           <div
             className={
@@ -38,14 +37,17 @@ function LeftRight(props) {
             {props.des}
           </div>
           {props.points && (
-            <div className=" text-[14px] sm:text-[16px] mt-4 sm:mt-8 pl-4">
+            <div className=" text-[14px] sm:text-[16px] mt-4 sm:mt-8 ">
               {props.points.map((point, index) => (
                 <div key={index} className="mt-6 first:mt-0">
                   <ul>
                     <li
-                      className={`list-disc list-outside text-gray-800 max-w-[600px]`}
-                      dangerouslySetInnerHTML={{ __html: point.point }}
-                    ></li>
+                      className={`flex gap-2 items-center text-gray-800 max-w-[600px]`}
+                    >
+                      <CheckIcon iconColor={props.iconColor} />
+                      {point.point}
+
+                    </li>
                   </ul>
                 </div>
               ))}
@@ -95,3 +97,5 @@ function LeftRight(props) {
 }
 
 export default LeftRight;
+
+

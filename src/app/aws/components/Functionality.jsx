@@ -8,16 +8,13 @@ const Functionality = () => {
     <div className="container py-12" id="plans">
       <div
         className={
-          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
-          montserratfont
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " 
         }
       >
         <h2>What’s So Great About Our AWS Plans?</h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " +
-            poppinsfont
-          }
+            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 "           }
         >
           Enjoy the following features with every AWS plan
         </h3>
@@ -28,7 +25,7 @@ const Functionality = () => {
             <div className="">
               <p
                 className={
-                  "font-semibold text-lg sm:text-xl leading-[130%] " + poppinsfont
+                  "font-semibold text-lg sm:text-xl leading-[130%] " 
                 }
               >
                 World’s Largest Cloud Community
@@ -85,17 +82,13 @@ const Functionality = () => {
               <div className="">
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl leading-[130%] " +
-                    poppinsfont
-                  }
+                    "font-semibold text-lg sm:text-xl leading-[130%] "                   }
                 >
                   Expertise You Can Count On{" "}
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[313px] pt-2 " +
-                    dmsansfont
-                  }
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[313px] pt-2 "                   }
                 >
                   With unmatched operational expertise and a proven track
                   record, we ensure your business runs smoothly, reliably, and
@@ -115,17 +108,13 @@ const Functionality = () => {
               <div className="">
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl leading-[130%] " +
-                    poppinsfont
-                  }
+                    "font-semibold text-lg sm:text-xl leading-[130%] "                   }
                 >
                   Drive Transformation & Innovation
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[381px] pt-2 " +
-                    dmsansfont
-                  }
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[381px] pt-2 "                   }
                 >
                   Leverage cutting-edge solutions to accelerate your business
                   growth and stay ahead of the competition.
@@ -145,7 +134,7 @@ const Functionality = () => {
             <div className="">
               <p
                 className={
-                  "font-semibold text-lg sm:text-xl leading-[130%] " + poppinsfont
+                  "font-semibold text-lg sm:text-xl leading-[130%] " 
                 }
               >
                 Unmatched Cloud Capabilities{" "}

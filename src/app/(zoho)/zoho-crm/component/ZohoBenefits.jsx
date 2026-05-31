@@ -48,7 +48,7 @@ element:       "/revamp/zoho/easy.webp"
   ];
 
   return (
-    <section className="py-16 px-4 container mx-auto  bg-white">
+    <section className="py-16 px-4 container mx-auto  ">
       {/* Header Section */}
       <div className="text-center mb-14">
         <h2 className=" mb-3">

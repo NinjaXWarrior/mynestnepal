@@ -49,7 +49,6 @@ export default async function page() {
       <Workspace />
       <AWSProduct />
       <AWSFeatures />
-      <Testimonials />
       <Why />
       <FAQS />
       <Footer />

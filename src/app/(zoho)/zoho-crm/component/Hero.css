@@ -23,5 +23,5 @@ backdrop-filter: blur(7.022222518920898px);
 
 .plans-gradient {
   border-radius: 4.5px;
-background: linear-gradient(0deg, rgba(255, 255, 255, 0.00) 72.1%, #FFF 99.79%), linear-gradient(180deg, rgba(255, 255, 255, 0.00) 75.43%, #FFF 100%), #FFF8DD;
+background: linear-gradient(0deg, rgba(255, 255, 255, 0.00) 72.1%, #ffffff00 99.79%), linear-gradient(180deg, rgba(255, 255, 255, 0.00) 75.43%, #a9060600 100%), #fff8dd00;
 }

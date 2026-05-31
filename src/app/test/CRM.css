@@ -1,0 +1,13 @@
+@keyframes rotatex {
+    0% {
+        transform: rotateZ(0deg);
+    }
+    100% {
+        transform: rotateZ(360deg);
+    }
+}
+
+
+.rotate-x-full {
+    animation: rotatex 5s linear infinite;
+}

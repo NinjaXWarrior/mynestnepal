@@ -10,6 +10,7 @@ function optimize() {
         alt="AWS Optimization for Performance and Cost Efficiency"
         des="Specialized optimization services to help you realize the full potential of your AWS environment. Our experts ensure that your infrastructure is running more effectively, delivering better performance while minimizing costs."
         buttonName="Get Started"
+        buttonBg="bg-[#F18C46]"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Secure and Compliant Solutions"
         points={[
@@ -37,6 +38,7 @@ function optimize() {
         alt="Secure, Scalable AWS Solutions for Enterprise Growth"
         des="Get the feel of AWS with secure and scalable solutions for businesses. We offer solutions for every need, whether it's a fast-growing startup or a well-established enterprise. We have the right tools and the experience to grow with your business."
         buttonName="Get Started"
+        buttonBg="bg-[#F18C46]"
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Scalable and Flexible Infrastructure"
         points={[
