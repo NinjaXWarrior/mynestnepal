@@ -1,66 +1,29 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import Image from "next/image";
+"use client";
 
-const features = [
-  {
-    title: "Azure Virtual Machines",
-    description:
-      "Analyze patient data and hospital operations to enhance care quality and resource allocation.",
-    image: "/images/optimized/microsoft-azure/grid1.png",
-    height: 217,
-    width: 647,
-    alt: "Innovation Hub",
-  },
-  {
-    title: "Azure SQL Databases",
-    description: "Store business data, CRM, ERP systems, analytics",
-    image: "/images/optimized/microsoft-azure/grid2.png",
-    height: 320,
-    width: 647,
-    alt: "Data-Driven Decisions",
-  },
-  {
-    title: "Azure Storage",
-    description: "Protect critical data, ensure business continuity",
-    image: "/images/optimized/microsoft-azure/grid3.png",
-    height: 230,
-    width: 422,
-    alt: "Robust Security",
-  },
-  {
-    title: "Azure App Services",
-    description: "Run websites, custom apps, and enterprise workloads",
-    image: "/images/optimized/microsoft-azure/grid4.png",
-    height: 302,
-    width: 422,
-    alt: "Global Reach & Scalability",
-  },
-  {
-    title: "Azure Monitor",
-    description:
-      "Integrate cloud with on-premise infrastructure, enable hybrid cloud setups",
-    image: "/images/optimized/microsoft-azure/grid5.png",
-    height: 253,
-    width: 422,
-    alt: "AI & ML Integration",
-  },
-];
+import Image from "next/image";
+import data from "@/data/microsoft-azure.json"; 
 
 const Benefits = () => {
+  const { features_section } = data;
+  const features = features_section.items;
+
   return (
-    <div className="container py-12" id="benefits">
+   <section 
+      className="bg-cover bg-center bg-no-repeat"
+  style={{ backgroundImage: `url("/revamp/microsoft-azure/benefit-bg.png")` }}
+>
+     <div className="container py-12" id="benefits" 
+    >
       <div
         className={
-          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
-          montserratfont
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " 
         }
       >
-        <h2>Powerful features to simplify your cloud experience</h2>
+        <h2>{features_section.title}</h2>
       </div>
 
       <div className="grid gap-6 grid-cols-1 lg:grid-rows-2 lg:grid-cols-1">
+        {/* Top Grid Row: First 2 Elements */}
         <div className="grid gap-6 grid-cols-1 md:grid-cols-2">
           {features.slice(0, 2).map((feature, index) => (
             <div
@@ -79,16 +42,14 @@ const Benefits = () => {
               <div className="pt-6 flex flex-col justify-end gap-2">
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl text-[#303030] leading-6 " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl text-[#303030] leading-6 "
                   }
                 >
                   {feature.title}
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base text-[#565656] leading-6 max-w-lg " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base text-[#565656] leading-6 max-w-lg " 
                   }
                 >
                   {feature.description}
@@ -97,6 +58,8 @@ const Benefits = () => {
             </div>
           ))}
         </div>
+        
+        {/* Bottom Grid Row: Remaining Elements */}
         <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
           {features.slice(2).map((feature, index) => (
             <div
@@ -115,16 +78,14 @@ const Benefits = () => {
               <div className="flex flex-col justify-end gap-2">
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl text-[#303030] leading-6 " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl text-[#303030] leading-6 "
                   }
                 >
                   {feature.title}
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base text-[#565656] leading-6 max-w-lg " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base text-[#565656] leading-6 max-w-lg " 
                   }
                 >
                   {feature.description}
@@ -135,6 +96,7 @@ const Benefits = () => {
         </div>
       </div>
     </div>
+   </section>
   );
 };
 

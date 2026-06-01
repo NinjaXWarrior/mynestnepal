@@ -1,21 +1,16 @@
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import FAQS from "./component/FAQS";
-import MainHero from "./component/MainHero";
+import Why from "@/components/reusables/Why";
 import Benefits from "./component/Benefits";
 import Complete from "./component/Complete";
-import TrustedBy from "@/components/home/TrustedBy";
-import CodingAssistant from "./component/CodingAssistant";
-import TheNestStandard from "@/components/reusables/TheNestStandard";
-import HostingCompany from "./component/HostingCompany";
-import Workspace from "./component/Workspace";
-import Secured from "./component/Secured";
-import WhyAzure from "./component/WhyAzure";
-import SEOSchema from "./component/SEOSchema";
-import Comparison from "./component/Comparison";
-import Why from "@/components/reusables/Why";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
+import FAQS from "./component/FAQS";
+import FeaturesList from "./component/FeaturesList";
+import MainHero from "./component/MainHero";
 import ProductsAndServices from "./component/ProductsAndServices";
+import Secured from "./component/Secured";
+import SEOSchema from "./component/SEOSchema";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -43,22 +38,27 @@ function page() {
     <>
       <Header />
       <SEOSchema />
-      <MainHero />
-      <TrustedBy />
-      <Complete />
-      <ProductsAndServices />
-      {/* <CodingAssistant /> */}
-      {/* <TheNestStandard /> */}
-      {/* <WhyAzure /> */}
-      {/* <Workspace /> */}
-      {/* <Comparison /> */}
-      <Benefits />
-      <Secured />
-      <PeoplesChoice />
-      <Why />
-      <FAQS />
-      {/* <HostingCompany /> */}
+      <div className="bg-[#F4FAFD]">
+        <MainHero />
+        <TrustedBy bgColor="#F4FAFD" />
+        <Complete />
+        <ProductsAndServices />
+        <Benefits />
+        <FeaturesList />
+        {/* <CodingAssistant /> */}
+        {/* <TheNestStandard /> */}
+        {/* <WhyAzure /> */}
+        {/* <Workspace /> */}
+        {/* <Comparison /> */}
+        <Secured />
+        <PeoplesChoice 
+        bgImage="/revamp/microsoft-azure/bg-peoples-choice.png"
+        />
+        <Why />
+        <FAQS />
+        {/* <HostingCompany /> */}
       <Footer />
+      </div>
     </>
   );
 }

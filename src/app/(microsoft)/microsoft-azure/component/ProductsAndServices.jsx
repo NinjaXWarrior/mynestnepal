@@ -8,13 +8,13 @@ const { tag, title, gradient, featured, items } = azureData.products_section;
 
 const ProductsAndServices = () => {
   return (
-    <section
-      className="w-full py-16 px-4"
-      style={{ background: gradient }}
-    >
+  <section
+  className="w-full py-16 px-4 bg-cover bg-center bg-no-repeat"
+  style={{ backgroundImage: `url('/revamp/microsoft-azure/bg-pro.webp')` }}
+>
       <div className="container mx-auto">
         {/* Tag */}
-        <span className="inline-block text-sm text-[#444] border border-[#ccc] bg-white/70 rounded-full px-4 py-1 mb-4">
+        <span className="inline-block text-sm text-[#444] bg-[#0078D436] rounded-full px-4 py-1 mb-4">
           {tag}
         </span>
 
@@ -23,11 +23,11 @@ const ProductsAndServices = () => {
           {title}
         </h2>
 
-        {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-[280px_1fr] gap-4">
+        {/* Outer Grid - items-stretch forces column children to share identical matching height */}
+        <div className="grid grid-cols-1 md:grid-cols-[280px_1fr] gap-4 items-stretch">
 
           {/* Featured card */}
-          <div className="relative rounded-2xl overflow-hidden min-h-[500px] md:row-span-2">
+          <div className="relative rounded-2xl overflow-hidden min-h-[500px]">
             <Image
               src={featured.image}
               alt={featured.title}
@@ -37,39 +37,39 @@ const ProductsAndServices = () => {
             {/* Overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
             <div className="absolute bottom-0 left-0 p-6 text-white">
-              <h3 className="text-2xl font-semibold mb-2">{featured.title}</h3>
-              <p className="text-sm text-white/80 mb-4 leading-relaxed">
+              <h3 className="text-[28px] font-medium mb-2">{featured.title}</h3>
+              <p className="text-sm text-[#DCEEF8] mb-4 leading-relaxed">
                 {featured.description}
               </p>
               <Link
                 href={featured.btn_link}
-                className="inline-block bg-white text-black text-sm font-medium px-5 py-2 rounded-lg hover:bg-white/90 transition"
+                className="inline-block bg-[#B3DAF0] text-[#0E1726] text-sm font-medium px-5 py-2 rounded-lg transition"
               >
                 {featured.btn_text}
               </Link>
             </div>
           </div>
 
-          {/* Items grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
+          {/* Items grid - grid-rows-none lets the cards organically expand or stretch evenly within rows */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4 auto-rows-stretch">
             {items.map((item, idx) => (
               <div
                 key={idx}
-                className="bg-white rounded-2xl p-5 border border-[#e5e7eb] hover:shadow-md transition-shadow duration-200 flex flex-col gap-3"
+                className="bg-white rounded-2xl p-5 border border-[#e5e7eb] hover:shadow-md transition-shadow duration-200 flex flex-col gap-3 h-full justify-start"
               >
-                <div className="w-9 h-9 relative">
+                <div className="w-11 h-11 relative shrink-0">
                   <Image
                     src={item.icon}
                     alt={item.title}
-                    width={36}
-                    height={36}
-                    className="object-contain"
+                    width={45}
+                    height={45}
+                    className="object-contain p-1.5 border border-gray-100 rounded-md"
                   />
                 </div>
-                <h4 className="text-[15px] font-semibold text-[#0a0a0a] leading-[130%]">
+                <h4 className="text-xl font-bold text-[#0E1726] leading-[130%]">
                   {item.title}
                 </h4>
-                <p className="text-[13px] text-[#444] leading-[150%]">
+                <p className="text-base text-[#17253D] leading-[150%]">
                   {item.description}
                 </p>
               </div>

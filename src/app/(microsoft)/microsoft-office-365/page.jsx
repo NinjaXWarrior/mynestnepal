@@ -13,6 +13,7 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import MicrosoftFeatures from "./components/WorkSmart";
 import microsoft365Data from "./constants/microsoft365.json";
+import MicrosoftComparison from "./components/MicrosoftComparison";
 
 const { tabsData, features1, features } = microsoft365Data;
 
@@ -44,18 +45,23 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <NewHero />
-      <TrustedBy />
-
-      <Plans />
+      <GradientWrapper
+        gradientUrl="/revamp/microsoft/microsoftgradient.webp"
+        gradientClassName="opacity-45"
+      >
+        <NewHero />
+        <TrustedBy />
+        <Plans />
+      </GradientWrapper>
       <WhyLtsc
         title="Find solutions for putting your ideas into action"
         tabsData={tabsData}
       />
-      <GradientWrapper>
+      <MicrosoftComparison />
+      <GradientWrapper gradientUrl="/revamp/microsoft/microsoftgradient.webp">
         <MicrosoftFeatures />
 
-        <div className=" container my-16  2xl:my-28 space-y-8">
+        <div className=" container my-10  2xl:my-16 space-y-8 ">
           <SecureSectionReusable
             reverse={"flex-col lg:flex-row-reverse"}
             linkShow={false}
@@ -63,9 +69,11 @@ export default async function page() {
             image={"/revamp/microsoft/backups.webp"}
             title={"All-in-One Microsoft 365 Apps for Modern Work "}
             content={
-              " Microsoft 365 brings together essential productivity tools like Word, Excel, PowerPoint, Outlook, and OneNote to help your team create, collaborate, and communicate efficiently. Work smarter from anywhere with seamless cloud access, real-time file sharing, and AI-powered assistance integrated across all your corporate devices."
+              " Microsoft Office 365 offers a suite of powerful applications designed for every professional need, including Word, Excel, PowerPoint, Outlook, and OneNote. These tools make work flow seamlessly, allowing you to create, edit, and collaborate on documents, spreadsheets, presentations, and emails."
             }
-            whatsAppLink={"https://wa.me/9779841234567?text=Hello%20Nest%20Nepal,%20I%20would%20like%20to%20inquire%20about%20Microsoft%20365%20plans%20and%20pricing."}
+            whatsAppLink={
+              "https://wa.me/9779841234567?text=Hello%20Nest%20Nepal,%20I%20would%20like%20to%20inquire%20about%20Microsoft%20365%20plans%20and%20pricing."
+            }
           />
           <SecureSectionReusable
             linkShow={false}
@@ -73,16 +81,17 @@ export default async function page() {
             image={"/revamp/microsoft/automated.webp"}
             title={"Scalable Plans Tailored to Your Growing Team"}
             content={
-              "Microsoft 365 offers flexible subscription plans designed to adapt as your business grows. Whether you are a startup, SME, or enterprise, you can easily scale users, features, and storage to match your evolving needs without disruption."
+              "Office 365 offers plans that allow you to adjust your subscription to best fit your organization's needs. Whether it's a small business or a large enterprise, you can easily modify your plan as your team grows, ensuring you always have the right tools for your business."
             }
-            whatsAppLink={"https://wa.me/9779841234567?text=Hello%20Nest%20Nepal,%20I%20would%20like%20to%20inquire%20about%20Microsoft%20365%20plans%20and%20pricing."}
+            whatsAppLink={
+              "https://wa.me/9779841234567?text=Hello%20Nest%20Nepal,%20I%20would%20like%20to%20inquire%20about%20Microsoft%20365%20plans%20and%20pricing."
+            }
           />
         </div>
-        <PeoplesChoice />
+        <PeoplesChoice bgImage="/revamp/microsoft/bggradient1.webp" />
         <Why />
         <FAQS />
       </GradientWrapper>
-      
       <Footer />
     </>
   );

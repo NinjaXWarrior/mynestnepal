@@ -40,20 +40,21 @@ function Avatar({ image, name }) {
   }
 
   return (
-    <div className="w-full h-full flex items-center justify-center rounded-full bg-black text-white font-semibold uppercase text-sm">
+    <div className="w-full h-full flex items-center justify-center rounded-full  text-white font-semibold uppercase text-sm">
       {name?.charAt(0)}
     </div>
   );
 }
 
 function PeoplesChoice({
+  bgImage = "", // Accepting bgImage prop
   bgColor = "",
   trustedText = "rgba(40, 110, 241, 1)",
   trustedBg = "rgba(40, 110, 241, 0.14)",
   list = Data.testimonials,
   title = Data.title,
   tag = Data.tag,
-  padding = "py-[2rem] lg:py-[4rem]",
+  padding = "py-[2rem]",
 }) {
   const autoplayPlugin = useRef(
     Autoplay({ delay: 4000, stopOnInteraction: false, stopOnMouseEnter: false }),
@@ -66,7 +67,7 @@ function PeoplesChoice({
       slidesToScroll: 1,
       breakpoints: {
         "(min-width: 1280px)": { slidesToScroll: 1 },
-      },
+            },
     },
     [autoplayPlugin.current],
   );
@@ -104,8 +105,11 @@ function PeoplesChoice({
 
   return (
     <section
-      className={`px-5 ${padding}`}
-      style={{ background: bgColor }}
+      className={`${padding} bg-cover bg-center bg-no-repeat overflow-hidden`}
+      style={{
+        backgroundImage: bgImage ? `url(${bgImage})` : "none",
+        backgroundColor: bgColor,
+      }}
     >
       {/* Header */}
       <div className="mb-12 md:mb-14 max-w-5xl mx-auto">
@@ -116,7 +120,7 @@ function PeoplesChoice({
           {tag}
         </p>
 
-        <h3 className="font-semibold  text-[28px] sm:text-[32px] md:text-[40px] lg:text-[48px] max-w-xl text-center leading-tight md:-tracking-[1.5px]  mx-auto">
+        <h3 className="font-semibold text-[28px] sm:text-[32px] md:text-[40px] lg:text-[48px] max-w-xl text-center leading-tight md:-tracking-[1.5px] mx-auto">
           {title}
         </h3>
         <div className="mx-auto hidden md:flex gap-2 font-medium items-center justify-center mt-5">
@@ -129,7 +133,12 @@ function PeoplesChoice({
             className="object-contain mb-px h-5 w-auto"
           />
           <p>{Data.review_count}</p>
-          <a href={Data.review_link} className="underline" target="_blank" rel="noreferrer">
+          <a
+            href={Data.review_link}
+            className="underline"
+            target="_blank"
+            rel="noreferrer"
+          >
             reviews on
           </a>
           <Image
@@ -154,11 +163,18 @@ function PeoplesChoice({
                 <section className="flex justify-between gap-3 items-center mb-3.5">
                   <div className="flex gap-4 items-center">
                     <div className="size-[2.8rem] shrink-0">
-                      <Avatar image={testimonial.image} name={testimonial.name} />
+                      <Avatar
+                        image={testimonial.image}
+                        name={testimonial.name}
+                      />
                     </div>
                     <div>
-                      <p className="font-medium text-[16px]">{testimonial.name}</p>
-                      <p className="text-[16px] text-gray-500">{testimonial.role}</p>
+                      <p className="font-medium text-[16px]">
+                        {testimonial.name}
+                      </p>
+                      <p className="text-[16px] text-gray-500">
+                        {testimonial.role}
+                      </p>
                     </div>
                   </div>
                   <Image
@@ -171,7 +187,7 @@ function PeoplesChoice({
                 </section>
 
                 <StarRating count={testimonial.star} />
-                <p className="text-base md:text-[18px] mt-5 text-[#1D1E20] md:mt-9 font-normal tracking-normal flex-grow">
+                <p className="text-base md:text-[18px] mt-5 text-[#1D1E20] md:mt-9 font-normal tracking-normal grow">
                   {testimonial.text}
                 </p>
               </div>
@@ -184,4 +200,3 @@ function PeoplesChoice({
 }
 
 export default PeoplesChoice;
-

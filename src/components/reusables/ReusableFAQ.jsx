@@ -117,12 +117,12 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 lg:gap-10 items-start">
       {/* LEFT — Accordion list */}
       <div className={cn("flex flex-col justify-center", textColor)}>
-        <div className="space-y-3 md:space-y-6 lg:w-[96%]">
+        <div className="space-y-3 md:space-y-6 divide-y divide-gray-300 lg:w-[96%]">
           {accordionData.map((item, index) => (
             <div
               key={index}
               onClick={() => toggleAccordion(index)}
-              className="border-b border-gray-300 pb-3 md:pb-4 cursor-pointer"
+              className="   cursor-pointer"
             >
               <div className="flex items-stretch gap-5">
                 <span
@@ -291,9 +291,9 @@ const AccordionSection = ({
 
   return (
     <section
-      className={cn("relative container  rounded-3xl overflow-hidden", textColor, className)}
+      className={cn("relative bg container rounded-3xl overflow-hidden", textColor, className)}
     >
-      <SectionBackground background={background} />
+      {background && <SectionBackground background={background} />}
 
       <div className="p-4 sm:p-8 lg:p-12 md:pb-20 relative">
         {/* Heading block */}
@@ -329,6 +329,7 @@ const AccordionSection = ({
             key={activeTab}
             accordionData={tabsData[activeTab].accordion}
             activeBarColor={activeBarColor}
+            textColor={textColor}
           />
         )}
       </div>
