@@ -48,13 +48,13 @@ function page() {
       <TrustedBy />
       <Complete />
       <ProductsAndServices />
+      <Benefits />
       <FeaturesList />
       {/* <CodingAssistant /> */}
       {/* <TheNestStandard /> */}
       {/* <WhyAzure /> */}
       {/* <Workspace /> */}
       {/* <Comparison /> */}
-      <Benefits />
       <Secured />
       <PeoplesChoice />
       <Why />

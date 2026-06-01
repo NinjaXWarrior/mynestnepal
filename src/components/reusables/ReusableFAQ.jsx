@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 
 // ─── Accordion (internal) ────────────────────────────────────────────────────
 
-const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "text-black" }) => {
+const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "text-black" }) => {
   const [openIndex, setOpenIndex] = useState(0);
   const imageContainerRef = useRef(null);
   const contentRefs = useRef([]);
@@ -82,18 +82,6 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
     [openIndex, animateBarToRowHeight, activeBarColor]
   );
 
-  // Image slide-in on tab change
-  useEffect(() => {
-    if (prevIndexRef.current !== openIndex && prevIndexRef.current !== null) {
-      gsap.fromTo(
-        imageContainerRef.current,
-        { x: -50, opacity: 0 },
-        { x: 0, opacity: 1, duration: 0.9, ease: "power2.out" }
-      );
-    }
-    prevIndexRef.current = openIndex;
-  }, [openIndex]);
-
   // Initial state
   useEffect(() => {
     contentRefs.current.forEach((el, i) => {
@@ -122,7 +110,7 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
             <div
               key={index}
               onClick={() => toggleAccordion(index)}
-              className="border-b border-gray-300 pb-3 md:pb-4 cursor-pointer"
+              className="border-b border-gray-300 pb-3 md:pb-6 cursor-pointer"
             >
               <div className="flex items-stretch gap-5">
                 <span
@@ -163,19 +151,25 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
       </div>
 
       {/* RIGHT — Image */}
-      <div className="flex justify-center items-start">
+      <div className="w-full flex justify-end items-start">
         <div
-          ref={imageContainerRef}
-          className="relative w-full h-67.5 sm:h-75 2xl:h-80 rounded-2xl overflow-hidden"
+          className="p-6 flex justify-center items-center rounded-2xl w-full max-w-[420px]"
+          style={{
+            background: "linear-gradient(135deg, #86D089 0%, #BBE0EC 40%, #f0fdf4 70%, #ffffff 100%)",
+          }}
         >
-          <Image
-            src={accordionData[openIndex].image}
-            alt={accordionData[openIndex].title}
-            fill
-            className="object-contain object-center ml-auto"
-            sizes="(max-width: 768px) 100vw, 50vw"
-            priority
-          />
+          <div
+            className="relative w-full max-w-[280px] sm:max-w-[300px] 2xl:max-w-[340px] h-70 block"
+          >
+            <Image
+              src={accordionData[openIndex].image}
+              alt={accordionData[openIndex].title}
+              fill
+              className="object-contain object-center"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              priority
+            />
+          </div>
         </div>
       </div>
     </div>
@@ -198,7 +192,7 @@ const SectionBackground = ({ background }) => {
     return (
       <div
         className="absolute inset-0"
-        style={{ background: "linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%)" }}
+        style={{ background: "#fff" }}
       />
     );
   }
@@ -295,7 +289,7 @@ const AccordionSection = ({
     >
       <SectionBackground background={background} />
 
-      <div className="p-4 sm:p-8 lg:p-12 md:pb-20 relative">
+      <div className="py-10 lg:py-20 relative">
         {/* Heading block */}
         <div className="pb-10">
           {badge && (
