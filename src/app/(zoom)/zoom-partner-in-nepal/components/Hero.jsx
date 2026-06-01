@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function HeroSection() {
   return (
-    <section className="px-6 pb-6">
+    <section className="px-6 pb-10 ">
     <div 
       className="relative w-full   flex items-center overflow-hidden  py-24  text-white"
       style={{
@@ -45,8 +45,8 @@ export default function HeroSection() {
       </div>
       
       {/* Dynamic Background subtle glowing orbs */}
-      <div className="absolute top-[-10%] right-[-10%] w-[400px] h-[400px] rounded-full bg-indigo-500/10 blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-[-10%] left-[10%] w-[300px] h-[300px] rounded-full bg-purple-500/10 blur-[100px] pointer-events-none" />
+      <div className="absolute top-[-10%] right-[-10%] w-100 h-100 rounded-full bg-indigo-500/10 blur-[120px] pointer-events-none" />
+      <div className="absolute bottom-[-10%] left-[10%] w-75 h-75 rounded-full bg-purple-500/10 blur-[100px] pointer-events-none" />
     </div>
     </section>
   );

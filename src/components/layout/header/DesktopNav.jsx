@@ -198,7 +198,7 @@ const DesktopNav = () => {
                 animate={{ y: 0 }}
                 exit={{ y: "-100vh" }}
                 transition={{ duration: 0.5, origin: 1 }}
-                style={{ top: `${82 + offerBarHeight}px` }}
+                style={{ top: `${65 + offerBarHeight}px` }}
                 className={
                   "absolute border-b-0 border-t-[#dcdcdc] border-[0.75px] border-x-0 border-b-gray-300 shadow left-0 mt-[2rem] w-full h-auto py-5 bg-white z-20"
                 }
