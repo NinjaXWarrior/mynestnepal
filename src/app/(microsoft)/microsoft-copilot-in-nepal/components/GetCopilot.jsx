@@ -3,7 +3,9 @@ import React from 'react';
 
 export default function GetCopilot() {
   return (
-    <section className="bg-white py-16 px-6 md:px-12 container mx-auto ">
+    <section className="bg-[#FFDA99]">
+      <div className="bg-white rounded-b-[100px]">
+    <div className=" py-16 px-6 md:px-12 container mx-auto ">
       {/* Centered Heading */}
       <div className="text-center mb-12">
         <h2 className="">
@@ -89,6 +91,8 @@ export default function GetCopilot() {
         </div>
 
       </div>
+    </div>
+    </div>
     </section>
   );
 }

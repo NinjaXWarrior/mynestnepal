@@ -1,21 +1,17 @@
 import PeoplesChoice from "@/components/home/PeoplesChoice";
-import Testimonials from "@/components/home/Testimonials";
 import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
-import BiginBenefits from "./components/BiginBenefits";
+import AllInOne from "./components/AllInOne";
+import ZohoComparison from "./components/BiginComparison";
 import FAQS from "./components/FAQS";
-import Functionality from "./components/Functionality";
+import FeatureCards from "./components/FeatureCards";
 import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
-import ImageCards from "./components/ImageCards";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import TheNestStandard from "./components/TheNestStandard";
 import ZohoFeatures from "./components/ZohoFeatures";
-import AllInOne from "./components/AllInOne";
-import FeatureCards from "./components/FeatureCards";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -52,9 +48,10 @@ function page() {
       </div>
       <ZohoFeatures />
       <AllInOne/>
+      <ZohoComparison/>
       <FeatureCards/>
-      <Functionality />
-      <TheNestStandard />
+      {/* <Functionality />
+      <TheNestStandard /> */}
       <PeoplesChoice />
       <Why />
       <FAQS />

@@ -36,28 +36,31 @@ const SecureSectionReusable = ({
           {content}
         </p>
         <div className="space-y-3 mt-2">
-          {list?.map((feature, index) => (
-            <div key={index} className="flex gap-2.5 items-center">
-              <div
-                className={`text-white rounded-full p-0.5 flex justify-center items-center ${checkBg ? checkBg : "bg-[#3174F0]"
-                  }`}
-              >
-                <Check className="size-[9px] mx-auto" />
+          {list?.map((feature, index) => {
+            const featureTitle = typeof feature === "string" ? feature : feature?.title ?? "";
+            return (
+              <div key={index} className="flex gap-2.5 items-center">
+                <div
+                  className={`text-white rounded-full p-0.5 flex justify-center items-center ${checkBg ? checkBg : "bg-[#3174F0]"
+                    }`}
+                >
+                  <Check className="size-[9px] mx-auto" />
+                </div>
+                <p className="font-[400] text-[14px] md:text-[15px] 2xl:text-[16px] leading-[120%] 2xl:leading-[115%] tracking-[0px] 2xl:text-justify">
+                  {featureTitle.includes(":") ? (
+                    <>
+                      <span className="font-semibold text-[#111]">
+                        {featureTitle.split(":")[0]}:
+                      </span>
+                      {featureTitle.split(":").slice(1).join(":")}
+                    </>
+                  ) : (
+                    featureTitle
+                  )}
+                </p>
               </div>
-              <p className="font-[400] text-[14px] md:text-[15px] 2xl:text-[16px] leading-[120%] 2xl:leading-[115%] tracking-[0px] 2xl:text-justify">
-                {feature.title.includes(":") ? (
-                  <>
-                    <span className="font-semibold text-[#111]">
-                      {feature.title.split(":")[0]}:
-                    </span>
-                    {feature.title.split(":").slice(1).join(":")}
-                  </>
-                ) : (
-                  feature.title
-                )}
-              </p>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         {btnShow && (
