@@ -16,6 +16,7 @@ import Comparison from "./component/Comparison";
 import Why from "@/components/reusables/Why";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import ProductsAndServices from "./component/ProductsAndServices";
+import FeaturesList from "./component/FeaturesList";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -47,6 +48,7 @@ function page() {
       <TrustedBy />
       <Complete />
       <ProductsAndServices />
+      <FeaturesList />
       {/* <CodingAssistant /> */}
       {/* <TheNestStandard /> */}
       {/* <WhyAzure /> */}
