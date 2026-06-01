@@ -13,9 +13,11 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import Transform from "./components/Transform";
 import Turn from "./components/Turn";
-import Why from "./components/Why";
 import Workspace from "./components/Workspace";
 import FeaturesList from "./components/FeaturesList";
+import Why from "@/components/reusables/Why";
+import PeopleReview from "@/components/home/PeopleReview";
+import UseCases from "./components/UseCases";
 
 
 export const metadata = {
@@ -48,18 +50,20 @@ const page = () => {
       <SEOSchema />
       <Hero />
       <TrustedBy />
-      <Plans />
-      <Why />
-      <FeaturesList />
-      <Data />
-      <BeginJourney />
-      <Complete />
+      {/* <Plans /> */}
+      {/* <Data /> */}
+      {/* <BeginJourney /> */}
+      {/* <Complete /> */}
       <Transform />
-      <Workspace />
-      <Defender />
-      <Turn />
+      {/* <Workspace /> */}
+      {/* <Defender /> */}
+      {/* <Turn /> */}
+      <UseCases />
+      <FeaturesList />
+      <PeopleReview />
+      <Why />
       <FAQS />
-      <Collaborate />
+      {/* <Collaborate /> */}
       <Footer />
     </div>
   );

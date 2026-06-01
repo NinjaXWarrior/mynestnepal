@@ -1155,7 +1155,7 @@ const DesktopNav = () => {
       </div>
 
     
-      <div className=" hidden lg:flex justify-between gap-8 items-center">
+      <div className="hidden lg:flex justify-between gap-8 items-center">
         <Link
           href={"https://myaccount.nestwebhost.com/login"}
           className=" font-medium text-[18px] leading-[24px] tracking-[0px] cursor-pointer"

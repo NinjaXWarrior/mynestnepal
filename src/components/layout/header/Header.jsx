@@ -151,7 +151,7 @@ function Header() {
           <MobileNav isActive={isActive} handleClick={handleClick} />
           <DesktopNav />
 
-           <div className="">
+           <div className="block lg:hidden">
             <svg
               onClick={handleClick}
               xmlns="http://www.w3.org/2000/svg"

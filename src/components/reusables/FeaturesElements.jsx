@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const FeaturesElements = ({ badge, items = [] }) => {
   return (
-    <section className="py-12 lg:py-20 bg-[#F5F0EB]">
+    <section className="py-8 lg:py-12">
       <div className="container">
 
         {/* Title */}
