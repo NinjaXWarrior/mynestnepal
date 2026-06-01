@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function Solutions() {
   return (
-    <section className="relative w-full overflow-hidden bg-gradient-to-br from-[#ffefd6] via-[#fffbf4] to-white py-10! px-6 sm:px-12 md:py-24 lg:px-20">
+    <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#FFDA99] to-[#FFF8F3] py-10! px-6 sm:px-12 md:py-24 lg:px-20">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-12 md:flex-row md:gap-8">
         
         {/* Left Side: Content Box */}

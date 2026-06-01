@@ -12,6 +12,7 @@ import Solutions from "./components/Solutions";
 import CopilotFeaturesDark from "./components/CopilotFeatures";
 import TrustedBy from "@/components/home/TrustedBy";
 import Comparision from "./components/Comparison";
+import CopilotActionSection from "./components/CopilotInAction";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -41,12 +42,14 @@ function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
+      <div className="bg-[#FFF8F3]">
       <Hero />
       <TrustedBy bgColor={"bg-[#FFF8F3]"} />
       <Plan />
+      </div>
       <CopilotFeaturesDark/>
       <SmartCopilot/>
-      <Comparision />
+      <CopilotActionSection />
       {/* <KickStart />
       <Workspace /> */}
       <GetCopilot/>

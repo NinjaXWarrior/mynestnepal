@@ -37,7 +37,7 @@ const Plan = () => {
   }, []);
 
   return (
-    <div className="container my-12" id="plans">
+    <div className="container py-16" id="plans">
       <div className="bg-[#E3E4FF] rounded-t-xl w-full relative">
         <div className="pt-12 pb-20">
           <h2
