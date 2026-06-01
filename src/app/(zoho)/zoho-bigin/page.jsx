@@ -16,6 +16,7 @@ import TheNestStandard from "./components/TheNestStandard";
 import ZohoFeatures from "./components/ZohoFeatures";
 import AllInOne from "./components/AllInOne";
 import FeatureCards from "./components/FeatureCards";
+import ZohoComparison from "./components/BiginComparison";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -52,9 +53,10 @@ function page() {
       </div>
       <ZohoFeatures />
       <AllInOne/>
+      <ZohoComparison/>
       <FeatureCards/>
-      <Functionality />
-      <TheNestStandard />
+      {/* <Functionality />
+      <TheNestStandard /> */}
       <PeoplesChoice />
       <Why />
       <FAQS />
