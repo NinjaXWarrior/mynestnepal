@@ -285,9 +285,9 @@ const AccordionSection = ({
 
   return (
     <section
-      className={cn("relative container  rounded-3xl overflow-hidden", textColor, className)}
+      className={cn("relative bg container rounded-3xl overflow-hidden", textColor, className)}
     >
-      <SectionBackground background={background} />
+      {background && <SectionBackground background={background} />}
 
       <div className="py-10 lg:py-20 relative">
         {/* Heading block */}

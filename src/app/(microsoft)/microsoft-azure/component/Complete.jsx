@@ -14,21 +14,31 @@ const Complete = () => {
       accordion: solutions_section.items.map((item) => ({
         title: item.title,
         content: item.content,
-        image: item.image, 
+        image: item.image,
       })),
     },
   ];
 
   return (
-    <AccordionSection
+   <div 
+   style={{
+    backgroundImage: `url("/revamp/microsoft-azure/bg-sol.webp")`,
+    backgroundPosition: "left",
+    backgroundSize: "cover"
+   }}>
+     <AccordionSection
+      // wholeBg={{ type: "image", src: "/revamp/microsoft-azure/solutions-bg.png" }}
       badge={solutions_section.badge}
       title={solutions_section.title}
       tabsData={tabsData}
+      // background={null}
       background={null}
+
       activeBarColor="#2A71F2"
       textColor="text-[#303030]"
       badgeClassName="bg-[#0078D436] !text-[#0078D4]"
     />
+   </div>
   );
 };
 

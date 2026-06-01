@@ -8,7 +8,12 @@ const Benefits = () => {
   const features = features_section.items;
 
   return (
-    <div className="container py-12" id="benefits">
+   <section 
+      className="bg-cover bg-center bg-no-repeat"
+  style={{ backgroundImage: `url("/revamp/microsoft-azure/benefit-bg.png")` }}
+>
+     <div className="container py-12" id="benefits" 
+    >
       <div
         className={
           "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " 
@@ -91,6 +96,7 @@ const Benefits = () => {
         </div>
       </div>
     </div>
+   </section>
   );
 };
 

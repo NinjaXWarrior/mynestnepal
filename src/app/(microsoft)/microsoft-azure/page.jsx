@@ -44,23 +44,27 @@ function page() {
     <>
       <Header />
       <SEOSchema />
-      <MainHero />
-      <TrustedBy />
-      <Complete />
-      <ProductsAndServices />
-      <Benefits />
-      <FeaturesList />
-      {/* <CodingAssistant /> */}
-      {/* <TheNestStandard /> */}
-      {/* <WhyAzure /> */}
-      {/* <Workspace /> */}
-      {/* <Comparison /> */}
-      <Secured />
-      <PeoplesChoice />
-      <Why />
-      <FAQS />
-      {/* <HostingCompany /> */}
+      <div className="bg-[#F4FAFD]">
+        <MainHero />
+        <TrustedBy bgColor="#F4FAFD" />
+        <Complete />
+        <ProductsAndServices />
+        <Benefits />
+        <FeaturesList />
+        {/* <CodingAssistant /> */}
+        {/* <TheNestStandard /> */}
+        {/* <WhyAzure /> */}
+        {/* <Workspace /> */}
+        {/* <Comparison /> */}
+        <Secured />
+        <PeoplesChoice 
+        bgImage="/revamp/microsoft-azure/bg-peoples-choice.png"
+        />
+        <Why />
+        <FAQS />
+        {/* <HostingCompany /> */}
       <Footer />
+      </div>
     </>
   );
 }

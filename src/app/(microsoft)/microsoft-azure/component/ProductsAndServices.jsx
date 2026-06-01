@@ -10,7 +10,7 @@ const ProductsAndServices = () => {
   return (
   <section
   className="w-full py-16 px-4 bg-cover bg-center bg-no-repeat"
-  style={{ backgroundImage: `url('/revamp/microsoft-azure/bg.png')` }}
+  style={{ backgroundImage: `url('/revamp/microsoft-azure/bg-pro.webp')` }}
 >
       <div className="container mx-auto">
         {/* Tag */}

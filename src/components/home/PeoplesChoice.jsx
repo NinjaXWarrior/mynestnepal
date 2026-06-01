@@ -47,6 +47,7 @@ function Avatar({ image, name }) {
 }
 
 function PeoplesChoice({
+  bgImage = "", // Accepting bgImage prop
   bgColor = "",
   trustedText = "rgba(40, 110, 241, 1)",
   trustedBg = "rgba(40, 110, 241, 0.14)",
@@ -66,7 +67,7 @@ function PeoplesChoice({
       slidesToScroll: 1,
       breakpoints: {
         "(min-width: 1280px)": { slidesToScroll: 1 },
-      },
+            },
     },
     [autoplayPlugin.current],
   );
@@ -104,8 +105,11 @@ function PeoplesChoice({
 
   return (
     <section
-      className={`px-5 ${padding}`}
-      style={{ background: bgColor }}
+      className={`px-5 bg-cover bg-center bg-no-repeat ${padding}`}
+      style={{ 
+        backgroundColor: bgColor,
+        backgroundImage: bgImage ? `url("${bgImage}")` : undefined 
+      }}
     >
       {/* Header */}
       <div className="mb-12 md:mb-14 max-w-5xl mx-auto">
@@ -184,4 +188,3 @@ function PeoplesChoice({
 }
 
 export default PeoplesChoice;
-
