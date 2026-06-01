@@ -176,9 +176,7 @@ const NewHero = () => {
 
     // Main Heading (H1)
     h1: [
-      { text: "Collaborate, Create " },
-      { br: <br className="hidden lg:block" /> },
-      { text: "& Connect With " },
+      { text: "Boost productivity with " },
       { br: <br className="hidden lg:block" /> },
       {
         text: "Microsoft 365",
@@ -191,21 +189,21 @@ const NewHero = () => {
 
     // Description Paragraph
     description:
-      "Seamless Integration, Robust Security, 24/7 Support: Elevate Productivity with Tailored Microsoft 365 Hosting Solutions Today.",
+      "Enhance your business operations in Nepal with secure email, cloud storage, collaboration tools, and AI-powered applications built for flexible and efficient remote work.",
     descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
-      "Cloud-Based Flexibility",
-      "Collaboration Features",
-      "Cross-Platform Support",
-      "Enhanced AI-Powered Tools",
+      "AI-Powered Workflows & Productivity",
+      "Business Email & Team Collaboration",
+      "Advanced Security & Compliance",
+      "Secure Cloud Storage & File Access",
     ],
     featureIconColor: "#0067FF",
 
     // Primary Call-to-Action Button
     primaryBtn: {
       show: true,
-      text: "Check Plans",
+      text: "View Plans",
       href: "#plans",
       ariaLabel: "View available web hosting plans",
       className:
@@ -215,7 +213,7 @@ const NewHero = () => {
     // Secondary Call-to-Action Button
     secondaryBtn: {
       show: true,
-      text: "Get a quotation",
+      text: "Get a Quote",
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:
