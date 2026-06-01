@@ -122,7 +122,7 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
             <div
               key={index}
               onClick={() => toggleAccordion(index)}
-              className=" pb-3 md:pb-4 cursor-pointer"
+              className="   cursor-pointer"
             >
               <div className="flex items-stretch gap-5">
                 <span
@@ -291,9 +291,9 @@ const AccordionSection = ({
 
   return (
     <section
-      className={cn("relative container  rounded-3xl overflow-hidden", textColor, className)}
+      className={cn("relative bg container rounded-3xl overflow-hidden", textColor, className)}
     >
-      <SectionBackground background={background} />
+      {background && <SectionBackground background={background} />}
 
       <div className="p-4 sm:p-8 lg:p-12 md:pb-20 relative">
         {/* Heading block */}
