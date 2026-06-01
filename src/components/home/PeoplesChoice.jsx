@@ -49,7 +49,6 @@ function Avatar({ image, name }) {
 function PeoplesChoice({
   bgImage = "", // Accepting bgImage prop
   bgColor = "",
-  bgImage = "",
   trustedText = "rgba(40, 110, 241, 1)",
   trustedBg = "rgba(40, 110, 241, 0.14)",
   list = Data.testimonials,
