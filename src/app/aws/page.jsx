@@ -13,6 +13,9 @@ import TrustedBy from "@/components/home/TrustedBy";
 import Hero from "./components/Hero";
 import Functionality from "./components/Functionality";
 import AWSProduct from "./components/AWSProduct";
+import TextMarquee from "./components/TextMarquee";
+import WhyChoose from "./components/WhyChoose";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -43,12 +46,15 @@ export default async function page() {
       <SEOSchema />
       <SEOScript />
       <Hero />
-      <TrustedBy />
+      {/* <TrustedBy /> */}
+      <TextMarquee />
+      <WhyChoose />
       <WhatAreAWS />
       <Functionality />
       <Workspace />
       <AWSProduct />
       <AWSFeatures />
+      <PeoplesChoice />
       <Why />
       <FAQS />
       <Footer />

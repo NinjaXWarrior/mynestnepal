@@ -29,15 +29,14 @@ function Hero() {
             <div className="flex flex-col justify-center">
               <p className={"pb-5 font-medium text-xs leading-4 "}>
                 <span className="aws-badge-gradient px-3 py-2 rounded-md text-[14px] font-medium">
-                  Managed AWS Services in Nepal
+                  Partners
                 </span>
               </p>
               <h1
                 className={
                   "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-xl "}
               >
-                Elevate Your Business With Expert{" "}
-                <span className="text-[#F18C46]">AWS Solutions</span>
+                AWS Partner in Nepal for Business Communication & Collaboration
               </h1>
 
               <p
@@ -45,37 +44,10 @@ function Hero() {
                   "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
-                Tailored AWS solutions for unparalleled performance, security,
-                and scalability your roadmap to digital transformation success.
+                Nest Nepal is a certified Microsoft Partner based in Kathmandu, Nepal. We simplify the entire licensing and onboarding process so you can focus on growth along with genuine Microsoft products.
               </p>
-              <ul
-                className={
-                  "flex flex-col  gap-4 text-[16px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
-                }
-              >
-                <>
-                  <li className="flex gap-x-1.5 items-center">
-                    <CheckIcon />
-                    Effortless Website Operations
-                  </li>
-                  <li className="flex gap-x-1.5 items-center">
-                    <CheckIcon />
-                    Blazing Fast Content Delivery
-                  </li>
-                </>
-                <>
-                  <li className="flex gap-x-1.5 items-center">
-                    <CheckIcon />
-                    Flexible Storage for Growth
-                  </li>
-                  <li className="flex gap-x-1.5 items-center">
-                    <CheckIcon />
-                    Easy Website Scaling
-                  </li>
-                </>
-              </ul>
-              <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
 
+              <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
                 <Button
                   href="#plans"
                   aria-label="Navigate to plans section"
@@ -101,7 +73,7 @@ function Hero() {
                 <div className="flex p-[14px]">
                   <div className="flex flex-1 flex-col h-full justify-between">
                     <p className="text-[12px]">Visits today</p>
-                    <p className="flex gap-2 items-center"><span className="font-bold text-[29px] font-bold text-[#181818]">1,234</span>
+                    <p className="flex gap-2 items-center"><span className="font-bold text-[29px] font-bold text-[#181818]">90,210</span>
                       <span className="flex gap-1 items-center text-[12px]"><svg width="7" height="11" viewBox="0 0 7 11" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M3.8254 0.138824C3.64029 -0.0462847 3.34017 -0.0462847 3.15507 0.138824L0.138548 3.15534C-0.0465603 3.34045 -0.0465603 3.64057 0.138548 3.82568C0.323657 4.01079 0.623777 4.01079 0.808885 3.82568L3.49023 1.14433L6.17158 3.82568C6.35669 4.01079 6.65681 4.01079 6.84192 3.82568C7.02703 3.64057 7.02703 3.34045 6.84192 3.15534L3.8254 0.138824ZM3.49023 10.902H3.96423L3.96423 0.473992H3.49023H3.01623L3.01623 10.902H3.49023Z" fill="#0CB600" />
                       </svg>
