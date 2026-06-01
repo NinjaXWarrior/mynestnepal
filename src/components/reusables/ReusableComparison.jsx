@@ -51,6 +51,7 @@ const ComparisonSection = ({
   colsOnDesktop = 3,
   buttonLabel = "Select Plan",
   buttonClassName = "",
+  bgColor = "",
 }) => {
   const [indexState, setIndexState] = useState({
     initialIndex: 0,
@@ -78,7 +79,7 @@ const ComparisonSection = ({
       : "lg:grid-cols-5";
 
   return (
-    <section className="bg-[#FFF8F3]">
+    <section className={`${bgColor}`}>
       <div className="container pb-10">
         <ComparisonHeader title={headerTitle} />
 

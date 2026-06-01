@@ -27,7 +27,7 @@ export default function MicrosoftFeatures() {
     ];
 
     return (
-        <section className=" min-h-screen py-16 px-4 sm:px-6 lg:px-8 ">
+        <section className=" min-h-screen py-12 px-4 sm:px-6 lg:px-8 ">
             <div className="container mx-auto text-center">
 
                 <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-slate-900 tracking-tight">
@@ -245,16 +245,16 @@ export default function MicrosoftFeatures() {
                 </p>
 
                 {/* CTA Buttons */}
-                <div className="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4">
-                    <button className="w-full sm:w-auto bg-[#0067b8] hover:bg-[#005da6] text-white font-medium px-6 py-2.5 rounded text-sm transition-colors shadow-sm">
+                <div className="mt-4 lg:mt-8 flex flex-row justify-center items-center gap-4">
+                    <button className="bg-[#0067b8] hover:bg-[#005da6] text-white font-medium px-4 py-2.5 rounded text-sm transition-colors shadow-sm">
                         Get Started
                     </button>
-                    <button className="w-full sm:w-auto bg-white hover:bg-slate-50 text-slate-700 font-medium px-6 py-2.5 rounded text-sm border border-slate-300 transition-colors shadow-sm flex items-center justify-center gap-1">
+                    <button className='bg-white hover:bg-slate-50 text-slate-700 font-medium px-4 py-2.5 rounded text-sm border border-slate-300 transition-colors shadow-sm flex items-center justify-center gap-1' variant="outline">
                         Request Pricing <span>↗</span>
                     </button>
                 </div>
 
-                <div className="mt-24 mb-12">
+                <div className=" mt-8 lg:mt-16 mb-8">
                     <h3 className="text-2xl sm:text-3xl lg:text-4xl font-medium text-slate-900 tracking-tight">
                         Everyday tasks, made simpler
                     </h3>

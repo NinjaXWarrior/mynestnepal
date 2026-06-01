@@ -202,28 +202,24 @@ const WhyLtsc = ({
     <section className="relative overflow-hidden">
       {customBg && (
         <div className="absolute inset-0">
-          {/* <div className="w-full h-full relative">
+          <div className="w-full h-full relative">
             <Image
-              src="/revamp/microsoft/gradient.webp"
+              src="/revamp/microsoft/gradient-Why-Ltsc.webp"
               alt="Background"
               fill
-              className="object-cover object-center scale-150 blur-xl opacity-10"
+              className="object-cover object-center blur-xl opacity-100"
               priority
             />
-          </div> */}
+          </div>
         </div>
       )}
 
       <div className="container mp-4 sm:mp-8 lg:p-12 md:pb-20 relative">
-
-
         {/* Heading */}
         <div className="pb-16">
           <span className="badge">Solutions</span>
           <h2 className="">{title}</h2>
         </div>
-
-
 
         {/* Accordion — key={activeTab} resets accordion state cleanly on tab switch */}
         <Accordion
@@ -232,7 +228,6 @@ const WhyLtsc = ({
         />
       </div>
     </section>
-
   );
 };
 
