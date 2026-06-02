@@ -44,7 +44,7 @@ const logos = [
 ];
 
 
-const TrustedBy = ({ bgColor = "bg-white" }) => {
+const TrustedBy = ({ bgColor = "" }) => {
   const [emblaRef] = useEmblaCarousel({ loop: true }, [
     AutoScroll({ speed: 1, stopOnInteraction: false, stopOnMouseEnter: true }),
   ]);

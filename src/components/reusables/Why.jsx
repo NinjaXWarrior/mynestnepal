@@ -10,7 +10,7 @@ const Why = () => {
 
   return (
     <div className="container sm:p-8 lg:p-10">
-      <div className="relative w-full min-h-153.75 rounded-2xl sm:rounded-none sm:min-h-75 md:min-h-112.5 lg:min-h-[450px] 2xl:min-h-[500px] py-7 md:py-10 lg:py-12 overflow-hidden px-4 content-start sm:content-center">
+      <div className="relative w-full min-h-153.75 rounded-2xl sm:rounded-none sm:min-h-75 md:min-h-112.5 lg:min-h-[400px] 2xl:min-h-[420px] py-7 md:py-10 lg:py-12 overflow-hidden px-4 content-start sm:content-center">
         <Image
           src={bg_desktop}
           alt="Home banner background"
@@ -27,8 +27,8 @@ const Why = () => {
         />
 
         <section>
-          <div className="relative z-10 w-full sm:w-[60%] xl:w-[40%] 2xl:w-[35%] space-y-6 px-2 lg:px-6">
-            <h2 className="text-white! sm:w-[75%] 2xl:w-[80%]">{title}</h2>
+          <div className="relative z-10 w-full sm:w-[60%] xl:w-[40%] 2xl:w-[40%] space-y-6 px-2 lg:px-6">
+            <h2 className="text-white! sm:w-[75%] 2xl:w-full">{title}</h2>
             <p className="font-normal text-[16px] leading-[130%] tracking-normal text-white lg:text-justify">
               {description}
             </p>

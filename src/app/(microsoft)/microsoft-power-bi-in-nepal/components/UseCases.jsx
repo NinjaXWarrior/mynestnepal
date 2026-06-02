@@ -52,9 +52,8 @@ export const UseCases = () => {
     <section
       className="relative w-full min-h-screen px-8 py-16 md:px-16 lg:px-24 bg-cover bg-center bg-no-repeat flex flex-col justify-center font-sans text-[#111111]"
       style={{
-        // Replace with your actual background image file/path
         backgroundImage:
-          "linear-gradient(to bottom right, rgba(240,253,244,0.7), rgba(239,246,255,0.7)), url('path-to-your-bg-image.png')",
+          "url('/revamp/microsoft-powerbi/UseCasebg.webp')",
       }}
     >
       {/* Header Area */}

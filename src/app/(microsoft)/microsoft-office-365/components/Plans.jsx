@@ -118,11 +118,11 @@ function Plans() {
             }
             id="plans"
           >
-            Get{" "}
+             Choose the Best{" "}
             <span className="ms-office-365-text-gradient">
-              Microsoft Office 365{" "}
+              Microsoft 365 Plan{" "}
             </span>
-            with Nest Nepal
+            for Your Business
           </h2>
         </div>
          <div className="flex justify-center my-8 gap-4">

@@ -1,17 +1,15 @@
-import "./globals.css";
 import "react-toastify/dist/ReactToastify.css";
-import { montserrat } from "./fonts";
+import "./globals.css";
 
-import WhoisContext from "@/context/WhoisContext";
+import OfferBar from "@/components/layout/OfferBar";
 import NavbarMenuContext from "@/context/NavbarMenuContext";
 import OfferContext from "@/context/OfferContext";
-import OfferBar from "@/components/layout/OfferBar";
+import WhoisContext from "@/context/WhoisContext";
 
+import { helvetica } from "@/components/font/helvetica";
+import AdContext from "@/context/AdContext";
 import Script from "next/script";
 import ClientProviders from "./ClientProviders";
-import AdContext from "@/context/AdContext";
-import { helvetica } from "@/components/font/helvetica";
-import TopHeader from "@/components/TopHeader";
 
 export default function RootLayout({ children }) {
   return (
@@ -87,7 +85,6 @@ export default function RootLayout({ children }) {
             <AdContext>
               <NavbarMenuContext>
                 <ClientProviders />
-                <TopHeader/>
                 <main>{children}</main>
               </NavbarMenuContext>
             </AdContext>

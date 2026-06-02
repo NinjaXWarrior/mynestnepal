@@ -4,23 +4,23 @@
       "label": "Featured solutions",
       "accordion": [
         {
-          "title": "Cloud Productivity Suite",
-          "content": "Access Word, Excel, PowerPoint, Outlook, and more from anywhere with cloud-powered Microsoft 365 apps for seamless productivity across devices.",
+          "title": "Research with Ease",
+          "content": "Find information faster, summarize content instantly, and gain AI-powered insights across documents, emails, and business data.",
           "image": "/revamp/microsoft/research.avif"
         },
         {
-          "title": "Collaboration & Communication",
-          "content": "Enhance teamwork with Teams, SharePoint, and OneDrive integration for real-time collaboration, file sharing, and communication.",
+          "title": "Plan with Precision",
+          "content": "Organize projects, manage schedules, and make informed decisions with intelligent collaboration and productivity tools.",
           "image": "/revamp/microsoft/protect.avif"
         },
         {
-          "title": "Advanced Security & Compliance",
-          "content": " Protect sensitive business data with Office 365 enterprise security tools, compliance features, and identity management across your environment.",
+          "title": "Create with Confidence",
+          "content": "Build professional documents, presentations, spreadsheets, and reports using powerful Microsoft 365 applications.",
           "image": "/revamp/microsoft/plans.avif"
         },
         {
-          "title": "AI & Automation Tools",
-          "content": "Leverage Microsoft 365 AI features like Editor, Designer, and Power Automate to streamline workflows and improve productivity.",
+          "title": "Protect What Matters Most",
+          "content": "Keep business data secure with advanced security, compliance controls, and enterprise-grade protection.",
           "image": "/revamp/microsoft/planit.avif"
         }
       ]
@@ -103,13 +103,13 @@
   ],
   "features1": [
     {
-      "title": "Access essential tools for writing, data analysis, and presentations."
+      "title": "Manage emails, meetings, and schedules seamlessly in Outlook."
     },
     {
-      "title": "Work together in real-time with your team on shared documents and projects."
+      "title": "Access files anytime with OneDrive cloud synchronization."
     },
     {
-      "title": "Seamlessly integrate with Teams, SharePoint, and other apps for smoother workflows."
+      "title": "Automate repetitive tasks using built-in AI and smart suggestions."
     },
     {
       "title": "Stay productive by accessing your files on any device with cloud storage and syncing."
@@ -117,13 +117,13 @@
   ],
   "features": [
     {
-      "title": "Select from a variety of plans to suit your team's size and needs."
+      "title": "Upgrade plans and features without complex migrations"
     },
     {
-      "title": "Easily add or remove users as your business evolves."
+      "title": "Scale cloud storage and collaboration tools as teams grow"
     },
     {
-      "title": "Enjoy cost-effective solutions for teams of all sizes."
+      "title": "Manage users, permissions, and access from one dashboard"
     },
     {
       "title": "Access advanced enterprise tools as your business grows."

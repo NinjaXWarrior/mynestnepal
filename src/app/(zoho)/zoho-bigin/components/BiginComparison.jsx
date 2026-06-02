@@ -54,7 +54,7 @@ const CRM_PLANS = [
     ],
   },
   {
-    planName: "CRM Professional",
+    planName: "CRM lorem",
     price: {
       monthly: 2400,
       annually: 23040,
@@ -86,7 +86,7 @@ const CRM_PLANS = [
     ],
   },
   {
-    planName: "CRM Enterprise",
+    planName: "CRM lorem",
     price: {
       monthly: 4800,
       annually: 46080,
@@ -115,10 +115,11 @@ const CRM_PLANS = [
       "✓",
       "✓",
       "-",
+
     ],
   },
   {
-    planName: "CRM Ultimate",
+    planName: "CRM lorem",
     price: {
       monthly: 8000,
       annually: 76800,
@@ -152,26 +153,45 @@ const CRM_PLANS = [
 ];
 
 const CRM_FEATURES = [
-  "Websites",
-  "NVMe SSD Storage",
-  "Bandwidth",
-  "Backups",
-  "MySQL Databases",
-  "Free SSL Certificate",
-  "Email Accounts",
-  "cPanel + 1-Click Install",
-  "Managed WordPress",
-  "Multiple PHP Versions",
-  "PHP, Node.js & Python Support",
-  "Free Website Migration",
-  "24/7 Support",
-  "Data Centers",
-  "99.9% Uptime",
-  "LVE RAM",
-  "Free .COM/.NET/.ORG Domain",
-  "Anycast Nameservers",
-  "SSH Access",
-  "Google Workspace Account",
+  // "Websites",
+  // "NVMe SSD Storage",
+  // "Bandwidth",
+  // "Backups",
+  // "MySQL Databases",
+  // "Free SSL Certificate",
+  // "Email Accounts",
+  // "cPanel + 1-Click Install",
+  // "Managed WordPress",
+  // "Multiple PHP Versions",
+  // "PHP, Node.js & Python Support",
+  // "Free Website Migration",
+  // "24/7 Support",
+  // "Data Centers",
+  // "99.9% Uptime",
+  // "LVE RAM",
+  // "Free .COM/.NET/.ORG Domain",
+  // "Anycast Nameservers",
+  // "SSH Access",
+  // "Google Workspace Account",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
+  "Lorem ipsum",
 ];
 
 const BILLING_CYCLES = [
@@ -209,7 +229,7 @@ export default function ZohoComparison() {
         savingsMap={SAVINGS_MAP}
         termLabelMap={TERM_LABEL_MAP}
         renewalDateString={getRenewalDate(billingCycle)}
-        headerTitle="Detailed tech specs for all your plans !"
+        headerTitle="Lorem"
         colsOnDesktop={3}
         colsOnMobile={1}
         buttonLabel="Select Plan"

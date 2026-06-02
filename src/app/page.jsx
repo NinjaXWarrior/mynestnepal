@@ -1,4 +1,5 @@
 // import HostingCards from "@/components/home/CardsSection";
+import TopHeader from "@/components/TopHeader";
 import HostingCards from "@/components/home/CardsSection";
 import DataCenter from "@/components/home/DataCenter";
 import FAQS from "@/components/home/FAQS";
@@ -42,7 +43,8 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <>
+    <main>
+      <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
@@ -63,6 +65,6 @@ export default function Home() {
       <Why />
       <FAQS />
       <Footer />
-    </>
+    </main>
   );
 }

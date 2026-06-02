@@ -18,6 +18,10 @@ import FeaturesList from "./components/FeaturesList";
 import Why from "@/components/reusables/Why";
 import PeopleReview from "@/components/home/PeopleReview";
 import UseCases from "./components/UseCases";
+import { Power } from "lucide-react";
+import PowerBiCTA from "./components/PowerBiCTA";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import FeatureAccordian from "./components/FeatureAccordian";
 
 
 export const metadata = {
@@ -50,17 +54,19 @@ const page = () => {
       <SEOSchema />
       <Hero />
       <TrustedBy />
-      {/* <Plans /> */}
+      <Plans />
       {/* <Data /> */}
       {/* <BeginJourney /> */}
       {/* <Complete /> */}
-      <Transform />
+      {/* <Transform /> */}
       {/* <Workspace /> */}
       {/* <Defender /> */}
       {/* <Turn /> */}
+      <FeatureAccordian />
       <UseCases />
+      <PowerBiCTA />
       <FeaturesList />
-      <PeopleReview />
+      <PeoplesChoice bgImage="revamp/microsoft-powerbi/powerbigradient.png" />
       <Why />
       <FAQS />
       {/* <Collaborate /> */}

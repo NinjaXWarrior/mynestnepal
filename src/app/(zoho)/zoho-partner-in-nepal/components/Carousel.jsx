@@ -1,0 +1,190 @@
+'use client';
+
+import React, { useState, useEffect, useRef } from 'react';
+import Image from 'next/image';
+
+
+export default function StaggeredCarousel() {
+    const [activeIndex, setActiveIndex] = useState(3); // Centered default (Zoho CRM)
+    const [isHovered, setIsHovered] = useState(false);
+    const autoplayTimer = useRef(null);
+
+    const products = [
+        {
+            id: 'zoho-mail',
+            title: 'Zoho Mail',
+            image: '/revamp/zoho/carousel/zohomail.webp',
+            bgImage: '/revamp/zoho/carousel/zohomailbg.webp',
+            textColor: 'text-slate-900',
+            accentColor: 'bg-blue-600',
+            description: 'Emails, calls, WhatsApp, social media. Bigin pulls every channel together so nothing slips through.',
+        },
+        {
+            id: 'zepto-mail',
+            title: 'Zepto Mail',
+            image: '/revamp/zoho/carousel/zepto-mail.webp',
+            bgImage: '/revamp/zoho/carousel/zeptomailbg.webp',
+            textColor: 'text-white',
+            accentColor: 'bg-indigo-400',
+            description: 'NordVPN helps protect your devices from viruses and other malware by scanning your downloading files.',
+        },
+        {
+            id: 'zoho-bigin',
+            title: 'Zoho Bigin',
+            image: '/revamp/zoho/carousel/zoho-bigin.webp',
+            bgImage: '/revamp/zoho/carousel/zohobiginbg.webp',
+            textColor: 'text-white',
+            accentColor: 'bg-emerald-400',
+            description: "You won't have to deal with dangerous websites, fake shops, and phishing links — NordVPN helps block them.",
+        },
+        {
+            id: 'zoho-crm',
+            title: 'Zoho CRM',
+            image: '/revamp/zoho/carousel/zoho-crm.svg.webp',
+            bgImage: '/revamp/zoho/carousel/crmbg.webp',
+            textColor: 'text-[#0F172A]',
+            accentColor: 'bg-blue-600',
+            description: "You don't have to worry about online tracking and intrusive ads — Zoho helps block them automatically so websites can't track you.",
+        },
+        {
+            id: 'zoho-workplace',
+            title: 'Zoho Workplace',
+            image: '/revamp/zoho/carousel/zoho-workplace.webp',
+            bgImage: '/revamp/zoho/carousel/zohoworkplacebg.webp',
+            textColor: 'text-white',
+            accentColor: 'bg-sky-400',
+            description: 'Remember tracking deals on a whiteboard? Workplace does that, without the markers. One dashboard for teams.',
+        },
+        {
+            id: 'zoho-campaign',
+            title: 'Zoho Campaign',
+            image: '/revamp/zoho/carousel/zohocampaign.webp',
+            bgImage: '/revamp/zoho/carousel/zohocampaignbg.webp',
+            textColor: 'text-slate-900',
+            accentColor: 'bg-orange-600',
+            description: 'Extend CRM functionalities by integrating with apps for marketing, sales, finance, booking, and telephony.',
+        },
+        {
+            id: 'zoho-invoice',
+            title: 'Zoho Invoice',
+            image: '/revamp/zoho/carousel/zoho-invoice.webp',
+            bgImage: '/revamp/zoho/carousel/zohoinvoicebg.webp',
+            textColor: 'text-white',
+            accentColor: 'bg-amber-400',
+            description: 'All-in-one invoicing productivity suite that structures quotes, payments, tracking, and customer balance data.',
+        }
+    ];
+
+    // Infinite looping slide updater
+    const nextSlide = () => {
+        setActiveIndex((prevIndex) => (prevIndex + 1) % products.length);
+    };
+
+    // Autoplay loop setup matching continuous interactive states
+    useEffect(() => {
+        if (!isHovered) {
+            autoplayTimer.current = setInterval(() => {
+                nextSlide();
+            }, 3000); // Transitions safely every 3 seconds
+        }
+
+        return () => {
+            if (autoplayTimer.current) {
+                clearInterval(autoplayTimer.current);
+            }
+        };
+    }, [isHovered]);
+
+    return (
+        <section
+            className="w-full  py-24 pb-28 px-4 xl:scale-115  overflow-hidden flex flex-col items-center justify-between  relative"
+            onMouseEnter={() => setIsHovered(true)}
+            onMouseLeave={() => setIsHovered(false)}
+        >
+
+            {/* Top Section Copy */}
+            <div className="flex flex-col items-center justify-center text-center space-y-4 z-10">
+                <span className="bg-slate-200 text-slate-700 text-sm font-semibold px-4 py-1.5 rounded-full tracking-wide">
+                    Our Features
+                </span>
+                <h2 className="">
+                    What Services do we provide?
+                </h2>
+                <button className="bg-[#0066FF] hover:bg-[#0066FF] text-white font-medium text-sm px-5 py-2.5 rounded-xl  flex items-center gap-2 transition active:scale-95">
+                    Explore all products <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M4.96326 11.9109L18.8594 11.9109M11.9113 18.859L18.8594 11.9109L11.9113 4.96289" stroke="white" stroke-width="1.48887" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg></span>
+                </button>
+            </div>
+
+            {/* Infinite Staggered Deck Component Frame */}
+            <div className="relative w-full container h-[460px] mt-12 flex items-center justify-center">
+                {products.map((product, index) => {
+                    let offset = index - activeIndex;
+                    if (offset < -Math.floor(products.length / 2)) {
+                        offset += products.length;
+                    } else if (offset > Math.floor(products.length / 2)) {
+                        offset -= products.length;
+                    }
+
+                    const absOffset = Math.abs(offset);
+
+                    // Straight card staggered layout translations
+                    const translateX = offset * 135; // Uniform side space gaps
+                    const scale = 1 - absOffset * 0.07;
+                    const zIndex = 50 - absOffset;   // Active card stays strictly on top
+                    const translateY = absOffset * 10; // Subtle downward stagger alignment shift
+                    const opacity = 1
+
+                    return (
+                        <div
+                            key={product.id}
+                            onClick={() => setActiveIndex(index)}
+                            style={{
+                                transform: `translateX(${translateX}px) translateY(${translateY}px) scale(${scale})`,
+                                zIndex: zIndex,
+                                backgroundImage: `url(${product.bgImage})`,
+                                backgroundSize: '120%',
+                                backgroundPosition: 'center',
+                                opacity: opacity,
+                                transition: 'transform 1s cubic-bezier(0.22, 1, 0.36, 1), opacity 1s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 1s cubic-bezier(0.22, 1, 0.36, 1)',
+                                willChange: 'transform, opacity',
+                            }}
+                            className={`absolute top-0 w-[300px] md:w-[450px] h-[450px] ${product.textColor} rounded-[28px] pt-6 px-5 xl:px-8 xl:pt-8 flex flex-col justify-between overflow-hidden shadow-xl  border-white/10 cursor-pointer select-none`}
+                        >
+                            {/* Card Header Info */}
+                            <div className="space-y-3">
+                                <h3 className="text-xl md:text-2xl font-bold tracking-tight">{product.title}</h3>
+                                <p className=" leading-relaxed  line-clamp-4">
+                                    {product.description}
+                                </p>
+                            </div>
+
+                            {/* Dynamic Inner Simulated Workspace Dashboards */}
+                            <div className={`${index !== 5 && 'w-[108%] translate-x-10 '} h-56  text-slate-700 border-t border-x border-slate-200/50 flex items-center justify-center`}>
+                                {product.image ? (
+                                    <div className="w-full h-full flex items-center justify-center">
+                                        <Image
+                                            src={product.image}
+                                            alt={product.title}
+                                            width={520}
+                                            height={460}
+                                            className={`${index !== 5 ? 'h-70 w-[120%] object-cover object-left' : 'h-56 object-contain -translate-y-5 object-center'} `}
+                                        />
+                                    </div>
+                                ) : (
+                                    <div className="text-xs text-slate-500">Preview</div>
+                                )}
+
+                            </div>
+                        </div>
+                    );
+                })}
+            </div>
+
+
+
+        </section>
+    );
+}
