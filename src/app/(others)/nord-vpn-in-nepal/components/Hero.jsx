@@ -10,13 +10,9 @@ import { useState } from "react";
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("aws");
+
   return (
     <section className="relative bg-[#F0F7FF]">
-
-      {/* <div className="absolute left-box -translate-x-[30%]"></div> */}
-
-      {/* <div className="absolute left-box right-0 translate-x-[30%]"></div> */}
-
       <Modal
         isModalOpen={isModalOpen}
         setIsModalOpen={setIsModalOpen}
@@ -24,7 +20,7 @@ function Hero() {
         setActiveTab={setActiveTab}
       />
       <div className="container my-3">
-        <div className=" bg-cover grid lg:grid-cols-2 relative rounded-md">
+        <div className=" bg-cover grid lg:grid-cols-2 relative rounded-md items-center ">
           <div className="grid w-full px-0 p-6">
             <div className="flex flex-col justify-center">
               <p className={"pb-5 font-medium text-xs leading-4 "}>
@@ -34,7 +30,7 @@ function Hero() {
               </p>
               <h1
                 className={
-                  "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-xl "}
+                  "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-2xl "}
               >
                 Nord VPN Partner in Nepal for Business Communication & Collaboration
               </h1>
@@ -65,8 +61,21 @@ function Hero() {
                   Get a quotation
                 </Button>
               </div>
+
+              <div className="relative mt-8">
+                <div className="flex items-center relative justify-start h-full w-full">
+                  <Image
+                    width={200}
+                    height={200}
+                    src="/revamp/nord-vpn/hero2.png"
+                    alt="hero girl"
+                    className="object-contain"
+                  />
+                </div>
+              </div>
             </div>
           </div>
+
           <div className="relative lg:block hidden">
             <div className="flex items-end  relative justify-evenly h-full w-full">
               <Image

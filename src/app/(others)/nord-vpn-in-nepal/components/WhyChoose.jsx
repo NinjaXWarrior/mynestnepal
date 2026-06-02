@@ -5,20 +5,6 @@ export default function WhyChoose() {
         <section className="bg-white py-10 px-6 md:px-16 lg:px-24">
             <div className="container mx-auto flex flex-wrap lg:flex-nowrap gap-12 xl:gap-18 2xl:gap-20 items-center">
 
-                {/* Left Column: Video Placeholder */}
-                <div className="relative aspect-square w-full max-w-125 mx-auto lg:mx-0 bg-[#F3F3F3] rounded-2xl flex items-center justify-center group cursor-pointer border border-gray-100 shadow-sm transition hover:shadow-md">
-                    {/* Play Button */}
-                    <div className="w-20 h-20 bg-transparent flex items-center justify-center transition transform group-hover:scale-110">
-                        <svg
-                            className="w-16 h-16 text-[#CCCCCC] group-hover:text-gray-400 transition-colors"
-                            fill="currentColor"
-                            viewBox="0 0 24 24"
-                        >
-                            <path d="M8 5v14l11-7z" />
-                        </svg>
-                    </div>
-                </div>
-
                 {/* Right Column: Features Content */}
                 <div className="space-y-8">
                     <h2 className="text-3xl md:text-4xl lg:text-[42px] font-bold text-gray-900 leading-[1.2] tracking-tight">
@@ -85,6 +71,20 @@ export default function WhyChoose() {
                                 </p>
                             </div>
                         </div>
+                    </div>
+                </div>
+
+                     {/* Left Column: Video Placeholder */}
+                <div className="relative aspect-square w-full max-w-125 mx-auto lg:mx-0 bg-[#F3F3F3] rounded-2xl flex items-center justify-center group cursor-pointer border border-gray-100 shadow-sm transition hover:shadow-md">
+                    {/* Play Button */}
+                    <div className="w-20 h-20 bg-transparent flex items-center justify-center transition transform group-hover:scale-110">
+                        <svg
+                            className="w-16 h-16 text-[#CCCCCC] group-hover:text-gray-400 transition-colors"
+                            fill="currentColor"
+                            viewBox="0 0 24 24"
+                        >
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
                     </div>
                 </div>
 
