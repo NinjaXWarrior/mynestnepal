@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import Image from "next/image";
 import DesktopNav from "./DesktopNav";
 
-function Header() {
+function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
   const [isActive, setIsActive] = useState(false);
 
   const handleClick = () => {
@@ -116,7 +116,7 @@ function Header() {
   };
 
   return (
-    <div className="w-full z-[999]  py-3 bg-white top-0 header">
+    <div className="w-full z-[999]  py-3  top-0 header">
       <header className="container"> 
         <div className="flex items-center  justify-between  gap-4 sm:gap-12 mx-auto">
           <Link href="/" className="shrink-0">
@@ -149,7 +149,10 @@ function Header() {
          
 
           <MobileNav isActive={isActive} handleClick={handleClick} />
-          <DesktopNav />
+          <DesktopNav
+            desktopNavTextClassName={desktopNavTextClassName}
+            desktopNavHoverClassName={desktopNavHoverClassName}
+          />
 
            <div className="block lg:hidden">
             <svg

@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function WhyChoose() {
     return (
-        <section className="bg-white py-10 px-6 md:px-16 lg:px-24">
+        <section className=" py-20 pb-8 px-6 md:px-16 lg:px-24">
             <div className="container mx-auto flex flex-wrap lg:flex-nowrap gap-12 xl:gap-18 2xl:gap-20 items-center">
 
                 {/* Left Column: Video Placeholder */}

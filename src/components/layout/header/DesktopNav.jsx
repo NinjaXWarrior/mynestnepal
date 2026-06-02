@@ -11,7 +11,10 @@ import React, { useContext, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import NavItem from "./NavItem";
 
-const DesktopNav = () => {
+const DesktopNav = ({
+  desktopNavTextClassName = "text-[#353535]",
+  desktopNavHoverClassName = "hover:text-black",
+}) => {
   const [isDomainOpen, setIsDomainOpen] = React.useState(false);
   const [isHostingOpen, setIsHostingOpen] = React.useState(false);
   const [isCloudOpen, setIsCloudOpen] = React.useState(false);
@@ -67,7 +70,7 @@ const DesktopNav = () => {
       setIsHostingOpen(false);
       setIsDomainOpen(false);
       setIsContactOpen(false);
-    }  else if (item === "contact") {
+    } else if (item === "contact") {
       setIsContactOpen(!isContactOpen);
       setVisible(true);
       if (isContactOpen && setVisible) {
@@ -113,7 +116,7 @@ const DesktopNav = () => {
       isCloudOpen ||
       isDomainOpen ||
       isHostingOpen ||
-      isContactOpen     ) {
+      isContactOpen) {
       body.classList.add("overflow-hidden");
     } else {
       body.classList.remove("overflow-hidden");
@@ -132,7 +135,7 @@ const DesktopNav = () => {
     setMounted(true);
   }, []);
 
-  if (!mounted) return null; 
+  if (!mounted) return null;
 
   const updatePreviousOrder = () => {
     setPreviousOrder(currentOrder);
@@ -149,7 +152,10 @@ const DesktopNav = () => {
       >
         <div
           className={
-            "w-max font-medium text-[#353535] flex gap-1.5 xl:gap-2 items-center cursor-pointer hover:text-black "
+            "w-max font-medium flex gap-1.5 xl:gap-2 items-center cursor-pointer " +
+            desktopNavTextClassName +
+            " " +
+            desktopNavHoverClassName
           }
           onClick={() => {
             updatePreviousOrder();
@@ -162,7 +168,10 @@ const DesktopNav = () => {
         </div>
         <div
           className={
-            "w-max font-medium text-[#353535] flex items-center gap-1.5 xl:gap-2 cursor-pointer hover:text-black "
+            "w-max font-medium flex items-center gap-1.5 xl:gap-2 cursor-pointer " +
+            desktopNavTextClassName +
+            " " +
+            desktopNavHoverClassName
           }
           onClick={() => {
             updatePreviousOrder();
@@ -175,7 +184,10 @@ const DesktopNav = () => {
         </div>
         <div
           className={
-            "w-max font-medium text-[#353535] flex items-center gap-1.5 xl:gap-2 cursor-pointer hover:text-black "
+            "w-max font-medium flex items-center gap-1.5 xl:gap-2 cursor-pointer " +
+            desktopNavTextClassName +
+            " " +
+            desktopNavHoverClassName
           }
           onClick={() => {
             updatePreviousOrder();
@@ -1154,11 +1166,16 @@ const DesktopNav = () => {
         )}
       </div>
 
-    
+
       <div className="hidden lg:flex justify-between gap-8 items-center">
         <Link
           href={"https://myaccount.nestwebhost.com/login"}
-          className=" font-medium text-[18px] leading-[24px] tracking-[0px] cursor-pointer"
+          className={
+            "font-medium text-[18px] leading-[24px] tracking-[0px] cursor-pointer " +
+            desktopNavTextClassName +
+            " " +
+            desktopNavHoverClassName
+          }
         >
           Login
         </Link>
