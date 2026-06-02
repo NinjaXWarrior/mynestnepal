@@ -22,7 +22,7 @@ const Hero = () => {
               <p
                 className={"pb-5 font-medium leading-4 text-xs "}
               >
-                <span className="bg-[#F9C779] px-3 py-2 rounded-full">
+                <span className="bg-[#F9C779]/45 px-3 py-2 rounded-full">
                   <span className="  ">
                     Managed Copilot in Nepal
                   </span>
@@ -101,7 +101,7 @@ const Hero = () => {
               height={2000}
               src="/revamp/microsoft/copilot-hero.webp"
               alt="hero girl"
-              className="object-contain"
+              className="object-contain xl:scale-115"
             />
           </div>
         </div>

@@ -1,5 +1,9 @@
+import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
+import TopHeader from "@/components/TopHeader";
+import CopilotFeaturesDark from "./components/CopilotFeatures";
+import CopilotActionSection from "./components/CopilotInAction";
 import FAQ from "./components/FAQS";
 import GetCopilot from "./components/GetCopilot";
 import CopilotHealth from "./components/HealthAtGlance";
@@ -9,10 +13,6 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import SmartCopilot from "./components/SmartCopilot";
 import Solutions from "./components/Solutions";
-import CopilotFeaturesDark from "./components/CopilotFeatures";
-import TrustedBy from "@/components/home/TrustedBy";
-import Comparision from "./components/Comparison";
-import CopilotActionSection from "./components/CopilotInAction";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,24 +39,21 @@ export const metadata = {
 function page() {
   return (
     <>
+      <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
       <div className="bg-[#FFF8F3]">
-      <Hero />
-      <TrustedBy bgColor={"bg-[#FFF8F3]"} />
-      <Plan />
+        <Hero />
+        <TrustedBy bgColor={"bg-[#FFF8F3]"} />
+        <Plan />
       </div>
-      <CopilotFeaturesDark/>
-      <SmartCopilot/>
+      <CopilotFeaturesDark />
+      <SmartCopilot />
       <CopilotActionSection />
-      {/* <KickStart />
-      <Workspace /> */}
-      <GetCopilot/>
-      {/* <CodingAssistant /> */}
-      {/* <Testimonials /> */}
+      <GetCopilot />
       <Solutions />
-      <CopilotHealth/>
+      <CopilotHealth />
       <FAQ />
       <Footer />
     </>

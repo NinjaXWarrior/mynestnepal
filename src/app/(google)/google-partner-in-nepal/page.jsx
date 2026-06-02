@@ -13,6 +13,7 @@ import WhyGoogle from "./components/WhyGoogle";
 import Why from "@/components/reusables/Why";
 import Functionality from "./components/Functionality";
 import SEOSchema from "./components/SEOSchema";
+import TopHeader from "@/components/TopHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,7 +39,9 @@ export const metadata = {
 
 const page = () => {
   return (
-    <div>
+    <main>
+
+      <TopHeader />
       <Header />
       <SEOSchema />
       <Hero />
@@ -53,7 +56,7 @@ const page = () => {
       <Why />
       <FAQS />
       <Footer />
-    </div>
+    </main>
   );
 };
 

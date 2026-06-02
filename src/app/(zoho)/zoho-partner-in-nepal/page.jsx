@@ -15,7 +15,7 @@ export default function Page() {
   return (
     <main className='bg-[#FFF2E0]'>
       <GradientWrapper gradientUrl="/revamp/zoho/gradient.webp" gradientClassName="opacity-100!  blur-lg" whiteOverlay={false}>
-      <TopHeader bgColor='bg' textColor='#000' wrapperClassName="border-b border-gray-300/50" />
+      <TopHeader  />
       <Header />
       <ZohoHeroSection />
       </GradientWrapper>

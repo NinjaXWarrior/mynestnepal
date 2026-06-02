@@ -17,29 +17,35 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
   const pathname = usePathname();
 
   const navbarIconMap = {
+    "/zoho-partner-in-nepal/": {
+      src: "/images/optimized/header/zohowp.png",
+      alt: "Zoho authorized partner Nest Nepal",
+      width: 190,
+      height: 195,
+    },
     "/zoho/": {
       src: "/images/optimized/header/zohowp.png",
       alt: "Zoho authorized partner Nest Nepal",
-      width: 226,
-      height: 226,
+      width: 190,
+      height: 195,
     },
     "/zoho-mail/": {
       src: "/images/optimized/header/zohowp.png",
       alt: "Zoho authorized partner Nest Nepal",
-      width: 226,
-      height: 226,
+      width: 190,
+      height: 195,
     },
     "/zoho-crm/": {
       src: "/images/optimized/header/zohowp.png",
       alt: "Zoho authorized partner Nest Nepal",
-      width: 226,
-      height: 226,
+      width: 190,
+      height: 195,
     },
     "/zoho-bigin/": {
       src: "/images/optimized/header/zohowp.png",
       alt: "Zoho authorized partner Nest Nepal",
-      width: 226,
-      height: 226,
+      width: 190,
+      height: 195,
     },
     "/microsoft-office-365/": {
       src: "/images/optimized/header/microsoft.png",
@@ -56,7 +62,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
     "/microsoft-copilot-in-nepal/": {
       src: "/images/optimized/header/microsoft.png",
       alt: "Google Workspace with nest nepal",
-      width: 200,
+      width: 190,
       height: 200,
     },
     "/microsoft-azure/": {
@@ -80,20 +86,26 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
     "/g-suite/": {
       src: "/images/optimized/header/gcc.png",
       alt: "Google Workspace with nest nepal",
-      width: 226,
-      height: 226,
+      width: 190,
+      height: 195,
     },
     "/google-cloud/": {
       src: "/images/optimized/header/gcc.png",
       alt: "Google Workspace with nest nepal",
-      width: 226,
-      height: 226,
+      width: 190,
+      height: 195,
     },
     "/zoom/": {
       src: "/images/optimized/header/zoom.png",
       alt: "Google Workspace with nest nepal",
-      width: 226,
-      height: 226,
+      width: 190, 
+      height: 195,
+    },
+    "/zoom-partner-in-nepal/": {
+      src: "/images/optimized/header/zoom-white.png",
+      alt: "Google Workspace with nest nepal",
+      width: 190,
+      height: 195,
     },
     "/adobe/": {
       src: "/images/optimized/header/adobe.png",
@@ -117,7 +129,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
 
   return (
     <div className="w-full z-[999]  py-3  top-0 header">
-      <header className="container"> 
+      <header className="container">
         <div className="flex items-center  justify-between  gap-4 sm:gap-12 mx-auto">
           <Link href="/" className="shrink-0">
             <Image
@@ -146,7 +158,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
               />
             )}
           </Link>
-         
+
 
           <MobileNav isActive={isActive} handleClick={handleClick} />
           <DesktopNav
@@ -154,7 +166,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
             desktopNavHoverClassName={desktopNavHoverClassName}
           />
 
-           <div className="block lg:hidden">
+          <div className="block lg:hidden">
             <svg
               onClick={handleClick}
               xmlns="http://www.w3.org/2000/svg"
