@@ -1,4 +1,5 @@
 "use client";
+import LightRays from "@/components/reusables/LightRays";
 import gsap from "gsap";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import Image from "next/image";
@@ -303,22 +304,28 @@ const WhyLtsc = ({
   const [activeTab, setActiveTab] = useState(0);
 
   return (
-    <section className="relative container rounded-3xl text-white overflow-hidden">
+    <section className="relative container rounded-3xl mb-10 text-white overflow-hidden">
       {customBg && (
-        <div className="absolute inset-0">
-          <div className="w-full h-full  overflow-hidden relative">
-            <Image
-              src="/revamp/zoho/Background.webp"
-              alt="Background"
-              fill
-              className="object-cover object-top  "
-              priority
-            />
-          </div>
-        </div>
+        <div className="absolute zoho-hero-gradient inset-0 ">
+        <LightRays
+          raysOrigin="top-center"
+          raysColor="#ffffff"
+          raysSpeed={1}
+          lightSpread={0.4}
+          rayLength={4}
+          followMouse={true}
+          mouseInfluence={0.1}
+          noiseAmount={0}
+          distortion={ 0.1}
+          className="custom-rays"
+          pulsating={false}
+          fadeDistance={0.6}
+          saturation={1}
+        />
+      </div>
       )}
 
-      <div className=" mp-4 sm:mp-8 lg:p-12 md:pb-20 relative">
+      <div className=" mp-4 z-20 sm:mp-8 lg:p-12 md:pb-20 relative">
 
 
         {/* Heading */}

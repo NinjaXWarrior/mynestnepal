@@ -11,7 +11,7 @@ import Hero from "./components/Hero";
 import HostingPlans from "./components/HostingPlans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import ZohoFeatures from "./components/ZohoFeatures";
+import WhyLtsc from "./components/ZohoFeatures";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -46,7 +46,7 @@ function page() {
         <TrustedBy />
         <HostingPlans />
       </div>
-      <ZohoFeatures />
+      <WhyLtsc />
       <AllInOne/>
       <ZohoComparison/>
       <FeatureCards/>

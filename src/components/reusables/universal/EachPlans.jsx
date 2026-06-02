@@ -18,7 +18,9 @@ function EachPlans({
   renews,
   children,
   border,
-  height
+  height,
+  primaryColor = "bg-[#2267ee] border-[#2267ee]!",
+  chevronColor = "border-[#2267ee]",
 }) {
   const currentDate = new Date();
 
@@ -76,19 +78,15 @@ function EachPlans({
       >
         <div
           className={cn(
-            "bg-[#2267ee] w-full uppercase font-medium text-white text-[12.5px] px-4 py-2 text-center relative",
-            dmsansfont,
-            featured ? "visible" : "invisible"
+            `${primaryColor} w-full uppercase font-medium text-white text-[12.5px] px-4 py-2 text-center relative`,            featured ? "visible" : "invisible"
           )}
         >
           Recommended
-          <div className="w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent border-b-[20px] border-[#2267ee] absolute right-[50%] left-[50%] -bottom-3 -translate-x-[50%] rotate-180"></div>
+          <div className={`w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent border-b-[20px] ${chevronColor} absolute right-[50%] left-[50%] -bottom-3 -translate-x-[50%] rotate-180`}></div>
         </div>
         <div
           className={
-            `px-5 mt-8 py-1 w-fit font-semibold text-black  text-lg leading-[21px] ` +
-            dmsansfont
-          }
+            `px-5 mt-8 py-1 w-fit font-semibold text-black  text-lg leading-[21px] `           }
         >
           {productTitle}
         </div>
@@ -97,15 +95,13 @@ function EachPlans({
         >
           <div
             className={
-              "text-[14.5px] py-3 text-[#393939] font-light leading-6 " +
-              dmsansfont
-            }
+              "text-[14.5px] py-3 text-[#393939] font-light leading-6 "             }
           >
             {productMoto}
           </div>
           <div className="flex flex-col items-start w-full py-2">
             <div className="flex items-end justify-start mb-3">
-              <div className={`text-5xl font-bold ` + dmsansfont}>
+              <div className={`text-5xl font-bold ` }>
                 <span className="text-lg">Rs.</span>
                 {offer && offer === "active" ? (
                   <>
@@ -168,7 +164,7 @@ function EachPlans({
               </div>
 
               <span
-                className={"text-lg font-[500] text-[#707070] " + dmsansfont}
+                className={"text-lg font-[500] text-[#707070] " }
               >
                 /{duration}
               </span>
@@ -176,14 +172,12 @@ function EachPlans({
             <div>
               <span
                 className={
-                  "bg-[#BBFFAA] text-[#242424] font-medium text-sm px-2 py-0.5 " +
-                  dmsansfont
-                }
+                  "bg-[#BBFFAA] text-[#242424] font-medium text-sm px-2 py-0.5 "                 }
               >
                 {savings}
               </span>
             </div>
-            <div className={"mt-4 text-[12.5px] " + dmsansfont}>
+            <div className={"mt-4 text-[12.5px] " }>
               <div className="text-[#707070] ">
                 {renews ? (
                   <p>{renews}</p>
@@ -251,9 +245,9 @@ function EachPlans({
 
           <Link
             href={buyLink}
-            className={`py-2 border-2 px-12 rounded-md text-center mt-1 hover:shadow-lg hover:text-white hover:bg-[#0062CA] hover:border-[#0062CA] border-black transition-all duration-300 ease-in-out w-full ${featured ? 'bg-[#0062CA] text-white border-[#0062CA]!' : 'bg-transparent text-black'}`}
+            className={`py-2 border-2 px-12 rounded-md text-center mt-1 hover:shadow-lg hover:text-white hover:opacity-90 border-black transition-all duration-300 ease-in-out w-full ${featured ? `${primaryColor} text-white ` : 'bg-transparent text-black'}`}
           >
-            <div className={" font-semibold " + dmsansfont}>{buttonName}</div>
+            <div className={" font-semibold " }>{buttonName}</div>
           </Link>
 
           <div className="w-full mt-2 flex flex-col">{children}</div>
