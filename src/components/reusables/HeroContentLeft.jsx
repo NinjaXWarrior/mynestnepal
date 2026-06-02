@@ -16,6 +16,7 @@ export default function HeroContentLeft({
   primaryBtn,
   secondaryBtn,
   featureIconColor,
+  stackedAvatars,
   featureTextColor = "text-gray-800",
 }) {
   // 2. Define the modal states directly inside this component
@@ -149,7 +150,34 @@ export default function HeroContentLeft({
               </svg>
             </button>
           )}
+
         </div>
+          {/* 2. Generic Stacked Avatars/Icons Section */}
+          {stackedAvatars?.show &&
+            stackedAvatars.items &&
+            stackedAvatars.items.length > 0 && (
+              <div className="flex flex-col gap-3 mt-2">
+                {stackedAvatars.label && (
+                  <span className="text-sm md:text-base font-bold text-gray-800">
+                    {stackedAvatars.label}
+                  </span>
+                )}
+                <div className="flex items-center -space-x-4 overflow-hidden">
+                  {stackedAvatars.items.map((item, idx) => (
+                    <div
+                      key={idx}
+                      className="inline-block h-9 w-9 md:h-10 md:w-10 rounded-full bg-cover bg-center flex-shrink-0"
+                      style={{
+                        backgroundImage: item?.imageSrc
+                          ? `url(${item.imageSrc})`
+                          : "none",
+                      }}
+                      title={item?.alt || ""}
+                    />
+                  ))}
+                </div>
+              </div>
+            )}
       </div>
     </>
   );

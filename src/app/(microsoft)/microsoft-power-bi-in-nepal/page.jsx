@@ -66,7 +66,7 @@ const page = () => {
       <UseCases />
       <PowerBiCTA />
       <FeaturesList />
-      <PeoplesChoice bgImage="revamp/microsoft-powerbi/powerbigradient.png" />
+      <PeoplesChoice bgImage="/revamp/microsoft-powerbi/powerbigradient.png" />
       <Why />
       <FAQS />
       {/* <Collaborate /> */}

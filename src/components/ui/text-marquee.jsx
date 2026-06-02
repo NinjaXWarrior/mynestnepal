@@ -17,7 +17,7 @@ import { cn } from '@/lib/utils';
 const Component = forwardRef(({
   children,
   baseVelocity = -5,
-  clasname,
+  className,
   scrollDependent = false,
   delay = 0,
 }, ref) => {
@@ -70,10 +70,10 @@ const Component = forwardRef(({
         className='flex whitespace-nowrap gap-10 flex-nowrap'
         style={{ x }}
       >
-        <span className={cn(`block text-2xl uppercase tracking-wider!`, clasname)}>{children}</span>
-        <span className={cn(`block text-2xl uppercase tracking-wider!`, clasname)}>{children}</span>
-        <span className={cn(`block text-2xl uppercase tracking-wider!`, clasname)}>{children}</span>
-        <span className={cn(`block text-2xl uppercase tracking-wider!`, clasname)}>{children}</span>
+        <span className={cn(`block text-2xl uppercase tracking-wider!`, className)}>{children}</span>
+        <span className={cn(`block text-2xl uppercase tracking-wider!`, className)}>{children}</span>
+        <span className={cn(`block text-2xl uppercase tracking-wider!`, className)}>{children}</span>
+        <span className={cn(`block text-2xl uppercase tracking-wider!`, className)}>{children}</span>
       </motion.div>
     </div>
   );

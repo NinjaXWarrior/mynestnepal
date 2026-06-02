@@ -1,4 +1,4 @@
-import AwsOptimization from "@/app/aws/components/AwsOptimization";
+import AwsOptimization from "@/app/(others)/aws/components/AwsOptimization";
 
 export default function Features() {
     const checkItems = [
