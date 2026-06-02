@@ -14,6 +14,11 @@ import Turn from "./components/Turn";
 import Workspace from "./components/Workspace"
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import TextMarquee from "./components/TextMarquee";
+import WhyChoose from "./components/WhyChoose";
+import HowNordVpnHelps from "./components/HowNordVpnHelps";
+import ZoomServicesGrid from "./components/ZoomServicesGrid";
+import ServicesSection from "./components/ServicesSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -44,17 +49,22 @@ const page = () => {
       <SEOScript />
       <SEOSchema />
       <Hero />
-      <Plans />
-      <WhyVPN />
-      <Access />
-      <Unlock />
-      <Secured />
+      <TextMarquee />
+      <WhyChoose />
+      {/* <Plans /> */}
+      {/* <WhyVPN /> */}
+      {/* <Access /> */}
+      {/* <Unlock /> */}
+      {/* <Secured /> */}
+      <ZoomServicesGrid />
+      <ServicesSection />
+      <HowNordVpnHelps />
       <Workspace />
-      <Started />
-      <Complete />
-      <Turn />
-      <FAQS />
+      {/* <Started /> */}
+      {/* <Complete /> */}
+      {/* <Turn /> */}
       <Why />
+      <FAQS />
       <Footer />
     </div>
   );

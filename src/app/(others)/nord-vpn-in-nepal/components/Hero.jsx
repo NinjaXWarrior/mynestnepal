@@ -51,9 +51,9 @@ function Hero() {
                 <Button
                   href="#plans"
                   aria-label="Navigate to plans section"
-                  className="bg-[#0067FF] text-white"
+                  className="bg-[#E02F1F] text-white"
                 >
-                  Check Benefits
+                  Check Plans
                 </Button>
 
                 <Button
