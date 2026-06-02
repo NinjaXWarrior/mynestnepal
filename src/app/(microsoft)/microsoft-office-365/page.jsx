@@ -14,6 +14,7 @@ import SEOScript from "./components/SEOScript";
 import MicrosoftFeatures from "./components/WorkSmart";
 import microsoft365Data from "./constants/microsoft365.json";
 import MicrosoftComparison from "./components/MicrosoftComparison";
+import TopHeader from "@/components/TopHeader";
 
 const { tabsData, features1, features } = microsoft365Data;
 
@@ -42,6 +43,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+    <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />

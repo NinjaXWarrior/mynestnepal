@@ -17,6 +17,7 @@ export default function HeroContentLeft({
   secondaryBtn,
   featureIconColor,
   stackedAvatars,
+  featureTextColor = "text-gray-800",
 }) {
   // 2. Define the modal states directly inside this component
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -43,11 +44,11 @@ export default function HeroContentLeft({
         <h1 className={`font-semibold! mb-3 md:mb-4 ${h1Color} ${h1Size}`}>
           {Array.isArray(h1)
             ? h1.map((segment, index) => (
-                <span key={index} className={segment.className || ""}>
-                  {segment.text}
-                  {segment.br && <br />}
-                </span>
-              ))
+              <span key={index} className={segment.className || ""}>
+                {segment.text}
+                {segment.br && <br />}
+              </span>
+            ))
             : h1}
         </h1>
 
@@ -78,7 +79,7 @@ export default function HeroContentLeft({
                     d="M12 21a9 9 0 1 0 0-18a9 9 0 0 0 0 18m-.232-5.36l5-6l-1.536-1.28l-4.3 5.159l-2.225-2.226l-1.414 1.414l3 3l.774.774z"
                   />
                 </svg>
-                {feature}
+                <span className={featureTextColor}>{feature}</span>
               </li>
             ))}
           </ul>

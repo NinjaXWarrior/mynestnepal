@@ -105,9 +105,15 @@
         "btnText": "Whatsapp Now",
         "reverse": false,
         "features": [
-          { "title": "Optimized local servers: Ensure faster website performance by reducing latency and improving overall site response time for visitors." },
-          { "title": "Built-in caching technology: Boosts page loading speed by efficiently storing and delivering content for a smoother browsing experience." },
-          { "title": "Free expert migration:  Move your website safely and hassle-free with zero data loss, minimal downtime, and expert handling throughout the process." }
+          {
+            "title": "Optimized local servers: Ensure faster website performance by reducing latency and improving overall site response time for visitors."
+          },
+          {
+            "title": "Built-in caching technology: Boosts page loading speed by efficiently storing and delivering content for a smoother browsing experience."
+          },
+          {
+            "title": "Free expert migration:  Move your website safely and hassle-free with zero data loss, minimal downtime, and expert handling throughout the process."
+          }
         ]
       },
       {
@@ -119,9 +125,15 @@
         "btnText": "Whatsapp Now",
         "reverse": true,
         "features": [
-          { "title": "Firewall & DDoS protection: Protects your site from attacks and ensures uninterrupted uptime even during peak hours." },
-          { "title": "Daily backups & malware protection: Keeps your data safe with regular backups and continuous scanning for malicious activity. " },
-          { "title": "Secure cloud infrastructure: Ensures stable, reliable, and highly secure hosting for consistent website performance." }
+          {
+            "title": "Firewall & DDoS protection: Protects your site from attacks and ensures uninterrupted uptime even during peak hours."
+          },
+          {
+            "title": "Daily backups & malware protection: Keeps your data safe with regular backups and continuous scanning for malicious activity. "
+          },
+          {
+            "title": "Secure cloud infrastructure: Ensures stable, reliable, and highly secure hosting for consistent website performance."
+          }
         ]
       }
     ]

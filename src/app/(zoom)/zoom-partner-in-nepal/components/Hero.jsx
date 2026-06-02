@@ -2,13 +2,10 @@ import React from 'react';
 
 export default function HeroSection() {
   return (
-    <section className="px-6 pb-10 ">
+    <section className=" ">
     <div 
       className="relative w-full   flex items-center overflow-hidden  py-24  text-white"
-      style={{
-        borderRadius: '30px',
-        background: 'linear-gradient(358deg, #FFF -53.78%, #FFF -20.69%, #E3E2FE -4.15%, #C7C5FD -0.84%, rgba(154, 103, 250, 0.60) 2.47%, rgba(96, 90, 210, 0.80) 15.71%, #264CAB 38.88%, #132864 62.04%, #00031D 95.13%, #00031D 277.14%)'
-      }}
+    
     >
       <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
         
@@ -43,10 +40,7 @@ export default function HeroSection() {
 
         </div>
       </div>
-      
-      {/* Dynamic Background subtle glowing orbs */}
-      <div className="absolute top-[-10%] right-[-10%] w-100 h-100 rounded-full bg-indigo-500/10 blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-[-10%] left-[10%] w-75 h-75 rounded-full bg-purple-500/10 blur-[100px] pointer-events-none" />
+
     </div>
     </section>
   );

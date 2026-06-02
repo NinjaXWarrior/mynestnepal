@@ -11,6 +11,8 @@ import GridSections from './components/GridSections'
 import CTA from './components/CTA'
 import FAQS from './components/FAQ'
 import Footer from '@/components/layout/footer'
+import GradientWrapper from '@/app/(microsoft)/microsoft-office-365/components/GradientWrapper'
+import TopHeader from '@/components/TopHeader'
 
 export const metadata = {
     metadataBase: new URL("https://nestnepal.com/"),
@@ -20,18 +22,31 @@ export const metadata = {
 export default function Page() {
     return (
         <main>
-            <Header />
-            <HeroSection />
+            <GradientWrapper
+            gradientUrl={null}
+            customGradientStyle={{
+                background: "linear-gradient(358deg, #FFF -53.78%, #FFF -20.69%, #E3E2FE -4.15%, #C7C5FD -0.84%, rgba(154, 103, 250, 0.60) 2.47%, rgba(96, 90, 210, 0.80) 15.71%, #264CAB 38.88%, #132864 62.04%, #00031D 124.57%, #00031D 277.14%)"
+            }}
+                gradientClassName={"opacity-100"}
+                whiteOverlay={false}
+            >
+                <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-gray-300/5" />
+                <Header
+                    desktopNavTextClassName="text-white"
+                    desktopNavHoverClassName="hover:text-white/80"
+                />
+                <HeroSection />
+            </GradientWrapper>
             <TextMarquee />
             <WhyChoose />
-            <ZoomServicesSection/>
-            <FeatureFAQ/>
-            <GridSections/>
-            <CTA/>
-            <ZoomPlansBenefits/>
-            <Why/>
-            <FAQS/>
-            <Footer/>
+            <ZoomServicesSection />
+            <FeatureFAQ />
+            <GridSections />
+            <CTA />
+            <ZoomPlansBenefits />
+            <Why />
+            <FAQS />
+            <Footer />
         </main>
     )
 }
