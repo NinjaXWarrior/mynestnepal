@@ -68,12 +68,12 @@ function LeftRight(props) {
             </div>
           )}
         </div>
-        <div className="order-0 md:order-1 right-image rounded-[2px] relative">
+        <div className="order-0 md:order-1 right-image rounded-2xl relative">
           <Image
             width={700}
             height={700}
             src={props.image}
-            className="rounded-[2px]"
+            className="rounded-2xl"
             alt={props.alt}
             loading="lazy"
           />
