@@ -10,7 +10,7 @@ export default function GradientWrapper({
 }) {
     return (
         <div 
-          className="min-h-full w-full relative flex flex-col"
+          className="min-h-[95vh] w-full relative flex flex-col"
           style={customGradientStyle}
         >
           {gradientUrl && (

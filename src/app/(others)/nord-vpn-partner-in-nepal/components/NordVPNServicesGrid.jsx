@@ -48,185 +48,201 @@ const ZOOM_SERVICES_DATA = {
 
 const NordVPNServicesGrid = () => {
     return (
-        <section className="bg-white py-16">
-            <div className="container">
-                
+        <section className="py-20 w-full overflow-hidden bg-white relative">
+
+            {/* LEFT-CENTER VIGNETTE BLOB (Blue tint fading out uniformly) */}
+            <div
+                className="absolute left-[-5%] top-1/2 -translate-y-1/2 w-[450px] h-[450px] pointer-events-none opacity-90 blur-[100px] rounded-full"
+                style={{
+                    background: "linear-gradient(148.2deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
+
+                }}
+            />
+
+            {/* RIGHT-CENTER VIGNETTE BLOB (Warm tint fading out uniformly) */}
+            <div
+                className="absolute right-[-5%] top-1/2 -translate-y-1/2 w-[450px] h-[450px] pointer-events-none opacity-90 blur-[100px] rounded-full"
+                style={{
+                    background: "linear-gradient(148.2deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
+
+                }}
+            />
+
+            {/* MAIN CONTENT CONTAINER */}
+            <div className="container relative z-10">
+
                 {/* Heading */}
-                <div className="mb-12">
-                    <h2 className="text-3xl md:text-4xl font-bold text-[#18191C] tracking-tight">
+                <div className="mb-14 text-left">
+                    <h2 className="text-3xl md:text-4xl lg:text-[40px] font-bold text-[#18191C] tracking-tight leading-tight">
                         {ZOOM_SERVICES_DATA.heading}
                     </h2>
                 </div>
 
                 {/* Main Bento Grid Layout */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-start">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start w-full">
 
                     {/* COLUMN 1: Visual Asset & OS Support Deck */}
-                    <div className="space-y-6 w-full">
+                    <div className="flex flex-col gap-6 w-full h-full">
                         {/* Main Visual Card */}
-                        <div className="relative rounded-3xl border border-slate-200 overflow-hidden bg-[#F3F4F9] h-[420px] flex items-end justify-center">
+                        <div className="relative rounded-3xl border border-slate-200/60 shadow-sm overflow-hidden bg-[#F3F4F9] h-[380px] lg:h-[400px] flex items-end justify-center">
                             <Image
                                 src={ZOOM_SERVICES_DATA.col1.mainVisual}
-                                alt="User using phone with application graphic"
+                                alt="User interacting with phone interface"
                                 width={320}
-                                height={420}
+                                height={400}
                                 className="object-cover object-bottom w-full h-full"
                                 priority
                             />
                         </div>
 
                         {/* OS/Platforms Support Badges */}
-                        <div className="border border-slate-200 rounded-2xl p-5 bg-white flex items-center justify-center min-h-[76px]">
+                        <div className="border border-slate-200/60 rounded-2xl p-5 bg-white shadow-sm flex items-center justify-center h-[76px]">
                             <Image
                                 src={ZOOM_SERVICES_DATA.col1.osBadges}
                                 alt="Supported Operating Systems"
                                 width={220}
                                 height={30}
-                                className="object-contain"
+                                className="object-contain w-auto h-auto"
                                 priority
                             />
                         </div>
                     </div>
 
                     {/* COLUMN 2: Providers & Flags + Dark Web Monitor */}
-                    <div className="space-y-6 w-full">
+                    <div className="flex flex-col gap-6 w-full h-full">
                         {/* Leading VPN Provider Card */}
-                        <div className="border border-slate-200 rounded-3xl p-8 bg-white flex flex-col justify-between min-h-[220px]">
+                        <div className="border border-slate-200/60 rounded-3xl p-6 lg:p-7 bg-white shadow-sm flex flex-col justify-between min-h-[200px]">
                             <div>
-                                <div className="flex items-center gap-2 text-[12px] font-bold text-[#3E5FFF] uppercase tracking-wider mb-3">
+                                <div className="flex items-center gap-2 text-[11px] font-bold text-[#3E5FFF] uppercase tracking-wider mb-2.5">
                                     <Image
                                         src={ZOOM_SERVICES_DATA.col2.setupCard.icon}
-                                        alt="WiFi icon"
+                                        alt="WiFi signal status indicator"
                                         width={14}
                                         height={14}
                                         className="object-contain"
                                     />
                                     {ZOOM_SERVICES_DATA.col2.setupCard.tag}
                                 </div>
-                                <h3 className="text-xl font-bold text-[#18191C] mb-2">
+                                <h3 className="text-lg lg:text-xl font-bold text-[#18191C] mb-2 leading-snug">
                                     {ZOOM_SERVICES_DATA.col2.setupCard.title}
                                 </h3>
-                                <p className="text-sm text-[#696A6D] leading-relaxed max-w-[220px]">
+                                <p className="text-xs lg:text-sm text-[#696A6D] leading-relaxed">
                                     {ZOOM_SERVICES_DATA.col2.setupCard.desc}
                                 </p>
                             </div>
-                            <p className="text-[#3E5FFF] text-[12px] font-semibold flex items-center gap-1.5 mt-4">
-                                VPN SERVICE 
+                            <p className="text-[#3E5FFF] text-[11px] font-bold flex items-center gap-1.5 mt-4 cursor-pointer hover:underline">
+                                VPN SERVICE
                                 <Image
                                     src="/revamp/nord-vpn/sum.svg"
-                                    alt="Plus icon"
-                                    width={16}
-                                    height={16}
+                                    alt="Expand element icon"
+                                    width={14}
+                                    height={14}
                                     className="object-contain"
                                 />
                             </p>
                         </div>
 
                         {/* Multi-country Server Card */}
-                        <div className="border border-slate-200 rounded-3xl p-6 bg-white flex flex-col justify-center items-center text-center min-h-[140px]">
-                            <div className="mb-3">
+                        <div className="border border-slate-200/60 rounded-3xl p-5 bg-white shadow-sm flex flex-col justify-center items-center text-center min-h-[110px]">
+                            <div className="mb-2">
                                 <Image
                                     src={ZOOM_SERVICES_DATA.col2.serversCard.graphic}
-                                    alt="Country flags representation"
-                                    width={250}
-                                    height={70}
-                                    className="object-contain"
+                                    alt="Global flag location maps"
+                                    width={220}
+                                    height={50}
+                                    className="object-contain h-auto w-auto"
                                 />
                             </div>
-                            <p className="text-[13px] text-[#696A6D] max-w-[250px] leading-relaxed">
+                            <p className="text-[12px] text-[#696A6D] max-w-[230px] leading-relaxed">
                                 {ZOOM_SERVICES_DATA.col2.serversCard.desc}
                             </p>
                         </div>
 
                         {/* Dark Web Monitor Card */}
-                        <div className="border border-slate-200 rounded-3xl p-8 bg-white flex flex-col justify-between min-h-[190px]">
-                            <div>
-                                <div className="flex items-center gap-2 text-[12px] font-bold text-blue-600 uppercase tracking-wider mb-3">
-                                    <Image
-                                        src={ZOOM_SERVICES_DATA.col2.monitorCard.icon}
-                                        alt="Shield alert icon"
-                                        width={16}
-                                        height={16}
-                                        className="object-contain"
-                                    />
-                                    {ZOOM_SERVICES_DATA.col2.monitorCard.tag}
-                                </div>
-                                <h3 className="text-xl font-bold text-[#18191C] mb-2 leading-snug">
-                                    {ZOOM_SERVICES_DATA.col2.monitorCard.title}
-                                </h3>
-                                <p className="text-[13px] text-[#696A6D] leading-relaxed">
-                                    {ZOOM_SERVICES_DATA.col2.monitorCard.desc}
-                                </p>
+                        <div className="border border-slate-200/60 rounded-3xl p-6 lg:p-7 bg-white shadow-sm flex flex-col justify-start min-h-[160px]">
+                            <div className="flex items-center gap-2 text-[11px] font-bold text-[#3E5FFF] uppercase tracking-wider mb-2.5">
+                                <Image
+                                    src={ZOOM_SERVICES_DATA.col2.monitorCard.icon}
+                                    alt="Privacy shield alert emblem"
+                                    width={14}
+                                    height={14}
+                                    className="object-contain"
+                                />
+                                {ZOOM_SERVICES_DATA.col2.monitorCard.tag}
                             </div>
+                            <h3 className="text-lg lg:text-xl font-bold text-[#18191C] mb-2 leading-snug">
+                                {ZOOM_SERVICES_DATA.col2.monitorCard.title}
+                            </h3>
+                            <p className="text-xs lg:text-sm text-[#696A6D] leading-relaxed">
+                                {ZOOM_SERVICES_DATA.col2.monitorCard.desc}
+                            </p>
                         </div>
                     </div>
 
                     {/* COLUMN 3: Global Network Map + Password Management */}
-                    <div className="space-y-6 w-full">
+                    <div className="flex flex-col gap-6 w-full h-full">
                         {/* Global Network Map Card */}
-                        <div className="relative rounded-3xl border border-slate-200 overflow-hidden h-[384px] flex items-end">
+                        <div className="relative rounded-3xl border border-slate-200/60 shadow-sm overflow-hidden h-[310px] lg:h-[330px] w-full bg-white flex items-end">
                             <Image
                                 src={ZOOM_SERVICES_DATA.col3.mapVisual}
-                                alt="Global network map illustration"
+                                alt="Worldwide encrypted node network infrastructure overview"
                                 width={320}
-                                height={384}
+                                height={330}
                                 className="object-cover w-full h-full absolute inset-0"
                                 priority
                             />
                         </div>
 
                         {/* Password Management Card */}
-                        <div className="border border-slate-200 rounded-3xl p-8 bg-white flex flex-col justify-between min-h-[190px]">
-                            <div>
-                                <div className="flex items-center gap-2 text-[12px] font-bold text-blue-600 uppercase tracking-wider mb-3">
-                                    <Image
-                                        src={ZOOM_SERVICES_DATA.col3.lockCard.icon}
-                                        alt="Key lock icon"
-                                        width={16}
-                                        height={16}
-                                        className="object-contain"
-                                    />
-                                    {ZOOM_SERVICES_DATA.col3.lockCard.tag}
-                                </div>
-                                <h3 className="text-xl font-bold text-[#18191C] mb-2 leading-snug">
-                                    {ZOOM_SERVICES_DATA.col3.lockCard.title}
-                                </h3>
-                                <p className="text-[13px] text-[#696A6D] leading-relaxed">
-                                    {ZOOM_SERVICES_DATA.col3.lockCard.desc}
-                                </p>
+                        <div className="border border-slate-200/60 rounded-3xl p-6 lg:p-7 bg-white shadow-sm flex flex-col justify-start min-h-[160px]">
+                            <div className="flex items-center gap-2 text-[11px] font-bold text-[#3E5FFF] uppercase tracking-wider mb-2.5">
+                                <Image
+                                    src={ZOOM_SERVICES_DATA.col3.lockCard.icon}
+                                    alt="Encrypted passkey vault hardware lock graphic"
+                                    width={14}
+                                    height={14}
+                                    className="object-contain"
+                                />
+                                {ZOOM_SERVICES_DATA.col3.lockCard.tag}
                             </div>
+                            <h3 className="text-lg lg:text-xl font-bold text-[#18191C] mb-2 leading-snug">
+                                {ZOOM_SERVICES_DATA.col3.lockCard.title}
+                            </h3>
+                            <p className="text-xs lg:text-sm text-[#696A6D] leading-relaxed">
+                                {ZOOM_SERVICES_DATA.col3.lockCard.desc}
+                            </p>
                         </div>
                     </div>
 
-                    {/* COLUMN 4: Antivirus Text + Premium UI Graphic Panel */}
-                    <div className="space-y-6 w-full">
+                    {/* COLUMN 4: Threat Protection + Dashboard Graphic Panel */}
+                    <div className="flex flex-col gap-6 w-full h-full">
                         {/* Antivirus Description Card */}
-                        <div className="border border-slate-200 rounded-3xl p-8 bg-white min-h-[220px] flex flex-col justify-start">
-                            <div className="flex items-center gap-2 text-[12px] font-bold text-blue-600 uppercase tracking-wider mb-3">
+                        <div className="border border-slate-200/60 rounded-3xl p-6 lg:p-7 bg-white shadow-sm min-h-[190px] flex flex-col justify-start">
+                            <div className="flex items-center gap-2 text-[11px] font-bold text-[#3E5FFF] uppercase tracking-wider mb-2.5">
                                 <Image
                                     src={ZOOM_SERVICES_DATA.col4.antivirusCard.icon}
-                                    alt="Verified shield badge"
-                                    width={16}
-                                    height={16}
+                                    alt="Real-time malicious threat shield indicator"
+                                    width={14}
+                                    height={14}
                                     className="object-contain"
                                 />
                                 {ZOOM_SERVICES_DATA.col4.antivirusCard.tag}
                             </div>
-                            <h3 className="text-xl font-bold text-[#18191C] mb-2 leading-snug">
+                            <h3 className="text-lg lg:text-xl font-bold text-[#18191C] mb-2 leading-snug">
                                 {ZOOM_SERVICES_DATA.col4.antivirusCard.title}
                             </h3>
-                            <p className="text-[13px] text-[#696A6D] leading-relaxed">
+                            <p className="text-xs lg:text-sm text-[#696A6D] leading-relaxed">
                                 {ZOOM_SERVICES_DATA.col4.antivirusCard.desc}
                             </p>
                         </div>
 
                         {/* Antivirus Premium Feature Panel Card */}
-                        <div className="rounded-3xl overflow-hidden h-[400px] w-full relative">
+                        <div className="rounded-3xl border border-slate-200/40 shadow-sm overflow-hidden h-[310px] lg:h-[310px] w-full relative bg-slate-900">
                             <Image
                                 src={ZOOM_SERVICES_DATA.col4.dashboardVisual}
-                                alt="Next-gen antivirus security dashboard graphics"
+                                alt="System firewall anti-malware tracking interface monitoring module"
                                 fill
-                                sizes="(max-width: 768px) 100vw, 25vw"
+                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                                 className="object-cover"
                                 priority
                             />

@@ -19,8 +19,8 @@ import WhyChoose from "./components/WhyChoose";
 import HowNordVpnHelps from "./components/HowNordVpnHelps";
 import NordVPNServicesGrid from "./components/NordVPNServicesGrid";
 import ServicesSection from "./components/ServicesSection";
-import GradientWrapper from "./components/GradientWrapper";
 import TopHeader from '@/components/TopHeader'
+import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
 
 
 export const metadata = {
@@ -50,16 +50,21 @@ const page = () => {
     <div>
       <GradientWrapper
         gradientUrl="/revamp/nord-vpn/hero-bg.webp"
-        customGradientStyle={null}
+        customGradientStyle={{
+          minHeight: "95vh"
+        }}
         gradientClassName={"opacity-100"}
         whiteOverlay={false}
       >
-        <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-gray-300/5" />
+        <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
         <Header
           desktopNavTextClassName="text-[#fff]"
           desktopNavHoverClassName="hover:text-[#fff]/80"
         />
+        <div className="min-h-[75vh] items-center justify-center flex">
+
         <Hero />
+        </div>
       </GradientWrapper>
 
       <SEOScript />

@@ -15,6 +15,7 @@ const SecureSectionReusable = ({
   checkBg,
   btnShow = false,
   linkShow = true,
+  tagColor,
   btnText = "Buy a domain",
   btnClass = "bg-[#3174F0] text-white ",
   iconClass,
@@ -28,7 +29,7 @@ const SecureSectionReusable = ({
         className={`w-full flex flex-col gap-5 row-start-1 ${reverse ? "lg:col-start-2" : "lg:col-start-1"
           }`}
       >
-        <p className="text-[#2267EE] -mb-2">{tag}</p>
+        <p className={`${tagColor ? tagColor : "text-[#2267EE]"} -mb-2`}>{tag}</p>
         <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[40px] leading-[110%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-2xl">
           {title}
         </h3>

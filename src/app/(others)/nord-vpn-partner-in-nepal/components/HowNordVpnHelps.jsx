@@ -90,9 +90,27 @@ const getIconById = (id) => {
 
 const NordVPNFeatures = () => {
     return (
-        <section className="py-10">
-            <div className="container mx-auto px-4">
-                
+        <section className="py-10 w-full overflow-hidden bg-white relative">
+
+            {/* LEFT-CENTER FADING GRADIENT */}
+            <div
+                className="absolute left-[-8%] top-1/2 -translate-y-1/2 w-[500px] h-[500px] pointer-events-none opacity-85 blur-[100px] rounded-full"
+                style={{
+                    background: "linear-gradient(148.2deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
+                }}
+            />
+
+            {/* RIGHT-CENTER FADING GRADIENT */}
+            <div
+                className="absolute right-[-10%] top-0 -translate-y-1/2 w-[500px] h-[500px] pointer-events-none opacity-85 blur-[100px] rounded-full"
+                style={{
+                    background: "linear-gradient(148.2deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
+
+                }}
+            />
+
+            <div className="container relative z-10">
+
                 {/* Heading Block */}
                 <div className="mb-12">
                     <h2 className="text-3xl md:text-4xl font-bold text-slate-900 tracking-tight">

@@ -9,14 +9,14 @@ function Hero() {
   const [activeTab, setActiveTab] = useState("microsoft");
 
   return (
-    <div className="relative">
+    <div className="relative mt-10">
       <Modal
         isModalOpen={isModalOpen}
         setIsModalOpen={setIsModalOpen}
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container mt-3 ">
+      <div className="container mt-3">
         <div className="absolute top-0 -left-14 h-[129px] w-[129px] lg:min-h-[129px] lg:min-w-[129px] -z-[1] hidden xl:block bg-[radial-gradient(circle,_rgba(199,_228,_251,_1)_0%,_rgba(255,_255,_255,_0.2)_70%,_rgba(255,_255,_255,_0.2)_100%)] rounded-full"></div>
         <div className="grid grid-cols-1 2xl:grid-cols-10 gap-4">
 

@@ -13,6 +13,7 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import SmartCopilot from "./components/SmartCopilot";
 import Solutions from "./components/Solutions";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -54,6 +55,7 @@ function page() {
       <GetCopilot />
       <Solutions />
       <CopilotHealth />
+      <PeoplesChoice bgColor="linear-gradient(179.11deg, #FDF8F4 3.47%, #FFF3D7 49.73%, #FDF7EE 103.62%)" />
       <FAQ />
       <Footer />
     </>

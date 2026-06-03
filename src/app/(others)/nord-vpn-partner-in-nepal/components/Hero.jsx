@@ -12,7 +12,7 @@ function Hero() {
   const [activeTab, setActiveTab] = useState("aws");
 
   return (
-    <section className="relative">
+    <section className="relative flex flex-1 justify-center items-center">
       <Modal
         isModalOpen={isModalOpen}
         setIsModalOpen={setIsModalOpen}
@@ -30,7 +30,7 @@ function Hero() {
               </p>
               <h1
                 className={
-                  "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-xl text-white!"}
+                  "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-[40px]! sm:leading-[44px] md:leading-[50px] max-w-xl text-white!"}
               >
                 Nepal's Trusted NordVPN Partner - Secure, Fast & Private Internet Access
               </h1>
@@ -90,6 +90,7 @@ function Hero() {
           </div>
         </div>
       </div>
+      
     </section>
   );
 }

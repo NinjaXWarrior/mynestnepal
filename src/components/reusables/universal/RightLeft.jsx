@@ -1,7 +1,6 @@
 "use client";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
-// import Image from "../../CloudflareImage";
 import { CheckIcon } from "@/icons/CheckIcon";
 import dynamic from "next/dynamic";
 import { Suspense, useState } from "react";
@@ -16,7 +15,7 @@ function RightLeft(props) {
   const [activeTab, setActiveTab] = useState("/");
   return (
     <section
-      className="container flex lg:w-full my-12"
+      className="container mx-auto px-4 my-12 overflow-hidden"
       style={props.style ? props.style : null}
     >
       <Suspense fallback={null}>
@@ -27,19 +26,22 @@ function RightLeft(props) {
           setActiveTab={setActiveTab}
         />
       </Suspense>
-      <div className="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center w-full">
-        <div className="right-image rounded- relative">
+      <div className="flex flex-col lg:flex-row justify-around gap-8 lg:items-center w-full">
+        
+        {/* Left Side: Dynamic Image Shell */}
+        <div className="right-image relative w-full lg:w-[50%] max-w-[600px] mx-auto lg:mx-0">
           <Image
             width={700}
             height={700}
             src={props.image}
-            className="rounded-2xl"
+            /* Added h-auto and w-full to dynamically scale the asset without layout overflow */
+            className="rounded-2xl w-full h-auto object-contain"
             alt={props.alt}
             loading="lazy"
           />
           {props.iconsrc && (
             <div
-              className="absolute -right-2 md:-right-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-2 xl:min-w-[160px] xl:min-h-[160px] lg:min-w-[140px] lg:min-h-[140px] min-w-[120px] min-h-[120px] flex items-center justify-center"
+              className="absolute -right-2 md:-right-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-10 xl:min-w-[160px] xl:min-h-[160px] lg:min-w-[140px] lg:min-h-[140px] min-w-[120px] min-h-[120px] flex items-center justify-center"
               style={{ boxShadow: "15px 17px 49px 0px #0000001A" }}
             >
               <Image
@@ -47,11 +49,14 @@ function RightLeft(props) {
                 height={90}
                 src={props.iconsrc}
                 alt={props.alt}
+                className="w-auto h-auto max-w-[80px]"
               />
             </div>
           )}
         </div>
-        <div className="mt-6 lg:mt-0 lg:ms-10 xl:ms-10 left-text lg:w-[50%] flex flex-col justify-center items-start">
+        
+        {/* Right Side: Copywriting Engine */}
+        <div className="mt-6 lg:mt-0 left-text w-full lg:w-[50%] flex flex-col justify-center items-start">
           {props.subtitle && (
             <div
               className={cn(
@@ -62,37 +67,36 @@ function RightLeft(props) {
               {props.subtitle}
             </div>
           )}
+          {/* Changed 'min-w-xl' typo causing layout calculation blowout to 'max-w-xl' */}
           <h3
-            className={
-              "title text-[22px] sm:text-4xl font-bold sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 min-w-xl" 
-            }
+            className="title text-[22px] sm:text-3xl md:text-4xl font-bold text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-xl"
           >
             {props.title}
           </h3>
           <div
-            className={
-              "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-3 sm:mt-5 " 
-            }
+            className="des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-3 sm:mt-5"
           >
             {props.des}
           </div>
+          
           {props.points && (
-            <div className="text-[14px] sm:text-[16px] mt-8 ">
+            <div className="text-[14px] sm:text-[16px] mt-6 w-full">
               {props.points.map((point, index) => (
-               <div key={index} className="mt-4 first:mt-0">
-                  <ul>
-                    <li
-                      className={`flex gap-2 items-center text-[#0A1616] max-w-[600px] list-none`}
-                    >
-                      <CheckIcon iconColor={props.iconColor} />
-                      {point.point}
-
+                <div key={index} className="mt-4 first:mt-0">
+                  <ul className="list-none p-0 m-0">
+                    <li className="flex gap-3 items-start text-[#0A1616] max-w-[600px] list-none">
+                      {/* Flex shrink isolates icon from layout text shifts */}
+                      <span className="flex-shrink-0 mt-1">
+                        <CheckIcon iconColor={props.iconColor} />
+                      </span>
+                      <span className="text-left leading-relaxed">{point.point}</span>
                     </li>
                   </ul>
                 </div>
               ))}
             </div>
           )}
+          
           {props.link && props.buttonName ? (
             <div className="flex items-center justify-start w-full">
               <Button
@@ -100,7 +104,7 @@ function RightLeft(props) {
                 role="button"
                 tabIndex={0}
                 aria-label={props.buttonName}
-                className={`${props.buttonBg || "bg-[#F18C46]"} text-white mt-4 sm:mt-8`}
+                className={`${props.buttonBg || "bg-[#F18C46]"} text-white mt-6 sm:mt-8`}
               >
                 <span>{props.buttonName}</span>
               </Button>
@@ -110,7 +114,7 @@ function RightLeft(props) {
               onClick={() => setIsModalOpen(true)}
               aria-label="Get a service quotation"
               variant="outline"
-              className={`${props.buttonBg || "bg-[#F18C46]"} text-white mt-4 sm:mt-8 border-none`}
+              className={`${props.buttonBg || "bg-[#F18C46]"} text-white mt-6 sm:mt-8 border-none`}
             >
               <span>Get a quotation</span>
             </Button>
