@@ -58,40 +58,40 @@
       {
         "title": "Azure Virtual Machines",
         "description": "Analyze patient data and hospital operations to enhance care quality and resource allocation.",
-        "image": "/images/optimized/microsoft-azure/grid1.png",
-        "height": 217,
-        "width": 647,
+        "image": "/revamp/microsoft-azure/powerful1.png",
+        "height": 200,
+        "width": 500,
         "alt": "Innovation Hub"
       },
       {
         "title": "Azure SQL Databases",
         "description": "Store business data, CRM, ERP systems, analytics",
-        "image": "/images/optimized/microsoft-azure/grid2.png",
-        "height": 320,
-        "width": 647,
+        "image": "/revamp/microsoft-azure/powerful2.png",
+        "height": 200,
+        "width": 500,
         "alt": "Data-Driven Decisions"
       },
       {
         "title": "Azure Storage",
         "description": "Protect critical data, ensure business continuity",
-        "image": "/images/optimized/microsoft-azure/grid3.png",
-        "height": 230,
+        "image": "/revamp/microsoft-azure/powerful3.png",
+        "height": 200,
         "width": 422,
         "alt": "Robust Security"
       },
       {
         "title": "Azure App Services",
         "description": "Run websites, custom apps, and enterprise workloads",
-        "image": "/images/optimized/microsoft-azure/grid4.png",
-        "height": 302,
+        "image": "/revamp/microsoft-azure/powerful4.png",
+        "height": 200,
         "width": 422,
         "alt": "Global Reach & Scalability"
       },
       {
         "title": "Azure Monitor",
         "description": "Integrate cloud with on-premise infrastructure, enable hybrid cloud setups",
-        "image": "/images/optimized/microsoft-azure/grid5.png",
-        "height": 253,
+        "image": "/revamp/microsoft-azure/powerful5.png",
+        "height": 200,
         "width": 422,
         "alt": "AI & ML Integration"
       }
