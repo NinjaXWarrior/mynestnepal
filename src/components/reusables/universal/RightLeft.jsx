@@ -71,7 +71,7 @@ function RightLeft(props) {
           </h3>
           <div
             className={
-              "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 " 
+              "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-3 sm:mt-5 " 
             }
           >
             {props.des}
@@ -79,10 +79,10 @@ function RightLeft(props) {
           {props.points && (
             <div className="text-[14px] sm:text-[16px] mt-8 ">
               {props.points.map((point, index) => (
-               <div key={index} className="mt-6 first:mt-0">
+               <div key={index} className="mt-4 first:mt-0">
                   <ul>
                     <li
-                      className={`flex gap-2 items-center text-gray-800 max-w-[600px] list-none`}
+                      className={`flex gap-2 items-center text-[#0A1616] max-w-[600px] list-none`}
                     >
                       <CheckIcon iconColor={props.iconColor} />
                       {point.point}
