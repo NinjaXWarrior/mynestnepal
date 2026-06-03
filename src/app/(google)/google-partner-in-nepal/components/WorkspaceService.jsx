@@ -801,22 +801,24 @@ export default function WorkspaceServices() {
           {/* Card 1 */}
           <div className="flex flex-col items-center max-w-sm mx-auto">
             <h3 className="text-xl lg:text-2xl font-medium text-slate-800 mb-3">
-              Personalized AI built-in
+              Built-in Gemini AI
             </h3>
             <p className="text-sm lg:text-base text-slate-500 leading-relaxed">
-              Do your best work faster with intelligent tools that bring the
-              context of your work to you.
+              Work faster with Gemini AI integrated across Google Workspace to
+              help draft emails, summarize content, generate ideas, and automate
+              repetitive tasks
             </p>
           </div>
 
           {/* Card 2 */}
           <div className="flex flex-col items-center max-w-sm mx-auto">
             <h3 className="text-xl lg:text-2xl font-medium text-slate-800 mb-3">
-              Tools born in the Cloud
+              Cloud-First Collaboration
             </h3>
             <p className="text-sm lg:text-base text-slate-500 leading-relaxed">
-              Collaborate in real time, from any device, across tools that are
-              always up-to-date.
+              Collaborate in real time across Gmail, Docs, Sheets, Slides, Meet,
+              and Drive from any device with tools that stay automatically
+              updated and connected.
             </p>
           </div>
 
@@ -826,8 +828,9 @@ export default function WorkspaceServices() {
               Enterprise-grade security
             </h3>
             <p className="text-sm lg:text-base text-slate-500 leading-relaxed">
-              Protect your emails, files, and meetings with AI-powered security
-              and compliance controls.
+              Protect business emails, files, and communications with advanced
+              security controls, data protection policies, access management,
+              and compliance-focused infrastructure.
             </p>
           </div>
         </div>

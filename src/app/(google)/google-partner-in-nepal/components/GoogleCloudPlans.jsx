@@ -41,10 +41,10 @@ const GoogleCloudPlans = () => {
     {
       title: "Expert Support & Strategic Guidance",
       description:
-        "Access to experienced cloud professionals who provide guidance across planning, deployment, optimization, and long-term strategy.",
+        "Expert cloud professionals guiding your planning, deployment, optimization, and strategy.",
       imageSrc: "/revamp/google/gimghighlight.webp",
       alt: "Expert Support Illustration",
-      hasSpecialBg: true, 
+      hasSpecialBg: true,
     },
   ];
 
@@ -73,7 +73,7 @@ const GoogleCloudPlans = () => {
               <h3 className="text-xl font-bold text-gray-900 mb-3 tracking-tight">
                 {card.title}
               </h3>
-              <p className={`text-sm leading-relaxed ${card.hasSpecialBg ? 'text-gray-700 w-40' : 'text-gray-500'}`}>
+              <p className={`text-sm leading-relaxed  wrap-break-word ${card.hasSpecialBg ? 'text-gray-700 w-60' : 'text-gray-500'}`}>
                 {card.description}
               </p>
             </div>

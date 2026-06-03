@@ -3,44 +3,22 @@ import FAQ from "@/components/reusables/FAQ";
 function FAQS() {
   const menuItem = [
     {
-      question: "What does it mean to be a Google Partner in Nepal?",
-      answer: `Being a Google Partner means Nest Nepal is officially recognized by Google to provide expert support, cloud solutions, and consulting services for businesses using Google Cloud products in Nepal.`,
+      question: "How does Gemini AI assist employees in daily document work ?",
+      answer: `Gemini AI helps streamline office tasks by generating professional emails, analyzing spreadsheet data, creating presentations, and summarizing long documents for faster workflow execution. `,
     },
     {
-      question: "What services do Google Partners like Nest Nepal offer?",
-      answer: `We help with Google Cloud Platform (GCP) setup, cloud hosting, Workspace (formerly G Suite) deployment, cloud migration, server management, billing, and ongoing support tailored to your business.`,
+      question:
+        "What advantages does business Gmail offer over free email accounts?",
+      answer: `Business Gmail provides a secure, ad-free email system with a custom domain, enhanced anti-phishing protection, and a professional interface designed for reliable communication. `,
     },
     {
-      question: "Is Google Cloud available in Nepal?",
-      answer: `Yes, businesses in Nepal can access all Google Cloud services, including GCP, Google Workspace, cloud storage, and more, through certified partners like Nest Nepal.`,
+      question: "Can teams collaborate on documents in real time? ",
+      answer: `Google Docs, Sheets, and Slides support real-time collaboration, enabling multiple users to edit simultaneously, track changes, and work together efficiently from any location.`,
     },
     {
-      question: "How can Google Cloud benefit my business in Nepal?",
-      answer: `Google Cloud offers scalable infrastructure, secure cloud storage, real-time collaboration tools, and advanced data analytics — all designed to improve efficiency and reduce IT costs.`,
-    },
-    {
-      question: "How much does Google Cloud cost in Nepal?",
-      answer: `Pricing depends on the services you use. Google Cloud offers flexible pay-as-you-go models. Nest Nepal also provides local billing support and pricing consultation based on your needs.`,
-    },
-    {
-      question: "Can Nest Nepal help with Google Cloud migration?",
-      answer: `We specialize in smooth and secure migration from on-premise or other platforms to Google Cloud, including emails, files, and databases.`,
-    },
-    {
-      question: "Is Google Workspace part of Google Cloud?",
-      answer: `Yes. Google Workspace (formerly G Suite) is a core part of the Google Cloud suite, offering productivity tools like Gmail, Drive, Meet, Docs, and more for business collaboration.`,
-    },
-    {
-      question: "Can I get local support for Google Cloud issues in Nepal?",
-      answer: `Yes. As your Google Partner in Nepal, Nest Nepal provides dedicated support, consultation, and quick troubleshooting to ensure your business runs smoothly in the cloud.`,
-    },
-    {
-      question: "Does Google Cloud offer hosting services for websites?",
-      answer: `Yes! Google Cloud supports high-performance website hosting, including WordPress, with scalable and secure infrastructure. We also assist with setup and server management.`,
-    },
-    {
-      question: "How do I get started with Google Cloud through Nest Nepal?",
-      answer: `Simply contact our team. We'll assess your business needs and guide you through the setup, subscription, migration, and optimization process — making your cloud journey effortless.`,
+      question:
+        "How do calendars and booking tools prevent scheduling conflicts?",
+      answer: `Google Calendar with automated scheduling and live availability syncing helps teams organize meetings easily and eliminates manual back-and-forth coordination.`,
     },
   ];
   return <FAQ menuItem={menuItem} />;

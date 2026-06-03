@@ -16,10 +16,6 @@ const WorkSpace = () => {
             point: "Ensure smooth transition with planned migration process",
           },
           {
-            point:
-              "Unlock tools like Gmail, Drive, Meet, and Docs to boost collaboration.",
-          },
-          {
             point: "Reduce downtime during complete system migration",
           },
           {
