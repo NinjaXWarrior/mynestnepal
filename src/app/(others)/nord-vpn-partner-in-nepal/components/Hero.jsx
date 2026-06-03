@@ -12,53 +12,53 @@ function Hero() {
   const [activeTab, setActiveTab] = useState("aws");
 
   return (
-    <section className="relative bg-[#F0F7FF]">
+    <section className="relative">
       <Modal
         isModalOpen={isModalOpen}
         setIsModalOpen={setIsModalOpen}
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container my-3">
+      <div className="container mt-3">
         <div className=" bg-cover grid lg:grid-cols-2 relative rounded-md items-center ">
           <div className="grid w-full px-0 p-6">
             <div className="flex flex-col justify-center">
               <p className={"pb-5 font-medium text-xs leading-4 "}>
-                <span className="aws-badge-gradient px-3 py-2 rounded-md text-[14px] font-medium">
+                <span className="text-white! aws-badge-gradient px-3 py-2 rounded-md text-[14px] font-medium">
                   Partners
                 </span>
               </p>
               <h1
                 className={
-                  "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-2xl "}
+                  "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-4xl sm:leading-[44px] md:leading-[50px] max-w-xl text-white!"}
               >
-                Nord VPN Partner in Nepal for Business Communication & Collaboration
+                Nepal's Trusted NordVPN Partner - Secure, Fast & Private Internet Access
               </h1>
 
               <p
                 className={
-                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
+                  "text-white leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
-                Nest Nepal is a certified Microsoft Partner based in Kathmandu, Nepal. We simplify the entire licensing and onboarding process so you can focus on growth along with genuine Microsoft products.
+                Tired of blocked websites and online tracking? NordVPN gives you back control of your internet. Nest Nepal is your local partner for secure, fast, and private browsing across all your devices.
               </p>
 
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
                 <Button
-                  href="#plans"
+                  onClick={() => setIsModalOpen(true)}
                   aria-label="Navigate to plans section"
                   className="bg-[#E02F1F] text-white"
                 >
-                  Check Plans
+                  Talk to an Expert
                 </Button>
 
                 <Button
-                  onClick={() => setIsModalOpen(true)}
-                  className=""
+                  href="#plans"
+                  className="text-white border border-white"
                   aria-label="Open quotation request modal"
                   variant="outline"
                 >
-                  Get a quotation
+                  View Plans
                 </Button>
               </div>
 

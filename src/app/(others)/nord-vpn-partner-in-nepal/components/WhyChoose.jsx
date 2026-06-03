@@ -2,13 +2,13 @@ import React from 'react';
 
 export default function WhyChoose() {
     return (
-        <section className="bg-white py-10 px-6 md:px-16 lg:px-24">
+        <section className="bg-white py-20">
             <div className="container mx-auto flex flex-wrap lg:flex-nowrap gap-12 xl:gap-18 2xl:gap-20 items-center">
 
                 {/* Right Column: Features Content */}
                 <div className="space-y-8">
                     <h2 className="text-3xl md:text-4xl lg:text-[42px] font-bold text-gray-900 leading-[1.2] tracking-tight">
-                        Why Choose <span className="text-[#1D4ED8]">Nest Nepal</span> as Your AWS Partner in Nepal?
+                        Why Choose <span className="text-[#1D4ED8]">Nest Nepal</span> as Your NordVPN Partner?
                     </h2>
 
                     <div className="space-y-6 pt-2 max-w-2xl">
@@ -32,9 +32,9 @@ export default function WhyChoose() {
                                 </svg>
                             </div>
                             <div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-1">AWS-Certified Expertise</h3>
+                                <h3 className="text-lg font-bold text-gray-900 mb-1">Enterprise-Grade Encryption & Privacy</h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    Team of Microsoft-certified professionals with expertise across Microsoft 365, Defender, Copilot, and Power BI.
+                                    NordVPN protects your data with AES-256 encryption, a strict no-logs policy, and advanced security features like Threat Protection Pro that blocks malware, trackers, and malicious websites.
                                 </p>
                             </div>
                         </div>
@@ -49,9 +49,9 @@ export default function WhyChoose() {
                                 </svg>
                             </div>
                             <div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-1">Complete AWS Solutions</h3>
+                                <h3 className="text-lg font-bold text-gray-900 mb-1"> Secure Remote Access for Teams</h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    End-to-end deployment from setup to licensing, including tailored solutions for businesses, startups, and IT teams.
+                                    Give your employees safe access to company resources from anywhere. NordVPN creates encrypted tunnels for remote work, ensuring sensitive business data.
                                 </p>
                             </div>
                         </div>
@@ -65,9 +65,9 @@ export default function WhyChoose() {
                                 </svg>
                             </div>
                             <div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-1">Local Support, Zoom Standards</h3>
+                                <h3 className="text-lg font-bold text-gray-900 mb-1">Local Setup with Global Reach</h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    Nepal-based priority support with quick response times and genuine Microsoft licensing.
+                                    Our team handles the technical setup while you enjoy instant access to NordVPN's global network of over 6,000 servers in 60+ countries. Stream, browse, and work without geo-restrictions.
                                 </p>
                             </div>
                         </div>

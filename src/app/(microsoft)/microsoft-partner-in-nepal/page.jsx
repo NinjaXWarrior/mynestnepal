@@ -58,7 +58,7 @@ const page = () => {
       {/* <DefenderComparison /> */}
       {/* <Insite /> */}
       {/* <Testimonials /> */}
-      <FAQS />
+      {/* <FAQS /> */}
       <Footer />
     </main>
   );

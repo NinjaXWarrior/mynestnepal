@@ -17,7 +17,7 @@ import SEOScript from "./components/SEOScript";
 import TextMarquee from "./components/TextMarquee";
 import WhyChoose from "./components/WhyChoose";
 import HowNordVpnHelps from "./components/HowNordVpnHelps";
-import ZoomServicesGrid from "./components/ZoomServicesGrid";
+import NordVPNServicesGrid from "./components/NordVPNServicesGrid";
 import ServicesSection from "./components/ServicesSection";
 import GradientWrapper from "./components/GradientWrapper";
 import TopHeader from '@/components/TopHeader'
@@ -26,11 +26,11 @@ import TopHeader from '@/components/TopHeader'
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "NordVPN in Nepal | Secure, Private & Ultra-Fast Connection",
+  title: "Nord VPN Partner in Nepal | Trusted Local Partner | Nest Nepal",
   keywords:
     "nordvpn, nord vpn in nepal, nord vpn free, nepal vpn, vpn, dns, business vpn, vpn website, super vpn, turbo vpn, vpn download, secure vpn, vpn for pc, vpn chrome, express vpn, private vpn, surfshark vpn, vpn pro, gaming vpn, google vpn, opera mini vpn, vpn and proxy, vpn dns, vpn access, vpn market, vpn security, avast vpn, opera vpn windows, nordvpn mac, nordvpn pc, nordvpn cost, nordvpn extension, nordvpn features, nordvpn free key, secure vpn, cheap vpn, buy vpn, buy vpn in nepal, large business vpn, nepal vpn server free, remote access vpn, antivirus with vpn, secure vpn for pc, vpn free online, vpn proxy master, free vpn for india server, best vpn for pc, fastest free vpn, vpn for laptop, vpn for pc, vpn for windows, free vpn for mac, vpn free trial no credit card, best free vpn for linux, free vpn for netflix, use vpn in chrome, vpn client chrome, best vpn for torrenting, brave vpn browser, nord vpn free trial 7 days, nord vpn login, nord vpn premium, create nord vpn account, nordvpn price nepal, nordvpn free premium account, secure vpn for laptop, secure vpn pro, internet security vpn, secure vpn for pc, avast secure vpn, best vpn for gaming, best free vpn for gaming, free vpn for netflix, buy vpn accounts, fast vpn download, fast and free vpn for pc, vpn for companies in nepal, secure vpn for office use, remote work vpn nepal, enterprise vpn solution nepal, vpn for it firms nepal, vpn for netflix nepal, best vpn for youtube, vpn for gaming nepal, buy nordvpn in nepal, vpn with eSewa payment, affordable vpn in nepal, vpn for pc nepal, vpn for router nepal, dns 1.1.1.1, best free vpn app for windows",
   description:
-    "Protect your data with NordVPN in Nepal. Official licenses from Nest Nepal, optimized with local payment options for streaming, remote work, and cybersecurity.",
+    "Get NordVPN in Nepal with secure setup, dedicated support, and enterprise-grade protection from Nest Nepal. Encrypt your connection, access global content, and work safely from anywhere.",
   alternates: {
     canonical: "nord-vpn-in-nepal/",
   },
@@ -49,21 +49,18 @@ const page = () => {
   return (
     <div>
       <GradientWrapper
-        gradientUrl={null}
-        customGradientStyle={{
-          background: "#F0F7FF"
-        }}
+        gradientUrl="/revamp/nord-vpn/hero-bg.webp"
+        customGradientStyle={null}
         gradientClassName={"opacity-100"}
         whiteOverlay={false}
       >
-        <TopHeader bgColor='#0F265E' textColor='#fff' wrapperClassName="border-b border-gray-300/5" />
+        <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-gray-300/5" />
         <Header
-          desktopNavTextClassName="text-[#353535]"
-          desktopNavHoverClassName="hover:text-[#353535]/80"
+          desktopNavTextClassName="text-[#fff]"
+          desktopNavHoverClassName="hover:text-[#fff]/80"
         />
         <Hero />
       </GradientWrapper>
-
 
       <SEOScript />
       <SEOSchema />
@@ -74,7 +71,7 @@ const page = () => {
       {/* <Access /> */}
       {/* <Unlock /> */}
       {/* <Secured /> */}
-      <ZoomServicesGrid />
+      <NordVPNServicesGrid />
       <ServicesSection />
       <HowNordVpnHelps />
       <Workspace />
