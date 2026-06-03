@@ -28,12 +28,12 @@ function RightLeft(props) {
         />
       </Suspense>
       <div className="flex flex-col lg:flex-row justify-around gap-6 lg:items-left items-center w-full">
-        <div className="right-image rounded-[2px] relative">
+        <div className="right-image rounded- relative">
           <Image
             width={700}
             height={700}
             src={props.image}
-            className="rounded-[2px]"
+            className="rounded-2xl"
             alt={props.alt}
             loading="lazy"
           />

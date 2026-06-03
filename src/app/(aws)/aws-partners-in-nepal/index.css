@@ -1,0 +1,192 @@
+.left-box {
+    width: 434.066px;
+    height: 395.027px;
+    transform: rotate(-73.766deg);
+    border-radius: 648px;
+    background: linear-gradient(148deg, #FFEADC 64.76%, #FFF 90.6%, #FFEADC 114.94%);
+    filter: blur(150px);
+}
+
+.aws-badge-gradient {
+border-radius: 20px;
+background: rgba(241, 140, 70, 0.24);
+}
+
+/* Container Setup */
+.radar-view-section {
+    position: relative;
+    width: 100%;
+    /* min-height: 95vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    overflow: hidden;
+}
+
+/* Base Stage Configuration */
+.radar-stage-container {
+    position: relative;
+    width: 850px;
+    height: 850px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- 3D Projection Engine --- */
+.radar-perspective-floor {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    perspective: 1050px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    rotate: -15deg;
+}
+
+.radar-transform-matrix {
+    position: relative;
+    width: 800px;
+    height: 800px;
+    transform: rotateX(62deg);
+    transform-style: preserve-3d;
+}
+
+/* --- The Orbit Track System --- */
+.radar-orbit-rotation-track {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    /* Primary engine that triggers continuous elliptical loop rotation */
+    animation: trackOrbitLoop 32s linear infinite;
+}
+
+/* Unified Node Layout Mechanics */
+.orbit-node {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Fastens element directly to the outer ring rim */
+    transform-style: preserve-3d;
+    pointer-events: none;
+    rotate: 15deg;
+}
+
+/* --- Upright Image Card Component --- */
+.card-billboard {
+    position: relative;
+    width: 84px;
+    height: 84px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+    pointer-events: auto;
+    cursor: pointer;
+    transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+    
+    /* Reverses the 3D projection and path calculation so text stays vertical */
+    animation: nodeCounterBalance 32s linear infinite;
+}
+
+.card-billboard img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    display: block;
+}
+
+/* Hover Zoom & Auto-Pause Behaviors */
+.card-billboard:hover {
+    /* transform: scale(1.1) translateY(-6px) !important; */
+    /* box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15); */
+}
+
+/* .radar-orbit-rotation-track:hover,
+.radar-orbit-rotation-track:hover .card-billboard {
+    animation-play-state: paused;
+} */
+
+/* --- 360-Degree Angular Offsets (7 nodes over 32s duration) --- */
+.pos-node-1 { transform: rotateZ(0deg); }
+.pos-node-1 .card-billboard { animation-delay: 0s; }
+
+.pos-node-2 { transform: rotateZ(51.4deg); }
+.pos-node-2 .card-billboard { animation-delay: -4.57s; }
+
+.pos-node-3 { transform: rotateZ(102.8deg); }
+.pos-node-3 .card-billboard { animation-delay: -9.14s; }
+
+.pos-node-4 { transform: rotateZ(154.2deg); }
+.pos-node-4 .card-billboard { animation-delay: -13.71s; }
+
+.pos-node-5 { transform: rotateZ(205.6deg); }
+.pos-node-5 .card-billboard { animation-delay: -18.28s; }
+
+.pos-node-6 { transform: rotateZ(257deg); }
+.pos-node-6 .card-billboard { animation-delay: -22.85s; }
+
+.pos-node-7 { transform: rotateZ(308.4deg); }
+.pos-node-7 .card-billboard { animation-delay: -27.42s; }
+
+/* --- Stationary Core Hub --- */
+.radar-static-centerpiece {
+    position: absolute;
+    z-index: 50;
+    pointer-events: auto;
+}
+
+.aws-core-hub {
+    background: transparent;
+}
+
+
+/* --- Tooltip Bubble (EC2 / Batch Node) --- */
+.badge-tooltip-bubble {
+    position: absolute;
+    top: -38px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #E5E7EB;
+    color: #4B5563;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 4px 12px;
+    border-radius: 12px;
+    white-space: nowrap;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    pointer-events: none;
+}
+
+.badge-tooltip-bubble::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 5px 5px 0;
+    border-style: solid;
+    border-color: #E5E7EB transparent;
+}
+
+/* --- CORE MATHEMATICAL ANIMATION ENGINES --- */
+
+/* 1. Track Orbital Spin (Runs flat inside the 3D workspace) */
+@keyframes trackOrbitLoop {
+    from { transform: rotateZ(0deg); }
+    to { transform: rotateZ(360deg); }
+}
+
+/* 2. Counter-Balance Inverse Matrix */
+/* Cancels out the parent track's rotateZ and floor's rotateX(62deg) to lock orientation */
+@keyframes nodeCounterBalance {
+    from { transform: rotateZ(0deg) rotateX(-62deg); }
+    to { transform: rotateZ(-360deg) rotateX(-62deg); }
+}

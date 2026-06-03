@@ -108,7 +108,7 @@ function HostingPlans() {
   return (
     <>
       <section className="mt-16" id="plans">
-        <div className="container">
+        <div className="container lg:px-0!">
           <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
             <h2
               className={
@@ -164,7 +164,7 @@ function HostingPlans() {
               const body = document.querySelector("body");
               body.style.overscrollBehaviorX = "auto";
             }}
-            className=" mx-auto"
+            className=" mx-auto "
           >
             <div
               className="w-full h-full flex mx-auto overflow-x-scroll"
@@ -172,6 +172,9 @@ function HostingPlans() {
               style={{ scrollbarWidth: "none" }}
             >
               <EachPlans
+                    primaryColor="bg-[#103C46]!"
+              chevronColor="border-[#103C46]"
+        
                 height={"min-h-[850px] border border-[#CDCDCD] h-full"}
                 productTitle="Bigin Express"
                 productMoto="Affordable CRM solution for small teams and growing businesses."
@@ -224,6 +227,8 @@ function HostingPlans() {
                 ))}
               </EachPlans>
               <EachPlans
+                    primaryColor="bg-[#103C46]!"
+              chevronColor="border-[#103C46]"
                 height={"min-h-[850px] border border-[#CDCDCD] h-full"}
                 productTitle="Bigin Premier"
                 productMoto="Advanced CRM solution for scaling businesses with automation and customization."
@@ -277,6 +282,8 @@ function HostingPlans() {
                 ))}
               </EachPlans>
               <EachPlans
+                    primaryColor="bg-[#103C46]!"
+              chevronColor="border-[#103C46]"
                 height={"min-h-[850px] border border-[#CDCDCD] h-full"}
                 productTitle="Bigin 360"
                 productMoto="Enterprise-grade CRM with premium features for large teams and high-volume operations."
