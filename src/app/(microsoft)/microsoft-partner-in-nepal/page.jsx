@@ -2,7 +2,6 @@ import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Hero from "./components/Hero";
 import Services from "./components/Services";
-import Why from "./components/Why";
 import Partner from "./components/Partner";
 import NewBenefits from "./components/NewBenefits";
 import Related from "./components/Related";
@@ -13,6 +12,10 @@ import Workspace from "./components/Workspace";
 import FAQS from "./components/FAQS";
 import Testimonials from "@/components/home/Testimonials";
 import SEOSchema from "./components/SEOSchema";
+import Why from "@/components/reusables/Why";
+import WhyChooseUs from "./components/WhyChooseUs";
+import TextMarquee from "./components/TextMarquee";
+import TopHeader from "@/components/TopHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,19 +42,22 @@ export const metadata = {
 const page = () => {
   return (
     <main className="bg-[#FFF8F3]">
+      <TopHeader />
       <Header />
       <SEOSchema />
       <Hero />
-      <Why />
+      <TextMarquee />
+      <WhyChooseUs />
       <Services />
       <Partner />
       <Related />
       <NewBenefits />
       <Workspace />
       <Business />
-      <DefenderComparison />
-      <Insite />
-      <Testimonials />
+      <Why />
+      {/* <DefenderComparison /> */}
+      {/* <Insite /> */}
+      {/* <Testimonials /> */}
       <FAQS />
       <Footer />
     </main>
