@@ -38,7 +38,7 @@ const Functionality = () => {
             <div className="p-6 flex flex-col text-white">
               <p
                 className={
-                  "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
+                  "font-semibold text-lg lg:text-xl leading-6 "
                 }
               >
                 Installation of 150+ apps.
@@ -120,7 +120,7 @@ const Functionality = () => {
           <div className="p-6 flex flex-col text-white">
             <p
               className={
-                "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
+                "font-semibold text-lg lg:text-xl leading-6 "
               }
             >
               Easy Uprgrade Option.

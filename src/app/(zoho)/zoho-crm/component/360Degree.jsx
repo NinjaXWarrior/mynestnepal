@@ -1,4 +1,4 @@
-import AnimatedRadar from '@/app/test/page'
+import AnimatedRadar from '@/app/(zoho)/page'
 import Button from '@/components/reusables/Button'
 import React from 'react'
 

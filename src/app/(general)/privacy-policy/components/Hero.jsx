@@ -43,7 +43,7 @@ const Hero = () => {
             <h1>Privacy Policy</h1>
             <div
               className={
-                "font-[400] text-[16px] mt-8 pb-4 leading-6 " + poppinsfont
+                "font-[400] text-[16px] mt-8 pb-4 leading-6 "
               }
             >
               Please review this privacy policy diligently, as it holds crucial
@@ -54,8 +54,7 @@ const Hero = () => {
         <div className="container flex flex-row flex-wrap my-10">
           <div
             className={
-              "basis-full md:basis-3/12 w-full rounded-[8px] border-[1px] border-[#1818B3] h-fit p-5 flex flex-col items-start justify-center gap-4 text-[16px] text-[#393939] " +
-              poppinsfont
+              "basis-full md:basis-3/12 w-full rounded-[8px] border-[1px] border-[#1818B3] h-fit p-5 flex flex-col items-start justify-center gap-4 text-[16px] text-[#393939] " 
             }
           >
             <Link href="/terms-of-service">Terms of Services</Link>

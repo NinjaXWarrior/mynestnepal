@@ -30,47 +30,40 @@ const Hero = () => {
               </p>
               <h1
                 className={
-                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[48px] sm:leading-[44px] md:leading-[50px] lg:max-w-xl "
+                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[48px]  md:leading-[55px]! lg:max-w-xl "
                 }
               >
-                <span >
-                  Microsoft Copilot
-                </span>{" "}
-                Solutions in Nepal - Smarter Coding with AI
+                Transform Business Productivity with Microsoft Copilot in Nepal
               </h1>
               <p
                 className={
                   "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
-                Unlock your coding potential with Copilot: multi-platform tools,
-                integrated Git, advanced debugging, and extensive extensions for
-                faster app development.
+                Enhance the way your team works with Microsoft Copilot, delivering smarter collaboration, faster workflows, and AI assistance for everyday business tasks.
               </p>
               <ul
                 className={
-                  "flex flex-col  gap-x-8 gap-y-2 sm:gap-y-6 text-[15px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
+                  "flex flex-col  gap-4 text-[16px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
                 }
               >
                 <>
                   <li className="flex gap-x-1.5 items-center">
                     <CheckIcon />
-                    Real-time Assistance
+                    AI-Powered Workflow Automation
                   </li>
                   <li className="flex gap-x-1.5 items-center">
                     <CheckIcon />
-                    Intelligent Debugging
+                    Seamless Microsoft Integration
+
                   </li>
                 </>
                 <>
                   <li className="flex gap-x-1.5 items-center">
                     <CheckIcon />
-                    Automated Documentation
+                    Real-Time Document & Email Assistance
                   </li>
-                  <li className="flex gap-x-1.5 items-center">
-                    <CheckIcon />
-                    IDE Integration
-                  </li>
+
                 </>
               </ul>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
@@ -79,7 +72,7 @@ const Hero = () => {
                   className="bg-[#37482D] text-white"
                   aria-label="View available pricing plans"
                 >
-                  Check Plans
+                  View Plans
                 </Button>
 
                 <Button
@@ -90,7 +83,7 @@ const Hero = () => {
                   className="border-[#37482D] text-[#37482D]"
                   aria-label="Open quotation request form"
                 >
-                  Get a quotation
+                 Get a Quote
                 </Button>
               </div>
             </div>

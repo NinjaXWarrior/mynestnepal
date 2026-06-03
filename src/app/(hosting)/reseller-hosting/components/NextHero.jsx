@@ -24,7 +24,7 @@ function NextHero() {
         <div className="grid xl:grid-cols-2 relative">
           <div className="flex flex-col justify-center">
             <div>
-              <p className={"pb-5 font-semibold leading-4 text-xs " + poppinsfont}>
+              <p className={"pb-5 font-semibold leading-4 text-xs "}>
                 <span className="bg-linear-to-r from-[#D3E1FF] to-[#EEEFFFE5] text-[#577DC5] px-3 py-2 rounded-md">
                   <span className=" ">Reseller Hosting in Nepal</span>
                 </span>

@@ -1,6 +1,7 @@
 import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
+import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
 import CopilotFeaturesDark from "./components/CopilotFeatures";
 import CopilotActionSection from "./components/CopilotInAction";
@@ -38,7 +39,7 @@ export const metadata = {
 
 function page() {
   return (
-    <>
+    <main>
       <TopHeader />
       <Header />
       <SEOScript />
@@ -47,16 +48,17 @@ function page() {
         <Hero />
         <TrustedBy bgColor={"bg-[#FFF8F3]"} />
         <Plan />
+        <CopilotFeaturesDark />
+        <SmartCopilot />
+        <CopilotActionSection />
+        <GetCopilot />
+        <Solutions />
+        <CopilotHealth />
+        <Why />
+        <FAQ />
+        <Footer />
       </div>
-      <CopilotFeaturesDark />
-      <SmartCopilot />
-      <CopilotActionSection />
-      <GetCopilot />
-      <Solutions />
-      <CopilotHealth />
-      <FAQ />
-      <Footer />
-    </>
+    </main>
   );
 }
 

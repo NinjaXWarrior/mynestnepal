@@ -118,22 +118,19 @@ function Plans() {
         <div className="mx-auto flex flex-col gap-4 items-center">
           <h2
             className={
-              "text-center font-bold sm:font-bold md:font-medium sm:leading-11 text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " +
-              poppinsfont
+              "" 
             }
             id="plans"
           >
-            Get{" "}
-            <GoogleWorkspaceWord /> with Nest Nepal
+            Choose the Best <GoogleWorkspaceWord /> Plan 
           </h2>
           <h3
             className={
-              "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-175 sm:mt-2" +
-              poppinsfont
+              "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-190 sm:mt-2" 
             }
           >
-            Tailored Plans to Elevate and Empower Every Aspect of Your Online
-            Presence.
+           Compare Google Workspace pricing in Nepal and choose the right plan for your business needs.
+
           </h3>
         </div>
         <div className="flex justify-center my-8 gap-4">

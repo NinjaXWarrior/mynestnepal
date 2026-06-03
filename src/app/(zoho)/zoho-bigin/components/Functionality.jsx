@@ -113,8 +113,7 @@ const Functionality = () => {
         <div className="bg-[#2CF984] xl:bg-[url('/images/optimized/zoho-bigin/greenbg.png')] bg-cover border-[1px] p-6 sm:p-8 border-[#F5F5F5] rounded-2xl shadow-[0px_15px_21px_3px_#91919114] flex flex-col justify-center items-center">
           <p
             className={
-              "font-semibold text-lg lg:text-xl leading-8 text-[#0E0E0E] " +
-              poppinsfont
+              "font-semibold text-lg lg:text-xl leading-8 text-[#0E0E0E] " 
             }
           >
             Seamless Integration

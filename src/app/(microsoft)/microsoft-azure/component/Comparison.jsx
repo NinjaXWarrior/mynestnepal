@@ -308,7 +308,7 @@ const Comparison = () => {
         )}
       </div>
 
-      <div className={"rounded-b-lg " + poppinsfont}>
+      <div className={"rounded-b-lg "}>
         {data.map((row, idx) => (
           <div
             key={idx}

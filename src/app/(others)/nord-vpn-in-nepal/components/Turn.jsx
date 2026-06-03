@@ -97,7 +97,7 @@ const Turn = () => {
   return (
     <section className="container my-12">
       <div className="text-center pb-12">
-        <p className={"text-sm sm:text-base font-semibold text-[#303030] " + poppinsfont}>
+        <p className={"text-sm sm:text-base font-semibold text-[#303030] "}>
           What’s the Difference and{" "}
           <span className="bg-linear-to-r from-[#303030] to-[#4580FF] text-transparent bg-clip-text">
             Why It Matters
@@ -126,7 +126,7 @@ const Turn = () => {
             <div className="h-[1.5px] w-1/3 bg-linear-to-r from-[#EBEBEB] to-[#B5B5B5] relative">
               <div className="absolute right-0 top-1/2 -translate-y-1/2 h-2 w-2 bg-[#B5B5B5] rounded-full" />
             </div>
-            <div className={"w-1/3 py-1 border-[1.5px] border-[#EBEBEB] rounded-full text-center text-[#B5B5B5] text-[22px] font-medium " + poppinsfont}>
+            <div className={"w-1/3 py-1 border-[1.5px] border-[#EBEBEB] rounded-full text-center text-[#B5B5B5] text-[22px] font-medium "}>
               Others VPNs
             </div>
             <div className="h-[1.5px] w-1/3 bg-gradient-to-l from-[#EBEBEB] to-[#B5B5B5] relative">
@@ -149,7 +149,7 @@ const Turn = () => {
             <div className="h-[1.5px] w-1/3 bg-linear-to-r from-[#E6E6FF] to-[#2971F1] relative">
               <div className="absolute right-0 top-1/2 -translate-y-1/2 h-2 w-2 bg-[#2971F1] rounded-full" />
             </div>
-            <div className={"w-1/3 py-1 border-[1.5px] border-[#2971F1] rounded-full text-center text-[#2971F1] text-[22px] font-medium " + poppinsfont}>
+            <div className={"w-1/3 py-1 border-[1.5px] border-[#2971F1] rounded-full text-center text-[#2971F1] text-[22px] font-medium "}>
               Nord VPN
             </div>
             <div className="h-[1.5px] w-1/3 bg-gradient-to-l from-[#E6E6FF] to-[#2971F1] relative">

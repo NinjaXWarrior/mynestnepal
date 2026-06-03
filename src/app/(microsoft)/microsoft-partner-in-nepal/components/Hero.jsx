@@ -107,7 +107,7 @@ function Hero() {
                 >
                   TRUSTED BY
                 </p>
-                <div className={"flex flex-col pt-8 rounded-lg" + poppinsfont}>
+                <div className={"flex flex-col pt-8 rounded-lg"}>
                   <div className="">
                     <p className="text-2xl md:text-4xl lg:text-[40px] font-extrabold text-[#0067B8]">
                       15k+

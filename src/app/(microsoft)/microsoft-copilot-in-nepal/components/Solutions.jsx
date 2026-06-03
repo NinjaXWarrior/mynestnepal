@@ -11,9 +11,7 @@ export default function Solutions() {
             Your privacy matters
           </h2>
           <p className="text-sm sm:text-base leading-relaxed text-[#5c4d46] mb-8 font-normal">
-            Copilot safeguards your privacy, data, and security while remembering details that 
-            matter to you. And, you can manage your Copilot experience and set preferences 
-            anytime in your Copilot Privacy settings.
+          Microsoft Copilot helps protect your privacy, data, and security while delivering a personalized AI experience with full control over your settings anytime
           </p>
           <button className="rounded-full bg-[#f3c27a] hover:bg-[#eab35e] text-[#2a1b15] font-semibold px-7 py-2.5 text-sm transition-colors duration-200 shadow-sm">
             Learn more

@@ -27,7 +27,7 @@ const EmpowerTeam = () => {
         </p>
         <p
           className={
-            "font-semibold text-base sm:text-lg text-[#595959] mb-8 " + poppinsfont
+            "font-semibold text-base sm:text-lg text-[#595959] mb-8 "
           }
         >
           Google Workspace includes:

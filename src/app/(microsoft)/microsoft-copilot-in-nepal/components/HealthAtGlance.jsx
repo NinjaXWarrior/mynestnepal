@@ -9,8 +9,8 @@ export default function CopilotHealth() {
         {/* Main Section Header */}
         <div className="text-center mb-14">
           <h2 className=" text-white!">
-            Copilot for health at a glance
-          </h2>
+Microsoft Copilot for Every Workflow          
+ </h2>
         </div>
 
         {/* 3-Column Grid Configuration */}
@@ -21,7 +21,7 @@ export default function CopilotHealth() {
             {/* Asset Preview Container */}
             <div className="w-full ">
               <Image
-                src="/revamp/microsoft/confident.webp"
+                src="/revamp/microsoft/1.png"
                 alt="Ask freely and confidently"
                 width={400}
                 height={300}
@@ -31,10 +31,11 @@ export default function CopilotHealth() {
             {/* Typography Content Block */}
             <div className="mt-6">
               <h3 className="text-lg font-bold text-white mb-2 tracking-tight">
-                Ask freely and confidently
+                 Learn About What You See with Vision
               </h3>
               <p className="text-gray-200/90 text-sm leading-relaxed">
-                Get answers to support you and your family's health journey in private chats.
+                Use AI-powered visual assistance to identify on-screen content, analyze images, and get instant contextual insights.
+
               </p>
             </div>
           </div>
@@ -44,7 +45,7 @@ export default function CopilotHealth() {
             {/* Asset Preview Container */}
             <div className="w-full ">
               <Image
-                src="/revamp/microsoft/care.webp"
+                src="/revamp/microsoft/2.png"
                 alt="Ask freely and confidently"
                 width={400}
                 height={300}
@@ -54,10 +55,11 @@ export default function CopilotHealth() {
             {/* Typography Content Block */}
             <div className="mt-6">
               <h3 className="text-lg font-bold text-white mb-2 tracking-tight">
-                Find the right care
+                Copilot Browses with you in Microsoft Edge
               </h3>
               <p className="text-gray-200/90 text-sm leading-relaxed">
-                Look for nearby doctors, dentists, and specialties by gender, language, and other preferences.
+                Get real-time AI assistance while browsing websites, researching information, or summarizing online content in Microsoft Edge.
+
               </p>
             </div>
           </div>
@@ -67,7 +69,7 @@ export default function CopilotHealth() {
             {/* Asset Preview Container */}
              <div className="w-full ">
               <Image
-                src="/revamp/microsoft/sources.webp"
+                src="/revamp/microsoft/3.png"
                 alt="Ask freely and confidently"
                 width={400}
                 height={300}
@@ -77,10 +79,10 @@ export default function CopilotHealth() {
             {/* Typography Content Block */}
             <div className="mt-6">
               <h3 className="text-lg font-bold text-white mb-2 tracking-tight">
-                Sources you can trust
+               Share Your Screen for Real-Time Assistance 
               </h3>
               <p className="text-gray-200/90 text-sm leading-relaxed">
-                Get answers from credible sources like government agencies, academic institutions, and peer-reviewed journals.
+                Collaborate faster by sharing your screen and receiving instant AI-powered guidance, explanations, and task support.
               </p>
             </div>
           </div>

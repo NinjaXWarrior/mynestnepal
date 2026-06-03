@@ -27,7 +27,7 @@ import { features } from "node:process";
 //       <div className="grid grid-cols-1 xl:grid-cols-10 gap-6 items-center container my-8">
 //         <div className="xl:col-span-5">
 //           <div className="flex flex-col justify-center w-full h-full">
-//             <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
+//             <p className={"pb-5 font-medium leading-4 text-xs "}>
 //               <span className="bg-[#4385F324] px-3 py-2 rounded-full">
 //                 <span className="text-[#393939]">
 //                   Zoho CRM in Nepal

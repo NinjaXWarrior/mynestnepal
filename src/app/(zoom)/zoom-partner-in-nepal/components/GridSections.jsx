@@ -10,27 +10,25 @@ export default function GridSections() {
   }
 
   const first = {
-    title: "It’s the Perfect Time to Move Your Business Forward",
+    title: "Enhance Modern Ways of Working ",
     content:
-      "Look, we get it. You've probably been burned by slow hosting before. From simple websites to complex online stores, we handle it all. Web hosting, cloud solutions, WordPress sites, VPS setups, reseller packages, whatever your business needs, we've got the tech and the local team to back it up.",
+      "Zoom helps organizations improve productivity by reducing communication barriers and simplifying day-to-day workflows. Teams can make faster decisions, stay aligned on priorities, and collaborate more effectively through a unified digital workspace built for modern business operations. ",
     list: [
-      'Fast, reliable hosting',
-      'Managed WordPress & eCommerce',
-      'Scalable VPS solutions',
-      '24/7 Nepali support',
+      'Improve overall productivity across distributed corporate teams. ',
+      'Accelerate organizational decision-making using real-time communication tools. ',
+      'Improve daily workflows and reduce manual administrative expense. ',
     ],
     image: '/temp/temp5.png',
   }
 
   const second = {
-    title: "It’s the Perfect Time to Move Your Business Forward",
+    title: "Flexible Zoom Solutions for Every Organization ",
     content:
-      "Look, we get it. You've probably been burned by slow hosting before. From simple websites to complex online stores, we handle it all. Web hosting, cloud solutions, WordPress sites, VPS setups, reseller packages, whatever your business needs, we've got the tech and the local team to back it up.",
+      "Zoom provides flexible plans designed to match the needs of startups, SMEs, educational institutions, and enterprise organizations. Choose the right combination of meetings, webinars, phone systems, and collaboration tools while maintaining the flexibility to scale as your business evolves.",
     list: [
-      'Local data centers',
-      'Managed migrations',
-      'Cost-effective plans',
-      'Security & backups',
+      'Select plans based on team size and business requirements',
+      'Add users, features, and services as your organization grows',
+      'Manage complex licensing allocations across multiple enterprise departments. ',
     ],
     image: '/temp/temp4.png',
     reverse: true,
@@ -46,7 +44,7 @@ export default function GridSections() {
         title={first.title}
         content={first.content}
         btnShow={cardCommon.btnShow}
-        btn_link="#"
+            btn_link="/zoom/#plans"
         btnText={cardCommon.btnText}
         tag={first.tag}
       />
@@ -59,7 +57,7 @@ export default function GridSections() {
         title={second.title}
         content={second.content}
         btnShow={cardCommon.btnShow}
-        btn_link="#"
+        btn_link="/zoom/#plans"
         btnText={cardCommon.btnText}
         tag={second.tag}
         reverse={second.reverse ? "flex-col lg:flex-row-reverse" : undefined}

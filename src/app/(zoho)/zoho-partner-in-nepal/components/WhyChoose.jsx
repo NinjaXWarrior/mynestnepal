@@ -22,7 +22,7 @@ export default function WhyChoose() {
                 {/* Right Column: Features Content */}
                 <div className="space-y-8">
                     <h2 className="text-3xl md:text-4xl lg:text-[42px] font-bold text-gray-900 leading-[1.2] tracking-tight">
-                        Why Choose <span className="text-[#1D4ED8]">Nest Nepal</span> as Your Zoom Partner in Nepal?
+                        Why Choose <span className="text-[#1D4ED8]">Nest Nepal</span> as Your Zoho Partner in Nepal?
                     </h2>
 
                     <div className="space-y-6 pt-2 max-w-2xl">
@@ -46,9 +46,9 @@ export default function WhyChoose() {
                                 </svg>
                             </div>
                             <div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-1">Zoom-Certified Expertise</h3>
+                                <h3 className="text-lg font-bold text-gray-900 mb-1">Certified Zoho Expertise </h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    Team of Microsoft-certified professionals with expertise across Microsoft 365, Defender, Copilot, and Power BI.
+                                    Our experienced team helps businesses select, implement, and optimize the right Zoho solutions to improve productivity, simplify operations, and support long-term business growth. 
                                 </p>
                             </div>
                         </div>
@@ -63,9 +63,10 @@ export default function WhyChoose() {
                                 </svg>
                             </div>
                             <div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-1">Complete Zoom Solutions</h3>
+                                <h3 className="text-lg font-bold text-gray-900 mb-1">Complete Implementation Support </h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    End-to-end deployment from setup to licensing, including tailored solutions for businesses, startups, and IT teams.
+                                    From initial consultation and setup to customization, migration, training, and ongoing assistance, we ensure a smooth Zoho deployment customized to your business needs. 
+
                                 </p>
                             </div>
                         </div>
@@ -79,9 +80,9 @@ export default function WhyChoose() {
                                 </svg>
                             </div>
                             <div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-1">Local Support, Zoom Standards</h3>
+                                <h3 className="text-lg font-bold text-gray-900 mb-1">Reliable Local Support in Nepal</h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    Nepal-based priority support with quick response times and genuine Microsoft licensing.
+                                    Get fast and responsive support from a local team that understands the challenges and requirements of Nepali businesses, ensuring continuous assistance whenever needed. 
                                 </p>
                             </div>
                         </div>

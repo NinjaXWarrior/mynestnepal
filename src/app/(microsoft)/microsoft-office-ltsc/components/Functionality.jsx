@@ -18,8 +18,7 @@ const Functionality = () => {
           </h2>
           <h3
             className={
-              "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] " +
-              poppinsfont
+              "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] " 
             }
           >
             Enjoy the following features with our Microsoft LTSC plans.
@@ -31,7 +30,7 @@ const Functionality = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-medium text-lg lg:text-xl text-black " + poppinsfont
+                    "font-medium text-lg lg:text-xl text-black "
                   }
                 >
                   One-Time Purchase
@@ -59,7 +58,7 @@ const Functionality = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-medium text-lg lg:text-xl text-black " + poppinsfont
+                    "font-medium text-lg lg:text-xl text-black "
                   }
                 >
                   Classic Office Applications
@@ -90,7 +89,7 @@ const Functionality = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-medium text-lg lg:text-xl text-black " + poppinsfont
+                    "font-medium text-lg lg:text-xl text-black "
                   }
                 >
                   Offline Functionality
@@ -119,7 +118,7 @@ const Functionality = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-medium text-lg lg:text-xl text-black " + poppinsfont
+                    "font-medium text-lg lg:text-xl text-black "
                   }
                 >
                   Enhanced Security

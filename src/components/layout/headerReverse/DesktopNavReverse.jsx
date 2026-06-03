@@ -141,7 +141,7 @@ const DesktopNavReverse = () => {
             opened
               ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " +
                 poppinsfont
-              : "w-max font-[500] text-white cursor-pointer " + poppinsfont
+              : "w-max font-[500] text-white cursor-pointer "
           }
           onClick={() => {
             updatePreviousOrder();
@@ -156,7 +156,7 @@ const DesktopNavReverse = () => {
             opened
               ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " +
                 poppinsfont
-              : "w-max font-[500] text-white cursor-pointer " + poppinsfont
+              : "w-max font-[500] text-white cursor-pointer "
           }
           onClick={() => {
             updatePreviousOrder();
@@ -171,7 +171,7 @@ const DesktopNavReverse = () => {
             opened
               ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " +
                 poppinsfont
-              : "w-max font-[500] text-white cursor-pointer " + poppinsfont
+              : "w-max font-[500] text-white cursor-pointer "
           }
           onClick={() => {
             updatePreviousOrder();

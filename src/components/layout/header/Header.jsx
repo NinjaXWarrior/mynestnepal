@@ -17,12 +17,14 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
   const pathname = usePathname();
 
   const navbarIconMap = {
+
     "/zoho-partner-in-nepal/": {
       src: "/images/optimized/header/zohowp.png",
       alt: "Zoho authorized partner Nest Nepal",
       width: 190,
       height: 195,
     },
+  
     "/zoho/": {
       src: "/images/optimized/header/zohowp.png",
       alt: "Zoho authorized partner Nest Nepal",
@@ -41,8 +43,8 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
       width: 190,
       height: 195,
     },
-    "/zoho-bigin/": {
-      src: "/images/optimized/header/zohowp.png",
+      "/zoho-bigin/": {
+      src: "/images/optimized/header/zoho-white.png",
       alt: "Zoho authorized partner Nest Nepal",
       width: 190,
       height: 195,
@@ -98,7 +100,7 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
     "/zoom/": {
       src: "/images/optimized/header/zoom.png",
       alt: "Google Workspace with nest nepal",
-      width: 190, 
+      width: 190,
       height: 195,
     },
     "/zoom-partner-in-nepal/": {

@@ -73,8 +73,7 @@ const Functionality = () => {
           </h2>
           <h3
             className={
-              "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " +
-              poppinsfont
+              "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " 
             }
           >
             Get all these features with our cloud hosting plans.
@@ -89,7 +88,7 @@ const Functionality = () => {
               <div className="">
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl leading-8 " + poppinsfont
+                    "font-semibold text-lg sm:text-xl leading-8 "
                   }
                 >
                   {feature.title}

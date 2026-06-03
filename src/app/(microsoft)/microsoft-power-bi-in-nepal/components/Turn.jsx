@@ -25,7 +25,7 @@ const Turn = () => {
         <div className="text-center">
           <p
             className={
-              "font-semibold text-base sm:leading-7 text-[#FEBE3A] " + poppinsfont
+              "font-semibold text-base sm:leading-7 text-[#FEBE3A] "
             }
           >
             Data Visualization

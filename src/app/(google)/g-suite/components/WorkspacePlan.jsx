@@ -12,7 +12,7 @@ const WorkspacePlan = () => {
           "text-center font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:leading-[44px] md:leading-[50.4px] text-[#242424] py-12 max-w-3xl mx-auto "
         }
       >
-        <h2>What’s So Great About Our Google Workspace Plans?</h2>
+        <h2>Why Choose Our Google Workspace Plans? </h2>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="grid grid-rows-2 sm:grid-rows-10 gap-6">
@@ -27,15 +27,15 @@ const WorkspacePlan = () => {
               <p
                 className={"font-medium text-lg sm:text-xl py-3 "}
               >
-                Smart Calendars & Scheduling
+               Smart Calendar & Scheduling Tools
               </p>
               <p
                 className={
                   "font-light text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
-                Coordinate meetings with smart calendar suggestions, room
-                availability, and team event syncing.
+                Simplify meetings with smart scheduling, shared calendars, and seamless team coordination.
+
               </p>
             </div>
           </div>
@@ -50,15 +50,16 @@ const WorkspacePlan = () => {
               <p
                 className={"font-medium text-lg sm:text-xl py-4 "}
               >
-                Enterprise-Grade Compliance
+                 Enterprise-Grade Security & Compliance 
               </p>
               <p
                 className={
                   "font-light text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
-                Compliant with GDPR, ISO/IEC 27001, HIPAA, and more to
-                prioritize data privacy.
+               Advanced protection with GDPR, ISO 27001, HIPAA, and enterprise security compliance support. 
+
+
               </p>
             </div>
           </div>
@@ -75,15 +76,17 @@ const WorkspacePlan = () => {
               <p
                 className={"font-medium text-lg sm:text-xl py-4 "}
               >
-                Flexible Plans for Any Business Size
+            Flexible Plans for Every Business 
+
               </p>
               <p
                 className={
                   "font-light text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
-                From startups to enterprises, choose the right plan tailored to
-                your storage, security, and collaboration needs.
+               Scalable Google Workspace plans in Nepal for startups, teams, and growing businesses.
+
+
               </p>
             </div>
           </div>
@@ -96,17 +99,18 @@ const WorkspacePlan = () => {
             />
             <div className="flex flex-col justify-center items-center text-center">
               <p
-                className={"font-medium text-lg sm:text-xl py-4 " + poppinsfont}
+                className={"font-medium text-lg sm:text-xl py-4 "}
               >
-                Built-in Security & Admin Controls
+                Advanced Admin Controls & User Management
+
               </p>
               <p
                 className={
                   "font-light text-sm sm:text-base text-[#393939] max-w-xl "
                 }
               >
-                Advanced admin panel to manage users, permissions, 2FA, data
-                loss prevention, and more.
+               Manage users, permissions, devices, and security settings from one powerful admin dashboard.
+
               </p>
             </div>
           </div>

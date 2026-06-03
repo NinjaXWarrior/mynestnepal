@@ -1,9 +1,10 @@
 import Image from 'next/image'
+import Link from 'next/link'
 import React from 'react'
 
 export default function CTA() {
   return (
-    <section className="container zoom-cta-gradient rounded-[30px] py-12  my-16 lg:my-20  grid lg:grid-cols-2 items-center gap-8 xl:gap-16 2xl:gap-20">
+    <section className="container zoom-cta-gradient rounded-[30px] py-12  px-12 my-16 lg:my-20  grid lg:grid-cols-2 items-center gap-8 xl:gap-16 2xl:gap-20">
       <div className="">
         <Image
             src="/revamp/zoho/products.webp"
@@ -13,16 +14,18 @@ export default function CTA() {
             className="w-full h-full object-contain"
           />
       </div>
-      <div className="flex flex-col gap-6">
-        <h2 className="text-3xl md:text-4xl lg:text-[42px] font-bold text-white! tracking-tight">
-          Ready to Zoom?
+      <div className="flex flex-col gap-4">
+        <h2 className="font-bold text-white! tracking-tight">
+          Your Trusted Zoom Partner 
         </h2>
-        <p className="text-white text-sm md:text-base leading-relaxed">
-          Experience the power of seamless communication and collaboration with our Zoom services. Whether you're a small business, a large enterprise, or an individual, we have the perfect Zoom solution for you. Join us today and elevate your virtual meetings to new heights!
+        <p className="text-white text-sm mb-6 md:text-base leading-relaxed">
+Nest Nepal helps businesses deploy, manage, and optimize Zoom services. Our team provides expert guidance, responsive support, and ongoing assistance to ensure your communication platform continues delivering value as your organization grows.
         </p>
-        <button className="self-start rounded-sm bg-[#0B5CFF] hover:bg-[#0B5CFF] text-[#2a1b15] font-semibold px-7 py-2.5 text-sm transition-colors duration-200 shadow-sm text-white">
+        <Link href="https://myaccount.nestwebhost.com/">
+        <button className="self-start rounded-sm bg-[#ffffff] text-[#000000] font-semibold px-7 py-2.5 text-sm transition-colors duration-200 shadow-sm ">
           Get Started
         </button>
+        </Link>
       </div>
     </section>
   )
