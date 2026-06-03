@@ -16,7 +16,7 @@ import WhyGoogle from "./components/WhyGoogle";
 import Workspace from "./components/Workspace";
 
 export const metadata = {
-  metadataBase: new URL("https://nestnepal.com
+  metadataBase: new URL("https://nestnepal.com"),
 
   title: "Google Partner in Nepal | Workspace & Cloud Solutions | Nest Nepal",
   keywords:

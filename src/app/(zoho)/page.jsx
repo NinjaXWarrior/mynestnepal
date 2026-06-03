@@ -1,6 +1,6 @@
 "use client";
 import React from 'react';
-import "./CRM.css"
+import "@/app/test/CRM.css"
 
 export default function AnimatedRadar() {
     return (
