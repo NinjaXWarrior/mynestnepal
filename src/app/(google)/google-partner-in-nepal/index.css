@@ -1,0 +1,14 @@
+.gradient-bg-gsuite {
+  background: linear-gradient(
+    90deg,
+    rgba(33, 123, 254, 0.21) 5.18%,
+    rgba(7, 142, 251, 0.21) 31.68%,
+    rgba(172, 135, 235, 0.21) 54.88%,
+    rgba(238, 77, 93, 0.21) 96.92%
+  );
+}
+
+.g-partner-hero {
+    border-radius: 44.666px;
+background: linear-gradient(90deg, rgba(33, 123, 254, 0.30) -142.06%, rgba(7, 142, 251, 0.30) -12.46%, rgba(172, 135, 235, 0.30) 101%, rgba(238, 77, 93, 0.30) 306.6%), rgba(255, 255, 255, 0.48);
+}

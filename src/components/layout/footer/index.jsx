@@ -163,12 +163,12 @@ const footerSections = [
             href: "/microsoft-partner-in-nepal/",
           },
           {
-            label: "Zoom Partners",
-            href: "/zoom-partners/",
+            label: "Zoom Partner in Nepal",
+            href: "/zoom-partner-in-nepal/",
           },
           {
-            label: "Adobe Partners",
-            href: "/adobe-partners/",
+            label: "AWS Partner in Nepal",
+            href: "/aws-partner-in-nepal/",
           },
         ],
       },

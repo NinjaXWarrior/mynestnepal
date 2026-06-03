@@ -33,7 +33,7 @@ function RightLeft(props) {
             width={700}
             height={700}
             src={props.image}
-            className="rounded-2xl"
+            className="rounded-2xl w-[600px] h-auto"
             alt={props.alt}
             loading="lazy"
           />
@@ -51,7 +51,7 @@ function RightLeft(props) {
             </div>
           )}
         </div>
-        <div className="mt-6 lg:mt-0 lg:ms-10 xl:ms-10 left-text lg:w-[50%] flex flex-col justify-center items-start">
+        <div className="order-1 md:order-0 left-text lg:w-[50%] flex flex-col justify-center items-start lg:me-10 xl:me-0">
           {props.subtitle && (
             <div
               className={cn(
@@ -64,7 +64,7 @@ function RightLeft(props) {
           )}
           <h3
             className={
-              "title text-[22px] sm:text-4xl font-bold sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 min-w-xl" 
+              "title text-[22px] sm:text-4xl font-bold sm:font-bold text-left sm:!leading-[44px] md:!leading-[52px] mt-2 "
             }
           >
             {props.title}
@@ -77,7 +77,7 @@ function RightLeft(props) {
             {props.des}
           </div>
           {props.points && (
-            <div className="text-[14px] sm:text-[16px] mt-8 ">
+            <div className=" text-[14px] sm:text-[16px] mt-4 sm:mt-8 ">
               {props.points.map((point, index) => (
                <div key={index} className="mt-4 first:mt-0">
                   <ul>
@@ -86,34 +86,24 @@ function RightLeft(props) {
                     >
                       <CheckIcon iconColor={props.iconColor} />
                       {point.point}
-
                     </li>
                   </ul>
                 </div>
               ))}
             </div>
           )}
-          {props.link && props.buttonName ? (
+          {props.link && props.buttonName && (
             <div className="flex items-center justify-start w-full">
               <Button
                 href={props.link}
                 role="button"
                 tabIndex={0}
                 aria-label={props.buttonName}
-                className={`${props.buttonBg || "bg-[#F18C46]"} text-white mt-4 sm:mt-8`}
+                className={` ${props.buttonBg || "bg-[#2C77F4]"}  text-white mt-4 sm:mt-8`}
               >
                 <span>{props.buttonName}</span>
               </Button>
             </div>
-          ) : (
-            <Button
-              onClick={() => setIsModalOpen(true)}
-              aria-label="Get a service quotation"
-              variant="outline"
-              className={`${props.buttonBg || "bg-[#F18C46]"} text-white mt-4 sm:mt-8 border-none`}
-            >
-              <span>Get a quotation</span>
-            </Button>
           )}
         </div>
       </div>

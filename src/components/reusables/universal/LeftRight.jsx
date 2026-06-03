@@ -15,7 +15,7 @@ function LeftRight(props) {
             <div
               className={cn(
                 "font-medium text-base sm:text-[18px] ps-0.5 text-left w-full text-[#2347EF]",
-                props.subtitleClass
+                props.subtitleClass,
               )}
             >
               {props.subtitle}
@@ -27,7 +27,6 @@ function LeftRight(props) {
             }
           >
             {props.title}
-           
           </h3>
           <div
             className={
@@ -46,7 +45,6 @@ function LeftRight(props) {
                     >
                       <CheckIcon iconColor={props.iconColor} />
                       {point.point}
-
                     </li>
                   </ul>
                 </div>
@@ -55,7 +53,6 @@ function LeftRight(props) {
           )}
           {props.link && props.buttonName && (
             <div className="flex items-center justify-start w-full">
-
               <Button
                 href={props.link}
                 role="button"
@@ -73,7 +70,7 @@ function LeftRight(props) {
             width={700}
             height={700}
             src={props.image}
-            className="rounded-2xl"
+            className="rounded-2xl w-[600px] h-auto"
             alt={props.alt}
             loading="lazy"
           />
