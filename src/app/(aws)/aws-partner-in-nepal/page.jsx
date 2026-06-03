@@ -11,6 +11,11 @@ import WhatAreAWS from './components/WhatAreAWS';
 import WhyChoose from './components/WhyChoose';
 import Workspace from './components/Workspace';
 
+export const metadata = {
+  title: "AWS Partner in Nepal - Cloud Solutions & Local Support | Nest Nepal",
+  description:
+    "Nest Nepal is an AWS Partner in Nepal, offering cloud migration, managed services, and local support. Scale your business with secure, reliable AWS solutions.",
+};
 const page = () => {
   return (
     <div>
@@ -24,7 +29,7 @@ const page = () => {
       <AWSProduct />
       <AWSFeatures />
       <Why />
-      <FAQS />
+      {/* <FAQS /> */}
       <Footer />
     </div>
   );

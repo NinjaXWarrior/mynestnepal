@@ -14,15 +14,7 @@ const Hero = () => {
     // Main Heading (H1)
     h1: [
       {
-        text: "AWS Partner in Nepal for",
-      },
-      { br: <br className="hidden lg:block" /> },
-      {
-        text: "Business Communication &",
-      },
-      { br: <br className="hidden lg:block" /> },
-      {
-        text: "Collaboration",
+        text: "Nepal's Most Reliable AWS Partner - Scalable and Secure Cloud Solutions",
       },
     ],
     h1Color: "text-gray-900",
@@ -30,7 +22,7 @@ const Hero = () => {
 
     // Description Paragraph
     description:
-      "lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec suscipit auctor dui, at convallis nisl efficitur sed. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.",
+      "Nest Nepal is an official AWS Partner in Nepal helping businesses migrate to the cloud, manage AWS services, and reduce infrastructure costs. Local support included.",
     descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
 
@@ -47,7 +39,7 @@ const Hero = () => {
     // Secondary Call-to-Action Button
     secondaryBtn: {
       show: true,
-      text: "Get a Quote",
+      text: "Get a Quotation",
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:

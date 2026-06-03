@@ -14,7 +14,7 @@ import SEOSchema from "./component/SEOSchema";
 import SEOScript from "./component/SEOScript";
 import TeamsSection from "./component/WorkTogether";
 import ZiaAgentsSection from "./component/ZiaAgents";
-import AWSAnimatedRadar from "@/app/(aws)/aws-partners-in-nepal/components/AWSAnimatedRadar";
+import AWSAnimatedRadar from "@/app/(aws)/aws-partner-in-nepal/components/AWSAnimatedRadar";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
