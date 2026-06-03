@@ -21,10 +21,12 @@ const Complete = () => {
 
   return (
    <div 
+   className="py-10 lg:py-20"
    style={{
     backgroundImage: `url("/revamp/microsoft-azure/bg-sol.webp")`,
     backgroundPosition: "left",
     backgroundSize: "cover"
+
    }}>
      <AccordionSection
       // wholeBg={{ type: "image", src: "/revamp/microsoft-azure/solutions-bg.png" }}
