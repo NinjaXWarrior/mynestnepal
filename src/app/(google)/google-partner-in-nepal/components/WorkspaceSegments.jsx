@@ -36,12 +36,13 @@ export default function WorkspaceSegments() {
       <div className="max-w-7xl mx-auto text-center">
         {/* Main Heading */}
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-normal text-gray-900 tracking-tight mb-4">
-          What’s Included in Our Google Services?
+          Google Workspace for Every Stage of Your Business
         </h2>
 
         {/* Subtitle */}
         <p className="text-base sm:text-lg text-gray-600 font-normal max-w-2xl mx-auto mb-16">
-          No matter your business size, Google Workspace meets all your needs.
+          Google Workspace improves collaboration and productivity for
+          businesses of all sizes.
         </p>
 
         {/* 3-Column Grid */}
