@@ -33,7 +33,7 @@ const Hero = () => {
               </div>
               <h1
                 className={
-                  "text-[22px] md:text-4xl lg:text-[50px] text-[#000000] py-4 font-bold md:max-w-3xl text-center sm:leading-10 md:leading-[120%] " +
+                  "text-[22px] md:text-4xl lg:text-[50px] text-[#000000] py-4 font-[700] md:max-w-3xl text-center sm:leading-10 md:leading-[120%] " +
                   montserratfont
                 }
               >
@@ -44,7 +44,8 @@ const Hero = () => {
               </h1>
               <p
                 className={
-                  "text-[14px] sm:text-lg text-center md:max-w-[640px] font-medium text-[#000000] leading-6 sm:leading-[44px] md:leading-[140%] pb-2 "
+                  "text-[14px] sm:text-lg text-center md:max-w-[640px] font-[500] text-[#000000] leading-6 sm:leading-[44px] md:leading-[140%] pb-2 " +
+                  dmsansfont
                 }
               >
                 Enjoy one of the fastest VPN experiences on the planet. NordVPN
@@ -53,7 +54,7 @@ const Hero = () => {
               </p>
               <div>
                 <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-
+              
                   <Button
                     href="#plans"
                     aria-label="Check available plans"
@@ -62,7 +63,7 @@ const Hero = () => {
                     Buy Now
                   </Button>
                   <div className="flex">
-
+            
                     <Button
                       onClick={() => setIsModalOpen(true)}
                       aria-label="Get a quotation"

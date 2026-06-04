@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import React from 'react';
 
 export default function ZohoHeroSection() {
@@ -13,7 +14,8 @@ export default function ZohoHeroSection() {
             <rect width="43.6735" height="43.6735" fill="white" />
           </clipPath>
         </defs>
-      </svg>)
+      </svg>),
+      link:"/zoho-crm/"
     },
     {
       name: "Mail", color: "text-sky-500", path: "M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z", icon: (<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -26,16 +28,19 @@ export default function ZohoHeroSection() {
             <rect width="35.7329" height="35.7329" fill="white" />
           </clipPath>
         </defs>
-      </svg>)
+      </svg>),
+      link:"/zoho-mail/"
     },
     {
-      name: "Zepto", color: "text-blue-500", path: "M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4", icon: (<Image
+      name: "Zepto", color: "text-blue-500", path: "M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4",
+       icon: (<Image
         src="/revamp/zoho/zepto.jpg"
         alt="Zepto Logo"
         width={200}
         height={200}
         className="transition-transform duration-300 size-14   group-hover:scale-110"
-      />)
+      />),
+      link:"/zoho-mail/"
     },
     {
       name: "Bigin", color: "text-emerald-600", path: "M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414", icon: <svg className="size-8" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
@@ -157,14 +162,16 @@ M180.636230,185.365433
 	C395.949371,570.999695 393.129425,560.567932 387.464050,550.576233 
 	C318.518982,428.981140 249.690903,307.319672 180.636230,185.365433 
 z"/>
-      </svg>
+      </svg>,
+      link:"/zoho-bigin/"
     },
     {
       name: "Invoice", color: "text-blue-600", path: "M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5", icon: (<svg xmlns="http://www.w3.org/2000/svg" width="40" className="text-blue-600" height="40" viewBox="0 0 48 48">
         <path d="M0 0h48v48H0z" fill="none" />
-        <path fill="none" strokeWidth={2} stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M10.762 42.335h21.215c5.812 0 10.523-4.712 10.523-10.523V5.665H21.292a5.26 5.26 0 0 0-5.262 5.262l-.007 5.1" />
-        <path fill="none" strokeWidth={2} stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M10.762 16.027h5.261v21.046a5.264 5.264 0 0 1-5.261 5.262h0A5.264 5.264 0 0 1 5.5 37.073V21.288a5.264 5.264 0 0 1 5.262-5.261M5.5 25.391h10.523m6.414 0h13.361m-13.361 6.786h13.361M22.437 13.315h5.838v5.838h-5.838z" />
-      </svg>)
+        <path fill="none" strokeWidth={2} stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" d="M10.762 42.335h21.215c5.812 0 10.523-4.712 10.523-10.523V5.665H21.292a5.26 5.26 0 0 0-5.262 5.262l-.007 5.1" />
+        <path fill="none" strokeWidth={2} stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" d="M10.762 16.027h5.261v21.046a5.264 5.264 0 0 1-5.261 5.262h0A5.264 5.264 0 0 1 5.5 37.073V21.288a5.264 5.264 0 0 1 5.262-5.261M5.5 25.391h10.523m6.414 0h13.361m-13.361 6.786h13.361M22.437 13.315h5.838v5.838h-5.838z" />
+      </svg>),
+      link:"/zoho-invoice/"
     },
     {
       name: "Workplace", color: "text-red-500", path: "M20 7l-8-4-8 4m16 0l-8 4m8-4v10", icon: (<svg width="32" height="35" viewBox="0 0 32 35" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -176,7 +183,8 @@ z"/>
             <rect width="31.7625" height="34.7403" fill="white" />
           </clipPath>
         </defs>
-      </svg>)
+      </svg>),
+      link:"/zoho-workplace/"
     }
   ];
 
@@ -204,24 +212,29 @@ z"/>
           </span>
 
           <h1 className="text-4xl md:text-[48px] font-bold leading-[1.15] text-gray-900 tracking-tight ">
-            Zoho Partner in Nepal for Business Communication & Collaboration
+            Zoho Partner in Nepal for Business Automation & Growth 
           </h1>
 
           <p className="text-gray-600 text-sm md:text-base leading-relaxed max-w-xl font-normal">
-            Nest Nepal is a certified Microsoft Partner based in Kathmandu, Nepal. We simplify the entire licensing and onboarding process so you can focus on growth along with genuine Microsoft products.
+            Get complete Zoho setup & implementation services in Nepal. From CRM and accounting to automation and analytics, Nest Nepal provides end-to-end Zoho solutions customized as per your business needs.
           </p>
 
           {/* Action Buttons */}
           <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
-            <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-3.5 rounded-xl transition shadow-md text-center w-full sm:w-auto text-sm">
-              Check Plans
+            <a href="https://wa.me/+9779815111199">
+            <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-3 rounded-xl transition  text-center w-full sm:w-auto text-sm">
+              Talk to an Expert 
             </button>
+            </a>
+            <a href="#all-products">
+
             <button className="bg-white/40 hover:bg-white/60 active:bg-white/80 text-gray-800 font-semibold px-7 py-3.5 rounded-xl border border-gray-300 transition text-center w-full sm:w-auto text-sm flex items-center justify-center gap-2">
-              Get a quotation
+              Explore  Products
               <svg className="w-3.5 h-3.5 text-gray-600" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
               </svg>
             </button>
+            </a>
           </div>
 
           {/* Bottom Products Row */}
@@ -231,13 +244,14 @@ z"/>
             </p>
             <div className="flex items-center">
               {productIcons.map((icon, idx) => (
+                <Link href={icon.link} key={idx} passHref>
                 <div
-                  key={idx}
                   style={{ transform: idx !== 0 ? `translateX(-${idx * 20}px)` : undefined }}
                   className="w-9 h-9 md:size-16 overflow-hidden rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center hover:scale-110 transition cursor-pointer"
                 >
                   {icon.icon}
                 </div>
+                </Link>
               ))}
             </div>
           </div>

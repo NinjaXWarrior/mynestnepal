@@ -1,6 +1,7 @@
 import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
+import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
 import CopilotFeaturesDark from "./components/CopilotFeatures";
 import CopilotActionSection from "./components/CopilotInAction";
@@ -13,6 +14,7 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import SmartCopilot from "./components/SmartCopilot";
 import Solutions from "./components/Solutions";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,7 +40,7 @@ export const metadata = {
 
 function page() {
   return (
-    <>
+    <main>
       <TopHeader />
       <Header />
       <SEOScript />
@@ -47,6 +49,15 @@ function page() {
         <Hero />
         <TrustedBy bgColor={"bg-[#FFF8F3]"} />
         <Plan />
+        <CopilotFeaturesDark />
+        <SmartCopilot />
+        <CopilotActionSection />
+        <GetCopilot />
+        <Solutions />
+        <CopilotHealth />
+        <Why />
+        <FAQ />
+        <Footer />
       </div>
       <CopilotFeaturesDark />
       <SmartCopilot />
@@ -54,9 +65,10 @@ function page() {
       <GetCopilot />
       <Solutions />
       <CopilotHealth />
+      <PeoplesChoice bgColor="linear-gradient(179.11deg, #FDF8F4 3.47%, #FFF3D7 49.73%, #FDF7EE 103.62%)" />
       <FAQ />
       <Footer />
-    </>
+    </main>
   );
 }
 

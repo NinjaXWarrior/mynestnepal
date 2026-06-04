@@ -59,7 +59,7 @@ export default function HeroContentLeft({
         </p>
 
         {features.length > 0 && (
-          <ul className="flex flex-col gap-2 md:gap-2 mb-4">
+          <ul className="flex flex-col gap-2 md:gap-2 my-4">
             {features.map((feature, i) => (
               <li
                 key={i}
@@ -115,7 +115,7 @@ export default function HeroContentLeft({
           </div>
         )}
 
-        <div className="flex flex-wrap gap-3 md:gap-4 items-center mb-5 md:mb-6 lg:mb-8">
+        <div className="flex flex-wrap gap-3 md:gap-4 items-center mb-5 mt-4 md:mb-6 lg:mb-8">
           {primaryBtn?.show && (
             <Link
               href={primaryBtn.href}

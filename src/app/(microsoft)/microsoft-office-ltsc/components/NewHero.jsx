@@ -24,7 +24,7 @@ function NewHero() {
       <div className="container my-3">
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
           <div className="flex flex-col justify-center w-full h-full">
-            <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
+            <p className={"pb-5 font-medium leading-4 text-xs "}>
               <span className="text-container px-3 py-2 rounded-md">
                 <span className="text-gradient-lts">Office LTSC in Nepal</span>
               </span>

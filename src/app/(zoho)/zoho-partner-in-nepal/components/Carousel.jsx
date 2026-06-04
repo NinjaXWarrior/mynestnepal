@@ -11,22 +11,31 @@ export default function StaggeredCarousel() {
 
     const products = [
         {
+            id: 'zoho-crm',
+            title: 'Zoho CRM',
+            image: '/revamp/zoho/carousel/zoho-crm.svg.webp',
+            bgImage: '/revamp/zoho/carousel/crmbg.webp',
+            textColor: 'text-[#0F172A]',
+            accentColor: 'bg-blue-600',
+            description: "Manage leads, customer interactions, sales paths, and business opportunities from a centralized platform designed to improve customer relationships and drive revenue growth.",
+        },
+        {
             id: 'zoho-mail',
             title: 'Zoho Mail',
             image: '/revamp/zoho/carousel/zohomail.webp',
             bgImage: '/revamp/zoho/carousel/zohomailbg.webp',
             textColor: 'text-slate-900',
             accentColor: 'bg-blue-600',
-            description: 'Emails, calls, WhatsApp, social media. Bigin pulls every channel together so nothing slips through.',
+            description: 'Get secure and ad-free business email hosting with custom domains, advanced security features, and integrated collaboration tools for professional communication.',
         },
         {
             id: 'zepto-mail',
-            title: 'Zepto Mail',
+            title: 'Zoho ZeptoMail',
             image: '/revamp/zoho/carousel/zepto-mail.webp',
             bgImage: '/revamp/zoho/carousel/zeptomailbg.webp',
             textColor: 'text-white',
             accentColor: 'bg-indigo-400',
-            description: 'NordVPN helps protect your devices from viruses and other malware by scanning your downloading files.',
+            description: 'Ensure reliable delivery of transactional emails, including OTPs, notifications, invoices, and system alerts, with high deliverability and secure email infrastructure.',
         },
         {
             id: 'zoho-bigin',
@@ -35,17 +44,9 @@ export default function StaggeredCarousel() {
             bgImage: '/revamp/zoho/carousel/zohobiginbg.webp',
             textColor: 'text-white',
             accentColor: 'bg-emerald-400',
-            description: "You won't have to deal with dangerous websites, fake shops, and phishing links — NordVPN helps block them.",
+            description: "Simplify customer management with an easy-to-use CRM built specifically for startups, small businesses, and teams looking to optimize sales processes.",
         },
-        {
-            id: 'zoho-crm',
-            title: 'Zoho CRM',
-            image: '/revamp/zoho/carousel/zoho-crm.svg.webp',
-            bgImage: '/revamp/zoho/carousel/crmbg.webp',
-            textColor: 'text-[#0F172A]',
-            accentColor: 'bg-blue-600',
-            description: "You don't have to worry about online tracking and intrusive ads — Zoho helps block them automatically so websites can't track you.",
-        },
+        
         {
             id: 'zoho-workplace',
             title: 'Zoho Workplace',
@@ -53,7 +54,17 @@ export default function StaggeredCarousel() {
             bgImage: '/revamp/zoho/carousel/zohoworkplacebg.webp',
             textColor: 'text-white',
             accentColor: 'bg-sky-400',
-            description: 'Remember tracking deals on a whiteboard? Workplace does that, without the markers. One dashboard for teams.',
+            description: 'Equip your team with a complete suite of productivity and collaboration applications, including email, documents, file storage, meetings, and communication tools.',
+        },
+        
+        {
+            id: 'zoho-invoice',
+            title: 'Zoho Invoice',
+            image: '/revamp/zoho/carousel/zoho-invoice.webp',
+            bgImage: '/revamp/zoho/carousel/zohoinvoicebg.webp',
+            textColor: 'text-white',
+            accentColor: 'bg-amber-400',
+            description: 'Create professional invoices, track payments, automate billing processes, and manage customer accounts efficiently while maintaining complete financial visibility.',
         },
         {
             id: 'zoho-campaign',
@@ -62,16 +73,7 @@ export default function StaggeredCarousel() {
             bgImage: '/revamp/zoho/carousel/zohocampaignbg.webp',
             textColor: 'text-slate-900',
             accentColor: 'bg-orange-600',
-            description: 'Extend CRM functionalities by integrating with apps for marketing, sales, finance, booking, and telephony.',
-        },
-        {
-            id: 'zoho-invoice',
-            title: 'Zoho Invoice',
-            image: '/revamp/zoho/carousel/zoho-invoice.webp',
-            bgImage: '/revamp/zoho/carousel/zohoinvoicebg.webp',
-            textColor: 'text-white',
-            accentColor: 'bg-amber-400',
-            description: 'All-in-one invoicing productivity suite that structures quotes, payments, tracking, and customer balance data.',
+            description: 'Design, automate, and monitor email marketing campaigns to engage customers, nurture leads, improve conversions, and strengthen brand communication. ',
         }
     ];
 
@@ -108,12 +110,13 @@ export default function StaggeredCarousel() {
                     Our Features
                 </span>
                 <h2 className="">
-                    What Services do we provide?
+                   What Zoho Services Do We Provide
+
                 </h2>
                 <button className="bg-[#0066FF] hover:bg-[#0066FF] text-white font-medium text-sm px-5 py-2.5 rounded-xl  flex items-center gap-2 transition active:scale-95">
                     Explore all products <span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                            <path d="M4.96326 11.9109L18.8594 11.9109M11.9113 18.859L18.8594 11.9109L11.9113 4.96289" stroke="white" stroke-width="1.48887" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M4.96326 11.9109L18.8594 11.9109M11.9113 18.859L18.8594 11.9109L11.9113 4.96289" stroke="white" strokeWidth="1.48887" strokeLinecap="round" strokeLinejoin="round" />
                         </svg></span>
                 </button>
             </div>

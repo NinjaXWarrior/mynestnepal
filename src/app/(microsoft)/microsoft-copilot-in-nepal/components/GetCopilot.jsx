@@ -31,10 +31,11 @@ export default function GetCopilot() {
           {/* Card Content */}
           <div className="mt-6">
             <h3 className="text-xl font-bold text-gray-900 mb-2.5">
-              On your PC or Mac
+             On Your PC or Mac
+
             </h3>
             <p className="text-gray-700 text-[16px] leading-relaxed">
-              Get real-time help with Copilot online, from small tasks to big asks and so much in between.
+              Access Microsoft Copilot online for real-time assistance, smarter productivity, and AI-powered support for everyday tasks.
             </p>
           </div>
         </div>
@@ -56,10 +57,10 @@ export default function GetCopilot() {
           {/* Card Content */}
           <div className="mt-6">
             <h3 className="text-xl font-bold text-gray-900 mb-2.5">
-              On your phone
-            </h3>
+On Your Phone            </h3>
             <p className="text-gray-700 text-[16px] leading-relaxed">
-              Take Copilot with you wherever you go to get quick support with the power of AI.
+            Use Microsoft Copilot anywhere to get quick answers, generate ideas, and stay productive.
+
             </p>
           </div>
         </div>
@@ -82,10 +83,11 @@ export default function GetCopilot() {
           {/* Card Content */}
           <div className="mt-6">
             <h3 className="text-xl font-bold text-gray-900 mb-2.5">
-              Try Copilot online
+              Try Copilot Online
+
             </h3>
             <p className="text-gray-700 text-[16px] leading-relaxed">
-              Start using Copilot free and get fast answers, fresh ideas, and AI support anytime.
+             Start using Microsoft Copilot for free and get instant answers, creative ideas, and AI assistance anytime.
             </p>
           </div>
         </div>

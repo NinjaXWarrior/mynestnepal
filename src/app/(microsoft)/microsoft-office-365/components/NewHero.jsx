@@ -179,9 +179,9 @@ const NewHero = () => {
       { text: "Boost productivity with " },
       { br: <br className="hidden lg:block" /> },
       {
-        text: "Microsoft 365",
+        text: "Microsoft Office 365",
         className:
-          "bg-gradient-to-r from-[#0078D4] to-[#BD75FD] bg-clip-text text-transparent",
+          "bg-gradient-to-r from-[#0078D4] to-[#BD75FD] bg-clip-text text-transparent lg:leading-[55px]!",
       },
     ],
     h1Color: "text-gray-900",

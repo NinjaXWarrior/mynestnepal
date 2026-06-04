@@ -1,63 +1,63 @@
 {
   "microsoft_azure_features_elements": {
-    "badge": "Get Microsoft Azure",
+    "badge": "Get Microsoft Azure with Nest Nepal",
     "items": [
       {
         "id": 1,
         "image": "/revamp/microsoft-azure/azure1.png",
-        "title": "Enterprises in Nepal",
-        "description": "Get real-time help with Copilot online, from small tasks to big asks and so much in between."
+        "title": " Deploy Cloud Infrastructure ",
+        "description": "Launch secure and scalable Azure environments tailored for your business workloads and applications."
       },
       {
         "id": 2,
         "image": "/revamp/microsoft-azure/azure2.png",
-        "title": "On your phone",
-        "description": "Take Copilot with you wherever you go to get quick support with the power of AI."
+        "title": "Migrate Existing Systems ",
+        "description": "Move your servers, databases, and applications to Microsoft Azure with expert guidance and zero disruption."
       },
       {
         "id": 3,
         "image": "/revamp/microsoft-azure/azure3.png",
-        "title": "Try Copilot online",
-        "description": "Start using Copilot free and get fast answers, fresh ideas, and AI support anytime."
+        "title": "Optimize Cloud Performance ",
+        "description": "Improve speed, reliability, and cost efficiency by scaling resources dynamically based on business demand. "
       }
     ]
   },
   "solutions_section": {
     "badge": "Solutions",
-    "title": "Find solutions for putting your ideas into action",
+    "title": "Turn Your Ideas into Action with Advanced Cloud Technology ",
     "items": [
       {
-        "title": "Scalable Cloud Infrastructure",
-        "content": "Scale your applications and IT resources on demand. Perfect for startups, SMEs, and enterprises in Nepal looking to grow without heavy upfront costs.",
+        "title": "Application and Data Modernization",
+        "content": "Modernize legacy applications and business data using Microsoft's secure cloud platform. Accelerate innovation, reduce costs, and unlock real-time insights for smarter business decisions.",
         "image": "/revamp/microsoft-azure/azure_solutions.png"
 
       },
       {
-        "title": "Enterprise-Grade Security & Compliance",
-        "content": "Protect sensitive business and customer data with Azure's built-in encryption, threat detection, and compliance certifications (ISO, GDPR, HIPAA).",
+        "title": "Azure AI Apps and AI Agents",
+        "content": "Deploy intelligent AI applications and automation tools. Automate workflows, enhance customer experiences, and gain a competitive advantage with Nest Nepal.",
         "image": "/revamp/microsoft-azure/azure_solutions.png"
 
       },
       {
-        "title": "Smarter AI, Analytics & Data Services",
-        "content": "Turn data into decisions with Azure AI, Cognitive Services, and Synapse Analytics, empowering Nepali businesses to innovate and stay competitive.",
+        "title": "Azure Application Platform",
+        "content": "Speed up application development natively. Create scalable, secure, and high-performance applications while simplifying workflows and improving time-to-market.",
         "image": "/revamp/microsoft-azure/azure_solutions.png"
 
       },
       {
-        "title": "Hybrid & Multi-Cloud Flexibility",
-        "content": "Adopt cloud at your own pace. Azure Arc and hybrid solutions let you manage on-premises, multi-cloud, and edge environments seamlessly.",
+        "title": " Azure AI Infrastructure",
+        "content": "Access powerful computing infrastructure optimized for  machine learning and analytics. Train models faster, process data efficiently, and scale with enterprise-grade security.",
         "image": "/revamp/microsoft-azure/azure_solutions.png"
 
       }
     ]
   },
   "features_section": {
-    "title": "Powerful features to simplify your cloud experience",
+    "title": "Powerful Features for Smarter Cloud Management ",
     "items": [
       {
         "title": "Azure Virtual Machines",
-        "description": "Analyze patient data and hospital operations to enhance care quality and resource allocation.",
+        "description": "Run business applications, virtual desktops, and workloads with secure, scalable cloud-based computing resources.",
         "image": "/images/optimized/microsoft-azure/grid1.png",
         "height": 217,
         "width": 647,
@@ -65,7 +65,7 @@
       },
       {
         "title": "Azure SQL Databases",
-        "description": "Store business data, CRM, ERP systems, analytics",
+        "description": "Store CRM, ERP, analytics, and business-critical data with secure, managed cloud databases.",
         "image": "/images/optimized/microsoft-azure/grid2.png",
         "height": 320,
         "width": 647,
@@ -73,7 +73,7 @@
       },
       {
         "title": "Azure Storage",
-        "description": "Protect critical data, ensure business continuity",
+        "description": "Protect sensitive business data with secure backup, storage, and disaster recovery solutions.",
         "image": "/images/optimized/microsoft-azure/grid3.png",
         "height": 230,
         "width": 422,
@@ -81,7 +81,7 @@
       },
       {
         "title": "Azure App Services",
-        "description": "Run websites, custom apps, and enterprise workloads",
+        "description": "Host websites, APIs, and custom business applications with reliable cloud infrastructure.",
         "image": "/images/optimized/microsoft-azure/grid4.png",
         "height": 302,
         "width": 422,
@@ -89,7 +89,7 @@
       },
       {
         "title": "Azure Monitor",
-        "description": "Integrate cloud with on-premise infrastructure, enable hybrid cloud setups",
+        "description": "Track system performance, monitor cloud resources, and quickly identify operational issues.",
         "image": "/images/optimized/microsoft-azure/grid5.png",
         "height": 253,
         "width": 422,
@@ -99,7 +99,7 @@
   },
   "products_section": {
     "tag": "Products and Service",
-    "title": "Learn about tools for bringing your vision to life",
+    "title": "Microsoft Azure Enterprise Products & Cloud Services ",
     "gradient": "linear-gradient(135deg, #e8f4ff 0%, #f0f7ff 50%, #e8f0ff 100%)",
     "featured": {
       "image": "/revamp/microsoft-azure/cloud-databases.webp",
@@ -112,40 +112,40 @@
       {
         "icon": "/revamp/microsoft-azure/product1.svg",
         "title": "Azure Arc",
-        "description": "Unify on-premises, hybrid, and cross-cloud infrastructure."
+        "description": "Unify your entire on-premises, hybrid, and cloud-based infrastructure under a single centralized control plane.  "
       },
       {
         "icon": "/revamp/microsoft-azure/product2.svg",
         "title": "Azure Copilot",
-        "description": "Get help to design, operate, optimize, and troubleshoot apps and infrastructure from cloud to edge."
+        "description": "Get real-time AI guidance to design, operate, optimize, and troubleshoot your cloud infrastructure instantly. "
       },
       {
         "icon": "/revamp/microsoft-azure/product3.svg",
         "title": "Azure Migrate",
-        "description": "Simplify and accelerate cloud transformation with the new Azure Copilot migration agent."
+        "description": "Simplify cloud migration with assessment, workload discovery, and automated migration tools for Azure environments."
       },
       {
         "icon": "/revamp/microsoft-azure/product4.svg",
         "title": "GitHub Copilot",
-        "description": "Increase software development velocity and inspire continuous innovation."
+        "description": "Increase application coding velocity and automate repetitive software deployment scripts using advanced generative AI. "
       },
       {
         "icon": "/revamp/microsoft-azure/product5.svg",
         "title": "Azure Local",
-        "description": "Build apps across on-premises, cloud, and the edge."
+        "description": "Run secure virtual machines, fast containers, and hybrid cloud tools right inside your local office. "
       },
       {
         "icon": "/revamp/microsoft-azure/product6.svg",
         "title": "Azure Database for PostgreSQL",
-        "description": "Innovate with a fully managed, AI-ready PostgreSQL database."
+        "description": "Deploy fully managed PostgreSQL databases featuring automated scaling and built-in enterprise security profiles. "
       }
     ]
   },
   "ecosystem_section": {
     "logo": "/images/optimized/microsoft-azure/azure.png",
     "logo_alt": "Azure Logo",
-    "title": "Unlock the Full Microsoft Ecosystem",
-    "description": "As an official Microsoft Partner in Nepal, we provide even more genuine Microsoft products, including 365, LTSC, and more, empowering your business with trusted solutions.",
+    "title": "Unlock the Full Microsoft Ecosystem ",
+    "description": "As a trusted Microsoft Partner in Nepal, Nest Nepal provides genuine Microsoft solutions, including Azure, Microsoft 365, and enterprise tools, with secure, scalable, and fully supported deployment to help your business grow",
     "primary_btn": {
       "text": "Start Now",
       "link": "/microsoft-partner-in-nepal",
@@ -159,44 +159,28 @@
   "faq_section": {
     "items": [
       {
-        "question": "How to use Microsoft Azure in Nepal?",
-        "answer": "Microsoft Azure in Nepal can be used to host websites, run applications, manage data, and integrate AI-powered solutions. Businesses can start by setting up Azure Virtual Machines, SQL Databases, and cloud storage. With Nest Nepal as your local partner, you also get VAT billing and localized support, making Azure adoption easier and more accessible."
+        "question": "Why should businesses choose Nest Nepal for Microsoft Azure services in Nepal? ",
+        "answer": "Nest Nepal provides genuine Microsoft Azure solutions, expert deployment assistance, secure cloud infrastructure, and reliable local support to help businesses successfully migrate, manage, and scale their cloud environments. "
       },
       {
-        "question": "What are the benefits of Azure for Nepali businesses?",
-        "answer": "The benefits of Microsoft Azure for Nepali businesses include scalable cloud infrastructure, advanced cybersecurity, cost savings through pay-as-you-go pricing, and access to AI and analytics tools. This helps startups, SMEs, and enterprises in Nepal improve efficiency, reduce IT costs, and stay competitive in the digital market."
+        "question": "What cloud computing and storage services are available through Microsoft Azure? ",
+        "answer": "Nest Nepal provides Microsoft Azure services including Virtual Machines, SQL and PostgreSQL databases, cloud storage, disaster recovery solutions, and Azure App Services for hosting websites, APIs, and business applications."
       },
       {
-        "question": "How does Azure compare to AWS and GCP in Nepal?",
-        "answer": "In Nepal, Azure is widely chosen by SMEs, enterprises, and government agencies because it integrates seamlessly with Microsoft tools like Office 365 and Power BI, while offering local billing through Nest Nepal. AWS is strong for developers who need specialized tools, but lacks local billing, and Google Cloud (GCP) is more common in education and AI research, but has fewer local support partners."
+        "question": "How does Microsoft Azure support hybrid cloud environments?",
+        "answer": "Microsoft Azure helps businesses connect locally hosted infrastructure with cloud services using solutions like Azure Arc and Azure Local. Nest Nepal assists with deployment, management, and hybrid cloud integration."
       },
       {
-        "question": "Can I use Azure cloud hosting for Nepali websites?",
-        "answer": "Yes, Azure cloud hosting for Nepali websites is available through Nest Nepal. It’s ideal for e-commerce, business portals, and corporate sites, offering high availability, redundancy, and disaster recovery. Plus, you get fast performance and local support, ensuring your site runs smoothly without downtime."
+        "question": "Can Microsoft Azure automate business workflows using AI?",
+        "answer": "Yes. Microsoft Azure supports AI-powered applications and intelligent automation tools that help streamline workflows, improve productivity, and enhance customer experiences. Nest Nepal helps businesses deploy and manage these solutions. "
       },
       {
-        "question": "How does Azure support digital transformation in Nepal?",
-        "answer": "Microsoft Azure plays a big role in digital transformation in Nepal by providing businesses with AI-driven insights, hybrid cloud flexibility, automation tools, and advanced data analytics. This allows Nepali companies to modernize operations, enhance customer experiences, and innovate faster while keeping costs under control."
+        "question": "What AI and coding automation tools are available through Microsoft Azure? ",
+        "answer": "Nest Nepal provides Azure Copilot and GitHub Copilot solutions that help businesses automate cloud operations, accelerate software development, generate code, and optimize infrastructure management using AI-powered assistance. "
       },
       {
-        "question": "What Azure training and certification options are available in Nepal?",
-        "answer": "Azure training and certification in Nepal is available through global online courses and local IT institutes. Popular certifications include Azure Fundamentals, Administrator, Developer, and Solutions Architect, which are in high demand for cloud professionals in Nepal. Businesses can also upskill their teams with Nest Nepal’s training guidance."
-      },
-      {
-        "question": "Are there affordable Azure services in Nepal?",
-        "answer": "Yes, affordable Azure services in Nepal are available through flexible pricing models. Azure’s pay-as-you-go and reserved instance discounts help reduce IT costs. With Nest Nepal, you also benefit from local billing in NPR, VAT compliance, and tailored packages designed for startups and SMEs."
-      },
-      {
-        "question": "How does Azure support startups in Nepal?",
-        "answer": "Azure cloud solutions for startups in Nepal provide low-cost scalability, allowing businesses to grow without heavy upfront investment. Startups can access cloud storage, app hosting, AI tools, and DevOps pipelines at affordable rates, making it easier to build and launch digital products quickly."
-      },
-      {
-        "question": "Does Nest Nepal provide Azure migration services in Nepal?",
-        "answer": "Yes, Nest Nepal offers Azure migration services in Nepal, helping businesses move their applications, databases, and workloads to the cloud securely. The migration process includes assessment, planning, implementation, and post-migration support, ensuring a smooth and cost-effective transition to Azure."
-      },
-      {
-        "question": "Are Microsoft Azure cloud services secure in Nepal?",
-        "answer": "Yes, secure Azure cloud services in Nepal are backed by Microsoft’s global compliance standards, including data encryption, threat detection, and multi-layered security. Nepali businesses benefit from enterprise-grade protection, and with Nest Nepal’s local support, they can maintain compliance and safeguard sensitive customer data."
+        "question": "What types of businesses can use Microsoft Azure?",
+        "answer": "Microsoft Azure supports a wide range of industries, including finance, healthcare, education, eCommerce, IT services, and enterprise organizations requiring secure cloud infrastructure."
       }
     ]
   }

@@ -77,7 +77,7 @@ const WebHostingBenefit = ({ title }) => {
                 alt="Security Icon"
               />
             </div>
-            <div className={"flex flex-col justify-start " + poppinsfont}>
+            <div className={"flex flex-col justify-start "}>
               <p className="font-medium leading-4 sm:leading-5">
                 Secure your e-commerce
               </p>

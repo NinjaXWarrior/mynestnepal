@@ -23,7 +23,7 @@ function Hero() {
       <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 container my-3 w-full">
         <div className="grid w-full lg:col-span-7 xl:grid-cols-2 bg-gradient-to-tl from-[#F3F2FF] via-[#F3F8FC] to-[#F6FBFF] rounded-lg">
           <div className="pl-6 py-6 pe-6 md:pe-0 flex flex-col justify-center w-full">
-            <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
+            <p className={"pb-5 font-medium leading-4 text-xs "}>
               <span className="bg-linear-to-r from-[#2145ED1A] to-[#4767FE1A] px-3 py-2 leading-4 rounded-md ">
                 <span className="bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-transparent bg-clip-text">
                   Managed Cloud Hosting in Nepal

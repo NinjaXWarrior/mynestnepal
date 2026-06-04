@@ -71,8 +71,8 @@ function CommonLinksReverse({
                   <span
                     className={
                       opened
-                        ? "hidden xl:block font-[400] text-black " + poppinsfont
-                        : "hidden xl:block font-[400] text-white " + poppinsfont
+                        ? "hidden xl:block font-[400] text-black "
+                        : "hidden xl:block font-[400] text-white "
                     }
                   >
                     Contact Us
@@ -112,12 +112,12 @@ function CommonLinksReverse({
                   ></path>
                 </svg>
 
-                <div className={"hidden xl:block font-[400] " + poppinsfont}>
+                <div className={"hidden xl:block font-[400] "}>
                   help
                 </div>
               </Link>
             </li>
-            <li className={"hidden xl:block font-[400] " + poppinsfont}>
+            <li className={"hidden xl:block font-[400] "}>
               <Link href="/blog">blog</Link>
             </li>
             <li>

@@ -2,7 +2,6 @@ import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Hero from "./components/Hero";
 import Services from "./components/Services";
-import Why from "./components/Why";
 import Partner from "./components/Partner";
 import NewBenefits from "./components/NewBenefits";
 import Related from "./components/Related";
@@ -13,6 +12,12 @@ import Workspace from "./components/Workspace";
 import FAQS from "./components/FAQS";
 import Testimonials from "@/components/home/Testimonials";
 import SEOSchema from "./components/SEOSchema";
+import Why from "@/components/reusables/Why";
+import WhyChooseUs from "./components/WhyChooseUs";
+import TextMarquee from "./components/TextMarquee";
+import TopHeader from "@/components/TopHeader";
+import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
+import SecureSection from "./components/SecureSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,20 +44,38 @@ export const metadata = {
 const page = () => {
   return (
     <main className="bg-[#FFF8F3]">
-      <Header />
+
+      <GradientWrapper
+        gradientUrl="/images/optimized/microsoft-partner/hero-bg.png"
+        customGradientStyle={{
+          minHeight: "95vh"
+        }}
+        gradientClassName={"opacity-100"}
+        whiteOverlay={false}
+      >
+        <TopHeader bgColor='' textColor='#353535' wrapperClassName="border-b border-gray-300/5" />
+        <Header
+          desktopNavTextClassName="text-[#353535]"
+          desktopNavHoverClassName="hover:text-[#353535]/80"
+        />
+        <Hero />
+      </GradientWrapper>
+
       <SEOSchema />
-      <Hero />
-      <Why />
+      <TextMarquee />
+      <WhyChooseUs />
       <Services />
       <Partner />
       <Related />
       <NewBenefits />
-      <Workspace />
+      <SecureSection />
+      {/* <Workspace /> */}
       <Business />
-      <DefenderComparison />
-      <Insite />
-      <Testimonials />
-      <FAQS />
+      <Why />
+      {/* <DefenderComparison /> */}
+      {/* <Insite /> */}
+      {/* <Testimonials /> */}
+      {/* <FAQS /> */}
       <Footer />
     </main>
   );

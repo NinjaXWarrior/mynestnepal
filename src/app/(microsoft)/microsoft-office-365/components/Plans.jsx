@@ -124,6 +124,7 @@ function Plans() {
             </span>
             for Your Business
           </h2>
+          <p className="md:text-xl">Simplify communication, collaboration, and productivity with Microsoft Office 365.</p>
         </div>
          <div className="flex justify-center my-8 gap-4">
             {pageCount > 1 && (

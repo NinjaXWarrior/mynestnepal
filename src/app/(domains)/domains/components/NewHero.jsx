@@ -9,7 +9,7 @@ const NewHero = () => {
     <div className="container py-12">
       <div className="grid grid-cols-1 lg:grid-cols-2">
         <div className="flex flex-col justify-center">
-          <p className={"pb-5  text-xs leading-4 " + poppinsfont}>
+          <p className={"pb-5  text-xs leading-4 "}>
             <span className="bg-[#E5EEFF] text-[#2E76F3] px-3 py-2 rounded-md">
               Best Domains in Nepal
             </span>

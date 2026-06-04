@@ -10,8 +10,7 @@ function WebHostingInNepal() {
         <div className="relative">
           <h2
             className={
-              "text-center font-bold sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 max-w-[650px] sm:leading-[44px] md:leading-[72px] " +
-              poppinsfont
+              "text-center font-bold sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 max-w-[650px] sm:leading-[44px] md:leading-[72px] " 
             }
           >
             How will Nest Nepal Help you{" "}
@@ -30,7 +29,7 @@ function WebHostingInNepal() {
         <div className="grid grid-cols-1 md:grid-cols-2 w-full gap-8 mt-16">
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 "
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -57,7 +56,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 "
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -84,7 +83,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 "
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -110,7 +109,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 "
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -137,7 +136,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 "
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >
@@ -163,7 +162,7 @@ function WebHostingInNepal() {
           </div>
           <div
             className={
-              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 " + poppinsfont
+              "p-8 flex flex-row flex-wrap gap-4 md:gap-0 "
             }
             style={{ boxShadow: "0px 6px 40px 0px #00000014" }}
           >

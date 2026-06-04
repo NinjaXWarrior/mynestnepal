@@ -21,7 +21,7 @@ export default function Hero() {
       />
       <div className="grid xl:grid-cols-10 gap-5 container my-3">
         <div className="xl:col-span-4 flex flex-col justify-center">
-          <p className={"pb-5 font-medium text-xs " + poppinsfont}>
+          <p className={"pb-5 font-medium text-xs "}>
             <span className="bg-[#CBE8FF] px-3 py-2 leading-5 rounded-md">
               <span className="text-[#008DFF]">
                 Seamless Meetings with Zoom

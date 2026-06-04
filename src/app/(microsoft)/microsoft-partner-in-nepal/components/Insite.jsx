@@ -21,7 +21,7 @@ export default function Insite() {
       <div className="container py-8 md:py-12">
         <div
           className={
-            "font-semibold text-base leading-7 text-center " + poppinsfont
+            "font-semibold text-base leading-7 text-center "
           }
         >
           <span className="bg-linear-to-r from-[#1395D2] via-[#156CDC] to-[#BB4FC8] text-transparent bg-clip-text">

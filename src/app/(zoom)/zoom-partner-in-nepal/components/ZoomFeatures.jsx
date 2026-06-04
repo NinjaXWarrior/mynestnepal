@@ -3,8 +3,8 @@ import React from 'react';
 export default function ZoomServicesSection() {
   const services = [
     {
-      title: "Establish a governed source of truth",
-      description: "Connect all your disparate data sources in the same environment to establish a single source of truth for all your data.",
+      title: "Video Meetings ",
+      description: "Host secure HD video meetings with screen sharing, breakout rooms, and collaboration tools designed for seamless communication across teams and locations. ",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
   <g clip-path="url(#clip0_57024_5261)">
@@ -24,8 +24,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Unify enterprise scale and self service",
-      description: "Combine enterprise-scale and self-service BI to drive insights and innovation at every level of your organization.",
+      title: "Team Chat ",
+      description: "Stay connected through real-time messaging, file sharing, and group conversations that keep teams aligned and improve daily collaboration.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
   <g clip-path="url(#clip0_57024_5272)">
@@ -45,8 +45,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Infuse data experiences everywhere",
-      description: "Bridge the gap between insights and decisions through interoperation with the apps people use every day.",
+      title: "Voice Calls & Phone ",
+      description: "Make and receive business calls with Zoom Phone, featuring clear audio quality, call routing, voicemail, and unified communication across devices.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
   <g clip-path="url(#clip0_57024_5283)">
@@ -66,8 +66,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Empower anyone to work with data",
-      description: "Ensure everyone can explore data with an easy-to-use interface, free training resources, and an array of accessibility features.",
+      title: "Mail & Calendar ",
+      description: "Manage business communication and scheduling efficiently with integrated email and calendar tools that keep meetings, invites, and workflows organized.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
   <g clip-path="url(#clip0_57024_5294)">
@@ -87,8 +87,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Get started immediately",
-      description: "Start quickly with an easy-to-use report-creation experience, AI-generated reports, and hundreds of report templates.",
+      title: "Smart Scheduling ",
+      description: "Simplify meeting scheduling with automated booking tools, availability syncing, and calendar integration to save time and reduce manual coordination.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
   <g clip-path="url(#clip0_57024_5305)">
@@ -108,8 +108,8 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Embed BI reports for your customers",
-      description: "Improve usability and user engagement in your own apps by using Power BI Embedded to embed stunning reports.",
+      title: "Zoom Clips ",
+      description: "Create and share short video clips for updates, training, and communication, making collaboration faster and more engaging across teams.",
       icon: (
        <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
   <g clip-path="url(#clip0_57024_5316)">
@@ -146,7 +146,7 @@ export default function ZoomServicesSection() {
             Use Cases
           </span>
           <h2 className="text-3xl md:text-4xl lg:text-[44px] font-bold text-gray-900 tracking-tight">
-            What’s included in our Zoom Services?
+            What’s Included in Our Zoom Services? 
           </h2>
         </div>
 

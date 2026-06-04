@@ -318,7 +318,7 @@ function Comparision() {
                           : billingCycle === "annually"
                             ? 12
                             : 36)}
-                      <span className={"text-lg font-[300] " + poppinsfont}>
+                      <span className={"text-lg font-[300] "}>
                         /mo
                       </span>
                     </p>

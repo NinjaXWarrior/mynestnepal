@@ -105,7 +105,7 @@ function CommonLinks({
               >
                 <span
                   className={
-                    "hidden xl:block font-[400] text-black " + poppinsfont
+                    "hidden xl:block font-[400] text-black "
                   }
                 >
                   Contact Us
@@ -164,13 +164,13 @@ function CommonLinks({
                   />
                 </svg>
 
-                <div className={"hidden xl:block font-[400] " + poppinsfont}>
+                <div className={"hidden xl:block font-[400] "}>
                   help
                 </div>
               </Link>
             </li>
 
-            <li className={"hidden xl:block font-[400] " + poppinsfont}>
+            <li className={"hidden xl:block font-[400] "}>
               <Link href="/blog" prefetch={false}>
                 blog
               </Link>

@@ -11,7 +11,7 @@ const WeDoHosting = () => {
           <div className="text-white flex flex-col justify-center p-6 sm:p-14">
             <p
               className={
-                "pb-5 font-medium text-xs md:text-sm leading-4 " + poppinsfont
+                "pb-5 font-medium text-xs md:text-sm leading-4 "
               }
             >
               <span className="bg-[#4695FF] text-[#F3F3F3] px-3 py-2 rounded-md ">

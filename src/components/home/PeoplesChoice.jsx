@@ -108,7 +108,7 @@ function PeoplesChoice({
       className={`${padding} bg-cover bg-center bg-no-repeat overflow-hidden`}
       style={{
         backgroundImage: bgImage ? `url(${bgImage})` : "none",
-        backgroundColor: bgColor,
+        background: bgColor,
       }}
     >
       {/* Header */}

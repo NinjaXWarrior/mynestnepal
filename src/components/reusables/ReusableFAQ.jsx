@@ -306,11 +306,11 @@ const AccordionSection = ({
             </span>
           )}
           <h2 className={cn("mt-5", textColor)}>{title}</h2>
-          {description && (
+          {/* {description && (
             <p className={cn("mt-3 text-base max-w-2xl leading-relaxed", textColor, "opacity-70")}>
               {description}
             </p>
-          )}
+          )} */}
         </div>
 
         {/* Tabs (only rendered when there are multiple tab groups) */}

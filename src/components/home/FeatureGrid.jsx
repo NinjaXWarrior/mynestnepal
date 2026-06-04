@@ -20,7 +20,7 @@ const WhyWork = () => {
         {/* Local Partner */}
         <div className="col-span-1 sm:col-span-2 lg:col-span-4 grid grid-cols-1 md:grid-cols-2 p-6 bg-[#FCFDFD] rounded-2xl shadow-[0px_4px_21px_2px_#00000014] overflow-hidden">
           <div className="flex items-center md:justify-center h-full w-full">
-            <p className={"font-semibold text-lg md:text-xl leading-[130%] max-w-[300px] " + poppinsfont}>
+            <p className={"font-semibold text-lg md:text-xl leading-[130%] max-w-[300px] "}>
               {local_partner.title}
             </p>
           </div>

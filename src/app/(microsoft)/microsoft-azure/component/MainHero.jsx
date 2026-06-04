@@ -31,33 +31,31 @@ const MainHero = () => {
         className:
           "text-[#0078D4]",
        },
-       {text: " in Nepal-"},
+       {text: " in Nepal"},
       { br: <br className="hidden lg:block" /> },
-      { text: "Scalable Cloud Solutions " },
-      { br: <br className="hidden lg:block" /> },
-      {
-        text: "for Every Business"
-      },
+      { text: "Secure & Scalable Cloud Solutions " },
+      
+    
     ],
     h1Color: "text-gray-900",
     h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[40px]!",
 
     // Description Paragraph
     description:
-      "Access Microsoft Azure cloud services in Nepal. Boost productivity, secure your business data, and scale easily with Nest Nepal, Nepal’s trusted cloud platform.",
+      "Build, deploy, and manage applications with Microsoft Azure cloud services in Nepal. Get secure cloud infrastructure, flexible scalability, and enterprise-grade performance backed by Nest Nepal's local expertise and support.",
     descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
-      "Data Protection",
-      "Fast Performance",
-      "Reliable Support",
+      "Secure Cloud Infrastructure ",
+      "Flexible Business Scalability ",
+      "Advanced Data Protection",
     ],
     featureIconColor: "#0067FF",
 
     // Primary Call-to-Action Button
     primaryBtn: {
       show: true,
-      text: "Check Plans",
+      text: "View Plans",
       href: "#plans",
       ariaLabel: "View available web hosting plans",
       className:
@@ -67,7 +65,7 @@ const MainHero = () => {
     // Secondary Call-to-Action Button
     secondaryBtn: {
       show: true,
-      text: "Get a quotation",
+      text: "Get a Quote",
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:
@@ -102,14 +100,14 @@ const MainHero = () => {
         backgroundImage: `url('/revamp/microsoft-azure/microsoft-azure-hero-bg.png')`,
       }}
     >
-      <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-5 md:py-4 xl:py-8">
+      <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-2 md:py-4 xl:py-8">
         {/* Left Content Column */}
-        <div className="lg:col-span-2">
+        <div className="2">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
         </div>
 
         {/* Right Image Column */}
-        <div className="relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
+        <div className="relative h-fit w-full items-start  mb-4 sm:mb-6 lg:mb-0">
           <div className="w-full max-w-md mx-auto sm:max-w-xl">
             <Image
               src="/revamp/microsoft-azure/hero.png"

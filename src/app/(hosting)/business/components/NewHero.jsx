@@ -23,7 +23,7 @@ function NewHero() {
       <div>
         <div className="grid xl:grid-cols-11 grid-cols-1 gap-6 container my-3 w-full">
           <div className="bg-gradient-to-b from-[#2626C0] to-[#6060E1] text-white p-6 flex flex-col justify-center w-full xl:col-span-4 rounded-lg">
-            <p className={"pb-4 text-xs leading-4 font-medium " + poppinsfont}>
+            <p className={"pb-4 text-xs leading-4 font-medium "}>
               <span className="bg-[#FFFFFF1A] px-3 py-2 rounded-md">
                 Business Hosting
               </span>

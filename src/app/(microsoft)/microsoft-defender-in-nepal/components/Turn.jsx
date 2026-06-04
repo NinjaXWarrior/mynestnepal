@@ -56,7 +56,7 @@ const Turn = () => {
       <div className="text-center mb-10">
         <p
           className={
-            "text-sm sm:text-base font-semibold text-[#4580FF] " + poppinsfont
+            "text-sm sm:text-base font-semibold text-[#4580FF] "
           }
         >
           Microsoft Defender For Your Business

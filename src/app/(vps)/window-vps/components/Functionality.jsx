@@ -95,7 +95,7 @@ const Functionality = () => {
             <div className="flex flex-col items-center p-6">
               <p
                 className={
-                  "font-semibold text-lg sm:text-xl leading-[130%] text-center " + poppinsfont
+                  "font-semibold text-lg sm:text-xl leading-[130%] text-center "
                 }
               >
                 {feature.title}

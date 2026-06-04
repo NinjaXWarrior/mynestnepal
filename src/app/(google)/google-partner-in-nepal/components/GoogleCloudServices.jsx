@@ -49,8 +49,7 @@ const GoogleCloudServices = () => {
         <div className="flex flex-col justify-center items-center md:pb-20">
           <h2
             className={
-              "text-start md:text-center font-bold text-[22px] sm:text-3xl lg:text-[44px] sm:leading-[40px] lg:leading-[52px] text-[#FFFFFF] max-w-[600px] " +
-              poppinsfont
+              "text-start md:text-center font-bold text-[22px] sm:text-3xl lg:text-[44px] sm:leading-[40px] lg:leading-[52px] text-[#FFFFFF] max-w-[600px] " 
             }
           >
             What’s included in our Google Cloud Services?

@@ -22,7 +22,7 @@ export default function Defender() {
       <div className="container my-12">
         <div
           className={
-            "font-semibold text-base leading-7 text-center " + poppinsfont
+            "font-semibold text-base leading-7 text-center "
           }
         >
           <span className="text-gradient-defender">Microsoft Office 365</span>

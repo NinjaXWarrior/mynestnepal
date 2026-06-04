@@ -1,6 +1,3 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 
 const Services = () => {
@@ -9,8 +6,7 @@ const Services = () => {
       <div className="container">
         <p
           className={
-            "font-semibold text-base bg-[linear-gradient(90deg,_#90C6F0_7.94%,_#0067B8_100%)] text-transparent bg-clip-text text-center " +
-            poppinsfont
+            "font-semibold text-base bg-[linear-gradient(90deg,_#90C6F0_7.94%,_#0067B8_100%)] text-transparent bg-clip-text text-center "
           }
         >
           Our Features
@@ -18,8 +14,7 @@ const Services = () => {
         <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pt-2 pb-8">
           <h2
             className={
-              "font-bold text-[22px] sm:text-2xl lg:text-[44px] md:leading-[44px] lg:leading-[50px] text-[#12141D] text-center " +
-              montserratfont
+              "font-bold text-[22px] sm:text-2xl lg:text-[44px] md:leading-[44px] lg:leading-[50px] text-[#12141D] text-center "
             }
           >
             What Services do we provide?{" "}

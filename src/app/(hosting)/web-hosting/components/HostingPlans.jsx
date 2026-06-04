@@ -138,8 +138,7 @@ function HostingPlans() {
         <div className="mx-auto flex flex-col gap-4 items-center">
           <h2
             className={
-              "text-center font-bold sm:font-bold sm:leading-[44px] text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:items-center mb-0 " +
-              poppinsfont
+              "text-center font-bold sm:font-bold sm:leading-[44px] text-[22px] sm:text-3xl md:text-4xl lg:text-5xl sm:items-center mb-0 " 
             }
             id="plans"
           >
@@ -149,8 +148,7 @@ function HostingPlans() {
           </h2>
           <h3
             className={
-              "text-center text-[#424B57] font-normal text-sm sm:text-lg max-w-[700px] sm:mt-2 " +
-              poppinsfont
+              "text-center text-[#424B57] font-normal text-sm sm:text-lg max-w-[700px] sm:mt-2 " 
             }
           >
             Tailored Plans to Elevate and Empower Every Aspect of Your Online
@@ -161,8 +159,7 @@ function HostingPlans() {
         <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
           <div
             className={
-              "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " +
-              poppinsfont
+              "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " 
             }
           >
             <div
