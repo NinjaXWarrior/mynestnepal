@@ -13,9 +13,9 @@ import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import WhyLtsc from "./components/ZohoFeatures";
 import TopHeader from "@/components/TopHeader";
-import GradientWrapper from "@/app/(others)/nord-vpn-in-nepal/components/GradientWrapper";
 import LightRays from "@/components/reusables/LightRays";
 import MeaningfulAiSection from "./components/MeaningfulAiSection";
+import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,47 +42,47 @@ export const metadata = {
 function page() {
   return (
     <div>
-   <GradientWrapper customGradientStyle={ {
-background: "linear-gradient(180deg, #156E4F 0%, #103C46 100%)"
-}} 
-whiteOverlay={false}
->
-          <div className="absolute inset-0 z-10">
-            <LightRays
-              raysOrigin="top-left"
-              raysColor="#ffffff"
-              raysSpeed={1}
-              lightSpread={0.5}
-              rayLength={3}
-              followMouse={true}
-              mouseInfluence={0.1}
-              noiseAmount={0}
-              distortion={ 0.1}
-              className="custom-rays"
-              pulsating={false}
-              fadeDistance={0.5}
-              saturation={1}
-            />
-          </div>
-   <div className="relative z-20">
-     <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-gray-300/5" />
-                <Header
-                    desktopNavTextClassName="text-white"
-                    desktopNavHoverClassName="hover:text-white/80"
-                />
-      <SEOScript />
-      <SEOSchema />
-      <Hero />
-   </div>
-   </GradientWrapper>
+      <GradientWrapper customGradientStyle={{
+        background: "linear-gradient(180deg, #156E4F 0%, #103C46 100%)"
+      }}
+        whiteOverlay={false}
+      >
+        <div className="absolute inset-0 z-10">
+          <LightRays
+            raysOrigin="top-left"
+            raysColor="#ffffff"
+            raysSpeed={1}
+            lightSpread={0.5}
+            rayLength={3}
+            followMouse={true}
+            mouseInfluence={0.1}
+            noiseAmount={0}
+            distortion={0.1}
+            className="custom-rays"
+            pulsating={false}
+            fadeDistance={0.5}
+            saturation={1}
+          />
+        </div>
+        <div className="relative z-20">
+          <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-gray-300/5" />
+          <Header
+            desktopNavTextClassName="text-white"
+            desktopNavHoverClassName="hover:text-white/80"
+          />
+          <SEOScript />
+          <SEOSchema />
+          <Hero />
+        </div>
+      </GradientWrapper>
       <div className="my-12">
         <TrustedBy />
         <HostingPlans />
       </div>
       <WhyLtsc />
-      <AllInOne/>
-      <ZohoComparison/>
-      <FeatureCards/>
+      <AllInOne />
+      <ZohoComparison />
+      <FeatureCards />
       {/* <Functionality />
       <TheNestStandard /> */}
       <MeaningfulAiSection />
