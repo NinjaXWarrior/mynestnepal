@@ -1,6 +1,3 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
@@ -14,7 +11,7 @@ export default function NewBenefits() {
           <div>
             <p
               className={
-                "text-lg text-white flex items-center gap-2 " + montserratfont
+                "text-lg text-white flex items-center gap-2 " 
               }
             >
               <span className="w-3 h-3 rounded-full bg-[#1754B3]"></span>
@@ -22,7 +19,7 @@ export default function NewBenefits() {
             </p>
             <h2
               className={
-                "text-xl md:text-3xl lg:text-[40px] font-bold mt-2 md:!leading-10 "
+                "text-xl md:text-3xl lg:text-[40px] font-bold text-white! mt-2 md:!leading-10 "
               }
             >
               Benefits of Microsoft <br className="hidden md:flex" /> Partner In
@@ -46,8 +43,7 @@ export default function NewBenefits() {
             />
             <p
               className={
-                "text-lg text-[#ffffff] lg:text-[24px] sm:max-w-[200px] font-semibold " +
-                montserratfont
+                "text-lg text-[#ffffff] lg:text-[24px] sm:max-w-[200px] font-semibold " 
               }
             >
               Local Expertise with Global Credentials
@@ -73,8 +69,7 @@ export default function NewBenefits() {
             />
             <p
               className={
-                "text-lg text-[#ffffff] lg:text-[24px] sm:max-w-[200px] font-semibold " +
-                montserratfont
+                "text-lg text-[#ffffff] lg:text-[24px] sm:max-w-[200px] font-semibold " 
               }
             >
               Genuine Microsoft Reseller in Nepal
@@ -99,8 +94,8 @@ export default function NewBenefits() {
             />
             <p
               className={
-                "text-lg text-[#ffffff] sm:max-w-[200px] lg:text-[24px] font-semibold " +
-                montserratfont
+                "text-lg text-[#ffffff] sm:max-w-[200px] lg:text-[24px] font-semibold " 
+            
               }
             >
               Priority Access to Microsoft Resources
@@ -126,8 +121,8 @@ export default function NewBenefits() {
             />
             <p
               className={
-                "text-lg text-[#ffffff] sm:max-w-[200px] lg:text-[24px] font-semibold " +
-                montserratfont
+                "text-lg text-[#ffffff] sm:max-w-[200px] lg:text-[24px] font-semibold " 
+            
               }
             >
               Customized & Personalised IT Consultation
@@ -157,7 +152,7 @@ export default function NewBenefits() {
             <div className="flex items-center">
               <p
                 className={
-                  "text-lg md:text-2xl font-semi-bold " + montserratfont
+                  "text-lg md:text-2xl font-semi-bold " 
                 }
               >
                 Check out our range of products.

@@ -1,5 +1,3 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
 
@@ -31,7 +29,7 @@ function Workspace() {
               <div className="mt-6 first:mt-0">
                 <ul>
                   <li
-                    className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
+                    className={`list-disc list-outside text-gray-800 max-w-[600px]`}
                   >
                     Use Office apps without internet after activation, ideal for
                     secure and disconnected environments.
@@ -41,7 +39,7 @@ function Workspace() {
               <div className="mt-6">
                 <ul>
                   <li
-                    className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
+                    className={`list-disc list-outside text-gray-800 max-w-[600px]`}
                   >
                     5+ years of support with no feature updates for a
                     container, disruption-free experience.
@@ -51,7 +49,7 @@ function Workspace() {
               <div className="mt-6">
                 <ul>
                   <li
-                    className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
+                    className={`list-disc list-outside text-gray-800 max-w-[600px]`}
                   >
                     Designed for regulated sectors needing data control and
                     strict software predictability.
@@ -61,7 +59,7 @@ function Workspace() {
               <div className="mt-6">
                 <ul>
                   <li
-                    className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
+                    className={`list-disc list-outside text-gray-800 max-w-[600px]`}
                   >
                     Own Office LTSC outright with a perpetual license and no
                     recurring fees.
@@ -134,7 +132,7 @@ function Workspace() {
               <div className="mt-6 first:mt-0">
                 <ul>
                   <li
-                    className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
+                    className={`list-disc list-outside text-gray-800 max-w-[600px]`}
                   >
                     Bring GPT-powered intelligence into your everyday Microsoft
                     365 apps.
@@ -144,7 +142,7 @@ function Workspace() {
               <div className="mt-6">
                 <ul>
                   <li
-                    className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
+                    className={`list-disc list-outside text-gray-800 max-w-[600px]`}
                   >
                     Automate routine tasks and streamline workflows with AI
                     assistance.
@@ -154,7 +152,7 @@ function Workspace() {
               <div className="mt-6">
                 <ul>
                   <li
-                    className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
+                    className={`list-disc list-outside text-gray-800 max-w-[600px]`}
                   >
                     Generate content, analyze data, and ideate faster with
                     Copilot in Word, Excel, and more.
@@ -164,7 +162,7 @@ function Workspace() {
               <div className="mt-6">
                 <ul>
                   <li
-                    className={`list-disc list-outside text-gray-800 ${dmsansfont} max-w-[600px]`}
+                    className={`list-disc list-outside text-gray-800 max-w-[600px]`}
                   >
                     Let Copilot handle the busywork while you stay focused on
                     strategy and impact.

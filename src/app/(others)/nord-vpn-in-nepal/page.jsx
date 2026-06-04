@@ -14,14 +14,6 @@ import Turn from "./components/Turn";
 import Workspace from "./components/Workspace"
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import TextMarquee from "./components/TextMarquee";
-import WhyChoose from "./components/WhyChoose";
-import HowNordVpnHelps from "./components/HowNordVpnHelps";
-import ZoomServicesGrid from "./components/ZoomServicesGrid";
-import ServicesSection from "./components/ServicesSection";
-import GradientWrapper from "./components/GradientWrapper";
-import TopHeader from '@/components/TopHeader'
-
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -48,41 +40,21 @@ export const metadata = {
 const page = () => {
   return (
     <div>
-      <GradientWrapper
-        gradientUrl={null}
-        customGradientStyle={{
-          background: "#F0F7FF"
-        }}
-        gradientClassName={"opacity-100"}
-        whiteOverlay={false}
-      >
-        <TopHeader bgColor='#0F265E' textColor='#fff' wrapperClassName="border-b border-gray-300/5" />
-        <Header
-          desktopNavTextClassName="text-[#353535]"
-          desktopNavHoverClassName="hover:text-[#353535]/80"
-        />
-        <Hero />
-      </GradientWrapper>
-
-
+      <Header />
       <SEOScript />
       <SEOSchema />
-      <TextMarquee />
-      <WhyChoose />
-      {/* <Plans /> */}
-      {/* <WhyVPN /> */}
-      {/* <Access /> */}
-      {/* <Unlock /> */}
-      {/* <Secured /> */}
-      <ZoomServicesGrid />
-      <ServicesSection />
-      <HowNordVpnHelps />
+      <Hero />
+      <Plans />
+      <WhyVPN />
+      <Access />
+      <Unlock />
+      <Secured />
       <Workspace />
-      {/* <Started /> */}
-      {/* <Complete /> */}
-      {/* <Turn /> */}
-      <Why />
+      <Started />
+      <Complete />
+      <Turn />
       <FAQS />
+      <Why />
       <Footer />
     </div>
   );
