@@ -18,8 +18,7 @@ function NewBenefit() {
           </h2>
           <h3
             className={
-              "text-[#707070] mt-2 text-sm sm:text-base leading-6 font-[400] " +
-              poppinsfont
+              "text-[#707070] mt-2 text-sm sm:text-base leading-6 font-[400] " 
             }
           >
             Optimize your website with our secure, high-performance Python-based
@@ -30,7 +29,7 @@ function NewBenefit() {
         <div className="grid md:grid-cols-3 gap-6 mt-12">
           <div className="bg-[#A8D1E7] rounded-2xl row-span-2 overflow-hidden">
             <div className="p-6">
-              <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>
+              <p className={"text-lg sm:text-xl font-semibold "}>
                 Real time collaboration
               </p>
               <p
@@ -53,7 +52,7 @@ function NewBenefit() {
 
           <div className="bg-[#B3DBD8] rounded-2xl overflow-hidden">
             <div className="p-6">
-              <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>
+              <p className={"text-lg sm:text-xl font-semibold "}>
                 Community Support
               </p>
               <p
@@ -77,7 +76,7 @@ function NewBenefit() {
 
           <div className="bg-[#FEE5E0] overflow-hidden rounded-2xl">
             <div className="p-6">
-              <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>
+              <p className={"text-lg sm:text-xl font-semibold "}>
                 Staging
               </p>
               <p
@@ -100,7 +99,7 @@ function NewBenefit() {
 
           <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
             <div className="p-6">
-              <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>
+              <p className={"text-lg sm:text-xl font-semibold "}>
                 Version Control
               </p>
               <p
@@ -123,7 +122,7 @@ function NewBenefit() {
           </div>
           <div className="bg-[url('/images/optimized/python/bluebg.png')] bg-center bg-cover rounded-2xl overflow-hidden min-h-[400px]">
             <div className="p-6">
-              <p className={"text-lg sm:text-xl font-semibold " + poppinsfont}>
+              <p className={"text-lg sm:text-xl font-semibold "}>
                 Scalability
               </p>
               <p

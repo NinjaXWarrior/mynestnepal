@@ -9,7 +9,7 @@ export default function Hero() {
   return (
     <div className="grid xl:grid-cols-12 gap-5 container my-12">
       <div className="xl:col-span-6 flex flex-col justify-center">
-        <p className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}>
+        <p className={"pb-5 font-medium leading-4 text-xs "}>
           <span className="bg-[#E4DCFF] px-3 py-2 leading-5 rounded-md">
             <span className="text-[#7166D7]">Visual Studio</span>
           </span>

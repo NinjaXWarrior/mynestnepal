@@ -145,8 +145,7 @@ export default function HowToMigrate() {
         <div className="relative w-full max-w-[1200px] mx-auto mb-12">
           <div
             className={
-              "flex justify-between text-sm md:text-base text-[#2B80EB] leading-6 pb-6 font-bold " +
-              poppinsfont
+              "flex justify-between text-sm md:text-base text-[#2B80EB] leading-6 pb-6 font-bold " 
             }
           >
             {steps.map((s, idx) => (
@@ -174,7 +173,7 @@ export default function HowToMigrate() {
               className="transition-opacity duration-300 flex flex-col gap-2 sm:gap-4 transform-none"
             >
               <p
-                className={"text-[#737582] text-base font-medium " + poppinsfont}
+                className={"text-[#737582] text-base font-medium "}
               >
                 {steps[currentStep].stepLabel}
               </p>
@@ -210,7 +209,7 @@ export default function HowToMigrate() {
                       <li key={idx} className="">
                         <p
                           className={
-                            "font-semibold text-[#242424] " + poppinsfont
+                            "font-semibold text-[#242424] "
                           }
                         >
                           {point.title}

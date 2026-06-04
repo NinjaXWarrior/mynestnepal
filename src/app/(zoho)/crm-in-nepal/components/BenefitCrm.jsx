@@ -104,7 +104,7 @@ const BenefitCrm = () => {
             <div className="p-8">
               <p
                 className={
-                  "text-lg sm:text-xl md:text-2xl font-semibold " + poppinsfont
+                  "text-lg sm:text-xl md:text-2xl font-semibold "
                 }
               >
                 Customizable Dashboards
@@ -132,7 +132,7 @@ const BenefitCrm = () => {
             <div className="p-8">
               <p
                 className={
-                  "text-lg sm:text-xl md:text-2xl font-semibold " + poppinsfont
+                  "text-lg sm:text-xl md:text-2xl font-semibold "
                 }
               >
                 Collaboration Tools

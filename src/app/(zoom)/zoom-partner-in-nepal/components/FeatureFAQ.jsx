@@ -5,27 +5,27 @@ const tabsData = [
     label: "Zoom FAQ",
     accordion: [
       {
-        title: "How does Nest Nepal help provide Zoom Services?",
+        title: " Virtual Events & Webinar Management",
         content:
-          "Nest Nepal provides Zoom setup, integration, and support services, ensuring smooth, high-quality virtual meetings and webinars.",
+          "Host engaging webinars, virtual conferences, and online events with audience registration, interactive engagement tools, cloud recordings, and detailed analytics. ",
         image: "/temp/tempp.png",
       },
       {
-        title: "Why should I choose Nest Nepal's Zoom services?",
+        title: "Digital Training & Learning",
         content:
-          "You should choose Nest Nepal as we offer hassle-free installation, custom Zoom solutions tailored for your business, and 24/7 technical support. We also ensure safe and private meetings.",
+          "Deliver onboarding programs, employee training, and virtual workshops through interactive video sessions, breakout rooms, and cloud-based recordings.",
         image: "/temp/tempp.png",
       },
       {
-        title: "What types of Zoom services does Nest Nepal provide?",
+        title: "Centralized Team Collaboration ",
         content:
-          "Nest Nepal provides Zoom meetings and webinars, Zoom cloud recording, Zoom API and integration services, and Zoom training and support for growing teams.",
+          "Bring teams together with integrated messaging, video meetings, and file sharing that improve communication and collaboration across departments.",
         image: "/temp/tempp.png",
       },
       {
-        title: "Can Zoom be integrated with my existing business tools?",
+        title: "Hybrid Work & Communication Tools",
         content:
-          "Zoom integrates with Google Workspace, Microsoft 365, Zoho, Slack, and other business tools, helping your team collaborate without changing how they already work.",
+          "Support remote, in-office, and hybrid teams with secure communication tools that keep employees connected and productive from anywhere.",
         image: "/temp/tempp.png",
       },
      
@@ -36,8 +36,8 @@ const tabsData = [
 export default function FeatureFAQ() {
   return (
     <AccordionSection
-      badge="Solutions"
-      title="Find solutions for putting your ideas into action"
+      badge="Designed for Modern Communication "
+      title=" Zoom Solutions for Modern Businesses"
       description="Find quick answers about Zoom setup, integrations, support, and pricing for your team in Nepal."
       tabsData={tabsData}
       background={{

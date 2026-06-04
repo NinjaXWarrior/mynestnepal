@@ -240,16 +240,15 @@ export default function MicrosoftFeatures() {
                     </span>
                 </div>
 
-                <p className="mt-6 max-w-2xl mx-auto text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
-                    AI built into Microsoft 365 Copilot helps you create, collaborate, and work across documents, presentations, and data.
-                </p>
+                <p className="mt-6 max-w-3xl mx-auto text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
+AI built into Microsoft 365 Copilot helps you work faster and smarter. It automates tasks, improves teamwork, and makes it easier to create and manage documents, presentations, and company data.                </p>
 
                 {/* CTA Buttons */}
                 <div className="mt-4 lg:mt-8 flex flex-row justify-center items-center gap-4">
-                    <button className="bg-[#0067b8] hover:bg-[#005da6] text-white font-medium px-4 py-2.5 rounded text-sm transition-colors shadow-sm">
+                    <button className="bg-[#0067b8] hover:scale-105 transition-all hover:bg-[#005da6] text-white font-medium px-4 py-2.5 rounded  transition-colors shadow-sm">
                         Get Started
                     </button>
-                    <button className='bg-white hover:bg-slate-50 text-slate-700 font-medium px-4 py-2.5 rounded text-sm border border-slate-300 transition-colors shadow-sm flex items-center justify-center gap-1' variant="outline">
+                    <button className='bg-white hover:scale-105 transition-all hover:bg-slate-50 text-slate-700 font-medium px-4 py-2.5 rounded  border border-slate-300 transition-colors shadow-sm flex items-center justify-center gap-1' variant="outline">
                         Request Pricing <span>↗</span>
                     </button>
                 </div>

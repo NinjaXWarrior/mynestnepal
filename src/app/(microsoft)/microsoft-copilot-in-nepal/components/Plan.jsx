@@ -37,36 +37,28 @@ const Plan = () => {
   }, []);
 
   return (
-    <div className="container py-16" id="plans">
-      <div className="bg-[#E3E4FF] rounded-t-xl w-full relative">
-        <div className="pt-12 pb-20">
+    <div className="container bg-[#37482D] rounded-xl w-full relative py-10" id="plans">
+      <div className="">
+        <div className=" pb-20">
           <h2
             className={
-              "font-semibold text-[22px] sm:text-4xl lg:text-[42px] sm:leading-[44px] md:leading-[52px] text-[#12141D] text-center pb-4 px-2 " +
-              poppinsfont
-            }
+              "font-semibold text-[22px] sm:text-4xl lg:text-[42px] sm:leading-[44px] md:leading-[52px] text-white! text-center pb-2 px-2 "             }
           >
-            Choose Your Copilot Plan
+            Choose the Microsoft Copilot Plan for Your Business 
           </h2>
-          <h3
+          <p
             className={
-              "text-sm sm:text-base md:text-lg text-[#393939] text-center px-2 " +
-              poppinsfont
-            }
+              "text-sm sm:text-base md:text-lg text-[#e4e4e4] text-center px-2 "             }
           >
-            Tailored Plans to Elevate and Empower Every Aspect of Your Online
-            Presence
-          </h3>
+            Empower modern teams with secure AI-powered collaboration through Microsoft Copilot.
+          </p>
         </div>
-        <div className="bg-[#E3E4FF] min-h-[30vh] h-[30vh] rounded-b-xl absolute -bottom-56 w-full"></div>
       </div>
-      <div className="md:px-8 relative bg-transparent">
+      <div className="md:px-8 xl:px-30 relative bg-transparent">
         <div className="relative w-full rounded-xl gradient-border shadow-md mx-auto bg-transparent">
           <div
             className={
-              "absolute -top-6 md:-top-8 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#F39E98] via-[#AC8EE8] to-[#7A93C5] text-white px-4 md:px-8 lg:px-24 py-2 md:py-3 lg:py-4 rounded-full shadow-md font-semibold text-base lg:text-[22px] text-center min-w-[200px] " +
-              poppinsfont
-            }
+              "absolute -top-6 md:-top-8 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#F39E98] via-[#AC8EE8] to-[#7A93C5] text-white px-4 md:px-8  py-2 md:py-3 lg:py-3 rounded-full shadow-md font-semibold text-base lg:text-lg text-center min-w-[200px] "             }
           >
             <span className="hidden lg:block">
               Best Starter Plan – Try Now!
@@ -85,17 +77,14 @@ const Plan = () => {
                 <div>
                   <h3
                     className={
-                      "font-medium text-2xl sm:text-[34px] sm:leading-[42px] text-[#18181F] " +
-                      poppinsfont
+                      "font-medium text-2xl sm:text-[24px] sm:leading-[42px] text-[#18181F] " 
                     }
                   >
                     {plan.title}
                   </h3>
                   <div
                     className={
-                      "flex flex-col sm:flex-row sm:gap-8 text-[22px] text-black " +
-                      dmsansfont
-                    }
+                      "flex flex-col sm:flex-row sm:gap-8 text-[22px] text-black "                     }
                   >
                     <div className="flex gap-2 items-center">
                       <Tablet />{" "}
@@ -125,11 +114,11 @@ const Plan = () => {
                   </div>
                 </div>
               </div>
-              <div className={"font-semibold text-[#18181F] " + poppinsfont}>
-                <span className="text-4xl md:text-6xl lg:text-[72px] leading-none">
+              <div className={"font-semibold text-[#18181F] " }>
+                <span className="text-4xl md:text-6xl lg:text-[52px] leading-none">
                   रु.
                 </span>{" "}
-                <span className="text-4xl md:text-6xl lg:text-[72px] leading-none">
+                <span className="text-4xl md:text-6xl lg:text-[52px] leading-none">
                   {plan.price}
                 </span>
                 <span className="text-lg leading-8 text-[#18181F]/60">
@@ -148,15 +137,13 @@ const Plan = () => {
             <div className="flex flex-col md:px-6">
               <ul className="flex flex-col gap-4 py-6">
                 {plan.features.map((feature, i) => (
-                  <li key={i} className="flex items-center gap-4">
-                    <div className="min-h-7 min-w-7 bg-[#D5D7FF] rounded-full flex justify-center items-center mt-1">
-                      <Check strokeWidth={2.5} color="#464FEB" size={16} />
+                  <li key={i} className="flex items-start gap-4">
+                    <div className="size-5 shrink-0 bg-[#37482D] rounded-full  flex justify-center items-center mt-1">
+                      <Check strokeWidth={2.5} color="#fff" size={12} />
                     </div>
                     <span
                       className={
-                        "text-sm sm:text-base md:text-lg lg:text-xl sm:leading-7 text-[#494949] max-w-[444px] " +
-                        dmsansfont
-                      }
+                        "text-sm sm:text-base md:text-lg  sm:leading-7 text-[#494949] max-w-[444px] "                      }
                     >
                       {feature}
                     </span>
@@ -169,7 +156,7 @@ const Plan = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   className={
-                    "bg-[#464FEB] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md text-center " +
+                    "bg-[#37482D] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md text-center " +
                     dmsansfont
                   }
                   aria-label="Buy Microsoft Copilot — opens in a new tab"

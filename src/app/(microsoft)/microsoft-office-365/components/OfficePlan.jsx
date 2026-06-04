@@ -24,8 +24,7 @@ const OfficePlan = () => {
           </div>
           <h3
             className={
-              "font-[400] text-sm sm:text-base leading-[22px] text-center text-[#393939] pb-4 " +
-              poppinsfont
+              "font-[400] text-sm sm:text-base leading-[22px] text-center text-[#393939] pb-4 " 
             }
           >
             Get all these features & more with our Microsoft Copilot plan
@@ -37,7 +36,7 @@ const OfficePlan = () => {
               <div className="p-4 row-span-2">
                 <p
                   className={
-                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                    "font-[500] text-lg sm:text-xl text-black "
                   }
                 >
                   Real-Time Collaboration
@@ -65,7 +64,7 @@ const OfficePlan = () => {
               <div className="p-6 row-span-2">
                 <p
                   className={
-                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                    "font-[500] text-lg sm:text-xl text-black "
                   }
                 >
                   Powerful Productivity Tools
@@ -100,7 +99,7 @@ const OfficePlan = () => {
               <div className="p-6 row-span-2">
                 <p
                   className={
-                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                    "font-[500] text-lg sm:text-xl text-black "
                   }
                 >
                   Customizable Templates
@@ -129,7 +128,7 @@ const OfficePlan = () => {
               <div className="p-6 row-span-2">
                 <p
                   className={
-                    "font-[500] text-lg sm:text-xl text-black " + poppinsfont
+                    "font-[500] text-lg sm:text-xl text-black "
                   }
                 >
                   Enhanced Security

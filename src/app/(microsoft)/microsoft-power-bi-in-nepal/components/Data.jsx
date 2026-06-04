@@ -30,7 +30,7 @@ const Data = () => {
   return (
     <div className="container my-12">
       <div>
-        <p className={"font-semibold text-sm md:text-base leading-7 text-[#FEBE3A] " + poppinsfont}>
+        <p className={"font-semibold text-sm md:text-base leading-7 text-[#FEBE3A] "}>
           Data Analysis
         </p>
         <h2 className={"font-bold text-[22px] md:text-[40px] leading-[130%] text-[#303030] max-w-[640px] mt-2 " + montserratfont}>
@@ -53,7 +53,7 @@ const Data = () => {
         {features.map((feature, index) => (
           <div key={index} className="flex flex-col space-y-3">
             <div>{feature.icon}</div>
-            <h3 className={"font-semibold text-lg md:text-[22px] leading-tight text-[#303030] " + poppinsfont}>
+            <h3 className={"font-semibold text-lg md:text-[22px] leading-tight text-[#303030] "}>
               {feature.title}
             </h3>
             <p className={"text-sm md:text-base font-medium text-[#565656] leading-[140%] " + dmsansfont}>

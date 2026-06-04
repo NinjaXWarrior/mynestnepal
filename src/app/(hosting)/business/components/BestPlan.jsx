@@ -228,7 +228,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>30 GB</b> Cloud Storage
                         </div>
                       </div>
@@ -239,7 +239,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           Secured & Personalized <b>Gmail</b>
                         </div>
                       </div>
@@ -250,7 +250,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           Enhanced <b>Security & Admin</b> Control
                         </div>
                       </div>
@@ -261,7 +261,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           Documents with <b>Google Docs.</b>
                         </div>
                       </div>
@@ -272,7 +272,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           HD Video Calls <b>(250 Users)</b>
                         </div>
                       </div>
@@ -307,12 +307,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             Enhanced
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Security & Control
                           </div>
@@ -327,12 +327,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             Standard
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Endpoint Management
                           </div>
@@ -395,7 +395,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>5 GB</b> mail storage per user.
                         </div>
                       </div>
@@ -406,7 +406,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Zoho Mail</b> app for iOS & Android
                         </div>
                       </div>
@@ -417,7 +417,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           Streamlined Mobile apps for Team <b>collaboration</b>
                         </div>
                       </div>
@@ -428,7 +428,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Web </b>Based <b>Mail</b>
                         </div>
                       </div>
@@ -439,7 +439,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Free</b> Migration Tool
                         </div>
                       </div>
@@ -474,12 +474,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             Enhanced
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Security & Control
                           </div>
@@ -494,12 +494,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             Standard
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Endpoint Management
                           </div>
@@ -562,7 +562,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>1 TB</b> of cloud storage per user.
                         </div>
                       </div>
@@ -573,7 +573,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Web and Mobile</b> versions of Microsoft 365 apps
                           only.
                         </div>
@@ -585,7 +585,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Standard security</b>
                         </div>
                       </div>
@@ -596,7 +596,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Anytime </b>phone and web support.
                         </div>
                       </div>
@@ -607,7 +607,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           Chat, call, meet up to <b>300 attendees</b>
                         </div>
                       </div>
@@ -642,12 +642,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             Access & Data
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Control{" "}
                           </div>
@@ -662,12 +662,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             Advanced
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Security featuress
                           </div>
@@ -730,7 +730,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Free</b> Domain.
                         </div>
                       </div>
@@ -741,7 +741,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Unlimited</b> emails.
                         </div>
                       </div>
@@ -752,7 +752,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Unlimited</b> SSD Storage.
                         </div>
                       </div>
@@ -763,7 +763,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Free or (Paid) SSL Certificate </b>: (Rs.4,499.00
                           /yr value).
                         </div>
@@ -775,7 +775,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Unlimited </b>Hosting
                         </div>
                       </div>
@@ -810,12 +810,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             Free
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Migration Support
                           </div>
@@ -830,12 +830,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             24/7
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Support Available
                           </div>
@@ -898,7 +898,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Free</b> .com/.net/.org Domain.
                         </div>
                       </div>
@@ -909,7 +909,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Free</b> Website Migration.
                         </div>
                       </div>
@@ -920,7 +920,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>4 GB</b> Dedicated LVE RAM.
                         </div>
                       </div>
@@ -931,7 +931,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Free or (Paid) SSL Certificate </b>: (Rs.4,499.00
                           /yr value).
                         </div>
@@ -943,7 +943,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           Unmetered Bandwidth, nvme SSD & Databases..
                         </div>
                       </div>
@@ -978,12 +978,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             Free
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Migration Support
                           </div>
@@ -998,12 +998,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             24/7
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Support Available
                           </div>
@@ -1066,7 +1066,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Free</b> .com/.net/.org Domain.
                         </div>
                       </div>
@@ -1077,7 +1077,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Unlimited</b> Email Accounts.
                         </div>
                       </div>
@@ -1088,7 +1088,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Unlimited</b> nvme SSD Storage.
                         </div>
                       </div>
@@ -1099,7 +1099,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Unlimited</b> Websites.
                         </div>
                       </div>
@@ -1110,7 +1110,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>Unlimited</b> MySQL Databases.
                         </div>
                       </div>
@@ -1145,12 +1145,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             99.99 %
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Uptime Gurantee
                           </div>
@@ -1165,12 +1165,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             24/7
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Support Available
                           </div>
@@ -1233,7 +1233,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>16 GB</b> RAM
                         </div>
                       </div>
@@ -1244,7 +1244,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>240 GB</b> NvME SSD Storage
                         </div>
                       </div>
@@ -1255,7 +1255,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>8 vCPU</b>
                         </div>
                       </div>
@@ -1266,7 +1266,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>20TB</b> Traffic
                         </div>
                       </div>
@@ -1277,7 +1277,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] " + poppinsfont}>
+                        <div className={"font-[400] "}>
                           <b>1 IPv4</b> Address
                         </div>
                       </div>
@@ -1312,12 +1312,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             Unmetered
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             Bandwidth and Traffic
                           </div>
@@ -1332,12 +1332,12 @@ const BestPlan = () => {
                         />
                         <div className="flex flex-col items-start justify-center">
                           <div
-                            className={"font-medium text-[12px] " + poppinsfont}
+                            className={"font-medium text-[12px] "}
                           >
                             Firewall and
                           </div>
                           <div
-                            className={"font-[300] text-[10px] " + poppinsfont}
+                            className={"font-[300] text-[10px] "}
                           >
                             DDos Protection
                           </div>

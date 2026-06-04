@@ -44,19 +44,20 @@ export default async function page() {
   return (
     <>
     <TopHeader />
-      <Header />
-      <SEOScript />
-      <SEOSchema />
+     
       <GradientWrapper
         gradientUrl="/revamp/microsoft/microsoftgradient.webp"
         gradientClassName="opacity-45"
       >
+         <Header />
+      <SEOScript />
+      <SEOSchema />
         <NewHero />
         <TrustedBy />
         <Plans />
       </GradientWrapper>
       <WhyLtsc
-        title="Find solutions for putting your ideas into action"
+        title=" Transform Teams with Smarter Productivity "
         tabsData={tabsData}
       />
       <MicrosoftComparison />
@@ -65,6 +66,7 @@ export default async function page() {
 
         <div className=" container my-10  2xl:my-16 space-y-8 ">
           <SecureSectionReusable
+          badge={"Unlock Your Productivity Potential "}
             reverse={"flex-col lg:flex-row-reverse"}
             linkShow={false}
             list={features1}
@@ -76,8 +78,11 @@ export default async function page() {
             whatsAppLink={
               "https://wa.me/9779841234567?text=Hello%20Nest%20Nepal,%20I%20would%20like%20to%20inquire%20about%20Microsoft%20365%20plans%20and%20pricing."
             }
+
           />
           <SecureSectionReusable
+                    badge={"Scalable License Management "}
+
             linkShow={false}
             list={features}
             image={"/revamp/microsoft/automated.webp"}

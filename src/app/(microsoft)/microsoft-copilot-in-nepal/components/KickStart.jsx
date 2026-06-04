@@ -19,8 +19,7 @@ const KickStart = () => {
           </h2>
           <h3
             className={
-              "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] " +
-              poppinsfont
+              "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] " 
             }
           >
             Get all these features & more with our Microsoft Copilot plan
@@ -32,7 +31,7 @@ const KickStart = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-medium text-lg sm:text-xl text-black " + poppinsfont
+                    "font-medium text-lg sm:text-xl text-black "
                   }
                 >
                   Seamless Integration with Developer Tools
@@ -66,7 +65,7 @@ const KickStart = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-medium text-lg sm:text-xl text-black " + poppinsfont
+                    "font-medium text-lg sm:text-xl text-black "
                   }
                 >
                   Smarter Debugging and Code Optimization{" "}
@@ -96,7 +95,7 @@ const KickStart = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-medium text-lg sm:text-xl text-black " + poppinsfont
+                    "font-medium text-lg sm:text-xl text-black "
                   }
                 >
                   Cloud-powered & Secure Development{" "}
@@ -125,7 +124,7 @@ const KickStart = () => {
               <div className="p-6">
                 <p
                   className={
-                    "font-medium text-lg sm:text-xl text-black " + poppinsfont
+                    "font-medium text-lg sm:text-xl text-black "
                   }
                 >
                   AI-Powered Code Assistance{" "}

@@ -29,7 +29,7 @@ export default function Secured() {
           </div>
           <h2
             className={
-              "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center max-w-[750px] mx-auto " +
+              "font-[700] text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center max-w-[750px] mx-auto " +
               montserratfont
             }
           >
@@ -37,7 +37,7 @@ export default function Secured() {
           </h2>
           <p
             className={
-              "font-medium text-[14px] md:text-lg leading- sm:leading-[140%] text-[#202020] max-w-3xl mx-auto py-4 text-center " +
+              "font-[500] text-[14px] md:text-lg leading- sm:leading-[140%] text-[#202020] max-w-3xl mx-auto py-4 text-center " +
               dmsansfont
             }
           >
@@ -46,7 +46,7 @@ export default function Secured() {
             the internet without restrictions.
           </p>
           <div className="flex mt-3 gap-3 sm:gap-6">
-
+        
             <Button
               href="#plans"
               role="link"
@@ -56,7 +56,7 @@ export default function Secured() {
               Start Now
             </Button>
             <div className="flex">
-
+             
               <Button
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Request a custom pricing quote"

@@ -10,7 +10,7 @@ const Collaborate = () => {
           <div className="flex flex-col justify-center items-center bg-linear-to-r from-[#FFFFFF99] to-[#EDECEC99] border-[0.5px] border-[#FFFFFF] shadow-[0px_4px_21px_0px_#00000014;] backdrop-blur-[40px] p-8 rounded-2xl">
             <p
               className={
-                "font-semibold text-base leading-7 text-[#1F8FFF] " + poppinsfont
+                "font-semibold text-base leading-7 text-[#1F8FFF] "
               }
             >
               Microsoft Office 365
@@ -35,7 +35,7 @@ const Collaborate = () => {
           <div className="flex flex-col justify-center items-center bg-linear-to-r from-[#FFFFFF99] to-[#EDECEC99] border-[0.5px] border-[#FFFFFF] shadow-[0px_4px_21px_0px_#00000014;] backdrop-blur-[40px] p-8 rounded-2xl">
             <p
               className={
-                "font-semibold text-base leading-7 text-[#1F8FFF] " + poppinsfont
+                "font-semibold text-base leading-7 text-[#1F8FFF] "
               }
             >
               Copilot{" "}

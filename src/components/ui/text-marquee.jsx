@@ -70,10 +70,10 @@ const Component = forwardRef(({
         className='flex whitespace-nowrap gap-10 flex-nowrap'
         style={{ x }}
       >
-        <span className={cn(`block text-2xl uppercase tracking-wider!`, className)}>{children}</span>
-        <span className={cn(`block text-2xl uppercase tracking-wider!`, className)}>{children}</span>
-        <span className={cn(`block text-2xl uppercase tracking-wider!`, className)}>{children}</span>
-        <span className={cn(`block text-2xl uppercase tracking-wider!`, className)}>{children}</span>
+        <span className={cn(`block text-lg uppercase tracking-wider! font-[500]!`, className)}>{children}</span>
+        <span className={cn(`block text-lg uppercase tracking-wider! font-[500]!`, className)}>{children}</span>
+        <span className={cn(`block text-lg uppercase tracking-wider! font-[500]!`, className)}>{children}</span>
+        <span className={cn(`block text-lg uppercase tracking-wider! font-[500]!`, className)}>{children}</span>
       </motion.div>
     </div>
   );

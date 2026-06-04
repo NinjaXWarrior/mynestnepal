@@ -40,14 +40,13 @@ function EachPlans({
           )}
           <div
             className={
-              `px-5 mt-8 py-1 font-semibold text-black text-lg leading-[21px] text-center w-full ` +
-              poppinsfont
+              `px-5 mt-8 py-1 font-semibold text-black text-lg leading-[21px] text-center w-full ` 
             }
           >
             {productTitle}
           </div>
           <div className="flex items-center justify-center mb-3 w-full mt-5">
-            <div className={`text-5xl font-bold ` + poppinsfont}>
+            <div className={`text-5xl font-bold `}>
               <span className="text-lg">Rs.</span>
               {offer && offer === "active" ? (
                 <>

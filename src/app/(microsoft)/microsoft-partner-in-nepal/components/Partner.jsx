@@ -1,5 +1,3 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
 import Image from "next/image";
 import React from "react";
 
@@ -10,16 +8,14 @@ const Partner = () => {
         <div>
           <h2
             className={
-              "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[44px] sm:!leading-[130%] text-[#12141D] " +
-              montserratfont
+              "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[44px] sm:!leading-[130%] text-[#12141D] " 
             }
           >
             What does it mean to be a Microsoft Partner in Nepal?
           </h2>
           <p
             className={
-              "font-[300] text-sm sm:text-base lg:text-lg sm:!leading-[150%] text-[#000000] max-w-[630px] mt-4 " +
-              dmsansfont
+              "font-[300] text-sm sm:text-base lg:text-lg sm:!leading-[150%] text-[#000000] max-w-[630px] mt-4 "
             }
           >
             A Microsoft Partner is a certified business that has been approved

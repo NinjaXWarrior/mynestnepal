@@ -27,7 +27,7 @@ function Hero() {
           <div>
             <div className="flex flex-col justify-center w-full h-full">
               <p
-                className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}
+                className={"pb-5 font-medium leading-4 text-xs "}
               >
                 <span className="bg-linear-to-r from-[#EBC9FF] to-[#B4C3FF] px-3 py-2 rounded-md">
                   <span className="windows-text-gradient">

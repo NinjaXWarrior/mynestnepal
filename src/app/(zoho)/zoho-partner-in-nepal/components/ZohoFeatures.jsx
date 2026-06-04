@@ -16,7 +16,7 @@ export default function FeaturedAppsSection() {
       name: "Mail",
       description: "Secure email service for teams of all sizes.",
       icon: (
-        <svg width="30" height="30" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg width="30" height="30" className='size-6' viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
           <mask id="mask0_57024_8941" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="38" height="38">
             <path d="M37.3333 0H0V37.3333H37.3333V0Z" fill="white" />
           </mask>
@@ -50,7 +50,7 @@ export default function FeaturedAppsSection() {
           alt="Zepto Logo"
           width={200}
           height={200}
-          className="transition-transform duration-300 size-9   group-hover:scale-110"
+          className="transition-transform duration-300 size-7  group-hover:scale-110"
         />
       )
     },
@@ -184,7 +184,7 @@ z"/>
       name: "Workplace",
       description: "AI-powered platform to build custom business apps.",
       icon: (
-        <svg width="30" height="30" viewBox="0 0 33 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg width="30" height="30" className='size-6' viewBox="0 0 33 36" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g clip-path="url(#clip0_57024_10316)">
             <path d="M31.8246 9.52312C31.8246 9.29204 31.6926 9.0488 31.4886 8.92717L17.0046 0.46231C16.7886 0.340688 16.5366 0.340688 16.3206 0.46231L1.83665 8.92717C1.64465 9.0488 1.48865 9.26772 1.50065 9.52312V26.465C1.50065 26.7083 1.63265 26.9393 1.83665 27.061L16.3206 35.538C16.5006 35.6474 16.7646 35.6718 17.0046 35.538L31.4886 27.0731C31.7046 26.9515 31.8246 26.7204 31.8246 26.4772V9.52312ZM16.6566 1.8488L29.7726 9.52312L22.4526 13.8042L18.1686 11.311C18.6726 10.8731 18.9966 10.2285 18.9966 9.4988C18.9966 8.18528 17.9406 7.12717 16.6566 7.12717C15.3726 7.12717 14.3166 8.19744 14.3166 9.4988C14.3166 10.2285 14.6406 10.8853 15.1566 11.3231L10.8846 13.8285L3.54065 9.53528L16.6566 1.8488ZM8.85665 21.3204C9.02465 21.2231 9.20465 21.1745 9.38465 21.1745C9.75665 21.1745 10.1046 21.3691 10.3086 21.7096C10.5966 22.2204 10.4286 22.8893 9.92465 23.1812C9.42065 23.4731 8.76065 23.3028 8.47265 22.792C8.32865 22.5488 8.29265 22.2569 8.36465 21.9772C8.43665 21.6974 8.61665 21.4664 8.85665 21.3204ZM16.6446 10.5691C16.0566 10.5691 15.5766 10.0826 15.5766 9.48663C15.5766 8.89069 16.0566 8.4042 16.6446 8.4042C17.2326 8.4042 17.7126 8.89069 17.7126 9.48663C17.7126 10.0826 17.2326 10.5691 16.6446 10.5691ZM16.6566 12.0164L21.0846 14.6069L16.6566 17.1974L12.2286 14.6069L16.6566 12.0164ZM17.3406 18.4015L21.7686 15.811V20.992L17.3406 23.5826V18.4015ZM2.85665 10.7272L10.1766 15.0083V20.0191C10.1166 19.9947 10.0446 19.9826 9.98465 19.9583C9.37265 19.8001 8.74865 19.8731 8.20865 20.2015C7.66865 20.5177 7.27265 21.0285 7.11665 21.6488C6.96065 22.2569 7.03265 22.9015 7.35665 23.4488C7.66865 23.9961 8.17265 24.3974 8.78465 24.5556C8.98865 24.6164 9.19265 24.6407 9.39665 24.6407C9.80465 24.6407 10.2126 24.5312 10.5726 24.3245C11.1966 23.9596 11.5926 23.3515 11.7006 22.6826L13.8006 23.911C13.9086 23.9718 14.0286 24.0083 14.1366 24.0083C14.3766 24.0083 14.6046 23.8866 14.7246 23.6677C14.9166 23.3393 14.7966 22.9137 14.4726 22.7191L11.5326 21.0042V15.811L15.9606 18.4015V33.7501L2.85665 26.0758V10.7272ZM17.3406 33.7501V25.1758L22.7886 21.9893C23.0046 21.8677 23.1246 21.6366 23.1246 21.3934V15.0083L30.4446 10.7272V26.0758L17.3406 33.7501Z" fill="#E42527" />
           </g>
@@ -202,8 +202,8 @@ z"/>
       icon: (
         <svg xmlns="http://www.w3.org/2000/svg" width="30" className="text-blue-600" height="30" viewBox="0 0 48 48">
           <path d="M0 0h48v48H0z" fill="none" />
-          <path fill="none" strokeWidth={2} stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M10.762 42.335h21.215c5.812 0 10.523-4.712 10.523-10.523V5.665H21.292a5.26 5.26 0 0 0-5.262 5.262l-.007 5.1" />
-          <path fill="none" strokeWidth={2} stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M10.762 16.027h5.261v21.046a5.264 5.264 0 0 1-5.261 5.262h0A5.264 5.264 0 0 1 5.5 37.073V21.288a5.264 5.264 0 0 1 5.262-5.261M5.5 25.391h10.523m6.414 0h13.361m-13.361 6.786h13.361M22.437 13.315h5.838v5.838h-5.838z" />
+          <path fill="none" strokeWidth={2} stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" d="M10.762 42.335h21.215c5.812 0 10.523-4.712 10.523-10.523V5.665H21.292a5.26 5.26 0 0 0-5.262 5.262l-.007 5.1" />
+          <path fill="none" strokeWidth={2} stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" d="M10.762 16.027h5.261v21.046a5.264 5.264 0 0 1-5.261 5.262h0A5.264 5.264 0 0 1 5.5 37.073V21.288a5.264 5.264 0 0 1 5.262-5.261M5.5 25.391h10.523m6.414 0h13.361m-13.361 6.786h13.361M22.437 13.315h5.838v5.838h-5.838z" />
         </svg>
 
       )
@@ -250,7 +250,7 @@ z"/>
       name: "Mail",
       description: "Secure email service for teams of all sizes.",
       icon: (
-        <svg width="30" height="30" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg width="30" height="30" className='size-6' viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
           <mask id="mask0_57024_8941" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="38" height="38">
             <path d="M37.3333 0H0V37.3333H37.3333V0Z" fill="white" />
           </mask>
@@ -284,7 +284,7 @@ z"/>
           alt="Zepto Logo"
           width={200}
           height={200}
-          className="transition-transform duration-300 size-9   group-hover:scale-110"
+          className="transition-transform duration-300 size-7   group-hover:scale-110"
         />
       )
     },
@@ -292,7 +292,7 @@ z"/>
       name: "Bigin",
       description: "Helpdesk software to deliver great customer support.",
       icon: (
-        <svg className="size-7" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+        <svg className="size-6" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
           width="100%" viewBox="0 0 800 800" enable-background="new 0 0 800 800" xmlSpace="preserve">
           <path fill="#FFFFFF" opacity="1.000000" stroke="none"
             d="
@@ -422,12 +422,12 @@ z"/>
       <div className="bg-white w-fit! rounded-2xl border border-gray-200/80 shadow-[0_10px_30px_rgba(0,0,0,0.04)] p-4 md:p-6 grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12">
 
         {/* Left Side: Dark Violet Banner Promo Panel */}
-        <div className="lg:col-span-4 py-10 relative overflow-hidden rounded-xl bg-gradient-to-b from-[#4C12A1] via-[#3B077A] to-[#1E0045] p-8 py-6 flex flex-col items-center justify-between min-h-[350px] text-center group border border-[#5B1BB8]/40">
+        <div className="lg:col-span-4 py-10 relative overflow-hidden rounded-xl  p-8 py-6 flex flex-col items-center justify-between min-h-[350px] text-center group  border-[#5B1BB8]/40">
 
           <div className="absolute inset-0">
             <div className="h-full w-full relative">
               <Image
-                src="/revamp/zoho/grids.webp"
+                src="/revamp/zoho/gradient.webp"
                 alt="Zia Agent Studio Banner Background"
                 layout="fill"
                 objectFit="cover"
@@ -439,43 +439,36 @@ z"/>
 
 
           {/* Glowing Top Aura Effect */}
-          <div className="absolute -top-20 w-48 h-55 bg-purple-500/30 rounded-full blur-[60px]" />
 
           {/* App Glassmorphic Logo Container */}
           <div className="relative mt-4  mb-4  rounded-2xl flex items-center justify-center ">
             <Image
-              src="/revamp/zoho/zia.png"
+              src="/images/optimized/zoho/zoho.png"
               alt="Zia Agent Studio Logo"
               width={200}
               height={200}
-              className="transition-transform duration-300 size-30 group-hover:scale-110"
+              className="transition-transform duration-300 w-35  group-hover:scale-110"
             />
           </div>
 
           {/* Heading and Typography Stack */}
           <div className="relative z-10 my-auto xl:w-xl px-2 space-y-4">
-            <h3 className="text-2xl md:text-3xl font-bold text-white tracking-tight leading-tight">
+            <h3 className="text-2xl md:text-3xl font-bold  tracking-tight leading-tight">
               Introducing <br />
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-white via-purple-100 to-purple-300">
-                Zia Agent Studio
+              <span >
+              Zoho Products
               </span>
             </h3>
-            <p className="text-purple-200/80 text-sm leading-relaxed max-w-xs font-normal mx-auto">
-              Build autonomous agents that can qualify leads, resolve tickets, draft emails, and more.
-            </p>
+            <p className="mb-6 text-sm leading-relaxed max-w-xs font-normal mx-auto">
+Build autonomous agents that can qualify
+leads, resolve tickets, draft emails, and more.            </p>
           </div>
 
-          {/* Styled Border Button CTA */}
-          <button className="relative z-10 w-full max-w-60 bg-white/5 hover:bg-white/10 active:bg-white/20 text-white font-semibold text-xs tracking-wider uppercase border border-purple-400/50 rounded-full py-3.5 px-6 flex items-center justify-center gap-2 transition-all duration-300 shadow-md">
-            Explore Zia Agents
-            <svg className="w-3 h-3 text-purple-300 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-            </svg>
-          </button>
+       
         </div>
 
         {/* Right Side: Apps Category Grid Content */}
-        <div className="lg:col-span-8 flex flex-col justify-center ">
+        <div className="lg:col-span-8 flex flex-col justify-center mr-5">
           <div className="border-b border-gray-100 pb-4 mb-8">
             <h4 className=" uppercase font-bold tracking-widest ">
               Featured Apps
@@ -490,14 +483,14 @@ z"/>
                 </div>
                 {/* Meta details text blocks */}
                 <div className="">
-                  <h5 className=" font-bold text-gray-900 tracking-tight group-hover:text-blue-600 transition-colors">
+                  <h5 className=" font-bold text-gray-900 tracking-tight text-sm tracking-wider group-hover:text-blue-600 transition-colors">
                     {app.name}
                   </h5>
 
                 </div>
 
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" className='shrink-0'>
-                  <path d="M4.96326 11.9109L18.8594 11.9109M11.9113 18.859L18.8594 11.9109L11.9113 4.96289" stroke="#1E1E1E" stroke-width="1.48887" stroke-linecap="round" stroke-linejoin="round" />
+                <svg xmlns="http://www.w3.org/2000/svg"   viewBox="0 0 24 24" fill="none" className='shrink-0 size-5'>
+                  <path d="M4.96326 11.9109L18.8594 11.9109M11.9113 18.859L18.8594 11.9109L11.9113 4.96289" stroke="#1E1E1E" strokeWidth="1.48887" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
             ))}

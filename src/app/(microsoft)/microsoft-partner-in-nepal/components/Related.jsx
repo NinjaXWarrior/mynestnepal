@@ -1,4 +1,3 @@
-import { montserratfont } from "@/components/font/montserrat";
 import Button from "@/components/reusables/Button";
 import Image from "next/image";
 import React from "react";

@@ -36,9 +36,10 @@ export const metadata = {
 function page() {
   return (
     <>
-      <Header />
-      <SEOSchema />
+      
       <div className="bg-[#F4FAFD]">
+        <Header />
+      <SEOSchema />
         <MainHero />
         <TrustedBy bgColor="#F4FAFD" />
         <Complete />

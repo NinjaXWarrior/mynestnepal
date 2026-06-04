@@ -80,26 +80,10 @@ const NewHero = () => {
 
   return (
     <section
-      className="zoho-hero-gradient relative "
+      className=" relative "
     >
-      <div className="absolute inset-0 ">
-        <LightRays
-          raysOrigin="top-left"
-          raysColor="#ffffff"
-          raysSpeed={1}
-          lightSpread={0.5}
-          rayLength={3}
-          followMouse={true}
-          mouseInfluence={0.1}
-          noiseAmount={0}
-          distortion={ 0.1}
-          className="custom-rays"
-          pulsating={false}
-          fadeDistance={0.5}
-          saturation={1}
-        />
-      </div>
-      <div className="container mx-autop grid grid-cols-1 items-center lg:grid-cols-5 pt-4 lg:py-8">
+
+      <div className="container mx-autop grid grid-cols-1 xl:gap-10 items-center lg:grid-cols-5 pt-4 lg:py-8">
         {/* Left Content Column */}
         <div className="lg:col-span-2">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
@@ -109,10 +93,10 @@ const NewHero = () => {
         <div className="relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
           <div className="w-full max-w-md mx-auto sm:max-w-xl md:max-w-2xl lg:max-w-none">
             <Image
-              src="/revamp/microsoft/microsoft356-Hero.png"
+              src="/revamp/zoho/zoho-bigin.png"
               width={1400}
               height={745}
-              alt="Microsoft 365 Hero Illustration"
+              alt="Zoho Bigin Hero Illustration"
               priority
               className="h-full w-full object-contain scale-110 lg:scale-100"
             />

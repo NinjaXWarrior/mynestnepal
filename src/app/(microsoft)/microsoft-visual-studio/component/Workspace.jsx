@@ -10,8 +10,7 @@ function optimize() {
         {/* <div className=" flex justify-center">
           <h2
             className={
-              "px-3 py-1 text-[#1818B3] border border-[#1818B3]  text-sm " +
-              poppinsfont
+              "px-3 py-1 text-[#1818B3] border border-[#1818B3]  text-sm " 
             }
           >
             Navigating The Perks

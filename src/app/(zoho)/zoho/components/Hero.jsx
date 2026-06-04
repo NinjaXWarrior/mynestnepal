@@ -26,7 +26,7 @@ function Hero() {
           <div className="xl:col-span-6">
             <div className="flex flex-col justify-center w-full h-full">
               <p
-                className={"pb-5 font-medium leading-4 text-xs " + poppinsfont}
+                className={"pb-5 font-medium leading-4 text-xs "}
               >
                 <span className="zohows-background-container px-3 py-2 rounded-md">
                   <span className="text-[#393939]">

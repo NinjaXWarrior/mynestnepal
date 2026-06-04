@@ -38,7 +38,7 @@ const Functionality = () => {
             <div className="p-6 flex flex-col text-white justify-end h-full">
               <p
                 className={
-                  "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
+                  "font-semibold text-lg lg:text-xl leading-6 "
                 }
               >
                 Multiple Python Versions
@@ -127,7 +127,7 @@ const Functionality = () => {
           <div className="p-6 flex flex-col text-white">
             <p
               className={
-                "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
+                "font-semibold text-lg lg:text-xl leading-6 "
               }
             >
               Free SSL Certificate

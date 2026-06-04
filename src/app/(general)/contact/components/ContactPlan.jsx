@@ -35,7 +35,7 @@ const ContactPlan = () => {
                 Don't hesitate to reach out to us - whether by email, WhatsApp,
                 or AI chat.
               </p>
-              <div className={"flex mt-4 " + poppinsfont}>
+              <div className={"flex mt-4 "}>
 
                 <Button
                   onClick={() => {
@@ -62,8 +62,7 @@ const ContactPlan = () => {
         <div className="bg-[url('/images/optimized/contact/newfeedback.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
           <p
             className={
-              "font-semibold text-lg sm:text-xl md:text-2xl leading-9 tracking-wide text-center text-[#2F4F2F] pt-10 " +
-              poppinsfont
+              "font-semibold text-lg sm:text-xl md:text-2xl leading-9 tracking-wide text-center text-[#2F4F2F] pt-10 " 
             }
           >
             Suggest feedback
@@ -72,8 +71,7 @@ const ContactPlan = () => {
         <div className="bg-[url('/images/optimized/contact/emailus.png')] bg-cover bg-center w-full h-[375px] rounded-xl">
           <p
             className={
-              "font-semibold text-lg sm:text-xl md:text-2xl leading-6 tracking-wide text-center text-[#5A4B00] pt-10 " +
-              poppinsfont
+              "font-semibold text-lg sm:text-xl md:text-2xl leading-6 tracking-wide text-center text-[#5A4B00] pt-10 " 
             }
           >
             Email Us

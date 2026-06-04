@@ -11,6 +11,21 @@ import ZohoBenefits from './components/ZohoBenefits'
 import FeaturedAppsSection from './components/ZohoFeatures'
 import ZohoProductsSection from './components/ZohoParters'
 
+// Meta title
+// Zoho Partner in Nepal | CRM & Automation | Nest Nepal 
+
+// Meta Description
+// Get Zoho solutions in Nepal with expert setup, customization, and local support from Nest Nepal. Optimize your CRM, automate workflows, and scale efficiently
+
+export const metadata = {
+  metadataBase: new URL("https://nestnepal.com/"),
+
+  title: "Zoho Partner in Nepal | CRM & Automation | Nest Nepal",
+  description:
+    "Get Zoho solutions in Nepal with expert setup, customization, and local support from Nest Nepal. Optimize your CRM, automate workflows, and scale efficiently.",
+}
+
+
 export default function Page() {
   return (
     <main className='bg-[#FFF2E0]'>
@@ -25,7 +40,10 @@ export default function Page() {
       <ProductCarousel />
       <ZohoProductsSection/>
       <ZohoBenefits />
-      <Why/>
+      <Why
+      sectionTitle=' Build Your Digital Future '
+      sectionDescription='We don’t just provide premium software, we are your long-term partner in implementation, support and growth. Our team ensures a hassle-free installation, reliable support, and ongoing optimization personalized to your business needs in Nepal.'
+      />
       <Footer/>
     </main>
   )

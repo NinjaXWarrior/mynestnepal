@@ -54,7 +54,7 @@ const Functionality = () => {
           <div className="flex flex-col text-white">
             <p
               className={
-                "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
+                "font-semibold text-lg lg:text-xl leading-6 "
               }
             >
               24/7 Support
@@ -82,7 +82,7 @@ const Functionality = () => {
           <div className="flex flex-col text-white p-6 ">
             <p
               className={
-                "font-semibold text-lg lg:text-xl leading-6 " + poppinsfont
+                "font-semibold text-lg lg:text-xl leading-6 "
               }
             >
               Git Access
@@ -179,7 +179,7 @@ const Functionality = () => {
             <div className="flex flex-col justify-center h-full text-white pt-4 md:pt-0">
               <p
                 className={
-                  "font-semibold text-lg md:text-xl leading-[100%]  " + poppinsfont
+                  "font-semibold text-lg md:text-xl leading-[100%]  "
                 }
               >
                 NVMe Storage

@@ -48,7 +48,7 @@ export default function WhyChoose() {
                             <div>
                                 <h3 className="text-lg font-bold text-gray-900 mb-1">Zoom-Certified Expertise</h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    Team of Microsoft-certified professionals with expertise across Microsoft 365, Defender, Copilot, and Power BI.
+                                    Specialized guidance for selecting and implementing the right Zoom products, helping organizations modernize communication, support hybrid work, and improve team connectivity. 
                                 </p>
                             </div>
                         </div>
@@ -63,9 +63,10 @@ export default function WhyChoose() {
                                 </svg>
                             </div>
                             <div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-1">Complete Zoom Solutions</h3>
+                                <h3 className="text-lg font-bold text-gray-900 mb-1">Complete Deployment Support</h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    End-to-end deployment from setup to licensing, including tailored solutions for businesses, startups, and IT teams.
+                                    Complete assistance for licensing, platform configuration, account provisioning, user enablement, and best-practice adoption to ensure a smooth rollout across your organization.
+
                                 </p>
                             </div>
                         </div>
@@ -79,9 +80,9 @@ export default function WhyChoose() {
                                 </svg>
                             </div>
                             <div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-1">Local Support, Zoom Standards</h3>
+                                <h3 className="text-lg font-bold text-gray-900 mb-1">Reliable Local Support</h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    Nepal-based priority support with quick response times and genuine Microsoft licensing.
+                                    Access responsive local assistance for technical queries, account management, platform optimization, and ongoing support tailored to the needs of Nepali businesses. 
                                 </p>
                             </div>
                         </div>

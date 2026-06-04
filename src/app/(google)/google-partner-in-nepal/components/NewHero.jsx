@@ -1,9 +1,13 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
+import React, { useState } from "react";
+import Modal from "@/components/reusables/Modal";
 import "../index.css";
 
 export default function NewHero() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
   const productIcons = [
     {
       name: "CRM",
@@ -645,13 +649,21 @@ export default function NewHero() {
           </p>
 
           {/* Action Buttons */}
+          <Modal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
           <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
             <a href="https://wa.me/+9779815111199">
               <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-3 rounded-lg transition  text-center w-full sm:w-auto text-sm">
                 Talk to an Expert
               </button>
             </a>
-            <a href="#all-products">
+            <button
+              onClick={() => setIsModalOpen(true)}
+              aria-label="Get a quotation"
+              className="bg-white/40 hover:bg-white/60 active:bg-white/80 text-gray-800 font-semibold px-7 py-3.5 rounded-lg border border-gray-300 transition text-center w-full sm:w-auto text-sm"
+            >
+              Get a quotation
+            </button>
+            {/* <a href="#all-products">
               <button className="bg-white/40 hover:bg-white/60 active:bg-white/80 text-gray-800 font-semibold px-7 py-3.5 rounded-lg border border-gray-300 transition text-center w-full sm:w-auto text-sm flex items-center justify-center gap-2">
                 View Plans
                 <svg
@@ -668,7 +680,7 @@ export default function NewHero() {
                   />
                 </svg>
               </button>
-            </a>
+            </a> */}
           </div>
 
           {/* Bottom Products Row */}

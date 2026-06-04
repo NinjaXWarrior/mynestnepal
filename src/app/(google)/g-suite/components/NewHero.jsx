@@ -40,10 +40,6 @@ function NewHero() {
   const [isPhone, setIsPhone] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [activeTab, setActiveTab] = useState("gsuite");
-  const [isPlaying, setIsPlaying] = useState(false);
-  const videoRef = useRef(null);
-  const isSeeking = useRef(false);
-
 
   useEffect(() => {
     if (window?.innerWidth <= 768) {
@@ -73,7 +69,7 @@ function NewHero() {
               Google Workspace
             </span>
             <h1 className={" max-w-lg leading-[110%]! "}>
-              Transform and Grow your Business with <GoogleWorkspaceWord />
+             Boost Productivity with  <GoogleWorkspaceWord /> <br className="hidden lg:block"/> in Nepal
             </h1>
 
             <p
@@ -81,7 +77,7 @@ function NewHero() {
                 "text-[14px] md:text-[18px] leading-[150%] tracking-normal font-[400] max-w-lg 2xl:max-w-xl"
               }
             >
-              Enhance Workflow Efficiency: Google Workspace for Seamless Collaboration and Productivity Boost in Every Business
+             Experience seamless communication, secure cloud storage, and real-time collaboration with Google Workspace for businesses in Nepal. 
             </p>
 
             <ul className=" space-y-4">
