@@ -189,7 +189,7 @@ z"/>
   ];
 
   return (
-    <section className="relative w-full min-h-[650px] md:min-h-[720px]  flex items-center overflow-hidden px-6 py-8 md:px-16 lg:px-24 r ">
+    <section className="relative w-full  flex items-center overflow-hidden px-6 py-8 md:px-16 lg:px-24 r ">
 
       {/* <div className="absolute inset-0">
         <div className="h-full w-full relative">
@@ -212,11 +212,12 @@ z"/>
           </span>
 
           <h1 className="text-4xl md:text-[48px] font-bold leading-[1.15] text-gray-900 tracking-tight ">
-            Zoho Partner in Nepal for Business Automation & Growth 
+            Zoho Partner in Nepal for Digital Business Transformation 
           </h1>
 
           <p className="text-gray-600 text-sm md:text-base leading-relaxed max-w-xl font-normal">
-            Get complete Zoho setup & implementation services in Nepal. From CRM and accounting to automation and analytics, Nest Nepal provides end-to-end Zoho solutions customized as per your business needs.
+            Nest Nepal, an authorized Zoho Partner, delivers end-to-end implementation and management of Zoho applications to simplify operations, improve productivity, and connect businesses through a common Zoho ecosystem. 
+
           </p>
 
           {/* Action Buttons */}
@@ -226,13 +227,13 @@ z"/>
               Talk to an Expert 
             </button>
             </a>
-            <a href="#all-products">
+            <a href="/zoho-crm/#plan">
 
             <button className="bg-white/40 hover:bg-white/60 active:bg-white/80 text-gray-800 font-semibold px-7 py-3.5 rounded-xl border border-gray-300 transition text-center w-full sm:w-auto text-sm flex items-center justify-center gap-2">
-              Explore  Products
-              <svg className="w-3.5 h-3.5 text-gray-600" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+               View Plans
+              {/* <svg className="w-3.5 h-3.5 text-gray-600" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-              </svg>
+              </svg> */}
             </button>
             </a>
           </div>

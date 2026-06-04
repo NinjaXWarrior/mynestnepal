@@ -46,9 +46,9 @@ export default function WhyChoose() {
                                 </svg>
                             </div>
                             <div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-1">Zoom-Certified Expertise</h3>
+                                <h3 className="text-lg font-bold text-gray-900 mb-1">Certified Zoom Expertise </h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    Specialized guidance for selecting and implementing the right Zoom products, helping organizations modernize communication, support hybrid work, and improve team connectivity. 
+                                    Specialized guidance for selecting and implementing the right Zoom products, helping organizations modernize communication, support hybrid work, and improve team connectivity.
                                 </p>
                             </div>
                         </div>
@@ -56,17 +56,16 @@ export default function WhyChoose() {
                         {/* Feature 2 */}
                         <div className="flex items-start space-x-4">
                             <div className="shrink-0 mt-1 text-[#2563EB]">
-                                <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M2 11.6C2 8.23969 2 6.55953 2.65396 5.27606C3.2292 4.14708 4.14708 3.2292 5.27606 2.65396C6.55953 2 8.23969 2 11.6 2H20.4C23.7603 2 25.4405 2 26.7239 2.65396C27.8529 3.2292 28.7708 4.14708 29.346 5.27606C30 6.55953 30 8.23969 30 11.6V20.4C30 23.7603 30 25.4405 29.346 26.7239C28.7708 27.8529 27.8529 28.7708 26.7239 29.346C25.4405 30 23.7603 30 20.4 30H11.6C8.23969 30 6.55953 30 5.27606 29.346C4.14708 28.7708 3.2292 27.8529 2.65396 26.7239C2 25.4405 2 23.7603 2 20.4V11.6Z" fill="#4087FC" />
-                                    <path d="M8.26667 10C7.56711 10 7 10.6396 7 11.4286V18.3571C7 20.369 8.44612 22 10.23 22L17.7333 21.9286C18.4329 21.9286 19 21.289 19 20.5V13.5C19 11.4881 17.2839 10 15.5 10L8.26667 10Z" fill="white" />
-                                    <path d="M20.7122 12.7276C20.2596 13.1752 20 13.8211 20 14.5V17.3993C20 18.0782 20.2596 18.7242 20.7122 19.1717L23.5288 21.6525C24.1019 22.2191 25 21.7601 25 20.9005V11.1352C25 10.2755 24.1019 9.81654 23.5288 10.3832L20.7122 12.7276Z" fill="white" />
+                                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24">
+                                    <path d="M0 0h24v24H0z" fill="none" />
+                                    <path fill="currentColor" d="M17.5 12q.44 0 .86.072l.174.716a2 2 0 0 0 2.413 1.475l.098-.026l.601-.179c.363.467.653.997.854 1.57l-.447.43a2 2 0 0 0-.17 2.7l.142.156l.475.457c-.2.574-.49 1.103-.853 1.57l-.602-.178a2 2 0 0 0-2.485 1.351l-.026.098l-.173.716a5.2 5.2 0 0 1-1.723 0l-.172-.716a2 2 0 0 0-2.413-1.475l-.098.026l-.602.178a5.6 5.6 0 0 1-.853-1.57l.447-.43a2 2 0 0 0 .17-2.698l-.142-.157l-.475-.457c.2-.574.49-1.103.853-1.57l.602.178a2 2 0 0 0 2.485-1.351l.026-.098l.172-.716Q17.06 12 17.5 12M13.75 2A2.25 2.25 0 0 1 16 4.25v6.924a6.5 6.5 0 0 0-1.5.558V4.25a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0-.75.75v15.5c0 .414.336.75.75.75l5.483.001a6.5 6.5 0 0 0 1.077 1.5L6.25 22A2.25 2.25 0 0 1 4 19.75V4.25A2.25 2.25 0 0 1 6.25 2zM8.749 17.504L11 17.499c0 .517.06 1.02.174 1.5l-2.423.005a.75.75 0 0 1-.002-1.5M17.5 16c-.8 0-1.45.672-1.45 1.5S16.7 19 17.5 19s1.45-.672 1.45-1.5S18.3 16 17.5 16" />
                                 </svg>
+
                             </div>
                             <div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-1">Complete Deployment Support</h3>
+                                <h3 className="text-lg font-bold text-gray-900 mb-1">Complete Setup Guidance</h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    Complete assistance for licensing, platform configuration, account provisioning, user enablement, and best-practice adoption to ensure a smooth rollout across your organization.
-
+                                    Complete assistance for licensing, platform configuration, account provisioning, user enablement to ensure a smooth rollout across your organization.
                                 </p>
                             </div>
                         </div>
@@ -75,14 +74,16 @@ export default function WhyChoose() {
                         <div className="flex items-start space-x-4">
                             <div className="shrink-0 mt-1 text-[#EA580C]">
                                 {/* Location/Map Pin Icon */}
-                                <svg width="37" height="37" viewBox="0 0 37 37" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M18.9237 29.3672C36.546 10.1745 27.5219 0.578125 18.4978 0.578125C9.47368 0.578125 0.44951 10.1745 18.0719 29.3672C18.1854 29.4909 18.3299 29.5544 18.4979 29.5544C18.6657 29.5544 18.8102 29.4909 18.9237 29.3672ZM7.49852 19.7982C8.13705 19.7982 8.65477 20.3158 8.65477 20.9544C8.65477 21.593 8.13705 22.1107 7.49852 22.1107H7.49794L5.96287 34.1093H31.0327L29.4976 22.1107H29.497C28.8585 22.1107 28.3408 21.593 28.3408 20.9544C28.3408 20.3158 28.8585 19.7982 29.497 19.7982H30.5107V19.8025C31.0831 19.8018 31.5799 20.2274 31.6534 20.8099L33.4712 35.0173C33.4887 35.0973 33.498 35.1804 33.498 35.2656C33.498 35.9042 32.9803 36.4219 32.3418 36.4219H4.65392V36.4175C4.60623 36.4175 4.55795 36.4145 4.50939 36.4083C3.87822 36.3285 3.43133 35.7522 3.51119 35.121L5.32953 20.9078C5.35396 20.2909 5.86177 19.7982 6.48477 19.7982H7.49852ZM18.4978 6.68761C20.9337 6.68761 22.9083 8.66219 22.9083 11.098C22.9083 13.5338 20.9337 15.5084 18.4978 15.5084C16.062 15.5084 14.0874 13.5338 14.0874 11.098C14.0874 8.66219 16.062 6.68761 18.4978 6.68761Z" fill="#F25022" />
+                                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 16 16">
+                                    <path d="M0 0h16v16H0z" fill="none" />
+                                    <path fill="currentColor" d="M8 12a1.5 1.5 0 0 1-1.474-1.22a5 5 0 0 1-2.474-1.712a5 5 0 1 1 8.924-3.567c.027.275-.2.499-.476.499s-.497-.225-.53-.499a4 4 0 1 0-5.285 4.278A1.5 1.5 0 1 1 8 12m-4-1.5v-.027a6 6 0 0 1-.748-.805A1.5 1.5 0 0 0 3 10.5v.5c0 1.971 1.86 4 5 4s5-2.029 5-4v-.5A1.5 1.5 0 0 0 11.5 9H10c.219.29.375.63.45 1h1.05a.5.5 0 0 1 .5.5v.5c0 1.438-1.432 3-4 3s-4-1.562-4-3zM8 8a2.5 2.5 0 0 0-1.572.556A2.99 2.99 0 0 1 5 6a3 3 0 1 1 4.572 2.556A2.5 2.5 0 0 0 8 8M6 6a2 2 0 1 0 4 0a2 2 0 0 0-4 0" />
                                 </svg>
+
                             </div>
                             <div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-1">Reliable Local Support</h3>
+                                <h3 className="text-lg font-bold text-gray-900 mb-1">Reliable Local Support </h3>
                                 <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-                                    Access responsive local assistance for technical queries, account management, platform optimization, and ongoing support tailored to the needs of Nepali businesses. 
+                                    Get 24/7 local support with fast, responsive assistance for technical issues, account management, platform optimization, and ongoing business needs.
                                 </p>
                             </div>
                         </div>

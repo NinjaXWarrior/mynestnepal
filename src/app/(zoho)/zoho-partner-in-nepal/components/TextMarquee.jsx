@@ -10,9 +10,11 @@ export default function TextMarquee() {
           baseVelocity={-2}
           className="font-bold tracking-[-0.07em] text-nowrap flex gap-8  items-center leading-[90%]"
         >
-          Certified Zoho Partner Status
+         Certified Zoho Partner
           <Sparkle />
-          <span>Volume Licensining Support</span>
+          <span>Smart CRM Solutions  </span>
+           <Sparkle />
+          <span>Business Automation Partner   </span>
           <Sparkle />
         </Component>
       </div>

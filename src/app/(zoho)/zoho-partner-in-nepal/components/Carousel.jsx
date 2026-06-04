@@ -17,7 +17,7 @@ export default function StaggeredCarousel() {
             bgImage: '/revamp/zoho/carousel/crmbg.webp',
             textColor: 'text-[#0F172A]',
             accentColor: 'bg-blue-600',
-            description: "Manage leads, customer interactions, sales paths, and business opportunities from a centralized platform designed to improve customer relationships and drive revenue growth.",
+            description: "Manage leads, customer interactions, sales paths, and business opportunities from a centralized platform designed to improve customer relationships and drive revenue growth. ",
         },
         {
             id: 'zoho-mail',
@@ -26,7 +26,7 @@ export default function StaggeredCarousel() {
             bgImage: '/revamp/zoho/carousel/zohomailbg.webp',
             textColor: 'text-slate-900',
             accentColor: 'bg-blue-600',
-            description: 'Get secure and ad-free business email hosting with custom domains, advanced security features, and integrated collaboration tools for professional communication.',
+            description: 'Get secure and ad-free business email hosting with custom domains, advanced security features, and integrated collaboration tools for professional communication. ',
         },
         {
             id: 'zepto-mail',
@@ -54,7 +54,7 @@ export default function StaggeredCarousel() {
             bgImage: '/revamp/zoho/carousel/zohoworkplacebg.webp',
             textColor: 'text-white',
             accentColor: 'bg-sky-400',
-            description: 'Equip your team with a complete suite of productivity and collaboration applications, including email, documents, file storage, meetings, and communication tools.',
+            description: 'Equip your team with a complete suite of productivity and collaboration applications, including email, documents, file storage, meetings, and communication tools. ',
         },
         
         {
@@ -64,7 +64,7 @@ export default function StaggeredCarousel() {
             bgImage: '/revamp/zoho/carousel/zohoinvoicebg.webp',
             textColor: 'text-white',
             accentColor: 'bg-amber-400',
-            description: 'Create professional invoices, track payments, automate billing processes, and manage customer accounts efficiently while maintaining complete financial visibility.',
+            description: 'Create professional invoices, track payments, automate billing processes, and manage customer accounts efficiently while maintaining complete financial visibility. ',
         },
         {
             id: 'zoho-campaign',
@@ -107,18 +107,19 @@ export default function StaggeredCarousel() {
             {/* Top Section Copy */}
             <div className="flex flex-col items-center justify-center text-center space-y-4 z-10">
                 <span className="bg-slate-200 text-slate-700 text-sm font-semibold px-4 py-1.5 rounded-full tracking-wide">
-                    Our Features
+                    Our Services
                 </span>
                 <h2 className="">
-                   What Zoho Services Do We Provide
-
+                 What Zoho Services Do We Provide
                 </h2>
-                <button className="bg-[#0066FF] hover:bg-[#0066FF] text-white font-medium text-sm px-5 py-2.5 rounded-xl  flex items-center gap-2 transition active:scale-95">
+               <a href="#all-products">
+                 <button className="bg-[#0066FF] hover:bg-[#0066FF] text-white font-medium text-sm! px-5 py-2.5 rounded-xl  flex items-center gap-2 transition active:scale-95">
                     Explore all products <span>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" className="shrink-0 size-5" viewBox="0 0 24 24" fill="none">
                             <path d="M4.96326 11.9109L18.8594 11.9109M11.9113 18.859L18.8594 11.9109L11.9113 4.96289" stroke="white" strokeWidth="1.48887" strokeLinecap="round" strokeLinejoin="round" />
                         </svg></span>
                 </button>
+               </a>
             </div>
 
             {/* Infinite Staggered Deck Component Frame */}
@@ -165,7 +166,7 @@ export default function StaggeredCarousel() {
                             </div>
 
                             {/* Dynamic Inner Simulated Workspace Dashboards */}
-                            <div className={`${index !== 5 && 'w-[108%] translate-x-10 '} h-56  text-slate-700 border-t border-x border-slate-200/50 flex items-center justify-center`}>
+                            <div className={`${index !== 6 && 'w-[108%] translate-x-10 '} h-56  text-slate-700 border-t border-x border-slate-200/50 flex items-center justify-center`}>
                                 {product.image ? (
                                     <div className="w-full h-full flex items-center justify-center">
                                         <Image
@@ -173,7 +174,7 @@ export default function StaggeredCarousel() {
                                             alt={product.title}
                                             width={520}
                                             height={460}
-                                            className={`${index !== 5 ? 'h-70 w-[120%] object-cover object-left' : 'h-56 object-contain -translate-y-5 object-center'} `}
+                                            className={`${index !== 6 ? 'h-70 w-[120%] object-cover object-left' : 'h-60 object-contain -translate-y-5 object-center'} `}
                                         />
                                     </div>
                                 ) : (

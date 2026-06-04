@@ -1,17 +1,19 @@
-import FAQS from "./components/FAQS";
-import Plans from "./components/Plans";
-import SEOScript from "./components/SEOScript";
-import SEOSchema from "./components/SEOSchema";
-import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer";
-import NewHero from "./components/NewHero";
+import Header from "@/components/layout/header/Header";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Star from "@/components/reusables/Star";
 import Why from "@/components/reusables/Why";
+import FAQS from "./components/FAQS";
+import NewHero from "./components/NewHero";
+import Plans from "./components/Plans";
+import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
 
-import Workspaces from "./components/Workspace";
 import Testimonials from "@/components/home/Testimonials";
+import TrustedBy from "@/components/home/TrustedBy";
+import TopHeader from "@/components/TopHeader";
+import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
 import Functionality from "./components/Functionality";
+import Workspaces from "./components/Workspace";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,12 +40,15 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <Header />
-      <SEOScript />
-      <SEOSchema />
-      <NewHero />
-      <Star />
-      <Plans />
+      <GradientWrapper gradientUrl="/revamp/zoho/gradient.webp" gradientClassName="opacity-100!  blur-xl" >
+      <TopHeader />
+        <Header />
+        <SEOScript />
+        <SEOSchema />
+        <NewHero />
+        <TrustedBy />
+        <Plans />
+      </GradientWrapper>
       <Functionality />
       <Testimonials />
       <CustomizedSolution />

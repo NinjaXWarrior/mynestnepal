@@ -10,9 +10,11 @@ export default function TextMarquee() {
           baseVelocity={-3}
           className="font-bold tracking-[-0.07em] text-nowrap flex gap-8 text-white items-center leading-[90%]"
         >
-          Certified Zoom Partner Status
+          Authorized Zoom Partner 
           <Sparkle />
-          <span>Volume Licensining Support</span>
+          <span>Professional Zoom Services </span>
+                  <Sparkle />
+          <span>Digital Communication Partner  </span>
           <Sparkle />
         </Component>
       </div>

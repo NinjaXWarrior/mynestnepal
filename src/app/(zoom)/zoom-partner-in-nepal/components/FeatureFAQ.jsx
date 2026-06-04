@@ -8,25 +8,25 @@ const tabsData = [
         title: " Virtual Events & Webinar Management",
         content:
           "Host engaging webinars, virtual conferences, and online events with audience registration, interactive engagement tools, cloud recordings, and detailed analytics. ",
-        image: "/temp/tempp.png",
+        image: "/revamp/zoho/dashboard.png",
       },
       {
         title: "Digital Training & Learning",
         content:
           "Deliver onboarding programs, employee training, and virtual workshops through interactive video sessions, breakout rooms, and cloud-based recordings.",
-        image: "/temp/tempp.png",
+        image: "/revamp/zoho/dashboard.png",
       },
       {
         title: "Centralized Team Collaboration ",
         content:
           "Bring teams together with integrated messaging, video meetings, and file sharing that improve communication and collaboration across departments.",
-        image: "/temp/tempp.png",
+        image: "/revamp/zoho/dashboard.png",
       },
       {
         title: "Hybrid Work & Communication Tools",
         content:
           "Support remote, in-office, and hybrid teams with secure communication tools that keep employees connected and productive from anywhere.",
-        image: "/temp/tempp.png",
+        image: "/revamp/zoho/dashboard.png",
       },
      
     ]
@@ -37,7 +37,7 @@ export default function FeatureFAQ() {
   return (
     <AccordionSection
       badge="Designed for Modern Communication "
-      title=" Zoom Solutions for Modern Businesses"
+      title=" Zoom Solutions for Your Business"
       description="Find quick answers about Zoom setup, integrations, support, and pricing for your team in Nepal."
       tabsData={tabsData}
       background={{

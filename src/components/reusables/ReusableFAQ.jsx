@@ -151,7 +151,7 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
                     className="overflow-hidden"
                     style={{ display: "none", height: 0, opacity: 0 }}
                   >
-                    <p className={cn("mt-4 font-light text-[14px] md:text-base leading-[130%] max-w-2xl pr-5", textColor)}>
+                    <p className={cn("mt-4  text-[14px] md:text-base leading-[130%] max-w-2xl pr-5", textColor)}>
                       {item.content}
                     </p>
                   </div>

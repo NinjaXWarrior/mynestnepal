@@ -19,6 +19,7 @@ export default function GridSections() {
       'Improve daily workflows and reduce manual administrative expense. ',
     ],
     image: '/temp/temp5.png',
+    tag:"Designed for Modern Communication"
   }
 
   const second = {
@@ -32,6 +33,7 @@ export default function GridSections() {
     ],
     image: '/temp/temp4.png',
     reverse: true,
+    tag:"Specialized Solutions for Businesses"
   }
 
   return (
@@ -47,6 +49,7 @@ export default function GridSections() {
             btn_link="/zoom/#plans"
         btnText={cardCommon.btnText}
         tag={first.tag}
+
       />
 
       <SecureSectionReusable

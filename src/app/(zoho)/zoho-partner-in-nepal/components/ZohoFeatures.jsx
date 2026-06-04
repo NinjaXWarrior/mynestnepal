@@ -453,15 +453,15 @@ z"/>
 
           {/* Heading and Typography Stack */}
           <div className="relative z-10 my-auto xl:w-xl px-2 space-y-4">
-            <h3 className="text-2xl md:text-3xl font-bold  tracking-tight leading-tight">
-              Introducing <br />
+            <h3 className="text-2xl mt-6 md:text-3xl font-bold  tracking-tight leading-tight">
+              Explore <br />
               <span >
               Zoho Products
               </span>
             </h3>
-            <p className="mb-6 text-sm leading-relaxed max-w-xs font-normal mx-auto">
-Build autonomous agents that can qualify
-leads, resolve tickets, draft emails, and more.            </p>
+            <p className="mb-6  leading-relaxed max-w-xs  mx-auto">
+Build intelligent systems that can simplify lead management, draft emails, and automate everyday business tasks. 
+</p>
           </div>
 
        

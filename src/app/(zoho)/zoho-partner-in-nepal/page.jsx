@@ -41,8 +41,8 @@ export default function Page() {
       <ZohoProductsSection/>
       <ZohoBenefits />
       <Why
-      sectionTitle=' Build Your Digital Future '
-      sectionDescription='We don’t just provide premium software, we are your long-term partner in implementation, support and growth. Our team ensures a hassle-free installation, reliable support, and ongoing optimization personalized to your business needs in Nepal.'
+      sectionTitle='Why go with Nest Nepal'
+      sectionDescription='Nest Nepal is your one-stop solution for every business need, delivering trusted technology services, expert guidance, and 24/7 local support. '
       />
       <Footer/>
     </main>
