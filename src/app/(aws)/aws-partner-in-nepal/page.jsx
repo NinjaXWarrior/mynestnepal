@@ -29,7 +29,7 @@ const page = () => {
       <AWSProduct />
       <AWSFeatures />
       <Why />
-      {/* <FAQS /> */}
+      <FAQS />
       <Footer />
     </div>
   );

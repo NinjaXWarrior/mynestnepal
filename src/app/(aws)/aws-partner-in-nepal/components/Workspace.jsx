@@ -18,7 +18,7 @@ function Workspace() {
           buttonName="Get Started"
           buttonBg="bg-[#F18C46]"
           link="https://api.whatsapp.com/send?phone=9779815111199"
-          subtitle="Scalable and Flexible Infrastructure"
+          subtitle="Modern Business Infrastructure"
           points={[
             {
               point: "Pay only for what you use, no upfront hardware costs",
@@ -39,7 +39,7 @@ function Workspace() {
           buttonName="Get Started"
           buttonBg="bg-[#F18C46]"
           link="https://api.whatsapp.com/send?phone=9779815111199"
-          subtitle="Secure and Compliant Solutions"
+          subtitle="Expert Cloud Guidance"
           points={[
             {
               point: "Full migration support from start to finish",

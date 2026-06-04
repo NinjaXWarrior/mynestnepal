@@ -13,9 +13,8 @@ export default function TextMarquee() {
       >
         {marqueeItems.map((item, index) => (
           <React.Fragment key={item}>
-            {index > 0 && <Sparkle />}
+            <Sparkle />
             <span>{item}</span>
-            {index > 0 && <Sparkle />}
           </React.Fragment>
         ))}
       </Component>

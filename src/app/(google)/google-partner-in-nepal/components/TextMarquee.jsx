@@ -2,8 +2,9 @@ import Component from "@/components/ui/text-marquee";
 import React from "react";
 
 const marqueeItems = [
-  "Certified Google Partner Status",
-  "Volume Licensing Support",
+  "Cloud Solutions",
+  "Seamless Collaboration",
+  "Business Growth",
 ];
 
 export default function GoogleMarquee() {
@@ -15,10 +16,9 @@ export default function GoogleMarquee() {
         className="font-bold tracking-[-0.07em] text-nowrap flex gap-8 text-white items-center leading-[90%]"
       >
         {marqueeItems.map((item, index) => (
-          <React.Fragment key={item}>
-            {index > 0 && <Sparkle />}
+          <React.Fragment key={`${item}-${index}`}>
+            <Sparkle />
             <span>{item}</span>
-            {index > 0 && <Sparkle />}
           </React.Fragment>
         ))}
       </Component>
