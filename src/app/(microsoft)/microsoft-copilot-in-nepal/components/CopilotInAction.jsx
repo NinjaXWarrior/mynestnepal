@@ -15,19 +15,11 @@ export default function CopilotActionSection() {
           Copilot in Action
         </h2>
 
-        <Image
-          src="/revamp/microsoft/animation.gif"
-          alt="Copilot in Action"
-          width={2000}
-          height={2000}
-          className="w-full h-auto rounded-lg  object-cover object-center"
-        />
+    <div className="w-full aspect-video rounded-xl overflow-hidden">
+      <video src="/video/video.mp4" autoPlay muted  loop></video>
+    </div>
         
-        {/* Disclaimer immediately under the card */}
-        <p className="text-xs md:text-lg  mt-4 text-center tracking-wide font-medium">
-          Simulated experience. Actual product performance may vary.
-        </p>
-
+        
         {/* Bottom Detailed Promo Text */}
         <p className="mt-12 max-w-7xl text-center  text-slate-700 font-normal leading-relaxed px-4">
           Supercharge productivity, streamline tasks, and uncover insights in seconds with secure AI chat powered by Work IQ. 
