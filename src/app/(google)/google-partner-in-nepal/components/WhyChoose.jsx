@@ -6,7 +6,7 @@ const WhyChoose = () => {
     heading: {
       mainPrefix: "Why Choose ",
       highlightedText: " Nest Nepal ",
-      mainSuffix: "as Your Google Partner in Nepal?",
+      mainSuffix: "as Your Google Partner?",
     },
     items: [
       {
@@ -14,21 +14,21 @@ const WhyChoose = () => {
         alt: "Certified Google Expertise",
         title: "Certified Google Expertise",
         description:
-          "Certified experts help businesses leverage Google Workspace and Google Cloud to enhance productivity, streamline communication, and enable secure, scalable digital collaboration.",
+          "Our team helps businesses utilize Google productivity tools to enhance efficiency, improve communication, and enable secure, scalable digital collaboration.",
       },
       {
         imgSrc: "/revamp/google/googlelogo.webp",
-        alt: "End-to-End Deployment Support",
-        title: "End-to-End Deployment Support",
+        alt: "Complete Migration Support",
+        title: "Complete Migration Support",
         description:
-          "End-to-end support covers workspace setup, data migration, system configuration, user onboarding, and seamless integration across Google tools to ensure smooth adoption across teams.",
+          "Full setup assistance covers account configuration, data migration, user onboarding, and easy integration across Google tools to ensure smooth adoption across teams.",
       },
       {
         imgSrc: "/images/optimized/microsoft-partner/point3.png",
         alt: "Reliable Local Support in Nepal",
         title: "Reliable Local Support in Nepal",
         description:
-          "Responsive local support is available for troubleshooting, optimization, and ongoing assistance, ensuring smooth operations aligned with the needs of Nepali businesses.",
+          "Responsive local support is available for troubleshooting and optimization, ensuring smooth operations aligned with the corporate needs of Nepali businesses.",
       },
     ],
   };
@@ -71,7 +71,7 @@ const WhyChoose = () => {
                 </h3>
                 <p
                   className={
-                    "text-sm sm:text-base lg:text-lg sm:leading-7 text-[#404040] max-w-[488px] pt-2 "
+                    "text-sm sm:text-base lg:text-base sm:leading-6 text-[#404040] pt-2"
                   }
                 >
                   {item.description}

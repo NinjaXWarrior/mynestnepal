@@ -3,27 +3,27 @@ import React from "react";
 const featureCards = [
   {
     id: 1,
-    title: "Built-in Gemini AI",
+    title: "For Enterprise",
     description:
-      "Work faster with Gemini AI integrated across Google Workspace to help draft emails, summarize content, generate ideas, and automate repetitive tasks.",
+      "Large organizations get scalable, secure systems with flawless communication, collaboration, and strong security controls for efficient operations. ",
     imgSrc: "/revamp/google/img3.webp",
     // Tells the browser to focus on the left-most third of the composite image
     imgPositionClass: "object-left",
   },
   {
     id: 2,
-    title: "Cloud-First Collaboration",
+    title: "For Small Business",
     description:
-      "Collaborate in real time across Gmail, Docs, Sheets, Slides, Meet, and Drive from any device with tools that stay automatically updated and connected.",
+      "Small businesses benefit from simple, unified email, file sharing, and collaboration tools that improve organization and productivity. ",
     imgSrc: "/revamp/google/img2.webp",
     // Tells the browser to focus on the center third of the composite image
     imgPositionClass: "object-center",
   },
   {
     id: 3,
-    title: "Enterprise-Grade Security",
+    title: "For Startups",
     description:
-      "Protect business emails, files, and communications with advanced security controls, data protection policies, access management, and compliance-focused infrastructure.",
+      "Startups get professional email, shared storage, and collaboration tools to build credibility and work efficiently from beginning.",
     imgSrc: "/revamp/google/img1.webp",
     // Tells the browser to focus on the right-most third of the composite image
     imgPositionClass: "object-right",
@@ -41,8 +41,8 @@ export default function WorkspaceSegments() {
 
         {/* Subtitle */}
         <p className="text-base sm:text-lg text-gray-600 font-normal max-w-2xl mx-auto mb-16">
-          Google Workspace improves collaboration and productivity for
-          businesses of all sizes.
+          Google Workspace improves teamwork and performance for businesses of
+          all sizes.
         </p>
 
         {/* 3-Column Grid */}

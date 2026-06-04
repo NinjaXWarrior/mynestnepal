@@ -11,11 +11,11 @@ const GoogleCloudPlans = () => {
       alt: "Security and Reliability Illustration",
     },
     {
-      title: "Custom Cloud Solutions",
+      title: "Pooled Storage Resources",
       description:
-        "Cloud environments customized to specific business needs, ensuring flexibility, scalability, and alignment with organizational goals.",
+        "Shared storage pools that dynamically allocate capacity across workloads, maximizing efficiency for every application.",
       imageSrc: "/revamp/google/gimg2.webp",
-      alt: "Custom Cloud Solutions Illustration",
+      alt: "Pooled Storage Resources",
     },
     {
       title: "Drive Digital Transformation",
@@ -73,7 +73,7 @@ const GoogleCloudPlans = () => {
               <h3 className="text-xl font-bold text-gray-900 mb-3 tracking-tight">
                 {card.title}
               </h3>
-              <p className={`text-sm leading-relaxed  wrap-break-word ${card.hasSpecialBg ? 'text-gray-700 w-60' : 'text-gray-500'}`}>
+              <p className={`text-sm leading-normal wrap-break-word ${card.hasSpecialBg ? 'text-gray-700 w-55' : 'text-gray-500'}`}>
                 {card.description}
               </p>
             </div>
