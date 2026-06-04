@@ -80,16 +80,15 @@ function RightLeft(props) {
           </div>
           
           {props.points && (
-            <div className="text-[14px] sm:text-[16px] mt-6 w-full">
+            <div className=" text-[14px] sm:text-[16px] mt-4 ">
               {props.points.map((point, index) => (
-                <div key={index} className="mt-4 first:mt-0">
-                  <ul className="list-none p-0 m-0">
-                    <li className="flex gap-3 items-start text-[#0A1616] max-w-[600px] list-none">
-                      {/* Flex shrink isolates icon from layout text shifts */}
-                      <span className="flex-shrink-0 mt-1">
-                        <CheckIcon iconColor={props.iconColor} />
-                      </span>
-                      <span className="text-left leading-relaxed">{point.point}</span>
+                <div key={index} className="mt-2 first:mt-0">
+                  <ul>
+                    <li
+                      className={`flex gap-2 items-center text-gray-800 max-w-[600px]`}
+                    >
+                      <CheckIcon iconColor={props.iconColor} />
+                      {point.point}
                     </li>
                   </ul>
                 </div>
