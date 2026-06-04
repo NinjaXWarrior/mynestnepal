@@ -94,12 +94,7 @@ const MainHero = () => {
   };
 
   return (
-    <section
-      className="bg-cover bg-center bg-no-repeat"
-      style={{
-        backgroundImage: `url('/revamp/microsoft-azure/microsoft-azure-hero-bg.png')`,
-      }}
-    >
+    <section >
       <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-2 md:py-4 xl:py-8">
         {/* Left Content Column */}
         <div className="2">

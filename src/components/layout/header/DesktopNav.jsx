@@ -10,6 +10,7 @@ import Link from "next/link";
 import React, { useContext, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import NavItem from "./NavItem";
+import { usePathname } from "next/navigation";
 
 const DesktopNav = ({
   desktopNavTextClassName = "text-[#353535]",
@@ -28,13 +29,22 @@ const DesktopNav = ({
 
   const focusRef = useRef(null);
   const megamenuRef = useRef(null);
-
+  
   const mainLinksRef = useRef(null);
-
+  
   const sideLinksRef = useRef(null);
-
+  
   const { offerBarHeight } = useContext(OfferContexts);
+  
+  const pathname = usePathname();
+  
+  const buttonBgColorMap = {
+    "/aws/": "bg-[#FA8432]",
+    default: "bg-[#286EF1]" 
+  };
 
+  const currentButtonBg = buttonBgColorMap[pathname] || buttonBgColorMap.default;
+  
   const handleNavbarContentState = (item) => {
     if (!isDomainOpen && !isCloudOpen && !isHostingOpen && !isContactOpen) {
       buttonRef.current = true;
@@ -140,6 +150,7 @@ const DesktopNav = ({
   const updatePreviousOrder = () => {
     setPreviousOrder(currentOrder);
   };
+
 
   return (
     <div
@@ -1180,7 +1191,7 @@ const DesktopNav = ({
           Login
         </Link>
         <Link href={"https://myaccount.nestwebhost.com/register.php"}>
-          <button className=" px-[15px] py-[10px] text-[16px] 2xl:text-[18px] font-semibold leading-[100%] tracking-normal bg-[#286EF1] rounded-[10px] w-fit text-white">
+          <button className={`px-[15px] py-[10px] text-[16px] 2xl:text-[18px] font-semibold leading-[100%] tracking-normal ${currentButtonBg} rounded-[10px] w-fit text-white`}>
             Get Started
           </button>
         </Link>
