@@ -5,48 +5,48 @@
       {
         "id": 1,
         "image": "/revamp/microsoft-azure/azure1.png",
-        "title": " Deploy Cloud Infrastructure ",
-        "description": "Launch secure and scalable Azure environments tailored for your business workloads and applications."
+        "title": "Build Cloud Infrastructure",
+        "description": "We set up secure, custom Azure environments for your business databases following strict safety rules."
       },
       {
         "id": 2,
         "image": "/revamp/microsoft-azure/azure2.png",
         "title": "Migrate Existing Systems ",
-        "description": "Move your servers, databases, and applications to Microsoft Azure with expert guidance and zero disruption."
+        "description": "We move your active servers, databases, and website files to Microsoft Azure with zero operational downtime."
       },
       {
         "id": 3,
         "image": "/revamp/microsoft-azure/azure3.png",
         "title": "Optimize Cloud Performance ",
-        "description": "Improve speed, reliability, and cost efficiency by scaling resources dynamically based on business demand. "
+        "description": "We analyze your cloud setup to scale resources dynamically, keeping your databases fast and running smoothly."
       }
     ]
   },
   "solutions_section": {
     "badge": "Solutions",
-    "title": "Turn Your Ideas into Action with Advanced Cloud Technology ",
+    "title": "Modernize and Innovate with Advanced Cloud Technology",
     "items": [
       {
-        "title": "Application and Data Modernization",
-        "content": "Modernize legacy applications and business data using Microsoft's secure cloud platform. Accelerate innovation, reduce costs, and unlock real-time insights for smarter business decisions.",
+        "title": "Application Modernization",
+        "content": "Move your legacy business programs to the secure cloud to lower maintenance costs and improve operational speed.",
         "image": "/revamp/microsoft-azure/azure_solutions.png"
 
       },
       {
-        "title": "Azure AI Apps and AI Agents",
-        "content": "Deploy intelligent AI applications and automation tools. Automate workflows, enhance customer experiences, and gain a competitive advantage with Nest Nepal.",
+        "title": "Azure AI Applications",
+        "content": "Launch smart AI assistants and automation tools to handle repetitive office tasks and improve customer service.",
         "image": "/revamp/microsoft-azure/azure_solutions.png"
 
       },
       {
         "title": "Azure Application Platform",
-        "content": "Speed up application development natively. Create scalable, secure, and high-performance applications while simplifying workflows and improving time-to-market.",
+        "content": "Run responsive company websites and secure developer APIs on a fully managed application hosting platform.",
         "image": "/revamp/microsoft-azure/azure_solutions.png"
 
       },
       {
-        "title": " Azure AI Infrastructure",
-        "content": "Access powerful computing infrastructure optimized for  machine learning and analytics. Train models faster, process data efficiently, and scale with enterprise-grade security.",
+        "title": "Azure AI Infrastructure",
+        "content": "Access powerful, isolated processing networks optimized to run complex data analysis and smart AI workflows",
         "image": "/revamp/microsoft-azure/azure_solutions.png"
 
       }
@@ -57,7 +57,7 @@
     "items": [
       {
         "title": "Azure Virtual Machines",
-        "description": "Run business applications, virtual desktops, and workloads with secure, scalable cloud-based computing resources.",
+        "description": "Run business programs, remote virtual desktops, and custom workloads with flexible cloud computing power",
         "image": "/images/optimized/microsoft-azure/grid1.png",
         "height": 217,
         "width": 647,
@@ -65,23 +65,23 @@
       },
       {
         "title": "Azure SQL Databases",
-        "description": "Store CRM, ERP, analytics, and business-critical data with secure, managed cloud databases.",
+        "description": "Store your accounting records, customer databases, and ERP data on secure, managed cloud databases. ",
         "image": "/images/optimized/microsoft-azure/grid2.png",
         "height": 320,
         "width": 647,
         "alt": "Data-Driven Decisions"
       },
       {
-        "title": "Azure Storage",
-        "description": "Protect sensitive business data with secure backup, storage, and disaster recovery solutions.",
+        "title": "Azure Cloud Storage",
+        "description": "Protect your business files with secure backup drives and automated, ransomware-safe recovery vaults.",
         "image": "/images/optimized/microsoft-azure/grid3.png",
         "height": 230,
         "width": 422,
         "alt": "Robust Security"
       },
       {
-        "title": "Azure App Services",
-        "description": "Host websites, APIs, and custom business applications with reliable cloud infrastructure.",
+        "title": "Azure Functions",
+        "description": "Run event-driven serverless code instantly to build lightweight and fast-loading business applications.",
         "image": "/images/optimized/microsoft-azure/grid4.png",
         "height": 302,
         "width": 422,
@@ -89,7 +89,7 @@
       },
       {
         "title": "Azure Monitor",
-        "description": "Track system performance, monitor cloud resources, and quickly identify operational issues.",
+        "description": "Track server health, view live traffic metrics, and resolve technical issues before they affect your users. ",
         "image": "/images/optimized/microsoft-azure/grid5.png",
         "height": 253,
         "width": 422,
@@ -99,7 +99,7 @@
   },
   "products_section": {
     "tag": "Products and Service",
-    "title": "Microsoft Azure Enterprise Products & Cloud Services ",
+    "title": "Microsoft Azure Enterprise Services",
     "gradient": "linear-gradient(135deg, #e8f4ff 0%, #f0f7ff 50%, #e8f0ff 100%)",
     "featured": {
       "image": "/revamp/microsoft-azure/cloud-databases.webp",
@@ -112,22 +112,22 @@
       {
         "icon": "/revamp/microsoft-azure/product1.svg",
         "title": "Azure Arc",
-        "description": "Unify your entire on-premises, hybrid, and cloud-based infrastructure under a single centralized control plane.  "
+        "description": "Manage all your local office servers and separate cloud networks from one single, secure online dashboard."
       },
       {
         "icon": "/revamp/microsoft-azure/product2.svg",
         "title": "Azure Copilot",
-        "description": "Get real-time AI guidance to design, operate, optimize, and troubleshoot your cloud infrastructure instantly. "
+        "description": "Get instant, real-time AI guidance to set up, monitor, and optimize your virtual servers and database files."
       },
       {
         "icon": "/revamp/microsoft-azure/product3.svg",
         "title": "Azure Migrate",
-        "description": "Simplify cloud migration with assessment, workload discovery, and automated migration tools for Azure environments."
+        "description": "Monitor your current office servers and safely automate your transition to the cloud with zero file loss."
       },
       {
         "icon": "/revamp/microsoft-azure/product4.svg",
-        "title": "GitHub Copilot",
-        "description": "Increase application coding velocity and automate repetitive software deployment scripts using advanced generative AI. "
+        "title": "Azure Kubernetes",
+        "description": "Run and manage packaged business applications easily with a fully managed Kubernetes service."
       },
       {
         "icon": "/revamp/microsoft-azure/product5.svg",
@@ -136,8 +136,8 @@
       },
       {
         "icon": "/revamp/microsoft-azure/product6.svg",
-        "title": "Azure Database for PostgreSQL",
-        "description": "Deploy fully managed PostgreSQL databases featuring automated scaling and built-in enterprise security profiles. "
+        "title": "Azure PostgreSQL Database",
+        "description": "Launch fully managed open-source databases with automated scaling, zone safety, and built-in vector search."
       }
     ]
   },
@@ -145,38 +145,39 @@
     "logo": "/images/optimized/microsoft-azure/azure.png",
     "logo_alt": "Azure Logo",
     "title": "Unlock the Full Microsoft Ecosystem ",
-    "description": "As a trusted Microsoft Partner in Nepal, Nest Nepal provides genuine Microsoft solutions, including Azure, Microsoft 365, and enterprise tools, with secure, scalable, and fully supported deployment to help your business grow",
+    "description": "As an official Microsoft Partner in Nepal, we provide even more genuine Microsoft products, including 365, LTSC, and more, empowering your business with trusted solutions.",
     "primary_btn": {
       "text": "Start Now",
       "link": "/microsoft-partner-in-nepal",
       "aria_label": "Start now by exploring our plans"
     },
     "secondary_btn": {
-      "text": "Request Pricing",
+      "text": "Get a Quotation",
       "aria_label": "Request a custom pricing quote"
     }
   },
   "faq_section": {
     "items": [
       {
+
         "question": "Why should businesses choose Nest Nepal for Microsoft Azure services in Nepal? ",
         "answer": "Nest Nepal provides genuine Microsoft Azure solutions, expert deployment assistance, secure cloud infrastructure, and reliable local support to help businesses successfully migrate, manage, and scale their cloud environments. "
       },
       {
         "question": "What cloud computing and storage services are available through Microsoft Azure? ",
-        "answer": "Nest Nepal provides Microsoft Azure services including Virtual Machines, SQL and PostgreSQL databases, cloud storage, disaster recovery solutions, and Azure App Services for hosting websites, APIs, and business applications."
+        "answer": "We provide Azure Virtual Machines, Cloud Storage, SQL databases, and PostgreSQL Flexible Servers to run your business workloads securely on a highly stable infrastructure."
       },
       {
         "question": "How does Microsoft Azure support hybrid cloud environments?",
-        "answer": "Microsoft Azure helps businesses connect locally hosted infrastructure with cloud services using solutions like Azure Arc and Azure Local. Nest Nepal assists with deployment, management, and hybrid cloud integration."
+        "answer": "Azure supports hybrid environments through Azure Arc and Azure Local, letting you run and monitor local virtual machines and container applications from one central dashboard."
       },
       {
         "question": "Can Microsoft Azure automate business workflows using AI?",
-        "answer": "Yes. Microsoft Azure supports AI-powered applications and intelligent automation tools that help streamline workflows, improve productivity, and enhance customer experiences. Nest Nepal helps businesses deploy and manage these solutions. "
+        "answer": "Yes, Azure features secure AI tools like custom customer support bots and smart workflow agents to automate repetitive office tasks without exposing your private company data."
       },
       {
         "question": "What AI and coding automation tools are available through Microsoft Azure? ",
-        "answer": "Nest Nepal provides Azure Copilot and GitHub Copilot solutions that help businesses automate cloud operations, accelerate software development, generate code, and optimize infrastructure management using AI-powered assistance. "
+        "answer": "Microsoft Azure includes Azure Copilot, which offer real-time AI assistance to write code, generate test scripts, and optimize your cloud database configurations."
       },
       {
         "question": "What types of businesses can use Microsoft Azure?",

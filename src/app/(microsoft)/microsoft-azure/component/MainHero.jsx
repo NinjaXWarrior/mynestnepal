@@ -17,32 +17,29 @@ const FloatingIcon = ({
 
 const MainHero = () => {
   const HERO_LEFT_CONTENT_PROPS = {
-    // Badge Pill 
+    // Badge Pill
     badge: {
       show: true,
-      text: "Managed Copilot in Nepal",
+      text: "Microsoft azure in nepal",
       className:
         "bg-gradient-to-r from-[#0078D4]/12 to-[#BD75FD]/12 text-[#1C1C1C]",
     },
 
     // Main Heading (H1)
     h1: [
-      { text: "Microsoft Azure",
-        className:
-          "text-[#0078D4]",
-       },
-       {text: " in Nepal"},
+      { text: "Microsoft Azure", className: "text-[#0078D4]" },
+      { text: " in Nepal" },
       { br: <br className="hidden lg:block" /> },
-      { text: "Secure & Scalable Cloud Solutions " },
-      
-    
+      { text: "for Secure & Scalable" },
+      { br: <br className="hidden lg:block" /> },
+      { text: "Cloud Solutions " },
     ],
     h1Color: "text-gray-900",
     h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[40px]!",
 
     // Description Paragraph
     description:
-      "Build, deploy, and manage applications with Microsoft Azure cloud services in Nepal. Get secure cloud infrastructure, flexible scalability, and enterprise-grade performance backed by Nest Nepal's local expertise and support.",
+      "Configure, run, and manage secure cloud databases and custom business applications in Nepal with responsive 24/7 technical support from Nest Nepal.",
     descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
@@ -65,7 +62,7 @@ const MainHero = () => {
     // Secondary Call-to-Action Button
     secondaryBtn: {
       show: true,
-      text: "Get a Quote",
+      text: "Get a Quotation",
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:

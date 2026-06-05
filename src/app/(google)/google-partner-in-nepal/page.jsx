@@ -8,7 +8,7 @@ import NewHero from "./components/NewHero";
 import SEOSchema from "./components/SEOSchema";
 import GoogleMarquee from "./components/TextMarquee";
 import WhyChoose from "./components/WhyChoose";
-import WorkSpace from "./components/WorkSpace";
+import WorkSpace from "./components/Work-Space";
 import WorkspaceSegments from "./components/WorkspaceSegments";
 import WorkspaceServices from "./components/WorkspaceService";
 
@@ -25,9 +25,9 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Google Partner in Nepal | Buy Google Workspace & GCP Service",
+    title: "Google Partner in Nepal | Workspace & Cloud Solutions | Nest Nepal",
     description:
-      "As an authorized Google Partner in Nepal, Nest Nepal delivers tailored Google Cloud solutions—Workspace setup, Console services, migration & 24/7 expert support.",
+      "Get Google Workspace and Google Cloud solutions in Nepal with expert migration, licensing, and local support from your trusted Google Partner.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "google-partner-in-nepal/",
@@ -42,7 +42,6 @@ const page = () => {
       <Header />
       <SEOSchema />
       <NewHero />
-      {/* <Hero /> */}
       <GoogleMarquee />
       <WhyChoose />
       <WorkspaceServices />
@@ -50,7 +49,6 @@ const page = () => {
       <Benefits />
       <WorkSpace />
       <GoogleCloudPlans />
-
       <Why />
       {/* <FAQS /> */}
       <Footer />

@@ -12,7 +12,7 @@ export default function GridSections() {
   const first = {
     title: "Enhance Modern Ways of Working ",
     content:
-      "Zoom helps organizations improve productivity by reducing communication barriers and simplifying day-to-day workflows. Teams can make faster decisions, stay aligned on priorities, and collaborate more effectively through a unified digital workspace built for modern business operations. ",
+      "Zoom helps your business run smoothly by removing communication barriers. Your team can make faster decisions and stay updated through one simple, unified platform.",
     list: [
       'Improve overall productivity across distributed corporate teams. ',
       'Accelerate organizational decision-making using real-time communication tools. ',
@@ -25,16 +25,16 @@ export default function GridSections() {
   const second = {
     title: "Flexible Zoom Solutions for Every Organization ",
     content:
-      "Zoom provides flexible plans designed to match the needs of startups, SMEs, educational institutions, and enterprise organizations. Choose the right combination of meetings, webinars, phone systems, and collaboration tools while maintaining the flexibility to scale as your business evolves.",
+      "Get flexible Zoom plans built for startups, schools, and large offices. Choose the exact tools you need today and scale your accounts as your team grows. ",
     list: [
-      'Select plans based on team size and business requirements',
-      'Add users, features, and services as your organization grows',
-      'Manage complex licensing allocations across multiple enterprise departments. ',
+      "Select plans based on team size and business requirements",
+      "Add users, features, and services as your organization grows",
+      "Manage complex licensing allocations across multiple enterprise departments. ",
     ],
-    image: '/temp/temp4.png',
+    image: "/temp/temp4.png",
     reverse: true,
-    tag:"Specialized Solutions for Businesses"
-  }
+    tag: "Flexible Tool For Growth",
+  };
 
   return (
     <div className="container flex flex-col gap-16 lg:gap-20 my-16 lg:my-20">

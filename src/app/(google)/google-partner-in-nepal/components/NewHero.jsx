@@ -643,9 +643,9 @@ export default function NewHero() {
           </h1>
 
           <p className="text-gray-600 text-sm md:text-base leading-relaxed max-w-xl font-normal">
-            Enhance your business with Google's complete ecosystem. Nest Nepal
-            provides expert guidance, seamless migration, and 24/7 local support
-            specific to your needs.
+            Nest Nepal, an authorized Google Partner in Nepal, provides seamless
+            Workspace migrations, expert cloud consulting, and 24/7 local
+            support for businesses.
           </p>
 
           {/* Action Buttons */}
