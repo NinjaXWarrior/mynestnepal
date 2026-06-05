@@ -1,68 +1,73 @@
 .text-container {
-  background: linear-gradient(to right, #EBC9FF
-  , #B4C3FF);
+  background: linear-gradient(to right, #EBC9FF, #B4C3FF);
 
-  display: inline-block; 
- 
+  display: inline-block;
+
 }
+
 .text-gradient {
-  background: linear-gradient(to right, #8F68FA
-  , #6481F8);
+  background: linear-gradient(to right, #8F68FA, #6481F8);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  
+
 }
+
 .badge-365 {
   display: flex;
-padding: 4px 10px;
-justify-content: center;
-align-items: center;
-gap: 10px;
+  padding: 4px 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
   border-radius: 20px;
-background: linear-gradient(90deg, rgba(0, 120, 212, 0.12) 0%, rgba(189, 117, 253, 0.12) 95.67%);
+  background: linear-gradient(90deg, rgba(0, 120, 212, 0.12) 0%, rgba(189, 117, 253, 0.12) 95.67%);
 }
 
 .lts-btn {
   border-radius: 6px;
-background: linear-gradient(254deg, #8176F0 1.73%, #0078D4 64.45%), #F18C46;
+  background: linear-gradient(254deg, #8176F0 1.73%, #0078D4 64.45%), #F18C46;
 }
 
 @keyframes shine {
   0% {
-   top:0;
-   left:0;
+    top: 0;
+    left: 0;
   }
+
   25% {
     top: -50%;
-    left:90%;
+    left: 90%;
   }
+
   50% {
-    top:12%;
-    left:70%;
+    top: 12%;
+    left: 70%;
   }
+
   75% {
-    top:70%;
-    left:0; 
+    top: 70%;
+    left: 0;
   }
+
   100% {
-    top:-50%;
+    top: -50%;
     left: 0%;
   }
 }
 
 .lts-shine {
   background: linear-gradient(254deg, #8176F0 1.73%, #0078D4 64.45%), #F18C46;
- position: absolute;
+  position: absolute;
   animation: shine 2s linear infinite;
-  width:50px;
-  height:50px;
+  width: 50px;
+  height: 50px;
 }
 
 @keyframes rotate365 {
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
@@ -70,4 +75,14 @@ background: linear-gradient(254deg, #8176F0 1.73%, #0078D4 64.45%), #F18C46;
 
 .rotate-365 {
   animation: rotate365 5s linear infinite;
+}
+
+
+.ltsx-box1 {
+  width: 557.217px;
+  height: 386.486px;
+  transform: rotate(-7.358deg);
+  opacity: 0.89;
+  background: linear-gradient(90deg, rgba(0, 120, 212, 0.29) 0%, rgba(189, 117, 253, 0.29) 95.67%);
+  filter: blur(200px);
 }

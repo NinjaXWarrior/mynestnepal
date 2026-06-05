@@ -51,6 +51,7 @@ const page = () => {
       <WorkSpace />
       <GoogleCloudPlans />
 
+
       <Why />
       {/* <FAQS /> */}
       <Footer />
