@@ -41,6 +41,7 @@ const DesktopNav = ({
   const buttonBgColorMap = {
     "/aws/": "bg-[#FA8432]",
     "/microsoft-office-ltsc/": " bg-linear-to-l from-[#8176F0] via-[#4F87E2] to-[#0078D4] ",
+    "/zoom-partner-in-nepal/": "bg-linear-to-r from-[#1A326D]  to-[#045DC3]",
     default: "bg-[#286EF1]" 
   };
 
@@ -1192,7 +1193,7 @@ const DesktopNav = ({
           Login
         </Link>
         <Link href={"https://myaccount.nestwebhost.com/register.php"}>
-          <button className={`px-[15px] py-[10px] text-[16px] 2xl:text-[18px] font-semibold leading-[100%] tracking-normal ${currentButtonBg} rounded-[10px] w-fit text-white`}>
+          <button className={`px-[15px] py-[10px] text-[16px] 2xl:text-[18px] font-medium tracking-wider leading-[100%]  ${currentButtonBg} rounded-[10px] w-fit text-white`}>
             Get Started
           </button>
         </Link>
