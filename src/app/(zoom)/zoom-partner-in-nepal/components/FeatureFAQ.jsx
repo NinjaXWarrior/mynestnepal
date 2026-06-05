@@ -5,27 +5,27 @@ const tabsData = [
     label: "Zoom FAQ",
     accordion: [
       {
-        title: " Virtual Events & Webinar Management",
+        title: "Virtual Events & Webinar Management",
         content:
-          "Host engaging webinars, virtual conferences, and online events with audience registration, interactive engagement tools, cloud recordings, and detailed analytics. ",
+          "Host large webinars and online events with simple user registration, live interactive tools, and recorded sessions you can share later.",
         image: "/revamp/zoho/dashboard.png",
       },
       {
         title: "Digital Training & Learning",
         content:
-          "Deliver onboarding programs, employee training, and virtual workshops through interactive video sessions, breakout rooms, and cloud-based recordings.",
+          "Train your employees and host online workshops easily using interactive video classrooms, small breakout rooms, and saveable cloud video lessons.",
         image: "/revamp/zoho/dashboard.png",
       },
       {
         title: "Centralized Team Collaboration ",
         content:
-          "Bring teams together with integrated messaging, video meetings, and file sharing that improve communication and collaboration across departments.",
+          "Connect your entire company under one system with integrated messages, quick video calls, and safe file sharing across departments.",
         image: "/revamp/zoho/dashboard.png",
       },
       {
         title: "Hybrid Work & Communication Tools",
         content:
-          "Support remote, in-office, and hybrid teams with secure communication tools that keep employees connected and productive from anywhere.",
+          "Help your remote and office staff work together smoothly with secure, easy-to-use call and meeting tools accessible from any device.",
         image: "/revamp/zoho/dashboard.png",
       },
      
@@ -36,8 +36,8 @@ const tabsData = [
 export default function FeatureFAQ() {
   return (
     <AccordionSection
-      badge="Designed for Modern Communication "
-      title=" Zoom Solutions for Your Business"
+      badge="Solutions"
+      title="Zoom Solutions for Modern Businesses"
       description="Find quick answers about Zoom setup, integrations, support, and pricing for your team in Nepal."
       tabsData={tabsData}
       background={{

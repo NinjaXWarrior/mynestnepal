@@ -11,7 +11,7 @@ const buttonVariants = cva(
       variant: {
         default: "",
         outline:
-          "flex items-center justify-center gap-2 border border-black text-[#242424] sm:gap-4",
+          "flex items-center justify-center gap-2 border border-black text-[#242424] sm:gap-2",
         empty: "flex items-center justify-center gap-2 sm:gap-4",
         whiteoutline:
           "flex items-center justify-center gap-2 border border-white text-[#242424] sm:gap-4",

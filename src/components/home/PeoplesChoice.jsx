@@ -120,7 +120,7 @@ function PeoplesChoice({
           {tag}
         </p>
 
-        <h3 className="font-semibold text-[28px] sm:text-[32px] md:text-[40px] lg:text-[48px] max-w-xl text-center leading-tight md:-tracking-[1.5px] mx-auto">
+        <h3 className="font-semibold text-[28px] sm:text-[32px] md:text-[40px] max-w-xl text-center leading-tight md:-tracking-[1.5px] mx-auto">
           {title}
         </h3>
         <div className="mx-auto hidden md:flex gap-2 font-medium items-center justify-center mt-5">

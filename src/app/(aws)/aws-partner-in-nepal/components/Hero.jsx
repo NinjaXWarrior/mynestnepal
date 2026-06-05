@@ -7,7 +7,7 @@ const Hero = () => {
     // Badge Pill
     badge: {
       show: true,
-      text: "Partners",
+      text: "AWS Partner",
       className: "bg-[#F18C46]/23 text-[#1C1C1C]",
     },
 
