@@ -166,8 +166,7 @@ function Hero() {
                 </h2>
                 <p
                   className={
-                    "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
-                    dmsansfont
+                    "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " 
                   }
                 >
                   Speak with our experts about your goals

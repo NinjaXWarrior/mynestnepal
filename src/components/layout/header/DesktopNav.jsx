@@ -42,6 +42,9 @@ const DesktopNav = ({
     "/aws/": "bg-[#FA8432]",
     "/microsoft-office-ltsc/": " bg-linear-to-l from-[#8176F0] via-[#4F87E2] to-[#0078D4] ",
     "/zoom-partner-in-nepal/": "bg-linear-to-r from-[#1A326D]  to-[#045DC3]",
+    "/microsoft-defender-in-nepal/": "bg-[#2A446F]",
+    "/zoho-bigin/": "bg-white text-[#11474A]!",
+    "/microsoft-power-bi-in-nepal/":"bg-gradient-to-r from-[#FFAF0F] to-[#FF7605]",
     default: "bg-[#286EF1]" 
   };
 

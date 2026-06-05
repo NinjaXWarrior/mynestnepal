@@ -21,20 +21,17 @@ const demoIcons = [
 export default function FloatingIconsHeroDemo() {
   return (
     <FloatingIconsHero
-      title={<>Elevate your <AnimatedTextCycle
+      title={<> Transform Workplace   <AnimatedTextCycle
         words={[
-          "business",
-          "team",
-          "workflow",
-          "producti",
-          "projects",
-          "analytics",
-          "dashboard",
-          "platform"
+          "Productivity",
+          "Operations",
+          "Efficiency",
+          "Performance",
+          
         ]}
         interval={3000}
         className={"text-foreground font-semi-bold"}
-      /> with expert <span className="text-gradient">Office LTSC 2024</span></>}
+      /> <br className="hidden xl:block" /> with <span className="text-gradient">Office LTSC 2024</span> </>}
       subtitle="Explore a universe of possibilities with our platform, connecting you to the tools and technologies that shape the future."
       ctaText="Join the Revolution"
       ctaHref="#"

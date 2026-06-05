@@ -181,8 +181,7 @@ const OfferModal = () => {
                         router.push("/web-hosting");
                       }}
                       className={
-                        "border-2 border-[#4969FF] text-[#4969FF] lg:text-nowrap font-medium text-[14.5px] py-2.5 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap w-full flex items-center justify-center gap-2 " +
-                        dmsansfont
+                        "border-2 border-[#4969FF] text-[#4969FF] lg:text-nowrap font-medium text-[14.5px] py-2.5 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap w-full flex items-center justify-center gap-2 " 
                       }
                     >
                       Explore Now
@@ -191,8 +190,7 @@ const OfferModal = () => {
                     <Link
                       href="tel:+977-9815111199"
                       className={
-                        "bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap w-full flex items-center justify-center gap-2 " +
-                        dmsansfont
+                        "bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap w-full flex items-center justify-center gap-2 " 
                       }
                     >
                       <Phone size={16} />

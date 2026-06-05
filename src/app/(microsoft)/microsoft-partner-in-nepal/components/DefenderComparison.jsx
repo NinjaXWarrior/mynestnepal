@@ -137,8 +137,7 @@ const DefenderComparison = () => {
               >
                 <div
                   className={
-                    "h-full md:h-auto md:mx-3 md:mt-4 py-5 sm:py-7 md:px-3 text-center font-bold text-base md:text-lg sm:text-2xl leading-[100%] text-[#0370C8] bg-[#D6EDFF] rounded-t-2xl relative " +
-                    poppinsfont
+                    "h-full md:h-auto md:mx-3 md:mt-4 py-5 sm:py-7 md:px-3 text-center font-bold text-base md:text-lg sm:text-2xl leading-[100%] text-[#0370C8] bg-[#D6EDFF] rounded-t-2xl relative " 
                   }
                 >
                   Microsoft <br className="block md:hidden" /> Defender

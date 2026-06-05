@@ -136,7 +136,7 @@ const FloatingIconsHero = React.forwardRef (({ className, title, subtitle, ctaTe
         <>
             <span className="badge-365 relative mb-4 z-10 w-fit bg-white!  mx-auto">Managed Office LTSC 2024 in Nepal</span>
         </>
-        <h1 className=" max-w-3xl xl:leading-18! mx-auto xl:text-[60px]!">
+        <h1 className=" max-w-5xl xl:leading-18! mx-auto xl:text-[60px]!">
           {title}
         </h1>
         <p className="mt-6 max-w-xl mx-auto text-lg xl:text-xl text-muted-foreground">

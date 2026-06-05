@@ -1,18 +1,18 @@
+import TopHeader from "@/components/TopHeader";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import TrustedBy from "@/components/home/TrustedBy";
+import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import Collaborate from "./components/Collaborate";
+import Why from "@/components/reusables/Why";
 import Complete from "./components/Complete";
-import FirstLine from "./components/FirstLine";
+import DefenderServices from "./components/DefenderServices";
+import FAQS from "./components/FAQS";
 import Hero from "./components/Hero";
 import Plans from "./components/Plans";
 import Protection from "./components/Protection";
-import Turn from "./components/Turn";
-import Footer from "@/components/layout/footer";
-import TrustedBy from "@/components/home/TrustedBy";
-import FAQS from "./components/FAQS";
-import BeginJourney from "./components/BeginJourney";
-import Workspace from "./components/Workspace"
-import SEOScript from "./components/SEOScript";
 import SEOSchema from "./components/SEOSchema";
+import SEOScript from "./components/SEOScript";
+import GridFeatures from "./components/GridFeatures";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,23 +38,23 @@ export const metadata = {
 
 const page = () => {
   return (
-    <div>
+    <main className="bg-[#CDE1FC]">
+      <TopHeader/>
       <Header />
       <SEOScript />
       <SEOSchema />
       <Hero />
       <TrustedBy />
       <Plans />
-      <Complete />
-      <BeginJourney />
-      <FirstLine />
+      <DefenderServices />
       <Protection />
-      <Workspace />
-      <Turn />
+      <Complete />
+      <GridFeatures />
+      <PeoplesChoice />
+      <Why />
       <FAQS />
-      <Collaborate />
       <Footer />
-    </div>
+    </main>
   );
 };
 

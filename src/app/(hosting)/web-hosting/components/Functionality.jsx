@@ -27,16 +27,14 @@ const Functionality = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " 
                   }
                 >
                   Lightspeed Network Server
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " 
                   }
                 >
                   Experience ultra-fast site speeds and seamless performance
@@ -56,16 +54,14 @@ const Functionality = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " 
                   }
                 >
                   Free SSL Certificate
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " 
                   }
                 >
                   Encrypt your site with free SSL—boost trust, security, and
@@ -116,16 +112,14 @@ const Functionality = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left sm:text-center " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] text-left sm:text-center " 
                   }
                 >
                   Daily Automated Backups
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px]  mt-2 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] text-left sm:text-center max-w-[487px]  mt-2 " 
                   }
                 >
                   Automatic daily backups keep your data safe, restorable, and
@@ -147,16 +141,14 @@ const Functionality = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " 
                   }
                 >
                   Easy Upgrade Option
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " 
                   }
                 >
                   Seamlessly scale your hosting plan anytime—no downtime, no
@@ -176,16 +168,14 @@ const Functionality = () => {
               <div className="flex flex-col justify-center">
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl leading-8 text-[#0E0E0E] " 
                   }
                 >
                   24/7 Network Security
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] mt-2 " 
                   }
                 >
                   Stay protected around the clock with real-time monitoring and

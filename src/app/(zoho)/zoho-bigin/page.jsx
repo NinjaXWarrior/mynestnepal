@@ -47,7 +47,7 @@ function page() {
       }}
         whiteOverlay={false}
       >
-        <div className="absolute inset-0 z-10">
+        <div className="absolute inset-0 z-10 bg-[#146B50]">
           <LightRays
             raysOrigin="top-left"
             raysColor="#ffffff"
@@ -58,7 +58,7 @@ function page() {
             mouseInfluence={0.1}
             noiseAmount={0}
             distortion={0.1}
-            className="custom-rays"
+            className=""
             pulsating={false}
             fadeDistance={0.5}
             saturation={1}

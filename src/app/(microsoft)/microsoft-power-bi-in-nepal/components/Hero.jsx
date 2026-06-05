@@ -1,112 +1,106 @@
-"use client";
-
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import Button from "@/components/reusables/Button";
-import Modal from "@/components/reusables/Modal";
-import { LineChart, RefreshCw } from "lucide-react";
+import HeroContentLeft from "@/components/reusables/HeroContentLeft";
 import Image from "next/image";
-import { useState } from "react";
 
-function Hero() {
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("vps");
+// ── Reusable Floating Icon Component ───────────────────────────
+const FloatingIcon = ({
+  src,
+  alt = "Microsoft Icon",
+  config,
+  hoverScale = "hover:scale-110",
+  shadow = "drop-shadow-lg",
+}) => (
+  <div
+    className={`absolute transition-transform duration-300 ${config.position} ${config.size} ${hoverScale} ${shadow}`}
+  >
+    <Image src={src} alt={alt} fill className="object-contain" />
+  </div>
+);
+
+const NewHero = () => {
+  const HERO_LEFT_CONTENT_PROPS = {
+    // Badge Pill 
+    badge: {
+      show: true,
+      text: "Power BI ",
+      className:
+        "bg-gradient-to-r from-[#FFAF0F]/30 to-[#FF7605]/30 text-[#1C1C1C]",
+    },
+
+    // Main Heading (H1)
+    h1: [
+      {
+        text: "Power BI",
+        className:
+          "bg-gradient-to-r from-[#FFAF0F] to-[#FF7605] bg-clip-text text-transparent lg:leading-[55px]!",
+      },
+      {
+        text:" in Nepal : Your Insight-Led Growth Starts Here"
+      }
+    ],
+    h1Color: "text-gray-900",
+    h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[40px]!",
+
+    // Description Paragraph
+    description:
+      "Enhance your business operations in Nepal with secure email, cloud storage, collaboration tools, and AI-powered applications built for flexible and efficient remote work.",
+    descColor: "text-gray-800",
+    descSize: "text-sm md:text-base xl:text-lg",
+    features: [
+      "AI-Powered Workflows & Productivity",
+      "Business Email & Team Collaboration",
+      "Advanced Security & Compliance",
+      "Secure Cloud Storage & File Access",
+    ],
+    featureIconColor: "#f98c33ff",
+
+    // Primary Call-to-Action Button
+    primaryBtn: {
+      show: true,
+      text: "View Plans",
+      href: "#plans",
+      ariaLabel: "View available web hosting plans",
+      className:
+        "bg-gradient-to-r from-[#FFAF0F] to-[#FF7605] text-white  active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm transition-all duration-200",
+    },
+
+    // Secondary Call-to-Action Button
+    secondaryBtn: {
+      show: true,
+      text: "Get a Quote",
+      href: "#contact",
+      ariaLabel: "Get a service quotation",
+      className:
+        "border-2 border-gray-600 text-gray-600 hover:border-blue-500 hover:text-blue-500 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
+    },
+  };
+
 
   return (
-    <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
-      <div className="my-3 container">
-        <div className="grid grid-cols-1 xl:grid-cols-2 relative">
-          <div className="flex flex-col justify-center">
-            <div className="">
-              <div
-                className={
-                  "mb-5 font-semibold leading-4 text-xs bg-[#FFF7D3] px-3 py-2 rounded-md w-fit "
-                }
-              >
-                <span className="text-[#E9BD05]">Power BI</span>
-              </div>
-              <h1
-                className={
-                  "font-bold text-[22px] text-black sm:text-3xl md:text-4xl lg:text-[50px] lg:leading-[120%] md:leading-[50px] max-w-2xl  " +
-                  montserratfont
-                }
-              >
-                <span className="text-[#E9BD05]">Power BI</span> in Nepal : Your
-                Insight-Led Growth Starts Here
-              </h1>
+    <section
+      className=""
+    >
+      <div className="container mx-autop grid grid-cols-1 items-center lg:grid-cols-5 pt-4 lg:py-8">
+        {/* Left Content Column */}
+        <div className="lg:col-span-2">
+          <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
+        </div>
 
-              <p
-                className={
-                  "text-[#000000] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
-                }
-              >
-                Grow your enterprise with our scalable hosting plans and
-                software solutions, hand-crafted to uplift your business to the
-                next level.
-              </p>
-              <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
-
-                <Button
-                  href="#plans"
-                  aria-label="Navigate to plans section"
-                  className="bg-linear-to-r from-[#FBCD2A] to-[#E9BD05] text-white"
-                >
-                  Check Plans
-                </Button>
-
-                <Button
-                  onClick={() => setIsModalOpen(true)}
-                  aria-label="Open modal to get a quotation"
-                  className=""
-                  variant="outline"
-                >
-                  Get a quotation
-                </Button>
-              </div>
-            </div>
-            <div className={"mt-6 sm:mt-10 " + dmsansfont}>
-              <div className="grid grid-cols-1 md:grid-cols-2  md:pr-8 gap-4 md:gap-8 text-[#444444]">
-                <div className="flex flex-col gap-1 sm:gap-2 bg-[#FFF5D2] border-[2px] border-[#FFF5D2] p-4 rounded-xl font-montserrat items-start">
-                  <LineChart size={40} color="#FBCD2A" strokeWidth={2.5} />
-                  <p className="text-lg md:text-[24px] font-bold tracking-wide text-[#473700]">
-                    321%
-                  </p>
-                  <p className="text-sm font-medium text-[#473700]">
-                    Return On Investment
-                  </p>
-                </div>
-                <div className="flex flex-col gap-1 sm:gap-2 bg-[#FFF5D2] border-[2px] border-[#FFF5D2] p-4 rounded-xl font-montserrat items-start">
-                  <RefreshCw size={40} color="#FBCD2A" strokeWidth={2.5} />
-                  <p className="text-lg md:text-[24px] font-bold tracking-wide text-[#473700]">
-                    $38.48M
-                  </p>
-                  <p className="text-sm font-medium text-[#473700]">
-                    Total Benefit Over 3 Years
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="hidden xl:block">
+        {/* Right Image Column */}
+        <div className="relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
+          <div className="w-full max-w-md mx-auto sm:max-w-xl md:max-w-2xl lg:max-w-none">
             <Image
-              src={"/images/optimized/power-bi/power_bi_hero.png"}
-              height={600}
-              width={600}
-              alt="Power-BI-Hero"
-              className="h-full w-full"
+              src="/revamp/microsoft-powerbi/powerbi.webp"
+              width={1400}
+              height={745}
+              alt="Microsoft 365 Hero Illustration"
+              priority
+              className="h-full w-full object-contain scale-110 lg:scale-100"
             />
           </div>
         </div>
       </div>
-    </>
+    </section>
   );
-}
+};
 
-export default Hero;
+export default NewHero;

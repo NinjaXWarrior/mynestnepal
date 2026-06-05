@@ -95,8 +95,7 @@ const Functionality = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] max-w-[320px] mt-2 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-6 text-[#393939] max-w-[320px] mt-2 " 
                   }
                 >
                   {feature.description}

@@ -67,8 +67,7 @@ const Result = () => {
                 <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
                   <div
                     className={
-                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " +
-                      poppinsfont
+                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " 
                     }
                   >
                     <Globe /> Domain Information
@@ -175,8 +174,7 @@ const Result = () => {
                 <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
                   <div
                     className={
-                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " +
-                      poppinsfont
+                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " 
                     }
                   >
                     <User /> Registrant Contact
@@ -287,8 +285,7 @@ const Result = () => {
                 <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
                   <div
                     className={
-                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " +
-                      poppinsfont
+                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " 
                     }
                   >
                     <Lock /> Administrative Contact
@@ -399,8 +396,7 @@ const Result = () => {
                 <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] pt-6 overflow-scroll no-scrollbar">
                   <div
                     className={
-                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " +
-                      poppinsfont
+                      "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " 
                     }
                   >
                     <Settings /> Technical Contact
@@ -512,8 +508,7 @@ const Result = () => {
               <div className="flex flex-col bg-[#F5F5F5] justify-start rounded-[16px] mt-10 py-6 overflow-scroll no-scrollbar">
                 <div
                   className={
-                    "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " +
-                    poppinsfont
+                    "flex items-center justify-start gap-3 px-8 font-medium text-[20px] mb-6 " 
                   }
                 >
                   RAW WHOIS Data

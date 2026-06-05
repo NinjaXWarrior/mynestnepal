@@ -1,53 +1,41 @@
-import AccordionSection from "@/components/reusables/ReusableFAQ";
+import AccordionSection from '@/components/reusables/ReusableFAQ'
+import React from 'react'
 
-const tabsData = [
-  {
-    label: "Zoom FAQ",
-    accordion: [
-      {
-        title: " Virtual Events & Webinar Management",
-        content:
-          "Host engaging webinars, virtual conferences, and online events with audience registration, interactive engagement tools, cloud recordings, and detailed analytics. ",
-        image: "/revamp/zoho/dashboard.png",
-      },
-      {
-        title: "Digital Training & Learning",
-        content:
-          "Deliver onboarding programs, employee training, and virtual workshops through interactive video sessions, breakout rooms, and cloud-based recordings.",
-        image: "/revamp/zoho/dashboard.png",
-      },
-      {
-        title: "Centralized Team Collaboration ",
-        content:
-          "Bring teams together with integrated messaging, video meetings, and file sharing that improve communication and collaboration across departments.",
-        image: "/revamp/zoho/dashboard.png",
-      },
-      {
-        title: "Hybrid Work & Communication Tools",
-        content:
-          "Support remote, in-office, and hybrid teams with secure communication tools that keep employees connected and productive from anywhere.",
-        image: "/revamp/zoho/dashboard.png",
-      },
-     
-    ]
-  },
-];
+export default function ReusableFAQSection() {
+  const faqData = [
+    {
+      question: "What is Microsoft Office LTSC?",
+      answer: "Microsoft Office LTSC (Long-Term Servicing Channel) is a version of Office designed for organizations that need a stable, long-term solution without frequent feature updates. It includes core applications like Word, Excel, PowerPoint, and Outlook."
+    },
+    {
+      question: "How is Office LTSC different from Microsoft 365?",
+      answer: "Office LTSC is a one-time purchase with no subscription fees, providing a perpetual license. Unlike Microsoft 365, it doesn't receive monthly feature updates but gets security updates for its support lifecycle."
+    },
+    {
+      question: "What applications are included in Office LTSC?",
+      answer: "Office LTSC typically includes Word, Excel, PowerPoint, Outlook, OneNote, Publisher (Windows only), and Access (Windows only). The exact applications may vary depending on the edition you choose."
+    },
+    {
+      question: "How long is Office LTSC supported?",
+      answer: "Microsoft Office LTSC receives 5 years of mainstream support from its release date, including security updates and bug fixes. Extended support may be available depending on the version."
+    },
+    {
+      question: "Can I upgrade from an older Office version to LTSC?",
+      answer: "Yes, you can upgrade from previous versions of Office to Office LTSC. However, you'll need to purchase a new license as LTSC is a separate product from subscription-based Office 365 or Microsoft 365."
+    },
+    {
+      question: "Do I need an internet connection to use Office LTSC?",
+      answer: "While Office LTSC can be installed and used offline, you'll need an internet connection for the initial activation and to receive security updates. Some features may also require internet connectivity."
+    }
+  ]
 
-export default function FeatureFAQ() {
   return (
-    <section className="relative">
-
-        <div className="ltsx-box1 absolute top-1/2 left-0 -translate-x-[30%]"></div>
-
-    <AccordionSection
-      badge="Designed for Modern Communication "
-      title=" Zoom Solutions for Your Business"
-      description="Find quick answers about Zoom setup, integrations, support, and pricing for your team in Nepal."
-      tabsData={tabsData}
-      badgeClassName="bg-linear-to-r from-[#0078D41F] to-[#BD75FD1F]"
-      activeBarColor="#0078D4"
-      className="my-10 rounded-[30px] "
+    <div>
+      <AccordionSection
+        title="Frequently Asked Questions"
+        subtitle="Everything you need to know about Microsoft Office LTSC"
+        data={faqData}
       />
-      </section>
-  );
+    </div>
+  )
 }

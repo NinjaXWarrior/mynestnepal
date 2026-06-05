@@ -26,8 +26,7 @@ function NextHero() {
             <div>
               <div
                 className={
-                  "mb-5 font-semibold leading-4 text-xs bg-[#BED5FF] text-[#345EF0] px-3 py-2 rounded-md w-fit " +
-                  poppinsfont
+                  "mb-5 font-semibold leading-4 text-xs bg-[#BED5FF] text-[#345EF0] px-3 py-2 rounded-md w-fit " 
                 }
               >
                 Nepal Based VPS
@@ -110,8 +109,7 @@ function NextHero() {
                 </h2>
                 <p
                   className={
-                    " font-[400] text-sm text-[#000000] py-1 mt-1 max-w-[230px] " +
-                    dmsansfont
+                    " font-[400] text-sm text-[#000000] py-1 mt-1 max-w-[230px] " 
                   }
                 >
                   Talk to our experts and find the perfect solution you need
@@ -122,8 +120,7 @@ function NextHero() {
                   aria-label="Open modal to schedule an appointment"
                   aria-haspopup="dialog"
                   className={
-                    "bg-linear-to-r from-[#3161F0] to-[#4883F1] font-semibold text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " +
-                    dmsansfont
+                    "bg-linear-to-r from-[#3161F0] to-[#4883F1] font-semibold text-[13.5px] text-[#FBFCFD] px-4 py-2 mt-2 rounded-md flex items-center gap-2 hover:scale-[1.03] transition-all ease-in-out duration-300 " 
                   }
                 >
                   <span

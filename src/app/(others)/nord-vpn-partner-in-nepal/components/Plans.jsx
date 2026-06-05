@@ -97,8 +97,7 @@ const Plans = () => {
                   {(plan.price / 12).toFixed(2)}
                   <span
                     className={
-                      "absolute -right-12 top-1 line-through bg-[#DEEAFF] px-2 py-1 rounded-sm font-[300] text-xs leading-5 text-[#00000099] " +
-                      dmsansfont
+                      "absolute -right-12 top-1 line-through bg-[#DEEAFF] px-2 py-1 rounded-sm font-[300] text-xs leading-5 text-[#00000099] " 
                     }
                   >
                     20%

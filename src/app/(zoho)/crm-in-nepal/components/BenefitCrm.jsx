@@ -37,16 +37,14 @@ const BenefitCrm = () => {
               <div className="p-8">
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl md:text-2xl leading-9 " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl md:text-2xl leading-9 " 
                   }
                 >
                   Performance Management
                 </p>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-base leading-5 text-[#393939] pt-2 " +
-                    dmsansfont
+                    "font-[400] text-sm sm:text-base leading-5 text-[#393939] pt-2 " 
                   }
                 >
                   Set goals, monitor KPIs, and empower your team with real-time
@@ -71,16 +69,14 @@ const BenefitCrm = () => {
               <div>
                 <p
                   className={
-                    "font-semibold text-lg sm:text-xl md:text-2xl leading-9 text-black " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl md:text-2xl leading-9 text-black " 
                   }
                 >
                   Omnichannel Communication
                 </p>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-base leading-5  text-[#393939] py-2 max-w-[261px] " +
-                    dmsansfont
+                    "font-[400] text-sm sm:text-base leading-5  text-[#393939] py-2 max-w-[261px] " 
                   }
                 >
                   Stay connected via email, phone, chat, and social — all in one
