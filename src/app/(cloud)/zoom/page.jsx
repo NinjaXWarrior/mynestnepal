@@ -11,12 +11,13 @@ import WhyChoose from './components/WhyChoose'
 import ZoomPlansBenefits from './components/ZoomBenefits'
 import ZoomServicesSection from './components/ZoomFeatures'
 import TrustedBy from '@/components/home/TrustedBy'
-import HostingPlans from './components/HostingPlans'
 import FAQS from './components/FAQ'
 import PeoplesChoice from '@/components/home/PeoplesChoice'
 import ZoomComparison from './components/ZoomComparison'
 import ZoomMate from './components/ZoomMate'
 import ZoomServicesSlider from './components/ZoomServicesSlider'
+import Plans from './components/Plans'
+import HostingPlans from './components/Plans'
 
 export const metadata = {
     metadataBase: new URL("https://nestnepal.com/"),
