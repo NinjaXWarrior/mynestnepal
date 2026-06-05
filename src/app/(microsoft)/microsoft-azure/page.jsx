@@ -11,6 +11,8 @@ import MainHero from "./component/MainHero";
 import ProductsAndServices from "./component/ProductsAndServices";
 import Secured from "./component/Secured";
 import SEOSchema from "./component/SEOSchema";
+import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
+import TopHeader from "@/components/TopHeader";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -36,11 +38,21 @@ export const metadata = {
 function page() {
   return (
     <>
-      
       <div className="bg-[#F4FAFD]">
-        <Header />
-      <SEOSchema />
+        <TopHeader />
+        <GradientWrapper
+          gradientUrl="/revamp/microsoft-azure/microsoft-azure-hero-bg.png"
+          customGradientStyle={null}
+          gradientClassName={"opacity-100"}
+          whiteOverlay={false}
+        >
+          <Header
+            desktopNavTextClassName="text-[#353535]"
+            desktopNavHoverClassName="hover:text-[#353535]/80"
+          />
         <MainHero />
+        </GradientWrapper>
+        <SEOSchema />
         <TrustedBy bgColor="#F4FAFD" />
         <Complete />
         <ProductsAndServices />
@@ -52,13 +64,13 @@ function page() {
         {/* <Workspace /> */}
         {/* <Comparison /> */}
         <Secured />
-        <PeoplesChoice 
-        bgImage="/revamp/microsoft-azure/bg-peoples-choice.png"
+        <PeoplesChoice
+          bgImage="/revamp/microsoft-azure/bg-peoples-choice.png"
         />
         <Why />
         <FAQS />
         {/* <HostingCompany /> */}
-      <Footer />
+        <Footer />
       </div>
     </>
   );

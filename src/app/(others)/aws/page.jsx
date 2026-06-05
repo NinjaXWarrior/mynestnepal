@@ -16,6 +16,8 @@ import AWSProduct from "./components/AWSProduct";
 import TextMarquee from "./components/TextMarquee";
 import WhyChoose from "./components/WhyChoose";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
+import AWSManagedServices from "./components/AWSManagedServices";
+import TopHeader from "@/components/TopHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,6 +44,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
+      <TopHeader />
       <Header />
       <SEOSchema />
       <SEOScript />
@@ -50,6 +53,7 @@ export default async function page() {
       <TextMarquee />
       <WhyChoose />
       <WhatAreAWS />
+      <AWSManagedServices />
       <Functionality />
       <Workspace />
       <AWSProduct />
