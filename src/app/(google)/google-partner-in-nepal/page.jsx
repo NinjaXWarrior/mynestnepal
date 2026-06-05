@@ -36,6 +36,32 @@ export const metadata = {
 
 const page = () => {
   return (
+    // <main>
+
+    //   <TopHeader />
+    //   <Header />
+    //   <SEOSchema />
+    //   <NewHero />
+    //   {/* <Hero /> */}
+    //   <GoogleMarquee />
+    //   <WhyChoose />
+    //   <WorkspaceServices />
+    //   <WorkspaceSegments />
+    //   <Benefits />
+    //   <WorkSpace />
+    //   <GoogleCloudPlans />
+    //   {/* <Services /> */}
+    //   {/* <AccessResources /> */}
+    //   {/* <GoogleCloudServices /> */}
+    //   {/* <Functionality /> */}
+    //   {/* <WhyGoogle /> */}
+    //   {/* <Workspace /> */}
+    //   {/* <EmpowerTeam /> */}
+    //   {/* <Testimonials /> */}
+    //   <Why />
+    //   {/* <FAQS /> */}
+    //   <Footer />
+    // </main>
     <main>
 
       <TopHeader />

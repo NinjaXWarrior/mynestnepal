@@ -16,7 +16,7 @@ background: rgba(241, 140, 70, 0.24);
 .radar-view-section {
     position: relative;
     width: 100%;
-    /* min-height: 95vh; */
+    max-height: 65vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -77,7 +77,7 @@ background: rgba(241, 140, 70, 0.24);
     align-items: flex-start; /* Fastens element directly to the outer ring rim */
     transform-style: preserve-3d;
     pointer-events: none;
-    rotate: 15deg;
+    rotate: 30deg;
 }
 
 /* --- Upright Image Card Component --- */
