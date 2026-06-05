@@ -45,19 +45,19 @@ const AWSManagedServices = () => {
     autoPlayRef.current = handleNext;
   });
 
-  // Carousel switches boxes exactly when the 5-second indicator line finishes filling
   useEffect(() => {
     const play = () => {
       autoPlayRef.current();
     };
 
-    const interval = setInterval(play, 5000); // Matched to 5000ms (5 seconds)
+    const interval = setInterval(play, 5000); 
     
     return () => clearInterval(interval);
   }, [activeIndex]); 
 
   return (
-    <div className="flex py-10 flex-col justify-between items-center select-none">
+    /* Added mx-auto and px-10 to provide reliable padding and alignment on both sides */
+    <div className="flex py-10 flex-col justify-between items-center select-none mx-auto px-10 max-w-[1400px]">
       
       {/* Header Section */}
       <div className="text-center mt-4 mb-10">
@@ -70,7 +70,8 @@ const AWSManagedServices = () => {
       </div>
 
       {/* Main Content Layout Wrapper */}
-      <div className="w-full container flex flex-col items-center gap-6">
+      {/* Changed container to max-w-5xl to pull the entire width of the 4 boxes inward */}
+      <div className="w-full max-w-5xl flex flex-col items-center gap-6">
         
         {/* Cards Row */}
         <div className="flex flex-col lg:flex-row gap-4 w-full h-auto lg:h-[350px]">
@@ -82,12 +83,12 @@ const AWSManagedServices = () => {
                 onClick={() => setActiveIndex(index)}
                 className={`group relative overflow-hidden cursor-pointer rounded-2xl p-6 flex flex-col justify-between h-[340px] lg:h-full shadow-sm transition-all duration-500 ease-in-out ${
                   isExpanded
-                    ? 'bg-white flex-[1.6]'
+                    ? 'bg-white flex-[1.8]'
                     : 'bg-[linear-gradient(180deg,#FCD152_0%,#F47E32_100%)] flex-1 before:absolute before:inset-0 before:bg-[linear-gradient(1.99deg,#FCD152_-30.35%,#F47E32_116.61%)] before:opacity-0 hover:before:opacity-100 before:transition-opacity before:duration-[1000ms] before:ease-in-out'
                 }`}
               >
                 {/* Z-Index wrapper to keep content visible over the pseudo-element gradient */}
-                <div className="relative z-10 flex flex-col justify-between h-full w-full">
+                <div className="relative z-10 flex flex-col justify-between h-full w-full min-w-[140px]">
                   <div>
                     {/* Service Icon Container */}
                     <div className={`w-fit rounded-lg mb-4 transition-all duration-500 ${
@@ -140,7 +141,7 @@ const AWSManagedServices = () => {
               <div 
                 key={index}
                 className={`h-full rounded-full bg-white relative overflow-hidden transition-all duration-600 ease-in-out ${
-                  isExpanded ? 'flex-[1.6]' : 'flex-1'
+                  isExpanded ? 'flex-[1.8]' : 'flex-1'
                 }`}
               >
                 {/* Colored overlay bar */}
