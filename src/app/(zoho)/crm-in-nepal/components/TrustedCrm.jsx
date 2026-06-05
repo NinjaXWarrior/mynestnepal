@@ -21,16 +21,14 @@ const TrustedCrm = () => {
               <div className="space-y-6 lg:max-w-[520px]">
                 <h2
                   className={
-                    "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] " +
-                    poppinsfont
+                    "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] lg:leading-[52px] " 
                   }
                 >
                   Your Trusted CRM Partner in Nepal
                 </h2>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-lg leading-6 sm:leading-7 " +
-                    poppinsfont
+                    "font-[400] text-sm sm:text-lg leading-6 sm:leading-7 " 
                   }
                 >
                   Why work harder when you can streamline your business

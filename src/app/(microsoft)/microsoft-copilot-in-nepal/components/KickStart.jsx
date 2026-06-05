@@ -38,8 +38,7 @@ const KickStart = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " 
                   }
                 >
                   Supports popular IDEs like VS, Version control like Github,
@@ -72,8 +71,7 @@ const KickStart = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " 
                   }
                 >
                   Detect bugs automatically and perform automatic tests.
@@ -102,8 +100,7 @@ const KickStart = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " 
                   }
                 >
                   Cloud-based AI Model with Enterprise-grade Security and
@@ -131,8 +128,7 @@ const KickStart = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " 
                   }
                 >
                   Real-time AI-powered code completions based on context,

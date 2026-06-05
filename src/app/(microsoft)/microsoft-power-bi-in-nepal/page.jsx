@@ -1,27 +1,18 @@
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import BeginJourney from "./components/BeginJourney";
-import Collaborate from "./components/Collaborate";
-import Complete from "./components/Complete";
-import Data from "./components/Data";
-import Defender from "./components/Defender";
+import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
+import FeatureAccordian from "./components/FeatureAccordian";
+import FeaturesList from "./components/FeaturesList";
 import Hero from "./components/Hero";
 import Plans from "./components/Plans";
+import PowerBiCTA from "./components/PowerBiCTA";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import Transform from "./components/Transform";
-import Turn from "./components/Turn";
-import Workspace from "./components/Workspace";
-import FeaturesList from "./components/FeaturesList";
-import Why from "@/components/reusables/Why";
-import PeopleReview from "@/components/home/PeopleReview";
 import UseCases from "./components/UseCases";
-import { Power } from "lucide-react";
-import PowerBiCTA from "./components/PowerBiCTA";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
-import FeatureAccordian from "./components/FeatureAccordian";
+import TopHeader from "@/components/TopHeader";
 
 
 export const metadata = {
@@ -48,20 +39,14 @@ export const metadata = {
 
 const page = () => {
   return (
-    <div>
+    <main className="bg-gradient-to-b from-[#F5F0E5]/50 to-[#F5F0E5]/50">
+      <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
       <Hero />
       <TrustedBy />
       <Plans />
-      {/* <Data /> */}
-      {/* <BeginJourney /> */}
-      {/* <Complete /> */}
-      {/* <Transform /> */}
-      {/* <Workspace /> */}
-      {/* <Defender /> */}
-      {/* <Turn /> */}
       <FeatureAccordian />
       <UseCases />
       <PowerBiCTA />
@@ -69,9 +54,8 @@ const page = () => {
       <PeoplesChoice bgImage="/revamp/microsoft-powerbi/powerbigradient.png" />
       <Why />
       <FAQS />
-      {/* <Collaborate /> */}
       <Footer />
-    </div>
+    </main>
   );
 };
 

@@ -37,8 +37,7 @@ const Functionality = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " 
                   }
                 >
                   Pay once and use forever without any additional subscriptions
@@ -65,8 +64,7 @@ const Functionality = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " 
                   }
                 >
                   Consists of all the essential Office Applications, including
@@ -96,8 +94,7 @@ const Functionality = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " 
                   }
                 >
                   Perfect for businesses to use in disconnected and restricted
@@ -125,8 +122,7 @@ const Functionality = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-[16px] leading-[130%] text-[#393939] pt-2 pb-8 " 
                   }
                 >
                   Ensures protection against cyber threats and vulnerabilities

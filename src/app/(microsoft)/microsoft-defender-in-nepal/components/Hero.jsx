@@ -1,195 +1,67 @@
-"use client";
+import React from 'react';
+import DefenderIcon from './DefenderIcon';
 
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import Button from "@/components/reusables/Button";
-import Modal from "@/components/reusables/Modal";
-import {
-  ChevronRight,
-
-} from "lucide-react";
-import Image from "next/image";
-import { useEffect, useState } from "react";
-
-function Hero() {
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("vps");
-  const [renewDate, setRenewDate] = useState("");
-
-  useEffect(() => {
-    const today = new Date();
-    const nextYear = today.getFullYear() + 1;
-    const month = today.getMonth() + 1;
-    const day = today.getDate();
-    setRenewDate(`${month}/${day}/${nextYear}`);
-  }, []);
-
+export default function HeroSection() {
   return (
-    <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
-      <div className="my-3 container">
-        <div className="grid grid-cols-1 xl:grid-cols-7 gap-6 relative">
-          <div className="col-span-4 flex flex-col gap-6">
-            <div className="bg-[#0883D9] rounded-2xl p-6">
-              <h1
-                className={
-                  "font-bold text-[22px] sm:text-3xl lg:text-[50px] sm:leading-6 md:leading-[110%] text-[#FFFFFF] max-w-[740px] " +
-                  montserratfont
-                }
-              >
-                Next-Gen Threat<br className="hidden lg:block"></br> Protection
-                with Microsoft Defender in Nepal{" "}
-              </h1>
-              <p
-                className={
-                  "font-[400] text-sm sm:text-base sm:leading-[150%] text-[#FFFFFF] pt-[10px] sm:pt-[18px] max-w-[640px] "
-                }
-              >
-                Protect your business, data, and devices with Microsoft Defender
-                in Nepal. Get all-in-one security for email, cloud, and
-                endpoints from Nest Nepal.
-              </p>
-              <div className="flex flex-col sm:flex-row mt-6 gap-3 sm:gap-6">
+    <section className="relative min-h-screen w-full overflow-hidden  px-4 py-12 sm:px-6 lg:px-8 flex flex-col items-center justify-between">
 
-                <Button
-                  href="#plans"
-                  aria-label="Navigate to plans section"
-                  className="bg-white text-[#0883D9]"
-                >
-                  Check Plans
-                </Button>
+      {/* Top Badge */}
+      <div className="mt-8 inline-flex items-center rounded-full bg-[#cbdcf7] px-4 py-1.5 text-xs font-semibold text-[#1e3a8a] backdrop-blur-sm sm:text-sm">
+        Managed Microsoft 365 in Nepal
+      </div>
 
-                <Button
-                  onClick={() => setIsModalOpen(true)}
-                  aria-label="Open modal to get a quotation"
-                  className="text-white"
-                  variant="whiteoutline"
-                >
-                  Get a quotation
-                </Button>
-              </div>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 grid-rows-2 md:grid-rows-1 gap-6">
-              <div className="bg-[#0370C8] rounded-2xl p-6 flex flex-col justify-between">
-                <div>
-                  <Image
-                    src={"/images/optimized/defender/globe.png"}
-                    height={73}
-                    width={73}
-                    alt="globe"
-                  />
-                  <p
-                    className={
-                      "font-bold text-[20px] sm:text-[24px] md:text-[28px] lg:text-[30px] xl:text-[32px] leading-[100%] text-white pt-4 " +
-                      poppinsfont
-                    }
-                  >
-                    Privacy Protection
-                  </p>
-                </div>
-                <div className="flex justify-between items-center mt-4">
-                  <div className="flex space-x-2 items-center">
-                    <Image
-                      src={"/images/optimized/defender/on.png"}
-                      height={30}
-                      width={83}
-                      alt="on"
-                    />
-                    <span
-                      className={
-                        "font-semibold text-[20px] sm:text-[22px] md:text-[24px] lg:text-[26px] text-white " +
-                        poppinsfont
-                      }
-                    >
-                      On
-                    </span>
-                  </div>
-                  <ChevronRight strokeWidth={3} color="#FFFFFF" />
-                </div>
-              </div>
-              <div className="bg-[#0F5094] rounded-2xl p-6">
-                <div>
-                  <span
-                    className={
-                      "bg-[#A9D5FF33] px-3 py-1 rounded-full font-semibold text-sm sm:text-base text-white " +
-                      poppinsfont
-                    }
-                  >
-                    Best Offer
-                  </span>
-                </div>
-                <p
-                  className={
-                    "font-semibold text-xl sm:text-2xl text-white pt-6 " +
-                    poppinsfont
-                  }
-                >
-                  Starting only at
-                </p>
-                <div className="py-2.5 flex items-end space-x-1">
-                  <span
-                    className={
-                      "font-semibold text-xl sm:text-2xl text-white " +
-                      dmsansfont
-                    }
-                  >
-                    रु.
-                  </span>
-                  <span
-                    className={
-                      "font-extrabold text-[40px] leading-none sm:text-[50px] md:text-[60px] text-white " +
-                      montserratfont
-                    }
-                  >
-                    289
-                  </span>
-                  <span
-                    className={
-                      "font-bold text-xl sm:text-2xl text-white " +
-                      montserratfont
-                    }
-                  >
-                    /mo
-                  </span>
-                </div>
-                <p
-                  className={
-                    "font-semibold text-lg sm:text-xl md:text-2xl leading-[140%] text-white " +
-                    montserratfont
-                  }
-                >
-                  You pay Rs.3,468 today.
-                </p>
-                <p
-                  className={
-                    "font-medium text-sm sm:text-base leading-[140%] text-white pt-2 " +
-                    montserratfont
-                  }
-                >
-                  Renews at same price on {renewDate}
-                </p>
-              </div>
-            </div>
-          </div>
-          <div className="hidden xl:flex col-span-3 bg-gradient-to-br from-[#29C8FF] to-[#0579D6] justify-end items-end rounded-2xl">
-            <Image
-              src={"/images/optimized/defender/hero-hand.png"}
-              height={500}
-              width={470}
-              alt="Power-BI-Hero"
-              className="rounded-2xl"
-            />
-          </div>
+      {/* Main Content Area */}
+      <div className="mx-auto max-w-4xl text-center mt-6 flex-1 flex flex-col justify-center items-center">
+        {/* Floating Logo Mock (Left side) */}
+        <div className="absolute left-[15%] top-1/4 hidden lg:block ">
+          <DefenderIcon/>
+        </div>
+
+        {/* Floating Badge (Right side) */}
+        <div className="absolute right-[20%] top-1/3 hidden md:block">
+          <svg className="-translate-x-9 -translate-y-2" xmlns="http://www.w3.org/2000/svg" width="23" height="22" viewBox="0 0 23 22" fill="none">
+            <path d="M20.4452 9.76227C23.4161 8.83247 23.2521 4.57357 20.2185 3.87507L3.74362 0.0813697C1.29022 -0.48353 -0.75358 1.99727 0.270319 4.29707L7.24442 19.9625C8.50722 22.7989 12.7057 22.1578 13.0645 19.0738L13.9099 11.8077L20.4452 9.76227Z" fill="#2A446F" />
+          </svg>
+
+          <span className="inline-flex items-center gap-1 rounded-full bg-[#2A446F] px-4 py-2  font-medium text-white shadow-md">
+            Secure & Tested
+          </span>
+        </div>
+
+        {/* Main Heading */}
+        <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl md:text-6xl">
+          Elevate your business with <br />
+          <span className="bg-gradient-to-r from-blue-700 to-indigo-900 bg-clip-text text-transparent">
+            expert Microsoft Defender
+          </span>
+        </h1>
+
+        {/* Subtitle */}
+        <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+          Tailored IT solutions for unparalleled performance, ironclad security, and seamless scalability. Your roadmap to digital transformation success.
+        </p>
+
+        {/* Call to Actions */}
+        <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto">
+          <button className="w-full sm:w-auto rounded-lg bg-[#2b4267] px-8 py-3.5 text-sm font-semibold text-white shadow-md hover:bg-[#1f3250] transition-colors duration-200">
+            Check Plans
+          </button>
+
+          <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-lg border border-[#2A446F]  px-8 py-3.5 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur-md hover:bg-white transition-colors duration-200">
+            Get a quotation
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-4 h-4">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+            </svg>
+          </button>
         </div>
       </div>
-    </>
+
+      {/* Blurred Feature Image/Placeholder Container */}
+      <div className="relative w-full max-w-5xl mt-12 mx-auto aspect-[16/9] md:video lg:mt-30 rounded-3xl overflow-hidden  border border-black">
+      
+      </div>
+
+      
+    </section>
   );
 }
-
-export default Hero;

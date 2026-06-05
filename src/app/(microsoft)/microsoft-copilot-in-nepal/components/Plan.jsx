@@ -136,8 +136,7 @@ const Plan = () => {
                 </span>
                 <div
                   className={
-                    "text-sm sm:text-base leading-6 text-[#494949]/80 " +
-                    dmsansfont
+                    "text-sm sm:text-base leading-6 text-[#494949]/80 " 
                   }
                 >
                   Exclusive of taxes
@@ -167,8 +166,7 @@ const Plan = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   className={
-                    "bg-[#37482D] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md text-center " +
-                    dmsansfont
+                    "bg-[#37482D] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md text-center " 
                   }
                   aria-label="Buy Microsoft Copilot — opens in a new tab"
                 >

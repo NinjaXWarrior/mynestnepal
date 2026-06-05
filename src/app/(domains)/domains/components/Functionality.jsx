@@ -112,16 +112,14 @@ const Functionality = () => {
               <div className="flex flex-col text-center sm:text-left">
                 <p
                   className={
-                    "font-semibold text-lg lg:text-xl leading-8 text-[#0E0E0E] max-w-[275px] " +
-                    poppinsfont
+                    "font-semibold text-lg lg:text-xl leading-8 text-[#0E0E0E] max-w-[275px] " 
                   }
                 >
                   Automated Renewal Reminders{" "}
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base text-[#393939] max-w-[275px] pt-2 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base text-[#393939] max-w-[275px] pt-2 " 
                   }
                 >
                   Stay in control with automated renewal reminders & never miss

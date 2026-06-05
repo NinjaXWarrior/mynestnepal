@@ -1,6 +1,5 @@
 import "react-toastify/dist/ReactToastify.css";
 import "./globals.css";
-import "../../public/fonts/stylesheet.css"
 
 import OfferBar from "@/components/layout/OfferBar";
 import NavbarMenuContext from "@/context/NavbarMenuContext";

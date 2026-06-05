@@ -120,8 +120,7 @@ const Core = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-base pt-2 " +
-                    dmsansfont
+                    "font-[400] text-sm sm:text-base pt-2 " 
                   }
                 >
                   We simplify technology with easy to understand, use, and trust
@@ -150,8 +149,7 @@ const Core = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-base  lg:max-w-[140px] pt-2 " +
-                    dmsansfont
+                    "font-[400] text-sm sm:text-base  lg:max-w-[140px] pt-2 " 
                   }
                 >
                   Curiosity fuels our innovation and smarter solutions every

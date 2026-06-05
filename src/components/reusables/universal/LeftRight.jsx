@@ -65,7 +65,7 @@ function LeftRight(props) {
             </div>
           )}
         </div>
-        <div className="order-0 md:order-1 right-image rounded-2xl relative">
+        <div className={`order-0 md:order-1 right-image rounded-2xl relative ${props.imageContainerClass}`}>
           <Image
             width={700}
             height={700}

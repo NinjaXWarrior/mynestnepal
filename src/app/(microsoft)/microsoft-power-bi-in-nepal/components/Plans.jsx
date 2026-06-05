@@ -44,28 +44,20 @@ const Plans = () => {
   
 
   return (
-    <div className="container my-8 sm:my-12" id="plans">
-      <div className="lg:bg-[#1d1f1e] rounded-xl sm:rounded-2xl relative overflow-hidden z-[1]">
-        <p
-          className={
-            "font-semibold text-[14px] sm:text-base leading-6 sm:leading-7 text-black lg:text-[#FFFFFF] text-center sm:pt-10 pb-3 sm:pb-4 " +
-            poppinsfont
-          }
-        >
-          Right Business Intelligence Plan for You
-        </p>
+    <section className=" bg-gradient-to-tr from-[#F6FAE5] via-[#F9EDD9] to-[#F8E0C7]" id="plans">
+      <div className="container py-8 lg:py-12">
+      <div className=" relative overflow-hidden z-[1] ">
+
         <h2
           className={
-            "font-bold text-[22px] sm:text-3xl md:text-[40px] !leading-[120%] text-black lg:text-[#FFFFFF] text-center max-w-2xl mx-auto " +
-            montserratfont
+            "font-bold text-[22px] sm:text-3xl md:text-[40px] !leading-[120%] text-black lg: text-center max-w-2xl mx-auto " 
           }
         >
           Built for Analysts, Developers, and Decision-Makers
         </h2>
-        <div className="z-[-1] absolute -bottom-16 -left-16 h-[483px] w-[365px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_rgba(56,46,12,_1)_0%,_rgba(29,31,30,_0.2)_70%,_rgba(29,31,30,_0.2)_100%)] rounded-full"></div>
-        <div className="z-[-1] absolute -top-16 -right-16 h-[483px] w-[365px] lg:min-h-[500px] lg:min-w-[500px] hidden xl:block bg-[radial-gradient(circle,_rgba(56,46,12,_1)_0%,_rgba(29,31,30,_0.2)_70%,_rgba(29,31,30,_0.2)_100%)] rounded-full"></div>
+
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 py-6 sm:py-12 max-w-6xl mx-auto">
-          <div className="bg-[#1d1f1e] sm:bg-[linear-gradient(205.04deg,_rgba(140,140,140,0.2)_-15.77%,_rgba(1,1,1,0.2)_51.46%)] border border-[#FFFFFF1A] rounded-lg sm:rounded-xl p-4 sm:p-6 flex flex-col justify-between">
+          <div className="bg-white border border-[#FFFFFF1A] rounded-lg sm:rounded-xl p-4 sm:p-6 flex flex-col justify-between">
             <div className="flex flex-col min-h-[40vh] lg:min-h-[65vh]">
               <div className="flex items-center gap-2 sm:gap-3">
                 <Image
@@ -78,16 +70,14 @@ const Plans = () => {
                 <div>
                   <h3
                     className={
-                      "font-semibold text-[18px] sm:text-[28px] leading-7 sm:leading-[42px] text-white " +
-                      poppinsfont
+                      "font-semibold text-[18px] sm:text-[28px] leading-7 sm:leading-[42px]  " 
                     }
                   >
                     Power BI Pro
                   </h3>
                   <p
                     className={
-                      "font-[500] text-[14px] sm:text-sm leading-5 sm:leading-6 text-white " +
-                      dmsansfont
+                      "font-[500] text-[14px] sm:text-sm leading-5 sm:leading-6  " 
                     }
                   >
                     Publish Reports From Your Fingertips.
@@ -97,13 +87,12 @@ const Plans = () => {
               <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
 
               <div className="flex flex-wrap items-center gap-2 sm:gap-0 sm:space-x-2">
-                <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none text-white">
+                <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none ">
                   रु.
                 </span>{" "}
                 <p
                   className={
-                    "font-semibold text-3xl sm:text-[44px] leading-5 text-white " +
-                    poppinsfont
+                    "font-semibold text-3xl sm:text-[44px] leading-5  " 
                   }
                 >
                   {(plan.powerbiPro.price / 12).toFixed(2)}
@@ -112,16 +101,14 @@ const Plans = () => {
                   <div className="flex items-center gap-1 sm:gap-3">
                     <p
                       className={
-                        "font-[300] text-xs sm:text-sm leading-5 text-white/60 line-through " +
-                        dmsansfont
+                        "font-[300] text-xs sm:text-sm leading-5 /60 line-through " 
                       }
                     >
                       रु. 2250
                     </p>
                     <span
                       className={
-                        "font-[500] text-[10px] sm:text-xs leading-5 text-[#FFFFFF] bg-[#FF5A43] px-1.5 sm:px-2 py-0.5 rounded-full " +
-                        dmsansfont
+                        "font-[500] text-[10px] sm:text-xs leading-5  bg-[#FF5A43] px-1.5 sm:px-2 py-0.5 rounded-full " 
                       }
                     >
                       30 Days
@@ -129,8 +116,7 @@ const Plans = () => {
                   </div>
                   <p
                     className={
-                      "font-semibold text-sm sm:text-base leading-5 text-white/60 mt-1 " +
-                      poppinsfont
+                      "font-semibold text-sm sm:text-base leading-5 /60 mt-1 " 
                     }
                   >
                     user/month
@@ -138,8 +124,7 @@ const Plans = () => {
                 </div>
                 <span
                   className={
-                    "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
-                    dmsansfont
+                    "font-[400] text-xs sm:text-sm leading-5 /80 w-full sm:w-auto " 
                   }
                 >
                   * Billed annually
@@ -147,8 +132,7 @@ const Plans = () => {
               </div>
               <p
                 className={
-                  "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
-                  dmsansfont
+                  "font-[400] text-xs sm:text-sm leading-5 /80 w-full sm:w-auto " 
                 }
               >
                 You pay Rs.{plan.powerbiPro.price} today.
@@ -157,8 +141,7 @@ const Plans = () => {
 
               <ul
                 className={
-                  "mt-4 sm:mt-6 space-y-3 sm:space-y-4 font-[400] text-sm sm:text-base leading-5 sm:leading-6 text-white " +
-                  dmsansfont
+                  "mt-4 sm:mt-6 space-y-3 sm:space-y-4 font-[400] text-sm sm:text-base leading-5 sm:leading-6  " 
                 }
               >
                 <li className="flex items-start gap-2 sm:gap-3">
@@ -194,14 +177,13 @@ const Plans = () => {
               href="https://myaccount.nestwebhost.com/store/microsoft-office-365/power-bi-pro"
               target="_blank"
               className={
-                "bg-gradient-to-r from-[#FFD74E] to-[#FF7C05] text-[#FFFFFF] font-medium text-xs sm:text-[14.5px] py-3 rounded-md px-4 sm:px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 " +
-                dmsansfont
+                "bg-gradient-to-r from-[#FFD74E] to-[#FF7C05]  font-medium text-xs sm:text-[14.5px] py-3 rounded-md px-4 sm:px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 " 
               }
             >
               Buy Now
             </Link>
           </div>
-          <div className="bg-[linear-gradient(205.04deg,_rgba(140,140,140,0.2)_-15.77%,_rgba(1,1,1,0.2)_51.46%)] rounded-lg sm:rounded-xl p-4 sm:p-6 flex flex-col justify-between my-element">
+          <div className="bg-white  rounded-lg sm:rounded-xl p-4 sm:p-6 flex flex-col justify-between ">
             <div className="flex flex-col min-h-[40vh] lg:min-h-[55vh]">
               <div className="flex items-center gap-2 sm:gap-3">
                 <Image
@@ -214,16 +196,14 @@ const Plans = () => {
                 <div>
                   <h3
                     className={
-                      "font-semibold text-[18px] sm:text-[28px] leading-7 sm:leading-[42px] text-white " +
-                      poppinsfont
+                      "font-semibold text-[18px] sm:text-[28px] leading-7 sm:leading-[42px]  " 
                     }
                   >
                     Power BI Premium
                   </h3>
                   <p
                     className={
-                      "font-[500] text-[14px] sm:text-sm leading-5 sm:leading-6 text-white " +
-                      dmsansfont
+                      "font-[500] text-[14px] sm:text-sm leading-5 sm:leading-6  " 
                     }
                   >
                     License To Access Enterprise-Scale Features.
@@ -233,13 +213,12 @@ const Plans = () => {
               <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
 
               <div className="flex flex-wrap items-center gap-2 sm:gap-0 sm:space-x-2">
-                <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none text-white">
+                <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none ">
                   रु.
                 </span>{" "}
                 <p
                   className={
-                    "font-semibold text-3xl sm:text-[44px] leading-5 text-white " +
-                    poppinsfont
+                    "font-semibold text-3xl sm:text-[44px] leading-5  " 
                   }
                 >
                   {(plan.powerbiPremium.price / 12).toFixed(2)}
@@ -248,16 +227,14 @@ const Plans = () => {
                   <div className="flex items-center gap-1 sm:gap-3">
                     <p
                       className={
-                        "font-[300] text-xs sm:text-sm leading-5 text-white/60 line-through " +
-                        dmsansfont
+                        "font-[300] text-xs sm:text-sm leading-5 /60 line-through " 
                       }
                     >
                       रु. 3550
                     </p>
                     <span
                       className={
-                        "font-[500] text-[10px] sm:text-xs leading-5 text-[#FFFFFF] bg-[#FF5A43] px-1.5 sm:px-2 py-0.5 rounded-full " +
-                        dmsansfont
+                        "font-[500] text-[10px] sm:text-xs leading-5  bg-[#FF5A43] px-1.5 sm:px-2 py-0.5 rounded-full " 
                       }
                     >
                       30 Days
@@ -266,8 +243,7 @@ const Plans = () => {
 
                   <p
                     className={
-                      "font-semibold text-sm sm:text-base leading-5 text-white/60 mt-1 " +
-                      poppinsfont
+                      "font-semibold text-sm sm:text-base leading-5 /60 mt-1 " 
                     }
                   >
                     user/month
@@ -275,8 +251,7 @@ const Plans = () => {
                 </div>
                 <span
                   className={
-                    "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
-                    dmsansfont
+                    "font-[400] text-xs sm:text-sm leading-5 /80 w-full sm:w-auto " 
                   }
                 >
                   * Billed annually
@@ -284,8 +259,7 @@ const Plans = () => {
               </div>
               <p
                 className={
-                  "font-[400] text-xs sm:text-sm leading-5 text-white/80 w-full sm:w-auto " +
-                  dmsansfont
+                  "font-[400] text-xs sm:text-sm leading-5 /80 w-full sm:w-auto " 
                 }
               >
                 You pay Rs.{plan.powerbiPremium.price} today.
@@ -293,8 +267,7 @@ const Plans = () => {
               <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
               <ul
                 className={
-                  "mt-4 sm:mt-6 space-y-3 sm:space-y-4 font-[400] text-sm sm:text-base leading-5 sm:leading-6 text-white " +
-                  dmsansfont
+                  "mt-4 sm:mt-6 space-y-3 sm:space-y-4 font-[400] text-sm sm:text-base leading-5 sm:leading-6  " 
                 }
               >
                 <li className="flex items-start gap-2 sm:gap-3">
@@ -330,8 +303,7 @@ const Plans = () => {
               href="https://myaccount.nestwebhost.com/store/microsoft-office-365/power-bi-premium"
               target="_blank"
               className={
-                "bg-gradient-to-r from-[#FFD74E] to-[#FF7C05] text-[#FFFFFF] font-medium text-xs sm:text-[14.5px] py-2 sm:py-3 rounded-md px-4 sm:px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 " +
-                dmsansfont
+                "bg-gradient-to-r from-[#FFD74E] to-[#FF7C05]  font-medium text-xs sm:text-[14.5px] py-2 sm:py-3 rounded-md px-4 sm:px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 " 
               }
             >
               Buy Now
@@ -339,7 +311,8 @@ const Plans = () => {
           </div>
         </div>
       </div>
-    </div>
+      </div>
+    </section>
   );
 };
 

@@ -102,8 +102,7 @@ function Hero() {
                 <Link
                   href="#plans"
                   className={
-                    "bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                    dmsansfont
+                    "bg-linear-to-r from-[#1F43ED] to-[#4969FF] text-white lg:text-nowrap font-medium text-[14.5px] py-3 rounded-sm px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " 
                   }
                 >
                   Check Plans
@@ -112,8 +111,7 @@ function Hero() {
                   <button
                     onClick={() => setIsModalOpen(true)}
                     className={
-                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " +
-                      dmsansfont
+                      "text-[14.5px] text-[#242424] tracking-wider md:text-nowrap flex items-center gap-4 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap " 
                     }
                   >
                     Get a quotation
@@ -188,8 +186,7 @@ function Hero() {
                     </h2>
                     <p
                       className={
-                        "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " +
-                        dmsansfont
+                        "text-[15px] text-[#393939] pt-3 pb-2 leading-5 font-medium " 
                       }
                     >
                       Speak with our experts about your goals

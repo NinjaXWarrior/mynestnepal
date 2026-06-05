@@ -1,10 +1,8 @@
 "use client"
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
-import Image from "next/image";
 import React from "react";
+import DefenderIcon from "./DefenderIcon";
 
 export default function Protection() {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
@@ -17,14 +15,9 @@ export default function Protection() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container flex flex-col items-center justify-center py-12 px-4">
+      <div className="container flex flex-col items-center justify-center rounded-2xl overflow-hidden py-20 bg-radial from-pink-500/20 via-purple-500/20 to-blue-500/20 px-4">
         <div className="pb-4">
-          <Image
-            src={"/images/optimized/defender/shield.png"}
-            alt="Shield"
-            width={100}
-            height={100}
-          />
+          <DefenderIcon className="size-25"/>
         </div>
 
         <h2
@@ -44,19 +37,10 @@ export default function Protection() {
         </p>
         <div className="flex mt-3 gap-3 sm:gap-6">
 
-          <Button href="#plans" className="bg-[#0976C8] text-white">
-            Start Now
+          <Button href="#plans" className="bg-[#2A446F] text-white">
+            Get Window Defender
           </Button>
-          <div className="flex">
-
-            <Button
-              onClick={() => setIsModalOpen(true)}
-              className="text-[#0976C8] border border-[#0976C8]"
-              variant="empty"
-            >
-              Request Pricing
-            </Button>
-          </div>
+       
         </div>
       </div>
     </>

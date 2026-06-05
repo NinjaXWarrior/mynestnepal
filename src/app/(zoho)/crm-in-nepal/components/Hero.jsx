@@ -36,8 +36,7 @@ const Hero = () => {
                 </h1>
                 <p
                   className={
-                    "text-sm leading-6 sm:text-lg text-[#404040] font-[400] " +
-                    dmsansfont
+                    "text-sm leading-6 sm:text-lg text-[#404040] font-[400] " 
                   }
                 >
                   Transform the way your business operates with Nest Nepal.
@@ -46,8 +45,7 @@ const Hero = () => {
                 </p>
                 <div
                   className={
-                    "flex flex-col sm:flex-row text-center gap-3 sm:gap-6 font-semibold text-base " +
-                    dmsansfont
+                    "flex flex-col sm:flex-row text-center gap-3 sm:gap-6 font-semibold text-base " 
                   }
                 >
 
@@ -72,8 +70,7 @@ const Hero = () => {
                 <div className="lg:p-4 bg-white rounded-lg">
                   <h2
                     className={
-                      "text-xl md:text-2xl text-[#242424] font-medium mb-4  " +
-                      dmsansfont
+                      "text-xl md:text-2xl text-[#242424] font-medium mb-4  " 
                     }
                   >
                     Featured Apps
