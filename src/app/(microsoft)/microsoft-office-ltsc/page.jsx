@@ -14,6 +14,7 @@ import GradientWrapper from "../microsoft-office-365/components/GradientWrapper"
 import OfficeLTSCSection from "./components/OfficeLTSCSection";
 import Workspaces from "./components/Workspace";
 import ReusableFAQSection from "./components/ReusableFAQ";
+import Comparison from "./components/ComparisonSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,6 +50,7 @@ export default async function page() {
         <TrustedBy />
         <Plans />
         <ReusableFAQSection />
+        <Comparison/>
         <OfficeLTSCSection />
         <Workspaces />
         <PeoplesChoice />

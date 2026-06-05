@@ -29,10 +29,10 @@ function RightLeft(props) {
       <div className="flex flex-col lg:flex-row justify-around gap-8 lg:items-center w-full">
         
         {/* Left Side: Dynamic Image Shell */}
-        <div className="right-image relative w-full lg:w-[50%] max-w-[600px] mx-auto lg:mx-0">
+        <div className={`right-image relative w-full lg:w-[50%] max-w-[600px]  ${props.imageContainerClass} mx-auto lg:mx-0`}>
           <Image
-            width={700}
-            height={700}
+            width={1100}
+            height={900}
             src={props.image}
             /* Added h-auto and w-full to dynamically scale the asset without layout overflow */
             className="rounded-2xl w-full h-auto object-contain"
@@ -69,7 +69,7 @@ function RightLeft(props) {
           )}
           {/* Changed 'min-w-xl' typo causing layout calculation blowout to 'max-w-xl' */}
           <h3
-            className="title text-[22px] sm:text-3xl md:text-4xl font-bold text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-xl"
+            className="title text-[22px] sm:text-3xl md:text-4xl font-bold text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-2xl"
           >
             {props.title}
           </h3>

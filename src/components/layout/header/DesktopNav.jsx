@@ -40,6 +40,7 @@ const DesktopNav = ({
   
   const buttonBgColorMap = {
     "/aws/": "bg-[#FA8432]",
+    "/microsoft-office-ltsc/": " bg-linear-to-l from-[#8176F0] via-[#4F87E2] to-[#0078D4] ",
     default: "bg-[#286EF1]" 
   };
 
