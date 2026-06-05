@@ -42,7 +42,6 @@ function page() {
         <Header />
         <SEOSchema />
         <MainHero />
-        </GradientWrapper>
         <SEOSchema />
         <TrustedBy bgColor="#F4FAFD" />
         <Complete />
