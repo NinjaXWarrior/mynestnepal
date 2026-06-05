@@ -1,60 +1,61 @@
-import Footer from "@/components/layout/footer";
-import Header from "@/components/layout/header/Header";
-import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Why from "@/components/reusables/Why";
-import FAQS from "./component/FAQS";
-import Hero from "./component/Hero";
-import Workspace from "./component/Workspace";
-import TrustedBy from "@/components/home/TrustedBy";
-import HostingPlans from "./component/HostingPlans";
-import Testimonials from "@/components/home/Testimonials";
-import { Suspense } from "react";
-import SEOSchema from "./component/SEOSchema";
-import SEOScript from "./component/SEOScript";
-import Functionality from "./component/Functionality";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
+import GradientWrapper from '@/app/(microsoft)/microsoft-office-365/components/GradientWrapper'
+import Footer from '@/components/layout/footer'
+import Header from '@/components/layout/header/Header'
+import Why from '@/components/reusables/Why'
+import TopHeader from '@/components/TopHeader'
+import CTA from './components/CTA'
+import FeatureFAQ from './components/FeatureFAQ'
+import GridSections from './components/GridSections'
+import HeroSection from './components/Hero'
+import WhyChoose from './components/WhyChoose'
+import ZoomPlansBenefits from './components/ZoomBenefits'
+import ZoomServicesSection from './components/ZoomFeatures'
+import TrustedBy from '@/components/home/TrustedBy'
+import HostingPlans from './components/HostingPlans'
+import FAQS from './components/FAQ'
+import PeoplesChoice from '@/components/home/PeoplesChoice'
+import ZoomComparison from './components/ZoomComparison'
+import ZoomMate from './components/ZoomMate'
+import ZoomServicesSlider from './components/ZoomServicesSlider'
 
 export const metadata = {
-  metadataBase: new URL("https://nestnepal.com/"),
-
-  title: "Zoom Pro License in Nepal |  Official Zoom Reseller",
-  keywords:
-    "zoom free download, zoom meet, zoom pro, zoom authorized reseller nepal, nest nepal zoom services, nest nepal zoom plans, local zoom support in nepal, zoom reseller in kathmandu, zoom partner kathmandu, zoom subscription in nepal, zoom reseller in nepal, zoom in nepal price, zoom in nepal download, zoom in nepal app, get zoom pro license nepal, upgrade zoom plan in nepal, zoom subscription plans, zoom video conferencing, zoom cloud meetings, download zoom for pc, zoom collaboration tools nepal, zoom enterprise solutions nepal, zoom integration services nepal, cost of zoom video conferencing, 4k video conferencing zoom, zoom pro video conferencing​, zoom upgrade to 500 participants. zoom cloud meetings download for laptop, teams and zoom video conferencing, zoom video conferencing pricing, alternatives to zoom for video conferencing​",
-  description:
-    "Upgrade to Zoom Pro, Business, and even Large Meetings in Nepal. Fast setup, local support, and seamless collaboration—powered by Nest Nepal. Get started today!",
-  alternates: {
-    canonical: "zoom/",
-  },
-
-  openGraph: {
-    title: "Zoom Pro License in Nepal |  Official Zoom Reseller",
-    description:
-      "Upgrade to Zoom Pro, Business, and even Large Meetings in Nepal. Fast setup, local support, and seamless collaboration—powered by Nest Nepal. Get started today!",
-    images:
-      "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
-    url: "zoom/",
-  },
-};
-
-function page() {
-  return (
-    <Suspense>
-      <Header />
-      <SEOScript />
-      <SEOSchema />
-      <Hero />
-      <TrustedBy />
-      <HostingPlans />
-      <Functionality />
-      <PeoplesChoice/>
-      {/* <Testimonials /> */}
-      <CustomizedSolution />
-      <Workspace />
-      <Why />
-      <FAQS />
-      <Footer />
-    </Suspense>
-  );
+    metadataBase: new URL("https://nestnepal.com/"),
+    title: "Zoom Partner in Nepal | Zoom Services for Businesses - Nest Nepal",
 }
 
-export default page;
+export default function Page() {
+    return (
+        <main>
+            <GradientWrapper
+                gradientUrl={null}
+                customGradientStyle={{
+                    background: "linear-gradient(358deg, #FFF -53.78%, #FFF -20.69%, #E3E2FE -4.15%, #C7C5FD -0.84%, rgba(154, 103, 250, 0.60) 2.47%, rgba(96, 90, 210, 0.80) 15.71%, #264CAB 38.88%, #132864 62.04%, #00031D 124.57%, #00031D 277.14%)",
+                    minHeight: "100vh"
+                }}
+                gradientClassName={"opacity-100"}
+                whiteOverlay={false}
+            >
+                <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-gray-300/5" />
+                <Header
+                    desktopNavTextClassName="text-white"
+                    desktopNavHoverClassName="hover:text-white/80"
+                />
+                <HeroSection />
+            </GradientWrapper>
+            <TrustedBy />
+            <HostingPlans />
+            <ZoomServicesSection />
+            <FeatureFAQ />
+            <ZoomComparison />
+            <ZoomMate />
+            <ZoomServicesSlider />
+            {/* <GridSections /> */}
+            {/* <CTA /> */}
+            {/* <ZoomPlansBenefits /> */}
+            <PeoplesChoice />
+            <Why />
+            <FAQS />
+            <Footer />
+        </main>
+    )
+}

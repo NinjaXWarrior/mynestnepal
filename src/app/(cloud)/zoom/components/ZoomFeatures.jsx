@@ -1,17 +1,74 @@
 "use client"
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
+
+// Isolated Service Card Component to track individual scroll entry points
+function ServiceCard({ item, index }) {
+  const [isVisible, setIsVisible] = useState(false);
+  const cardRef = useRef(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          // Once it animates in, we can stop observing it
+          if (cardRef.current) observer.unobserve(cardRef.current);
+        }
+      },
+      {
+        rootMargin: '0px 0px -50px 0px', // Triggers slightly before entry for smoother UX
+        threshold: 0.15,
+      }
+    );
+
+    if (cardRef.current) {
+      observer.observe(cardRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div
+      ref={cardRef}
+      className={`flex flex-col items-start space-y-4 transition-all duration-700 ease-out transform ${isVisible
+          ? 'opacity-100 translate-y-0'
+          : 'opacity-0 translate-y-12'
+        }`}
+      // Staggers the initial items slightly if they appear in the viewport simultaneously
+      style={{ transitionDelay: `${(index % 3) * 100}ms` }}
+    >
+      {/* Icon Container */}
+      <div className="w-12 h-12 bg-[#F0F4F9] rounded-xl flex items-center justify-center shadow-sm">
+        {item.icon}
+      </div>
+
+      {/* Service Title */}
+      <div className="pt-1">
+        <h3 className="text-lg md:text-[20px] font-bold text-[#131619] tracking-tight leading-snug">
+          {item.title}
+        </h3>
+      </div>
+
+      {/* Description Text Body */}
+      <p className="text-[#525A65] text-[14px] md:text-[15px] leading-relaxed font-normal max-w-sm">
+        {item.description}
+      </p>
+    </div>
+  );
+}
 
 export default function ZoomServicesSection() {
   const [showAll, setShowAll] = useState(false);
 
-   const services = [
+  const services = [
     {
       title: "Video Meetings ",
       description: "Host secure HD video meetings with screen sharing, breakout rooms, and collaboration tools designed for seamless communication across teams and locations. ",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g clip-path="url(#clip0_57024_5261)">
-            <mask id="mask0_57024_5261" style={{ masktype: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+          <g clipPath="url(#clip0_57024_5261)">
+            <mask id="mask0_57024_5261" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
               <path d="M0 0H22V22H0V0Z" fill="white" />
             </mask>
             <g mask="url(#mask0_57024_5261)">
@@ -31,8 +88,8 @@ export default function ZoomServicesSection() {
       description: "Stay connected through real-time messaging, file sharing, and group conversations that keep teams aligned and improve daily collaboration.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g clip-path="url(#clip0_57024_5272)">
-            <mask id="mask0_57024_5272" style={{ masktype: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+          <g clipPath="url(#clip0_57024_5272)">
+            <mask id="mask0_57024_5272" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
               <path d="M0 0H22V22H0V0Z" fill="white" />
             </mask>
             <g mask="url(#mask0_57024_5272)">
@@ -52,8 +109,8 @@ export default function ZoomServicesSection() {
       description: "Make and receive business calls with Zoom Phone, featuring clear audio quality, call routing, voicemail, and unified communication across devices.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g clip-path="url(#clip0_57024_5283)">
-            <mask id="mask0_57024_5283" style={{ masktype: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+          <g clipPath="url(#clip0_57024_5283)">
+            <mask id="mask0_57024_5283" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
               <path d="M0 0H22V22H0V0Z" fill="white" />
             </mask>
             <g mask="url(#mask0_57024_5283)">
@@ -73,8 +130,8 @@ export default function ZoomServicesSection() {
       description: "Manage business communication and scheduling efficiently with integrated email and calendar tools that keep meetings, invites, and workflows organized.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g clip-path="url(#clip0_57024_5294)">
-            <mask id="mask0_57024_5294" style={{ masktype: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+          <g clipPath="url(#clip0_57024_5294)">
+            <mask id="mask0_57024_5294" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
               <path d="M0 0H22V22H0V0Z" fill="white" />
             </mask>
             <g mask="url(#mask0_57024_5294)">
@@ -94,8 +151,8 @@ export default function ZoomServicesSection() {
       description: "Simplify meeting scheduling with automated booking tools, availability syncing, and calendar integration to save time and reduce manual coordination.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g clip-path="url(#clip0_57024_5305)">
-            <mask id="mask0_57024_5305" style={{ masktype: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+          <g clipPath="url(#clip0_57024_5305)">
+            <mask id="mask0_57024_5305" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
               <path d="M0 0H22V22H0V0Z" fill="white" />
             </mask>
             <g mask="url(#mask0_57024_5305)">
@@ -115,16 +172,16 @@ export default function ZoomServicesSection() {
       description: "Create and share short video clips for updates, training, and communication, making collaboration faster and more engaging across teams.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g clip-path="url(#clip0_57024_5316)">
-            <mask id="mask0_57024_5316" style={{ masktype: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+          <g clipPath="url(#clip0_57024_5316)">
+            <mask id="mask0_57024_5316" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
               <path d="M0 0H22V22H0V0Z" fill="white" />
             </mask>
             <g mask="url(#mask0_57024_5316)">
-              <mask id="mask1_57024_5316" style={{ masktype: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+              <mask id="mask1_57024_5316" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
                 <path d="M0 0H22V22H0V0Z" fill="white" />
               </mask>
               <g mask="url(#mask1_57024_5316)">
-                <path fill-rule="evenodd" clip-rule="evenodd" d="M18.8404 6.29688C19.2523 6.29674 19.6602 6.37776 20.0408 6.5353C20.4214 6.69284 20.7673 6.92382 21.0586 7.21503C21.3499 7.50625 21.581 7.85201 21.7386 8.23255C21.8963 8.61309 21.9774 9.02097 21.9774 9.43288V18.8409C21.9774 19.0509 21.9544 19.2549 21.9154 19.4519C21.9094 19.4879 21.8994 19.5219 21.8914 19.5569C21.8769 19.6217 21.8602 19.6861 21.8414 19.7499L21.8044 19.8569C21.7844 19.9149 21.7644 19.9739 21.7414 20.0309C21.7273 20.0651 21.712 20.0988 21.6954 20.1319C21.6534 20.2268 21.6067 20.3196 21.5554 20.4099C21.5284 20.4559 21.4994 20.4999 21.4704 20.5439C21.3932 20.6626 21.3083 20.7761 21.2164 20.8839C21.0882 21.0338 20.9459 21.1711 20.7914 21.2939C20.7504 21.3269 20.7064 21.3569 20.6634 21.3879L20.5544 21.4649C20.4715 21.5191 20.3861 21.5695 20.2984 21.6159C20.2544 21.6399 20.2084 21.6599 20.1644 21.6809C20.0789 21.721 19.9914 21.7571 19.9024 21.7889C19.8524 21.8069 19.8024 21.8259 19.7504 21.8409C19.6771 21.8625 19.6031 21.8815 19.5284 21.8979L19.4684 21.9129C19.2618 21.9558 19.0514 21.9775 18.8404 21.9779H3.16044L2.84044 21.9609C2.74211 21.9506 2.64433 21.9355 2.54744 21.9159C2.50744 21.9079 2.46744 21.8959 2.42744 21.8869C2.37544 21.8749 2.32244 21.8629 2.27044 21.8469C2.22644 21.8349 2.18344 21.8199 2.14044 21.8049C1.9972 21.756 1.85782 21.6965 1.72344 21.6269L1.61944 21.5719C1.56963 21.5432 1.52061 21.5132 1.47244 21.4819C1.43944 21.4599 1.40644 21.4409 1.37444 21.4189C1.33444 21.3909 1.29544 21.3589 1.25644 21.3289C1.03263 21.1577 0.832847 20.9573 0.662437 20.7329C0.642437 20.7069 0.621437 20.6829 0.602437 20.6559L0.559438 20.5949L0.518438 20.5269C0.487438 20.4789 0.456438 20.4309 0.428438 20.3799C0.408438 20.3459 0.391438 20.3109 0.372438 20.2759C0.303455 20.1417 0.2443 20.0026 0.195437 19.8599C0.180437 19.8169 0.165437 19.7739 0.152437 19.7299C0.137437 19.6779 0.125438 19.6249 0.112438 19.5719C0.102438 19.5319 0.0914375 19.4919 0.0834375 19.4519C0.0645766 19.3559 0.0502275 19.2592 0.0404375 19.1619L0.0234375 18.8419V9.43088C0.0239678 8.59933 0.354738 7.80204 0.943011 7.21433C1.53128 6.62662 2.32889 6.29661 3.16044 6.29688H18.8404ZM9.38644 10.1139C9.23123 10.0268 9.05598 9.98178 8.87803 9.98324C8.70007 9.98471 8.52559 10.0326 8.37183 10.1222C8.21808 10.2118 8.09039 10.34 8.0014 10.4941C7.9124 10.6482 7.86519 10.8229 7.86444 11.0009V17.2729C7.86444 18.0509 8.70544 18.5409 9.38644 18.1599L14.9204 14.9209C15.0783 14.8329 15.2098 14.7043 15.3013 14.5484C15.3929 14.3926 15.4411 14.2151 15.4411 14.0344C15.4411 13.8536 15.3929 13.6762 15.3013 13.5203C15.2098 13.3645 15.0783 13.2359 14.9204 13.1479L9.38644 10.1139Z" fill="#0B5CFF" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M18.8404 6.29688C19.2523 6.29674 19.6602 6.37776 20.0408 6.5353C20.4214 6.69284 20.7673 6.92382 21.0586 7.21503C21.3499 7.50625 21.581 7.85201 21.7386 8.23255C21.8963 8.61309 21.9774 9.02097 21.9774 9.43288V18.8409C21.9774 19.0509 21.9544 19.2549 21.9154 19.4519C21.9094 19.4879 21.8994 19.5219 21.8914 19.5569C21.8769 19.6217 21.8602 19.6861 21.8414 19.7499L21.8044 19.8569C21.7844 19.9149 21.7644 19.9739 21.7414 20.0309C21.7273 20.0651 21.712 20.0988 21.6954 20.1319C21.6534 20.2268 21.6067 20.3196 21.5554 20.4099C21.5284 20.4559 21.4994 20.4999 21.4704 20.5439C21.3932 20.6626 21.3083 20.7761 21.2164 20.8839C21.0882 21.0338 20.9459 21.1711 20.7914 21.2939C20.7504 21.3269 20.7064 21.3569 20.6634 21.3879L20.5544 21.4649C20.4715 21.5191 20.3861 21.5695 20.2984 21.6159C20.2544 21.6399 20.2084 21.6599 20.1644 21.6809C20.0789 21.721 19.9914 21.7571 19.9024 21.7889C19.8524 21.8069 19.8024 21.8259 19.7504 21.8409C19.6771 21.8625 19.6031 21.8815 19.5284 21.8979L19.4684 21.9129C19.2618 21.9558 19.0514 21.9775 18.8404 21.9779H3.16044L2.84044 21.9609C2.74211 21.9506 2.64433 21.9355 2.54744 21.9159C2.50744 21.9079 2.46744 21.8959 2.42744 21.8869C2.37544 21.8749 2.32244 21.8629 2.27044 21.8469C2.22644 21.8349 2.18344 21.8199 2.14044 21.8049C1.9972 21.756 1.85782 21.6965 1.72344 21.6269L1.61944 21.5719C1.56963 21.5432 1.52061 21.5132 1.47244 21.4819C1.43944 21.4599 1.40644 21.4409 1.37444 21.4189C1.33444 21.3909 1.29544 21.3589 1.25644 21.3289C1.03263 21.1577 0.832847 20.9573 0.662437 20.7329C0.642437 20.7069 0.621437 20.6829 0.602437 20.6559L0.559438 20.5949L0.518438 20.5269C0.487438 20.4789 0.456438 20.4309 0.428438 20.3799C0.408438 20.3459 0.391438 20.3109 0.372438 20.2759C0.303455 20.1417 0.2443 20.0026 0.195437 19.8599C0.180437 19.8169 0.165437 19.7739 0.152437 19.7299C0.137437 19.6779 0.125438 19.6249 0.112438 19.5719C0.102438 19.5319 0.0914375 19.4919 0.0834375 19.4519C0.0645766 19.3559 0.0502275 19.2592 0.0404375 19.1619L0.0234375 18.8419V9.43088C0.0239678 8.59933 0.354738 7.80204 0.943011 7.21433C1.53128 6.62662 2.32889 6.29661 3.16044 6.29688H18.8404ZM9.38644 10.1139C9.23123 10.0268 9.05598 9.98178 8.87803 9.98324C8.70007 9.98471 8.52559 10.0326 8.37183 10.1222C8.21808 10.2118 8.09039 10.34 8.0014 10.4941C7.9124 10.6482 7.86519 10.8229 7.86444 11.0009V17.2729C7.86444 18.0509 8.70544 18.5409 9.38644 18.1599L14.9204 14.9209C15.0783 14.8329 15.2098 14.7043 15.3013 14.5484C15.3929 14.3926 15.4411 14.2151 15.4411 14.0344C15.4411 13.8536 15.3929 13.6762 15.3013 13.5203C15.2098 13.3645 15.0783 13.2359 14.9204 13.1479L9.38644 10.1139Z" fill="#0B5CFF" />
                 <path d="M17.7333 3.16044C18.5363 3.16044 19.3103 3.43944 19.9263 3.94444L20.1803 4.17444L20.2813 4.29644C20.3804 4.44734 20.4244 4.62777 20.4059 4.80732C20.3875 4.98688 20.3078 5.1546 20.1801 5.28223C20.0525 5.40987 19.8848 5.48962 19.7052 5.50805C19.5257 5.52648 19.3452 5.48248 19.1943 5.38344L19.0713 5.28244L18.9313 5.15644C18.5933 4.87984 18.1701 4.72863 17.7333 4.72844H4.26933C3.76733 4.72844 3.28633 4.92744 2.93133 5.28244C2.78427 5.42963 2.58476 5.51238 2.37669 5.51247C2.16861 5.51257 1.96903 5.43 1.82183 5.28294C1.67464 5.13587 1.59189 4.93636 1.5918 4.72829C1.5917 4.52022 1.67427 4.32063 1.82133 4.17344C2.14286 3.8521 2.52453 3.59724 2.94457 3.42343C3.3646 3.24962 3.81476 3.16025 4.26933 3.16044H17.7333ZM16.5063 0.0404375C17.1863 0.107438 17.8303 0.375437 18.3583 0.807437L18.6123 1.03744L18.7123 1.16044C18.8109 1.31127 18.8547 1.49143 18.8361 1.67068C18.8176 1.84993 18.738 2.01735 18.6106 2.14483C18.4833 2.27231 18.3159 2.35209 18.1367 2.37078C17.9575 2.38946 17.7773 2.34591 17.6263 2.24744L17.5033 2.14644L17.3633 2.02044C17.0751 1.78392 16.7233 1.63781 16.3523 1.60044L16.1653 1.59144H5.83733C5.33533 1.59144 4.85433 1.79144 4.49933 2.14644C4.35227 2.2935 4.15281 2.37612 3.94483 2.37612C3.73685 2.37612 3.53739 2.2935 3.39033 2.14644C3.24327 1.99937 3.16065 1.79992 3.16065 1.59194C3.16065 1.38396 3.24327 1.1845 3.39033 1.03744C3.71162 0.715991 4.0931 0.460993 4.51296 0.287008C4.93282 0.113023 5.38285 0.023461 5.83733 0.0234375H16.1653L16.5063 0.0404375Z" fill="#0B5CFF" />
               </g>
             </g>
@@ -138,12 +195,12 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Video Meetings ",
+      title: "Video Meetings Layer 2",
       description: "Host secure HD video meetings with screen sharing, breakout rooms, and collaboration tools designed for seamless communication across teams and locations. ",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g clip-path="url(#clip0_57024_5261)">
-            <mask id="mask0_57024_5261" style={{ masktype: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+          <g clipPath="url(#clip0_57024_5261)">
+            <mask id="mask0_57024_5261" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
               <path d="M0 0H22V22H0V0Z" fill="white" />
             </mask>
             <g mask="url(#mask0_57024_5261)">
@@ -159,12 +216,12 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Team Chat ",
+      title: "Team Chat Layer 2",
       description: "Stay connected through real-time messaging, file sharing, and group conversations that keep teams aligned and improve daily collaboration.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g clip-path="url(#clip0_57024_5272)">
-            <mask id="mask0_57024_5272" style={{ masktype: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+          <g clipPath="url(#clip0_57024_5272)">
+            <mask id="mask0_57024_5272" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
               <path d="M0 0H22V22H0V0Z" fill="white" />
             </mask>
             <g mask="url(#mask0_57024_5272)">
@@ -180,12 +237,12 @@ export default function ZoomServicesSection() {
       )
     },
     {
-      title: "Voice Calls & Phone ",
+      title: "Voice Calls & Phone Layer 2",
       description: "Make and receive business calls with Zoom Phone, featuring clear audio quality, call routing, voicemail, and unified communication across devices.",
       icon: (
         <svg width="30" height="30" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g clip-path="url(#clip0_57024_5283)">
-            <mask id="mask0_57024_5283" style={{ masktype: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+          <g clipPath="url(#clip0_57024_5283)">
+            <mask id="mask0_57024_5283" style={{ maskType: "luminance" }} maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
               <path d="M0 0H22V22H0V0Z" fill="white" />
             </mask>
             <g mask="url(#mask0_57024_5283)">
@@ -202,9 +259,12 @@ export default function ZoomServicesSection() {
     }
   ];
 
+  // Logic to compute visible elements based on showAll trigger mechanics
+  const visibleServices = showAll ? services : services.slice(0, 9);
+
   return (
-    <section className="bg-white py-16 pt-10 px-6 md:px-16 lg:px-24 select-none">
-      <div className="max-w-[1280px] mx-auto">
+    <section className="bg-white py-16 px-6 md:px-16 lg:px-24 select-none">
+      <div className="container">
 
         {/* Header Title Section */}
         <div className="mb-16 text-center">
@@ -213,59 +273,32 @@ export default function ZoomServicesSection() {
           </h2>
         </div>
 
-        {/* Dynamic Grid Layout Layer with transition limits */}
-        <div 
-          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-14 gap-y-16 relative transition-all duration-100 ease-in-out overflow-hidden ${
-            showAll ? 'max-h-[2000px]' : 'max-h-[740px] md:max-h-[460px] lg:max-h-[580px]'
-          }`}
+        {/* Dynamic Grid Layout Wrapper with explicit height limit transitions */}
+        <div
+          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-14 gap-y-16 relative transition-all duration-500 ease-in-out ${showAll ? 'max-h-[3000px]' : 'max-h-[1600px] md:max-h-[800px] lg:max-h-[620px] overflow-hidden'
+            }`}
         >
-          {services.map((item, index) => {
-            const isThirdRow = index >= 9;
+          {visibleServices.map((item, index) => (
+            <ServiceCard key={index} item={item} index={index} />
+          ))}
 
-            return (
-              <div 
-                key={index} 
-                className={`flex flex-col items-start space-y-4 transition-all duration-700 ease-in-out ${
-                  isThirdRow 
-                    ? `animate-fadeIn ${showAll ? 'opacity-100 blur-0' : 'opacity-40 blur-[3px]'}` 
-                    : 'opacity-100 blur-0'
-                }`}
-              >
-                {/* Icon Container with isolated transition control */}
-                <div className="w-12 h-12 bg-[#F0F4F9] rounded-xl flex items-center justify-center shadow-sm transition-all duration-700">
-                  {item.icon}
-                </div>
-
-                {/* Service Title */}
-                <div className="pt-1">
-                  <h3 className="text-lg md:text-[20px] font-bold text-[#131619] tracking-tight leading-snug">
-                    {item.title}
-                  </h3>
-                </div>
-
-                {/* Description Text Body */}
-                <p className="text-[#525A65] text-[14px] md:text-[15px] leading-relaxed font-normal max-w-sm">
-                  {item.description}
-                </p>
-              </div>
-            );
-          })}
-
-          {/* Absolute gradient overlay over the third row frame layer */}
-          {!showAll && (
-            <div className="absolute bottom-0 left-0 right-0 h-50 bg-gradient-to-t from-white via-white/60 to-transparent pointer-events-none transition-opacity duration-500 z-10" />
+          {/* Masking gradient layer used exclusively while structure remains truncated */}
+          {!showAll && services.length > 6 && (
+            <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-white via-white/80 to-transparent pointer-events-none z-10" />
           )}
         </div>
 
-        {/* Centralized View More Trigger System */}
-        <div className="mt-10 flex justify-center relative z-20">
-          <button
-            onClick={() => setShowAll(!showAll)}
-            className="px-6 py-2.5 border border-[#2D8CFF] text-[#2D8CFF] bg-white rounded-lg text-sm font-semibold hover:bg-[#2D8CFF] hover:text-white"
-          >
-            {showAll ? 'View Less' : 'View More'}
-          </button>
-        </div>
+        {/* Trigger Button Controller */}
+        {services.length > 6 && (
+          <div className="mt-14 flex justify-center relative z-20">
+            <button
+              onClick={() => setShowAll(!showAll)}
+              className="px-6 py-2.5 border border-[#2D8CFF] text-[#2D8CFF] bg-white rounded-lg text-sm font-semibold transition-all duration-300 hover:bg-[#2D8CFF] hover:text-white active:scale-95"
+            >
+              {showAll ? 'View Less' : 'View More'}
+            </button>
+          </div>
+        )}
 
       </div>
     </section>

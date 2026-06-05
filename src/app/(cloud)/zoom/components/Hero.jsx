@@ -99,13 +99,10 @@ const productIcons = [
 
 export default function HeroSection() {
   return (
-    <section className=" ">
+    <section className="min-h-[80vh] flex items-center">
       <div
-        className="relative w-full h-full   flex items-center overflow-hidden  pt-8 pb-4  text-white"
-
-      >
+        className="relative w-full h-full flex items-center overflow-hidden  pt-8 pb-4  text-white">
         <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-
           {/* Left Content Column */}
           <div className="lg:col-span-6 flex flex-col items-start space-y-6">
             <span className="bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-sm font-medium border border-white/10 tracking-wide">
@@ -137,7 +134,7 @@ export default function HeroSection() {
           {/* Right Dashboard Graphics Column */}
           <div className="lg:col-span-6 relative w-full  select-none flex flex-col gap-12">
 
-            <div mb-5>
+            <div className='mb-5'>
               <img src="/revamp/zoom/ai-companion.png" alt="" className="w-60" />
 
             </div>
