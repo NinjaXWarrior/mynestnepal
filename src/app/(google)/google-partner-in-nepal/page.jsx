@@ -1,22 +1,19 @@
-import Testimonials from "@/components/home/Testimonials";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import TopHeader from "@/components/TopHeader";
-import AccessResources from "./components/AccessResources";
-import EmpowerTeam from "./components/EmpowerTeam";
-import FAQS from "./components/FAQS";
-import Functionality from "./components/Functionality";
-import GoogleCloudServices from "./components/GoogleCloudServices";
-import GoogleMarquee from "./components/GoogleMarquee";
-import Hero from "./components/Hero";
+import Benefits from "./components/Benefits";
+import GoogleCloudPlans from "./components/GoogleCloudPlans";
+import NewHero from "./components/NewHero";
 import SEOSchema from "./components/SEOSchema";
-import Services from "./components/Services";
-import WhyGoogle from "./components/WhyGoogle";
-import Workspace from "./components/Workspace";
+import GoogleMarquee from "./components/TextMarquee";
+import WhyChoose from "./components/WhyChoose";
+import WorkSpace from "./components/WorkSpace";
+import WorkspaceSegments from "./components/WorkspaceSegments";
+import WorkspaceServices from "./components/WorkspaceService";
 
 export const metadata = {
-  metadataBase: new URL("https://nestnepal.com"),
+  metadataBase: new URL("https://nestnepal.com/"),
 
   title: "Google Partner in Nepal | Workspace & Cloud Solutions | Nest Nepal",
   keywords:
@@ -44,16 +41,17 @@ const page = () => {
       <TopHeader />
       <Header />
       <SEOSchema />
-      <Hero />
+      <NewHero />
+      {/* <Hero /> */}
       <GoogleMarquee />
-      <Services />
-      <AccessResources />
-      <GoogleCloudServices />
-      <Functionality />
-      <WhyGoogle />
-      <Workspace />
-      <EmpowerTeam />
-      <Testimonials />
+      <WhyChoose />
+      <WorkspaceServices />
+      <WorkspaceSegments />
+      <Benefits />
+      <WorkSpace />
+      <GoogleCloudPlans />
+
+
       <Why />
       {/* <FAQS /> */}
       <Footer />

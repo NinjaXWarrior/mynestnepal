@@ -101,7 +101,7 @@ export default function HeroSection() {
   return (
     <section className=" ">
     <div 
-      className="relative w-full h-full   flex items-center overflow-hidden  pt-8 pb-4  text-white"
+      className="relative w-full h-full  pb-12 flex items-center overflow-hidden  pt-8  text-white"
     
     >
       <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
@@ -113,11 +113,11 @@ export default function HeroSection() {
           </span>
           
           <h1 className=" tracking-tight ">
-            Zoom Partner in Nepal for Modern Communication & Collaboration
+            Zoom Partner in Nepal for Business Communication 
           </h1>
           
           <p className="text-slate-200  text-base md:text-lg leading-relaxed max-w-xl">
-            Make business communication easier with Zoom in Nepal. From virtual meetings, webinars, and team collaboration to cloud communication, Nest Nepal provides complete Zoom deployment and support according to your business needs.
+            Nest Nepal, an authorized Zoom partner, makes your business communication easier. From online meetings and webinars to team chat and cloud calls, we handle your complete setup and support based on your business needs. 
           </p>
           
           <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">

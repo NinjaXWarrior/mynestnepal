@@ -3,27 +3,7 @@ import React from 'react';
 
 export default function CopilotFeaturesDark() {
     const features = [
-        {
-            title: "Think deeper",
-            bgColor: "bg-[#D9D2EC]", // Soft lavender/purple
-            element: "/revamp/microsoft/quickresponse.webp",
-            desc: "Get intelligent answers, deeper insights, and contextual explanations to make faster and more informed business decisions."
-        },
-        {
-            title: "Rich Visual Responses",
-            bgColor: "bg-[#E6E4D9]", // Warm concrete gray
-            element: "/revamp/microsoft/visualresponse.webp",
-            desc: "Receive visually enhanced answers with images, summaries, charts, and real-time web information for better understanding."
-
-        },
-        {
-            title: "Upload and Analyze Files",
-            bgColor: "bg-[#C4D6C6]", // Sage muted green
-            element: "/revamp/microsoft/upload.webp",
-            desc: "Upload PDFs, spreadsheets, and documents to quickly summarize, analyze, and extract important information. "
-
-        },
-        {
+                {
             title: "AI-Powered Content Summaries ",
             bgColor: "bg-[#E6CEB8]", // Earthy tan
             element: "/revamp/microsoft/topicintopodcast.webp",
@@ -31,19 +11,42 @@ export default function CopilotFeaturesDark() {
 
         },
         {
+            title: "Think deeper",
+            bgColor: "bg-[#D9D2EC]", // Soft lavender/purple
+            element: "/revamp/microsoft/quickresponse.webp",
+            desc: "Get intelligent answers, deeper insights, and contextual explanations to make faster business decisions. "
+        },
+               {
             title: "Get your Copilot Daily",
             bgColor: "bg-[#BDC5BC]", // Steel green mix
             element: "/revamp/microsoft/copilotdaily.webp",
-            desc: "Stay informed with daily summaries, business insights, news updates, and task recommendations tailored to your workflow. "
+            desc: "Stay informed with daily summaries, business insights, news updates, and personalized task recommendations."
 
         },
+
+ 
         {
             title: "Connect Your Apps",
             bgColor: "bg-[#E6E3DB]", // Soft off-white linen
             element: "/revamp/microsoft/connect.webp",
-            desc: "Integrate Microsoft Copilot with OneDrive, Outlook, Google Drive, Gmail, and more for seamless productivity."
+            desc: "Integrate Microsoft Copilot with OneDrive, Outlook, Google Drive, Gmail, and other business tools."
 
-        }
+        },
+        {
+            title: "Rich Visual Responses",
+            bgColor: "bg-[#E6E4D9]", // Warm concrete gray
+            element: "/revamp/microsoft/visualresponse.webp",
+            desc: "Receive visually enhanced answers with images, summaries, charts, and real-time insights for clarity. "
+
+        },
+        {
+            title: "Upload and Analyze Files",
+            bgColor: "bg-[#C4D6C6]", // Sage muted green
+            element: "/revamp/microsoft/upload.webp",
+            desc: "Upload PDFs, spreadsheets, and documents to quickly summarize, analyze, and extract important data. "
+
+        },
+
     ];
 
     return (

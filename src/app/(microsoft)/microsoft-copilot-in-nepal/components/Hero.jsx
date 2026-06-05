@@ -33,14 +33,15 @@ const Hero = () => {
                   "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[48px]  md:leading-[55px]! lg:max-w-xl "
                 }
               >
-                Transform Business Productivity with Microsoft Copilot in Nepal
+                Microsoft Copilot in Nepal: Your AI Assistant for Modern Business
               </h1>
               <p
                 className={
                   "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
-                Enhance the way your team works with Microsoft Copilot, delivering smarter collaboration, faster workflows, and AI assistance for everyday business tasks.
+                Enhance the way your team works with Microsoft Copilot, delivering smarter collaboration, faster workflows, and AI assistance for everyday business tasks. 
+
               </p>
               <ul
                 className={

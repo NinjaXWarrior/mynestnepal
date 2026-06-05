@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helvetica Now Display - Font Family Demo</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Now Display', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 60px 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 18px;
+            font-weight: 300;
+            color: #666;
+            margin-bottom: 50px;
+        }
+
+        .font-showcase {
+            display: grid;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .font-item {
+            border-left: 4px solid #667eea;
+            padding-left: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .font-item:hover {
+            transform: translateX(10px);
+        }
+
+        .font-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #999;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .font-sample {
+            font-size: 36px;
+            line-height: 1.4;
+            color: #333;
+        }
+
+        .weight-100 { font-weight: 100; }
+        .weight-100-italic { font-weight: 100; font-style: italic; }
+        .weight-200 { font-weight: 200; }
+        .weight-200-italic { font-weight: 200; font-style: italic; }
+        .weight-250 { font-weight: 250; }
+        .weight-250-italic { font-weight: 250; font-style: italic; }
+        .weight-300 { font-weight: 300; }
+        .weight-300-italic { font-weight: 300; font-style: italic; }
+        .weight-400 { font-weight: 400; }
+        .weight-400-italic { font-weight: 400; font-style: italic; }
+        .weight-500 { font-weight: 500; }
+        .weight-500-italic { font-weight: 500; font-style: italic; }
+        .weight-700 { font-weight: 700; }
+        .weight-700-italic { font-weight: 700; font-style: italic; }
+        .weight-800 { font-weight: 800; }
+        .weight-800-italic { font-weight: 800; font-style: italic; }
+        .weight-900 { font-weight: 900; }
+        .weight-900-italic { font-weight: 900; font-style: italic; }
+        .weight-950 { font-weight: 950; }
+        .weight-950-italic { font-weight: 950; font-style: italic; }
+
+        .paragraph-demo {
+            margin-top: 60px;
+            padding: 40px;
+            background: #f8f9fa;
+            border-radius: 12px;
+        }
+
+        .paragraph-demo h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .paragraph-demo p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .usage-section {
+            margin-top: 60px;
+            padding: 40px;
+            background: #2d3748;
+            color: white;
+            border-radius: 12px;
+        }
+
+        .usage-section h2 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .usage-section pre {
+            background: #1a202c;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .usage-section code {
+            color: #68d391;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            .font-sample {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Helvetica Now Display</h1>
+        <p class="subtitle">Complete Font Family Showcase - All Weights & Styles</p>
+
+        <div class="font-showcase">
+            <div class="font-item">
+                <div class="font-label">Hairline (100)</div>
+                <div class="font-sample weight-100">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Hairline Italic (100 Italic)</div>
+                <div class="font-sample weight-100-italic">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Thin (200)</div>
+                <div class="font-sample weight-200">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Thin Italic (200 Italic)</div>
+                <div class="font-sample weight-200-italic">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Extra Light (250)</div>
+                <div class="font-sample weight-250">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Extra Light Italic (250 Italic)</div>
+                <div class="font-sample weight-250-italic">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Light (300)</div>
+                <div class="font-sample weight-300">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Light Italic (300 Italic)</div>
+                <div class="font-sample weight-300-italic">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Regular (400)</div>
+                <div class="font-sample weight-400">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Regular Italic (400 Italic)</div>
+                <div class="font-sample weight-400-italic">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Medium (500)</div>
+                <div class="font-sample weight-500">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Medium Italic (500 Italic)</div>
+                <div class="font-sample weight-500-italic">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Bold (700)</div>
+                <div class="font-sample weight-700">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Bold Italic (700 Italic)</div>
+                <div class="font-sample weight-700-italic">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Extra Bold (800)</div>
+                <div class="font-sample weight-800">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Extra Bold Italic (800 Italic)</div>
+                <div class="font-sample weight-800-italic">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Black (900)</div>
+                <div class="font-sample weight-900">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Black Italic (900 Italic)</div>
+                <div class="font-sample weight-900-italic">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Extra Black (950)</div>
+                <div class="font-sample weight-950">The quick brown fox jumps over the lazy dog</div>
+            </div>
+
+            <div class="font-item">
+                <div class="font-label">Extra Black Italic (950 Italic)</div>
+                <div class="font-sample weight-950-italic">The quick brown fox jumps over the lazy dog</div>
+            </div>
+        </div>
+
+        <div class="paragraph-demo">
+            <h2>Paragraph Example</h2>
+            <p style="font-weight: 300;">
+                Helvetica Now Display is a modern reinterpretation of one of the most iconic typefaces in history. 
+                Designed with optical adjustments for display sizes, it offers exceptional legibility and aesthetic appeal.
+            </p>
+            <p style="font-weight: 400;">
+                The font family includes a comprehensive range of weights from Hairline to Extra Black, 
+                each with matching italic styles. This versatility makes it perfect for headlines, 
+                branding, and editorial design.
+            </p>
+            <p style="font-weight: 700;">
+                With its clean lines and balanced proportions, Helvetica Now Display brings Swiss design 
+                principles into the contemporary digital age, maintaining the timeless elegance that made 
+                Helvetica a design standard.
+            </p>
+        </div>
+
+        <div class="usage-section">
+            <h2>How to Use</h2>
+            <pre><code>&lt;!-- Link the stylesheet in your HTML --&gt;
+&lt;link rel="stylesheet" href="fonts/stylesheet.css"&gt;
+
+&lt;!-- Apply the font family in your CSS --&gt;
+body {
+  font-family: 'Helvetica Now Display', sans-serif;
+}
+
+/* Use different weights */
+.hairline { font-weight: 100; }
+.thin { font-weight: 200; }
+.extra-light { font-weight: 250; }
+.light { font-weight: 300; }
+.regular { font-weight: 400; }
+.medium { font-weight: 500; }
+.bold { font-weight: 700; }
+.extra-bold { font-weight: 800; }
+.black { font-weight: 900; }
+.extra-black { font-weight: 950; }
+
+/* Italic styles */
+.italic { font-style: italic; }</code></pre>
+        </div>
+    </div>
+</body>
+</html>

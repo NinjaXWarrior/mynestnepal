@@ -635,7 +635,7 @@ export default function NewHero() {
         {/* Left Side: Content Column */}
         <div className="lg:col-span-6 flex flex-col items-start space-y-6">
           <span className="g-partner-hero px-4 py-1.5 rounded-full text-xs font-bold text-gray-700  border-white/80 tracking-wide shadow-sm">
-            Partners
+            Google Partner
           </span>
 
           <h1 className="text-4xl md:text-[48px] font-bold leading-[1.15] text-gray-900 tracking-tight ">
@@ -643,9 +643,9 @@ export default function NewHero() {
           </h1>
 
           <p className="text-gray-600 text-sm md:text-base leading-relaxed max-w-xl font-normal">
-            Enhance the way your team works with Google Workspace, Cloud, and
-            productivity tools. Nest Nepal provides complete deployment,
-            migration, and support according to your business needs.
+            Enhance your business with Google's complete ecosystem. Nest Nepal
+            provides expert guidance, seamless migration, and 24/7 local support
+            specific to your needs.
           </p>
 
           {/* Action Buttons */}
@@ -653,13 +653,13 @@ export default function NewHero() {
           <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
             <a href="https://wa.me/+9779815111199">
               <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-3 rounded-lg transition  text-center w-full sm:w-auto text-sm">
-                Talk to an Expert
+                View Plans
               </button>
             </a>
             <button
               onClick={() => setIsModalOpen(true)}
               aria-label="Get a quotation"
-              className="bg-white/40 hover:bg-white/60 active:bg-white/80 text-gray-800 font-semibold px-7 py-3.5 rounded-lg border border-gray-300 transition text-center w-full sm:w-auto text-sm"
+              className="bg-white/40 hover:bg-white/60 active:bg-white/80 text-gray-800 font-semibold px-7 py-3 rounded-lg border border-gray-300 transition text-center w-full sm:w-auto text-sm"
             >
               Get a quotation
             </button>

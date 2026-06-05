@@ -101,7 +101,7 @@ function EachPlans({
           </div>
           <div className="flex flex-col items-start w-full py-2">
             <div className="flex items-end justify-start mb-3">
-              <div className={`text-5xl font-bold ` }>
+              <div className={`text-5xl font-semibold ` }>
                 <span className="text-lg">Rs.</span>
                 {offer && offer === "active" ? (
                   <>

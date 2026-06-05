@@ -19,6 +19,7 @@ const SecureSectionReusable = ({
   btnText = "Buy a domain",
   btnClass = "bg-[#3174F0] text-white ",
   iconClass,
+  badge
 }) => {
   return (
     <div

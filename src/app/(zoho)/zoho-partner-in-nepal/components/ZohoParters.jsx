@@ -1,6 +1,8 @@
+"use client";
 import React from 'react';
 
 export default function ZohoProductsSection() {
+    const [showAll, setShowAll] = React.useState(false);
     // Mock data representing the grid items
     const products = [
         { id: 1, name: 'SalesIQ', iconColor: 'text-red-500', iconType: 'cube' },
@@ -13,58 +15,9 @@ export default function ZohoProductsSection() {
     ];
 
     // Tripling the array to match your 3-row layout structure in the image
-    const allProducts = [...products, ...products, ...products];
+    const allProducts = [...products, ...products, ...products, ...products];
 
-    // Helper function to render simple SVG icons based on the type
-    const renderIcon = (type, colorClass) => {
-        const baseClass = `w-8 h-8 ${colorClass}`;
-        switch (type) {
-            case 'cube':
-                return (
-                    <svg className={baseClass} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-5.25v9" />
-                    </svg>
-                );
-            case 'funnel':
-                return (
-                    <svg className={baseClass} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M12 3c2.755 0 5.455.232 8.083.678.533.09.917.556.917 1.096v1.044a2.25 2.25 0 01-.659 1.591l-5.432 5.432a2.25 2.25 0 00-.659 1.591v2.927a2.25 2.25 0 01-1.244 2.013L9.75 21v-6.568a2.25 2.25 0 00-.659-1.591L3.659 7.409A2.25 2.25 0 013 5.818V4.774c0-.54.384-1.006.917-1.096A48.32 48.32 0 0112 3z" />
-                    </svg>
-                );
-            case 'link':
-                return (
-                    <svg className={baseClass} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
-                    </svg>
-                );
-            case 'mail-arrow':
-                return (
-                    <svg className={baseClass} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
-                    </svg>
-                );
-            case 'megaphone':
-                return (
-                    <svg className={baseClass} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
-                    </svg>
-                );
-            case 'envelope':
-                return (
-                    <svg className={baseClass} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
-                    </svg>
-                );
-            case 'folder':
-                return (
-                    <svg className={baseClass} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 12.75V12A2.25 2.25 0 014.5 9.75h15A2.25 2.25 0 0121.75 12v.75m-19.5 0A2.25 2.25 0 004.5 15h15a2.25 2.25 0 002.25-2.25m-19.5 0v.243a2.25 2.25 0 001.07 1.916l7.5 4.615a2.25 2.25 0 002.36 0l7.5-4.615a2.25 2.25 0 001.07-1.916V12.75" />
-                    </svg>
-                );
-            default:
-                return null;
-        }
-    };
+ 
 
     return (
         <section id='all-products' className=" py-16  px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-[#FFDA99] to-[#FFF2E0]"
@@ -74,23 +27,23 @@ export default function ZohoProductsSection() {
 
                 {/* Header Section */}
                 <h2 className="text-4xl font-bold text-gray-900 tracking-tight sm:text-5xl">
-                    Explore Zoho Products
+                    Featured Zoho Products
                 </h2>
                 <p className="mt-4 text-base sm:text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed">
-                    Give life to your data-driven insights with the Ultimate tool you need to create and connect.
-                    Supercharge your Microsoft today.
+                   Access a wide range of Zoho applications that help businesses handle sales, support, finance, and collaboration in one connected ecosystem.
+
                 </p>
 
                 {/* Product Cards Grid */}
                 <div className="mt-14 flex gap-8 items-center justify-between flex-wrap">
-                    {allProducts.map((product, index) => {
+                    {allProducts.slice(0, showAll ? allProducts.length : 21).map((product, index) => {
                         // Replicating the fade effect on the 3rd row seen in the original image
                         const isLastRow = index >= 14;
 
                         return (
                             <div
                                 key={index}
-                                className={` relative overflow-hidden rounded-b-2xl p-5 size-40  flex flex-col items-center justify-center group    transition-shadow duration-200 cursor-pointer ${isLastRow ? 'opacity-40' : 'opacity-100'
+                                className={` relative overflow-hidden rounded-b-2xl p-5 size-40  flex flex-col items-center justify-center group    transition-shadow duration-200 cursor-pointer ${(isLastRow && !showAll) ? 'opacity-40' : 'opacity-100'
                                     }`}
                             >
                                 <div className="absolute inset-0 ">
@@ -120,8 +73,10 @@ export default function ZohoProductsSection() {
 
                 {/* Action Button */}
                 <div className="mt-12">
-                    <button className="inline-flex items-center justify-center px-6 py-2.5 border border-blue-500 text-blue-600 font-medium  rounded-lg hover:bg-blue-50 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
-                        View More
+                    <button
+                    onClick={() => setShowAll(!showAll)}
+                    className="inline-flex items-center justify-center px-6 py-2.5 border border-blue-500 text-blue-600 font-medium  rounded-lg hover:bg-blue-50 transition-colors duration-200 focus:outline-none ">
+                      {showAll ? 'Show Less' : 'Show All Products'}
                     </button>
                 </div>
 

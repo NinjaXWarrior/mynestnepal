@@ -181,7 +181,7 @@ function Plans() {
           >
             {" "}
             <EachPlans
-              height={"min-h-[1070px]"}
+              height={"min-h-[1070px] bg-white/50"}
               border="border-[2px] border-[#e5e7eb]"
               productTitle="Office LTSC Standard for Mac 2024"
               productMoto="Boost Your Productivity with Office LSTC Standard For Mac"
@@ -265,7 +265,7 @@ function Plans() {
             </EachPlans>
             <EachPlans
               border="border-y-[2px] border-[#e5e7eb]"
-              height={"min-h-[1070px]"}
+              height={"min-h-[1070px] bg-white/50"}
               productTitle="Office LTSC Standard 2024"
               productMoto="Elevate Your Workflow with Office LSTC Standard for Windows 2024"
               price={updatedPrices["office-ltsc-standard-2024"].annually}
@@ -346,7 +346,7 @@ function Plans() {
             </EachPlans>
             <EachPlans
               border="border-[2px] border-[#e5e7eb]"
-              height={"min-h-[1070px]"}
+              height={"min-h-[1070px] bg-white/50"}
               productTitle="Office LTSC Professional Plus 2024"
               productMoto="Enhance Your Efficiency with Office LSTC Professional Plus 2024"
               featured={true}
@@ -438,7 +438,7 @@ function Plans() {
               </div>
             </EachPlans>
             <EachPlans
-              height={"min-h-[1070px]"}
+              height={"min-h-[1070px] bg-white/50"}
               border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
               productTitle="Apps for business"
               productMoto="Transform Your Business with 365 Apps for Business"

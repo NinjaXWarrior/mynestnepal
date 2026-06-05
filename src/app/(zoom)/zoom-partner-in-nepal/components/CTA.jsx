@@ -23,7 +23,7 @@ Nest Nepal helps businesses deploy, manage, and optimize Zoom services. Our team
         </p>
         <Link href="https://myaccount.nestwebhost.com/">
         <button className="self-start rounded-sm bg-[#ffffff] text-[#000000] font-semibold px-7 py-2.5 text-sm transition-colors duration-200 shadow-sm ">
-          Get Started
+          Learn More
         </button>
         </Link>
       </div>

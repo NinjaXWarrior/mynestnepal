@@ -793,7 +793,7 @@ export default function WorkspaceServices() {
       <div className="container w-full text-center">
         {/* Main Heading */}
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-normal text-slate-800 tracking-tight mb-16">
-          What Services do we provide?
+          What’s Included in Our Google Services?
         </h2>
 
         {/* Value Propositions Grid */}
@@ -852,7 +852,7 @@ export default function WorkspaceServices() {
               <div className="transition-transform duration-200 group-hover:scale-110">
                 {service.icon}
               </div>
-              <span className="text-xs text-nowrap lg:text-sm text-slate-600 font-medium text-center break-words max-w-[70px]">
+              <span className="text-xs text-nowrap lg:text-sm text-slate-600 font-medium text-center wrap-break-words max-w-[70px]">
                 {service.name}
               </span>
             </div>

@@ -6,7 +6,7 @@ import { CheckIcon } from "@/icons/CheckIcon";
 function LeftRight(props) {
   return (
     <section
-      className="container flex lg:w-full my-24"
+      className="container flex lg:w-full my-12"
       style={props.style ? props.style : null}
     >
       <div className="flex flex-col lg:flex-row justify-around gap-6 items-center w-full">
@@ -36,9 +36,9 @@ function LeftRight(props) {
             {props.des}
           </div>
           {props.points && (
-            <div className=" text-[14px] sm:text-[16px] mt-4 sm:mt-8 ">
+            <div className=" text-[14px] sm:text-[16px] mt-4 sm:mt-4 ">
               {props.points.map((point, index) => (
-                <div key={index} className="mt-6 first:mt-0">
+                <div key={index} className="mt-2 first:mt-0">
                   <ul>
                     <li
                       className={`flex gap-2 items-center text-gray-800 max-w-[600px]`}
@@ -65,7 +65,7 @@ function LeftRight(props) {
             </div>
           )}
         </div>
-        <div className="order-0 md:order-1 right-image rounded-2xl relative">
+        <div className={`order-0 md:order-1 right-image rounded-2xl relative ${props.imageContainerClass}`}>
           <Image
             width={700}
             height={700}

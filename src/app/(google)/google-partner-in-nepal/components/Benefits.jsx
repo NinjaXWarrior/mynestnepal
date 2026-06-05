@@ -7,13 +7,13 @@ import "../index.css";
 const Benefits = () => {
   const services = [
     {
-      title: "Connected Team Workspace  ",
+      title: "Professional Business Email",
       description:
-        "Create, edit, and organize files in one workspace for seamless collaboration across teams and departments.",
+        "Secure, custom domain email with advanced spam protection and seamless access across all devices. ",
       image: "/revamp/google/icon.svg",
     },
     {
-      title: "Smart PDF Management",
+      title: "Smart PDF Tools",
       description:
         "View, annotate, and manage PDFs securely while optimizing document workflows and team collaboration.",
       image: "/revamp/google/icon1.svg",
@@ -21,7 +21,7 @@ const Benefits = () => {
     {
       title: "Intelligent File Search",
       description:
-        "Locate important files instantly with smart search tools that improve accessibility and save valuable time.",
+        "Locate important files instantly with smart search tools that improve accessibility and efficiency.",
       image: "/revamp/google/icon2.svg",
     },
     {
@@ -33,7 +33,7 @@ const Benefits = () => {
     {
       title: "Real-Time Collaboration",
       description:
-        "Collaborate on documents simultaneously with live editing, comments, and suggestions that keep teams aligned.",
+        "Collaborate on documents with live editing, comments, and suggestions that keep teams aligned.",
       image: "/revamp/google/icon4.svg",
     },
     {
@@ -50,14 +50,14 @@ const Benefits = () => {
         <div className="flex flex-col justify-center items-center md:pb-12">
           <h2
             className={
-              "text-start md:text-center font-semibold text-[22px] sm:text-3xl lg:text-[44px] sm:leading-[40px] lg:leading-[52px] text-[#FFFFFF] max-w-[600px] "
+              "text-center md:text-center font-semibold text-[22px] sm:text-3xl mt-4 lg:text-[40px] sm:leading-[40px] lg:leading-[52px] text-[#FFFFFF]"
             }
           >
-            How Businesses Use Google Workspace to Succeed Online{" "}
+            How Businesses Use Google Services to Succeed Online
           </h2>
-          <p className="text-[#3F3F3F] max-w-xl text-center">
-            See how teams use Google Workspace to simplify work with connected
-            tools and real-time collaboration.
+          <p className="text-[#3F3F3F] max-w-xl text-center mt-2">
+            See how teams use Google Services to simplify work with connected
+            tools.
           </p>
         </div>
 
@@ -85,7 +85,7 @@ const Benefits = () => {
                   </p>
                   <p
                     className={
-                      "font-[400] text-xs sm:text-base leading-5 text-[#3F3F3F] max-w-70 wrap-break-word "
+                      "font-[400] text-xs sm:text-sm leading-5 text-[#3F3F3F] max-w-70 wrap-break-word "
                     }
                   >
                     {data.description}

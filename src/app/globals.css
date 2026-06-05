@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+/* ---------- Font Weight Custom Utilities ---------- */
+@layer utilities {
+  .font-hairline {
+    font-weight: 100;
+  }
+  .font-extralight-250 {
+    font-weight: 250;
+  }
+  .font-extrablack {
+    font-weight: 950;
+  }
+}
+
 /* ---------- CSS Variables ---------- */
 :root {
   --background: hsl(0 0% 100%);
@@ -341,12 +354,12 @@ background-position: center;
 
 
 h2 {
-  @apply text-[28px] md:text-[40px] font-semibold tracking-[-0.8px] text-[#242424] 
+  @apply text-[28px] md:text-[40px] font-[700] tracking-[-0.8px] text-[#242424] 
 }
 
 
 h1 {
-    @apply font-bold text-[30px] md:text-[48px]  leading-[110%] sm:leading-[120%] md:leading-[100%] tracking-[-0.01em] lg:leading-[53px];
+    @apply  text-[30px] md:text-[48px]  leading-[110%] sm:leading-[120%] md:leading-[100%] tracking-[-0.01em] lg:leading-[53px] font-[700];
   }
 
 
@@ -381,3 +394,7 @@ box-shadow: 0 4px 21px 0 rgba(0, 0, 0, 0.03);
         max-width: 88rem /* 1408px */;
     }
 }
+
+
+
+/* Removed old @font-face - fonts are now handled by Next.js localFont in helvetica.js */

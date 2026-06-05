@@ -2,9 +2,9 @@ import Component from "@/components/ui/text-marquee";
 import React from "react";
 
 const marqueeItems = [
-  "Cloud Solutions",
-  "Seamless Collaboration",
-  "Business Growth",
+  "Authorized Google Partner ",
+  "Modern Workspace Solutions",
+  "Google Technology Partner",
 ];
 
 export default function GoogleMarquee() {
