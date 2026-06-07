@@ -1,18 +1,17 @@
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import CustomizedSolution from "@/components/reusables/CustomizedSolution";
 import Why from "@/components/reusables/Why";
-import FAQS from "./component/FAQS";
-import Hero from "./component/Hero";
-import Workspace from "./component/Workspace";
-import TrustedBy from "@/components/home/TrustedBy";
-import HostingPlans from "./component/HostingPlans";
-import Testimonials from "@/components/home/Testimonials";
 import { Suspense } from "react";
+import FAQS from "./component/FAQS";
+import Functionality from "./component/Functionality";
+import Hero from "./component/Hero";
+import HostingPlans from "./component/HostingPlans";
 import SEOSchema from "./component/SEOSchema";
 import SEOScript from "./component/SEOScript";
-import Functionality from "./component/Functionality";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
+import Workspace from "./component/Workspace";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),

@@ -26,8 +26,7 @@ function optimize() {
         </h1> */}
         {/* <p
           className={
-            "font-poppins text-sm text-center text-[#393939] max-w-[905px] mx-auto tracking-wider " +
-            poppinsfont
+            "font-poppins text-sm text-center text-[#393939] max-w-[905px] mx-auto tracking-wider " 
           }
         >
           Simplify your workflow: Connect Adobe with Nest Nepal’s services to

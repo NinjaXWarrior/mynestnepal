@@ -39,8 +39,7 @@ const WhatIsGCP = () => {
       <div className="mt-20 w-full hidden lg:grid grid-cols-4 gap-8 items-center justify-center relative">
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
-            poppinsfont
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " 
           }
         >
           01
@@ -48,8 +47,7 @@ const WhatIsGCP = () => {
         </div>
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
-            poppinsfont
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " 
           }
         >
           02
@@ -57,8 +55,7 @@ const WhatIsGCP = () => {
         </div>
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
-            poppinsfont
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " 
           }
         >
           03
@@ -66,8 +63,7 @@ const WhatIsGCP = () => {
         </div>
         <div
           className={
-            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " +
-            poppinsfont
+            "w-full flex flex-col items-center justify-center gap-4 text-[#F2F2F2] text-[70px] font-bold relative " 
           }
         >
           04

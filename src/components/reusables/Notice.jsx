@@ -16,8 +16,7 @@ export default function Notice() {
       <div className="container  flex justify-between items-center gap-4 text-white w-full">
         <div
           className={
-            " text-sm md:text-base flex justify-center items-center w-full font-semibold" +
-            poppinsfont
+            " text-sm md:text-base flex justify-center items-center w-full font-semibold" 
           }
         >
         </div>

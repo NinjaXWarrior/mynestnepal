@@ -88,8 +88,7 @@ const NavigationMenuLink = React.forwardRef(
         <button
           type="button"
           class={
-            "mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400 " +
-            poppinsfont
+            "mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400 " 
           }
         >
           <div

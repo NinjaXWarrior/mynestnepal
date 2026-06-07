@@ -15,8 +15,7 @@ function BiginBenefits() {
         </h2>
         <h3
           className={
-            "text-[#707070] text-sm sm:text-base mt-3 sm:mt-6 max-w-4xl mx-auto " +
-            poppinsfont
+            "text-[#707070] text-sm sm:text-base mt-3 sm:mt-6 max-w-4xl mx-auto " 
           }
         >
           Maximize your website's efficiency, security, and flexibility with our

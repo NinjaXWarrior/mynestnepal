@@ -1,21 +1,22 @@
-import { poppinsfont } from "@/components/font/poppins";
-import Link from "next/link";
 import React from "react";
+import Link from "next/link";
 
-const NavItem = ({
+const NavItem = React.memo(({
   href,
   menuName,
   menuDesc,
   handleNavbarContentState,
   children,
+  descColor = "text-left text-[14px] tracking-wide opacity-75",
+  hoverBorderColor = "hover:border-[#BECAFF]",
 }) => {
   return (
     <Link href={href} onClick={() => handleNavbarContentState("child")}>
       <button
         type="button"
         className={
-          "mr-2 inline-flex w-[90%] h-fit items-start rounded-xl p-3 text-center hover:bg-[rgba(242,245,255,0.5)] border border-transparent hover:border-[#BECAFF] cursor-pointer " +
-          poppinsfont
+          "mr-2 inline-flex w-[90%] h-fit items-start rounded-xl p-3 text-center hover:bg-[rgba(242,245,255,0.5)] border border-transparent cursor-pointer " +
+          hoverBorderColor
         }
       >
         <div
@@ -27,14 +28,16 @@ const NavItem = ({
           </div>
         </div>
         <div className="flex flex-col items-start justify-start gap-[2px]">
-          <div className="text-left">{menuName}</div>
-          <div className="text-left text-[12px] text-gray-500 font-[400]">
+          <div className="text-left font-medium">{menuName}</div>
+          <div className={descColor}>
             {menuDesc}
           </div>
         </div>
       </button>
     </Link>
   );
-};
+});
+
+NavItem.displayName = "NavItem";
 
 export default NavItem;

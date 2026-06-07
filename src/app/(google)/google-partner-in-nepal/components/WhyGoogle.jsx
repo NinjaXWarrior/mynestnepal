@@ -7,8 +7,7 @@ const WhyGoogle = () => {
     <div className="container text-center pt-12">
       <h2
         className={
-          "text-[22px] sm:text-3xl lg:text-4xl leading-[50px] text-[#242424] font-bold " +
-          montserratfont
+          "text-[22px] sm:text-3xl lg:text-4xl leading-[50px] text-[#242424] font-bold " 
         }
       >
         Why Google Cloud?

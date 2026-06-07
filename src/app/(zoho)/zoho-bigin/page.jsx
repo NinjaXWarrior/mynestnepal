@@ -47,7 +47,7 @@ function page() {
       }}
         whiteOverlay={false}
       >
-        <div className="absolute inset-0 z-10 bg-[#146B50]">
+        {/* <div className="absolute inset-0 z-10 bg-[#146B50]">
           <LightRays
             raysOrigin="top-left"
             raysColor="#ffffff"
@@ -63,7 +63,7 @@ function page() {
             fadeDistance={0.5}
             saturation={1}
           />
-        </div>
+        </div> */}
         <div className="relative z-20">
           <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-gray-300/5" />
           <Header
