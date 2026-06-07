@@ -5,11 +5,12 @@ import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
 import Functionality from "./components/Functionality";
-import Hero from "./components/Hero";
 import Plans from "./components/Plans";
 import SecureSectionReusable from "./components/securesection";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import TopHeader from "@/components/TopHeader";
+import NewHero from "./components/NewHero";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -57,50 +58,50 @@ export default async function page() {
 
   return (
     <>
-      {/* <TopHeader bgColor="#EAEAEA" /> */}
-      <Header />
-      <SEOScript />
-      <SEOSchema />
-      <Hero />
-      <TrustedBy />
-      {/* <TrustedBy /> */}
-      <div className="space-y-8 ">
-        <Plans />
-        <PeoplesChoice bgColor="white" />
-        <Functionality />
-        <div className=" container my-8  space-y-10">
-          <SecureSectionReusable
-            reverse={"flex-col lg:flex-row"}
-            linkShow={false}
-            list={features1}
-            link={"#"}
-            image={"/images/optimized/zohomail/zohomailright.webp"}
-            title={"Boost Productivity with Zoho Mail Hosting"}
-            content={
-              "Zoho Mail offers powerful tools and integrated features designed to simplify communication and foster seamless collaboration among team members. It ensures your business operations stay organized, efficient, and running smoothly, helping your team stay productive."
-            }
-          />
-          <SecureSectionReusable
-            reverse={"flex-col lg:flex-row-reverse"}
-            linkShow={false}
-            list={features1}
-            link={"#"}
-            image={"/images/optimized/zohomail/zohomailleft.webp"}
-            title={"Seamless Email Management with Zoho Mail Hosting"}
-            content={
-              "Zoho Mail Hosting offers a secure, reliable email solution that simplifies the way in which businesses, regardless of size, communicate. Structured to keep you organized with its user-friendly interface, Zoho Mail Hosting facilitates teamwork and guarantees secure communication."
-            }
-          />
-        </div>
-        {/* <ZiaSection /> */}
-        {/* <Consultation /> */}
-        {/* <CustomizedSolution />
+        <TopHeader />
+        <Header />
+        <SEOScript />
+        <SEOSchema />
+        <NewHero />
+        <TrustedBy />
+        {/* <TrustedBy /> */}
+        <div className="space-y-8 ">
+          <Plans />
+          <PeoplesChoice bgColor="white" />
+          <Functionality />
+          <div className=" container my-8  space-y-10">
+            <SecureSectionReusable
+              reverse={"flex-col lg:flex-row"}
+              linkShow={false}
+              list={features1}
+              link={"#"}
+              image={"/images/optimized/zohomail/zohomailright.webp"}
+              title={"Boost Productivity with Zoho Mail Hosting"}
+              content={
+                "Zoho Mail offers powerful tools and integrated features designed to simplify communication and foster seamless collaboration among team members. It ensures your business operations stay organized, efficient, and running smoothly, helping your team stay productive."
+              }
+            />
+            <SecureSectionReusable
+              reverse={"flex-col lg:flex-row-reverse"}
+              linkShow={false}
+              list={features1}
+              link={"#"}
+              image={"/images/optimized/zohomail/zohomailleft.webp"}
+              title={"Seamless Email Management with Zoho Mail Hosting"}
+              content={
+                "Zoho Mail Hosting offers a secure, reliable email solution that simplifies the way in which businesses, regardless of size, communicate. Structured to keep you organized with its user-friendly interface, Zoho Mail Hosting facilitates teamwork and guarantees secure communication."
+              }
+            />
+          </div>
+          {/* <ZiaSection /> */}
+          {/* <Consultation /> */}
+          {/* <CustomizedSolution />
       <Workspace /> */}
-        <Why />
-      </div>
+          <Why />
+        </div>
 
-      <FAQS />
-      <Footer />
+        <FAQS />
+        <Footer />
     </>
   );
 }
