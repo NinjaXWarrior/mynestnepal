@@ -7,10 +7,11 @@ import DataStrategyHero from "./components/DataStrategy";
 import FAQS from "./components/FAQS";
 import FeaturesGrid from "./components/FeatureGrid";
 import Functionality from "./components/Functionality";
-import Hero from "./components/Hero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import TopHeader from "@/components/TopHeader";
+import NewHero from "./components/NewHero";
 import ZiaSupercharge from "./components/ZiaSupercharge";
 import DulyNoted from "./DulyNote";
 
@@ -55,8 +56,8 @@ export default async function page() {
         <Why />
       </div>
 
-      <FAQS />
-      <Footer />
+        <FAQS />
+        <Footer />
     </>
   );
 }
