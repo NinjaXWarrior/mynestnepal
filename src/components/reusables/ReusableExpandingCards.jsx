@@ -225,7 +225,7 @@ const ExpandingCardsSection = ({
                       }`}
                     >
                       <p
-                        className={`text-gray-600  leading-relaxed w-[220px] md:w-[95%] transition-opacity duration-300 ${
+                        className={`text-gray-600  leading-relaxed w-[95%] transition-opacity duration-300 ${
                           showDesc ? 'opacity-100' : 'opacity-0'
                         }`}
                       >
@@ -236,7 +236,7 @@ const ExpandingCardsSection = ({
 
                   {/* Service Number */}
                   <span
-                    className={`text-4xl md:text-5xl font-bold tracking-tighter transition-colors duration-500 ${
+                    className={`text-4xl md:text-5xl mt-12 font-bold tracking-tighter transition-colors duration-500 ${
                       isExpanded ? 'text-gray-900' : 'text-black/20 group-hover:text-black/20'
                     }`}
                   >

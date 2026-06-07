@@ -21,17 +21,18 @@ background: rgba(241, 140, 70, 0.24);
     justify-content: center;
     align-items: center;
     background: transparent;
-    overflow: hidden;
+    overflow: visible !important;
 }
 
 /* Base Stage Configuration */
 .radar-stage-container {
     position: relative;
     width: 850px;
-    height: 850px;
+    height: 550px;
     display: flex;
     justify-content: center;
     align-items: center;
+    overflow: visible !important;
 }
 
 /* --- 3D Projection Engine --- */

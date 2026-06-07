@@ -29,7 +29,7 @@ const MenuSection = React.memo(({
               descColor={descColor}
               hoverBorderColor={hoverBorderColor}
             >
-              <div className={cn("h-[40px] w-[40px]", item.iconClass)}>
+              <div className={cn("h-[40px] flex justify-center items-center w-[40px]", item.iconClass)}>
                 <Image
                   src={item.icon}
                   width={item.iconSize?.w || 40}

@@ -3,13 +3,16 @@ import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
+import DataStrategyHero from "./components/DataStrategy";
 import FAQS from "./components/FAQS";
+import FeaturesGrid from "./components/FeatureGrid";
 import Functionality from "./components/Functionality";
 import Hero from "./components/Hero";
 import Plans from "./components/Plans";
-import SecureSectionReusable from "./components/securesection";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import ZiaSupercharge from "./components/ZiaSupercharge";
+import DulyNoted from "./DulyNote";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -34,68 +37,21 @@ export const metadata = {
 };
 
 export default async function page() {
-  const features1 = [
-    {
-      title: "Global edge network with response times less than 100ms.",
-    },
-    {
-      title: "Full-page caching at the edge for instant delivery.",
-    },
-    {
-      title: "Cloudflare Enterprise CDN & WAF included.",
-    },
-  ];
-  const features = [
-    "Easily manage your emails and tasks with its intuitive, user-friendly interface.",
-
-    "Synchronize inboxes and collaborate on shared email folders in real-time.",
-
-    "Stay on top of important communication with integrated task management tools.",
-
-    "Securely store your emails in the cloud and access them from anywhere.",
-  ];
 
   return (
     <>
-      {/* <TopHeader bgColor="#EAEAEA" /> */}
       <Header />
       <SEOScript />
       <SEOSchema />
       <Hero />
       <TrustedBy />
-      {/* <TrustedBy /> */}
       <div className="space-y-8 ">
         <Plans />
-        <PeoplesChoice bgColor="white" />
         <Functionality />
-        <div className=" container my-8  space-y-10">
-          <SecureSectionReusable
-            reverse={"flex-col lg:flex-row"}
-            linkShow={false}
-            list={features1}
-            link={"#"}
-            image={"/images/optimized/zohomail/zohomailright.webp"}
-            title={"Boost Productivity with Zoho Mail Hosting"}
-            content={
-              "Zoho Mail offers powerful tools and integrated features designed to simplify communication and foster seamless collaboration among team members. It ensures your business operations stay organized, efficient, and running smoothly, helping your team stay productive."
-            }
-          />
-          <SecureSectionReusable
-            reverse={"flex-col lg:flex-row-reverse"}
-            linkShow={false}
-            list={features1}
-            link={"#"}
-            image={"/images/optimized/zohomail/zohomailleft.webp"}
-            title={"Seamless Email Management with Zoho Mail Hosting"}
-            content={
-              "Zoho Mail Hosting offers a secure, reliable email solution that simplifies the way in which businesses, regardless of size, communicate. Structured to keep you organized with its user-friendly interface, Zoho Mail Hosting facilitates teamwork and guarantees secure communication."
-            }
-          />
-        </div>
-        {/* <ZiaSection /> */}
-        {/* <Consultation /> */}
-        {/* <CustomizedSolution />
-      <Workspace /> */}
+        <ZiaSupercharge />
+        <DulyNoted />
+        <DataStrategyHero />
+        <FeaturesGrid />
         <Why />
       </div>
 

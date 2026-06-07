@@ -1,5 +1,4 @@
 import HeroContentLeft from "@/components/reusables/HeroContentLeft";
-import Image from "next/image";
 import AWSAnimatedRadar from "./AWSAnimatedRadar";
 
 const Hero = () => {
@@ -72,7 +71,7 @@ const Hero = () => {
         </div>
 
         {/* Right Image Column */}
-        <div className="relative max-h-[100vh] overflow-hidden w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
+        <div className="relative  overflow- w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
           <AWSAnimatedRadar />
         </div>
       </div>
