@@ -10,14 +10,15 @@ import Footer from "@/components/layout/footer";
 import Testimonials from "@/components/home/Testimonials";
 import Why from "@/components/reusables/Why";
 import TrustedBy from "@/components/home/TrustedBy";
-import Hero from "./components/Hero";
 import Functionality from "./components/Functionality";
+import NewHero from "./components/NewHero";
 import AWSProduct from "./components/AWSProduct";
 import TextMarquee from "./components/TextMarquee";
 import WhyChoose from "./components/WhyChoose";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import AWSManagedServices from "./components/AWSManagedServices";
 import TopHeader from "@/components/TopHeader";
+import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -44,24 +45,26 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <TopHeader />
-      <Header />
-      <SEOSchema />
-      <SEOScript />
-      <Hero />
-      <TrustedBy />
-      {/* <TextMarquee /> */}
-      {/* <WhyChoose /> */}
-      {/* <WhatAreAWS /> */}
-      <AWSManagedServices />
-      <Functionality />
-      <Workspace />
-      <AWSProduct />
-      <AWSFeatures />
-      <PeoplesChoice />
-      <Why />
-      <FAQS />
-      <Footer />
+      <GradientWrapper gradientUrl="/revamp/aws/bg.jpg" gradientClassName="opacity-50!  " >
+        <TopHeader />
+        <Header />
+        <SEOSchema />
+        <SEOScript />
+        <NewHero />
+        <TrustedBy />
+        {/* <TextMarquee /> */}
+        {/* <WhyChoose /> */}
+        {/* <WhatAreAWS /> */}
+        <AWSManagedServices />
+        <Functionality />
+        <Workspace />
+        <AWSProduct />
+        <AWSFeatures />
+        <PeoplesChoice />
+        <Why />
+        <FAQS />
+        <Footer />
+      </GradientWrapper>
     </>
   );
 }
