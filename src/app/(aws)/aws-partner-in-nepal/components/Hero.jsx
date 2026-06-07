@@ -1,5 +1,4 @@
 import HeroContentLeft from "@/components/reusables/HeroContentLeft";
-import Image from "next/image";
 import AWSAnimatedRadar from "./AWSAnimatedRadar";
 
 const Hero = () => {
@@ -65,14 +64,14 @@ const Hero = () => {
       <div className="absolute left-box translate-y-[30%] -z-10"></div>
       <div className="absolute left-box right-0 translate-y-[30%] -z-10"></div>
 
-      <div className="container mx-autop grid grid-cols-1 items-center lg:grid-cols-5 pt-4 lg:py-8">
+      <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-5 pt-4 lg:py-8">
         {/* Left Content Column */}
         <div className="lg:col-span-2">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
         </div>
 
         {/* Right Image Column */}
-        <div className="relative max-h-[100vh] overflow-hidden w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
+        <div className="relative  overflow- w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
           <AWSAnimatedRadar />
         </div>
       </div>

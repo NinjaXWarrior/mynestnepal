@@ -129,15 +129,14 @@ function Hero() {
                     alt="consu"
                   />
                 </div>
-                <h2
+                <p
                   className={
-                    "font-bold text-lg leading-5 text-[#000000] text-center max-w-36 mt-1 " +
-                    montserratfont
+                    "font-bold text-base leading-5 text-[#000000] text-center max-w-36 mt-1 "
                   }
                 >
                   <span className="font-semibold text-[#2B2B2B]">Book an</span>{" "}
                   Appointment
-                </h2>
+                </p>
                 <div className="flex justify-center items-center pt-1.5">
 
                   <Button

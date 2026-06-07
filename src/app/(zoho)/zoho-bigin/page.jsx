@@ -45,6 +45,8 @@ function page() {
       <GradientWrapper customGradientStyle={{
         background: "linear-gradient(180deg, #156E4F 0%, #103C46 100%)"
       }}
+      gradientUrl=""
+      gradientClassName={"opacity-100"}
         whiteOverlay={false}
       >
         {/* <div className="absolute inset-0 z-10 bg-[#146B50]">

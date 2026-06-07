@@ -59,6 +59,7 @@ export default function Home() {
       <OurBestPlans />
       <WhyWork />
       <PeoplesChoice bgColor="#F2F7FF" />
+      {/* <NewOurPlans /> */}
       <FeatureGrid />
       <Why />
       <FAQS />

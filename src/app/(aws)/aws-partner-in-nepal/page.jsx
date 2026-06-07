@@ -10,6 +10,7 @@ import TextMarquee from './components/TextMarquee';
 import WhatAreAWS from './components/WhatAreAWS';
 import WhyChoose from './components/WhyChoose';
 import Workspace from './components/Workspace';
+import AWSAnimatedRadar from './components/AWSAnimatedRadar';
 
 export const metadata = {
   title: "AWS Partner in Nepal - Cloud Solutions & Local Support | Nest Nepal",
