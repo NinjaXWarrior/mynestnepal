@@ -4,34 +4,6 @@ import RightLeft from "@/components/reusables/universal/RightLeft";
 function optimize() {
   return (
     <div className="my-12">
-      <LeftRight
-        title="AWS Optimization for Performance and Cost Efficiency"
-        image="/images/optimized/aws/leftright.png"
-        alt="AWS Optimization for Performance and Cost Efficiency"
-        des="Specialized optimization services to help you realize the full potential of your AWS environment. Our experts ensure that your infrastructure is running more effectively, delivering better performance while minimizing costs."
-        buttonName="Get Started"
-        buttonBg="bg-[#F18C46]"
-        link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Secure and Compliant Solutions"
-        points={[
-          {
-            point:
-              "Streamlined cost-saving strategies, customized to meet your specific needs.",
-          },
-          {
-            point:
-              "Accelerate application performance for faster response times.",
-          },
-          {
-            point:
-              "Ensure optimal utilization of AWS resources without over provisioning.",
-          },
-          {
-            point:
-              "Receive proactive support, backed by real-time insights, to maintain peak efficiency.",
-          },
-        ]}
-      />
       <RightLeft
         title="Secure, Scalable AWS Solutions for Enterprise Growth"
         image="/images/optimized/aws/rightleft.png"
@@ -57,6 +29,34 @@ function optimize() {
           {
             point:
               "Provisioned setups tailored to your business operations with custom configurations.",
+          },
+        ]}
+      />
+      <LeftRight
+        title="AWS Optimization for Performance and Cost Efficiency"
+        image="/images/optimized/aws/leftright.png"
+        alt="AWS Optimization for Performance and Cost Efficiency"
+        des="Specialized optimization services to help you realize the full potential of your AWS environment. Our experts ensure that your infrastructure is running more effectively, delivering better performance while minimizing costs."
+        buttonName="Get Started"
+        buttonBg="bg-[#F18C46]"
+        link="https://api.whatsapp.com/send?phone=9779815111199"
+        subtitle="Secure and Compliant Solutions"
+        points={[
+          {
+            point:
+              "Streamlined cost-saving strategies, customized to meet your specific needs.",
+          },
+          {
+            point:
+              "Accelerate application performance for faster response times.",
+          },
+          {
+            point:
+              "Ensure optimal utilization of AWS resources without over provisioning.",
+          },
+          {
+            point:
+              "Receive proactive support, backed by real-time insights, to maintain peak efficiency.",
           },
         ]}
       />

@@ -49,10 +49,10 @@ export default async function page() {
       <SEOSchema />
       <SEOScript />
       <Hero />
-      {/* <TrustedBy /> */}
-      <TextMarquee />
-      <WhyChoose />
-      <WhatAreAWS />
+      <TrustedBy />
+      {/* <TextMarquee /> */}
+      {/* <WhyChoose /> */}
+      {/* <WhatAreAWS /> */}
       <AWSManagedServices />
       <Functionality />
       <Workspace />
