@@ -18,28 +18,28 @@ const iconConfigs = [
   { img: "/revamp/google/gicon8.png" },
 ];
 
-export default function FeatureSection() {
+export default function GAnimated() {
   const orbitCount = 2;
   const orbitGap = 8;
   const iconsPerOrbit = Math.ceil(iconConfigs.length / orbitCount); // Exactly 5 based on your 10 items!
 
   return (
     <section className="relative mx-auto h-screen flex items-center justify-center bg-transparent">
-      <div className="relative w-full h-full flex items-center justify-center overflow-hidden">
+      <div className="relative  min-w-125 w-full h-full flex items-center justify-center overflow-hidden">
         {/* Center Circle */}
-        <div className="w-44 h-44 rounded-full bg-gray-50 shadow-lg flex items-center justify-center z-10">
+        <div className="w-34 h-34 rounded-full bg-gray-50 shadow-lg flex items-center justify-center z-10">
           <Image
             src={centerIcon}
             alt="center icon"
             width={78}
             height={78}
-            className="w-28 h-28"
+            className="w-20 h-20"
           />
         </div>
 
         {/* Generate Orbits */}
         {[...Array(orbitCount)].map((_, orbitIdx) => {
-          const size = `${16 + orbitGap * (orbitIdx + 1)}rem`;
+          const size = `${10 + orbitGap * (orbitIdx + 1)}rem`;
           const angleStep = (2 * Math.PI) / iconsPerOrbit;
           const duration = 12 + orbitIdx * 6; // Dynamically grab rotation duration
 
