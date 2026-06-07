@@ -47,7 +47,7 @@ export default async function page() {
       <GoogleManagedServices />
       <Functionality />
       <Workspaces />
-      <PeoplesChoice bgColor="#F2F7FF" />
+      <PeoplesChoice />
       <Why />
       <FAQS />
       <Footer />
