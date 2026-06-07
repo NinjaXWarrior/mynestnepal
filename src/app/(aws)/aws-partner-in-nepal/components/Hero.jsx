@@ -64,7 +64,7 @@ const Hero = () => {
       <div className="absolute left-box translate-y-[30%] -z-10"></div>
       <div className="absolute left-box right-0 translate-y-[30%] -z-10"></div>
 
-      <div className="container mx-autop grid grid-cols-1 items-center lg:grid-cols-5 pt-4 lg:py-8">
+      <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-5 pt-4 lg:py-8">
         {/* Left Content Column */}
         <div className="lg:col-span-2">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />

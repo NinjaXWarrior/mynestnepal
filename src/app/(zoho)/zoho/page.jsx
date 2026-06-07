@@ -1,18 +1,15 @@
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import TrustedBy from "@/components/home/TrustedBy";
+import Footer from "@/components/layout/footer";
+import Header from "@/components/layout/header/Header";
+import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
+import Hero from "./components/Hero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import Header from "@/components/layout/header/Header";
-import Footer from "@/components/layout/footer";
-import CustomizedSolution from "@/components/reusables/CustomizedSolution";
-import Why from "@/components/reusables/Why";
-import Workspaces from "./components/Workspace";
-import TrustedBy from "@/components/home/TrustedBy";
-import Hero from "./components/Hero";
-import Functionality from "./components/Functionality";
-import NewWorkspace from "./components/NewWorkspace";
-import SecureSection from "./components/SecureSection";
-import ZohoAccordian from "./components/ZohoAccordian";
+import TeamCollaboration from "./components/TeamCollaboration";
+import ZohoTools from "./components/ZohoTools";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -45,12 +42,15 @@ export default async function page() {
       <Hero />
       <TrustedBy />
       <Plans />
-      <NewWorkspace />
+      <TeamCollaboration />
+      <ZohoTools />
+      {/* <NewWorkspace />
       <SecureSection />
-      {/* <Functionality /> */}
-      {/* <CustomizedSolution /> */}
-      {/* <Workspaces /> */}
-      <ZohoAccordian />
+      <Functionality />
+      <CustomizedSolution />
+      <Workspaces /> */}
+      {/* <ZohoAccordian /> */}
+      <PeoplesChoice />
       <Why />
       <FAQS />
       <Footer />
