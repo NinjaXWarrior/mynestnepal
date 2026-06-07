@@ -9,15 +9,13 @@ const YourWebsite = () => {
     <div className="container my-12">
       <div
         className={
-          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
-          montserratfont
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " 
         }
       >
         <h2>Handled With Care—Migrated With Confidence</h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " +
-            poppinsfont
+            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " 
           }
         >
           Expert Solutions for Smooth and Hassle-Free Transfers

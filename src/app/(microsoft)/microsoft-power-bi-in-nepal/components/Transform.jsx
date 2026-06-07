@@ -16,8 +16,7 @@ export default function Transform() {
       </div>
       <h2
         className={
-          "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center " +
-          montserratfont
+          "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center " 
         }
       >
         Transform Hidden Data Into Actionable Insights

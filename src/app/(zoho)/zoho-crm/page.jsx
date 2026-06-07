@@ -15,6 +15,7 @@ import SEOScript from "./component/SEOScript";
 import TeamsSection from "./component/WorkTogether";
 import ZiaAgentsSection from "./component/ZiaAgents";
 import AWSAnimatedRadar from "@/app/(aws)/aws-partner-in-nepal/components/AWSAnimatedRadar";
+import TopHeader from "@/components/TopHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,6 +43,7 @@ function page() {
   return (
     <main className="bg-[#FFF2E0]">
       <BillingCycleProvider initialCycle="annually">
+        <TopHeader />
         <Header />
         <SEOScript />
         <SEOSchema />

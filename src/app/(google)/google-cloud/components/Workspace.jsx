@@ -1,65 +1,61 @@
 import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 
-function Workspace() {
+export default function GridFeatures() {
   return (
-    <div className="my-12">
-      <LeftRight
-        title="Streamlined Cloud Management with Google Cloud Console"
-        image="/images/optimized/google-cloud-console/leftright.png"
-        alt="Streamlined Cloud Management with Google Cloud Console"
-        des="Google Cloud Console simplifies the complexities of cloud management, helping you stay productive and organized. Whether you're working on a small project or managing a large enterprise system, it offers the right tools to ensure your success."
-        buttonName="WhatsApp Now"
-        link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Maximize Your Data Potential"
-        points={[
-          {
-            point:
-              "Get a real-time view of your cloud resources and performance metrics to run operations more efficiently.",
-          },
-          {
-            point:
-              "Save time and avoid hassle with resources that can be created, modified, and scaled up in just a few clicks.",
-          },
-          {
-            point:
-              "Stay secure with built-in security features designed to meet global industry standards.",
-          },
-          {
-            point:
-              "Personalize your console by creating and configuring dashboards tailored to your business needs and priorities.",
-          },
-        ]}
-      />
+    <div className="my-12 mt-24">
       <RightLeft
-        title="Empower Your Data Strategy with Google Cloud Console"
-        image="/images/optimized/google-cloud-console/rightleft.png"
-        alt="Empower Your Data Strategy with Google Cloud Console"
-        des="Revamp the way you manage and consume data with Google Cloud Console's rich tools. This solution will help businesses harness the potential of their data while infusing advanced AI capabilities across operational transactions to data-driven innovation."
+        title="Work Anytime & Anywhere With Office LSTC 2024’s Full Offline Access"
+        image="/revamp/defender/right.webp"
+        alt="Office LSTC 2024’s Full Offline Access"
+        des="Microsoft Office LSTC is ideally best for businesses, government agencies, and organizations operating in restricted or disconnected environments due to its offline functionality. Unlike Microsoft 365, which relies heavily on cloud services, Office LTSC 2024 can be installed, activated, and used without an internet connection after initial setup."
         buttonName="WhatsApp Now"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Transform Your Data Management"
+        subtitle="Reliable and Efficient Productivity"
+        points={[
+          {
+            point: "Collaborate on docs, sheets, and slides effortlessly",
+          },
+          {
+            point: "Access files anytime with OneDrive integration",
+          },
+          {
+            point: "Auto-save ensures your data is always safe",
+          },
+         
+        ]}
+        buttonBg="bg-[#2267EE]"
+        iconColor="#0078D4"
+        imageContainerClass="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex "
+      />
+      <LeftRight
+        title="Lifetime Access to Office Suite By Just Paying Once with LSTC 2024"
+        image="/revamp/defender/leftt.webp"
+        alt="LSTC 2024"
+        des="Microsoft Office LTSC is a one-time purchase model, allowing users to access the full suite of Office applications without any recurring subscription fees. Unlike Microsoft 365, which requires monthly or yearly payments, Office LTSC provides a lifetime license, making it a cost-effective and reliable choice for businesses, professionals, and organizations."
+        buttonName="WhatsApp Now"
+        link="https://api.whatsapp.com/send?phone=9779815111199"
+        subtitle="Stable and Secure Long-Term Support"
         points={[
           {
             point:
-              "Centralize lifecycle management of your data across platforms and applications to streamline operations seamlessly.",
+              "Cost-effective investment with a one-time software purchase and no subscriptions.",
+          },
+          {
+            point: "Enjoy stable, reliable performance with minimal updates.",
           },
           {
             point:
-              "Harness the power of pre-built or custom machine learning models to extract actionable insights and drive innovation.",
+              "Uninterrupted workflows as no unexpected updates or changes occur frequently.",
           },
-          {
-            point:
-              "Ensure smooth data flow across various tools, systems, and platforms.  ",
-          },
-          {
-            point:
-              "Protect your data with best-in-class encryption, role-based access controls, and continuous security updates.",
-          },
+         
         ]}
+        buttonBg="bg-[#2267EE]"
+        iconColor="#0078D4"
+        imageContainerClass="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full!"
       />
+
     </div>
   );
 }
 
-export default Workspace;

@@ -19,8 +19,7 @@ const WebHostingBenefit = ({ title }) => {
         </h2>
         <h3
           className={
-            "sm:leading-6 items-center text-sm sm:text-base md:text-lg text-[#707070] sm:mt-[20px] mt-3 lg:px-36 " +
-            poppinsfont
+            "sm:leading-6 items-center text-sm sm:text-base md:text-lg text-[#707070] sm:mt-[20px] mt-3 lg:px-36 " 
           }
         >
           Maximize your website's efficiency, security, and flexibility with our

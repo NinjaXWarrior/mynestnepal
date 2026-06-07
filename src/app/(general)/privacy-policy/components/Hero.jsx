@@ -35,8 +35,7 @@ const Hero = () => {
       <section>
         <div
           className={
-            "text-3xl md:text-5xl font-semibold text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center py-10 md:py-[84px] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain " +
-            poppinsfont
+            "text-3xl md:text-5xl font-semibold text-[#E3E3E3] bg-[#1818B3] flex items-center justify-center flex-col text-center py-10 md:py-[84px] bg-[url(/images/other/journeybg.png)] bg-bottom bg-no-repeat bg-contain " 
           }
         >
           <div className="container">
