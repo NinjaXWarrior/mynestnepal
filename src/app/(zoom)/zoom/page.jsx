@@ -18,6 +18,7 @@ import ZoomMate from './components/ZoomMate'
 import ZoomServicesSlider from './components/ZoomServicesSlider'
 import Plans from './components/Plans'
 import HostingPlans from './components/Plans'
+import { Suspense } from 'react'
 
 export const metadata = {
     metadataBase: new URL("https://nestnepal.com/"),
@@ -44,7 +45,9 @@ export default function Page() {
                 <HeroSection />
             </GradientWrapper>
             <TrustedBy />
-            <HostingPlans />
+            <Suspense fallback={<div>Loading Plans...</div>}>
+                <HostingPlans />
+            </Suspense>
             <ZoomServicesSection />
             <FeatureFAQ />
             <ZoomComparison />

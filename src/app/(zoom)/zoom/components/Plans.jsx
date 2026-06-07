@@ -1,34 +1,43 @@
 "use client";
-
-import React, { useMemo, useRef, useState, useEffect } from "react";
-import whmcsData from "../../../../../data/whmcs.json";
-import Image from "next/image";
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
+import { useSearchParams } from "next/navigation";
+import React, { useEffect, useMemo, useRef, useState } from "react";
+import whmcsData from "../../../../../data/whmcs.json";
 
-function Plans() {
-  const [billingCycle, setBillingCycle] = useState("annually");
+function HostingPlans() {
+  const searchParams = useSearchParams();
+  let plans = searchParams.get("plans");
+  // const refFrom = searchParams.get("offer");
+  const refFrom = "none";
 
-  const [updatedPrices, setUpdatedPrices] = useState({
-    "business-basic": {
+  const activeOffer = "nestraksha";
+
+  const [billingCycle, setBillingCycle] = React.useState("annually");
+
+  const [updatedPrices, setUpdatedPrices] = React.useState({
+    "zoom-pro": {
+      monthly: 0,
       annually: 0,
+      triennially: 0,
     },
-    "business-standard": {
+    "zoom-business": {
+      monthly: 0,
       annually: 0,
+      triennially: 0,
     },
-    "business-premium": {
+    "500-user-addon": {
+      monthly: 0,
       annually: 0,
+      triennially: 0,
     },
-    "apps-for-business": {
+    "1000-user-addon": {
+      monthly: 0,
       annually: 0,
+      triennially: 0,
     },
   });
-
-  useEffect(() => {
-    console.log(updatedPrices);
-  }, [updatedPrices]);
-
   const [pageCount, setPageCount] = useState(0);
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -78,29 +87,37 @@ function Plans() {
         if (item.slug === "zoom-pro") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "business-basic": {
+            "zoom-pro": {
+              monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
             },
           }));
         } else if (item.slug === "zoom-business") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "business-standard": {
+            "zoom-business": {
+              monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
             },
           }));
         } else if (item.slug === "500-user-addon") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "business-premium": {
+            "500-user-addon": {
+              monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
             },
           }));
         } else if (item.slug === "1000-user-addon") {
           setUpdatedPrices((prev) => ({
             ...prev,
-            "apps-for-business": {
+            "1000-user-addon": {
+              monthly: item.pricing.NPR.monthly,
               annually: item.pricing.NPR.annually,
+              triennially: item.pricing.NPR.triennially,
             },
           }));
         }
@@ -110,29 +127,33 @@ function Plans() {
   }, []);
 
   return (
-    <section className="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
-      <div className="container mx-auto">
-        <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
-          <h2
-            className={
-              "text-center font-bold sm:font-bold sm:leading-[44px] text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 " 
-            }
-            id="plans"
-          >
-             Choose the Best{" "}
-            <span className="ms-office-365-text-gradient">
-              Microsoft 365 Plan{" "}
-            </span>
-            for Your Business
-          </h2>
-          <p className="md:text-xl">Simplify communication, collaboration, and productivity with Microsoft Office 365.</p>
-        </div>
-         <div className="flex justify-center my-8 gap-4">
+    <>
+      <section className="mt-16" id="plans">
+        <div className="container">
+          <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
+            <h2
+              className={
+                "text-center font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 "
+              }
+              id="plans"
+            >
+              Choose your <span className="text-[#008DFF]">Zoom</span> plan !
+            </h2>
+            <h3
+              className={
+                "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] sm:mt-2 "
+              }
+            >
+              Tailored Plans to Elevate and Empower Every Aspect of Your Online
+              Presence.
+            </h3>
+          </div>
+          <div className="flex justify-center my-8 gap-4">
             {pageCount > 1 && (
               <div
                 className="flex justify-center my-8 gap-4"
                 role="tablist"
-                aria-label="Microsoft plan pages"
+                aria-label="Zoom plan pages"
               >
                 {Array.from({ length: pageCount }, (_, i) => (
                   <button
@@ -141,9 +162,8 @@ function Plans() {
                     aria-label={`Go to page ${i + 1}`}
                     aria-current={activeIndex === i ? "page" : undefined}
                     role="tab"
-                    className={`h-2 rounded-full transition-all ${
-                      activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                    }`}
+                    className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
+                      }`}
                   >
                     <span className="sr-only">
                       {activeIndex === i
@@ -155,48 +175,61 @@ function Plans() {
               </div>
             )}
           </div>
-        <div
-          onMouseOver={() => {
-            const html = document.querySelector("html");
-            html.style.overscrollBehaviorX = "none";
-
-            const body = document.querySelector("body");
-            body.style.overscrollBehaviorX = "none";
-
-            if (window?.safari) {
-              history.pushState(null, null, location.href);
-              window.onpopstate = function () {
-                history.go(1);
-              };
-            }
-          }}
-          onMouseOut={() => {
-            const html = document.querySelector("html");
-            html.style.overscrollBehaviorX = "auto";
-
-            const body = document.querySelector("body");
-            body.style.overscrollBehaviorX = "auto";
-          }}
-        >
           <div
-            className="w-full h-full flex mx-auto overflow-x-scroll"
-            ref={ref}
-            style={{ scrollbarWidth: "none" }}
+            onMouseOver={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "none";
+
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "none";
+
+              if (window?.safari) {
+                history.pushState(null, null, location.href);
+                window.onpopstate = function () {
+                  history.go(1);
+                };
+              }
+            }}
+            onMouseOut={() => {
+              const html = document.querySelector("html");
+              html.style.overscrollBehaviorX = "auto";
+
+              const body = document.querySelector("body");
+              body.style.overscrollBehaviorX = "auto";
+            }}
           >
-            {" "}
-            <EachPlans
-              height={"min-h-[1160px]"}
-              border="border-[2px] border-[#e5e7eb]"
-              productTitle="Business Basic"
-              productMoto="Boost teamwork with Microsoft 365 Business Basic."
-              price={updatedPrices["business-basic"].annually}
-              billingCycle={billingCycle}
-              buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-basic-with-teams"
-              duration="user/mo"
-              buttonName={"Buy Now"}
-              savings="Receive Quotation in Your Mail"
+            <div
+              className="w-full h-full flex mx-auto overflow-x-scroll"
+              ref={ref}
+              style={{ scrollbarWidth: "none" }}
             >
-             {zoomPro?.map((item, index) => (
+              {" "}
+              <EachPlans
+                height={"min-h-[860px]"}
+                border="border-[2px] border-[#e5e7eb]"
+                featured={true}
+                productTitle="Zoom Pro"
+                productMoto="Enhance collaboration and productivity with Zoom Pro."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["zoom-pro"].monthly
+                    : billingCycle === "annually"
+                      ? updatedPrices["zoom-pro"].annually
+                      : updatedPrices["zoom-pro"].triennially
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/store/zoom/zoom-pro?billingcycle=${billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={"Min. 5 Users or Large Meetings Required*"}
+              >
+                {zoomPro?.map((item, index) => (
                   <ul key={index} className="space-y-1 mt-4">
                     {item.divider ? (
                       <div className="min-h-[1px] w-full bg-gray-200"></div>
@@ -219,20 +252,32 @@ function Plans() {
                     )}
                   </ul>
                 ))}
-            </EachPlans>
-            <EachPlans
-              border="border-y-[2px] border-[#e5e7eb]"
-              height={"min-h-[1160px]"}
-              productTitle="Business Standard"
-              productMoto="Achieve More with Microsoft 365 Business Standard."
-              price={updatedPrices["business-standard"].annually}
-              billingCycle={billingCycle}
-              buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-standard-1"
-              duration="user/mo"
-              buttonName="Buy Now"
-              savings="Receive Quotation in Your Mail"
-            >
-               {zoomBusiness?.map((item, index) => (
+              </EachPlans>
+              <EachPlans
+                border="border-y-[2px] border-[#e5e7eb]"
+                height={"min-h-[860px]"}
+                productTitle="Zoom Business"
+                productMoto="Transform team communication & collaboration with Zoom Business."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["zoom-business"].monthly
+                    : billingCycle === "annually"
+                      ? updatedPrices["zoom-business"].annually
+                      : updatedPrices["zoom-business"].triennially
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/store/zoom/zoom-business?billingcycle=${billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={"Min. 10 Users Required*"}
+              >
+                {zoomBusiness?.map((item, index) => (
                   <ul key={index} className="space-y-1 mt-4">
                     {item.divider ? (
                       <div className="min-h-[1px] w-full bg-gray-200"></div>
@@ -255,21 +300,32 @@ function Plans() {
                     )}
                   </ul>
                 ))}
-            </EachPlans>
-            <EachPlans
-              border="border-[2px] border-[#e5e7eb]"
-              height={"min-h-[1160px]"}
-              productTitle="Business Premium"
-              productMoto="Unlock success with Microsoft 365 Business Premium."
-              featured={true}
-              price={updatedPrices["business-premium"].annually}
-              billingCycle={billingCycle}
-              buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-premium"
-              duration="user/mo"
-              buttonName="Buy Now"
-              savings="Receive Quotation in Your Mail"
-            >
-              {addon500?.map((item, index) => (
+              </EachPlans>
+              <EachPlans
+                border="border-[2px] border-[#e5e7eb]"
+                height={"min-h-[860px]"}
+                productTitle="Large Meetings - 500 Participants"
+                productMoto="Host larger meetings with the Large Meetings add-on for up to 500 participants."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["500-user-addon"].monthly
+                    : billingCycle === "annually"
+                      ? updatedPrices["500-user-addon"].annually
+                      : updatedPrices["500-user-addon"].triennially
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/store/zoom/500-user-addon?billingcycle=${billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={"Zoom Pro or Business Required*"}
+              >
+                {addon500?.map((item, index) => (
                   <ul key={index} className="space-y-1 mt-4">
                     {item.divider ? (
                       <div className="min-h-[1px] w-full bg-gray-200"></div>
@@ -292,20 +348,32 @@ function Plans() {
                     )}
                   </ul>
                 ))}
-            </EachPlans>
-            <EachPlans
-              height={"min-h-[1160px]"}
-              border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
-              productTitle="Apps for business"
-              productMoto="Transform your workflow with Microsoft 365 Apps for Business."
-              price={updatedPrices["apps-for-business"].annually}
-              billingCycle={billingCycle}
-              buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/apps-for-business"
-              duration="user/mo"
-              buttonName="Buy Now"
-              savings="Receive Quotation in Your Mail"
-            >
-              {addon1000?.map((item, index) => (
+              </EachPlans>
+              <EachPlans
+                height={"min-h-[860px]"}
+                border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
+                productTitle="Large Meetings - 1000 Participants"
+                productMoto="Expand your reach with the Large Meetings add-on for up to 1000 participants."
+                offer={refFrom === activeOffer ? "active" : "inactive"}
+                price={
+                  billingCycle === "monthly"
+                    ? updatedPrices["1000-user-addon"].monthly
+                    : billingCycle === "annually"
+                      ? updatedPrices["1000-user-addon"].annually
+                      : updatedPrices["1000-user-addon"].triennially
+                }
+                billingCycle={billingCycle}
+                buyLink={`https://myaccount.nestwebhost.com/store/zoom/1000-user-addon?billingcycle=${billingCycle === "monthly"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
+                  }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
+                duration="mo"
+                buttonName={"Buy Now"}
+                savings={"Zoom Pro or Business Required*"}
+              >
+                {addon1000?.map((item, index) => (
                   <ul key={index} className="space-y-1 mt-4">
                     {item.divider ? (
                       <div className="min-h-[1px] w-full bg-gray-200"></div>
@@ -328,17 +396,16 @@ function Plans() {
                     )}
                   </ul>
                 ))}
-            </EachPlans>
+              </EachPlans>
+            </div>
           </div>
         </div>
-
-        <div className="grid md:grid-cols-3 mt-16"></div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 }
 
-export default Plans;
+export default HostingPlans;
 
 const zoomPro = [
   {

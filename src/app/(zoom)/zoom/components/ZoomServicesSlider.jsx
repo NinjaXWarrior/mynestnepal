@@ -138,12 +138,12 @@ export default function CybersecurityEverydaySection() {
             {features.map((item, index) => (
               <div
                 key={index}
-                className="w-1/4 px-3 flex-shrink-0 flex"
+                className="w-1/4 px-3 shrink-0 flex"
               >
                 <div className="bg-[#FAFAFB] border border-[#E9ECF0] rounded-2xl overflow-hidden flex flex-col hover:shadow-md transition-all duration-300 w-full">
                   
                   {/* Visual Wrapper - Added 'relative' class for Next.js image tracking */}
-                  <div className="relative min-h-60 w-full flex-shrink-0 overflow-hidden">
+                  <div className="relative min-h-60 w-full shrink-0 overflow-hidden">
                     <Image
                       src={item.visual}
                       alt={item.title}
@@ -156,8 +156,8 @@ export default function CybersecurityEverydaySection() {
                   </div>
 
                   {/* Text */}
-                  <div className="p-5 flex flex-col flex-grow">
-                    <h3 className="text-xl font-bold text-[#2A2A2D] mb-2 tracking-tight">
+                  <div className="p-5 flex flex-col flex-grow mt-5">
+                    <h3 className="text-xl font-bold text-[#2A2A2D] mb-3 tracking-tight">
                       {item.title}
                     </h3>
                     <p className="text-[#4F5054] text-sm leading-5.5">
@@ -172,7 +172,7 @@ export default function CybersecurityEverydaySection() {
 
         {/* Timeline Progress Bar + Controls */}
         <div className="mt-10 flex flex-col items-center space-y-5">
-          <div className="w-48 h-[3px] bg-gray-200 rounded-full relative overflow-hidden">
+          <div className="w-full h-[3px] bg-gray-200 rounded-full relative overflow-hidden">
             <div
               className="absolute top-0 left-0 h-full bg-[#005CFF] rounded-full"
               style={{
