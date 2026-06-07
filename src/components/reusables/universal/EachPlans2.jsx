@@ -98,8 +98,7 @@ function EachPlans2({
           >
             <div
               className={
-                "text-[14.5px] py-3 text-[#393939] font-light leading-6 " +
-                dmsansfont
+                "text-[14.5px] py-3 text-[#393939] font-light leading-6 " 
               }
             >
               {productMoto}
@@ -182,8 +181,7 @@ function EachPlans2({
               <div>
                 <span
                   className={
-                    "bg-[#ECFDF3] text-[#12B76A] border border-[#A6F4C5] font-medium text-sm px-2 py-0.5 " +
-                    dmsansfont
+                    "bg-[#ECFDF3] text-[#12B76A] border border-[#A6F4C5] font-medium text-sm px-2 py-0.5 " 
                   }
                 >
                   {savings}

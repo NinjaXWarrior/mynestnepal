@@ -44,8 +44,7 @@ const Hero = () => {
               </h1>
               <p
                 className={
-                  "text-[14px] sm:text-lg text-center md:max-w-[640px] font-[500] text-[#000000] leading-6 sm:leading-[44px] md:leading-[140%] pb-2 " +
-                  dmsansfont
+                  "text-[14px] sm:text-lg text-center md:max-w-[640px] font-[500] text-[#000000] leading-6 sm:leading-[44px] md:leading-[140%] pb-2 " 
                 }
               >
                 Enjoy one of the fastest VPN experiences on the planet. NordVPN

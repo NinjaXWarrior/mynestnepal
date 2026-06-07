@@ -119,16 +119,14 @@ const Core = () => {
               <div className="relative z-[10] flex flex-col justify-center lg:items-end p-4 sm:p-6 w-full lg:text-right">
                 <p
                   className={
-                    "font-bold text-base sm:text-xl md:text-2xl lg:text-[30px] " +
-                    poppinsfont
+                    "font-bold text-base sm:text-xl md:text-2xl lg:text-[30px] " 
                   }
                 >
                   Stay Curious
                 </p>
                 <p
                   className={
-                    "font-[400] text-xs sm:text-base lg:max-w-[140px] pt-1 sm:pt-2 " +
-                    dmsansfont
+                    "font-[400] text-xs sm:text-base lg:max-w-[140px] pt-1 sm:pt-2 " 
                   }
                 >
                   Curiosity fuels our innovation and smarter solutions every

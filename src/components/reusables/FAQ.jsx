@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
 
 function FAQ({ menuItem, primaryColor = "#2246EE" }) {
   return (
-    <section className="px-4 lg:px-16 my-14 w-full md:w-[65%] mx-auto">
+    <section className="px-4 lg:px-16 my-14 w-full md:w-[70%] mx-auto">
       <div className="container mx-auto md:4/4">
         <h2
           className={

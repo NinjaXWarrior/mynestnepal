@@ -170,6 +170,14 @@ const footerSections = [
             label: "AWS Partner in Nepal",
             href: "/aws-partner-in-nepal/",
           },
+          {
+            label: "Zoho Partner in Nepal",
+            href: "/zoho-partner-in-nepal/",
+          },
+          {
+            label: "Nord VPN Partner in Nepal",
+            href: "/nord-vpn-partner-in-nepal/",
+          },
         ],
       },
     ],

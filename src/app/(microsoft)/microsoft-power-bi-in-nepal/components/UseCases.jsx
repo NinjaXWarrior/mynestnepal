@@ -50,7 +50,7 @@ const USE_CASES_DATA = [
 export const UseCases = () => {
   return (
     <section
-      className="relative w-full min-h-screen px-8 py-16 md:px-16 lg:px-24 bg-cover bg-center bg-no-repeat flex flex-col justify-center font-sans text-[#111111]"
+      className="relative w-full  px-8 py-16 md:px-16 lg:px-24 bg-cover bg-center bg-no-repeat flex flex-col justify-center font-sans text-[#111111]"
       style={{
         backgroundImage:
           "url('/revamp/microsoft-powerbi/UseCasebg.webp')",

@@ -43,8 +43,7 @@ const OfficePlan = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 " 
                   }
                 >
                   Collaborate effortlessly with Teams in real time
@@ -71,8 +70,7 @@ const OfficePlan = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 " 
                   }
                 >
                   Get Word, Excel and more with cutting-edge features.
@@ -106,8 +104,7 @@ const OfficePlan = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 " 
                   }
                 >
                   Streamline your tasks with professional templates for
@@ -135,8 +132,7 @@ const OfficePlan = () => {
                 </p>
                 <p
                   className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " +
-                    dmsansfont
+                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] pt-2 pb-8 max-w-[437px] " 
                   }
                 >
                   Protect your data with industry-leading security .

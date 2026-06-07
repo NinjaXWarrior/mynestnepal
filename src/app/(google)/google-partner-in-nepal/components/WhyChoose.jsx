@@ -21,7 +21,7 @@ const WhyChoose = () => {
         alt: "Complete Migration Support",
         title: "Complete Migration Support",
         description:
-          "Full setup assistance covers account configuration, data migration, user onboarding, and easy integration across Google tools to ensure smooth adoption across teams.",
+          "The team manages the entire transition, from setup and data migration to user onboarding, ensuring zero data loss and minimal operational disruption.",
       },
       {
         imgSrc: "/images/optimized/microsoft-partner/point3.png",

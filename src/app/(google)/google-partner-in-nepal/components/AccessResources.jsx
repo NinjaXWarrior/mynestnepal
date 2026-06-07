@@ -74,8 +74,7 @@ const AccessResources = () => {
                 <Link href="/g-suite">
                   <div
                     className={
-                      "inline-block bg-[#1D4ED8] px-5 py-3 font-medium text-[14.5px] text-base leading-5 text-white rounded-md transform hover:scale-[1.03] transition-all duration-300 ease-in-out " +
-                      poppinsfont
+                      "inline-block bg-[#1D4ED8] px-5 py-3 font-medium text-[14.5px] text-base leading-5 text-white rounded-md transform hover:scale-[1.03] transition-all duration-300 ease-in-out " 
                     }
                   >
                     Get Started

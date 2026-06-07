@@ -169,8 +169,7 @@ export default function Hero() {
                 </h2>
                 <p
                   className={
-                    "text-sm text-[#393939] pt-3 pb-2 leading-5 font-medium " +
-                    dmsansfont
+                    "text-sm text-[#393939] pt-3 pb-2 leading-5 font-medium " 
                   }
                 >
                   Speak with our experts about your goals
@@ -179,8 +178,7 @@ export default function Hero() {
                   {" "}
                   <button
                     className={
-                      "bg-linear-to-r from-[#6F65D5] to-[#9C81FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-medium tracking-wide text-white py-3 px-5 rounded-sm mt-2 text-[13px] " +
-                      dmsansfont
+                      "bg-linear-to-r from-[#6F65D5] to-[#9C81FF] hover:scale-[1.03] transition-all ease-in-out duration-300 font-medium tracking-wide text-white py-3 px-5 rounded-sm mt-2 text-[13px] " 
                     }
                   >
                     Check Plans

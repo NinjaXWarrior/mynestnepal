@@ -133,8 +133,7 @@ const FirstSuggestion = () => {
               <div className="text-white flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8 max-w-2xl">
                 <h2
                   className={
-                    "font-semibold text-lg sm:text-xl md:text-2xl lg:text-[30px] md:leading-9 " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl md:text-2xl lg:text-[30px] md:leading-9 " 
                   }
                 >
                   Create, Connect and Collaborate
@@ -173,16 +172,14 @@ const FirstSuggestion = () => {
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8">
                 <h2
                   className={
-                    "font-semibold text-lg sm:text-xl  lg:text-[30px] text-[#091329] leading-9 " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl  lg:text-[30px] text-[#091329] leading-9 " 
                   }
                 >
                   More apps in one place
                 </h2>
                 <p
                   className={
-                    "font-medium text-sm sm:text-base leading-6  max-w-[350px] " +
-                    dmsansfont
+                    "font-medium text-sm sm:text-base leading-6  max-w-[350px] " 
                   }
                 >
                   The Microsoft 365 app brings together your favorite Microsoft
@@ -213,8 +210,7 @@ const FirstSuggestion = () => {
               <div className="md:col-span-2 flex flex-col justify-center h-full gap-1 sm:gap-2 p-6 md:p-8 max-w-md ">
                 <h2
                   className={
-                    "font-semibold text-lg sm:text-xl lg:text-[30px] leading-9 " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl lg:text-[30px] leading-9 " 
                   }
                 >
                   It’s easy to grow
@@ -267,16 +263,14 @@ const FirstSuggestion = () => {
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8  max-w-xl">
                 <h2
                   className={
-                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-[#091329] leading-9 " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-[#091329] leading-9 " 
                   }
                 >
                   Reseller Hosting
                 </h2>
                 <p
                   className={
-                    "font-medium text-sm sm:text-base text-[#091329CC] leading-6 " +
-                    dmsansfont
+                    "font-medium text-sm sm:text-base text-[#091329CC] leading-6 " 
                   }
                 >
                   Start your own business with the best reseller hosting and
@@ -307,16 +301,14 @@ const FirstSuggestion = () => {
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8  max-w-xl">
                 <h2
                   className={
-                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-white leading-9 " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-white leading-9 " 
                   }
                 >
                   Cloud Hosting
                 </h2>
                 <p
                   className={
-                    "font-medium text-sm sm:text-base text-white leading-6 " +
-                    dmsansfont
+                    "font-medium text-sm sm:text-base text-white leading-6 " 
                   }
                 >
                   Experience high-speed, secure cloud hosting in Nepal, built
@@ -362,16 +354,14 @@ const FirstSuggestion = () => {
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8 max-w-lg">
                 <h2
                   className={
-                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-[#091329] leading-9 " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-[#091329] leading-9 " 
                   }
                 >
                   Zoho Mail
                 </h2>
                 <p
                   className={
-                    "font-medium text-sm sm:text-base text-[#091329CC] leading-6 " +
-                    dmsansfont
+                    "font-medium text-sm sm:text-base text-[#091329CC] leading-6 " 
                   }
                 >
                   Reliable and efficient email communication for businesses of
@@ -402,16 +392,14 @@ const FirstSuggestion = () => {
               <div className="flex flex-col justify-center items-start gap-1 sm:gap-2 p-6 md:p-8 max-w-lg">
                 <h2
                   className={
-                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-white leading-9 " +
-                    poppinsfont
+                    "font-semibold text-lg sm:text-xl lg:text-[30px] text-white leading-9 " 
                   }
                 >
                   Zoom
                 </h2>
                 <p
                   className={
-                    "font-medium text-sm sm:text-base text-white leading-6 " +
-                    dmsansfont
+                    "font-medium text-sm sm:text-base text-white leading-6 " 
                   }
                 >
                   Seamless virtual meetings and collaboration for businesses of

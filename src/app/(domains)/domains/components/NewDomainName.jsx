@@ -91,8 +91,7 @@ function NewDomainNames() {
                   <div className="flex items-center gap-3">
                     <p
                       className={
-                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " +
-                        dmsansfont
+                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " 
                       }
                     >
                       Rs. {domainPricing.xyz.original}/ yr
@@ -125,8 +124,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " +
-                        dmsansfont
+                        "font-[400] text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr
@@ -143,8 +141,7 @@ function NewDomainNames() {
                   </Button>
                   <p
                     className={
-                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2 " +
-                      dmsansfont
+                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2 " 
                     }
                   >
                     Renews at <span className="font-bold">Rs.3000/year</span>
@@ -166,8 +163,7 @@ function NewDomainNames() {
                   <div className="flex items-center gap-3">
                     <p
                       className={
-                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " +
-                        dmsansfont
+                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " 
                       }
                     >
                       Rs. {domainPricing.net.original}/ yr
@@ -199,8 +195,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " +
-                        dmsansfont
+                        "font-[400] text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr
@@ -217,8 +212,7 @@ function NewDomainNames() {
                   </Button>
                   <p
                     className={
-                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2  " +
-                      dmsansfont
+                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2  " 
                     }
                   >
                     Renews at{" "}
@@ -303,8 +297,7 @@ function NewDomainNames() {
                     </Button>
                     <p
                       className={
-                        "text-center md:text-left text-[#707070] font-medium text-[16px] leading-6 mt-4  " +
-                        dmsansfont
+                        "text-center md:text-left text-[#707070] font-medium text-[16px] leading-6 mt-4  " 
                       }
                     >
                       Renews at{" "}
@@ -330,8 +323,7 @@ function NewDomainNames() {
                   <div className="flex gap-3">
                     <p
                       className={
-                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " +
-                        dmsansfont
+                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " 
                       }
                     >
                       Rs. {domainPricing.in.original}/ yr
@@ -364,8 +356,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " +
-                        dmsansfont
+                        "font-[400] text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr
@@ -382,8 +373,7 @@ function NewDomainNames() {
                   </Button>
                   <p
                     className={
-                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2 " +
-                      dmsansfont
+                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2 " 
                     }
                   >
                     Renews at{" "}
@@ -407,8 +397,7 @@ function NewDomainNames() {
                   <div className="flex gap-3">
                     <p
                       className={
-                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " +
-                        dmsansfont
+                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " 
                       }
                     >
                       Rs. {domainPricing.biz.original}/ yr
@@ -440,8 +429,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " +
-                        dmsansfont
+                        "font-[400] text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr
@@ -458,8 +446,7 @@ function NewDomainNames() {
                   </Button>
                   <p
                     className={
-                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2  " +
-                      dmsansfont
+                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2  " 
                     }
                   >
                     Renews at <span className="font-bold">Rs.3000/year</span>
@@ -539,8 +526,7 @@ function NewDomainNames() {
                     </Button>
                     <p
                       className={
-                        "text-center md:text-left  text-[#707070] font-medium text-base leading-6 mt-4 " +
-                        dmsansfont
+                        "text-center md:text-left  text-[#707070] font-medium text-base leading-6 mt-4 " 
                       }
                     >
                       Renews at{" "}
@@ -565,8 +551,7 @@ function NewDomainNames() {
                   <div className="flex gap-3">
                     <p
                       className={
-                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " +
-                        dmsansfont
+                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " 
                       }
                     >
                       Rs. {domainPricing.info.original}/ yr
@@ -598,8 +583,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " +
-                        dmsansfont
+                        "font-[400] text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr
@@ -616,8 +600,7 @@ function NewDomainNames() {
                   </Button>
                   <p
                     className={
-                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2 " +
-                      dmsansfont
+                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2 " 
                     }
                   >
                     Renews at <span className="font-bold">Rs.4000/year</span>
@@ -638,8 +621,7 @@ function NewDomainNames() {
                   <div className="flex gap-3">
                     <p
                       className={
-                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " +
-                        dmsansfont
+                        "text-sm line-through text-[#707070] leading-6 tracking-wide font-medium " 
                       }
                     >
                       Rs. {domainPricing.me.original}/ yr
@@ -672,8 +654,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " +
-                        dmsansfont
+                        "font-[400] text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr
@@ -690,8 +671,7 @@ function NewDomainNames() {
                   </Button>
                   <p
                     className={
-                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2 " +
-                      dmsansfont
+                      "text-center text-[#707070] font-medium text-xs leading-6 mt-2 " 
                     }
                   >
                     Renews at <span className="font-bold">Rs.3,500/year</span>

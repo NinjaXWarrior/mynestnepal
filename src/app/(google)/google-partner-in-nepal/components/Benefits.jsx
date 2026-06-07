@@ -9,37 +9,37 @@ const Benefits = () => {
     {
       title: "Professional Business Email",
       description:
-        "Secure, custom domain email with advanced spam protection and seamless access across all devices. ",
+        "Get secure, custom domain email with advanced spam protection and seamless access on any device.",
       image: "/revamp/google/icon.svg",
     },
     {
-      title: "Smart PDF Tools",
+      title: "Smart Video Meetings",
       description:
-        "View, annotate, and manage PDFs securely while optimizing document workflows and team collaboration.",
+        "Host clear, secure video calls and online team meetings easily from any device using Google Meet.",
       image: "/revamp/google/icon1.svg",
     },
     {
       title: "Intelligent File Search",
       description:
-        "Locate important files instantly with smart search tools that improve accessibility and efficiency.",
+        "Locate important business files instantly with smart search tools that boost team productivity.",
       image: "/revamp/google/icon2.svg",
     },
     {
       title: "Version Change Tracking",
       description:
-        "Monitor document changes, compare versions, and restore previous content whenever updates need review.",
+        "Track document changes, compare history, and easily restore previous content when needed.",
       image: "/revamp/google/icon3.svg",
     },
     {
       title: "Real-Time Collaboration",
       description:
-        "Collaborate on documents with live editing, comments, and suggestions that keep teams aligned.",
+        "Collaborate on documents with live co-editing, comments, and real-time team feedback.",
       image: "/revamp/google/icon4.svg",
     },
     {
       title: "Secure File Sharing ",
       description:
-        "Share files securely with customizable permissions and access controls while protecting sensitive business data. ",
+        "Share files securely with customizable permissions, access limits, and password controls.",
       image: "/revamp/google/icon5.svg",
     },
   ];
@@ -53,7 +53,7 @@ const Benefits = () => {
               "text-center md:text-center font-semibold text-[22px] sm:text-3xl mt-4 lg:text-[40px] sm:leading-[40px] lg:leading-[52px] text-[#FFFFFF]"
             }
           >
-            How Businesses Use Google Services to Succeed Online
+            How Google Services Simplify Your Business
           </h2>
           <p className="text-[#3F3F3F] max-w-xl text-center mt-2">
             See how teams use Google Services to simplify work with connected

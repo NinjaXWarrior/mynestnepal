@@ -90,8 +90,7 @@ const NewHero = () => {
               name="query"
               placeholder="Enter a domain name"
               className={
-                "w-full py-4 md:py-4 px-3 text-xs md:text-[14.5px] border-none outline-none " +
-                dmsansfont
+                "w-full py-4 md:py-4 px-3 text-xs md:text-[14.5px] border-none outline-none " 
               }
             />
             <div>

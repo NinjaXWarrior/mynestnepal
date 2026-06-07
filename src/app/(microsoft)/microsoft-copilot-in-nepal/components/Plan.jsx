@@ -13,10 +13,10 @@ const Plan = () => {
     title: "Microsoft Copilot",
     price: 0,
     features: [
-      "Perfect for teams looking to streamline development",
-      "Focuses on core coding tasks with intelligent with AI-driven assistance",
-      "Automates repetitive coding and error-checking to boost efficiency",
-      "Manage projects effectively with smart suggestions",
+      "Create documents and emails in seconds ",
+      "Summarize long meetings and chats ",
+      "Analyze data and build charts easily ",
+      "Design impressive presentations instantly ",
     ],
   });
 
@@ -37,20 +37,26 @@ const Plan = () => {
   }, []);
 
   return (
-    <div className="container bg-[#37482D] rounded-xl w-full relative py-10" id="plans">
+    <div
+      className="container bg-[#37482D] rounded-xl w-full relative py-10"
+      id="plans"
+    >
       <div className="">
         <div className=" pb-20">
           <h2
             className={
-              "font-semibold text-[22px] sm:text-4xl lg:text-[42px] sm:leading-[44px] md:leading-[52px] text-white! text-center pb-2 px-2 "             }
+              "font-semibold text-[22px] sm:text-4xl lg:text-[42px] sm:leading-[44px] md:leading-[52px] text-white! text-center pb-2 px-2 "
+            }
           >
-            Choose the Microsoft Copilot Plan for Your Business 
+            Choose the Microsoft Copilot Plan for Your Business
           </h2>
           <p
             className={
-              "text-sm sm:text-base md:text-lg text-[#e4e4e4] text-center px-2 "             }
+              "text-sm sm:text-base md:text-lg text-[#e4e4e4] text-center px-2 "
+            }
           >
-            Empower modern teams with secure AI-powered collaboration through Microsoft Copilot.
+            Empower modern teams with secure AI-powered collaboration through
+            Microsoft Copilot.
           </p>
         </div>
       </div>
@@ -58,12 +64,15 @@ const Plan = () => {
         <div className="relative w-full rounded-xl gradient-border shadow-md mx-auto bg-transparent">
           <div
             className={
-              "absolute -top-6 md:-top-8 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#F39E98] via-[#AC8EE8] to-[#7A93C5] text-white px-4 md:px-8  py-2 md:py-3 lg:py-3 rounded-full shadow-md font-semibold text-base lg:text-lg text-center min-w-[200px] "             }
+              "absolute -top-6 md:-top-8 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#F39E98] via-[#AC8EE8] to-[#7A93C5] text-white px-4 md:px-8  py-2 md:py-3 lg:py-3 rounded-full shadow-md font-semibold text-base lg:text-lg text-center min-w-[200px] "
+            }
           >
             <span className="hidden lg:block">
-              Best Starter Plan – Try Now!
+              Microsoft Copilot - Try It Now!
             </span>
-            <span className="block lg:hidden ">Best Starter Plan</span>
+            <span className="block lg:hidden ">
+              Microsoft Copilot - Try It Now!
+            </span>
           </div>
           <div className="p-8 pt-16 grid grid-cols-1 lg:grid-cols-2 lg:divide-x-[1.36px] divide-[#EAECF7]">
             <div className="flex flex-col justify-between gap-4 ">
@@ -77,14 +86,15 @@ const Plan = () => {
                 <div>
                   <h3
                     className={
-                      "font-medium text-2xl sm:text-[24px] sm:leading-[42px] text-[#18181F] " 
+                      "font-medium text-2xl sm:text-[24px] sm:leading-[42px] text-[#18181F] "
                     }
                   >
                     {plan.title}
                   </h3>
                   <div
                     className={
-                      "flex flex-col sm:flex-row sm:gap-8 text-[22px] text-black "                     }
+                      "flex flex-col sm:flex-row sm:gap-8 text-[22px] text-black "
+                    }
                   >
                     <div className="flex gap-2 items-center">
                       <Tablet />{" "}
@@ -109,12 +119,12 @@ const Plan = () => {
                         <path d="M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" />
                         <circle cx="12" cy="12" r="10" />
                       </svg>
-                      <span className="text-sm sm:text-base">Web app</span>
+                      <span className="text-sm sm:text-base">Web</span>
                     </div>
                   </div>
                 </div>
               </div>
-              <div className={"font-semibold text-[#18181F] " }>
+              <div className={"font-semibold text-[#18181F] "}>
                 <span className="text-4xl md:text-6xl lg:text-[52px] leading-none">
                   रु.
                 </span>{" "}
@@ -126,11 +136,10 @@ const Plan = () => {
                 </span>
                 <div
                   className={
-                    "text-sm sm:text-base leading-6 text-[#494949]/80 " +
-                    dmsansfont
+                    "text-sm sm:text-base leading-6 text-[#494949]/80 " 
                   }
                 >
-                  Exclusive of taxes.
+                  Exclusive of taxes
                 </div>
               </div>
             </div>
@@ -143,7 +152,8 @@ const Plan = () => {
                     </div>
                     <span
                       className={
-                        "text-sm sm:text-base md:text-lg  sm:leading-7 text-[#494949] max-w-[444px] "                      }
+                        "text-sm sm:text-base md:text-lg  sm:leading-7 text-[#494949] max-w-[444px] "
+                      }
                     >
                       {feature}
                     </span>
@@ -156,8 +166,7 @@ const Plan = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   className={
-                    "bg-[#37482D] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md text-center " +
-                    dmsansfont
+                    "bg-[#37482D] text-white lg:text-nowrap font-medium text-[14.5px] py-3 px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap rounded-md text-center " 
                   }
                   aria-label="Buy Microsoft Copilot — opens in a new tab"
                 >

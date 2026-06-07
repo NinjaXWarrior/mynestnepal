@@ -6,44 +6,44 @@ const GoogleCloudPlans = () => {
     {
       title: "Unmatched Security and Reliability",
       description:
-        "High-quality infrastructure designed to protect critical workloads with high availability, security controls, and dependable performance.",
+        "Secure critical business workloads with high-availability infrastructure and dependable, enterprise-grade safety standards.",
       imageSrc: "/revamp/google/gimg1.webp",
-      alt: "Security and Reliability Illustration",
+      alt: "Unmatched Security and Reliability",
     },
     {
       title: "Pooled Storage Resources",
       description:
-        "Shared storage pools that dynamically allocate capacity across workloads, maximizing efficiency for every application.",
+        "Maximize efficiency across your applications with flexible storage pools that dynamically allocate space based on workloads.",
       imageSrc: "/revamp/google/gimg2.webp",
       alt: "Pooled Storage Resources",
     },
     {
-      title: "Drive Digital Transformation",
+      title: "Accelerated Cloud Adoption",
       description:
-        "Modern Cloud Solutions Helping Businesses Improve Operations, Accelerate Digital Transformation and Scale with Confidence.",
+        "Accelerate your digital transformation by adopting modern, scalable cloud solutions that simplify daily operations.",
       imageSrc: "/revamp/google/gimg3.webp",
-      alt: "Digital Transformation Illustration",
+      alt: "Accelerated Cloud Adoption",
     },
     {
       title: "Innovation & Business Growth",
       description:
-        "Advanced cloud capabilities that enable innovation, increase flexibility, and support sustainable business growth in a competitive market.",
+        "Drive innovation, increase organizational flexibility, and scale your cloud resource footprint to fuel sustainable growth.",
       imageSrc: "/revamp/google/gimg4.webp",
-      alt: "Innovation and Growth Illustration",
+      alt: "Innovation & Business Growth",
     },
     {
-      title: "Cost Optimization",
+      title: "Efficient Cost Optimization",
       description:
         "Efficient cloud resource management to reduce operational costs while maintaining performance, scalability, and reliability.",
       imageSrc: "/revamp/google/gimg5.webp",
-      alt: "Cost Optimization Illustration",
+      alt: "Efficient Cost Optimization",
     },
     {
-      title: "Expert Support & Strategic Guidance",
+      title: "Expert Support & Guidance",
       description:
-        "Expert cloud professionals guiding your planning, deployment, optimization, and strategy.",
+        "Get help from certified local technicians at Nest Nepal who guide you through setup and long-term planning.",
       imageSrc: "/revamp/google/gimghighlight.webp",
-      alt: "Expert Support Illustration",
+      alt: "Expert Support & Guidance",
       hasSpecialBg: true,
     },
   ];
@@ -53,7 +53,7 @@ const GoogleCloudPlans = () => {
       {/* Section Header */}
       <div className="text-center mb-14">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">
-          What’s So Great about our Google Cloud plans?
+          What’s So Great About Our Google Plans?
         </h2>
       </div>
 
@@ -62,10 +62,10 @@ const GoogleCloudPlans = () => {
         {cards.map((card, index) => (
           <div
             key={index}
-            className={`flex flex-col justify-between rounded-3xl transition-all duration-300 relative overflow-hidden ${
+            className={`flex flex-col justify-between rounded-3xl relative overflow-hidden shadow-sm border-2 hover:scale-102 transition-transform duration-300 ${
               card.hasSpecialBg
-                ? "shadow-sm border border-blue-100/50 gradient-bg-gsuite min-h-[450px]"
-                : "bg-white border border-gray-100 shadow-sm hover:shadow-md"
+                ? "border-blue-200/50 gradient-bg-gsuite min-h-[450px]"
+                : "bg-white border-gray-100"
             }`}
           >
             {/* Top Text Content */}
@@ -73,7 +73,9 @@ const GoogleCloudPlans = () => {
               <h3 className="text-xl font-bold text-gray-900 mb-3 tracking-tight">
                 {card.title}
               </h3>
-              <p className={`text-sm leading-normal wrap-break-word ${card.hasSpecialBg ? 'text-gray-700 w-55' : 'text-gray-500'}`}>
+              <p
+                className={`text-sm leading-normal wrap-break-word ${card.hasSpecialBg ? "text-gray-700 w-50" : "text-gray-500"}`}
+              >
                 {card.description}
               </p>
             </div>

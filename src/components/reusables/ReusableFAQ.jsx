@@ -7,13 +7,14 @@ import { cn } from "@/lib/utils";
 
 // ─── Accordion (internal) ────────────────────────────────────────────────────
 
-const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "text-black" }) => {
+const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "text-black", element, imageBg="bg-white/20" }) => {
   const [openIndex, setOpenIndex] = useState(0);
   const imageContainerRef = useRef(null);
   const contentRefs = useRef([]);
   const barRefs = useRef([]);
   const rowRefs = useRef([]);
   const prevIndexRef = useRef(0);
+  const autoRotateTimerRef = useRef(null);
 
   const animateBarToRowHeight = useCallback(
     (barEl, rowEl) => {
@@ -30,7 +31,7 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
   );
 
   const toggleAccordion = useCallback(
-    (index) => {
+    (index, resetTimer = true) => {
       if (index === openIndex) return;
 
       const currentContent = contentRefs.current[openIndex];
@@ -78,9 +79,31 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
       }
 
       setOpenIndex(index);
+
+      // Reset auto-rotate timer when user manually clicks
+      if (resetTimer) {
+        if (autoRotateTimerRef.current) {
+          clearInterval(autoRotateTimerRef.current);
+        }
+        startAutoRotate();
+      }
     },
     [openIndex, animateBarToRowHeight, activeBarColor]
   );
+
+  // Auto-rotate function
+  const startAutoRotate = useCallback(() => {
+    autoRotateTimerRef.current = setInterval(() => {
+      setOpenIndex((prevIndex) => {
+        const nextIndex = (prevIndex + 1) % accordionData.length;
+        // Call toggle without resetting timer (to avoid recursive resets)
+        requestAnimationFrame(() => {
+          toggleAccordion(nextIndex, false);
+        });
+        return prevIndex; // Return prev to avoid state update here
+      });
+    }, 4000);
+  }, [accordionData.length, toggleAccordion]);
 
   // Image slide-in on tab change
   useEffect(() => {
@@ -113,16 +136,28 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
     });
   }, [activeBarColor]);
 
+  // Auto-rotate effect
+  useEffect(() => {
+    startAutoRotate();
+
+    return () => {
+      if (autoRotateTimerRef.current) {
+        clearInterval(autoRotateTimerRef.current);
+      }
+    };
+  }, [startAutoRotate]);
+
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 lg:gap-10 items-start">
-      {/* LEFT — Accordion list */}
-      <div className={cn("flex flex-col justify-center", textColor)}>
-        <div className="space-y-3 md:space-y-6 divide-y divide-gray-300 lg:w-[96%]">
+    <div className="flex flex-col md:flex-row gap-6 md:gap-8 lg:gap-10 items-center">
+      {/* LEFT — Title and Accordion list */}
+      <div className={cn("flex flex-col w-full md:w-1/2", textColor)}>
+        {element}
+        <div className="space-y-3 md:space-y-6 divide-y divide-gray-300">
           {accordionData.map((item, index) => (
             <div
               key={index}
               onClick={() => toggleAccordion(index)}
-              className="  pb-5 cursor-pointer"
+              className="pb-5 cursor-pointer"
             >
               <div className="flex items-stretch gap-5">
                 <span
@@ -151,7 +186,7 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
                     className="overflow-hidden"
                     style={{ display: "none", height: 0, opacity: 0 }}
                   >
-                    <p className={cn("mt-4  text-[14px] md:text-base leading-[130%] max-w-2xl pr-5", textColor)}>
+                    <p className={cn("mt-4 text-[14px] md:text-base leading-[130%] max-w-2xl pr-5", textColor)}>
                       {item.content}
                     </p>
                   </div>
@@ -163,16 +198,16 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
       </div>
 
       {/* RIGHT — Image */}
-      <div className="flex justify-center items-start">
+      <div className={`flex ${imageBg} rounded-xl overflow-hidden py-16 justify-center items-center w-full md:w-1/2 md:sticky md:top-8`}>
         <div
           ref={imageContainerRef}
-          className="relative w-full h-67.5 sm:h-75 2xl:h-80 rounded-2xl overflow-hidden"
+          className="relative w-full h-67.5 sm:h-75 2xl:h-80 rounded-2xl"
         >
           <Image
             src={accordionData[openIndex].image}
             alt={accordionData[openIndex].title}
             fill
-            className="object-contain object-center ml-auto"
+            className="object-contain object-center drop-shadow-2xl drop-shadow-black/5"
             sizes="(max-width: 768px) 100vw, 50vw"
             priority
           />
@@ -191,6 +226,7 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF" , textColor = "te
  *   { type: "image",    src: "/path/to/image.webp" }
  *   { type: "gradient", value: "linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%)" }
  *   { type: "solid",    value: "#0f172a" }
+ *   { type: "custom",   element: <YourCustomComponent /> }
  *   undefined / null  →  falls back to defaultBg (dark navy)
  */
 const SectionBackground = ({ background }) => {
@@ -201,6 +237,10 @@ const SectionBackground = ({ background }) => {
         style={{ background: "linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%)" }}
       />
     );
+  }
+
+  if (background.type === "custom") {
+    return background.element;
   }
 
   if (background.type === "image") {
@@ -285,33 +325,19 @@ const AccordionSection = ({
   badgeClassName = "",
   className = "",
   textColor = "text-black",
+  imageBg
 }) => {
   const [activeTab, setActiveTab] = useState(0);
   const hasTabs = tabsData.length > 1;
 
   return (
     <section
-      className={cn("relative bg container rounded-3xl overflow-hidden", textColor, className)}
+      className={cn("relative bg container rounded-3xl my-12 overflow-hidden", textColor, className)}
     >
       {background && <SectionBackground background={background} />}
 
-      <div className={` ${background && "p-4 sm:p-8 lg:p-12 md:pb-20"} relative`}>
-        {/* Heading block */}
-        <div className="pb-10">
-          {badge && (
-            <span
-              className={cn("bg-white/20 px-4 py-1.5 rounded-full text-sm", badgeClassName, textColor)}
-            >
-              {badge}
-            </span>
-          )}
-          <h2 className={cn("mt-5", textColor)}>{title}</h2>
-          {/* {description && (
-            <p className={cn("mt-3 text-base max-w-2xl leading-relaxed", textColor, "opacity-70")}>
-              {description}
-            </p>
-          )} */}
-        </div>
+      <div className={` ${background && "p-4 sm:p-8 lg:p-12 md:pb-20"} relative z-30`}>
+
 
         {/* Tabs (only rendered when there are multiple tab groups) */}
         {hasTabs && (
@@ -330,6 +356,19 @@ const AccordionSection = ({
             accordionData={tabsData[activeTab].accordion}
             activeBarColor={activeBarColor}
             textColor={textColor}
+            imageBg={imageBg}
+            element={<>
+              <div className="pb-10">
+                {badge && (
+                  <span
+                    className={cn("bg-white/20 px-4 py-1.5 rounded-full text-sm", badgeClassName, textColor)}
+                  >
+                    {badge}
+                  </span>
+                )}
+                <h2 className={cn("mt-2 lg:leading-tight!", textColor)}>{title}</h2>
+              </div>
+            </>}
           />
         )}
       </div>

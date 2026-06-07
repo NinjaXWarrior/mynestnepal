@@ -19,13 +19,9 @@ const Hero = () => {
         <div className="grid xl:grid-cols-2">
           <div className="flex flex-col justify-center">
             <div>
-              <p
-                className={"pb-5 font-medium leading-4 text-xs "}
-              >
+              <p className={"pb-5 font-medium leading-4 text-xs "}>
                 <span className="bg-[#F9C779]/45 px-3 py-2 rounded-full">
-                  <span className="  ">
-                    Managed Copilot in Nepal
-                  </span>
+                  <span className="  ">AI-Powered Efficiency</span>
                 </span>
               </p>
               <h1
@@ -33,15 +29,16 @@ const Hero = () => {
                   "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[48px]  md:leading-[55px]! lg:max-w-xl "
                 }
               >
-                Microsoft Copilot in Nepal: Your AI Assistant for Modern Business
+                Microsoft Copilot in Nepal: Your AI Assistant for Business
               </h1>
               <p
                 className={
                   "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
-                Enhance the way your team works with Microsoft Copilot, delivering smarter collaboration, faster workflows, and AI assistance for everyday business tasks. 
-
+                Enhance the way your team works with Microsoft Copilot,
+                delivering smarter collaboration, faster workflows, and AI
+                assistance for everyday business tasks.
               </p>
               <ul
                 className={
@@ -56,7 +53,6 @@ const Hero = () => {
                   <li className="flex gap-x-1.5 items-center">
                     <CheckIcon />
                     Seamless Microsoft Integration
-
                   </li>
                 </>
                 <>
@@ -64,7 +60,6 @@ const Hero = () => {
                     <CheckIcon />
                     Real-Time Document & Email Assistance
                   </li>
-
                 </>
               </ul>
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
@@ -84,7 +79,7 @@ const Hero = () => {
                   className="border-[#37482D] text-[#37482D]"
                   aria-label="Open quotation request form"
                 >
-                 Get a Quote
+                  Get a Quotation
                 </Button>
               </div>
             </div>

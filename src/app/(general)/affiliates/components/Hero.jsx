@@ -46,8 +46,7 @@ const Hero = () => {
               <div className="">
                 <p
                   className={
-                    "leading-6 sm:leading-7 text-[#393939] text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl py-2 sm:py-3 " +
-                    dmsansfont
+                    "leading-6 sm:leading-7 text-[#393939] text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl py-2 sm:py-3 " 
                   }
                 >
                   Earn big by sharing fast, secure, and scalable hosting. And

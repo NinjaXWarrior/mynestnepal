@@ -57,8 +57,7 @@ const Services = () => {
               <div className="bg-white p-6 md:p-8 shadow-md rounded-lg">
                 <p
                   className={
-                    " font-semibold text-lg leading-6 text-[#12141D] pb-3 " +
-                    poppinsfont
+                    " font-semibold text-lg leading-6 text-[#12141D] pb-3 " 
                   }
                 >
                   {service.title}

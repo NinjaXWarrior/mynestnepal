@@ -22,13 +22,11 @@ function optimize() {
           {
             point: "Auto-save ensures your data is always safe",
           },
-          {
-            point: "Easily track changes and restore previous versions",
-          },
+         
         ]}
         buttonBg="lts-btn"
         iconColor="#0078D4"
-        imageContainerClass="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full!"
+        imageContainerClass="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex "
       />
       <LeftRight
         title="Lifetime Access to Office Suite By Just Paying Once with LSTC 2024"
@@ -50,10 +48,7 @@ function optimize() {
             point:
               "Uninterrupted workflows as no unexpected updates or changes occur frequently.",
           },
-          {
-            point:
-              "Ideal for businesses focusing on stability, especially government and enterprise uses.",
-          },
+         
         ]}
         buttonBg="lts-btn"
         iconColor="#0078D4"
