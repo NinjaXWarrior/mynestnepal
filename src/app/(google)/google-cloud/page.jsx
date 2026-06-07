@@ -1,18 +1,17 @@
-import FAQS from "./components/FAQS";
-import GCPFeatures from "./components/GCPFeatures";
-import WhatIsGCP from "./components/WhatIsGCP";
+import "@/app/(google)/g-suite/components/NewHero.css";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
-import Testimonials from "@/components/home/Testimonials";
 import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
+import TopHeader from "@/components/TopHeader";
+import FAQS from "./components/FAQS";
 import Functionality from "./components/Functionality";
+import GoogleManagedServices from "./components/GoogleCloudServices";
 import NewHero from "./components/NewHero";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import Workspaces from "./components/Workspace";
-import "@/app/(google)/g-suite/components/NewHero.css";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -38,20 +37,20 @@ export const metadata = {
 
 export default async function page() {
   return (
-    <>
+    <main className="bg-[#EBF1FF]">
+      <TopHeader />
       <Header />
       <SEOSchema />
       <SEOScript />
       <NewHero />
       <TrustedBy />
-      <WhatIsGCP />
+      <GoogleManagedServices />
       <Functionality />
       <Workspaces />
-      <GCPFeatures />
-      <PeoplesChoice bgColor="#F2F7FF" />
+      <PeoplesChoice />
       <Why />
       <FAQS />
       <Footer />
-    </>
+    </main>
   );
 }

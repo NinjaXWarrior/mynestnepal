@@ -18,8 +18,7 @@ const ExploreOptions = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base sm:leading-6 text-center text-[#393939] pt-3 pb-8 " +
-            poppinsfont
+            "font-[400] text-sm sm:text-base sm:leading-6 text-center text-[#393939] pt-3 pb-8 " 
           }
         >
           Unleash Your Creativity with Our Top-Rated Products

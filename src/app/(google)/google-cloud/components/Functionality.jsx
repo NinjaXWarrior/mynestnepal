@@ -1,6 +1,3 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 
 const Functionality = () => {
@@ -8,15 +5,13 @@ const Functionality = () => {
     <div className="container py-12">
       <div
         className={
-          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " +
-          montserratfont
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " 
         }
       >
         <h2>Why Choose Google Cloud Console?</h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " +
-            poppinsfont
+            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " 
           }
         >
           Experience these features with our Google Cloud Console Services

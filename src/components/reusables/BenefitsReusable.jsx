@@ -29,8 +29,7 @@ const BenefitsReusable = ({
         </div>
         <div
           className={
-            "font-[400] text-sm sm:text-base leading-5 text-center pt-3 text-[#393939] " +
-            poppinsfont
+            "font-[400] text-sm sm:text-base leading-5 text-center pt-3 text-[#393939] " 
           }
         >
           {subtitle}

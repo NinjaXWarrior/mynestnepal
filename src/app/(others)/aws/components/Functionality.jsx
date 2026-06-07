@@ -1,165 +1,110 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
 
 const Functionality = () => {
+  // items-start keeps the text left-aligned
+  const cardStyle = "bg-white p-10 rounded-[32px] flex flex-col items-start shadow-sm border border-gray-100 transition-all hover:shadow-md h-full";
+  const titleStyle = "font-bold text-xl md:text-2xl text-[#131619] mb-4 mt-6 leading-tight text-left";
+  const descStyle = "text-[#4F5054] text-base leading-relaxed text-left";
+
   return (
-    <div className="container py-12" id="plans">
-      <div
-        className={
-          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] leading-[44px] lg:leading-[50.4px] text-[#242424] text-center pb-12 " 
-        }
-      >
-        <h2>What’s So Great About Our AWS Plans?</h2>
-        <h3
-          className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 "           }
-        >
-          Enjoy the following features with every AWS plan
-        </h3>
-      </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div className="grid lg:grid-rows-10 gap-8">
-          <div className="lg:row-span-6 p-6 flex flex-col justify-between rounded-2xl shadow-[0px_4px_21px_2px_#00000014]">
-            <div className="">
-              <p
-                className={
-                  "font-semibold text-lg sm:text-xl leading-[130%] " 
-                }
-              >
-                World’s Largest Cloud Community
-              </p>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[381px] pt-2 "
-                }
-              >
-                Tap into a global network of customers, partners, and experts to
-                accelerate your success
-              </p>
-            </div>
-            <div className="hidden lg:flex">
-              <Image
-                src="/images/optimized/aws/grid1.png"
-                height={440}
-                width={522}
-                alt="World’s Largest Cloud Community"
-              />
-            </div>
-          </div>
-          <div className="lg:row-span-4 p-6 grid grid-cols-1 lg:grid-cols-2 rounded-2xl shadow-[0px_4px_21px_2px_#00000014]">
-            <div className="">
-              <p
-                className={
-                  "font-semibold text-lg sm:text-xl leading-[130%] lg:text-nowrap "
-                }
-              >
-                Built-In Security You Can Rely On{" "}
-              </p>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[381px] pt-2 "
-                }
-              >
-                Protect your data with industry-leading security, trusted by the
-                world’s most sensitive organizations.{" "}
-              </p>
-            </div>
-            <div className="lg:flex justify-center items-end hidden">
-              <Image
-                src="/images/optimized/aws/grid4.png"
-                height={240}
-                width={240}
-                alt="Built-In Security You Can Rely On"
-              />
-            </div>
-          </div>
+    <section className="bg-[#FFF1E7] py-20 px-4">
+      <div className="container mx-auto max-w-7xl">
+        {/* Header Section */}
+        <div className="text-center mb-16">
+          <h2>
+            What’s So Great About Our AWS Plans?
+          </h2>
+          <p className="text-[#393939] text-lg opacity-80">
+            Enjoy the following features with every AWS plan
+          </p>
         </div>
-        <div className="grid lg:grid-rows-10 gap-8">
-          <div className="lg:row-span-6 grid lg:grid-rows-10 gap-8">
-            <div className="row-span-6 grid grid-cols-1 lg:grid-cols-2 p-6 rounded-2xl shadow-[0px_4px_21px_2px_#00000014]">
-              <div className="">
-                <p
-                  className={
-                    "font-semibold text-lg sm:text-xl leading-[130%] "                   }
-                >
-                  Expertise You Can Count On{" "}
-                </p>
-                <p
-                  className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[313px] pt-2 "                   }
-                >
-                  With unmatched operational expertise and a proven track
-                  record, we ensure your business runs smoothly, reliably, and
-                  at scale.
-                </p>
+
+        {/* Bento Grid Layout */}
+        <div className="flex flex-col gap-8">
+
+          {/* Top Row: 3 Columns */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Card 1 */}
+            <div className={cardStyle}>
+              <div className="relative w-full aspect-[4/3] max-h-[200px]">
+                <Image 
+                  src="/images/optimized/aws/grid4.png" 
+                  alt="Cloud Community" 
+                  fill 
+                  className="object-contain object-center" // Centered image
+                />
               </div>
-              <div className="hidden lg:flex justify-center items-end">
-                <Image
-                  src="/images/optimized/aws/grid2.png"
-                  height={256}
-                  width={280}
-                  alt="Expertise You Can Count On"
-                />{" "}
+              <h3 className={titleStyle}>World’s Largest Cloud Community</h3>
+              <p className={descStyle}>Tap into a global network of customers, partners, and experts to accelerate your success</p>
+            </div>
+
+            {/* Card 2 */}
+            <div className={cardStyle}>
+              <div className="relative w-full aspect-[4/3] max-h-[200px]">
+                <Image 
+                  src="/images/optimized/aws/grid2.png" 
+                  alt="Expertise" 
+                  fill 
+                  className="object-contain object-center" 
+                />
+              </div>
+              <h3 className={titleStyle}>Expertise You Can Count On</h3>
+              <p className={descStyle}>With unmatched operational expertise and a proven track record, we ensure your business runs smoothly.</p>
+            </div>
+
+            {/* Card 3 */}
+            <div className={cardStyle}>
+              <div className="relative w-full aspect-[4/3] max-h-[200px]">
+                <Image 
+                  src="/images/optimized/aws/grid3.png" 
+                  alt="Transformation" 
+                  fill 
+                  className="object-contain object-center" 
+                />
+              </div>
+              <h3 className={titleStyle}>Drive Transformation & Innovation</h3>
+              <p className={descStyle}>Leverage cutting-edge solutions to accelerate your business growth and stay ahead of the competition.</p>
+            </div>
+          </div>
+
+          {/* Bottom Row: 2 Columns */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* Card 4 */}
+            <div className={cardStyle}>
+              <div className="relative w-full h-[240px]">
+                <Image 
+                  src="/images/optimized/aws/grid1.png" 
+                  alt="Security" 
+                  fill 
+                  className="object-contain object-center" // Centered image
+                />
+              </div>
+              <div className="max-w-md"> 
+                <h3 className={titleStyle}>Built-In Security You Can Rely On</h3>
+                <p className={descStyle}>Protect your data with industry-leading security, trusted by the world’s most sensitive organizations.</p>
               </div>
             </div>
-            <div className="flex lg:justify-start lg:items-center lg:row-span-4 p-6 rounded-2xl shadow-[0px_4px_21px_2px_#00000014]">
-              <div className="">
-                <p
-                  className={
-                    "font-semibold text-lg sm:text-xl leading-[130%] "                   }
-                >
-                  Drive Transformation & Innovation
-                </p>
-                <p
-                  className={
-                    "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[381px] pt-2 "                   }
-                >
-                  Leverage cutting-edge solutions to accelerate your business
-                  growth and stay ahead of the competition.
-                </p>
+
+            {/* Card 5 */}
+            <div className={cardStyle}>
+              <div className="relative w-full h-[240px]">
+                <Image 
+                  src="/images/optimized/aws/grid6.png" 
+                  alt="Cloud Capabilities" 
+                  fill 
+                  className="object-contain object-center" 
+                />
               </div>
-              <div className="hidden lg:flex ">
-                <Image
-                  src="/images/optimized/aws/grid3.png"
-                  height={110}
-                  width={229}
-                  alt="Drive Transformation & Innovation"
-                />{" "}
+              <div className="max-w-md">
+                <h3 className={titleStyle}>Unmatched Cloud Capabilities</h3>
+                <p className={descStyle}>Access the widest range of services to build, scale, optimize your applications and turn your ideas into reality.</p>
               </div>
             </div>
           </div>
-          <div className="lg:row-span-4 p-6  rounded-2xl shadow-[0px_4px_21px_2px_#00000014] relative">
-            <div className="">
-              <p
-                className={
-                  "font-semibold text-lg sm:text-xl leading-[130%] " 
-                }
-              >
-                Unmatched Cloud Capabilities{" "}
-              </p>
-              <p
-                className={
-                  "font-[300] text-sm sm:text-base leading-[130%] text-[#393939] max-w-[321px] pt-2 "
-                }
-              >
-                Access the widest range of services to build, scale, optimize
-                your applications and turn your ideas into reality.
-              </p>
-            </div>
-            <div className=" hidden xl:flex absolute bottom-5 right-2">
-              <Image
-                src="/images/optimized/aws/grid6.png"
-                height={295}
-                width={410}
-                alt="Unmatched Cloud Capabilities"
-              />{" "}
-            </div>
-          </div>
+
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

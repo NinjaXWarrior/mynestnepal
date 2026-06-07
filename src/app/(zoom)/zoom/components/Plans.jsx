@@ -1,14 +1,10 @@
 "use client";
-
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
 import { useSearchParams } from "next/navigation";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import whmcsData from "../../../../../data/whmcs.json";
-import EachPlans2 from "@/components/reusables/universal/EachPlans2";
 
 function HostingPlans() {
   const searchParams = useSearchParams();
@@ -132,33 +128,27 @@ function HostingPlans() {
 
   return (
     <>
-      <section
-        id="plans"
-        className="bg-cover bg-center"
-        style={{
-          backgroundImage: "url('/images/optimized/zoom/bg4.svg')",
-        }}
-      >
-        <div className="container py-16">
+      <section className="mt-16" id="plans">
+        <div className="container">
           <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
             <h2
               className={
-                "text-white text-center sm:font-semibold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0"
+                "text-center font-[700] sm:font-bold text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0 "
               }
               id="plans"
             >
-              Choose your Zoom plan !
+              Choose your <span className="text-[#008DFF]">Zoom</span> plan !
             </h2>
             <h3
               className={
-                "text-center text-gray-200 font-normal text-sm sm:text-base md:text-lg max-w-175 sm:mt-2 "
+                "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[700px] sm:mt-2 "
               }
             >
               Tailored Plans to Elevate and Empower Every Aspect of Your Online
               Presence.
             </h3>
           </div>
-          <div className="flex justify-center gap-4">
+          <div className="flex justify-center my-8 gap-4">
             {pageCount > 1 && (
               <div
                 className="flex justify-center my-8 gap-4"
@@ -209,12 +199,12 @@ function HostingPlans() {
             }}
           >
             <div
-              className="w-full h-full flex mx-auto overflow-x-scroll gap-4"
+              className="w-full h-full flex mx-auto overflow-x-scroll"
               ref={ref}
               style={{ scrollbarWidth: "none" }}
             >
               {" "}
-              <EachPlans2
+              <EachPlans
                 height={"min-h-[860px]"}
                 border="border-[2px] border-[#e5e7eb]"
                 featured={true}
@@ -230,10 +220,10 @@ function HostingPlans() {
                 }
                 billingCycle={billingCycle}
                 buyLink={`https://myaccount.nestwebhost.com/store/zoom/zoom-pro?billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
                   }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 duration="mo"
                 buttonName={"Buy Now"}
@@ -253,7 +243,7 @@ function HostingPlans() {
                         />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -262,8 +252,8 @@ function HostingPlans() {
                     )}
                   </ul>
                 ))}
-              </EachPlans2>
-              <EachPlans2
+              </EachPlans>
+              <EachPlans
                 border="border-y-[2px] border-[#e5e7eb]"
                 height={"min-h-[860px]"}
                 productTitle="Zoom Business"
@@ -278,10 +268,10 @@ function HostingPlans() {
                 }
                 billingCycle={billingCycle}
                 buyLink={`https://myaccount.nestwebhost.com/store/zoom/zoom-business?billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
                   }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 duration="mo"
                 buttonName={"Buy Now"}
@@ -301,7 +291,7 @@ function HostingPlans() {
                         />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -310,8 +300,8 @@ function HostingPlans() {
                     )}
                   </ul>
                 ))}
-              </EachPlans2>
-              <EachPlans2
+              </EachPlans>
+              <EachPlans
                 border="border-[2px] border-[#e5e7eb]"
                 height={"min-h-[860px]"}
                 productTitle="Large Meetings - 500 Participants"
@@ -326,10 +316,10 @@ function HostingPlans() {
                 }
                 billingCycle={billingCycle}
                 buyLink={`https://myaccount.nestwebhost.com/store/zoom/500-user-addon?billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
                   }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 duration="mo"
                 buttonName={"Buy Now"}
@@ -349,7 +339,7 @@ function HostingPlans() {
                         />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -358,8 +348,8 @@ function HostingPlans() {
                     )}
                   </ul>
                 ))}
-              </EachPlans2>
-              <EachPlans2
+              </EachPlans>
+              <EachPlans
                 height={"min-h-[860px]"}
                 border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
                 productTitle="Large Meetings - 1000 Participants"
@@ -374,10 +364,10 @@ function HostingPlans() {
                 }
                 billingCycle={billingCycle}
                 buyLink={`https://myaccount.nestwebhost.com/store/zoom/1000-user-addon?billingcycle=${billingCycle === "monthly"
-                  ? "monthly"
-                  : billingCycle === "annually"
-                    ? "annually"
-                    : "triennially"
+                    ? "monthly"
+                    : billingCycle === "annually"
+                      ? "annually"
+                      : "triennially"
                   }${refFrom ? "&promocode=" + refFrom.toUpperCase() : ""}`}
                 duration="mo"
                 buttonName={"Buy Now"}
@@ -397,7 +387,7 @@ function HostingPlans() {
                         />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -406,7 +396,7 @@ function HostingPlans() {
                     )}
                   </ul>
                 ))}
-              </EachPlans2>
+              </EachPlans>
             </div>
           </div>
         </div>

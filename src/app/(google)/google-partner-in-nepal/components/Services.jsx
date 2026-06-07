@@ -36,8 +36,7 @@ const Services = () => {
       <div className="flex flex-col justify-center items-center container mx-auto">
         <h2
           className={
-            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] sm:leading-[40px] md:leading-[52px] pb-10 md:pb-14 text-center text-[#12141D] max-w-2xl " +
-            poppinsfont
+            "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[43px] sm:leading-[40px] md:leading-[52px] pb-10 md:pb-14 text-center text-[#12141D] max-w-2xl " 
           }
         >
           Why Choose Nest Nepal as Your Google Partner In Nepal?

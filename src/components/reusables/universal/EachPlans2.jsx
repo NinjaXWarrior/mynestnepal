@@ -81,8 +81,7 @@ function EachPlans2({
         )}
         <div
           className={
-            `${featured ? "border-[#007BFF]" : " border-[#e5e7eb]"} ${border} border-[2px] bg-white relative rounded-2xl md:mb-8 flex flex-col w-auto min-w-[330px] md:min-w-[350px] ${height} transition-all duration-500 ease-in-out h-full z-10` +
-            poppinsfont
+            `${featured ? "border-[#007BFF]" : " border-[#e5e7eb]"} ${border} border-[2px] bg-white relative rounded-2xl md:mb-8 flex flex-col w-auto min-w-[330px] md:min-w-[350px] ${height} transition-all duration-500 ease-in-out h-full z-10` 
           }
         >
           <div
