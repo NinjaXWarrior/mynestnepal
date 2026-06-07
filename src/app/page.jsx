@@ -5,7 +5,6 @@ import DataCenter from "@/components/home/DataCenter";
 import FAQS from "@/components/home/FAQS";
 import FeatureGrid from "@/components/home/FeatureGrid";
 import NewHero from "@/components/home/NewHero";
-import NewOurPlans from "@/components/home/NewOurPlans";
 import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
 import OurBestPlans from "@/components/home/OurBestPlans";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
@@ -13,13 +12,13 @@ import Plans from "@/components/home/Plans";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
 import SecureSection from "@/components/home/SecureSection";
-const TrustedBy = dynamic(() => import("@/components/home/TrustedBy"));
 import WhyWork from "@/components/home/WhyWork";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
+const TrustedBy = dynamic(() => import("@/components/home/TrustedBy"));
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -60,7 +59,6 @@ export default function Home() {
       <OurBestPlans />
       <WhyWork />
       <PeoplesChoice bgColor="#F2F7FF" />
-      {/* <NewOurPlans /> */}
       <FeatureGrid />
       <Why />
       <FAQS />
