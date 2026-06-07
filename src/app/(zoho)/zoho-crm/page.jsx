@@ -2,6 +2,7 @@ import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
+import TopHeader from "@/components/TopHeader";
 import { BillingCycleProvider } from "@/context/BillingCycleContext";
 import FullDegree from "./component/360Degree";
 import Comparision from "./component/Comparison";
@@ -14,8 +15,6 @@ import SEOSchema from "./component/SEOSchema";
 import SEOScript from "./component/SEOScript";
 import TeamsSection from "./component/WorkTogether";
 import ZiaAgentsSection from "./component/ZiaAgents";
-import AWSAnimatedRadar from "@/app/(aws)/aws-partner-in-nepal/components/AWSAnimatedRadar";
-import TopHeader from "@/components/TopHeader";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -52,10 +51,7 @@ function page() {
         <HostingPlans />
         <TeamsSection/>
         <Features />
-        {/* <GCPFeaturesAccordion /> */}
-        {/* <CustomizedSolution /> */}
         <Comparision />
-        {/* <Workspace /> */}
         <ZiaAgentsSection />
         <FullDegree />|
         <FeatureFAQ/>
