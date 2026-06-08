@@ -25,3 +25,10 @@ backdrop-filter: blur(7.022222518920898px);
   border-radius: 4.5px;
 background: linear-gradient(0deg, rgba(255, 255, 255, 0.00) 72.1%, #ffffff00 99.79%), linear-gradient(180deg, rgba(255, 255, 255, 0.00) 75.43%, #a9060600 100%), #fff8dd00;
 }
+
+
+.zoho-custom-btn {
+  border-radius: 30px;
+background: rgba(255, 255, 255, 0.00);
+box-shadow: 5px 5px 3px 0.8px rgba(252, 201, 129, 0.23);
+}

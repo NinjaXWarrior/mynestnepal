@@ -1,7 +1,4 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
 import Image from "next/image";
-import React from "react";
 import "../index.css";
 
 const Benefits = () => {
@@ -45,8 +42,8 @@ const Benefits = () => {
   ];
 
   return (
-    <div className="relative container p-10">
-      <div className="gradient-bg-gsuite p-10 rounded-2xl">
+    <div className="relative container px-0">
+      <div className="gradient-bg-gsuite p-6 sm:p-10 rounded-2xl">
         <div className="flex flex-col justify-center items-center md:pb-12">
           <h2
             className={
@@ -61,7 +58,7 @@ const Benefits = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-y-8">
           {services.map((data, index) => (
             <div
               key={index}
@@ -85,7 +82,7 @@ const Benefits = () => {
                   </p>
                   <p
                     className={
-                      "font-[400] text-xs sm:text-sm leading-5 text-[#3F3F3F] max-w-70 wrap-break-word "
+                      "font-[400]  leading-5 text-[#3F3F3F] max-w-70 wrap-break-word "
                     }
                   >
                     {data.description}

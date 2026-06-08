@@ -1,19 +1,18 @@
-import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
+import TopHeader from "@/components/TopHeader";
 import DataStrategyHero from "./components/DataStrategy";
+import DulyNoted from "./components/DulyNote";
 import FAQS from "./components/FAQS";
 import FeaturesGrid from "./components/FeatureGrid";
 import Functionality from "./components/Functionality";
+import NewHero from "./components/NewHero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
-import TopHeader from "@/components/TopHeader";
-import NewHero from "./components/NewHero";
 import ZiaSupercharge from "./components/ZiaSupercharge";
-import DulyNoted from "./DulyNote";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -41,10 +40,11 @@ export default async function page() {
 
   return (
     <>
+      <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
+      <NewHero />
       <TrustedBy />
       <div className="space-y-8 ">
         <Plans />
@@ -56,8 +56,8 @@ export default async function page() {
         <Why />
       </div>
 
-        <FAQS />
-        <Footer />
+      <FAQS />
+      <Footer />
     </>
   );
 }

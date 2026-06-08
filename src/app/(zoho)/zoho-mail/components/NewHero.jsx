@@ -3,8 +3,8 @@ import HeroContentLeft from "@/components/reusables/HeroContentLeft";
 import Image from "next/image";
 
 // ── Reusable Floating Icon Component 
-const FloatingIcon = ({ src, alt = "Icon", config }) => (
-  <div className={`absolute z-30 flex items-center justify-center rounded-full ${config.position} ${config.size}`}>
+const FloatingIcon = ({ src, alt = "Icon", className }) => (
+  <div className={`absolute z-30 flex items-center justify-center rounded-full ${className}`}>
     <div className="relative w-full h-full drop-shadow-xl">
       <Image src={src} alt={alt} fill className="object-contain" />
     </div>
@@ -51,7 +51,7 @@ const NewHero = () => {
 
   return (
     <section
-      className="relative overflow-hidden bg-transparent py-12 lg:py-24 flex items-center min-h-[600px]"
+      className="relative overflow-hidden bg-transparent py-6 lg:py-24 flex items-center min-h-[600px]"
       style={{
         backgroundImage: "url('/revamp/zoho-mail/hero-bg.png')",
         backgroundSize: 'cover',
@@ -79,15 +79,15 @@ const NewHero = () => {
               {/* Floating Icons */}
               <FloatingIcon
                 src="/revamp/zoho-mail/star.svg"
-                config={{ position: "top-[45%] -left-4 md:-left-10", size: "w-8 h-8 md:w-12 md:h-12" }}
+                className="top-[45%] -left-4 md:-left-10 w-8 h-8 md:w-12 md:h-12"
               />
               <FloatingIcon
                 src="/revamp/zoho-mail/mail.svg"
-                config={{ position: "-top-12 -left-6 md:-left-30", size: "w-16 h-16 md:w-24 md:h-24" }}
+                className="-top-12 -left-6 2xl:-left-30 w-16 h-16 md:w-24 md:h-24"
               />
               <FloatingIcon
                 src="/revamp/zoho-mail/zoho.svg"
-                config={{ position: "-top-10 -right-4 md:-right-8", size: "w-16 h-16 md:w-24 md:h-24" }}
+                className="-top-10 -right-4 md:-right-8 w-16 h-16 md:w-24 md:h-24"
               />
 
               {/* Main UI Image with bottom mask */}

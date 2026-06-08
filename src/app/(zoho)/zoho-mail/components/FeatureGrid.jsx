@@ -1,6 +1,3 @@
-// Assuming you are using Lucide React for icons. 
-// If you prefer Heroicons or Zoho's exact custom SVG assets, replace these.
-
 export default function FeaturesGrid() {
     // 1. Define the features data object array
     const features = [
@@ -116,7 +113,6 @@ export default function FeaturesGrid() {
 
     return (
         <section className="bg-white py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto font-sans">
-            {/* Header Section */}
             <div className="text-center max-w-3xl mx-auto mb-16">
                 <h2 className="text-3xl md:text-4xl font-bold text-slate-900 tracking-tight">
                     More than just an inbox
@@ -127,22 +123,17 @@ export default function FeaturesGrid() {
                 </p>
             </div>
 
-            {/* Responsive Grid Section */}
-            {/* - Default (Mobile): 1 column
-        - md breakpoint: 2 columns with visible borders
-        - lg breakpoint: 3 columns matching the layout image
-      */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-collapse divide-y divide-slate-100 md:divide-y-0">
                 {features.map((feature, index) => (
                     <div
                         key={feature.id}
                         className={`flex flex-col items-center text-center p-8 lg:p-12 transition-all duration-300 hover:bg-slate-50/50
-              /* Handle responsive borders to perfectly replicate the clean grid lines */
-              ${index % 3 !== 2 ? 'lg:border-r lg:border-slate-100' : ''}
-              ${index < 6 ? 'lg:border-b lg:border-slate-100' : ''}
-              ${index % 2 !== 1 ? 'md:border-r md:border-slate-100' : ''}
-              ${index < 8 ? 'md:border-b md:border-slate-100' : ''}
-            `}
+                        /* Handle responsive borders to perfectly replicate the clean grid lines */
+                        ${index % 3 !== 2 ? 'lg:border-r lg:border-slate-100' : ''}
+                        ${index < 6 ? 'lg:border-b lg:border-slate-100' : ''}
+                        ${index % 2 !== 1 ? 'md:border-r md:border-slate-100' : ''}
+                        ${index < 8 ? 'md:border-b md:border-slate-100' : ''}
+                        `}
                     >
                         {/* Icon Wrapper */}
                         <div className={`flex  mx-auto  mb-5`}>

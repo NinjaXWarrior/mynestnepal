@@ -131,16 +131,15 @@ function HostingPlans() {
               }
               id="plans"
             >
-              Choose your{" "}
-              <span className="zoho-crm-text-gradient">Zoho CRM</span> plan !
+          Choose the Best <span className="zoho-crm-text-gradient">Zoho CRM</span> for Your Business
+              
             </h2>
             <h3
               className={
                 "text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-175 sm:mt-2 "
               }
             >
-              Tailored Plans to Elevate and Empower Every Aspect of Your Online
-              Presence.
+            Find the perfect plan to simplify your sales operations and accelerate deal closures.
             </h3>
           </div>
 

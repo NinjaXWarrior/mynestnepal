@@ -88,7 +88,7 @@ export default function NewHero() {
           {/* Action Buttons */}
           <Modal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
           <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
-            <a href="https://wa.me/+9779815111199">
+            <a href="https://wa.me/+9779815111199" className="w-full sm:w-auto ">
               <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-3 rounded-lg transition  text-center w-full sm:w-auto text-sm">
                 View Plans
               </button>
@@ -133,7 +133,7 @@ export default function NewHero() {
                       transform:
                         idx !== 0 ? `translateX(-${idx * 20}px)` : undefined,
                     }}
-                    className="w-9 h-9 md:size-16 overflow-hidden rounded-full bg-white  flex items-center justify-center hover:scale-110 transition cursor-pointer"
+                    className="size-14 md:size-16 overflow-hidden rounded-full bg-white  flex items-center justify-center hover:scale-110 transition cursor-pointer"
                   >
                     <Image
                       src={icon.icon}

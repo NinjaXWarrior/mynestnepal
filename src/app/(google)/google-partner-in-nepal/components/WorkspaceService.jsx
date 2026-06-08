@@ -139,7 +139,7 @@ export default function WorkspaceServices() {
         </div>
 
         {/* Icons Grid */}
-        <div className="flex gap-8 items-center  justify-center ">
+        <div className="flex gap-8 items-center flex-wrap justify-center ">
           {services.map((service, index) => (
             <div
               key={index}

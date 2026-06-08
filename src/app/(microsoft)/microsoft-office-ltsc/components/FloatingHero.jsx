@@ -144,7 +144,7 @@ const FloatingIconsHero = React.forwardRef (({ className, title, subtitle, ctaTe
         </p>
         <div className="mt-10 flex gap-4 items-center justify-center">
           <Button   className="px-8 py-3 text-base font-semibold lts-btn text-white">
-            Check Plans
+            View Plans
           </Button>
 
             <Button   className="px-8 py-3 flex gap-2 items-center w-fit border text-base font-semibold">

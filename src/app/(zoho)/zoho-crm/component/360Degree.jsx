@@ -5,7 +5,7 @@ import React from 'react'
 export default function FullDegree() {
   return (
     <div >
-      <div className="min-h-[65vh] overflow-hidden flex justify-center items-center relative">
+      <div className="max-h-[65vh] overflow-hidden flex justify-center items-center relative">
         <AnimatedRadar/>
       </div>
 
@@ -13,7 +13,7 @@ export default function FullDegree() {
         <h2 className="lg:text-[30px]! text-[#0067FF]!">Everything Your Business Needs     <br />  <span className="lg:text-[56px]! text-[#0067FF]!">Within a Neet 360° View</span></h2>
         <div className="flex gap-4 justify-center items-center">
             <Button className="bg-[#0067FF] text-white mt-4 sm:mt-8">
-                Get Started
+                Whatsapp Now
             </Button>
             <Button className="border bg-[#000000] text-[#ffffff] mt-4 sm:mt-8">
                 See Pricing

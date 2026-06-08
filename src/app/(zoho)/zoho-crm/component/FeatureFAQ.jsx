@@ -5,27 +5,27 @@ const tabsData = [
     label: "Featured solutions",
     accordion: [
       {
-        title: "Cloud Productivity Suite",
+        title: "Automated Lead Routing",
         content:
-          "Access Word, Excel, PowerPoint, Outlook, and more from anywhere with cloud-powered Microsoft 365 apps for seamless productivity across devices.",
+          "the right sales reps using round-robin rules to ensure instant client follow-up.",
         image: "/revamp/zoho/zoho-crm-hero.webp",
       },
       {
-        title: "Collaboration & Communication",
+        title: "Enforced Process Blueprints",
         content:
-          "Enhance teamwork with Teams, SharePoint, and OneDrive integration for real-time collaboration, file sharing, and communication.",
+          "Map out your exact sales process step-by-step so your reps can never skip a crucial deal stage, miss a client update, or submit quotes without the required manager approvals.",
         image: "/revamp/zoho/screens.webp",
       },
       {
-        title: "Advanced Security & Compliance",
+        title: "Instant Quote Generation",
         content:
-          "Protect sensitive business data with Office 365 enterprise security tools, compliance features, and identity management across your environment.",
+          "Create professional business quotes and sales invoices in seconds. Zia pulls deal details directly from your pipeline to populate custom templates without any manual typing.",
         image: "/revamp/zoho/server.webp",
       },
       {
-        title: "AI & Automation Tools",
+        title: "Real-Time Performance Analytics",
         content:
-          "Leverage Microsoft 365 AI features like Editor, Designer, and Power Automate to streamline workflows and improve productivity.",
+          "Monitor active deals, track individual rep performance, and view sales forecasts instantly using visual dashboards designed to help you make faster, data-driven decisions.",
         image: "/revamp/zoho/ai.webp",
       },
     ],
@@ -36,7 +36,7 @@ export default function FeatureFAQ() {
   return (
     <AccordionSection
       badge="solutions"
-      title="Find solutions for putting your ideas into action"
+      title="Optimize Your Sales Pipeline with Advanced SFA Tools"
       tabsData={tabsData}
       background={{
         type: "image",
