@@ -112,44 +112,46 @@ export default function FeaturesGrid() {
     ];
 
     return (
-        <section className="bg-white py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto font-sans">
-            <div className="text-center max-w-3xl mx-auto mb-16">
-                <h2 className="text-3xl md:text-4xl font-bold text-slate-900 tracking-tight">
-                    More than just an inbox
-                </h2>
-                <p className="mt-4 text-base text-slate-600 leading-relaxed">
-                    Your Zoho Mail inbox is Mail, Chat, Calendar, Notes, ToDo and Contacts all rolled into one.
-                    Even if you just want to stick to plain email, we've still got some new tricks up our sleeve:
-                </p>
-            </div>
+  <section className="bg-white py-16 container">
+    {/* Header Section */}
+    <div className="text-center max-w-3xl mx-auto mb-16">
+      <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+        More than just an inbox
+      </h2>
+      <p className="text-lg text-gray-600 leading-relaxed">
+        Your Zoho Mail inbox is Mail, Chat, Calendar, Notes, ToDo and Contacts all rolled into one.
+        Even if you just want to stick to plain email, we've still got some new tricks up our sleeve:
+      </p>
+    </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-collapse divide-y divide-slate-100 md:divide-y-0">
-                {features.map((feature, index) => (
-                    <div
-                        key={feature.id}
-                        className={`flex flex-col items-center text-center p-8 lg:p-12 transition-all duration-300 hover:bg-slate-50/50
-                        /* Handle responsive borders to perfectly replicate the clean grid lines */
-                        ${index % 3 !== 2 ? 'lg:border-r lg:border-slate-100' : ''}
-                        ${index < 6 ? 'lg:border-b lg:border-slate-100' : ''}
-                        ${index % 2 !== 1 ? 'md:border-r md:border-slate-100' : ''}
-                        ${index < 8 ? 'md:border-b md:border-slate-100' : ''}
-                        `}
-                    >
-                        {/* Icon Wrapper */}
-                        <div className={`flex  mx-auto  mb-5`}>
-                            {feature.icon}
-                        </div>
-
-                        {/* Content */}
-                        <h3 className="text-lg font-bold text-slate-800 mb-2">
-                            {feature.title}
-                        </h3>
-                        <p className="text-sm text-slate-500 leading-relaxed max-w-xs">
-                            {feature.description}
-                        </p>
-                    </div>
-                ))}
+    {/* Grid Container: Using border-t/l on parent and border-b/r on children for a clean grid */}
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-slate-100">
+      {features.map((feature) => (
+        <div
+          key={feature.id}
+          className="flex flex-col items-center text-center p-10 lg:p-12 
+                     border-r border-b border-slate-100 
+                     transition-all duration-300 hover:bg-slate-50/50"
+        >
+          {/* Icon Wrapper: Fixed height (h-16) ensures all titles start at the exact same Y-coordinate */}
+          <div className="h-16 w-full flex items-center justify-center mb-6">
+            <div className="transform transition-transform duration-300 group-hover:scale-110">
+              {feature.icon}
             </div>
-        </section>
-    );
+          </div>
+
+          {/* Title: Bold, centered, and aligned horizontal across the row */}
+          <h3 className="text-xl font-bold text-[#2C3E50] mb-3 min-h-[1.5rem] flex items-center">
+            {feature.title}
+          </h3>
+
+          {/* Description: Max-width keeps text readable and visually balanced */}
+          <p className="text-base text-[#333333] leading-relaxed text-left">
+            {feature.description}
+          </p>
+        </div>
+      ))}
+    </div>
+  </section>
+);
 }

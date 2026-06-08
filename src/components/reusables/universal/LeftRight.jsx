@@ -60,7 +60,10 @@ function LeftRight(props) {
                 aria-label={props.buttonName}
                 className={` ${props.buttonBg || "bg-[#2C77F4]"}  text-white mt-4 sm:mt-8`}
               >
-                <span>{props.buttonName}</span>
+                <div className="flex items-center justify-center gap-3">
+                  <span>{props.buttonName}</span> 
+                  <span>{props?.buttonIcon}</span>
+                </div>
               </Button>
             </div>
           )}
