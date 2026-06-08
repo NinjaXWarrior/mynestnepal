@@ -15,6 +15,8 @@ import SEOSchema from "./component/SEOSchema";
 import SEOScript from "./component/SEOScript";
 import TeamsSection from "./component/WorkTogether";
 import ZiaAgentsSection from "./component/ZiaAgents";
+import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
+import TabbedFeatureSection from "@/components/reusables/TabbedFeatureSection";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,11 +44,13 @@ function page() {
   return (
     <main className="bg-[#FFF2E0]">
       <BillingCycleProvider initialCycle="annually">
+        <GradientWrapper gradientUrl="/revamp/zoho/zoho-crm-hero-bg.webp" gradientClassName="opacity-100 " whiteOverlay={false} >
         <TopHeader />
         <Header />
         <SEOScript />
         <SEOSchema />
         <Hero />
+        </GradientWrapper>
         <TrustedBy bgColor="bg-[#FFF2E0] pt-10"/>
         <HostingPlans />
         <TeamsSection/>

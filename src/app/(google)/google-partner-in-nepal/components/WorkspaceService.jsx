@@ -87,7 +87,7 @@ const services = [
 
 export default function WorkspaceServices() {
   return (
-    <section className="w-full min-h-screen bg-gradient-to-br from-purple-50 via-white to-blue-50 py-16 px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-center">
+    <section className="w-full bg-gradient-to-br from-purple-50 via-white to-blue-50 py-16 px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-center">
       <div className="container w-full text-center">
         {/* Main Heading */}
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-normal text-slate-800 tracking-tight mb-16">
@@ -139,7 +139,7 @@ export default function WorkspaceServices() {
         </div>
 
         {/* Icons Grid */}
-        <div className="flex gap-8 items-center  justify-center ">
+        <div className="flex gap-8 items-center justify-center flex-wrap">
           {services.map((service, index) => (
             <div
               key={index}

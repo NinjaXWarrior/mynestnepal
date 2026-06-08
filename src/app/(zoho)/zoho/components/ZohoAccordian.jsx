@@ -69,8 +69,8 @@ const ZohoAccordian = () => {
           {/* LEFT COLUMN: CONTENT */}
           <div className="flex flex-col justify-center space-y-6">
             <div className="space-y-4">
-              <span className="inline-block bg-[#DD3535] rounded-full py-2 px-4 text-white text-sm font-medium w-fit">
-                Zoho Mail Services
+              <span className="inline-block bg-gradient-to-r from-[rgba(255,105,2,0.2)] to-[rgba(255,31,143,0.2)] rounded-full py-2 px-4 text-black text-sm font-medium w-fit">
+                Zoho Workplace
               </span>
               <h2 className="font-semibold text-[28px] sm:text-[32px] md:text-[40px] lg:text-[48px] leading-tight text-[#1D1E20]">
                 What’s So Great about our Zoho Workplace plans?
@@ -96,7 +96,7 @@ const ZohoAccordian = () => {
                 <div key={index} className="border-b border-gray-200 pb-4">
                   <button
                     onClick={() => toggleFAQ(index)}
-                    className="w-full flex justify-between items-center py-3 text-left transition-colors hover:text-[#DD3535]"
+                    className="w-full flex justify-between items-center py-3 text-left transition-colors hover:text-[#ffd6e1]"
                   >
                     <span className="font-bold text-xl sm:text-2xl text-[#1D1E20]">
                       {faq.title}
@@ -104,7 +104,7 @@ const ZohoAccordian = () => {
                     <ChevronDown
                       className={`w-6 h-6 transition-transform duration-300 ${
                         activeIndex === index
-                          ? "rotate-180 text-[#DD3535]"
+                          ? "rotate-180 text-[#ffd6e1]"
                           : "rotate-0"
                       }`}
                     />
@@ -128,7 +128,7 @@ const ZohoAccordian = () => {
           {/* The div uses h-full and the Image uses fill to match the height of the left column */}
           <div className="hidden lg:block relative w-full min-h-[500px] h-full">
             <Image
-              src="/images/optimized/zoho/zoho_accordian.webp"
+              src="/revamp/zoho/zohoaccordian.webp"
               alt="zoho_accordian"
               fill
               priority

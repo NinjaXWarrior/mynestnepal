@@ -226,7 +226,7 @@ export default function Comparison() {
         savingsMap={SAVINGS_MAP}
         termLabelMap={TERM_LABEL_MAP}
         renewalDateString={getRenewalDate(billingCycle)}
-        headerTitle="Lorem"
+        headerTitle="Compare Microsoft Office LTSC Plans "
         colsOnDesktop={3}
         colsOnMobile={1}
         buttonLabel="Select Plan"

@@ -32,7 +32,7 @@ export default function FloatingIconsHeroDemo() {
         interval={3000}
         className={"text-foreground font-semi-bold"}
       /> <br className="hidden xl:block" /> with <span className="text-gradient">Office LTSC 2024</span> </>}
-      subtitle="Explore a universe of possibilities with our platform, connecting you to the tools and technologies that shape the future."
+      subtitle="Get lifetime access to essential productivity tools for your business, with reliable performance and 24/7 local expert support."
       ctaText="Join the Revolution"
       ctaHref="#"
       icons={demoIcons}

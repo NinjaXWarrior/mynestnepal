@@ -1,6 +1,3 @@
-// Assuming you are using Lucide React for icons. 
-// If you prefer Heroicons or Zoho's exact custom SVG assets, replace these.
-
 export default function FeaturesGrid() {
     // 1. Define the features data object array
     const features = [

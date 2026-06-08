@@ -46,14 +46,14 @@ export default function HeroContentLeft({
             ? h1.map((segment, index) => (
               <span key={index} className={segment.className || ""}>
                 {segment.text}
-                {segment.br && <br />}
+                {segment.br}
               </span>
             ))
             : h1}
         </h1>
 
         <p
-          className={`leading-normal mb-3 md:mb-4 max-w-xl ${descColor} ${descSize}`}
+          className={`leading-normal mb-3 md:mb-4 lg:max-w-xl ${descColor} ${descSize}`}
         >
           {description}
         </p>

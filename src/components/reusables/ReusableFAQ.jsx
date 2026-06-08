@@ -332,7 +332,7 @@ const AccordionSection = ({
 
   return (
     <section
-      className={cn("relative bg container rounded-3xl my-12 overflow-hidden", textColor, className)}
+      className={cn("relative bg container rounded-[50px] my-12 overflow-hidden", textColor, className)}
     >
       {background && <SectionBackground background={background} />}
 

@@ -23,14 +23,13 @@ export default function ZiaAgentsSection() {
                 height={35}
                 className="object-contain translate-y-2"
               />
-          </span>  Supercharge your sales with Zia Agents
+          </span>   Supercharge Your Sales with Autonomous Zia Agents
           </h2>
         </div>
 
         {/* Description */}
         <p className="text-base md:text-lg text-gray-700 max-w-2xl font-medium leading-relaxed mb-6">
-          Harness the power of a multi-agent platform that delivers the best of 
-          artificial intelligence and human experience.
+          Unlock the power of AI-driven automation that analyzes context and executes multi-step sales tasks autonomously. 
         </p>
 
         {/* CTA Link */}

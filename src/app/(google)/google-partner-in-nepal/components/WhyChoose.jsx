@@ -34,7 +34,7 @@ const WhyChoose = () => {
   };
   return (
     <div className="container py-8 md:py-12">
-      <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-8">
         <div className="flex flex-col justify-center">
           <h2
             className={
@@ -53,12 +53,13 @@ const WhyChoose = () => {
               key={index}
               className={`flex gap-4 ${index === 0 ? "mt-10" : "mt-6"}`}
             >
-              <div>
+              <div className="shrink-0">
                 <Image
                   src={item.imgSrc}
                   alt={item.alt}
                   width={37}
                   height={37}
+                  className="size-7 md:size-[37px]"
                 />
               </div>
               <div className="flex flex-col">
@@ -80,7 +81,7 @@ const WhyChoose = () => {
             </div>
           ))}
         </div>
-        <div className="hidden xl:flex justify-center items-center">
+        <div className="flex lg:justify-center items-center">
           <Image
             src={"/revamp/google/skeleton.png"}
             alt="Nest Logo"

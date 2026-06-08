@@ -117,7 +117,7 @@ export default function Features() {
       {/* Background image */}
       <div className="absolute inset-0 overflow-visible!">
         <Image
-          src="/revamp/zoho/background.webp"
+          src="/revamp/zoho/zoho-crm-hero-bg.webp"
           alt="Background Grid"
           fill
           className="object- object-center"
@@ -134,17 +134,16 @@ export default function Features() {
       {/* Hero content */}
       <div className="relative z-30 max-w-3xl mx-auto text-center px-6 flex flex-col items-center justify-center">
         <h1 className="text-3xl md:text-5xl lg:text-6xl font-semibold text-gray-900 tracking-tight leading-tight">
-          Features that make <br />
+         Features Designed to Make
           <span className="text-blue-600 font-bold block mt-2 animate-fade-in">
-            selling easier
+            Selling Simpler
           </span>
         </h1>
         <p className="mt-6 text-base md:text-lg lg:text-xl text-gray-700 max-w-xl font-medium leading-relaxed">
-          Zoho CRM offers everything you need to increase leads, accelerate
-          sales, and measure sales performance.
+          Zoho CRM provides everything you need to capture more leads, run automated follow-ups, and track your sales performance in real time.
         </p>
         <button className="mt-8 bg-blue-600 hover:bg-blue-700 active:scale-95 text-white font-medium px-8 py-3.5 rounded-lg shadow-lg shadow-blue-600/20 transition-all duration-200 text-sm md:text-base">
-          Get Started
+         Learn More
         </button>
       </div>
     </section>

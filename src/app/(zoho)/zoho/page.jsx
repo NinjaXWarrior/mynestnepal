@@ -9,7 +9,10 @@ import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import TeamCollaboration from "./components/TeamCollaboration";
+import ZohoAccordian from "./components/ZohoAccordian";
 import ZohoTools from "./components/ZohoTools";
+import ZohoComparison from "./components/ZohoComparison";
+import ZohoCarousel from "./components/ZohoCarousel";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -49,7 +52,9 @@ export default async function page() {
       <Functionality />
       <CustomizedSolution />
       <Workspaces /> */}
-      {/* <ZohoAccordian /> */}
+      <ZohoAccordian />
+      <ZohoComparison />
+      <ZohoCarousel />
       <PeoplesChoice />
       <Why />
       <FAQS />

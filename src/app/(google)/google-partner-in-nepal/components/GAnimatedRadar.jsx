@@ -11,10 +11,10 @@ const iconConfigs = [
   { img: "/revamp/google/gicon5.png", width: 50, height: 50 },
   { img: "/revamp/google/gicon2.png" },
   { img: "/revamp/google/gicon6.png" },
-  { img: "/revamp/google/gicon7.png", width: 80, height: 80 },
+  { img: "/revamp/google/gicon7.png", width: 50, height: 50 },
   { img: "/revamp/google/gicon5.png" },
-  { img: "/revamp/google/gicon6.png", width: 70, height: 70 },
-  { img: "/revamp/google/gicon4.png", width: 90, height: 90 },
+  { img: "/revamp/google/gicon6.png", width: 50, height: 50 },
+  { img: "/revamp/google/gicon4.png", width: 50, height: 50 },
   { img: "/revamp/google/gicon8.png" },
 ];
 
@@ -107,7 +107,7 @@ export default function GAnimated() {
             transform: rotate(0deg);
           }
           to {
-            transform: rotate(360deg);
+            transform: rotate(350deg);
           }
         }
 
@@ -117,7 +117,7 @@ export default function GAnimated() {
             transform: translate(-50%, -50%) rotate(0deg);
           }
           to {
-            transform: translate(-50%, -50%) rotate(-360deg);
+            transform: translate(-50%, -50%) rotate(-350deg);
           }
         }
       `}</style>

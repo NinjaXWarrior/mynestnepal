@@ -25,6 +25,13 @@ import React, { useState, useEffect, useRef } from "react";
  * @prop {string}    [cardBgColor="#031d17"]     – Inner card background
  * @prop {string}    [accentColor="#34d399"]     – Progress bar & active ring
  * @prop {string}    [className]                 – Extra classes on <section>
+ * @prop {string}    [cardClassName]             – Extra classes on card container
+ * @prop {string}    [titleClassName]            – Extra classes on content title
+ * @prop {string}    [activeIconColor]           – Color for active tab icon
+ * @prop {string}    [inactiveIconColor]         – Color for inactive tab icon
+ *
+ * @prop {boolean}   [showProgressBar=true]      – Show/hide progress bar
+ * @prop {boolean}   [showCardTitle=true]        – Show/hide card title
  *
  * @prop {Function}  [onTabChange]   – Callback (index, feature) on tab change
  *
@@ -37,7 +44,7 @@ import React, { useState, useEffect, useRef } from "react";
  */
 
 /* ─── Default icon renders ─── */
-const ActiveIcon = () => (
+const ActiveIcon = ({ color = "#40AD77" }) => (
   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none">
     <path
       d="M20.832 11.575C20.832 6.461 16.686 2.315 11.572 2.315C6.458 2.315 2.312 6.461 2.312 11.575C2.312 16.689 6.458 20.835 11.572 20.835C16.686 20.835 20.832 16.689 20.832 11.575Z"
@@ -47,18 +54,18 @@ const ActiveIcon = () => (
     />
     <path
       d="M20.832 11.575C20.832 6.461 16.686 2.315 11.572 2.315C6.458 2.315 2.312 6.461 2.312 11.575C2.312 16.689 6.458 20.835 11.572 20.835C16.686 20.835 20.832 16.689 20.832 11.575Z"
-      stroke="#40AD77"
+      stroke={color}
       strokeWidth="1.93"
       strokeLinecap="round"
     />
   </svg>
 );
 
-const InactiveIcon = () => (
+const InactiveIcon = ({ color = "#90F89B" }) => (
   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none">
-    <rect x="0.48" y="0.48" width="22.19" height="22.19" rx="11.09" stroke="#90F89B" strokeWidth="0.96" />
-    <rect x="6.75" y="10.85" width="9.65" height="1.45" rx="0.72" fill="#90F89B" />
-    <rect x="10.85" y="6.75" width="1.45" height="9.65" rx="0.72" fill="#90F89B" />
+    <rect x="0.48" y="0.48" width="22.19" height="22.19" rx="11.09" stroke={color} strokeWidth="0.96" />
+    <rect x="6.75" y="10.85" width="9.65" height="1.45" rx="0.72" fill={color} />
+    <rect x="10.85" y="6.75" width="1.45" height="9.65" rx="0.72" fill={color} />
   </svg>
 );
 
@@ -73,10 +80,18 @@ export default function TabbedFeatureSection({
   cardBgColor = "#031d17",
   accentColor = "#34d399",
   className = "",
+  cardClassName = "",
+  titleClassName = "",
+  activeIconColor = "#40AD77",
+  inactiveIconColor = "#90F89B",
+  showProgressBar = true,
+  showCardTitle = true,
   onTabChange,
   renderTabIcon,
   renderImage,
-  titleColor="text-white!"
+  titleColor="text-white!",
+  subtitleClassName,
+  cardDescClassName
 }) {
   const [activeIndex, setActiveIndex] = useState(
     Math.max(0, Math.min(initialIndex, features.length - 1))
@@ -145,23 +160,23 @@ export default function TabbedFeatureSection({
 
   /* ─── Default icon renderer ─── */
   const defaultRenderTabIcon = (isActive) =>
-    isActive ? <ActiveIcon /> : <InactiveIcon />;
+    isActive ? <ActiveIcon color={activeIconColor} /> : <InactiveIcon color={inactiveIconColor} />;
 
   return (
     <section
       className={`min-h-screen text-white py-16 px-4 flex flex-col items-center justify-center rounded-2xl overflow-hidden ${className}`}
-      style={{ backgroundColor: bgColor }}
+      style={{ background: bgColor }}
     >
       {/* ── Header ── */}
       {(sectionTitle || sectionSubtitle) && (
-        <div className="text-center max-w-3xl mx-auto mb-10">
+        <div className="text-center max-w-4xl mx-auto mb-10">
           {sectionTitle && (
             <h2 className={`text-3xl md:text-4xl font-semibold mb-4 tracking-tight ${titleColor}`}>
               {sectionTitle}
             </h2>
           )}
           {sectionSubtitle && (
-            <p className="text-white/80 text-base md:text-lg leading-relaxed">
+            <p className={`text-white/80 text-base md:text-lg leading-relaxed ${subtitleClassName}`}>
               {sectionSubtitle}
             </p>
           )}
@@ -176,11 +191,11 @@ export default function TabbedFeatureSection({
             <button
               key={feature.id}
               onClick={() => handleTabClick(index)}
-              className={`px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 flex items-center gap-2 border
+              className={`px-5 py-2.5 rounded-full text-sm transition-all duration-300 flex items-center gap-2 border shadow-[0_2px_8px_rgba(0,0,0,0.08)]
                 ${
                   isActive
-                    ? "bg-white text-emerald-950 border-white shadow-lg"
-                    : "bg-emerald-950/40 text-emerald-200/80 border-emerald-800/50 hover:bg-emerald-900/40"
+                    ? "bg-white text-gray-900 border-white font-medium"
+                    : "bg-white text-gray-700 border-gray-200 font-medium hover:bg-gray-50"
                 }`}
             >
               <span className="w-5 h-5 flex items-center justify-center shrink-0">
@@ -196,37 +211,41 @@ export default function TabbedFeatureSection({
 
       {/* ── Card ── */}
       <div
-        className="w-full max-w-4xl border border-emerald-900/40 rounded-3xl p-8 md:p-12"
+        className={`w-full max-w-4xl border border-emerald-900/40 rounded-3xl p-8 md:p-12 ${cardClassName}`}
         style={{ backgroundColor: cardBgColor }}
       >
         {/* Content title */}
-        <div className="pb-4">
-          <h3
-            className={`text-xl font-medium text-white tracking-wide transition-all duration-300 ${
-              isTransitioning ? "opacity-0 translate-y-1" : "opacity-100 translate-y-0"
-            }`}
-          >
-            {current.contentTitle}
-          </h3>
-        </div>
+        {showCardTitle && (
+          <div className="pb-4">
+            <h3
+              className={`text-xl font-medium text-white tracking-wide transition-all duration-300 ${titleClassName} ${
+                isTransitioning ? "opacity-0 translate-y-1" : "opacity-100 translate-y-0"
+              }`}
+            >
+              {current.contentTitle}
+            </h3>
+          </div>
+        )}
 
         {/* Progress bar */}
-        <div className="relative w-full h-px bg-emerald-900/50 mb-6 overflow-hidden rounded-full">
-          <div
-            className="absolute left-0 top-0 h-full rounded-full"
-            style={{
-              width: `${progress}%`,
-              backgroundColor: accentColor,
-              transition: progress === 0 ? "none" : "width 0.05s linear",
-            }}
-          />
-        </div>
+        {showProgressBar && (
+          <div className="relative w-full h-px bg-emerald-900/50 mb-6 overflow-hidden rounded-full">
+            <div
+              className="absolute left-0 top-0 h-full rounded-full"
+              style={{
+                width: `${progress}%`,
+                backgroundColor: accentColor,
+                transition: progress === 0 ? "none" : "width 0.05s linear",
+              }}
+            />
+          </div>
+        )}
 
         {/* Description */}
         <p
           className={`text-lg md:text-xl text-white/90 max-w-2xl mb-10 leading-relaxed min-h-14 transition-all duration-300 ${
             isTransitioning ? "opacity-0 translate-y-2" : "opacity-100 translate-y-0"
-          }`}
+          } ${cardDescClassName}`}
         >
           {current.description}
         </p>
@@ -235,7 +254,7 @@ export default function TabbedFeatureSection({
         {renderImage ? (
           renderImage(current, isTransitioning)
         ) : (
-          <div className="relative rounded-xl overflow-hidden bg-emerald-950/30 border border-emerald-900/30 shadow-inner">
+          <div className="relative rounded-xl overflow-hidden  border-emerald-900/30 shadow-inner">
             <img
               src={current.image}
               alt={current.imageAlt ?? current.contentTitle}

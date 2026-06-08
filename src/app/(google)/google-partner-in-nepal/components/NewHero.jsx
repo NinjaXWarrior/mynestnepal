@@ -55,7 +55,7 @@ export default function NewHero() {
 
   return (
     <section className="relative w-full   flex items-center overflow-hidden px-6 py-8 md:px-16 lg:px-24 lg:py-16 ">
-      <div className="absolute inset-0">
+      {/* <div className="absolute inset-0">
         <div className="h-full w-full relative">
           <Image
             src="/revamp/google/bg.webp"
@@ -65,7 +65,7 @@ export default function NewHero() {
             className="object-cover  select-none pointer-events-none"
           />
         </div>
-      </div>
+      </div> */}
 
       {/* Parent Grid Container */}
       <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:items-stretch items-center relative z-10">
@@ -88,7 +88,7 @@ export default function NewHero() {
           {/* Action Buttons */}
           <Modal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
           <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
-            <a href="https://wa.me/+9779815111199">
+            <a href="https://wa.me/+9779815111199" className="w-full sm:w-auto ">
               <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-3 rounded-lg transition  text-center w-full sm:w-auto text-sm">
                 View Plans
               </button>
@@ -133,7 +133,7 @@ export default function NewHero() {
                       transform:
                         idx !== 0 ? `translateX(-${idx * 20}px)` : undefined,
                     }}
-                    className="w-9 h-9 md:size-16 overflow-hidden rounded-full bg-white  flex items-center justify-center hover:scale-110 transition cursor-pointer"
+                    className="size-14 md:size-16 overflow-hidden rounded-full bg-white  flex items-center justify-center hover:scale-110 transition cursor-pointer"
                   >
                     <Image
                       src={icon.icon}

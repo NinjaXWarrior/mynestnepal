@@ -130,37 +130,35 @@ const Hero = () => {
     badge: {
       show: true,
       text: "Zoho CRM in Nepal",
-      className: "bg-[#0067FF29] text-[#1C1C1C]",
+      className: "bg-[#0067FF29] text-[#1C1C1C] font-medium",
     },
 
     // ── Main Heading (H1) ─────────────────────────────────────
     // Updated from string to structured array for breaking and highlighting
     h1: [
-      { text: "Transform Your Business", br: true },
-      { text: "With " },
+ 
       { text: "Zoho CRM ", className: "text-[#0067FF]" }, // Matching your badge color / image accent
-      { text: "Solutions" },
+      { text: "  in Nepal: Build Strong Customer Relationships" },
     ],
     h1Color: "text-gray-900",
-    h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[40px]!",
+    h1Size: "",
 
     // ── Description Paragraph ─────────────────────────────────
     description:
-      "Take control with Zoho CRM and Nest Nepal: track performance, automate tasks, engage customers, and make data-driven decisions effortlessly.",
+      "Simplify your sales operations in Nepal with automated lead tracking, pipeline management, and sales automation solutions.",
     descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
-      "Easy Setup & Customization",
-      "Seamless Integration",
-      "Multi Channel Communication",
-      "Private and Secured",
+      "Automated sales Pipelines",
+      "Smart Lead Management",
+      "Real-Time Visuals Reports",
     ],
     featureIconColor: "#0067FF",
 
     // ── Primary Call-to-Action Button ─────────────────────────
     primaryBtn: {
       show: true,
-      text: "Check Plans",
+      text: "View Plans",
       href: "#plans",
       ariaLabel: "View available web hosting plans",
       className:
@@ -181,11 +179,9 @@ const Hero = () => {
   return (
     <section
       className="bg-cover bg-center bg-no-repeat rounded-b-4xl"
-      style={{
-        backgroundImage: "url('/revamp/zoho/zoho-crm-hero-bg.webp')",
-      }}
+ 
     >
-      <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-5 md:py-4 xl:py-8">
+      <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-5 gap-6   md:py-4 xl:py-8">
         {/* Left Content Column */}
         <div className="lg:col-span-2">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
