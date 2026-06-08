@@ -1,28 +1,23 @@
 "use client"
 import HeroContentLeft from "@/components/reusables/HeroContentLeft";
 import Image from "next/image";
+import "./hero.css";
 
-// ── Reusable Floating Icon Component 
-const FloatingIcon = ({ src, alt = "Icon", config }) => (
-  <div className={`absolute z-30 flex items-center justify-center rounded-full ${config.position} ${config.size}`}>
-    <div className="relative w-full h-full drop-shadow-xl">
+const FloatingIcon = ({ src, alt = "Icon", config, className = "" }) => (
+  <div className={`absolute z-30 flex items-center justify-center rounded-full ${config.position} ${config.size} ${className}`}>
+    <div className="relative w-[110%] h-[110%]">
       <Image src={src} alt={alt} fill className="object-contain" />
     </div>
   </div>
 );
 
 const NewHero = () => {
-  // LEFT CONTENT PROPS (UNTOUCHED as requested)
   const HERO_LEFT_CONTENT_PROPS = {
-    badge: {
-      show: true,
-      text: "Managed Microsoft 365",
-      className: "bg-gradient-to-r from-[#0078D4]/12 to-[#BD75FD]/12 text-[#1C1C1C]",
-    },
+    badge: { show: true, text: "Zoho Mail in Nepal", className: "bg-[#FFE999]" },
     h1: [
       { text: "Effortless Email Handling " },
       { br: <br className="hidden lg:block" /> },
-      { text: "for Business Success.", },
+      { text: "for Business Success." },
     ],
     h1Color: "text-gray-900",
     h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[40px]!",
@@ -50,22 +45,16 @@ const NewHero = () => {
   };
 
   return (
-    <section
-      className="relative overflow-hidden bg-transparent py-12 lg:py-24 flex items-center min-h-[600px]"
-      style={{
-        backgroundImage: "url('/revamp/zoho-mail/hero-bg.png')",
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-        backgroundRepeat: 'no-repeat',
-      }}
+    <section className="relative min-h-[75vh] overflow-hidden flex items-center"
+      // style={{
+      //   backgroundImage: "url('/revamp/zoho-mail/hero-bg.png')",
+      //   backgroundSize: 'cover',
+      //   backgroundPosition: 'center',
+      //   backgroundRepeat: 'no-repeat',
+      // }}
     >
-      {/* ── TOP RIGHT GRADIENT GLOW ── */}
-      <div 
-        className="absolute top-[-10%] right-[-5%] w-[40%] h-[60%] rounded-full bg-[#FFF9E5] opacity-60 blur-[120px] pointer-events-none z-0" 
-      />
-
-      <div className="container mx-auto px-4 relative z-10">
-        <div className="grid grid-cols-1 items-center lg:grid-cols-12 gap-12">
+      <div className="container relative z-10">
+        <div className="grid grid-cols-1 items-center lg:grid-cols-12 gap-2 lg:gap-12">
 
           {/* Left Column */}
           <div className="lg:col-span-5">
@@ -74,51 +63,53 @@ const NewHero = () => {
 
           {/* Right Column (UI Preview) */}
           <div className="relative lg:col-span-7 flex items-center justify-center lg:justify-end">
-            <div className="relative w-full max-w-[700px]">
-              
+            <div className="relative w-full flex items-center justify-center">
+
               {/* Floating Icons */}
               <FloatingIcon
-                src="/revamp/zoho-mail/star.svg"
-                config={{ position: "top-[45%] -left-4 md:-left-10", size: "w-8 h-8 md:w-12 md:h-12" }}
-              />
-              <FloatingIcon
                 src="/revamp/zoho-mail/mail.svg"
-                config={{ position: "-top-12 -left-6 md:-left-30", size: "w-16 h-16 md:w-24 md:h-24" }}
-              />
-              <FloatingIcon
-                src="/revamp/zoho-mail/zoho.svg"
-                config={{ position: "-top-10 -right-4 md:-right-8", size: "w-16 h-16 md:w-24 md:h-24" }}
+                className="animate-float-slow"
+                config={{
+                  position: "top-[15%] left-[5%] md:top-[14%] md:left-6 shadow-2xl bg-white",
+                  size: "w-12 h-12 md:w-20 md:h-20"
+                }}
               />
 
-              {/* Main UI Image with bottom mask */}
-              <div className="relative z-10 [mask-image:linear-gradient(to_bottom,black_85%,transparent_100%)]">
+              <FloatingIcon
+                src="/revamp/zoho-mail/star.svg"
+                className="animate-twinkle"
+                config={{
+                  position: "top-[45%] -left-4 md:left-9",
+                  size: "w-10 h-10 md:w-16 md:h-16"
+                }}
+              />
+
+              <FloatingIcon
+                src="/revamp/zoho-mail/zoho.svg"
+                className="animate-zoom"
+                config={{
+                  position: "top-[10%] right-[-2%] md:-right-10 md:top-10 bg-white shadow-[0_20px_50px_rgba(0,0,0,0.25)]",
+                  size: "w-12 h-12 md:w-20 md:h-20"
+                }}
+              />
+
+              {/* Main UI Image Wrapper */}
+              <div className="relative z-20 w-full">
                 <Image
-                  src="/revamp/zoho-mail/hero.png"
+                  src="/revamp/zoho-mail/zoho-hero.png"
                   width={1200}
                   height={745}
                   alt="Zoho Mail Dashboard"
                   priority
-                  className="w-full h-auto object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.12)]"
-                />
-              </div>
-
-              {/* Decorative Background Lines */}
-              <div className="absolute inset-0 flex items-center justify-center opacity-30 -z-10">
-                <Image
-                  src="/revamp/zoho-mail/outer-line.svg"
-                  width={1000}
-                  height={1000}
-                  alt="bg-lines"
-                  className="w-full h-full object-contain scale-[1.8] rotate-12"
+                  quality={100}
+                  className="w-full h-auto object-cover scale-0 lg:scale-125"
+                  style={{ imageRendering: 'auto' }}
                 />
               </div>
             </div>
           </div>
         </div>
       </div>
-
-      {/* ── WHITE FADE OVERLAY (BOTTOM) ── */}
-      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-white via-white/80 to-transparent pointer-events-none z-20" />
     </section>
   );
 };

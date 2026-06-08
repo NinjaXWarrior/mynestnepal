@@ -9,7 +9,7 @@ export default function ZiaSupercharge() {
     };
 
     return (
-        <section className="bg-white min-h-[70vh] flex flex-col items-center justify-center py-16 px-4 sm:px-6 lg:px-8 font-sans">
+        <section className="bg-white min-h-[70vh] flex flex-col items-center justify-center py-16 container">
             <div className="container w-full mx-auto flex flex-col items-center text-center">
 
                 {/* HEADER BLOCK WITH AI LOGO */}
