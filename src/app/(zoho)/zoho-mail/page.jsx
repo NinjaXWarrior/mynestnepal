@@ -14,6 +14,8 @@ import EmailSection from "./components/EmailSection";
 import Workspace from "./components/Workspace";
 import TopHeader from "@/components/TopHeader";
 import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
+import ZohoMailComparison from "./components/ZohoMailComparison";
+import TeamCollaboration from "./components/TeamCollaboration";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,12 +49,14 @@ export default async function page() {
         <SEOScript />
         <SEOSchema />
         <NewHero />
+        <TrustedBy />
       </GradientWrapper>
-      <TrustedBy />
       <div className="space-y-8 ">
         <Plans />
-        <ZiaSupercharge />
+        <TeamCollaboration />
         <DulyNoted />
+        <ZohoMailComparison />
+        <ZiaSupercharge />
         <EmailSection />
         <Workspace />
         <FeaturesGrid />
