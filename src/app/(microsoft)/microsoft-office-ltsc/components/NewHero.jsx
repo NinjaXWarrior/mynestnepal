@@ -11,11 +11,11 @@ const demoIcons = [
   { id: 5, icon: "/revamp/icons/paint.png", className: 'top-[5%] left-[30%]' },
   { id: 6, icon: "/revamp/icons/calendar.png", className: 'top-[5%] right-[30%]' },
   { id: 7, icon: "/revamp/icons/excel.png", className: 'bottom-[8%] left-[25%]' },
-  { id: 8, icon: "/revamp/icons/contact.png", className: 'top-[40%] left-[15%]' },
+  { id: 8, icon: "/revamp/icons/contact.png", className: 'top-[50%] left-[10%]' },
   { id: 9, icon: "/revamp/icons/camera.png", className: 'top-[75%] right-[25%]' },
   { id: 11, icon: "/revamp/icons/excel.png", className: 'top-[50%] right-[5%]' },
   { id: 14, icon: "/revamp/icons/notebook.png", className: 'bottom-[5%] right-[45%]' },
-  { id: 15, icon: "/revamp/icons/contact.png", className: 'top-[25%] right-[20%]' },
+  { id: 15, icon: "/revamp/icons/contact.png", className: 'top-[18%] right-[20%]' },
 ];
 
 export default function FloatingIconsHeroDemo() {

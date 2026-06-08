@@ -42,10 +42,10 @@ function page() {
   return (
     <main>
       <TopHeader />
-      <Header />
       <SEOScript />
       <SEOSchema />
       <div className="bg-[#FFF8F3]">
+        <Header />
         <Hero />
         <TrustedBy bgColor={"bg-[#FFF8F3]"} />
         <Plan />

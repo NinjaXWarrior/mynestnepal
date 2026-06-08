@@ -9,8 +9,8 @@ import Image from "next/image";
 
 export default function WorkspaceFeaturesPage() {
   return (
-    <section className="bg-[#F5F5F7] space-y-16 py-8 min-h-screen relative">
-      <div className="relative z-50">
+    <section className="bg-[#F5F5F7] space-y-16  relative overflow-hidden">
+      <div className="relative z-50 container">
         {/* 1. WRITER CAROUSEL */}
         <StackedCarousel
           title="Writer"
@@ -164,7 +164,7 @@ export default function WorkspaceFeaturesPage() {
           className="object-contain"
         />
       </div>
-      <div className="absolute top-[80vh] left-40 w-120 h-25 z-20 hidden md:block">
+      <div className="absolute top-[80vh] left-40 w-120 h-25 z-20 hidden lg:block">
         <Image
           src="/revamp/zoho/zohoFloating1.svg"
           alt="Floating icon 1"
@@ -172,7 +172,7 @@ export default function WorkspaceFeaturesPage() {
           className="object-contain"
         />
       </div>
-      <div className="absolute bottom-[70vh] right-40 w-120 h-25 z-20 hidden md:block">
+      <div className="absolute bottom-[70vh] right-40 w-120 h-25 z-20 hidden lg:block">
         <Image
           src="/revamp/zoho/zohoFloating1.svg"
           alt="Floating icon 1"
@@ -180,7 +180,7 @@ export default function WorkspaceFeaturesPage() {
           className="object-contain"
         />
       </div>
-      <div className="absolute top-50 -left-27 w-50 h-70 z-20 hidden md:block">
+      <div className="absolute top-50 -left-27 w-50 h-70 z-20 hidden lg:block">
         <Image
           src="/revamp/zoho/zohoFloating2.svg"
           alt="Floating icon 2"
@@ -188,7 +188,7 @@ export default function WorkspaceFeaturesPage() {
           className="object-contain"
         />
       </div>
-      <div className="absolute top-1/4 -right-27 w-50 h-70 z-20 hidden md:block">
+      <div className="absolute top-1/4 -right-27 w-50 h-70 z-20 hidden lg:block ">
         <Image
           src="/revamp/zoho/zohoFloating4.svg"
           alt="Floating icon 2"

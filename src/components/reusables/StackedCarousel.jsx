@@ -93,7 +93,7 @@ export default function StackedCarousel({
 
   return (
     <section
-      className={cn("w-full py-16 px-4 md:px-8 max-w-7xl mx-auto", className)}
+      className={cn("w-full py-16 px-4 md:px-8 mx-auto", className)}
     >
       {/* Header element */}
       <div className="flex items-end justify-between mb-8 container">
@@ -112,7 +112,7 @@ export default function StackedCarousel({
         </div>
 
         {/* Action Arrows Navigation */}
-        <div className="flex gap-2 shrink-0 pb-1 container">
+        <div className="flex gap-2 shrink-0 pb-1">
           <button
             onClick={scrollPrev}
             aria-label="Previous slide"
