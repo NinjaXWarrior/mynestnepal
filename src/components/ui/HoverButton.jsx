@@ -21,7 +21,6 @@ const HoverButton= ({
       {/* Hidden text for layout */}
       <span className="text-transparent">{children}</span>
       
-      {/* Center text that rotates and moves on hover */}
       <span className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-nowrap group-hover:rotate-15 group-hover:translate-y-1 group-hover:translate-x-[150%] transition-all duration-300">
         {children}
       </span>

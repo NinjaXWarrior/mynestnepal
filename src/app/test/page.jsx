@@ -26,7 +26,7 @@ export default function HoverButtonExamples() {
       </HoverButton>
 
       {/* With different content */}
-      <HoverButton variant="outline">
+      <HoverButton variant="outline" className="">
         Learn More
       </HoverButton>
     </div>
