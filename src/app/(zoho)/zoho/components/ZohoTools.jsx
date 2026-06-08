@@ -101,20 +101,20 @@ export default function ZohoTools() {
   ];
 
   return (
-    <section className="container relative min-h-[420px] w-full overflow-hidden bg-[#F2F3F5] px-6 py-16 md:px-12 lg:px-20 rounded-[40px] font-sans flex flex-col items-center justify-between">
+    <section className="container relative min-h-[414px] w-full overflow-hidden bg-[#F2F3F5] px-6 py-16 md:px-12 lg:px-20 rounded-[40px] flex flex-col items-center justify-between border-2 border-gray-200/10 my-16">
       {/* Content Text Container */}
-      <div className="mx-auto max-w-4xl text-center z-10 relative">
+      <div className="mx-auto max-w-4xl text-center z-10 relative mt-10">
         <h2 className="text-2xl font-bold tracking-tight text-[#1a1a1a] sm:text-3xl md:text-4xl lg:text-5xl">
           There’s tools for every occasion, all under one roof.
         </h2>
-        <p className="mt-4 text-xs md:text-sm leading-relaxed text-[#444444] max-w-2xl mx-auto font-medium">
+        <p className="mt-4 text-sm md:text-base leading-relaxed text-[#444444] max-w-2xl mx-auto font-medium">
           Create, collaborate, and connect securely in a unified platform with
           Zoho Workplace. No more wasting time with disjointed tools.
         </p>
       </div>
 
       {/* Row of White Application Action Pill Grid Cards */}
-      <div className="mt-8 flex flex-wrap justify-center items-center gap-3 md:gap-4 z-10 relative w-full max-w-3xl">
+      <div className="mt-10 flex flex-wrap justify-center items-center gap-3 md:gap-4 z-10 relative w-full max-w-3xl">
         {toolIcons.map((tool) => (
           <button
             key={tool.id}
@@ -142,10 +142,10 @@ export default function ZohoTools() {
       </div>
 
       {/* Footer Link Actions Navigation */}
-      <div className="mt-8 z-10 relative">
+      <div className="mt-4 z-10 relative">
         <a
-          href="#pricing"
-          className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-blue-600 hover:scale-105 transition-transform duration-300 group"
+          href="#plans"
+          className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-blue-600 hover:scale-105 transition-transform duration-300 group"
         >
           View pricing plans
           <svg
@@ -165,13 +165,13 @@ export default function ZohoTools() {
       </div>
 
       {/* Background Graphic Base Wrapper Illustration */}
-      <div className="absolute -bottom-30 left-0 w-full h-full z-0 pointer-events-none overflow-hidden">
+      <div className="absolute w-full h-full z-0 pointer-events-none overflow-visible">
         <Image
           src="/revamp/zoho/bgzoho1.svg" 
           alt="Zoho landscape vector graphic overview background layout"
-          fill
-          className="object-cover object-bottom"
-          sizes="100vw"
+          width={1420}
+          height={700}
+          className="object-cover bottom-0"
         />
       </div>
     </section>
