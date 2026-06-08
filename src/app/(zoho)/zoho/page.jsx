@@ -47,11 +47,6 @@ export default async function page() {
       <Plans />
       <TeamCollaboration />
       <ZohoTools />
-      {/* <NewWorkspace />
-      <SecureSection />
-      <Functionality />
-      <CustomizedSolution />
-      <Workspaces /> */}
       <ZohoAccordian />
       <ZohoComparison />
       <ZohoCarousel />
