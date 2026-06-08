@@ -32,8 +32,8 @@ const featureCards = [
 
 export default function WorkspaceSegments() {
   return (
-    <section className="bg-white py-16 px-4 sm:px-6 lg:px-8 font-sans">
-      <div className="max-w-7xl mx-auto text-center">
+    <section className="bg-white py-16 container">
+      <div className=" mx-auto text-center">
         {/* Main Heading */}
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-normal text-gray-900 tracking-tight mb-4">
           Google Workspace for Every Stage of Your Business

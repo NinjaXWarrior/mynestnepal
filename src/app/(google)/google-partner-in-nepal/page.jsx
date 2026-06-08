@@ -11,6 +11,7 @@ import WhyChoose from "./components/WhyChoose";
 import WorkSpace from "./components/Work-Space";
 import WorkspaceSegments from "./components/WorkspaceSegments";
 import WorkspaceServices from "./components/WorkspaceService";
+import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -36,38 +37,17 @@ export const metadata = {
 
 const page = () => {
   return (
-    // <main>
-
-    //   <TopHeader />
-    //   <Header />
-    //   <SEOSchema />
-    //   <NewHero />
-    //   {/* <Hero /> */}
-    //   <GoogleMarquee />
-    //   <WhyChoose />
-    //   <WorkspaceServices />
-    //   <WorkspaceSegments />
-    //   <Benefits />
-    //   <WorkSpace />
-    //   <GoogleCloudPlans />
-    //   {/* <Services /> */}
-    //   {/* <AccessResources /> */}
-    //   {/* <GoogleCloudServices /> */}
-    //   {/* <Functionality /> */}
-    //   {/* <WhyGoogle /> */}
-    //   {/* <Workspace /> */}
-    //   {/* <EmpowerTeam /> */}
-    //   {/* <Testimonials /> */}
-    //   <Why />
-    //   {/* <FAQS /> */}
-    //   <Footer />
-    // </main>
     <main>
-
-      <TopHeader />
-      <Header />
       <SEOSchema />
-      <NewHero />
+      <TopHeader />
+      <GradientWrapper
+        gradientUrl="/revamp/google/bg.webp"
+        whiteOverlay={false}
+        gradientClassName={"opacity-100!"}
+      >
+        <Header />
+        <NewHero />
+      </GradientWrapper>
       <GoogleMarquee />
       <WhyChoose />
       <WorkspaceServices />

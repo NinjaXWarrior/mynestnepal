@@ -2,12 +2,12 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 
 // ─── ComparisonHeader ────────────────────────────────────────────────────────
-export const ComparisonHeader = ({ title = "Detailed tech specs for all your plans !" }) => {
+export const ComparisonHeader = ({
+  title = "Detailed tech specs for all your plans !",
+}) => {
   return (
     <div className="w-full flex justify-center flex-col pt-4">
-      <h2
-        className="text-start font-bold text-[22px] sm:text-3xl md:text-4xl mt-3 text-[#242424] sm:leading-[44px] md:leading-[72px] max-w-[1200px]"
-      >
+      <h2 className="text-start font-bold text-[22px] sm:text-3xl md:text-4xl mt-3 text-[#242424] sm:leading-[44px] md:leading-[72px] max-w-[1200px]">
         {title}
       </h2>
     </div>
@@ -44,7 +44,11 @@ const ComparisonSection = ({
   billingCycle = "annually",
   currencySymbol = "रू.",
   savingsMap = { monthly: "nothing", annually: "50%", triennially: "70%" },
-  termLabelMap = { monthly: "monthly", annually: "1 Year", triennially: "3 Year" },
+  termLabelMap = {
+    monthly: "monthly",
+    annually: "1 Year",
+    triennially: "3 Year",
+  },
   renewalDateString = "",
   headerTitle,
   colsOnMobile = 1,
@@ -64,7 +68,10 @@ const ComparisonSection = ({
     }
   }, [colsOnMobile]);
 
-  const visiblePlans = plans.slice(indexState.initialIndex, indexState.finalIndex);
+  const visiblePlans = plans.slice(
+    indexState.initialIndex,
+    indexState.finalIndex,
+  );
 
   const divisor =
     billingCycle === "monthly" ? 1 : billingCycle === "annually" ? 12 : 36;
@@ -73,10 +80,10 @@ const ComparisonSection = ({
     colsOnDesktop === 1
       ? "lg:grid-cols-2"
       : colsOnDesktop === 2
-      ? "lg:grid-cols-3"
-      : colsOnDesktop === 3
-      ? "lg:grid-cols-4"
-      : "lg:grid-cols-5";
+        ? "lg:grid-cols-3"
+        : colsOnDesktop === 3
+          ? "lg:grid-cols-4"
+          : "lg:grid-cols-5";
 
   return (
     <section className={`${bgColor}`}>
@@ -103,7 +110,9 @@ const ComparisonSection = ({
                   <ArrowLeft
                     size={24}
                     strokeWidth={indexState.initialIndex === 0 ? 2 : 2.5}
-                    color={indexState.initialIndex === 0 ? "#888888" : "#242424"}
+                    color={
+                      indexState.initialIndex === 0 ? "#888888" : "#242424"
+                    }
                   />
                 </button>
                 <button
@@ -118,8 +127,14 @@ const ComparisonSection = ({
                 >
                   <ArrowRight
                     size={24}
-                    strokeWidth={indexState.finalIndex === plans.length ? 2 : 2.5}
-                    color={indexState.finalIndex === plans.length ? "#888888" : "#242424"}
+                    strokeWidth={
+                      indexState.finalIndex === plans.length ? 2 : 2.5
+                    }
+                    color={
+                      indexState.finalIndex === plans.length
+                        ? "#888888"
+                        : "#242424"
+                    }
                   />
                 </button>
               </div>
@@ -127,7 +142,10 @@ const ComparisonSection = ({
 
             {/* Plan cards */}
             {visiblePlans.map((plan, index) => (
-              <div key={index} className="flex flex-col items-center justify-start">
+              <div
+                key={index}
+                className="flex flex-col items-center justify-start"
+              >
                 <div className="flex flex-col items-start justify-center">
                   <span className="text-[#707070] text-[18px] font-[400]">
                     {plan.planName}
@@ -156,7 +174,7 @@ const ComparisonSection = ({
 
                   <a
                     href={plan.planLink}
-                    className={`mt-4 inline-block px-5 py-2 border-2 rounded text-sm font-medium transition-colors
+                    className={`mt-4 inline-block px-5 py-2 border-2 rounded text-sm font-medium transition-colors w-full mx-auto text-center
                       text-[#311F10] border-[#311F10] hover:bg-[#311F10] hover:text-white
                       ${buttonClassName}`}
                   >
@@ -170,8 +188,8 @@ const ComparisonSection = ({
           <div className="w-full border-b-2 pt-6 text-gray-300/80" />
 
           {/* ── Features label ── */}
-          <div className="w-full bg-[#FAFAFA] py-3 px-4 mt-6">
-            <span className="text-[#707070] text-[18px]">Features</span>
+          <div className="w-full bg-[#F3F4F6] py-3 px-4 mt-6">
+            <span className="text-black text-[18px]">Features</span>
           </div>
 
           {/* ── Feature rows ── */}
@@ -183,7 +201,10 @@ const ComparisonSection = ({
               >
                 <div>{feature}</div>
                 {visiblePlans.map((plan, planIndex) => (
-                  <div key={planIndex} className="w-full text-center font-medium">
+                  <div
+                    key={planIndex}
+                    className="w-full text-center font-medium"
+                  >
                     {plan.features[featureIndex]}
                   </div>
                 ))}

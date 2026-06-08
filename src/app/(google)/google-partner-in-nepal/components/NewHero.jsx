@@ -55,7 +55,7 @@ export default function NewHero() {
 
   return (
     <section className="relative w-full   flex items-center overflow-hidden px-6 py-8 md:px-16 lg:px-24 lg:py-16 ">
-      <div className="absolute inset-0">
+      {/* <div className="absolute inset-0">
         <div className="h-full w-full relative">
           <Image
             src="/revamp/google/bg.webp"
@@ -65,7 +65,7 @@ export default function NewHero() {
             className="object-cover  select-none pointer-events-none"
           />
         </div>
-      </div>
+      </div> */}
 
       {/* Parent Grid Container */}
       <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:items-stretch items-center relative z-10">

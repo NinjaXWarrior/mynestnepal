@@ -49,7 +49,7 @@ const GoogleCloudPlans = () => {
   ];
 
   return (
-    <section className="bg-white py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative overflow-hidden">
+    <section className="bg-white py-16 px-4 sm:px-6 lg:px-8 container mx-auto relative overflow-hidden">
       {/* Section Header */}
       <div className="text-center mb-14">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">
@@ -62,10 +62,10 @@ const GoogleCloudPlans = () => {
         {cards.map((card, index) => (
           <div
             key={index}
-            className={`flex flex-col justify-between rounded-3xl relative overflow-hidden shadow-sm border-2 hover:scale-102 transition-transform duration-300 ${
+            className={`flex flex-col justify-between rounded-3xl relative overflow-hidden border hover:scale-102 transition-transform duration-300 ${
               card.hasSpecialBg
-                ? "border-blue-200/50 gradient-bg-gsuite min-h-[450px]"
-                : "bg-white border-gray-100"
+                ? "border-blue-200 gradient-bg-gsuite min-h-[450px]"
+                : "bg-white border-gray-200"
             }`}
           >
             {/* Top Text Content */}
@@ -83,7 +83,7 @@ const GoogleCloudPlans = () => {
             {/* Conditional Image Container */}
             {card.hasSpecialBg ? (
               /* Special layout: absolutely positioned at the bottom, no extra paddings */
-              <div className="absolute bottom-0 left-10 w-full h-full overflow-hidden flex items-end justify-center">
+              <div className="absolute -bottom-20 left-10 w-full h-full overflow-hidden flex items-end justify-center">
                 <img
                   src={card.imageSrc}
                   alt={card.alt}
