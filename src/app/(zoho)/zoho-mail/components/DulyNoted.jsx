@@ -5,13 +5,13 @@ export default function DulyNoted() {
 
 
     return (
-        <section className="relative bg-gradient-to-br from-amber-50/40 via-white to-purple-50/40 min-h-screen flex items-center justify-center py-16 px-4 sm:px-6 lg:px-8 font-sans overflow-hidden">
+        <section className="relative bg-gradient-to-br from-amber-50/40 via-white to-purple-50/40 flex items-center justify-center py-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
 
             {/* Soft Ambient Background Glows mirroring original visual */}
             <div className="absolute top-1/4 -left-20 w-96 h-96 bg-amber-200/30 rounded-full blur-3xl pointer-events-none" />
             <div className="absolute bottom-10 -right-20 w-96 h-96 bg-indigo-100/40 rounded-full blur-3xl pointer-events-none" />
 
-            <div className="container   mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-start relative z-10">
+            <div className="container grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-start relative z-10">
 
                 {/* LEFT COLUMN: HERO TEXT INFO */}
                 <div className="lg:col-span-5 space-y-6 pt-4 lg:pt-12">
@@ -27,15 +27,15 @@ export default function DulyNoted() {
                         </div>
                     </div>
 
-                    <h2 className="text-4xl  lg:text-5xl font-extrabold text-slate-900 tracking-tight">
+                    <h2>
                         Duly noted
                     </h2>
 
-                    <div className="space-y-4 lg:pl-6 max-w-md  text-[16px] sm:text-base leading-relaxed font-normal">
+                    <div className="space-y-4 lg:pl-6 max-w-md  text-lg leading-relaxed font-normal">
                         <p>
                             Annotation helps you keep your thoughts in order. Add virtual sticky notes in the color of your choice with the Notes module in Zoho Mail.
                         </p>
-                        <p className=" text-sm sm:text-[16px]">
+                        <p className="text-lg">
                             Add a note manually, or select a piece of text from an email to create a new note containing the selected text.
                         </p>
                     </div>

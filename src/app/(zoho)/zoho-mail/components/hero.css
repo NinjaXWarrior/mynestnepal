@@ -1,0 +1,47 @@
+@keyframes twinkle {
+  /* First Twinkle */
+  0%, 20% { transform: scale(1); }
+  10% { transform: scale(1.1); } /* Scale up */
+  
+  /* Second Twinkle */
+  25%, 45% { transform: scale(1); }
+  35% { transform: scale(1.1); } /* Scale up */
+
+  /* Pause Duration */
+  50%, 100% { transform: scale(1); }
+}
+
+/* Vertical float animation for the mail icon */
+@keyframes floatXY {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    /* Moves 15px right and 30px up */
+    transform: translate(10px, 30px);
+  }
+}
+
+/* Zoom In Zoom Out Animation */
+@keyframes zoomInOut {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1); /* Adjust this value for more/less zoom */
+  }
+}
+
+/* Custom utility classes */
+.animate-twinkle {
+  animation: twinkle 2s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  /* Using the new XY animation */
+  animation: floatXY 3s ease-in-out infinite;
+}
+/* Custom utility classes */
+.animate-zoom {
+  animation: zoomInOut 3s ease-in-out infinite;
+}

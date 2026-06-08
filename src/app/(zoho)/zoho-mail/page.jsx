@@ -2,17 +2,20 @@ import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
-import TopHeader from "@/components/TopHeader";
-import DataStrategyHero from "./components/DataStrategy";
-import DulyNoted from "./components/DulyNote";
 import FAQS from "./components/FAQS";
 import FeaturesGrid from "./components/FeatureGrid";
-import Functionality from "./components/Functionality";
-import NewHero from "./components/NewHero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import NewHero from "./components/NewHero";
 import ZiaSupercharge from "./components/ZiaSupercharge";
+import DulyNoted from "./components/DulyNoted";
+import EmailSection from "./components/EmailSection";
+import Workspace from "./components/Workspace";
+import TopHeader from "@/components/TopHeader";
+import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
+import ZohoMailComparison from "./components/ZohoMailComparison";
+import TeamCollaboration from "./components/TeamCollaboration";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -41,21 +44,24 @@ export default async function page() {
   return (
     <>
       <TopHeader />
-      <Header />
-      <SEOScript />
-      <SEOSchema />
-      <NewHero />
-      <TrustedBy />
+      <GradientWrapper gradientUrl="/revamp/zoho-mail/hero-bg.png" gradientClassName="opacity-100">
+        <Header />
+        <SEOScript />
+        <SEOSchema />
+        <NewHero />
+        <TrustedBy />
+      </GradientWrapper>
       <div className="space-y-8 ">
         <Plans />
-        <Functionality />
-        <ZiaSupercharge />
+        <TeamCollaboration />
         <DulyNoted />
-        <DataStrategyHero />
+        <ZohoMailComparison />
+        <ZiaSupercharge />
+        <EmailSection />
+        <Workspace />
         <FeaturesGrid />
         <Why />
       </div>
-
       <FAQS />
       <Footer />
     </>
