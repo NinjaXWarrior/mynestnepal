@@ -53,6 +53,17 @@ const NewHero = () => {
       //   backgroundRepeat: 'no-repeat',
       // }}
     >
+
+      {/* Background Gradient Blurs */}
+      <div className="absolute inset-0 z-0 pointer-events-none">
+        <div className="absolute top-[50%] -left-[10%] w-[40%] h-[20%] rounded-full bg-[#d9aa00] opacity-40 blur-[120px]" />
+        
+        <div className="absolute bottom-[50%] -right-[5%] w-[45%] h-[20%] rounded-full bg-[#9ba3e7] opacity-50 blur-[100px]" />
+
+      </div>
+
+
+
       <div className="container relative z-10">
         <div className="grid grid-cols-1 items-center lg:grid-cols-12 gap-2 lg:gap-12">
 
