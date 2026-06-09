@@ -20,7 +20,7 @@ import HowNordVpnHelps from "./components/HowNordVpnHelps";
 import NordVPNServicesGrid from "./components/NordVPNServicesGrid";
 import ServicesSection from "./components/ServicesSection";
 import TopHeader from '@/components/TopHeader'
-import GradientWrapper from "@/app/(microsoft)/microsoft-office-365/components/GradientWrapper";
+import GradientWrapper from "./components/GradientWrapper";
 
 
 export const metadata = {
@@ -51,8 +51,12 @@ const page = () => {
       <GradientWrapper
         gradientUrl="/revamp/nord-vpn/hero-bg.webp"
         customGradientStyle={{
-          minHeight: "95vh"
+          minHeight: "95vh",
+          backgroundImage: `linear-gradient(180deg, #000A25 24%, rgba(0, 10, 37, 0) 84%)`,
+          backgroundRepeat: "no-repeat",
+          backgroundSize: "100% 800px"
         }}
+        // CHANGE: Lower opacity (e.g., 30%-50%) so the CSS gradient is visible
         gradientClassName={"opacity-100"}
         whiteOverlay={false}
       >
@@ -63,7 +67,7 @@ const page = () => {
         />
         <div className="min-h-[75vh] items-center justify-center flex">
 
-        <Hero />
+          <Hero />
         </div>
       </GradientWrapper>
 

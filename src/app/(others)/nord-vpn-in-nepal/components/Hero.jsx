@@ -25,7 +25,7 @@ const Hero = () => {
             <div className="flex flex-col sm:items-center sm:justify-center">
               <div className="flex justify-center items-center">
                 <Image
-                  src={"/images/optimized/nord-vpn/hero.png"}
+                  src={"/images/optimized/nord-vpn/new-hero.webp"}
                   width={120}
                   height={120}
                   alt="hero image"
