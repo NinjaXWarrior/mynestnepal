@@ -226,7 +226,7 @@ export default function ZohoComparison() {
         savingsMap={SAVINGS_MAP}
         termLabelMap={TERM_LABEL_MAP}
         renewalDateString={getRenewalDate(billingCycle)}
-        headerTitle="Lorem"
+        headerTitle=" Compare Plans and Features"
         colsOnDesktop={3}
         colsOnMobile={1}
         buttonLabel="Select Plan"

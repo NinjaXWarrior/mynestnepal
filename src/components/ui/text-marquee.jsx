@@ -1,4 +1,3 @@
-// component.tsx
 'use client';
 import { useRef, useEffect, forwardRef } from 'react';
 import {

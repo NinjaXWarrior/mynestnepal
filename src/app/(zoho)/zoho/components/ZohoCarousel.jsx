@@ -1,162 +1,133 @@
 import StackedCarousel from "@/components/reusables/StackedCarousel";
-import {
-  FileText,
-  Spreadsheet,
-  Presentation,
-  FileSpreadsheet,
-} from "lucide-react";
+import { FileSpreadsheet, FileText, Presentation } from "lucide-react";
 import Image from "next/image";
 
 export default function WorkspaceFeaturesPage() {
   return (
-    <section className="bg-[#F5F5F7] space-y-16  relative overflow-hidden">
-      <div className="relative z-50 container">
+    <section className="bg-[#F5F5F7] space-y-16 relative overflow-hidden py-8 sm:py-12 lg:py-16">
+      <div className="container relative z-50 px-4 sm:px-6 lg:px-8 mx-auto">
         {/* 1. WRITER CAROUSEL */}
         <StackedCarousel
-          title="Writer"
+          title="Zoho Writer"
           subtitle="Minimalistic and easy-to-use word processor crafted mindfully to serve all your writing needs."
           iconHeader={<FileText className="text-blue-500 w-6 h-6" />}
           features={[
             {
-              title: "Helpful templates",
+              title: "Simple Interface",
               description:
-                "Choose from various templates that help you track and organize your information.",
-              icon: <span className="text-2xl text-emerald-500">📊</span>,
+                "Enjoy a clean, distraction-free visual layout that hides advanced editing tools until you need them.",
+              icon: <span className="text-2xl text-emerald-500">📝</span>,
             },
             {
-              title: "Pre-defined functions",
+              title: "Variety of Templates",
               description:
-                "From basic to complex, perform calculations quickly with our 350+ pre-defined functions.",
-              icon: (
-                <span className="text-xl font-bold text-emerald-500">fx</span>
-              ),
+                "Access a rich gallery of standard document layouts to ensure a consistent style across your office.",
+              icon: <span className="text-2xl text-emerald-500">📄</span>,
             },
             {
-              title: "Custom functions",
+              title: "Focused Writing Experience",
               description:
-                "Need to perform a calculation that's not covered by Sheet? Create your own personalized function with minimal coding using the Deluge integration.",
-              icon: <span className="text-2xl text-emerald-500">🧩</span>,
+                "Focus on your current paragraph by fading out the rest of the document to eliminate distractions.",
+              icon: <span className="text-2xl text-emerald-500">🎯</span>,
             },
             {
-              title: "Helpful templates",
+              title: "Comfortable Viewing",
               description:
-                "Choose from various templates that help you track and organize your information.",
-              icon: <span className="text-2xl text-emerald-500">📊</span>,
+                "Activate our high-contrast dark mode to protect your eyes and write comfortably in low-light rooms.",
+              icon: <span className="text-2xl text-emerald-500">🌙</span>,
             },
             {
-              title: "Pre-defined functions",
+              title: "Internet-Free Work Options",
               description:
-                "From basic to complex, perform calculations quickly with our 350+ pre-defined functions.",
-              icon: (
-                <span className="text-xl font-bold text-emerald-500">fx</span>
-              ),
-            },
-            {
-              title: "Custom functions",
-              description:
-                "Need to perform a calculation that's not covered by Sheet? Create your own personalized function with minimal coding using the Deluge integration.",
-              icon: <span className="text-2xl text-emerald-500">🧩</span>,
+                "Write files offline from anywhere, and your changes will sync automatically when you reconnect.",
+              icon: <span className="text-2xl text-emerald-500">📶</span>,
             },
           ]}
         />
 
         {/* 2. SHEET CAROUSEL */}
         <StackedCarousel
-          title="Sheet"
+          title="Zoho Sheet"
           subtitle="Smart, collaborative, and secure spreadsheet data management for your business."
           iconHeader={<FileSpreadsheet className="text-emerald-500 w-6 h-6" />}
           features={[
             {
-              title: "Helpful templates",
+              title: "Helpful Templates",
               description:
-                "Choose from various templates that help you track and organize your information.",
+                "Choose from pre-built spreadsheets to track your business budgets and manage projects in seconds.",
               icon: <span className="text-2xl text-emerald-500">📊</span>,
             },
             {
-              title: "Pre-defined functions",
+              title: "Pre-Defined Functions",
               description:
-                "From basic to complex, perform calculations quickly with our 350+ pre-defined functions.",
+                "Perform quick calculations using over 350 built-in mathematical formulas and financial models.",
               icon: (
                 <span className="text-xl font-bold text-emerald-500">fx</span>
               ),
             },
             {
-              title: "Custom functions",
+              title: "Custom Functions",
               description:
-                "Need to perform a calculation that's not covered by Sheet? Create your own personalized function with minimal coding using the Deluge integration.",
+                "Build custom formulas with minimal coding using Deluge scripts to solve unique business tasks.",
               icon: <span className="text-2xl text-emerald-500">🧩</span>,
             },
             {
-              title: "Helpful templates",
+              title: "Automatic Data Cleaning",
               description:
-                "Choose from various templates that help you track and organize your information.",
-              icon: <span className="text-2xl text-emerald-500">📊</span>,
+                "Clean your tables instantly by identifying duplicates and filling in missing cell data in one click.",
+              icon: <span className="text-2xl text-emerald-500">🧹</span>,
             },
             {
-              title: "Pre-defined functions",
+              title: "Race Charts",
               description:
-                "From basic to complex, perform calculations quickly with our 350+ pre-defined functions.",
-              icon: (
-                <span className="text-xl font-bold text-emerald-500">fx</span>
-              ),
-            },
-            {
-              title: "Custom functions",
-              description:
-                "Need to perform a calculation that's not covered by Sheet? Create your own personalized function with minimal coding using the Deluge integration.",
-              icon: <span className="text-2xl text-emerald-500">🧩</span>,
+                "Transform your numbers into dynamic, animated bar charts for advanced visual data presentations.",
+              icon: <span className="text-2xl text-emerald-500">📈</span>,
             },
           ]}
         />
 
         {/* 3. SHOW CAROUSEL */}
         <StackedCarousel
-          title="Show"
+          title="Zoho Show"
           subtitle="Create and deliver engaging presentations from anywhere in the world."
           iconHeader={<Presentation className="text-red-400 w-6 h-6" />}
           features={[
             {
               title: "Contextual UI",
               description:
-                "Experience a clutter-free and intuitive interface that empowers you to create professional-quality presentations.",
+                "Create high-quality presentations using a responsive layout that displays design tools on demand.",
               icon: <span className="text-2xl text-red-400">🖥️</span>,
             },
             {
-              title: "Creative design options",
+              title: "Creative Design Options",
               description:
-                "Engage your audience and create compelling content with our wide range of templates.",
+                "Engage your clients with a wide selection of custom templates and professional slide styles.",
               icon: <span className="text-2xl text-red-400">🎨</span>,
             },
             {
-              title: "Video and animation",
+              title: "Video and Animation",
               description:
-                "Illustrate your message using creative animation options. Enhance your story by adding audio and video to your slides.",
+                "Enrich your slides by adding smooth transition effects, background audio, and corporate video clips.",
               icon: <span className="text-2xl text-red-400">🎬</span>,
             },
             {
-              title: "Contextual UI",
+              title: "Cloud Repository",
               description:
-                "Experience a clutter-free and intuitive interface that empowers you to create professional-quality presentations.",
-              icon: <span className="text-2xl text-red-400">🖥️</span>,
+                "Store and share verified presentation templates and company fonts in a single, secure cloud space.",
+              icon: <span className="text-2xl text-red-400">☁️</span>,
             },
             {
-              title: "Creative design options",
+              title: "Dynamic Data Displays",
               description:
-                "Engage your audience and create compelling content with our wide range of templates.",
-              icon: <span className="text-2xl text-red-400">🎨</span>,
-            },
-            {
-              title: "Video and animation",
-              description:
-                "Illustrate your message using creative animation options. Enhance your story by adding audio and video to your slides.",
-              icon: <span className="text-2xl text-red-400">🎬</span>,
+                "Display complex charts and interactive infographics to keep your audience engaged during meetings.",
+              icon: <span className="text-2xl text-red-400">📊</span>,
             },
           ]}
         />
       </div>
 
       {/* Floating background icons */}
-      <div className="absolute top-10 right-40 w-120 h-10 z-20 hidden md:block">
+      {/* <div className="absolute top-10 right-4 md:right-20 w-[24rem] h-[3.5rem] z-20 hidden lg:block">
         <Image
           src="/revamp/zoho/zohoFloating1.svg"
           alt="Floating icon 1"
@@ -164,23 +135,23 @@ export default function WorkspaceFeaturesPage() {
           className="object-contain"
         />
       </div>
-      <div className="absolute top-[80vh] left-40 w-120 h-25 z-20 hidden lg:block">
+      <div className="absolute top-[45%] left-4 md:left-10 w-[28rem] h-[4.5rem] z-20 hidden xl:block">
         <Image
-          src="/revamp/zoho/zohoFloating1.svg"
-          alt="Floating icon 1"
+          src="/revamp/zoho/zohoFloating2.svg"
+          alt="Floating icon 2"
+          fill
+          className="object-contain"
+        />
+      </div> */}
+      {/* <div className="absolute bottom-[40%] right-4 md:right-10 w-[22rem] h-[4rem] z-20 hidden xl:block">
+        <Image
+          src="/revamp/zoho/zohoFloating3.svg"
+          alt="Floating icon 3"
           fill
           className="object-contain"
         />
       </div>
-      <div className="absolute bottom-[70vh] right-40 w-120 h-25 z-20 hidden lg:block">
-        <Image
-          src="/revamp/zoho/zohoFloating1.svg"
-          alt="Floating icon 1"
-          fill
-          className="object-contain"
-        />
-      </div>
-      <div className="absolute top-50 -left-27 w-50 h-70 z-20 hidden lg:block">
+      <div className="absolute top-20 -left-10 w-[12rem] h-[14rem] z-20 hidden lg:block">
         <Image
           src="/revamp/zoho/zohoFloating2.svg"
           alt="Floating icon 2"
@@ -188,14 +159,14 @@ export default function WorkspaceFeaturesPage() {
           className="object-contain"
         />
       </div>
-      <div className="absolute top-1/4 -right-27 w-50 h-70 z-20 hidden lg:block ">
+      <div className="absolute top-1/4 -right-10 w-[12rem] h-[14rem] z-20 hidden lg:block">
         <Image
-          src="/revamp/zoho/zohoFloating4.svg"
-          alt="Floating icon 2"
+          src="/revamp/zoho/zohoFloating3.svg"
+          alt="Floating icon 3"
           fill
           className="object-contain"
         />
-      </div>
+      </div> */}
 
       {/* Standard Full-Bleed Absolute Background Vector Graphic */}
       <div className="absolute bottom-0 left-0 w-full h-[50vh] z-10 pointer-events-none">
