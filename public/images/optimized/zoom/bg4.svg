@@ -1,5 +1,5 @@
 <svg width="1252" height="560" viewBox="0 0 1252 560" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g clip-path="url(#clip0_1_182)">
+<g clipPath="url(#clip0_1_182)">
 <rect width="1252" height="560" rx="8" fill="url(#paint0_linear_1_182)"/>
 <rect x="-263" y="-161" width="1920" height="1137" fill="url(#pattern0_1_182)"/>
 </g>
@@ -8,8 +8,8 @@
 <use xlink:href="#image0_1_182" transform="matrix(0.000345304 0 0 0.000583823 0 -0.141621)"/>
 </pattern>
 <linearGradient id="paint0_linear_1_182" x1="1043.66" y1="405.632" x2="955.746" y2="-25.6495" gradientUnits="userSpaceOnUse">
-<stop stop-color="#E2E2FF"/>
-<stop offset="1" stop-color="#ECF7FF"/>
+<stop stopColor="#E2E2FF"/>
+<stop offset="1" stopColor="#ECF7FF"/>
 </linearGradient>
 <clipPath id="clip0_1_182">
 <rect width="1252" height="560" rx="8" fill="white"/>

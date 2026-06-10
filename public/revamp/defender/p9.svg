@@ -1,0 +1,27 @@
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_i_217_228)">
+<g opacity="0.9" clipPath="url(#clip0_217_228)">
+<mask id="mask0_217_228" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="4" y="4" width="20" height="21">
+<path d="M4 4.5H24V24.5H4V4.5Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_217_228)">
+<path d="M23.1712 18.5108V20.2291C23.1704 21.1367 22.8107 22.0071 22.1707 22.6506C21.5306 23.294 20.6621 23.6584 19.7546 23.6641V23.6666L19.7379 23.6658L19.7296 23.6666V23.6649C11.5104 23.6507 4.8504 17.0024 4.8379 8.79575C4.83456 6.89242 6.37373 5.33325 8.27956 5.33325H10.0012C10.3024 5.33303 10.6007 5.39214 10.879 5.50718C11.1573 5.62223 11.4102 5.79097 11.6233 6.00378C11.8365 6.21658 12.0056 6.46927 12.121 6.74743C12.2365 7.02558 12.296 7.32375 12.2962 7.62492V8.96659C12.2962 9.57492 12.0546 10.1583 11.6237 10.5883L10.4212 11.7899C10.1787 12.0316 10.0921 12.3999 10.2237 12.7158C11.2714 15.2312 13.2699 17.2312 15.7846 18.2808C16.1012 18.4124 16.4712 18.3266 16.7137 18.0841L17.9096 16.8899C18.3401 16.4599 18.9236 16.2184 19.5321 16.2183H20.8771C21.1782 16.2181 21.4765 16.2774 21.7547 16.3925C22.033 16.5077 22.2859 16.6765 22.4989 16.8894C22.712 17.1022 22.881 17.355 22.9963 17.6332C23.1117 17.9114 23.1711 18.2096 23.1712 18.5108Z" fill="#0B5CFF"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_217_228" x="0" y="0" width="28" height="29.0474" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1.04739"/>
+<feGaussianBlur stdDeviation="2.79304"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.14902 0 0 0 0 0.14902 0 0 0 0 0.14902 0 0 0 0.0646228 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_217_228"/>
+</filter>
+<clipPath id="clip0_217_228">
+<rect width="20" height="20" fill="white" transform="translate(4 4.5)"/>
+</clipPath>
+</defs>
+</svg>

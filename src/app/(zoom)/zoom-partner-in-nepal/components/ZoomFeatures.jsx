@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 export default function ZoomServicesSection() {
   const services = [
@@ -14,7 +14,7 @@ export default function ZoomServicesSection() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <g clip-path="url(#clip0_57024_5261)">
+          <g clipPath="url(#clip0_57024_5261)">
             <mask
               id="mask0_57024_5261"
               style={{ masktype: "luminance" }}
@@ -53,7 +53,7 @@ export default function ZoomServicesSection() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <g clip-path="url(#clip0_57024_5272)">
+          <g clipPath="url(#clip0_57024_5272)">
             <mask
               id="mask0_57024_5272"
               style={{ masktype: "luminance" }}
@@ -92,7 +92,7 @@ export default function ZoomServicesSection() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <g clip-path="url(#clip0_57024_5283)">
+          <g clipPath="url(#clip0_57024_5283)">
             <mask
               id="mask0_57024_5283"
               style={{ masktype: "luminance" }}
@@ -131,7 +131,7 @@ export default function ZoomServicesSection() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <g clip-path="url(#clip0_57024_5294)">
+          <g clipPath="url(#clip0_57024_5294)">
             <mask
               id="mask0_57024_5294"
               style={{ masktype: "luminance" }}
@@ -170,7 +170,7 @@ export default function ZoomServicesSection() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <g clip-path="url(#clip0_57024_5305)">
+          <g clipPath="url(#clip0_57024_5305)">
             <mask
               id="mask0_57024_5305"
               style={{ masktype: "luminance" }}
@@ -209,7 +209,7 @@ export default function ZoomServicesSection() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <g clip-path="url(#clip0_57024_5316)">
+          <g clipPath="url(#clip0_57024_5316)">
             <mask
               id="mask0_57024_5316"
               style={{ masktype: "luminance" }}
@@ -260,7 +260,6 @@ export default function ZoomServicesSection() {
   return (
     <section className="bg-white py-16 pt-5 px-6 md:px-16 lg:px-24">
       <div className="container mx-auto">
-
         {/* Top Header & Badge Section */}
         <div className="mb-14 flex flex-col items-start space-y-4">
           <span className="zoom-badge-gradient text-white text-xs font-semibold px-4 py-1.5 rounded-full tracking-wide">
@@ -275,7 +274,6 @@ export default function ZoomServicesSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-14">
           {services.map((item, index) => (
             <div key={index} className="flex flex-col items-start space-y-4">
-
               {/* Soft Blue Icon Container */}
               <div className=" lg:size-14 bg-blue-50/70 rounded-xl flex items-center justify-center border border-blue-100/30">
                 {item.icon}
@@ -292,11 +290,9 @@ export default function ZoomServicesSection() {
               <p className="text-gray-600 text-[14px] md:text-[16px] leading-relaxed font-normal">
                 {item.description}
               </p>
-
             </div>
           ))}
         </div>
-
       </div>
     </section>
   );

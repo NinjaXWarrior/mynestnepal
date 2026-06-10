@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" height="64" viewBox="0 0 133.9 64" width="133.9">
   <defs>
-    <style>.a{fill:none;}.b{fill:#111;}.c{clip-path:url(#a);}.d{clip-path:url(#b);}.e{isolation:isolate;}</style>
+    <style>.a{fill:none;}.b{fill:#111;}.c{clipPath:url(#a);}.d{clipPath:url(#b);}.e{isolation:isolate;}</style>
     <clipPath id="a">
       <path class="a" d="M9.635,44.416A9.825,9.825,0,0,1,19.728,54.51c0,5.393-4.241,9.637-10.093,9.637A9.545,9.545,0,0,1,0,54.693V54.51C0,48.774,4.245,44.416,9.635,44.416Z"/>
     </clipPath>

@@ -10,18 +10,26 @@ import whmcsData from "../../../../../data/whmcs.json";
 
 gsap.registerPlugin(MotionPathPlugin);
 
-// Consolidated all static constants and content into a single configuration object
 const CONFIG = {
   pageText: {
     heading: "Choose the Right Power BI Plan with Nest Nepal",
     subtitle:
       "Run your business with scalable corporate email and secure collaborative tools.",
     billedText: "All plans billed monthly",
-    rateNote: "user/month • *Billed annually",
+    rateNote: "user/month",
     pricePrefix: "You pay Rs.",
     buyButton: "Buy Now",
     iconAlt: "Power BI feature icon",
   },
+  // Hardcoded the explicit paths to make asset loading transparent and reliable
+  featureIcons: [
+    { src: "/revamp/p1.svg", name: "Feature 1" },
+    { src: "/revamp/p2.svg", name: "Feature 2" },
+    { src: "/revamp/p3.svg", name: "Feature 3" },
+    { src: "/revamp/p4.svg", name: "Feature 4" },
+    { src: "/revamp/p5.svg", name: "Feature 5" },
+    { src: "/revamp/p6.svg", name: "Feature 6" },
+  ],
   plansContent: {
     powerbiPro: {
       title: "Power BI Pro",
@@ -50,7 +58,6 @@ const CONFIG = {
       link: "https://myaccount.nestwebhost.com/store/microsoft-office-365/power-bi-premium",
     },
   },
-  featureIconsCount: 6,
 };
 
 const Plans = () => {
@@ -81,11 +88,6 @@ const Plans = () => {
     getPrices();
   }, []);
 
-  const featureIcons = Array.from(
-    { length: CONFIG.featureIconsCount },
-    (_, i) => i + 1,
-  );
-
   return (
     <section
       className="bg-gradient-to-tr from-[#F6FAE5] via-[#F9EDD9] to-[#F8E0C7] py-10 sm:py-12 lg:py-16"
@@ -106,14 +108,15 @@ const Plans = () => {
           </div>
           <div className="bg-[#F8F9FA] pt-3 p-5 rounded-[36px]">
             <div className="justify-between flex flex-row items-center py-2 px-1">
+              {/* Displaying feature icons using explicit source definitions */}
               <div className="flex flex-wrap items-center gap-3">
-                {featureIcons.map((num) => (
+                {CONFIG.featureIcons.map((icon, index) => (
                   <Image
-                    key={num}
-                    src={`/revamp/p${num}.svg`}
+                    key={index}
+                    src={icon.src}
                     width={48}
                     height={48}
-                    alt={`${CONFIG.pageText.iconAlt} ${num}`}
+                    alt={`${CONFIG.pageText.iconAlt} - ${icon.name}`}
                     className="h-auto w-auto"
                   />
                 ))}
@@ -125,7 +128,7 @@ const Plans = () => {
             <div className="rounded-[24px] border border-white/50 bg-white p-4 shadow-[0_20px_80px_rgba(15,23,42,0.08)] sm:p-6 lg:p-8 divide-y lg:divide-y-0 lg:divide-x divide-slate-200 flex flex-col lg:flex-row ">
               {Object.entries(CONFIG.plansContent).map(([key, content]) => (
                 <div
-                  className="flex flex-col gap-6 py-6 lg:py-0 lg:px-6"
+                  className="flex flex-col gap-2 py-6 lg:py-0 lg:px-6 w-full"
                   key={key}
                 >
                   <div className="flex items-center gap-3">
@@ -146,27 +149,26 @@ const Plans = () => {
                     </div>
                   </div>
 
-                  <div className="flex flex-wrap items-end justify-between gap-3">
-                    <div className="flex items-end gap-2">
-                      <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none text-slate-900">
-                        रु.
-                      </span>
-                      <p className="font-semibold text-3xl sm:text-[44px] leading-none text-slate-900">
-                        {(planPrices[key] / 12).toFixed(2)}
-                      </p>
-                    </div>
-                    <div className="flex flex-wrap items-center gap-2">
-                      <p className="line-through text-xs sm:text-sm text-slate-400">
-                        {content.oldPriceLabel}
-                      </p>
-                      <span className="rounded-full bg-[#FF5A43] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.08em] text-white">
+                  <div className="flex items-end gap-2">
+                    <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none text-slate-900">
+                      रु.
+                    </span>
+                    <p className="font-semibold text-3xl sm:text-[44px] leading-none text-slate-900">
+                      {(planPrices[key] / 12).toFixed(2)}
+                    </p>
+                  </div>
+
+                  <div className="flex gap-2 items-center">
+                    <p className="text-sm sm:text-base text-slate-500 font-semibold leading-none">
+                      {CONFIG.pageText.rateNote}
+                    </p>
+                    <div className="flex items-center">
+                      <span className="inline-flex items-center justify-center rounded-full bg-[#FF5A43] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.08em] text-white leading-none h-full">
                         {content.badgeLabel}
                       </span>
                     </div>
                   </div>
-                  <p className="text-sm sm:text-base text-slate-500">
-                    {CONFIG.pageText.rateNote}
-                  </p>
+
                   <p className="text-sm sm:text-base text-slate-500">
                     {CONFIG.pageText.pricePrefix}
                     {planPrices[key]} today.
@@ -184,7 +186,6 @@ const Plans = () => {
 
                   {content.bullets.map((bullet, idx) => (
                     <li className="flex items-start gap-3" key={idx}>
-                      {/* Added shrink-0 right here */}
                       <div className="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFD74E] text-slate-950">
                         <Check size={16} />
                       </div>

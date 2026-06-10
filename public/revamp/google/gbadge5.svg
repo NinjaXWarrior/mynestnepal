@@ -19,8 +19,8 @@
 <feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_173_116"/>
 </filter>
 <linearGradient id="paint0_linear_173_116" x1="30.8431" y1="23.1863" x2="23.9448" y2="41.863" gradientUnits="userSpaceOnUse">
-<stop offset="0.33" stop-color="#3186FF"/>
-<stop offset="1" stop-color="#A9A8FF"/>
+<stop offset="0.33" stopColor="#3186FF"/>
+<stop offset="1" stopColor="#A9A8FF"/>
 </linearGradient>
 </defs>
 </svg>

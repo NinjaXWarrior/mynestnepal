@@ -324,7 +324,7 @@ export default function ZoomPlansBenefits() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <g clip-path="url(#clip0_57024_5685)">
+          <g clipPath="url(#clip0_57024_5685)">
             <g filter="url(#filter0_i_57024_5685)">
               <path
                 d="M50 0H20C8.9543 0 0 8.9543 0 20V50C0 61.0457 8.9543 70 20 70H50C61.0457 70 70 61.0457 70 50V20C70 8.9543 61.0457 0 50 0Z"

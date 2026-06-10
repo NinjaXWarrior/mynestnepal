@@ -16,7 +16,7 @@ const CONFIG = {
     heading: "Find The Right MS Defender Plan in Nepal",
     subtitle: "AI-Powered Security That’s Simple and Cost-Effective",
     billedText: "All plans billed monthly",
-    rateNote: "user/month • *Billed annually",
+    rateNote: "user/month",
     pricePrefix: "You pay Rs.",
     buyButton: "Buy Now",
     iconAlt: "MS Defender feature icon",
@@ -54,7 +54,14 @@ const CONFIG = {
       link: "https://myaccount.nestwebhost.com/store/microsoft-office-365/microsoft-defender-for-office-365-plan-2",
     },
   },
-  featureIconsCount: 6,
+  featureIcons: [
+    "/revamp/defender/p7.svg",
+    "/revamp/defender/p8.svg",
+    "/revamp/defender/p9.svg",
+    "/revamp/defender/p10.svg",
+    "/revamp/defender/p11.svg",
+    "/revamp/defender/p12.svg",
+  ],
 };
 
 const Plans = () => {
@@ -85,16 +92,8 @@ const Plans = () => {
     getPrices();
   }, []);
 
-  const featureIcons = Array.from(
-    { length: CONFIG.featureIconsCount },
-    (_, i) => i + 1,
-  );
-
   return (
-    <section
-      className="bg-gradient-to-tr from-[#F6FAE5] via-[#F9EDD9] to-[#F8E0C7] py-10 sm:py-12 lg:py-16"
-      id="plans"
-    >
+    <section className="bg-[#cfe0fc] py-10 sm:py-12 lg:py-16" id="plans">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden">
           <div className="mx-auto flex max-w-5xl flex-col items-center gap-4 text-center pb-6">
@@ -111,13 +110,13 @@ const Plans = () => {
           <div className="bg-[#F8F9FA] pt-3 p-5 rounded-[36px]">
             <div className="justify-between flex flex-row items-center py-2 px-1">
               <div className="flex flex-wrap items-center gap-3">
-                {featureIcons.map((num) => (
+                {CONFIG.featureIcons.map((item) => (
                   <Image
-                    key={num}
-                    src={`/revamp/p${num}.svg`}
+                    key={item}
+                    src={item}
                     width={48}
                     height={48}
-                    alt={`${CONFIG.pageText.iconAlt} ${num}`}
+                    alt={item}
                     className="h-auto w-auto"
                   />
                 ))}
@@ -143,7 +142,6 @@ const Plans = () => {
                       </p>
                     </div>
                   </div>
-
                   <div className="flex flex-wrap items-end justify-between gap-3">
                     <div className="flex items-end gap-2">
                       <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none text-slate-900">
@@ -153,20 +151,25 @@ const Plans = () => {
                         {(planPrices[key] / 12).toFixed(2)}
                       </p>
                     </div>
-                    <div className="flex flex-wrap items-center gap-2">
-                      <p className="line-through text-xs sm:text-sm text-slate-400">
-                        {content.oldPriceLabel}
-                      </p>
-                      <span className="rounded-full bg-[#FF5A43] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.08em] text-white">
-                        {content.badgeLabel}
-                      </span>
-                    </div>
                   </div>
 
                   <div>
-                    <p className="text-sm sm:text-base text-slate-500 font-semibold">
-                      {CONFIG.pageText.rateNote}
-                    </p>
+                    <div className="flex gap-2 items-center">
+                      <p className="text-sm sm:text-base text-slate-500 font-semibold leading-none">
+                        {/* Added 'leading-none' to remove extra spacing around the text */}
+                        {CONFIG.pageText.rateNote}
+                      </p>
+                      <div className="flex items-center">
+                        {/* <p className="line-through text-xs sm:text-sm text-slate-400">
+                          {content.oldPriceLabel}
+                        </p> */}
+                        <span className="inline-flex items-center justify-center rounded-full bg-[#FF5A43] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.08em] text-white leading-none h-full">
+                          {/* Changed to 'inline-flex items-center justify-center' and added 'leading-none' */}
+                          {content.badgeLabel}
+                        </span>
+                      </div>
+                    </div>
+
                     <p className="text-sm sm:text-base text-slate-500 mt-1">
                       {CONFIG.pageText.pricePrefix}
                       {planPrices[key]} today.
