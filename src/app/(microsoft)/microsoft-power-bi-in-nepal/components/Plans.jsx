@@ -14,7 +14,7 @@ const CONFIG = {
   pageText: {
     heading: "Choose the Right Power BI Plan with Nest Nepal",
     subtitle:
-      "Run your business with scalable corporate email and secure collaborative tools.",
+      "Select the right Power BI license to turn data into useful business intelligence. ",
     billedText: "All plans billed monthly",
     rateNote: "user/month",
     pricePrefix: "You pay Rs.",
@@ -93,9 +93,9 @@ const Plans = () => {
       className="bg-gradient-to-tr from-[#F6FAE5] via-[#F9EDD9] to-[#F8E0C7] py-10 sm:py-12 lg:py-16"
       id="plans"
     >
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 my-6">
         <div className="relative overflow-hidden">
-          <div className="mx-auto flex max-w-5xl flex-col items-center gap-4 text-center pb-6">
+          <div className="mx-auto flex max-w-5xl flex-col items-center gap-2 text-center pb-6">
             <h2
               className="text-center font-bold sm:font-medium text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] sm:items-center mb-0"
               id="plans"
@@ -106,7 +106,7 @@ const Plans = () => {
               {CONFIG.pageText.subtitle}
             </h3>
           </div>
-          <div className="bg-[#F8F9FA] pt-3 p-5 rounded-[36px]">
+          <div className="bg-[#F8F9FA] pt-3 p-5 rounded-[36px] mt-8">
             <div className="justify-between flex flex-row items-center py-2 px-1">
               {/* Displaying feature icons using explicit source definitions */}
               <div className="flex flex-wrap items-center gap-3">

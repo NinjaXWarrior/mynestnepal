@@ -1,27 +1,12 @@
 import HeroContentLeft from "@/components/reusables/HeroContentLeft";
 import Image from "next/image";
 
-// ── Reusable Floating Icon Component ───────────────────────────
-const FloatingIcon = ({
-  src,
-  alt = "Microsoft Icon",
-  config,
-  hoverScale = "hover:scale-110",
-  shadow = "drop-shadow-lg",
-}) => (
-  <div
-    className={`absolute transition-transform duration-300 ${config.position} ${config.size} ${hoverScale} ${shadow}`}
-  >
-    <Image src={src} alt={alt} fill className="object-contain" />
-  </div>
-);
-
 const NewHero = () => {
   const HERO_LEFT_CONTENT_PROPS = {
-    // Badge Pill 
+    // Badge Pill
     badge: {
       show: true,
-      text: "Power BI ",
+      text: "Microsoft Power BI in Nepal",
       className:
         "bg-gradient-to-r from-[#FFAF0F]/30 to-[#FF7605]/30 text-[#1C1C1C]",
     },
@@ -29,27 +14,26 @@ const NewHero = () => {
     // Main Heading (H1)
     h1: [
       {
-        text: "Power BI",
+        text: "Microsoft Power BI",
         className:
           "bg-gradient-to-r from-[#FFAF0F] to-[#FF7605] bg-clip-text text-transparent lg:leading-[55px]!",
       },
       {
-        text:" in Nepal : Your Insight-Led Growth Starts Here"
-      }
+        text: " in Nepal :  Smarter Data-Driven Decisions",
+      },
     ],
     h1Color: "text-gray-900",
     h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[40px]!",
 
     // Description Paragraph
     description:
-      "Enhance your business operations in Nepal with secure email, cloud storage, collaboration tools, and AI-powered applications built for flexible and efficient remote work.",
+      "Turn everyday business information into measurable results with advanced reporting, interactive dashboards, real-time analytics, and performance tracking that support smarter decision-making.",
     descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
-      "AI-Powered Workflows & Productivity",
-      "Business Email & Team Collaboration",
-      "Advanced Security & Compliance",
-      "Secure Cloud Storage & File Access",
+      "Real-time business analytics",
+      "KPI performance tracking",
+      "Automated reporting system",
     ],
     featureIconColor: "#f98c33ff",
 
@@ -66,7 +50,7 @@ const NewHero = () => {
     // Secondary Call-to-Action Button
     secondaryBtn: {
       show: true,
-      text: "Get a Quote",
+      text: "Get a Quotation",
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:

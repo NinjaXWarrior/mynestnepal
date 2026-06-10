@@ -5,27 +5,27 @@ const tabsData = [
     label: "Lorem Ipsum",
     accordion: [
       {
-        title: "Lorem ipsum dolor sit amet",
+        title: "Data Modernization",
         content:
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          "Convert raw data spreadsheets into secure cloud databases to streamline operations and find key business trends.",
         image: "/revamp/microsoft-powerbi/faq.webp",
       },
       {
-        title: "Dolor sit amet consectetur",
+        title: "Visual Dashboards",
         content:
-          "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "Transform complex business numbers into interactive, easy-to-read charts that highlight performance metrics.",
         image: "/revamp/microsoft-powerbi/faq.webp",
       },
       {
-        title: "Adipiscing elit sed do",
+        title: "Real-Time Insights",
         content:
-          "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+          "View live operational metrics as they happen to make faster decisions and react instantly to company changes.",
         image: "/revamp/microsoft-powerbi/faq.webp",
       },
       {
-        title: "Excepteur sint occaecat",
+        title: "Self-Service Analytics",
         content:
-          "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+          "Help non-technical team members build and share their own visual charts without needing help from IT staff.",
         image: "/revamp/microsoft-powerbi/faq.webp",
       },
     ],
@@ -35,8 +35,8 @@ const tabsData = [
 export default function FeatureAccordian() {
   return (
     <AccordionSection
-      badge="Solutions"
-      title="Find solutions for putting your ideas "
+      badge="Business Intelligence Solutions"
+      title="Turn Your Data into Actionable Insights"
       description="Find quick answers about Zoom setup, integrations, support, and pricing for your team in Nepal."
       tabsData={tabsData}
       activeBarColor="#FFBC3E"
