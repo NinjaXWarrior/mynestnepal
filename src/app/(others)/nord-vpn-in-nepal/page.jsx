@@ -14,6 +14,14 @@ import Turn from "./components/Turn";
 import Workspace from "./components/Workspace"
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
+import TopHeader from "@/components/TopHeader";
+import GradientWrapper from "../nord-vpn-partner-in-nepal/components/GradientWrapper";
+import TrustedBy from "@/components/home/TrustedBy";
+import NordServicesSlider from "./components/NordServicesSlider";
+import ServicesSection from "./components/ServicesSection";
+import PeoplesChoice from "@/components/home/PeoplesChoice";
+import ThreatStats from "./components/ThreatStats";
+import WhyVPNGrid from "./components/WhyVPNGrid";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -40,21 +48,52 @@ export const metadata = {
 const page = () => {
   return (
     <div>
-      <Header />
-      <SEOScript />
-      <SEOSchema />
-      <Hero />
+      {/* <TopHeader /> */}
+      {/* <Header /> */}
+
+      {/* <Hero /> */}
+
+
+      <GradientWrapper
+        gradientUrl="/revamp/nord-vpn/hero-bg.webp"
+        customGradientStyle={{
+          minHeight: "100vh",
+          backgroundImage: `linear-gradient(180deg, #000A25 24%, rgba(0, 10, 37, 0) 84%)`,
+          backgroundRepeat: "no-repeat",
+          backgroundSize: "100% 800px"
+        }}
+        // CHANGE: Lower opacity (e.g., 30%-50%) so the CSS gradient is visible
+        gradientClassName={"opacity-100"}
+        whiteOverlay={false}
+      >
+        <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
+        <Header
+          desktopNavTextClassName="text-[#fff]"
+          desktopNavHoverClassName="hover:text-[#fff]/80"
+        />
+        <div className="min-h-[75vh] items-center justify-center flex">
+          <SEOScript />
+          <SEOSchema />
+          <Hero />
+        </div>
+      </GradientWrapper>
+      <TrustedBy />
       <Plans />
-      <WhyVPN />
+      <NordServicesSlider />
+      <ThreatStats />
+      {/* <WhyVPN /> */}
       <Access />
-      <Unlock />
-      <Secured />
-      <Workspace />
-      <Started />
-      <Complete />
-      <Turn />
-      <FAQS />
+      <WhyVPNGrid />
+      <ServicesSection />
+      {/* <Unlock /> */}
+      {/* <Secured /> */}
+      {/* <Workspace /> */}
+      {/* <Started /> */}
+      {/* <Complete /> */}
+      {/* <Turn /> */}
+      <PeoplesChoice />
       <Why />
+      <FAQS />
       <Footer />
     </div>
   );

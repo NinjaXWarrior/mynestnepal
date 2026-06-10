@@ -20,11 +20,11 @@ import TrustedBy from "@/components/home/TrustedBy";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Managed AWS Services  in Nepal | AWS Cloud Hosting - Nest Nepal",
+  title: "Managed AWS Services in Nepal | AWS Cloud Experts - Nest Nepal",
   keywords:
     "AWS hosting, AWS web hosting,AWS unlimited  web host,AWS unlimited shared hosting, Amazon web service hosting nepal, aws hosting in nepal, Amazon cloud hosting nepal, aws services in nepal, aws cloud infrastructure service, aws database migration service, managed aws services, aws website hosting, aws service provider in nepal, aws nepal, amazon web service nepal, Amazon vps hosting, Amazon vps hosting pricing, Aws web hosting cost, Amazon server hosting price, Aws web hosting pricing, Amazon aws cloud hosting, host a website on aws, host static website on aws, Aws hosting plans, Aws vps hosting price, Aws web hosting plans, aws dedicated hosts, Amazon cloud web hosting cost, Aws hosting package, Amazon cloud hosting plans, Web hosting aws cost, Amazon web services hosting plans, Nepal amazon, Amazon vps plan, Is amazon available in nepal, amazon ec2, aws lambda, amazon s3 bucket, amazon rds, amazon dynamodb, elastic beanstalk, IAM",
   description:
-    "Explore top-notch Managed AWS Services in Nepal with Nest Nepal. Elevate online presence with AWS Cloud Hosting solutions to meet your business needs.",
+    "Leverage the power of AWS with local expertise in Nepal. Nest Nepal offers AWS migration, cloud management, infrastructure optimization, security, and ongoing support.",
   alternates: {
     canonical: "aws/",
   },
