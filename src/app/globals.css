@@ -316,16 +316,9 @@ html ::-webkit-scrollbar {
 }
 
 .shine-bg {
-  background: linear-gradient(
-    120deg,
-    #1d4ed8 0%,
-    #1d4ed8 40%,
-    #2c5fecdc 50%,
-    #1d4ed8 60%,
-    #1d4ed8 100%
-  );
+  border-radius: 22px;
+background: linear-gradient(116deg, #1A326D 28.88%, #045DC3 98.12%), #286EF1;
   background-size: 200% 100%;
-  animation: shineBgMove 4s linear infinite;
 }
 
 @keyframes shineBgMove {

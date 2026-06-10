@@ -10,7 +10,7 @@ const HoverButton= ({
   
   const variantStyles = {
     primary: 'bg-blue-600 text-white hover:bg-blue-700',
-    outline: 'border border-blue-600 text-blue-600 hover:bg-blue-50',
+    outline: 'border border-blue-600 text-blue-600 ',
   };
 
   return (

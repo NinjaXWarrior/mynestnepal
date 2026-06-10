@@ -31,16 +31,7 @@ const logos = [
     alt: "DHI happier logo",
     className: "py-4 lg:py-8",
   },
-  {
-    src: "/images/optimized/trusted/logo8.png",
-    alt: "ing logo",
-    className: "py-4 lg:py-8",
-  },
-  {
-    src: "/images/optimized/trusted/logo9.png",
-    alt: "triveni logo",
-    className: "py-4 lg:py-8",
-  },
+
 ];
 
 
@@ -55,24 +46,24 @@ const TrustedBy = ({ bgColor = "" }) => {
     <section className={`${bgColor}`}>
       <div className=" p-2 lg:p-4 mt-4 container">
         <div className=" flex justify-center">
-          <div className="w-full">
+          <div className="w-full lg:divide-x-2 divide-[#36415380] flex items-center">
             <div
               className={
-                "text-center font-normal text-[16px] sm:text-3xl md:text-xl text-black w-full leading-none pb-4"
+                " max-w-52 lg:mr-5 xl:pr-4 font-medium text-[18px] 2xl:text-xl text-black w-full leading-[120%] pb-4"
               }
             >
-             Trusted by 1,000+ startups, agencies, and growing businesses across Nepal. 
+             Brands that we have helped
 
             </div>
             {/* mobile */}
-            <div className="lg:hidden overflow-hidden" ref={emblaRef}>
+            <div className="lg:hidden  overflow-hidden" ref={emblaRef}>
               <div className="flex items-center">
                 {validLogos.map(({ src, alt, className }, index) => (
                   <div
-                    className="flex-[0_0_40%] md:flex-[0_0_25%] min-w-0 px-4"
+                    className={`${index < 2 ? "flex-[0_0_50%] md:flex-[0_0_30%]" : "flex-[0_0_40%] md:flex-[0_0_20%]"} min-w-0 px-4`}
                     key={`${src}-${index}`}
                   >
-                    <div className="relative flex items-center justify-center h-20">
+                    <div className={`relative flex items-center justify-center ${index < 2 ? "h-20" : "h-15"}`}>
                       <Image
                         width={200}
                         height={100}
@@ -91,13 +82,13 @@ const TrustedBy = ({ bgColor = "" }) => {
             <div className="hidden lg:flex items-center justify-between gap-x-8 w-full">
               {validLogos.map(({ src, alt, className }, index) => (
                 <div
-                  className="shrink-0 relative flex items-center justify-center h-24"
+                  className={`shrink-0 relative flex items-center justify-center ${index < 2 ? "h-32" : "h-24"}`}
                   key={src}
                 >
                   <Image
                     width={500}
                     height={500}
-                    className={`object-contain pointer-events-none h-full w-[7vw] ${className || ""}`}
+                    className={`object-contain pointer-events-none h-full ${index < 2 ? "w-[10vw]" : "w-[7vw]"} ${className || ""}`}
                     src={src}
                     alt={alt}
                     priority

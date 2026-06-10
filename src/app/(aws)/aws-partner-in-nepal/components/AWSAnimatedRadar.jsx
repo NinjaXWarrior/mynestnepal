@@ -1,230 +1,100 @@
-// "use client";
-// import React from "react";
-// import "../index.css";
-
-// export default function AWSAnimatedRadar() {
-//   return (
-//     <section className="radar-view-section">
-//       <div className="radar-stage-container">
-//         {/* --- 3D PERSPECTIVE LAYOUT STAGE --- */}
-//         <div className="radar-perspective-floor">
-//           <div className="radar-transform-matrix">
-//             {/* The Actual Circular SVG Layout Trace */}
-//             <CircleSVG />
-
-//             {/* --- THE ROTATING SYSTEM CONTAINER --- */}
-//             <div className="radar-orbit-rotation-track scale-100">
-//               <div className="orbit-node pos-node-1">
-//                 <div className="card-billboard">
-//                   <img src="/revamp/aws/logo1.webp" alt="AWS Lambda" />
-//                 </div>
-//               </div>
-
-//               <div className="orbit-node pos-node-2">
-//                 <div className="card-billboard">
-//                   <img src="/revamp/aws/logo2.webp" alt="AWS Security" />
-//                 </div>
-//               </div>
-
-//               <div className="orbit-node pos-node-3">
-//                 <div className="card-billboard">
-//                   <img src="/revamp/aws/logo3.webp" alt="AWS Integration" />
-//                 </div>
-//               </div>
-
-//               <div className="orbit-node pos-node-4">
-//                 <div className="card-billboard">
-//                   <img src="/revamp/aws/logo4.webp" alt="AWS Systems Manager" />
-//                 </div>
-//               </div>
-
-//               <div className="orbit-node pos-node-5">
-//                 <div className="card-billboard">
-//                   <img src="/revamp/aws/logo5.webp" alt="AWS Auto Scaling" />
-//                 </div>
-//               </div>
-
-//               <div className="orbit-node pos-node-6 z-20">
-//                 <div className="card-billboard">
-//                   <img src="/revamp/aws/logo6.webp" alt="AWS Batch" />
-//                 </div>
-//               </div>
-
-//               <div className="orbit-node pos-node-7 z-20">
-//                 <div className="card-billboard">
-//                   <img src="/revamp/aws/logo7.webp" alt="AWS S3" />
-//                 </div>
-//               </div>
-//             </div>
-//           </div>
-//         </div>
-
-//         {/* --- STATIC CENTERPIECE OVERLAY --- */}
-//         {/* Mounted outside the rotating track to remain stationary and legible */}
-//         <div className="radar-static-centerpiece">
-//           <div className="aws-core-hub w-40 h-25">
-//             <img
-//               src="/revamp/aws/AWS-cloud-logo.webp"
-//               alt="AWS Cloud Platform"
-//               className="w-full h-full object-cover"
-//             />
-//           </div>
-//         </div>
-//       </div>
-//     </section>
-//   );
-// }
-
-// const CircleSVG = () => {
-//   return (
-//     <svg
-//       xmlns="http://www.w3.org/2000/svg"
-//       version="1.1"
-//       viewBox="0 0 1036 1036"
-//       className="absolute inset-0 w-full h-full pointer-events-none"
-//     >
-//       <g style={{ isolation: "isolate" }}>
-//         <g id="Layer_1">
-//           <g>
-//             <g>
-//               <path
-//                 fill="#fa8432"
-//                 strokeWidth="0"
-//                 d="M518,2c69.66,0,137.24,13.64,200.85,40.55,61.44,25.99,116.63,63.19,164.02,110.58,47.39,47.39,84.6,102.57,110.58,164.02,26.91,63.61,40.55,131.19,40.55,200.85s-13.64,137.24-40.55,200.85c-25.99,61.44-63.19,116.63-110.58,164.02-47.39,47.39-102.57,84.6-164.02,110.58-63.61,26.91-131.19,40.55-200.85,40.55s-137.24-13.64-200.85-40.55c-61.44-25.99-116.63-63.19-164.02-110.58-47.39-47.39-84.6-102.57-110.58-164.02C15.64,655.24,2,587.66,2,518s13.64-137.24,40.55-200.85c25.99-61.44,63.19-116.63,110.58-164.02,47.39-47.39,102.57-84.6,164.02-110.58C380.76,15.64,448.34,2,518,2M518,0C231.92,0,0,231.92,0,518s231.92,518,518,518,518-231.92,518-518S804.08,0,518,0h0Z"
-//               />
-//             </g>
-//           </g>
-//         </g>
-//       </g>
-//     </svg>
-//   );
-// };
-
 "use client";
 
+import { useEffect, useRef } from "react";
+import { gsap } from "gsap";
+import { MotionPathPlugin } from "gsap/MotionPathPlugin";
 import Image from "next/image";
 
-const centerIcon = "/revamp/google/gicon3.png";
-
-const iconConfigs = [
-  { img: "/revamp/google/gicon1.png", width: 40, height: 40 },
-  { img: "/revamp/google/gicon7.png" },
-  { img: "/revamp/google/gicon5.png", width: 50, height: 50 },
-  { img: "/revamp/google/gicon2.png" },
-  { img: "/revamp/google/gicon6.png" },
-  { img: "/revamp/google/gicon7.png", width: 80, height: 80 },
-  { img: "/revamp/google/gicon5.png" },
-  { img: "/revamp/google/gicon6.png", width: 70, height: 70 },
-  { img: "/revamp/google/gicon4.png", width: 90, height: 90 },
-  { img: "/revamp/google/gicon8.png" },
-];
+// Register the MotionPathPlugin
+gsap.registerPlugin(MotionPathPlugin);
 
 export default function AWSAnimatedRadar() {
-  const totalIcons = iconConfigs.length;
-  const duration = 25; // Time in seconds for one full loop
+  const iconConfigs = [
+    { img: "/revamp/aws/logo1.webp", width: 70, height: 70 },
+    { img: "/revamp/aws/logo2.webp", width: 70, height: 70 },
+    { img: "/revamp/aws/logo3.webp", width: 70, height: 70 },
+    { img: "/revamp/aws/logo4.webp", width: 70, height: 70 },
+    { img: "/revamp/aws/logo5.webp", width: 70, height: 70 },
+    { img: "/revamp/aws/logo6.webp", width: 70, height: 70 },
+    { img: "/revamp/aws/logo7.webp", width: 70, height: 70 },
 
-  // Ellipse dimensions (half-width and half-height) in percentage of parent container
-  const radiusX = 40;
-  const radiusY = 22;
+  ];
+
+  const iconRefs = useRef([]);
+
+  useEffect(() => {
+    const icons = iconRefs.current;
+    
+    // Calculate equal spacing for each icon (in percentage)
+    const totalIcons = iconConfigs.length;
+    const spacing = 1 / totalIcons;
+
+    icons.forEach((icon, index) => {
+      if (!icon) return;
+
+      // Calculate starting position for each icon (equally distributed)
+      const startPosition = index * spacing;
+
+      gsap.to(icon, {
+        motionPath: {
+          path: "#motionPath",
+          align: "#motionPath",
+          alignOrigin: [0.5, 0.5],
+          start: startPosition,
+          end: startPosition + 1,
+        },
+        duration: 20, // Duration for one complete rotation
+        repeat: -1, // Infinite loop
+        ease: "none", // Linear motion for smooth continuous rotation
+      });
+    });
+
+    // Cleanup function
+    return () => {
+      gsap.killTweensOf(icons);
+    };
+  }, [iconConfigs.length]);
 
   return (
-    <section className="relative mx-auto h-screen flex items-center justify-center bg-transparent w-full">
-      {/* Container holding track and items */}
-      <div className="relative w-full max-w-5xl aspect-2/1 flex items-center justify-center">
-        
-        {/* Center Static Icon */}
-        <div className="w-44 h-44 rounded-full bg-gray-50 shadow-lg flex items-center justify-center z-10 absolute">
-          <Image
-            src={centerIcon}
-            alt="center icon"
-            width={78}
-            height={78}
-            className="w-28 h-28"
+    <div className="flex justify-center items-center min-h-[600px] py-12">
+      <div className="relative w-[616px] h-[415px]">
+
+<div className="absolute inset-0 flex justify-center items-center">
+  <div className="">
+    <Image height={190} width={190} src="/revamp/aws/AWS-cloud-logo.webp" alt="aws logo" />
+  </div>
+</div>
+
+        <svg width="616" height="415" viewBox="0 0 616 415" fill="none" xmlns="http://www.w3.org/2000/svg" className="absolute inset-0">
+          <path
+            id="motionPath"
+            d="M236.704 54.1704C319.348 15.7378 402.141 -1.85449 469.177 0.751569C536.242 3.35879 587.383 26.1658 607 68.3491C626.617 110.532 611.103 164.336 569.881 217.301C528.677 270.243 461.873 322.219 379.229 360.651C296.585 399.084 213.793 416.676 146.757 414.07C79.6913 411.463 28.5506 388.656 8.93372 346.473C-10.6831 304.289 4.83057 250.485 46.0528 197.52C87.2569 144.579 154.06 92.6031 236.704 54.1704Z"
+            stroke="#F18C46"
+            strokeOpacity="0.46"
           />
-        </div>
+        </svg>
 
-        {/* Visual Elliptical Ring (Completely Static) */}
-        <div
-          className="absolute border-2 border-gray-200 dark:border-gray-700 rounded-[50%]"
-          style={{
-            width: `${radiusX * 2}%`,
-            height: `${radiusY * 2}%`,
-          }}
-        />
-
-        {/* Revolving Icons */}
-        {iconConfigs.map((cfg, iconIdx) => {
-          // Calculate delay offset to stagger the icons uniformly along the track
-          const delay = -(duration / totalIcons) * iconIdx;
-
-          const finalWidth = cfg.width || 48;
-          const finalHeight = cfg.height || 48;
-
-          return (
-            /* Outer Wrapper: 
-              - Base position set exactly at the center (top: 50%, left: 50%)
-              - Animates left/right using parent percentage boundaries via absolute positioning.
-            */
-            <div
-              key={iconIdx}
-              className="absolute pointer-events-none transition-all"
-              style={{
-                width: `${finalWidth}px`,
-                height: `${finalHeight}px`,
-                top: "50%",
-                left: "50%",
-                transform: "translate(-50%, -50%)", // Keep structural alignment centered
-                animation: `ellipseX ${duration}s ease-in-out infinite`,
-                animationDelay: `${delay}s`,
-                "--rx": `${radiusX}%`,
-                "--ry": `${radiusY}%`,
-              }}
-            >
-              {/* Inner Wrapper: 
-                - Handles the vertical top/bottom displacement cycle.
-                - Using margin-top ensures it keys off parent dimensions rather than element size.
-              */}
-              <div
-                className="w-full h-full relative pointer-events-auto"
-                style={{
-                  animation: `ellipseY ${duration}s ease-in-out infinite`,
-                  animationDelay: `${delay - duration / 4}s`,
-                }}
-              >
-                <Image
-                  src={cfg.img}
-                  alt={`Ellipse Icon ${iconIdx}`}
-                  fill
-                  sizes={`${finalWidth}px`}
-                  className="object-contain"
-                  priority={true}
-                />
-              </div>
-            </div>
-          );
-        })}
+        {/* Container for animated icons */}
+        {iconConfigs.map((config, index) => (
+          <div
+            key={index}
+            ref={(el) => (iconRefs.current[index] = el)}
+            className="absolute left-0 top-0"
+            style={{
+              width: `${config.width}px`,
+              height: `${config.height}px`,
+            }}
+          >
+            <Image
+              src={config.img}
+              alt={`Icon ${index + 1}`}
+              width={config.width}
+              height={config.height}
+              className="object-contain"
+            />
+          </div>
+        ))}
       </div>
-
-      {/* Math Animations: Shifting layout positions dynamically rather than relative element translation */}
-      <style jsx>{`
-        @keyframes ellipseX {
-          0%, 100% {
-            margin-left: calc(-1 * var(--rx));
-          }
-          50% {
-            margin-left: var(--rx);
-          }
-        }
-
-        @keyframes ellipseY {
-          0%, 100% {
-            margin-top: calc(-1 * var(--ry));
-          }
-          50% {
-            margin-top: var(--ry);
-          }
-        }
-      `}</style>
-    </section>
+    </div>
   );
 }

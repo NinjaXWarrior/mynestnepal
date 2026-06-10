@@ -25,8 +25,7 @@ function BiginBenefits() {
       </div>
       <div
         className={
-          "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 rounded-xl mt-12 " +
-          poppinsfont
+          "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 rounded-xl mt-12 " 
         }
       >
         <div className="bg-[#0ECA6D] rounded-xl flex overflow-hidden">

@@ -21,8 +21,7 @@ function EachPlans({
     <>
       <div
         className={
-          `md:mb-8 mx-3 flex flex-col items-start ${height} justify-start w-auto transition-all duration-500 ease-in-out h-full bg-white rounded-2xl relative overflow-hidden ` +
-          poppinsfont
+          `md:mb-8 mx-3 flex flex-col items-start ${height} justify-start w-auto transition-all duration-500 ease-in-out h-full bg-white rounded-2xl relative overflow-hidden ` 
         }
       >
         <div

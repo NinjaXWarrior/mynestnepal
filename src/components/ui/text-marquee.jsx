@@ -1,6 +1,6 @@
 // component.tsx
 'use client';
-import { useRef, useEffect, forwardRef } from 'react';
+import { useRef, useEffect, forwardRef, memo, useMemo, useCallback } from 'react';
 import {
   motion,
   useScroll,
@@ -14,7 +14,7 @@ import { wrap } from '@/lib/motion-utils';
 import { cn } from '@/lib/utils';
 
 
-const Component = forwardRef(({
+const Component = memo(forwardRef(({
   children,
   baseVelocity = -5,
   className,
@@ -22,22 +22,46 @@ const Component = forwardRef(({
   delay = 0,
 }, ref) => {
   const baseX = useMotionValue(0);
-  const { scrollY } = useScroll();
-  const scrollVelocity = useVelocity(scrollY);
-  const smoothVelocity = useSpring(scrollVelocity, {
-    damping: 50,
-    stiffness: 400,
-  });
-  const velocityFactor = useTransform(smoothVelocity, [0, 1000], [0, 2], {
-    clamp: false,
-  });
-
-  const x = useTransform(baseX, (v) => `${wrap(-20, -45, v)}%`);
-
   const directionFactor = useRef(1);
   const hasStarted = useRef(false);
+  
+  // Memoize scroll setup to prevent recreation
+  const { scrollY } = useScroll();
+  const scrollVelocity = useVelocity(scrollY);
+  
+  // Memoize spring configuration
+  const springConfig = useMemo(() => ({
+    damping: 100,
+    stiffness: 400,
+    mass: 1,
+    restDelta: 0.001,
+  }), []);
+  
+  const smoothVelocity = useSpring(scrollVelocity, springConfig);
+  
+  // Memoize velocity transform config
+  const velocityTransformConfig = useMemo(() => ({
+    clamp: false,
+  }), []);
+  
+  const velocityFactor = useTransform(
+    smoothVelocity, 
+    [0, 1000], 
+    [0, 2], 
+    velocityTransformConfig
+  );
 
+  // Memoize the wrap transform function
+  const wrapTransform = useCallback((v) => `${wrap(-20, -45, v)}%`, []);
+  const x = useTransform(baseX, wrapTransform);
+
+  // Start animation after delay
   useEffect(() => {
+    if (delay === 0) {
+      hasStarted.current = true;
+      return;
+    }
+
     const timer = setTimeout(() => {
       hasStarted.current = true;
     }, delay);
@@ -45,40 +69,70 @@ const Component = forwardRef(({
     return () => clearTimeout(timer);
   }, [delay]);
 
-  useAnimationFrame((t, delta) => {
+  // Memoize animation frame callback for better performance
+  const animate = useCallback((_t, delta) => {
     if (!hasStarted.current) return;
 
-    let moveBy = directionFactor.current * baseVelocity * (delta / 1000);
-    const scrollFactor = scrollDependent ? velocityFactor.get() : 0;
-
+    // Cap delta to prevent jumps on tab switch/lag
+    const cappedDelta = Math.min(delta, 50);
+    
+    // Base movement
+    let moveBy = directionFactor.current * baseVelocity * (cappedDelta / 1000);
+    
     if (scrollDependent) {
-      if (velocityFactor.get() < 0) {
-        directionFactor.current = -1;
-      } else if (velocityFactor.get() > 0) {
-        directionFactor.current = 1;
+      const currentScrollFactor = velocityFactor.get();
+      
+      // Only update direction if there's significant scroll velocity
+      if (Math.abs(currentScrollFactor) > 0.1) {
+        directionFactor.current = currentScrollFactor < 0 ? -1 : 1;
       }
+      
+      // Apply scroll factor smoothly
+      moveBy += directionFactor.current * moveBy * currentScrollFactor;
     }
 
-    moveBy += directionFactor.current * moveBy * scrollFactor;
-
+    // Use direct set for better performance
     baseX.set(baseX.get() + moveBy);
-  });
+  }, [baseVelocity, scrollDependent, velocityFactor, baseX]);
+
+  useAnimationFrame(animate);
+
+  // Memoize class names
+  const spanClassName = useMemo(
+    () => cn('block text-lg uppercase tracking-wider! font-[500]!', className),
+    [className]
+  );
+
+  // Memoize motion style object
+  const motionStyle = useMemo(() => ({
+    x,
+    willChange: 'transform',
+  }), [x]);
+
+  // Memoize repeated content to avoid recreation
+  const marqueeContent = useMemo(() => (
+    <>
+      <span className={spanClassName}>{children}</span>
+      <span className={spanClassName}>{children}</span>
+      <span className={spanClassName}>{children}</span>
+      <span className={spanClassName}>{children}</span>
+      <span className={spanClassName}>{children}</span>
+      <span className={spanClassName}>{children}</span>
+    </>
+  ), [children, spanClassName]);
 
   return (
     <div ref={ref} className='overflow-hidden whitespace-nowrap flex flex-nowrap'>
       <motion.div
         className='flex whitespace-nowrap gap-10 flex-nowrap'
-        style={{ x }}
+        style={motionStyle}
       >
-        <span className={cn(`block text-lg uppercase tracking-wider! font-[500]!`, className)}>{children}</span>
-        <span className={cn(`block text-lg uppercase tracking-wider! font-[500]!`, className)}>{children}</span>
-        <span className={cn(`block text-lg uppercase tracking-wider! font-[500]!`, className)}>{children}</span>
-        <span className={cn(`block text-lg uppercase tracking-wider! font-[500]!`, className)}>{children}</span>
+        {marqueeContent}
       </motion.div>
     </div>
   );
-});
+}));
 
-Component.displayName = 'Component';
+Component.displayName = 'TextMarquee';
 
 export default Component;

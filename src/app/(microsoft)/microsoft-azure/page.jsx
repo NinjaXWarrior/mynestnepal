@@ -39,6 +39,7 @@ function page() {
   return (
     <>
       <div className="bg-[#F4FAFD]">
+        <TopHeader />
         <Header />
         <SEOSchema />
         <MainHero />

@@ -300,3 +300,7 @@ input:checked + .plans-slider:before {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+
+.home-badge {
+background: linear-gradient(94deg, #89BFFF 0%, #E6F2FF 20%, #EBF4FF 80%, #89BFFF 100%);
+}

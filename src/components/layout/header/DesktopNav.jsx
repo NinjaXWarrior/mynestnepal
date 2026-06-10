@@ -38,7 +38,8 @@ const DesktopNav = ({
     dropdownBg,
     dropdownBorder,
     dropdownDescColor,
-    dropdownHoverBorder
+    dropdownHoverBorder,
+    secondaryButtonBg
   } = getThemeColors(pathname);
 
   useEffect(() => {
@@ -83,6 +84,7 @@ const DesktopNav = ({
         desktopNavTextClassName={desktopNavTextClassName}
         desktopNavHoverClassName={desktopNavHoverClassName}
         currentButtonBg={buttonBg}
+        secondaryButtonBg={secondaryButtonBg}
       />
     </div>
   );

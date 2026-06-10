@@ -1,6 +1,3 @@
-import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
-import { cn } from "@/lib/utils";
 import Link from "next/link";
 
 function EachPlans({
@@ -19,7 +16,7 @@ function EachPlans({
   children,
   border,
   height,
-  primaryColor = "bg-[#2267ee] border-[#2267ee]!",
+  primaryColor = " bg-gradient-to-r from-[#1A326D] to-[#045DC3] ",
   chevronColor = "border-[#2267ee]",
 }) {
   const currentDate = new Date();
@@ -72,36 +69,49 @@ function EachPlans({
     <>
       <div
         className={
-          ` ${border} md:mb-8 flex flex-col w-auto min-w-[330px] md:min-w-[330px] ${height} transition-all duration-500 ease-in-out h-full ` +
-          poppinsfont
+          ` ${border} md:mb-8 flex flex-col w-auto min-w-[330px] md:min-w-[330px] ${height} transition-all duration-500 ease-in-out h-full ` 
         }
       >
-        <div
+        {/* <div
           className={cn(
             `${primaryColor} w-full uppercase font-medium text-white text-[12.5px] px-4 py-2 text-center relative`,            featured ? "visible" : "invisible"
           )}
         >
           Recommended
           <div className={`w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent border-b-[20px] ${chevronColor} absolute right-[50%] left-[50%] -bottom-3 -translate-x-[50%] rotate-180`}></div>
-        </div>
+        </div> */}
         <div
           className={
-            `px-5 mt-8 py-1 w-fit font-semibold text-black  text-lg leading-[21px] `           }
+            `px-5 mt-4 py-1 flex justify-between items-center w-full font-semibold text-black  text-xl leading-[21px] `           }
         >
           {productTitle}
+
+                 <span
+                className={
+                  "bg-[#E6F4EA] text-[#217B40] font-medium text-sm px-2 py-0.5 rounded-full "                 }
+              >
+                {savings}
+              </span>
         </div>
+
+
+
+
+
         <div
           className={`px-5 pb-5 flex flex-col items-start w-full h-full rounded-[4px] `}
         >
           <div
             className={
-              "text-[14.5px] py-3 text-[#393939] font-light leading-6 "             }
+              "text-[14px] pt-3 pb-1 text-[#393939]  leading-6 "             }
           >
             {productMoto}
           </div>
-          <div className="flex flex-col items-start w-full py-2">
+
+          
+          <div className="flex flex-col items-start w-full pb-2">
             <div className="flex items-end justify-start mb-3">
-              <div className={`text-5xl font-semibold ` }>
+              <div className={`text-[34px] font-semibold ` }>
                 <span className="text-lg">Rs.</span>
                 {offer && offer === "active" ? (
                   <>
@@ -164,27 +174,13 @@ function EachPlans({
               </div>
 
               <span
-                className={"text-lg font-[500] text-[#707070] " }
+                className={"text-[#5F6368] pb-1.5  text-sm font-normal leading-[22px] tracking-[0.2px] " }
               >
                 /{duration}
-              </span>
-            </div>
-            <div>
-              <span
-                className={
-                  "bg-[#BBFFAA] text-[#242424] font-medium text-sm px-2 py-0.5 "                 }
-              >
-                {savings}
-              </span>
-            </div>
-            <div className={"mt-4 text-[12.5px] " }>
-              <div className="text-[#707070] ">
-                {renews ? (
-                  <p>{renews}</p>
-                ) : (
-                  <>
-                    <p>
-                      {`You pay Rs.${
+              </span> 
+              <span className="pb-1.5">&nbsp; &nbsp; - </span>
+              <p className="text-[#5F6368] ml-2 pb-1.5  text-sm font-normal leading-[22px] tracking-[0.2px]">
+                      {` Rs.${
                         billingCycle === "monthly"
                           ? offer && offer === "active"
                             ? parseInt(price) - parseInt(price) * 0.1
@@ -198,6 +194,23 @@ function EachPlans({
                           : parseInt(price)
                       } today.`}
                     </p>
+            </div>
+
+
+
+          <Link
+            href={buyLink}
+            className={`py-2 border px-12 rounded-full text-center mt-1 hover:shadow-lg  hover:opacity-90 border-[#DADCE0] transition-all duration-300 ease-in-out w-full ${featured ? `${primaryColor} text-white border-0 ` : 'bg-transparent text-[#045DC3]'}`}
+          >
+            <div className={" font-semibold " }>{buttonName}</div>
+          </Link>
+           
+            <div className={" text-[14px] bg-[#BBFFAA] mt-4 px-2 " }>
+              <div className="text-[#1D1D1D] ">
+                {renews ? (
+                  <p>{renews}</p>
+                ) : (
+                  <>
                     <p className="py-1.5">
                       {`Renews at ${
                         offer && offer === "active"
@@ -243,12 +256,6 @@ function EachPlans({
             </div>
           </div>
 
-          <Link
-            href={buyLink}
-            className={`py-2 border-2 px-12 rounded-md text-center mt-1 hover:shadow-lg hover:text-white hover:opacity-90 border-black transition-all duration-300 ease-in-out w-full ${featured ? `${primaryColor} text-white ` : 'bg-transparent text-black'}`}
-          >
-            <div className={" font-semibold " }>{buttonName}</div>
-          </Link>
 
           <div className="w-full mt-2 flex flex-col">{children}</div>
         </div>

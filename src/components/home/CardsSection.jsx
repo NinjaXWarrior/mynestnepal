@@ -21,7 +21,7 @@ const HostingCards = () => {
             <div
               key={index}
               className={cn(
-                "relative text-white! p-6  flex flex-col justify-between bg-center bg-cover overflow-hidden",
+                "relative bg-white p-6  flex flex-col justify-between bg-center bg-cover overflow-hidden",
                 index === 1 ? "md:border-r-0 lg:border-r-1" : index === 2 ? "md:border-b-0" : ""
               )}
               style={{

@@ -1,14 +1,15 @@
 // import HostingCards from "@/components/home/CardsSection";
 import TopHeader from "@/components/TopHeader";
-import HostingCards from "@/components/home/CardsSection";
 import DataCenter from "@/components/home/DataCenter";
 import FAQS from "@/components/home/FAQS";
 import FeatureGrid from "@/components/home/FeatureGrid";
+import HostingCards from "@/components/home/HostingCards";
 import NewHero from "@/components/home/NewHero";
 import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
 import OurBestPlans from "@/components/home/OurBestPlans";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Plans from "@/components/home/Plans";
+import Ratings from "@/components/home/Ratings";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
 import SecureSection from "@/components/home/SecureSection";
@@ -42,13 +43,15 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <main>
+    <main className="bg-[#F8F9FA]">
       <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
       <NewHero />
       <TrustedBy className="mt-0!" />
+      {/* <HostingCards /> */}
+      <Ratings />
       <HostingCards />
       <Suspense fallback={null}>
         <Plans />

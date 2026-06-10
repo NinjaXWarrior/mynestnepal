@@ -1,0 +1,17 @@
+.home-badge {
+    background: linear-gradient(94deg, #89BFFF 0%, #E6F2FF 20%, #EBF4FF 80%, #89BFFF 100%);
+}
+
+.hero-box {
+    background: #045DC3;
+    filter: blur(900px);
+    width: 601px;
+    height: 601px;
+    opacity: 0.2;
+}
+
+
+.off-badge {
+    border-radius: 22px;
+    background: linear-gradient(116deg, #1A326D 28.88%, #045DC3 98.12%), #286EF1;
+}

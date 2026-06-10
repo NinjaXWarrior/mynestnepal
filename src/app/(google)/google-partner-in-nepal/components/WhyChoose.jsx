@@ -81,13 +81,8 @@ const WhyChoose = () => {
             </div>
           ))}
         </div>
-        <div className="flex lg:justify-center items-center">
-          <Image
-            src={"/revamp/google/skeleton.png"}
-            alt="Nest Logo"
-            width={610}
-            height={610}
-          />
+        <div className="flex lg:justify-center border border-gray-200 rounded-xl overflow-hidden items-center">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/vHrQ-Yd7XwI?si=IBGNlFCuI-3QAaXf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen className=" bg-white"></iframe>
         </div>
       </div>
     </div>

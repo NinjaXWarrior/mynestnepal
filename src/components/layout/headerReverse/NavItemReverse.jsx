@@ -14,8 +14,7 @@ const NavItemReverse = ({
       <button
         type="button"
         className={
-          "mr-2 inline-flex w-[90%] h-fit items-start rounded-xl p-3 text-center hover:bg-[rgba(242,245,255,0.5)] border border-transparent hover:border-[#BECAFF] " +
-          poppinsfont
+          "mr-2 inline-flex w-[90%] h-fit items-start rounded-xl p-3 text-center hover:bg-[rgba(242,245,255,0.5)] border border-transparent hover:border-[#BECAFF] " 
         }
       >
         <div

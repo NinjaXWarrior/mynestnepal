@@ -8,8 +8,7 @@ const ComparisonHeader = () => {
     <div className="w-full flex items-center justify-center flex-col pt-4">
       <div
         className={
-          "text-[#1818B3] px-2 py-1 mt-5 rounded-lg border border-[#1818b3] " +
-          poppinsfont
+          "text-[#1818B3] px-2 py-1 mt-5 rounded-lg border border-[#1818b3] " 
         }
       >
         Find Your Ideal Nest
@@ -24,8 +23,7 @@ const ComparisonHeader = () => {
 
       <div
         className={
-          "mt-2 text-[#707070] font-medium text-[16px] max-w-[1000px] text-center w-full leading-7 " +
-          poppinsfont
+          "mt-2 text-[#707070] font-medium text-[16px] max-w-[1000px] text-center w-full leading-7 " 
         }
       >
         Experience Enhanced Digital Presence and Superior Performance with Nest

@@ -49,8 +49,7 @@ const NavigationMenuTrigger = React.forwardRef(
       onPointerLeave={(event) => event.preventDefault()}
       ref={ref}
       className={cn(
-        "cursor-pointer text-gray-500 hover:text-black font-medium focus:text-black " +
-          poppinsfont,
+        "cursor-pointer text-gray-500 hover:text-black font-medium focus:text-black " ,
         className
       )}
       {...props}
