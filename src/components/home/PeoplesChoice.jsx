@@ -55,6 +55,7 @@ function PeoplesChoice({
   title = Data.title,
   tag = Data.tag,
   padding = "py-[2rem]",
+  textClassName
 }) {
   const autoplayPlugin = useRef(
     Autoplay({ delay: 4000, stopOnInteraction: false, stopOnMouseEnter: false }),
@@ -120,10 +121,10 @@ function PeoplesChoice({
           {tag}
         </p>
 
-        <h3 className="font-semibold text-[28px] sm:text-[32px] md:text-[40px] max-w-xl text-center leading-tight md:-tracking-[1.5px] mx-auto">
+        <h3 className={`font-semibold text-[28px] sm:text-[32px] md:text-[40px] max-w-3xl text-center leading-tight md:-tracking-[1.5px] mx-auto ${textClassName}`}>
           {title}
         </h3>
-        <div className="mx-auto hidden md:flex gap-2 font-medium items-center justify-center mt-5">
+        <div className={`mx-auto hidden md:flex gap-2 font-medium items-center justify-center mt-5 ${textClassName}`}>
           <p>{Data.rating_label}</p>
           <Image
             alt="stars"

@@ -6,14 +6,21 @@ const DataCenter = () => {
   const { image, title, paragraphs } = homeData.data_center;
 
   return (
-    <div className="bg-[#0a0a47] mt-16 container rounded-2xl">
-      <div className="container grid md:grid-cols-2 gap-8 md:gap-0 py-8">
+    <div className="relative mt-16 container overflow-hidden rounded-2xl">
+      <Image 
+      src="/revamp/home/gradient.webp"
+      alt="gradient"
+      layout="fill"
+      objectFit="cover"
+      className="object-left! rotate-180 h-full  w-full "
+      />
+      <div className="container grid md:grid-cols-2 gap-8 md:gap-0 py-8 relative">
         <div className="flex items-center justify-center">
           <Image
             loading="lazy"
             src={image}
             alt="datacenter"
-            width={650}
+            width={1050}
             height={450}
           />
         </div>
