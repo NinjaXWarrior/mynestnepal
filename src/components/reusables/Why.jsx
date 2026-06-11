@@ -13,7 +13,7 @@ const Why = ({
   const [knowledgebaseSearch, setKnowledgebaseSearch] = useState("");
 
   return (
-    <div className="container sm:p-8 lg:p-10 mb-20 xl:px-0">
+    <div className="container sm:p-8 lg:p-10 mb-12 md:mb-16 xl:px-0">
       <div className="relative w-full min-h-153.75 rounded-2xl sm:rounded-none sm:min-h-75 md:min-h-112.5 lg:min-h-[400px] 2xl:min-h-[420px] py-7 md:py-10 lg:py-12 overflow-hidden px-4 content-start sm:content-center">
         <Image
           src={bg_desktop}

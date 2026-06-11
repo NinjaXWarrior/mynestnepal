@@ -2,6 +2,7 @@ import { cn } from "@/lib/utils";
 import Image from "next/image";
 import Button from "../Button";
 import { CheckIcon } from "@/icons/CheckIcon";
+import HoverButton from "@/components/ui/HoverButton";
 
 function LeftRight(props) {
   return (
@@ -53,7 +54,7 @@ function LeftRight(props) {
           )}
           {props.link && props.buttonName && (
             <div className="flex items-center justify-start w-full">
-              <Button
+              <HoverButton
                 href={props.link}
                 role="button"
                 tabIndex={0}
@@ -61,16 +62,18 @@ function LeftRight(props) {
                 className={` ${props.buttonBg || "bg-[#2C77F4]"}  text-white mt-4 sm:mt-8`}
               >
                 <div className="flex items-center justify-center gap-3">
-                  <span>{props.buttonName}</span> 
+                  <span>{props.buttonName}</span>
                   <span>{props?.buttonIcon}</span>
                 </div>
-              </Button>
+              </HoverButton>
             </div>
           )}
         </div>
 
         {/* Media Logic: Video takes priority, Image is fallback */}
-        <div className={`order-0 md:order-1 right-image rounded-2xl relative ${props.imageContainerClass}`}>
+        <div
+          className={`order-0 md:order-1 right-image rounded-2xl relative ${props.imageContainerClass}`}
+        >
           {props.video ? (
             <video
               src={props.video}

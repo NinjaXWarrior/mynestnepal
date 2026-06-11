@@ -6,7 +6,7 @@ const Services = () => {
       <div className="container">
         <p
           className={
-            "font-semibold text-base bg-[linear-gradient(90deg,_#90C6F0_7.94%,_#0067B8_100%)] text-transparent bg-clip-text text-center "
+            "font-regular text-base rounded-full text-center bg-[linear-gradient(90deg,rgba(33,123,254,0.304)_-142.06%,rgba(7,142,251,0.304)_-12.46%,rgba(172,135,235,0.304)_101%,rgba(238,77,93,0.304)_306.6%)] w-fit mx-auto px-4 py-1"
           }
         >
           Our Features
@@ -17,7 +17,7 @@ const Services = () => {
               "font-bold text-[22px] sm:text-2xl lg:text-[44px] md:leading-[44px] lg:leading-[50px] text-[#12141D] text-center "
             }
           >
-            What Services do we provide?{" "}
+            What Services do we provide?
           </h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-6 gap-6">

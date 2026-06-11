@@ -47,9 +47,6 @@ const page = () => {
 
       <GradientWrapper
         gradientUrl="/images/optimized/microsoft-partner/hero-bg.png"
-        customGradientStyle={{
-          minHeight: "95vh"
-        }}
         gradientClassName={"opacity-100"}
         whiteOverlay={false}
       >
