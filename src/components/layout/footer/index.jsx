@@ -243,10 +243,12 @@ const legalLinks = [
 function Footer() {
   return (
     <footer
-      className="w-full text-gray-300 py-6 md:py-10 lg:py-12 relative rounded-t-xl overflow-x-clip"
+      className="w-full text-gray-300 py-6 md:py-10 lg:py-10 relative  overflow-x-clip bg-cover"
       style={{
-        background:
-          "radial-gradient(124.47% 138.84% at 50% 50%, #0953A8 0%, #042142 100%)",
+        background:`url('/revamp/home/Footer.png')`,
+        backgroundSize:"cover",
+        backgroundRepeat:"no-repeat",
+        backgroundPosition:"center"
       }}
     >
       <section>

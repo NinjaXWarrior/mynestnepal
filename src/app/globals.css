@@ -352,7 +352,7 @@ h2 {
 
 
 h1 {
-    @apply  text-[30px] md:text-[48px]  leading-[110%] sm:leading-[120%] md:leading-[100%] tracking-[-0.01em] lg:leading-[53px] font-[700];
+    @apply  text-[30px] lg:text-[40px] xl:text-[48px]  leading-[110%] sm:leading-[120%] md:leading-[100%] tracking-[-0.01em] lg:leading-[53px] font-[700];
   }
 
 

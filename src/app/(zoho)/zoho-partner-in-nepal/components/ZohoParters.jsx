@@ -35,7 +35,7 @@ export default function ZohoProductsSection() {
   return (
     <section
       id="all-products"
-      className=" py-16  px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-[#FFDA99] to-[#FFF2E0]"
+      className=" py-16 sm:pb-0  px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-[#FFDA99] to-[#FFF2E0]"
     >
       <div className="container mx-auto text-center">
         {/* Header Section */}
@@ -48,22 +48,30 @@ export default function ZohoProductsSection() {
         </p>
 
         {/* Product Cards Grid */}
-        <div className="mt-14 flex gap-8 items-center justify-between flex-wrap">
-          {allProducts
-            .slice(0, showAll ? allProducts.length : 21)
-            .map((product, index) => {
-              // Replicating the fade effect on the 3rd row seen in the original image
-              const isLastRow = index >= 14;
+        <div className="mt-14 flex gap-8 items-center justify-center  flex-wrap">
+          {allProducts.map((product, index) => {
+            // Mobile (< sm): Show 4 rows (0-13), rows 3-4 (index 7-13) faded, rest hidden
+            // Desktop (>= sm): Show 3 rows (0-20), row 3 (index 14-20) faded, rest hidden
+            const isMobileRow3_4 = index >= 7 && index < 14; // Mobile rows 3-4 (faded on mobile)
+            const isDesktopRow3 = index >= 14 && index < 20; // Desktop row 3 (faded on desktop)
+            const hiddenOnMobile = !showAll && index >= 14; // Hide after row 4 on mobile
+            const hiddenOnDesktop = !showAll && index >= 20; // Hide after row 3 on desktop
 
-              return (
+            return (
                 <div
                   key={index}
-                  className={` relative overflow-hidden rounded-b-2xl p-5 size-40  flex flex-col items-center justify-center group    transition-shadow duration-200 cursor-pointer ${
-                    isLastRow && !showAll ? "opacity-40" : "opacity-100"
+                  className={`relative overflow-hidden rounded-b-2xl p-5 size-30 sm:size-40 flex flex-col items-center justify-center group transition-shadow duration-200 cursor-pointer ${
+                    !showAll && isMobileRow3_4 ? "opacity-40 sm:opacity-100" : ""
+                  } ${
+                    !showAll && isDesktopRow3 ? "sm:opacity-40" : ""
+                  } ${
+                    hiddenOnMobile ? "hidden sm:flex" : ""
+                  } ${
+                    hiddenOnDesktop ? "sm:hidden" : ""
                   }`}
                 >
                   <div className="absolute inset-0 ">
-                    <div className="bg-white border border-gray-100 group-hover:translate-y-[35%] transition-all duration-300 rounded-2xl overflow-hidden size-40"></div>
+                    <div className="bg-white border border-gray-100 group-hover:translate-y-[35%] transition-all duration-300 rounded-2xl overflow-hidden size-30 sm:size-40"></div>
                   </div>
                   <div className="relative z-10 flex flex-col items-center ">
                     <div className="mb-4">

@@ -256,15 +256,15 @@ export default function HeroSection() {
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
-                <a href="/zoho-crm/#plan">
-                  <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-4 rounded-lg transition text-center w-full sm:w-auto text-sm">
+                <a href="/zoho-crm/#plan" className="w-full sm:w-auto">
+                  <Button className="bg-[#ffffff] text-black  font-semibold px-7 py-4 rounded-lg transition text-center w-full sm:w-auto text-sm">
                     View Plans
-                  </button>
+                  </Button>
                 </a>
                 <Button
                   onClick={() => setIsModalOpen(true)}
                   variant="outline"
-                  className="hover:text-black! hover:border-black! text-white! border-white!"
+                  className=" text-white! border-white! w-full sm:w-auto"
                 >
                   Get a Quotation
                 </Button>
@@ -284,7 +284,7 @@ export default function HeroSection() {
                               ? `translateX(-${idx * 20}px)`
                               : undefined,
                         }}
-                        className="w-9 h-9 md:size-16 overflow-hidden rounded-full bg-white border border-gray-300  flex items-center justify-center hover:scale-110 transition cursor-pointer"
+                        className="size-14 md:size-16 overflow-hidden rounded-full bg-white border border-gray-300  flex items-center justify-center hover:scale-110 transition cursor-pointer"
                       >
                         {icon.icon}
                       </div>
@@ -296,7 +296,7 @@ export default function HeroSection() {
 
             {/* Right Dashboard Graphics Column */}
             <div className="lg:col-span-6 relative w-full  select-none">
-              <img src="/temp/temp2.png" alt="" className="scale-120" />
+              <img src="/revamp/zoom/partner-hero.webp" alt="" className="lg:scale-120" />
             </div>
           </div>
         </div>

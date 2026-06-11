@@ -85,7 +85,7 @@ export default function NewTailoredSolutions() {
         }
       });
 
-    }, parentRef);
+    });
 
     return () => ctx.revert();
   }, []);
