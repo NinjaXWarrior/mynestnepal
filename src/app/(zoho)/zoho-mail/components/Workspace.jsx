@@ -15,29 +15,30 @@ function optimize() {
   return (
     <div className="my-12">
       <LeftRight
-        title="AWS Optimization for Performance and Cost Efficiency"
-        image="/revamp/zoho/secure.png"
+        title="Enterprise-Grade Safety and Inbox Control"
+        image=""
+        video="/revamp/zoho-mail/e-discovery.mp4"
         alt="AWS Optimization for Performance and Cost Efficiency"
-        des="Specialized optimization services to help you realize the full potential of your AWS environment. Our experts ensure that your infrastructure is running more effectively, delivering better performance while minimizing costs."
+        des="Protect your business records with secure, reliable email servers that keep your databases safe. Configure advanced admin controls, spam blocks, and data encryption to keep your critical emails fully secured."
         buttonName="Whatsapp Now"
         buttonIcon={whatsappIcon}
         buttonBg="bg-[#2267EE]"
         iconColor="#2267EE"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Transform Your Data Management"
+        subtitle="Advanced Security and Control"
         points={
           [
             {
               point:
-                "Streamlined cost-saving strategies, customized to meet your specific needs.",
+                "Enable dual-factor login checks to secure your inboxes.",
             },
             {
               point:
-                "Accelerate application performance for faster response times.",
+                "Protect your team from spam using smart visual filters.",
             },
             {
               point:
-                "Ensure optimal utilization of AWS resources without over provisioning.",
+                "Encrypt emails in transit and at rest for file safety.",
             },
           ]}
       />

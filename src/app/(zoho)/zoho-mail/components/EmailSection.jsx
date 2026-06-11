@@ -16,11 +16,10 @@ const EmailSection = () => {
         {/* Right Side: Text Content */}
         <div className="flex flex-col items-start text-left z-10">
           <h2 className='text-[#202020] mb-4 leading-tight'>
-            Stay professional with email@yourdomain.com
+           Stay professional with email@yourdomain.com
           </h2>
           <p className="text-[#311F10] text-lg max-w-lg mb-4 leading-relaxed">
-            Create a domain for your business and set up custom email addresses for users.
-            Unique and professional email addresses give your company the visibility and authenticity it deserves.
+           Build strong brand authority with a custom domain email for your entire team. Unique, professional addresses give your company the direct visibility and authenticity needed to build trust with clients.
           </p>
           <button className="bg-[#0067FF] hover:bg-blue-700 text-white font-medium px-8 py-3 rounded-md shadow-lg transition-all active:scale-95">
             Get Started

@@ -157,7 +157,7 @@ const ExpandingCardsSection = ({
       {/* ── Header ── */}
       <div className="text-center mt-4 mb-10">
         {renderHeading()}
-        <p className="text-sm md:text-base text-[#313131] mt-2">{subheading}</p>
+        <p className="text-sm md:text-base text-[#313131] mt-2 max-w-2xl">{subheading}</p>
       </div>
 
       {/* ── Main Content ── */}
