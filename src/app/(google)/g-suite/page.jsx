@@ -12,6 +12,8 @@ import Workspaces from "./components/Workspace";
 import WorkspaceCarousel from "./components/WorkSpaceCarousel";
 import WorkspacePlan from "./components/WorkspacePlan";
 import Comparison from "./components/Comparison";
+import WorkspaceSegment from "./components/WorkSpaceSegment";
+import WorkAIComponent from "./components/WorkAIComponent";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,8 +49,10 @@ export default async function page() {
       <WorkspacePlan />
       <PeoplesChoice />
       <Comparison/>
-      <WorkspaceCarousel />
-      <Workspaces />
+      {/* <WorkspaceCarousel /> */}
+      {/* <Workspaces /> */}
+      <WorkspaceSegment />
+      <WorkAIComponent />
       <Why />
       <FAQS />
       <Footer />

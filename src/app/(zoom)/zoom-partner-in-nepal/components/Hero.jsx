@@ -38,7 +38,7 @@ const productIcons = [
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
-        <g clip-path="url(#clip0_57130_7502)">
+        <g clipPath="url(#clip0_57130_7502)">
           <mask
             id="mask0_57130_7502"
             style={{ maskType: "luminance" }}
@@ -81,7 +81,7 @@ const productIcons = [
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
-        <g clip-path="url(#clip0_57130_7510)">
+        <g clipPath="url(#clip0_57130_7510)">
           <mask
             id="mask0_57130_7510"
             style={{ maskType: "luminance" }}
@@ -125,7 +125,7 @@ const productIcons = [
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <g clip-path="url(#clip0_57130_7518)">
+          <g clipPath="url(#clip0_57130_7518)">
             <mask
               id="mask0_57130_7518"
               style={{ maskType: "luminance" }}
@@ -169,7 +169,7 @@ const productIcons = [
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
-        <g clip-path="url(#clip0_57130_7526)">
+        <g clipPath="url(#clip0_57130_7526)">
           <mask
             id="mask0_57130_7526"
             style={{ maskType: "luminance" }}

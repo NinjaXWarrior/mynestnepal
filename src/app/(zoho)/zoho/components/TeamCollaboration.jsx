@@ -6,34 +6,34 @@ import React, { useState } from "react";
 export default function TeamCollaboration() {
   const Data = {
     header: {
-      title: "Teams that work together, win together",
+      title: "Connect Your Business Operations on a Single Platform",
       paragraph:
-        "Multiple Teams Come Together With Sales To Close Deals. With Zoho CRM For Everyone, You Can Build Unique, Collaborative Spaces For Each Team — All With Some AI Assistance, Of Course. Start Winning More, Together.",
+        "Bring your entire organization together with tools that bridge the gap between communication, document creation, and employee engagement.",
     },
     tabs: [
       {
         id: "collaboration",
         label: "Collaboration",
         subtitle:
-          "Set up a dedicated space for each team. Let teams work with the data they need and nothing else.",
+          "Create, share, and manage files, tasks, and team calendars using our collaborative, document, and sheet editors.",
         bgStyle: "bg-slate-50",
         mediaType: "video",
         mediaSrc: "/video/zoho/zoho_clip1.mp4",
       },
       {
-        id: "zia-module",
-        label: "Zia Module Creation",
+        id: "Communication",
+        label: "Communication",
         subtitle:
-          "Empower teams to build unique custom modules with automated AI fields and layout configurations.",
+          "Work from anywhere using secure business email, online meetings, calling, and team chat on any device.",
         bgStyle: "bg-indigo-50/60",
         mediaType: "video",
         mediaSrc: "/video/zoho/zoho_clip1.mp4",
       },
       {
-        id: "zia-design",
-        label: "Zia Custom Design",
+        id: "Engagement",
+        label: "Engagement",
         subtitle:
-          "Co-design beautiful layouts with smart recommendations tailored dynamically to your branding requirements.",
+          "Connect your whole company using live town halls, forum posts, shared events, and active peer recognition tools.",
         bgStyle: "bg-teal-50/60",
         mediaType: "video",
         mediaSrc: "/video/zoho/zoho_clip1.mp4",
@@ -44,9 +44,9 @@ export default function TeamCollaboration() {
   const [activeTab, setActiveTab] = useState(Data.tabs[0]);
 
   return (
-    <section className="container relative min-h-[1080px] w-full overflow-hidden bg-[#FFF8F6] px-6 py-16 md:px-12 lg:px-20 rounded-[40px] my-16">
+    <section className="container relative min-h-[780px] sm:min-h-[1040px] w-full overflow-hidden bg-[#FFF8F6] px-6 py-16 md:px-12 lg:px-20 rounded-[40px] my-16">
       {/* Top Main Heading Content */}
-      <div className="mx-auto max-w-4xl text-center">
+      <div className="mx-auto max-w-6xl text-center">
         <h2 className="text-3xl font-bold tracking-tight text-[#1a1a1a] sm:text-4xl md:text-5xl">
           {activeTab.headerTitle ?? Data.header.title}
         </h2>
@@ -85,7 +85,7 @@ export default function TeamCollaboration() {
       </div>
 
       {/* Dynamic Media Renderer Container */}
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 z-10 mt-12 max-w-5xl shadow-2xl overflow-visible aspect-16/10 w-full">
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 z-10  max-w-5xl shadow-2xl overflow-visible aspect-16/10 w-full">
         {/* Media Window Display Panel */}
         <div
           className={`relative w-full h-full transition-colors duration-500 ${activeTab.bgStyle} flex items-center justify-center`}
@@ -115,7 +115,7 @@ export default function TeamCollaboration() {
       </div>
 
       {/* Standard Full-Bleed Absolute Background Vector Graphic */}
-      <div className="absolute bottom-0 left-0 w-full h-[50vh] -z-0 pointer-events-none">
+      <div className="absolute bottom-0 left-0 w-80vw sm:w-full h-30vh sm:h-[50vh] -z-0 pointer-events-none">
         <Image
           src="/revamp/zoho/bgzoho.svg"
           alt="Zoho section background graphic"

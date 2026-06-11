@@ -65,7 +65,7 @@ const NewHero = () => {
     // Secondary Call-to-Action Button
     secondaryBtn: {
       show: true,
-      text: "Get a Quote",
+      text: "Get a Quotation",
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:

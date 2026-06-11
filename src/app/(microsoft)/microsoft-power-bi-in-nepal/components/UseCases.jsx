@@ -4,45 +4,44 @@ import React from "react";
 const USE_CASES_DATA = [
   {
     id: 1,
-    title: "Establish a governed source of truth",
+    title: "Single Source of Truth ",
     description:
-      "Connect all your disparate data sources in the same environment to establish a single source of truth for all your data.",
-    // Replace with your actual icon component or image source
+      "Link multiple databases into one unified system, ensuring accurate and consistent information across teams.",
     icon: "🌐",
   },
   {
     id: 2,
-    title: "Unify enterprise scale and self service",
+    title: "Enterprise & Self-Service BI ",
     description:
-      "Combine enterprise-scale and self-service BI to drive insights and innovation at every level of your organization.",
+      "Combine deep corporate analysis with simple tools, letting any user explore files and build custom reports.",
     icon: "🔗",
   },
   {
     id: 3,
-    title: "Infuse data experiences everywhere",
+    title: "Integrated App Analytics ",
     description:
-      "Bridge the gap between insights and decisions through interoperation with the apps people use every day.",
+      "Link your analytics with existing daily tools to see key performance metrics without switching screens.",
     icon: "📈",
   },
   {
     id: 4,
-    title: "Empower anyone to work with data",
+    title: "Data Access for Everyone",
     description:
-      "Ensure everyone can explore data with an easy-to-use interface, free training resources, and an array of accessibility features.",
+      "Help every team member read and understand dashboards easily with an organized and friendly visual layout.",
     icon: "👥",
   },
   {
     id: 5,
-    title: "Get started immediately",
+    title: "Embedded Data Experiences",
     description:
-      "Start quickly with an easy-to-use report-creation experience, AI-generated reports, and hundreds of report templates.",
+      "Insert interactive charts directly into your client portals to share business insights safely with viewers.",
     icon: "👆",
   },
   {
     id: 6,
-    title: "Embed BI reports for your customers",
+    title: "Quick Report Creation",
     description:
-      "Improve usability and user engagement in your own apps by using Power BI Embedded to embed stunning reports.",
+      "Start instantly with pre-built templates and smart visual tools to generate clean reports in just minutes",
     icon: "📰",
   },
 ];
@@ -52,17 +51,16 @@ export const UseCases = () => {
     <section
       className="relative w-full  px-8 py-16 md:px-16 lg:px-24 bg-cover bg-center bg-no-repeat flex flex-col justify-center font-sans text-[#111111]"
       style={{
-        backgroundImage:
-          "url('/revamp/microsoft-powerbi/UseCasebg.webp')",
+        backgroundImage: "url('/revamp/microsoft-powerbi/UseCasebg.webp')",
       }}
     >
       {/* Header Area */}
       <div className="max-w-7xl mx-auto w-full mb-16">
         <span className="inline-block bg-[#FCE3D2] text-[#A35216] text-xs font-semibold px-3 py-1 rounded-full mb-4">
-          Use Cases
+          Power BI Capabilities
         </span>
         <h2 className="text-4xl md:text-5xl font-semibold tracking-tight text-[#111111]">
-          See what you can do with Power BI
+          Core Capabilities of Microsoft Power BI
         </h2>
       </div>
 

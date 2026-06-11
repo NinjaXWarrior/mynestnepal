@@ -48,7 +48,7 @@ function NewHero() {
   }, []);
 
   return (
-    <div className="relative ">
+    <div className="relative overflow-hidden">
 
       <div className="absolute left-gradient top-[25%] -translate-x-[40%]"/>
 

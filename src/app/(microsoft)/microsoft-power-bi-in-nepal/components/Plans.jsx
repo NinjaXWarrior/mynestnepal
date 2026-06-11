@@ -2,315 +2,203 @@
 import { Check } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import React, { useEffect, useMemo, useRef, useState } from "react";
+import React, { useEffect, useState } from "react";
 import "./Plans.css";
 import gsap from "gsap";
 import { MotionPathPlugin } from "gsap/MotionPathPlugin";
-import { poppinsfont } from "@/components/font/poppins";
-import { montserratfont } from "@/components/font/montserrat";
-import { dmsansfont } from "@/components/font/dmsans";
 import whmcsData from "../../../../../data/whmcs.json";
 
 gsap.registerPlugin(MotionPathPlugin);
 
-const Plans = () => {
-  const [plan, setPlan] = useState({
+const CONFIG = {
+  pageText: {
+    heading: "Choose the Right Power BI Plan with Nest Nepal",
+    subtitle:
+      "Select the right Power BI license to turn data into useful business intelligence. ",
+    billedText: "All plans billed monthly",
+    rateNote: "user/month",
+    pricePrefix: "You pay Rs.",
+    buyButton: "Buy Now",
+    iconAlt: "Power BI feature icon",
+  },
+  // Hardcoded the explicit paths to make asset loading transparent and reliable
+  featureIcons: [
+    { src: "/revamp/p1.svg", name: "Feature 1" },
+    { src: "/revamp/p2.svg", name: "Feature 2" },
+    { src: "/revamp/p3.svg", name: "Feature 3" },
+    { src: "/revamp/p4.svg", name: "Feature 4" },
+    { src: "/revamp/p5.svg", name: "Feature 5" },
+    { src: "/revamp/p6.svg", name: "Feature 6" },
+  ],
+  plansContent: {
     powerbiPro: {
       title: "Power BI Pro",
-      price: 0,
+      description: "Publish Reports From Your Fingertips.",
+      oldPriceLabel: "रु. 2250",
+      badgeLabel: "30 Days",
+      bullets: [
+        "Ideal for businesses seeking modern, self-service analytics.",
+        "Full access to Power BI features, including real-time dashboards & interactive insights.",
+        "Mobile access and unlimited secure sharing & collaboration across your team.",
+        "Local customer support for setup, licensing, and troubleshooting.",
+      ],
+      link: "https://myaccount.nestwebhost.com/store/microsoft-office-365/power-bi-pro",
     },
     powerbiPremium: {
       title: "Power BI Premium",
-      price: 0,
+      description: "License To Access Enterprise-Scale Features.",
+      oldPriceLabel: "रु. 3550",
+      badgeLabel: "30 Days",
+      bullets: [
+        "Ideal for organizations seeking flexibility to license Power BI features on a per-user basis.",
+        "Includes all features available with Power BI Pro, plus advanced AI, prep for big data, & more.",
+        "Access larger data model sizes with more frequent refreshes.",
+        "Local customer support for setup, license, and troubleshooting.",
+      ],
+      link: "https://myaccount.nestwebhost.com/store/microsoft-office-365/power-bi-premium",
     },
+  },
+};
+
+const Plans = () => {
+  const [planPrices, setPlanPrices] = useState({
+    powerbiPro: 0,
+    powerbiPremium: 0,
   });
 
-  useMemo(() => {
-    const getPrices = async () => {
+  useEffect(() => {
+    const getPrices = () => {
       const data = whmcsData.products.product;
-      const updatedPlan = { ...plan };
+      const updatedPlanPrices = {
+        powerbiPro: 0,
+        powerbiPremium: 0,
+      };
+
       data.forEach((item) => {
         if (item.slug === "power-bi-pro") {
-          updatedPlan.powerbiPro.price = item.pricing.NPR.annually;
+          updatedPlanPrices.powerbiPro = item.pricing.NPR.annually;
         } else if (item.slug === "power-bi-premium") {
-          updatedPlan.powerbiPremium.price = item.pricing.NPR.annually;
+          updatedPlanPrices.powerbiPremium = item.pricing.NPR.annually;
         }
       });
 
-      setPlan(updatedPlan);
+      setPlanPrices(updatedPlanPrices);
     };
+
     getPrices();
   }, []);
-  
 
   return (
-    <section className=" bg-gradient-to-tr from-[#F6FAE5] via-[#F9EDD9] to-[#F8E0C7]" id="plans">
-      <div className="container py-8 lg:py-12">
-      <div className=" relative overflow-hidden z-[1] ">
-
-        <h2
-          className={
-            "font-bold text-[22px] sm:text-3xl md:text-[40px] !leading-[120%] text-black lg: text-center max-w-2xl mx-auto " 
-          }
-        >
-          Built for Analysts, Developers, and Decision-Makers
-        </h2>
-
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 py-6 sm:py-12 max-w-6xl mx-auto">
-          <div className="bg-white border border-[#FFFFFF1A] rounded-lg sm:rounded-xl p-4 sm:p-6 flex flex-col justify-between">
-            <div className="flex flex-col min-h-[40vh] lg:min-h-[65vh]">
-              <div className="flex items-center gap-2 sm:gap-3">
-                <Image
-                  src="/images/optimized/power-bi/powericon.png"
-                  height={35}
-                  width={35}
-                  alt="Power BI"
-                  className="h-8 w-8 sm:h-[45px] sm:w-[45px]"
-                />
-                <div>
-                  <h3
-                    className={
-                      "font-semibold text-[18px] sm:text-[28px] leading-7 sm:leading-[42px]  " 
-                    }
-                  >
-                    Power BI Pro
-                  </h3>
-                  <p
-                    className={
-                      "font-[500] text-[14px] sm:text-sm leading-5 sm:leading-6  " 
-                    }
-                  >
-                    Publish Reports From Your Fingertips.
-                  </p>
-                </div>
-              </div>
-              <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
-
-              <div className="flex flex-wrap items-center gap-2 sm:gap-0 sm:space-x-2">
-                <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none ">
-                  रु.
-                </span>{" "}
-                <p
-                  className={
-                    "font-semibold text-3xl sm:text-[44px] leading-5  " 
-                  }
-                >
-                  {(plan.powerbiPro.price / 12).toFixed(2)}
-                </p>
-                <div>
-                  <div className="flex items-center gap-1 sm:gap-3">
-                    <p
-                      className={
-                        "font-[300] text-xs sm:text-sm leading-5 /60 line-through " 
-                      }
-                    >
-                      रु. 2250
-                    </p>
-                    <span
-                      className={
-                        "font-[500] text-[10px] sm:text-xs leading-5  bg-[#FF5A43] px-1.5 sm:px-2 py-0.5 rounded-full " 
-                      }
-                    >
-                      30 Days
-                    </span>
-                  </div>
-                  <p
-                    className={
-                      "font-semibold text-sm sm:text-base leading-5 /60 mt-1 " 
-                    }
-                  >
-                    user/month
-                  </p>
-                </div>
-                <span
-                  className={
-                    "font-[400] text-xs sm:text-sm leading-5 /80 w-full sm:w-auto " 
-                  }
-                >
-                  * Billed annually
-                </span>
-              </div>
-              <p
-                className={
-                  "font-[400] text-xs sm:text-sm leading-5 /80 w-full sm:w-auto " 
-                }
-              >
-                You pay Rs.{plan.powerbiPro.price} today.
-              </p>
-              <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
-
-              <ul
-                className={
-                  "mt-4 sm:mt-6 space-y-3 sm:space-y-4 font-[400] text-sm sm:text-base leading-5 sm:leading-6  " 
-                }
-              >
-                <li className="flex items-start gap-2 sm:gap-3">
-                  <div className="bg-[#FFD74E] rounded-full p-0.5 flex-shrink-0 mt-1">
-                    <Check size={16} className="text-[#010101]" />
-                  </div>
-                  Ideal for businesses seeking modern, self-service analytics.{" "}
-                </li>
-                <li className="flex items-start gap-2 sm:gap-3">
-                  <div className="bg-[#FFD74E] rounded-full p-0.5 flex-shrink-0 mt-1">
-                    <Check size={16} className="text-[#010101]" />
-                  </div>
-                  Full access to Power BI features, including real-time
-                  dashboards & interactive insights.
-                </li>
-                <li className="flex items-start gap-2 sm:gap-3">
-                  <div className="bg-[#FFD74E] rounded-full p-0.5 flex-shrink-0 mt-1">
-                    <Check size={16} className="text-[#010101]" />
-                  </div>
-                  Mobile access and unlimited secure sharing & collaboration
-                  across your team.
-                </li>
-                <li className="flex items-start gap-2 sm:gap-3">
-                  <div className="bg-[#FFD74E] rounded-full p-0.5 flex-shrink-0 mt-1">
-                    <Check size={16} className="text-[#010101]" />
-                  </div>
-                  Local customer support for setup. license, and
-                  troubleshooting.{" "}
-                </li>
-              </ul>
-            </div>
-            <Link
-              href="https://myaccount.nestwebhost.com/store/microsoft-office-365/power-bi-pro"
-              target="_blank"
-              className={
-                "bg-gradient-to-r from-[#FFD74E] to-[#FF7C05]  font-medium text-xs sm:text-[14.5px] py-3 rounded-md px-4 sm:px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 " 
-              }
+    <section
+      className="bg-gradient-to-tr from-[#F6FAE5] via-[#F9EDD9] to-[#F8E0C7] py-10 sm:py-12 lg:py-16"
+      id="plans"
+    >
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 my-6">
+        <div className="relative overflow-hidden">
+          <div className="mx-auto flex max-w-5xl flex-col items-center gap-2 text-center pb-6">
+            <h2
+              className="text-center font-bold sm:font-medium text-[22px] sm:text-4xl md:text-5xl sm:leading-[44px] sm:items-center mb-0"
+              id="plans"
             >
-              Buy Now
-            </Link>
+              {CONFIG.pageText.heading}
+            </h2>
+            <h3 className="text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-[750px] sm:mt-2">
+              {CONFIG.pageText.subtitle}
+            </h3>
           </div>
-          <div className="bg-white  rounded-lg sm:rounded-xl p-4 sm:p-6 flex flex-col justify-between ">
-            <div className="flex flex-col min-h-[40vh] lg:min-h-[55vh]">
-              <div className="flex items-center gap-2 sm:gap-3">
-                <Image
-                  src="/images/optimized/power-bi/powericon.png"
-                  height={35}
-                  width={35}
-                  alt="Power BI"
-                  className="h-8 w-8 sm:h-[45px] sm:w-[45px]"
-                />
-                <div>
-                  <h3
-                    className={
-                      "font-semibold text-[18px] sm:text-[28px] leading-7 sm:leading-[42px]  " 
-                    }
-                  >
-                    Power BI Premium
-                  </h3>
-                  <p
-                    className={
-                      "font-[500] text-[14px] sm:text-sm leading-5 sm:leading-6  " 
-                    }
-                  >
-                    License To Access Enterprise-Scale Features.
-                  </p>
-                </div>
+          <div className="bg-[#F8F9FA] pt-3 p-5 rounded-[36px] mt-8">
+            <div className="justify-between flex flex-row items-center py-2 px-1">
+              {/* Displaying feature icons using explicit source definitions */}
+              <div className="flex flex-wrap items-center gap-3">
+                {CONFIG.featureIcons.map((icon, index) => (
+                  <Image
+                    key={index}
+                    src={icon.src}
+                    width={48}
+                    height={48}
+                    alt={`${CONFIG.pageText.iconAlt} - ${icon.name}`}
+                    className="h-auto w-auto"
+                  />
+                ))}
               </div>
-              <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
-
-              <div className="flex flex-wrap items-center gap-2 sm:gap-0 sm:space-x-2">
-                <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none ">
-                  रु.
-                </span>{" "}
-                <p
-                  className={
-                    "font-semibold text-3xl sm:text-[44px] leading-5  " 
-                  }
-                >
-                  {(plan.powerbiPremium.price / 12).toFixed(2)}
-                </p>
-                <div>
-                  <div className="flex items-center gap-1 sm:gap-3">
-                    <p
-                      className={
-                        "font-[300] text-xs sm:text-sm leading-5 /60 line-through " 
-                      }
-                    >
-                      रु. 3550
-                    </p>
-                    <span
-                      className={
-                        "font-[500] text-[10px] sm:text-xs leading-5  bg-[#FF5A43] px-1.5 sm:px-2 py-0.5 rounded-full " 
-                      }
-                    >
-                      30 Days
-                    </span>
-                  </div>
-
-                  <p
-                    className={
-                      "font-semibold text-sm sm:text-base leading-5 /60 mt-1 " 
-                    }
-                  >
-                    user/month
-                  </p>
-                </div>
-                <span
-                  className={
-                    "font-[400] text-xs sm:text-sm leading-5 /80 w-full sm:w-auto " 
-                  }
-                >
-                  * Billed annually
-                </span>
-              </div>
-              <p
-                className={
-                  "font-[400] text-xs sm:text-sm leading-5 /80 w-full sm:w-auto " 
-                }
-              >
-                You pay Rs.{plan.powerbiPremium.price} today.
+              <p className="text-sm my-auto text-gray-600">
+                {CONFIG.pageText.billedText}
               </p>
-              <hr className="my-4 sm:my-6 h-px bg-[#EAECF7]" />
-              <ul
-                className={
-                  "mt-4 sm:mt-6 space-y-3 sm:space-y-4 font-[400] text-sm sm:text-base leading-5 sm:leading-6  " 
-                }
-              >
-                <li className="flex items-start gap-2 sm:gap-3">
-                  <div className="bg-[#FFD74E] rounded-full p-0.5 flex-shrink-0 mt-1">
-                    <Check size={16} className="text-[#010101]" />
-                  </div>
-                  Ideal for organizations seeking flexibility to license Power
-                  BI features on a per-user basis.{" "}
-                </li>
-                <li className="flex items-start gap-2 sm:gap-3">
-                  <div className="bg-[#FFD74E] rounded-full p-0.5 flex-shrink-0 mt-1">
-                    <Check size={16} className="text-[#010101]" />
-                  </div>
-                  Includes all features available with Power BI Pro, plus
-                  advanced AI, prep for big data, & more.
-                </li>
-                <li className="flex items-start gap-2 sm:gap-3">
-                  <div className="bg-[#FFD74E] rounded-full p-0.5 flex-shrink-0 mt-1">
-                    <Check size={16} className="text-[#010101]" />
-                  </div>
-                  Access larger data model sizes with more frequent refreshes.
-                </li>
-                <li className="flex items-start gap-2 sm:gap-3">
-                  <div className="bg-[#FFD74E] rounded-full p-0.5 flex-shrink-0 mt-1">
-                    <Check size={16} className="text-[#010101]" />
-                  </div>
-                  Local customer support for setup. license, and
-                  troubleshooting.
-                </li>
-              </ul>
             </div>
-            <Link
-              href="https://myaccount.nestwebhost.com/store/microsoft-office-365/power-bi-premium"
-              target="_blank"
-              className={
-                "bg-gradient-to-r from-[#FFD74E] to-[#FF7C05]  font-medium text-xs sm:text-[14.5px] py-2 sm:py-3 rounded-md px-4 sm:px-6 hover:scale-[1.03] transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 " 
-              }
-            >
-              Buy Now
-            </Link>
+            <div className="rounded-[24px] border border-white/50 bg-white p-4 shadow-[0_20px_80px_rgba(15,23,42,0.08)] sm:p-6 lg:p-8 divide-y lg:divide-y-0 lg:divide-x divide-slate-200 flex flex-col lg:flex-row ">
+              {Object.entries(CONFIG.plansContent).map(([key, content]) => (
+                <div
+                  className="flex flex-col gap-2 py-6 lg:py-0 lg:px-6 w-full"
+                  key={key}
+                >
+                  <div className="flex items-center gap-3">
+                    <Image
+                      src="/images/optimized/power-bi/powericon.png"
+                      height={40}
+                      width={40}
+                      alt="Power BI"
+                      className="h-10 w-10"
+                    />
+                    <div>
+                      <h3 className="font-semibold text-[18px] sm:text-[28px] leading-tight text-slate-900">
+                        {content.title}
+                      </h3>
+                      <p className="font-medium text-sm sm:text-base text-slate-500">
+                        {content.description}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-end gap-2">
+                    <span className="text-base md:text-2xl lg:text-[40px] font-semibold leading-none text-slate-900">
+                      रु.
+                    </span>
+                    <p className="font-semibold text-3xl sm:text-[44px] leading-none text-slate-900">
+                      {(planPrices[key] / 12).toFixed(2)}
+                    </p>
+                  </div>
+
+                  <div className="flex gap-2 items-center">
+                    <p className="text-sm sm:text-base text-slate-500 font-semibold leading-none">
+                      {CONFIG.pageText.rateNote}
+                    </p>
+                    <div className="flex items-center">
+                      <span className="inline-flex items-center justify-center rounded-full bg-[#FF5A43] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.08em] text-white leading-none h-full">
+                        {content.badgeLabel}
+                      </span>
+                    </div>
+                  </div>
+
+                  <p className="text-sm sm:text-base text-slate-500">
+                    {CONFIG.pageText.pricePrefix}
+                    {planPrices[key]} today.
+                  </p>
+
+                  <div className="mt-4">
+                    <Link
+                      href={content.link}
+                      target="_blank"
+                      className="inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-[#FFD74E] to-[#FF7C05] px-6 py-4 text-sm font-semibold text-slate-950 shadow-sm transition hover:scale-[1.02]"
+                    >
+                      {CONFIG.pageText.buyButton}
+                    </Link>
+                  </div>
+
+                  {content.bullets.map((bullet, idx) => (
+                    <li className="flex items-start gap-3" key={idx}>
+                      <div className="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFD74E] text-slate-950">
+                        <Check size={16} />
+                      </div>
+                      <div className="justify-center my-auto leading-5">
+                        {bullet}
+                      </div>
+                    </li>
+                  ))}
+                </div>
+              ))}
+            </div>
           </div>
         </div>
-      </div>
       </div>
     </section>
   );

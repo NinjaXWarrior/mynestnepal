@@ -105,11 +105,11 @@ export default function ZohoTools() {
       {/* Content Text Container */}
       <div className="mx-auto max-w-4xl text-center z-10 relative mt-10">
         <h2 className="text-2xl font-bold tracking-tight text-[#1a1a1a] sm:text-3xl md:text-4xl lg:text-5xl">
-          There’s tools for every occasion, all under one roof.
+          Symmetrical Tools for Every Business Scenario
         </h2>
         <p className="mt-4 text-sm md:text-base leading-relaxed text-[#444444] max-w-2xl mx-auto font-medium">
-          Create, collaborate, and connect securely in a unified platform with
-          Zoho Workplace. No more wasting time with disjointed tools.
+          Enable secure collaboration and seamless communication across a
+          unified suite, reducing complexity and improving productivity.
         </p>
       </div>
 
@@ -167,7 +167,7 @@ export default function ZohoTools() {
       {/* Background Graphic Base Wrapper Illustration */}
       <div className="absolute w-full h-full z-0 pointer-events-none overflow-visible">
         <Image
-          src="/revamp/zoho/bgzoho1.svg" 
+          src="/revamp/zoho/bgzoho1.svg"
           alt="Zoho landscape vector graphic overview background layout"
           width={1420}
           height={700}

@@ -6,8 +6,8 @@
 <path d="M15.3007 5.2209C15.3007 5.2209 15.3007 3.15199 13.749 2.63477C13.749 2.63477 14.0076 5.2209 15.3007 5.2209Z" fill="white"/>
 <defs>
 <linearGradient id="paint0_linear_4829_13004" x1="2.23924" y1="2.08152" x2="17.1504" y2="16.9927" gradientUnits="userSpaceOnUse">
-<stop stop-color="#2492FF"/>
-<stop offset="1" stop-color="#4766FF"/>
+<stop stopColor="#2492FF"/>
+<stop offset="1" stopColor="#4766FF"/>
 </linearGradient>
 </defs>
 </svg>

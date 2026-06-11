@@ -20,8 +20,8 @@
 <path d="M4.5 11.25H7.75C7.88807 11.25 8 11.1381 8 11C8 10.8619 7.88807 10.75 7.75 10.75H4.5C4.36193 10.75 4.25 10.8619 4.25 11C4.25 11.1381 4.36193 11.25 4.5 11.25Z" fill="#428DFF"/>
 <defs>
 <linearGradient id="paint0_linear_4829_13032" x1="2.23924" y1="1.98191" x2="17.1504" y2="16.8931" gradientUnits="userSpaceOnUse">
-<stop stop-color="#2492FF"/>
-<stop offset="1" stop-color="#4766FF"/>
+<stop stopColor="#2492FF"/>
+<stop offset="1" stopColor="#4766FF"/>
 </linearGradient>
 </defs>
 </svg>

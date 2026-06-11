@@ -122,17 +122,18 @@ function Plans() {
               }
               id="plans"
             >
-              Get <span className="zohows-text-gradient">Zoho Workplace</span>{" "}
-              with Nest Nepal
+              Choose the Best{" "}
+              <span className="text-[#DC2022]">Zoho Workplace</span> with Nest
+              Nepal
             </h2>
             <h3
               className={
-                "text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-[700px] sm:mt-2 " +
+                "text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-[750px] sm:mt-2 " +
                 poppinsfont
               }
             >
-              Tailored Plans to Elevate and Empower Every Aspect of Your Online
-              Presence.
+              Run your business with scalable corporate email and secure
+              collaborative tools.
             </h3>
           </div>
           <div className="w-full pb-10 md:pb-0 relative"></div>
@@ -181,7 +182,7 @@ function Plans() {
             >
               {" "}
               <EachPlans
-               height={"min-h-[1320px]"}
+                height={"min-h-[1320px]"}
                 border="border-[2px] border-[#e5e7eb]"
                 productTitle="Mail Lite - 5 GB"
                 productMoto="Upgrade to Zoho Mail's 5GB package for a professional email solution that's both personalized and cost-effective solution."
@@ -195,8 +196,8 @@ function Plans() {
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (25% savings)"
-                    : ""
+                      ? "with a 1-yr term (25% savings)"
+                      : ""
                 }
               >
                 <>
@@ -221,7 +222,7 @@ function Plans() {
                 </>
               </EachPlans>
               <EachPlans
-              border="border-y-[2px] border-[#e5e7eb]"
+                border="border-y-[2px] border-[#e5e7eb]"
                 height={"min-h-[1320px]"}
                 productTitle="Mail Lite - 10 GB"
                 productMoto="Store 10GB per user and keep your team's email flowing smoothly. Zoho Mail helps you collaborate and get work done faster."
@@ -235,8 +236,8 @@ function Plans() {
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (25% savings)"
-                    : ""
+                      ? "with a 1-yr term (25% savings)"
+                      : ""
                 }
               >
                 <>
@@ -261,7 +262,7 @@ function Plans() {
                 </>
               </EachPlans>
               <EachPlans
-                   border="border-[2px] border-[#e5e7eb]"
+                border="border-[2px] border-[#e5e7eb]"
                 height={"min-h-[1320px]"}
                 productTitle="Workplace Standard"
                 productMoto="Get the right set of tools for your growing online business for increased productivity & performance."
@@ -271,13 +272,15 @@ function Plans() {
                 billingCycle={billingCycle}
                 buyLink="https://myaccount.nestwebhost.com/index.php?rp=/store/zoho/zoho-workplace-standard"
                 duration="user/mo"
+                primaryColor="bg-[#DC2022] border-[#DC2022]!"
+                chevronColor="text-[#DC2022]"
                 buttonName={"Buy Now"}
                 savings={
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (25% savings)"
-                    : ""
+                      ? "with a 1-yr term (25% savings)"
+                      : ""
                 }
               >
                 <div className={cn(dmsansfont)}>
@@ -484,7 +487,7 @@ function Plans() {
                 </div>
               </EachPlans>
               <EachPlans
-                         height={"min-h-[1320px]"}
+                height={"min-h-[1320px]"}
                 border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
                 productTitle="Workplace Professional"
                 productMoto="Use intelligent, cloud-based apps to collaborate and manage your team for boosted productivity."
@@ -498,8 +501,8 @@ function Plans() {
                   billingCycle === "monthly"
                     ? "with a 1-mo term (No Savings)"
                     : billingCycle === "annually"
-                    ? "with a 1-yr term (25% savings)"
-                    : ""
+                      ? "with a 1-yr term (25% savings)"
+                      : ""
                 }
               >
                 <div className={cn(dmsansfont)}>

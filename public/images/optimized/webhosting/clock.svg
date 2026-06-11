@@ -16,9 +16,9 @@
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_6025_3375" result="shape"/>
 </filter>
 <linearGradient id="paint0_linear_6025_3375" x1="6.2882" y1="33.1949" x2="55.3382" y2="51.7249" gradientUnits="userSpaceOnUse">
-<stop stop-color="#470BA6"/>
-<stop offset="0.55" stop-color="#1B0440"/>
-<stop offset="1" stop-color="#470BA6"/>
+<stop stopColor="#470BA6"/>
+<stop offset="0.55" stopColor="#1B0440"/>
+<stop offset="1" stopColor="#470BA6"/>
 </linearGradient>
 </defs>
 </svg>

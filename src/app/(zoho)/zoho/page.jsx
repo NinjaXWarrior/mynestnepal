@@ -4,32 +4,32 @@ import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
 import FAQS from "./components/FAQS";
-import Hero from "./components/Hero";
+import NewHero from "./components/NewHero";
 import Plans from "./components/Plans";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import TeamCollaboration from "./components/TeamCollaboration";
 import ZohoAccordian from "./components/ZohoAccordian";
-import ZohoTools from "./components/ZohoTools";
-import ZohoComparison from "./components/ZohoComparison";
 import ZohoCarousel from "./components/ZohoCarousel";
+import ZohoComparison from "./components/ZohoComparison";
+import ZohoTools from "./components/ZohoTools";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Zoho Workplace | Zoho Authorized Reseller - Nest Nepal",
+  title: "Buy Zoho Workplace in Nepal | Secure Business Mail | Nest Nepal",
   description:
-    "Buy Zoho Workplace in Nepal at Rs. 449 per month from Nest Nepal. Get your Zoho Workplace from an Authorized Reseller in Nepal at an affordable price with 24/7 support.",
+    "Get Zoho Workplace in Nepal for secure business email, file sharing, and office editing. Run your team operations efficiently with 24/7 local support.",
   keywords:
-    "Zoho workplace, zoho workplace in nepal, zoho workplace nepal, zoho workspace, zoho mail, zoho email in nepal, zoho drive, zoho workdrve, zoho connect, zoho cliq, Zoho docs, Zoho meetings, Zoho workdrive in nepal, zoho hosting, zoho hosting in nepal, zoho hosting nepal",
+    "Zoho workplace, Zoho workplace in nepal, zoho workplace in nepal, zoho workspace, zoho mail, zoho email in nepal, zoho drive, zoho workdrive, zoho connect, zoho cliq, Zoho docs, Zoho meetings, Zoho workdrive in nepal, zoho hosting, zoho hosting in nepal, zoho hosting nepal",
   alternates: {
     canonical: "zoho/",
   },
 
   openGraph: {
-    title: "Buy Zoho Workplace | Zoho Authorized Reseller - Nest Nepal",
+    title: "Buy Zoho Workplace in Nepal | Secure Business Mail | Nest Nepal",
     description:
-      "Buy Zoho Workplace in Nepal at Rs. 449 per month from Nest Nepal. Get your Zoho Workplace from an Authorized Reseller in Nepal at an affordable price with 24/7 support.",
+      "Get Zoho Workplace in Nepal for secure business email, file sharing, and office editing. Run your team operations efficiently with 24/7 local support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "zoho/",
@@ -42,7 +42,7 @@ export default async function page() {
       <Header />
       <SEOScript />
       <SEOSchema />
-      <Hero />
+      <NewHero />
       <TrustedBy />
       <Plans />
       <TeamCollaboration />
