@@ -32,7 +32,7 @@ function NewHero() {
 
 <div className="absolute hero-box -left-[10%] top-1/2 -translate-y-1/2"></div>
 
-        <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 ">
+        <div className="container grid lg:grid-cols-2 xl:grid-cols-10 gap-10 2xl:gap-10 items-center ">
 
 
           <div className="xl:col-span-4 h-fit flex flex-col pt-8  ">
@@ -113,9 +113,9 @@ function NewHero() {
           </div>
 
 
-          <div className="overflow-hidden xl:col-span-6 xl:min-h-150 relative">
+          <div className="overflow-hidden xl:col-span-6 xl:min-h-150 relative flex justify-center items-center">
 
-            <div className="flex relative justify-center items-center 2xl:items-start h-fit w-full">
+            <div className="flex relative justify-center items-center 2xl:items-start  h-fit w-full">
 
               <div className="absolute inset-0 flex justify-center items-center z-40">
                 <div className="pr-40 h-[350px] w-full max-w-md">

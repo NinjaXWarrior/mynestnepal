@@ -27,6 +27,7 @@ const VerticalCarousel = ({ items = [], className = "" }) => {
       dragFree: false,
       containScroll: false,
       watchDrag: false, // Disable drag for smoother autoplay
+      duration: 20, // Faster transition to reduce visual glitches
     },
     [autoplay.current]
   );
@@ -70,27 +71,32 @@ const VerticalCarousel = ({ items = [], className = "" }) => {
     const adjacent2Scale = 0.8;    // 2 cards away from center (slightly smaller)
     const edgeScale = 0.7;         // 3+ cards away from center (smallest)
     
-    let scale, opacity;
+    let scale, opacity, marginTop;
     
     if (distance === 0) {
       // Center card
       scale = centerScale;
       opacity = 1;
+      marginTop = '0rem';
     } else if (distance === 1) {
       // One card above or below center
       scale = adjacent1Scale;
       opacity = 0.9;
+      marginTop = '0rem';
     } else if (distance === 2) {
       // Two cards away from center
       scale = adjacent2Scale;
       opacity = 0.7;
+      // First card gets positive margin, last card gets negative margin
+      marginTop = index < selectedIndex ? '1rem' : '-1rem';
     } else {
       // Three or more cards away from center
       scale = edgeScale;
       opacity = 0.5;
+      marginTop = '0rem';
     }
     
-    return { scale, opacity };
+    return { scale, opacity, marginTop };
   };
 
   return (
@@ -103,19 +109,20 @@ const VerticalCarousel = ({ items = [], className = "" }) => {
             return (
               <div
                 key={index}
-                className="embla-vertical__slide flex-shrink-0 flex items-center justify-center"
+                className="embla-vertical__slide shrink-0 flex items-center justify-center"
                 style={{
                   height: "20%",
                 }}
               >
                 <div
                   className={cn(
-                    "bg-[#F4F9FF] text-[#045DC3] px-4 py-2 rounded-[10px] text-base xl:text-[18px] whitespace-nowrap shadow-sm transition-all duration-500 ease-in-out flex items-center gap-2"
+                    "bg-[#F4F9FF] text-[#045DC3] px-4 py-2 rounded-[10px] text-base xl:text-[18px] whitespace-nowrap shadow-sm transition-all duration-300 ease-out flex items-center gap-2 will-change-transform"
                   )}
                   style={{
                     transform: `scale(${style.scale})`,
                     opacity: style.opacity,
                     transformOrigin: 'center',
+                    marginTop: style.marginTop || '0rem',
                   }}
                 >
                   {typeof item === 'object' && item?.icon && item?.text ? (
@@ -145,7 +152,6 @@ const VerticalCarousel = ({ items = [], className = "" }) => {
         .embla-vertical__container {
           display: flex;
           flex-direction: column;
-          backface-visibility: hidden;
           touch-action: pan-y pinch-zoom;
         }
 

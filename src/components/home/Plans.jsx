@@ -159,7 +159,7 @@ function Plans() {
     <>
       <section
         ref={reference}
-        className="my-16 sm:mb-0 flex justify-between items-start"
+        className="my-16 sm:mb-0 flex justify-between f items-start"
       >
         <div className="container mx-auto">
           <div className="mx-auto flex flex-col gap-2 sm:gap-2 items-center">
@@ -576,7 +576,18 @@ function Plans() {
               </EachPlans>
             </div>
           </div>
+
+          <div className="flex justify-between items-center gap-8 flex-wrap my-4 text-sm tracking-wide text-[5F6368]">
+            <p>All plans billed monthly</p>
+            <p>All Price in NPR</p>
+          </div>
+
+          <div className="lg:max-w-[90%] mx-auto mt-8 text-center text-sm">
+            <p>Business Starter, Business Standard, and Business Plus plans can be purchased for a maximum of 300 users. There is no minimum or maximum user limit for Enterprise plans. Google Workspace customers may have access to additional features for a limited promotional period.</p>
+          </div>
         </div>
+
+
       </section>
     </>
   );

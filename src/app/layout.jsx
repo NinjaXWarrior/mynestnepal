@@ -10,6 +10,7 @@ import { helvetica } from "@/components/font/helvetica";
 import AdContext from "@/context/AdContext";
 import Script from "next/script";
 import ClientProviders from "./ClientProviders";
+import LenisScrollProvider from "@/components/LenisWrapper";
 
 export default function RootLayout({ children }) {
   return (
@@ -82,6 +83,7 @@ export default function RootLayout({ children }) {
         </noscript>
 
         {/* App Providers */}
+        <LenisScrollProvider>
         <OfferContext>
           <OfferBar />
           <WhoisContext>
@@ -93,6 +95,7 @@ export default function RootLayout({ children }) {
             </AdContext>
           </WhoisContext>
         </OfferContext>
+        </LenisScrollProvider>
       </body>
     </html>
   );

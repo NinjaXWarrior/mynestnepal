@@ -3,7 +3,9 @@ import TopHeader from "@/components/TopHeader";
 import DataCenter from "@/components/home/DataCenter";
 import FAQS from "@/components/home/FAQS";
 import FeatureGrid from "@/components/home/FeatureGrid";
+import FeaturedApps from "@/components/home/FeaturedApps";
 import HostingCards from "@/components/home/HostingCards";
+import HostingHub from "@/components/home/HostingHub";
 import NewHero from "@/components/home/NewHero";
 import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
 import OurBestPlans from "@/components/home/OurBestPlans";
@@ -13,6 +15,7 @@ import Ratings from "@/components/home/Ratings";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
 import SecureSection from "@/components/home/SecureSection";
+import EmailSolutions from "@/components/home/Solutions";
 import WhyWork from "@/components/home/WhyWork";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
@@ -57,8 +60,10 @@ export default function Home() {
         <Plans />
       </Suspense>
       <NewTailoredSolutions />
+      <EmailSolutions />
       <DataCenter />
-      <SecureSection />
+      <FeaturedApps />
+      <HostingHub />
       <OurBestPlans />
       <WhyWork />
       <PeoplesChoice bgColor="#F2F7FF" />
