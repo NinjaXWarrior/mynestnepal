@@ -5,8 +5,8 @@
 <path d="M8.50063 10.3609C8.97488 10.3609 9.36062 9.97488 9.36062 9.50063C9.36062 9.02638 8.97488 8.64062 8.50063 8.64062C8.02638 8.64062 7.64062 9.02638 7.64062 9.50063C7.64062 9.97513 8.02638 10.3609 8.50063 10.3609Z" fill="white"/>
 <defs>
 <linearGradient id="paint0_linear_4829_13520" x1="1.54441" y1="2.14598" x2="16.4556" y2="17.0571" gradientUnits="userSpaceOnUse">
-<stop stop-color="#2492FF"/>
-<stop offset="1" stop-color="#4766FF"/>
+<stop stopColor="#2492FF"/>
+<stop offset="1" stopColor="#4766FF"/>
 </linearGradient>
 </defs>
 </svg>

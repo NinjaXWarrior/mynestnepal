@@ -4,12 +4,12 @@ import { Sparkles } from 'lucide-react';
 export default function ZiaSupercharge() {
     // 1. Data Object Configuration
     const heroData = {
-        title: "Supercharge your sales with Zia Agents",
-        description: "Harness the power of a multi-agent platform that delivers the best of artificial intelligence and human experience."
+        title: "Enhance Your Daily Business Communication",
+        description: "Run your corporate communication smoothly with smart search, email scheduling, and automated domain setup, allowing your team to work securely from any platform."
     };
 
     return (
-        <section className="bg-white min-h-[70vh] flex flex-col items-center justify-center py-16 px-4 sm:px-6 lg:px-8 font-sans">
+        <section className="bg-white min-h-[70vh] flex flex-col items-center justify-center py-16 container">
             <div className="container w-full mx-auto flex flex-col items-center text-center">
 
                 {/* HEADER BLOCK WITH AI LOGO */}

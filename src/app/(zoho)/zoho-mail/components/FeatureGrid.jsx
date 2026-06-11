@@ -3,8 +3,8 @@ export default function FeaturesGrid() {
     const features = [
         {
             id: 1,
-            title: "Schedule mails",
-            description: "Draft it, schedule it, forget about it. Get your timing right with email scheduling.",
+            title: "Schedule Emails",
+            description: "Compose emails now and schedule them to send automatically at the perfect local date and time frame.",
             icon: <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 55 55" fill="none">
                 <path d="M28.1785 52.8476C14.0437 52.8476 2.33984 41.1437 2.33984 27.009C2.33984 12.8743 14.0437 1.17041 28.1785 1.17041C42.3132 1.17041 54.0171 12.8743 54.0171 27.009C54.0171 40.9637 42.4032 52.8476 28.1785 52.8476Z" fill="#FFCFC7" />
                 <path d="M27.009 0C11.7939 0 0 11.884 0 27.009C0 42.134 11.884 54.018 27.009 54.018C42.134 54.018 54.018 42.134 54.018 27.009C54.108 12.064 42.2241 0 27.009 0ZM27.009 51.6772C13.5945 51.6772 2.52084 40.6035 2.52084 27.1891C2.52084 13.7746 13.5945 2.79093 27.009 2.79093C40.4235 2.79093 51.4972 13.8646 51.4972 27.2791C51.4972 40.6035 40.4235 51.6772 27.009 51.6772Z" fill="#E26042" />
@@ -14,8 +14,8 @@ export default function FeaturesGrid() {
         },
         {
             id: 2,
-            title: "Share drafts",
-            description: "Get a second opinion on an email draft before you hit 'send'.",
+            title: "Share Drafts",
+            description: "Get a direct second opinion from your active teammates on any email draft before you select to send.",
             icon: <svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" fill="none">
                 <path d="M29.4393 32.0509C26.3783 32.0509 23.8574 34.4817 23.8574 37.6328C23.8574 40.7838 26.2882 43.2146 29.4393 43.2146C30.8798 43.2146 32.1402 42.6744 33.2205 41.7741L39.1625 45.9155V42.1343L34.8411 39.2533C35.0211 38.8032 35.1112 38.263 35.1112 37.7228C35.1112 37.2726 35.0211 36.8225 34.9311 36.3723L38.9825 33.9415V30.3403L33.4006 33.6714C32.2302 32.5911 30.9698 32.0509 29.4393 32.0509ZM29.4393 40.1536C27.9988 40.1536 27.0085 38.9832 27.0085 37.7228C27.0085 36.2823 28.1789 35.292 29.4393 35.292C30.8798 35.292 31.8701 36.4624 31.8701 37.7228C31.9601 38.9832 30.8798 40.1536 29.4393 40.1536Z" fill="#BEF4C7" />
                 <path d="M33.1314 43.8445C31.961 44.5647 30.7006 44.9248 29.3502 44.9248C25.2988 44.9248 22.0577 41.6837 22.0577 37.6324C22.0577 33.581 25.2988 30.3399 29.3502 30.3399C30.7906 30.3399 32.1411 30.7901 33.4015 31.6004L38.8933 28.3593L39.0734 11.1636L26.9193 1.26025H1.71094V51.587L39.0734 52.0372V47.7157L33.1314 43.8445Z" fill="#BEF4C7" />
@@ -34,8 +34,8 @@ export default function FeaturesGrid() {
         },
         {
             id: 3,
-            title: "Bookmarks",
-            description: "Save your frequently visited URLs under 'Bookmarks', so you can access them with just a click from your inbox.",
+            title: "Save Bookmarks",
+            description: "Save your frequently visited web links directly inside your own mailbox to access them in one click.",
             icon: <svg xmlns="http://www.w3.org/2000/svg" width="49" height="55" viewBox="0 0 49 55" fill="none">
                 <path d="M47.8064 2.25098H6.39258V47.8962H47.8064V2.25098Z" fill="#BEF4C7" />
                 <path d="M5.4018 0V5.4018H0V54.018H43.2144V48.6162H48.6162V0H5.4018ZM45.9153 45.9153H8.1027V2.7009H19.8966V38.4428L28.8096 24.3081L37.7226 38.4428V2.7009H45.7352L45.9153 45.9153Z" fill="#5AB56C" />
@@ -44,8 +44,8 @@ export default function FeaturesGrid() {
         },
         {
             id: 4,
-            title: "Scrub",
-            description: "Bulk archive emails based on customizable parameters.",
+            title: "Bulk Scrub Emails",
+            description: "Archive or delete unwanted email streams from multiple senders instantly to clean your inbox folder.",
             icon: <svg xmlns="http://www.w3.org/2000/svg" width="55" height="54" viewBox="0 0 55 54" fill="none">
                 <path d="M53.576 0.432145C52.8557 -0.288096 51.7754 -0.108037 50.785 0.972323L34.7597 16.9076L30.3482 12.5862C29.538 11.7759 28.1875 11.7759 27.3772 12.5862L24.2262 15.6472L1.17851 22.2194C0.728358 22.3995 0.278208 22.6696 0.0981479 23.1197C-0.0819121 23.5699 0.00811823 24.11 0.188178 24.4702C0.278208 24.6502 2.52896 28.3414 7.03046 33.8333C11.2619 38.875 18.2842 46.4375 28.1875 53.6399C28.4576 53.8199 28.8177 53.91 29.0878 53.91C29.2679 53.91 29.4479 53.91 29.538 53.8199C29.9881 53.6399 30.4383 53.2798 30.5283 52.8296L38.0008 29.2417L41.0618 26.0907C41.4219 25.7306 41.692 25.1904 41.692 24.5602C41.692 24.02 41.4219 23.4798 41.0618 23.0297L37.0105 19.2484L53.1258 3.22307C54.2062 2.23274 54.2962 1.24241 53.576 0.432145ZM28.3676 49.9486C27.1972 49.0483 26.1168 48.2381 25.1265 47.2477L29.718 30.052L21.2552 43.8266C19.9047 42.5662 18.5543 41.3058 17.3839 40.2254L20.3549 32.4828L14.3229 36.9843C13.1525 35.7239 12.0721 34.4635 11.0818 33.3831L22.1555 23.0297L7.93076 29.6919C6.22019 27.5312 4.95977 25.7306 4.05947 24.4702L26.2069 18.1681L36.0201 27.6212L28.3676 49.9486Z" fill="#EDA900" />
                 <path d="M28.3667 49.9486C27.1963 49.0483 26.1159 48.238 25.1256 47.2477L29.7171 30.0519L21.2543 43.8265C19.9039 42.5661 18.5534 41.3057 17.383 40.2253L20.354 32.4827L14.322 36.9842C13.1516 35.7238 12.0713 34.4634 11.0809 33.383L22.1546 23.0296L7.92988 29.6918C6.21931 27.5311 4.95889 25.7305 4.05859 24.4701L26.206 18.168L36.0192 27.6211L28.3667 49.9486Z" fill="#FFECCA" />
@@ -54,8 +54,8 @@ export default function FeaturesGrid() {
         },
         {
             id: 5,
-            title: "Smart compose",
-            description: "Just '@' mention your recipient(s) while composing, and hit send. Done!",
+            title: "Smart Compose",
+            description: "Write emails faster using our smart predictive text suggestions that complete sentences as you type.",
             icon: <svg xmlns="http://www.w3.org/2000/svg" width="55" height="54" viewBox="0 0 55 54" fill="none">
                 <path d="M42.0431 40.2657C37.6316 40.2657 33.7603 38.105 31.5996 34.6839L25.8377 40.4458C25.0274 41.2561 23.767 41.7962 22.4165 41.7962H15.1241C13.2335 41.7962 11.883 40.2657 11.883 38.5552V31.2627C11.883 30.0923 12.4232 28.9219 13.2335 27.8416L37.0014 4.34375H7.0214C4.50056 4.34375 2.33984 6.41444 2.33984 9.02531V46.2077C2.33984 48.7285 4.41053 50.8893 7.0214 50.8893H45.3742C47.895 50.8893 50.0557 48.8186 50.0557 46.2077V37.3848C47.895 39.2754 45.0141 40.2657 42.0431 40.2657Z" fill="#FFCFC7" />
                 <path d="M48.5262 42.3364V47.198C48.5262 48.1884 48.166 48.9986 47.5358 49.6288C46.9056 50.2591 46.0954 50.6192 45.1951 50.6192H6.75225C5.76192 50.6192 4.95165 50.2591 4.32144 49.6288C3.69123 48.9986 3.33111 48.1884 3.33111 47.2881V9.20538C3.33111 8.21505 3.69123 7.40477 4.32144 6.77456C5.04168 6.23438 5.85195 5.87426 6.75225 5.87426H31.8706C32.7709 5.87426 33.5812 5.15402 33.5812 4.16369C33.5812 3.26339 32.861 2.45312 31.8706 2.45312H6.75225C4.95165 2.45312 3.24108 3.17336 2.07069 4.43378C0.81027 5.60417 0 7.31475 0 9.20538V47.198C0 48.9986 0.72024 50.7092 1.98066 51.8796C3.15105 53.14 4.86162 53.9503 6.75225 53.9503H45.2851C47.0857 53.9503 48.7963 53.23 49.9667 51.9696C51.2271 50.7992 52.0373 49.0887 52.0373 47.198V42.2464C52.0373 41.3461 51.3171 40.5358 50.3268 40.5358C49.3364 40.5358 48.5262 41.3461 48.5262 42.3364Z" fill="#EB785C" />
@@ -67,8 +67,8 @@ export default function FeaturesGrid() {
         },
         {
             id: 6,
-            title: "Attachment viewer",
-            description: "Browse all files you've received as attachments in one place, like your smartphone's gallery.",
+            title: "Attachment Viewer",
+            description: "View your files and documents received as email attachments inside one secure, unified online portal.",
             icon: <svg xmlns="http://www.w3.org/2000/svg" width="54" height="55" viewBox="0 0 54 55" fill="none">
                 <path d="M26.5595 23.3178L22.148 11.974C22.148 11.974 16.8362 -0.180008 10.174 0.810322C7.65316 1.17044 -1.61993 2.79097 1.80121 12.7843C5.22235 22.7776 14.6755 44.835 14.6755 44.835C14.6755 44.835 20.8876 54.0181 27.0996 53.0277C33.2217 52.0374 37.4531 49.6966 40.9643 40.1534C44.5655 30.5202 52.128 11.884 52.128 11.884C52.128 11.884 52.6682 3.33117 47.3564 1.80066C42.0446 0.360177 38.4434 -0.180002 34.9323 5.40186C31.5111 10.9837 27.5498 22.5076 27.5498 22.5076L26.5595 23.3178Z" fill="#CAF8FF" />
                 <path d="M43.4845 0C39.3431 0 35.5619 2.61085 33.9413 6.48214L33.7613 6.84226L33.6712 7.11237H33.5812V7.2024C33.5812 7.29243 33.4912 7.29241 33.4912 7.38244L21.067 36.4622C20.887 37.0924 20.7069 37.8126 20.7069 38.4428C20.7069 39.9733 21.2471 41.2337 22.4175 42.4041C23.4978 43.4845 24.8483 44.0247 26.3788 44.0247C28.3595 44.0247 30.3401 42.9443 31.2404 41.2337L31.4205 40.7836C31.4205 40.6936 31.5105 40.6035 31.5105 40.6035L41.5939 17.4658L39.5232 16.6556L29.6199 39.7032L29.5298 39.7932L29.4398 39.9733L29.3498 40.0634C28.7196 41.0537 27.6392 41.7739 26.5589 41.7739C25.6586 41.7739 24.7583 41.4138 24.128 40.7836C23.4978 40.1534 23.1377 39.2531 23.1377 38.3528C23.1377 37.9026 23.2277 37.3625 23.4978 36.9123L36.1921 7.2024C37.6325 4.32144 40.4235 2.43079 43.5745 2.43079C48.1661 2.43079 51.8573 6.21206 51.8573 10.6235C51.8573 11.6139 51.6772 12.6042 51.2271 13.6845L38.2628 43.7546C37.2724 46.3654 35.4718 48.6162 32.861 50.0567C32.7709 50.1467 32.6809 50.1467 32.5909 50.1467C32.5008 50.2367 32.4108 50.2367 32.2307 50.3268L32.1407 50.4168C30.6102 51.137 28.8996 51.4971 27.009 51.4971C24.8483 51.4971 22.6876 50.8669 20.7969 49.6965H20.6169H20.5268L20.4368 49.6065L20.2568 49.5165C19.8966 49.3364 19.6265 48.9763 19.2664 48.7962L19.1764 48.7062L19.0864 48.6162H18.9963C19.0864 48.6162 18.9963 48.6162 18.9063 48.5262L18.5462 48.1661L18.1861 47.8059C18.096 47.7159 18.006 47.6259 17.916 47.4458C17.8259 47.3558 17.8259 47.3558 17.7359 47.2658L17.6459 47.1757V47.0857C17.5559 46.9957 17.4658 46.9056 17.3758 46.7256C17.2858 46.6355 17.1957 46.4555 17.1057 46.3655L16.7456 45.8253C16.6556 45.7352 16.5655 45.5552 16.5655 45.3751C16.4755 45.1951 16.3855 45.015 16.2954 44.8349V44.7449C16.2054 44.5648 16.1154 44.3848 16.1154 44.2047C16.0253 44.1147 16.0253 44.0247 15.9353 43.8446V43.7546L2.88096 13.4145C2.43081 12.3341 2.25075 11.3438 2.25075 10.3535C2.25075 5.76192 6.03201 2.16071 10.4435 2.16071C11.974 2.16071 13.5945 2.61087 14.855 3.6012C16.1154 4.41147 17.1057 5.58185 17.6459 7.02233L22.5075 18.7262L23.7679 15.9353L20.2568 7.56252V7.29241H20.1667L19.8966 6.66222C18.2761 2.70089 14.4948 0.090008 10.3534 0.090008C4.77159 -2.19813e-05 0.09003 4.77157 0 10.5335C0 12.064 0.360119 13.5945 1.17039 15.2151L13.5945 44.2047C13.8646 44.925 14.1347 45.5552 14.4048 46.1854L14.4948 46.3655L14.6749 46.6355C16.2054 49.2464 18.5462 51.4971 21.4271 52.7576L21.5172 52.8476L21.6072 52.9376L21.6972 53.0277C22.1474 53.2077 22.5075 53.3878 23.0477 53.5679H23.1377C23.3178 53.6579 23.5879 53.6579 23.7679 53.7479H23.858H23.948C24.3081 53.8379 24.5782 53.928 24.9383 53.928C25.6586 54.018 26.2888 54.108 26.919 54.108H26.8289C27.4592 54.108 28.1794 54.018 28.8096 53.928C28.9897 53.8379 29.0797 53.8379 29.1697 53.8379C29.2598 53.8379 29.2598 53.8379 29.3498 53.8379L29.98 53.6579L30.7002 53.4778C34.6616 52.3074 37.9927 49.4265 39.6132 45.5552L39.7933 45.195L39.8833 45.015H39.9733L52.5775 15.3951H52.4875L52.5775 15.4851C53.3878 13.9546 53.7479 12.3341 53.7479 10.8036C54.018 4.68156 49.3364 0 43.4845 0Z" fill="#3DD1EA" />
@@ -78,8 +78,8 @@ export default function FeaturesGrid() {
         },
         {
             id: 7,
-            title: "Watch mail",
-            description: "Set reminders on important emails - we'll bring the email thread back to your attention at the right time, based on the conditions you set.",
+            title: "Watch Mail",
+            description: "Set reminders on important emails to bring the full discussion thread back to your active attention.",
             icon: <svg xmlns="http://www.w3.org/2000/svg" width="54" height="50" viewBox="0 0 54 50" fill="none">
                 <path d="M29.4404 31.7864C31.421 30.7961 33.3117 30.1659 35.1123 29.8057C36.1926 29.6257 37.1829 29.5356 38.2633 29.5356C39.4337 29.5356 40.6941 29.6257 41.8645 29.8958C42.8548 30.0758 43.8452 30.436 44.8355 30.7961V1.44629H1.62109V35.3876H24.1286C25.8392 33.9471 27.6398 32.7767 29.4404 31.7864Z" fill="#C0FCF7" />
                 <path d="M53.9274 40.8791C53.9274 40.519 53.7474 40.3389 53.5673 40.1589C52.577 38.9885 51.4066 37.9081 50.1462 36.9178C47.5353 34.8471 44.5643 33.1365 41.3232 32.4163C40.3329 32.2362 39.3426 32.0562 38.2622 32.0562C37.3619 32.0562 36.4616 32.1462 35.4713 32.3262C33.7607 32.5963 32.0502 33.3166 30.5196 34.1268C28.0888 35.3873 25.8381 37.0978 23.8574 39.0785C23.4973 39.4386 23.1372 39.7987 22.7771 40.1589C22.3269 40.699 22.3269 41.3292 22.7771 41.7794C23.7674 42.9498 24.9378 44.0301 26.1982 45.0205C28.8091 47.0912 31.7801 48.8017 35.0211 49.522C36.0115 49.702 37.0918 49.8821 38.0822 49.8821C39.0725 49.8821 39.8828 49.7921 40.8731 49.612C42.5837 49.3419 44.2942 48.6217 45.8247 47.8114C48.2556 46.551 50.5063 44.8404 52.487 42.8598C52.8471 42.4996 53.2072 42.1395 53.5673 41.7794C53.7474 41.5993 53.8374 41.4193 53.9274 41.1492V40.8791ZM38.3523 46.0108C35.5613 46.0108 33.3106 43.76 33.3106 40.9691C33.3106 38.1782 35.5613 35.9274 38.3523 35.9274C41.1432 35.9274 43.3939 38.1782 43.3939 40.9691C43.3939 43.76 41.0532 46.0108 38.3523 46.0108Z" fill="#48BBB5" />
@@ -89,8 +89,8 @@ export default function FeaturesGrid() {
         },
         {
             id: 8,
-            title: "Folder sharing",
-            description: "Share entire custom folders with your team mates. With permissions to Read, Write or Delegate, let them handle emails in your absence.",
+            title: "Folder Sharing",
+            description: "Share entire custom folders with your teammates and set read, write, or delegate permissions easily.",
             icon: <svg xmlns="http://www.w3.org/2000/svg" width="55" height="54" viewBox="0 0 55 54" fill="none">
                 <path d="M22.2372 37.6328C22.2372 33.5814 25.4783 30.4304 29.5297 30.4304C31.0602 30.4304 32.3206 30.9706 33.581 31.6008L41.2336 27.0993C41.0535 26.5591 41.0535 26.289 41.0535 25.7488C41.0535 22.0576 43.8444 18.9966 47.6257 18.5464L47.4456 9.09326H1.98047V39.7935L22.5073 39.9736C22.4173 39.3433 22.2372 38.443 22.2372 37.6328Z" fill="#FFECCA" />
                 <path d="M48.527 42.6743C46.4564 42.6743 44.8358 43.6646 43.7554 45.3752L35.0225 39.3432C35.2026 38.803 35.2026 38.3529 35.2026 37.8127C35.2026 37.2725 35.2026 37.0024 35.0225 36.4622L45.1959 30.4302C46.0062 31.0604 47.2666 31.4206 48.437 31.4206C51.498 31.4206 54.0189 28.8997 54.0189 25.8387C54.0189 22.7777 51.498 20.2568 48.437 20.2568C45.376 20.2568 42.8551 22.7777 42.8551 25.8387C42.8551 26.4689 43.0352 27.3692 43.3953 27.9994L33.5821 33.8514C32.5917 32.861 31.2413 32.3209 29.7108 32.3209C26.6497 32.3209 24.1289 34.8417 24.1289 37.9027C24.1289 40.9637 26.6497 43.4846 29.7108 43.4846C31.2413 43.4846 32.3216 42.9444 33.402 41.9541L42.8551 48.5263C43.0352 51.5873 45.376 53.9281 48.437 53.9281C51.498 53.9281 54.0189 51.4072 54.0189 48.3462C54.0189 45.2852 51.498 42.6743 48.527 42.6743ZM48.527 23.2278C49.8775 23.2278 51.0479 24.3982 51.0479 25.7487C51.0479 27.0991 49.8775 28.2695 48.527 28.2695C47.1766 28.2695 46.0062 27.0991 46.0062 25.7487C45.9162 24.3082 47.1766 23.2278 48.527 23.2278ZM29.5307 40.2435C28.1803 40.2435 27.0099 39.0731 27.0099 37.7227C27.0099 36.3722 28.1803 35.2018 29.5307 35.2018C30.8812 35.2018 32.0515 36.3722 32.0515 37.7227C32.1416 39.2532 31.0612 40.2435 29.5307 40.2435ZM48.527 50.687C47.1766 50.687 46.0062 49.5166 46.0062 48.1661C46.0062 46.8157 47.1766 45.6453 48.527 45.6453C49.8775 45.6453 51.0479 46.8157 51.0479 48.1661C51.0479 49.5166 49.8775 50.687 48.527 50.687Z" fill="#EDA900" />
@@ -100,8 +100,8 @@ export default function FeaturesGrid() {
         },
         {
             id: 9,
-            title: "Contacts",
-            description: "A complete directory of your saved contacts within reach.",
+            title: "Saved Contacts",
+            description: "Access your complete directory of active business contacts directly inside your sidebar at any time.",
             icon: <svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54" fill="none">
                 <path d="M1.71068 1.35067L43.9348 0.360352V52.9379H1.71068C1.71068 52.9379 0.81038 1.35067 1.71068 1.35067Z" fill="#BCDAF7" />
                 <path d="M27.91 34.4813V32.5907H26.8297V31.5103C26.8297 30.9701 28.0001 30.2499 28.2701 29.6197C28.9004 27.9991 28.6303 26.8287 29.1704 26.1985C29.1704 26.1985 29.5306 26.2886 29.8907 25.6584C30.3408 25.1182 29.8007 23.9478 30.1608 22.5073C30.1608 21.9671 29.4405 21.517 28.9004 21.517C28.9004 20.2566 29.3505 19.6263 29.2605 17.5557C29.2605 15.3949 28.1801 10.7134 22.4182 10.7134C14.9457 10.7134 14.4956 17.5557 15.0357 19.1762C15.3058 20.2566 15.4859 20.8868 15.4859 21.9671C14.9457 21.9671 14.3155 22.1472 14.3155 22.6874C14.2255 23.8578 13.8653 24.0378 14.4055 25.1182C14.8557 26.4686 15.4859 26.1985 15.4859 26.1985C16.0261 26.7387 16.1161 28.1792 16.3862 28.8994C16.8363 29.9798 18.0968 30.43 18.0968 30.9701V32.0505H17.1064V34.2112C16.5662 34.2112 11.1644 37.4523 9.09375 41.2335H22.5983H31.7813H36.6429C33.852 37.4523 26.8297 33.9411 27.91 34.4813Z" fill="#5EA4EA" />
@@ -112,39 +112,40 @@ export default function FeaturesGrid() {
     ];
 
     return (
-        <section className="bg-white py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto font-sans">
+        <section className="bg-white py-16 container">
+            {/* Header Section */}
             <div className="text-center max-w-3xl mx-auto mb-16">
-                <h2 className="text-3xl md:text-4xl font-bold text-slate-900 tracking-tight">
-                    More than just an inbox
+                <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Smarter Email Management
                 </h2>
-                <p className="mt-4 text-base text-slate-600 leading-relaxed">
-                    Your Zoho Mail inbox is Mail, Chat, Calendar, Notes, ToDo and Contacts all rolled into one.
-                    Even if you just want to stick to plain email, we've still got some new tricks up our sleeve:
+                <p className="text-lg text-gray-600 leading-relaxed">
+                    Your mailbox combines email, chat, calendars, notes, tasks, and contacts under one unified system, helping you handle your daily work with ease.
                 </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-collapse divide-y divide-slate-100 md:divide-y-0">
-                {features.map((feature, index) => (
+            {/* Grid Container: Using border-t/l on parent and border-b/r on children for a clean grid */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-slate-100">
+                {features.map((feature) => (
                     <div
                         key={feature.id}
-                        className={`flex flex-col items-center text-center p-8 lg:p-12 transition-all duration-300 hover:bg-slate-50/50
-                        /* Handle responsive borders to perfectly replicate the clean grid lines */
-                        ${index % 3 !== 2 ? 'lg:border-r lg:border-slate-100' : ''}
-                        ${index < 6 ? 'lg:border-b lg:border-slate-100' : ''}
-                        ${index % 2 !== 1 ? 'md:border-r md:border-slate-100' : ''}
-                        ${index < 8 ? 'md:border-b md:border-slate-100' : ''}
-                        `}
+                        className="flex flex-col items-center text-center p-10 lg:p-12 
+                     border-r border-b border-slate-100 
+                     transition-all duration-300 hover:bg-slate-50/50"
                     >
-                        {/* Icon Wrapper */}
-                        <div className={`flex  mx-auto  mb-5`}>
-                            {feature.icon}
+                        {/* Icon Wrapper: Fixed height (h-16) ensures all titles start at the exact same Y-coordinate */}
+                        <div className="h-16 w-full flex items-center justify-center mb-6">
+                            <div className="transform transition-transform duration-300 group-hover:scale-110">
+                                {feature.icon}
+                            </div>
                         </div>
 
-                        {/* Content */}
-                        <h3 className="text-lg font-bold text-slate-800 mb-2">
+                        {/* Title: Bold, centered, and aligned horizontal across the row */}
+                        <h3 className="text-xl font-bold text-[#2C3E50] mb-3 min-h-[1.5rem] flex items-center">
                             {feature.title}
                         </h3>
-                        <p className="text-sm text-slate-500 leading-relaxed max-w-xs">
+
+                        {/* Description: Max-width keeps text readable and visually balanced */}
+                        <p className="text-base text-[#333333] leading-relaxed text-left">
                             {feature.description}
                         </p>
                     </div>

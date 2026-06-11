@@ -1,7 +1,4 @@
 "use client";
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
 import { Check } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -10,9 +7,10 @@ import whmcsData from "../../../../../data/whmcs.json";
 
 const Plans = () => {
   const [plan, setPlan] = useState({
-    title: "Standard ",
-    price: 0,
+    title: "Microsoft Copilot", // Updated default title context based on your image
+    price: 54240, // Keeps your state logic, default updated to match image visuals if data fails
   });
+
   useMemo(() => {
     const getPrices = async () => {
       const data = whmcsData.products.product;
@@ -28,138 +26,122 @@ const Plans = () => {
     getPrices();
   }, []);
 
+  // Features updated to match the image context
   const features = [
-    "Browse, stream, and download content with a secure and private connection",
-    "Watch home shows and sports from abroad",
-    "Shield against hackers on unsecured networks (like public Wi-Fi)",
-    "Reduce online tracking by hiding your IP address",
-    "Get blazing-fast speeds with military-grade encryption",
+    "Always know what you have left to spend or save",
+    "Get better insights with reports & real-time alerts",
+    "Make informed decisions about your investment portfolio",
+    "Plan for the future with projected cash flows",
   ];
+
   return (
-    <div className="container" id="plans">
-      <div className="bg-gradient-to-br from-[#4580FF] to-[#27C3FD] rounded-2xl ">
-        <div className="max-w-6xl mx-auto pt-12 my-12 pb-2 ">
-          <div className="bg-[#0C1F43] pb-10 sm:pb-12 md:pb-0 pt-10 pl-4 md:pl-10 pr-6 rounded-t-3xl flex justify-between mx-4">
-            <div className="flex flex-col space-y-6">
-              <h2
-                className={
-                  "font-bold text-[22px] sm:text-2xl md:text-3xl lg:text-[36px] sm:!leading-[120%] text-white max-w-[486px] " +
-                  montserratfont
-                }
-              >
-                Start your online protection with{" "}
-                <span className="bg-linear-to-r from-[#6B9AFF] to-[#125CFD] bg-clip-text text-transparent">
-                  NordVPN
-                </span>{" "}
-              </h2>
-              <div className="hidden lg:block">
+    <div className="container my-10 " id="plans"
+    >
+      <div className="flex flex-col items-center rounded-2xl py-16"
+      style={{
+          backgroundImage: `
+            url('/revamp/nord-vpn/plans-bg.webp')
+          `,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat"
+        }}
+        >
+        {/* Header Section */}
+        <div className="text-center space-y-3 mb-10">
+          <h2 className={`text-white!`}>
+            Get Nord VPN with Nest Nepal
+          </h2>
+          <p className={`text-white! text-sm md:text-base max-w-2xl mx-auto`}>
+            Tailored Plans to Elevate and Empower Every Aspect of Your Online Presence
+          </p>
+        </div>
+
+        {/* Pricing Card */}
+        <div className="w-full max-w-4xl bg-white rounded-2xl shadow-xl p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border border-blue-500/20">
+
+          {/* Left Side: Product Info and Pricing */}
+          <div className="lg:col-span-6 flex flex-col space-y-8 justify-between h-full lg:border-r lg:border-gray-100 lg:pr-4">
+            <div className="flex items-center space-x-4">
+              <div className="relative w-16 h-16 rounded-full flex items-center justify-center">
                 <Image
-                  src={"/images/optimized/nord-vpn/cursor.png"}
-                  height={68}
-                  width={351}
-                  alt="Cursor"
+                  src="/revamp/nord-vpn/mountain.svg"
+                  alt="Icon"
+                  width={60}
+                  height={60}
+                  className="object-cover"
                 />
               </div>
+              <div>
+                <h3 className={`text-[26px] font-bold text-[#18181F]`}>
+                  {plan.title}
+                </h3>
+                <div className="flex items-center space-x-3 text-[#000000] text-[17px] mt-1">
+                  <span className="flex items-center gap-1">
+                    <Image
+                      src="/revamp/nord-vpn/mobile.svg"
+                      alt="Icon"
+                      width={10}
+                      height={10}
+                      className="object-cover"
+                    />
+                    Mobile</span>
+                  <span className="flex items-center gap-1">
+                    <Image
+                      src="/revamp/nord-vpn/world.svg"
+                      alt="Icon"
+                      width={16}
+                      height={16}
+                      className="object-cover"
+                    /> Web</span>
+                </div>
+              </div>
             </div>
-            <div className="hidden md:block">
-              <Image
-                src={"/images/optimized/nord-vpn/planr.png"}
-                height={68}
-                width={336}
-                alt="NordVPN"
-              />
+
+            <div className="pt-4">
+              <div className="flex items-baseline text-[#18181F]">
+                <span className="text-[54px] font-bold tracking-tight mr-2">Rs.</span>
+                <span className="text-[54px] font-bold tracking-tight">
+                  {plan.price.toLocaleString()}
+                </span>
+                <span className="text-[#18181F99] ml-2 text-base font-medium">/ year</span>
+              </div>
+              <p className="text-[13px] text-[#494949CC]">Billed annually</p>
             </div>
           </div>
-          <div className="bg-white rounded-3xl relative -top-6 md:-top-10 grid grid-cols-1 md:grid-cols-7 mx-4">
-            <div className="md:col-span-3 flex flex-col pl-4 md:pl-10 pt-10 ">
-              <div>
-                <Image
-                  src={"/images/optimized/nord-vpn/himal.png"}
-                  height={100}
-                  width={120}
-                  alt="NordVPN"
-                />
-              </div>
-              <h3
-                className={
-                  "font-bold text-[22px] sm:text-2xl md:text-3xl lg:text-[40px] leading-[100%] text-[#4580FF] pt-3 "
-                }
-              >
-                {plan.title}
-              </h3>
-              <p
-                className={
-                  "font-bold text-[42px] leading-[100%] text-[#2C2C2C] pt-5 pb-3 "
-                }
-              >
-                <span className="relative">
-                  <span className="text-3xl">रु.</span>{" "}
-                  {(plan.price / 12).toFixed(2)}
-                  <span
-                    className={
-                      "absolute -right-12 top-1 line-through bg-[#DEEAFF] px-2 py-1 rounded-sm font-[300] text-xs leading-5 text-[#00000099] " 
-                    }
-                  >
-                    20%
-                  </span>
-                </span>
-              </p>
-              <p
-                className={
-                  "font-medium text-base sm:text-lg leading-[130%] text-[#565656] "
-                }
-              >
-                per user/month, billed annually
-              </p>
-              <p
-                className={
-                  "font-[400] text-xs sm:text-sm leading-5 text-[#565656] w-full sm:w-auto pt-2 "
-                }
-              >
-                *You pay Rs.{plan.price} today.*
-              </p>
-              <p
-                className={
-                  "font-[400] text-sm leading-[130%] text-[#565656] max-w-[268px]  "
-                }
-              >
-                *Exclusive of taxes. Terms & conditions applied.*
-              </p>
-            </div>
-            <div className="hidden lg:block absolute top-[10%] left-[40%] h-[80%] w-[2px] bg-gradient-to-b from-[#EBEDFF] via-[#2A72F2] to-[#EBEDFF]"></div>
-            <div className="md:col-span-4 flex flex-col justify-between py-10 px-4 md:px-8">
-              {" "}
-              <ul
-                className={
-                  "font-medium text-sm sm:text-base lg:text-[17px] leading-5 sm:leading-6 text-[#2C2C2C] space-y-4 max-w-xl "
-                }
-              >
-                {features.map((feature, i) => (
-                  <li key={i} className="flex items-center gap-2 sm:gap-3">
-                    <div>
-                      {" "}
-                      <Check
-                        size={24}
-                        className="text-[#2D70FF]"
-                        strokeWidth={2.5}
-                      />
-                    </div>
-                    {feature}
-                  </li>
-                ))}
-              </ul>
+
+          {/* Right Side: Features and CTA */}
+          <div className="lg:col-span-6 flex flex-col justify-between h-full lg:pl-4 space-y-8">
+            <ul className="space-y-4">
+              {features.map((feature, i) => (
+                <li key={i} className="flex items-start gap-3 text-sm md:text-lg text-[#494949] leading-relaxed">
+                  <div className="mt-1.5 bg-black text-white rounded-full p-0.5 flex items-center justify-center shrink-0">
+                    <Check size={14} strokeWidth={3} />
+                  </div>
+                  <span className="my-0">{feature}</span>
+                </li>
+              ))}
+            </ul>
+
+            {/* Action Buttons */}
+            <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
               <Link
                 href="https://myaccount.nestwebhost.com/store/nordvpn/nordvpn-standard"
                 target="_blank"
                 rel="noopener noreferrer"
-                className={
-                  "bg-[#1D4ED8 text-[#FFFFFF] font-medium text-[14.5px] py-2 sm:py-3 rounded-md sm:px-6 hover:scale-[1.03] px-5 transition-all ease-in-out duration-300 whitespace-nowrap text-center mt-4 sm:mt-6  "
-                }
+                className="w-full sm:w-auto bg-[#E12D19] hover:bg-[#c82413] text-white font-semibold px-8 py-3 rounded-xl transition-all duration-200 text-center shadow-lg shadow-red-500/20"
               >
                 Get started
               </Link>
+              <Link
+                href="#contact"
+                className="w-full sm:w-auto text-[#1E293B] hover:text-black font-semibold px-6 py-3 transition-colors duration-200 text-center text-sm"
+              >
+                Talk to Sales
+              </Link>
             </div>
           </div>
+
         </div>
       </div>
     </div>

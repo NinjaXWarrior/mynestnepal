@@ -10,17 +10,17 @@
 </g>
 <defs>
 <linearGradient id="paint0_linear_173_85" x1="46.7615" y1="40.1942" x2="31.6764" y2="31.1292" gradientUnits="userSpaceOnUse">
-<stop offset="0.09" stop-color="#FFE921"/>
-<stop offset="1" stop-color="#FEC700"/>
+<stop offset="0.09" stopColor="#FFE921"/>
+<stop offset="1" stopColor="#FEC700"/>
 </linearGradient>
 <linearGradient id="paint1_linear_173_85" x1="33.561" y1="42.8624" x2="17.0826" y2="32.8941" gradientUnits="userSpaceOnUse">
-<stop offset="0.15" stop-color="#A9A8FF"/>
-<stop offset="0.33" stop-color="#6D97FF"/>
-<stop offset="0.48" stop-color="#3186FF"/>
+<stop offset="0.15" stopColor="#A9A8FF"/>
+<stop offset="0.33" stopColor="#6D97FF"/>
+<stop offset="0.48" stopColor="#3186FF"/>
 </linearGradient>
 <linearGradient id="paint2_linear_173_85" x1="35.9743" y1="18.9074" x2="19.2776" y2="26.7007" gradientUnits="userSpaceOnUse">
-<stop offset="0.55" stop-color="#0EBC5F"/>
-<stop offset="0.85" stop-color="#78C9FF"/>
+<stop offset="0.55" stopColor="#0EBC5F"/>
+<stop offset="0.85" stopColor="#78C9FF"/>
 </linearGradient>
 </defs>
 </svg>

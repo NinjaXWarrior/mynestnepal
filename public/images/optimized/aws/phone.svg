@@ -3,12 +3,12 @@
 <path d="M34.3271 7.16699H3.58213V10.7503C3.55861 24.545 7.53678 38.0503 15.0345 49.6295C20.5601 58.1678 27.8314 65.439 36.3696 70.9647C47.9488 78.4624 61.4542 82.4405 75.2488 82.417H78.8321V51.672L54.8596 46.3436L48.1946 53.0086C42.0957 49.0897 36.9115 43.9043 32.9941 37.8045L39.6556 31.1395L34.3271 7.16699Z" fill="url(#paint1_linear_5811_5957)"/>
 <defs>
 <linearGradient id="paint0_linear_5811_5957" x1="65.9773" y1="6.40234" x2="65.9773" y2="33.607" gradientUnits="userSpaceOnUse">
-<stop stop-color="#FDD955"/>
-<stop offset="1" stop-color="#F79E3E"/>
+<stop stopColor="#FDD955"/>
+<stop offset="1" stopColor="#F79E3E"/>
 </linearGradient>
 <linearGradient id="paint1_linear_5811_5957" x1="41.2071" y1="7.16699" x2="41.2071" y2="82.4171" gradientUnits="userSpaceOnUse">
-<stop stop-color="#FDD955"/>
-<stop offset="1" stop-color="#F79E3E"/>
+<stop stopColor="#FDD955"/>
+<stop offset="1" stopColor="#F79E3E"/>
 </linearGradient>
 </defs>
 </svg>

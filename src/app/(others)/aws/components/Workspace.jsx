@@ -5,58 +5,50 @@ function optimize() {
   return (
     <div className="my-12">
       <RightLeft
-        title="Secure, Scalable AWS Solutions for Enterprise Growth"
+        title="Why Businesses Are Moving to AWS"
         image="/revamp/aws/aws-partner-rightleft.webp"
         alt="Secure, Scalable AWS Solutions for Enterprise Growth"
-        des="Get the feel of AWS with secure and scalable solutions for businesses. We offer solutions for every need, whether it's a fast-growing startup or a well-established enterprise. We have the right tools and the experience to grow with your business."
+        des="Traditional servers are expensive, hard to scale, and break down when you need them most. AWS replaces all of that with cloud infrastructure that grows with your business. Pay only for what you use, access your data from anywhere, and never worry about hardware failing again."
         buttonName="Get Started"
         buttonBg="bg-[#F18C46]"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Scalable and Flexible Infrastructure"
+        subtitle="Modern Business Infrastructure"
         points={[
           {
             point:
-              " Premium data protection with advanced encryption and compliance features.",
+              "Pay only for what you use, no upfront hardware costs",
           },
           {
             point:
-              " Automatically scale resources to meet the growing demands of your business.",
+              "Scale up or down instantly as your business grows",
           },
           {
             point:
-              "Leverage AWS's global infrastructure to efficiently serve customers worldwide. ",
-          },
-          {
-            point:
-              "Provisioned setups tailored to your business operations with custom configurations.",
+              "Access your data and applications from anywhere",
           },
         ]}
       />
       <LeftRight
-        title="AWS Optimization for Performance and Cost Efficiency"
+        title="Complete AWS Support from a Local Partner"
         image="/revamp/aws/aws-partner-leftright.webp"
         alt="AWS Optimization for Performance and Cost Efficiency"
-        des="Specialized optimization services to help you realize the full potential of your AWS environment. Our experts ensure that your infrastructure is running more effectively, delivering better performance while minimizing costs."
+        des="AWS is powerful, but setting it up correctly takes expertise. Nest Nepal handles everything for you, from choosing the right services to migrating your data and managing ongoing costs. We are your local AWS partner, so you get help in your time zone without the usual headaches."
         buttonName="Get Started"
         buttonBg="bg-[#F18C46]"
         link="https://api.whatsapp.com/send?phone=9779815111199"
-        subtitle="Secure and Compliant Solutions"
+        subtitle="Expert Cloud Guidance"
         points={[
           {
             point:
-              "Streamlined cost-saving strategies, customized to meet your specific needs.",
+              "Full migration support from start to finish",
           },
           {
             point:
-              "Accelerate application performance for faster response times.",
+              "Cost optimization so you never overpay",
           },
           {
             point:
-              "Ensure optimal utilization of AWS resources without over provisioning.",
-          },
-          {
-            point:
-              "Receive proactive support, backed by real-time insights, to maintain peak efficiency.",
+              "Local support in Nepali time zone, every step of the way",
           },
         ]}
       />

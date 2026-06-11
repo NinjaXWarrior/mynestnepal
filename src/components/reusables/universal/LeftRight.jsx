@@ -60,20 +60,36 @@ function LeftRight(props) {
                 aria-label={props.buttonName}
                 className={` ${props.buttonBg || "bg-[#2C77F4]"}  text-white mt-4 sm:mt-8`}
               >
-                <span>{props.buttonName}</span>
+                <div className="flex items-center justify-center gap-3">
+                  <span>{props.buttonName}</span> 
+                  <span>{props?.buttonIcon}</span>
+                </div>
               </Button>
             </div>
           )}
         </div>
+
+        {/* Media Logic: Video takes priority, Image is fallback */}
         <div className={`order-0 md:order-1 right-image rounded-2xl relative ${props.imageContainerClass}`}>
-          <Image
-            width={700}
-            height={700}
-            src={props.image}
-            className="rounded-2xl w-[600px] h-auto"
-            alt={props.alt}
-            loading="lazy"
-          />
+          {props.video ? (
+            <video
+              src={props.video}
+              autoPlay
+              muted
+              playsInline
+              className="rounded-2xl w-full lg:w-[600px] h-auto shadow-sm"
+            />
+          ) : (
+            <Image
+              width={700}
+              height={700}
+              src={props.image}
+              className="rounded-2xl w-[600px] h-auto"
+              alt={props.alt}
+              loading="lazy"
+            />
+          )}
+
           {props.iconsrc && (
             <div
               className="absolute -left-2 md:-left-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-2  xl:min-w-[160px] xl:min-h-[160px] lg:min-w-[140px] lg:min-h-[140px] min-w-[120px] min-h-[120px] flex items-center justify-center"
@@ -94,5 +110,3 @@ function LeftRight(props) {
 }
 
 export default LeftRight;
-
-

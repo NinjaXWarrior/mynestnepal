@@ -1,0 +1,22 @@
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_i_217_224)">
+<g clipPath="url(#clip0_217_224)">
+<path d="M5 8.07143C5 7.67694 5.319 7.35714 5.7125 7.35714C8.24274 7.35714 10.7076 6.45859 13.1225 4.64286C13.3759 4.45238 13.7241 4.45238 13.9775 4.64286C16.3924 6.45859 18.8573 7.35714 21.3875 7.35714C21.781 7.35714 22.1 7.67694 22.1 8.07143V13.0714C22.1 13.3934 22.0872 13.7096 22.0615 14.0201C21.1098 13.4191 19.9829 13.0714 18.775 13.0714C15.3646 13.0714 12.6 15.843 12.6 19.2619C12.6 20.8343 13.1848 22.2698 14.1482 23.3617C14.037 23.4077 13.9247 23.453 13.8112 23.4979C13.6433 23.5642 13.4567 23.5642 13.2888 23.4979C7.80968 21.334 5 17.8345 5 13.0714V8.07143ZM24 19.2619C24 16.369 21.6607 14.0238 18.775 14.0238C15.8893 14.0238 13.55 16.369 13.55 19.2619C13.55 22.1549 15.8893 24.5 18.775 24.5C21.6607 24.5 24 22.1549 24 19.2619ZM21.9609 17.0204C22.1464 17.2064 22.1464 17.5079 21.9609 17.6939L18.1609 21.5034C17.9754 21.6893 17.6746 21.6893 17.4891 21.5034L15.5891 19.5987C15.4036 19.4127 15.4036 19.1111 15.5891 18.9251C15.7746 18.7392 16.0754 18.7392 16.2609 18.9251L17.825 20.4932L21.2891 17.0204C21.4746 16.8345 21.7754 16.8345 21.9609 17.0204Z" fill="#0078D4"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_217_224" x="0" y="0" width="28" height="29.0474" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1.04739"/>
+<feGaussianBlur stdDeviation="2.79304"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.14902 0 0 0 0 0.14902 0 0 0 0 0.14902 0 0 0 0.0646228 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_217_224"/>
+</filter>
+<clipPath id="clip0_217_224">
+<rect width="20" height="20" fill="white" transform="translate(4 4.5)"/>
+</clipPath>
+</defs>
+</svg>

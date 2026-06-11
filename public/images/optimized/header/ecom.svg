@@ -8,34 +8,34 @@
 <path d="M18.9318 16.818C18.7483 16.818 18.5998 16.6693 18.5998 16.4859V12.3352C18.5998 10.8965 17.4357 9.73553 16.0003 9.73553C14.5668 9.73553 13.4005 10.9017 13.4005 12.3352V16.4859C13.4005 16.6693 13.252 16.818 13.0684 16.818C12.8848 16.818 12.7363 16.6693 12.7363 16.4859V12.3352C12.7363 10.5357 14.2006 9.07147 16.0002 9.07147C17.8035 9.07147 19.2638 10.5292 19.2638 12.3352V16.4859C19.2638 16.6693 19.1153 16.818 18.9318 16.818Z" fill="url(#paint6_linear_5885_3847)"/>
 <defs>
 <linearGradient id="paint0_linear_5885_3847" x1="16.0005" y1="13.4354" x2="16.0005" y2="31.6055" gradientUnits="userSpaceOnUse">
-<stop stop-color="#6DE167"/>
-<stop offset="1" stop-color="#58DA75"/>
+<stop stopColor="#6DE167"/>
+<stop offset="1" stopColor="#58DA75"/>
 </linearGradient>
 <linearGradient id="paint1_linear_5885_3847" x1="15.9997" y1="28.8903" x2="15.9997" y2="0.395386" gradientUnits="userSpaceOnUse">
-<stop offset="0.0168" stop-color="#CCCCCC"/>
-<stop offset="1" stop-color="#F2F2F2"/>
+<stop offset="0.0168" stopColor="#CCCCCC"/>
+<stop offset="1" stopColor="#F2F2F2"/>
 </linearGradient>
 <linearGradient id="paint2_linear_5885_3847" x1="16.0004" y1="6.55466" x2="16.0004" y2="0.394531" gradientUnits="userSpaceOnUse">
-<stop stop-color="#20C59D"/>
-<stop offset="0.3103" stop-color="#38CE8C"/>
-<stop offset="0.9631" stop-color="#75E461"/>
-<stop offset="1" stop-color="#79E55E"/>
+<stop stopColor="#20C59D"/>
+<stop offset="0.3103" stopColor="#38CE8C"/>
+<stop offset="0.9631" stopColor="#75E461"/>
+<stop offset="1" stopColor="#79E55E"/>
 </linearGradient>
 <linearGradient id="paint3_linear_5885_3847" x1="5.6869" y1="4.73281" x2="5.6869" y2="2.21643" gradientUnits="userSpaceOnUse">
-<stop offset="0.0168" stop-color="#CCCCCC"/>
-<stop offset="1" stop-color="#F2F2F2"/>
+<stop offset="0.0168" stopColor="#CCCCCC"/>
+<stop offset="1" stopColor="#F2F2F2"/>
 </linearGradient>
 <linearGradient id="paint4_linear_5885_3847" x1="9.89979" y1="4.73281" x2="9.89979" y2="2.21643" gradientUnits="userSpaceOnUse">
-<stop offset="0.0168" stop-color="#CCCCCC"/>
-<stop offset="1" stop-color="#F2F2F2"/>
+<stop offset="0.0168" stopColor="#CCCCCC"/>
+<stop offset="1" stopColor="#F2F2F2"/>
 </linearGradient>
 <linearGradient id="paint5_linear_5885_3847" x1="14.1127" y1="4.73281" x2="14.1127" y2="2.21643" gradientUnits="userSpaceOnUse">
-<stop offset="0.0168" stop-color="#CCCCCC"/>
-<stop offset="1" stop-color="#F2F2F2"/>
+<stop offset="0.0168" stopColor="#CCCCCC"/>
+<stop offset="1" stopColor="#F2F2F2"/>
 </linearGradient>
 <linearGradient id="paint6_linear_5885_3847" x1="16.0001" y1="16.818" x2="16.0001" y2="9.07147" gradientUnits="userSpaceOnUse">
-<stop stop-color="#41262F"/>
-<stop offset="1" stop-color="#543843"/>
+<stop stopColor="#41262F"/>
+<stop offset="1" stopColor="#543843"/>
 </linearGradient>
 </defs>
 </svg>

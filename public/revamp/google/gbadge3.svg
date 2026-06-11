@@ -18,16 +18,16 @@
 <feGaussianBlur stdDeviation="2.33333" result="effect1_foregroundBlur_173_95"/>
 </filter>
 <linearGradient id="paint0_linear_173_95" x1="36.7626" y1="31.5351" x2="53.1626" y2="31.5351" gradientUnits="userSpaceOnUse">
-<stop stop-color="#F6A100"/>
-<stop offset="1" stop-color="#FFBE00"/>
+<stop stopColor="#F6A100"/>
+<stop offset="1" stopColor="#FFBE00"/>
 </linearGradient>
 <radialGradient id="paint1_radial_173_95" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(42.0164 30.1284) rotate(180) scale(26.6208 22.642)">
-<stop offset="0.15" stop-color="#FFE921"/>
-<stop offset="1" stop-color="#FEC700"/>
+<stop offset="0.15" stopColor="#FFE921"/>
+<stop offset="1" stopColor="#FEC700"/>
 </radialGradient>
 <linearGradient id="paint2_linear_173_95" x1="37.9989" y1="29.3484" x2="28.3789" y2="29.3268" gradientUnits="userSpaceOnUse">
-<stop offset="0.15" stop-color="#FFB5E8"/>
-<stop offset="1" stop-color="#FFDBF5" stop-opacity="0"/>
+<stop offset="0.15" stopColor="#FFB5E8"/>
+<stop offset="1" stopColor="#FFDBF5" stopOpacity="0"/>
 </linearGradient>
 </defs>
 </svg>

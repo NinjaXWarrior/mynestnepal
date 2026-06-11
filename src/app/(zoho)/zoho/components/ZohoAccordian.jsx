@@ -10,29 +10,24 @@ const ZohoAccordian = () => {
 
   const faqs = [
     {
-      title: "Cross-Device Accessibility",
+      title: "Smart Writing Assistant",
       content:
-        "Empower your blogging journey with easy site management, SEO tools, fast loading, and reliable backups. Build and scale your content smoothly while keeping your site secure, stable, and ready for growth.",
+        "Draft polished emails, letters, and calendar invites instantly. Zia suggests smart replies and summarizes long threads to save your daily typing time.",
     },
     {
-      title: "Seamless Team Collaboration",
+      title: "Ask Zia Search",
       content:
-        "Streamline your workflow with powerful tools, staging environments, Git-friendly setups, and flexible deployment options.",
+        "Search all your corporate files and mail chains using plain language. Zia quickly connects the dots and compiles complete reports on your desktop screen.",
     },
     {
-      title: "Online Document Collaboration",
+      title: "Automated Contact Enrichment",
       content:
-        "We make going online simple with reliable hosting in Nepal, 24/7 support, strong uptime, and scalable performance.",
+        "Gather publicly available corporate details, social profiles, and roles instantly whenever a new sender lands inside your secure inbox directory.",
     },
     {
-      title: "Cloud Storage & Management",
+      title: "Bring Your Own Key (BYOK)",
       content:
-        "Transition your website smoothly with secure migration, careful planning, minimal downtime, and full support throughout the process.",
-    },
-    {
-      title: "Integrated Communication",
-      content:
-        "Secure business email with Zoho Mail, plus chat and video calls via Zoho Cliq & Zoho Meeting.",
+        "Link your favorite large language models to Zoho to customize your AI helper, keeping your sensitive company data private and fully secure on the cloud.",
     },
   ];
 
@@ -70,13 +65,16 @@ const ZohoAccordian = () => {
           <div className="flex flex-col justify-center space-y-6">
             <div className="space-y-4">
               <span className="inline-block bg-gradient-to-r from-[rgba(255,105,2,0.2)] to-[rgba(255,31,143,0.2)] rounded-full py-2 px-4 text-black text-sm font-medium w-fit">
-                Zoho Workplace
+                Zia AI Capabilities
               </span>
               <h2 className="font-semibold text-[28px] sm:text-[32px] md:text-[40px] lg:text-[48px] leading-tight text-[#1D1E20]">
-                What’s So Great about our Zoho Workplace plans?
+                Gen AI and Ask Zia
               </h2>
               <p className="text-[#1D1E20] opacity-80 text-lg">
-                Explore these features with every Zoho Mail plan.
+                Explore these features with every Zoho Mail plan.Working quietly
+                behind the scenes, Zia serves as your digital helper inside Zoho
+                Workplace, drafting email replies and summarizing long threads
+                instantly.
               </p>
             </div>
 
