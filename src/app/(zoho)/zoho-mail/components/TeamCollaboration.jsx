@@ -6,37 +6,37 @@ import React, { useState } from "react";
 export default function TeamCollaboration() {
   const Data = {
     header: {
-      title: "Teams that work together, win together",
+      title: "Modern Email Collaboration with Streams",
       paragraph:
-        "Multiple Teams Come Together With Sales To Close Deals. With Zoho CRM For Everyone, You Can Build Unique, Collaborative Spaces For Each Team — All With Some AI Assistance, Of Course. Start Winning More, Together.",
+        "Bring your team communications together using social-style streams built directly inside your corporate mailbox.",
     },
     tabs: [
       {
-        id: "collaboration",
-        label: "Collaboration",
+        id: "collaborate",
+        label: "Collaborate",
         subtitle:
-          "Set up a dedicated space for each team. Let teams work with the data they need and nothing else.",
+          "Share email drafts with colleagues to get quick feedback before sending, reducing long reply threads.",
         bgStyle: "bg-slate-50",
-        mediaType: "video",
-        mediaSrc: "/video/zoho/zoho_clip1.mp4",
+        mediaType: "image",
+        mediaSrc: "/revamp/zoho-mail/collaborate.gif",
       },
       {
-        id: "zia-module",
-        label: "Zia Module Creation",
+        id: "socialize",
+        label: "Socialize",
         subtitle:
-          "Empower teams to build unique custom modules with automated AI fields and layout configurations.",
+          "Post updates, assign tasks, and tag colleagues on your dedicated team wall to organize your projects.",
         bgStyle: "bg-indigo-50/60",
-        mediaType: "video",
-        mediaSrc: "/video/zoho/zoho_clip1.mp4",
+        mediaType: "image",
+        mediaSrc: "/revamp/zoho-mail/socialize.gif",
       },
       {
-        id: "zia-design",
-        label: "Zia Custom Design",
+        id: "integrate",
+        label: "Integrate",
         subtitle:
-          "Co-design beautiful layouts with smart recommendations tailored dynamically to your branding requirements.",
+          "Start real-time group conversations directly on emails to keep your team discussions fast and social.",
         bgStyle: "bg-teal-50/60",
-        mediaType: "video",
-        mediaSrc: "/video/zoho/zoho_clip1.mp4",
+        mediaType: "image",
+        mediaSrc: "/revamp/zoho-mail/integrate.gif",
       },
     ],
   };
@@ -44,13 +44,13 @@ export default function TeamCollaboration() {
   const [activeTab, setActiveTab] = useState(Data.tabs[0]);
 
   return (
-    <section className="container relative min-h-[1080px] w-full overflow-hidden bg-[#FFF8F6] px-6 py-16 md:px-12 lg:px-20 rounded-[40px] my-16">
+    <section className="container relative min-h-[920px] w-full overflow-hidden bg-[#FFF8F6] px-6 py-16 md:px-12 lg:px-20 rounded-[40px] my-16">
       {/* Top Main Heading Content */}
       <div className="mx-auto max-w-4xl text-center">
         <h2 className="text-3xl font-bold tracking-tight text-[#1a1a1a] sm:text-4xl md:text-5xl">
           {activeTab.headerTitle ?? Data.header.title}
         </h2>
-        <p className="mt-5 text-sm md:text-base leading-relaxed text-[#555555] max-w-3xl mx-auto font-medium">
+        <p className="mt-5 text-sm md:text-base leading-relaxed text-[#555555] max-w-2xl mx-auto font-medium">
           {activeTab.headerParagraph ?? Data.header.paragraph}
         </p>
       </div>
@@ -85,7 +85,7 @@ export default function TeamCollaboration() {
       </div>
 
       {/* Dynamic Media Renderer Container */}
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 z-10 mt-12 max-w-5xl shadow-2xl overflow-visible aspect-16/10 w-full">
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 z-10 mb-10 max-w-2xl shadow-2xl overflow-visible aspect-4/3 w-full">
         {/* Media Window Display Panel */}
         <div
           className={`relative w-full h-full transition-colors duration-500 ${activeTab.bgStyle} flex items-center justify-center`}
@@ -95,10 +95,10 @@ export default function TeamCollaboration() {
               key={activeTab.mediaSrc}
               src={activeTab.mediaSrc}
               autoPlay
-              muted
               loop
+              muted
               playsInline
-              className="object-cove rounded-t-3xl shadow-md"
+              className="object-cover shadow-md"
             />
           ) : (
             <div className="relative w-full h-full">
@@ -106,7 +106,7 @@ export default function TeamCollaboration() {
                 src={activeTab.mediaSrc}
                 alt={activeTab.label}
                 fill
-                className="object-cover rounded-t-2xl shadow-md"
+                className="object-cover shadow-md"
                 sizes="(max-w-1024px) 100vw, 1024px"
               />
             </div>
@@ -115,12 +115,15 @@ export default function TeamCollaboration() {
       </div>
 
       {/* Standard Full-Bleed Absolute Background Vector Graphic */}
-      <div className="absolute bottom-0 left-0 w-full h-[50vh] -z-0 pointer-events-none">
+     {/* Standard Full-Bleed Absolute Background Vector Graphic */}
+      {/* Changed to object-contain and gave the wrapper clear boundaries so the SVG is 100% uncropped */}
+      <div className="absolute bottom-0 left-0 w-full h-2/3 z-0 pointer-events-none">
         <Image
-          src="/revamp/zoho/bgzoho.svg"
+          src="/revamp/zoho-mail/zoho-collaboration.svg"
           alt="Zoho section background graphic"
           fill
-          className="object-cover object-bottom"
+          className="object-contain object-bottom"
+          priority
         />
       </div>
     </section>

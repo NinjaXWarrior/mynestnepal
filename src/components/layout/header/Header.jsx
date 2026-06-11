@@ -115,6 +115,12 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
       width: 190,
       height: 195,
     },
+    "/nord-vpn-in-nepal/": {
+      src: "/images/optimized/header/nord-vpn-white.png",
+      alt: "Google Workspace with nest nepal",
+      width: 190,
+      height: 195,
+    },
     "/microsoft-partner-in-nepal/": {
       src: "/images/optimized/header/microsoft-partner.png",
       alt: "Google Workspace with nest nepal",

@@ -119,7 +119,7 @@ const FloatingIconsHero = React.forwardRef(({ className, title, subtitle, ctaTex
 
       <div className="relative z-10 text-center px-4">
         <span className="badge-365 relative mb-4 z-10 w-fit bg-[#F18C463B]! mx-auto">
-          Managed AWS in Nepal
+          AWS in Nepal
         </span>
         <h1 className="max-w-5xl xl:leading-18! mx-auto xl:text-[60px]!">
           {title}

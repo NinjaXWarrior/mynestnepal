@@ -15,19 +15,19 @@ const NewHero = () => {
   const HERO_LEFT_CONTENT_PROPS = {
     badge: { show: true, text: "Zoho Mail in Nepal", className: "bg-[#FFE999]" },
     h1: [
-      { text: "Effortless Email Handling " },
+      { text: "Zoho Mail in Nepal: Secure &" },
       { br: <br className="hidden lg:block" /> },
-      { text: "for Business Success." },
+      { text: "Professional Business Email" },
     ],
     h1Color: "text-gray-900",
     h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[40px]!",
-    description: "Fast, secure, and reliable email solutions designed to streamline your business communication effortlessly.",
+    description: " Build stronger brand credibility with professional, ad-free business email hosting. Collaborate seamlessly with shared calendars and task boards, backed by advanced security.",
     descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
-      "AI-Powered Workflows & Productivity",
-      "Business Email & Team Collaboration",
-      "Advanced Security & Compliance",
+      "100% Ad-Free Communication",
+      "Custom Business Email",
+      "Smooth Team Collaboration",
     ],
     featureIconColor: "#0067FF",
     primaryBtn: {
@@ -38,21 +38,14 @@ const NewHero = () => {
     },
     secondaryBtn: {
       show: true,
-      text: "Get a Quote",
+      text: "Get a Quotation",
       href: "#contact",
       className: "border-2 border-gray-600 text-gray-600 hover:border-blue-500 hover:text-blue-500 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
     },
   };
 
   return (
-    <section className="relative min-h-[75vh] overflow-hidden flex items-center"
-      // style={{
-      //   backgroundImage: "url('/revamp/zoho-mail/hero-bg.png')",
-      //   backgroundSize: 'cover',
-      //   backgroundPosition: 'center',
-      //   backgroundRepeat: 'no-repeat',
-      // }}
-    >
+    <section className="relative min-h-[75vh] overflow-hidden flex items-center">
 
       {/* Background Gradient Blurs */}
       <div className="absolute inset-0 z-0 pointer-events-none">

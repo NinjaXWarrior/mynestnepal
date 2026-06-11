@@ -4,36 +4,36 @@ import ReusableGridFAQ from "@/components/reusables/GridFAQ";
 
 const FEATURES_DATA = [
   {
-    headline: "Innovative AWS Solutions for Your Business",
+    headline: "Expert AWS-Certified Professionals",
     description:
-      "Discover unique AWS solutions tailored to your business needs. Our innovation-driven approach ensures you stay ahead in a rapidly evolving digital landscape.",
+      "Our team holds AWS certifications including Solutions Architect, Developer, and SysOps Administrator. We stay updated on the latest AWS services and best practices so your infrastructure is always modern, secure, and cost-optimized.",
   },
   {
-    headline: "Expert AWS-Certified Professionals at Your Service",
+    headline: "Scalability and Efficiency",
     description:
-      "Trust our team of AWS-certified experts to deliver excellence in every aspect of cloud service. Benefit from unmatched expertise to drive your business forward.",
+      "Traditional servers force you to pay for capacity you might never use. AWS changes that. Your infrastructure grows automatically during traffic spikes and scales down during quiet periods. You pay only for what you actually use.",
   },
   {
-    headline: "Tailored Solutions for Scalability and Efficiency",
+    headline: "Global Infrastructure with Local Support",
     description:
-      "Our services are not one-size-fits-all. We tailor solutions to fuel your business's scalability, ensuring efficiency without compromise.",
+      "Deploy your applications across AWS regions worldwide. Users in Nepal, India, Europe, or anywhere get low latency. And you get local support from Nest Nepal in your time zone.",
   },
   {
-    headline: "Strategic Collaboration with AWS",
+    headline: "Client-Centric Approach",
     description:
-      "Gain exclusive benefits through our strategic collaboration with AWS. Enjoy a competitive edge with insights and solutions that drive your success.",
+      "Every business is different. We take time to understand your specific needs, challenges, and growth plans. We build a customized AWS environment that fits your budget and scales on your timeline.",
   },
   {
-    headline: "Client-Centric Approach for Mutual Success",
+    headline: "Cost-Effective Cloud Solutions",
     description:
-      "Your success is our priority. Our client-centric approach aligns our services with your business goals, driving mutual success.",
+      "Stop guessing which AWS services you need and overpay for ones you do not use. We design simple, cost-effective cloud solutions tailored to your specific business needs. From migration to daily management, we are with you at every step with certified expertise and local support.",
   },
 ];
 
 const AWSFeatures = () => {
   return (
     <ReusableGridFAQ
-      title="Elevate your enterprise with scalable, enterprise-grade AWS managed services designed for sustained growth."
+      title="Scale your enterprise with AWS services built for growth."
       desc="Explore the AWS capabilities that help your team scale, collaborate, and deliver more reliable cloud experiences."
       data={FEATURES_DATA}
       titleClassName="font-medium text-[#F18C46] text-[36px] leading-[54px] bg-white z-[99] "

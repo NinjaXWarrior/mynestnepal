@@ -1,6 +1,4 @@
 "use client"
-import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
 import Button from "@/components/reusables/Button";
 import Modal from "@/components/reusables/Modal";
 import Image from "next/image";
@@ -17,53 +15,54 @@ export default function Access() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="bg-[#E3ECFF]">
+      <div className="bg-[#E3ECFF]"
+        style={{
+          background: "linear-gradient(0deg, #FFFFFF 0%, #EAF0FF 100%);"
+
+        }}
+      >
         <div className="container flex flex-col items-center justify-center my-12 py-12">
           <div className="pb-4">
             <Image
-              src={"/images/optimized/nord-vpn/himal.png"}
+              src={"/revamp/nord-vpn/hero2.png"}
               alt="mountain"
-              width={100}
-              height={100}
+              width={200}
+              height={200}
             />
           </div>
           <h2
             className={
-              "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center max-w-[750px] mx-auto " +
-              montserratfont
+              "font-bold text-[22px] md:text-[40px] sm:leading-[130%] text-[#303030] text-center max-w-[750px] mx-auto "
             }
           >
-            Access a Safer and Better Internet With VPN in Nepal
+            All-in-one digital security solution
+            with premium VPN features
           </h2>
           <p
             className={
-              "font-medium text-[14px] md:text-lg sm:leading-[140%] text-[#202020] max-w-[750px] mx-auto py-4 text-center " +
-              dmsansfont
+              "font-medium text-[14px] md:text-lg sm:leading-[140%] text-[#202020] max-w-[750px] mx-auto py-4 text-center "
             }
-          >
-            Buy NordVPN with Nest Nepal today. Secure remote access, protect
-            team data, and work safely from anywhere.
+          >The most advanced VPN and a next-generation antivirus — all in one digital security app.
           </p>
-          <div className="flex mt-3 gap-3 sm:gap-6">
+          <div className="flex flex-col mt-3 gap-3 sm:gap-6">
 
             <Button
               role="link"
               href="#plans"
               aria-label="Start now by viewing our hosting plans"
-              className="bg-[#4580FF] text-white"
+              className="bg-[#E02F1F] text-white"
             >
-              Start Now
+              Get NordVPN
             </Button>
-            <div className="flex">
 
-              <Button
-                onClick={() => setIsModalOpen(true)}
-                aria-label="Open quotation request form"
-                className="text-[#4580FF] !border-[#4580FF]"
-                variant="outline"
-              >
-                Get quotation
-              </Button>
+            <div className="flex items-center gap-1">
+              <Image
+                src={"/revamp/nord-vpn/tick.svg"}
+                alt="mountain"
+                width={16}
+                height={16}
+              />
+              <p>30-day money-back guarantee</p>
             </div>
           </div>
         </div>

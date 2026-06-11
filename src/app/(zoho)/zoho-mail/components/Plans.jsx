@@ -24,8 +24,6 @@ function Plans() {
     },
   });
 
- 
-
   const ref = useRef(null);
 
   useMemo(() => {
@@ -110,9 +108,16 @@ function Plans() {
               }
               id="plans"
             >
-              Get <span className="text-[#2E6BC3]">Zoho Mail</span> with Nest
-              Nepal
+              Choose the Best <span className="text-[#2E6BC3]">Zoho Mail</span> for Your Business
             </h2>
+            <h3
+              className={
+                "text-center text-[#424B57] font-normal text-sm sm:text-base md:text-lg max-w-[750px] md:mt-2 " +
+                poppinsfont
+              }
+            >
+              Select the perfect plan to optimize email management and enhance teamwork.
+            </h3>
           </div>
           <div className="flex justify-center my-8 gap-4">
             {pageCount > 1 && (

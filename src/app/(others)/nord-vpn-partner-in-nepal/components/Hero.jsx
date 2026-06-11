@@ -81,7 +81,7 @@ function Hero() {
               <Image
                 width={890}
                 height={850}
-                src="/revamp/nord-vpn/hero.webp"
+                src="/revamp/nord-vpn/new-hero.webp"
                 alt="hero girl"
                 className="object-contain"
               />

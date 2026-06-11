@@ -1,26 +1,26 @@
 const menuItem = [
   {
-    question: "What is Zoho Mail ?",
+    question: "What are Streams in Zoho Mail?",
     answer:
-      "Zoho Mail is an email hosting solution provided by Zoho. It offers a secure and reliable platform for businesses to manage their email accounts, calendars, contacts, and tasks. Zoho Mail can be accessed through webmail, mobile apps, and desktop clients.",
+      "Streams in Zoho Mail turns your emails into social-style discussion threads, allowing your team to leave comments, share drafts, and assign project tasks easily.",
   },
   {
-    question: "What are the benefits of using Zoho Mail ?",
+    question: "Is Zoho Mail fully compatible with Microsoft Outlook?",
     answer:
-      "Zoho Mail offers several benefits, including: Professional email accounts: You can create custom email addresses with your domain name for a more professional appearance. Collaboration tools: Collaborate seamlessly with colleagues through shared calendars, document editing, and real-time communication. Enhanced productivity: Access your emails, documents, and other tools from anywhere, at any time, on any device. Security and privacy: Zoho prioritizes data security and provides features like encryption, spam filters, and privacy controls to protect your information.",
+      "Yes. You can sync your Zoho Mail mailbox with Microsoft Outlook using standard IMAP/POP protocols, or run it natively on Desktops.",
   },
   {
-    question: "Can I use my existing domain with Zoho Mail ?",
+    question: "Can we migrate our existing emails from Google Workspace?",
     answer:
-      "Yes, Zoho Mail offers mobile apps for both iOS and Android devices. You can download the Zoho Mail app from the respective app stores and access your emails, calendars, and contacts on the go.",
+      "Yes. Nest Nepal provides zero-downtime, secure migration from Google Workspace, Microsoft 365, or legacy IMAP servers.",
   },
   {
-    question: `What is the pricing structure for Zoho Mail?`,
-    answer: `Nest Nepal offers different pricing plans for Zoho Mail based on the number of users and the features required. The pricing is typically based on a subscription model, and you can choose the plan that best fits your organization's needs. For detailed pricing information, please visit Zoho Mail’s page on our website or contact the sales team.`,
+    question: `What is the maximum attachment size in Zoho Mail Premium?`,
+    answer: `Zoho Mail Premium supports huge files, allowing users to attach and share documents of up to 1GB securely with colleagues.`,
   },
   {
-    question: `Does Nest Nepal offer technical support for Zoho Mail?`,
-    answer: `Yes, Nest Nepal provides ongoing technical support for Zoho Mail. We are available to address any technical issues, answer questions, and provide assistance to ensure the smooth operation of your Zoho mail.`,
+    question: `What is S/MIME encryption and does Zoho Mail support it?`,
+    answer: `Yes, Zoho Mail supports S/MIME, allowing you to digitally sign and encrypt emails to prevent interception and verify sender identity.`,
   },
 ];
 

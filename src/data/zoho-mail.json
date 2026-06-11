@@ -1,0 +1,43 @@
+{
+  "duly_noted_content": {
+    "title": "Smarter Information Tracking",
+    "descriptions": [
+      "Organize your daily thoughts instantly. Create colored sticky notes manually or select text inside any email to build notes containing that text.",
+      "Add a note manually, or select any specific text from an email to create a new note containing the selected text block."
+    ],
+    "assets": {
+      "mainGif": {
+        "src": "/revamp/zoho/zc-notes-img.gif",
+        "alt": "Notes module demonstration in Zoho Mail"
+      }
+    }
+  },
+
+  "duly_noted_content2": {
+    "title": "Unified Workspace Upgrade",
+    "descriptions": [
+      "Enjoy calendars, task lists, contacts, and notes bundled directly inside your inbox, allowing you to organize your daily workspaces on a single screen.",
+      "Contextually create calendar events, task lists, and sticky notes directly from any email text block or team forum posts."
+    ],
+    "assets": {
+      "mainGif": {
+        "src": "/revamp/zoho-mail/carousal2.png",
+        "alt": "Workspace dashboard"
+      }
+    }
+  },
+
+  "duly_noted_content3": {
+    "title": "Unparalleled Data Protection",
+    "descriptions": [
+      "Secure your business mail using advanced encryption standards. Protect all of your private corporate communications inside our enterprise-grade cloud.",
+      " Run secure email hosting with data encryption at rest and in transit, complete with S/MIME and dual-factor login check."
+    ],
+    "assets": {
+      "mainGif": {
+        "src": "/revamp/zoho-mail/security-and-privacy.mp4",
+        "alt": "Security and Privacy video"
+      }
+    }
+  }
+}

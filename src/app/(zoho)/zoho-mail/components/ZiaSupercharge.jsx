@@ -4,8 +4,8 @@ import { Sparkles } from 'lucide-react';
 export default function ZiaSupercharge() {
     // 1. Data Object Configuration
     const heroData = {
-        title: "Supercharge your sales with Zia Agents",
-        description: "Harness the power of a multi-agent platform that delivers the best of artificial intelligence and human experience."
+        title: "Enhance Your Daily Business Communication",
+        description: "Run your corporate communication smoothly with smart search, email scheduling, and automated domain setup, allowing your team to work securely from any platform."
     };
 
     return (
