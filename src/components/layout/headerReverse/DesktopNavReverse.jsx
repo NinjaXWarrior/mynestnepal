@@ -211,14 +211,9 @@ const DesktopNavReverse = () => {
                   }
                 >
                   <div className="grid grid-cols-4 container mx-auto w-full justify-between items-start">
-                    <div>
-                      <p
-                        className={cn(
-                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                          poppinsfont
-                        )}
-                      >
-                        Registration & Lookup
+                    <div className="col-span-1">
+                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                        Domain Information
                       </p>
 
                       <ul className="space-y-2">
@@ -230,10 +225,10 @@ const DesktopNavReverse = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/dom.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/search.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
                             />
                           </NavItemReverse>
                         </li>
@@ -267,37 +262,95 @@ const DesktopNavReverse = () => {
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
                           <NavItemReverse
-                            menuName="Free Website Migration"
-                            menuDesc="Effortlessly Transfer Your Website Without Any Cost Involved"
-                            href="/migrate-to-nest-nepal"
+                            menuName="WHOIS lookup"
+                            menuDesc="Instantly Access Domain Ownership and Registration Details"
+                            href="/whois"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
                               src="/images/navbar/migrate.png"
-                              width={32}
-                              height={32}
-                              alt="Web Hosting"
-                            />
-                          </NavItemReverse>
-                        </li>
-                        <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="Transfer Your Domain"
-                            menuDesc="Seamlessly Move to Enjoy Enhanced Features and Support"
-                            href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src="/images/navbar/transfer.png"
-                              width={32}
-                              height={32}
+                              width={40}
+                              height={40}
                               alt="Web Hosting"
                             />
                           </NavItemReverse>
                         </li>
                       </ul>
                     </div>
+                    <div className="col-span-1">
+                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                        Transfer & Migration
+                      </p>
+                      <ul className="space-y-2">
+                        <li className="text-sm menu-bold">
+                          <NavItemReverse
+                            menuName="Free Website Migration"
+                            menuDesc="Effortlessly Transfer Your Website Without Any Cost Involved"
+                            href="/migrate-to-nest-nepal"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src="/images/navbar/transfer.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
+                            />
+                          </NavItemReverse>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <NavItemReverse
+                            menuName="WHOIS lookup"
+                            menuDesc="Instantly Access Domain Ownership and Registration Details"
+                            href="/whois"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <Image
+                              src="/images/navbar/whois.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
+                            />
+                          </NavItemReverse>
+                        </li>
+                        <li className="text-sm menu-bold">
+                          <Link
+                            href="/domains"
+                            onClick={() => handleNavbarContentState("child")}
+                          >
+                            <button
+                              type="button"
+                              className="mr-2 inline-flex w-[90%] h-fit items-center rounded-xl px-5 py-2.5 text-center hover:bg-[#f3f3f3] hover:text-blue-400"
+                            >
+                              <div
+                                type="button"
+                                className="mr-5 inline-flex items-center rounded-lg py-2.5 text-sm font-medium"
+                              >
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  fill="none"
+                                  viewBox="0 0 24 24"
+                                  strokeWidth="1.5"
+                                  stroke="currentColor"
+                                  className="w-6 h-6"
+                                >
+                                  <path
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                    d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
+                                    className="view-all-options"
+                                  ></path>
+                                </svg>
+                              </div>
+                              <div className="text-left">
+                                <p>All Domain Options</p>
+                              </div>
+                            </button>
+                          </Link>
+                        </li>
+                      </ul>
+                    </div>
 
+                    <div></div>
                     <div></div>
 
                     <div className="space-y-4">
@@ -410,10 +463,10 @@ const DesktopNavReverse = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/web.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/web.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
                             />
                           </NavItemReverse>
                         </li>
@@ -426,8 +479,8 @@ const DesktopNavReverse = () => {
                           >
                             <Image
                               src="/images/navbar/cloud.png"
-                              width={32}
-                              height={32}
+                              width={40}
+                              height={40}
                               alt="Web Hosting"
                             />
                           </NavItemReverse>
@@ -442,10 +495,10 @@ const DesktopNavReverse = () => {
                             href="/wordpress-hosting-in-nepal"
                           >
                             <Image
-                              src={"/images/header/wp.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/word.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
                             />
                           </NavItemReverse>
                         </li>
@@ -457,10 +510,10 @@ const DesktopNavReverse = () => {
                             href="/ecommerce-hosting-in-nepal"
                           >
                             <Image
-                              src={"/images/header/ecom.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/ecom.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
                             />
                           </NavItemReverse>
                         </li>
@@ -486,10 +539,10 @@ const DesktopNavReverse = () => {
                             href="/python-hosting-in-nepal/"
                           >
                             <Image
-                              src={"/images/header/python.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/python.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
                             />
                           </NavItemReverse>
                         </li>
@@ -501,10 +554,10 @@ const DesktopNavReverse = () => {
                             href="/nodejs-hosting-in-nepal/"
                           >
                             <Image
-                              src={"/images/header/nodejs.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/node.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
                             />
                           </NavItemReverse>
                         </li>
@@ -516,10 +569,10 @@ const DesktopNavReverse = () => {
                             href="/tomcat-hosting-in-nepal/"
                           >
                             <Image
-                              src={"/images/header/tomcat.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/tomcat.png"
+                              width={40}
+                              height={40}
+                              alt="Web Hosting"
                             />
                           </NavItemReverse>
                         </li>
@@ -531,23 +584,18 @@ const DesktopNavReverse = () => {
                             href="/python-hosting-in-nepal/"
                           >
                             <Image
-                              src={"/images/header/django.svg"}
-                              width={24}
-                              height={24}
-                              alt="Google Workspace"
+                              src="/images/navbar/django.png"
+                              width={40}
+                              height={40}
+                              alt="Django Hosting"
                             />
                           </NavItemReverse>
                         </li>
                       </ul>
                     </div>
                     <div>
-                      <p
-                        className={cn(
-                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                          poppinsfont
-                        )}
-                      >
-                        International VPS
+                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                        VPS
                       </p>
 
                       <ul className="space-y-2">
@@ -558,24 +606,25 @@ const DesktopNavReverse = () => {
                             menuDesc="Global Reach with Dependable Speed and Security"
                             href="/vps-hosting/"
                           >
-                            <Image
-                              src="/images/navbar/int.png"
-                              width={32}
-                              height={32}
-                              alt="Django Hosting"
-                            />
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              xmlnsXlink="http://www.w3.org/1999/xlink"
+                              height="24"
+                              width="24"
+                              viewBox="-17.582 -4.664 71.571 87.246"
+                            >
+                              <use stroke="#003893" xlinkHref="#a"></use>
+                              <path
+                                id="a"
+                                fill="#DC143C"
+                                d="M-15 37.57h60L-15 0v80h60l-60-60z"
+                              ></path>
+                              <g fill="#fff">
+                                <path d="M0 35.43c6.6 0 11.95-5.35 11.95-11.95a12.802 12.802 0 01-5.37 6.32l-1.02-.76 2-1.5-2.42-.62 1.28-2.17-2.5.36.37-2.48-2.17 1.3-.62-2.45-1.5 2-1.5-2-.63 2.44-2.16-1.28.37 2.5-2.5-.37 1.3 2.17-2.44.62 2 1.5-1 .77c-2.37-1.4-4.3-3.56-5.38-6.32 0 6.6 5.35 11.95 11.95 11.95zM-5.76 53.03l-5.36-.66 3.25 4.3-4.97 2.12 4.97 2.1-3.25 4.3 5.36-.66-.66 5.37 4.3-3.25L0 71.63l2.1-4.98 4.32 3.26-.66-5.36 5.36.67-3.25-4.3 4.97-2.1-4.97-2.12 3.25-4.3-5.36.65.66-5.36-4.3 3.25L0 45.95l-2.1 4.97-4.32-3.25.66 5.36z"></path>
+                              </g>
+                            </svg>
                           </NavItemReverse>
                         </li>
-                      </ul>
-                      <p
-                        className={cn(
-                          "text-[13px] text-[#5870E1] font-medium mt-4 mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                          poppinsfont
-                        )}
-                      >
-                        Nepal Based VPS
-                      </p>
-                      <ul className="space-y-2">
                         <li className="text-sm menu-bold">
                           <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
@@ -584,13 +633,14 @@ const DesktopNavReverse = () => {
                             href="/nepal-based-vps-hosting/"
                           >
                             <Image
-                              src={"/images/header/nep.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/int.png"
+                              width={40}
+                              height={40}
+                              alt="Django Hosting"
                             />
                           </NavItemReverse>
                         </li>
+
                         <li className="text-sm menu-bold">
                           <NavItemReverse
                             handleNavbarContentState={handleNavbarContentState}
@@ -599,10 +649,10 @@ const DesktopNavReverse = () => {
                             href="/window-vps/"
                           >
                             <Image
-                              src={"/images/header/nepwin.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/win.png"
+                              width={40}
+                              height={40}
+                              alt="Django Hosting"
                             />
                           </NavItemReverse>
                         </li>
@@ -627,10 +677,10 @@ const DesktopNavReverse = () => {
                             href="/reseller-hosting/"
                           >
                             <Image
-                              src={"/images/header/ress.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/reseller.png"
+                              width={40}
+                              height={40}
+                              alt="Django Hosting"
                             />
                           </NavItemReverse>
                         </li>
@@ -642,10 +692,10 @@ const DesktopNavReverse = () => {
                             href="/business/"
                           >
                             <Image
-                              src={"/images/header/bs365.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/business.png"
+                              width={40}
+                              height={40}
+                              alt="Django Hosting"
                             />
                           </NavItemReverse>
                         </li>
@@ -692,27 +742,45 @@ const DesktopNavReverse = () => {
                             href="/g-suite"
                             handleNavbarContentState={handleNavbarContentState}
                           >
-                            <Image
-                              src={"/images/header/google.svg"}
-                              width={28}
-                              height={28}
-                              alt="Google Workspace"
-                            />
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="20"
+                              fill="none"
+                              viewBox="0 0 16 16"
+                            >
+                              <path
+                                fill="#4285F4"
+                                d="M14.9 8.161c0-.476-.039-.954-.121-1.422h-6.64v2.695h3.802a3.24 3.24 0 01-1.407 2.127v1.75h2.269c1.332-1.22 2.097-3.02 2.097-5.15z"
+                              ></path>
+                              <path
+                                fill="#34A853"
+                                d="M8.14 15c1.898 0 3.499-.62 4.665-1.69l-2.268-1.749c-.631.427-1.446.669-2.395.669-1.836 0-3.393-1.232-3.952-2.888H1.85v1.803A7.044 7.044 0 008.14 15z"
+                              ></path>
+                              <path
+                                fill="#FBBC04"
+                                d="M4.187 9.342a4.17 4.17 0 010-2.68V4.859H1.849a6.97 6.97 0 000 6.286l2.338-1.803z"
+                              ></path>
+                              <path
+                                fill="#EA4335"
+                                d="M8.14 3.77a3.837 3.837 0 012.7 1.05l2.01-1.999a6.786 6.786 0 00-4.71-1.82 7.042 7.042 0 00-6.29 3.858L4.186 6.66c.556-1.658 2.116-2.89 3.952-2.89z"
+                              ></path>
+                            </svg>
                           </NavItemReverse>
                         </li>
                      
                         <li className="text-sm menu-bold">
                           <NavItemReverse
-                            menuName="Google Cloud Console"
-                            menuDesc="Easily manage and scale your applications"
-                            href="/google-cloud"
+                            menuName="Zoho Workplace"
+                            menuDesc="Integrated Zoho Workspace Solutions for Productive Teamwork"
+                            href="/zoho/"
                             handleNavbarContentState={handleNavbarContentState}
+            
                           >
                             <Image
-                              src={"/images/header/googlec.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/zoho/work.png"
+                              alt="zoho"
+                              width={40}
+                              height={40}
                             />
                           </NavItemReverse>
                         </li>
@@ -731,32 +799,31 @@ const DesktopNavReverse = () => {
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
                           <NavItemReverse
+                            handleNavbarContentState={handleNavbarContentState}
                             menuName="Microsoft Office 365"
-                            menuDesc="Boost productivity with cloud-based tools"
+                            menuDesc="Enjoy Microsoft Office 365 Solutions for Seamless Productivity"
                             href="/microsoft-office-365"
-                            handleNavbarContentState={handleNavbarContentState}
                           >
-                            <Image
-                              src={"/images/header/365.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
-                            />
-                          </NavItemReverse>
-                        </li>
-                        <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="Office LTSC 2024"
-                            menuDesc="A stable, long-term solution for business efficiency"
-                            href="/microsoft-office-ltsc"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src={"/images/header/ltsc.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
-                            />
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="20"
+                              fill="none"
+                              viewBox="0 0 16 16"
+                            >
+                              <path fill="#F35325" d="M1 1h6.5v6.5H1V1z"></path>
+                              <path
+                                fill="#81BC06"
+                                d="M8.5 1H15v6.5H8.5V1z"
+                              ></path>
+                              <path
+                                fill="#05A6F0"
+                                d="M1 8.5h6.5V15H1V8.5z"
+                              ></path>
+                              <path
+                                fill="#FFBA08"
+                                d="M8.5 8.5H15V15H8.5V8.5z"
+                              ></path>
+                            </svg>
                           </NavItemReverse>
                         </li>
                         <li className="text-sm menu-bold">
@@ -778,6 +845,31 @@ const DesktopNavReverse = () => {
                       </ul>
                     </div>
                     <div className="w-4/4 col-span-1">
+                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                        Email Solutions
+                      </p>
+
+                      <ul className="space-y-2">
+                        <li className="text-sm menu-bold">
+                          <NavItemReverse
+                            menuName="Zoho Mail hosting"
+                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                            href="/zoho-mail"
+                            handleNavbarContentState={handleNavbarContentState}
+                          >
+                            <div className="h-[40px] w-[40px]">
+                              <Image
+                                src="/images/navbar/zohom.png"
+                                alt="zoho"
+                                width={40}
+                                height={40}
+                              />
+                            </div>
+                          </NavItemReverse>
+                        </li>
+                      </ul>
+                    </div>
+                    <div className="w-4/4 col-span-1">
                       <p
                         className={cn(
                           "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
@@ -796,10 +888,10 @@ const DesktopNavReverse = () => {
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/zcrm.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/aws.png"
+                              alt="zoho"
+                              width={40}
+                              height={40}
                             />
                           </NavItemReverse>
                         </li>
@@ -810,70 +902,51 @@ const DesktopNavReverse = () => {
                             href="/zoho-bigin"
                             handleNavbarContentState={handleNavbarContentState}
                           >
-                            <Image
-                              src={"/images/header/zbigin.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
-                            />
-                          </NavItemReverse>
-                        </li>
-                       
-                        <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="Zoho Mail"
-                            menuDesc="Secure and efficient email hosting for businesses"
-                            href="/zoho-mail/"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src={"/images/header/zmail.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
-                            />
-                          </NavItemReverse>
-                        </li>
-                        <li className="text-sm menu-bold">
-                          <NavItemReverse
-                            menuName="Zoho Workplace"
-                            menuDesc="Integrated tools for seamless team collaboration"
-                            href="/zoho/"
-                            handleNavbarContentState={handleNavbarContentState}
-                          >
-                            <Image
-                              src={"/images/header/zws.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
-                            />
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="20"
+                              fill="none"
+                              viewBox="0 0 16 16"
+                            >
+                              <path
+                                fill="#4285F4"
+                                d="M14.9 8.161c0-.476-.039-.954-.121-1.422h-6.64v2.695h3.802a3.24 3.24 0 01-1.407 2.127v1.75h2.269c1.332-1.22 2.097-3.02 2.097-5.15z"
+                              ></path>
+                              <path
+                                fill="#34A853"
+                                d="M8.14 15c1.898 0 3.499-.62 4.665-1.69l-2.268-1.749c-.631.427-1.446.669-2.395.669-1.836 0-3.393-1.232-3.952-2.888H1.85v1.803A7.044 7.044 0 008.14 15z"
+                              ></path>
+                              <path
+                                fill="#FBBC04"
+                                d="M4.187 9.342a4.17 4.17 0 010-2.68V4.859H1.849a6.97 6.97 0 000 6.286l2.338-1.803z"
+                              ></path>
+                              <path
+                                fill="#EA4335"
+                                d="M8.14 3.77a3.837 3.837 0 012.7 1.05l2.01-1.999a6.786 6.786 0 00-4.71-1.82 7.042 7.042 0 00-6.29 3.858L4.186 6.66c.556-1.658 2.116-2.89 3.952-2.89z"
+                              ></path>
+                            </svg>
                           </NavItemReverse>
                         </li>
                       </ul>
                     </div>
                     <div className="w-4/4 col-span-1">
-                      <p
-                        className={cn(
-                          "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                          poppinsfont
-                        )}
-                      >
-                        Others
+                      <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                        Email Solutions
                       </p>
 
                       <ul className="space-y-2">
                         <li className="text-sm menu-bold">
                           <NavItemReverse
-                            menuName="Amazon Web Services"
-                            menuDesc="Harness power from cloud technology for any scale"
-                            href="/aws"
+                            menuName="Zoho Mail hosting"
+                            menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                            href="/zoho-mail"
                             handleNavbarContentState={handleNavbarContentState}
                           >
                             <Image
-                              src={"/images/header/aws.svg"}
-                              width={32}
-                              height={32}
-                              alt="Google Workspace"
+                              src="/images/navbar/zoho.png"
+                              alt="zoho"
+                              width={40}
+                              height={40}
                             />
                           </NavItemReverse>
                         </li>

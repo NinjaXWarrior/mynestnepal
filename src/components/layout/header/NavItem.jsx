@@ -21,7 +21,7 @@ const NavItem = React.memo(({
       >
         <div
           type="button"
-          className="mr-4 inline-flex items-center rounded-lg text-sm font-medium text-white"
+          class="mr-4 inline-flex items-center rounded-lg text-sm font-medium text-white"
         >
           <div className="bg-[#ECF0FE] size-12 flex items-center justify-center rounded-lg">
             {children}

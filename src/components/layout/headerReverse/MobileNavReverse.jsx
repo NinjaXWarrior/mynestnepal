@@ -113,12 +113,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                 ></path>
               </svg>
               <div>
-                <p
-                  className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
-                  )}
-                >
+                <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
                   Registration & Lookup
                 </p>
 
@@ -130,12 +125,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       href="/domains"
                       handleClick={handleClick}
                     >
-                      <Image
-                        src={"/images/header/dom.svg"}
-                        width={32}
-                        height={32}
-                        alt="Web Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/search.png"
+                          width={40}
+                          height={40}
+                          alt="Web Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -145,24 +142,19 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       href="/whois"
                       handleClick={handleClick}
                     >
-                      <Image
-                        src={"/images/header/whois.svg"}
-                        width={32}
-                        height={32}
-                        alt="Web Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/whois.png"
+                          width={40}
+                          height={40}
+                          alt="Web Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
-                </ul>
-                <p
-                  className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit mt-4",
-                    poppinsfont
-                  )}
-                >
-                  Transfer & Migration
-                </p>
-                <ul className="space-y-2">
+                  <p className="text-[14px] text-gray-600 font-medium pt-4 mb-4 px-5">
+                    Transfer & Migration
+                  </p>
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Free Website Migration"
@@ -170,12 +162,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       href="/migrate-to-nest-nepal"
                       handleClick={handleClick}
                     >
-                      <Image
-                        src="/images/navbar/migrate.png"
-                        width={32}
-                        height={32}
-                        alt="Web Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/migrate.png"
+                          width={40}
+                          height={40}
+                          alt="Web Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -185,12 +179,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       href="https://myaccount.nestwebhost.com/cart.php?a=add&domain=transfer"
                       handleClick={handleClick}
                     >
-                      <Image
-                        src="/images/navbar/transfer.png"
-                        width={32}
-                        height={32}
-                        alt="Web Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/transfer.png"
+                          width={40}
+                          height={40}
+                          alt="Web Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                 </ul>
@@ -262,12 +258,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       href="/web-hosting"
                       handleClick={handleClick}
                     >
-                      <Image
-                        src={"/images/header/web.svg"}
-                        width={32}
-                        height={32}
-                        alt="Web Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/web.png"
+                          width={40}
+                          height={40}
+                          alt="Web Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -277,12 +275,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       href="/cloud-hosting"
                       handleClick={handleClick}
                     >
-                      <Image
-                        src="/images/navbar/cloud.png"
-                        width={32}
-                        height={32}
-                        alt="Web Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/cloud.png"
+                          width={40}
+                          height={40}
+                          alt="Web Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -294,12 +294,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       }
                       href="/wordpress-hosting-in-nepal"
                     >
-                      <Image
-                        src={"/images/header/wp.svg"}
-                        width={32}
-                        height={32}
-                        alt="Web Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/word.png"
+                          width={40}
+                          height={40}
+                          alt="Web Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -309,12 +311,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       menuDesc="Specialized eCommerce Hosting for Seamless, Safe Online Transactions"
                       href="/ecommerce-hosting-in-nepal"
                     >
-                      <Image
-                        src={"/images/header/ecom.svg"}
-                        width={32}
-                        height={32}
-                        alt="Web Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/ecom.png"
+                          width={40}
+                          height={40}
+                          alt="Web Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                 
@@ -338,12 +342,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       menuDesc="Fast, Scalable, and Secure Solutions for Your Apps"
                       href="/python-hosting-in-nepal/"
                     >
-                      <Image
-                        src={"/images/header/python.svg"}
-                        width={32}
-                        height={32}
-                        alt="Web Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/python.png"
+                          width={40}
+                          height={40}
+                          alt="Web Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -353,12 +359,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       menuDesc="Robust, Scalable, and Secure for Dynamic Applications"
                       href="/nodejs-hosting-in-nepal/"
                     >
-                      <Image
-                        src={"/images/header/nodejs.svg"}
-                        width={32}
-                        height={32}
-                        alt="Web Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/node.png"
+                          width={40}
+                          height={40}
+                          alt="Web Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -368,12 +376,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       menuDesc="Efficient, Reliable, and Smooth for Java Environments"
                       href="/tomcat-hosting-in-nepal/"
                     >
-                      <Image
-                        src={"/images/header/tomcat.svg"}
-                        width={32}
-                        height={32}
-                        alt="Web Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/tomcat.png"
+                          width={40}
+                          height={40}
+                          alt="Web Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -383,27 +393,24 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       menuDesc="Tailored, High-Performance Environments for Rapid Development"
                       href="/python-hosting-in-nepal/"
                     >
-                      <Image
-                        src={"/images/header/django.svg"}
-                        width={24}
-                        height={24}
-                        alt="Django Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/django.png"
+                          width={40}
+                          height={40}
+                          alt="Django Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                 </ul>
               </div>
               <div>
-                <p
-                  className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
-                  )}
-                >
+                <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
                   International VPS
                 </p>
 
-                <ul className="space-y-2">
+                <ul class="space-y-2">
                   <li className="text-sm menu-bold">
                     <MenuItem
                       handleClick={handleClick}
@@ -411,26 +418,19 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       menuDesc="Global Reach with Dependable Speed and Security"
                       href="/vps-hosting/"
                     >
-                      <Image
-                        src="/images/navbar/int.png"
-                        width={40}
-                        height={40}
-                        alt="Django Hosting"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/int.png"
+                          width={40}
+                          height={40}
+                          alt="Django Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
-                </ul>
-              </div>
-              <div>
-                <p
-                  className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mt-8 mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
-                  )}
-                >
-                  Nepal Based VPS
-                </p>
-                <ul className="space-y-2">
+                  <p className="text-[14px] text-gray-600 font-medium pt-4 mb-4 px-5">
+                    Nepal Based VPS
+                  </p>
                   <li className="text-sm menu-bold">
                     <MenuItem
                       handleClick={handleClick}
@@ -438,12 +438,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       menuDesc="Optimal Performance and Reliability for Local Businesses"
                       href="/nepal-based-vps-hosting/"
                     >
-                      <Image
-                        src={"/images/header/nep.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/nepal.png"
+                          width={40}
+                          height={40}
+                          alt="Django Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -453,12 +455,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       menuDesc="Reliable, Scalable, and Secure Windows VPS Hosting Solutions"
                       href="/window-vps/"
                     >
-                      <Image
-                        src={"/images/header/nepwin.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/win.png"
+                          width={40}
+                          height={40}
+                          alt="Django Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                 </ul>
@@ -481,12 +485,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       menuDesc="White-Labeled Solutions to Grow and Scale Your Business"
                       href="/reseller-hosting/"
                     >
-                      <Image
-                        src={"/images/header/ress.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/reseller.png"
+                          width={40}
+                          height={40}
+                          alt="Django Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -496,12 +502,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       menuDesc="Empower Your Growth and Reach Your Target Audience Effectively"
                       href="/business/"
                     >
-                      <Image
-                        src={"/images/header/bs365.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/business.png"
+                          width={40}
+                          height={40}
+                          alt="Django Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                 </ul>
@@ -573,12 +581,31 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       href="/g-suite"
                       handleClick={handleClick}
                     >
-                      <Image
-                        src={"/images/header/google.svg"}
-                        width={28}
-                        height={28}
-                        alt="Google Workspace"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/google.png"
+                          width={40}
+                          height={40}
+                          alt="Django Hosting"
+                        />
+                      </div>
+                    </MenuItem>
+                  </li>
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      handleClick={handleClick}
+                      menuName="Microsoft Office 365"
+                      menuDesc="Enjoy Microsoft Office 365 Solutions for Seamless Productivity"
+                      href="/microsoft-office-365"
+                    >
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/office.png"
+                          width={40}
+                          height={40}
+                          alt="Django Hosting"
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -588,54 +615,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       href="/google-cloud"
                       handleClick={handleClick}
                     >
-                      <Image
-                        src={"/images/header/googlec.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
-                    </MenuItem>
-                  </li>
-                </ul>
-              </div>
-              <div>
-                <p
-                  className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
-                  )}
-                >
-                  Microsoft
-                </p>
-                <ul className="space-y-2">
-                  <li className="text-sm menu-bold">
-                    <MenuItem
-                      menuName="Microsoft Office 365"
-                      menuDesc="Boost productivity with cloud-based tools"
-                      href="/microsoft-office-365"
-                      handleClick={handleClick}
-                    >
-                      <Image
-                        src={"/images/header/365.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
-                    </MenuItem>
-                  </li>
-                  <li className="text-sm menu-bold">
-                    <MenuItem
-                      menuName="Office LTSC 2024"
-                      menuDesc="A stable, long-term solution for business efficiency"
-                      href="/microsoft-office-ltsc"
-                      handleClick={handleClick}
-                    >
-                      <Image
-                        src={"/images/header/ltsc.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/zoho.png"
+                          alt="zoho"
+                          width={40}
+                          height={40}
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -656,29 +643,51 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                 </ul>
               </div>
               <div>
-                <p
-                  className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
-                  )}
-                >
-                  Zoho
+                <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                  Email Solutions
                 </p>
 
-                <ul className="space-y-2">
+                <ul class="space-y-2">
                   <li className="text-sm menu-bold">
                     <MenuItem
-                      menuName="Zoho CRM"
-                      menuDesc="Streamline sales and customer engagement with automation"
-                      href="/zoho-crm"
+                      menuName="Zoho Mail hosting"
+                      menuDesc="Optimize Your Business with Zoho Mail Hosting"
+                      href="/zoho-mail"
                       handleClick={handleClick}
                     >
-                      <Image
-                        src={"/images/header/zcrm.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/zohom.png"
+                          alt="zoho"
+                          width={40}
+                          height={40}
+                        />
+                      </div>
+                    </MenuItem>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <p className="text-[14px] text-gray-600 font-medium mb-4 px-5">
+                  Cloud Services
+                </p>
+
+                <ul class="space-y-2">
+                  <li className="text-sm menu-bold">
+                    <MenuItem
+                      menuName="AWS Services"
+                      menuDesc="Harness Powerful Cloud Technology for Any Scale"
+                      href="/aws"
+                      handleClick={handleClick}
+                    >
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/aws.png"
+                          alt="zoho"
+                          width={40}
+                          height={40}
+                        />
+                      </div>
                     </MenuItem>
                   </li>
                   <li className="text-sm menu-bold">
@@ -704,86 +713,14 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                       href="/zoho-mail/"
                       handleClick={handleClick}
                     >
-                      <Image
-                        src={"/images/header/zmail.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
-                    </MenuItem>
-                  </li>
-                  <li className="text-sm menu-bold">
-                    <MenuItem
-                      menuName="Zoho Workplace"
-                      menuDesc="Integrated tools for seamless team collaboration"
-                      href="/zoho/"
-                      handleClick={handleClick}
-                    >
-                      <Image
-                        src={"/images/header/zws.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
-                    </MenuItem>
-                  </li>
-                </ul>
-              </div>
-              <div>
-                <p
-                  className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
-                    poppinsfont
-                  )}
-                >
-                  Others
-                </p>
-
-                <ul className="space-y-2">
-                  <li className="text-sm menu-bold">
-                    <MenuItem
-                      menuName="Amazon Web Services"
-                      menuDesc="Harness power from cloud technology for any scale"
-                      href="/aws"
-                      handleClick={handleClick}
-                    >
-                      <Image
-                        src={"/images/header/aws.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
-                    </MenuItem>
-                  </li>
-                  <li className="text-sm menu-bold">
-                    <MenuItem
-                      menuName="Adobe"
-                      menuDesc="Bring your creative ideas to life with adobe creative cloud"
-                      href="/adobe/"
-                      handleClick={handleClick}
-                    >
-                      <Image
-                        src={"/images/header/acc.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
-                    </MenuItem>
-                  </li>
-               
-                  <li className="text-sm menu-bold">
-                    <MenuItem
-                      menuName="Zoom"
-                      menuDesc="Seamless video conferencing and collaboration"
-                      href="/zoom/"
-                      handleClick={handleClick}
-                    >
-                      <Image
-                        src={"/images/header/zoom.svg"}
-                        width={32}
-                        height={32}
-                        alt="Google Workspace"
-                      />
+                      <div className="h-[40px] w-[40px]">
+                        <Image
+                          src="/images/navbar/gcloud.png"
+                          alt="zoho"
+                          width={40}
+                          height={40}
+                        />
+                      </div>
                     </MenuItem>
                   </li>
           
