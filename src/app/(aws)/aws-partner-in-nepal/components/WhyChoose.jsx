@@ -49,7 +49,7 @@ const WhyChoose = () => {
                 </h3>
                 <p
                   className={
-                    "text-sm sm:text-base lg:text-lg sm:leading-7 text-[#404040] max-w-[488px] pt-2 "
+                    "text-sm sm:text-base sm:leading-7 text-[#404040] max-w-[488px] pt-2 "
                   }
                 >
                   {item.description}

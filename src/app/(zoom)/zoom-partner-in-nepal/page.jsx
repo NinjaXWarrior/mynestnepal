@@ -11,6 +11,7 @@ import TextMarquee from "./components/TextMarquee";
 import WhyChoose from "./components/WhyChoose";
 import ZoomPlansBenefits from "./components/ZoomBenefits";
 import ZoomServicesSection from "./components/ZoomFeatures";
+import OtherPartners from "@/components/reusables/OtherPartners";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -51,6 +52,7 @@ export default function Page() {
       <ZoomPlansBenefits />
       <Why />
       {/* <FAQS /> */}
+      <OtherPartners />
       <Footer />
     </main>
   );

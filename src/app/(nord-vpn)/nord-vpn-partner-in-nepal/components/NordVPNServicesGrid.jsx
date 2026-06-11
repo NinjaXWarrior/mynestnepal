@@ -237,7 +237,7 @@ const NordVPNServicesGrid = () => {
                         </div>
 
                         {/* Antivirus Premium Feature Panel Card */}
-                        <div className="rounded-3xl border border-slate-200/40 shadow-sm overflow-hidden h-[310px] lg:h-[310px] w-full relative bg-slate-900">
+                        <div className="rounded-3xl overflow-hidden min-h-[310px] lg:min-h-[380px] w-full relative bg-slate-900">
                             <Image
                                 src={ZOOM_SERVICES_DATA.col4.dashboardVisual}
                                 alt="System firewall anti-malware tracking interface monitoring module"

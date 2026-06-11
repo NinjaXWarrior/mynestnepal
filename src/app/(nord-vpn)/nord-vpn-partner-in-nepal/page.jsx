@@ -21,6 +21,7 @@ import NordVPNServicesGrid from "./components/NordVPNServicesGrid";
 import ServicesSection from "./components/ServicesSection";
 import TopHeader from '@/components/TopHeader'
 import GradientWrapper from "./components/GradientWrapper";
+import OtherPartners from "@/components/reusables/OtherPartners";
 
 
 export const metadata = {
@@ -48,28 +49,25 @@ export const metadata = {
 const page = () => {
   return (
     <div>
-      <GradientWrapper
-        gradientUrl="/revamp/nord-vpn/hero-bg.webp"
-        customGradientStyle={{
-          minHeight: "95vh",
-          backgroundImage: `linear-gradient(180deg, #000A25 24%, rgba(0, 10, 37, 0) 84%)`,
-          backgroundRepeat: "no-repeat",
-          backgroundSize: "100% 800px"
-        }}
-        // CHANGE: Lower opacity (e.g., 30%-50%) so the CSS gradient is visible
-        gradientClassName={"opacity-100"}
-        whiteOverlay={false}
-      >
-        <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
-        <Header
-          desktopNavTextClassName="text-[#fff]"
-          desktopNavHoverClassName="hover:text-[#fff]/80"
-        />
-        <div className="min-h-[75vh] items-center justify-center flex">
-
-          <Hero />
-        </div>
-      </GradientWrapper>
+     <GradientWrapper
+  gradientUrl="/revamp/nord-vpn/hero-bg.webp" // Used for XL screens and above
+  mobileGradientUrl="/revamp/nord-vpn/bg-medium.webp" // CHANGE: Add your path for below XL screens
+  customGradientStyle={{
+    minHeight: "95vh",
+    background: "linear-gradient(188.64deg, #000A25 -0.81%, rgba(0, 10, 37, 0) 68.06%);"
+  }}
+  gradientClassName={"opacity-100"}
+  whiteOverlay={false}
+>
+  <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
+  <Header
+    desktopNavTextClassName="text-[#fff]"
+    desktopNavHoverClassName="hover:text-[#fff]/80"
+  />
+  <div className="min-h-[75vh] items-center justify-center flex">
+    <Hero />
+  </div>
+</GradientWrapper>
 
       <SEOScript />
       <SEOSchema />
@@ -88,7 +86,7 @@ const page = () => {
       {/* <Complete /> */}
       {/* <Turn /> */}
       <Why />
-      <FAQS />
+      <OtherPartners />
       <Footer />
     </div>
   );

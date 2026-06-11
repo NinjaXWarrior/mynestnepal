@@ -31,7 +31,7 @@ export default function Footer() {
                   src="/ads/nest-logo.png"
                   alt="nest logo"
                   width={300}
-                height={500}
+                  height={500}
                 />
               </div>
             </div>

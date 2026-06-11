@@ -11,6 +11,7 @@ import WhyChoose from "./components/WhyChoose";
 import WorkSpace from "./components/Work-Space";
 import WorkspaceSegments from "./components/WorkspaceSegments";
 import WorkspaceServices from "./components/WorkspaceService";
+import OtherPartners from "@/components/reusables/OtherPartners";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -52,6 +53,8 @@ const page = () => {
       <GoogleCloudPlans />
       <Why />
       {/* <FAQS /> */}
+      <OtherPartners />
+
       <Footer />
     </main>
   );
