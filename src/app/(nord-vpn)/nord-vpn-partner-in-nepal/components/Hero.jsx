@@ -28,6 +28,7 @@ function Hero() {
               <p className={"pb-5 font-medium text-xs leading-4 "}>
                 <span className="text-white! aws-badge-gradient px-3 py-2 rounded-md text-[14px] font-medium">
                   Nord VPN Partner
+                  Nord VPN Partner
                 </span>
               </p>
               <h1
@@ -46,30 +47,39 @@ function Hero() {
               </p>
 
               <div className="flex flex-col sm:flex-row mt-7 gap-3 sm:gap-6">
+              <div className="flex flex-col sm:flex-row mt-7 gap-3 sm:gap-6">
 
                 <HoverButton
-                  href="/nord-vpn-in-nepal/#plans"
+                  href="#plans"
                   aria-label="View available web hosting plans"
                   className="rounded-lg bg-[#E02F1F] text-white"
                   variant="default">
                   View plans
+                  View plans
                 </HoverButton>
+
 
 
                 <HoverButton
                   onClick={() => setIsModalOpen(true)}
+                  onClick={() => setIsModalOpen(true)}
                   aria-label="View available web hosting plans"
+                  className="border border-white text-white hover:bg-transparent"
                   className="border border-white text-white hover:bg-transparent"
                   variant="outline">
                   <span className="flex items-center gap-2">
                     Get a Quotation
+                    Get a Quotation
                     <MoveUpRight aria-hidden="true" size={14} />
                   </span>
 
+
                 </HoverButton>
+
 
               </div>
 
+              <div className="relative mt-10">
               <div className="relative mt-10">
                 <div className="flex items-center relative justify-start h-full w-full">
                   <Image

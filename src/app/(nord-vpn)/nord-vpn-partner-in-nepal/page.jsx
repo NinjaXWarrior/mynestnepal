@@ -45,8 +45,7 @@ const page = () => {
         mobileGradientUrl="/revamp/nord-vpn/bg-medium.webp" // CHANGE: Add your path for below XL screens
         customGradientStyle={{
           minHeight: "95vh",
-          background: "linear-gradient(188.64deg, rgba(0, 10, 37, 0.9) 0%, rgba(0, 10, 37, 0.4) 50%, rgba(0, 10, 37, 0) 100%)"
-
+          background: "linear-gradient(188.64deg, #000A25 -0.81%, rgba(0, 10, 37, 0) 68.06%);"
         }}
         gradientClassName={"opacity-100"}
         whiteOverlay={false}

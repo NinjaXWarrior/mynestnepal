@@ -1,7 +1,8 @@
-"use client";
+"use client"
+import { cn } from "@/lib/utils"; // Import your utility helper
 
 const HoverButton = ({
-  variant = "primary",
+  variant = 'primary',
   children,
   className = "",
   href, // 1. Accept an href prop
@@ -11,19 +12,20 @@ const HoverButton = ({
     "px-6 py-3 inline-block overflow-hidden relative rounded-md transition-colors duration-300 text-center";
 
   const variantStyles = {
-    primary: "bg-blue-600 text-white hover:bg-blue-700",
-    outline: "border border-blue-600 text-blue-600",
+    primary: 'bg-blue-600 text-white hover:bg-blue-700',
+    outline: 'border border-blue-600 text-blue-600 hover:bg-blue-50',
   };
 
-  const combinedClasses = `${baseStyles} ${variantStyles[variant]} group ${className}`;
-
-  // 2. Define the inner content so we don't repeat code
-  const innerContent = (
-    <button>
+  return (
+    <button
+      // cn resolves conflicts automatically. If className has "bg-[#F18C46]", bg-blue-600 gets erased!
+      className={cn(baseStyles, variantStyles[variant], "group", className)}
+      {...props}
+    >
       {/* Hidden text for layout */}
-      <span className="text-transparent">{children}</span>
+      <span className="text-transparent block">{children}</span>
 
-      {/* Original text sliding out */}
+      {/* Text layer sliding out */}
       <span className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-nowrap group-hover:rotate-15 group-hover:translate-y-1 group-hover:translate-x-[150%] transition-all duration-300">
         {children}
       </span>

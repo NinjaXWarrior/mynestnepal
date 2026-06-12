@@ -18,12 +18,11 @@ const partnersLogos = [
 
 const tripledLogos = [...partnersLogos, ...partnersLogos, ...partnersLogos]
 
-export default function OtherPartners({
-    cardClassName = "bg-[#F7F7F7]"
-}) {
+export default function OtherPartners() {
     const [emblaRef, emblaApi] = useEmblaCarousel(
         {
             loop: true,
+            align: 'start',
             dragFree: true
         },
         [
@@ -31,6 +30,7 @@ export default function OtherPartners({
                 speed: 2,
                 stopOnInteraction: true,   // allows drag to take control
                 stopOnMouseEnter: false,   // we handle this manually
+                startDelay: 0
             })
         ]
     );
@@ -69,8 +69,7 @@ export default function OtherPartners({
                     <Link
                         key={`mobile-${partner.id}`}
                         href={partner.link}
-    
-                        className={`relative flex flex-col items-center justify-center bg-[#F7F7F7] rounded-md  border border-slate-100 px-3 py-5 transition-all duration-300 active:scale-95 ${cardClassName}`}
+                        className='relative flex flex-col items-center justify-center bg-[#F7F7F7] rounded-md  border border-slate-100 px-3 py-5 transition-all duration-300 active:scale-95'
                     >
                         <div className='relative w-full min-h-10 p-1'>
                             <Image
@@ -102,9 +101,9 @@ export default function OtherPartners({
                             >
                                 <Link
                                     href={partner.link}
-                                    className={`relative flex items-center justify-center group  rounded-xl p-6 border border-slate-100 py-12 group hover:shadow-md hover:border-slate-200 block w-full ${cardClassName}`}
+                                    className='relative flex items-center justify-center bg-[#F7F7F7] rounded-xl p-6 border border-slate-100 py-12 group hover:shadow-md hover:border-slate-200 block w-full'
                                 >
-                                    <ArrowUpRight className='absolute top-3 hidden group-hover:block transition-all duration-200 right-3   group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-200 w-5 h-5' />
+                                    <ArrowUpRight className='absolute top-3 right-3 text-slate-600 group-hover:text-slate-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-200 w-5 h-5' />
                                     <div className='relative w-full h-14 p-2'>
                                         <Image
                                             src={partner.logoSrc}
