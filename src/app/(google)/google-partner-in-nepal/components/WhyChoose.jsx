@@ -15,6 +15,9 @@ const WhyChoose = () => {
         title: "Certified Google Expertise",
         description:
           "Our team helps businesses utilize Google productivity tools to enhance efficiency, improve communication, and enable secure, scalable digital collaboration.",
+        width: 37,
+        height: 37,
+        className: "size-7 md:size-[37px]",
       },
       {
         imgSrc: "/revamp/google/googlelogo.webp",
@@ -22,16 +25,23 @@ const WhyChoose = () => {
         title: "Complete Migration Support",
         description:
           "The team manages the entire transition, from setup and data migration to user onboarding, ensuring zero data loss and minimal operational disruption.",
+        width: 45,
+        height: 30,
+        className: "size-6 md:size-[30px] mx-1",
       },
       {
-        imgSrc: "/images/optimized/microsoft-partner/point3.png",
+        imgSrc: "/revamp/icons/localSupport.svg",
         alt: "Reliable Local Support in Nepal",
         title: "Reliable Local Support in Nepal",
         description:
           "Responsive local support is available for troubleshooting and optimization, ensuring smooth operations aligned with the corporate needs of Nepali businesses.",
+        width: 40,
+        height: 40,
+        className: "size-7 md:size-[37px]",
       },
     ],
   };
+
   return (
     <div className="container py-8 md:py-12">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-8">
@@ -57,9 +67,9 @@ const WhyChoose = () => {
                 <Image
                   src={item.imgSrc}
                   alt={item.alt}
-                  width={37}
-                  height={37}
-                  className="size-7 md:size-[37px]"
+                  width={item.width}
+                  height={item.height}
+                  className={item.className}
                 />
               </div>
               <div className="flex flex-col">
@@ -82,7 +92,17 @@ const WhyChoose = () => {
           ))}
         </div>
         <div className="flex lg:justify-center border border-gray-200 rounded-xl overflow-hidden items-center">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/vHrQ-Yd7XwI?si=IBGNlFCuI-3QAaXf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen className=" bg-white"></iframe>
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/vHrQ-Yd7XwI?si=IBGNlFCuI-3QAaXf"
+            title="YouTube video player"
+            frameBorder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+            className="bg-white"
+          ></iframe>
         </div>
       </div>
     </div>
