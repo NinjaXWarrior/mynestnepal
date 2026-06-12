@@ -23,9 +23,9 @@ const tabsData = [
         image: "/revamp/zoho/dashboard.png",
       },
       {
-        title: "Smart Insights",
+        title: "Easy Automation",
         content:
-          "Access real-time reports, performance dashboards, and useful analytics that help your team make faster decisions and identify new growth opportunities.",
+          "Automate repetitive business tasks such as follow-ups, workflows, approvals, and notifications to reduce manual effort and improve overall operational efficiency. ",
         image: "/revamp/zoho/dashboard.png",
       },
     ],
@@ -34,6 +34,7 @@ const tabsData = [
 
 export default function ZohoBenefits() {
   return (
+    <div className="min-h-[50vh]">
     <AccordionSection
       badge="Business Benefits"
       title="Why Choose Zoho for Your Business? "
@@ -41,8 +42,9 @@ export default function ZohoBenefits() {
       tabsData={tabsData}
       activeBarColor="#FFAA00"
       textColor="text-[#1F2937]"
-      badgeClassName="zoho-badge-gradient !text-black"
+      badgeClassName="bg-[linear-gradient(90deg,rgba(255,175,15,0.27)_0%,rgba(255,118,5,0.27)_100%)] !text-black"
       className="mb-10"
     />
+    </div>
   );
 }

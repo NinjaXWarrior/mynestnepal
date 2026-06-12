@@ -48,10 +48,9 @@ export default function Page() {
       <ZoomServicesSection />
       <FeatureFAQ />
       <GridSections />
-      {/* <CTA /> */}
+      <CTA />
       <ZoomPlansBenefits />
       <Why />
-      {/* <FAQS /> */}
       <OtherPartners />
       <Footer />
     </main>

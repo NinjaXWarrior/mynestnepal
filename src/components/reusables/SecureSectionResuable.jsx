@@ -30,7 +30,7 @@ const SecureSectionReusable = ({
         className={`w-full flex flex-col gap-5 row-start-1 ${reverse ? "lg:col-start-2" : "lg:col-start-1"
           }`}
       >
-        <p className={`${tagColor ? tagColor : "text-[#2267EE]"} -mb-2`}>{tag}</p>
+        <p className={`${tagColor ? tagColor : "text-[#2267EE]"} -mb-2 font-medium ` }>{tag}</p>
         <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[40px] leading-[110%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-2xl">
           {title}
         </h3>
@@ -68,7 +68,7 @@ const SecureSectionReusable = ({
         {btnShow && (
           <Link
             href={btn_link}
-            className={`text-[14px] md:text-[16px] font-medium w-fit px-5 py-2.5 rounded-lg mt-3 hover:scale-105 transition-transform duration-200 ${btnClass}`}
+            className={`text-[14px] flex gap-2 items-center md:text-[16px] font-medium w-fit px-5 py-2.5 rounded-lg mt-3 hover:scale-105 transition-transform duration-200 ${btnClass}`}
           >
             {btnText}
           </Link>

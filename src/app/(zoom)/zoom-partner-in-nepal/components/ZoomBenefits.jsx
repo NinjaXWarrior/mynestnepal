@@ -519,7 +519,7 @@ export default function ZoomPlansBenefits() {
         {/* Centered Heading Section */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <h2 className="">What’s So Great about our Zoom plans?</h2>
-          <p className="text-gray-500 text-sm md:text-base leading-relaxed">
+          <p className="text-gray-500 text-base leading-relaxed">
             Seamless video meetings, webinars, and team chat, all with local
             support.
           </p>
@@ -543,7 +543,7 @@ export default function ZoomPlansBenefits() {
               </h3>
 
               {/* Description */}
-              <p className="text-gray-600 text-[15px] leading-relaxed font-normal">
+              <p className="text-gray-600 text-[16px]! leading-relaxed font-normal">
                 {benefit.description}
               </p>
             </div>

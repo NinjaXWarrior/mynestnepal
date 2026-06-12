@@ -15,7 +15,7 @@ const HoverButton= ({
 
   return (
     <button
-      className={`${baseStyles} ${variantStyles[variant]} group ${className}`}
+      className={`${baseStyles} ${variantStyles[variant]} group flex items-center ${className}`}
       {...props}
     >
       {/* Hidden text for layout */}

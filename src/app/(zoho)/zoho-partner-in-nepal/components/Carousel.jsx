@@ -2,6 +2,8 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
+import HoverButton from "@/components/ui/HoverButton";
+import Link from "next/link";
 
 export default function StaggeredCarousel() {
   const [activeIndex, setActiveIndex] = useState(3); // Centered default (Zoho CRM)
@@ -104,41 +106,43 @@ export default function StaggeredCarousel() {
   }, [isHovered]);
 
   return (
-    <section className="w-full py-4 lg:py-24 lg:pb-10 px-4 overflow-hidden flex flex-col items-center justify-between relative">
+    <section className="w-full py-4 lg:py-24 lg:pb-10 sm:px-4 overflow-hidden flex flex-col items-center justify-between relative">
       {/* Top Section Copy */}
       <div className="flex flex-col items-center justify-center text-center space-y-4 z-10">
         <span className="bg-slate-200 text-slate-700 text-sm font-semibold px-4 py-1.5 rounded-full tracking-wide">
           Our Services
         </span>
-        <h2 className="">What Zoho Services Do We Provide</h2>
-        <a href="#all-products">
-          <button className="bg-[#0066FF] hover:bg-[#0066FF] text-white font-medium text-sm! px-5 py-2.5 rounded-xl flex items-center gap-2 transition active:scale-95">
-            Explore all products
-            <span>
+        <h2 className="">What Zoho Services Do We Provide ?</h2>
+        <Link href="#all-products">
+          <HoverButton className="bg-[#0066FF]  hover:bg-[#0066FF] text-white font-medium text-sm! px-5 py-2.5 rounded-md flex! items-center gap-2 transition active:scale-95">
+            <div className="flex gap-2 items-center">
+              Explore all products
+            <span className="i-2">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
                 height="24"
-                className="shrink-0 size-5"
+                className="shrink-0size-5"
                 viewBox="0 0 24 24"
                 fill="none"
               >
                 <path
                   d="M4.96326 11.9109L18.8594 11.9109M11.9113 18.859L18.8594 11.9109L11.9113 4.96289"
-                  stroke="white"
+                  stroke="currentColor"
                   strokeWidth="1.48887"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
               </svg>
             </span>
-          </button>
-        </a>
+            </div>
+          </HoverButton>
+        </Link>
       </div>
 
       {/* Carousel View - Desktop (lg and above, 1024px+) */}
       <div
-        className="hidden lg:block relative w-full container h-115 mt-12"
+        className="hidden lg:block relative w-full  container h-115 mt-24 px-0!"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
@@ -175,7 +179,7 @@ export default function StaggeredCarousel() {
                     "transform 1s cubic-bezier(0.22, 1, 0.36, 1), opacity 1s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 1s cubic-bezier(0.22, 1, 0.36, 1)",
                   willChange: "transform, opacity",
                 }}
-                className={`absolute top-0 w-112.5 h-112.5 ${product.textColor} rounded-[28px] pt-6 px-5 xl:px-8 xl:pt-8 flex flex-col justify-between overflow-hidden shadow-xl border-white/10 cursor-pointer select-none`}
+                className={`absolute top-0 w-112.5 h-112.5 ${product.textColor} rounded-[28px] pt-6 px-5 xl:px-8 xl:pt-8 flex flex-col justify-between overflow-hidden  border-white/10 cursor-pointer select-none`}
               >
                 {/* Card Header Info */}
                 <div className="space-y-3">
@@ -219,10 +223,10 @@ export default function StaggeredCarousel() {
               key={product.id}
               style={{
                 backgroundImage: `url(${product.bgImage})`,
-                backgroundSize: "cover",
+                backgroundSize: "110vw",
                 backgroundPosition: "center",
               }}
-              className={`w-full h-[400px] ${product.textColor} rounded-[28px] pt-6 px-5 flex flex-col justify-between overflow-hidden shadow-xl border-white/10`}
+              className={`w-full h-[400px] ${product.textColor} rounded-3xl sm:rounded-[28px] pt-6 px-4 sm:px-5 flex flex-col justify-between overflow-hidden  border-white/10`}
             >
               {/* Card Header Info */}
               <div className="space-y-3">
@@ -236,7 +240,7 @@ export default function StaggeredCarousel() {
 
               {/* Dynamic Inner Simulated Workspace Dashboards */}
               <div
-                className={`${index !== 6 && "w-[108%] translate-x-10"} h-48 text-slate-700 border-t border-x border-slate-200/50 flex items-center justify-center`}
+                className={`${index !== 6 && "w-[108%] translate-x-5"} h-48 text-slate-700 flex items-center justify-center`}
               >
                 {product.image ? (
                   <div className="w-full h-full flex items-center justify-center">
@@ -245,7 +249,7 @@ export default function StaggeredCarousel() {
                       alt={product.title}
                       width={520}
                       height={460}
-                      className={`${index !== 6 ? "h-full w-[120%] object-cover object-left" : "h-48 object-contain -translate-y-2 object-center"}`}
+                      className={`${index !== 6 ? "h-full w-[120%] object-cover object-top" : "h-48 object-contain -translate-y-2 object-center"}`}
                     />
                   </div>
                 ) : (
