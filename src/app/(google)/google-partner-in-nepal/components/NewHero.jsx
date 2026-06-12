@@ -23,6 +23,14 @@ export default function NewHero() {
 
   return (
     <section className="relative w-full flex items-center overflow-hidden px-6 py-8 md:px-16 lg:px-24 lg:py-16">
+      <Image
+        src="/revamp/google/gradient.webp"
+        alt="Background Pattern"
+        fill 
+        quality={80}
+        priority={false}
+        className="object-cover object-center -z-10 pointer-events-none"
+      />
       {/* Parent Grid Container */}
       <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:items-stretch items-center relative z-10">
         {/* Left Side: Content Column */}
@@ -46,9 +54,8 @@ export default function NewHero() {
 
           <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
             <a
-              href="https://wa.me/+9779815111199"
+              href="/g-suite#plans"
               className="w-full sm:w-auto"
-              target="_blank"
               rel="noopener noreferrer"
             >
               <HoverButton className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold rounded-lg transition text-center w-full sm:w-auto text-sm">
@@ -60,7 +67,7 @@ export default function NewHero() {
               variant="outline"
               onClick={() => setIsModalOpen(true)}
               aria-label="Get a quotation"
-              className="bg-white/40 hover:bg-white/60 active:bg-white/80 text-gray-800 font-semibold rounded-lg border border-gray-300 transition w-full sm:w-auto text-sm flex items-center justify-center gap-2"
+              className=" text-gray-700 font-semibold rounded-lg border border-gray-500 transition w-full sm:w-auto text-sm flex items-center justify-center gap-2"
             >
               <span className="flex items-center justify-center gap-2">
                 <span>Get a quotation</span>
@@ -83,7 +90,7 @@ export default function NewHero() {
                   key={idx}
                   className="relative hover:z-10 transition-all duration-200"
                 >
-                  <div className="size-14 md:size-16 overflow-hidden rounded-full bg-white flex items-center justify-center hover:scale-110 transition shadow-md border-2 border-white">
+                  <div className="size-14 md:size-16 overflow-hidden rounded-full bg-white flex items-center justify-center hover:scale-110 transition">
                     <Image
                       src={product.icon}
                       alt={product.name}

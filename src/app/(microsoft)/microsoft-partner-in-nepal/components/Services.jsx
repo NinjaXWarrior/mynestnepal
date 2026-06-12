@@ -9,7 +9,7 @@ const Services = () => {
             "font-regular text-base rounded-full text-center bg-[linear-gradient(90deg,rgba(33,123,254,0.304)_-142.06%,rgba(7,142,251,0.304)_-12.46%,rgba(172,135,235,0.304)_101%,rgba(238,77,93,0.304)_306.6%)] w-fit mx-auto px-4 py-1"
           }
         >
-          Our Features
+          Our Services
         </p>
         <div className="flex flex-col items-center justify-center gap-3 sm:gap-5 pt-2 pb-8">
           <h2

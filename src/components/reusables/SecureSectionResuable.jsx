@@ -2,6 +2,7 @@ import { Check } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
+import HoverButton from "../ui/HoverButton";
 
 const SecureSectionReusable = ({
   title,
@@ -19,7 +20,7 @@ const SecureSectionReusable = ({
   btnText = "Buy a domain",
   btnClass = "bg-[#3174F0] text-white ",
   iconClass,
-  badge
+  badge,
 }) => {
   return (
     <div
@@ -27,28 +28,35 @@ const SecureSectionReusable = ({
     >
       {/* Text content — always row 1 on mobile, col 1 or col 2 on desktop via order */}
       <div
-        className={`w-full flex flex-col gap-5 row-start-1 ${reverse ? "lg:col-start-2" : "lg:col-start-1"
-          }`}
+        className={`w-full flex flex-col gap-5 row-start-1${
+          reverse ? "lg:col-start-2" : "lg:col-start-1"
+        }`}
       >
-        <p className={`${tagColor ? tagColor : "text-[#2267EE]"} -mb-2 font-medium ` }>{tag}</p>
-        <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[40px] leading-[110%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-2xl">
+        <p
+          className={`${tagColor ? tagColor : "text-[#2267EE]"} -mb-2 text-[14px] font-medium tracking-wide`}
+        >
+          {tag}
+        </p>
+        <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[40px] leading-tight sm:leading-snug lg:leading-tight xl:max-w-[500px] 2xl:max-w-2xl">
           {title}
         </h3>
-        <p className="font-[400] text-[14px] md:text-[17px] 2xl:text-[18px] leading-[130%] md:leading-[140%] xl:leading-[145%] 2xl:leading-[155%] tracking-[0px] xl:max-w-xl 2xl:max-w-3xl text-justify md:text-left lg:text-justify xl:text-left">
+        <p className="font-[400] text-[14px] md:text-[17px] 2xl:text-[18px] leading-relaxed md:leading-relaxed xl:leading-relaxed 2xl:leading-relaxed xl:max-w-xl 2xl:max-w-2xl text-justify md:text-left lg:text-justify xl:text-left">
           {content}
         </p>
         <div className="space-y-3 mt-2">
           {list?.map((feature, index) => {
-            const featureTitle = typeof feature === "string" ? feature : feature?.title ?? "";
+            const featureTitle =
+              typeof feature === "string" ? feature : (feature?.title ?? "");
             return (
               <div key={index} className="flex gap-2.5 items-center">
                 <div
-                  className={`text-white rounded-full p-0.5 flex justify-center items-center ${checkBg ? checkBg : "bg-[#3174F0]"
-                    }`}
+                  className={`text-white rounded-full p-0.5 flex justify-center items-center ${
+                    checkBg ? checkBg : "bg-[#3174F0]"
+                  }`}
                 >
-                  <Check className="size-[9px] mx-auto" />
+                  <Check className="size-[12px] mx-auto" />
                 </div>
-                <p className="font-[400] text-[14px] md:text-[15px] 2xl:text-[16px] leading-[120%] 2xl:leading-[115%] tracking-[0px] 2xl:text-justify">
+                <p className="font-[400] text-[14px] md:text-[15px] 2xl:text-[16px] leading-normal 2xl:leading-relaxed max-w-lg">
                   {featureTitle.includes(":") ? (
                     <>
                       <span className="font-semibold text-[#111]">
@@ -68,16 +76,20 @@ const SecureSectionReusable = ({
         {btnShow && (
           <Link
             href={btn_link}
-            className={`text-[14px] flex gap-2 items-center md:text-[16px] font-medium w-fit px-5 py-2.5 rounded-lg mt-3 hover:scale-105 transition-transform duration-200 ${btnClass}`}
           >
-            {btnText}
+            <HoverButton
+              className={`text-[14px] md:text-[16px] font-medium w-fit px-5 py-2.5 rounded-lg mt-3 ${btnClass}`}
+            >
+              {btnText}
+            </HoverButton>
           </Link>
         )}
       </div>
 
       <div
-        className={`row-start-2 lg:row-start-1 ${reverse ? "lg:col-start-1" : "lg:col-start-2"
-          }`}
+        className={`row-start-2 lg:row-start-1 ${
+          reverse ? "lg:col-start-1" : "lg:col-start-2"
+        }`}
       >
         <Image
           quality={95}

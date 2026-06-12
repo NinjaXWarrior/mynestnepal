@@ -6,11 +6,11 @@
         "title": "Empowering Local Enterprises with High-Performance Hosting in Nepal",
         "content": "Unreliable or slow hosting can significantly impact user experience. As a Nepal-based hosting provider, we deliver high-speed NVMe servers hosted in local data centers. We serve Nepali startups and businesses with web hosting and reliable VPS solutions, along with local payment options and 24/7 customer support.",
         "image": "/images/optimized/microsoft-partner/leftright.png",
-        "btn_link": "/web-hosting/#plans",
+        "btn_link": "https://api.whatsapp.com/send?phone=9779815111199",
         "checkBg": "bg-[#EB3C00]",
         "tagColor": "text-[#EB3C00]",
         "btnText": "Whatsapp Now",
-        "btnClass": "bg-[#EB3C00] text-white ",
+        "btnClass": "bg-[#EB3C00]! text-white ",
         "reverse": false,
         "features": [
           {
@@ -29,11 +29,11 @@
         "title": "Advanced Security Measures to Protect Your Cloud Hosted Data",
         "content": "Keep your website secure with enterprise-grade security, advanced firewall protection, and reliable DDoS defense against online threats. Your data stays protected with daily backups, malware protection, and secure cloud infrastructure, ensuring safe performance and maximum uptime.",
         "image": "/images/optimized/microsoft-partner/rightleft.png",
-        "btn_link": "/cloud-hosting/#plans",
-        "tagColor": "text-[#EB3C00]",
+        "btn_link": "https://api.whatsapp.com/send?phone=9779815111199",
+        "tagColor": "text-[#0067FF]",
         "btnText": "Whatsapp Now",
-        "checkBg": "bg-[#37482D]",
-        "btnClass": "bg-[#37482D] text-white ",
+        "checkBg": "bg-[#0067FF]",
+        "btnClass": "bg-[#0067FF] text-white ",
 
         "reverse": true,
         "features": [
