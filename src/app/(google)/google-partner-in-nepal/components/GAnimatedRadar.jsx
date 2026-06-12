@@ -1,31 +1,55 @@
 "use client";
 
+/* cspell:ignore gdrive gicon */
+import React from "react";
 import Image from "next/image";
 
-const centerIcon = "/revamp/google/gicon3.png";
+const centerIcon = "/revamp/google/gdrive.webp";
 
-// 1. Updated configuration array with optional custom widths and heights
 const iconConfigs = [
-  { img: "/revamp/google/gicon1.png", width: 40, height: 40 },
+  { img: "/revamp/google/gicon1.png" },
   { img: "/revamp/google/gicon7.png" },
-  { img: "/revamp/google/gicon5.png", width: 50, height: 50 },
+  { img: "/revamp/google/gicon5.png" },
   { img: "/revamp/google/gicon2.png" },
   { img: "/revamp/google/gicon6.png" },
-  { img: "/revamp/google/gicon7.png", width: 50, height: 50 },
+  { img: "/revamp/google/gicon7.png" },
   { img: "/revamp/google/gicon5.png" },
-  { img: "/revamp/google/gicon6.png", width: 50, height: 50 },
-  { img: "/revamp/google/gicon4.png", width: 50, height: 50 },
+  { img: "/revamp/google/gicon6.png" },
+  { img: "/revamp/google/gicon4.png" },
   { img: "/revamp/google/gicon8.png" },
+
+  // { img: "/revamp/google/gsvg1.svg" },
+  // { img: "/revamp/google/gsvg2.svg" },
+  // { img: "/revamp/google/gsvg3.svg" },
+  // { img: "/revamp/google/gsvg4.svg" },
+  // { img: "/revamp/google/gsvg5.svg" },
+  // { img: "/revamp/google/gsvg6.svg" },
+  // { img: "/revamp/google/gsvg7.svg" },
+  // { img: "/revamp/google/gsvg8.svg" },
+  // { img: "/revamp/google/gsvg9.svg" },
+  // { img: "/revamp/google/gsvg10.svg" },
+
 ];
 
 export default function GAnimated() {
   const orbitCount = 2;
   const orbitGap = 8;
-  const iconsPerOrbit = Math.ceil(iconConfigs.length / orbitCount); // Exactly 5 based on your 10 items!
+  const iconsPerOrbit = Math.ceil(iconConfigs.length / orbitCount);
 
   return (
     <section className="relative mx-auto h-screen flex items-center justify-center bg-transparent">
-      <div className="relative  min-w-125 w-full h-full flex items-center justify-center overflow-hidden">
+      <style>{`
+        @keyframes ferrisWheel {
+          from {
+            transform: translate(-50%, -50%) rotate(0deg) translateX(var(--orbit-radius)) rotate(0deg);
+          }
+          to {
+            transform: translate(-50%, -50%) rotate(360deg) translateX(var(--orbit-radius)) rotate(-360deg);
+          }
+        }
+      `}</style>
+
+      <div className="relative min-w-125 w-full h-full flex items-center justify-center overflow-hidden">
         {/* Center Circle */}
         <div className="w-34 h-34 rounded-full bg-gray-50 shadow-lg flex items-center justify-center z-10">
           <Image
@@ -39,18 +63,17 @@ export default function GAnimated() {
 
         {/* Generate Orbits */}
         {[...Array(orbitCount)].map((_, orbitIdx) => {
-          const size = `${10 + orbitGap * (orbitIdx + 1)}rem`;
-          const angleStep = (2 * Math.PI) / iconsPerOrbit;
-          const duration = 12 + orbitIdx * 6; // Dynamically grab rotation duration
+          const ringSize = `${10 + orbitGap * (orbitIdx + 1)}rem`;
+          const radius = `${(10 + orbitGap * (orbitIdx + 1)) / 2}rem`;
+          const duration = 12 + orbitIdx * 6;
 
           return (
             <div
               key={orbitIdx}
               className="absolute rounded-full border-2 border-gray-200 dark:border-gray-200"
               style={{
-                width: size,
-                height: size,
-                animation: `spinClockwise ${duration}s linear infinite`,
+                width: ringSize,
+                height: ringSize,
               }}
             >
               {iconConfigs
@@ -59,29 +82,22 @@ export default function GAnimated() {
                   orbitIdx * iconsPerOrbit + iconsPerOrbit,
                 )
                 .map((cfg, iconIdx) => {
-                  const angle = iconIdx * angleStep;
-
-                  // Pulling multiplier down to 44% keeps them nicely bounded within the orbit container ring
-                  const x = 50 + 50 * Math.cos(angle);
-                  const y = 50 + 50 * Math.sin(angle);
-
-                  // 2. Set dimensions dynamically, falling back to 48px if not provided
                   const finalWidth = cfg.width || 48;
                   const finalHeight = cfg.height || 48;
+                  const delay = -((iconIdx * duration) / iconsPerOrbit);
 
                   return (
                     <div
                       key={iconIdx}
-                      // 3. Moved width and height to style so they override Tailwind's w-12 h-12 dynamically
                       className="absolute"
                       style={{
-                        left: `${x}%`,
-                        top: `${y}%`,
+                        left: "50%",
+                        top: "50%",
                         width: `${finalWidth}px`,
                         height: `${finalHeight}px`,
-                        // Keep the -50%, -50% centering, but let CSS animation handle the rotation counter-balance
-                        transform: "translate(-50%, -50%)",
-                        animation: `spinCounterClockwise ${duration}s linear infinite`,
+                        animation: `ferrisWheel ${duration}s linear infinite`,
+                        animationDelay: `${delay}s`,
+                        "--orbit-radius": radius, 
                       }}
                     >
                       <Image
@@ -90,7 +106,6 @@ export default function GAnimated() {
                         fill
                         sizes={`${finalWidth}px`}
                         className="object-contain"
-                        priority={true}
                       />
                     </div>
                   );
@@ -99,28 +114,6 @@ export default function GAnimated() {
           );
         })}
       </div>
-
-      {/* Counter-balanced Animation Keyframes */}
-      <style jsx>{`
-        @keyframes spinClockwise {
-          from {
-            transform: rotate(0deg);
-          }
-          to {
-            transform: rotate(350deg);
-          }
-        }
-
-        @keyframes spinCounterClockwise {
-          from {
-            /* Must preserve the centering offset while counter-rotating */
-            transform: translate(-50%, -50%) rotate(0deg);
-          }
-          to {
-            transform: translate(-50%, -50%) rotate(-350deg);
-          }
-        }
-      `}</style>
     </section>
   );
 }

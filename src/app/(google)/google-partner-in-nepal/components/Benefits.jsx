@@ -64,7 +64,7 @@ const Benefits = () => {
               key={index}
               className=" flex flex-col justify-center items-center py-8"
             >
-              <div className="w-full flex flex-col md:items-center ">
+              <div className="w-full flex flex-col md:items-center px-4 ">
                 <div>
                   <div className="h-12 w-12 rounded-full flex justify-center items-center">
                     <Image
@@ -82,7 +82,7 @@ const Benefits = () => {
                   </p>
                   <p
                     className={
-                      "font-[400]  leading-5 text-[#3F3F3F] max-w-70 wrap-break-word "
+                      "font-[400] leading-5 text-[#3F3F3F] max-w-100 antialiased"
                     }
                   >
                     {data.description}
