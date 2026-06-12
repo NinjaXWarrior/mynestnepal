@@ -1,9 +1,12 @@
 'use client';
 
 import React, { useEffect, useCallback } from 'react'
+import React, { useEffect, useCallback } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
+import useEmblaCarousel from 'embla-carousel-react'
+import AutoScroll from 'embla-carousel-auto-scroll'
 import useEmblaCarousel from 'embla-carousel-react'
 import AutoScroll from 'embla-carousel-auto-scroll'
 
@@ -51,13 +54,29 @@ export default function OtherPartners() {
 
         return () => {
             emblaApi.off('pointerUp', onPointerUp);
+        if (!emblaApi) return;
+
+        // Resume auto-scroll after user finishes dragging
+        const onPointerUp = () => {
+            getAutoScroll()?.play();
         };
+
+        emblaApi.on('pointerUp', onPointerUp);
+
+        return () => {
+            emblaApi.off('pointerUp', onPointerUp);
+        };
+    }, [emblaApi, getAutoScroll]);
     }, [emblaApi, getAutoScroll]);
 
     const handleMouseEnter = () => getAutoScroll()?.stop();
     const handleMouseLeave = () => getAutoScroll()?.play();
+    const handleMouseEnter = () => getAutoScroll()?.stop();
+    const handleMouseLeave = () => getAutoScroll()?.play();
 
     return (
+        <section className='pb-16 w-full overflow-hidden px-4 md:px-0'>
+            <h2 className='text-center mb-10 text-2xl md:text-3xl font-bold text-slate-800'>
         <section className='pb-16 w-full overflow-hidden px-4 md:px-0'>
             <h2 className='text-center mb-10 text-2xl md:text-3xl font-bold text-slate-800'>
                 Checkout Our Other Partners
