@@ -104,11 +104,7 @@ export default function StaggeredCarousel() {
   }, [isHovered]);
 
   return (
-    <section
-      className="w-full  py-24 pb-28 px-4 xl:scale-115  overflow-hidden flex flex-col items-center justify-between  relative"
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
-    >
+    <section className="w-full py-4 lg:py-24 lg:pb-10 px-4 overflow-hidden flex flex-col items-center justify-between relative">
       {/* Top Section Copy */}
       <div className="flex flex-col items-center justify-center text-center space-y-4 z-10">
         <span className="bg-slate-200 text-slate-700 text-sm font-semibold px-4 py-1.5 rounded-full tracking-wide">
@@ -116,7 +112,7 @@ export default function StaggeredCarousel() {
         </span>
         <h2 className="">What Zoho Services Do We Provide</h2>
         <a href="#all-products">
-          <button className="bg-[#0066FF] hover:bg-[#0066FF] text-white font-medium text-sm! px-5 py-2.5 rounded-xl  flex items-center gap-2 transition active:scale-95">
+          <button className="bg-[#0066FF] hover:bg-[#0066FF] text-white font-medium text-sm! px-5 py-2.5 rounded-xl flex items-center gap-2 transition active:scale-95">
             Explore all products
             <span>
               <svg
@@ -140,55 +136,107 @@ export default function StaggeredCarousel() {
         </a>
       </div>
 
-      {/* Infinite Staggered Deck Component Frame */}
-      <div className="relative w-full container h-[460px] mt-12 flex items-center justify-center">
-        {products.map((product, index) => {
-          let offset = index - activeIndex;
-          if (offset < -Math.floor(products.length / 2)) {
-            offset += products.length;
-          } else if (offset > Math.floor(products.length / 2)) {
-            offset -= products.length;
-          }
+      {/* Carousel View - Desktop (lg and above, 1024px+) */}
+      <div
+        className="hidden lg:block relative w-full container h-115 mt-12"
+        onMouseEnter={() => setIsHovered(true)}
+        onMouseLeave={() => setIsHovered(false)}
+      >
+        <div className="relative w-full h-full xl:scale-115 flex items-center justify-center">
+          {products.map((product, index) => {
+            let offset = index - activeIndex;
+            if (offset < -Math.floor(products.length / 2)) {
+              offset += products.length;
+            } else if (offset > Math.floor(products.length / 2)) {
+              offset -= products.length;
+            }
 
-          const absOffset = Math.abs(offset);
+            const absOffset = Math.abs(offset);
 
-          // Straight card staggered layout translations
-          const translateX = offset * 135; // Uniform side space gaps
-          const scale = 1 - absOffset * 0.07;
-          const zIndex = 50 - absOffset; // Active card stays strictly on top
-          const translateY = absOffset * 10; // Subtle downward stagger alignment shift
-          const opacity = 1;
+            // Straight card staggered layout translations
+            const translateX = offset * 135; // Uniform side space gaps
+            const scale = 1 - absOffset * 0.07;
+            const zIndex = 50 - absOffset; // Active card stays strictly on top
+            const translateY = absOffset * 10; // Subtle downward stagger alignment shift
+            const opacity = 1;
 
-          return (
+            return (
+              <div
+                key={product.id}
+                onClick={() => setActiveIndex(index)}
+                style={{
+                  transform: `translateX(${translateX}px) translateY(${translateY}px) scale(${scale})`,
+                  zIndex: zIndex,
+                  backgroundImage: `url(${product.bgImage})`,
+                  backgroundSize: "120%",
+                  backgroundPosition: "center",
+                  opacity: opacity,
+                  transition:
+                    "transform 1s cubic-bezier(0.22, 1, 0.36, 1), opacity 1s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 1s cubic-bezier(0.22, 1, 0.36, 1)",
+                  willChange: "transform, opacity",
+                }}
+                className={`absolute top-0 w-112.5 h-112.5 ${product.textColor} rounded-[28px] pt-6 px-5 xl:px-8 xl:pt-8 flex flex-col justify-between overflow-hidden shadow-xl border-white/10 cursor-pointer select-none`}
+              >
+                {/* Card Header Info */}
+                <div className="space-y-3">
+                  <h3 className="text-xl md:text-2xl font-bold tracking-tight">
+                    {product.title}
+                  </h3>
+                  <p className="leading-relaxed line-clamp-4">
+                    {product.description}
+                  </p>
+                </div>
+
+                {/* Dynamic Inner Simulated Workspace Dashboards */}
+                <div
+                  className={`${index !== 6 && "w-[108%] sm:translate-x-10"} h-56 text-slate-700 border-t border-x border-slate-200/50 flex items-center justify-center`}
+                >
+                  {product.image ? (
+                    <div className="w-full h-full flex items-center justify-center">
+                      <Image
+                        src={product.image}
+                        alt={product.title}
+                        width={520}
+                        height={460}
+                        className={`${index !== 6 ? "h-80 sm:h-70 w-[120%] object-cover object-left" : "h-60 object-contain -translate-y-5 object-center"}`}
+                      />
+                    </div>
+                  ) : (
+                    <div className="text-xs text-slate-500">Preview</div>
+                  )}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Grid View - Mobile & Tablet (below 1024px) */}
+      <div className="lg:hidden w-full container mt-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          {products.map((product, index) => (
             <div
               key={product.id}
-              onClick={() => setActiveIndex(index)}
               style={{
-                transform: `translateX(${translateX}px) translateY(${translateY}px) scale(${scale})`,
-                zIndex: zIndex,
                 backgroundImage: `url(${product.bgImage})`,
-                backgroundSize: "120%",
+                backgroundSize: "cover",
                 backgroundPosition: "center",
-                opacity: opacity,
-                transition:
-                  "transform 1s cubic-bezier(0.22, 1, 0.36, 1), opacity 1s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 1s cubic-bezier(0.22, 1, 0.36, 1)",
-                willChange: "transform, opacity",
               }}
-              className={`absolute top-0 w-[300px] md:w-[450px] h-[450px] ${product.textColor} rounded-[28px] pt-6 px-5 xl:px-8 xl:pt-8 flex flex-col justify-between overflow-hidden shadow-xl  border-white/10 cursor-pointer select-none`}
+              className={`w-full h-[400px] ${product.textColor} rounded-[28px] pt-6 px-5 flex flex-col justify-between overflow-hidden shadow-xl border-white/10`}
             >
               {/* Card Header Info */}
               <div className="space-y-3">
-                <h3 className="text-xl md:text-2xl font-bold tracking-tight">
+                <h3 className="text-xl font-bold tracking-tight">
                   {product.title}
                 </h3>
-                <p className=" leading-relaxed  line-clamp-4">
+                <p className="leading-relaxed line-clamp-3 text-sm">
                   {product.description}
                 </p>
               </div>
 
               {/* Dynamic Inner Simulated Workspace Dashboards */}
               <div
-                className={`${index !== 6 && "w-[108%] translate-x-10 "} h-56  text-slate-700 border-t border-x border-slate-200/50 flex items-center justify-center`}
+                className={`${index !== 6 && "w-[108%] translate-x-10"} h-48 text-slate-700 border-t border-x border-slate-200/50 flex items-center justify-center`}
               >
                 {product.image ? (
                   <div className="w-full h-full flex items-center justify-center">
@@ -197,7 +245,7 @@ export default function StaggeredCarousel() {
                       alt={product.title}
                       width={520}
                       height={460}
-                      className={`${index !== 6 ? "h-70 w-[120%] object-cover object-left" : "h-60 object-contain -translate-y-5 object-center"} `}
+                      className={`${index !== 6 ? "h-full w-[120%] object-cover object-left" : "h-48 object-contain -translate-y-2 object-center"}`}
                     />
                   </div>
                 ) : (
@@ -205,8 +253,8 @@ export default function StaggeredCarousel() {
                 )}
               </div>
             </div>
-          );
-        })}
+          ))}
+        </div>
       </div>
     </section>
   );

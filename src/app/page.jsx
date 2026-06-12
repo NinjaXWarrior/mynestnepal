@@ -14,7 +14,6 @@ import Plans from "@/components/home/Plans";
 import Ratings from "@/components/home/Ratings";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
-import SecureSection from "@/components/home/SecureSection";
 import EmailSolutions from "@/components/home/Solutions";
 import WhyWork from "@/components/home/WhyWork";
 import Footer from "@/components/layout/footer";
@@ -53,7 +52,6 @@ export default function Home() {
       <SEOSchema />
       <NewHero />
       <TrustedBy className="mt-0!" />
-      {/* <HostingCards /> */}
       <Ratings />
       <HostingCards />
       <Suspense fallback={null}>
@@ -63,12 +61,7 @@ export default function Home() {
       <EmailSolutions />
       <DataCenter />
       <FeaturedApps />
-      <HostingHub />
-      <OurBestPlans />
-      <WhyWork />
-      <PeoplesChoice bgColor="#F2F7FF" />
-      {/* <NewOurPlans /> */}
-      <FeatureGrid />
+      <PeoplesChoice trustedText="white" padding="py-18" textClassName={"text-white!"} bgImage="/revamp/home/gradient.webp" />
       <Why />
       <FAQS />
       <Footer />

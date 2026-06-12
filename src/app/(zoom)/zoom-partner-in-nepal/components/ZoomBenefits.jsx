@@ -514,7 +514,7 @@ export default function ZoomPlansBenefits() {
   ];
 
   return (
-    <section className="bg-white pt-5 pb-16 ">
+    <section className="bg-white pt-5 pb-16 text-center sm:text-left">
       <div className="container mx-auto">
         {/* Centered Heading Section */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
@@ -530,7 +530,7 @@ export default function ZoomPlansBenefits() {
           {benefits.map((benefit, index) => (
             <div
               key={index}
-              className="flex flex-col items-start space-y-4 max-w-sm"
+              className="flex flex-col items-center  sm:items-start space-y-4 max-w-sm"
             >
               {/* Rounded light grey/blue squircle icon frame */}
               <div className="w-14 h-14 bg-gradient-to-br from-gray-50 to-slate-100 rounded-[18px] flex items-center justify-center border border-gray-200/60 shadow-[inset_0_1px_2px_rgba(255,255,255,0.8),0_4px_12px_rgba(0,0,0,0.03)]">

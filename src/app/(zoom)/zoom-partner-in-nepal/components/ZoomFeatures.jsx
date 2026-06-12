@@ -258,11 +258,11 @@ export default function ZoomServicesSection() {
   ];
 
   return (
-    <section className="bg-white py-16 pt-5 px-6 md:px-16 lg:px-24">
+    <section className="bg-white py-16  pt-5 px-6 md:px-16 lg:px-24 text-center sm:text-left">
       <div className="container mx-auto">
         {/* Top Header & Badge Section */}
-        <div className="mb-14 flex flex-col items-start space-y-4">
-          <span className="zoom-badge-gradient text-white text-xs font-semibold px-4 py-1.5 rounded-full tracking-wide">
+        <div className="mb-14 flex flex-col items-center justify-center space-y-4">
+          <span className="bg-linear-to-l from-[#605ad29d] via-[#605AD2] to-[#00031D] text-white text-xs font-semibold px-4 py-1.5 rounded-full tracking-wide">
             Use Cases
           </span>
           <h2 className="text-3xl md:text-4xl lg:text-[44px] font-bold text-gray-900 tracking-tight">
@@ -273,14 +273,14 @@ export default function ZoomServicesSection() {
         {/* 3-Column Services Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-14">
           {services.map((item, index) => (
-            <div key={index} className="flex flex-col items-start space-y-4">
+            <div key={index} className="flex flex-col items-center  sm:items-start space-y-4">
               {/* Soft Blue Icon Container */}
-              <div className=" lg:size-14 bg-blue-50/70 rounded-xl flex items-center justify-center border border-blue-100/30">
+              <div className=" size-14 bg-blue-50/70 rounded-xl flex items-center justify-center border border-blue-100/30">
                 {item.icon}
               </div>
 
               {/* Title with left accent vertical bar */}
-              <div className="pl-2 border-l-2 border-[#B3DAF0]">
+              <div className="">
                 <h3 className="text-lg md:text-[19px] font-bold text-gray-900 leading-snug">
                   {item.title}
                 </h3>

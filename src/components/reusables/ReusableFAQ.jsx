@@ -148,11 +148,11 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
   }, [startAutoRotate]);
 
   return (
-    <div className="flex flex-col md:flex-row gap-6 md:gap-8 lg:gap-10 items-center">
+    <div className="flex flex-col lg:flex-row gap-6 md:gap-8 lg:gap-10  items-center">
       {/* LEFT — Title and Accordion list */}
-      <div className={cn("flex flex-col w-full md:w-1/2", textColor)}>
+      <div className={cn("flex flex-col w-full lg:w-1/2", textColor)}>
         {element}
-        <div className="space-y-3 md:space-y-6 divide-y divide-gray-300">
+        <div className="space-y-3 md:space-y-6 divide-y divide-gray-300/30">
           {accordionData.map((item, index) => (
             <div
               key={index}
@@ -198,16 +198,16 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
       </div>
 
       {/* RIGHT — Image */}
-      <div className={`flex ${imageBg} rounded-xl overflow-hidden py-16 justify-center items-center w-full md:w-1/2 md:sticky md:top-8`}>
+      <div className={`flex ${imageBg} rounded-xl overflow-hidden sm:py-16 justify-center items-center w-full lg:w-1/2 lg:sticky md:top-8`}>
         <div
           ref={imageContainerRef}
-          className="relative w-full h-67.5 sm:h-75 2xl:h-80 rounded-2xl"
+          className="relative w-full h-65 sm:h-75 2xl:h-80 rounded-2xl"
         >
           <Image
             src={accordionData[openIndex].image}
             alt={accordionData[openIndex].title}
             fill
-            className="object-contain object-center drop-shadow-2xl drop-shadow-black/5"
+            className="object-contain object-center drop-shadow-2xl drop-shadow-black/5 p-4 sm:px-0"
             sizes="(max-width: 768px) 100vw, 50vw"
             priority
           />
@@ -332,7 +332,7 @@ const AccordionSection = ({
 
   return (
     <section
-      className={cn("relative bg container rounded-[50px] my-12 overflow-hidden", textColor, className)}
+      className={cn("relative container  sm:mx-auto rounded-none! py-12 sm:pb-0 sm:rounded-[50px]! my-12 overflow-hidden", textColor, className)}
     >
       {background && <SectionBackground background={background} />}
 

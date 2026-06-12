@@ -361,7 +361,7 @@ z"
                         transform:
                           idx !== 0 ? `translateX(-${idx * 20}px)` : undefined,
                       }}
-                      className="w-9 h-9 md:size-16 overflow-hidden rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center hover:scale-110 transition cursor-pointer"
+                      className="size-14 md:size-16 overflow-hidden rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center hover:scale-110 transition cursor-pointer"
                     >
                       {icon.icon}
                     </div>
@@ -372,7 +372,17 @@ z"
           </div>
 
           {/* Right Side: Dashboard Mockup Column */}
-          <div className="lg:col-span-6 relative w-full h-[400px] md:h-[480px]">
+          <div className="lg:col-span-6 relative w-full relative sm:h-[400px] md:h-[480px]">
+            <div className="absolute -top-4 right-10 ">
+              
+                        <Image
+              src="/revamp/zoho/Zia.webp"
+              alt="Zoho Dashboard Mockup"
+              height={150}
+              width={150}
+              className="object-contain select-none pointer-events-none"
+            />
+            </div>
             <Image
               src="/revamp/zoho/zoho-partners.webp"
               alt="Zoho Dashboard Mockup"
