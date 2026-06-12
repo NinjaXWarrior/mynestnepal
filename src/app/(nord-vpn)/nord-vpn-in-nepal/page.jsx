@@ -58,9 +58,8 @@ const page = () => {
         gradientUrl="/revamp/nord-vpn/hero-bg.webp"
         customGradientStyle={{
           minHeight: "100vh",
-          backgroundImage: `linear-gradient(180deg, #000A25 24%, rgba(0, 10, 37, 0) 84%)`,
-          backgroundRepeat: "no-repeat",
-          backgroundSize: "100% 800px"
+          background: "linear-gradient(188.64deg, #000A25 -0.81%, rgba(0, 10, 37, 0) 68.06%);"
+
         }}
         // CHANGE: Lower opacity (e.g., 30%-50%) so the CSS gradient is visible
         gradientClassName={"opacity-100"}

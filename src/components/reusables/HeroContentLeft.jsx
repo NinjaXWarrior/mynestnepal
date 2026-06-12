@@ -2,6 +2,7 @@
 import Modal from "@/components/reusables/Modal";
 import Link from "next/link";
 import { useState } from "react";
+import HoverButton from "../ui/HoverButton";
 
 export default function HeroContentLeft({
   badge,
@@ -114,25 +115,44 @@ export default function HeroContentLeft({
             </div>
           </div>
         )}
+        {/* <HoverButton
+                  onClick={() => setIsModalOpen(true)}
+                  aria-label="View available web hosting plans"
+                  className="rounded-lg bg-[#E02F1F] text-white"
+                  variant="default">
+                  Talk to an Expert
+                </HoverButton>
 
+                <HoverButton
+                  href="#plans"
+                  aria-label="View available web hosting plans"
+                  className="rounded-lg border border-white text-white"
+                  variant="default">
+                  <span className="flex items-center gap-2">
+                    View plans
+                    <MoveUpRight aria-hidden="true" size={14} />
+                  </span>
+                </HoverButton> */}
         <div className="flex flex-wrap gap-3 md:gap-4 items-center mb-5 mt-4 md:mb-6 lg:mb-8">
           {primaryBtn?.show && (
-            <Link
+            <HoverButton
               href={primaryBtn.href}
               className={`inline-flex items-center justify-center font-semibold text-xs sm:text-sm md:text-base px-4 py-2 md:px-5 md:py-1 rounded-md ${primaryBtn.className}`}
             >
               {primaryBtn.text}
-            </Link>
+            </HoverButton>
           )}
 
           {/* 3. Button triggers the local state directly */}
           {secondaryBtn?.show && (
-            <button
+            <HoverButton
               type="button"
+              variant="outline"
               onClick={() => setIsModalOpen(true)}
               className={`inline-flex items-center justify-center font-semibold text-xs sm:text-sm md:text-base gap-1.5 md:gap-2 px-4 py-2 md:px-5 md:py-2.5 rounded-md ${secondaryBtn.className}`}
             >
-              {secondaryBtn.text}
+             <span className="flex items-center gap-2">
+               {secondaryBtn.text}
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="16"
@@ -148,36 +168,37 @@ export default function HeroContentLeft({
                 <path d="M13 5H19V11" />
                 <path d="M19 5L5 19" />
               </svg>
-            </button>
+             </span>
+            </HoverButton>
           )}
 
         </div>
-          {/* 2. Generic Stacked Avatars/Icons Section */}
-          {stackedAvatars?.show &&
-            stackedAvatars.items &&
-            stackedAvatars.items.length > 0 && (
-              <div className="flex flex-col gap-3 mt-2">
-                {stackedAvatars.label && (
-                  <span className="text-sm md:text-base font-bold text-gray-800">
-                    {stackedAvatars.label}
-                  </span>
-                )}
-                <div className="flex items-center -space-x-4 overflow-hidden">
-                  {stackedAvatars.items.map((item, idx) => (
-                    <div
-                      key={idx}
-                      className="inline-block h-9 w-9 md:h-10 md:w-10 rounded-full bg-cover bg-center flex-shrink-0"
-                      style={{
-                        backgroundImage: item?.imageSrc
-                          ? `url(${item.imageSrc})`
-                          : "none",
-                      }}
-                      title={item?.alt || ""}
-                    />
-                  ))}
-                </div>
+        {/* 2. Generic Stacked Avatars/Icons Section */}
+        {stackedAvatars?.show &&
+          stackedAvatars.items &&
+          stackedAvatars.items.length > 0 && (
+            <div className="flex flex-col gap-3 mt-2">
+              {stackedAvatars.label && (
+                <span className="text-sm md:text-base font-bold text-gray-800">
+                  {stackedAvatars.label}
+                </span>
+              )}
+              <div className="flex items-center -space-x-4 overflow-hidden">
+                {stackedAvatars.items.map((item, idx) => (
+                  <div
+                    key={idx}
+                    className="inline-block h-9 w-9 md:h-10 md:w-10 rounded-full bg-cover bg-center flex-shrink-0"
+                    style={{
+                      backgroundImage: item?.imageSrc
+                        ? `url(${item.imageSrc})`
+                        : "none",
+                    }}
+                    title={item?.alt || ""}
+                  />
+                ))}
               </div>
-            )}
+            </div>
+          )}
       </div>
     </>
   );

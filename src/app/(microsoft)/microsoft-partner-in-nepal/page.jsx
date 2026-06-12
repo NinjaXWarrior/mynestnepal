@@ -18,6 +18,7 @@ import TextMarquee from "./components/TextMarquee";
 import TopHeader from "@/components/TopHeader";
 import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
 import SecureSection from "./components/SecureSection";
+import OtherPartners from "@/components/reusables/OtherPartners";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -73,6 +74,8 @@ const page = () => {
       {/* <Insite /> */}
       {/* <Testimonials /> */}
       {/* <FAQS /> */}
+            <OtherPartners />
+      
       <Footer />
     </main>
   );

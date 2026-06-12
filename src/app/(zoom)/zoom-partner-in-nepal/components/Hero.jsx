@@ -24,7 +24,7 @@ const productIcons = [
         />
       </svg>
     ),
-    link: "/zoho-crm/",
+    link: "/zoom/",
   },
   {
     name: "Mail",
@@ -67,7 +67,7 @@ const productIcons = [
         </defs>
       </svg>
     ),
-    link: "/zoho-mail/",
+    link: "/zoom/",
   },
   {
     name: "Zepto",
@@ -110,7 +110,7 @@ const productIcons = [
         </defs>
       </svg>
     ),
-    link: "/zoho-mail/",
+    link: "/zoom/",
   },
   {
     name: "Bigin",
@@ -155,7 +155,7 @@ const productIcons = [
         </svg>
       </div>
     ),
-    link: "/zoho-bigin/",
+    link: "/zoom/",
   },
   {
     name: "Invoice",
@@ -220,7 +220,7 @@ const productIcons = [
         </defs>
       </svg>
     ),
-    link: "/zoho-invoice/",
+    link: "/zoom/",
   },
 ];
 
@@ -256,7 +256,7 @@ export default function HeroSection() {
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
-                <a href="/zoho-crm/#plan" className="w-full sm:w-auto">
+                <a href="/zoom/#plans" className="w-full sm:w-auto">
                   <Button className="bg-[#ffffff] text-black  font-semibold px-7 py-4 rounded-lg transition text-center w-full sm:w-auto text-sm">
                     View Plans
                   </Button>

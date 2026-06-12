@@ -14,17 +14,38 @@ const footerSections = [
           { label: "Nest Nepal Blog", href: "/blog" },
         ],
       },
-      {
-        heading: "Affiliate Program",
+
+       {
+        heading: "Partners",
         links: [
-          { label: "Join Now", href: "/affiliates" },
-          // { label: "Resources", href: "/resources" },
+          {
+            label: "Google partner in Nepal",
+            href: "/google-partner-in-nepal/",
+          },
+          {
+            label: "Microsoft Partner in Nepal",
+            href: "/microsoft-partner-in-nepal/",
+          },
+          {
+            label: "Zoom Partner in Nepal",
+            href: "/zoom-partner-in-nepal/",
+          },
+          {
+            label: "AWS Partner in Nepal",
+            href: "/aws-partner-in-nepal/",
+          },
+          {
+            label: "Zoho Partner in Nepal",
+            href: "/zoho-partner-in-nepal/",
+          },
+          {
+            label: "Nord VPN Partner in Nepal",
+            href: "/nord-vpn-partner-in-nepal/",
+          },
         ],
       },
-      {
-        heading: "VPN",
-        links: [{ label: "Nord VPN in Nepal", href: "/nord-vpn-in-nepal" }],
-      },
+
+
     ],
   },
   {
@@ -40,7 +61,7 @@ const footerSections = [
           { label: "Bigin by Zoho", href: "/zoho-bigin" },
           { label: "Google Cloud Console", href: "/google-cloud" },
           { label: "AWS Services", href: "/aws" },
-          { label: "Adobe", href: "/adobe" },
+          // { label: "Adobe", href: "/adobe" },
         ],
       },
     ],
@@ -151,35 +172,11 @@ const footerSections = [
           { label: "Windows VPS Hosting", href: "/window-vps" },
         ],
       },
-      {
-        heading: "Partners",
-        links: [
-          {
-            label: "Google partner in Nepal",
-            href: "/google-partner-in-nepal/",
-          },
-          {
-            label: "Microsoft Partner in Nepal",
-            href: "/microsoft-partner-in-nepal/",
-          },
-          {
-            label: "Zoom Partner in Nepal",
-            href: "/zoom-partner-in-nepal/",
-          },
-          {
-            label: "AWS Partner in Nepal",
-            href: "/aws-partner-in-nepal/",
-          },
-          {
-            label: "Zoho Partner in Nepal",
-            href: "/zoho-partner-in-nepal/",
-          },
-          {
-            label: "Nord VPN Partner in Nepal",
-            href: "/nord-vpn-partner-in-nepal/",
-          },
-        ],
+            {
+        heading: "VPN",
+        links: [{ label: "Nord VPN in Nepal", href: "/nord-vpn-in-nepal" }],
       },
+     
     ],
   },
   {
@@ -201,6 +198,14 @@ const footerSections = [
             label: "Report Abuse",
             href: "https://myaccount.nestwebhost.com/supporttickets.php",
           },
+        ],
+      },
+
+            {
+        heading: "Affiliate Program",
+        links: [
+          { label: "Join Now", href: "/affiliates" },
+          // { label: "Resources", href: "/resources" },
         ],
       },
     ],
@@ -243,13 +248,8 @@ const legalLinks = [
 function Footer() {
   return (
     <footer
-      className="w-full text-gray-300 py-6 md:py-10 lg:py-10 relative  overflow-x-clip bg-cover"
-      style={{
-        background:`url('/revamp/home/Footer.png')`,
-        backgroundSize:"cover",
-        backgroundRepeat:"no-repeat",
-        backgroundPosition:"center"
-      }}
+      className="w-full text-gray-300 py-6 md:py-10 lg:py-10 relative  overflow-x-clip bg-cover rounded-t-xl bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)]"
+
     >
       <section>
         {/* Logo + Social */}

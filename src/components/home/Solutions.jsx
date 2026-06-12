@@ -60,7 +60,7 @@ export default function EmailSolutions() {
         }
     ];
 
-    // Scroll-based active section detection - triggers at 60% of viewport
+    
     useEffect(() => {
         const sections = sectionRefs.current;
         
@@ -68,7 +68,7 @@ export default function EmailSolutions() {
             if (section) {
                 ScrollTrigger.create({
                     trigger: section,
-                    start: 'top 60%', // Triggers when section top reaches 60% from top of viewport
+                    start: 'top 60%', 
                     end: 'bottom 40%',
                     onEnter: () => {
                         setActiveIndex(index);
@@ -124,7 +124,7 @@ export default function EmailSolutions() {
         };
 
         const handleMouseMove = (e) => {
-            if (!currentImageRef.current) return;
+            if (!currentImageRef.current || !rightColumnRef.current) return;
 
             const { clientX, clientY } = e;
             const inRightColumn = isMouseInRightColumn(clientX, clientY);
@@ -148,10 +148,28 @@ export default function EmailSolutions() {
                     isInFixedMode = true;
                 }
                 
-                // Now animate to cursor position
+                // Get container bounds
+                const containerRect = rightColumnRef.current.getBoundingClientRect();
+                const imageRect = currentImageRef.current.getBoundingClientRect();
+                
+                // Calculate half dimensions of the image
+                const halfWidth = imageRect.width / 2;
+                const halfHeight = imageRect.height / 2;
+                
+                // Constrain cursor position within container bounds, accounting for image size
+                const constrainedX = Math.max(
+                    containerRect.left + halfWidth,
+                    Math.min(clientX, containerRect.right - halfWidth)
+                );
+                const constrainedY = Math.max(
+                    containerRect.top + halfHeight,
+                    Math.min(clientY, containerRect.bottom - halfHeight)
+                );
+                
+                // Now animate to constrained cursor position
                 gsap.to(currentImageRef.current, {
-                    left: clientX,
-                    top: clientY,
+                    left: constrainedX,
+                    top: constrainedY,
                     duration: 0.6,
                     ease: 'power2.out'
                 });

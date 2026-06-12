@@ -332,11 +332,11 @@ const AccordionSection = ({
 
   return (
     <section
-      className={cn("relative container  sm:mx-auto rounded-none! py-12 sm:pb-0 sm:rounded-[50px]! my-12 overflow-hidden", textColor, className)}
+      className={cn("relative container  sm:mx-auto rounded-none!  sm:rounded-[50px]! my-12 overflow-hidden", textColor, className)}
     >
       {background && <SectionBackground background={background} />}
 
-      <div className={` ${background && "p-4 sm:p-8 lg:p-12 md:pb-20"} relative z-30`}>
+      <div className={` ${background && "p-4 py-12 sm:p-8 lg:p-12 md:pb-20"} relative z-30`}>
 
 
         {/* Tabs (only rendered when there are multiple tab groups) */}
@@ -366,7 +366,7 @@ const AccordionSection = ({
                     {badge}
                   </span>
                 )}
-                <h2 className={cn("mt-2 lg:leading-tight!", textColor)}>{title}</h2>
+                <h2 className={cn("mt-6! lg:leading-tight!", textColor)}>{title}</h2>
               </div>
             </>}
           />

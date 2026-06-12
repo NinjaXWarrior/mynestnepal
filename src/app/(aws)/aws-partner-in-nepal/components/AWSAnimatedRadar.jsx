@@ -17,14 +17,13 @@ export default function AWSAnimatedRadar() {
     { img: "/revamp/aws/logo5.webp", width: 70, height: 70 },
     { img: "/revamp/aws/logo6.webp", width: 70, height: 70 },
     { img: "/revamp/aws/logo7.webp", width: 70, height: 70 },
-
   ];
 
   const iconRefs = useRef([]);
 
   useEffect(() => {
     const icons = iconRefs.current;
-    
+
     // Calculate equal spacing for each icon (in percentage)
     const totalIcons = iconConfigs.length;
     const spacing = 1 / totalIcons;
@@ -56,14 +55,21 @@ export default function AWSAnimatedRadar() {
   }, [iconConfigs.length]);
 
   return (
-    <div className="flex justify-center items-center min-h-[600px] py-12">
-      <div className="relative w-[616px] h-[415px]">
+    /* 1. Controlled layout height step-downs so the hero doesn't show huge empty vertical spaces.
+      2. Set overflow-hidden on the parent boundary container to prevent floating scaled icons from triggering window scrolls.
+    */
+    <div className="flex justify-center items-center h-[320px] sm:h-[420px] md:h-[500px] xl:h-[600px] py-6 md:py-12 overflow-hidden w-full">
+      
+      {/* 3. Scaled down sequentially from base screens up until 'xl'. 
+        4. Added an origin point at top/center/left so layout rendering scales from its internal core center.
+      */}
+      <div className="relative w-[616px] h-[415px] shrink-0 scale-[0.5] min-[400px]:scale-[0.6] sm:scale-[0.75] md:scale-[0.85] lg:scale-[0.75] xl:scale-100 origin-center transition-transform duration-300">
 
-<div className="absolute inset-0 flex justify-center items-center">
-  <div className="">
-    <Image height={190} width={190} src="/revamp/aws/AWS-cloud-logo.webp" alt="aws logo" />
-  </div>
-</div>
+        <div className="absolute inset-0 flex justify-center items-center">
+          <div>
+            <Image height={190} width={190} src="/revamp/aws/AWS-cloud-logo.webp" alt="aws logo" />
+          </div>
+        </div>
 
         <svg width="616" height="415" viewBox="0 0 616 415" fill="none" xmlns="http://www.w3.org/2000/svg" className="absolute inset-0">
           <path

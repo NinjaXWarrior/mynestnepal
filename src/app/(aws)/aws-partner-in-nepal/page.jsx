@@ -3,14 +3,14 @@ import Header from '@/components/layout/header/Header';
 import Why from '@/components/reusables/Why';
 import AWSFeatures from './components/AWSFeatures';
 import AWSProduct from './components/AWSProduct';
-import FAQS from './components/FAQ';
-import Functionality from './components/Functionality';
 import Hero from './components/Hero';
 import TextMarquee from './components/TextMarquee';
-import WhatAreAWS from './components/WhatAreAWS';
 import WhyChoose from './components/WhyChoose';
 import Workspace from './components/Workspace';
-import AWSAnimatedRadar from './components/AWSAnimatedRadar';
+import TopHeader from '@/components/TopHeader';
+import AWSManagedServices from './components/AWSManagedServices';
+import Functionality from './components/Functionality';
+import OtherPartners from '@/components/reusables/OtherPartners';
 
 export const metadata = {
   title: "AWS Partner in Nepal - Cloud Solutions & Local Support | Nest Nepal",
@@ -20,17 +20,18 @@ export const metadata = {
 const page = () => {
   return (
     <div>
+      <TopHeader />
       <Header />
       <Hero />
       <TextMarquee />
       <WhyChoose />
-      <WhatAreAWS />
+      <AWSManagedServices />
       <Functionality />
       <Workspace />
       <AWSProduct />
       <AWSFeatures />
       <Why />
-      <FAQS />
+      <OtherPartners />
       <Footer />
     </div>
   );
