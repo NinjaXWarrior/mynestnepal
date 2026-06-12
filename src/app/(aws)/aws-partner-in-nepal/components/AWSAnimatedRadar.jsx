@@ -10,13 +10,13 @@ gsap.registerPlugin(MotionPathPlugin);
 
 export default function AWSAnimatedRadar() {
   const iconConfigs = [
-    { img: "/revamp/aws/logo1.webp", width: 70, height: 70 },
-    { img: "/revamp/aws/logo2.webp", width: 70, height: 70 },
-    { img: "/revamp/aws/logo3.webp", width: 70, height: 70 },
-    { img: "/revamp/aws/logo4.webp", width: 70, height: 70 },
-    { img: "/revamp/aws/logo5.webp", width: 70, height: 70 },
-    { img: "/revamp/aws/logo6.webp", width: 70, height: 70 },
-    { img: "/revamp/aws/logo7.webp", width: 70, height: 70 },
+    { img: "/revamp/aws/logo1.webp", width: 70, height: 70, text: "EC2 Instance" },
+    { img: "/revamp/aws/logo2.webp", width: 70, height: 70, text: "S3 Bucket" },
+    { img: "/revamp/aws/logo3.webp", width: 70, height: 70, text: "Lambda Function" },
+    { img: "/revamp/aws/logo4.webp", width: 70, height: 70, text: "DynamoDB" },
+    { img: "/revamp/aws/logo5.webp", width: 70, height: 70, text: "RDS Database" },
+    { img: "/revamp/aws/logo6.webp", width: 70, height: 70, text: "IAM Security" },
+    { img: "/revamp/aws/logo7.webp", width: 70, height: 70, text: "CloudWatch" },
   ];
 
   const iconRefs = useRef([]);
@@ -56,12 +56,12 @@ export default function AWSAnimatedRadar() {
 
   return (
     /* 1. Controlled layout height step-downs so the hero doesn't show huge empty vertical spaces.
-      2. Set overflow-hidden on the parent boundary container to prevent floating scaled icons from triggering window scrolls.
+       2. Set overflow-hidden on the parent boundary container to prevent floating scaled icons from triggering window scrolls.
     */
     <div className="flex justify-center items-center h-[320px] sm:h-[420px] md:h-[500px] xl:h-[600px] py-6 md:py-12 overflow-hidden w-full">
-      
+
       {/* 3. Scaled down sequentially from base screens up until 'xl'. 
-        4. Added an origin point at top/center/left so layout rendering scales from its internal core center.
+         4. Added an origin point at top/center/left so layout rendering scales from its internal core center.
       */}
       <div className="relative w-[616px] h-[415px] shrink-0 scale-[0.5] min-[400px]:scale-[0.6] sm:scale-[0.75] md:scale-[0.85] lg:scale-[0.75] xl:scale-100 origin-center transition-transform duration-300">
 
@@ -85,7 +85,7 @@ export default function AWSAnimatedRadar() {
           <div
             key={index}
             ref={(el) => (iconRefs.current[index] = el)}
-            className="absolute left-0 top-0"
+            className="absolute left-0 top-0 group cursor-pointer"
             style={{
               width: `${config.width}px`,
               height: `${config.height}px`,
@@ -96,8 +96,13 @@ export default function AWSAnimatedRadar() {
               alt={`Icon ${index + 1}`}
               width={config.width}
               height={config.height}
-              className="object-contain"
+              className="object-contain transition-transform duration-200 group-hover:scale-110"
             />
+            
+            {/* Hover Tooltip (Appears below the icon) */}
+            <div className="absolute left-1/2 -translate-x-1/2 top-[110%] bg-slate-900/90 text-white text-xs px-2 py-1 rounded shadow-md opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 transition-all duration-200 whitespace-nowrap pointer-events-none z-10">
+              {config.text}
+            </div>
           </div>
         ))}
       </div>

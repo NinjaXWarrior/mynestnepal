@@ -11,6 +11,7 @@ import TopHeader from '@/components/TopHeader';
 import AWSManagedServices from './components/AWSManagedServices';
 import Functionality from './components/Functionality';
 import OtherPartners from '@/components/reusables/OtherPartners';
+import GradientWrapper from '@/app/(microsoft)/microsoft-office-365/components/GradientWrapper';
 
 export const metadata = {
   title: "AWS Partner in Nepal - Cloud Solutions & Local Support | Nest Nepal",
@@ -19,21 +20,25 @@ export const metadata = {
 };
 const page = () => {
   return (
-    <div>
-      <TopHeader />
-      <Header />
-      <Hero />
-      <TextMarquee />
-      <WhyChoose />
-      <AWSManagedServices />
-      <Functionality />
-      <Workspace />
-      <AWSProduct />
-      <AWSFeatures />
-      <Why />
-      <OtherPartners />
-      <Footer />
-    </div>
+    <>
+
+      <GradientWrapper gradientUrl="/revamp/aws/bg.jpg" gradientClassName="opacity-50!">
+        <TopHeader />
+
+        <Header />
+        <Hero />
+        <TextMarquee />
+        <WhyChoose />
+        <AWSManagedServices />
+        <Functionality />
+        <Workspace />
+        <AWSProduct />
+        <AWSFeatures />
+        <Why />
+        <OtherPartners />
+        <Footer />
+      </GradientWrapper>
+    </>
   );
 }
 

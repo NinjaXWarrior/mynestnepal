@@ -12,7 +12,7 @@ const AWSFeatures = () => {
       titleClassName="font-medium text-[#F18C46] text-[36px] leading-[46px] bg-white z-[99] "
       faqTitleClassName="text-[#F18C46]"
       buttonText="Get Started"
-      buttonClassName={"bg-[#F18C46]"}
+      buttonClassName={"bg-[#F18C46] hover:bg-[#F18C46]"}
     />
   );
 };

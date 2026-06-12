@@ -79,7 +79,7 @@ export const WHY_CHOOSE_DATA = {
         "Certified professionals building secure, scalable, and cost-effective cloud infrastructure.",
     },
     {
-      imgSrc: "/images/optimized/microsoft-partner/point3.png",
+      imgSrc: "/images/optimized/microsoft-partner/dial.svg",
       alt: "Local Support",
       title: "Local Support",
       description:
@@ -186,7 +186,7 @@ export const AWS_PRODUCT_PAGE_DATA = {
   header: {
     title: "Access the Full Range of AWS Products",
     subtitle:
-      "Supercharge your Amazon Cloud Experience — now just a click away!",
+      "Supercharge your Amazon Cloud Experience - now just a click away!",
   },
   products: [
     {

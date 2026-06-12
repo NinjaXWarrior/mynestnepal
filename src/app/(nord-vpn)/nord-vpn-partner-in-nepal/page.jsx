@@ -1,16 +1,7 @@
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
-import Access from "./components/Access";
-import Complete from "./components/Complete";
 import Hero from "./components/Hero";
-import Plans from "./components/Plans";
-import Secured from "./components/Secured";
-import Started from "./components/Started";
-import Unlock from "./components/Unlock";
 import Why from "@/components/reusables/Why";
-import WhyVPN from "./components/WhyVPN";
-import FAQS from "./components/FAQS";
-import Turn from "./components/Turn";
 import Workspace from "./components/Workspace"
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
@@ -49,42 +40,33 @@ export const metadata = {
 const page = () => {
   return (
     <div>
-     <GradientWrapper
-  gradientUrl="/revamp/nord-vpn/hero-bg.webp" // Used for XL screens and above
-  mobileGradientUrl="/revamp/nord-vpn/bg-medium.webp" // CHANGE: Add your path for below XL screens
-  customGradientStyle={{
-    minHeight: "95vh",
-    background: "linear-gradient(188.64deg, #000A25 -0.81%, rgba(0, 10, 37, 0) 68.06%);"
-  }}
-  gradientClassName={"opacity-100"}
-  whiteOverlay={false}
->
-  <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
-  <Header
-    desktopNavTextClassName="text-[#fff]"
-    desktopNavHoverClassName="hover:text-[#fff]/80"
-  />
-  <div className="min-h-[75vh] items-center justify-center flex">
-    <Hero />
-  </div>
-</GradientWrapper>
-
+      <GradientWrapper
+        gradientUrl="/revamp/nord-vpn/hero-bg.webp" // Used for XL screens and above
+        mobileGradientUrl="/revamp/nord-vpn/bg-medium.webp" // CHANGE: Add your path for below XL screens
+        customGradientStyle={{
+          minHeight: "95vh",
+          background: "linear-gradient(188.64deg, #000A25 -0.81%, rgba(0, 10, 37, 0) 68.06%);"
+        }}
+        gradientClassName={"opacity-100"}
+        whiteOverlay={false}
+      >
+        <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
+        <Header
+          desktopNavTextClassName="text-[#fff]"
+          desktopNavHoverClassName="hover:text-[#fff]/80"
+        />
+        <div className="min-h-[75vh] items-center justify-center flex">
+          <Hero />
+        </div>
+      </GradientWrapper>
       <SEOScript />
       <SEOSchema />
       <TextMarquee />
       <WhyChoose />
-      {/* <Plans /> */}
-      {/* <WhyVPN /> */}
-      {/* <Access /> */}
-      {/* <Unlock /> */}
-      {/* <Secured /> */}
       <NordVPNServicesGrid />
       <ServicesSection />
       <HowNordVpnHelps />
       <Workspace />
-      {/* <Started /> */}
-      {/* <Complete /> */}
-      {/* <Turn /> */}
       <Why />
       <OtherPartners />
       <Footer />

@@ -3,6 +3,7 @@
 import GsapFaq from "@/components/reusables/GsapFaq";
 import { cn } from "@/lib/utils";
 import { useRef, useState } from "react";
+import HoverButton from "../ui/HoverButton";
 
 export default function ReusableGridFAQ({
   title,
@@ -32,7 +33,7 @@ export default function ReusableGridFAQ({
               {desc}
             </p>
             {buttonText && (
-              <button
+              <HoverButton
                 onClick={buttonClick}
                 className={cn(
                   "inline-flex items-center justify-center rounded-md bg-[#1A73E8] px-6 py-3 text-sm md:text-base font-semibold text-white transition-colors duration-200 hover:bg-[#1558b5]",
@@ -40,7 +41,7 @@ export default function ReusableGridFAQ({
                 )}
               >
                 {buttonText}
-              </button>
+              </HoverButton>
             )}
           </div>
 

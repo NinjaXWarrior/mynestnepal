@@ -49,7 +49,7 @@ const ServicesSection = () => {
                 {/* Top Feature Tag */}
                 <div className="flex justify-center mb-4">
                     <span className="bg-[#0066FE] text-white text-xs font-semibold px-4 py-1.5 rounded-full shadow-sm">
-                        Our Features
+                        Our Services
                     </span>
                 </div>
 
