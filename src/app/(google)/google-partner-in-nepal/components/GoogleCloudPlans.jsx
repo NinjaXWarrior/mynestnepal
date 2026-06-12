@@ -83,11 +83,11 @@ const GoogleCloudPlans = () => {
             {/* Conditional Image Container */}
             {card.hasSpecialBg ? (
               /* Special layout: absolutely positioned at the bottom, no extra paddings */
-              <div className="absolute -bottom-20 left-10 w-full h-full overflow-hidden flex items-end justify-center">
+              <div className="absolute -bottom-40 md:-bottom-20 left-10 w-full h-full overflow-hidden flex items-end justify-center">
                 <img
                   src={card.imageSrc}
                   alt={card.alt}
-                  className="w-full h-[60vh] object-contain object-bottom"
+                  className="w-full h-full md:h-[60vh] object-contain object-bottom"
                   loading="lazy"
                 />
               </div>
