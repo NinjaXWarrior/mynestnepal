@@ -34,11 +34,11 @@ const SERVICES_DATA = [
 
 const ServicesSection = () => {
     return (
-        <section className="py-10 lg:py-16 relative">
+        <section className="py-10 lg:py-16 relative overflow-hidden">
 
             {/* RIGHT-CENTER FADING GRADIENT */}
             <div
-                className="absolute right-[-10%] bottom-0 translate-y-1/2 w-[500px] h-[500px] pointer-events-none opacity-85 blur-[100px] rounded-full"
+                className="absolute right-0 bottom-0 translate-y-1/2 w-[500px] h-[500px] pointer-events-none opacity-85 blur-[100px] rounded-full"
                 style={{
                     background: "linear-gradient(148.2deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
 

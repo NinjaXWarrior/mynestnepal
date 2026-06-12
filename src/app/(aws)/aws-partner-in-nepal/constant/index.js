@@ -1,7 +1,8 @@
 // TextMarquee
 export const marqueeItems = [
-  "Certified Zoom Partner Status",
-  "Volume Licensing Support",
+  "Certified AWS Partner",
+  "Global AWS Network",
+  "Secure Cloud Infrastructure",
 ];
 
 // Functionality

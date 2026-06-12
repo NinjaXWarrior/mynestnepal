@@ -6,6 +6,8 @@ import { CheckIcon } from "@/icons/CheckIcon";
 import "./Hero.css";
 import Image from "next/image";
 import { useState } from "react";
+import HoverButton from "@/components/ui/HoverButton";
+import { MoveUpRight } from "lucide-react";
 
 function Hero() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -44,22 +46,25 @@ function Hero() {
               </p>
 
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                <Button
-                  onClick={() => setIsModalOpen(true)}
-                  aria-label="Navigate to plans section"
-                  className="bg-[#E02F1F] text-white"
-                >
-                  Talk to an Expert
-                </Button>
 
-                <Button
+                <HoverButton
+                  onClick={() => setIsModalOpen(true)}
+                  aria-label="View available web hosting plans"
+                  className="rounded-lg bg-[#E02F1F] text-white"
+                  variant="default">
+                  Talk to an Expert
+                </HoverButton>
+
+                <HoverButton
                   href="#plans"
-                  className="text-white border border-white"
-                  aria-label="Open quotation request modal"
-                  variant="outline"
-                >
-                  View Plans
-                </Button>
+                  aria-label="View available web hosting plans"
+                  className="border border-white text-white"
+                  variant="outline">
+                  <span className="flex items-center gap-2">
+                    View plans
+                    <MoveUpRight aria-hidden="true" size={14} />
+                  </span>
+                </HoverButton>
               </div>
 
               <div className="relative mt-8">
@@ -90,7 +95,7 @@ function Hero() {
           </div>
         </div>
       </div>
-      
+
     </section>
   );
 }

@@ -10,6 +10,7 @@ import WhyChoose from "./components/WhyChoose";
 import ZohoBenefits from "./components/ZohoBenefits";
 import FeaturedAppsSection from "./components/ZohoFeatures";
 import ZohoProductsSection from "./components/ZohoParters";
+import OtherPartners from "@/components/reusables/OtherPartners";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -41,6 +42,8 @@ export default function Page() {
         sectionTitle="Why go with Nest Nepal"
         sectionDescription="Nest Nepal is your one-stop solution for every business need, delivering trusted technology services, expert guidance, and 24/7 local support. "
       />
+            <OtherPartners />
+      
       <Footer />
     </main>
   );

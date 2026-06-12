@@ -32,7 +32,7 @@ const Hero = () => {
       href: "#plans",
       ariaLabel: "View available web hosting plans",
       className:
-        "bg-[#F18C46] text-white hover:opacity-70 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm transition-all duration-200",
+        "bg-[#F18C46]! text-white active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm",
     },
 
     // Secondary Call-to-Action Button
@@ -42,7 +42,7 @@ const Hero = () => {
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:
-        "border-2 border-gray-600 text-gray-600 hover:border-blue-500 hover:text-blue-500 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
+        "border border-[#202020]! text-[#202020]! active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3",
     },
 
     stackedAvatars: {
@@ -71,7 +71,7 @@ const Hero = () => {
         </div>
 
         {/* Right Image Column */}
-        <div className="relative  overflow- w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
+        <div className="relative hidden lg:block  overflow- w-full items-start  lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
           <AWSAnimatedRadar />
         </div>
       </div>
