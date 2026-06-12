@@ -5,31 +5,32 @@ import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import CountUp from "react-countup";
 
 // Clean up: Inline paths directly into the data array
 const MICROSOFT_PRODUCTS = [
   {
     name: "Copilot",
     icon: "/revamp/microsoft/badge1.png",
-    link: "/microsoft-office-ltsc/",
+    link: "/microsoft-copilot-in-nepal/",
   },
   {
     name: "Defender",
     icon: "/revamp/microsoft/badge2.png",
-    link: "/microsoft-office-ltsc/",
+    link: "/microsoft-defender-in-nepal/",
   },
   {
     name: "Office365",
     icon: "/revamp/microsoft/badge3.png",
-    link: "/microsoft-office-ltsc/",
+    link: "/microsoft-office-365/",
   },
   {
     name: "PowerBi",
     icon: "/revamp/microsoft/badge4.png",
-    link: "/microsoft-office-ltsc/",
+    link: "/microsoft-power-bi-in-nepal/",
   },
   {
-    name: "PowerPoint",
+    name: "LTSC",
     icon: "/revamp/microsoft/badge5.png",
     link: "/microsoft-office-ltsc/",
   },
@@ -48,7 +49,7 @@ function Hero() {
         setActiveTab={setActiveTab}
       />
 
-      <div className="container py-8">
+      <div className="container pt-6">
         <div className="grid grid-cols-1 2xl:grid-cols-10 gap-4">
           <div className="flex flex-col sm:h-[600px] justify-between sm:justify-evenly 2xl:col-span-4">
             <div>
@@ -72,13 +73,18 @@ function Hero() {
               </p>
 
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
-                <HoverButton
-                  className="bg-[#0067B8] text-white"
-                  aria-label="Check our available plans"
-                  href="/microsoft-office-365"
+                <a
+                  href="#services"
+                  className="w-full sm:w-auto"
+                  rel="noopener noreferrer"
                 >
-                  View all our products
-                </HoverButton>
+                  <HoverButton
+                    className="bg-[#0067B8] text-white"
+                    aria-label="Check our available plans"
+                  >
+                    View all our products
+                  </HoverButton>
+                </a>
                 <HoverButton
                   className="border-[#0067B8] border text-[#0067B8]"
                   aria-label="Get a quotation"
@@ -148,15 +154,30 @@ function Hero() {
                 <div className="flex flex-col pt-8 rounded-lg">
                   <div>
                     <p className="text-2xl md:text-4xl lg:text-[40px] font-extrabold text-[#0067B8]">
-                      15k+
+                      {/* 15k+ Count Up */}
+                      <CountUp
+                        end={15}
+                        duration={3}
+                        enableScrollSpy={true}
+                        scrollSpyOnce={true}
+                      />
+                      k+
                     </p>
                     <span className="text-xs md:text-sm lg:text-base text-[#0067B8]">
                       Customers Satisfied
                     </span>
                   </div>
+
                   <div className="pt-3">
                     <p className="text-2xl md:text-4xl lg:text-[40px] font-extrabold text-[#0067B8]">
-                      10k+
+                      {/* 10k+ Count Up */}
+                      <CountUp
+                        end={10}
+                        duration={3}
+                        enableScrollSpy={true}
+                        scrollSpyOnce={true}
+                      />
+                      k+
                     </p>
                     <span className="text-xs md:text-sm lg:text-base text-[#0067B8]">
                       Websites Hosted

@@ -20,9 +20,8 @@ const Related = () => {
         </h2>
 
         {/* Button wrapper */}
-        <div className="my-2 flex shrink-0">
+        <a href="/microsoft-office-365/" className="my-2 flex shrink-0">
           <HoverButton
-            href="/microsoft-office-365"
             aria-label="Navigate to Microsoft 365"
             className="whitespace-nowrap bg-linear-to-r from-[#7171F8] to-[#233EDD] text-white 
                        text-xs sm:text-sm md:text-base 
@@ -31,7 +30,7 @@ const Related = () => {
           >
             Go to Microsoft Office 365{" "}
           </HoverButton>
-        </div>
+        </a>
       </div>
       <div className="flex justify-center items-center">
         <Image
