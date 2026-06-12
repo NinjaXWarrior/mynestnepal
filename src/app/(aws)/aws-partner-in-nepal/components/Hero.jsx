@@ -1,5 +1,7 @@
 import HeroContentLeft from "@/components/reusables/HeroContentLeft";
 import AWSAnimatedRadar from "./AWSAnimatedRadar";
+import Link from "next/link";
+import Image from "next/image";
 
 const Hero = () => {
   const HERO_LEFT_CONTENT_PROPS = {
@@ -42,32 +44,73 @@ const Hero = () => {
       href: "#contact",
       ariaLabel: "Get a service quotation",
       className:
-        "border border-[#202020]! text-[#202020]! active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3",
-    },
-
-    stackedAvatars: {
-      show: true,
-      label: "All of our AWS Products",
-      items: [
-        { imageSrc: "/revamp/aws/icon1.webp", alt: "AWS products" },
-        { imageSrc: "/revamp/aws/icon2.webp", alt: "AWS products" },
-        { imageSrc: "/revamp/aws/icon3.webp", alt: "AWS products" },
-        { imageSrc: "/revamp/aws/icon4.webp", alt: "AWS products" },
-        { imageSrc: "/revamp/aws/icon5.webp", alt: "AWS products" },
-      ],
+        "border border-[#202020]! text-[#202020]! active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 hover:bg-transparent",
     },
   };
 
-  return (
-    <section className="bg-cover bg-center bg-no-repeat">
-      {/* circular gradient in the background */}
-      <div className="absolute left-box translate-y-[30%] -z-10"></div>
-      <div className="absolute left-box right-0 translate-y-[30%] -z-10"></div>
+  // Clean up: Inline paths directly into the data array
+  const AWS_PRODUCTS = [
+    {
+      name: "Aws product",
+      icon: "/revamp/aws/icon1.webp",
+      link: "/microsoft-office-ltsc/",
+    },
+    {
+      name: "Aws product",
+      icon: "/revamp/aws/icon2.webp",
+      link: "/microsoft-office-ltsc/",
+    },
+    {
+      name: "Aws product",
+      icon: "/revamp/aws/icon3.webp",
+      link: "/microsoft-office-ltsc/",
+    },
+    {
+      name: "Aws product",
+      icon: "/revamp/aws/icon4.webp",
+      link: "/microsoft-office-ltsc/",
+    },
+    {
+      name: "Aws product",
+      icon: "/revamp/aws/icon5.webp",
+      link: "/microsoft-office-ltsc/",
+    },
+  ];
 
-      <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-5 pt-4 lg:py-8">
+  return (
+    <section className="container">
+      <div className="grid grid-cols-1 items-center lg:grid-cols-5">
         {/* Left Content Column */}
         <div className="lg:col-span-2">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
+
+          {/* Bottom Products Row */}
+          <div className="space-y-3 w-full">
+            <p className="uppercase font-bold tracking-wider text-gray-700 text-sm">
+              All of our AWS Products
+            </p>
+
+            {/* THE FIX: Using Tailwind's negative tracking stack */}
+            <div className="flex items-center -space-x-5">
+              {AWS_PRODUCTS.map((product, idx) => (
+                <Link
+                  href={product.link}
+                  key={idx}
+                  className="relative hover:z-10 transition"
+                >
+                  <div className="size-14 md:size-16 overflow-hidden rounded-full bg-white flex items-center justify-center hover:scale-110 transition shadow-md border-2 border-white">
+                    <Image
+                      src={product.icon}
+                      alt={product.name}
+                      width={61}
+                      height={61}
+                      className="object-contain"
+                    />
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* Right Image Column */}

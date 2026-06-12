@@ -11,9 +11,16 @@ const benefitsData = {
       "id": "bento-01",
       "title": "World’s Largest Cloud Community",
       "description": "Tap into a global network of customers, partners, and experts to accelerate your success",
-      "imageSrc": "/images/optimized/aws/grid4.png",
+      "imageSrc": "/images/optimized/aws/grid1.png",
       "altText": "Cloud Community Illustration"
     },
+    //  {
+    //   "id": "bento-01",
+    //   "title": "World’s Largest Cloud Community",
+    //   "description": "Tap into a global network of customers, partners, and experts to accelerate your success",
+    //   "imageSrc": "/images/optimized/aws/grid4.png",
+    //   "altText": "Cloud Community Illustration"
+    // },
     {
       "id": "bento-02",
       "title": "Expertise You Can Count On",
@@ -34,7 +41,7 @@ const benefitsData = {
       "id": "bento-04",
       "title": "Built-In Security You Can Rely On",
       "description": "Protect your data with industry-leading security, trusted by the world’s most sensitive organizations.",
-      "imageSrc": "/images/optimized/aws/grid1.png",
+      "imageSrc": "/images/optimized/aws/grid4.png",
       "altText": "Pay-as-You-Go Pricing Illustration"
     },
     {

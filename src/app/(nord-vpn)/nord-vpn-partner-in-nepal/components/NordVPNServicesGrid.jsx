@@ -3,7 +3,7 @@ import React from 'react';
 
 // Centralized Content Object for clean updates
 const ZOOM_SERVICES_DATA = {
-    heading: "What’s included in our Nord VPN Service?",
+    heading: "What’s included in our Nord VPN Services?",
     col1: {
         mainVisual: "/revamp/nord-vpn/vpn_service1.png",
         osBadges: "/revamp/nord-vpn/operating_system.svg"
