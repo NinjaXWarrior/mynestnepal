@@ -94,7 +94,7 @@ function NewHero() {
                 </HoverButton>
               </div>
 
-              <div className="mt-8 flex gap-8 items-center">
+              <div className="mt-12 flex gap-8 items-center">
                 <div className="flex text-center flex-col justify-center items-center">
                   <p className="text-xl sm:text-[30px] font-medium">25K +</p>
                   <p className="text-sm">Clients Served</p>

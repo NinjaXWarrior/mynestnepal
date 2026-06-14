@@ -59,55 +59,147 @@ export default function EmailSolutions() {
     ];
 
     useEffect(() => {
+        // Only apply animations if screen width is greater than 1024px (lg breakpoint)
+        if (window.innerWidth <= 1024) {
+            return;
+        }
 
+        const sections = sectionRefs.current;
 
-        // Setup ScrollTrigger for each section
-        solutionSectionRef.current.forEach((section, index) => {
-            if (!section || !solutionImagesRef.current[index]) return;
-
-            if(index === 0) {
-                // Reveal the first image immediately on load
-                gsap.to(solutionImagesRef.current[0], {
-                    clipPath: 'inset(0% 0% 0% 0%)',
-                    duration: 0.8,
-                    ease: 'power2.out',
+        sections.forEach((section, index) => {
+            if (section) {
+                ScrollTrigger.create({
+                    trigger: section,
+                    start: 'top 60%',
+                    end: 'bottom 40%',
+                    onEnter: () => {
+                        setActiveIndex(index);
+                        animateImageChange();
+                    },
+                    onEnterBack: () => {
+                        setActiveIndex(index);
+                        animateImageChange();
+                    },
                 });
-                return;
             }
-
-            ScrollTrigger.create({
-                trigger: section,
-                start: 'top 50%',
-                end: 'bottom 50%',
-                onEnter: () => {
-                    // Reveal current image
-                    gsap.to(solutionImagesRef.current[index], {
-                        clipPath: 'inset(0% 0% 0% 0%)',
-                        duration: 0.8,
-                        ease: 'power2.out',
-                        
-                    });
-                },
-                onLeaveBack: () => {
-                    // Hide current image when scrolling back up
-                    gsap.to(solutionImagesRef.current[index], {
-                        clipPath: 'inset(100% 0% 0% 0%)',
-                        duration: 0.8,
-                        ease: 'power2.in',
-                    });
-                },
-            });
         });
 
         return () => {
             ScrollTrigger.getAll().forEach(trigger => trigger.kill());
         };
-    }, []);
+    });
 
-    
+    // Animate image change with clipPath inset
+    const animateImageChange = () => {
+        // Only animate if screen width is greater than 1024px
+        if (window.innerWidth <= 1024 || !currentImageRef.current) return;
 
+        // Animate clipPath from hidden (inset 50%) to visible (inset 0%)
+        gsap.fromTo(
+            currentImageRef.current,
+            {
+                scale: 0.8,
+                opacity: 0
+            },
+            {
+                scale: 1,
+                opacity: 1,
+                duration: 0.8,
+                ease: 'power3.out'
+            }
+        );
+    };
 
+    // Mouse movement animation - image center follows cursor when hovering in right column
+    useEffect(() => {
+        // Only apply mouse movement animation if screen width is greater than 1024px
+        if (window.innerWidth <= 1024) {
+            return;
+        }
 
+        let isInFixedMode = false;
+
+        const isMouseInRightColumn = (mouseX, mouseY) => {
+            if (!rightColumnRef.current) return false;
+
+            const rightRect = rightColumnRef.current.getBoundingClientRect();
+            return (
+                mouseX >= rightRect.left &&
+                mouseX <= rightRect.right &&
+                mouseY >= rightRect.top &&
+                mouseY <= rightRect.bottom
+            );
+        };
+
+        const handleMouseMove = (e) => {
+            if (!currentImageRef.current || !rightColumnRef.current) return;
+
+            const { clientX, clientY } = e;
+            const inRightColumn = isMouseInRightColumn(clientX, clientY);
+
+            if (inRightColumn) {
+                if (!isInFixedMode) {
+                    // First time entering - capture current position
+                    const rect = currentImageRef.current.getBoundingClientRect();
+                    const centerX = rect.left + rect.width / 2;
+                    const centerY = rect.top + rect.height / 2;
+
+                    // Set fixed position at current location first
+                    gsap.set(currentImageRef.current, {
+                        position: 'fixed',
+                        left: centerX,
+                        top: centerY,
+                        xPercent: -50,
+                        yPercent: -50,
+                    });
+
+                    isInFixedMode = true;
+                }
+
+                // Get container bounds
+                const containerRect = rightColumnRef.current.getBoundingClientRect();
+                const imageRect = currentImageRef.current.getBoundingClientRect();
+
+                // Calculate half dimensions of the image
+                const halfWidth = imageRect.width / 2;
+                const halfHeight = imageRect.height / 2;
+
+                // Constrain cursor position within container bounds, accounting for image size
+                const constrainedX = Math.max(
+                    containerRect.left + halfWidth,
+                    Math.min(clientX, containerRect.right - halfWidth)
+                );
+                const constrainedY = Math.max(
+                    containerRect.top + halfHeight,
+                    Math.min(clientY, containerRect.bottom - halfHeight)
+                );
+
+                // Now animate to constrained cursor position
+                gsap.to(currentImageRef.current, {
+                    left: constrainedX,
+                    top: constrainedY,
+                    duration: 0.6,
+                    ease: 'power2.out'
+                });
+            } else {
+                if (isInFixedMode) {
+                    // Mouse left right column - return to sticky position
+                    gsap.to(currentImageRef.current, {
+                        duration: 0.8,
+                        ease: 'elastic.out(1, 0.5)',
+                        clearProps: 'position,left,top,xPercent,yPercent'
+                    });
+                    isInFixedMode = false;
+                }
+            }
+        };
+
+        window.addEventListener('mousemove', handleMouseMove);
+
+        return () => {
+            window.removeEventListener('mousemove', handleMouseMove);
+        };
+    });
 
     return (
         <section className="py-16 xl:px-0 container text-gray-900">
@@ -131,9 +223,9 @@ export default function EmailSolutions() {
                     <div className="hidden lg:block absolute left-0 top-0 bottom-0 w-px bg-gray-200" />
 
                     {solutions.map((item, index) => (
-                        <div 
-                            key={item.id} 
-                            ref={(el) => (solutionSectionRef.current[index] = el)}
+                        <div
+                            key={item.id}
+                            ref={(el) => (sectionRefs.current[index] = el)}
                             className="relative pl-20"
                         >
                             {/* Timeline Icon Node Badge */}

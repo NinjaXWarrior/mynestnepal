@@ -24,8 +24,8 @@ function Optimize() {
         link="https://api.whatsapp.com/send?phone=9779815111199"
         subtitle="Online Privacy & Security"
         // Passing custom styles cleanly down to make it pop exactly like the image references
-        buttonBg="bg-[#0B5CFF] hover:bg-[#0B5CFF]"
-        subtitleClass="text-[#3E5FFF] font-semibold"
+        buttonBg="bg-[#E53E29] hover:bg-[#cc3724]"
+        subtitleclassName="text-[#3E5FFF] font-semibold"
         iconColor ="#0B5CFF"
         points={[
           { point: "Encrypts your internet traffic with bank-grade AES-256 security" },
