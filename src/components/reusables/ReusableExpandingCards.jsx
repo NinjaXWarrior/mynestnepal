@@ -112,24 +112,16 @@ const ExpandingCardsSection = ({
   // Default support description if none provided
   const defaultSupportDesc = (
     <>
-      Get help and advice from our friendly customer support team through email or live chat, or visit our{' '}
-      <a
-        href={supportLink}
-        className="font-medium text-base underline"
-        style={{ color: accentColor }}
-      >
-        {supportLinkText}
-      </a>
-      .
+      Get help and advice from our friendly customer support team through email or live chat, or visit our Support Center.
     </>
   );
 
   return (
     <div className="flex py-10 flex-col justify-between items-center select-none">
       {/* ── Header ── */}
-      <div className="text-center mt-4 mb-10">
+      <div className="container text-center mt-4 mb-10  mx-auto">
         {renderHeading()}
-        <p className="text-sm md:text-base text-[#313131] mt-2 max-w-2xl">{subheading}</p>
+        <p className="text-sm md:text-base mx-auto text-[#313131] mt-2 max-w-2xl">{subheading}</p>
       </div>
 
       {/* ── Main Content ── */}
