@@ -11,7 +11,7 @@ const AWSFeatures = () => {
       data={AWS_FEATURES_PAGE_DATA.features}
       titleClassName="font-medium text-[#F18C46] text-[36px] leading-[46px] bg-white z-[99] "
       faqTitleClassName="text-[#F18C46]"
-      buttonText="Get Started"
+      buttonText="Learn More"
       buttonClassName={"bg-[#F18C46] hover:bg-[#F18C46]"}
     />
   );

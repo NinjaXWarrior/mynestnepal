@@ -61,7 +61,7 @@ export default function AWSAnimatedRadar() {
     <div className="flex justify-center items-center h-[320px] sm:h-[420px] md:h-[500px] xl:h-[600px] py-6 md:py-12 overflow-hidden w-full">
 
       {/* 3. Scaled down sequentially from base screens up until 'xl'. 
-         4. Added an origin point at top/center/left so layout rendering scales from its internal core center.
+          4. Added an origin point at top/center/left so layout rendering scales from its internal core center.
       */}
       <div className="relative w-[616px] h-[415px] shrink-0 scale-[0.5] min-[400px]:scale-[0.6] sm:scale-[0.75] md:scale-[0.85] lg:scale-[0.75] xl:scale-100 origin-center transition-transform duration-300">
 
@@ -91,6 +91,11 @@ export default function AWSAnimatedRadar() {
               height: `${config.height}px`,
             }}
           >
+            {/* Speech Bubble Tooltip (Appears ABOVE the icon) */}
+            <div className="absolute left-1/2 -translate-x-1/2 bottom-[115%] bg-[#E9E9E9] text-[#374151] font-medium text-sm px-4 py-2 rounded-[20px] opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 transition-all duration-200 whitespace-nowrap pointer-events-none z-10 before:content-[''] before:absolute before:top-full before:left-1/2 before:-translate-x-1/2 before:border-[8px] before:border-transparent before:border-t-[#E9E9E9]">
+              {config.text}
+            </div>
+
             <Image
               src={config.img}
               alt={`Icon ${index + 1}`}
@@ -98,11 +103,6 @@ export default function AWSAnimatedRadar() {
               height={config.height}
               className="object-contain transition-transform duration-200 group-hover:scale-110"
             />
-            
-            {/* Hover Tooltip (Appears below the icon) */}
-            <div className="absolute left-1/2 -translate-x-1/2 top-[110%] bg-slate-900/90 text-white text-xs px-2 py-1 rounded shadow-md opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 transition-all duration-200 whitespace-nowrap pointer-events-none z-10">
-              {config.text}
-            </div>
           </div>
         ))}
       </div>

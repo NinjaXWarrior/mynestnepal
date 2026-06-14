@@ -1,24 +1,17 @@
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Hero from "./components/Hero";
-import Services from "./components/Services";
-import Partner from "./components/Partner";
-import NewBenefits from "./components/NewBenefits";
-import Related from "./components/Related";
-import Business from "./components/Business";
-import DefenderComparison from "./components/DefenderComparison";
-import Insite from "./components/Insite";
-import Workspace from "./components/Workspace";
-import FAQS from "./components/FAQS";
-import Testimonials from "@/components/home/Testimonials";
 import SEOSchema from "./components/SEOSchema";
 import Why from "@/components/reusables/Why";
 import WhyChooseUs from "./components/WhyChooseUs";
 import TextMarquee from "./components/TextMarquee";
 import TopHeader from "@/components/TopHeader";
 import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
-import SecureSection from "./components/SecureSection";
 import OtherPartners from "@/components/reusables/OtherPartners";
+import MicrosoftSegments from "./components/MicrosoftSegments";
+import MicrosftFeatures from "./components/MicrosoftFeatures";
+import MicrosoftCarousel from "./components/MicrosoftCarousel";
+import LTSC from "./components/LTSC";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -62,13 +55,16 @@ const page = () => {
       <SEOSchema />
       <TextMarquee />
       <WhyChooseUs />
-      <Services />
-      <Partner />
-      <Related />
-      <NewBenefits />
-      <SecureSection />
+      {/* <Services /> */}
+      <MicrosoftSegments />
+      <MicrosftFeatures />
+      <MicrosoftCarousel />
+      {/* <Partner /> */}
+      {/* <Related /> */}
+      {/* <NewBenefits /> */}
+      <LTSC />
       {/* <Workspace /> */}
-      <Business />
+      {/* <Business /> */}
       <Why />
       {/* <DefenderComparison /> */}
       {/* <Insite /> */}

@@ -24,7 +24,6 @@ const page = () => {
 
       <GradientWrapper gradientUrl="/revamp/aws/bg.jpg" gradientClassName="opacity-50!">
         <TopHeader />
-
         <Header />
         <Hero />
         <TextMarquee />

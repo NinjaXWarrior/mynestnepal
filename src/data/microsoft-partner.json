@@ -23,30 +23,6 @@
             "title": "Free expert migration:  Move your website safely and hassle-free with zero data loss, minimal downtime, and expert handling throughout the process."
           }
         ]
-      },
-      {
-        "tag": "Reliable Cloud Solutions",
-        "title": "Advanced Security Measures to Protect Your Cloud Hosted Data",
-        "content": "Keep your website secure with enterprise-grade security, advanced firewall protection, and reliable DDoS defense against online threats. Your data stays protected with daily backups, malware protection, and secure cloud infrastructure, ensuring safe performance and maximum uptime.",
-        "image": "/images/optimized/microsoft-partner/rightleft.png",
-        "btn_link": "https://api.whatsapp.com/send?phone=9779815111199",
-        "tagColor": "text-[#0067FF]",
-        "btnText": "Whatsapp Now",
-        "checkBg": "bg-[#0067FF]",
-        "btnClass": "bg-[#0067FF] text-white ",
-
-        "reverse": true,
-        "features": [
-          {
-            "title": "Firewall & DDoS protection: Protects your site from attacks and ensures uninterrupted uptime even during peak hours."
-          },
-          {
-            "title": "Daily backups & malware protection: Keeps your data safe with regular backups and continuous scanning for malicious activity. "
-          },
-          {
-            "title": "Secure cloud infrastructure: Ensures stable, reliable, and highly secure hosting for consistent website performance."
-          }
-        ]
       }
     ]
   }

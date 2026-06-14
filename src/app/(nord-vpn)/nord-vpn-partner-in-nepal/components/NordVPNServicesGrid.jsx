@@ -111,7 +111,7 @@ const NordVPNServicesGrid = () => {
                     {/* COLUMN 2: Providers & Flags + Dark Web Monitor */}
                     <div className="flex flex-col gap-6 w-full h-full">
                         {/* Leading VPN Provider Card */}
-                        <div className="border border-slate-200/60 rounded-3xl p-6 lg:p-7 bg-white shadow-sm flex flex-col justify-between min-h-[200px]">
+                        <div className="border border-slate-200/60 rounded-3xl p-6 lg:p-7 bg-white shadow-sm flex flex-col justify-between min-h-[180px]">
                             <div>
                                 <div className="flex items-center gap-2 text-[11px] font-bold text-[#3E5FFF] uppercase tracking-wider mb-2.5">
                                     <Image
@@ -130,16 +130,7 @@ const NordVPNServicesGrid = () => {
                                     {ZOOM_SERVICES_DATA.col2.setupCard.desc}
                                 </p>
                             </div>
-                            <p className="text-[#3E5FFF] text-[11px] font-bold flex items-center gap-1.5 mt-4 cursor-pointer hover:underline">
-                                VPN SERVICE
-                                <Image
-                                    src="/revamp/nord-vpn/sum.svg"
-                                    alt="Expand element icon"
-                                    width={14}
-                                    height={14}
-                                    className="object-contain"
-                                />
-                            </p>
+                           
                         </div>
 
                         {/* Multi-country Server Card */}

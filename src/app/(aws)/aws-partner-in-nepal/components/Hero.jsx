@@ -30,8 +30,8 @@ const Hero = () => {
     // Primary Call-to-Action Button
     primaryBtn: {
       show: true,
-      text: "View Plans",
-      href: "#plans",
+      text: "Get Started",
+      href: "/aws",
       ariaLabel: "View available web hosting plans",
       className:
         "bg-[#F18C46]! text-white active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm",
@@ -113,9 +113,25 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* Right Image Column */}
-        <div className="relative hidden lg:block  overflow- w-full items-start  lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
-          <AWSAnimatedRadar />
+       {/* Right Adaptive Visual Column */}
+        <div className="relative w-full lg:col-span-3 flex justify-center items-center mb-4 sm:mb-6 lg:mb-0">
+          
+          {/* DESKTOP VIEW: Live interactive radar animation layout */}
+          <div className="hidden lg:block w-full">
+            <AWSAnimatedRadar />
+          </div>
+
+          {/* MOBILE/TABLET VIEW: Crisp static image replacement */}
+          <div className="block lg:hidden w-full max-w-md md:max-w-lg aspect-[4/3] relative">
+            <Image
+              src="/revamp/aws/hero.webp" 
+              alt="AWS Cloud Solutions"
+              fill
+              priority
+              className="object-contain"
+            />
+          </div>
+
         </div>
       </div>
     </section>
