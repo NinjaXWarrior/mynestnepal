@@ -19,7 +19,7 @@ const HoverButton = ({
 
   // 2. Define the inner content so we don't repeat code
   const innerContent = (
-    <>
+    <button>
       {/* Hidden text for layout */}
       <span className="text-transparent">{children}</span>
 
