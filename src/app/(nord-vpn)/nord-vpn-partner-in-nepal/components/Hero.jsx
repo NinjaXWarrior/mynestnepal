@@ -48,7 +48,7 @@ function Hero() {
               <div className="flex flex-col sm:flex-row mt-7 gap-3 sm:gap-6">
 
                 <HoverButton
-                  href="#plans"
+                  href="/nord-vpn-in-nepal/#plans"
                   aria-label="View available web hosting plans"
                   className="rounded-lg bg-[#E02F1F] text-white"
                   variant="default">

@@ -237,7 +237,7 @@ export const AWS_PRODUCT_PAGE_DATA = {
 //AWS Features
 export const AWS_FEATURES_PAGE_DATA = {
   title: "Scale your enterprise with AWS managed services built for growth.",
-  desc: "Explore the AWS capabilities that help your team scale, collaborate, and deliver more reliable cloud experiences.",
+  desc: "Power enterprise growth with secure and scalable AWS cloud solutions.",
   features: [
     {
       headline: "Expert AWS-Certified Professionals",

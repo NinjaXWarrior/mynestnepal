@@ -16,12 +16,12 @@ const HoverButton = ({
     outline: 'border border-blue-600 text-blue-600 hover:bg-blue-50',
   };
 
-  return (
-    <button
-      // cn resolves conflicts automatically. If className has "bg-[#F18C46]", bg-blue-600 gets erased!
-      className={cn(baseStyles, variantStyles[variant], "group", className)}
-      {...props}
-    >
+  // Define combinedClasses so it can be used by both <a> and <button>
+  const combinedClasses = cn(baseStyles, variantStyles[variant], "group", className);
+
+  // Define innerContent to keep your exact animation layout intact
+  const innerContent = (
+    <>
       {/* Hidden text for layout */}
       <span className="text-transparent block">{children}</span>
       
@@ -36,7 +36,7 @@ const HoverButton = ({
       </span>
     </>
   );
-
+      
   // 3. Conditional rendering: If href is provided, render <a>, else <button>
   if (href) {
     return (
