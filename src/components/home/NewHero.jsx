@@ -43,7 +43,7 @@ function NewHero() {
               <p className="leading-tight lg:max-w-[525px] sm:leading-relaxed text-sm sm:text-lg pt-[10px] sm:pt-[18px] text-[#393939] text-left">
                 {HeroData.hero.description}
               </p>
-              <div className="py-5 2xl:my-4">
+              <div className="py-4">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
                   <div className="space-y-2 w-fit">
                     <div className="relative ">
@@ -67,7 +67,7 @@ function NewHero() {
                           /mo{" "}
                           <span className="text-[10px] sm:text-xs">
                             {" "}
-                            (tri-annually)
+                            (Triennially)
                           </span>
                         </span>
                       </div>
@@ -94,7 +94,7 @@ function NewHero() {
                 </HoverButton>
               </div>
 
-              <div className="mt-12 flex gap-8 items-center">
+              <div className="mt-8 flex gap-8 items-center">
                 <div className="flex text-center flex-col justify-center items-center">
                   <p className="text-xl sm:text-[30px] font-medium">25K +</p>
                   <p className="text-sm">Clients Served</p>

@@ -21,7 +21,7 @@ export default function CTA() {
         <p className="text-white text-sm mb-6 md:text-base leading-relaxed">
           Nest Nepal helps businesses deploy, manage, and optimize Zoom services. Our team provides expert guidance, responsive support, and ongoing assistance to ensure your communication platform continues delivering value as your organization grows.
         </p>
-        <Link href="https://myaccount.nestwebhost.com/">
+        <Link href="/zoom#services">
           <button className="self-start rounded-sm bg-[#ffffff] text-[#000000] font-semibold px-7 py-2.5 text-sm transition-colors duration-200 shadow-sm ">
             Learn More
           </button>

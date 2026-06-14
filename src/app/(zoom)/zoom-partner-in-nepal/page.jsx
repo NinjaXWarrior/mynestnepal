@@ -51,7 +51,7 @@ export default function Page() {
       <CTA />
       <ZoomPlansBenefits />
       <Why />
-      <OtherPartners />
+      <OtherPartners cardClassName="bg-[#F7F7F7]"/>
       <Footer />
     </main>
   );

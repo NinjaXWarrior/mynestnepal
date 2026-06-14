@@ -198,16 +198,16 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
       </div>
 
       {/* RIGHT — Image */}
-      <div className={`flex ${imageBg} rounded-xl overflow-hidden sm:py-16 justify-center items-center w-full lg:w-1/2 lg:sticky md:top-8`}>
+      <div className={`flex ${imageBg} sm:rounded-xl overflow-hidden sm:py-16 justify-center items-center w-full lg:w-1/2 lg:sticky md:top-8`}>
         <div
           ref={imageContainerRef}
-          className="relative w-full h-65 sm:h-75 2xl:h-80 rounded-2xl"
+          className="relative w-full  aspect-video rounded-2xl"
         >
           <Image
             src={accordionData[openIndex].image}
             alt={accordionData[openIndex].title}
             fill
-            className="object-contain object-center drop-shadow-2xl drop-shadow-black/5 p-4 sm:px-0"
+            className="h-full w-full! object-cover object-top sm:object-center drop-shadow-2xl drop-shadow-black/5 sm:p-2 sm:px-0"
             sizes="(max-width: 768px) 100vw, 50vw"
             priority
           />
@@ -332,7 +332,7 @@ const AccordionSection = ({
 
   return (
     <section
-      className={cn("relative container  sm:mx-auto rounded-none!  sm:rounded-[50px]! my-12 overflow-hidden", textColor, className)}
+      className={cn("relative container  sm:mx-auto rounded-none!  sm:rounded-[50px]! my-12 overflow-hidden ", textColor, className)}
     >
       {background && <SectionBackground background={background} />}
 

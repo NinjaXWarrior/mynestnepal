@@ -834,8 +834,8 @@ const DesktopNav = ({
                               <div className="h-[40px] w-[40px]">
                                 <Image
                                   src="/images/optimized/header/google.svg"
-                                  width={40}
-                                  height={40}
+                                  width={80}
+                                  height={80}
                                   alt="Google Workspace"
                                 />
                               </div>

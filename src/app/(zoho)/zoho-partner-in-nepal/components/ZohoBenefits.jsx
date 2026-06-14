@@ -34,7 +34,7 @@ const tabsData = [
 
 export default function ZohoBenefits() {
   return (
-    <div className="min-h-[50vh]">
+    <div className="min-h-[45vh]">
     <AccordionSection
       badge="Business Benefits"
       title="Why Choose Zoho for Your Business? "

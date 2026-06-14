@@ -103,7 +103,7 @@ function BiginBenefits() {
           </div>
           <div className="flex justify-end items-end w-full h-full">
             <Image
-              src="/images/optimized/zoho-bigin/google.png"
+              src="/images/optimized/zoho-bigin/google.svg"
               height={270}
               width={380}
               alt="Google"

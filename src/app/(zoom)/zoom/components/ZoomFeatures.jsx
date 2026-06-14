@@ -263,7 +263,7 @@ export default function ZoomServicesSection() {
   const visibleServices = showAll ? services : services.slice(0, 9);
 
   return (
-    <section className="bg-white py-16 px-6 md:px-16 lg:px-24 select-none">
+    <section id='services' className="bg-white py-16 px-6 md:px-16 lg:px-24 select-none">
       <div className="container">
 
         {/* Header Title Section */}

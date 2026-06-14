@@ -13,7 +13,7 @@ const ReviewTab = () => {
       count: "150+",
     },
     {
-      img: "/images/optimized/reviews/google.png",
+      img: "/images/optimized/reviews/google.svg",
       rating: "4.6/5",
       count: "290+",
     },
