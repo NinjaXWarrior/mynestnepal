@@ -57,10 +57,16 @@ const page = () => {
       <SEOSchema />
       <TextMarquee />
       <WhyChooseUs />
+      {/* <Services /> */}
       <MicrosoftSegments />
       <MicrosftFeatures />
       <MicrosoftCarousel />
+      {/* <Partner /> */}
+      {/* <Related /> */}
+      {/* <NewBenefits /> */}
       <LTSC />
+      {/* <Workspace /> */}
+      {/* <Business /> */}
       <Why />
       <OtherPartners />
       <Footer />

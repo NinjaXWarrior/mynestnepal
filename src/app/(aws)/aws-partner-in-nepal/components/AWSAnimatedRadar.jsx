@@ -70,6 +70,8 @@ export default function AWSAnimatedRadar() {
 
       {/* 3. Scaled down sequentially from base screens up until 'xl'.
          4. Added an origin point at top/center/left so layout rendering scales from its internal core center.
+      {/* 3. Scaled down sequentially from base screens up until 'xl'.
+          4. Added an origin point at top/center/left so layout rendering scales from its internal core center.
       */}
       <div className="relative w-[616px] h-[415px] shrink-0 scale-[0.5] min-[400px]:scale-[0.6] sm:scale-[0.75] md:scale-[0.85] lg:scale-[0.75] xl:scale-100 origin-center transition-transform duration-300">
 
