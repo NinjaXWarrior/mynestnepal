@@ -2,7 +2,10 @@ import Component from "@/components/ui/text-marquee";
 import React from "react";
 
 const marqueeItems = [
-  "Authorized Google Partner ",
+  "Authorized Google Partner",
+  "Modern Workspace Solutions",
+  "Google Technology Partner",
+  "Authorized Google Partner",
   "Modern Workspace Solutions",
   "Google Technology Partner",
 ];
@@ -13,7 +16,7 @@ export default function GoogleMarquee() {
       <Component
         delay={300}
         baseVelocity={-1.5}
-        
+
         className="font-bold tracking-[-0.07em] text-nowrap flex gap-8 text-white items-center leading-[90%]"
       >
         {marqueeItems.map((item, index) => (

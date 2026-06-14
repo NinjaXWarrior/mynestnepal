@@ -39,7 +39,6 @@ const page = () => {
   return (
 
     <main>
-
       <TopHeader />
       <Header />
       <SEOSchema />

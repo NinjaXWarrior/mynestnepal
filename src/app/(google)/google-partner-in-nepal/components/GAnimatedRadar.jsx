@@ -7,27 +7,16 @@ import Image from "next/image";
 const centerIcon = "/revamp/google/gdrive.webp";
 
 const iconConfigs = [
-  { img: "/revamp/google/gicon1.png" },
-  { img: "/revamp/google/gicon7.png" },
-  { img: "/revamp/google/gicon5.png" },
-  { img: "/revamp/google/gicon2.png" },
-  { img: "/revamp/google/gicon6.png" },
-  { img: "/revamp/google/gicon7.png" },
-  { img: "/revamp/google/gicon5.png" },
-  { img: "/revamp/google/gicon6.png" },
-  { img: "/revamp/google/gicon4.png" },
-  { img: "/revamp/google/gicon8.png" },
-
-  // { img: "/revamp/google/gsvg1.svg" },
-  // { img: "/revamp/google/gsvg2.svg" },
-  // { img: "/revamp/google/gsvg3.svg" },
-  // { img: "/revamp/google/gsvg4.svg" },
-  // { img: "/revamp/google/gsvg5.svg" },
-  // { img: "/revamp/google/gsvg6.svg" },
-  // { img: "/revamp/google/gsvg7.svg" },
-  // { img: "/revamp/google/gsvg8.svg" },
-  // { img: "/revamp/google/gsvg9.svg" },
-  // { img: "/revamp/google/gsvg10.svg" },
+  { img: "/revamp/google/gsvg1.svg" },
+  { img: "/revamp/google/gsvg11.svg" },
+  { img: "/revamp/google/gsvg3.svg" },
+  { img: "/revamp/google/gsvg4.svg" },
+  { img: "/revamp/google/gsvg5.svg" },
+  { img: "/revamp/google/gsvg6.svg" },
+  { img: "/revamp/google/gsvg7.svg" },
+  { img: "/revamp/google/gsvg8.svg" },
+  { img: "/revamp/google/gsvg9.svg" },
+  { img: "/revamp/google/gsvg10.svg" },
 
 ];
 
@@ -97,7 +86,7 @@ export default function GAnimated() {
                         height: `${finalHeight}px`,
                         animation: `ferrisWheel ${duration}s linear infinite`,
                         animationDelay: `${delay}s`,
-                        "--orbit-radius": radius, 
+                        "--orbit-radius": radius,
                       }}
                     >
                       <Image

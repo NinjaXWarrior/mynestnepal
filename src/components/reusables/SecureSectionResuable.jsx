@@ -19,6 +19,7 @@ const SecureSectionReusable = ({
   tagColor,
   btnText = "Buy a domain",
   btnClass = "bg-[#3174F0] text-white ",
+  btnIcon,
   iconClass,
   badge,
 }) => {
@@ -74,13 +75,12 @@ const SecureSectionReusable = ({
         </div>
 
         {btnShow && (
-          <Link
-            href={btn_link}
-          >
+          <Link href={btn_link}>
             <HoverButton
               className={`text-[14px] md:text-[16px] font-medium w-fit px-5 py-2.5 rounded-lg mt-3 ${btnClass}`}
             >
               {btnText}
+              <span>{btnIcon}</span>
             </HoverButton>
           </Link>
         )}
