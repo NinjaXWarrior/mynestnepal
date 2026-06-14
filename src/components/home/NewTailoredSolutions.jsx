@@ -50,10 +50,15 @@ const featuresData = [
 
 export default function NewTailoredSolutions() {
   const parentRef = useRef();
-  const cardsRef = useRef()
-  useEffect(() => {
-    const ctx = gsap.context(() => {
+  const cardsRef = useRef();
 
+  useEffect(() => {
+    // Only apply animations if screen width is greater than 1024px (lg breakpoint)
+    if (window.innerWidth <= 1024) {
+      return;
+    }
+
+    const ctx = gsap.context(() => {
       // Animation 1: Scale up effect
       gsap.fromTo(
         parentRef.current,
@@ -84,10 +89,21 @@ export default function NewTailoredSolutions() {
           pin: true
         }
       });
-
     });
 
-    return () => ctx.revert();
+    // Handle resize to clean up animations if screen becomes smaller
+    const handleResize = () => {
+      if (window.innerWidth <= 1024) {
+        ctx.revert();
+      }
+    };
+
+    window.addEventListener('resize', handleResize);
+
+    return () => {
+      ctx.revert();
+      window.removeEventListener('resize', handleResize);
+    };
   }, []);
   return (
     <section ref={parentRef} className=" mt-16 w-screen min-h-screen overflow-hidden mx-auto  bg-linear-to-br from-[#0c397a] via-[#082959] to-[#041635] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center">
@@ -117,9 +133,9 @@ export default function NewTailoredSolutions() {
       </div>
 
       {/* Grid Container */}
-      <div ref={cardsRef} className=" w-full flex  max-w-[85%] overflow-  gap-12 mt-4">
+      <div ref={cardsRef} className=" w-full flex flex-wrap lg:flex-nowrap lg:max-w-[85%] overflow-  gap-12 mt-4">
         {featuresData.map((feature, index) => (
-          <div key={index} className="flex flex-col group w-110 rounded-2xl bg-white shrink-0">
+          <div key={index} className="flex flex-col group w-fit lg:w-110 rounded-2xl bg-white shrink-0">
 
             {/* Visual Container (White Card) */}
 
@@ -129,7 +145,7 @@ export default function NewTailoredSolutions() {
               <h3 className="text-xl font-semibold tracking-wide mb-2 ">
                 {feature.title}
               </h3>
-              <p className=" text-[16px] leading-relaxed  text-justify  line-clamp-6">
+              <p className=" text-[16px] leading-relaxed  text-justify  ">
                 {feature.description}
               </p>
 
@@ -142,7 +158,7 @@ export default function NewTailoredSolutions() {
               </div>
             </div>
 
-            <div className="  h-[240px] flex items-center justify-center overflow-hidden relative  transition-transform duration-300 group-hover:-translate-y-1">
+            <div className="h-60 flex items-center justify-center overflow-hidden relative transition-transform duration-300 group-hover:-translate-y-1">
               <div className="relative w-full h-full">
                 <Image
                   src={feature.imageSrc}

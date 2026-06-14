@@ -116,7 +116,7 @@ const VerticalCarousel = ({ items = [], className = "" }) => {
               >
                 <div
                   className={cn(
-                    "bg-[#F4F9FF] text-[#045DC3] px-4 py-2 rounded-[10px] text-base xl:text-[18px] whitespace-nowrap shadow-sm transition-all duration-300 ease-out flex items-center gap-2 will-change-transform"
+                    "bg-[#F4F9FF] text-[#045DC3] px-2 sm:px-4 py-1 sm:py-2 rounded-[10px] text-[10px] sm:text-base xl:text-[18px] whitespace-nowrap shadow-sm transition-all duration-300 ease-out flex items-center gap-2 will-change-transform"
                   )}
                   style={{
                     transform: `scale(${style.scale})`,

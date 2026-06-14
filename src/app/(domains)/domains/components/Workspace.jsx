@@ -10,7 +10,7 @@ function optimize() {
         alt="Empowering Innovation with Microsoft Azure"
         des="Establishing a lasting online presence begins with choosing local domain extensions. By using a regional extension, you can directly connect with your community, strengthen your brand’s credibility, and improve local SEO."
         subtitle="Get a Strong Local Identity"
-        subtitleClass="bg-[#EBF6FF] !px-3 py-2 text-lg leading-4 rounded-md !text-base w-fit"
+        subtitleclassName="bg-[#EBF6FF] !px-3 py-2 text-lg leading-4 rounded-md !text-base w-fit"
         points={[
           {
             point:
@@ -36,7 +36,7 @@ function optimize() {
         alt="Optimized Hosting"
         des="Locking your domain, updating contact details, enabling two-factor authentication, and monitoring for unauthorized changes are essential steps to secure your domain and prevent potential threats like identity theft and unauthorized transfers."
         subtitle="Web Hosting Done Smartly"
-        subtitleClass="bg-[#EBF6FF] !px-3 py-2 leading-4 rounded-md !text-base w-fit"
+        subtitleclassName="bg-[#EBF6FF] !px-3 py-2 leading-4 rounded-md !text-base w-fit"
         points={[
           {
             point:

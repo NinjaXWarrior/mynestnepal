@@ -57,7 +57,7 @@ export default function Home() {
       <EmailSolutions />
       <DataCenter />
       <FeaturedApps />
-      <PeoplesChoice trustedText="white" padding="py-18" textClassName={"text-white!"} bgImage="/revamp/home/gradient.webp" />
+      <PeoplesChoice trustedText="white" padding="py-18 mb-12" textClassName={"text-white!"} bgImage="/revamp/home/gradient.webp" />
       <Why />
       <FAQS />
       <Footer />

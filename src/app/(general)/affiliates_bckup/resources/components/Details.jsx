@@ -2,12 +2,12 @@ import React from "react";
 
 function Details() {
 	return (
-		<section class="px-4 lg:px-16 pb-12 text-[#212529] space-y-8">
+		<section className="px-4 lg:px-16 pb-12 text-[#212529] space-y-8">
 			<div>
-				<h2 class="text-center font-black text-3xl font-['source_serif_pro']">
+				<h2 className="text-center font-black text-3xl font-['source_serif_pro']">
 					About Company
 				</h2>
-				<p class="text-lg mt-4 text-[#212529]">
+				<p className="text-lg mt-4 text-[#212529]">
 					Nest Nepal Hosting provides Fast and Unlimited Hosting in Nepal
 					starting from रू 1399/year integrated with free cPanel account, SSD
 					Storage, Litespeed server, Softaculous Instant Installer, Off-site
@@ -15,10 +15,10 @@ function Details() {
 				</p>
 			</div>
 			<div>
-				<h2 class="text-center font-black text-3xl font-['source_serif_pro']">
+				<h2 className="text-center font-black text-3xl font-['source_serif_pro']">
 					Why Nest Nepal ?
 				</h2>
-				<p class="text-lg mt-4 text-[#212529]">
+				<p className="text-lg mt-4 text-[#212529]">
 					“Nest Nepal is{" "}
 					<b>
 						one of only hosting provider from Nepal, which I officially
@@ -28,7 +28,7 @@ function Details() {
 					this market but Nest Nepal is something that has been winning
 					countless hearts from their active customers.” – Siddhit Shah
 				</p>
-				<p class="text-lg mt-4 text-[#212529]">
+				<p className="text-lg mt-4 text-[#212529]">
 					“Nest Nepal is{" "}
 					<b>the most budget-friendly web hosting company in Nepal.</b>
 					Web hosting starts from as low as Rs 1399/yr and provides you with
@@ -36,11 +36,11 @@ function Details() {
 				</p>
 			</div>
 			<div>
-				<h2 class="text-center font-black text-3xl font-['source_serif_pro']">
+				<h2 className="text-center font-black text-3xl font-['source_serif_pro']">
 					Any Existing Promocode For Customers ? or Can I create a Custom Promo
 					for my Clients.
 				</h2>
-				<p class="text-lg mt-4 text-[#212529]">
+				<p className="text-lg mt-4 text-[#212529]">
 					Yes, We have some Already Existing Promocode for Customers{" "}
 					<b>(i.e. NEST10OFF)</b> which provides 10% off for any New Hosting
 					Order. Similarly, You can also request a Support Ticket for a New
@@ -48,10 +48,10 @@ function Details() {
 				</p>
 			</div>
 			<div>
-				<h2 class="text-center font-black text-3xl font-['source_serif_pro']">
+				<h2 className="text-center font-black text-3xl font-['source_serif_pro']">
 					What type of Hosting does Nest Nepal offers ?
 				</h2>
-				<p class="text-lg mt-4 text-[#212529]">
+				<p className="text-lg mt-4 text-[#212529]">
 					We are offering Shared cPanel based Web Hosting which are truly
 					Unlimited in terms of Storage & Bandwidth. Plus, We do offer VPS
 					Hosting & Dedicated Hosting. However, We have an expertise on
@@ -59,35 +59,35 @@ function Details() {
 				</p>
 			</div>
 			<div>
-				<h2 class="text-center font-black text-3xl font-['source_serif_pro']">
+				<h2 className="text-center font-black text-3xl font-['source_serif_pro']">
 					Pricing Range
 				</h2>
-				<p class="text-lg mt-4 text-[#212529]">
+				<p className="text-lg mt-4 text-[#212529]">
 					Nest Nepal price ranges from Rs. 130 to Rs. 145188 per. annum,
 					currently.
 				</p>
 			</div>
 			<div>
-				<h2 class="text-center font-black text-3xl font-['source_serif_pro']">
+				<h2 className="text-center font-black text-3xl font-['source_serif_pro']">
 					Support
 				</h2>
-				<p class="text-lg mt-4 text-[#212529]">
+				<p className="text-lg mt-4 text-[#212529]">
 					We are a 5-star Rated Hosting Company in terms of Support. We have
 					agent’s live 24/7 in order to answer your Sale Queries & Provide you
 					Hosting Support.
 				</p>
 			</div>
 			<div>
-				<h2 class="text-center font-black text-3xl font-['source_serif_pro']">
+				<h2 className="text-center font-black text-3xl font-['source_serif_pro']">
 					Performance & Security
 				</h2>
-				<p class="text-lg mt-4 text-[#212529]">
+				<p className="text-lg mt-4 text-[#212529]">
 					Nest Nepal has a Standard of LiteSpeed Cache in all of its minimal
 					servers too. LiteSpeed works very well when serving busy web sites,
 					pages that accumulate thousands of visitors per second. The great
 					thing is that it happens with minimal hardware resources such as
 					memory and CPU.
-					<span class="text-center my-[1ch] block">and</span>
+					<span className="text-center my-[1ch] block">and</span>
 					About Security, Nest Nepal implements Imunify360 as its server side
 					security. All the Bruteforce attacks on your WordPress and Suspicious
 					Activities are monitored Properly and They take aquedate actions to
@@ -97,10 +97,10 @@ function Details() {
 				</p>
 			</div>
 			<div>
-				<h2 class="text-center font-black text-3xl font-['source_serif_pro']">
+				<h2 className="text-center font-black text-3xl font-['source_serif_pro']">
 					Free Website Migration
 				</h2>
-				<p class="text-lg mt-4 text-[#212529]">
+				<p className="text-lg mt-4 text-[#212529]">
 					Whether it is your Transfer of WordPress Site or any other CMS, Nest
 					Nepal is always ready to help.
 					<br />
@@ -114,29 +114,29 @@ function Details() {
 				</p>
 			</div>
 			<div>
-				<h2 class="text-center font-black text-3xl font-['source_serif_pro']">
+				<h2 className="text-center font-black text-3xl font-['source_serif_pro']">
 					Pricing & Features
 				</h2>
-				<p class="text-lg mt-4 text-[#212529]">
+				<p className="text-lg mt-4 text-[#212529]">
 					The Prices of Nest Nepal Hosting are extremely reasonable. In
 					addition, you will receive several free bonuses. This reduces your
 					overall cost of launching a site significantly compared to what you
 					would have to pay with the competition.
 				</p>
-				<p class="text-lg mt-4">You’ll Get Three Packages named as:</p>
-				<ul class="text-lg">
+				<p className="text-lg mt-4">You’ll Get Three Packages named as:</p>
+				<ul className="text-lg">
 					<li>1. Students Hub</li>
 					<li>2. Developers Hub</li>
 					<li>3. Corporate Hub</li>
 				</ul>
 
-				<h3 class="text-xl font-bold mt-5">a. Students Hub</h3>
-				<p class="my-2 text-lg">
+				<h3 className="text-xl font-bold mt-5">a. Students Hub</h3>
+				<p className="my-2 text-lg">
 					This is the starter plan from Nest Nepal which costs you only{" "}
 					<b>Rs. 1399/YEAR</b> which is the cheapest plan where you will have
 					the following list of features
 				</p>
-				<ul class="text-lg">
+				<ul className="text-lg">
 					<li>
 						<b>Unlimited</b> SSD Storage
 					</li>
@@ -163,13 +163,13 @@ function Details() {
 					<li>JetBackup</li>
 				</ul>
 
-				<h3 class="text-xl font-bold mt-5">b. Developers Hub</h3>
-				<p class="my-2 text-lg">
+				<h3 className="text-xl font-bold mt-5">b. Developers Hub</h3>
+				<p className="my-2 text-lg">
 					This is the intermediate plan from Nest Nepal which costs you only{" "}
 					<b>Rs. 2099/YEAR</b> which is the best plan where you will have the
 					following list of features
 				</p>
-				<ul class="text-lg">
+				<ul className="text-lg">
 					<li>
 						<b>Unlimited</b> SSD Storage
 					</li>
@@ -200,13 +200,13 @@ function Details() {
 					</li>
 				</ul>
 
-				<h3 class="text-xl font-bold mt-5">c. Corporate Hub</h3>
-				<p class="my-2 text-lg">
+				<h3 className="text-xl font-bold mt-5">c. Corporate Hub</h3>
+				<p className="my-2 text-lg">
 					This is the Premium plan from Nest Nepal which costs you only{" "}
 					<b>Rs. 3499/YEAR</b> which is the expensive & Premium plan where you
 					will have the following list of features
 				</p>
-				<ul class="text-lg">
+				<ul className="text-lg">
 					<li>
 						<b>Unlimited</b> SSD Storage
 					</li>

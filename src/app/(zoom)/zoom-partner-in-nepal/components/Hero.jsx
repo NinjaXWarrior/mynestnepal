@@ -201,8 +201,8 @@ const productIcons = [
             </mask>
             <g mask="url(#mask1_57130_7526)">
               <path
-                fill-rule="evenodd"
-                clip-rule="evenodd"
+                fillRule="evenodd"
+                clipRule="evenodd"
                 d="M24.7795 8.28174C25.3213 8.28157 25.8578 8.38813 26.3584 8.59533C26.859 8.80254 27.3138 9.10633 27.697 9.48936C28.0801 9.87239 28.3841 10.3271 28.5914 10.8277C28.7988 11.3282 28.9055 11.8646 28.9055 12.4064V24.7804C28.9055 25.0566 28.8753 25.3249 28.824 25.584C28.8161 25.6313 28.8029 25.6761 28.7924 25.7221C28.7733 25.8074 28.7513 25.8921 28.7266 25.9759L28.678 26.1167C28.6517 26.193 28.6254 26.2706 28.5951 26.3455C28.5765 26.3905 28.5564 26.4348 28.5346 26.4784C28.4794 26.6033 28.4179 26.7253 28.3505 26.844C28.315 26.9045 28.2768 26.9624 28.2387 27.0203C28.1371 27.1764 28.0255 27.3258 27.9046 27.4675C27.736 27.6647 27.5488 27.8453 27.3456 28.0067C27.2917 28.0501 27.2338 28.0896 27.1773 28.1303L27.0339 28.2316C26.9248 28.303 26.8124 28.3693 26.6972 28.4302C26.6393 28.4618 26.5788 28.4881 26.521 28.5157C26.4084 28.5685 26.2934 28.6159 26.1764 28.6578C26.1106 28.6814 26.0448 28.7064 25.9764 28.7262C25.88 28.7545 25.7826 28.7795 25.6844 28.8011L25.6055 28.8209C25.3338 28.8773 25.0571 28.9059 24.7795 28.9063H4.15625L3.73536 28.884C3.60604 28.8704 3.47743 28.8507 3.34999 28.8248C3.29738 28.8143 3.24477 28.7985 3.19216 28.7867C3.12377 28.7709 3.05406 28.7551 2.98567 28.7341C2.92779 28.7183 2.87124 28.6985 2.81468 28.6788C2.62629 28.6145 2.44296 28.5363 2.26622 28.4447L2.12943 28.3724C2.06392 28.3347 1.99944 28.2952 1.93609 28.254C1.89268 28.225 1.84928 28.2001 1.80719 28.1711C1.75458 28.1343 1.70329 28.0922 1.65199 28.0527C1.35763 27.8276 1.09486 27.564 0.870726 27.2689C0.84442 27.2347 0.8168 27.2031 0.79181 27.1676L0.735254 27.0873L0.681328 26.9979C0.640555 26.9348 0.599782 26.8716 0.562954 26.8046C0.536649 26.7598 0.51429 26.7138 0.4893 26.6678C0.39857 26.4913 0.320766 26.3084 0.256498 26.1206C0.236769 26.0641 0.217041 26.0075 0.199942 25.9496C0.180213 25.8813 0.16443 25.8115 0.147332 25.7418C0.134179 25.6892 0.119711 25.6366 0.109189 25.584C0.0843822 25.4578 0.0655093 25.3305 0.0526329 25.2026L0.0302734 24.7817V12.4038C0.0309709 11.3101 0.466021 10.2614 1.23975 9.48843C2.01349 8.71544 3.06255 8.28139 4.15625 8.28174H24.7795ZM12.3451 13.3021C12.1409 13.1876 11.9104 13.1284 11.6764 13.1303C11.4423 13.1322 11.2128 13.1952 11.0106 13.3131C10.8084 13.4309 10.6404 13.5995 10.5234 13.8022C10.4063 14.0049 10.3442 14.2347 10.3432 14.4687V22.718C10.3432 23.7413 11.4494 24.3858 12.3451 23.8847L19.6237 19.6246C19.8314 19.5088 20.0043 19.3397 20.1247 19.1347C20.2451 18.9297 20.3086 18.6963 20.3086 18.4586C20.3086 18.2208 20.2451 17.9874 20.1247 17.7825C20.0043 17.5775 19.8314 17.4084 19.6237 17.2926L12.3451 13.3021Z"
                 fill="#0B5CFF"
               />
@@ -238,7 +238,7 @@ export default function HeroSection() {
       />
       <section className=" ">
         <div className="relative w-full h-full  pb-12 flex items-center overflow-hidden  pt-8  text-white">
-          <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+          <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 xl:gap-16 items-center relative z-10">
             {/* Left Content Column */}
             <div className="lg:col-span-6 flex flex-col items-start space-y-6">
               <span className="bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-sm font-medium border border-white/10 tracking-wide">
@@ -246,13 +246,11 @@ export default function HeroSection() {
               </span>
 
               <h1 className=" tracking-tight ">
-                Zoom Partner in Nepal for Business Communication
+               Nepal's Leading Zoom Partner - Secure Business Communication 
               </h1>
 
               <p className="text-slate-200  text-base md:text-lg leading-relaxed max-w-xl">
-                Nest Nepal is an authorized Zoom partner, making your business
-                communication easy. We manage your full platform setup,
-                licensing, and local support.
+               Nest Nepal is an authorized Zoom partner, making your business communication easy. We manage your full platform setup, licensing, and local support.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">

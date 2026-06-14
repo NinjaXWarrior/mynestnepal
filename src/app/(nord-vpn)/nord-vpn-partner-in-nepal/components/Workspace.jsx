@@ -13,7 +13,7 @@ function Optimize() {
         subtitle="Online Privacy & Security"
         // Passing custom styles cleanly down to make it pop exactly like the image references
         buttonBg="bg-[#E53E29] hover:bg-[#cc3724]" 
-        subtitleClass="text-[#3E5FFF] font-semibold"
+        subtitleclassName="text-[#3E5FFF] font-semibold"
         iconColor ="#0B5CFF"
         points={[
           { point: "Encrypts your internet traffic with bank-grade AES-256 security" },
