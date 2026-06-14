@@ -16,7 +16,7 @@ const SecureSection = () => {
           title={section.title}
           content={section.content}
           checkBg={section.checkBg}
-          btnClass={section.btnClass}
+          btnclassName={section.btnClass}
           tagColor={section.tagColor}
           btnShow={true}
           btn_link={section.btn_link}

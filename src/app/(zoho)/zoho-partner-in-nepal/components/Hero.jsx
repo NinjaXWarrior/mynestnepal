@@ -304,18 +304,7 @@ z"
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <section className="relative w-full  flex items-center overflow-hidden px-6 py-8 md:px-16 lg:px-24 r ">
-        {/* <div className="absolute inset-0">
-        <div className="h-full w-full relative">
-          <Image
-            src="/revamp/zoho/gradient.webp"
-            alt="Zoho Partners Background"
-            layout="fill"
-            objectFit="cover"
-            className="object-cover  select-none pointer-events-none"
-          />
-        </div>
-      </div> */}
+      <section className="relative w-full  flex items-center overflow-hidden sm:px-6 py-8 md:px-16 lg:px-24 r ">
 
         <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
           {/* Left Side: Content Column */}
@@ -324,13 +313,10 @@ z"
               Zoho Partners
             </span>
             <h1 className="text-4xl md:text-[48px] font-bold leading-[1.15] text-gray-900 tracking-tight ">
-              Zoho Partner in Nepal for Digital Business Transformation
+              Nepal's Most Reliable Zoho Partner - Digital Business Transformation Solutions
             </h1>
             <p className="text-gray-600 text-sm md:text-base leading-relaxed max-w-xl font-normal">
-              Nest Nepal, an authorized Zoho Partner, delivers end-to-end
-              implementation and management of Zoho applications to simplify
-              operations, improve productivity, and connect businesses through a
-              common Zoho ecosystem.
+            Nest Nepal, an authorized Zoho Partner, delivers end-to-end implementation and management of Zoho applications to simplify operations, improve productivity, and connect businesses through a common Zoho ecosystem. 
             </p>
             {/* Action Buttons */}
             <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
@@ -361,7 +347,7 @@ z"
                         transform:
                           idx !== 0 ? `translateX(-${idx * 20}px)` : undefined,
                       }}
-                      className="size-14 md:size-16 overflow-hidden rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center hover:scale-110 transition cursor-pointer"
+                      className="size-16 overflow-hidden rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center hover:scale-110 transition cursor-pointer"
                     >
                       {icon.icon}
                     </div>

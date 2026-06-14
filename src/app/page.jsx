@@ -2,20 +2,16 @@
 import TopHeader from "@/components/TopHeader";
 import DataCenter from "@/components/home/DataCenter";
 import FAQS from "@/components/home/FAQS";
-import FeatureGrid from "@/components/home/FeatureGrid";
 import FeaturedApps from "@/components/home/FeaturedApps";
 import HostingCards from "@/components/home/HostingCards";
-import HostingHub from "@/components/home/HostingHub";
 import NewHero from "@/components/home/NewHero";
 import NewTailoredSolutions from "@/components/home/NewTailoredSolutions";
-import OurBestPlans from "@/components/home/OurBestPlans";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
 import Plans from "@/components/home/Plans";
 import Ratings from "@/components/home/Ratings";
 import SEOSchema from "@/components/home/SEOSchema";
 import SEOScript from "@/components/home/SEOScript";
 import EmailSolutions from "@/components/home/Solutions";
-import WhyWork from "@/components/home/WhyWork";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
@@ -61,7 +57,7 @@ export default function Home() {
       <EmailSolutions />
       <DataCenter />
       <FeaturedApps />
-      <PeoplesChoice trustedText="white" padding="py-18" textClassName={"text-white!"} bgImage="/revamp/home/gradient.webp" />
+      <PeoplesChoice trustedText="white" padding="py-18 mb-12" textClassName={"text-white!"} bgImage="/revamp/home/gradient.webp" />
       <Why />
       <FAQS />
       <Footer />

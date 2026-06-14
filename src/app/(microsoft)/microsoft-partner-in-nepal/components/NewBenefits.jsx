@@ -1,4 +1,5 @@
 import Button from "@/components/reusables/Button";
+import HoverButton from "@/components/ui/HoverButton";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -50,7 +51,7 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] "
+                "text-sm md:text-base opacity-80 mt-2 md:mt-12 sm:max-w-[280px] "
               }
             >
               Microsoft partners in Nepal provide region-specific solutions by
@@ -76,7 +77,7 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] "
+                "text-sm md:text-base opacity-80 mt-2 md:mt-12 sm:max-w-[280px] "
               }
             >
               Avoid unauthorized sellers; certified partners ensure you receive
@@ -102,7 +103,7 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] "
+                "text-sm md:text-base opacity-80 mt-2 md:mt-12 sm:max-w-[280px] "
               }
             >
               Partners have direct connections to Microsoft, allowing faster
@@ -129,7 +130,7 @@ export default function NewBenefits() {
             </p>
             <p
               className={
-                "text-sm md:text-base opacity-80 mt-2 md:mt-28 sm:max-w-[280px] "
+                "text-sm md:text-base opacity-80 mt-2 md:mt-12 sm:max-w-[280px] "
               }
             >
               Unlike generic resellers, Microsoft Partners offer you strategic

@@ -2,13 +2,13 @@ import React from "react";
 
 function WhyIsItBest() {
 	return (
-		<section class="px-4 lg:px-16 py-20">
-			<span class="font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] mb-16 md:text-center leading-[42px] md:leading-[72px]">
+		<section className="px-4 lg:px-16 py-20">
+			<span className="font-black text-[#1D2A3B] text-4xl md:text-6xl font-['source_serif_pro'] mb-16 md:text-center leading-[42px] md:leading-[72px]">
 				<p>Why is It the</p>
-				<h1 class="mb-16">Best Affiliate Program in Nepal ?</h1>
+				<h1 className="mb-16">Best Affiliate Program in Nepal ?</h1>
 			</span>
 
-			<ul class="grid sm:grid-cols-2 md:grid-cols-5 gap-8 2xl:gap-16">
+			<ul className="grid sm:grid-cols-2 md:grid-cols-5 gap-8 2xl:gap-16">
 				<li>
 					<img
 						src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/86208946-ac22-4da0-1439-8d4f9ada8100/public"
@@ -17,10 +17,10 @@ function WhyIsItBest() {
 						height="72px"
 						
 					/>
-					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
+					<h2 className="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						Free to Join
 					</h2>
-					<p class="leading-relaxed">
+					<p className="leading-relaxed">
 						Store and organise files effortlessly over the cloud
 					</p>
 				</li>
@@ -32,10 +32,10 @@ function WhyIsItBest() {
 						height="72px"
 						
 					/>
-					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
+					<h2 className="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						90 Days Tracking
 					</h2>
-					<p class="leading-relaxed">
+					<p className="leading-relaxed">
 						Create, Edit & Share Documents on the Go.
 					</p>
 				</li>
@@ -47,10 +47,10 @@ function WhyIsItBest() {
 						height="72px"
 						
 					/>
-					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
+					<h2 className="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						Free Usable Resources
 					</h2>
-					<p class="leading-relaxed">
+					<p className="leading-relaxed">
 						Schedule your Meetings & Manage your time.
 					</p>
 				</li>
@@ -62,10 +62,10 @@ function WhyIsItBest() {
 						height="72px"
 						
 					/>
-					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
+					<h2 className="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						14 Days Maturation
 					</h2>
-					<p class="leading-relaxed">
+					<p className="leading-relaxed">
 						Build, Edit & Share Spreadsheets online.
 					</p>
 				</li>
@@ -77,10 +77,10 @@ function WhyIsItBest() {
 						height="72px"
 						
 					/>
-					<h2 class="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
+					<h2 className="text-2xl font-semibold capitalize mt-5 mb-3 text-[#242424]">
 						Real Time Analytics
 					</h2>
-					<p class="leading-relaxed">Real time, Real Conversation with Chat.</p>
+					<p className="leading-relaxed">Real time, Real Conversation with Chat.</p>
 				</li>
 			</ul>
 		</section>

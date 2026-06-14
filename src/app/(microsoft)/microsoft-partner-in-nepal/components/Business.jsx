@@ -1,4 +1,5 @@
 import Button from "@/components/reusables/Button";
+import HoverButton from "@/components/ui/HoverButton";
 import Image from "next/image";
 
 const sectors = [
@@ -66,30 +67,30 @@ const sectors = [
 
 const Business = () => {
   return (
-    <div className="container pb-12">
+    <div className="container py-12">
       <div
         className={
-          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#12141D] text-center pb-12 max-w-[841px] mx-auto overflow-hidden " 
+          "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#12141D] text-center pb-12 max-w-[1200px] mx-auto overflow-hidden "
         }
       >
-        <h2>How Power BI Helps Nepali Businesses Make Smarter Decisions</h2>
+        <h2>How Power BI Helps Nepali Businesses Make Smarter Decisions?</h2>
         <h3
           className={
-            "font-medium text-sm sm:text-base lg:text-lg text-center leading-[22px] lg:leading-[140%] text-[#202020] py-5 "
+            "font-medium text-sm sm:text-base lg:text-lg text-center leading-[22px] lg:leading-[140%] text-[#202020] py-5 max-w-[860px] mx-auto"
           }
         >
-          Give life to your data-driven insights with the Ultimate tool you need
-          to create and connect. Supercharge your Microsoft 365 with Power BI
+          Give life to your data-driven insights with the Ultimate Tool you need
+          to Create and Connect. Supercharge your Microsoft 365 with Power BI
           today.
         </h3>
         <div className="flex items-center justify-center w-full">
-          <Button
-            className="bg-[#0067B8] text-white"
+          <HoverButton
+            className="bg-[#0067B8] text-white text-base font-[500]"
             aria-label="Check our available plans"
             href="/microsoft-power-bi-in-nepal/"
           >
             Get Started Today
-          </Button>
+          </HoverButton>
         </div>
       </div>
 

@@ -19,7 +19,7 @@ export default function EmailSolutions() {
 
     const solutions = [
         {
-            id: 'google-workspace',
+            id: 'web-hosting',
             badge: 'Web Hosting',
             title: 'Google Workspace',
             description: 'Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.',
@@ -51,7 +51,7 @@ export default function EmailSolutions() {
             image: '/revamp/home/google.webp',
         },
         {
-            id: 'office-365',
+            id: 'officse-365',
             badge: 'Web Hosting',
             title: 'Microsoft Office 365',
             description: 'Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.',
@@ -60,15 +60,20 @@ export default function EmailSolutions() {
         }
     ];
 
-    // Scroll-based active section detection - triggers at 60% of viewport
+    
     useEffect(() => {
+        // Only apply animations if screen width is greater than 1024px (lg breakpoint)
+        if (window.innerWidth <= 1024) {
+            return;
+        }
+
         const sections = sectionRefs.current;
         
         sections.forEach((section, index) => {
             if (section) {
                 ScrollTrigger.create({
                     trigger: section,
-                    start: 'top 60%', // Triggers when section top reaches 60% from top of viewport
+                    start: 'top 60%', 
                     end: 'bottom 40%',
                     onEnter: () => {
                         setActiveIndex(index);
@@ -87,11 +92,12 @@ export default function EmailSolutions() {
         };
     });
 
-    // Animate image change with clip-path inset
+    // Animate image change with clipPath inset
     const animateImageChange = () => {
-        if (!currentImageRef.current) return;
+        // Only animate if screen width is greater than 1024px
+        if (window.innerWidth <= 1024 || !currentImageRef.current) return;
 
-        // Animate clip-path from hidden (inset 50%) to visible (inset 0%)
+        // Animate clipPath from hidden (inset 50%) to visible (inset 0%)
         gsap.fromTo(
             currentImageRef.current,
             {
@@ -109,6 +115,11 @@ export default function EmailSolutions() {
 
     // Mouse movement animation - image center follows cursor when hovering in right column
     useEffect(() => {
+        // Only apply mouse movement animation if screen width is greater than 1024px
+        if (window.innerWidth <= 1024) {
+            return;
+        }
+
         let isInFixedMode = false;
 
         const isMouseInRightColumn = (mouseX, mouseY) => {
@@ -124,7 +135,7 @@ export default function EmailSolutions() {
         };
 
         const handleMouseMove = (e) => {
-            if (!currentImageRef.current) return;
+            if (!currentImageRef.current || !rightColumnRef.current) return;
 
             const { clientX, clientY } = e;
             const inRightColumn = isMouseInRightColumn(clientX, clientY);
@@ -148,10 +159,28 @@ export default function EmailSolutions() {
                     isInFixedMode = true;
                 }
                 
-                // Now animate to cursor position
+                // Get container bounds
+                const containerRect = rightColumnRef.current.getBoundingClientRect();
+                const imageRect = currentImageRef.current.getBoundingClientRect();
+                
+                // Calculate half dimensions of the image
+                const halfWidth = imageRect.width / 2;
+                const halfHeight = imageRect.height / 2;
+                
+                // Constrain cursor position within container bounds, accounting for image size
+                const constrainedX = Math.max(
+                    containerRect.left + halfWidth,
+                    Math.min(clientX, containerRect.right - halfWidth)
+                );
+                const constrainedY = Math.max(
+                    containerRect.top + halfHeight,
+                    Math.min(clientY, containerRect.bottom - halfHeight)
+                );
+                
+                // Now animate to constrained cursor position
                 gsap.to(currentImageRef.current, {
-                    left: clientX,
-                    top: clientY,
+                    left: constrainedX,
+                    top: constrainedY,
                     duration: 0.6,
                     ease: 'power2.out'
                 });

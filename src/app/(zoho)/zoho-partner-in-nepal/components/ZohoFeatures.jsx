@@ -356,11 +356,11 @@ z"
   ];
 
   return (
-    <section className=" container py-16 pb-0 px-4 md:px-8 flex justify-center items-center">
+    <section className=" container pb-12 sm:py-16 pb-0 px-0 sm:px-4 md:px-8 flex justify-center items-center">
       
-      <div className="bg-white w-full lg:w-fit! rounded-2xl border border-gray-200/80 shadow-[0_10px_30px_rgba(0,0,0,0.04)] p-4 md:p-6 grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12">
+      <div className="bg-white w-full lg:w-fit! sm:rounded-2xl border border-gray-200/80 p-4 py-6 md:p-6 grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12">
         {/* Left Side: Dark Violet Banner Promo Panel */}
-        <div className="lg:col-span-5 py-10 relative overflow-hidden rounded-xl  p-8 py-6 flex flex-col items-center justify-between min-h-[350px] text-center group  border-[#5B1BB8]/40">
+        <div className="lg:col-span-5 py-10 relative overflow-hidden rounded-xl  p-8  flex flex-col items-center justify-between min-h-[350px] text-center group  border-[#5B1BB8]/40">
           <div className="absolute inset-0">
             <div className="h-full w-full relative">
               <Image
