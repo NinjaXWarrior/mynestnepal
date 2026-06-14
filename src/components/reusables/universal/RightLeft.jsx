@@ -5,6 +5,7 @@ import { CheckIcon } from "@/icons/CheckIcon";
 import dynamic from "next/dynamic";
 import { Suspense, useState } from "react";
 import Button from "../Button";
+import HoverButton from "@/components/ui/HoverButton";
 
 const Modal = dynamic(() => import("@/components/reusables/Modal"), {
   ssr: false,
@@ -69,7 +70,7 @@ function RightLeft(props) {
           )}
           {/* Changed 'min-w-xl' typo causing layout calculation blowout to 'max-w-xl' */}
           <h3
-            className="title text-[22px] sm:text-3xl md:text-4xl font-bold text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-2xl"
+            className="title text-[22px] text-[#0A1616] sm:text-3xl md:text-4xl font-bold text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-2xl"
           >
             {props.title}
           </h3>
@@ -85,7 +86,7 @@ function RightLeft(props) {
                 <div key={index} className="mt-2 first:mt-0">
                   <ul>
                     <li
-                      className={`flex gap-2 items-center text-gray-800 max-w-[600px]`}
+                      className={`flex gap-2 items-center text-[#0A1616] max-w-[600px]`}
                     >
                       <CheckIcon iconColor={props.iconColor} />
                       {point.point}
@@ -95,28 +96,31 @@ function RightLeft(props) {
               ))}
             </div>
           )}
-          
+          {console.log("rightleftsection"+ props.buttonBg)}
           {props.link && props.buttonName ? (
             <div className="flex items-center justify-start w-full">
-              <Button
+              <HoverButton
                 href={props.link}
                 role="button"
                 tabIndex={0}
                 aria-label={props.buttonName}
                 className={`${props.buttonBg || "bg-[#F18C46]"} text-white mt-6 sm:mt-8`}
               >
-                <span>{props.buttonName}</span>
-              </Button>
+                 <div className="flex items-center justify-center gap-3">
+                  <span>{props.buttonName}</span>
+                  <span>{props?.buttonIcon}</span>
+                </div>
+              </HoverButton>
             </div>
           ) : (
-            <Button
+            <HoverButton
               onClick={() => setIsModalOpen(true)}
               aria-label="Get a service quotation"
               variant="outline"
               className={`${props.buttonBg || "bg-[#F18C46]"} text-white mt-6 sm:mt-8 border-none`}
             >
               <span>Get a quotation</span>
-            </Button>
+            </HoverButton>
           )}
         </div>
       </div>

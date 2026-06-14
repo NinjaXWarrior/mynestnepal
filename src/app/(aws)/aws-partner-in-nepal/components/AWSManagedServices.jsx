@@ -8,28 +8,28 @@ const services = [
     title: 'Manage Resources',
     description:
       'Users have the ability to create, edit, and delete various cloud resources like virtual machines, storage containers, databases, and similar items.',
-    icon: '/images/optimized/aws/setting.svg', 
+    icon: '/images/optimized/aws/service1.svg', 
   },
   {
     id: '02',
     title: 'Analyze Data',
     description:
       "Utilize Google Cloud's analytics and machine learning tools, including BigQuery for large datasets and AI/ML APIs for integrating machine learning.",
-    icon: '/images/optimized/aws/setting.svg',
+    icon: '/images/optimized/aws/service2.svg',
   },
   {
     id: '03',
     title: 'Monitor Services',
     description:
       'It provides tools for monitoring the performance and health of deployed services, including logs, metrics, and other diagnostic information.',
-    icon: '/images/optimized/aws/setting.svg',
+    icon: '/images/optimized/aws/service3.svg',
   },
   {
     id: '04',
     title: 'Deploy Applications',
     description:
       'Users deploy and manage applications on Google Cloud, utilizing services such as Google App Engine, Kubernetes Engine, and other resources.',
-    icon: '/images/optimized/aws/setting.svg',
+    icon: '/images/optimized/aws/service4.svg',
   },
 ];
   return (

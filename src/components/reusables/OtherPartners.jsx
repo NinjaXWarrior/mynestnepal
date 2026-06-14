@@ -1,9 +1,11 @@
 'use client';
 
-import React, { useRef, useState, useEffect } from 'react'
+import React, { useEffect, useCallback } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
+import useEmblaCarousel from 'embla-carousel-react'
+import AutoScroll from 'embla-carousel-auto-scroll'
 
 const partnersLogos = [
     { id: 1, name: "Microsoft Partners", logoSrc: "/revamp/partners/microsoft-partner.svg", altText: "Microsoft Partner Logo", link: "/microsoft-partner-in-nepal" },
@@ -14,97 +16,108 @@ const partnersLogos = [
     { id: 6, name: "AWS Partner", logoSrc: "/revamp/partners/aws-partner.svg", altText: "AWS Partner", link: "/aws-partner-in-nepal" }
 ]
 
-// Tripled array ensures seamless cloning coverage for infinite scroll wrapping
 const tripledLogos = [...partnersLogos, ...partnersLogos, ...partnersLogos]
 
 export default function OtherPartners() {
-    const scrollContainerRef = useRef(null);
-    const [isPaused, setIsPaused] = useState(false);
-    const timeoutRef = useRef(null);
+    const [emblaRef, emblaApi] = useEmblaCarousel(
+        {
+            loop: true,
+            align: 'start',
+            dragFree: true
+        },
+        [
+            AutoScroll({
+                speed: 2,
+                stopOnInteraction: true,   // allows drag to take control
+                stopOnMouseEnter: false,   // we handle this manually
+                startDelay: 0
+            })
+        ]
+    );
 
-    // Initial positioning: Start at index 0 of the track
+    const getAutoScroll = useCallback(() => {
+        return emblaApi?.plugins()?.autoScroll;
+    }, [emblaApi]);
+
     useEffect(() => {
-        const container = scrollContainerRef.current;
-        if (container) {
-            container.scrollLeft = 0;
-        }
-    }, []);
+        if (!emblaApi) return;
 
-    useEffect(() => {
-        const container = scrollContainerRef.current;
-        if (!container) return;
-
-        let animationFrameId;
-        const speed = 2; // Snappy marquee movement speed
-
-        const scroll = () => {
-            if (!isPaused && container) {
-                // Moving right-to-left
-                container.scrollLeft += speed;
-
-                const oneThird = container.scrollWidth / 3;
-
-                // FIX: Instead of waiting until the absolute end (oneThird * 2),
-                // we snap back by exactly one full segment width the frame it passes the first section.
-                // This creates a flawless, mathematically bulletproof loop that never ends.
-                if (container.scrollLeft >= oneThird) {
-                    container.scrollLeft -= oneThird;
-                }
-            }
-            animationFrameId = requestAnimationFrame(scroll);
+        // Resume auto-scroll after user finishes dragging
+        const onPointerUp = () => {
+            getAutoScroll()?.play();
         };
 
-        animationFrameId = requestAnimationFrame(scroll);
-        return () => cancelAnimationFrame(animationFrameId);
-    }, [isPaused]);
+        emblaApi.on('pointerUp', onPointerUp);
 
-    const handleMouseEnter = () => {
-        if (timeoutRef.current) clearTimeout(timeoutRef.current);
-        setIsPaused(true);
-    };
+        return () => {
+            emblaApi.off('pointerUp', onPointerUp);
+        };
+    }, [emblaApi, getAutoScroll]);
 
-    const handleMouseLeave = () => {
-        if (timeoutRef.current) clearTimeout(timeoutRef.current);
-
-        timeoutRef.current = setTimeout(() => {
-            setIsPaused(false);
-        }, 100); // 500ms delay recovery
-    };
+    const handleMouseEnter = () => getAutoScroll()?.stop();
+    const handleMouseLeave = () => getAutoScroll()?.play();
 
     return (
-        <section className='pb-16 w-full overflow-hidden'>
-            <h2 className='text-center mb-10'>
+        <section className='pb-16 w-full overflow-hidden px-4 md:px-0'>
+            <h2 className='text-center mb-10 text-2xl md:text-3xl font-bold text-slate-800'>
                 Checkout Our Other Partners
             </h2>
 
-            {/* Fade overlay masks for screen edges */}
-            <div className="relative w-full overflow-hidden">
-                <div
-                    ref={scrollContainerRef}
-                    className="flex gap-6 overflow-x-hidden whitespace-nowrap py-4 px-4 scrollbar-hide select-none"
-                >
-                    {tripledLogos.map((partner, index) => (
-                        <Link
-                            key={`${partner.id}-${index}`}
-                            href={partner.link}
-                            onMouseEnter={handleMouseEnter}
-                            onMouseLeave={handleMouseLeave}
-                            className='relative flex flex-shrink-0 items-center justify-center bg-[#f8f9fa] rounded-xl p-6 border border-slate-100 transition-all duration-300 w-[280px] py-12 group hover:shadow-md hover:border-slate-200'
-                        >
-                            <ArrowUpRight className='absolute top-3 right-3 text-slate-600 group-hover:text-slate-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-200 w-5 h-5' />
+            {/* 1. MOBILE LAYOUT */}
+            <div className="grid grid-cols-2 gap-6 md:hidden max-w-md mx-auto">
+                {partnersLogos.map((partner) => (
+                    <Link
+                        key={`mobile-${partner.id}`}
+                        href={partner.link}
+                        className='relative flex flex-col items-center justify-center bg-[#F7F7F7] rounded-md  border border-slate-100 px-3 py-5 transition-all duration-300 active:scale-95'
+                    >
+                        <div className='relative w-full min-h-10 p-1'>
+                            <Image
+                                src={partner.logoSrc}
+                                alt={partner.altText}
+                                fill
+                                className="object-contain"
+                                sizes="(max-width: 768px) 150px"
+                                draggable={false}
+                            />
+                        </div>
+                    </Link>
+                ))}
+            </div>
 
-                            <div className='relative w-full h-14 p-2'>
-                                <Image
-                                    src={partner.logoSrc}
-                                    alt={partner.altText}
-                                    fill
-                                    className="object-contain"
-                                    sizes="232px"
-                                    draggable={false}
-                                />
+            {/* 2. DESKTOP LAYOUT */}
+            <div className="hidden md:block relative w-full overflow-hidden select-none">
+                <div
+                    ref={emblaRef}
+                    className="overflow-hidden cursor-grab active:cursor-grabbing py-4"
+                    onMouseEnter={handleMouseEnter}
+                    onMouseLeave={handleMouseLeave}
+                >
+                    <div className="flex gap-6 pl-6">
+                        {tripledLogos.map((partner, index) => (
+                            <div
+                                key={`desktop-${partner.id}-${index}`}
+                                className="flex-shrink-0 w-[280px]"
+                            >
+                                <Link
+                                    href={partner.link}
+                                    className='relative flex items-center justify-center bg-[#F7F7F7] rounded-xl p-6 border border-slate-100 py-12 group hover:shadow-md hover:border-slate-200 block w-full'
+                                >
+                                    <ArrowUpRight className='absolute top-3 right-3 text-slate-600 group-hover:text-slate-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-200 w-5 h-5' />
+                                    <div className='relative w-full h-14 p-2'>
+                                        <Image
+                                            src={partner.logoSrc}
+                                            alt={partner.altText}
+                                            fill
+                                            className="object-contain"
+                                            sizes="232px"
+                                            draggable={false}
+                                        />
+                                    </div>
+                                </Link>
                             </div>
-                        </Link>
-                    ))}
+                        ))}
+                    </div>
                 </div>
             </div>
         </section>

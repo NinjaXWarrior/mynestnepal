@@ -1,6 +1,7 @@
 "use client"
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
+import HoverButton from '../ui/HoverButton';
 
 /**
  * ExpandingCardsSection
@@ -57,36 +58,7 @@ const ExpandingCardsSection = ({
   descDelay = 300,
 
   // Cards data
-  items = [
-    {
-      id: '01',
-      title: 'Manage Resources',
-      description:
-        'Streamline and organize your cloud infrastructure effortlessly with automated provisioning and resource management.',
-      icon: '/images/optimized/aws/setting.svg',
-    },
-    {
-      id: '02',
-      title: 'Analyze Data',
-      description:
-        'Unlock insights from your operational data to optimize performance, reduce costs, and predict future resource needs.',
-      icon: '/images/optimized/aws/setting.svg',
-    },
-    {
-      id: '03',
-      title: 'Deploy Applications',
-      description:
-        'Accelerate deployment cycles with automated pipelines, ensuring secure and compliant application delivery.',
-      icon: '/images/optimized/aws/setting.svg',
-    },
-    {
-      id: '04',
-      title: 'Monitor Services',
-      description:
-        'Users have the ability to create, edit, and delete various cloud resources like virtual machines, storage containers, databases, and similar items.',
-      icon: '/images/optimized/aws/setting.svg',
-    },
-  ],
+  items,
 
   // Footer / support banner
   supportTitle = '24/7 support',
@@ -99,7 +71,7 @@ const ExpandingCardsSection = ({
 }) => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [visibleDesc, setVisibleDesc] = useState(0);
-  const autoPlayRef = useRef(() => {});
+  const autoPlayRef = useRef(() => { });
 
   const handleNext = () =>
     setActiveIndex((prev) => (prev === items.length - 1 ? 0 : prev + 1));
@@ -167,16 +139,12 @@ const ExpandingCardsSection = ({
           {items.map((service, index) => {
             const isExpanded = index === activeIndex;
             const showDesc = index === visibleDesc && isExpanded;
-
-            const collapsedGradient = `linear-gradient(180deg, ${cardBgFrom} 0%, ${cardBgTo} 100%)`;
-
             return (
               <div
                 key={service.id}
                 onClick={() => setActiveIndex(index)}
-                className={`group relative overflow-hidden cursor-pointer rounded-2xl p-6 flex flex-col justify-between h-[340px] lg:h-full shadow-sm transition-all duration-500 ease-in-out ${
-                  isExpanded ? 'bg-white flex-[1.6]' : 'flex-1 ' + cardClassName
-                }
+                className={`group relative overflow-hidden cursor-pointer rounded-2xl p-6 flex flex-col justify-between h-[340px] lg:h-full shadow-sm transition-all duration-500 ease-in-out ${isExpanded ? 'bg-white flex-[1.6]' : 'flex-1 ' + cardClassName
+                  }
                 
                 `}
               >
@@ -192,11 +160,10 @@ const ExpandingCardsSection = ({
                   <div>
                     {/* Icon */}
                     <div
-                      className={`w-fit rounded-lg mb-4 transition-all duration-500 ${
-                        isExpanded
-                          ? 'brightness-100'
-                          : 'opacity-70 group-hover:opacity-100 brightness-0'
-                      }`}
+                      className={`w-fit rounded-lg mb-4 transition-all duration-500 ${isExpanded
+                        ? 'brightness-100'
+                        : 'opacity-70 group-hover:opacity-100 brightness-0'
+                        }`}
                     >
                       <Image
                         src={service.icon}
@@ -209,26 +176,29 @@ const ExpandingCardsSection = ({
 
                     {/* Title */}
                     <h3
-                      className={`text-xl font-bold tracking-tight mb-3 transition-colors duration-500 ${
-                        isExpanded
-                          ? 'text-[#242424]'
-                          : 'text-[#242424] group-hover:text-[#242424]/80'
-                      }`}
+                      className={`text-xl lg:text-2xl font-bold tracking-tight mb-3 transition-colors duration-500 ${isExpanded
+                        ? 'text-[#242424]'
+                        : 'text-[#242424] group-hover:text-[#242424]/80'
+                        }`}
                     >
                       {service.title}
                     </h3>
 
                     {/* Description — fixed width prevents reflow jank */}
+                    {/* <div className={`overflow-hidden ${isExpanded ? 'max-h-40' : 'max-h-0'}`}>
+                      <p className={`text-gray-600  leading-relaxed w-[95%] ${showDesc ? 'opacity-100' : 'opacity-0' }`}>
+                        {service.description}
+                      </p>
+                    </div> */}
+                    {/* Description — Waits for the card to finish expanding before showing */}
                     <div
-                      className={`overflow-hidden transition-all duration-300 ease-in-out ${
-                        isExpanded ? 'max-h-40' : 'max-h-0'
-                      }`}
-                    >
-                      <p
-                        className={`text-gray-600  leading-relaxed w-[95%] transition-opacity duration-300 ${
-                          showDesc ? 'opacity-100' : 'opacity-0'
+                      className={`overflow-hidden transition-all duration-300  ${isExpanded
+                          ? 'max-h-40 opacity-100 mt-2 visible delay-500'
+                          : 'max-h-0 opacity-0 invisible delay-0'
                         }`}
-                      >
+                    >
+                      {/* A robust minimum width prevents text layout engines from recalculating text line breaks during container shifts */}
+                      <p className="text-[#242424] font-medium leading-relaxed min-w-[260px] sm:min-w-[320px]">
                         {service.description}
                       </p>
                     </div>
@@ -236,9 +206,8 @@ const ExpandingCardsSection = ({
 
                   {/* Service Number */}
                   <span
-                    className={`text-4xl md:text-5xl mt-12 font-bold tracking-tighter transition-colors duration-500 ${
-                      isExpanded ? 'text-gray-900' : 'text-black/20 group-hover:text-black/20'
-                    }`}
+                    className={`text-4xl md:text-5xl mt-12 font-bold tracking-tighter transition-colors duration-500 ${isExpanded ? 'text-gray-900' : 'text-black/20 group-hover:text-black/20'
+                      }`}
                   >
                     {service.id}
                   </span>
@@ -255,22 +224,19 @@ const ExpandingCardsSection = ({
             return (
               <div
                 key={index}
-                className={`h-full rounded-full relative overflow-hidden transition-all duration-500 ease-in-out ${
-                  isExpanded ? 'flex-[1.6]' : 'flex-1'
-                } ${
-                  index === 0
+                className={`h-full rounded-full relative overflow-hidden transition-all duration-500 ease-in-out ${isExpanded ? 'flex-[1.6]' : 'flex-1'
+                  } ${index === 0
                     ? 'mr-3'
                     : index === items.length - 1
-                    ? 'ml-3'
-                    : 'mx-3'
-                }`}
+                      ? 'ml-3'
+                      : 'mx-3'
+                  }`}
               >
                 <div
-                  className={`absolute inset-0 rounded-full origin-left ${
-                    isExpanded
-                      ? 'scale-x-100 transition-transform ease-linear'
-                      : 'scale-x-0 transition-none'
-                  }`}
+                  className={`absolute inset-0 rounded-full origin-left ${isExpanded
+                    ? 'scale-x-100 transition-transform ease-linear'
+                    : 'scale-x-0 transition-none'
+                    }`}
                   style={{
                     backgroundColor: accentColor,
                     transitionDuration: isExpanded ? `${autoPlayMs}ms` : '0ms',
@@ -331,7 +297,7 @@ const ExpandingCardsSection = ({
               </p>
             </div>
           </div>
-          <button
+          <HoverButton
             onClick={onCtaClick}
             style={{ backgroundColor: accentColor }}
             onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = accentHover)}
@@ -339,7 +305,7 @@ const ExpandingCardsSection = ({
             className="text-white font-medium text-base px-6 py-3 rounded-xl transition-colors shrink-0"
           >
             {ctaLabel}
-          </button>
+          </HoverButton>
         </div>
       </div>
     </div>
