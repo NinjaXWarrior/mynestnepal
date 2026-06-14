@@ -32,7 +32,7 @@ const HoverButton = ({
       <span className="absolute -left-[100%] top-[80%] group-hover:top-1/2 group-hover:left-1/2 transform text-nowrap group-hover:rotate-0 group-hover:-translate-y-1/2 group-hover:-translate-x-1/2 transition-all duration-300 -rotate-45 -translate-y-1 -translate-x-15">
         {children}
       </span>
-    </>
+    </button>
   );
 
   // 3. Conditional rendering: If href is provided, render <a>, else <button>
