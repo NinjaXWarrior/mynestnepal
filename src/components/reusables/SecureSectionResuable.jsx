@@ -57,7 +57,7 @@ const SecureSectionReusable = ({
                 >
                   <Check className="size-[12px] mx-auto" />
                 </div>
-                <p className="font-[400] text-[14px] md:text-[15px] 2xl:text-[16px] leading-normal 2xl:leading-relaxed max-w-lg">
+                <p className="font-[400] text-[14px] md:text-[15px] 2xl:text-[16px] leading-normal 2xl:leading-relaxed max-w-2xl">
                   {featureTitle.includes(":") ? (
                     <>
                       <span className="font-semibold text-[#111]">

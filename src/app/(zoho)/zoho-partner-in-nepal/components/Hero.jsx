@@ -98,7 +98,7 @@ export default function ZohoHeroSection() {
           y="0px"
           width="100%"
           viewBox="0 0 800 800"
-          enable-background="new 0 0 800 800"
+          enableBackground="new 0 0 800 800"
           xmlSpace="preserve"
         >
           <path
@@ -309,7 +309,7 @@ z"
         <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
           {/* Left Side: Content Column */}
           <div className="lg:col-span-6 flex flex-col items-start space-y-6">
-            <span className="bg-white/60 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-bold text-gray-700 border border-white/80 tracking-wide shadow-sm">
+            <span className="bg-white/60  px-4 py-1.5 rounded-full text-xs font-bold text-gray-700 border border-white/80 tracking-wide ">
               Zoho Partners
             </span>
             <h1 className="text-4xl md:text-[48px] font-bold leading-[1.15] text-gray-900 tracking-tight ">
@@ -328,7 +328,7 @@ z"
               <Button
                 onClick={() => setIsModalOpen(true)}
                 variant="outline"
-                className="hover:text-[#1447e6]! hover:border-[#1447e6]!"
+                className=""
               >
                 Get a Quotation
               </Button>
@@ -362,7 +362,7 @@ z"
             <div className="absolute -top-4 right-10 ">
               
                         <Image
-              src="/revamp/zoho/Zia.webp"
+              src="/revamp/zoho/ziaagent.png"
               alt="Zoho Dashboard Mockup"
               height={150}
               width={150}

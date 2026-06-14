@@ -1,5 +1,5 @@
+"use client";
 import React from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 
 
@@ -8,40 +8,52 @@ const hostingData = [
         title: 'Cloud Hosting',
         description: 'Build and grow your site with our fast & reliable hosting.',
         buttonText: 'VIEW PLANS',
-        imageSrc: '/revamp/home/cloudhosting.png', // Replace with your actual asset paths
         altText: 'Cloud hosting dashboard preview',
+        video:"/video/home/web_hosting_en.webm"
     },
     {
         title: 'Ecommerce Hosting',
         description: 'Build your online store easily and start selling within hours.',
         buttonText: 'TRY FREE',
-        imageSrc: '/revamp/home/ecommercehosting.png',
         altText: 'Ecommerce store product layout preview',
+        video:"/video/home/online_store_en.webm"
     },
     {
         title: 'Wordpress Hosting',
         description: 'Build your online store easily and start selling within hours.',
         buttonText: 'TRY FREE',
-        imageSrc: '/revamp/home/wordpresshosting.png',
         altText: 'WordPress admin dashboard preview',
+        video:"/video/home/wordpress_hosting_en.webm"
     },
     {
         title: 'Reseller Hosting',
         description: 'Build your online store easily and start selling within hours.',
         buttonText: 'TRY FREE',
-        imageSrc: '/revamp/home/resellerhosting.png',
         altText: 'Reseller interface and management preview',
+        video:"/video/home/email_marketing.webm"
     },
 ];
 
 export default function HostingCards() {
+    const handleCardMouseEnter = (e) => {
+        const video = e.currentTarget.querySelector('video');
+        if (video) video.play();
+    };
+
+    const handleCardMouseLeave = (e) => {
+        const video = e.currentTarget.querySelector('video');
+        if (video) video.pause();
+    };
+
     return (
-        <div className="w-full container bg-linear-to-b from-[#0b3168] to-[#072249] p-4! py-10! sm:p-10 flex items-center justify-center sm:rounded-2xl">
+        <div className="w-full container bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] p-4! py-10! px-10! sm:p-10 flex items-center justify-center sm:rounded-2xl">
             <div className=" w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 {hostingData.map((card, index) => (
                     <div
                         key={index}
-                        className="bg-white rounded-3xl p-6 flex flex-col justify-between shadow-xl transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl overflow-hidden "
+                        className="bg-white rounded-3xl p-6 flex flex-col justify-between shadow-xl transition-all duration-300  hover:shadow-2xl overflow-hidden "
+                        onMouseEnter={handleCardMouseEnter}
+                        onMouseLeave={handleCardMouseLeave}
                     >
                         {/* Top Content Area */}
                         <div>
@@ -72,15 +84,8 @@ export default function HostingCards() {
 
                         {/* Bottom Visual Mockup Area */}
                         <div className=" relative w-full h-45 mt-6 flex items-end justify-center bg-gray-50/50 rounded-2xl overflow-hidden p-2">
-                            {/* Replace with your Next.js images or SVGs */}
-                            <div className="w-full h-full relative transition-transform duration-500 hover:scale-105">
-                                <Image
-                                    src={card.imageSrc}
-                                    alt={card.altText}
-                                    fill
-                                    className="object-cover object-left"
-                                    sizes="(max-w-768px) 100vw, (max-w-1200px) 50vw, 25vw"
-                                />
+                            <div className="w-full h-full ">
+                                <video muted loop src={card.video}></video>
                             </div>
                         </div>
                     </div>

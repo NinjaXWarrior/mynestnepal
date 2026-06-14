@@ -24,11 +24,15 @@ export default function Page() {
   return (
     <main className="bg-[#FFF2E0]">
       <GradientWrapper
-        gradientUrl="/revamp/zoho/gradient.webp"
-        gradientClassName="opacity-100!  blur-lg"
+        gradientUrl="/revamp/zoho/newgradient.png"
+        gradientClassName="opacity-100!  blur-[4px]"
         whiteOverlay={false}
       >
-        <TopHeader />
+        <TopHeader
+          bgColor=""
+          textColor="#000"
+          wrapperClassName="border-b border-gray-300/45"
+        />
         <Header />
         <ZohoHeroSection />
       </GradientWrapper>
@@ -42,7 +46,7 @@ export default function Page() {
         sectionTitle="Why go with Nest Nepal"
         sectionDescription="Nest Nepal is your one-stop solution for every business need, delivering trusted technology services, expert guidance, and 24/7 local support. "
       />
-      <OtherPartners />
+      <OtherPartners cardClassName="bg-[#FFDFA7]" />
 
       <Footer />
     </main>

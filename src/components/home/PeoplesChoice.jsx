@@ -146,7 +146,7 @@ function PeoplesChoice({
             alt="google"
             height={20}
             width={80}
-            src="/revamp/user/google.png"
+            src="/revamp/user/google.svg"
             className="object-contain size-4.25 md:size-6"
           />
         </div>
@@ -158,7 +158,7 @@ function PeoplesChoice({
           {list?.map((testimonial) => (
             <div
               key={testimonial.id}
-              className="shrink-0 w-full md:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-4rem)/3)] pb-2 min-[2560px]:w-[calc((100%-3rem)/4)]"
+              className="shrink-0 w-full md:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-4rem)/3)] pb-2 min-[1800px]:w-[calc((100%-3rem)/3.5)]!"
             >
               <div className="bg-white border rounded-xl border-gray-200 p-6 h-full flex flex-col">
                 <section className="flex justify-between gap-3 items-center mb-3.5">
@@ -182,7 +182,7 @@ function PeoplesChoice({
                     alt="google"
                     height={42}
                     width={42}
-                    src="/revamp/user/google.png"
+                    src="/revamp/user/google.svg"
                     className="object-contain w-[42px] h-auto"
                   />
                 </section>

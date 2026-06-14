@@ -26,8 +26,8 @@ const Why = ({
 
 
         <section>
-          <div className="relative z-10 w-full sm:w-[60%] xl:w-[40%] 2xl:w-[45%] space-y-4 px-2 lg:pl-6">
-            <h2 className="text-white! sm:w-[75%] 2xl:w-full!">{sectionTitle}</h2>
+          <div className="relative z-10 w-full sm:w-[60%] xl:w-[40%] 2xl:w-[50%] space-y-4 px-2 lg:pl-6">
+            <h2 className="text-white! ">{sectionTitle}</h2>
             <p className="font-normal text-[18px] leading-[130%] tracking-normal text-white lg:text-justify">
               {sectionDescription}
             </p>
