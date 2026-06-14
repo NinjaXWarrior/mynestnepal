@@ -43,7 +43,7 @@ const workSpace = () => {
         // btn_link={"https://api.whatsapp.com/send?phone=9779815111199"}
         btn_link={"#plans"}
         btnText="Check Plans"
-        btnClass="bg-[#04892E] text-white"
+        btnclassName="bg-[#04892E] text-white"
       />
       <SecureSectionReusable
         reverse=" flex-col lg:flex-row-reverse"
@@ -57,7 +57,7 @@ const workSpace = () => {
         btnShow={true}
         btn_link={"#plans"}
         btnText="Check Plans"
-        btnClass="bg-[#04892E] text-white"
+        btnclassName="bg-[#04892E] text-white"
       />
     </div>
   );

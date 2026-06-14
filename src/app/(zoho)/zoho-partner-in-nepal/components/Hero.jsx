@@ -313,13 +313,10 @@ z"
               Zoho Partners
             </span>
             <h1 className="text-4xl md:text-[48px] font-bold leading-[1.15] text-gray-900 tracking-tight ">
-              Zoho Partner in Nepal for Digital Business Transformation
+              Nepal's Most Reliable Zoho Partner - Digital Business Transformation Solutions
             </h1>
             <p className="text-gray-600 text-sm md:text-base leading-relaxed max-w-xl font-normal">
-              Nest Nepal, an authorized Zoho Partner, delivers end-to-end
-              implementation and management of Zoho applications to simplify
-              operations, improve productivity, and connect businesses through a
-              common Zoho ecosystem.
+            Nest Nepal, an authorized Zoho Partner, delivers end-to-end implementation and management of Zoho applications to simplify operations, improve productivity, and connect businesses through a common Zoho ecosystem. 
             </p>
             {/* Action Buttons */}
             <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">

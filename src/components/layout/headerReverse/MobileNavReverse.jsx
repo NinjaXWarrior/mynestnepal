@@ -410,7 +410,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   International VPS
                 </p>
 
-                <ul class="space-y-2">
+                <ul className="space-y-2">
                   <li className="text-sm menu-bold">
                     <MenuItem
                       handleClick={handleClick}
@@ -647,7 +647,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   Email Solutions
                 </p>
 
-                <ul class="space-y-2">
+                <ul className="space-y-2">
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="Zoho Mail hosting"
@@ -672,7 +672,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                   Cloud Services
                 </p>
 
-                <ul class="space-y-2">
+                <ul className="space-y-2">
                   <li className="text-sm menu-bold">
                     <MenuItem
                       menuName="AWS Services"

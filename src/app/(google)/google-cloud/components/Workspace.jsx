@@ -26,7 +26,7 @@ export default function GridFeatures() {
         ]}
         buttonBg="bg-[#2267EE]"
         iconColor="#0078D4"
-        imageContainerClass="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex "
+        imageContainerclassName="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex "
       />
       <LeftRight
         title="Lifetime Access to Office Suite By Just Paying Once with LSTC 2024"
@@ -52,7 +52,7 @@ export default function GridFeatures() {
         ]}
         buttonBg="bg-[#2267EE]"
         iconColor="#0078D4"
-        imageContainerClass="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full!"
+        imageContainerclassName="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full!"
       />
 
     </div>

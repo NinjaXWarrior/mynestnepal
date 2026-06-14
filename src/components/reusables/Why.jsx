@@ -14,8 +14,8 @@ const Why = ({
   const [knowledgebaseSearch, setKnowledgebaseSearch] = useState("");
 
   return (
-    <div className="container sm:p-8 lg:p-10 mb-12 md:mb-16 xl:px-0">
-      <div className="relative w-full min-h-153.75 rounded-2xl sm:rounded-none sm:min-h-75 md:min-h-112.5 lg:min-h-[400px] 2xl:min-h-[420px] py-7 md:py-10 lg:py-12 overflow-hidden px-4 content-start sm:content-center">
+    <div className="container  sm:p-8 lg:p-10 mb-12 md:mb-16 xl:px-0">
+      <div className="relative w-full  pb-8 rounded-3xl sm:min-h-75 md:min-h-112.5 lg:min-h-[400px] 2xl:min-h-[420px] py-7 md:py-10 lg:py-12 overflow-hidden px-4 content-start sm:content-center bg-linear-to-br from-[#1057DD] to-[#247CEF]">
         <Image
           src={bg_desktop}
           alt="Home banner background"
@@ -23,13 +23,7 @@ const Why = ({
           priority={95}
           className="object-cover object-center sm:block hidden rounded-2xl"
         />
-        <Image
-          src={bg_mobile}
-          alt="Home banner background"
-          fill
-          priority={95}
-          className="object-cover object-center block sm:hidden"
-        />
+
 
         <section>
           <div className="relative z-10 w-full sm:w-[60%] xl:w-[40%] 2xl:w-[45%] space-y-4 px-2 lg:pl-6">

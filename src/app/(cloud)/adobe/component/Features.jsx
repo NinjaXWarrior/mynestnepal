@@ -17,7 +17,7 @@ export default function Features() {
     return (
         <section className="flex flex-col gap-[5rem] xl:gap-[7rem] my-[3rem] md:my-[6rem] ">
             <AwsOptimization
-                btnClass={"bg-[#0062CA] text-white"}
+                btnclassName={"bg-[#0062CA] text-white"}
                 imgSrc={"/images/optimized/aws/capabilities.png"}
                 list={checkItems}
                 title={"Unleash Your Creativity with the Power of Adobe"}
@@ -27,7 +27,7 @@ export default function Features() {
                 btn_link={"#plans"}
             />
             <AwsOptimization
-                btnClass={"bg-[#0062CA] text-white"}
+                btnclassName={"bg-[#0062CA] text-white"}
                 imgSrc={"/images/optimized/aws/seamless.png"}
                 reverse={true}
                 list={checkItems2}

@@ -26,7 +26,7 @@ function optimize() {
         ]}
         buttonBg="lts-btn"
         iconColor="#0078D4"
-        imageContainerClass="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex "
+        imageContainerclassName="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex "
 
       />
       <LeftRight
@@ -53,7 +53,7 @@ function optimize() {
         ]}
         buttonBg="lts-btn"
         iconColor="#0078D4"
-        imageContainerClass="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full!"
+        imageContainerclassName="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full!"
       />
 
     </div>

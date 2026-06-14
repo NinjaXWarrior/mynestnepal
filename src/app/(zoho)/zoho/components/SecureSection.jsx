@@ -59,7 +59,7 @@ const SecureSection = () => {
         btnShow={true}
         btn_link={"https://api.whatsapp.com/send?phone=9779815111199"}
         btnText="Contact Now"
-        btnClass="bg-[#DD3535] text-white"
+        btnclassName="bg-[#DD3535] text-white"
         checkBg={"bg-[#DD3535]"}
       />
       <SecureSectionReusable
@@ -75,7 +75,7 @@ const SecureSection = () => {
         btnShow={true}
         btn_link={"https://api.whatsapp.com/send?phone=9779815111199"}
         btnText="Contact Now"
-        btnClass="bg-[#DD3535] text-white"
+        btnclassName="bg-[#DD3535] text-white"
         checkBg={"bg-[#DD3535]"}
       />
     </div>
