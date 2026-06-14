@@ -18,6 +18,7 @@ export default function EmailSolutions() {
     const solutions = [
         {
             id: 'web-hosting',
+            id: 'web-hosting',
             badge: 'Web Hosting',
             title: 'Google Workspace',
             description: 'Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.',
@@ -49,6 +50,7 @@ export default function EmailSolutions() {
             image: '/revamp/home/google.webp',
         },
         {
+            id: 'officse-365',
             id: 'officse-365',
             badge: 'Web Hosting',
             title: 'Microsoft Office 365',

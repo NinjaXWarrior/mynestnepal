@@ -147,12 +147,14 @@ export default function NewTailoredSolutions() {
                 {feature.title}
               </h3>
               <p className=" text-[16px] leading-relaxed  text-justify  ">
+              <p className=" text-[16px] leading-relaxed  text-justify  ">
                 {feature.description}
               </p>
 
 
             </div>
 
+            <div className="h-60 flex items-center justify-center overflow-hidden relative transition-transform duration-300 group-hover:-translate-y-1">
             <div className="h-60 flex items-center justify-center overflow-hidden relative transition-transform duration-300 group-hover:-translate-y-1">
               <div className="relative w-full h-full">
                 <Image
