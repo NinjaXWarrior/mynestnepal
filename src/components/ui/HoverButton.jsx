@@ -21,7 +21,7 @@ const HoverButton = ({
 
   // Define innerContent to keep your exact animation layout intact
   const innerContent = (
-    <>
+    <button>
       {/* Hidden text for layout */}
       <span className="text-transparent block">{children}</span>
 
