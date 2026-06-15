@@ -15,7 +15,7 @@ function RightLeft(props) {
   const [activeTab, setActiveTab] = useState("/");
   return (
     <section
-      className="container mx-auto px-4 my-12 overflow-hidden"
+      className="container mx-auto px-4 mb-4 lg:my-12 overflow-hidden"
       style={props.style ? props.style : null}
     >
       <Suspense fallback={null}>
@@ -26,7 +26,7 @@ function RightLeft(props) {
           setActiveTab={setActiveTab}
         />
       </Suspense>
-      <div className="flex flex-col lg:flex-row justify-around gap-8 lg:items-center w-full">
+      <div className="flex flex-col-reverse lg:flex-row justify-around gap-8 lg:items-center w-full">
         
         {/* Left Side: Dynamic Image Shell */}
         <div className={`right-image relative w-full lg:w-[50%] max-w-[600px] ${props.imageContainerClass || ""} mx-auto lg:mx-0`}>

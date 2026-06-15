@@ -84,7 +84,7 @@ function Hero() {
             </div>
           </div>
 
-          <div className="relative lg:block hidden">
+          <div className="relative pb-5">
             <div className="flex items-end  relative justify-evenly h-full w-full">
               <Image
                 width={890}

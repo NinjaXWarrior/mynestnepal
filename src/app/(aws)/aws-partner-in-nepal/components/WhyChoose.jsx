@@ -4,16 +4,22 @@ import { WHY_CHOOSE_DATA } from "../constant";
 const WhyChoose = () => {
   return (
     <div className="container py-8 md:py-12">
-      <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
-        <div className="hidden xl:flex justify-center items-center">
+      {/* CHANGED: Swapped grid layout for dynamic flex stacking to control mobile order seamlessly */}
+      <div className="flex flex-col-reverse lg:flex-row gap-8 w-full">
+        
+        {/* Left Side Container: Holds logo asset, stacks at the bottom on viewports below xl */}
+        <div className="w-full lg:w-1/2 flex justify-center items-center">
           <Image
             src={"/revamp/aws/aws-nest-logo.webp"}
             alt="Nest Logo"
             width={610}
             height={610}
+            className="w-full h-auto max-w-[610px]"
           />
         </div>
-        <div className="flex flex-col justify-center">
+        
+        {/* Right Side Container: Copywriting content engine, displays on top across mobile layouts */}
+        <div className="w-full xl:w-1/2 flex flex-col justify-center">
           <h2
             className={
               "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[44px] sm:!leading-[130%] text-[#12141D] "
@@ -31,7 +37,7 @@ const WhyChoose = () => {
               key={index}
               className={`flex gap-4 ${index === 0 ? "mt-10" : "mt-6"}`}
             >
-              <div>
+              <div className="shrink-0">
                 <Image
                   src={item.imgSrc}
                   alt={item.alt}
@@ -58,6 +64,7 @@ const WhyChoose = () => {
             </div>
           ))}
         </div>
+
       </div>
     </div>
   );

@@ -61,7 +61,6 @@ const page = () => {
           background: "linear-gradient(188.64deg, #000A25 -0.81%, rgba(0, 10, 37, 0) 68.06%);"
 
         }}
-        // CHANGE: Lower opacity (e.g., 30%-50%) so the CSS gradient is visible
         gradientClassName={"opacity-100"}
         whiteOverlay={false}
       >
