@@ -12,6 +12,17 @@ export default function WhyChoose() {
         "Access genuine Microsoft 365, Azure, Copilot, Power BI, and enterprise licensing solutions tailored to your business needs, budget, and future growth plans.",
       width: 37,
       height: 37,
+      className: "size-[32px]",
+    },
+    {
+      imgSrc: "/revamp/icons/localSupport.svg",
+      
+      alt: "Microsoft Licensing & Solutions",
+      title: "Expert Setup & Local Support",
+      description:
+        "Receive expert assistance for deployment, migration, user management, and ongoing optimization with reliable 24/7 local support whenever you need help.",
+      width: 20,
+      height: 20,
       className: "size-[37px]",
     },
     {
@@ -32,7 +43,7 @@ export default function WhyChoose() {
         "Boost your business with secure cloud, productivity, and collaboration tools designed to improve efficiency, scalability, and long-term growth.",
       width: 37,
       height: 37,
-      className: "size-[37px]",
+      className: "size-[30px]",
     },
   ];
 
@@ -73,8 +84,8 @@ export default function WhyChoose() {
                   <Image
                     src={feature.imgSrc}
                     alt={feature.alt}
-                    width={feature.width} 
-                    height={feature.height} 
+                    width={feature.width}
+                    height={feature.height}
                     className={feature.className}
                   />
                 </div>

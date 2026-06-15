@@ -3,7 +3,7 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Image from 'next/image';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import HoverButton from '../ui/HoverButton';
 
 gsap.registerPlugin(ScrollTrigger)
@@ -12,52 +12,89 @@ const featuresData = [
   {
     title: 'Free Migration',
     description: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. ',
-    imageSrc: '/revamp/google/whychoose3.webp',
+    imageSrc: '/revamp/home/cloudhosting.png',
     altText: 'Free migration chat and confirmation interface layout'
   },
   {
     title: 'NVMe SSD, Free SSL',
     description: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-    imageSrc: '/revamp/google/whychoose3.webp',
+    imageSrc: '/revamp/home/cloudhosting.png',
     altText: 'Server rack with speed and uptime indicators'
   },
   {
     title: 'Local Payment',
     description: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. ',
-    imageSrc: '/revamp/google/whychoose3.webp',
+    imageSrc: '/revamp/home/cloudhosting.png',
     altText: 'Local payment partner gateways like eSewa, fonepay, and khalti'
   },
   {
     title: 'Free Migration',
     description: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-    imageSrc: '/revamp/google/whychoose3.webp',
+    imageSrc: '/revamp/home/cloudhosting.png',
     altText: 'Free migration chat and confirmation interface layout'
   },
   {
     title: 'NVMe SSD, Free SSL',
     description: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-    imageSrc: '/revamp/google/whychoose3.webp',
+    imageSrc: '/revamp/home/cloudhosting.png',
     altText: 'Server rack with speed and uptime indicators'
   },
   {
     title: 'Local Payment',
     description: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. ',
-    imageSrc: '/revamp/google/whychoose3.webp',
+    imageSrc: '/revamp/home/cloudhosting.png',
 
     altText: 'Local payment partner gateways like eSewa, fonepay, and khalti'
   }
 ];
 
 export default function NewTailoredSolutions() {
+  const [isGridView, setIsGridView] = useState(false);
   const parentRef = useRef();
   const cardsRef = useRef();
+  const gsapContextRef = useRef(null);
+
+  // Handle view toggle between horizontal scroll and grid layout
+  const handleViewToggle = () => {
+    if (!isGridView) {
+      // Save current scroll position before reverting animations
+      const currentScrollY = window.scrollY;
+
+      // Switching to grid view: stop animations
+      if (gsapContextRef.current) {
+        gsapContextRef.current.revert();
+        gsapContextRef.current = null;
+      }
+
+      // Restore scroll position after revert to prevent page jump
+      window.scrollTo(0, currentScrollY);
+
+      setIsGridView(true);
+    } else {
+      // Switching back to horizontal view: set state to false
+      // Animations will reinitialize via useEffect
+      setIsGridView(false);
+    }
+  };
 
   useEffect(() => {
-    // Only apply animations if screen width is greater than 1024px (lg breakpoint)
-    if (window.innerWidth <= 1024) {
+    // Viewport check: only initialize animations on desktop (> 1000px)
+    if (window.innerWidth <= 1000) {
       return;
     }
 
+    // Skip animation initialization if in grid view mode
+    if (isGridView) {
+      return;
+    }
+
+    // Add null checks for refs before creating animations
+    if (!parentRef.current || !cardsRef.current) {
+      console.warn('NewTailoredSolutions: Refs not attached, skipping animation');
+      return;
+    }
+
+    // Create GSAP context scoped to parentRef for proper cleanup
     const ctx = gsap.context(() => {
       // Animation 1: Scale up effect
       gsap.fromTo(
@@ -77,36 +114,37 @@ export default function NewTailoredSolutions() {
         }
       );
 
-      // Animation 2: Horizontal scroll cards
-      gsap.to(cardsRef.current, {
-        x: "-75%",
-        ease: "none",
-        scrollTrigger: {
-          trigger: parentRef.current,
-          start: "top top",
-          end: "+=200%",
-          scrub: 1,
-          pin: true
-        }
-      });
-    });
+    }, parentRef); // Scope context to parentRef
+
+    // Store context in ref for later access in toggle and resize handlers
+    gsapContextRef.current = ctx;
 
     // Handle resize to clean up animations if screen becomes smaller
     const handleResize = () => {
-      if (window.innerWidth <= 1024) {
-        ctx.revert();
+      if (window.innerWidth <= 1000) {
+        if (gsapContextRef.current) {
+          gsapContextRef.current.revert();
+          gsapContextRef.current = null;
+        }
       }
     };
 
     window.addEventListener('resize', handleResize);
 
     return () => {
-      ctx.revert();
+      if (gsapContextRef.current) {
+        gsapContextRef.current.revert();
+        gsapContextRef.current = null;
+      }
       window.removeEventListener('resize', handleResize);
     };
-  }, []);
+  }, [isGridView]);
   return (
-    <section ref={parentRef} className=" mt-16 w-screen min-h-screen overflow-hidden mx-auto  bg-linear-to-br from-[#0c397a] via-[#082959] to-[#041635] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center">
+    <section
+      ref={parentRef}
+      className="relative mt-16 w-screen min-h-screen overflow-hidden mx-auto bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center"
+      style={{ zIndex: 10, isolation: 'isolate' }}
+    >
 
       {/* Header Section */}
       <div className="max-w-3xl w-full text-center mb-12 flex flex-col items-center">
@@ -118,8 +156,11 @@ export default function NewTailoredSolutions() {
         </p>
 
         {/* View All Button */}
-        <HoverButton className=" flex! items-center! gap-2 bg-[#D4E1FF]! text-black! font-medium text-xs sm:text-sm px-6 py-2.5 rounded-full!  transition-colors duration-200 group shadow-md ">
-          View All
+        <HoverButton
+          onClick={handleViewToggle}
+          className=" flex! items-center! gap-2 bg-[#D4E1FF]! text-black! font-medium text-xs sm:text-sm px-6 py-2.5 rounded-full!  transition-colors duration-200 group shadow-md "
+        >
+          {isGridView ? "View Carousel" : "View All"}
           <svg
             className="w-3.5 h-3.5 inline-flex ml-2 -translate-y-0.5 transform transition-transform duration-200 "
             fill="none"
@@ -133,9 +174,11 @@ export default function NewTailoredSolutions() {
       </div>
 
       {/* Grid Container */}
-      <div ref={cardsRef} className=" w-full flex flex-wrap lg:flex-nowrap lg:max-w-[85%] overflow-  gap-12 mt-4">
+      <div ref={cardsRef} className={"w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mt-4 container mx-auto"
+
+      }>
         {featuresData.map((feature, index) => (
-          <div key={index} className="flex flex-col group w-fit lg:w-110 rounded-2xl bg-white shrink-0">
+          <div key={index} className={`flex flex-col group rounded-2xl bg-white ${!isGridView ? 'shrink-0 w-fit ' : ''}`}>
 
             {/* Visual Container (White Card) */}
 
@@ -149,13 +192,7 @@ export default function NewTailoredSolutions() {
                 {feature.description}
               </p>
 
-              <div className="my-4">
-                {[...Array(3)].map((_, index) => (
-                  <li key={index} className='flex gap-2 items-center'><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M14.0303 3.96967C14.3232 4.26256 14.3232 4.73744 14.0303 5.03033L7.67175 11.3889C7.30075 11.7599 6.69925 11.7599 6.32825 11.3889L3.46967 8.53033C3.17678 8.23744 3.17678 7.76256 3.46967 7.46967C3.76256 7.17678 4.23744 7.17678 4.53033 7.46967L7 9.93934L12.9697 3.96967C13.2626 3.67678 13.7374 3.67678 14.0303 3.96967Z" fill="#673DE6" />
-                  </svg> Lorem ipsum dolor sit amet.</li>
-                ))}
-              </div>
+
             </div>
 
             <div className="h-60 flex items-center justify-center overflow-hidden relative transition-transform duration-300 group-hover:-translate-y-1">
@@ -164,7 +201,7 @@ export default function NewTailoredSolutions() {
                   src={feature.imageSrc}
                   alt={feature.altText}
                   fill
-                  className="object-cover object-center"
+                  className="object-contain object-center"
                   sizes="(max-w-768px) 100vw, (max-w-1200px) 50vw, 33vw"
                 />
               </div>

@@ -583,7 +583,7 @@ function MobileNavReverse({ ref, children, isActive, handleClick }) {
                     >
                       <div className="h-[40px] w-[40px]">
                         <Image
-                          src="/images/navbar/google.png"
+                          src="/images/navbar/google.svg"
                           width={40}
                           height={40}
                           alt="Django Hosting"

@@ -8,7 +8,7 @@ const Hero = () => {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
   const [activeTab, setActiveTab] = React.useState("copilot");
   return (
-    <section className=" py-12 bg-[#FFF8F3]">
+    <section className="py-6 2xl:py-12 bg-[#FFF8F3]">
       <Modal
         isModalOpen={isModalOpen}
         setIsModalOpen={setIsModalOpen}
@@ -16,24 +16,21 @@ const Hero = () => {
         setActiveTab={setActiveTab}
       />
       <div className="container ">
-        <div className="grid xl:grid-cols-2">
+        <div className="grid lg:grid-cols-2">
           <div className="flex flex-col justify-center">
             <div>
-              <p className={"pb-5 font-medium leading-4 text-xs "}>
+              <p className={"pb-4 2xl:pb-5 font-medium leading-4 text-xs "}>
                 <span className="bg-[#F9C779]/45 px-3 py-2 rounded-full">
                   <span className="  ">AI-Powered Efficiency</span>
                 </span>
               </p>
               <h1
-                className={
-                  "font-bold text-[22px] sm:text-3xl md:text-4xl lg:text-[48px]  md:leading-[55px]! lg:max-w-xl "
-                }
               >
                 Microsoft Copilot in Nepal: Your AI Assistant for Business
               </h1>
               <p
                 className={
-                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
+                  "text-[#242424] leading-6 sm:leading-7 text-sm sm:text-base pt-2.5 sm:pt-4.5 lg:max-w-xl "
                 }
               >
                 Enhance the way your team works with Microsoft Copilot,
@@ -84,13 +81,13 @@ const Hero = () => {
               </div>
             </div>
           </div>
-          <div className="xl:flex hidden items-center justify-center h-full w-full relative">
+          <div className="flex mt-10 lg:mt-0 items-center justify-center h-full w-full relative">
             <Image
               width={2000}
               height={2000}
               src="/revamp/microsoft/copilot-hero.webp"
               alt="hero girl"
-              className="object-contain xl:scale-115"
+              className="object-contain 2xl:scale-115"
             />
           </div>
         </div>

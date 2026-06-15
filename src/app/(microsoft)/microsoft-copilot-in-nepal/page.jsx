@@ -51,9 +51,8 @@ function page() {
         <Plan />
         <CopilotFeaturesDark />
         <SmartCopilot />
-        <CopilotActionSection />
         <GetCopilot />
-        <Solutions />
+        <CopilotActionSection />
         <CopilotHealth />
         <PeoplesChoice />
         <Why />

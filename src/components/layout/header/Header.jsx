@@ -153,13 +153,19 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
     },
   };
 
+  const isNordPartnerPage = pathname === "/nord-vpn-partner-in-nepal/";
+
   return (
     <div className="w-full z-[999]  py-3  top-0 header">
       <header className="container">
         <div className="flex items-center  justify-between  gap-4 sm:gap-12 mx-auto">
           <Link href="/" className="shrink-0">
             <Image
-              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/4c2f68d4-02fc-4d38-3a34-e48555ecbb00/public"
+              src={
+                isNordPartnerPage
+                  ? "/revamp/logo.png"
+                  : "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/4c2f68d4-02fc-4d38-3a34-e48555ecbb00/public"
+              }
               width={50}
               height={10}
               alt="Nest Nepal Logo sm"
@@ -198,7 +204,8 @@ function Header({ desktopNavTextClassName, desktopNavHoverClassName }) {
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
               fill="currentColor"
-              className="w-8 h-8 lg:hidden ml-auto!  "
+              className={`w-8 h-8 lg:hidden ml-auto! cursor-pointer ${
+                isNordPartnerPage ? "text-white" : ""}`}
               id="nav-open-btn"
             >
               <path

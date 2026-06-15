@@ -13,19 +13,19 @@ const Benefits = () => {
       title: "Smart Video Meetings",
       description:
         "Host clear, secure video calls and online team meetings easily from any device using Google Meet.",
-      image: "/revamp/google/icon1.svg",
+      image: "/revamp/google/icon9.png",
     },
     {
       title: "Intelligent File Search",
       description:
         "Locate important business files instantly with smart search tools that boost team productivity.",
-      image: "/revamp/google/icon2.svg",
+      image: "/revamp/google/icon7.svg",
     },
     {
       title: "Version Change Tracking",
       description:
         "Track document changes, compare history, and easily restore previous content when needed.",
-      image: "/revamp/google/icon3.svg",
+      image: "/revamp/google/icon10.svg",
     },
     {
       title: "Real-Time Collaboration",

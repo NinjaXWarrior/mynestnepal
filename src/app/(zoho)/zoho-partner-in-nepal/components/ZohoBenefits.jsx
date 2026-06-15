@@ -34,7 +34,7 @@ const tabsData = [
 
 export default function ZohoBenefits() {
   return (
-    <div className="min-h-[50vh]">
+    <div className="min-h-[45vh]">
     <AccordionSection
       badge="Business Benefits"
       title="Why Choose Zoho for Your Business? "
@@ -44,6 +44,7 @@ export default function ZohoBenefits() {
       textColor="text-[#1F2937]"
       badgeClassName="bg-[linear-gradient(90deg,rgba(255,175,15,0.27)_0%,rgba(255,118,5,0.27)_100%)] !text-black"
       className="mb-10"
+      imageBg={""}
     />
     </div>
   );

@@ -2,7 +2,7 @@ import React from "react";
 
 export default function Solutions() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#E7CAAD] to-white py-5 px-6 sm:px-12  lg:px-20">
+    <section className="relative w-full overflow-hidden bg-[#E7CAAD] to-white py-5 pb-8  sm:px-12  lg:px-20">
       <div className="mx-auto flex container flex-col items-center justify-center gap-12 md:flex-row md:gap-8 xl:gap-20">
         <div className="relative flex  items-center max-h-[500px] justify-center w-full md:w-auto">
           <img
@@ -20,7 +20,7 @@ export default function Solutions() {
             Designed to adapt to your workflow, Smart Mode delivers quick
             answers for simple tasks and deeper insights when needed.
           </p>
-          <button className="rounded-full bg-[#311F10]  text-[#ffffff] font-semibold px-7 py-2.5 text-sm transition-colors duration-200 shadow-sm">
+          <button className="rounded-full bg-[#37482D]  text-[#E7CAAD] font-semibold px-7 py-2.5 text-sm transition-colors duration-200 shadow-sm">
             Learn more
           </button>
         </div>

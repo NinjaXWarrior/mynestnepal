@@ -15,7 +15,7 @@ function LeftRight(props) {
           {props.subtitle && (
             <div
               className={cn(
-                "font-medium text-base sm:text-[18px] ps-0.5 text-left w-full text-[#2347EF]",
+                "font-medium text-base sm:text-[18px] ps-0.5 text-left w-full text-[#2C77F4]",
                 props.subtitleClass,
               )}
             >
@@ -61,7 +61,7 @@ function LeftRight(props) {
                 aria-label={props.buttonName}
                 className={` ${props.buttonBg || "bg-[#2C77F4]"}  text-white mt-4 sm:mt-8`}
               >
-                <div className="flex items-center justify-center gap-3">
+                <div className="flex items-center justify-center gap-2">
                   <span>{props.buttonName}</span>
                   <span>{props?.buttonIcon}</span>
                 </div>

@@ -3,11 +3,11 @@ import React from "react";
 
 export default function CopilotActionSection() {
   return (
-    <section className="relative min-h-screen w-full bg-[#FFF8F3] px-4 py-16 flex flex-col items-center justify-center font-sans overflow-hidden">
+    <section className="relative lg:min-h-screen w-full bg-[#FFF8F3] px-4 py-16 flex flex-col items-center justify-center  overflow-hidden">
       {/* Optional: Subtle background glow to mimic the image's lighting */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-sky-500/10 rounded-full blur-[120px] pointer-events-none" />
 
-      <div className="relative w-full max-w-6xl flex flex-col items-center z-10">
+      <div className="relative w-full max-w-3xl lg:max-w-6xl flex flex-col items-center z-10">
         {/* Section Title */}
         <h2 className="text-3xl md:text-4xl font-semibold text-slate-400 text-center mb-8 tracking-tight">
           Copilot in Action

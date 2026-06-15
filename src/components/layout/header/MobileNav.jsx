@@ -2,6 +2,7 @@ import { poppinsfont } from "@/components/font/poppins";
 import MenuItem from "@/components/reusables/header/MenuItem";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 
 function MobileNav({ ref, children, isActive, handleClick }) {
@@ -25,97 +26,133 @@ function MobileNav({ ref, children, isActive, handleClick }) {
 
   return (
     <>
+      {/* Overlay backdrop */}
+      <div
+        className={`fixed inset-0 bg-black/50 backdrop-blur-sm z-40 transition-opacity duration-300 lg:hidden ${
+          isActive ? "opacity-100" : "opacity-0 pointer-events-none"
+        }`}
+        onClick={handleClick}
+      />
+
       <nav
-        className={`fixed top-0 left-0 h-full px-4 py-8 bg-white text-xl font-medium w-full md:w-[500px] z-50 transition duration-300 shadow-lg ${
-          isActive ? "" : "-translate-x-full"
+        className={`fixed top-0 left-0 h-full px-6 py-6 bg-linear-to-b from-white to-gray-50 text-xl font-medium w-full md:w-[420px] z-50 transition-all duration-300 ease-out shadow-2xl border-r border-gray-200 ${
+          isActive ? "translate-x-0" : "-translate-x-full"
         }`}
         id="nav"
         ref={ref}
       >
-        <div className="flex  items-center">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-           strokeWidth="1.5"
-            stroke="currentColor"
-            className="w-6 h-6 hidden"
-            id="nav-go-back"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M15.75 19.5L8.25 12l7.5-7.5"
-            ></path>
-          </svg>
+        {/* Header with Logo and Close Button */}
+        <div className="flex items-center justify-between mb-2 pb-6 border-b border-gray-200">
+          <Link href="/" onClick={handleClick}>
+            <Image
+              src="https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/ea7085ec-6936-4b54-5dea-b2139c6a7000/public"
+              width={140}
+              height={30}
+              alt="Nest Nepal Logo"
+              className="cursor-pointer"
+              priority
+            />
+          </Link>
 
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24"
-            fill="green"
-            className="w-6 h-6 ml-auto"
-            id="nav-close-btn"
+          <button
             onClick={handleClick}
+            className="p-2 rounded-full hover:bg-red-50 transition-colors duration-200 group"
+            aria-label="Close menu"
           >
-            <path
-              fillRule="evenodd"
-              d="M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z"
-              clipRule="evenodd"
-            ></path>
-          </svg>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              className="w-6 h-6 text-gray-600 group-hover:text-red-600 transition-colors"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
         </div>
 
-        <ul className="flex gap-16 flex-col text-[#242424] mt-16">
-          <li className="flex items-center gap-8 md:gap-16">
+        {/* Scrollable Menu Items */}
+        <ul className="flex flex-col gap-3 text-[#242424] overflow-y-auto h-[calc(100vh-120px)] pr-2 custom-scrollbar">
+          <li>
             <button
-              className="flex items-center w-full capitalize font-medium"
+              className="flex items-center justify-between w-full py-3.5  font-medium text-base bg-white hover:bg-blue-50 hover:shadow-md transition-all duration-200 border-b border-gray-200 hover:border-blue-300 group"
               type="button"
               id="mobile-menu-opener"
               onClick={handleDomainClick}
             >
-              domains
+              <div className="flex items-center gap-3">
+                <div className="bg-gradient-to-br from-blue-500 to-blue-600 p-2 rounded-lg">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    strokeWidth="2"
+                    stroke="white"
+                    className="w-5 h-5"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"
+                    />
+                  </svg>
+                </div>
+                <span className="capitalize">Domains</span>
+              </div>
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
-               strokeWidth="1.5"
-                stroke="rgb(59 130 246)"
-                className="w-6 h-6 ml-auto"
+                strokeWidth="2"
+                stroke="currentColor"
+                className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition-colors"
               >
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
-                ></path>
+                  d="M8.25 4.5l7.5 7.5-7.5 7.5"
+                />
               </svg>
             </button>
 
+            {/* Domain Submenu */}
             <div
               className={`${
                 isDomainActive ? "" : "hidden"
-              } fixed top-16 left-0 h-full pt-8 px-4 pb-24 bg-white w-full md:w-[500px] space-y-8 capitalize text-base`}
+              } fixed top-0 left-0 h-full pt-6 px-6 pb-24 bg-white w-full md:w-[420px] z-50 overflow-y-auto animate-in slide-in-from-left`}
               id="menu"
             >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 24 24"
-                strokeWidth="1.5"
-                stroke="currentColor"
-                className="w-6 h-6"
-                id="nav-go-back"
+              <button
                 onClick={handleDomainClick}
+                className="flex items-center gap-2 mb-6 text-blue-600 hover:text-blue-700 font-medium"
               >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M15.75 19.5L8.25 12l7.5-7.5"
-                ></path>
-              </svg>
-              <div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  strokeWidth="2"
+                  stroke="currentColor"
+                  className="w-5 h-5"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M15.75 19.5L8.25 12l7.5-7.5"
+                  />
+                </svg>
+                <span>Back</span>
+              </button>
+
+              <h2 className="text-2xl font-bold text-gray-800 mb-6">Domains</h2>
+              <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                    "text-xs text-blue-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-blue-50 border border-blue-200 w-fit uppercase tracking-wide",
                     poppinsfont
                   )}
                 >
@@ -156,7 +193,7 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                 </ul>
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit mt-4",
+                    "text-xs text-blue-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-blue-50 border border-blue-200 w-fit mt-6 uppercase tracking-wide",
                     poppinsfont
                   )}
                 >
@@ -199,55 +236,81 @@ function MobileNav({ ref, children, isActive, handleClick }) {
           </li>
           <li>
             <button
-              className="flex items-center w-full capitalize font-medium"
+              className="flex items-center justify-between w-full  py-3.5  font-medium text-base bg-white hover:bg-green-50 hover:shadow-md transition-all duration-200 border-b border-gray-200 hover:border-green-300 group"
               type="button"
               id="mobile-menu-opener"
               onClick={handleHostingClick}
             >
-              Servers & Hosting
+              <div className="flex items-center gap-3">
+                <div className="bg-gradient-to-br from-green-500 to-green-600 p-2 rounded-lg">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    strokeWidth="2"
+                    stroke="white"
+                    className="w-5 h-5"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7m0 0a3 3 0 01-3 3m0 3h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008zm-3 6h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008z"
+                    />
+                  </svg>
+                </div>
+                <span className="capitalize">Servers & Hosting</span>
+              </div>
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
-                strokeWidth="1.5"
-                stroke="rgb(59 130 246)"
-                className="w-6 h-6 ml-auto"
+                strokeWidth="2"
+                stroke="currentColor"
+                className="w-5 h-5 text-gray-400 group-hover:text-green-600 transition-colors"
               >
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
-                ></path>
+                  d="M8.25 4.5l7.5 7.5-7.5 7.5"
+                />
               </svg>
             </button>
 
+            {/* Hosting Submenu */}
             <div
               className={`${
                 isHostingActive ? "" : "hidden"
-              } fixed top-16 left-0 h-full pt-8 px-4 pb-24 bg-white w-full md:w-[500px] space-y-8 text-base`}
+              } fixed top-0 left-0 h-full pt-6 px-6 pb-24 bg-white w-full md:w-[420px] z-50 overflow-y-auto animate-in slide-in-from-left`}
               id="menu"
-              style={{ overflow: "auto" }}
             >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 24 24"
-                strokeWidth="1.5"
-                stroke="currentColor"
-                className="w-6 h-6"
-                id="nav-go-back"
+              <button
                 onClick={handleHostingClick}
+                className="flex items-center gap-2 mb-6 text-green-600 hover:text-green-700 font-medium"
               >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M15.75 19.5L8.25 12l7.5-7.5"
-                ></path>
-              </svg>
-              <div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  strokeWidth="2"
+                  stroke="currentColor"
+                  className="w-5 h-5"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M15.75 19.5L8.25 12l7.5-7.5"
+                  />
+                </svg>
+                <span>Back</span>
+              </button>
+
+              <h2 className="text-2xl font-bold text-gray-800 mb-6">
+                Servers & Hosting
+              </h2>
+              <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide",
                     poppinsfont
                   )}
                 >
@@ -319,10 +382,10 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                 </ul>
               </div>
-              <div>
+              <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide",
                     poppinsfont
                   )}
                 >
@@ -392,10 +455,10 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                 </ul>
               </div>
-              <div>
+              <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide",
                     poppinsfont
                   )}
                 >
@@ -420,10 +483,10 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                 </ul>
               </div>
-              <div>
+              <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mt-8 mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide",
                     poppinsfont
                   )}
                 >
@@ -462,10 +525,10 @@ function MobileNav({ ref, children, isActive, handleClick }) {
                   </li>
                 </ul>
               </div>
-              <div>
+              <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mt-8 mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                    "text-xs text-green-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-green-50 border border-green-200 w-fit uppercase tracking-wide",
                     poppinsfont
                   )}
                 >
@@ -509,55 +572,81 @@ function MobileNav({ ref, children, isActive, handleClick }) {
           </li>
           <li>
             <button
-              className="flex items-center w-full capitalize font-medium"
+              className="flex items-center justify-between w-full  py-3.5  font-medium text-base bg-white hover:bg-purple-50 hover:shadow-md transition-all duration-200 border-b border-gray-200 hover:border-purple-300 group"
               type="button"
               id="mobile-menu-opener"
               onClick={handleCloudClick}
             >
-              Email & Cloud
+              <div className="flex items-center gap-3">
+                <div className="bg-gradient-to-br from-purple-500 to-purple-600 p-2 rounded-lg">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    strokeWidth="2"
+                    stroke="white"
+                    className="w-5 h-5"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M2.25 13.5h3.86a2.25 2.25 0 012.012 1.244l.256.512a2.25 2.25 0 002.013 1.244h3.218a2.25 2.25 0 002.013-1.244l.256-.512a2.25 2.25 0 012.013-1.244h3.859m-19.5.338V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18v-4.162c0-.224-.034-.447-.1-.661L19.24 5.338a2.25 2.25 0 00-2.15-1.588H6.911a2.25 2.25 0 00-2.15 1.588L2.35 13.177a2.25 2.25 0 00-.1.661z"
+                    />
+                  </svg>
+                </div>
+                <span className="capitalize">Email & Cloud</span>
+              </div>
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
-                strokeWidth="1.5"
-                stroke="rgb(59 130 246)"
-                className="w-6 h-6 ml-auto"
+                strokeWidth="2"
+                stroke="currentColor"
+                className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition-colors"
               >
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"
-                ></path>
+                  d="M8.25 4.5l7.5 7.5-7.5 7.5"
+                />
               </svg>
             </button>
 
+            {/* Email & Cloud Submenu */}
             <div
               className={`${
                 isCloudActive ? "" : "hidden"
-              } fixed top-16 left-0 h-full pt-8 px-4 pb-24 bg-white w-full md:w-[500px] space-y-8 capitalize text-base`}
+              } fixed top-0 left-0 h-full pt-6 px-6 pb-24 bg-white w-full md:w-[420px] z-50 overflow-y-auto animate-in slide-in-from-left`}
               id="menu"
-              style={{ overflow: "auto" }}
             >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 24 24"
-               strokeWidth="1.5"
-                stroke="currentColor"
-                className="w-6 h-6"
-                id="nav-go-back"
+              <button
                 onClick={handleCloudClick}
+                className="flex items-center gap-2 mb-6 text-purple-600 hover:text-purple-700 font-medium"
               >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M15.75 19.5L8.25 12l7.5-7.5"
-                ></path>
-              </svg>
-              <div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  strokeWidth="2"
+                  stroke="currentColor"
+                  className="w-5 h-5"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M15.75 19.5L8.25 12l7.5-7.5"
+                  />
+                </svg>
+                <span>Back</span>
+              </button>
+
+              <h2 className="text-2xl font-bold text-gray-800 mb-6">
+                Email & Cloud
+              </h2>
+              <div className="space-y-6">
                 <p
                   className={cn(
-                    "text-[13px] text-[#5870E1] font-medium mb-4 px-3 py-1 rounded-md bg-[#F2F5FF] border border-[#BECAFF] w-fit",
+                    "text-xs text-purple-600 font-semibold mb-3 px-4 py-2 rounded-lg bg-purple-50 border border-purple-200 w-fit uppercase tracking-wide",
                     poppinsfont
                   )}
                 >

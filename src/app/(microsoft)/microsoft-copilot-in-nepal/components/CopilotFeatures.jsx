@@ -43,7 +43,7 @@ export default function CopilotFeaturesDark() {
   ];
 
   return (
-    <section className="bg-[#F7FBFC] py-20 px-6 sm:px-12 w-full ">
+    <section className="bg-[#F7FBFC] py-12 sm:py-20 sm:px-6 lg:px-12 w-full ">
       <div className="container mx-auto">
         {/* Centered Top Heading */}
         <div className="text-center mb-16">

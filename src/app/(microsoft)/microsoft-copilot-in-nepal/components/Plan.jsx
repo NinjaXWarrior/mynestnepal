@@ -61,20 +61,9 @@ const Plan = () => {
         </div>
       </div>
       <div className="md:px-8 xl:px-30 relative bg-transparent">
-        <div className="relative w-full rounded-xl gradient-border shadow-md mx-auto bg-transparent">
-          <div
-            className={
-              "absolute -top-6 md:-top-8 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#F39E98] via-[#AC8EE8] to-[#7A93C5] text-white px-4 md:px-8  py-2 md:py-3 lg:py-3 rounded-full shadow-md font-semibold text-base lg:text-lg text-center min-w-[200px] "
-            }
-          >
-            <span className="hidden lg:block">
-              Microsoft Copilot - Try It Now!
-            </span>
-            <span className="block lg:hidden ">
-              Microsoft Copilot - Try It Now!
-            </span>
-          </div>
-          <div className="p-8 pt-16 grid grid-cols-1 lg:grid-cols-2 lg:divide-x-[1.36px] divide-[#EAECF7]">
+        <div className="relative w-full sm:rounded-xl gradient-border shadow-md mx-auto bg-transparent">
+
+          <div className="p-8  grid grid-cols-1 lg:grid-cols-2 lg:divide-x-[1.36px] divide-[#EAECF7]">
             <div className="flex flex-col justify-between gap-4 ">
               <div className="flex gap-4 items-center">
                 <Image
