@@ -72,7 +72,8 @@ export default async function page() {
         tabsData={tabsData}
       />
       {/* <MicrosoftComparison /> */}
-      <ComparisonTable1
+    <Suspense>
+        <ComparisonTable1
         baseMonthlyPrices={{
           starter: 400,
           growth: 800,
@@ -86,6 +87,7 @@ export default async function page() {
         sections={MICROSOFT_365_SECTIONS}
         billingOptions={BILLING_CONFIGS["google-workspace"]}
       />
+    </Suspense>
       <GradientWrapper gradientUrl="/revamp/microsoft/microsoftgradient.webp">
         <MicrosoftFeatures />
 
