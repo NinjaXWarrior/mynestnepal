@@ -60,7 +60,7 @@ function Hero() {
                 }}
                 className="px-4 py-1 rounded-2xl inline-block text-xs md:text-sm font-medium tracking-wide"
               >
-                Partners
+                Microsoft Partner
               </span>
 
               <h1 className="font-[800] text-2xl sm:text-3xl md:text-4xl lg:text-[50px] leading-[1.2] sm:leading-[44px] md:leading-[50px] lg:leading-[130%] max-w-xl text-[#0B0D0F]">
