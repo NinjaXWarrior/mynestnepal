@@ -1,0 +1,39 @@
+<svg width="49" height="49" viewBox="0 0 49 49" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M34.8553 7.47729C34.2643 5.46508 32.4179 4.08301 30.3207 4.08301H28.9411C26.6599 4.08301 24.7043 5.71237 24.2926 7.95603L21.9297 20.832L22.5161 18.8258C23.1051 16.8107 24.9528 15.4256 27.0523 15.4256H35.0698L38.4322 16.7354L41.6734 15.4256H40.7274C38.6301 15.4256 36.7838 14.0435 36.1928 12.0313L34.8553 7.47729Z" fill="url(#paint0_radial_249_91)"/>
+<path d="M14.6272 41.5031C15.2116 43.5249 17.0627 44.9167 19.1674 44.9167H22.0975C24.6604 44.9167 26.7562 42.874 26.8221 40.3121L27.1412 27.8965L26.4736 30.1761C25.8839 32.1902 24.0366 33.5742 21.938 33.5742H13.8539L10.9718 32.0106L7.85156 33.5742H8.7818C10.8864 33.5742 12.7375 34.9659 13.3219 36.9878L14.6272 41.5031Z" fill="url(#paint1_radial_249_91)"/>
+<path d="M30.1152 4.08301H13.7417C9.06356 4.08301 6.25668 10.2658 4.38543 16.4486C2.16849 23.7735 -0.732443 33.57 7.66012 33.57H14.7301C16.8428 33.57 18.6976 32.1731 19.2782 30.1417C20.5074 25.8414 22.6616 18.3395 24.3537 12.6286C25.2135 9.72649 25.9298 7.23404 27.0291 5.68192C27.6454 4.81173 28.6724 4.08301 30.1152 4.08301Z" fill="url(#paint2_linear_249_91)"/>
+<path d="M30.1152 4.08301H13.7417C9.06356 4.08301 6.25668 10.2658 4.38543 16.4486C2.16849 23.7735 -0.732443 33.57 7.66012 33.57H14.7301C16.8428 33.57 18.6976 32.1731 19.2782 30.1417C20.5074 25.8414 22.6616 18.3395 24.3537 12.6286C25.2135 9.72649 25.9298 7.23404 27.0291 5.68192C27.6454 4.81173 28.6724 4.08301 30.1152 4.08301Z" fill="url(#paint3_linear_249_91)"/>
+<path d="M18.8828 44.9169H35.2564C39.9344 44.9169 42.7413 38.7331 44.6126 32.5493C46.8296 25.2231 49.7305 15.4248 41.3379 15.4248H34.2681C32.1553 15.4248 30.3005 16.8219 29.72 18.8534C28.4907 23.1545 26.3365 30.6579 24.6444 36.3698C23.7844 39.2725 23.0682 41.7653 21.969 43.3177C21.3527 44.188 20.3256 44.9169 18.8828 44.9169Z" fill="url(#paint4_radial_249_91)"/>
+<path d="M18.8828 44.9169H35.2564C39.9344 44.9169 42.7413 38.7331 44.6126 32.5493C46.8296 25.2231 49.7305 15.4248 41.3379 15.4248H34.2681C32.1553 15.4248 30.3005 16.8219 29.72 18.8534C28.4907 23.1545 26.3365 30.6579 24.6444 36.3698C23.7844 39.2725 23.0682 41.7653 21.969 43.3177C21.3527 44.188 20.3256 44.9169 18.8828 44.9169Z" fill="url(#paint5_linear_249_91)"/>
+<defs>
+<radialGradient id="paint0_radial_249_91" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(38.7984 20.9415) rotate(-129.304) scale(17.6638 16.6096)">
+<stop offset="0.0955758" stop-color="#00AEFF"/>
+<stop offset="0.773185" stop-color="#2253CE"/>
+<stop offset="1" stop-color="#0736C4"/>
+</radialGradient>
+<radialGradient id="paint1_radial_249_91" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.3511 33.5009) rotate(51.84) scale(16.3244 15.8351)">
+<stop stop-color="#FFB657"/>
+<stop offset="0.633728" stop-color="#FF5F3D"/>
+<stop offset="0.923392" stop-color="#C02B3C"/>
+</radialGradient>
+<linearGradient id="paint2_linear_249_91" x1="12.7617" y1="7.65592" x2="15.0978" y2="34.6826" gradientUnits="userSpaceOnUse">
+<stop offset="0.156162" stop-color="#0D91E1"/>
+<stop offset="0.487484" stop-color="#52B471"/>
+<stop offset="0.652394" stop-color="#98BD42"/>
+<stop offset="0.937361" stop-color="#FFC800"/>
+</linearGradient>
+<linearGradient id="paint3_linear_249_91" x1="14.8034" y1="4.08301" x2="16.079" y2="33.57" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3DCBFF"/>
+<stop offset="0.246674" stop-color="#0588F7" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="paint4_radial_249_91" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(42.1789 12.5374) rotate(109.274) scale(39.187 46.9448)">
+<stop offset="0.0661714" stop-color="#8C48FF"/>
+<stop offset="0.5" stop-color="#F2598A"/>
+<stop offset="0.895833" stop-color="#FFB152"/>
+</radialGradient>
+<linearGradient id="paint5_linear_249_91" x1="43.4725" y1="13.6243" x2="43.4558" y2="21.6569" gradientUnits="userSpaceOnUse">
+<stop offset="0.0581535" stop-color="#F8ADFA"/>
+<stop offset="0.708063" stop-color="#A86EDD" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

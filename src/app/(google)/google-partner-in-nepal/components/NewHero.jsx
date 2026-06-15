@@ -44,9 +44,9 @@ export default function NewHero() {
           </h1>
 
           <p className="text-gray-600 text-sm md:text-base leading-relaxed max-w-xl font-normal antialiased">
-            Nest Nepal, an authorized Google Partner in Nepal, provides seamless
-            Workspace migrations, expert cloud consulting, and 24/7 local
-            support for businesses.
+            Being an authorized Google Partner in Nepal, Nest Nepal provides
+            seamless Workspace migrations, expert cloud consulting, and 24/7
+            local support for businesses.
           </p>
 
           {/* Action Buttons */}
@@ -60,7 +60,7 @@ export default function NewHero() {
               rel="noopener noreferrer"
             >
               <HoverButton className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold rounded-lg transition text-center text-sm px-4 py-2.5 w-full whitespace-nowrap">
-                Check Plans
+                View Plans
               </HoverButton>
             </a>
 

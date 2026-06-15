@@ -85,12 +85,13 @@ export default function MicrosoftCarousel() {
   return (
     <section className="w-full py-4 lg:pt-5 lg:pb-20 sm:px-4 overflow-hidden flex flex-col items-center justify-between relative">
       {/* Top Section Copy */}
-      <div className="flex flex-col items-center justify-center text-center space-y-4 z-10">
-        <span className="bg-slate-200 text-slate-700 text-sm font-semibold px-4 py-1.5 rounded-full tracking-wide">
+      <div className="flex flex-col items-center justify-center text-center space-y-4 md:space-y-6 z-10 w-full max-w-2xl lg:max-w-3xl mx-auto px-4 sm:px-6">
+        <span className="bg-slate-200 text-slate-700 text-xs sm:text-sm lg:text-base font-medium sm:font-semibold px-3 py-1 sm:px-4 sm:py-1.5 lg:py-2 rounded-full tracking-wide">
           Our Services
         </span>
-        <h2 className="">What Zoho Services Do We Provide ?</h2>
-
+        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold lg:font-extrabold tracking-tight text-slate-900 leading-tight sm:leading-tight lg:leading-tight">
+          What Services Do We Provide?
+        </h2>
       </div>
 
       {/* Carousel View - Desktop (lg and above, 1024px+) */}

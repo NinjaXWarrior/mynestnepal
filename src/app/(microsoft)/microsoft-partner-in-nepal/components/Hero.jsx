@@ -49,13 +49,9 @@ function Hero() {
       />
 
       {/* Added responsive vertical padding across breakpoints */}
-      <div className="container pt-6  2xl:pb-0">
-        <div className="grid grid-cols-1 2xl:grid-cols-10 gap-8 2xl:gap-4">
-          {/* LEFT COLUMN REFACTOR:
-            Removed fixed sm:h-[600px]. Added fluid space-y classes for uniform text & button breathing room.
-            Re-enabled the full height calculation only on 2xl desktops to preserve original layout requirements.
-          */}
-          <div className="flex flex-col space-y-6 md:space-y-8 2xl:space-y-0 2xl:h-[600px] 2xl:justify-between 2xl:col-span-4">
+      <div className="container pt-6 2xl:pb-0">
+        <div className="grid grid-cols-1 2xl:grid-cols-10 relative gap-8 2xl:gap-4">
+          <div className="flex flex-col space-y-6 md:space-y-8 2xl:space-y-6 2xl:h-[600px] 2xl:col-span-4">
             <div className="space-y-3 md:space-y-4">
               <span
                 style={{
@@ -68,14 +64,14 @@ function Hero() {
               </span>
 
               <h1 className="font-[800] text-2xl sm:text-3xl md:text-4xl lg:text-[50px] leading-[1.2] sm:leading-[44px] md:leading-[50px] lg:leading-[130%] max-w-xl text-[#0B0D0F]">
-                Microsoft Partner in Nepal – Empowering Nepali Businesses
+                Trusted Microsoft Partner in Nepal - Cloud & Business
+                Transformation
               </h1>
 
-              <p className="text-[#404040] leading-relaxed text-sm sm:text-base pt-1 pb-3 max-w-xl lg:max-w-lg">
-                Nest Nepal is a certified Microsoft Partner based in Kathmandu,
-                Nepal. We simplify the entire licensing and onboarding process
-                so you can focus on growth along with genuine Microsoft
-                products.
+              <p className="text-[#404040] leading-relaxed text-sm sm:text-base pt-1 pb-3 max-w-md xl:max-w-xl">
+                Modernize your workspace using Microsoft's powerful ecosystem of
+                business applications and cloud services, backed by 24/7 local
+                support.
               </p>
 
               {/* Action Buttons Row: Stacks on mobile, scales cleanly to row structure from 'sm' upwards */}
@@ -110,7 +106,7 @@ function Hero() {
                 All of our Microsoft Products
               </p>
 
-              <div className="flex items-center -space-x-4 sm:-space-x-5 isolation">
+              <div className="flex items-center -space-x-4 sm:-space-x-5">
                 {MICROSOFT_PRODUCTS.map((product, idx) => (
                   <Link
                     href={product.link}
@@ -147,7 +143,7 @@ function Hero() {
 
             {/* DESKTOP VIEW: Retains your original code syntax, components, and absolute alignments */}
             <div className="hidden lg:grid 2xl:grid-cols-12 w-full h-full">
-              <div className="col-span-9 hidden 2xl:flex">
+              <div className="col-span-9 hidden lg:flex">
                 <div className="absolute bottom-0 left-[42%]">
                   <Image
                     src={"/images/optimized/microsoft-partner/hero.png"}
@@ -157,7 +153,8 @@ function Hero() {
                   />
                 </div>
               </div>
-              <div className="2xl:col-span-3 hidden 2xl:flex flex-col justify-start items-end w-full">
+              {/* Added 'absolute', 'top-0', 'right-0', and some padding/z-index */}
+              <div className="absolute top-0 right-0 lg:top-0 lg:right-0 z-20 hidden xl:flex flex-col justify-start items-end">
                 <div>
                   <Image
                     src={"/images/optimized/microsoft-partner/logo.png"}
