@@ -30,11 +30,11 @@ const { tabsData, features1, features } = microsoft365Data;
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Buy Microsoft 365 in Nepal – Official Microsoft Partner",
+  title: "Buy Microsoft 365 in Nepal | Official Microsoft Partner | Nest Nepal ",
   keywords:
     "microsoft partner in nepal, microsoft 365, ms 365, microsoft office 365, office 365 download, microsoft 365 business, install office 365, buy microsoft 365 in nepal, microsoft 365 nest nepal pricing, nest nepal office 365 subscription, nest nepal microsoft partner, microsoft partner kathmandu, office 365 online, microsoft office 365 business, office 365 nepal, activate office 365 free, office 365 business email, office outlook 365​, activate office 365​, buy office 365 business, download office 365 with product key​, microsoft office 365 partner​, microsoft 365 for enterprises in nepal, microsoft 365 cloud services for companies, microsoft 365 for remote teams, microsoft 365 licensing in nepal, buy microsoft 365 in nepal, microsoft 365 best price nepal, microsoft 365 yearly subscription nepal, microsoft 365 monthly subscription nepal, microsoft 365 nepal payment methods, microsoft 365 nepal reseller login, sign up for microsoft 365 nepal, cheapest microsoft 365 subscription nepal",
   description:
-    "Looking for Microsoft 365 in Nepal? Buy authentic licenses with Nest Nepal, your Microsoft Partner for Office apps, Copilot, Power BI, and secure business tools.",
+    "Buy Microsoft Office 365 in Nepal from Nest Nepal, an official Microsoft partner. Get genuine Microsoft 365 products and licenses with 24/7 expert support. ",
   alternates: {
     canonical: "microsoft-office-365/",
   },
@@ -53,7 +53,6 @@ export default async function page() {
   return (
     <>
       <TopHeader />
-
       <GradientWrapper
         gradientUrl="/revamp/microsoft/microsoftgradient.webp"
         gradientClassName="opacity-45"
@@ -66,10 +65,9 @@ export default async function page() {
         <Plans />
       </GradientWrapper>
       <WhyLtsc
-        title=" Transform Teams with Smarter Productivity "
+        title="Maximize Efficiency with Advanced Professional Tools"
         tabsData={tabsData}
       />
-      {/* <MicrosoftComparison /> */}
       <ComparisonTable1
         baseMonthlyPrices={{
           starter: 400,
@@ -77,7 +75,6 @@ export default async function page() {
           babal: 1400,
           ultimate: 2400,
         }}
-        hostingType={HOSTING_TYPES["hostingaccount"]}
         featuredIndex={2}
         planInfo={ALL_PLANS.MICROSOFT_365}
         slugs={COMPARISON_SLUGS["microsoft-365"]}
@@ -89,33 +86,32 @@ export default async function page() {
 
         <div className=" container my-10  2xl:my-16 space-y-8 ">
           <SecureSectionReusable
-            badge={"Unlock Your Productivity Potential "}
+            badge={"Unlock Your Team Potential"}
             reverse={"flex-col lg:flex-row-reverse"}
             linkShow={false}
             list={features1}
             image={"/revamp/microsoft/backups.webp"}
-            title={"All-in-One Microsoft 365 Apps for Modern Work "}
+            title={"All-in-One Microsoft 365 Apps for the Workplace"}
             content={
-              " Microsoft Office 365 offers a suite of powerful applications designed for every professional need, including Word, Excel, PowerPoint, Outlook, and OneNote. These tools make work flow seamlessly, allowing you to create, edit, and collaborate on documents, spreadsheets, presentations, and emails."
+              "Microsoft 365 brings together essential office tools like Word, Excel, PowerPoint, Outlook, and many more to help your team create, collaborate, and communicate efficiently. Work from anywhere with seamless cloud access, real-time file sharing, and AI-powered assistance integrated across all your corporate devices."
             }
             whatsAppLink={
               "https://wa.me/9779841234567?text=Hello%20Nest%20Nepal,%20I%20would%20like%20to%20inquire%20about%20Microsoft%20365%20plans%20and%20pricing."
             }
-
           />
-          <SecureSectionReusable
-            badge={"Scalable License Management "}
 
+          <SecureSectionReusable
+            badge={"Scalable License Management"}
             linkShow={false}
             list={features}
             image={"/revamp/microsoft/automated.webp"}
-            title={"Scalable Plans Tailored to Your Growing Team"}
+            title={"Scalable Plans Designed for Your Growing Team"}
             content={
-              "Office 365 offers plans that allow you to adjust your subscription to best fit your organization's needs. Whether it's a small business or a large enterprise, you can easily modify your plan as your team grows, ensuring you always have the right tools for your business."
+              "Microsoft 365 offers flexible subscription plans designed to adapt as your business grows. Whether you are a startup, SME, or enterprise, you can easily scale users, features, and storage to match your evolving needs without disruption."
             }
-            whatsAppLink={
-              "https://wa.me/9779841234567?text=Hello%20Nest%20Nepal,%20I%20would%20like%20to%20inquire%20about%20Microsoft%20365%20plans%20and%20pricing."
-            }
+            btnShow={true}
+            btn_link={"#plans"}
+            ctaText={"View Plans"}
           />
         </div>
         <PeoplesChoice bgImage="/revamp/microsoft/bggradient1.webp" />

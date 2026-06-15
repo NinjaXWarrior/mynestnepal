@@ -193,7 +193,7 @@ const Accordion = ({ accordionData }) => {
 
 const WhyLtsc = ({
   tabsData,
-  title = " Discover how Microsoft 365 can transform your Nepali business",
+  title = "",
   customBg = true,
 }) => {
   const [activeTab, setActiveTab] = useState(0);
@@ -217,7 +217,7 @@ const WhyLtsc = ({
       <div className="container mp-4 sm:mp-8 lg:p-12 md:pb-20 relative">
         {/* Heading */}
         <div className="pb-16">
-          <span className="badge">Solutions</span>
+          <span className="badge">Business Solutions</span>
           <h2 className="">{title}</h2>
         </div>
 
