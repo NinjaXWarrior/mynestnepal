@@ -35,7 +35,7 @@ function Plans() {
     if (!container) return;
 
     const updatePageCount = () => {
-      const pages = Math.ceil(container.scrollWidth / container.clientWidth);
+      const pages = Math.round(container.scrollWidth / container.clientWidth);
       setPageCount(pages);
     };
 
@@ -108,50 +108,41 @@ function Plans() {
     <section className="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
       <div className="container mx-auto">
         {/* ── Title ── */}
-        <div className="mx-auto flex flex-col gap-2 sm:gap-2 items-center pb-10 md:pb-0">
+        <div className="mx-auto flex flex-col gap-2 sm:gap-2 items-center pb-10 md:pb-16">
           <h2
             className="text-center font-bold sm:font-bold sm:leading-[44px] text-[22px] sm:text-4xl md:text-5xl sm:items-center mb-0"
             id="plans"
           >
             Choose the Best{" "}
             <span className="ms-office-365-text-gradient">
-              Microsoft Office 365 Plan{" "}
+              Microsoft 365 Plan{" "}
             </span>
             for Your Business
           </h2>
           <p className="md:text-xl text-center text-[#424B57] font-normal text-sm sm:text-base max-w-4xl">
-           Simplify communication, collaboration, and daily task management with Microsoft 365.
+            Simplify communication, collaboration, and productivity with Microsoft Office 365.
           </p>
         </div>
 
-        {/* ── Dot pagination ── */}
-        <div className="flex justify-center my-8 gap-4">
-          {pageCount > 1 && (
-            <div
-              className="flex justify-center my-8 gap-4"
-              role="tablist"
-              aria-label="Microsoft plan pages"
-            >
-              {Array.from({ length: pageCount }, (_, i) => (
-                <button
-                  key={i}
-                  onClick={() => scrollToSlide(i)}
-                  aria-label={`Go to page ${i + 1}`}
-                  aria-current={activeIndex === i ? "page" : undefined}
-                  role="tab"
-                  className={`h-2 rounded-full transition-all ${
-                    activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                  }`}
-                >
-                  <span className="sr-only">
-                    {activeIndex === i
-                      ? `Current page, ${i + 1}`
-                      : `Page ${i + 1}`}
-                  </span>
-                </button>
-              ))}
-            </div>
-          )}
+        {/* ── Dot pagination (mobile only) ── */}
+        <div className="flex justify-center my-8 gap-4 lg:hidden">
+          {pageCount > 1 &&
+            Array.from({ length: pageCount }, (_, i) => (
+              <button
+                key={i}
+                onClick={() => scrollToSlide(i)}
+                aria-label={`Go to page ${i + 1}`}
+                aria-current={activeIndex === i ? "page" : undefined}
+                role="tab"
+                className={`h-2 rounded-full transition-all ${
+                  activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
+                }`}
+              >
+                <span className="sr-only">
+                  {activeIndex === i ? `Current page, ${i + 1}` : `Page ${i + 1}`}
+                </span>
+              </button>
+            ))}
         </div>
 
         {/* ── Top bar: badges + billing toggle ── */}
@@ -229,422 +220,407 @@ function Plans() {
             body.style.overscrollBehaviorX = "auto";
           }}
         >
+          {/* Scroll container */}
           <div
-            className="w-full pt-8 bg-white rounded-[20px] h-full flex flex-col lg:flex-row mx-auto"
             ref={ref}
+            className="flex lg:grid lg:grid-cols-4 gap-4
+                       overflow-x-auto snap-x snap-mandatory
+                       pb-4 lg:pb-0"
             style={{ scrollbarWidth: "none" }}
           >
-            <EachPlans
-              height={"min-h-[1160px]"}
-              // border="border-[2px] border-[#e5e7eb]"
-              productTitle="Business Basic"
-              productMoto="Boost teamwork with Microsoft 365 Business Basic."
-              price={updatedPrices["business-basic"].annually}
-              billingCycle={billingCycle}
-              buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-basic-with-teams"
-              duration="user/mo"
-              buttonName={"Buy Now"}
-              savings={
+            {/* Each card wrapper: full width on mobile, snaps into place */}
+            <div className="snap-center shrink-0 w-[calc(100vw-2rem)] lg:w-auto">
+              <EachPlans
+                height={"h-auto"}
+                productTitle="Business Basic"
+                productMoto="Boost teamwork with Microsoft 365 Business Basic."
+                price={updatedPrices["business-basic"].annually}
+                billingCycle={billingCycle}
+                buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-basic-with-teams"
+                duration="user/mo"
+                buttonName={"Buy Now"}
+                savings={
                   billingCycle === "monthly"
-                    ? refFrom === activeOffer
-                      ? "10% Savings"
-                      : "No Savings"
+                    ? refFrom === activeOffer ? "10% Savings" : "No Savings"
                     : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "60% Savings"
-                        : "50% Savings"
-                      : refFrom === activeOffer
-                        ? "80% Savings"
-                        : "70% Savings"
+                    ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
+                    : refFrom === activeOffer ? "80% Savings" : "70% Savings"
                 }
-            >
-              <div>
-                <div className="mt-8 space-y-4">
-                  <div>
-                    <h3 className="font-semibold">Storage</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi1.svg" width={25} height={25} alt="Google drive" />
-                        <p className="text-sm"><span className="font-semibold">1 TB&nbsp;</span>Cloud Storage</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Communicate</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi2.webp" width={25} height={25} alt="gmail" />
-                        <p className="text-sm">Secured & Professional Email (50 GB Mailbox)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi3.png" width={25} height={25} alt="google calendar" />
-                        <p className="text-sm">HD Video Calls and Online Meetings (Upto 300 users)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi4.svg" width={25} height={25} alt="google meet" />
-                        <p className="text-sm">Shared Calendars and Scheduling</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Collaborate</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi5.png" width={25} height={25} alt="google docs" />
-                        <p className="text-sm">Create and Edit Documents Online</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi6.png" width={25} height={25} alt="google sheets" />
-                        <p className="text-sm">Advanced Data Analysis Online</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi7.png" width={25} height={25} alt="google slides" />
-                        <p className="text-sm">Online Presentations</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi8.png" width={25} height={25} alt="google surveys" />
-                        <p className="text-sm">Team Sites and Document Libraries</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Control</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi9.png" width={25} height={25} alt="google admin console" />
-                        <p className="text-sm"><span className="font-semibold">Basic </span>Security & Admin Control</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi10.png" width={25} height={25} alt="google endpoint" />
-                        <p className="text-sm"><span className="font-semibold">Standard </span>Endpoint Management</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi11.png" width={25} height={25} alt="smart search" />
-                        <p className="text-sm">Basic Data Protection and Compliance</p>
-                      </li>
-                    </ul>
+              >
+                <div>
+                  <div className="mt-8 space-y-4">
+                    <div>
+                      <h3 className="font-semibold">Storage</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi1.svg" width={25} height={25} alt="Google drive" />
+                          <p className="text-sm"><span className="font-semibold">1 TB&nbsp;</span>Cloud Storage</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Communicate</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi2.webp" width={25} height={25} alt="gmail" />
+                          <p className="text-sm">Secured & Professional Email (50 GB Mailbox)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi3.png" width={25} height={25} alt="google calendar" />
+                          <p className="text-sm">HD Video Calls and Online Meetings (Upto 300 users)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi4.svg" width={25} height={25} alt="google meet" />
+                          <p className="text-sm">Shared Calendars and Scheduling</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Collaborate</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi5.png" width={25} height={25} alt="google docs" />
+                          <p className="text-sm">Create and Edit Documents Online</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi6.png" width={25} height={25} alt="google sheets" />
+                          <p className="text-sm">Advanced Data Analysis Online</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi7.png" width={25} height={25} alt="google slides" />
+                          <p className="text-sm">Online Presentations</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi8.png" width={25} height={25} alt="google surveys" />
+                          <p className="text-sm">Team Sites and Document Libraries</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Control</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi9.png" width={25} height={25} alt="google admin console" />
+                          <p className="text-sm"><span className="font-semibold">Basic </span>Security & Admin Control</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi10.png" width={25} height={25} alt="google endpoint" />
+                          <p className="text-sm"><span className="font-semibold">Standard </span>Endpoint Management</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi11.png" width={25} height={25} alt="smart search" />
+                          <p className="text-sm">Basic Data Protection and Compliance</p>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
-              </div>
-            </EachPlans>
+              </EachPlans>
+            </div>
 
-            <EachPlans
-              // border="border-y-[2px] border-[#e5e7eb]"
-              height={"min-h-[1160px]"}
-              productTitle="Business Standard"
-              productMoto="Achieve More with Microsoft 365 Business Standard."
-              price={updatedPrices["business-standard"].annually}
-              billingCycle={billingCycle}
-              buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-standard-1"
-              duration="user/mo"
-              buttonName="Buy Now"
-              savings={
+            <div className="snap-center shrink-0 w-[calc(100vw-2rem)] lg:w-auto">
+              <EachPlans
+                height={"h-auto"}
+                productTitle="Business Standard"
+                productMoto="Achieve More with Microsoft 365 Business Standard."
+                price={updatedPrices["business-standard"].annually}
+                billingCycle={billingCycle}
+                buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-standard-1"
+                duration="user/mo"
+                buttonName="Buy Now"
+                savings={
                   billingCycle === "monthly"
-                    ? refFrom === activeOffer
-                      ? "10% Savings"
-                      : "No Savings"
+                    ? refFrom === activeOffer ? "10% Savings" : "No Savings"
                     : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "60% Savings"
-                        : "50% Savings"
-                      : refFrom === activeOffer
-                        ? "80% Savings"
-                        : "70% Savings"
+                    ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
+                    : refFrom === activeOffer ? "80% Savings" : "70% Savings"
                 }
-            >
-              <div>
-                <div className="mt-8 space-y-4">
-                  <div>
-                    <h3 className="font-semibold">Storage</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi1.svg" width={25} height={25} alt="Google drive" />
-                        <p className="text-sm"><span className="font-semibold">1 TB&nbsp;</span>Cloud Storage</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Communicate</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi2.webp" width={25} height={25} alt="gmail" />
-                        <p className="text-sm">Secured & Professional Email (50 GB Mailbox)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi3.png" width={25} height={25} alt="google calendar" />
-                        <p className="text-sm">HD Video Calls and Online Meetings (Upto 300 users)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi4.svg" width={25} height={25} alt="google meet" />
-                        <p className="text-sm">Shared Calendars and Scheduling</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Collaborate</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi5.png" width={25} height={25} alt="google docs" />
-                        <p className="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi6.png" width={25} height={25} alt="google sheets" />
-                        <p className="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi7.png" width={25} height={25} alt="google slides" />
-                        <p className="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi8.png" width={25} height={25} alt="google surveys" />
-                        <p className="text-sm">Team Sites and Document Libraries</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi12.png" width={25} height={25} alt="google surveys" />
-                        <p className="text-sm">Advanced Database Management (PC Only)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi13.png" width={25} height={25} alt="google surveys" />
-                        <p className="text-sm">Professional Publications (PC Only)</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Control</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi9.png" width={25} height={25} alt="google admin console" />
-                        <p className="text-sm"><span className="font-semibold">Enhanced </span>Security & Admin Control</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi10.png" width={25} height={25} alt="google endpoint" />
-                        <p className="text-sm"><span className="font-semibold">Standard </span>Endpoint Management</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi11.png" width={25} height={25} alt="smart search" />
-                        <p className="text-sm">Basic Data Protection and Compliance</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi14.png" width={25} height={25} alt="smart search" />
-                        <p className="text-sm">Appointment Scheduling</p>
-                      </li>
-                    </ul>
+              >
+                <div>
+                  <div className="mt-8 space-y-4">
+                    <div>
+                      <h3 className="font-semibold">Storage</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi1.svg" width={25} height={25} alt="Google drive" />
+                          <p className="text-sm"><span className="font-semibold">1 TB&nbsp;</span>Cloud Storage</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Communicate</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi2.webp" width={25} height={25} alt="gmail" />
+                          <p className="text-sm">Secured & Professional Email (50 GB Mailbox)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi3.png" width={25} height={25} alt="google calendar" />
+                          <p className="text-sm">HD Video Calls and Online Meetings (Upto 300 users)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi4.svg" width={25} height={25} alt="google meet" />
+                          <p className="text-sm">Shared Calendars and Scheduling</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Collaborate</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi5.png" width={25} height={25} alt="google docs" />
+                          <p className="text-sm">Full Desktop and Online Versions</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi6.png" width={25} height={25} alt="google sheets" />
+                          <p className="text-sm">Full Desktop and Online Versions</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi7.png" width={25} height={25} alt="google slides" />
+                          <p className="text-sm">Full Desktop and Online Versions</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi8.png" width={25} height={25} alt="google surveys" />
+                          <p className="text-sm">Team Sites and Document Libraries</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi12.png" width={25} height={25} alt="google surveys" />
+                          <p className="text-sm">Advanced Database Management (PC Only)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi13.png" width={25} height={25} alt="google surveys" />
+                          <p className="text-sm">Professional Publications (PC Only)</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Control</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi9.png" width={25} height={25} alt="google admin console" />
+                          <p className="text-sm"><span className="font-semibold">Enhanced </span>Security & Admin Control</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi10.png" width={25} height={25} alt="google endpoint" />
+                          <p className="text-sm"><span className="font-semibold">Standard </span>Endpoint Management</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi11.png" width={25} height={25} alt="smart search" />
+                          <p className="text-sm">Basic Data Protection and Compliance</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi14.png" width={25} height={25} alt="smart search" />
+                          <p className="text-sm">Appointment Scheduling</p>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
-              </div>
-            </EachPlans>
+              </EachPlans>
+            </div>
 
-            <EachPlans
-              border="border-[4px]! border-[#1A73E8] rounded-2xl"
-              height={"min-h-[1160px]"}
-              productTitle="Business Premium"
-              productMoto="Unlock success with Microsoft 365 Business Premium."
-              featured={true}
-              price={updatedPrices["business-premium"].annually}
-              billingCycle={billingCycle}
-              buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-premium"
-              duration="user/mo"
-              buttonName="Buy Now"
-               savings={
+            <div className="snap-center shrink-0 w-[calc(100vw-2rem)] lg:w-auto">
+              <EachPlans
+                border="border-[4px]! border-[#1A73E8] rounded-2xl"
+                height={"h-auto"}
+                productTitle="Business Premium"
+                productMoto="Unlock success with Microsoft 365 Business Premium."
+                featured={true}
+                price={updatedPrices["business-premium"].annually}
+                billingCycle={billingCycle}
+                buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/business-premium"
+                duration="user/mo"
+                buttonName="Buy Now"
+                savings={
                   billingCycle === "monthly"
-                    ? refFrom === activeOffer
-                      ? "10% Savings"
-                      : "No Savings"
+                    ? refFrom === activeOffer ? "10% Savings" : "No Savings"
                     : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "60% Savings"
-                        : "50% Savings"
-                      : refFrom === activeOffer
-                        ? "80% Savings"
-                        : "70% Savings"
+                    ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
+                    : refFrom === activeOffer ? "80% Savings" : "70% Savings"
                 }
-            >
-              <div>
-                <div className="mt-8 space-y-4">
-                  <div>
-                    <h3 className="font-semibold">Storage</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi1.svg" width={25} height={25} alt="Google drive" />
-                        <p className="text-sm"><span className="font-semibold">1 TB&nbsp;</span>Cloud Storage</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Communicate</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi2.webp" width={25} height={25} alt="gmail" />
-                        <p className="text-sm">Secured & Professional Email (50 GB Mailbox)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi3.png" width={25} height={25} alt="google calendar" />
-                        <p className="text-sm">HD Video Calls and Online Meetings (Upto 300 users)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi4.svg" width={25} height={25} alt="google meet" />
-                        <p className="text-sm">Shared Calendars and Scheduling</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Collaborate</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi5.png" width={25} height={25} alt="google docs" />
-                        <p className="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi6.png" width={25} height={25} alt="google sheets" />
-                        <p className="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi7.png" width={25} height={25} alt="google slides" />
-                        <p className="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi8.png" width={25} height={25} alt="google surveys" />
-                        <p className="text-sm">Team Sites and Document Libraries</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi12.png" width={25} height={25} alt="google surveys" />
-                        <p className="text-sm">Advanced Database Management (PC Only)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi13.png" width={25} height={25} alt="google surveys" />
-                        <p className="text-sm">Professional Publications (PC Only)</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Control</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi9.png" width={25} height={25} alt="google admin console" />
-                        <p className="text-sm"><span className="font-semibold">Advanced </span>Security & Admin Control</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi10.png" width={25} height={25} alt="google endpoint" />
-                        <p className="text-sm"><span className="font-semibold">Advanced </span>Device Management</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi15.png" width={25} height={25} alt="google endpoint" />
-                        <p className="text-sm"><span className="font-semibold">Advanced </span>Data Encryption</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi11.png" width={25} height={25} alt="smart search" />
-                        <p className="text-sm">Advanced Threat Protection</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi16.png" width={25} height={25} alt="smart search" />
-                        <p className="text-sm">Identity and Access Management</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi17.svg" width={25} height={25} alt="smart search" />
-                        <p className="text-sm">Intelligent Security Management</p>
-                      </li>
-                    </ul>
+              >
+                <div>
+                  <div className="mt-8 space-y-4">
+                    <div>
+                      <h3 className="font-semibold">Storage</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi1.svg" width={25} height={25} alt="Google drive" />
+                          <p className="text-sm"><span className="font-semibold">1 TB&nbsp;</span>Cloud Storage</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Communicate</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi2.webp" width={25} height={25} alt="gmail" />
+                          <p className="text-sm">Secured & Professional Email (50 GB Mailbox)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi3.png" width={25} height={25} alt="google calendar" />
+                          <p className="text-sm">HD Video Calls and Online Meetings (Upto 300 users)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi4.svg" width={25} height={25} alt="google meet" />
+                          <p className="text-sm">Shared Calendars and Scheduling</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Collaborate</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi5.png" width={25} height={25} alt="google docs" />
+                          <p className="text-sm">Full Desktop and Online Versions</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi6.png" width={25} height={25} alt="google sheets" />
+                          <p className="text-sm">Full Desktop and Online Versions</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi7.png" width={25} height={25} alt="google slides" />
+                          <p className="text-sm">Full Desktop and Online Versions</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi8.png" width={25} height={25} alt="google surveys" />
+                          <p className="text-sm">Team Sites and Document Libraries</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi12.png" width={25} height={25} alt="google surveys" />
+                          <p className="text-sm">Advanced Database Management (PC Only)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi13.png" width={25} height={25} alt="google surveys" />
+                          <p className="text-sm">Professional Publications (PC Only)</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Control</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi9.png" width={25} height={25} alt="google admin console" />
+                          <p className="text-sm"><span className="font-semibold">Advanced </span>Security & Admin Control</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi10.png" width={25} height={25} alt="google endpoint" />
+                          <p className="text-sm"><span className="font-semibold">Advanced </span>Device Management</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi15.png" width={25} height={25} alt="google endpoint" />
+                          <p className="text-sm"><span className="font-semibold">Advanced </span>Data Encryption</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi11.png" width={25} height={25} alt="smart search" />
+                          <p className="text-sm">Advanced Threat Protection</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi16.png" width={25} height={25} alt="smart search" />
+                          <p className="text-sm">Identity and Access Management</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi17.svg" width={25} height={25} alt="smart search" />
+                          <p className="text-sm">Intelligent Security Management</p>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
-              </div>
-            </EachPlans>
+              </EachPlans>
+            </div>
 
-            <EachPlans
-              height={"min-h-[1160px]"}
-              // border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
-              productTitle="Apps for business"
-              productMoto="Transform your workflow with Microsoft 365 Apps for Business."
-              price={updatedPrices["apps-for-business"].annually}
-              billingCycle={billingCycle}
-              buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/apps-for-business"
-              duration="user/mo"
-              buttonName="Buy Now"
-              savings={
+            <div className="snap-center shrink-0 w-[calc(100vw-2rem)] lg:w-auto">
+              <EachPlans
+                height={"h-auto"}
+                productTitle="Apps for business"
+                productMoto="Transform your workflow with Microsoft 365 Apps for Business."
+                price={updatedPrices["apps-for-business"].annually}
+                billingCycle={billingCycle}
+                buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/apps-for-business"
+                duration="user/mo"
+                buttonName="Buy Now"
+                savings={
                   billingCycle === "monthly"
-                    ? refFrom === activeOffer
-                      ? "10% Savings"
-                      : "No Savings"
+                    ? refFrom === activeOffer ? "10% Savings" : "No Savings"
                     : billingCycle === "annually"
-                      ? refFrom === activeOffer
-                        ? "60% Savings"
-                        : "50% Savings"
-                      : refFrom === activeOffer
-                        ? "80% Savings"
-                        : "70% Savings"
+                    ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
+                    : refFrom === activeOffer ? "80% Savings" : "70% Savings"
                 }
-            >
-              <div>
-                <div className="mt-8 space-y-4">
-                  <div>
-                    <h3 className="font-semibold">Storage</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi1.svg" width={25} height={25} alt="Google drive" />
-                        <p className="text-sm"><span className="font-semibold">1 TB&nbsp;</span>Cloud Storage</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Communicate</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <p className="text-sm">(No dedicated email or calendar services included)</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Collaborate</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi5.png" width={25} height={25} alt="google docs" />
-                        <p className="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi6.png" width={25} height={25} alt="google sheets" />
-                        <p className="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi7.png" width={25} height={25} alt="google slides" />
-                        <p className="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi18.png" width={25} height={25} alt="google slides" />
-                        <p className="text-sm">Full Desktop and Online Versions</p>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold">Control</h3>
-                    <ul className="space-y-2 mt-2">
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi9.png" width={25} height={25} alt="google admin console" />
-                        <p className="text-sm"><span className="font-semibold">Basic </span>Admin Control</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi10.png" width={25} height={25} alt="google endpoint" />
-                        <p className="text-sm"><span className="font-semibold">Advanced </span>Device Management (Optional Addon)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi15.png" width={25} height={25} alt="google endpoint" />
-                        <p className="text-sm"><span className="font-semibold">Advanced </span>Data Encryption (Optional Addon)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi11.png" width={25} height={25} alt="smart search" />
-                        <p className="text-sm">Advanced Threat Protection (Optional Addon)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi16.png" width={25} height={25} alt="smart search" />
-                        <p className="text-sm">Identity and Access Management (Optional Addon)</p>
-                      </li>
-                      <li className="flex items-center gap-3">
-                        <Image src="/images/optimized/microsoft-ltsc/pi17.svg" width={25} height={25} alt="smart search" />
-                        <p className="text-sm">Intelligent Security Management</p>
-                      </li>
-                    </ul>
+              >
+                <div>
+                  <div className="mt-8 space-y-4">
+                    <div>
+                      <h3 className="font-semibold">Storage</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi1.svg" width={25} height={25} alt="Google drive" />
+                          <p className="text-sm"><span className="font-semibold">1 TB&nbsp;</span>Cloud Storage</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Communicate</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <p className="text-sm">(No dedicated email or calendar services included)</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Collaborate</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi5.png" width={25} height={25} alt="google docs" />
+                          <p className="text-sm">Full Desktop and Online Versions</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi6.png" width={25} height={25} alt="google sheets" />
+                          <p className="text-sm">Full Desktop and Online Versions</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi7.png" width={25} height={25} alt="google slides" />
+                          <p className="text-sm">Full Desktop and Online Versions</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi18.png" width={25} height={25} alt="google slides" />
+                          <p className="text-sm">Full Desktop and Online Versions</p>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Control</h3>
+                      <ul className="space-y-2 mt-2">
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi9.png" width={25} height={25} alt="google admin console" />
+                          <p className="text-sm"><span className="font-semibold">Basic </span>Admin Control</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi10.png" width={25} height={25} alt="google endpoint" />
+                          <p className="text-sm"><span className="font-semibold">Advanced </span>Device Management (Optional Addon)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi15.png" width={25} height={25} alt="google endpoint" />
+                          <p className="text-sm"><span className="font-semibold">Advanced </span>Data Encryption (Optional Addon)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi11.png" width={25} height={25} alt="smart search" />
+                          <p className="text-sm">Advanced Threat Protection (Optional Addon)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi16.png" width={25} height={25} alt="smart search" />
+                          <p className="text-sm">Identity and Access Management (Optional Addon)</p>
+                        </li>
+                        <li className="flex items-center gap-3">
+                          <Image src="/images/optimized/microsoft-ltsc/pi17.svg" width={25} height={25} alt="smart search" />
+                          <p className="text-sm">Intelligent Security Management</p>
+                        </li>
+                      </ul>
+                    </div>
                   </div>
                 </div>
-              </div>
-            </EachPlans>
+              </EachPlans>
+            </div>
           </div>
         </div>
 
