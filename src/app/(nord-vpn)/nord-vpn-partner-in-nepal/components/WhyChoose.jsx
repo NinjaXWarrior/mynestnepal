@@ -1,3 +1,4 @@
+import Image from "next/image";
 import React from "react";
 
 export default function WhyChoose() {
@@ -93,17 +94,17 @@ export default function WhyChoose() {
           </div>
         </div>
 
-        {/* Left Column: Video Placeholder */}
-        <div className="relative aspect-square w-full max-w-125 mx-auto lg:mx-0 bg-[#F3F3F3] rounded-2xl flex items-center justify-center group cursor-pointer border border-gray-100 shadow-sm transition hover:shadow-md">
-          {/* Play Button */}
-          <div className="w-20 h-20 bg-transparent flex items-center justify-center transition transform group-hover:scale-110">
-            <svg
-              className="w-16 h-16 text-[#CCCCCC] group-hover:text-gray-400 transition-colors"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path d="M8 5v14l11-7z" />
-            </svg>
+       {/* Right Column: Next.js Optimized Image Container */}
+        <div className="w-full lg:w-1/2 flex justify-center lg:justify-end">
+          <div className="relative aspect-square w-full max-w-[500px] overflow-hidden rounded-xl">
+            <Image
+              src="/revamp/nord-vpn/why-choose.webp"
+              alt="Nest Nepal NordVPN Partnership Layout"
+              fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1024px) 500px, 500px"
+              priority
+              className="object-cover"
+            />
           </div>
         </div>
       </div>

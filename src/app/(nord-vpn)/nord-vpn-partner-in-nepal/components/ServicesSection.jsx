@@ -34,7 +34,7 @@ const SERVICES_DATA = [
 
 const ServicesSection = () => {
     return (
-        <section className="py-10 lg:py-16 relative overflow-hidden">
+        <section className="pb-10 lg:pb-16 relative overflow-hidden">
 
             {/* RIGHT-CENTER FADING GRADIENT */}
             <div

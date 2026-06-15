@@ -89,7 +89,7 @@ export default function MicrosoftCarousel() {
         <span className="bg-slate-200 text-slate-700 text-sm font-semibold px-4 py-1.5 rounded-full tracking-wide">
           Our Services
         </span>
-        <h2 className="">What Zoho Services Do We Provide ?</h2>
+        <h2 className="">What Microsoft Services Do We Provide?</h2>
 
       </div>
 

@@ -61,7 +61,7 @@ const Functionality = () => {
   const descStyle = "text-[#4F5054] text-base leading-relaxed text-left";
 
   return (
-    <section className="bg-[#FFF1E7] py-12 md:py-20 px-4">
+    <section className="bg-[#FFF1E7] py-6 md:pb-16 md:pt-8 px-4">
       <div className="container mx-auto max-w-7xl">
         
         {/* Header Section */}

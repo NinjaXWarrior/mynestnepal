@@ -4,7 +4,6 @@ import Image from "next/image";
 import { CheckIcon } from "@/icons/CheckIcon";
 import dynamic from "next/dynamic";
 import { Suspense, useState } from "react";
-import Button from "../Button";
 import HoverButton from "@/components/ui/HoverButton";
 
 const Modal = dynamic(() => import("@/components/reusables/Modal"), {
@@ -30,12 +29,11 @@ function RightLeft(props) {
       <div className="flex flex-col lg:flex-row justify-around gap-8 lg:items-center w-full">
         
         {/* Left Side: Dynamic Image Shell */}
-        <div className={`right-image relative w-full lg:w-[50%] max-w-[600px]  ${props.imageContainerClass} mx-auto lg:mx-0`}>
+        <div className={`right-image relative w-full lg:w-[50%] max-w-[600px] ${props.imageContainerClass || ""} mx-auto lg:mx-0`}>
           <Image
             width={1100}
             height={900}
             src={props.image}
-            /* Added h-auto and w-full to dynamically scale the asset without layout overflow */
             className="rounded-2xl w-full h-auto object-contain"
             alt={props.alt}
             loading="lazy"
@@ -68,26 +66,19 @@ function RightLeft(props) {
               {props.subtitle}
             </div>
           )}
-          {/* Changed 'min-w-xl' typo causing layout calculation blowout to 'max-w-xl' */}
-          <h3
-            className="title text-[22px] text-[#0A1616] sm:text-3xl md:text-4xl font-bold text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-2xl"
-          >
+          <h3 className="title text-[22px] text-[#0A1616] sm:text-3xl md:text-4xl font-bold text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-2xl">
             {props.title}
           </h3>
-          <div
-            className="des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-3 sm:mt-5"
-          >
+          <div className="des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-3 sm:mt-5">
             {props.des}
           </div>
           
           {props.points && (
-            <div className=" text-[14px] sm:text-[16px] mt-4 ">
+            <div className="text-[14px] sm:text-[16px] mt-4">
               {props.points.map((point, index) => (
                 <div key={index} className="mt-2 first:mt-0">
                   <ul>
-                    <li
-                      className={`flex gap-2 items-center text-[#0A1616] max-w-[600px]`}
-                    >
+                    <li className="flex gap-2 items-center text-[#0A1616] max-w-[600px]">
                       <CheckIcon iconColor={props.iconColor} />
                       {point.point}
                     </li>
@@ -96,7 +87,6 @@ function RightLeft(props) {
               ))}
             </div>
           )}
-          {console.log("rightleftsection"+ props.buttonBg)}
           {props.link && props.buttonName ? (
             <div className="flex items-center justify-start w-full">
               <HoverButton
@@ -106,7 +96,7 @@ function RightLeft(props) {
                 aria-label={props.buttonName}
                 className={`${props.buttonBg || "bg-[#F18C46]"} text-white mt-6 sm:mt-8`}
               >
-                 <div className="flex items-center justify-center gap-3">
+                <div className="flex items-center justify-center gap-3">
                   <span>{props.buttonName}</span>
                   <span>{props?.buttonIcon}</span>
                 </div>
