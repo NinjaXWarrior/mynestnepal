@@ -63,7 +63,7 @@ function Hero() {
                 Microsoft Partner
               </span>
 
-              <h1 className="font-[800] text-2xl sm:text-3xl md:text-4xl lg:text-[50px] leading-[1.2] sm:leading-[44px] md:leading-[50px] lg:leading-[130%] max-w-xl text-[#0B0D0F]">
+              <h1 className="font-[800] text-2xl sm:text-3xl md:text-4xl lg:text-[50px] leading-[1.2] sm:leading-[44px] md:leading-[50px] lg:leading-[130%]  max-w-3xl text-[#0B0D0F]">
                 Trusted Microsoft Partner in Nepal - Cloud & Business
                 Transformation
               </h1>

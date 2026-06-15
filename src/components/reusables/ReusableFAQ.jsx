@@ -207,7 +207,7 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
             src={accordionData[openIndex].image}
             alt={accordionData[openIndex].title}
             fill
-            className="h-full w-full! object-cover object-top sm:object-center drop-shadow-2xl drop-shadow-black/5 sm:p-2 sm:px-0"
+            className="h-full w-full! object-cover object-top sm:object-center drop-shadow-2xl drop-shadow-black/5 sm:p-2!"
             sizes="(max-width: 768px) 100vw, 50vw"
             priority
           />
