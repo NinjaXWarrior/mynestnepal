@@ -107,8 +107,8 @@ const Plans = () => {
               {CONFIG.pageText.subtitle}
             </h3>
           </div>
-          <div className="bg-[#F8F9FA] pt-3 p-5 rounded-[36px]">
-            <div className="justify-between flex flex-row items-center py-2 px-1">
+          <div className=" rounded-[36px]">
+            {/* <div className="justify-between flex flex-row items-center py-2 px-1">
               <div className="flex flex-wrap items-center gap-3">
                 {CONFIG.featureIcons.map((item) => (
                   <Image
@@ -124,7 +124,7 @@ const Plans = () => {
               <p className="text-sm my-auto text-gray-600">
                 {CONFIG.pageText.billedText}
               </p>
-            </div>
+            </div> */}
             <div className="rounded-[24px] border border-white/50 bg-white p-4 shadow-[0_20px_80px_rgba(15,23,42,0.08)] sm:p-6 lg:p-8 divide-y lg:divide-y-0 lg:divide-x divide-slate-200 flex flex-col lg:flex-row relative">
               {Object.entries(CONFIG.plansContent).map(([key, content]) => (
                 <div

@@ -3,12 +3,12 @@ import React from "react";
 export default function Solutions() {
   return (
     <section className="relative w-full overflow-hidden bg-[#E7CAAD] to-white py-5 pb-8  sm:px-12  lg:px-20">
-      <div className="mx-auto flex container flex-col items-center justify-center gap-12 md:flex-row md:gap-8 xl:gap-20">
-        <div className="relative flex  items-center max-h-[500px] justify-center w-full md:w-auto">
+      <div className="mx-auto flex container flex-col items-center justify-center gap-12 lg:flex-row md:gap-8 xl:gap-20">
+        <div className="relative flex  items-center max-h-125 justify-center w-full md:w-auto">
           <img
             src="/revamp/microsoft/phone.webp"
             alt="Privacy Shield"
-            className="w-full  object-contain max-h-[500px] select-none"
+            className="w-full  object-contain max-h-125 select-none"
           />
         </div>
 

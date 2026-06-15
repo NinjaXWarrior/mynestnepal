@@ -39,7 +39,7 @@ const Hero = () => {
               </p>
               <ul
                 className={
-                  "flex flex-col  gap-4 text-[16px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
+                  "flex flex-col gap-2 xl:gap-4 text-[14px] lg:text-[16px] leading-5 tracking-wider text-[#242424] pt-6 pb-5 lg:max-w-2xl "
                 }
               >
                 <>

@@ -15,9 +15,9 @@ export default function Protection() {
         activeTab={activeTab}
         setActiveTab={setActiveTab}
       />
-      <div className="container flex flex-col items-center justify-center rounded-2xl overflow-hidden py-20 bg-radial from-pink-500/20 via-purple-500/20 to-blue-500/20 px-4">
-        <div className="pb-4">
-          <DefenderIcon className="size-25"/>
+      <div className="container flex flex-col items-center justify-center rounded-2xl overflow-hidden py-16 bg-radial from-pink-500/20 via-purple-500/20 to-blue-500/20 px-4">
+        <div className="p-4 bg-[#CDE1FC]/50 rounded-2xl mb-8">
+          <DefenderIcon className="size-25 rotate-20"/>
         </div>
 
         <h2

@@ -41,6 +41,7 @@ export default function ReusableFAQSection() {
         activeBarColor="#00A4EF"
         textColor="text-black"
         badgeClassName='bg-gradient-to-r from-[#0078D41F] to-[#BD75FD1F]'
+        imageBg={"bg-transparent!"}
       />
     </div>
   )

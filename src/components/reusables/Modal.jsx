@@ -112,20 +112,16 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.1 }}
-            className="fixed inset-0 bg-black/50 z-[100]"
+            className="fixed inset-0 bg-black/50 z-100"
             onClick={closeModal}
           />
 
           {/* Modal — positioned with CSS transform, animated with scale+opacity only */}
           <motion.div
             key="modal"
-            initial={{ opacity: 0, scale: 0.92 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.92 }}
-            transition={{ duration: 0.2, ease: "easeOut" }}
             className={cn(
               "fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2",
-              "z-[101] max-h-[85vh] w-[90%] md:max-w-[1100px]",
+              "z-[101] max-h-[85vh] w-[90%] sm:w-[60%] lg:w-[90%] md:max-w-[1100px]",
               "bg-white shadow-md rounded-xl overflow-y-auto",
             )}
             style={{ scrollbarWidth: "none" }}
@@ -139,8 +135,8 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
 
             {/* Form view */}
             {!sent && (
-              <div className="grid md:grid-cols-2">
-                <div className="hidden rounded-xl md:flex items-center justify-center overflow-hidden relative m-6">
+              <div className="grid lg:grid-cols-2">
+                <div className="hidden rounded-xl lg:flex items-center justify-center overflow-hidden relative m-6">
                   <Image
                     src="/images/optimized/home/newmodalgirl.png"
                     fill
@@ -149,13 +145,13 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                   />
                 </div>
                 <div className="p-6">
-                  <div className="font-semibold text-4xl">
+                  <div className="font-semibold text-xl lg:text-4xl">
                     Book your appointment
                   </div>
-                  <div className="text-sm mt-2 text-gray-600">
+                  <div className="text-sm sm:mt-2 text-gray-600">
                     Schedule Easily, Connect Instantly.
                   </div>
-                  <div className="grid grid-cols-2 mt-8 gap-4 text-sm">
+                  <div className="grid grid-cols-2 mt-4 md:mt-8 gap-4 text-sm">
                     <div className="flex flex-col items-start w-full col-span-2">
                       <span className="font-medium text-sm">Full Name</span>
                       <input
@@ -240,7 +236,7 @@ const Modal = ({ isModalOpen, setIsModalOpen }) => {
                     />
                     <button
                       onClick={handleGetQuote}
-                      className="bg-blue-600 text-white font-medium text-[13px] py-3 px-[15px] rounded-lg w-fit mt-6 disabled:bg-[#1D4ED8]"
+                      className="bg-blue-600 text-white font-medium text-[14px] py-3 px-[15px] rounded-lg  sm:w-fit mt-6 disabled:bg-[#1D4ED8]"
                     >
                       {loading ? (
                         <PulseLoader size={10} color="white" />

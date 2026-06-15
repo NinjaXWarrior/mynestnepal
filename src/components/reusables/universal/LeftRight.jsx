@@ -10,8 +10,8 @@ function LeftRight(props) {
       className="container flex lg:w-full my-12"
       style={props.style ? props.style : null}
     >
-      <div className="flex flex-col lg:flex-row justify-around gap-6 items-center w-full">
-        <div className="order-1 md:order-0 left-text lg:w-[50%] flex flex-col justify-center items-start lg:me-10 xl:me-0">
+      <div className=" grid lg:grid-cols-2 justify-around gap-8 lg:items-center h-full w-full">
+        <div className="order-1 md:order-0 left-text  flex flex-col justify-center items-start lg:me-10 xl:me-0">
           {props.subtitle && (
             <div
               className={cn(
@@ -72,7 +72,7 @@ function LeftRight(props) {
 
         {/* Media Logic: Video takes priority, Image is fallback */}
         <div
-          className={`order-0 md:order-1 right-image rounded-2xl relative ${props.imageContainerClass}`}
+          className={`order-0 md:order-1 right-image flex justify-center items-center rounded-2xl relative ${props.imageContainerClass}`}
         >
           {props.video ? (
             <video

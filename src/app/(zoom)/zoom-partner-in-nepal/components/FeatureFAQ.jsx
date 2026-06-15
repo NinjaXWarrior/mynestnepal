@@ -8,25 +8,25 @@ const tabsData = [
         title: "Virtual Events & Webinar Management",
         content:
           "Host large webinars and online events with simple user registration, live interactive tools, and recorded sessions you can share later.",
-        image: "/revamp/zoho/dashboard.png",
+        image: "/revamp/zoom/zoomm.png",
       },
       {
         title: "Digital Training & Learning",
         content:
           "Train your employees and host online workshops easily using interactive video classrooms, small breakout rooms, and saveable cloud video lessons.",
-        image: "/revamp/zoho/dashboard.png",
+        image: "/revamp/zoom/zoomm.png",
       },
       {
         title: "Centralized Team Collaboration ",
         content:
           "Connect your entire company under one system with integrated messages, quick video calls, and safe file sharing across departments.",
-        image: "/revamp/zoho/dashboard.png",
+        image: "/revamp/zoom/zoomm.png",
       },
       {
         title: "Hybrid Work & Communication Tools",
         content:
           "Help your remote and office staff work together smoothly with secure, easy-to-use call and meeting tools accessible from any device.",
-        image: "/revamp/zoho/dashboard.png",
+        image: "/revamp/zoom/zoomm.png",
       },
      
     ]
@@ -35,7 +35,7 @@ const tabsData = [
 
 export default function FeatureFAQ() {
   return (
-    <div className=" lg:min-h-[60vh] 2xl:min-h-[60vh]">
+    <div className="">
 
     <AccordionSection
       badge="Solutions"
@@ -50,6 +50,8 @@ export default function FeatureFAQ() {
       activeBarColor="#0078D4"
       className="my-10 rounded-[30px] "
       textColor="text-white!"
+      imageBg={"bg-transparent"}
+      minHeight="min-h-50"
       />
       </div>
   );

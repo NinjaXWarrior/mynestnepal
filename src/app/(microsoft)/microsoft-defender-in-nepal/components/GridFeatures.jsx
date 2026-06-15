@@ -22,11 +22,11 @@ export default function GridFeatures() {
           {
             point: "Auto-save ensures your data is always safe",
           },
-         
+
         ]}
         buttonBg="bg-gradient-to-l from-[#0078D4] to-[#8176F0]"
         iconColor="#0078D4"
-        imageContainerclassName="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex "
+        imageContainerClass="bg-gradient-to-bl! from-[#93c5fd]  to-[#fbcfe8]  w-fulln max-w-full! h-full p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex "
       />
       <LeftRight
         title="Lifetime Access to Office Suite By Just Paying Once with LSTC 2024"
@@ -48,12 +48,11 @@ export default function GridFeatures() {
             point:
               "Uninterrupted workflows as no unexpected updates or changes occur frequently.",
           },
-         
+
         ]}
         buttonBg="bg-gradient-to-l from-[#0078D4] to-[#8176F0]"
         iconColor="#0078D4"
-        imageContainerclassName="bg-gradient-to-br from-[#BD75FD2E] via-[#6A8FD9] to-[#0078D48A] p-4 rounded-xl overflow-hidden max-h-full!"
-      />
+        imageContainerClass="bg-gradient-to-bl! from-[#93c5fd]  to-[#fbcfe8]  w-fulln max-w-full! h-full p-4 rounded-xl overflow-hidden max-h-full! lg:min-h-[500px]! flex " />
 
     </div>
   );
