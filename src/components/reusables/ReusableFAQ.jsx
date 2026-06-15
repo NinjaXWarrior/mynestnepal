@@ -201,13 +201,13 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
       <div className={`flex ${imageBg} sm:rounded-xl overflow-hidden sm:py-16 justify-center items-center w-full lg:w-1/2 lg:sticky md:top-8`}>
         <div
           ref={imageContainerRef}
-          className="relative w-full  aspect-video rounded-2xl"
+          className="relative w-full  aspect-video lg:aspect-auto h-full lg:min-h-70 2xl:min-h-90  "
         >
           <Image
             src={accordionData[openIndex].image}
             alt={accordionData[openIndex].title}
             fill
-            className="h-full w-full! object-cover object-top sm:object-center drop-shadow-2xl drop-shadow-black/5 sm:p-2!"
+            className="h-full w-full! object-cover object-left  drop-shadow-2xl drop-shadow-black/5 sm:p-2! 2xl:p-6! lg:py-0! 2xl:py-0!"
             sizes="(max-width: 768px) 100vw, 50vw"
             priority
           />

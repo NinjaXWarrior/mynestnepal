@@ -5,7 +5,7 @@ const WorkSpace = () => {
     <div>
       <LeftRight
         title="Simplified Migration and Onboarding "
-        image="/revamp/google/workspace.webp"
+        image="/revamp/google/image 1713.webp"
         alt="Simplify Google Workspace Migration"
         des="Ensure efficient transfer of critical data, minimal operational downtime, and a smooth transition that enables teams to quickly adopt modern tools and workflows."
         buttonName="WhatsApp Now"

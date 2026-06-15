@@ -193,28 +193,50 @@ export default function EmailSolutions() {
 
         {/* Right Column: Stacked Images with ClipPath Reveal */}
         <div className="hidden lg:block lg:col-span-6 h-full relative">
-          <div className="sticky top-[20%] w-full aspect-video pointer-events-none">
-            {/* All images stacked on top of each other */}
-            {solutions.map((item, index) => (
-              <div
-                key={item.id}
-                ref={(el) => (solutionImagesRef.current[index] = el)}
-                className="absolute inset-0 w-full h-full"
-                style={{
-                  clipPath: "inset(100% 0% 0% 0%)",
-                  zIndex: index + 1,
-                }}
-              >
-                <Image
-                  src={item.image}
-                  height={1000}
-                  width={1000}
-                  alt={item.title}
-                  className="w-full aspect-video bg-white object-cover rounded-lg"
-                />
-              </div>
-            ))}
-          </div>
+        
+<div className=" mx-auto max-w-2xl px-10 sticky top-20">
+  <div className="relative overflow-hidden rounded-t-3xl bg-zinc-950 p-3">
+    <div className="absolute inset-x-0 top-0 flex items-center justify-center">
+      <div
+        className="flex h-6 w-20 items-center justify-center rounded-b-md bg-zinc-950"
+      >
+        <div
+          className="size-1.25 rounded-full bg-zinc-800 ring-2 ring-zinc-700/75"
+        ></div>
+      </div>
+    </div>
+
+    <div className="absolute inset-x-10 bottom-0 h-2 bg-white blur-xl"></div>
+
+    <div
+      className="aspect-[16/10] w-full overflow-hidden rounded-t-2xl bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500"
+    >
+      <img
+        src="https://images.unsplash.com/photo-1513346940221-6f673d962e97?q=80&w=1170&auto=format&fit=crop"
+        alt="Laptop Screen"
+        className="aspect-16/10 w-full object-cover"
+      />
+    </div>
+  </div>
+
+  <div className="-mx-10 pb-1">
+    <div
+      className="relative h-4 w-full rounded-b-2xl bg-linear-to-r from-zinc-800 via-zinc-950 to-zinc-800"
+    >
+      <div className="absolute inset-0 flex items-start justify-center">
+        <div
+          className="h-1.75 w-20 rounded-b-md border-x border-b border-zinc-600/25 bg-linear-to-r from-zinc-800 via-zinc-700 to-zinc-800 opacity-75"
+        ></div>
+      </div>
+      <div
+        className="absolute -bottom-1 left-8 h-1 w-10 rounded-b-full bg-zinc-900"
+      ></div>
+      <div
+        className="absolute right-8 -bottom-1 h-1 w-10 rounded-b-full bg-zinc-900"
+      ></div>
+    </div>
+  </div>
+</div>
         </div>
       </div>
     </section>
