@@ -189,19 +189,8 @@ z"/>
   ];
 
   return (
-    <section className="relative w-full min-h-[650px] md:min-h-[720px]  flex items-center overflow-hidden px-6 py-8 md:px-16 lg:px-24 r ">
+    <section className="relative w-full py-4 lg:py-10  flex items-center overflow-hidden ">
 
-      {/* <div className="absolute inset-0">
-        <div className="h-full w-full relative">
-          <Image
-            src="/revamp/zoho/gradient.webp"
-            alt="Zoho Partners Background"
-            layout="fill"
-            objectFit="cover"
-            className="object-cover  select-none pointer-events-none"
-          />
-        </div>
-      </div> */}
 
       <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
 
@@ -215,20 +204,20 @@ z"/>
             Zoho Partner in Nepal for Business Automation & Growth 
           </h1>
 
-          <p className="text-gray-600 text-sm md:text-base leading-relaxed max-w-xl font-normal">
+          <p className="text-[#282828]  md:text-lg leading-relaxed max-w-xl font-normal">
             Get complete Zoho setup & implementation services in Nepal. From CRM and accounting to automation and analytics, Nest Nepal provides end-to-end Zoho solutions customized as per your business needs.
           </p>
 
           {/* Action Buttons */}
           <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
             <a href="https://wa.me/+9779815111199">
-            <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-3 rounded-xl transition  text-center w-full sm:w-auto text-sm">
+            <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-3.5 rounded-md transition  text-center w-full sm:w-auto text-sm">
               Talk to an Expert 
             </button>
             </a>
             <a href="#all-products">
 
-            <button className="bg-white/40 hover:bg-white/60 active:bg-white/80 text-gray-800 font-semibold px-7 py-3.5 rounded-xl border border-gray-300 transition text-center w-full sm:w-auto text-sm flex items-center justify-center gap-2">
+            <button className=" text-gray-800 font-semibold px-7 py-3.5 rounded-md border border-black! transition text-center w-full sm:w-auto text-sm flex items-center justify-center gap-2">
               Explore  Products
               <svg className="w-3.5 h-3.5 text-gray-600" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />

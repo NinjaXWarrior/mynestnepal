@@ -39,7 +39,7 @@ const page = () => {
   return (
 
     <main>
-      <TopHeader />
+      <TopHeader  bgColor="#0054D0"/>
       <Header />
       <SEOSchema />
       <NewHero />

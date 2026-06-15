@@ -1,9 +1,8 @@
 "use client";
 
-import React, { useEffect, useCallback } from 'react'
+import React, { useCallback } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowUpRight } from 'lucide-react'
 import useEmblaCarousel from 'embla-carousel-react'
 import AutoScroll from 'embla-carousel-auto-scroll'
 
@@ -28,7 +27,7 @@ export default function OtherPartners({
         [
             AutoScroll({
                 speed: 2,
-                stopOnInteraction: true,   // allows drag to take control
+                stopOnInteraction: false,  // Changed to false - auto-resumes after interaction
                 stopOnMouseEnter: false,   // we handle this manually
             })
         ]
@@ -38,27 +37,23 @@ export default function OtherPartners({
         return emblaApi?.plugins()?.autoScroll;
     }, [emblaApi]);
 
-    useEffect(() => {
-        if (!emblaApi) return;
-
-        // Resume auto-scroll after user finishes dragging
-        const onPointerUp = () => {
-            getAutoScroll()?.play();
-        };
-
-        emblaApi.on('pointerUp', onPointerUp);
-
-        return () => {
-            emblaApi.off('pointerUp', onPointerUp);
-        };
-    }, [emblaApi, getAutoScroll]);
-
-    const handleMouseEnter = () => getAutoScroll()?.stop();
-    const handleMouseLeave = () => getAutoScroll()?.play();
+    const handleMouseEnter = () => {
+        const autoScroll = getAutoScroll();
+        if (autoScroll) {
+            autoScroll.stop();
+        }
+    };
+    
+    const handleMouseLeave = () => {
+        const autoScroll = getAutoScroll();
+        if (autoScroll) {
+            autoScroll.play();
+        }
+    };
 
     return (
         <section className='pb-8 w-full overflow-hidden px-4 md:px-0'>
-            <h2 className='text-center mb-10 text-2xl md:text-3xl font-bold text-slate-800'>
+            <h2 className='text-center  text-2xl md:text-3xl font-bold text-slate-800'>
                 Checkout Our Other Partners
             </h2>
 

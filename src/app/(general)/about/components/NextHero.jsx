@@ -159,7 +159,7 @@ export default function HeroSection() {
 
         {/* Embla Slider */}
         <div className="relative mt-6 mb-10 select-none">
-          <div className="absolute z-40 hidden md:block   pointer-events-none -top-5 left-1/2 -translate-x-1/2 -translate-y-1/2">
+          {/* <div className="absolute z-40 hidden md:block   pointer-events-none -top-5 left-1/2 -translate-x-1/2 -translate-y-1/2">
             <svg
               width="2289"
               height="218"
@@ -185,21 +185,21 @@ export default function HeroSection() {
                 fill="white"
               />
             </svg>
-          </div>
+          </div> */}
 
           <div className="group relative">
             <div ref={emblaRef} className="overflow-hidden relative ">
               <div className="flex gap-4 px-4">
-                {slideItems.map((slide) => (
+                {slideItems.map((slide, idx) => (
                   <div
                     key={slide.id}
-                    className="min-w-0 flex-[0_0_88%] sm:flex-[0_0_70%] md:flex-[0_0_56%] lg:flex-[0_0_25%] "
+                    className="min-w-0 flex-[0_0_88%] sm:flex-[0_0_70%] md:flex-[0_0_56%] lg:flex-[0_0_25%]  justify-end items-end"
                   >
-                    <div className="relative aspect-300/280 lg:min-h-[70vh] w-full overflow-hidden bg-gray-100">
+                    <div className={`relative flex justify-end t-auto  items-end ${idx %2 === 0 ? "aspect-video! ":"aspect-square"} lg:min-h-[45vh] w-full overflow-hidden `}>
                       <img
                         src={slide.src}
                         alt={slide.alt}
-                        className="h-full w-full object-cover object-center pointer-events-none"
+                        className=" w-full object-cover object-bottom pointer-events-none"
                       />
                     </div>
                   </div>
