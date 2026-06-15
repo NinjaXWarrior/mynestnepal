@@ -35,7 +35,7 @@ const tabsData = [
 
 export default function FeatureFAQ() {
   return (
-    <div className=" ">
+    <div className=" lg:min-h-[60vh] 2xl:min-h-[60vh]">
 
     <AccordionSection
       badge="Solutions"

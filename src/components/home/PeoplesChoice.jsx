@@ -121,7 +121,7 @@ function PeoplesChoice({
           {tag}
         </p>
 
-        <h3 className={`font-semibold text-[28px] sm:text-[32px] md:text-[40px] max-w-3xl text-center leading-tight md:-tracking-[1.5px] mx-auto ${textClassName}`}>
+        <h3 className={`font-semibold px-4 text-[28px] sm:text-[32px] md:text-[40px] max-w-3xl text-center leading-tight md:-tracking-[1.5px] mx-auto ${textClassName}`}>
           {title}
         </h3>
         <div className={`mx-auto hidden md:flex gap-2 font-medium items-center justify-center mt-5 ${textClassName}`}>
@@ -183,7 +183,7 @@ function PeoplesChoice({
                     height={42}
                     width={42}
                     src="/revamp/user/google.svg"
-                    className="object-contain w-[42px] h-auto"
+                    className="object-contain w-10.5 h-auto"
                   />
                 </section>
 
