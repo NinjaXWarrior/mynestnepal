@@ -5,88 +5,46 @@ import React from "react";
 export default function MicrosftFeatures() {
   const apps = [
     {
-      name: "Office 365",
-      href: "/microsoft-office-365", // <-- Add your link here
-      icon: (
-        <Image
-          src="/revamp/microsoft-partner/office365.svg"
-          alt="Office 365 Logo"
-          width={200}
-          height={200}
-          className="transition-transform duration-300 size-5 sm:size-7  group-hover:scale-110"
-        />
-      ),
+      name: "Microsoft 365",
+      description: "Comprehensive CRM platform for customer-facing teams.",
+      icon: "/revamp/microsoft-partner/feat1.svg",
+      link: "/microsoft-office-365/",
     },
     {
-      name: "Copilot",
-      href: "/microsoft-copilot-in-nepal", // <-- Add your link here
-      icon: (
-        <Image
-          src="/revamp/microsoft-partner/copilot.svg"
-          alt="Copilot Logo"
-          width={200}
-          height={200}
-          className="transition-transform duration-300 size-5 sm:size-7  group-hover:scale-110"
-        />
-      ),
+      name: "Microsoft Copilot",
+      description: "Secure email service for teams of all sizes.",
+      icon: "/revamp/microsoft-partner/feat2.svg",
+      link: "/microsoft-copilot-in-nepal/",
     },
     {
-      name: "Power BI",
-      href: "/microsoft-power-bi-in-nepal", // <-- Add your link here
-      icon: (
-        <Image
-          src="/revamp/microsoft-partner/powerbi.svg"
-          alt="Power BI Logo"
-          width={200}
-          height={200}
-          className="transition-transform duration-300 size-5 sm:size-7  group-hover:scale-110"
-        />
-      ),
+      name: "Microsoft LTSC",
+      description: "Helpdesk software to deliver great customer support.",
+      icon: "/revamp/microsoft-partner/feat5.svg",
+      link: "/microsoft-office-ltsc/",
     },
     {
-      name: "LTSC 2024",
-      href: "/microsoft-office-ltsc", // <-- Add your link here
-      icon: (
-        <Image
-          src="/revamp/microsoft-partner/ltsc.svg"
-          alt="LTSC 2024 Logo"
-          width={200}
-          height={200}
-          className="transition-transform duration-300 size-5 sm:size-7  group-hover:scale-110"
-        />
-      ),
+      name: "Microsoft Defender",
+      description: "Helpdesk software to deliver great customer support.",
+      icon: "/revamp/microsoft-partner/feat3.svg",
+      link: "/microsoft-defender-in-nepal/",
     },
     {
-      name: "Azure",
-      href: "/microsoft-azure", // <-- Add your link here
-      icon: (
-        <Image
-          src="/revamp/microsoft-partner/office365.svg"
-          alt="Azure Logo"
-          width={200}
-          height={200}
-          className="transition-transform duration-300 size-5 sm:size-7  group-hover:scale-110"
-        />
-      ),
+      name: "Microsoft PowerBi",
+      description: "AI-powered platform to build custom business apps.",
+      icon: "/revamp/microsoft-partner/feat4.svg",
+      link: "/microsoft-power-bi-in-nepal/",
     },
     {
-      name: "Defender",
-      href: "/microsoft-defender-in-nepal", // <-- Add your link here
-      icon: (
-        <Image
-          src="/revamp/microsoft-partner/defender.svg"
-          alt="Defender Logo"
-          width={200}
-          height={200}
-          className="transition-transform duration-300 size-6 sm:size-8   group-hover:scale-110"
-        />
-      ),
+      name: "Microsoft Azure",
+      description: "AI-powered platform to build custom business apps.",
+      icon: "/revamp/microsoft-partner/feat6.svg",
+      link: "/microsoft-azure/",
     },
   ];
 
   return (
-    <section className=" container pb-12 sm:py-16 pb-0 px-0 sm:px-4 md:px-8 flex justify-center items-center">
-      <div className="bg-white w-full lg:w-fit! sm:rounded-2xl border border-gray-200/80 p-4 py-6 md:p-6 grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12">
+    <section className="container mx-auto py-12 sm:py-16 flex justify-center items-center">
+      <div className="bg-white w-full rounded-2xl border border-gray-200/80 p-5 py-8 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
         {/* Left Side: Dark Violet Banner Promo Panel */}
         <div className="lg:col-span-5 relative overflow-hidden rounded-xl p-6 sm:p-8 flex flex-col items-center justify-center min-h-[300px] sm:min-h-[350px] text-center group border border-[#5B1BB8]/40">
           <div className="absolute inset-0">
@@ -117,8 +75,9 @@ export default function MicrosftFeatures() {
               Explore <br />
               <span>Microsoft Products</span>
             </h3>
-            <p className="mb-6  leading-relaxed max-w-xs  mx-auto">
-              Run your organization securely using Microsoft's stable, collaborative corporate software.
+            <p className="mb-6 leading-relaxed text-sm sm:text-base max-w-xs mx-auto">
+              Run your organization securely using Microsoft's stable,
+              collaborative corporate software.
             </p>
           </div>
         </div>
@@ -134,10 +93,10 @@ export default function MicrosftFeatures() {
           {/* Responsive Grid: 1 col on mobile, 2 on tablet, 2 or 3 on desktop */}
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
             {apps.map((app, idx) => (
-              <a
+              <Link
                 key={idx}
-                href={app.href}
-                className="flex border hover:scale-105 transition-all duration-300 border-gray-200 px-4 w-full rounded-full p-2  items-center gap-2 sm:gap-4 group cursor-pointer"
+                href={app.link}
+                className="flex border hover:scale-105 transition-all duration-300 border-gray-200 px-4 w-full rounded-full p-3 items-center justify-between group cursor-pointer"
               >
                 <div className="flex items-center gap-3 sm:gap-4 overflow-hidden">
                   {/* Clean scalable icon box */}
@@ -172,7 +131,7 @@ export default function MicrosftFeatures() {
                     strokeLinejoin="round"
                   />
                 </svg>
-              </a>
+              </Link>
             ))}
           </div>
         </div>

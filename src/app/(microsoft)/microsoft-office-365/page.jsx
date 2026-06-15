@@ -15,6 +15,15 @@ import MicrosoftFeatures from "./components/WorkSmart";
 import microsoft365Data from "./constants/microsoft365.json";
 import MicrosoftComparison from "./components/MicrosoftComparison";
 import TopHeader from "@/components/TopHeader";
+import ComparisonTable1 from "@/components/reusables/ComparisonTable1";
+import {
+  ALL_PLANS,
+  BILLING_CONFIGS,
+  COMPARISON_SLUGS,
+  HOSTING_TYPES,
+  WEB_SECTIONS,
+} from "@/constants/comparisonValues";
+import { MICROSOFT_365_SECTIONS } from "@/constants/comparisonValues";
 
 const { tabsData, features1, features } = microsoft365Data;
 
@@ -43,15 +52,15 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-    <TopHeader />
-     
+      <TopHeader />
+
       <GradientWrapper
         gradientUrl="/revamp/microsoft/microsoftgradient.webp"
         gradientClassName="opacity-45"
       >
-         <Header />
-      <SEOScript />
-      <SEOSchema />
+        <Header />
+        <SEOScript />
+        <SEOSchema />
         <NewHero />
         <TrustedBy />
         <Plans />
@@ -60,13 +69,27 @@ export default async function page() {
         title=" Transform Teams with Smarter Productivity "
         tabsData={tabsData}
       />
-      <MicrosoftComparison />
+      {/* <MicrosoftComparison /> */}
+      <ComparisonTable1
+        baseMonthlyPrices={{
+          starter: 400,
+          growth: 800,
+          babal: 1400,
+          ultimate: 2400,
+        }}
+        hostingType={HOSTING_TYPES["hostingaccount"]}
+        featuredIndex={2}
+        planInfo={ALL_PLANS.MICROSOFT_365}
+        slugs={COMPARISON_SLUGS["microsoft-365"]}
+        sections={MICROSOFT_365_SECTIONS}
+        billingOptions={BILLING_CONFIGS["google-workspace"]}
+      />
       <GradientWrapper gradientUrl="/revamp/microsoft/microsoftgradient.webp">
         <MicrosoftFeatures />
 
         <div className=" container my-10  2xl:my-16 space-y-8 ">
           <SecureSectionReusable
-          badge={"Unlock Your Productivity Potential "}
+            badge={"Unlock Your Productivity Potential "}
             reverse={"flex-col lg:flex-row-reverse"}
             linkShow={false}
             list={features1}
@@ -81,7 +104,7 @@ export default async function page() {
 
           />
           <SecureSectionReusable
-                    badge={"Scalable License Management "}
+            badge={"Scalable License Management "}
 
             linkShow={false}
             list={features}

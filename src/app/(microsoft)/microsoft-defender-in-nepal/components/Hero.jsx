@@ -7,18 +7,18 @@ export default function HeroSection() {
     <section className="relative lg:min-h-screen w-full overflow-hidden  px-4 py-4 sm:py-12 sm:px-6 lg:px-8 flex flex-col items-center justify-between">
       {/* Top Badge */}
       <div className="lg:mt-8 inline-flex items-center rounded-full bg-[#cbdcf7] px-4 py-1.5 text-xs font-semibold text-[#1e3a8a] backdrop-blur-sm sm:text-sm">
-        Managed Microsoft 365 in Nepal
+       Microsoft Defender in Nepal
       </div>
 
       {/* Main Content Area */}
-      <div className="mx-auto max-w-4xl text-center mt-6 flex-1 flex flex-col justify-center items-center">
+      <div className="mx-auto max-w-5xl text-center mt-6 flex-1 flex flex-col justify-center items-center">
         {/* Floating Logo Mock (Left side) - floats right and down */}
-        <div className="absolute left-[15%] top-1/4 hidden lg:block animate-float-right-down">
+        <div className="absolute left-[10%] top-1/4 hidden lg:block animate-float-right-down">
           <DefenderIcon className={"size-18"} />
         </div>
 
         {/* Floating Badge (Right side) - floats left and up */}
-        <div className="absolute right-[20%] top-1/3 hidden md:block animate-float-left-up">
+        <div className="absolute right-[15%] top-1/3 hidden md:block animate-float-left-up">
           <svg
             className="-translate-x-9 -translate-y-2"
             xmlns="http://www.w3.org/2000/svg"
@@ -40,17 +40,17 @@ export default function HeroSection() {
 
         {/* Main Heading */}
         <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl md:text-6xl">
-          Elevate your business with <br className="hidden lg:block" />
+         
           <span className="bg-gradient-to-r from-blue-700 to-indigo-900 bg-clip-text text-transparent">
-            expert Microsoft Defender
+            Microsoft Defender 
           </span>
+
+           in Nepal: <br className="hidden lg:block" /> Enterprise‑Grade Security for Your Business
         </h1>
 
         {/* Subtitle */}
-        <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-          Tailored IT solutions for unparalleled performance, ironclad security,
-          and seamless scalability. Your roadmap to digital transformation
-          success.
+        <p className="mx-auto mt-6 max-w-4xl text-base leading-relaxed text-slate-600 sm:text-lg">
+          Protect your business with Microsoft Defender’s advanced security, designed to safeguard devices, identities, and data from cyber threats with continuous monitoring and 24/7 support from Nest Nepal.
         </p>
 
         {/* Call to Actions */}
