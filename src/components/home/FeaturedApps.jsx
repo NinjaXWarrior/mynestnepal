@@ -9,21 +9,128 @@ import { ArrowRight } from 'lucide-react';
 
 
 const platforms = [
-  { id: 1, name: 'Web App', icon: <ShopIcon />, color: 'bg-green-100 text-green-600', category: 'code-based' },
-  { id: 2, name: 'Tomcat', icon: <TomcatIcon />, color: 'bg-amber-100 text-amber-600', category: 'hosting' },
-  { id: 3, name: 'Node.js', icon: <NodeIcon />, color: 'bg-stone-100 text-stone-700', category: 'code-based' },
-  { id: 4, name: 'Django', icon: <DjangoLogo />, color: 'bg-emerald-100 text-emerald-800 font-serif font-bold text-xl', category: 'code-based' },
-  { id: 5, name: 'Node.js Alt', icon: <NodeIcon />, color: 'bg-stone-100 text-green-600', category: 'vps' },
-  { id: 6, name: 'Windows/MS', icon: <WindowLogo />, color: 'bg-blue-100 text-blue-500', category: 'business' },
+  {
+    id: 1,
+    name: 'Web App',
+    icon: <ShopIcon />,
+    color: 'bg-green-100 text-green-600',
+    category: 'code-based',
+    content: {
+      badge: 'Web Hosting',
+      title: 'Web App Hosting',
+      description: 'Deploy your web applications with ease. Our platform supports multiple frameworks and provides automatic scaling, SSL certificates, and 99.9% uptime guarantee.',
+      features: [
+        'Automatic SSL certificates and HTTPS enforcement',
+        'One-click deployment from Git repositories',
+        'Built-in CDN for faster global content delivery'
+      ],
+      buttonText: 'View Web App Plans'
+    }
+  },
+  {
+    id: 2,
+    name: 'Tomcat',
+    icon: <TomcatIcon />,
+    color: 'bg-amber-100 text-amber-600',
+    category: 'hosting',
+    content: {
+      badge: 'Application Server',
+      title: 'Tomcat Hosting',
+      description: 'Enterprise-grade Apache Tomcat hosting with optimized configurations. Perfect for Java web applications with full control over server settings and deployments.',
+      features: [
+        'Pre-configured Tomcat with latest security patches',
+        'Custom JVM tuning for optimal performance',
+        'Automated backup and rollback capabilities'
+      ],
+      buttonText: 'Explore Tomcat Plans'
+    }
+  },
+  {
+    id: 3,
+    name: 'Node.js',
+    icon: <NodeIcon />,
+    color: 'bg-stone-100 text-stone-700',
+    category: 'code-based',
+    content: {
+      badge: 'Runtime Environment',
+      title: 'Node.js Hosting',
+      description: 'High-performance Node.js hosting with support for all major frameworks including Express, NestJS, and Next.js. Enjoy real-time monitoring and auto-scaling capabilities.',
+      features: [
+        'Support for latest Node.js LTS versions',
+        'WebSocket and real-time application support',
+        'Integrated monitoring with performance metrics'
+      ],
+      buttonText: 'Check Node.js Plans'
+    }
+  },
+  {
+    id: 4,
+    name: 'Django',
+    icon: <DjangoLogo />,
+    color: 'bg-emerald-100 text-emerald-800 font-serif font-bold text-xl',
+    category: 'code-based',
+    content: {
+      badge: 'Python Framework',
+      title: 'Django Hosting',
+      description: 'Optimized hosting for Django applications with PostgreSQL database, Redis caching, and automated migrations. Built for Python developers who demand reliability.',
+      features: [
+        'Pre-installed Django dependencies and virtual environments',
+        'Integrated PostgreSQL and Redis for optimal performance',
+        'Automatic database migrations on deployment'
+      ],
+      buttonText: 'View Django Plans'
+    }
+  },
+  {
+    id: 5,
+    name: 'Node.js Alt',
+    icon: <NodeIcon />,
+    color: 'bg-stone-100 text-green-600',
+    category: 'vps',
+    content: {
+      badge: 'VPS Solution',
+      title: 'Node.js VPS',
+      description: 'Full control over your Node.js environment with dedicated VPS resources. Install any package, configure custom services, and scale vertically as needed.',
+      features: [
+        'Root access with full system control',
+        'Dedicated CPU and RAM resources',
+        'Custom firewall and security configurations'
+      ],
+      buttonText: 'Explore VPS Plans'
+    }
+  },
+  {
+    id: 6,
+    name: 'Windows/MS',
+    icon: <WindowLogo />,
+    color: 'bg-blue-100 text-blue-500',
+    category: 'business',
+    content: {
+      badge: 'Enterprise Solutions',
+      title: 'Windows Server Hosting',
+      description: 'Professional Windows Server hosting with support for ASP.NET, MSSQL, and other Microsoft technologies. Ideal for businesses requiring Windows-specific applications.',
+      features: [
+        'Latest Windows Server with regular updates',
+        'Microsoft SQL Server and ASP.NET support',
+        'Active Directory integration available'
+      ],
+      buttonText: 'Check Enterprise Plans'
+    }
+  },
 ];
 
 export default function DjangoHosting() {
   const [activeTab, setActiveTab] = useState("all");
+  const [selectedPlatform1, setSelectedPlatform1] = useState(platforms[3]); // Default to Django
+  const [selectedPlatform2, setSelectedPlatform2] = useState(platforms[5]); // Default to Windows
 
-  // Filter platforms based on active tab
-  const filteredPlatforms = activeTab === "all"
-    ? platforms
-    : platforms.filter(p => p.category === activeTab);
+  // Calculate filtered platforms and check if single item
+  const filteredPlatforms = useMemo(() => {
+    if (activeTab === "all") return platforms;
+    return platforms.filter(p => p.category === activeTab);
+  }, [activeTab]);
+
+  const isSingleItem = filteredPlatforms.length === 1;
 
   return (
     <section className="   xl:px-0 py-6 md:py-12 space-y-18 container  antialiased">
@@ -128,7 +235,13 @@ export default function DjangoHosting() {
           >
             {platforms.map((platform) => (
               <FlipRevealItem key={platform.id} flipKey={platform.category}>
-                <div className="flex flex-col items-center gap-2 group cursor-pointer">
+                <div
+                  onClick={() => setSelectedPlatform1(platform)}
+                  className={cn(
+                    "flex flex-col items-center gap-2 group cursor-pointer transition-all duration-300",
+                    selectedPlatform1.id === platform.id && "scale-105"
+                  )}
+                >
                   {/* Icon Wrapper Card */}
                   <div className={cn(
                     "w-20 h-20 bg-white border rounded-2xl flex items-center justify-center shadow-md shadow-slate-200/50 group-hover:shadow-lg group-hover:-translate-y-0.5 transition duration-200",
@@ -157,9 +270,8 @@ export default function DjangoHosting() {
 
 
       <div className=" container grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <div className=" container grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
-        <div className="lg:col-span-5  space-y-8 ">
+        <div className="lg:col-span-5 flex flex-col justify-start   space-y-8 ">
 
           {/* Top Filter Bar */}
           <ToggleGroup
@@ -212,7 +324,13 @@ export default function DjangoHosting() {
           >
             {platforms.map((platform) => (
               <FlipRevealItem key={platform.id} flipKey={platform.category}>
-                <div className="flex flex-col items-center gap-2 group cursor-pointer">
+                <div
+                  onClick={() => setSelectedPlatform2(platform)}
+                  className={cn(
+                    "flex flex-col items-center gap-2 group cursor-pointer transition-all duration-300",
+                    selectedPlatform2.id === platform.id && "scale-105"
+                  )}
+                >
                   {/* Icon Wrapper Card */}
                   <div className={cn(
                     "w-20 h-20 bg-white border rounded-2xl flex items-center justify-center shadow-md shadow-slate-200/50 group-hover:shadow-lg group-hover:-translate-y-0.5 transition duration-200",
@@ -284,9 +402,7 @@ export default function DjangoHosting() {
         {/* Right Column: Visual Component Grid */}
 
 
-
       </div>
-
 
     </section>
   );

@@ -17,13 +17,6 @@ export default function AWSAnimatedRadar() {
     { img: "/revamp/aws/logo5.webp", width: 70, height: 70, text: "RDS Database" },
     { img: "/revamp/aws/logo6.webp", width: 70, height: 70, text: "IAM Security" },
     { img: "/revamp/aws/logo7.webp", width: 70, height: 70, text: "CloudWatch" },
-    { img: "/revamp/aws/logo1.webp", width: 70, height: 70, text: "EC2 Instance" },
-    { img: "/revamp/aws/logo2.webp", width: 70, height: 70, text: "S3 Bucket" },
-    { img: "/revamp/aws/logo3.webp", width: 70, height: 70, text: "Lambda Function" },
-    { img: "/revamp/aws/logo4.webp", width: 70, height: 70, text: "DynamoDB" },
-    { img: "/revamp/aws/logo5.webp", width: 70, height: 70, text: "RDS Database" },
-    { img: "/revamp/aws/logo6.webp", width: 70, height: 70, text: "IAM Security" },
-    { img: "/revamp/aws/logo7.webp", width: 70, height: 70, text: "CloudWatch" },
   ];
 
   const iconRefs = useRef([]);

@@ -52,13 +52,49 @@ export default function NewTailoredSolutions() {
   const [isGridView, setIsGridView] = useState(false);
   const parentRef = useRef();
   const cardsRef = useRef();
+  const gsapContextRef = useRef(null);
+
+  // Handle view toggle between horizontal scroll and grid layout
+  const handleViewToggle = () => {
+    if (!isGridView) {
+      // Save current scroll position before reverting animations
+      const currentScrollY = window.scrollY;
+
+      // Switching to grid view: stop animations
+      if (gsapContextRef.current) {
+        gsapContextRef.current.revert();
+        gsapContextRef.current = null;
+      }
+
+      // Restore scroll position after revert to prevent page jump
+      window.scrollTo(0, currentScrollY);
+
+      setIsGridView(true);
+    } else {
+      // Switching back to horizontal view: set state to false
+      // Animations will reinitialize via useEffect
+      setIsGridView(false);
+    }
+  };
 
   useEffect(() => {
-    // Only apply animations if screen width is greater than 1024px (lg breakpoint)
-    if (window.innerWidth <= 1024) {
+    // Viewport check: only initialize animations on desktop (> 1000px)
+    if (window.innerWidth <= 1000) {
       return;
     }
 
+    // Skip animation initialization if in grid view mode
+    if (isGridView) {
+      return;
+    }
+
+    // Add null checks for refs before creating animations
+    if (!parentRef.current || !cardsRef.current) {
+      console.warn('NewTailoredSolutions: Refs not attached, skipping animation');
+      return;
+    }
+
+    // Create GSAP context scoped to parentRef for proper cleanup
     const ctx = gsap.context(() => {
       // Animation 1: Scale up effect
       gsap.fromTo(
@@ -78,36 +114,37 @@ export default function NewTailoredSolutions() {
         }
       );
 
-      // Animation 2: Horizontal scroll cards
-      gsap.to(cardsRef.current, {
-        x: "-75%",
-        ease: "none",
-        scrollTrigger: {
-          trigger: parentRef.current,
-          start: "top top",
-          end: "+=200%",
-          scrub: 1,
-          pin: true
-        }
-      });
-    });
+    }, parentRef); // Scope context to parentRef
+
+    // Store context in ref for later access in toggle and resize handlers
+    gsapContextRef.current = ctx;
 
     // Handle resize to clean up animations if screen becomes smaller
     const handleResize = () => {
-      if (window.innerWidth <= 1024) {
-        ctx.revert();
+      if (window.innerWidth <= 1000) {
+        if (gsapContextRef.current) {
+          gsapContextRef.current.revert();
+          gsapContextRef.current = null;
+        }
       }
     };
 
     window.addEventListener('resize', handleResize);
 
     return () => {
-      ctx.revert();
+      if (gsapContextRef.current) {
+        gsapContextRef.current.revert();
+        gsapContextRef.current = null;
+      }
       window.removeEventListener('resize', handleResize);
     };
-  }, []);
+  }, [isGridView]);
   return (
-    <section ref={parentRef} className=" mt-16 w-screen min-h-screen overflow-hidden mx-auto  bg-linear-to-br from-[#0c397a] via-[#082959] to-[#041635] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center">
+    <section
+      ref={parentRef}
+      className="relative mt-16 w-screen min-h-screen overflow-hidden mx-auto bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center"
+      style={{ zIndex: 10, isolation: 'isolate' }}
+    >
 
       {/* Header Section */}
       <div className="max-w-3xl w-full text-center mb-12 flex flex-col items-center">
@@ -119,8 +156,11 @@ export default function NewTailoredSolutions() {
         </p>
 
         {/* View All Button */}
-        <HoverButton className=" flex! items-center! gap-2 bg-[#D4E1FF]! text-black! font-medium text-xs sm:text-sm px-6 py-2.5 rounded-full!  transition-colors duration-200 group shadow-md ">
-          View All
+        <HoverButton
+          onClick={handleViewToggle}
+          className=" flex! items-center! gap-2 bg-[#D4E1FF]! text-black! font-medium text-xs sm:text-sm px-6 py-2.5 rounded-full!  transition-colors duration-200 group shadow-md "
+        >
+          {isGridView ? "View Carousel" : "View All"}
           <svg
             className="w-3.5 h-3.5 inline-flex ml-2 -translate-y-0.5 transform transition-transform duration-200 "
             fill="none"
@@ -134,9 +174,11 @@ export default function NewTailoredSolutions() {
       </div>
 
       {/* Grid Container */}
-      <div ref={cardsRef} className=" w-full flex flex-wrap lg:flex-nowrap lg:max-w-[85%] overflow-  gap-12 mt-4">
+      <div ref={cardsRef} className={"w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mt-4 container mx-auto"
+
+      }>
         {featuresData.map((feature, index) => (
-          <div key={index} className="flex flex-col group w-fit lg:w-110 rounded-2xl bg-white shrink-0">
+          <div key={index} className={`flex flex-col group rounded-2xl bg-white ${!isGridView ? 'shrink-0 w-fit ' : ''}`}>
 
             {/* Visual Container (White Card) */}
 
@@ -147,14 +189,12 @@ export default function NewTailoredSolutions() {
                 {feature.title}
               </h3>
               <p className=" text-[16px] leading-relaxed  text-justify  ">
-              <p className=" text-[16px] leading-relaxed  text-justify  ">
                 {feature.description}
               </p>
 
 
             </div>
 
-            <div className="h-60 flex items-center justify-center overflow-hidden relative transition-transform duration-300 group-hover:-translate-y-1">
             <div className="h-60 flex items-center justify-center overflow-hidden relative transition-transform duration-300 group-hover:-translate-y-1">
               <div className="relative w-full h-full">
                 <Image
