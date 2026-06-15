@@ -2,7 +2,7 @@ import LeftRight from "@/components/reusables/universal/LeftRight";
 import RightLeft from "@/components/reusables/universal/RightLeft";
 
 function Workspace() {
-   const whatsappIcon = (
+  const whatsappIcon = (
     <svg
       xmlns="http://www.w3.org/2000/svg"
       width="24"
@@ -14,7 +14,8 @@ function Workspace() {
     </svg>
   );
   return (
-    <section>
+    /* FIXED: Added relative and overflow-hidden to contain absolute child elements */
+    <section className="relative overflow-hidden">
       {/* circular gradient in the background */}
       <div className="absolute left-box translate-y-[80%] -z-10"></div>
       <div className="absolute left-box right-0 translate-y-[80%] -z-10"></div>
@@ -27,7 +28,7 @@ function Workspace() {
           alt="Why Businesses Are Moving to AWS"
           des="Traditional servers are expensive, hard to scale, and break down when you need them most. AWS replaces all of that with cloud infrastructure that grows with your business. Pay only for what you use, access your data from anywhere, and never worry about hardware failing again."
           buttonName="Whatsapp Now"
-        buttonIcon={whatsappIcon}
+          buttonIcon={whatsappIcon}
 
           buttonBg="bg-[#F18C46] hover:bg-[#F18C46]"
           link="https://api.whatsapp.com/send?phone=9779815111199"

@@ -3,20 +3,26 @@ import React from 'react'
 
 export default function GradientWrapper({ 
     children, 
-    gradientUrl, 
-    mobileGradientUrl, // New prop for screens below 2xl
-    gradientClassName, 
-    customGradientStyle, 
-    whiteOverlay = true 
+    gradientUrl = "/revamp/nord-vpn/hero-bg.webp", 
+    mobileGradientUrl = "/revamp/nord-vpn/bg-medium.webp", 
+    gradientClassName = "opacity-100", 
+    customGradientStyle = {
+        background: "linear-gradient(188.64deg, rgba(0, 10, 37, 0.9) 0%, rgba(0, 10, 37, 0.4) 50%, rgba(0, 10, 37, 0) 100%)"
+    }, 
+    whiteOverlay = false 
 }) {
     return (
         <div 
-            className="h-full w-full relative overflow-hidden"
-            style={customGradientStyle}
+            // Injects dynamic heights safely using standard tailwind classes: auto height on mobile, 95vh on lg screen sizes
+            className={`h-full w-full relative overflow-hidden [--vpn-height:auto] xl:[--vpn-height:95vh] ${gradientClassName}`}
+            style={{
+                ...customGradientStyle,
+                minHeight: "var(--vpn-height)"
+            }}
         >
             {/* Desktop Image Layer (Visible on 2xl and larger) */}
             {gradientUrl && (
-                <div className={`absolute inset-0 -z-10 hidden 2xl:block ${gradientClassName}`}>
+                <div className="absolute inset-0 -z-10 hidden 2xl:block">
                     <Image 
                         src={gradientUrl} 
                         alt="gradient background desktop" 
@@ -29,9 +35,9 @@ export default function GradientWrapper({
 
             {/* Mobile/Tablet Image Layer (Visible below 2xl) */}
             {(mobileGradientUrl || gradientUrl) && (
-                <div className={`absolute inset-0 -z-10 block 2xl:hidden ${gradientClassName}`}>
+                <div className="absolute inset-0 -z-10 block 2xl:hidden">
                     <Image 
-                        src={mobileGradientUrl || gradientUrl} // Fallback to desktop img if mobile isn't provided
+                        src={mobileGradientUrl || gradientUrl} 
                         alt="gradient background mobile" 
                         fill 
                         className="object-cover"

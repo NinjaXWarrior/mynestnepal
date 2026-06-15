@@ -40,23 +40,13 @@ export const metadata = {
 const page = () => {
   return (
     <div>
-      <GradientWrapper
-        gradientUrl="/revamp/nord-vpn/hero-bg.webp" // Used for XL screens and above
-        mobileGradientUrl="/revamp/nord-vpn/bg-medium.webp" // CHANGE: Add your path for below XL screens
-        customGradientStyle={{
-          minHeight: "95vh",
-          background: "linear-gradient(188.64deg, rgba(0, 10, 37, 0.9) 0%, rgba(0, 10, 37, 0.4) 50%, rgba(0, 10, 37, 0) 100%)"
-
-        }}
-        gradientClassName={"opacity-100"}
-        whiteOverlay={false}
-      >
+    <GradientWrapper>
         <TopHeader bgColor='' textColor='#fff' wrapperClassName="border-b border-white/40" />
         <Header
           desktopNavTextClassName="text-[#fff]"
           desktopNavHoverClassName="hover:text-[#fff]/80"
         />
-        <div className="min-h-[75vh] items-center justify-center flex">
+        <div className="xl:min-h-[75vh] items-center justify-center flex">
           <Hero />
         </div>
       </GradientWrapper>

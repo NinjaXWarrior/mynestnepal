@@ -31,7 +31,7 @@ function LeftRight(props) {
           </h3>
           <div
             className={
-              "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-3 sm:mt-5 "
+              "text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-3 sm:mt-5 "
             }
           >
             {props.des}

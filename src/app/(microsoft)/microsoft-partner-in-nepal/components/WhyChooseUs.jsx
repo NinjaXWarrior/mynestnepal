@@ -6,10 +6,10 @@ export default function WhyChoose() {
   const FEATURES_DATA = [
     {
       imgSrc: "/images/optimized/microsoft-partner/point1.png",
-      alt: "Secure & Future-Ready Technology",
+      alt: "Microsoft-Certified Expertise Logo",
       title: "Microsoft Licensing & Solutions",
       description:
-        "Access genuine Microsoft 365, Azure, Copilot, Power BI, and enterprise licensing solutions tailored to your business needs, budget, and future growth plans. ",
+        "Access genuine Microsoft 365, Azure, Copilot, Power BI, and enterprise licensing solutions tailored to your business needs, budget, and future growth plans.",
       width: 37,
       height: 37,
       className: "size-[32px]",
@@ -27,7 +27,17 @@ export default function WhyChoose() {
     },
     {
       imgSrc: "/images/optimized/microsoft-partner/logo.png",
-      alt: "Expert Setup & Local Support",
+      alt: "Microsoft Solutions Logo",
+      title: "Expert Setup & Local Support",
+      description:
+        "Receive expert assistance for deployment, migration, user management, and ongoing optimization with reliable 24/7 local support whenever you need help.",
+      width: 45,
+      height: 35,
+      className: "size-[32px] mx-1",
+    },
+    {
+      imgSrc: "/revamp/icons/localSupport.svg",
+      alt: "Local Support Logo",
       title: "Secure & Future-Ready Technology",
       description:
         "Boost your business with secure cloud, productivity, and collaboration tools designed to improve efficiency, scalability, and long-term growth.",
@@ -63,7 +73,7 @@ export default function WhyChoose() {
         {/* Right Column: Features Content */}
         <div className="space-y-8">
           <h2 className="text-3xl md:text-4xl lg:text-[42px] font-bold text-gray-900 leading-[1.2] tracking-tight">
-            Why Choose <span className="text-[#1D4ED8]">Nest Nepal</span> as Your <br className="hidden lg:block" />  Microsoft Partner in Nepal?
+            Why Choose <span className="text-[#1D4ED8]">Nest Nepal</span> as Your Microsoft Partner?
           </h2>
 
           <div className="space-y-6 pt-2 max-w-2xl">

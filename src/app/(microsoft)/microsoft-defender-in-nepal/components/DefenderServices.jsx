@@ -81,7 +81,7 @@ export default function DefenderServices() {
       </h2>
 
       {/* Services Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-10 w-full">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-10 w-full ">
         {services
           // 1. Only slice down to 6 elements (first two rows) if showAll is false
           .slice(0, showAll ? services.length : 9)
@@ -92,7 +92,7 @@ export default function DefenderServices() {
             return (
               <div
                 key={index}
-                className={`flex flex-col items-start text-left p-2 transition-all duration-300 ${
+                className={`flex flex-col items-center sm:items-start text-center sm:text-left p-2 transition-all duration-300 ${
                   isLastRow && !showAll
                     ? "opacity-25 pointer-events-none select-none blur-[0.5px]"
                     : "opacity-100"

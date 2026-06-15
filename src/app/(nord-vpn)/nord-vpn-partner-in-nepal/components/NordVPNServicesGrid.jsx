@@ -12,7 +12,7 @@ const ZOOM_SERVICES_DATA = {
         setupCard: {
             tag: "VPN Security",
             icon: "/revamp/nord-vpn/wifi.svg",
-            title: "Licensing & Setup",
+            title: "Leading VPN protection",
             desc: "Fast, secure, and private internet access powered by advanced encryption and global high-speed servers."
         },
         serversCard: {
@@ -48,7 +48,7 @@ const ZOOM_SERVICES_DATA = {
 
 const NordVPNServicesGrid = () => {
     return (
-        <section className="py-20 w-full overflow-hidden bg-white relative">
+        <section className="pb-12 md:py-10 lg:py-16 w-full overflow-hidden bg-white relative">
 
             {/* LEFT-CENTER VIGNETTE BLOB (Blue tint fading out uniformly) */}
             <div

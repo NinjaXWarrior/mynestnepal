@@ -4,21 +4,21 @@ import Image from "next/image";
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-screen w-full overflow-hidden  px-4 py-12 sm:px-6 lg:px-8 flex flex-col items-center justify-between">
+    <section className="relative lg:min-h-screen w-full overflow-hidden  px-4 py-4 sm:py-12 sm:px-6 lg:px-8 flex flex-col items-center justify-between">
       {/* Top Badge */}
-      <div className="mt-8 inline-flex items-center rounded-full bg-[#cbdcf7] px-4 py-1.5 text-xs font-semibold text-[#1e3a8a] backdrop-blur-sm sm:text-sm">
+      <div className="lg:mt-8 inline-flex items-center rounded-full bg-[#cbdcf7] px-4 py-1.5 text-xs font-semibold text-[#1e3a8a] backdrop-blur-sm sm:text-sm">
         Managed Microsoft 365 in Nepal
       </div>
 
       {/* Main Content Area */}
       <div className="mx-auto max-w-4xl text-center mt-6 flex-1 flex flex-col justify-center items-center">
-        {/* Floating Logo Mock (Left side) */}
-        <div className="absolute left-[15%] top-1/4 hidden lg:block ">
-          <DefenderIcon />
+        {/* Floating Logo Mock (Left side) - floats right and down */}
+        <div className="absolute left-[15%] top-1/4 hidden lg:block animate-float-right-down">
+          <DefenderIcon className={"size-18"} />
         </div>
 
-        {/* Floating Badge (Right side) */}
-        <div className="absolute right-[20%] top-1/3 hidden md:block">
+        {/* Floating Badge (Right side) - floats left and up */}
+        <div className="absolute right-[20%] top-1/3 hidden md:block animate-float-left-up">
           <svg
             className="-translate-x-9 -translate-y-2"
             xmlns="http://www.w3.org/2000/svg"
@@ -40,7 +40,7 @@ export default function HeroSection() {
 
         {/* Main Heading */}
         <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl md:text-6xl">
-          Elevate your business with <br />
+          Elevate your business with <br className="hidden lg:block" />
           <span className="bg-gradient-to-r from-blue-700 to-indigo-900 bg-clip-text text-transparent">
             expert Microsoft Defender
           </span>
@@ -55,9 +55,12 @@ export default function HeroSection() {
 
         {/* Call to Actions */}
         <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto">
+          <a href="#plans">
+
           <button className="w-full sm:w-auto rounded-lg bg-[#2b4267] px-8 py-3.5 text-sm font-semibold text-white shadow-md hover:bg-[#1f3250] transition-colors duration-200">
             Check Plans
           </button>
+          </a>
 
           <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-lg border border-[#2A446F]  px-8 py-3.5 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur-md hover:bg-white transition-colors duration-200">
             Get a quotation

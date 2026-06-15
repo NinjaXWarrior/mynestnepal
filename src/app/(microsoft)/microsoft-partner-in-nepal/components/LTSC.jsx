@@ -7,13 +7,10 @@ import React from 'react';
 const featureData = {
   "features": [
     {
-      "point": " Long-term stability with fixed feature set and no frequent updates."
+      "point": "Long-term stability with fixed feature set and no frequent updates."
     },
     {
       "point": "Full offline access to Word, Excel, PowerPoint, and Outlook."
-    },
-    {
-      "point": "Controlled deployment and IT-level configuration management."
     },
     {
       "point": "Ideal for enterprise, education, and regulated industries."
