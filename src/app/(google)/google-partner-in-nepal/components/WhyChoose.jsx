@@ -20,7 +20,7 @@ const WhyChoose = () => {
         className: "size-7 md:size-[37px]",
       },
       {
-        imgSrc: "/revamp/google/googlelogo.webp",
+        imgSrc: "/revamp/google/cloud.svg",
         alt: "Complete Migration Support",
         title: "Complete Migration Support",
         description:
@@ -101,7 +101,7 @@ const WhyChoose = () => {
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerPolicy="strict-origin-when-cross-origin"
             allowFullScreen
-            className="bg-white"
+            className="bg-white object-"
           ></iframe>
         </div>
       </div>

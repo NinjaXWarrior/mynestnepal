@@ -38,20 +38,22 @@ export const metadata = {
 const page = () => {
   return (
     <main className="bg-[#FFF8F3]">
-
       <GradientWrapper
         gradientUrl="/images/optimized/microsoft-partner/hero-bg.png"
         gradientClassName={"opacity-100"}
         whiteOverlay={false}
       >
-        <TopHeader bgColor='' textColor='#353535' wrapperClassName="border-b border-gray-300/5" />
+        <TopHeader
+          bgColor=""
+          textColor="#353535"
+          wrapperClassName="border-b border-gray-300/5"
+        />
         <Header
           desktopNavTextClassName="text-[#353535]"
           desktopNavHoverClassName="hover:text-[#353535]/80"
         />
         <Hero />
       </GradientWrapper>
-
       <SEOSchema />
       <TextMarquee />
       <WhyChooseUs />
@@ -66,12 +68,7 @@ const page = () => {
       {/* <Workspace /> */}
       {/* <Business /> */}
       <Why />
-      {/* <DefenderComparison /> */}
-      {/* <Insite /> */}
-      {/* <Testimonials /> */}
-      {/* <FAQS /> */}
-            <OtherPartners />
-      
+      <OtherPartners />
       <Footer />
     </main>
   );

@@ -3,6 +3,7 @@ import Image from "next/image";
 import { useState } from "react";
 import Button from "./Button";
 import homeData from "@/data/home.json";
+import { toast } from "react-toastify";
 
 const { title, content, description, search_placeholder, search_btn, bg_desktop, bg_mobile } = homeData.why_nest_nepal;
 const Why = ({

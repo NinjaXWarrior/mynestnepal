@@ -1,0 +1,32 @@
+<svg width="30" height="23" viewBox="0 0 30 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.0028 13.6467C15.8647 12.8604 15.8493 11.1837 16.973 10.3767L26.167 3.77385C27.4903 2.82369 29.3337 3.76752 29.3337 5.39669V18.3559C29.3337 19.9684 27.5235 20.9157 26.1968 19.999L17.0028 13.6467Z" fill="url(#paint0_linear_242_350)"/>
+<path d="M0 7.33333C0 3.28333 3.28333 0 7.33333 0H18C19.841 0 21.3333 1.49233 21.3333 3.33333V19.6667C21.3333 21.5077 19.841 23 18 23H3.33333C1.49233 23 0 21.5077 0 19.6667V7.33333Z" fill="url(#paint1_radial_242_350)"/>
+<mask id="mask0_242_350" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="23">
+<path d="M0 7.33333C0 3.28333 3.28333 0 7.33333 0H18C19.841 0 21.3333 1.49233 21.3333 3.33333V19.6667C21.3333 21.5077 19.841 23 18 23H3.33333C1.49233 23 0 21.5077 0 19.6667V7.33333Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_242_350)">
+<g filter="url(#filter0_f_242_350)">
+<path d="M10.9844 12.033L29.3177 1.5V22.1667L10.9844 12.033Z" fill="url(#paint2_linear_242_350)"/>
+</g>
+</g>
+<path d="M5.00033 20.3332C6.28899 20.3332 7.33366 19.2885 7.33366 17.9998C7.33366 16.7112 6.28899 15.6665 5.00033 15.6665C3.71166 15.6665 2.66699 16.7112 2.66699 17.9998C2.66699 19.2885 3.71166 20.3332 5.00033 20.3332Z" fill="white"/>
+<defs>
+<filter id="filter0_f_242_350" x="6.31771" y="-3.16667" width="27.6663" height="29.9998" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2.33333" result="effect1_foregroundBlur_242_350"/>
+</filter>
+<linearGradient id="paint0_linear_242_350" x1="20.1337" y1="12.9067" x2="36.5337" y2="12.9067" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F6A100"/>
+<stop offset="1" stop-color="#FFBE00"/>
+</linearGradient>
+<radialGradient id="paint1_radial_242_350" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(25.3875 11.5) rotate(180) scale(26.6208 22.642)">
+<stop offset="0.15" stop-color="#FFE921"/>
+<stop offset="1" stop-color="#FEC700"/>
+</radialGradient>
+<linearGradient id="paint2_linear_242_350" x1="21.37" y1="10.72" x2="11.75" y2="10.6983" gradientUnits="userSpaceOnUse">
+<stop offset="0.15" stop-color="#FFB5E8"/>
+<stop offset="1" stop-color="#FFDBF5" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

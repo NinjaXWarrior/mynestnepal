@@ -12,7 +12,7 @@ export default function TextMarquee() {
     <div className="h-12.5 grid place-content-center bg-[#0067FF]">
       <Component
         delay={300}
-        baseVelocity={-1.5}
+        baseVelocity={-1}
         className="font-bold tracking-[-0.07em] text-nowrap flex gap-8 text-white items-center leading-[90%]"
       >
         {marqueeItems.map((item, index) => (

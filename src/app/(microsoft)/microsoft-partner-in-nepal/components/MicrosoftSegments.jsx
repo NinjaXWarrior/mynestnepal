@@ -36,13 +36,13 @@ export default function MicrosoftSegments() {
       <div className=" mx-auto text-center">
         {/* Main Heading */}
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-normal text-gray-900 tracking-tight mb-4">
-          Google Workspace for Every Stage of Your Business
+          From Small Startups To Large Enterprises.
         </h2>
 
         {/* Subtitle */}
         <p className="text-base sm:text-lg text-gray-600 font-normal max-w-2xl mx-auto mb-16">
-          No matter the size of your business, Google Workspace meets all your
-          needs.
+          No matter your business size, Microsoft solutions meet all your
+          operational needs.
         </p>
 
         {/* 3-Column Grid */}

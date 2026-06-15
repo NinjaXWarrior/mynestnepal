@@ -19,6 +19,7 @@ const SecureSectionReusable = ({
   tagColor,
   btnText = "Buy a domain",
   btnClass = "bg-[#3174F0] text-white ",
+  btnIcon, // This accepts your SVG component/markup
   iconClass,
   badge,
 }) => {
@@ -28,7 +29,7 @@ const SecureSectionReusable = ({
     >
       {/* Text content — always row 1 on mobile, col 1 or col 2 on desktop via order */}
       <div
-        className={`w-full flex flex-col gap-5 row-start-1${
+        className={`w-full flex flex-col gap-5 row-start-1 ${
           reverse ? "lg:col-start-2" : "lg:col-start-1"
         }`}
       >
@@ -74,13 +75,15 @@ const SecureSectionReusable = ({
         </div>
 
         {btnShow && (
-          <Link
-            href={btn_link}
-          >
+          <Link href={btn_link}>
             <HoverButton
               className={`text-[14px] md:text-[16px] font-medium w-fit px-5 py-2.5 rounded-lg mt-3 ${btnClass}`}
             >
-              {btnText}
+              {/* Flex container ensures text and SVG sit nicely side-by-side */}
+              <div className="flex items-center justify-center gap-2">
+                <span>{btnText}</span>
+                {btnIcon && <span className={iconClass}>{btnIcon}</span>}
+              </div>
             </HoverButton>
           </Link>
         )}

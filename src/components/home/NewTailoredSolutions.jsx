@@ -59,16 +59,16 @@ export default function NewTailoredSolutions() {
     if (!isGridView) {
       // Save current scroll position before reverting animations
       const currentScrollY = window.scrollY;
-      
+
       // Switching to grid view: stop animations
       if (gsapContextRef.current) {
         gsapContextRef.current.revert();
         gsapContextRef.current = null;
       }
-      
+
       // Restore scroll position after revert to prevent page jump
       window.scrollTo(0, currentScrollY);
-      
+
       setIsGridView(true);
     } else {
       // Switching back to horizontal view: set state to false
@@ -140,8 +140,8 @@ export default function NewTailoredSolutions() {
     };
   }, [isGridView]);
   return (
-    <section 
-      ref={parentRef} 
+    <section
+      ref={parentRef}
       className="relative mt-16 w-screen min-h-screen overflow-hidden mx-auto bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] text-white py-20 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center"
       style={{ zIndex: 10, isolation: 'isolate' }}
     >
@@ -156,7 +156,7 @@ export default function NewTailoredSolutions() {
         </p>
 
         {/* View All Button */}
-        <HoverButton 
+        <HoverButton
           onClick={handleViewToggle}
           className=" flex! items-center! gap-2 bg-[#D4E1FF]! text-black! font-medium text-xs sm:text-sm px-6 py-2.5 rounded-full!  transition-colors duration-200 group shadow-md "
         >

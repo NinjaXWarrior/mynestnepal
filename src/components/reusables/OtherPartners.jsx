@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import React, { useEffect, useCallback } from 'react'
 import Image from 'next/image'
@@ -69,7 +69,7 @@ export default function OtherPartners({
                     <Link
                         key={`mobile-${partner.id}`}
                         href={partner.link}
-    
+
                         className={`relative flex flex-col items-center justify-center bg-[#F7F7F7] rounded-md  border border-slate-100 px-3 py-5 transition-all duration-300 active:scale-95 ${cardClassName}`}
                     >
                         <div className='relative w-full min-h-10 p-1'>

@@ -6,30 +6,30 @@ export default function WhyChoose() {
   const FEATURES_DATA = [
     {
       imgSrc: "/images/optimized/microsoft-partner/point1.png",
-      alt: "Microsoft-Certified Expertise Logo",
-      title: "Zoom-Certified Expertise",
+      alt: "Secure & Future-Ready Technology",
+      title: "Secure & Future-Ready Technology",
       description:
-        "Team of Microsoft-certified professionals with expertise across Microsoft 365, Defender, Copilot, and Power BI.",
+        "Boost your business with secure cloud, productivity, and collaboration tools designed to improve efficiency, scalability, and long-term growth.",
       width: 37,
       height: 37,
-      className: "size-[37px]",
+      className: "size-[32px]",
     },
     {
       imgSrc: "/images/optimized/microsoft-partner/logo.png",
-      alt: "Microsoft Solutions Logo",
-      title: "Complete Zoom Solutions",
+      alt: "Microsoft Licensing & Solutions",
+      title: "Microsoft Licensing & Solutions",
       description:
-        "End-to-end deployment from setup to licensing, including tailored solutions for businesses, startups, and IT teams.",
-      width: 45,
-      height: 35,
-      className: "size-[32px] mx-1",
+        "Access genuine Microsoft 365, Azure, Copilot, Power BI, and enterprise licensing solutions tailored to your business needs, budget, and future growth plans.",
+      width: 30,
+      height: 30,
+      className: "size-[26px] mx-1",
     },
     {
       imgSrc: "/revamp/icons/localSupport.svg",
-      alt: "Local Support Logo",
-      title: "Local Support, Zoom Standards",
+      alt: "Expert Setup & Local Support",
+      title: "Expert Setup & Local Support",
       description:
-        "Nepal-based priority support with quick response times and genuine Microsoft licensing.",
+        "Receive expert assistance for deployment, migration, user management, and ongoing optimization with reliable 24/7 local support whenever you need help.",
       width: 37,
       height: 37,
       className: "size-[37px]",
@@ -62,7 +62,7 @@ export default function WhyChoose() {
         {/* Right Column: Features Content */}
         <div className="space-y-8">
           <h2 className="text-3xl md:text-4xl lg:text-[42px] font-bold text-gray-900 leading-[1.2] tracking-tight">
-            Why Choose <span className="text-[#1D4ED8]">Nest Nepal</span> as Your Zoom Partner in Nepal?
+            Why Choose <span className="text-[#1D4ED8]">Nest Nepal</span> as Your Microsoft Partner in Nepal?
           </h2>
 
           <div className="space-y-6 pt-2 max-w-2xl">
@@ -73,8 +73,8 @@ export default function WhyChoose() {
                   <Image
                     src={feature.imgSrc}
                     alt={feature.alt}
-                    width={feature.width} 
-                    height={feature.height} 
+                    width={feature.width}
+                    height={feature.height}
                     className={feature.className}
                   />
                 </div>

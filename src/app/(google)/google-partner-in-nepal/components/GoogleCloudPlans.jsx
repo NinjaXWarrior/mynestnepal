@@ -49,9 +49,9 @@ const GoogleCloudPlans = () => {
   ];
 
   return (
-    <section className="bg-white py-16 px-4 sm:px-6 lg:px-8 container mx-auto relative overflow-hidden">
+    <section className="bg-white py-6 md:py-10 lg:py-16 px-4 sm:px-6 lg:px-8 container mx-auto relative overflow-hidden">
       {/* Section Header */}
-      <div className="text-center mb-14">
+      <div className="text-center mb-10 lg:mb-14">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">
           What’s So Great About Our Google Plans?
         </h2>

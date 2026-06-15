@@ -9,11 +9,11 @@ import { ArrowRight } from 'lucide-react';
 
 
 const platforms = [
-  { 
-    id: 1, 
-    name: 'Web App', 
-    icon: <ShopIcon />, 
-    color: 'bg-green-100 text-green-600', 
+  {
+    id: 1,
+    name: 'Web App',
+    icon: <ShopIcon />,
+    color: 'bg-green-100 text-green-600',
     category: 'code-based',
     content: {
       badge: 'Web Hosting',
@@ -27,11 +27,11 @@ const platforms = [
       buttonText: 'View Web App Plans'
     }
   },
-  { 
-    id: 2, 
-    name: 'Tomcat', 
-    icon: <TomcatIcon />, 
-    color: 'bg-amber-100 text-amber-600', 
+  {
+    id: 2,
+    name: 'Tomcat',
+    icon: <TomcatIcon />,
+    color: 'bg-amber-100 text-amber-600',
     category: 'hosting',
     content: {
       badge: 'Application Server',
@@ -45,11 +45,11 @@ const platforms = [
       buttonText: 'Explore Tomcat Plans'
     }
   },
-  { 
-    id: 3, 
-    name: 'Node.js', 
-    icon: <NodeIcon />, 
-    color: 'bg-stone-100 text-stone-700', 
+  {
+    id: 3,
+    name: 'Node.js',
+    icon: <NodeIcon />,
+    color: 'bg-stone-100 text-stone-700',
     category: 'code-based',
     content: {
       badge: 'Runtime Environment',
@@ -63,11 +63,11 @@ const platforms = [
       buttonText: 'Check Node.js Plans'
     }
   },
-  { 
-    id: 4, 
-    name: 'Django', 
-    icon: <DjangoLogo />, 
-    color: 'bg-emerald-100 text-emerald-800 font-serif font-bold text-xl', 
+  {
+    id: 4,
+    name: 'Django',
+    icon: <DjangoLogo />,
+    color: 'bg-emerald-100 text-emerald-800 font-serif font-bold text-xl',
     category: 'code-based',
     content: {
       badge: 'Python Framework',
@@ -81,11 +81,11 @@ const platforms = [
       buttonText: 'View Django Plans'
     }
   },
-  { 
-    id: 5, 
-    name: 'Node.js Alt', 
-    icon: <NodeIcon />, 
-    color: 'bg-stone-100 text-green-600', 
+  {
+    id: 5,
+    name: 'Node.js Alt',
+    icon: <NodeIcon />,
+    color: 'bg-stone-100 text-green-600',
     category: 'vps',
     content: {
       badge: 'VPS Solution',
@@ -99,11 +99,11 @@ const platforms = [
       buttonText: 'Explore VPS Plans'
     }
   },
-  { 
-    id: 6, 
-    name: 'Windows/MS', 
-    icon: <WindowLogo />, 
-    color: 'bg-blue-100 text-blue-500', 
+  {
+    id: 6,
+    name: 'Windows/MS',
+    icon: <WindowLogo />,
+    color: 'bg-blue-100 text-blue-500',
     category: 'business',
     content: {
       badge: 'Enterprise Solutions',
@@ -235,7 +235,7 @@ export default function DjangoHosting() {
           >
             {platforms.map((platform) => (
               <FlipRevealItem key={platform.id} flipKey={platform.category}>
-                <div 
+                <div
                   onClick={() => setSelectedPlatform1(platform)}
                   className={cn(
                     "flex flex-col items-center gap-2 group cursor-pointer transition-all duration-300",
@@ -324,7 +324,7 @@ export default function DjangoHosting() {
           >
             {platforms.map((platform) => (
               <FlipRevealItem key={platform.id} flipKey={platform.category}>
-                <div 
+                <div
                   onClick={() => setSelectedPlatform2(platform)}
                   className={cn(
                     "flex flex-col items-center gap-2 group cursor-pointer transition-all duration-300",

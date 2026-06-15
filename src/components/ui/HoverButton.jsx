@@ -24,7 +24,7 @@ const HoverButton = ({
     <button>
       {/* Hidden text for layout */}
       <span className="text-transparent block">{children}</span>
-      
+
       {/* Text layer sliding out */}
       <span className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-nowrap group-hover:rotate-15 group-hover:translate-y-1 group-hover:translate-x-[150%] transition-all duration-300">
         {children}
@@ -36,7 +36,6 @@ const HoverButton = ({
       </span>
     </button>
   );
-      
   // 3. Conditional rendering: If href is provided, render <a>, else <button>
   if (href) {
     return (
