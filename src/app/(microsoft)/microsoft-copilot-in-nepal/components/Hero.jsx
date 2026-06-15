@@ -26,7 +26,7 @@ const Hero = () => {
               </p>
               <h1
               >
-                Microsoft Copilot in Nepal: Your AI Assistant for Business
+                Microsoft Copilot in Nepal: <br className="hidden lg:block"/> Your AI Assistant for Business
               </h1>
               <p
                 className={

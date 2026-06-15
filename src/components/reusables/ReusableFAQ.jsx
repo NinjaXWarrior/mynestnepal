@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 
 // ─── Accordion (internal) ────────────────────────────────────────────────────
 
-const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "text-black", element, imageBg="bg-white/20",}) => {
+const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "text-black", element, imageBg="bg-white/20",tabBorder = " divide-gray-300/30"}) => {
   const [openIndex, setOpenIndex] = useState(0);
   const imageContainerRef = useRef(null);
   const imageRefs = useRef([]);
@@ -160,7 +160,7 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
     <div className="flex flex-col lg:flex-row gap-6 md:gap-8 lg:gap-10 items-start justify-center lg:items-center">
       {/* LEFT — Title and Accordion list */}
       <div className={cn("flex flex-col w-full lg:w-1/2", textColor)}>
-        <div className={`space-y-3 md:space-y-6 divide-y divide-gray-300/30 `}>
+        <div className={`space-y-3 md:space-y-6 divide-y  ${tabBorder}`}>
           {accordionData.map((item, index) => (
             <div
               key={index}
@@ -344,7 +344,8 @@ const AccordionSection = ({
   className = "",
   textColor = "text-black",
   imageBg,
-  minHeight="min-h-100"
+  minHeight="min-h-100",
+  tabelBorder
 }) => {
   const [activeTab, setActiveTab] = useState(0);
   const hasTabs = tabsData.length > 1;
@@ -385,7 +386,7 @@ const AccordionSection = ({
             activeBarColor={activeBarColor}
             textColor={textColor}
             imageBg={imageBg}
-
+            tabBorder={tabelBorder}
             minHeight={minHeight}
           />
         )}

@@ -25,20 +25,20 @@ export default function Protection() {
             "font-bold text-[22px] md:text-[40px] leading-[130%] text-[#303030] text-center "
           }
         >
-          Smarter Protection Starts with Microsoft Defender{" "}
+          Begin Your Cybersecurity Journey With Nest Nepal
         </h2>
         <p
           className={
             "font-medium text-[14px] md:text-lg leading-[140%] text-[#202020] max-w-[837px] mx-auto py-4 text-center "
           }
         >
-          Contact Nest Nepal For expert setup, license management, and strategic
-          security guidance, backed by Microsoft’s global infrastructure.
+          Stay protected with next-gen antivirus, real-time threat detection, and automated response.
+
         </p>
         <div className="flex mt-3 gap-3 sm:gap-6">
 
           <Button href="#plans" className="bg-[#2A446F] text-white">
-            Get Window Defender
+            Get Microsoft Defender
           </Button>
        
         </div>

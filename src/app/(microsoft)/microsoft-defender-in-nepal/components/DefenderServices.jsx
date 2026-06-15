@@ -14,62 +14,62 @@ import {
 } from "lucide-react";
 
 export default function DefenderServices() {
-  const [showAll, setShowAll] = React.useState(false);
+  const [showAll, setShowAll] = React.useState(true);
 
   const services = [
     {
       icon: <Brain className="w-6 h-6 text-blue-600" />,
-      title: "Drive impact with AI",
+      title: "Next‑Generation Antivirus & Anti‑Malware",
       description:
-        "Boost collaboration through AI Companion, included at no additional cost.",
+        "Cloud‑delivered, machine‑learning‑driven protection against ransomware, fileless attacks, and zero‑day threats.",
     },
     {
       icon: <ShieldCheck className="w-6 h-6 text-blue-600" />,
-      title: "Improve meeting outcomes",
+      title: "Endpoint Detection & Response (EDR)",
       description:
-        "Increase meeting effectiveness with modern collaboration solutions and seamless workflows.",
+        "Real‑time behaviour monitoring, automated alert prioritisation, and deep investigation tools to uncover hidden attacks.",
     },
     {
       icon: <Phone className="w-6 h-6 text-blue-600" />,
-      title: "Work from anywhere",
+      title: "Automated Investigation & Remediation",
       description:
-        "Communicate and collaborate effortlessly across locations and devices.",
+        "Self‑healing endpoints that contain and remove threats without manual intervention - saving your IT team hours.",
     },
     {
       icon: <AlertTriangle className="w-6 h-6 text-blue-600" />,
-      title: "Major broadcast networks",
+      title: "Cross‑Platform Coverage",
       description:
-        "Boost collaboration through AI Companion, included at no additional cost.",
+        "Protect Windows, macOS, Linux, Android, and iOS from a single console.",
     },
     {
       icon: <Key className="w-6 h-6 text-blue-600" />,
-      title: "All-in-one platform",
+      title: "Identity & Access Management",
       description:
-        "Increase meeting effectiveness with modern collaboration solutions and seamless workflows.",
+        "Integrate with Microsoft Entra ID to enforce conditional access and multi‑factor authentication.",
     },
     {
       icon: <Headphones className="w-6 h-6 text-blue-600" />,
-      title: "All-in-one platform",
+      title: "Vulnerability Management",
       description:
-        "Communicate and collaborate effortlessly across locations and devices.",
+        "Discover, assess, and prioritize security gaps. Patch what matters first based on real-world exploit risk.",
     },
     {
       icon: <Award className="w-6 h-6 text-blue-600" />,
-      title: "Certified Security",
+      title: "Threat Intelligence Integration",
       description:
-        "Rest easy with global compliance standard features built right in.",
+        "Leverages global Microsoft threat data to detect emerging attacks faster and improve detection accuracy.",
     },
     {
       icon: <Mail className="w-6 h-6 text-blue-600" />,
-      title: "Integrated Mail & Calendar",
+      title: "Cloud Security Posture Management",
       description:
-        "Streamline your day without shifting between separate applications.",
+        " Continuously monitors cloud workloads and configurations to identify misconfigurations and reduce attack surface.",
     },
     {
       icon: <MessageSquare className="w-6 h-6 text-blue-600" />,
-      title: "Team Chat",
+      title: "Centralized Security Dashboard",
       description:
-        "Keep momentum going between meetings with rich chat messaging features.",
+        " Unified security view across endpoints, identities, emails, and cloud apps for simplified monitoring and control.",
     },
   ];
 
@@ -77,7 +77,7 @@ export default function DefenderServices() {
     <section className="w-full py-16 px-4 sm:px-6 lg:px-8 flex flex-col items-center container mx-auto">
       {/* Header Heading */}
       <h2 className="text-3xl font-bold text-center tracking-tight text-slate-900 sm:text-4xl mb-16">
-        What's included in our Zoom Services?
+        Why Choose Microsoft Defender ?
       </h2>
 
       {/* Services Grid */}
@@ -86,17 +86,12 @@ export default function DefenderServices() {
           // 1. Only slice down to 6 elements (first two rows) if showAll is false
           .slice(0, showAll ? services.length : 9)
           .map((service, index) => {
-            // 2. Identify if this item belongs to the third row (index 6, 7, 8)
-            const isLastRow = index >= 6;
+         
 
             return (
               <div
                 key={index}
-                className={`flex flex-col items-center sm:items-start text-center sm:text-left p-2 transition-all duration-300 ${
-                  isLastRow && !showAll
-                    ? "opacity-25 pointer-events-none select-none blur-[0.5px]"
-                    : "opacity-100"
-                }`}
+                className={`flex flex-col items-center sm:items-start text-center sm:text-left p-2 transition-all duration-300 `}
               >
                 {/* White Rounded Square Icon Wrapper */}
                 <div className="flex items-center justify-center w-12 h-12 bg-white rounded-2xl shadow-sm border border-white/60 mb-5">
@@ -107,7 +102,7 @@ export default function DefenderServices() {
                 <h3 className="text-xl font-semibold text-slate-900 tracking-wide mb-3">
                   {service.title}
                 </h3>
-                <p className="text-slate-600 text-sm leading-relaxed max-w-[280px] sm:max-w-none">
+                <p className="text-slate-600  leading-relaxed max-w-[280px] sm:max-w-none">
                   {service.description}
                 </p>
               </div>
@@ -116,14 +111,14 @@ export default function DefenderServices() {
       </div>
 
       {/* Action Button */}
-      <div className="mt-12">
+      {/* <div className="mt-12">
         <button
           onClick={() => setShowAll(!showAll)}
           className="inline-flex items-center justify-center px-6 py-2.5 border border-blue-500 text-blue-600 font-medium rounded-lg hover:bg-blue-50 transition-colors duration-200 focus:outline-none"
         >
           {showAll ? "View Less" : "View More"}
         </button>
-      </div>
+      </div> */}
     </section>
   );
 }
