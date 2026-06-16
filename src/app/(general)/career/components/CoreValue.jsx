@@ -49,7 +49,7 @@ export default function CoreValues() {
 
         {/* Main Section Header */}
         <div className="text-center">
-          <h2 >
+          <h2 className="font-medium!">
             Our Core Values
           </h2>
         </div>
@@ -62,7 +62,7 @@ export default function CoreValues() {
               className="flex flex-col items-center text-center space-y-4 max-w-sm mx-auto md:max-w-none"
             >
               {/* Circular Icon Badge */}
-              <div className="w-20 h-20 bg-[#0066cc] rounded-full flex items-center justify-center shadow-md transition-transform duration-300 hover:scale-105">
+              <div className="w-20 h-20 bg-[#0062CA] bg-[linear-gradient(115deg,#1A326D_28.83%,#045DC3_118.14%)] px-6 py-3  text-white rounded-full flex items-center justify-center shadow-md transition-transform duration-300 hover:scale-105">
                 {value.icon}
               </div>
 
@@ -81,10 +81,10 @@ export default function CoreValues() {
 
         {/* Bottom CTA Action Button Matrix Row */}
         <div className="flex  text-nowrap flex-wrap items-center justify-center gap-4 pt-4 w-full sm:w-auto">
-          <button className="w-full sm:w-auto bg-[#0066cc] hover:bg-blue-700 text-white font-medium  px-6 py-3 rounded-lg transition-colors shadow-sm">
+          <button className="w-full sm:w-auto bg-[#0062CA] bg-[linear-gradient(115deg,#1A326D_28.83%,#045DC3_118.14%)] px-6 py-3  text-white rounded-lg transition-colors shadow-sm">
             View Open Positions
           </button>
-          <button className="w-full sm:w-auto border border-[#0066cc] text-[#0066cc] hover:bg-blue-50/50 font-medium  px-8 py-3 rounded-lg transition-all">
+          <button className="w-full sm:w-auto  bg-[#D4E1FF]  hover:bg-blue-50/50 font-medium  px-8 py-3 rounded-full transition-all">
             About Nest Nepal
           </button>
         </div>

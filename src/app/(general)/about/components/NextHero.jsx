@@ -1,150 +1,214 @@
-"use client"
+"use client";
+import CustomButton from "@/components/reusables/CustomButton";
+import Modal from "@/components/reusables/Modal";
+import useEmblaCarousel from "embla-carousel-react";
+import Image from "next/image";
+import { useEffect, useMemo, useRef, useState } from "react";
+import AutoScroll from "embla-carousel-auto-scroll";
 
-import { useEffect } from "react"
-import { motion, stagger, useAnimate } from "framer-motion"
-import Floating, { FloatingElement } from "./ParallexFloating"
+const images = [
+  "/images/optimized/about/one.jpeg",
+  "/images/optimized/about/three.jpeg",
+  "/images/optimized/about/four.jpeg",
+  "/images/optimized/about/five.jpeg",
+  "/revamp/about/boating.jpg",
+  "/revamp/about/ladies.jpg",
+  "/revamp/about/pokhara.jpg",
+  "/revamp/about/pool.jpg",
+  "/revamp/about/surendra.jpeg",
+];
 
+export default function HeroSection() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const cursorButtonRef = useRef(null);
+  const cursorIconRef = useRef(null);
+  const cursorRafRef = useRef(null);
+  const cursorStateRef = useRef({
+    x: 0,
+    y: 0,
+    isVisible: false,
+    isRightSide: true,
+  });
 
+  const emblaOptions = useMemo(
+    () => ({
+      loop: true,
+      align: "start",
+      slidesToScroll: 1,
+    }),
+    [],
+  );
 
-const exampleImages = [
-  {
-    url: "https://images.unsplash.com/photo-1727341554370-80e0fe9ad082?q=80&w=2276&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    author: "Branislav Rodman",
-    link: "https://unsplash.com/photos/a-black-and-white-photo-of-a-woman-brushing-her-teeth-r1SjnJL5tf0",
-    title: "A Black and White Photo of a Woman Brushing Her Teeth",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1640680608781-2e4199dd1579?q=80&w=3087&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    link: "https://unsplash.com/photos/a-painting-of-a-palm-leaf-on-a-multicolored-background-AaNPwrSNOFE",
-    title: "Neon Palm",
-    author: "Tim Mossholder",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1726083085160-feeb4e1e5b00?q=80&w=3024&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    link: "https://unsplash.com/photos/a-blurry-photo-of-a-crowd-of-people-UgbxzloNGsc",
-    author: "ANDRII SOLOK",
-    title: "A blurry photo of a crowd of people",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1562016600-ece13e8ba570?q=80&w=2838&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    link: "https://unsplash.com/photos/rippling-crystal-blue-water-9-OCsKoyQlk",
-    author: "Wesley Tingey",
-    title: "Rippling Crystal Blue Water",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1624344965199-ed40391d20f2?q=80&w=2960&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    link: "https://unsplash.com/de/fotos/mann-im-schwarzen-hemd-unter-blauem-himmel-m8RDNiuEXro",
-    author: "Serhii Tyaglovsky",
-    title: "Mann im schwarzen Hemd unter blauem Himmel",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1689553079282-45df1b35741b?q=80&w=3087&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    link: "https://unsplash.com/photos/a-woman-with-a-flower-crown-on-her-head-0S3muIttbsY",
-    author: "Vladimir Yelizarov",
-    title: "A women with a flower crown on her head",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1721968317938-cf8c60fccd1a?q=80&w=2728&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    title: "A blurry photo of white flowers in a field",
-    author: "Eugene Golovesov",
-    link: "https://unsplash.com/photos/a-blurry-photo-of-white-flowers-in-a-field-6qbx0lzGPyc",
-  },
-  {
-    url: "https://images.unsplash.com/photo-1677338354108-223e807fb1bd?q=80&w=3087&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    author: "Mathilde Langevin",
-    link: "https://unsplash.com/photos/a-table-topped-with-two-wine-glasses-and-plates-Ig0gRAHspV0",
-    title: "A table topped with two wine glasses and plates",
-  },
-]
+  const [emblaRef, emblaApi] = useEmblaCarousel(emblaOptions, [
+    AutoScroll({
+      delay: 0,
+      speed: 1,
+      disableOnInteraction: false,
+    }),
+  ]);
 
-const Preview = () => {
-  const [scope, animate] = useAnimate()
+  const slideItems = useMemo(
+    () =>
+      images.map((img, index) => ({
+        id: img,
+        src: img,
+        alt: `Carousel ${index + 1}`,
+      })),
+    [],
+  );
 
   useEffect(() => {
-    animate("img", { opacity: [0, 1] }, { duration: 0.5, delay: stagger(0.15) })
-  }, [])
+    return () => {
+      if (cursorRafRef.current) {
+        cancelAnimationFrame(cursorRafRef.current);
+      }
+    };
+  }, []);
+
+  const renderCursor = () => {
+    const buttonElement = cursorButtonRef.current;
+    const iconElement = cursorIconRef.current;
+
+    if (!buttonElement || !iconElement) {
+      return;
+    }
+
+    const { x, y, isVisible, isRightSide } = cursorStateRef.current;
+
+    buttonElement.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%)`;
+    buttonElement.style.opacity = isVisible ? "1" : "0";
+    buttonElement.setAttribute(
+      "aria-label",
+      isRightSide ? "Next slide" : "Previous slide",
+    );
+
+    if (isRightSide) {
+      iconElement.classList.remove("rotate-180");
+      return;
+    }
+
+    iconElement.classList.add("rotate-180");
+  };
+
+  const scheduleCursorRender = () => {
+    if (cursorRafRef.current) {
+      return;
+    }
+
+    cursorRafRef.current = requestAnimationFrame(() => {
+      renderCursor();
+      cursorRafRef.current = null;
+    });
+  };
 
   return (
-    <div
-      className="flex w-full h-full min-h-[90vh] justify-center items-center  overflow-hidden"
-      ref={scope}
-    >
-      <motion.div
-        className="z-50 text-center space-y-4 items-center flex flex-col"
-        initial={{ opacity: 0, y: 10 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.88, delay: 1.5 }}
-      >
-        <p className="text-5xl md:text-7xl z-50 text-white font-calendas italic">
-          fancy.
-        </p>
-        <p className="text-xs z-50 hover:scale-110 transition-transform bg-white text-black rounded-full py-2 w-20 cursor-pointer">
-          Download
-        </p>
-      </motion.div>
+    <>
+      <Modal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
+      <section className="relative z-10 w-full pt-12  bg-white overflow-hidden ">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-80 text-center flex flex-col items-center">
+          {/* Floating Elements */}
 
-      <Floating sensitivity={-1} className="overflow-hidden">
-        <FloatingElement depth={0.5} className="top-[8%] left-[11%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[0].url}
-            className="w-16 h-16 md:w-24 md:h-24 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
-        </FloatingElement>
-        <FloatingElement depth={1} className="top-[10%] left-[32%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[1].url}
-            className="w-20 h-20 md:w-28 md:h-28 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
-        </FloatingElement>
-        <FloatingElement depth={2} className="top-[15%] left-[53%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[2].url}
-            className="w-28 h-40 md:w-40 md:h-52 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
-        </FloatingElement>
-        <FloatingElement depth={1} className="top-[20%] left-[83%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[3].url}
-            className="w-24 h-24 md:w-32 md:h-32 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
-        </FloatingElement>
+          {/* Left Testimonial Capsule */}
+          <div className="hidden lg:flex absolute left-6 2xl:left-1 top-50 lg:top-60 2xl:top-40 bg-[#2563EB] text-white text-sm 2xl:text-base px-4 lg:px-6 py-2 lg:py-3 rounded-full items-center gap-3 shadow-lg shadow-blue-500/20 z-20 animate-float-diagonal">
+            Super fast and reliable!
+          </div>
 
-        <FloatingElement depth={1} className="top-[40%] left-[2%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[4].url}
-            className="w-28 h-28 md:w-36 md:h-36 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
-        </FloatingElement>
-        <FloatingElement depth={2} className="top-[70%] left-[77%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[7].url}
-            className="w-28 h-28 md:w-36 md:h-48 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
-        </FloatingElement>
+          {/* Right Badge Capsule */}
+          <div className="hidden text-xs lg:text-base lg:inline-flex absolute right-12 lg:right-8 top-40 lg:top-48 bg-[#2563EB] text-white px-4 lg:px-6 py-2 lg:py-3 rounded-full font-medium  shadow-lg shadow-blue-500/20 z-20 animate-float-diagonal-reverse">
+            Tested & Trusted
+          </div>
 
-        <FloatingElement depth={4} className="top-[73%] left-[15%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[5].url}
-            className="w-40 md:w-52 h-full object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
-        </FloatingElement>
-        <FloatingElement depth={1} className="top-[80%] left-[50%]">
-          <motion.img
-            initial={{ opacity: 0 }}
-            src={exampleImages[6].url}
-            className="w-24 h-24 md:w-32 md:h-32 object-cover hover:scale-105 duration-200 cursor-pointer transition-transform"
-          />
-        </FloatingElement>
-      </Floating>
-    </div>
-  )
+          {/* Floating Cursors */}
+          <div className="absolute hidden lg:block top-34 left-50 lg:top-45 lg:left-70 2xl:left-55 2xl:top-25 not-only:text-[#3B82F6] animate-float-diagonal">
+            <Image
+              height={100}
+              width={100}
+              src="/images/optimized/about/elipse.svg"
+              alt="float1"
+              className="size-24 object-contain "
+            />
+          </div>
+
+          <div className="absolute hidden lg:block top-24 right-35 lg:right-48 lg:top-30 text-[#3B82F6] z-10 animate-float-diagonal-reverse">
+            <Image
+              height={100}
+              width={100}
+              src="/images/optimized/about/elipse.svg"
+              alt="float1"
+              className="size-24 -rotate-100 object-contain "
+            />
+          </div>
+
+          {/* Header Content */}
+          <h1 className=" sm:max-w-md md:max-w-2xl lg:max-w-3xl z-25">
+            Redefining Digital Standards, One Click at a Time
+          </h1>
+
+          <p className="mt-6 text-base md:text-lg text-[#202020] max-w-2xl leading-relaxed">
+            Fueling your vision in the digital age, fast, secure, and
+            future-ready web and cloud solutions from Nepal’s leading hosting
+            provider.
+          </p>
+
+          <div className="mt-8">
+            <CustomButton type="button" onClick={() => setIsModalOpen(true)}>
+              Contact Us
+            </CustomButton>
+          </div>
+        </div>
+
+        {/* Embla Slider */}
+        <div className="relative mt-6 mb-10 select-none">
+          {/* <div className="absolute z-40 hidden md:block   pointer-events-none -top-5 left-1/2 -translate-x-1/2 -translate-y-1/2">
+            <svg
+              width="2289"
+              height="218"
+              viewBox="0 0 2289 218"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-[130vw] "
+            >
+              <ellipse cx="1144.5" cy="109" rx="1144.5" ry="109" fill="white" />
+            </svg>
+          </div>
+          <div className="absolute z-60  hidden md:block -bottom-5 left-1/2 -translate-x-1/2 translate-y-1/2">
+            <svg
+              width="2324"
+              height="218"
+              viewBox="0 0 2324 218"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-[130vw] "
+            >
+              <path
+                d="M2323.6 151.281C2323.6 91.0822 1786.78 0 1154.69 0C522.598 0 0 91.0822 0 151.281C0 211.48 522.598 218 1154.69 218C1786.78 218 2323.6 211.48 2323.6 151.281Z"
+                fill="white"
+              />
+            </svg>
+          </div> */}
+
+          <div className="group relative">
+            <div ref={emblaRef} className="overflow-hidden relative ">
+              <div className="flex gap-4 px-4">
+                {slideItems.map((slide, idx) => (
+                  <div
+                    key={slide.id}
+                    className="min-w-0 flex-[0_0_88%] sm:flex-[0_0_70%] md:flex-[0_0_56%] lg:flex-[0_0_25%]  justify-end items-end"
+                  >
+                    <div className={`relative flex justify-end t-auto  items-end ${idx %2 === 0 ? "aspect-video! ":"aspect-square"} lg:min-h-[45vh] w-full overflow-hidden `}>
+                      <img
+                        src={slide.src}
+                        alt={slide.alt}
+                        className=" w-full object-cover object-bottom pointer-events-none"
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
 }
-
-export default Preview
