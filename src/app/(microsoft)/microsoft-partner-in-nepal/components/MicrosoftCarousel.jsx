@@ -186,7 +186,7 @@ export default function MicrosoftCarousel() {
                 <h3 className="text-xl font-bold tracking-tight">
                   {product.title}
                 </h3>
-                <p className="leading-relaxed line-clamp-3 text-sm">
+                <p className="leading-relaxed text-sm">
                   {product.description}
                 </p>
               </div>

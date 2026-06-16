@@ -1,3 +1,5 @@
+"use client";
+
 import HoverButton from '@/components/ui/HoverButton';
 import { CheckIcon } from '@/icons/CheckIcon';
 import Image from 'next/image';
@@ -79,7 +81,7 @@ export default function LTSC() {
         {/* Right Floating Apps Panel */}
         <div className="lg:col-span-6 flex justify-center lg:justify-end w-full">
           <div
-            className="relative w-full max-w-lg aspect-[4/3] bg-cover bg-center bg-no-repeat rounded-3xl p-8 overflow-hidden flex items-center justify-center"
+            className="relative w-full max-w-lg aspect-[4/3] bg-cover bg-center bg-no-repeat rounded-3xl p-2 sm:p-8 overflow-hidden flex items-center justify-center"
             style={{
               backgroundImage: `url("/revamp/microsoft-partner/bg.webp")`
             }}
@@ -91,78 +93,71 @@ export default function LTSC() {
             {/* Simulated Icon Grid layout */}
             <div className="relative w-full h-full">
               {/* OneNote (Top Left) */}
-              <div className="absolute top-[20%] left-[10%] transform rotate-[-4deg] hover:scale-105 transition-transform duration-300">
+              <div className="absolute top-[12%] left-[8%] sm:top-[20%] sm:left-[10%] transform rotate-[-4deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
                 <Image
                   src="/revamp/microsoft-partner/onenote.svg"
                   alt="Microsoft OneNote"
-                  width={90}
-                  height={90}
+                  fill
                   className="object-contain"
                 />
               </div>
 
-              {/* Word (Top Right) */}
-              <div className="absolute top-[10%] right-[30%] transform rotate-[6deg] hover:scale-105 transition-transform duration-300">
+              {/* Word (Top Right / Center Top) */}
+              <div className="absolute top-[6%] left-[36%] sm:top-[10%] sm:right-[30%] sm:left-auto transform rotate-[6deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
                 <Image
                   src="/revamp/microsoft-partner/word.svg"
                   alt="Microsoft Word"
-                  width={90}
-                  height={90}
+                  fill
                   className="object-contain"
                 />
               </div>
 
               {/* PowerPoint (Center Left) */}
-              <div className="absolute top-[40%] left-[35%] transform rotate-[2deg] hover:scale-105 transition-transform duration-300">
+              <div className="absolute top-[38%] left-[34%] sm:top-[40%] sm:left-[35%] transform rotate-[2deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
                 <Image
                   src="/revamp/microsoft-partner/powerpoint.svg"
                   alt="Microsoft PowerPoint"
-                  width={90}
-                  height={90}
+                  fill
                   className="object-contain"
                 />
               </div>
 
               {/* Excel (Center Right) */}
-              <div className="absolute top-[35%] right-[10%] transform rotate-[-5deg] hover:scale-105 transition-transform duration-300">
+              <div className="absolute top-[30%] right-[6%] sm:top-[35%] sm:right-[10%] transform rotate-[-5deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
                 <Image
                   src="/revamp/microsoft-partner/excel.svg"
                   alt="Microsoft Excel"
-                  width={90}
-                  height={90}
+                  fill
                   className="object-contain"
                 />
               </div>
 
               {/* Defender Shield (Bottom Left) */}
-              <div className="absolute bottom-[5%] left-[5%] transform rotate-[8deg] hover:scale-105 transition-transform duration-300">
+              <div className="absolute bottom-[2%] left-[4%] sm:bottom-[5%] sm:left-[5%] transform rotate-[8deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
                 <Image
                   src="/revamp/microsoft-partner/defender.svg"
                   alt="Microsoft Defender"
-                  width={90}
-                  height={90}
+                  fill
                   className="object-contain"
                 />
               </div>
 
               {/* Teams (Bottom Center) */}
-              <div className="absolute bottom-[5%] left-[45%] transform rotate-[-3deg] hover:scale-105 transition-transform duration-300">
+              <div className="absolute bottom-[2%] left-[42%] sm:bottom-[5%] sm:left-[45%] transform rotate-[-3deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
                 <Image
                   src="/revamp/microsoft-partner/teams.svg"
                   alt="Microsoft Teams"
-                  width={90}
-                  height={90}
+                  fill
                   className="object-contain"
                 />
               </div>
 
               {/* Notebook / Secondary OneNote (Bottom Right) */}
-              <div className="absolute bottom-[5%] right-[5%] transform rotate-[5deg] hover:scale-105 transition-transform duration-300">
+              <div className="absolute bottom-[2%] right-[4%] sm:bottom-[5%] sm:right-[5%] transform rotate-[5deg] hover:scale-105 transition-transform duration-300 w-[65px] h-[65px] sm:w-[90px] sm:h-[90px]">
                 <Image
                   src="/revamp/microsoft-partner/onenote.svg"
                   alt="Microsoft OneNote Alternate"
-                  width={90}
-                  height={90}
+                  fill
                   className="object-contain"
                 />
               </div>
