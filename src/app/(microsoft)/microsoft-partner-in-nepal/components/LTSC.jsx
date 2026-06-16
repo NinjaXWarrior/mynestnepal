@@ -56,9 +56,9 @@ export default function LTSC() {
           {/* Action Button */}
           <div className="pt-2">
             <HoverButton
-              target="_blank"
+              href="https://api.whatsapp.com/send?phone=9779815111199"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#0066CC] hover:bg-[#0066CC] text-white font-medium px-6 py-3 rounded-xl transition-colors duration-200 text-sm md:text-base shadow-sm"
+              className="inline-flex items-center gap-2 bg-[#0066CC] hover:bg-[#0066CC] text-white font-medium px-6 py-3 rounded-md transition-colors duration-200 text-sm md:text-base shadow-sm"
             >
               <span className='flex items-center justify-center gap-2'>
                 Whatsapp Now

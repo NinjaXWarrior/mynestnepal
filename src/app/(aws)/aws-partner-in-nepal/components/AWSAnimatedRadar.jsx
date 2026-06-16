@@ -89,7 +89,6 @@ export default function AWSAnimatedRadar() {
             key={index}
             ref={(el) => (iconRefs.current[index] = el)}
             className="absolute left-0 top-0 group cursor-pointer"
-            className="absolute left-0 top-0 group cursor-pointer"
             style={{
               width: `${config.width}px`,
               height: `${config.height}px`,
@@ -111,13 +110,9 @@ export default function AWSAnimatedRadar() {
               width={config.width}
               height={config.height}
               className="object-contain transition-transform duration-200 group-hover:scale-110"
-              className="object-contain transition-transform duration-200 group-hover:scale-110"
             />
 
-            {/* Hover Tooltip (Appears below the icon) */}
-            <div className="absolute left-1/2 -translate-x-1/2 top-[110%] bg-slate-900/90 text-white text-xs px-2 py-1 rounded shadow-md opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 transition-all duration-200 whitespace-nowrap pointer-events-none z-10">
-              {config.text}
-            </div>
+           
           </div>
         ))}
       </div>

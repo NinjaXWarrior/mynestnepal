@@ -33,6 +33,11 @@ const MICROSOFT_PRODUCTS = [
     icon: "/revamp/microsoft/badge5.png",
     link: "/microsoft-office-ltsc/",
   },
+  {
+    name: "Azure",
+    icon: "/revamp/microsoft/badge6.png",
+    link: "/microsfot-azure/",
+  },
 ];
 
 function Hero() {
@@ -48,10 +53,10 @@ function Hero() {
         setActiveTab={setActiveTab}
       />
 
-      {/* Added responsive vertical padding across breakpoints */}
       <div className="container pt-6 2xl:pb-0">
         <div className="grid grid-cols-1 2xl:grid-cols-10 relative gap-8 2xl:gap-4">
-          <div className="flex flex-col space-y-6 md:space-y-8 2xl:space-y-6 2xl:h-[600px] 2xl:col-span-4">
+          
+          <div className="flex flex-col space-y-6 md:space-y-8 2xl:space-y-6 lg:min-h-150 2xl:col-span-4">
             <div className="space-y-3 md:space-y-4">
               <span
                 style={{
@@ -63,7 +68,7 @@ function Hero() {
                 Microsoft Partner
               </span>
 
-              <h1 className="font-[800] text-2xl sm:text-3xl md:text-4xl lg:text-[50px] leading-[1.2] sm:leading-[44px] md:leading-[50px] lg:leading-[130%]  max-w-3xl text-[#0B0D0F]">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[44px]! leading-[1.2] sm:leading-[44px] md:leading-[50px] lg:leading-[130%] max-w-xl text-[#0B0D0F]">
                 Trusted Microsoft Partner in Nepal - Cloud & Business
                 Transformation
               </h1>
@@ -74,14 +79,14 @@ function Hero() {
                 support.
               </p>
 
-              {/* Action Buttons Row: Stacks on mobile, scales cleanly to row structure from 'sm' upwards */}
               <div className="flex flex-row items-center gap-4 pt-2 w-full">
                 <a
-                  href="#services"
                   className="flex-1 sm:flex-initial"
                   rel="noopener noreferrer"
                 >
-                  <HoverButton className="bg-[#0067FF] hover:bg-[#0067B8]/90 text-white font-semibold rounded-lg transition text-center text-sm px-4 py-2.5 w-full whitespace-nowrap">
+                  <HoverButton className="bg-[#0067B8] hover:bg-[#0067B8]/90 text-white font-semibold rounded-lg transition text-center flex items-center justify-center text-[12px] md:text-base px-4 py-2.5 w-full whitespace-nowrap"
+                  href="#microsoft-services"
+                  >
                     View all our products
                   </HoverButton>
                 </a>
@@ -90,7 +95,7 @@ function Hero() {
                   variant="outline"
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Get a quotation"
-                  className="flex-1 sm:flex-initial text-[#0067FF] font-semibold rounded-lg border border-[#0067FF] transition text-sm flex items-center justify-center gap-2 px-4 py-2.5 whitespace-nowrap"
+                  className="flex-1 sm:flex-initial text-[#0067B8] font-bold rounded-lg border border-[#0067B8] transition text-[12px] md:text-base flex items-center justify-center gap-2 px-4 py-2.5 whitespace-nowrap"
                 >
                   <span className="flex items-center justify-center gap-2">
                     <span>Get a quotation</span>
@@ -100,7 +105,6 @@ function Hero() {
               </div>
             </div>
 
-            {/* Bottom Products Row: Padding top scales responsively up to desktop */}
             <div className="pt-4 md:pt-6 space-y-3 w-full">
               <p className="uppercase font-bold tracking-wider text-gray-700 text-xs md:text-sm">
                 All of our Microsoft Products
@@ -130,7 +134,7 @@ function Hero() {
 
           {/* Right Column Layout Wrapper */}
           <div className="2xl:col-span-6 w-full">
-            {/* MOBILE & TABLET VIEW: Displays only the mobile mockup illustration */}
+            {/* MOBILE & TABLET VIEW */}
             <div className="block lg:hidden relative w-full max-w-[500px] aspect-[3/2] mx-auto mt-4 sm:mt-0">
               <Image
                 src="/revamp/microsoft/mshero1.png"
@@ -141,7 +145,7 @@ function Hero() {
               />
             </div>
 
-            {/* DESKTOP VIEW: Retains your original code syntax, components, and absolute alignments */}
+            {/* DESKTOP VIEW */}
             <div className="hidden lg:grid 2xl:grid-cols-12 w-full h-full">
               <div className="col-span-9 hidden lg:flex">
                 <div className="absolute bottom-0 left-[42%]">
@@ -150,24 +154,29 @@ function Hero() {
                     alt="Hero Image"
                     width={700}
                     height={600}
+                    className="lg:max-w-125 xl:max-w-155 2xl:max-w-175"
                   />
                 </div>
               </div>
-              {/* Added 'absolute', 'top-0', 'right-0', and some padding/z-index */}
-              <div className="absolute top-0 right-0 lg:top-0 lg:right-0 z-20 hidden xl:flex flex-col justify-start items-end">
+
+              {/* Stats Block: Scaled down using lg: max bounds to protect workspace on medium screens */}
+              <div className="absolute top-0 right-0 lg:top-20 lg:right-0 xl:top-0 xl:right-0  z-20 flex flex-col justify-start items-end max-w-[140px] lg:max-w-[160px] xl:max-w-none">
                 <div>
-                  <Image
-                    src={"/images/optimized/microsoft-partner/logo.png"}
-                    alt="Logo"
-                    width={64}
-                    height={64}
-                  />
-                  <p className="text-[#0067B8] font-bold leading-6 sm:leading-7 lg:leading-[50%] text-sm sm:text-base lg:text-2xl pt-[10px] sm:pt-[18px] lg:max-w-xl">
+                  <div className="relative w-11 h-11 lg:w-[55px] lg:h-[55px] xl:w-16 xl:h-16">
+                    <Image
+                      src={"/images/optimized/microsoft-partner/logo.png"}
+                      alt="Logo"
+                      fill
+                      className="object-contain"
+                    />
+                  </div>
+                  <p className="text-[#0067B8] font-bold leading-6 sm:leading-7 lg:leading-[110%] text-sm sm:text-base lg:text-[20px] xl:text-2xl pt-[10px] sm:pt-[14px] xl:pt-[18px]">
                     TRUSTED BY
                   </p>
-                  <div className="flex flex-col pt-8 rounded-lg">
+                  
+                  <div className="flex flex-col pt-4 lg:pt-5 xl:pt-8 rounded-lg space-y-3 lg:space-y-4">
                     <div>
-                      <p className="text-2xl md:text-4xl lg:text-[40px] font-extrabold text-[#0067B8]">
+                      <p className="text-2xl md:text-3xl lg:text-[26px] xl:text-[40px] font-extrabold text-[#0067B8] leading-tight">
                         <CountUp
                           end={15}
                           duration={3}
@@ -176,13 +185,13 @@ function Hero() {
                         />
                         k+
                       </p>
-                      <span className="text-xs md:text-sm lg:text-base text-[#0067B8]">
+                      <span className="text-xs lg:text-sm xl:text-base text-[#0067B8] block leading-normal">
                         Customers Satisfied
                       </span>
                     </div>
 
-                    <div className="pt-3">
-                      <p className="text-2xl md:text-4xl lg:text-[40px] font-extrabold text-[#0067B8]">
+                    <div>
+                      <p className="text-2xl md:text-3xl lg:text-[26px] xl:text-[40px] font-extrabold text-[#0067B8] leading-tight">
                         <CountUp
                           end={10}
                           duration={3}
@@ -191,13 +200,14 @@ function Hero() {
                         />
                         k+
                       </p>
-                      <span className="text-xs md:text-sm lg:text-base text-[#0067B8]">
+                      <span className="text-xs lg:text-sm xl:text-base text-[#0067B8] block leading-normal">
                         Websites Hosted
                       </span>
                     </div>
                   </div>
                 </div>
               </div>
+              
             </div>
           </div>
         </div>

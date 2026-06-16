@@ -5,37 +5,37 @@ import React from "react";
 export default function MicrosftFeatures() {
   const apps = [
     {
-      name: "Microsoft 365",
+      name: "Office 365",
       description: "Comprehensive CRM platform for customer-facing teams.",
       icon: "/revamp/microsoft-partner/feat1.svg",
       link: "/microsoft-office-365/",
     },
     {
-      name: "Microsoft Copilot",
+      name: "Copilot",
       description: "Secure email service for teams of all sizes.",
       icon: "/revamp/microsoft-partner/feat2.svg",
       link: "/microsoft-copilot-in-nepal/",
     },
     {
-      name: "Microsoft LTSC",
+      name: "LTSC",
       description: "Helpdesk software to deliver great customer support.",
       icon: "/revamp/microsoft-partner/feat5.svg",
       link: "/microsoft-office-ltsc/",
     },
     {
-      name: "Microsoft Defender",
+      name: "Defender",
       description: "Helpdesk software to deliver great customer support.",
       icon: "/revamp/microsoft-partner/feat3.svg",
       link: "/microsoft-defender-in-nepal/",
     },
     {
-      name: "Microsoft PowerBi",
+      name: "Power Bi",
       description: "AI-powered platform to build custom business apps.",
       icon: "/revamp/microsoft-partner/feat4.svg",
       link: "/microsoft-power-bi-in-nepal/",
     },
     {
-      name: "Microsoft Azure",
+      name: "Azure",
       description: "AI-powered platform to build custom business apps.",
       icon: "/revamp/microsoft-partner/feat6.svg",
       link: "/microsoft-azure/",
@@ -65,17 +65,17 @@ export default function MicrosftFeatures() {
               alt="Microsoft Logo"
               width={200}
               height={200}
-              className="transition-transform duration-300 w-32 sm:w-40"
+              className="transition-transform duration-300 w-32 sm:w-46"
             />
           </div>
 
           {/* Heading and Typography Stack */}
           <div className="relative z-10 my-auto w-full max-w-md px-2 space-y-4">
-            <h3 className="text-2xl sm:text-3xl font-bold tracking-tight leading-tight">
+            <h3 className="text-2xl sm:text-3xl font-medium tracking-tight leading-tight">
               Explore <br />
               <span>Microsoft Products</span>
             </h3>
-            <p className="mb-6 leading-relaxed text-sm sm:text-base max-w-xs mx-auto">
+            <p className="mb-6 leading-relaxed text-sm sm:text-base text-[#0C0C0CDD] max-w-xs mx-auto">
               Run your organization securely using Microsoft's stable,
               collaborative corporate software.
             </p>
@@ -85,7 +85,7 @@ export default function MicrosftFeatures() {
         {/* Right Side: Featured Apps List */}
         <div className="lg:col-span-7 flex flex-col justify-center w-full">
           <div className="border-b border-gray-100 pb-4 mb-6 md:mb-8">
-            <h4 className="uppercase font-bold tracking-widest text-center lg:text-left text-sm md:text-base">
+            <h4 className="uppercase font-medium tracking-widest text-center text-[#333333] lg:text-left text-sm">
               Featured Apps
             </h4>
           </div>
@@ -96,7 +96,7 @@ export default function MicrosftFeatures() {
               <Link
                 key={idx}
                 href={app.link}
-                className="flex border hover:scale-105 transition-all duration-300 border-gray-200 px-4 w-full rounded-full p-3 items-center justify-between group cursor-pointer"
+                className="flex border hover:scale-103 transition-all duration-100 border-gray-200 px-4 w-full rounded-full p-3 items-center justify-between group cursor-pointer"
               >
                 <div className="flex items-center gap-3 sm:gap-4 overflow-hidden">
                   {/* Clean scalable icon box */}
@@ -111,7 +111,7 @@ export default function MicrosftFeatures() {
                   </div>
 
                   {/* App Name */}
-                  <h5 className="font-bold text-gray-900 text-sm  transition-colors">
+                  <h5 className="font-normal text-[#010101] text-sm md:text-base  transition-colors">
                     {app.name}
                   </h5>
                 </div>
@@ -133,6 +133,30 @@ export default function MicrosftFeatures() {
                 </svg>
               </Link>
             ))}
+          </div>
+
+               {/* Learn More Button */}
+          <div className="mt-8 flex justify-start">
+            <Link 
+              href="#microsoft-services" 
+              className="group inline-flex items-center gap-2 text-sm md:text-base text-[#0370C8] hover:scale-103 transition-all duration-100"
+            >
+              Learn More
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                className="w-4.5 h-4.5"
+              >
+                <path
+                  d="M4.96326 11.9109L18.8594 11.9109M11.9113 18.859L18.8594 11.9109L11.9113 4.96289"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </Link>
           </div>
         </div>
       </div>

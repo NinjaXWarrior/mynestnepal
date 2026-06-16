@@ -16,19 +16,19 @@ import LTSC from "./components/LTSC";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
-  title: "Microsoft Partner in Nepal | Genuine Microsoft Product Licenses",
+  title: "Microsoft Partner in Nepal | Microsoft 365 & Business Solutions | Nest Nepal",
   keywords:
     "microsoft partner in nepal, become microsoft partner nepal, microsoft reseller nepal, nest nepal microsoft partner, microsoft partner kathmandu, microsoft 365, ms 365, microsoft office 365, ltsc, microsoft ltsc, microsoft defender in nepal, microsoft copilot nepal, power bi, microsoft 365 business, install office 365, buy microsoft 365 in nepal, microsoft 365 nest nepal pricing, nest nepal office 365 subscription, activate office 365 free, office 365 business email, office outlook 365​, activate office 365​, download office 365 with product key​, microsoft office 365 partner​, microsoft copilot reseller nepal, microsoft copilot features, ai tools for business, copilot in microsoft 365, ms copilot nepal office, best ai tools for business, microsoft 365 copilot download, buy microsoft copilot nepal, microsoft copilot for businesses in nepal, microsoft copilot subscription nepal, microsoft copilot for it companies nepal, microsoft copilot for startups in nepal, office ltsc nepal login, office offline, office ltsc nepal price, ltsc licensing, office ltsc download, office offline activation, office 365 offline setup, microsoft ltsc for business, ltsc for companies, microsoft defender antivirus, defender microsoft​, antivirus software, microsoft antivirus, windows antivirus, antivirus with vpn, nepali antivirus, microsoft defender for endpoint, microsoft defender for business, buy antivirus in nepal, microsoft defender license pricing, nest nepal microsoft defender, power bi download, microsoft power bi, power bi dashboard, ms power bi, power bi pricing, power bi server, power bi alternatives, power bi license cost, power bi microsoft teams, microsoft power bi for mac, open-source data visualization tools like tableau",
   description:
-    "Nest Nepal is your official Microsoft Partner in Nepal. Get Office 365, Power BI, & other MS products with secure licensing, local billing & expert support.",
+    "Get genuine Microsoft 365, Azure, Office, Copilot, and business solutions in Nepal from Nest Nepal. As a trusted Microsoft partner, we help businesses deploy, manage, and scale Microsoft technologies with local support.",
   alternates: {
     canonical: "microsoft-partner-in-nepal/",
   },
 
   openGraph: {
-    title: "Microsoft Partner in Nepal | Genuine Microsoft Product Licenses",
+    title: "Microsoft Partner in Nepal | Microsoft 365 & Business Solutions | Nest Nepal",
     description:
-      "Nest Nepal is your official Microsoft Partner in Nepal. Get Office 365, Power BI, & other MS products with secure licensing, local billing & expert support.",
+      "Get genuine Microsoft 365, Azure, Office, Copilot, and business solutions in Nepal from Nest Nepal. As a trusted Microsoft partner, we help businesses deploy, manage, and scale Microsoft technologies with local support.",
     images:
       "https://imagedelivery.net/pO9dH1lJbG1aBymg4M2eXA/826c702a-7f83-4ba3-56df-88199d2cbf00/public",
     url: "microsoft-partner-in-nepal/",
@@ -57,9 +57,9 @@ const page = () => {
       <SEOSchema />
       <TextMarquee />
       <GradientWrapper gradientUrl="/images/optimized/microsoft-partner/why-choose-bg.png" gradientClassName={"opacity-100"} >
-      <WhyChooseUs />
-      {/* <Services /> */}
-      <MicrosoftSegments />
+        <WhyChooseUs />
+        {/* <Services /> */}
+        <MicrosoftSegments />
       </GradientWrapper>
       <MicrosftFeatures />
       <MicrosoftCarousel />
