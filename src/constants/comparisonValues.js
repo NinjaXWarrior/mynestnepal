@@ -1,9 +1,9 @@
 export const COMPARISON_SLUGS = {
   "microsoft-365": [
     "business-basic-with-teams",
-    "business-standard-with-teams",
+    "business-standard-1",
     "business-premium",
-    "app for business",
+    "apps-for-business",
   ],
 };
 
@@ -17,7 +17,7 @@ export const ALL_PLANS = {
       "Business Basic",
       "Business Standard",
       "Business Premium",
-      "App for business",
+      "Apps for business",
     ],
     description: [
       "Suitable for individuals and small teams needing essential Microsoft 365 apps, email, and basic cloud storage.",
@@ -30,7 +30,7 @@ export const ALL_PLANS = {
 
 export const BILLING_CONFIGS = {
   "google-workspace": [
-    { label: "Triennially", value: "triennially", divisor: 36 },
+    // { label: "Triennially", value: "triennially", divisor: 36 },
     { label: "Annually", value: "annually", divisor: 12 },
   ],
 };

@@ -1,7 +1,7 @@
 {
   "tabsData": [
     {
-      "label": "Featured solutions",
+      "label": "Business Solutions",
       "accordion": [
         {
           "title": "Research with Ease",
@@ -10,7 +10,7 @@
         },
         {
           "title": "Plan with Precision",
-          "content": "Organize projects, manage schedules, and make informed decisions with intelligent collaboration and productivity tools.",
+          "content": "Organize projects, manage schedules, and make informed decisions with smart calendar and management tools.",
           "image": "/revamp/microsoft/protect.avif"
         },
         {
@@ -19,7 +19,7 @@
           "image": "/revamp/microsoft/plans.avif"
         },
         {
-          "title": "Protect What Matters Most",
+          "title": "Protect with Assurance",
           "content": "Keep business data secure with advanced security, compliance controls, and enterprise-grade protection.",
           "image": "/revamp/microsoft/planit.avif"
         }
@@ -110,23 +110,17 @@
     },
     {
       "title": "Automate repetitive tasks using built-in AI and smart suggestions."
-    },
-    {
-      "title": "Stay productive by accessing your files on any device with cloud storage and syncing."
     }
   ],
   "features": [
     {
-      "title": "Upgrade plans and features without complex migrations"
+      "title": "Upgrade plans and features without complex migrations."
     },
     {
-      "title": "Scale cloud storage and collaboration tools as teams grow"
+      "title": "Scale cloud storage and collaboration tools as teams grow."
     },
     {
-      "title": "Manage users, permissions, and access from one dashboard"
-    },
-    {
-      "title": "Access advanced enterprise tools as your business grows."
+      "title": "Manage users, permissions, and access from one dashboard."
     }
   ]
 }

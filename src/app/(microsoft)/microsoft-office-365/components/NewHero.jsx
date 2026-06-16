@@ -21,34 +21,38 @@ const NewHero = () => {
     // Badge Pill 
     badge: {
       show: true,
-      text: "Managed Microsoft 365",
+      text: "Microsoft 365 in Nepal",
       className:
         "bg-gradient-to-r from-[#0078D4]/12 to-[#BD75FD]/12 text-[#1C1C1C]",
     },
 
     // Main Heading (H1)
     h1: [
-      { text: "Boost productivity with " },
+      { text: "Transform the Way You Work " },
       { br: <br className="hidden lg:block" /> },
+      {text: "with "},
       {
-        text: "Microsoft Office 365",
+        text: "Microsoft 365 ",
         className:
           "bg-gradient-to-r from-[#0078D4] to-[#BD75FD] bg-clip-text text-transparent lg:leading-[55px]!",
       },
+      {
+        text:"in Nepal"
+      }
+
     ],
     h1Color: "text-gray-900",
     h1Size: "text-xl sm:text-2xl md:text-3xl! xl:text-[40px]!",
 
     // Description Paragraph
     description:
-      "Enhance your business operations in Nepal with secure email, cloud storage, collaboration tools, and AI-powered applications built for flexible and efficient remote work.",
+      "Enhance your business operations in Nepal with secure professional email, cloud storage, team collaboration tools, and smart office applications backed by 24/7 local support.",
     descColor: "text-gray-800",
     descSize: "text-sm md:text-base xl:text-lg",
     features: [
       "AI-Powered Workflows & Productivity",
       "Business Email & Team Collaboration",
       "Advanced Security & Compliance",
-      "Secure Cloud Storage & File Access",
     ],
     featureIconColor: "#0067FF",
 
