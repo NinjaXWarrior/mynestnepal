@@ -4,7 +4,7 @@ import { GoogleIcon } from "@/icons/Google";
 import { Microsoft365Icon } from "@/icons/microsoft";
 import { ZohoMailIcon } from "@/icons/Zoho";
 import Image from "next/image";
-import React, { useRef, useEffect, useState } from "react";
+import React, { useRef, useEffect } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -80,10 +80,19 @@ export default function EmailSolutions() {
 
       ScrollTrigger.create({
         trigger: section,
-        start: "top 50%",
-        end: "bottom 50%",
+        start: "top 65%",
+        end: "bottom 65%",
         onEnter: () => {
-          // Reveal current image
+          // Hide all previous images (push them down)
+          for (let i = 0; i < index; i++) {
+            gsap.to(solutionImagesRef.current[i], {
+              clipPath: "inset(0% 0% 100% 0%)",
+              duration: 0.8,
+              ease: "power2.inOut",
+            });
+          }
+          
+          // Reveal current image (from top)
           gsap.to(solutionImagesRef.current[index], {
             clipPath: "inset(0% 0% 0% 0%)",
             duration: 0.8,
@@ -91,12 +100,21 @@ export default function EmailSolutions() {
           });
         },
         onLeaveBack: () => {
-          // Hide current image when scrolling back up
+          // Hide current image when scrolling back up (push to top)
           gsap.to(solutionImagesRef.current[index], {
             clipPath: "inset(100% 0% 0% 0%)",
             duration: 0.8,
             ease: "power2.in",
           });
+          
+          // Reveal the previous image
+          if (index > 0) {
+            gsap.to(solutionImagesRef.current[index - 1], {
+              clipPath: "inset(0% 0% 0% 0%)",
+              duration: 0.8,
+              ease: "power2.out",
+            });
+          }
         },
       });
     });
@@ -109,11 +127,11 @@ export default function EmailSolutions() {
   return (
     <section className="py-16 xl:px-0 container text-gray-900">
       {/* Top Header Section */}
-      <div className="flex flex-col md:flex-row md:justify-between md:items-end gap-4 border-b border-gray-100 pb-10 mb-16">
+      <div className=" border-gray-100 pb-10 mb-16">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 max-w-xl">
           Choose Your Email Solution Plan
         </h2>
-        <p className="text-sm md:text-base text-gray-500 max-w-xs md:text-right leading-relaxed">
+        <p className="text-sm md:text-lg text-[#393939]  mt-4 leading-relaxed">
           Tailored Plans to Elevate and Empower Every Aspect of Your Online
           Presence
         </p>
@@ -193,50 +211,53 @@ export default function EmailSolutions() {
 
         {/* Right Column: Stacked Images with ClipPath Reveal */}
         <div className="hidden lg:block lg:col-span-6 h-full relative">
-        
-<div className=" mx-auto max-w-2xl px-10 sticky top-20">
-  <div className="relative overflow-hidden rounded-t-3xl bg-zinc-950 p-3">
-    <div className="absolute inset-x-0 top-0 flex items-center justify-center">
-      <div
-        className="flex h-6 w-20 items-center justify-center rounded-b-md bg-zinc-950"
-      >
-        <div
-          className="size-1.25 rounded-full bg-zinc-800 ring-2 ring-zinc-700/75"
-        ></div>
-      </div>
-    </div>
+          <div className="mx-auto max-w-2xl px-10 sticky top-20">
+            {/* Laptop Frame */}
+            <div className="relative overflow-hidden rounded-t-3xl bg-zinc-950 p-3">
+              {/* Top Notch */}
+              <div className="absolute inset-x-0 top-0 flex items-center justify-center">
+                <div className="flex h-6 w-20 items-center justify-center rounded-b-md bg-zinc-950">
+                  <div className="size-1.25 rounded-full bg-zinc-800 ring-2 ring-zinc-700/75"></div>
+                </div>
+              </div>
 
-    <div className="absolute inset-x-10 bottom-0 h-2 bg-white blur-xl"></div>
+              {/* Screen Glow */}
+              <div className="absolute inset-x-10 bottom-0 h-2 bg-white blur-xl"></div>
 
-    <div
-      className="aspect-[16/10] w-full overflow-hidden rounded-t-2xl bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500"
-    >
-      <img
-        src="https://images.unsplash.com/photo-1513346940221-6f673d962e97?q=80&w=1170&auto=format&fit=crop"
-        alt="Laptop Screen"
-        className="aspect-16/10 w-full object-cover"
-      />
-    </div>
-  </div>
+              {/* Stacked Images Container */}
+              <div className="aspect-16/10 w-full overflow-hidden rounded-t-2xl relative">
+                {solutions.map((solution, index) => (
+                  <div
+                    key={solution.id}
+                    ref={(el) => (solutionImagesRef.current[index] = el)}
+                    className="absolute inset-0 w-full h-full"
+                    style={{
+                      clipPath: index === 0 ? "inset(0% 0% 0% 0%)" : "inset(100% 0% 0% 0%)",
+                      zIndex: index + 1,
+                    }}
+                  >
+                    <Image
+                      src={solution.image}
+                      alt={solution.title}
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
 
-  <div className="-mx-10 pb-1">
-    <div
-      className="relative h-4 w-full rounded-b-2xl bg-linear-to-r from-zinc-800 via-zinc-950 to-zinc-800"
-    >
-      <div className="absolute inset-0 flex items-start justify-center">
-        <div
-          className="h-1.75 w-20 rounded-b-md border-x border-b border-zinc-600/25 bg-linear-to-r from-zinc-800 via-zinc-700 to-zinc-800 opacity-75"
-        ></div>
-      </div>
-      <div
-        className="absolute -bottom-1 left-8 h-1 w-10 rounded-b-full bg-zinc-900"
-      ></div>
-      <div
-        className="absolute right-8 -bottom-1 h-1 w-10 rounded-b-full bg-zinc-900"
-      ></div>
-    </div>
-  </div>
-</div>
+            {/* Laptop Base */}
+            <div className="-mx-10 pb-1">
+              <div className="relative h-4 w-full rounded-b-2xl bg-linear-to-r from-zinc-800 via-zinc-950 to-zinc-800">
+                <div className="absolute inset-0 flex items-start justify-center">
+                  <div className="h-1.75 w-20 rounded-b-md border-x border-b border-zinc-600/25 bg-linear-to-r from-zinc-800 via-zinc-700 to-zinc-800 opacity-75"></div>
+                </div>
+                <div className="absolute -bottom-1 left-8 h-1 w-10 rounded-b-full bg-zinc-900"></div>
+                <div className="absolute right-8 -bottom-1 h-1 w-10 rounded-b-full bg-zinc-900"></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

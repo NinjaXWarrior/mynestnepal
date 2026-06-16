@@ -13,17 +13,17 @@ gsap.registerPlugin(MotionPathPlugin);
 // Updated with MS Defender configurations while maintaining the new optimized component structure
 const CONFIG = {
   pageText: {
-    heading: "Find The Right MS Defender Plan in Nepal",
-    subtitle: "AI-Powered Security That’s Simple and Cost-Effective",
+    heading: "Choose the Right Defender Plan with Nest Nepal",
     billedText: "All plans billed monthly",
     rateNote: "user/month",
     pricePrefix: "You pay Rs.",
     buyButton: "Buy Now",
     iconAlt: "MS Defender feature icon",
+    desc:"Select the right Defender license to turn data into useful business intelligence."
   },
   plansContent: {
     defenderPro: {
-      title: "Microsoft Defender for Office 365",
+      title: "Microsoft Defender Business Pro",
       description: "Standalone Device Protection",
       oldPriceLabel: "रु. 320",
       badgeLabel: "30 Days",
@@ -38,7 +38,7 @@ const CONFIG = {
       link: "https://myaccount.nestwebhost.com/store/microsoft-office-365/microsoft-defender-for-office-365-plan-1",
     },
     defenderPremium: {
-      title: "Microsoft Defender for Office 365",
+      title: "Microsoft Defender Business Premium",
       description: "License To Access Enterprise-Scale Features.",
       oldPriceLabel: "रु. 760",
       badgeLabel: "30 Days",
@@ -103,12 +103,12 @@ const Plans = () => {
             >
               {CONFIG.pageText.heading}
             </h2>
-            <h3 className="text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-[750px] sm:mt-2">
-              {CONFIG.pageText.subtitle}
-            </h3>
+            <p className="text-center text-[#424B57] font-normal text-sm sm:text-base leading-6 md:text-lg max-w-[750px] ">
+              {CONFIG.pageText.desc}
+            </p>
           </div>
-          <div className="bg-[#F8F9FA] pt-3 p-5 rounded-[36px]">
-            <div className="justify-between flex flex-row items-center py-2 px-1">
+          <div className=" rounded-[36px] max-w-6xl mx-auto mt-4">
+            {/* <div className="justify-between flex flex-row items-center py-2 px-1">
               <div className="flex flex-wrap items-center gap-3">
                 {CONFIG.featureIcons.map((item) => (
                   <Image
@@ -124,7 +124,7 @@ const Plans = () => {
               <p className="text-sm my-auto text-gray-600">
                 {CONFIG.pageText.billedText}
               </p>
-            </div>
+            </div> */}
             <div className="rounded-[24px] border border-white/50 bg-white p-4 shadow-[0_20px_80px_rgba(15,23,42,0.08)] sm:p-6 lg:p-8 divide-y lg:divide-y-0 lg:divide-x divide-slate-200 flex flex-col lg:flex-row relative">
               {Object.entries(CONFIG.plansContent).map(([key, content]) => (
                 <div
@@ -134,7 +134,7 @@ const Plans = () => {
                   <div className="flex items-center gap-3">
                     <DefenderIcon />
                     <div>
-                      <h3 className="font-semibold text-[18px] sm:text-[28px] leading-tight text-slate-900">
+                      <h3 className="font-semibold text-[18px] sm:text-[28px] leading-tight text-slate-900 max-w-sm">
                         {content.title}
                       </h3>
                       <p className="font-medium text-sm sm:text-base text-slate-500">

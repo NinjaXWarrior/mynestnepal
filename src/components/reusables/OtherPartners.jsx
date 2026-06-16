@@ -1,9 +1,8 @@
 "use client";
 
-import React, { useEffect, useCallback } from 'react'
+import React, { useCallback } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowUpRight } from 'lucide-react'
 import useEmblaCarousel from 'embla-carousel-react'
 import AutoScroll from 'embla-carousel-auto-scroll'
 
@@ -19,7 +18,6 @@ const partnersLogos = [
 const tripledLogos = [...partnersLogos, ...partnersLogos, ...partnersLogos]
 
 export default function OtherPartners({
-    cardClassName = "bg-[#F7F7F7]"
 }) {
     const [emblaRef, emblaApi] = useEmblaCarousel(
         {
@@ -29,7 +27,7 @@ export default function OtherPartners({
         [
             AutoScroll({
                 speed: 2,
-                stopOnInteraction: true,   // allows drag to take control
+                stopOnInteraction: false,  // Changed to false - auto-resumes after interaction
                 stopOnMouseEnter: false,   // we handle this manually
             })
         ]
@@ -39,38 +37,34 @@ export default function OtherPartners({
         return emblaApi?.plugins()?.autoScroll;
     }, [emblaApi]);
 
-    useEffect(() => {
-        if (!emblaApi) return;
-
-        // Resume auto-scroll after user finishes dragging
-        const onPointerUp = () => {
-            getAutoScroll()?.play();
-        };
-
-        emblaApi.on('pointerUp', onPointerUp);
-
-        return () => {
-            emblaApi.off('pointerUp', onPointerUp);
-        };
-    }, [emblaApi, getAutoScroll]);
-
-    const handleMouseEnter = () => getAutoScroll()?.stop();
-    const handleMouseLeave = () => getAutoScroll()?.play();
+    const handleMouseEnter = () => {
+        const autoScroll = getAutoScroll();
+        if (autoScroll) {
+            autoScroll.stop();
+        }
+    };
+    
+    const handleMouseLeave = () => {
+        const autoScroll = getAutoScroll();
+        if (autoScroll) {
+            autoScroll.play();
+        }
+    };
 
     return (
-        <section className='pb-16 w-full overflow-hidden px-4 md:px-0'>
-            <h2 className='text-center mb-10 text-2xl md:text-3xl font-bold text-slate-800'>
+        <section className='pb-8 w-full overflow-hidden px-4 md:px-0'>
+            <h2 className='text-center  text-2xl md:text-3xl font-bold text-slate-800'>
                 Checkout Our Other Partners
             </h2>
 
             {/* 1. MOBILE LAYOUT */}
-            <div className="grid grid-cols-2 gap-6 md:hidden max-w-md mx-auto">
+            <div className="grid grid-cols-2  md:hidden max-w-md mx-auto">
                 {partnersLogos.map((partner) => (
                     <Link
                         key={`mobile-${partner.id}`}
                         href={partner.link}
 
-                        className={`relative flex flex-col items-center justify-center bg-[#F7F7F7] rounded-md  border border-slate-100 px-3 py-5 transition-all duration-300 active:scale-95 ${cardClassName}`}
+                        className={`relative flex flex-col items-center justify-center   border-slate-100 px-3 py-5 transition-all duration-300 active:scale-95 `}
                     >
                         <div className='relative w-full min-h-10 p-1'>
                             <Image
@@ -94,7 +88,7 @@ export default function OtherPartners({
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}
                 >
-                    <div className="flex gap-6 pl-6">
+                    <div className="flex  pl-6">
                         {tripledLogos.map((partner, index) => (
                             <div
                                 key={`desktop-${partner.id}-${index}`}
@@ -102,9 +96,9 @@ export default function OtherPartners({
                             >
                                 <Link
                                     href={partner.link}
-                                    className={`relative flex items-center justify-center group  rounded-xl p-6 border border-slate-100 py-12 group hover:shadow-md hover:border-slate-200 block w-full ${cardClassName}`}
+                                    className={`relative flex items-center justify-center group  rounded-xl p-6  border-slate-100 py-12 group  hover:border-slate-200 block w-full hover:scale-105 transition-all duration-300 active:scale-95 `}
                                 >
-                                    <ArrowUpRight className='absolute top-3 hidden group-hover:block transition-all duration-200 right-3   group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-200 w-5 h-5' />
+                   
                                     <div className='relative w-full h-14 p-2'>
                                         <Image
                                             src={partner.logoSrc}

@@ -26,21 +26,22 @@ function RightLeft(props) {
           setActiveTab={setActiveTab}
         />
       </Suspense>
-      <div className="flex flex-col-reverse lg:flex-row justify-around gap-8 lg:items-center w-full">
+      <div className=" grid lg:grid-cols-2 justify-around gap-8 lg:items-center h-full w-full">
         
         {/* Left Side: Dynamic Image Shell */}
-        <div className={`right-image relative w-full lg:w-[50%] max-w-[600px] ${props.imageContainerClass || ""} mx-auto lg:mx-0`}>
+        <div className={`right-image relative w-full   h-full! flex! justify-center items-center  ${props.imageContainerClass} mx-auto lg:mx-0`}>
           <Image
             width={1100}
             height={900}
             src={props.image}
-            className="rounded-2xl w-full h-auto object-contain"
+            /* Added h-auto and w-full to dynamically scale the asset without layout overflow */
+            className="rounded-2xl w-full lg:p-4 h-auto object-contain"
             alt={props.alt}
             loading="lazy"
           />
           {props.iconsrc && (
             <div
-              className="absolute -right-2 md:-right-12 -bottom-2 md:bottom-20 rounded-[16px] bg-white z-10 xl:min-w-[160px] xl:min-h-[160px] lg:min-w-[140px] lg:min-h-[140px] min-w-[120px] min-h-[120px] flex items-center justify-center"
+              className="absolute -right-2 md:-right-12 -bottom-2 md:bottom-20 rounded-[16px]  z-10 xl:min-w-[160px] xl:min-h-[160px] lg:min-w-[140px] lg:min-h-[140px] min-w-[120px] min-h-[120px] flex items-center justify-center"
               style={{ boxShadow: "15px 17px 49px 0px #0000001A" }}
             >
               <Image
@@ -55,7 +56,7 @@ function RightLeft(props) {
         </div>
         
         {/* Right Side: Copywriting Engine */}
-        <div className="mt-6 lg:mt-0 left-text w-full lg:w-[50%] flex flex-col justify-center items-start">
+        <div className="mt-6 lg:mt-0 left-text w-full  flex flex-col justify-center items-start">
           {props.subtitle && (
             <div
               className={cn(

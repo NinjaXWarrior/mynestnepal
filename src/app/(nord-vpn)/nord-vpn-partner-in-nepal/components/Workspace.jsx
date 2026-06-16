@@ -13,7 +13,7 @@ function Optimize() {
     </svg>
   );
   return (
-    <div className="py-12 bg-white">
+    <div className=" bg-white">
       <RightLeft
         title="Complete Online Protection for Every Device"
         image="/revamp/nord-vpn/data_leaks.png"

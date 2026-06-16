@@ -22,7 +22,7 @@ export default function LTSC() {
   const { features } = featureData;
 
   return (
-    <section className="py-12 md:py-20 flex items-center justify-center">
+    <section className="py-12 lg flex items-center justify-center">
       <div className="container w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
 
         {/* Left Content Column */}

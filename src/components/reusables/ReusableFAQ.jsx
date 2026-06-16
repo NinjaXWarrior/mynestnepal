@@ -7,28 +7,17 @@ import { cn } from "@/lib/utils";
 
 // ─── Accordion (internal) ────────────────────────────────────────────────────
 
-const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "text-black", element, imageBg="bg-white/20" }) => {
+const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "text-black", element, imageBg="bg-white/20",tabBorder = " divide-gray-300/30"}) => {
   const [openIndex, setOpenIndex] = useState(0);
   const imageContainerRef = useRef(null);
+  const imageRefs = useRef([]);
   const contentRefs = useRef([]);
   const barRefs = useRef([]);
   const rowRefs = useRef([]);
   const prevIndexRef = useRef(0);
   const autoRotateTimerRef = useRef(null);
 
-  const animateBarToRowHeight = useCallback(
-    (barEl, rowEl) => {
-      if (!barEl || !rowEl) return;
-      const rowHeight = rowEl.getBoundingClientRect().height;
-      gsap.to(barEl, {
-        height: rowHeight,
-        backgroundColor: activeBarColor,
-        duration: 0.3,
-        ease: "power2.inOut",
-      });
-    },
-    [activeBarColor]
-  );
+
 
   const toggleAccordion = useCallback(
     (index, resetTimer = true) => {
@@ -39,19 +28,45 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
         gsap.to(currentContent, {
           height: 0,
           opacity: 0,
-          duration: 0.3,
-          ease: "power2.inOut",
+          duration: 0.6,
+          ease: "power3.inOut",
           onComplete: () => gsap.set(currentContent, { display: "none" }),
         });
       }
 
-      const prevBar = barRefs.current[openIndex];
-      if (prevBar) {
-        gsap.to(prevBar, {
-          height: 20,
-          backgroundColor: "transparent",
-          duration: 0.3,
-          ease: "power2.inOut",
+      // Reset ALL bars first to ensure only one is active
+      barRefs.current.forEach((bar, i) => {
+        if (bar && i !== index) {
+          gsap.to(bar, {
+            height: 20,
+            backgroundColor: "transparent",
+            duration: 0.6,
+            ease: "power3.inOut",
+          });
+        }
+      });
+
+      const currentImage = imageRefs.current[openIndex];
+      const nextImage = imageRefs.current[index];
+
+      // Set z-index: current image needs to be on TOP to slide over the next one
+      if (currentImage) {
+        gsap.set(currentImage, { zIndex: 20 }); // Put current on top
+      }
+      if (nextImage) {
+        gsap.set(nextImage, { zIndex: 10, x: "0%" }); // Next image ready underneath
+      }
+
+      // Slide the CURRENT (top) image to the right
+      if (currentImage) {
+        gsap.to(currentImage, {
+          x: "100%",
+          duration: 0.6,
+          ease: "linear",
+          onComplete: () => {
+            // Reset position and move to back of stack after animation
+            gsap.set(currentImage, { x: "0%", zIndex: 1 });
+          }
         });
       }
 
@@ -62,21 +77,13 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
           height: "auto",
           opacity: 1,
           duration: 0.3,
-          ease: "power2.inOut",
-          onComplete: () =>
-            animateBarToRowHeight(barRefs.current[index], rowRefs.current[index]),
+          ease: "linear",
+          delay: 0.1,
+ 
         });
       }
 
-      const nextBar = barRefs.current[index];
-      if (nextBar) {
-        gsap.to(nextBar, {
-          height: 80,
-          backgroundColor: activeBarColor,
-          duration: 0.3,
-          ease: "power2.inOut",
-        });
-      }
+
 
       setOpenIndex(index);
 
@@ -88,7 +95,7 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
         startAutoRotate();
       }
     },
-    [openIndex, animateBarToRowHeight, activeBarColor]
+    [openIndex, activeBarColor]
   );
 
   // Auto-rotate function
@@ -108,11 +115,7 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
   // Image slide-in on tab change
   useEffect(() => {
     if (prevIndexRef.current !== openIndex && prevIndexRef.current !== null) {
-      gsap.fromTo(
-        imageContainerRef.current,
-        { x: -50, opacity: 0 },
-        { x: 0, opacity: 1, duration: 0.9, ease: "power2.out" }
-      );
+      // Image animations are now handled in toggleAccordion for better control
     }
     prevIndexRef.current = openIndex;
   }, [openIndex]);
@@ -134,6 +137,12 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
         gsap.set(el, { height: 20, backgroundColor: "transparent" });
       }
     });
+    // Initialize all images stacked with full opacity - proper z-index ordering
+    imageRefs.current.forEach((el, i) => {
+      if (!el) return;
+      // All start at x: 0, first image on top (z-index 10)
+      gsap.set(el, { x: "0%", zIndex: i === 0 ? 10 : 1 });
+    });
   }, [activeBarColor]);
 
   // Auto-rotate effect
@@ -148,28 +157,28 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
   }, [startAutoRotate]);
 
   return (
-    <div className="flex flex-col lg:flex-row gap-6 md:gap-8 lg:gap-10  items-center">
+    <div className="flex flex-col lg:flex-row gap-6 md:gap-8 lg:gap-10 items-start justify-center lg:items-center">
       {/* LEFT — Title and Accordion list */}
       <div className={cn("flex flex-col w-full lg:w-1/2", textColor)}>
-        {element}
-        <div className="space-y-3 md:space-y-6 divide-y divide-gray-300/30">
+        <div className={`space-y-3 md:space-y-6 divide-y  ${tabBorder}`}>
           {accordionData.map((item, index) => (
             <div
               key={index}
               onClick={() => toggleAccordion(index)}
-              className="pb-5 cursor-pointer"
+              className="pb-8 cursor-pointer transition-all duration-500"
             >
-              <div className="flex items-stretch gap-5">
-                <span
-                  ref={(el) => (barRefs.current[index] = el)}
-                  className="w-0.75 rounded-full shrink-0"
-                />
+              <div className={`flex items-stretch gap-5  pl-4  `}
+              
+              style={{
+                borderLeft: openIndex === index && `3px solid ${activeBarColor}`
+              }}>
+      
                 <div className="flex-1" ref={(el) => (rowRefs.current[index] = el)}>
                   <button
-                    className="flex justify-between items-center w-full"
+                    className="flex justify-between  items-center w-full"
                     aria-expanded={openIndex === index}
                   >
-                    <h3 className={cn("text-[18px] lg:text-[22px] leading-[100%] text-left", textColor)}>
+                    <h3 className={cn("text-[18px] lg:text-[20px] leading-[100%] text-left", textColor)}>
                       {item.title}
                     </h3>
                     <span className="ml-4 shrink-0">
@@ -183,7 +192,7 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
 
                   <div
                     ref={(el) => (contentRefs.current[index] = el)}
-                    className="overflow-hidden"
+                    className="overflow-hidden  "
                     style={{ display: "none", height: 0, opacity: 0 }}
                   >
                     <p className={cn("mt-4 text-[14px] md:text-base leading-[130%] max-w-xl pr-5", textColor)}>
@@ -197,20 +206,29 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
         </div>
       </div>
 
-      {/* RIGHT — Image */}
-      <div className={`flex ${imageBg} sm:rounded-xl overflow-hidden sm:py-16 justify-center items-center w-full lg:w-1/2 lg:sticky md:top-8`}>
+      {/* RIGHT — Image Stack */}
+      <div className={`flex ${imageBg} sm:rounded-xl overflow-hidden  justify-center items-center w-full lg:w-1/2 lg:sticky md:top-8`}>
         <div
           ref={imageContainerRef}
-          className="relative w-full  aspect-video lg:aspect-auto h-full lg:min-h-70 2xl:min-h-90  "
+          className="relative w-full min-h-100   rounded-xl overflow-hidden "
         >
-          <Image
-            src={accordionData[openIndex].image}
-            alt={accordionData[openIndex].title}
-            fill
-            className="h-full w-full! object-cover object-left  drop-shadow-2xl drop-shadow-black/5 sm:p-2! 2xl:p-6! lg:py-0! 2xl:py-0!"
-            sizes="(max-width: 768px) 100vw, 50vw"
-            priority
-          />
+          {/* Render all images stacked on top of each other */}
+          {accordionData.map((item, index) => (
+            <div
+              key={index}
+              ref={(el) => (imageRefs.current[index] = el)}
+              className="absolute inset-0 w-full  min-h-52!"
+            >
+              <Image
+                src={item.image}
+                alt={item.title}
+              fill
+                className="h-full w-full object-cover object-left   min-h-52"
+                sizes="(max-width: 768px) 100vw, 50vw"
+                priority={index === 0}
+              />
+            </div>
+          ))}
         </div>
       </div>
     </div>
@@ -325,19 +343,30 @@ const AccordionSection = ({
   badgeClassName = "",
   className = "",
   textColor = "text-black",
-  imageBg
+  imageBg,
+  minHeight="min-h-100",
+  tabelBorder
 }) => {
   const [activeTab, setActiveTab] = useState(0);
   const hasTabs = tabsData.length > 1;
 
   return (
     <section
-      className={cn("relative container  sm:mx-auto rounded-none!  sm:rounded-[50px]! my-12 overflow-hidden ", textColor, className)}
+      className={cn("relative container  sm:mx-auto rounded-none!  sm:rounded-[30px]! my-12 overflow-hidden ", textColor, className)}
     >
       {background && <SectionBackground background={background} />}
 
       <div className={` ${background && "p-4 py-12 sm:p-8 lg:p-12 md:pb-20"} relative z-30`}>
-
+              <div className="pb-10">
+                {badge && (
+                  <span
+                    className={cn("bg-white/20 px-4 py-1.5 rounded-full text-sm", badgeClassName, textColor)}
+                  >
+                    {badge}
+                  </span>
+                )}
+                <h2 className={cn("mt-6! lg:leading-tight!", textColor)}>{title}</h2>
+              </div>
 
         {/* Tabs (only rendered when there are multiple tab groups) */}
         {hasTabs && (
@@ -357,18 +386,8 @@ const AccordionSection = ({
             activeBarColor={activeBarColor}
             textColor={textColor}
             imageBg={imageBg}
-            element={<>
-              <div className="pb-10">
-                {badge && (
-                  <span
-                    className={cn("bg-white/20 px-4 py-1.5 rounded-full text-sm", badgeClassName, textColor)}
-                  >
-                    {badge}
-                  </span>
-                )}
-                <h2 className={cn("mt-6! lg:leading-tight!", textColor)}>{title}</h2>
-              </div>
-            </>}
+            tabBorder={tabelBorder}
+            minHeight={minHeight}
           />
         )}
       </div>

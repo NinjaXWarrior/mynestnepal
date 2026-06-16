@@ -46,7 +46,7 @@ export default function MicrosftFeatures() {
     <section className="container mx-auto py-12 sm:py-16 flex justify-center items-center">
       <div className="bg-white w-full rounded-2xl border border-gray-200/80 p-5 py-8 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
         {/* Left Side: Dark Violet Banner Promo Panel */}
-        <div className="lg:col-span-5 relative overflow-hidden rounded-xl p-6 sm:p-8 flex flex-col items-center justify-center min-h-[300px] sm:min-h-[350px] text-center group border border-[#5B1BB8]/40">
+        <div className="lg:col-span-5 relative overflow-hidden rounded-xl p-6 sm:p-8 flex flex-col items-center justify-center min-h-[300px] sm:min-h-[350px] text-center group ">
           <div className="absolute inset-0">
             <div className="h-full w-full relative">
               <Image

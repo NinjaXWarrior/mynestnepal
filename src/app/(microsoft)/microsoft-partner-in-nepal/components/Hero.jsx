@@ -81,7 +81,7 @@ function Hero() {
                   className="flex-1 sm:flex-initial"
                   rel="noopener noreferrer"
                 >
-                  <HoverButton className="bg-[#0067B8] hover:bg-[#0067B8]/90 text-white font-semibold rounded-lg transition text-center text-sm px-4 py-2.5 w-full whitespace-nowrap">
+                  <HoverButton className="bg-[#0067FF] hover:bg-[#0067B8]/90 text-white font-semibold rounded-lg transition text-center text-sm px-4 py-2.5 w-full whitespace-nowrap">
                     View all our products
                   </HoverButton>
                 </a>
@@ -90,7 +90,7 @@ function Hero() {
                   variant="outline"
                   onClick={() => setIsModalOpen(true)}
                   aria-label="Get a quotation"
-                  className="flex-1 sm:flex-initial text-[#0067B8] font-semibold rounded-lg border border-[#0067B8] transition text-sm flex items-center justify-center gap-2 px-4 py-2.5 whitespace-nowrap"
+                  className="flex-1 sm:flex-initial text-[#0067FF] font-semibold rounded-lg border border-[#0067FF] transition text-sm flex items-center justify-center gap-2 px-4 py-2.5 whitespace-nowrap"
                 >
                   <span className="flex items-center justify-center gap-2">
                     <span>Get a quotation</span>

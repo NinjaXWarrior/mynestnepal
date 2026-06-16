@@ -246,12 +246,11 @@ export default function HeroSection() {
               </span>
 
               <h1 className=" tracking-tight ">
-               Nepal's Leading Zoom Partner - Secure Business Communication 
+              Nepal's Leading Zoom Partner - Secure Business Communication
               </h1>
 
               <p className="text-slate-200  text-base md:text-lg leading-relaxed max-w-xl">
-               Nest Nepal is an authorized Zoom partner, making your business communication easy. We manage your full platform setup, licensing, and local support.
-              </p>
+As an authorized Zoom partner, Nest Nepal simplifies business communication by providing end-to-end platform setup, licensing services, and 24/7 local support.               </p>
 
               <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
                 <a href="/zoom/#plans" className="w-full sm:w-auto">

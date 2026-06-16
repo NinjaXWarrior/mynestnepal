@@ -1,3 +1,4 @@
+import PeoplesChoice from "@/components/home/PeoplesChoice";
 import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
@@ -13,8 +14,6 @@ import Plan from "./components/Plan";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import SmartCopilot from "./components/SmartCopilot";
-import Solutions from "./components/Solutions";
-import PeoplesChoice from "@/components/home/PeoplesChoice";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -57,8 +56,8 @@ function page() {
         <PeoplesChoice />
         <Why />
         <FAQ />
-      </div>
       <Footer />
+      </div>
     </main>
   );
 }

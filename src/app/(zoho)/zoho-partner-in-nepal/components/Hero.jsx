@@ -1,111 +1,52 @@
-"use client";
-
-import Image from "next/image";
-import Link from "next/link";
-import React, { useState } from "react";
-import Modal from "@/components/reusables/Modal";
-import Button from "@/components/reusables/Button";
+import Image from 'next/image';
+import Link from 'next/link';
+import React from 'react';
 
 export default function ZohoHeroSection() {
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("default");
   const productIcons = [
     {
-      name: "CRM",
-      color: "text-blue-600",
-      path: "M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101",
-      icon: (
-        <svg
-          width="44"
-          height="44"
-          viewBox="0 0 44 44"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <g clipPath="url(#clip0_57075_15960)">
-            <path
-              d="M29.2491 35.2985C25.7853 35.2985 22.522 33.916 20.0605 31.4063L12.8666 23.9936C12.0289 23.1304 11.5693 21.9825 11.5735 20.7623C11.5778 19.5421 12.0432 18.3972 12.8852 17.5399C14.6063 15.7871 17.4 15.7959 19.1112 17.5591L25.6994 24.3477C26.4712 25.143 27.7299 25.1459 28.5045 24.3551C28.884 23.9685 29.0931 23.4536 29.0945 22.9032C29.0959 22.3543 28.8897 21.8365 28.5117 21.4484L21.3278 14.0461C19.3202 11.9996 16.654 10.8723 13.8274 10.8812C10.9435 10.8886 8.25149 12.0557 6.24681 14.167C4.23926 16.2814 3.16532 19.0833 3.2226 22.0563C3.33572 27.9744 8.10401 32.7903 13.8517 32.7903C14.8798 32.7903 15.8951 32.6398 16.8702 32.3432C17.5146 32.147 18.1919 32.5261 18.3809 33.1901C18.5713 33.8541 18.2033 34.5519 17.559 34.7482C16.3604 35.1126 15.1132 35.2985 13.8517 35.2985C6.78807 35.2985 0.928665 29.3805 0.789769 22.1065C0.719605 18.4547 2.03983 15.0125 4.50703 12.4142C6.97279 9.8174 10.2805 8.38178 13.8217 8.3744C17.2797 8.36555 20.5717 9.74805 23.0418 12.2667L30.2329 19.6764C31.0705 20.541 31.5316 21.6889 31.5288 22.9106C31.5259 24.1323 31.0591 25.2787 30.2171 26.1374C28.4931 27.8947 25.6951 27.8873 23.9797 26.1197L17.3914 19.3311C16.6225 18.5388 15.3696 18.5359 14.5963 19.3223C14.2183 19.7074 14.0092 20.2208 14.0078 20.7697C14.0064 21.3171 14.2126 21.8335 14.5877 22.2201L21.7745 29.6269C23.7749 31.666 26.4311 32.7917 29.2491 32.7917C35.1057 32.7917 39.8754 27.8829 39.8811 21.8483C39.884 18.9239 38.7786 16.1707 36.7681 14.0962C34.7577 12.0217 32.0872 10.8797 29.2491 10.8797C28.3442 10.8797 27.4464 10.9963 26.5786 11.2279C26.4526 11.2619 26.3266 11.2973 26.202 11.3356C25.5577 11.5334 24.8804 11.1556 24.6885 10.4932C24.4966 9.8292 24.8632 9.13131 25.5061 8.9336C25.6593 8.88638 25.814 8.84212 25.9686 8.80081C27.034 8.51752 28.138 8.37292 29.2477 8.37292C32.7359 8.37292 36.0178 9.77608 38.4879 12.3242C40.9579 14.8723 42.3168 18.2555 42.3125 21.8497C42.3054 29.2654 36.4431 35.297 29.2477 35.297L29.2491 35.2985Z"
-              fill="#006EB9"
-            />
-          </g>
-          <defs>
-            <clipPath id="clip0_57075_15960">
-              <rect width="43.6735" height="43.6735" fill="white" />
-            </clipPath>
-          </defs>
-        </svg>
-      ),
-      link: "/zoho-crm/",
+      name: "CRM", color: "text-blue-600", path: "M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101", icon: (<svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g clip-path="url(#clip0_57075_15960)">
+          <path d="M29.2491 35.2985C25.7853 35.2985 22.522 33.916 20.0605 31.4063L12.8666 23.9936C12.0289 23.1304 11.5693 21.9825 11.5735 20.7623C11.5778 19.5421 12.0432 18.3972 12.8852 17.5399C14.6063 15.7871 17.4 15.7959 19.1112 17.5591L25.6994 24.3477C26.4712 25.143 27.7299 25.1459 28.5045 24.3551C28.884 23.9685 29.0931 23.4536 29.0945 22.9032C29.0959 22.3543 28.8897 21.8365 28.5117 21.4484L21.3278 14.0461C19.3202 11.9996 16.654 10.8723 13.8274 10.8812C10.9435 10.8886 8.25149 12.0557 6.24681 14.167C4.23926 16.2814 3.16532 19.0833 3.2226 22.0563C3.33572 27.9744 8.10401 32.7903 13.8517 32.7903C14.8798 32.7903 15.8951 32.6398 16.8702 32.3432C17.5146 32.147 18.1919 32.5261 18.3809 33.1901C18.5713 33.8541 18.2033 34.5519 17.559 34.7482C16.3604 35.1126 15.1132 35.2985 13.8517 35.2985C6.78807 35.2985 0.928665 29.3805 0.789769 22.1065C0.719605 18.4547 2.03983 15.0125 4.50703 12.4142C6.97279 9.8174 10.2805 8.38178 13.8217 8.3744C17.2797 8.36555 20.5717 9.74805 23.0418 12.2667L30.2329 19.6764C31.0705 20.541 31.5316 21.6889 31.5288 22.9106C31.5259 24.1323 31.0591 25.2787 30.2171 26.1374C28.4931 27.8947 25.6951 27.8873 23.9797 26.1197L17.3914 19.3311C16.6225 18.5388 15.3696 18.5359 14.5963 19.3223C14.2183 19.7074 14.0092 20.2208 14.0078 20.7697C14.0064 21.3171 14.2126 21.8335 14.5877 22.2201L21.7745 29.6269C23.7749 31.666 26.4311 32.7917 29.2491 32.7917C35.1057 32.7917 39.8754 27.8829 39.8811 21.8483C39.884 18.9239 38.7786 16.1707 36.7681 14.0962C34.7577 12.0217 32.0872 10.8797 29.2491 10.8797C28.3442 10.8797 27.4464 10.9963 26.5786 11.2279C26.4526 11.2619 26.3266 11.2973 26.202 11.3356C25.5577 11.5334 24.8804 11.1556 24.6885 10.4932C24.4966 9.8292 24.8632 9.13131 25.5061 8.9336C25.6593 8.88638 25.814 8.84212 25.9686 8.80081C27.034 8.51752 28.138 8.37292 29.2477 8.37292C32.7359 8.37292 36.0178 9.77608 38.4879 12.3242C40.9579 14.8723 42.3168 18.2555 42.3125 21.8497C42.3054 29.2654 36.4431 35.297 29.2477 35.297L29.2491 35.2985Z" fill="#006EB9" />
+        </g>
+        <defs>
+          <clipPath id="clip0_57075_15960">
+            <rect width="43.6735" height="43.6735" fill="white" />
+          </clipPath>
+        </defs>
+      </svg>),
+      link:"/zoho-crm/"
     },
     {
-      name: "Mail",
-      color: "text-sky-500",
-      path: "M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z",
-      icon: (
-        <svg
-          width="36"
-          height="36"
-          viewBox="0 0 36 36"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <g clipPath="url(#clip0_57075_15973)">
-            <path
-              d="M28.0569 23.9751C27.4967 23.9751 27.0438 23.5164 27.0438 22.949V17.3718C27.0438 16.7923 26.579 16.3215 26.0069 16.3215H9.8453C9.27321 16.3215 8.80839 16.7923 8.80839 17.3718V18.5427C8.80839 19.1101 8.35548 19.5689 7.79531 19.5689C7.23513 19.5689 6.78223 19.1101 6.78223 18.5427V17.3718C6.78223 15.6696 8.15286 14.2693 9.8453 14.2693H26.0069C27.6874 14.2693 29.07 15.6576 29.07 17.3718V22.949C29.07 23.5164 28.6171 23.9751 28.0569 23.9751Z"
-              fill="#F9B21D"
-            />
-            <path
-              d="M32.1454 35.359H3.70761C2.02709 35.359 0.644531 33.9708 0.644531 32.2565V24.0718C0.644531 23.5044 1.09744 23.0457 1.65761 23.0457C2.21778 23.0457 2.67069 23.5044 2.67069 24.0718V32.2565C2.67069 32.836 3.13552 33.3068 3.70761 33.3068H32.1454C32.7174 33.3068 33.1823 32.836 33.1823 32.2565V14.8971C33.1823 14.5712 33.0392 14.2815 32.789 14.0762L18.5701 2.64414C18.1887 2.34234 17.6643 2.34234 17.2829 2.64414L3.064 14.0762C2.81371 14.2694 2.67069 14.5712 2.67069 14.8971V18.4101C2.67069 18.7964 2.88523 19.1464 3.21895 19.3396L17.4378 27.0053C17.7477 27.1743 18.1053 27.1743 18.4151 27.0053L27.5805 22.0558C28.0692 21.7902 28.689 21.9833 28.9512 22.4783C29.2134 22.9732 29.0227 23.601 28.534 23.8666L19.3686 28.816C18.4628 29.2989 17.3901 29.2989 16.4963 28.816L2.26546 21.1383C1.2643 20.5951 0.644531 19.5448 0.644531 18.398V14.8851C0.644531 13.9314 1.0736 13.0501 1.80063 12.4586L16.0195 1.03858C16.5558 0.603987 17.2352 0.362549 17.9265 0.362549C18.6178 0.362549 19.2852 0.603987 19.8335 1.03858L34.0523 12.4707C34.7913 13.0622 35.2084 13.9435 35.2084 14.8971V32.2686C35.2084 33.9708 33.8378 35.359 32.1454 35.359Z"
-              fill="#226DB4"
-            />
-          </g>
-          <defs>
-            <clipPath id="clip0_57075_15973">
-              <rect width="35.7329" height="35.7329" fill="white" />
-            </clipPath>
-          </defs>
-        </svg>
-      ),
-      link: "/zoho-mail/",
+      name: "Mail", color: "text-sky-500", path: "M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z", icon: (<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g clip-path="url(#clip0_57075_15973)">
+          <path d="M28.0569 23.9751C27.4967 23.9751 27.0438 23.5164 27.0438 22.949V17.3718C27.0438 16.7923 26.579 16.3215 26.0069 16.3215H9.8453C9.27321 16.3215 8.80839 16.7923 8.80839 17.3718V18.5427C8.80839 19.1101 8.35548 19.5689 7.79531 19.5689C7.23513 19.5689 6.78223 19.1101 6.78223 18.5427V17.3718C6.78223 15.6696 8.15286 14.2693 9.8453 14.2693H26.0069C27.6874 14.2693 29.07 15.6576 29.07 17.3718V22.949C29.07 23.5164 28.6171 23.9751 28.0569 23.9751Z" fill="#F9B21D" />
+          <path d="M32.1454 35.359H3.70761C2.02709 35.359 0.644531 33.9708 0.644531 32.2565V24.0718C0.644531 23.5044 1.09744 23.0457 1.65761 23.0457C2.21778 23.0457 2.67069 23.5044 2.67069 24.0718V32.2565C2.67069 32.836 3.13552 33.3068 3.70761 33.3068H32.1454C32.7174 33.3068 33.1823 32.836 33.1823 32.2565V14.8971C33.1823 14.5712 33.0392 14.2815 32.789 14.0762L18.5701 2.64414C18.1887 2.34234 17.6643 2.34234 17.2829 2.64414L3.064 14.0762C2.81371 14.2694 2.67069 14.5712 2.67069 14.8971V18.4101C2.67069 18.7964 2.88523 19.1464 3.21895 19.3396L17.4378 27.0053C17.7477 27.1743 18.1053 27.1743 18.4151 27.0053L27.5805 22.0558C28.0692 21.7902 28.689 21.9833 28.9512 22.4783C29.2134 22.9732 29.0227 23.601 28.534 23.8666L19.3686 28.816C18.4628 29.2989 17.3901 29.2989 16.4963 28.816L2.26546 21.1383C1.2643 20.5951 0.644531 19.5448 0.644531 18.398V14.8851C0.644531 13.9314 1.0736 13.0501 1.80063 12.4586L16.0195 1.03858C16.5558 0.603987 17.2352 0.362549 17.9265 0.362549C18.6178 0.362549 19.2852 0.603987 19.8335 1.03858L34.0523 12.4707C34.7913 13.0622 35.2084 13.9435 35.2084 14.8971V32.2686C35.2084 33.9708 33.8378 35.359 32.1454 35.359Z" fill="#226DB4" />
+        </g>
+        <defs>
+          <clipPath id="clip0_57075_15973">
+            <rect width="35.7329" height="35.7329" fill="white" />
+          </clipPath>
+        </defs>
+      </svg>),
+      link:"/zoho-mail/"
     },
     {
-      name: "Zepto",
-      color: "text-blue-500",
-      path: "M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4",
-      icon: (
-        <Image
-          src="/revamp/zoho/zepto.jpg"
-          alt="Zepto Logo"
-          width={200}
-          height={200}
-          className="transition-transform duration-300 size-14   group-hover:scale-110"
-        />
-      ),
-      link: "/zoho-mail/",
+      name: "Zepto", color: "text-blue-500", path: "M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4",
+       icon: (<Image
+        src="/revamp/zoho/zepto.jpg"
+        alt="Zepto Logo"
+        width={200}
+        height={200}
+        className="transition-transform duration-300 size-14   group-hover:scale-110"
+      />),
+      link:"/zoho-mail/"
     },
     {
-      name: "Bigin",
-      color: "text-emerald-600",
-      path: "M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414",
-      icon: (
-        <svg
-          className="size-8"
-          version="1.1"
-          id="Layer_1"
-          xmlns="http://www.w3.org/2000/svg"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-          x="0px"
-          y="0px"
-          width="100%"
-          viewBox="0 0 800 800"
-          enableBackground="new 0 0 800 800"
-          xmlSpace="preserve"
-        >
-          <path
-            fill="#FFFFFF"
-            opacity="1.000000"
-            stroke="none"
-            d="
+      name: "Bigin", color: "text-emerald-600", path: "M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414", icon: <svg className="size-8" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+        width="100%" viewBox="0 0 800 800" enable-background="new 0 0 800 800" xmlSpace="preserve">
+        <path fill="#FFFFFF" opacity="1.000000" stroke="none"
+          d="
 M801.000000,290.000000 
 	C801.000000,460.666656 801.000000,630.833313 801.000000,801.000000 
 	C534.333313,801.000000 267.666656,801.000000 1.000000,801.000000 
@@ -135,13 +76,9 @@ M235.912292,410.611389
 	C88.235458,14.139355 82.430481,15.404984 77.232162,17.354347 
 	C49.121403,27.895836 37.875767,61.617939 53.602325,89.100182 
 	C114.670555,195.817200 174.959503,302.980133 235.912292,410.611389 
-z"
-          />
-          <path
-            fill="#24AE74"
-            opacity="1.000000"
-            stroke="none"
-            d="
+z"/>
+        <path fill="#24AE74" opacity="1.000000" stroke="none"
+          d="
 M235.725403,410.294250 
 	C174.959503,302.980133 114.670555,195.817200 53.602325,89.100182 
 	C37.875767,61.617939 49.121403,27.895836 77.232162,17.354347 
@@ -193,13 +130,9 @@ M180.832428,185.675476
 	C607.434204,79.600670 607.766235,78.415726 608.241821,77.249260 
 	C445.171936,77.249260 282.652161,77.249260 119.431633,77.249260 
 	C139.995697,113.587402 160.217865,149.321396 180.832428,185.675476 
-z"
-          />
-          <path
-            fill="#FFFFFF"
-            opacity="1.000000"
-            stroke="none"
-            d="
+z"/>
+        <path fill="#FFFFFF" opacity="1.000000" stroke="none"
+          d="
 M180.636230,185.365433 
 	C160.217865,149.321396 139.995697,113.587402 119.431633,77.249260 
 	C282.652161,77.249260 445.171936,77.249260 608.241821,77.249260 
@@ -228,157 +161,104 @@ M180.636230,185.365433
 	C395.867950,671.462708 395.795074,626.963684 395.917725,582.465149 
 	C395.949371,570.999695 393.129425,560.567932 387.464050,550.576233 
 	C318.518982,428.981140 249.690903,307.319672 180.636230,185.365433 
-z"
-          />
-        </svg>
-      ),
-      link: "/zoho-bigin/",
+z"/>
+      </svg>,
+      link:"/zoho-bigin/"
     },
     {
-      name: "Invoice",
-      color: "text-blue-600",
-      path: "M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5",
-      icon: (
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="40"
-          className="text-blue-600"
-          height="40"
-          viewBox="0 0 48 48"
-        >
-          <path d="M0 0h48v48H0z" fill="none" />
-          <path
-            fill="none"
-            strokeWidth={2}
-            stroke="currentColor"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            d="M10.762 42.335h21.215c5.812 0 10.523-4.712 10.523-10.523V5.665H21.292a5.26 5.26 0 0 0-5.262 5.262l-.007 5.1"
-          />
-          <path
-            fill="none"
-            strokeWidth={2}
-            stroke="currentColor"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            d="M10.762 16.027h5.261v21.046a5.264 5.264 0 0 1-5.261 5.262h0A5.264 5.264 0 0 1 5.5 37.073V21.288a5.264 5.264 0 0 1 5.262-5.261M5.5 25.391h10.523m6.414 0h13.361m-13.361 6.786h13.361M22.437 13.315h5.838v5.838h-5.838z"
-          />
-        </svg>
-      ),
-      link: "/zoho-invoice/",
+      name: "Invoice", color: "text-blue-600", path: "M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5", icon: (<svg xmlns="http://www.w3.org/2000/svg" width="40" className="text-blue-600" height="40" viewBox="0 0 48 48">
+        <path d="M0 0h48v48H0z" fill="none" />
+        <path fill="none" strokeWidth={2} stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" d="M10.762 42.335h21.215c5.812 0 10.523-4.712 10.523-10.523V5.665H21.292a5.26 5.26 0 0 0-5.262 5.262l-.007 5.1" />
+        <path fill="none" strokeWidth={2} stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" d="M10.762 16.027h5.261v21.046a5.264 5.264 0 0 1-5.261 5.262h0A5.264 5.264 0 0 1 5.5 37.073V21.288a5.264 5.264 0 0 1 5.262-5.261M5.5 25.391h10.523m6.414 0h13.361m-13.361 6.786h13.361M22.437 13.315h5.838v5.838h-5.838z" />
+      </svg>),
+      link:"/zoho-invoice/"
     },
     {
-      name: "Workplace",
-      color: "text-red-500",
-      path: "M20 7l-8-4-8 4m16 0l-8 4m8-4v10",
-      icon: (
-        <svg
-          width="32"
-          height="35"
-          viewBox="0 0 32 35"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <g clipPath="url(#clip0_57075_16001)">
-            <path
-              d="M30.6299 9.18945C30.6299 8.96645 30.5028 8.73172 30.3065 8.61435L16.3656 0.44569C16.1577 0.328325 15.9152 0.328325 15.7073 0.44569L1.76641 8.61435C1.58161 8.73172 1.43146 8.94298 1.44301 9.18945V25.5385C1.44301 25.7732 1.57006 25.9962 1.76641 26.1136L15.7073 34.294C15.8805 34.3996 16.1346 34.4231 16.3656 34.294L30.3065 26.1253C30.5144 26.008 30.6299 25.785 30.6299 25.5502V9.18945ZM16.0307 1.78366L28.6548 9.18945L21.6093 13.3207L17.486 10.9147C17.9711 10.4922 18.2829 9.87017 18.2829 9.16597C18.2829 7.89842 17.2665 6.87734 16.0307 6.87734C14.7948 6.87734 13.7784 7.91016 13.7784 9.16597C13.7784 9.87017 14.0903 10.5039 14.5869 10.9265L10.4751 13.3442L3.40651 9.20118L16.0307 1.78366ZM8.52317 20.5739C8.68487 20.48 8.85812 20.4331 9.03137 20.4331C9.38942 20.4331 9.72437 20.6209 9.92072 20.9495C10.1979 21.4424 10.0362 22.088 9.55112 22.3696C9.06602 22.6513 8.43077 22.487 8.15357 21.9941C8.01497 21.7593 7.98032 21.4776 8.04962 21.2077C8.11892 20.9378 8.29217 20.7148 8.52317 20.5739ZM16.0191 10.1988C15.4532 10.1988 14.9912 9.72933 14.9912 9.15423C14.9912 8.57914 15.4532 8.10968 16.0191 8.10968C16.5851 8.10968 17.0471 8.57914 17.0471 9.15423C17.0471 9.72933 16.5851 10.1988 16.0191 10.1988ZM16.0307 11.5954L20.2926 14.0953L16.0307 16.5952L11.7687 14.0953L16.0307 11.5954ZM16.689 17.7572L20.951 15.2573V20.257L16.689 22.7569V17.7572ZM2.74816 10.3514L9.79367 14.4826V19.3181C9.73592 19.2946 9.66662 19.2829 9.60887 19.2594C9.01982 19.1069 8.41922 19.1773 7.89947 19.4942C7.37972 19.7993 6.99857 20.2923 6.84842 20.8908C6.69827 21.4776 6.76757 22.0997 7.07942 22.6278C7.37972 23.156 7.86482 23.5433 8.45387 23.6959C8.65022 23.7545 8.84657 23.778 9.04292 23.778C9.43562 23.778 9.82832 23.6724 10.1748 23.4729C10.7754 23.1208 11.1566 22.5339 11.2605 21.8884L13.2818 23.0738C13.3857 23.1325 13.5012 23.1677 13.6052 23.1677C13.8362 23.1677 14.0556 23.0504 14.1711 22.8391C14.3559 22.5222 14.2404 22.1114 13.9286 21.9236L11.0988 20.2688V15.2573L15.3608 17.7572V32.5687L2.74816 25.1629V10.3514ZM16.689 32.5687V24.2944L21.9327 21.2194C22.1406 21.1021 22.2561 20.8791 22.2561 20.6444V14.4826L29.3016 10.3514V25.1629L16.689 32.5687Z"
-              fill="#E42527"
-            />
-          </g>
-          <defs>
-            <clipPath id="clip0_57075_16001">
-              <rect width="31.7625" height="34.7403" fill="white" />
-            </clipPath>
-          </defs>
-        </svg>
-      ),
-      link: "/zoho-workplace/",
-    },
+      name: "Workplace", color: "text-red-500", path: "M20 7l-8-4-8 4m16 0l-8 4m8-4v10", icon: (<svg width="32" height="35" viewBox="0 0 32 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g clip-path="url(#clip0_57075_16001)">
+          <path d="M30.6299 9.18945C30.6299 8.96645 30.5028 8.73172 30.3065 8.61435L16.3656 0.44569C16.1577 0.328325 15.9152 0.328325 15.7073 0.44569L1.76641 8.61435C1.58161 8.73172 1.43146 8.94298 1.44301 9.18945V25.5385C1.44301 25.7732 1.57006 25.9962 1.76641 26.1136L15.7073 34.294C15.8805 34.3996 16.1346 34.4231 16.3656 34.294L30.3065 26.1253C30.5144 26.008 30.6299 25.785 30.6299 25.5502V9.18945ZM16.0307 1.78366L28.6548 9.18945L21.6093 13.3207L17.486 10.9147C17.9711 10.4922 18.2829 9.87017 18.2829 9.16597C18.2829 7.89842 17.2665 6.87734 16.0307 6.87734C14.7948 6.87734 13.7784 7.91016 13.7784 9.16597C13.7784 9.87017 14.0903 10.5039 14.5869 10.9265L10.4751 13.3442L3.40651 9.20118L16.0307 1.78366ZM8.52317 20.5739C8.68487 20.48 8.85812 20.4331 9.03137 20.4331C9.38942 20.4331 9.72437 20.6209 9.92072 20.9495C10.1979 21.4424 10.0362 22.088 9.55112 22.3696C9.06602 22.6513 8.43077 22.487 8.15357 21.9941C8.01497 21.7593 7.98032 21.4776 8.04962 21.2077C8.11892 20.9378 8.29217 20.7148 8.52317 20.5739ZM16.0191 10.1988C15.4532 10.1988 14.9912 9.72933 14.9912 9.15423C14.9912 8.57914 15.4532 8.10968 16.0191 8.10968C16.5851 8.10968 17.0471 8.57914 17.0471 9.15423C17.0471 9.72933 16.5851 10.1988 16.0191 10.1988ZM16.0307 11.5954L20.2926 14.0953L16.0307 16.5952L11.7687 14.0953L16.0307 11.5954ZM16.689 17.7572L20.951 15.2573V20.257L16.689 22.7569V17.7572ZM2.74816 10.3514L9.79367 14.4826V19.3181C9.73592 19.2946 9.66662 19.2829 9.60887 19.2594C9.01982 19.1069 8.41922 19.1773 7.89947 19.4942C7.37972 19.7993 6.99857 20.2923 6.84842 20.8908C6.69827 21.4776 6.76757 22.0997 7.07942 22.6278C7.37972 23.156 7.86482 23.5433 8.45387 23.6959C8.65022 23.7545 8.84657 23.778 9.04292 23.778C9.43562 23.778 9.82832 23.6724 10.1748 23.4729C10.7754 23.1208 11.1566 22.5339 11.2605 21.8884L13.2818 23.0738C13.3857 23.1325 13.5012 23.1677 13.6052 23.1677C13.8362 23.1677 14.0556 23.0504 14.1711 22.8391C14.3559 22.5222 14.2404 22.1114 13.9286 21.9236L11.0988 20.2688V15.2573L15.3608 17.7572V32.5687L2.74816 25.1629V10.3514ZM16.689 32.5687V24.2944L21.9327 21.2194C22.1406 21.1021 22.2561 20.8791 22.2561 20.6444V14.4826L29.3016 10.3514V25.1629L16.689 32.5687Z" fill="#E42527" />
+        </g>
+        <defs>
+          <clipPath id="clip0_57075_16001">
+            <rect width="31.7625" height="34.7403" fill="white" />
+          </clipPath>
+        </defs>
+      </svg>),
+      link:"/zoho-workplace/"
+    }
   ];
 
   return (
-    <>
-      <Modal
-        isModalOpen={isModalOpen}
-        setIsModalOpen={setIsModalOpen}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-      />
-      <section className="relative w-full  flex items-center overflow-hidden sm:px-6 py-8 md:px-16 lg:px-24 r ">
+    <section className="relative w-full py-4 lg:py-10  flex items-center overflow-hidden ">
 
-        <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-          {/* Left Side: Content Column */}
-          <div className="lg:col-span-6 flex flex-col items-start space-y-6">
-            <span className="bg-white/60  px-4 py-1.5 rounded-full text-xs font-bold text-gray-700 border border-white/80 tracking-wide ">
-              Zoho Partners
-            </span>
-            <h1 className="text-4xl md:text-[48px] font-bold leading-[1.15] text-gray-900 tracking-tight ">
-              Nepal's Most Reliable Zoho Partner - Digital Business Transformation Solutions
-            </h1>
-            <p className="text-gray-600 text-sm md:text-base leading-relaxed max-w-xl font-normal">
-            Nest Nepal, an authorized Zoho Partner, delivers end-to-end implementation and management of Zoho applications to simplify operations, improve productivity, and connect businesses through a common Zoho ecosystem. 
-            </p>
-            {/* Action Buttons */}
-            <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
-              <a href="/zoho-crm/#plan">
-                <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-4 rounded-lg transition text-center w-full sm:w-auto text-sm">
-                  View Plans
-                </button>
-              </a>
-              <Button
-                onClick={() => setIsModalOpen(true)}
-                variant="outline"
-                className=""
-              >
-                Get a Quotation
-              </Button>
-            </div>
 
-            {/* Bottom Products Row */}
-            <div className="pt-6 space-y-3 w-full">
-              <p className=" uppercase font-bold tracking-wider text-gray-700">
-                All of our Zoom Products
-              </p>
-              <div className="flex items-center">
-                {productIcons.map((icon, idx) => (
-                  <Link href={icon.link} key={idx} passHref>
-                    <div
-                      style={{
-                        transform:
-                          idx !== 0 ? `translateX(-${idx * 20}px)` : undefined,
-                      }}
-                      className="size-16 overflow-hidden rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center hover:scale-110 transition cursor-pointer"
-                    >
-                      {icon.icon}
-                    </div>
-                  </Link>
-                ))}
-              </div>
-            </div>
+      <div className="container mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+
+        {/* Left Side: Content Column */}
+        <div className="lg:col-span-6 flex flex-col items-start space-y-6">
+          <span className="bg-white/60 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-bold text-gray-700 border border-white/80 tracking-wide shadow-sm">
+            Partners
+          </span>
+
+          <h1 className="text-4xl md:text-[48px] font-bold leading-[1.15] text-gray-900 tracking-tight ">
+            Zoho Partner in Nepal for Business Automation & Growth 
+          </h1>
+
+          <p className="text-[#282828]  md:text-lg leading-relaxed max-w-xl font-normal">
+            Get complete Zoho setup & implementation services in Nepal. From CRM and accounting to automation and analytics, Nest Nepal provides end-to-end Zoho solutions customized as per your business needs.
+          </p>
+
+          {/* Action Buttons */}
+          <div className="flex flex-wrap gap-4 pt-2 w-full sm:w-auto">
+            <a href="https://wa.me/+9779815111199">
+            <button className="bg-[#0061FF] hover:bg-blue-700 text-white font-semibold px-7 py-3.5 rounded-md transition  text-center w-full sm:w-auto text-sm">
+              Talk to an Expert 
+            </button>
+            </a>
+            <a href="#all-products">
+
+            <button className=" text-gray-800 font-semibold px-7 py-3.5 rounded-md border border-black! transition text-center w-full sm:w-auto text-sm flex items-center justify-center gap-2">
+              Explore  Products
+              <svg className="w-3.5 h-3.5 text-gray-600" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </button>
+            </a>
           </div>
 
-          {/* Right Side: Dashboard Mockup Column */}
-          <div className="lg:col-span-6 relative w-full relative sm:h-[400px] md:h-[480px]">
-            <div className="absolute -top-4 right-10 ">
-              
-                        <Image
-              src="/revamp/zoho/ziaagent.png"
-              alt="Zoho Dashboard Mockup"
-              height={150}
-              width={150}
-              className="object-contain select-none pointer-events-none"
-            />
+          {/* Bottom Products Row */}
+          <div className="pt-6 space-y-3 w-full">
+            <p className=" uppercase font-bold tracking-wider text-gray-700">
+              All of our Zoom Products
+            </p>
+            <div className="flex items-center">
+              {productIcons.map((icon, idx) => (
+                <Link href={icon.link} key={idx} passHref>
+                <div
+                  style={{ transform: idx !== 0 ? `translateX(-${idx * 20}px)` : undefined }}
+                  className="w-9 h-9 md:size-16 overflow-hidden rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center hover:scale-110 transition cursor-pointer"
+                >
+                  {icon.icon}
+                </div>
+                </Link>
+              ))}
             </div>
-            <Image
-              src="/revamp/zoho/zoho-partners.webp"
-              alt="Zoho Dashboard Mockup"
-              height={1400}
-              width={1400}
-              className="object-contain select-none pointer-events-none"
-            />
           </div>
         </div>
-      </section>
-    </>
+
+        {/* Right Side: Dashboard Mockup Column */}
+        <div className="lg:col-span-6 relative w-full h-[400px] md:h-[480px]">
+
+          <Image
+            src="/revamp/zoho/zoho-partners.webp"
+            alt="Zoho Dashboard Mockup"
+            height={1400}
+            width={1400}
+            className="object-contain select-none pointer-events-none"
+          />
+
+        </div>
+      </div>
+    </section>
   );
 }

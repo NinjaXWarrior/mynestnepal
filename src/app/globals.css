@@ -266,6 +266,22 @@ body {
     transform: translate3d(0, 0, 0);
   }
 }
+@keyframes float-right-down {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(20px, 15px);
+  }
+}
+@keyframes float-left-up {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-20px, -15px);
+  }
+}
 
 .animate-accordion-down {
   animation: accordion-down 0.44s cubic-bezier(0.16, 1, 0.3, 1);
@@ -296,6 +312,14 @@ body {
 }
 .animate-float-diagonal-reverse {
   animation: float-diagonal-reverse 4s ease-in-out infinite;
+  will-change: transform;
+}
+.animate-float-right-down {
+  animation: float-right-down 6s ease-in-out infinite;
+  will-change: transform;
+}
+.animate-float-left-up {
+  animation: float-left-up 5s ease-in-out infinite;
   will-change: transform;
 }
 

@@ -44,8 +44,8 @@ const page = () => {
         whiteOverlay={false}
       >
         <TopHeader
-          bgColor=""
-          textColor="#353535"
+          bgColor="#0370C8"
+          textColor="#fff"
           wrapperClassName="border-b border-gray-300/5"
         />
         <Header
@@ -56,9 +56,11 @@ const page = () => {
       </GradientWrapper>
       <SEOSchema />
       <TextMarquee />
+      <GradientWrapper gradientUrl="/images/optimized/microsoft-partner/why-choose-bg.png" gradientClassName={"opacity-100"} >
       <WhyChooseUs />
       {/* <Services /> */}
       <MicrosoftSegments />
+      </GradientWrapper>
       <MicrosftFeatures />
       <MicrosoftCarousel />
       {/* <Partner /> */}

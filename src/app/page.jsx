@@ -47,8 +47,8 @@ export default function Home() {
       <SEOScript />
       <SEOSchema />
       <NewHero />
+      <TrustedBy />
       <Ratings />
-      <TrustedBy className="mt-0!" />
       <HostingCards />
       <Suspense fallback={null}>
         <Plans />
