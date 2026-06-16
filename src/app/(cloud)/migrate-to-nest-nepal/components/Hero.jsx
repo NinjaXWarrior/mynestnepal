@@ -32,7 +32,7 @@ function NewHero() {
             </h1>
             <div
               className={cn(
-                "text-[14px] sm:text-[16px] text-center md:max-w-lg font-[400] leading-6 md:leading-7",
+                "text-[14px] sm:text-[16px] text-center md:max-w-lg font-normal leading-6 md:leading-7",
                 dmsansfont
               )}
             >

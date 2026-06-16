@@ -16,7 +16,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-base md:text-xl md:leading-[100%] text-[#242424] mt-2 sm:mt-5 "
+            "font-normal text-base md:text-xl md:leading-[100%] text-[#242424] mt-2 sm:mt-5 "
           }
         >
           Choose the perfect domain name for your business and stand out online!

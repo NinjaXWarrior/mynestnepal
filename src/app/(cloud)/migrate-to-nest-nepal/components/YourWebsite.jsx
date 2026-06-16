@@ -15,7 +15,7 @@ const YourWebsite = () => {
         <h2>Handled With Care—Migrated With Confidence</h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " 
+            "font-normal text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " 
           }
         >
           Expert Solutions for Smooth and Hassle-Free Transfers

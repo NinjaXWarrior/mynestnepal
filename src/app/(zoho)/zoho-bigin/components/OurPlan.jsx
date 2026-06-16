@@ -25,7 +25,7 @@ function OurPlan() {
             </h2>
             <ul
               className={
-                "space-y-5 text-[#222222] font-[400] text-sm sm:text-lg leading-6 "
+                "space-y-5 text-[#222222] font-normal text-sm sm:text-lg leading-6 "
               }
             >
               <li className="flex items-center gap-2">
@@ -60,7 +60,7 @@ function OurPlan() {
               </li>
             </ul>
             <p
-              className={"text-sm text-[#535353] font-[400] mt-6 " + dmsansfont}
+              className={"text-sm text-[#535353] font-normal mt-6 " + dmsansfont}
             >
               Local taxes (VAT, GST, etc.) will be charged in addition to the
               prices mentioned.

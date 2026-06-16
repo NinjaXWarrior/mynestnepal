@@ -20,7 +20,7 @@ const Core = () => {
             </h2>
             <h3
               className={
-                "font-[400] sm:font-medium text-sm sm:text-lg leading-6 text-[#282828] md:pt-4 max-w-[610px] "
+                "font-normal sm:font-medium text-sm sm:text-lg leading-6 text-[#282828] md:pt-4 max-w-[610px] "
               }
             >
               At Nest Nepal, we're all about honesty, trustworthiness, and
@@ -40,14 +40,14 @@ const Core = () => {
               </p>
               <p
                 className={
-                  "font-[400] text-sm max-w-[300px] sm:text-base  "
+                  "font-normal text-sm max-w-[300px] sm:text-base  "
                 }
               >
                 We’re committed to building a digital ecosystem that’s
                 inclusive, empowering, and accessible to everyone.
               </p>
             </div>
-            <div className=" lg:h-[329px]  pointer-events-none absolute bottom-0 xl:bottom-25 right-8 max-h-full justify-end items-end ">
+            <div className=" lg:h-[329px]  pointer-events-none absolute bottom-0  right-8 max-h-full justify-end  items-end ">
               <Image
                 src="/revamp/about/aboutus.webp"
                 alt="values"
@@ -86,7 +86,7 @@ const Core = () => {
               </p>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base max-w-[383px]"
+                  "font-normal text-sm sm:text-base max-w-[383px]"
                 }
               >
                 We provide rock-solid digital secure infrastructure you can
@@ -120,7 +120,7 @@ const Core = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-base pt-2 " 
+                    "font-normal text-sm sm:text-base pt-2 " 
                   }
                 >
                   We simplify technology with easy to understand, use, and trust
@@ -149,7 +149,7 @@ const Core = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-base  lg:max-w-[140px] pt-2 " 
+                    "font-normal text-sm sm:text-base  lg:max-w-[140px] pt-2 " 
                   }
                 >
                   Curiosity fuels our innovation and smarter solutions every
@@ -178,7 +178,7 @@ const Core = () => {
               </p>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base  lg:max-w-[240px] pt-2 "
+                  "font-normal text-sm sm:text-base  lg:max-w-[240px] pt-2 "
                 }
               >
                 We embrace change and push boundaries to unlock new

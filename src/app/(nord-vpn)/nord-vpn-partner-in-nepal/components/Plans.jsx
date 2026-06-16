@@ -113,14 +113,14 @@ const Plans = () => {
               </p>
               <p
                 className={
-                  "font-[400] text-xs sm:text-sm leading-5 text-[#565656] w-full sm:w-auto pt-2 "
+                  "font-normal text-xs sm:text-sm leading-5 text-[#565656] w-full sm:w-auto pt-2 "
                 }
               >
                 *You pay Rs.{plan.price} today.*
               </p>
               <p
                 className={
-                  "font-[400] text-sm leading-[130%] text-[#565656] max-w-[268px]  "
+                  "font-normal text-sm leading-[130%] text-[#565656] max-w-[268px]  "
                 }
               >
                 *Exclusive of taxes. Terms & conditions applied.*

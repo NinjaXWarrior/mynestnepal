@@ -34,7 +34,7 @@ export default function WordPressHostFeatures({ list, title, content }) {
       {/* Header */}
       <div className="mb-[2rem] md:mb-[3rem] max-w-2xl  space-y-5">
         <h2 className="text-[32px] sm:text-[36px] text-center md:text-left md:text-[48px] leading-[110%] md:leading-[100%] font-semibold">{title}</h2>
-        <p className="text-[16px] font-[400] text-[#0A1616] leading-[24px] text-center md:text-left max-w-xl 2xl:max-w-lg w-[96%] mx-auto sm:mx-0 text-justify sm:text-left">
+        <p className="text-[16px] font-normal text-[#0A1616] leading-[24px] text-center md:text-left max-w-xl 2xl:max-w-lg w-[96%] mx-auto sm:mx-0 text-justify sm:text-left">
           {content}
         </p>
       </div>
@@ -57,7 +57,7 @@ export default function WordPressHostFeatures({ list, title, content }) {
                 />
                 <div className="mt-5 space-y-5">
                   <h3 className="font-bold heading6">{feature.title}</h3>
-                  <p className="text-[16px] font-[400] text-[#0A1616] leading-[24px]">
+                  <p className="text-[16px] font-normal text-[#0A1616] leading-[24px]">
                     {feature.description}
                   </p>
                 </div>

@@ -18,7 +18,7 @@ function Workspace() {
             </h3>
             <div
               className={
-                "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 "
+                "des text-sm sm:text-base font-normal text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 "
               }
             >
               As an authorized Microsoft Partner in Nepal, we provide access to
@@ -120,7 +120,7 @@ function Workspace() {
             </h3>
             <div
               className={
-                "des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 "
+                "des text-sm sm:text-base font-normal text-left !leading-[28px] max-w-[650px] text-[#424B57] mt-3 sm:mt-5 "
               }
             >
               As a reputable Microsoft partner in Nepal, we present Microsoft

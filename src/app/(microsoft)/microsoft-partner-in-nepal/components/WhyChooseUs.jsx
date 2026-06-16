@@ -50,7 +50,7 @@ export default function WhyChoose() {
   return (
     <section
       className="py-10 lg:py-20 bg-cover bg-center bg-no-repeat"
- 
+  
     >
       <div className="container flex flex-wrap lg:flex-nowrap gap-12 xl:gap-18 2xl:gap-20 items-center">
 

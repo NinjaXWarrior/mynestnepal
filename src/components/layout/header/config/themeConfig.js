@@ -9,6 +9,7 @@ export const buttonBgColorMap = {
   "/zoho-bigin/": "bg-white text-[#11474A]!",
   "/microsoft-power-bi-in-nepal/": "bg-gradient-to-r from-[#FFAF0F] to-[#FF7605]",
   "/zoho-partner-in-nepal/":" bg-[#0067FF]",
+  "/microsoft-azure/":"bg-[#0078D4]",
   default: "bg-gradient-to-br from-[#1A326D] to-[#045DC3]"
 };
 
@@ -39,17 +40,17 @@ export const dropdownBorderColorMap = {
   "/zoho-bigin/": "border-b-1 border-t-0! border-[#fff]!",
   "/zoho-partner-in-nepal/": "border-b-1 border-t-0! border-[#fff]!",
   "/microsoft-power-bi-in-nepal/": "border-t-[#FF7605]",
-  default: "border-t-[#dcdcdc]"
+  default: "border-t-0 shadow-none!"
 };
 
 export const dropdownDescColorMap = {
-  "/aws/": "text-left text-[12px] font-[400] text-[#C86B2A]",
-  "/microsoft-office-ltsc/": "text-left text-[12px] font-[400] text-[#4F87E2]",
-  "/zoom-partner-in-nepal/": "text-left text-[12px] font-[400] text-[#fff]",
-  "/microsoft-defender-in-nepal/": "text-left text-[12px] font-[400] text-[#2A446F]",
-  "/zoho-bigin/": "text-left text-[12px] font-[400] text-gray-100",
-  "/microsoft-power-bi-in-nepal/": "text-left text-[12px] font-[400] text-[#CC5E04]",
-  default: "text-left text-[12px] font-[400] text-gray-500"
+  "/aws/": "text-left text-[12px] font-normal text-[#C86B2A]",
+  "/microsoft-office-ltsc/": "text-left text-[12px] font-normal text-[#4F87E2]",
+  "/zoom-partner-in-nepal/": "text-left text-[12px] font-normal text-[#fff]",
+  "/microsoft-defender-in-nepal/": "text-left text-[12px] font-normal text-[#2A446F]",
+  "/zoho-bigin/": "text-left text-[12px] font-normal text-gray-100",
+  "/microsoft-power-bi-in-nepal/": "text-left text-[12px] font-normal text-[#CC5E04]",
+  default: "text-left text-[12px] font-normal text-gray-500"
 };
 
 export const dropdownHoverBorderColorMap = {

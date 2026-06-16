@@ -42,7 +42,7 @@ const Hero = () => {
             <h1>Privacy Policy</h1>
             <div
               className={
-                "font-[400] text-[16px] mt-8 pb-4 leading-6 "
+                "font-normal text-[16px] mt-8 pb-4 leading-6 "
               }
             >
               Please review this privacy policy diligently, as it holds crucial

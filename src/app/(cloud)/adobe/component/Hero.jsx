@@ -32,7 +32,7 @@ function Hero() {
               Explore <br className="hidden lg:block" /> the Power of Adobe: Creative Solutions for Every Need
             </h1>
 
-            <p className="text-[14px] md:text-[18px] leading-[150%] font-[400] text-white">
+            <p className="text-[14px] md:text-[18px] leading-[150%] font-normal text-white">
               Unleash creativity with Adobe's powerful tools: design, streamline, and collaborate with ease. Edit like a pro with Premiere & After Effects.
             </p>
 

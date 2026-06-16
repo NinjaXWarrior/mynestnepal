@@ -34,7 +34,7 @@ const SecureSectionReusable = ({
         <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[40px] leading-[110%] lg:leading-[120%] tracking-[0px]">
           {title}
         </h3>
-        <p className="font-[400] text-[14px] md:text-[17px] 2xl:text-[18px] leading-[130%] md:leading-[140%] xl:leading-[145%] 2xl:leading-[155%] tracking-[0px] text-justify md:text-left lg:text-justify xl:text-left">
+        <p className="font-normal text-[14px] md:text-[17px] 2xl:text-[18px] leading-[130%] md:leading-[140%] xl:leading-[145%] 2xl:leading-[155%] tracking-[0px] text-justify md:text-left lg:text-justify xl:text-left">
           {content}
         </p>
 
@@ -57,7 +57,7 @@ const SecureSectionReusable = ({
                   <Check className="size-[9px] mx-auto" />
                 </div>
 
-                <p className="font-[400] text-[14px] md:text-[15px] 2xl:text-[16px] leading-[120%] 2xl:leading-[115%] tracking-[0px] 2xl:text-justify">
+                <p className="font-normal text-[14px] md:text-[15px] 2xl:text-[16px] leading-[120%] 2xl:leading-[115%] tracking-[0px] 2xl:text-justify">
                   {feature.title}
                 </p>
               </div>

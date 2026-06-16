@@ -17,7 +17,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] " 
+            "font-normal text-sm sm:text-base text-center leading-[22px] text-[#393939] " 
           }
         >
           Get all these features with our Zoho Workplace Plans.

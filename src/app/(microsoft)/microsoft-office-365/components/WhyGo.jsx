@@ -115,7 +115,7 @@ export default function WhyGo({ bgColor = "white" }) {
 
             {/* Content */}
             <div className="relative z-10">
-              <h3 className="text-2xl font-[400] text-gray-900 mb-2">
+              <h3 className="text-2xl font-normal text-gray-900 mb-2">
                 Why Choose Microsoft Office 365 with Nest Nepal
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-5">

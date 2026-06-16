@@ -32,7 +32,7 @@ function Hero() {
               <h1 className="font-bold text-[32px] md:text-[48px] leading-[110%] tracking-[-3%]    max-w-[600px] ">
                 Round-the-Clock <br className="hidden lg:block" /> Assistance, Just For You!
               </h1>
-              <p className="text-[14px] md:text-[18px] leading-[150%] tracking-normal font-[400]  max-w-[600px]">
+              <p className="text-[14px] md:text-[18px] leading-[150%] tracking-normal font-normal  max-w-[600px]">
                 Empower your business with cutting-edge web hosting and cloud services designed to scale with your needs.
               </p>
 
@@ -40,7 +40,7 @@ function Hero() {
                 {checkItems.map((item, index) => (
                   <li
                     key={index}
-                    className="flex gap-x-3 items-center font-[400] text-[16px]  "
+                    className="flex gap-x-3 items-center font-normal text-[16px]  "
                   >
                     <button className=" bg-white rounded-full text-black  p-1 ">
                       <Check className="size-[11px] stroke-3" />

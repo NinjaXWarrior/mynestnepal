@@ -17,7 +17,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base leading-6 md:text-xl md:leading-[100%] text-[#242424] mt-3 sm:mt-5 "
+            "font-normal text-sm sm:text-base leading-6 md:text-xl md:leading-[100%] text-[#242424] mt-3 sm:mt-5 "
           }
         >
           Flexible and scalable features to power your project, regardless of

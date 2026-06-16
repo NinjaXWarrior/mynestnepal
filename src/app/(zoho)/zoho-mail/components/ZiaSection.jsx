@@ -16,7 +16,7 @@ export default function ZiaSection() {
       <div className=" rounded-2xl overflow-hidden relative grid grid-cols-1 md:grid-cols-2 gap-6 items-center pb-7 sm:pb-8 lg:pb-0 pt-7 sm:pt-8 lg:pt-12  px-5 sm:px-8 lg:px-10 bg-[#3269BB] content-center">
         {/* LEFT: Heading  */}
         <div className="relative z-10 flex flex-col items-center justify-center ">
-          <h2 className="text-[#FFF8DD] text-3xl  lg:text-[60px] font-[400] text-center mb-6 leading-[120%] lg:leading-[60px] tracking-[1px]">
+          <h2 className="text-[#FFF8DD] text-3xl  lg:text-[60px] font-normal text-center mb-6 leading-[120%] lg:leading-[60px] tracking-[1px]">
             Need a customized solution?
           </h2>
 

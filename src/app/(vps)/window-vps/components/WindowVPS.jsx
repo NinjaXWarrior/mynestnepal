@@ -14,7 +14,7 @@ function WindowVPS() {
         </h2>
 
         <p
-          className={`text-center text-[14px] md:text-[16px] lg:text-lg font-[400] leading-[24px] max-w-2xl mx-auto text-[#707070] mb-12 ${poppinsfont}`}
+          className={`text-center text-[14px] md:text-[16px] lg:text-lg font-normal leading-[24px] max-w-2xl mx-auto text-[#707070] mb-12 ${poppinsfont}`}
         >
           A reliable and efficient choice for businesses, developers, and
           enterprises needing robust hosting solutions in their personal OS.
@@ -29,7 +29,7 @@ function WindowVPS() {
                 Reliable Infrastructure & Support
               </h3>
               <p
-                className={`text-sm md:text-[16px] font-[400] leading-[140%] text-black ${dmsansfont}`}
+                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black ${dmsansfont}`}
               >
                 Enjoy 24/7 hosting support in Nepal and a server uptime
                 guarantee from a trusted Nepali hosting company.
@@ -54,7 +54,7 @@ function WindowVPS() {
                 Full Control and Customization
               </h3>
               <p
-                className={`text-sm md:text-[16px] font-[400] leading-[140%] text-black max-w-[408px] ${dmsansfont}`}
+                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black max-w-[408px] ${dmsansfont}`}
               >
                 Get complete root access with Linux VPS, NVMe VPS, or SSD VPS
                 servers.
@@ -79,7 +79,7 @@ function WindowVPS() {
                 Affordable & Scalable Options
               </h3>
               <p
-                className={`text-sm md:text-[16px] font-[400] leading-[140%] text-black max-w-[435px] ${dmsansfont}`}
+                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black max-w-[435px] ${dmsansfont}`}
               >
                 From affordable to premium cloud VPS hosting, easily scale your
                 resources as your traffic grows.
@@ -104,7 +104,7 @@ function WindowVPS() {
                 Enhanced Security and Data Protection
               </h3>
               <p
-                className={`text-sm md:text-[16px] font-[400] leading-[140%] text-black ${dmsansfont}`}
+                className={`text-sm md:text-[16px] font-normal leading-[140%] text-black ${dmsansfont}`}
               >
                 Keep your data safe with our government-integrated data center
                 in Nepal and secure local web servers.

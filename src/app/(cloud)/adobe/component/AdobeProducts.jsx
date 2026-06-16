@@ -281,7 +281,7 @@ export default function AdobeProducts() {
 
         {/* Toggle Buttons Section */}
         <div className="flex items-center justify-center w-full mt-7 md:mt-12 pb-3 md:pb-0 relative">
-          <div className="flex bg-white rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center shadow-sm">
+          <div className="flex bg-white rounded-[46px] px-1 py-1 font-normal text-[13px] md:text-[14px] relative items-center justify-center shadow-sm">
             <div
               className={`whitespace-nowrap py-2.5 px-4 md:px-10 rounded-[36px] transition-all duration-300 ease-in-out cursor-pointer flex flex-col items-center justify-center gap-0.5 text-[14.5px] md:text-[18px] font-medium md:font-bold ${Object.keys(viewStates).every(
                 (key) => viewStates[key] === "standard",

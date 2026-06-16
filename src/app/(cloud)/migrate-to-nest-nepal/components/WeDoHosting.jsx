@@ -28,7 +28,7 @@ const WeDoHosting = () => {
             </h2>
             <p
               className={
-                "font-[400] leading-7 text-base pt-[18px] lg:max-w-xl "
+                "font-normal leading-7 text-base pt-[18px] lg:max-w-xl "
               }
             >
               Choose Nest Nepal, the best web hosting in Nepal to go with your

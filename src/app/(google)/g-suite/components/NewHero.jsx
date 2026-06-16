@@ -74,7 +74,7 @@ function NewHero() {
 
             <p
               className={
-                "text-[14px] md:text-[18px] leading-[150%] tracking-normal font-[400] max-w-lg 2xl:max-w-xl"
+                "text-[14px] md:text-[18px] leading-[150%] tracking-normal font-normal max-w-lg 2xl:max-w-xl"
               }
             >
              Experience seamless communication, secure cloud storage, and real-time collaboration with Google Workspace for businesses in Nepal. 
@@ -84,7 +84,7 @@ function NewHero() {
               {featureList.map((item, index) => (
                 <li
                   key={index}
-                  className="flex gap-x-1.5 items-center font-[400] text-[16px]  "
+                  className="flex gap-x-1.5 items-center font-normal text-[16px]  "
                 >
                   <button className=" bg-[#4285f4] rounded-full text-white p-1 ">
                     <Check className="size-[12px]" />

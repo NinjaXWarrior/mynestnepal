@@ -36,7 +36,7 @@ const Hero = () => {
                 </h1>
                 <p
                   className={
-                    "text-sm leading-6 sm:text-lg text-[#404040] font-[400] " 
+                    "text-sm leading-6 sm:text-lg text-[#404040] font-normal " 
                   }
                 >
                   Transform the way your business operates with Nest Nepal.

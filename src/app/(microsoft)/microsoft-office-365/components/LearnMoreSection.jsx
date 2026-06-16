@@ -105,7 +105,7 @@ export default function LearnMoreSection({ tag, heading, cardData = cards }) {
             <p className="text-xs font-semibold uppercase tracking-widest text-gray-500 mb-2">
               {tag || " More Microsoft 365"}
             </p>
-            <h2 className="text-[28px] sm:text-[32px] lg:text-4xl 2xl:text-5xl font-[400] text-gray-900 leading-[110%] sm:max-w-lg">
+            <h2 className="text-[28px] sm:text-[32px] lg:text-4xl 2xl:text-5xl font-normal text-gray-900 leading-[110%] sm:max-w-lg">
               {heading ||
                 " Powerful microsoft office 365 Tools for Your Business"}
             </h2>

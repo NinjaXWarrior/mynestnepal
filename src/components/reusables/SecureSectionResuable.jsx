@@ -41,7 +41,7 @@ const SecureSectionReusable = ({
         <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[40px] leading-tight sm:leading-snug lg:leading-tight xl:max-w-[500px] 2xl:max-w-2xl">
           {title}
         </h3>
-        <p className="font-[400] text-[14px] md:text-[17px] 2xl:text-[18px] leading-relaxed md:leading-relaxed xl:leading-relaxed 2xl:leading-relaxed xl:max-w-xl 2xl:max-w-2xl text-justify md:text-left lg:text-justify xl:text-left">
+        <p className="font-normal text-[14px] md:text-[17px] 2xl:text-[18px] leading-relaxed md:leading-relaxed xl:leading-relaxed 2xl:leading-relaxed xl:max-w-xl 2xl:max-w-2xl text-justify md:text-left lg:text-justify xl:text-left">
           {content}
         </p>
         <div className="space-y-3 mt-2">
@@ -57,7 +57,7 @@ const SecureSectionReusable = ({
                 >
                   <Check className="size-[12px] mx-auto" />
                 </div>
-                <p className="font-[400] text-[14px] md:text-[15px] 2xl:text-[16px] leading-normal 2xl:leading-relaxed max-w-2xl">
+                <p className="font-normal text-[14px] md:text-[15px] 2xl:text-[16px] leading-normal 2xl:leading-relaxed max-w-2xl">
                   {featureTitle.includes(":") ? (
                     <>
                       <span className="font-semibold text-[#111]">

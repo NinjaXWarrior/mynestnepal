@@ -97,7 +97,7 @@ const OurBestPlans = () => {
         <h2 className="font-bold text-[21px] md:text-4xl lg:text-[40px] sm:leading-[44px] lg:leading-[50.4px] text-[#242424] text-center">
           {title}
         </h2>
-        <p className="font-[400] text-sm sm:text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-3 sm:pt-5 max-w-4xl mx-auto">
+        <p className="font-normal text-sm sm:text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-3 sm:pt-5 max-w-4xl mx-auto">
           {subtitle}
         </p>
       </div>

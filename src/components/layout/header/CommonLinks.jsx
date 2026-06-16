@@ -105,7 +105,7 @@ function CommonLinks({
               >
                 <span
                   className={
-                    "hidden xl:block font-[400] text-black "
+                    "hidden xl:block font-normal text-black "
                   }
                 >
                   Contact Us
@@ -164,13 +164,13 @@ function CommonLinks({
                   />
                 </svg>
 
-                <div className={"hidden xl:block font-[400] "}>
+                <div className={"hidden xl:block font-normal "}>
                   help
                 </div>
               </Link>
             </li>
 
-            <li className={"hidden xl:block font-[400] "}>
+            <li className={"hidden xl:block font-normal "}>
               <Link href="/blog" prefetch={false}>
                 blog
               </Link>
@@ -181,7 +181,7 @@ function CommonLinks({
                   className="outline-none"
                   onClick={toggleMenu}
                 >
-                  <span className="hidden xl:block cursor-pointer font-[400] text-[#111827]">Sign In</span>
+                  <span className="hidden xl:block cursor-pointer font-normal text-[#111827]">Sign In</span>
                   <div
                     className="cursor-pointer"
                     id="menu-opener"

@@ -46,13 +46,13 @@ const exampleImages = [
     link: "https://unsplash.com/photos/a-blurry-photo-of-white-flowers-in-a-field-6qbx0lzGPyc",
   },
   {
-    url: "/revamp/about/seven.webp",
+    url: "/revamp/about/two.webp",
     author: "Mathilde Langevin",
     link: "https://unsplash.com/photos/a-table-topped-with-two-wine-glasses-and-plates-Ig0gRAHspV0",
     title: "A table topped with two wine glasses and plates",
   },
     {
-    url: "/revamp/about/surendra.jpeg",
+    url: "/revamp/about/two.webp",
     author: "Branislav Rodman",
     link: "https://unsplash.com/photos/a-black-and-white-photo-of-a-woman-brushing-her-teeth-r1SjnJL5tf0",
     title: "A Black and White Photo of a Woman Brushing Her Teeth",

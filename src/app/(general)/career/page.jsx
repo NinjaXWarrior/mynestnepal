@@ -69,9 +69,9 @@ export default async function page() {
         <Hero />
         <TrustedBy />
         <Ratings />
-        <AboutStats stats={stats} />
+        {/* <AboutStats stasts={stats} /> */}
         <CoreValues />
-        <Vacancy />
+        <Opening />
       </div>
      
       <ApplicationJourney />

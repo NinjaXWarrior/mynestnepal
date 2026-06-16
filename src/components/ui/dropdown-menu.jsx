@@ -17,7 +17,7 @@ const DropdownMenuTrigger = React.forwardRef(
       <DropdownMenuPrimitive.Trigger
         id={id}
         ref={ref}
-        className={cn("font-[400] ", className)}
+        className={cn("font-normal ", className)}
         {...props}
       >
         {children}

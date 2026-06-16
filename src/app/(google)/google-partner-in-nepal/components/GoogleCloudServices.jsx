@@ -89,7 +89,7 @@ const GoogleCloudServices = () => {
                   </p>
                   <p
                     className={
-                      "font-[400] text-sm sm:text-base leading-5 text-[#FAFAFA] max-w-sm " 
+                      "font-normal text-sm sm:text-base leading-5 text-[#FAFAFA] max-w-sm " 
                     }
                   >
                     {data.description}

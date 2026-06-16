@@ -167,11 +167,11 @@ body {
   }
 
   .heading6 {
-    @apply font-[400] text-[22px] xl:text-[24px] leading-[100%] tracking-normal;
+    @apply font-normal text-[22px] xl:text-[24px] leading-[100%] tracking-normal;
   }
 
   .paragraph {
-    @apply font-[400] text-[16px] sm:text-[18px] leading-[150%] tracking-normal;
+    @apply font-normal text-[16px] sm:text-[18px] leading-[150%] tracking-normal;
   }
 
   .caption {

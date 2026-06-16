@@ -44,7 +44,7 @@ const CustomizedSolution = () => {
               </Button>
               <div className="min-w-[1px] min-h-[60px] h-full bg-white hidden md:block"></div>
               <div className="min-h-[1px] w-full bg-white block md:hidden"></div>
-              <div className="flex flex-col items-start justify-center text-white font-[400]">
+              <div className="flex flex-col items-start justify-center text-white font-normal">
                 <div className="flex items-center justify-start gap-1.5">
                   <Mail size={16} />
                   <a>Email Us</a>

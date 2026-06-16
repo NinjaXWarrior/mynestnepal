@@ -41,7 +41,7 @@ const BeginJourney = () => {
               </h2>
               <p
                 className={
-                  "font-[400] leading-6 text-sm sm:text-base lg:text-xl lg:!leading-[130%] text-white max-w-[920px] mx-auto py-4 sm:py-6 "
+                  "font-normal leading-6 text-sm sm:text-base lg:text-xl lg:!leading-[130%] text-white max-w-[920px] mx-auto py-4 sm:py-6 "
                 }
               >
                 Integrated cloud and endpoint security with Microsoft Defender

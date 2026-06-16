@@ -24,7 +24,7 @@ const OfficePlan = () => {
           </div>
           <h3
             className={
-              "font-[400] text-sm sm:text-base leading-[22px] text-center text-[#393939] pb-4 " 
+              "font-normal text-sm sm:text-base leading-[22px] text-center text-[#393939] pb-4 " 
             }
           >
             Get all these features & more with our Microsoft Copilot plan

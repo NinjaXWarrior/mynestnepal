@@ -15,7 +15,7 @@ const Functionality = () => {
         <h2>Why Choose Bigin with Nest Nepal?</h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " 
+            "font-normal text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-3 sm:pt-5 " 
           }
         >
           All of our Bigin plans consist of the following features.

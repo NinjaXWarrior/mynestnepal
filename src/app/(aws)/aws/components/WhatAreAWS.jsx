@@ -24,7 +24,7 @@ const WhatAreAWS = () => {
           <div className="col-span-12 lg:col-span-1"></div>
           <div
             className={
-              "col-span-12 lg:col-span-7 font-[400] text-sm sm:text-[16px] text-[#424B57] leading-[28px] text-center lg:text-start "
+              "col-span-12 lg:col-span-7 font-normal text-sm sm:text-[16px] text-[#424B57] leading-[28px] text-center lg:text-start "
             }
           >
             AWS Managed Services is a collection of tools and services related to

@@ -16,7 +16,7 @@ const Functionality = () => {
         </h2>
         <h3
           className={
-            "font-[400] sm:text-xl text-sm sm:leading-[100%] text-[#242424] mt-3 "
+            "font-normal sm:text-xl text-sm sm:leading-[100%] text-[#242424] mt-3 "
           }
         >
           All of our International VPS Hosting plans have the following

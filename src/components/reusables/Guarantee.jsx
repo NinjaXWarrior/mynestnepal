@@ -28,7 +28,7 @@ const Guarantee = () => {
               14-day money back guarantee
             </h2>
             <div
-              className={`${dmsansfont} font-[400] text-sm sm:text-[16px] text-[#00050C] mt-2 max-w-[680px] leading-7`}
+              className={`${dmsansfont} font-normal text-sm sm:text-[16px] text-[#00050C] mt-2 max-w-[680px] leading-7`}
             >
               Fully explore the features, performance, and assess our customer
               support. If we do not meet your expectations, ask for a refund &

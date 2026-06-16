@@ -82,7 +82,7 @@ const Benefits = () => {
                   </p>
                   <p
                     className={
-                      "font-[400] leading-5 text-[#3F3F3F] max-w-100 antialiased"
+                      "font-normal leading-5 text-[#3F3F3F] max-w-100 antialiased"
                     }
                   >
                     {data.description}

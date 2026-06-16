@@ -5,16 +5,15 @@ import OurClient from "./components/OurClient";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 
+import TopHeader from "@/components/TopHeader";
 import AboutStats from "@/components/home/AboutStats";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
+import Ratings from "@/components/home/Ratings";
 import Why from "@/components/reusables/Why";
 import AboutWeWork from "./components/AboutWeWork";
 import Core from "./components/Core";
 import FAQS from "./components/FAQS";
 import NextHero from "./components/NextHero";
-import RootedTrust from "./components/RootedTrust";
-import TopHeader from "@/components/TopHeader";
-import Ratings from "@/components/home/Ratings";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -47,7 +46,7 @@ const About = () => {
       <SEOSchema />
       <NextHero />
       <Ratings />
-      <AboutStats />
+      {/* <AboutStats /> */}
       <Core />
       <AboutWeWork />
       <PeoplesChoice />

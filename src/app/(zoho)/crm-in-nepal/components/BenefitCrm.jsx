@@ -44,7 +44,7 @@ const BenefitCrm = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-base leading-5 text-[#393939] pt-2 " 
+                    "font-normal text-sm sm:text-base leading-5 text-[#393939] pt-2 " 
                   }
                 >
                   Set goals, monitor KPIs, and empower your team with real-time
@@ -76,7 +76,7 @@ const BenefitCrm = () => {
                 </p>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-base leading-5  text-[#393939] py-2 max-w-[261px] " 
+                    "font-normal text-sm sm:text-base leading-5  text-[#393939] py-2 max-w-[261px] " 
                   }
                 >
                   Stay connected via email, phone, chat, and social — all in one

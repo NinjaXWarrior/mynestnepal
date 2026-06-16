@@ -13,7 +13,7 @@ const AWSProduct = () => {
         <h2>{AWS_PRODUCT_PAGE_DATA.header.title}</h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-5 "
+            "font-normal text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-5 "
           }
         >
           {AWS_PRODUCT_PAGE_DATA.header.subtitle}

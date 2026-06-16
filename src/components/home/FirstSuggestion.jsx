@@ -56,7 +56,7 @@ const FirstSuggestion = () => {
         </h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-2 sm:pt-5 "
+            "font-normal text-sm sm:text-base lg:text-xl text-center leading-[22px] text-[#242424] pt-2 sm:pt-5 "
           }
         >
           Helping thousands of Nepali businesses work smarter every day!

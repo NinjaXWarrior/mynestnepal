@@ -56,7 +56,7 @@ const MainHero = () => {
       href: "#plans",
       ariaLabel: "View available web hosting plans",
       className:
-        "bg-[linear-gradient(253.87deg,_#8176F0_1.73%,_#0078D4_64.45%)] text-white hover:opacity-70 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm transition-all duration-200",
+        "bg-[#0078D4] text-white hover:opacity-70 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-4 py-2 md:px-6 md:py-3 shadow-sm transition-all duration-200",
     },
 
     // Secondary Call-to-Action Button
@@ -92,7 +92,7 @@ const MainHero = () => {
 
   return (
     <section >
-      <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-2 md:py-4 xl:py-8">
+      <div className="container mx-auto grid grid-cols-1 items-center lg:grid-cols-2 ">
         {/* Left Content Column */}
         <div className="2">
           <HeroContentLeft {...HERO_LEFT_CONTENT_PROPS} />
@@ -100,7 +100,7 @@ const MainHero = () => {
 
         {/* Right Image Column */}
         <div className="relative h-fit w-full items-start  mb-4 sm:mb-6 lg:mb-0">
-          <div className="w-full max-w-md mx-auto sm:max-w-xl">
+          <div className="w-full  mx-auto ">
             <Image
               src="/revamp/microsoft-azure/hero.png"
               width={1400}

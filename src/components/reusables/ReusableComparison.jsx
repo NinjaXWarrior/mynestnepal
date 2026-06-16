@@ -147,7 +147,7 @@ const ComparisonSection = ({
                 className="flex flex-col items-center justify-start"
               >
                 <div className="flex flex-col items-start justify-center">
-                  <span className="text-[#707070] text-[18px] font-[400]">
+                  <span className="text-[#707070] text-[18px] font-normal">
                     {plan.planName}
                   </span>
 
@@ -167,7 +167,7 @@ const ComparisonSection = ({
                   </div>
 
                   {renewalDateString && (
-                    <p className="text-[14px] font-[400] text-[#707070] mt-4">
+                    <p className="text-[14px] font-normal text-[#707070] mt-4">
                       {`You pay ${currencySymbol}${plan.price[billingCycle]} today. Renews at same price on ${renewalDateString}.`}
                     </p>
                   )}

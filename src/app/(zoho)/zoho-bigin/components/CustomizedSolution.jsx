@@ -46,7 +46,7 @@ const CustomizedSolution = () => {
               </Button>
               <div className="min-w-[1px] min-h-[60px] h-full bg-white hidden md:block"></div>
               <div className="min-h-[1px] w-full bg-white block md:hidden"></div>
-              <div className="flex flex-col items-start justify-center text-white font-[400]">
+              <div className="flex flex-col items-start justify-center text-white font-normal">
                 <div
                   aria-label="Email support at support@nestnepal.com"
                   className="flex items-center justify-start gap-1.5"

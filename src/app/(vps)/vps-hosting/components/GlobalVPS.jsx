@@ -12,7 +12,7 @@ function GlobalVPS() {
         Benefits of Global VPS Hosting with Nest Nepal
       </h2>
       <p
-        className={`text-center text-[14px] md:text-[16px] lg:text-lg font-[400] leading-6 max-w-[791px] mx-auto text-black mb-12 ${poppinsfont}`}
+        className={`text-center text-[14px] md:text-[16px] lg:text-lg font-normal leading-6 max-w-[791px] mx-auto text-black mb-12 ${poppinsfont}`}
       >
         Exclusive access to allocated resources and more for better performance,
         security, and scalability of your website or application.
@@ -27,7 +27,7 @@ function GlobalVPS() {
               Reliable Global Support
             </h3>
             <p
-              className={`text-sm md:text-[16px] font-[400] leading-[140%] text-[#3481E6] ${dmsansfont}`}
+              className={`text-sm md:text-[16px] font-normal leading-[140%] text-[#3481E6] ${dmsansfont}`}
             >
               Access 24/7 hosting support and global server monitoring to ensure
               uptime and smooth operation.
@@ -87,7 +87,7 @@ function GlobalVPS() {
                 Dedicated Resources
               </h3>
               <p
-                className={`text-sm md:text-[16px] font-[400] leading-[140%] text-white ${dmsansfont}`}
+                className={`text-sm md:text-[16px] font-normal leading-[140%] text-white ${dmsansfont}`}
               >
                 Easily scale your resources up or down based on traffic
               </p>
@@ -129,7 +129,7 @@ function GlobalVPS() {
               Scalability
             </h3>
             <p
-              className={`text-sm md:text-[16px] font-[400] leading-[140%] text-white ${dmsansfont}`}
+              className={`text-sm md:text-[16px] font-normal leading-[140%] text-white ${dmsansfont}`}
             >
               Easily scale your resources up or down based on traffic and
               business needs with flexible global VPS hosting.
@@ -153,7 +153,7 @@ function GlobalVPS() {
               OS Choices
             </h3>
             <p
-              className={`text-sm md:text-[16px] font-[400] leading-[140%] text-[#3481E6] ${dmsansfont}`}
+              className={`text-sm md:text-[16px] font-normal leading-[140%] text-[#3481E6] ${dmsansfont}`}
             >
               Choose the operating system that suits your project, including
               Linux VPS, Windows VPS, or custom OS setups.

@@ -155,7 +155,7 @@ const UltimateSolution = () => {
             </h2>
             <p
               className={
-                "font-[400] text-sm sm:text-base leading-7 text-[#12141D] text-center max-w-[910px] mx-auto sm:py-6  "
+                "font-normal text-sm sm:text-base leading-7 text-[#12141D] text-center max-w-[910px] mx-auto sm:py-6  "
               }
             >
               Automate repetitive tasks and streamline business operations
@@ -225,7 +225,7 @@ const UltimateSolution = () => {
               </h2>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base leading-7 text-white text-center max-w-[910px] mx-auto sm:py-6 "
+                  "font-normal text-sm sm:text-base leading-7 text-white text-center max-w-[910px] mx-auto sm:py-6 "
                 }
               >
                 Design, track, and optimize your business processes in a
