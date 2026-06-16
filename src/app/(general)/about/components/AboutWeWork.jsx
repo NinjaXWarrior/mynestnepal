@@ -45,7 +45,7 @@ export default function MissionVisionSection() {
                 <div className="mt-1 flex-shrink-0">
                   <Check className="w-4 h-4 text-blue-600 stroke-[3]" />
                 </div>
-                <span className="text-gray-700 text-sm sm:text-[15px]">
+                <span className="text-gray-700 text-sm sm:text-[16px]">
                   {text}
                 </span>
               </li>

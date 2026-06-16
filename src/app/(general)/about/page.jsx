@@ -14,6 +14,9 @@ import AboutWeWork from "./components/AboutWeWork";
 import Core from "./components/Core";
 import FAQS from "./components/FAQS";
 import NextHero from "./components/NextHero";
+import Banner from "./components/CTA";
+import OurTeam from "./OutTeam";
+import Journey from "./components/Journey";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -46,11 +49,14 @@ const About = () => {
       <SEOSchema />
       <NextHero />
       <Ratings />
+      <Banner />
       {/* <AboutStats /> */}
-      <Core />
       <AboutWeWork />
-      <PeoplesChoice />
+      <Core />
+      <Journey />
       <OurClient />
+      <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
+      <OurTeam />
       {/* <Testimonials /> */}
       {/* <OurTeam /> */}
       <Why />

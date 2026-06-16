@@ -146,7 +146,7 @@ function PeoplesChoice({
             alt="google"
             height={20}
             width={80}
-            src="/revamp/user/google.svg"
+            src="/revamp/user/google.png"
             className="object-contain size-4.25 md:size-6"
           />
         </div>
@@ -182,7 +182,7 @@ function PeoplesChoice({
                     alt="google"
                     height={42}
                     width={42}
-                    src="/revamp/user/google.svg"
+                    src="/revamp/user/google.png"
                     className="object-contain w-10.5 h-auto"
                   />
                 </section>

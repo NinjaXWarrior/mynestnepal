@@ -1,0 +1,112 @@
+import React from 'react';
+import { 
+  Layers, Lightbulb, Github, Box, Globe, Cpu, Activity,
+  Database, Server, Shield, MessageSquare, Search, Monitor, Phone
+} from 'lucide-react';
+import Image from 'next/image';
+import HoverButton from '@/components/ui/HoverButton';
+
+// Product data array based on image_06f78e.png
+const products = [
+  { name: 'Foundry', icon: Layers, color: 'text-blue-600' },
+  { name: 'SalesIQ', icon: Lightbulb, color: 'text-orange-500' },
+  { name: 'Github', icon: Github, color: 'text-slate-900' },
+  { name: 'Kube..', icon: Box, color: 'text-purple-600' },
+  { name: 'Cosmos', icon: Globe, color: 'text-cyan-500' },
+  { name: 'Arc', icon: Cpu, color: 'text-sky-600' },
+  { name: 'Fabric', icon: Layers, color: 'text-emerald-500' },
+  
+  { name: 'SQL D.', icon: Database, color: 'text-blue-500' },
+  { name: 'Postgre.', icon: Database, color: 'text-blue-600' },
+  { name: 'SQL D', icon: Database, color: 'text-blue-500' },
+  { name: 'SalesIQ', icon: Lightbulb, color: 'text-blue-600' },
+  { name: 'SQL VM', icon: Server, color: 'text-indigo-500' },
+  { name: 'MySql', icon: Database, color: 'text-cyan-600' },
+  { name: 'Linux', icon: Monitor, color: 'text-yellow-500' },
+  
+  { name: 'SQL MI', icon: Server, color: 'text-blue-500' },
+  { name: 'Oracle AI', icon: Database, color: 'text-red-500' },
+  { name: 'SalesIQ', icon: Lightbulb, color: 'text-emerald-600' },
+  { name: 'AI Bot', icon: MessageSquare, color: 'text-sky-500' },
+  { name: 'AI Sear.', icon: Search, color: 'text-blue-500' },
+  { name: 'Monit.', icon: Activity, color: 'text-blue-400' },
+  { name: 'Voice', icon: Phone, color: 'text-blue-600' },
+];
+
+export default function AzureProductsSection() {
+  return (
+    <section className="relative  w-full  py-16 ">
+           <div className="absolute inset-0">
+             <Image
+               src="/revamp/microsoft-azure/azuregradient.png"
+               fill
+               alt="Background"
+     
+             />
+           </div>
+     
+      
+      <div className=" mx-auto relative z-10 container">
+        
+        {/* Header Section */}
+        <div className="text-center mb-12">
+          <h2 className="text-3xl sm:text-4xl font-semibold text-slate-900 tracking-tight mb-4">
+            Explore Azure Products
+          </h2>
+          <p className="text-slate-600 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
+            Give life to your data-driven insights with the Ultimate tool you need to create and connect. Supercharge your Microsoft today.
+          </p>
+        </div>
+
+        {/* Products Grid */}
+        <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-7 gap-4 md:gap-6 lg:gap-8 mb-16 justify-items-center">
+          {products.map((product, index) => {
+            const IconComponent = product.icon;
+            return (
+              <div 
+                key={index} 
+                className="flex flex-col items-center justify-between bg-white/80 backdrop-blur-sm rounded-2xl p-4 w-24 h-24 sm:w-28 sm:h-28 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border border-slate-100/50 hover:shadow-md transition-all duration-300 cursor-pointer group"
+              >
+                <div className={`flex-1 flex items-center justify-center ${product.color} group-hover:scale-110 transition-transform duration-300`}>
+                  <IconComponent size={32} strokeWidth={1.5} />
+                </div>
+                <span className="text-xs font-medium text-slate-700 text-center truncate w-full mt-2">
+                  {product.name}
+                </span>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Call to Action Footer Banner */}
+        <div className="bg-white/90 backdrop-blur-sm rounded-2xl max-w-7xl p-6 sm:p-8 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.04)] border border-slate-100/80  mx-auto flex flex-col sm:flex-row items-center sm:justify-between gap-6">
+          <div className="flex items-start gap-4">
+            {/* Custom Chat Icon matching design */}
+            <div className="text-slate-700 mt-1 shrink-0">
+         <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38" fill="none">
+  <path d="M1.9 14.2498C1.9 9.80855 6.27594 5.6998 12.35 5.6998C18.4241 5.6998 22.8 9.80855 22.8 14.2498C22.8 18.6911 18.4241 22.7998 12.35 22.7998C11.4416 22.7998 10.5331 22.687 9.60094 22.5029C9.39312 22.4614 9.17937 22.4911 8.99531 22.5861C8.63313 22.7701 8.28281 22.9423 7.92656 23.1026C6.24031 23.8686 4.35219 24.4742 2.49375 24.6464C3.37844 23.5182 4.085 22.2892 4.72625 21.0898C4.92219 20.7276 4.86281 20.2823 4.57781 19.9854C2.96875 18.2992 1.9 16.4526 1.9 14.2498ZM12.35 3.7998C5.52781 3.7998 0 8.48449 0 14.2498C0 16.8742 1.17562 19.0057 2.73125 20.7811C2.03656 22.0279 1.30625 23.1917 0.385937 24.1951L0.38 24.2011C-0.00593749 24.6167 -0.106875 25.2164 0.11875 25.7329C0.344375 26.2614 0.855 26.5998 1.425 26.5998C3.97812 26.5998 6.56094 25.8101 8.71031 24.8364C9.00125 24.7057 9.28031 24.5692 9.55937 24.4326C10.4678 24.5989 11.3941 24.7057 12.35 24.7057C19.1722 24.7057 24.7 20.0211 24.7 14.2557C24.7 8.49043 19.1722 3.7998 12.35 3.7998ZM26.5644 13.3295C32.1575 13.7154 36.1 17.6342 36.1 21.8498C36.1 24.0526 35.0312 25.8992 33.4222 27.5854C33.1372 27.8823 33.0778 28.3276 33.2738 28.6898C33.9209 29.8892 34.6216 31.1123 35.5062 32.2464C33.6478 32.0682 31.7537 31.4626 30.0734 30.7026C29.7172 30.5423 29.3669 30.3701 29.0047 30.1861C28.8147 30.0911 28.6009 30.0614 28.3991 30.1029C27.4728 30.287 26.5644 30.3998 25.65 30.3998C21.6006 30.3998 18.3112 28.577 16.5597 26.0476C15.9066 26.2257 15.2356 26.3564 14.5528 26.4514C16.5656 29.9129 20.7753 32.2998 25.65 32.2998C26.6059 32.2998 27.5322 32.1929 28.4406 32.0267C28.7137 32.1632 28.9987 32.2998 29.2897 32.4304C31.4391 33.4101 34.0219 34.1998 36.575 34.1998C37.145 34.1998 37.6556 33.8614 37.8812 33.3389C38.1069 32.8223 38 32.2167 37.62 31.807L37.6141 31.8011C36.6937 30.7917 35.9634 29.6339 35.2687 28.387C36.8244 26.6117 38 24.4801 38 21.8557C38 16.2507 32.7869 11.6729 26.2319 11.4176C26.3981 12.0351 26.5109 12.6764 26.5644 13.3354V13.3295Z" fill="#2A2A2D"/>
+</svg>
+            </div>
+            <div className="text-center sm:text-left">
+              <h4 className="text-slate-900 font-bold text-lg mb-1">
+                For more products and pricing
+              </h4>
+              <p className="text-slate-600 text-sm max-w-xl leading-relaxed">
+                Get help and advice from our friendly customer support team through email or live chat, or visit our{' '}
+                <a href="#" className="text-blue-600 hover:underline font-medium">
+                  Support Center
+                </a>
+                .
+              </p>
+            </div>
+          </div>
+          
+          <HoverButton className="bg-[#0078D4]  text-white px-7 py-3 rounded-xl font-medium text-sm whitespace-nowrap shadow-sm transition-colors duration-200">
+            Learn More
+          </HoverButton>
+        </div>
+
+      </div>
+    </section>
+  );
+}

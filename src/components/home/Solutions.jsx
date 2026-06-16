@@ -21,7 +21,7 @@ export default function EmailSolutions() {
       badge: "Web Hosting",
       title: "Google Workspace",
       description:
-        "Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.",
+        "Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.",
       logoPlaceholder: "google",
       image: "/revamp/home/google.webp",
     },
@@ -30,7 +30,7 @@ export default function EmailSolutions() {
       badge: "Web Hosting",
       title: "Microsoft Office 365",
       description:
-        "Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.",
+        "Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.",
       logoPlaceholder: "microsoft",
       image: "/revamp/home/microsoft.webp",
     },
@@ -39,7 +39,7 @@ export default function EmailSolutions() {
       badge: "Web Hosting",
       title: "Zoho Mail",
       description:
-        "Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.",
+        "Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.",
       logoPlaceholder: "zoho",
       image: "/revamp/home/zoho.webp",
     },
@@ -48,7 +48,7 @@ export default function EmailSolutions() {
       badge: "Web Hosting",
       title: "Google Workspace",
       description:
-        "Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.",
+        "Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.",
       logoPlaceholder: "google",
       image: "/revamp/home/google.webp",
     },
@@ -57,72 +57,67 @@ export default function EmailSolutions() {
       badge: "Web Hosting",
       title: "Microsoft Office 365",
       description:
-        "Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.",
+        "Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results. Turn your words into a new website or web app with Hostinger Horizons. All it takes is a simple AI prompt. No code, no technical jargon – instant results.",
       logoPlaceholder: "microsoft",
       image: "/revamp/home/microsoft.webp",
     },
   ];
 
-  useEffect(() => {
-    // Setup ScrollTrigger for each section
-    solutionSectionRef.current.forEach((section, index) => {
-      if (!section || !solutionImagesRef.current[index]) return;
-
-      if (index === 0) {
-        // Reveal the first image immediately on load
-        gsap.to(solutionImagesRef.current[0], {
-          clipPath: "inset(0% 0% 0% 0%)",
-          duration: 0.8,
-          ease: "power2.out",
-        });
-        return;
-      }
-
-      ScrollTrigger.create({
-        trigger: section,
-        start: "top 65%",
-        end: "bottom 65%",
-        onEnter: () => {
-          // Hide all previous images (push them down)
-          for (let i = 0; i < index; i++) {
-            gsap.to(solutionImagesRef.current[i], {
-              clipPath: "inset(0% 0% 100% 0%)",
-              duration: 0.8,
-              ease: "power2.inOut",
-            });
-          }
-          
-          // Reveal current image (from top)
-          gsap.to(solutionImagesRef.current[index], {
-            clipPath: "inset(0% 0% 0% 0%)",
-            duration: 0.8,
-            ease: "power2.out",
-          });
-        },
-        onLeaveBack: () => {
-          // Hide current image when scrolling back up (push to top)
-          gsap.to(solutionImagesRef.current[index], {
-            clipPath: "inset(100% 0% 0% 0%)",
-            duration: 0.8,
-            ease: "power2.in",
-          });
-          
-          // Reveal the previous image
-          if (index > 0) {
-            gsap.to(solutionImagesRef.current[index - 1], {
-              clipPath: "inset(0% 0% 0% 0%)",
-              duration: 0.8,
-              ease: "power2.out",
-            });
-          }
-        },
+useEffect(() => {
+  // Set first image as visible, others as hidden
+  if (solutionImagesRef.current[0]) {
+    gsap.set(solutionImagesRef.current[0], {
+      clipPath: "inset(0% 0% 0% 0%)",
+    });
+  }
+  solutionImagesRef.current.forEach((img, index) => {
+    if (index > 0 && img) {
+      gsap.set(img, {
+        clipPath: "inset(100% 0% 0% 0%)",
       });
+    }
+  });
+
+  // Create scroll-triggered animations for each section (except the first)
+  solutionSectionRef.current.forEach((section, index) => {
+    if (!section || !solutionImagesRef.current[index] || index === 0) return;
+
+    const currentImage = solutionImagesRef.current[index];
+    const previousImage = solutionImagesRef.current[index - 1];
+
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: section,
+        start: "top 60%",   // transition starts when the section top hits 60% of the viewport
+        end: "top 40%",     // transition ends at 40% (smooth 20% vh range)
+        scrub: 1,           // 1‑second smoothing delay for a fluid feel
+      },
     });
 
-    return () => {
-      ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
-    };
-  }, []);
+    // Overlap both tweens: previous hides while current reveals simultaneously
+    tl.to(
+      previousImage,
+      {
+        clipPath: "inset(0% 0% 100% 0%)", // hide from bottom to top
+        ease: "none",
+        duration: 1,
+      },
+      0
+    ).to(
+      currentImage,
+      {
+        clipPath: "inset(0% 0% 0% 0%)",   // reveal from top to bottom
+        ease: "none",
+        duration: 1,
+      },
+      0
+    );
+  });
+
+  return () => {
+    ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
+  };
+}, []);
 
   return (
     <section className="py-16 xl:px-0 container text-gray-900">
@@ -151,7 +146,7 @@ export default function EmailSolutions() {
             <div
               key={item.id}
               ref={(el) => (solutionSectionRef.current[index] = el)}
-              className="relative pl-20"
+              className="relative pl-20 "
             >
               {/* Timeline Icon Node Badge */}
               <div className="hidden lg:flex absolute left-0 -translate-x-1/2 w-12 h-12 rounded-full bg-white border border-gray-100 shadow-md items-center justify-center z-10 font-bold text-lg text-slate-700">
@@ -184,12 +179,12 @@ export default function EmailSolutions() {
                   {item.title}
                 </h3>
 
-                <p className="text-gray-600 text-sm md:text-base leading-relaxed">
+                <p className="text-gray-600 text-lg leading-relaxed">
                   {item.description}
                 </p>
 
                 <div className="pt-2">
-                  <button className="bg-linear-to-br from-[#1A326D] to-[#045DC3] hover:bg-[#0B2A6B] text-white text-xs font-medium px-6 py-3 rounded-lg shadow-sm transition-colors duration-200">
+                  <button className="bg-linear-to-br from-[#1A326D] to-[#045DC3] hover:bg-[#0B2A6B] text-white  font-medium px-6 py-3 rounded-lg shadow-sm transition-colors duration-200">
                     Check Plans
                   </button>
                 </div>

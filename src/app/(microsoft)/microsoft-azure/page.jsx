@@ -13,6 +13,7 @@ import ProductsAndServices from "./component/ProductsAndServices";
 import Secured from "./component/Secured";
 import SEOSchema from "./component/SEOSchema";
 import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
+import AzureProductsSection from "./component/AzureProducts";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -52,6 +53,7 @@ function page() {
       <Benefits />
       <FeaturesList />
       <Secured />
+      <AzureProductsSection />
       <PeoplesChoice bgImage="/revamp/microsoft-azure/bg-peoples-choice.png" />
       <Why />
       <FAQS />
