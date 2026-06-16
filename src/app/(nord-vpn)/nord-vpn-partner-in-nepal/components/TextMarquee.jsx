@@ -7,7 +7,7 @@ export default function TextMarquee() {
       <div className="h-12.5 grid place-content-center marquee">
         <Component
           delay={500}
-          baseVelocity={-3}
+          baseVelocity={-1}
           className="font-bold tracking-[-0.07em] text-nowrap flex gap-8 text-white items-center leading-[90%]"
         >
           Safe Internet Browsing

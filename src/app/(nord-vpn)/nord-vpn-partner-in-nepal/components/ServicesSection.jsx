@@ -34,16 +34,9 @@ const SERVICES_DATA = [
 
 const ServicesSection = () => {
     return (
-        <section className="pb-10 lg:pb-16 relative overflow-hidden">
+        <section className="pb-10 lg:pb-16 relative z-20">
 
-            {/* RIGHT-CENTER FADING GRADIENT */}
-            <div
-                className="absolute right-0 bottom-0 translate-y-1/2 w-[500px] h-[500px] pointer-events-none opacity-85 blur-[100px] rounded-full"
-                style={{
-                    background: "linear-gradient(148.2deg, rgba(171, 222, 250, 0.43) 64.76%, rgba(255, 255, 255, 0.43) 90.6%, rgba(255, 234, 220, 0.43) 114.94%)"
-
-                }}
-            />
+           
             <div className="container">
 
                 {/* Top Feature Tag */}
@@ -55,7 +48,7 @@ const ServicesSection = () => {
 
                 {/* Heading */}
                 <h2 className="text-3xl md:text-4xl font-bold text-center text-[#18191C] mb-14 tracking-tight">
-                    What services do we provide?
+                   Features Included in Your NordVPN Subscription
                 </h2>
 
                 {/* Feature Cards Grid */}

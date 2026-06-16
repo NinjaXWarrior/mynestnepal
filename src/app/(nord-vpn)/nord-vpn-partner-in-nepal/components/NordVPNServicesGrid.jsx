@@ -12,8 +12,8 @@ const ZOOM_SERVICES_DATA = {
         setupCard: {
             tag: "VPN Security",
             icon: "/revamp/nord-vpn/wifi.svg",
-            title: "Leading VPN protection",
-            desc: "Fast, secure, and private internet access powered by advanced encryption and global high-speed servers."
+            title: "Encrypted Access",
+            desc: "Access secure, encrypted connections through global servers for safe and reliable office operations."
         },
         serversCard: {
             graphic: "/revamp/nord-vpn/countries.svg",
@@ -22,25 +22,25 @@ const ZOOM_SERVICES_DATA = {
         monitorCard: {
             tag: "Dark Web Monitor",
             icon: "/revamp/nord-vpn/safer.svg",
-            title: "Get alerted when your data is exposed",
-            desc: "Receive instant notifications if your email or personal details appear in data breaches."
+            title: "Breach Alerts",
+            desc: "Get instant alerts when business emails or sensitive data appear in known breach databases. "
         }
     },
     col3: {
         mapVisual: "/revamp/nord-vpn/vpn_service2.png",
         lockCard: {
-            tag: "Password management",
+            tag: "Dedicated IP",
             icon: "/revamp/nord-vpn/lock.svg",
-            title: "Simplify and secure your logins",
-            desc: "Store and manage passwords safely while enabling quick and secure access across all devices."
+            title: "Private IP Access",
+            desc: "Get a dedicated IP address for secure, whitelist-based access to office systems and servers."
         }
     },
     col4: {
         antivirusCard: {
             tag: "Threat Protection",
             icon: "/revamp/nord-vpn/flash.svg",
-            title: "Stay safe from online threats automatically",
-            desc: "Block malware, phishing attempts, trackers, and ads in real time without any manual setup."
+            title: "Threat Shield",
+            desc: "Automatically block online trackers, annoying ads, and unwanted websites in real time. "
         },
         dashboardVisual: "/revamp/nord-vpn/vpn_service3.png"
     }

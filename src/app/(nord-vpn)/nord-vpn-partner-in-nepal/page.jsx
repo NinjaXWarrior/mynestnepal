@@ -58,7 +58,7 @@ const page = () => {
       <ServicesSection />
       <HowNordVpnHelps />
       <Workspace />
-      <Why />
+      <Why  containerClass="lg:pb-0"/>
       <OtherPartners />
       <Footer />
     </div>
