@@ -217,7 +217,12 @@ const WhyLtsc = ({
       <div className="container mp-4 sm:mp-8 lg:p-12 md:pb-20 relative">
         {/* Heading */}
         <div className="pb-16">
-          <span className="badge">Business Solutions</span>
+          <span className="badge bg-gradient-to-r from-[#0078D4]/12 to-[#BD75FD]/12 text-[#1C1C1C] inline-flex items-center w-fit px-3 py-0.5 sm:px-4 sm:py-1 rounded-full text-xs sm:text-sm font-normal tracking-wide"
+          style={{
+            background: "linear-gradient(90deg, rgba(0, 120, 212, 0.12) 0%, rgba(189, 117, 253, 0.12) 95.67%);"
+
+          }}
+          >Business Solutions</span>
           <h2 className="">{title}</h2>
         </div>
 

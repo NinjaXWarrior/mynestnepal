@@ -6,7 +6,6 @@ import Image from "next/image";
 import EachPlans from "@/components/reusables/universal/EachPlans";
 import { cn } from "@/lib/utils";
 import { dmsansfont } from "@/components/font/dmsans";
-import { poppinsfont } from "@/components/font/poppins";
 import { Check } from "lucide-react";
 
 function Plans() {
@@ -109,6 +108,9 @@ function Plans() {
   return (
     <section className="mt-16 px-4 lg:px-16 max-w-[100vw] overflow-hidden">
       <div className="container mx-auto">
+
+
+
         <div className="mx-auto flex flex-col gap-4 items-center pb-10 md:pb-0">
           <h2
             className={
@@ -174,6 +176,10 @@ function Plans() {
             body.style.overscrollBehaviorX = "auto";
           }}
         >
+
+
+
+          
           <div
             className="w-full h-full flex mx-auto overflow-x-scroll"
             ref={ref}

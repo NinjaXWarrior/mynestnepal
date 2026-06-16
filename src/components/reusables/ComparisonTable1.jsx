@@ -84,7 +84,7 @@ const CrossIcon = () => (
 );
 
 const InfinityIcon = () => (
-    <svg xmlns="http://www.w3.org/2000/svg" width={16} height={18} viewBox="0 0 24 24" className="mx-auto text-[#2E4800]">
+    <svg xmlns="http://www.w3.org/2000/svg" width={16} height={18} viewBox="0 0 24 24" className="mx-auto text-[#1A326D]">
         <path
             fill="currentColor"
             d="M18.6 6.62C21.58 6.62 24 9 24 12c0 2.96-2.42 5.37-5.4 5.37c-1.45 0-2.8-.56-3.82-1.57L12 13.34l-2.83 2.51c-.97.97-2.33 1.53-3.77 1.53C2.42 17.38 0 14.96 0 12s2.42-5.38 5.4-5.38c1.44 0 2.8.56 3.82 1.58L12 10.66l2.83-2.51c.97-.97 2.33-1.53 3.77-1.53M7.8 14.39L10.5 12L7.84 9.65c-.68-.68-1.53-1.03-2.44-1.03C3.53 8.62 2 10.13 2 12s1.53 3.38 3.4 3.38c.91 0 1.76-.35 2.4-.99m8.4-4.78L13.5 12l2.66 2.35c.68.68 1.54 1.03 2.44 1.03c1.87 0 3.4-1.51 3.4-3.38s-1.53-3.38-3.4-3.38c-.91 0-1.76.35-2.4.99"
@@ -115,9 +115,9 @@ function CellValue({ row, idx }) {
 
 // On lg+ show max 4 columns so slider is always active when plans > 4
 const MAX_VISIBLE_COLS_LG = 4;
-const FEATURED_LIGHT = "";
-const FEATURED_DARK = "";
-const FEATURED_BORDER = "";
+const FEATURED_LIGHT = "transparent";
+const FEATURED_DARK = "transparent";
+const FEATURED_BORDER = "3px solid #1A73E8";
 const NON_FEATURED_BG = "#ffffff";
 
 const PLAN_PARAM_TO_BILLING = {
@@ -376,7 +376,7 @@ export default function ComparisonTable1({
     };
 
     return (
-        <div className="container bg-white pt-4 lg:pt-12 pb-5" id="comparePlans">
+        <div className="container bg-white pt-4 lg:pt-8 pb-5" id="comparePlans">
             <div className="mx-auto">
                 <div className="w-full relative">
                     {/* ── Title ── */}
@@ -507,18 +507,13 @@ export default function ComparisonTable1({
                                                         <div className="mb-1 h-7 flex items-center">
                                                             {isFeatured && (
                                                                 <span
-                                                                    className="inline-flex items-center px-3.5 py-1.5 rounded-full text-[13px] font-semibold select-none leading-none text-[#335100]"
+                                                                    className="inline-flex items-center px-3.5 py-1.5 rounded-full text-[13px] font-semibold select-none leading-none text-[#7876EE] bg-gradient-to-r from-[#0078D4]/12 to-[#BD75FD]/12"
                                                                     style={{
-                                                                        color: "#1a3000",
+                                                                        color: "#7876EE",
                                                                         animation: "topChoiceBlink 1.4s ease-in-out infinite",
                                                                     }}
                                                                 >
-                                                                    <style>{`
-                                    @keyframes topChoiceBlink {
-                                      0%, 100% { background: #94c047; }
-                                      50% { background: #b5d67c; }
-                                    }
-                                  `}</style>
+
                                                                     Top Choice
                                                                 </span>
                                                             )}

@@ -92,7 +92,7 @@ const NewHero = () => {
         <div className="relative h-fit w-full items-start lg:col-span-3 mb-4 sm:mb-6 lg:mb-0">
           <div className="w-full max-w-md mx-auto sm:max-w-xl md:max-w-2xl lg:max-w-none">
             <Image
-              src="/revamp/microsoft/microsoft356-Hero.png"
+              src="/revamp/microsoft-365/ms365-hero.webp"
               width={1400}
               height={745}
               alt="Microsoft 365 Hero Illustration"

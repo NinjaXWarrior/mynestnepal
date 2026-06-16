@@ -134,9 +134,8 @@ function Plans() {
                 aria-label={`Go to page ${i + 1}`}
                 aria-current={activeIndex === i ? "page" : undefined}
                 role="tab"
-                className={`h-2 rounded-full transition-all ${
-                  activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
-                }`}
+                className={`h-2 rounded-full transition-all ${activeIndex === i ? "bg-black w-14" : "bg-black/25 w-8"
+                  }`}
               >
                 <span className="sr-only">
                   {activeIndex === i ? `Current page, ${i + 1}` : `Page ${i + 1}`}
@@ -224,8 +223,8 @@ function Plans() {
           <div
             ref={ref}
             className="flex lg:grid lg:grid-cols-4 gap-4
-                       overflow-x-auto snap-x snap-mandatory
-                       pb-4 lg:pb-0"
+                       overflow-x-auto bg-white snap-x snap-mandatory
+                       pb-4 lg:pb-0 w-full rounded-[20px] h-full mx-auto"
             style={{ scrollbarWidth: "none" }}
           >
             {/* Each card wrapper: full width on mobile, snaps into place */}
@@ -243,8 +242,8 @@ function Plans() {
                   billingCycle === "monthly"
                     ? refFrom === activeOffer ? "10% Savings" : "No Savings"
                     : billingCycle === "annually"
-                    ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
-                    : refFrom === activeOffer ? "80% Savings" : "70% Savings"
+                      ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
+                      : refFrom === activeOffer ? "80% Savings" : "70% Savings"
                 }
               >
                 <div>
@@ -332,8 +331,8 @@ function Plans() {
                   billingCycle === "monthly"
                     ? refFrom === activeOffer ? "10% Savings" : "No Savings"
                     : billingCycle === "annually"
-                    ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
-                    : refFrom === activeOffer ? "80% Savings" : "70% Savings"
+                      ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
+                      : refFrom === activeOffer ? "80% Savings" : "70% Savings"
                 }
               >
                 <div>
@@ -435,8 +434,8 @@ function Plans() {
                   billingCycle === "monthly"
                     ? refFrom === activeOffer ? "10% Savings" : "No Savings"
                     : billingCycle === "annually"
-                    ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
-                    : refFrom === activeOffer ? "80% Savings" : "70% Savings"
+                      ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
+                      : refFrom === activeOffer ? "80% Savings" : "70% Savings"
                 }
               >
                 <div>
@@ -544,8 +543,8 @@ function Plans() {
                   billingCycle === "monthly"
                     ? refFrom === activeOffer ? "10% Savings" : "No Savings"
                     : billingCycle === "annually"
-                    ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
-                    : refFrom === activeOffer ? "80% Savings" : "70% Savings"
+                      ? refFrom === activeOffer ? "60% Savings" : "50% Savings"
+                      : refFrom === activeOffer ? "80% Savings" : "70% Savings"
                 }
               >
                 <div>

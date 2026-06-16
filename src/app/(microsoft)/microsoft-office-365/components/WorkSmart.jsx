@@ -1,8 +1,13 @@
+"use client"
 import Image from 'next/image';
 import Link from 'next/link';
-import React from 'react';
+import React, { useState } from 'react';
+import Modal from "@/components/reusables/Modal";
 
 export default function MicrosoftFeatures() {
+    const [isModalOpen, setIsModalOpen] = useState(false);
+    const [activeTab, setActiveTab] = useState("default");
+
     // Array matching the SVG files visible in your directory structure
     const appIcons = [
         { name: "Copilot", src: "/revamp/microsoft-365/copilot.svg" },
@@ -43,83 +48,93 @@ export default function MicrosoftFeatures() {
     ];
 
     return (
-        <section className=" min-h-screen py-12 px-4 sm:px-6 lg:px-8 ">
-            <div className="container mx-auto text-center">
+        <>
+            <Modal
+                isModalOpen={isModalOpen}
+                setIsModalOpen={setIsModalOpen}
+                activeTab={activeTab}
+                setActiveTab={setActiveTab}
+            />
+            <section className=" min-h-screen py-12 px-4 sm:px-6 lg:px-8 ">
+                <div className="container mx-auto text-center">
 
-                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-slate-900 tracking-tight">
-                    Work smarter across Microsoft 365
-                </h2>
-                <p className="mt-6 max-w-3xl mx-auto text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
-                    AI built into Microsoft 365 Copilot helps you create, collaborate, and work across documents, presentations, and data.
-                </p>
+                    <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-slate-900 tracking-tight">
+                        Work smarter across Microsoft 365
+                    </h2>
+                    <p className="mt-6 max-w-3xl mx-auto text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
+                        AI built into Microsoft 365 Copilot helps you create, collaborate, and work across documents, presentations, and data.
+                    </p>
 
-                {/* Dynamically Rendered App Icon Row */}
-                <div className="mt-10 mb-6 flex flex-wrap justify-center items-center gap-6 lg:gap-8 mx-auto">
-                    {appIcons.map((icon, idx) => (
-                        <div key={idx} className="flex flex-col items-center justify-center min-w-[65px]">
-                            <div className="relative w-10 h-10 transition-transform duration-200 hover:scale-110">
-                                <Image 
-                                    src={icon.src} 
-                                    alt={`${icon.name} icon`}
-                                    fill
-                                    className="object-contain"
-                                />
+                    {/* Dynamically Rendered App Icon Row */}
+                    <div className="mt-10 mb-6 flex flex-wrap justify-center items-center gap-6 lg:gap-8 mx-auto">
+                        {appIcons.map((icon, idx) => (
+                            <div key={idx} className="flex flex-col items-center justify-center min-w-[65px]">
+                                <div className="relative w-10 h-10 transition-transform duration-200 hover:scale-110">
+                                    <Image
+                                        src={icon.src}
+                                        alt={`${icon.name} icon`}
+                                        fill
+                                        className="object-contain"
+                                    />
+                                </div>
+                                <span className="text-xs text-slate-600 mt-2 font-medium">
+                                    {icon.name}
+                                </span>
                             </div>
-                            <span className="text-xs text-slate-600 mt-2 font-medium">
-                                {icon.name}
-                            </span>
-                        </div>
-                    ))}
-                </div>
+                        ))}
+                    </div>
 
-                {/* CTA Buttons */}
-                <div className="mt-4 lg:mt-8 flex flex-row justify-center items-center gap-4">
-                    <Link
-                    href="/microsoft-partner-in-nepal/"
-                    className="bg-[#0067b8] hover:scale-105 transition-all hover:bg-[#005da6] text-white font-medium px-4 py-2.5 rounded  transition-colors shadow-sm">
-                        Get Started
-                    </Link>
-                    <button className='bg-white hover:scale-105 transition-all hover:bg-slate-50 text-slate-700 font-medium px-4 py-2.5 rounded  border border-slate-300 transition-colors shadow-sm flex items-center justify-center gap-1' variant="outline">
-                        Request Pricing <span>↗</span>
-                    </button>
-                </div>
+                    {/* CTA Buttons */}
+                    <div className="mt-4 lg:mt-8 flex flex-row justify-center items-center gap-4">
+                        <Link
+                            href="/microsoft-partner-in-nepal/"
+                            className="bg-[#0067b8] hover:scale-105 transition-all hover:bg-[#005da6] text-white font-medium px-4 py-2.5 rounded  transition-colors shadow-sm">
+                            Get Started
+                        </Link>
+                        <button
+                            onClick={() => setIsModalOpen(true)}
+                            className='bg-white hover:scale-105 transition-all hover:bg-slate-50 text-slate-700 font-medium px-4 py-2.5 rounded  border border-slate-300 transition-colors shadow-sm flex items-center justify-center gap-1' variant="outline">
+                            Request Pricing <span>↗</span>
+                        </button>
+                    </div>
 
-                <div className=" mt-8 lg:mt-16 mb-8">
-                    <h3 className="text-2xl sm:text-3xl lg:text-4xl font-medium text-slate-900 tracking-tight">
-                        Simplify everyday workflows
-                    </h3>
-                </div>
+                    <div className=" mt-8 lg:mt-16 mb-8">
+                        <h3 className="text-2xl sm:text-3xl lg:text-4xl font-medium text-slate-900 tracking-tight">
+                            Simplify everyday workflows
+                        </h3>
+                    </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-left">
-                    {features.map((feature, index) => (
-                        <div
-                            key={index}
-                            className="bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col overflow-hidden"
-                        >
-                            <div className="w-full overflow-hidden">
-                                <Image
-                                    src={feature.image}
-                                    alt={feature.title}
-                                    width={400}
-                                    height={300}
-                                    className="w-full h-auto object-cover"
-                                />
-                            </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-left">
+                        {features.map((feature, index) => (
+                            <div
+                                key={index}
+                                className="bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col overflow-hidden"
+                            >
+                                <div className="w-full overflow-hidden">
+                                    <Image
+                                        src={feature.image}
+                                        alt={feature.title}
+                                        width={400}
+                                        height={300}
+                                        className="w-full h-auto object-cover"
+                                    />
+                                </div>
 
-                            <div className="p-6 flex-1 flex flex-col justify-between">
-                                <div>
-                                    <h4 className="text-xl font-semibold  mb-2">
-                                        {feature.title}
-                                    </h4>
-                                    <p className="text-base leading-relaxed font-normal wrap-break-word">
-                                        {feature.description}
-                                    </p>
+                                <div className="p-6 flex-1 flex flex-col justify-between">
+                                    <div>
+                                        <h4 className="text-xl font-semibold  mb-2">
+                                            {feature.title}
+                                        </h4>
+                                        <p className="text-base leading-relaxed font-normal wrap-break-word">
+                                            {feature.description}
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                    ))}
+                        ))}
+                    </div>
                 </div>
-            </div>
-        </section>
+            </section>
+        </>
     );
 }

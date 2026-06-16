@@ -62,7 +62,6 @@ export default async function page() {
         <NewHero />
         <TrustedBy />
         <Suspense>
-
         <Plans />
         </Suspense>
       </GradientWrapper>
