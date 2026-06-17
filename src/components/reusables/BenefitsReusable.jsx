@@ -29,7 +29,7 @@ const BenefitsReusable = ({
         </div>
         <div
           className={
-            "font-[400] text-sm sm:text-base leading-5 text-center pt-3 text-[#393939] " 
+            "font-normal text-sm sm:text-base leading-5 text-center pt-3 text-[#393939] " 
           }
         >
           {subtitle}
@@ -75,7 +75,7 @@ const BenefitsReusable = ({
             </div>
             <div
               className={
-                "font-[400] text-[15px] leading-6 tracking-wide text-[#393939] pt-2 pb-4 max-w-[350px]  "
+                "font-normal text-[15px] leading-6 tracking-wide text-[#393939] pt-2 pb-4 max-w-[350px]  "
               }
             >
               {features.description}

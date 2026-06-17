@@ -10,11 +10,13 @@ const Why = ({
   sectionTitle = title,
   sectionContent = content,
   sectionDescription = description,
+  containerClass = "",
 }) => {
   const [knowledgebaseSearch, setKnowledgebaseSearch] = useState("");
 
   return (
-    <div className="container  sm:p-8 lg:p-10 mb-12 md:mb-16 xl:px-0">
+    <div className={`container  sm:p-8 lg:p-10 mb-12 md:mb-16 xl:px-0 ${containerClass}`}>
+
       <div className="relative w-full  pb-8 rounded-3xl sm:min-h-75 md:min-h-112.5 lg:min-h-[400px] 2xl:min-h-[420px] py-7 md:py-10 lg:py-12 overflow-hidden px-4 content-start sm:content-center bg-linear-to-br from-[#1057DD] to-[#247CEF]">
         <Image
           src={bg_desktop}

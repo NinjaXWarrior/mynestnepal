@@ -167,7 +167,7 @@ const OfferModal = () => {
                   >
                     <OfferTimer timerRef={timerRef} />
                   </div>
-                  <div className={cn("text-[#667394] mt-6", dmsansfont)}>
+                  <div className={cn("text-[#667394] mt-6")}>
                     Get{" "}
                     <span className="text-[#2D6EE2] font-semibold">70% off</span>{" "}
                     on Web Hosting for limited time only. Free SSL and other

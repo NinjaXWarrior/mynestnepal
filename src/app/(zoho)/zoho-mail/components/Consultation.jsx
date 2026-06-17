@@ -44,7 +44,7 @@ export default function Consultation() {
 
             {/* Right content */}
             <div className="flex-1 py-12">
-              <h3 className="text-3xl md:text-4xl lg:text-[60px] xl:text-[70px] font-[400] text-gray-900 md:leading-[36px] lg:leading-[60px] xl:leading-[70px] mb-6 tracking-[-1px] xl:tracking-[-4px]">
+              <h3 className="text-3xl md:text-4xl lg:text-[60px] xl:text-[70px] font-normal text-gray-900 md:leading-[36px] lg:leading-[60px] xl:leading-[70px] mb-6 tracking-[-1px] xl:tracking-[-4px]">
                 Book a personalized
                 <br />
                 consultation to explore:

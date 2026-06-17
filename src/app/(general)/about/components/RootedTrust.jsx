@@ -64,7 +64,7 @@ const RootedTrust = () => {
             alt="phone"
             src={"/images/optimized/about/phone_call.png"}
           />
-          <p className="font-[400] text-[16px] sm:text-[18px] text-[#6F6F6F] leading-6 tracking-normal ">
+          <p className="font-normal text-[16px] sm:text-[18px] text-[#6F6F6F] leading-6 tracking-normal ">
             Turn your words into a new website or web app with Nest Nepal. All
             it takes is a simple AI prompt. No code, no technical jargon –
             instant results.

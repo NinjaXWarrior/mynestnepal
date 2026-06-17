@@ -228,7 +228,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>30 GB</b> Cloud Storage
                         </div>
                       </div>
@@ -239,7 +239,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           Secured & Personalized <b>Gmail</b>
                         </div>
                       </div>
@@ -250,7 +250,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           Enhanced <b>Security & Admin</b> Control
                         </div>
                       </div>
@@ -261,7 +261,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           Documents with <b>Google Docs.</b>
                         </div>
                       </div>
@@ -272,7 +272,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           HD Video Calls <b>(250 Users)</b>
                         </div>
                       </div>
@@ -345,9 +345,9 @@ const BestPlan = () => {
                             montserratfont
                           }
                         >
-                          <span className="text-[30px] font-[400]">रू. </span>
+                          <span className="text-[30px] font-normal">रू. </span>
                           420
-                          <span className="text-[16px] font-[400]">/mo</span>
+                          <span className="text-[16px] font-normal">/mo</span>
                         </span>
                         <span
                           className={
@@ -395,7 +395,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>5 GB</b> mail storage per user.
                         </div>
                       </div>
@@ -406,7 +406,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Zoho Mail</b> app for iOS & Android
                         </div>
                       </div>
@@ -417,7 +417,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           Streamlined Mobile apps for Team <b>collaboration</b>
                         </div>
                       </div>
@@ -428,7 +428,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Web </b>Based <b>Mail</b>
                         </div>
                       </div>
@@ -439,7 +439,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Free</b> Migration Tool
                         </div>
                       </div>
@@ -512,9 +512,9 @@ const BestPlan = () => {
                             montserratfont
                           }
                         >
-                          <span className="text-[30px] font-[400]">रू. </span>
+                          <span className="text-[30px] font-normal">रू. </span>
                           199
-                          <span className="text-[16px] font-[400]">/mo</span>
+                          <span className="text-[16px] font-normal">/mo</span>
                         </span>
                         <span
                           className={
@@ -562,7 +562,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>1 TB</b> of cloud storage per user.
                         </div>
                       </div>
@@ -573,7 +573,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Web and Mobile</b> versions of Microsoft 365 apps
                           only.
                         </div>
@@ -585,7 +585,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Standard security</b>
                         </div>
                       </div>
@@ -596,7 +596,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Anytime </b>phone and web support.
                         </div>
                       </div>
@@ -607,7 +607,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           Chat, call, meet up to <b>300 attendees</b>
                         </div>
                       </div>
@@ -680,9 +680,9 @@ const BestPlan = () => {
                             montserratfont
                           }
                         >
-                          <span className="text-[30px] font-[400]">रू. </span>
+                          <span className="text-[30px] font-normal">रू. </span>
                           X,XXX
-                          <span className="text-[16px] font-[400]">/mo</span>
+                          <span className="text-[16px] font-normal">/mo</span>
                         </span>
                         <span
                           className={
@@ -730,7 +730,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Free</b> Domain.
                         </div>
                       </div>
@@ -741,7 +741,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Unlimited</b> emails.
                         </div>
                       </div>
@@ -752,7 +752,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Unlimited</b> SSD Storage.
                         </div>
                       </div>
@@ -763,7 +763,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Free or (Paid) SSL Certificate </b>: (Rs.4,499.00
                           /yr value).
                         </div>
@@ -775,7 +775,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Unlimited </b>Hosting
                         </div>
                       </div>
@@ -848,9 +848,9 @@ const BestPlan = () => {
                             montserratfont
                           }
                         >
-                          <span className="text-[30px] font-[400]">रू. </span>
+                          <span className="text-[30px] font-normal">रू. </span>
                           270
-                          <span className="text-[16px] font-[400]">/mo</span>
+                          <span className="text-[16px] font-normal">/mo</span>
                         </span>
                         <span
                           className={
@@ -898,7 +898,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Free</b> .com/.net/.org Domain.
                         </div>
                       </div>
@@ -909,7 +909,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Free</b> Website Migration.
                         </div>
                       </div>
@@ -920,7 +920,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>4 GB</b> Dedicated LVE RAM.
                         </div>
                       </div>
@@ -931,7 +931,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Free or (Paid) SSL Certificate </b>: (Rs.4,499.00
                           /yr value).
                         </div>
@@ -943,7 +943,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           Unmetered Bandwidth, nvme SSD & Databases..
                         </div>
                       </div>
@@ -1016,9 +1016,9 @@ const BestPlan = () => {
                             montserratfont
                           }
                         >
-                          <span className="text-[30px] font-[400]">रू. </span>
+                          <span className="text-[30px] font-normal">रू. </span>
                           3,333
-                          <span className="text-[16px] font-[400]">/mo</span>
+                          <span className="text-[16px] font-normal">/mo</span>
                         </span>
                         <span
                           className={
@@ -1066,7 +1066,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Free</b> .com/.net/.org Domain.
                         </div>
                       </div>
@@ -1077,7 +1077,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Unlimited</b> Email Accounts.
                         </div>
                       </div>
@@ -1088,7 +1088,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Unlimited</b> nvme SSD Storage.
                         </div>
                       </div>
@@ -1099,7 +1099,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Unlimited</b> Websites.
                         </div>
                       </div>
@@ -1110,7 +1110,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>Unlimited</b> MySQL Databases.
                         </div>
                       </div>
@@ -1183,9 +1183,9 @@ const BestPlan = () => {
                             montserratfont
                           }
                         >
-                          <span className="text-[30px] font-[400]">रू. </span>
+                          <span className="text-[30px] font-normal">रू. </span>
                           390
-                          <span className="text-[16px] font-[400]">/mo</span>
+                          <span className="text-[16px] font-normal">/mo</span>
                         </span>
                         <span
                           className={
@@ -1233,7 +1233,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>16 GB</b> RAM
                         </div>
                       </div>
@@ -1244,7 +1244,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>240 GB</b> NvME SSD Storage
                         </div>
                       </div>
@@ -1255,7 +1255,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>8 vCPU</b>
                         </div>
                       </div>
@@ -1266,7 +1266,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>20TB</b> Traffic
                         </div>
                       </div>
@@ -1277,7 +1277,7 @@ const BestPlan = () => {
                           width={24}
                           height={24}
                         />
-                        <div className={"font-[400] "}>
+                        <div className={"font-normal "}>
                           <b>1 IPv4</b> Address
                         </div>
                       </div>
@@ -1350,9 +1350,9 @@ const BestPlan = () => {
                             montserratfont
                           }
                         >
-                          <span className="text-[30px] font-[400]">रू. </span>
+                          <span className="text-[30px] font-normal">रू. </span>
                           16,800
-                          <span className="text-[16px] font-[400]">/mo</span>
+                          <span className="text-[16px] font-normal">/mo</span>
                         </span>
                         <span
                           className={

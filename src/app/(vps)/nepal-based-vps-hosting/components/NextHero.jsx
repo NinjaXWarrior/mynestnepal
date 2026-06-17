@@ -109,7 +109,7 @@ function NextHero() {
                 </h2>
                 <p
                   className={
-                    " font-[400] text-sm text-[#000000] py-1 mt-1 max-w-[230px] " 
+                    " font-normal text-sm text-[#000000] py-1 mt-1 max-w-[230px] " 
                   }
                 >
                   Talk to our experts and find the perfect solution you need

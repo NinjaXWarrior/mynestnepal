@@ -10,7 +10,6 @@ import {
   ALL_PLANS,
   BILLING_CONFIGS,
   COMPARISON_SLUGS,
-  HOSTING_TYPES,
   MICROSOFT_365_SECTIONS
 } from "@/constants/comparisonValues";
 import FAQS from "./components/FAQS";

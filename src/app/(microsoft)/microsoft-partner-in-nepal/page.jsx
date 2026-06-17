@@ -69,7 +69,7 @@ const page = () => {
       <LTSC />
       {/* <Workspace /> */}
       {/* <Business /> */}
-      <Why />
+      <Why  />
       <OtherPartners />
       <Footer />
     </main>

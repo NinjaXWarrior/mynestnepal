@@ -372,7 +372,7 @@ function Plans() {
                           </svg>
 
                           <div
-                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            className={cn(item.bg, "text-sm")}
                             dangerouslySetInnerHTML={{
                               __html: item.feature,
                             }}
@@ -436,7 +436,7 @@ function Plans() {
                           </svg>
 
                           <div
-                            className={cn(item.bg, "text-sm", dmsansfont)}
+                            className={cn(item.bg, "text-sm")}
                             dangerouslySetInnerHTML={{
                               __html: item.feature,
                             }}
@@ -500,7 +500,7 @@ function Plans() {
                         </svg>
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -562,7 +562,7 @@ function Plans() {
                         </svg>
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}

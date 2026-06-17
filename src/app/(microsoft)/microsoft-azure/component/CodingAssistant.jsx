@@ -32,7 +32,7 @@ const CodingAssistant = () => {
               </h2>
               <p
                 className={
-                  "font-[400] text-base lg:text-xl lg:!leading-[130%] text-white max-w-[925px] mx-auto py-6 "
+                  "font-normal text-base lg:text-xl lg:!leading-[130%] text-white max-w-[925px] mx-auto py-6 "
                 }
               >
                 Leverage enterprise-grade Azure cloud solutions in Nepal. Enjoy

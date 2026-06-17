@@ -22,7 +22,7 @@ const DataCenter = () => {
           <h2 className={`font-bold text-[22px] sm:text-4xl sm:leading-[52px] maax-w-[600px] text-white!`}>
             {title}
           </h2>
-          <div className={` text-[#ffffff] font-[400] text-sm sm:text-base max-w-[600px] mt-3 sm:mt-4`}>
+          <div className={` text-[#ffffff] font-normal text-sm sm:text-base max-w-[600px] mt-3 sm:mt-4`}>
             {paragraphs.map((para, index) => (
               <React.Fragment key={index}>
                 {para}

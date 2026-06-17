@@ -145,7 +145,7 @@ export const GradientTitle = ({ title, content, gradient }) => {
           {title}
         </span>
       </h1>
-      <p className="text-gray-600 text-base md:text-[20px] max-w-xl mx-auto leading-[30px] font-[400]">
+      <p className="text-gray-600 text-base md:text-[20px] max-w-xl mx-auto leading-[30px] font-normal">
         {content}
       </p>
     </div>

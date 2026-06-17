@@ -49,7 +49,7 @@ const Solutions = () => {
               <div
                 role="contentinfo"
                 aria-label="Contact information"
-                className="flex flex-col items-start justify-center text-[#194589] font-[400]"
+                className="flex flex-col items-start justify-center text-[#194589] font-normal"
               >
                 <div className="flex items-center justify-start gap-1.5">
                   <Mail size={16} aria-hidden="true" />

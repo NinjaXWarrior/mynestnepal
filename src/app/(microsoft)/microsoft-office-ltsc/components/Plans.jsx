@@ -589,166 +589,527 @@ function Plans() {
                           </li>
                         </ul>
                       </div>
+                      const body = document.querySelector("body");
+                      body.style.overscrollBehaviorX = "auto";
+          }}
+        >
 
-                      <div>
-                        <h3 className="font-semibold">Control</h3>
-                        <ul className="space-y-2 mt-2">
-                          <li className="flex items-center gap-3">
-                            <Image
-                              src="/images/optimized/microsoft-ltsc/pi9.png"
-                              width={25}
-                              height={25}
-                              alt="google admin console"
-                            />
-                            <p className="text-sm">
-                              <span className="font-semibold">Basic </span>
-                              Admin Control
-                            </p>
-                          </li>
-                          <li className="flex items-center gap-3">
-                            <Image
-                              src="/images/optimized/microsoft-ltsc/pi10.png"
-                              width={25}
-                              height={25}
-                              alt="google endpoint"
-                            />
-                            <p className="text-sm">
-                              <span className="font-semibold">Advanced </span>
-                              Device Management (Optional Addon)
-                            </p>
-                          </li>
-                          <li className="flex items-center gap-3">
-                            <Image
-                              src="/images/optimized/microsoft-ltsc/pi15.png"
-                              width={25}
-                              height={25}
-                              alt="google endpoint"
-                            />
-                            <p className="text-sm">
-                              <span className="font-semibold">Advanced </span>
-                              Data Encryption (Optional Addon)
-                            </p>
-                          </li>
-                          <li className="flex items-center gap-3">
-                            <Image
-                              src="/images/optimized/microsoft-ltsc/pi11.png"
-                              width={25}
-                              height={25}
-                              alt="smart search"
-                            />
-                            <p className="text-sm">
-                              Advanced Threat Protection (Optional Addon)
-                            </p>
-                          </li>
-                          <li className="flex items-center gap-3">
-                            <Image
-                              src="/images/optimized/microsoft-ltsc/pi16.png"
-                              width={25}
-                              height={25}
-                              alt="smart search"
-                            />
-                            <p className="text-sm">
-                              Identity and Access Management (Optional Addon)
-                            </p>
-                          </li>
-                          <li className="flex items-center gap-3">
-                            <Image
-                              src="/images/optimized/microsoft-ltsc/pi17.svg"
-                              width={25}
-                              height={25}
-                              alt="smart search"
-                            />
-                            <p className="text-sm">
-                              Intelligent Security Management
-                            </p>
-                          </li>
-                        </ul>
+
+
+
+                      <div
+                        className="w-full h-full flex mx-auto overflow-x-scroll"
+                        ref={ref}
+                        style={{ scrollbarWidth: "none" }}
+                      >
+                        {" "}
+                        <EachPlans
+                          height={"min-h-[1070px] bg-white/50"}
+                          border="border-[2px] border-[#e5e7eb]"
+                          productTitle="Office LTSC Standard for Mac 2024"
+                          productMoto="Boost Your Productivity with Office LSTC Standard For Mac"
+                          price={
+                            updatedPrices["office-ltsc-standard-for-mac-2024"].annually
+                          }
+                          billingCycle={"monthly"}
+                          buyLink="https://myaccount.nestwebhost.com/store/office-ltsc/office-ltsc-standard-for-mac-2024"
+                          duration="device"
+                          buttonName="Buy Now"
+                          savings="Receive Quotation in Your Mail"
+                          renews={"No Renewal Required"}
+                        >
+                          {ltscStandardMac?.map((item, index) => (
+                            <ul key={index} className="space-y-1 mt-4">
+                              {item.divider ? (
+                                <div className="min-h-[1px] w-full bg-gray-200"></div>
+                              ) : (
+                                <li className="flex items-center justify-start gap-1">
+                                  <Check size={18} color="#00A871" strokeWidth={2} />
+
+                                  <div
+                                    className={cn(item.bg, "text-sm")}
+                                    dangerouslySetInnerHTML={{
+                                      __html: item.feature,
+                                    }}
+                                  ></div>
+                                </li>
+                              )}
+                            </ul>
+                          ))}
+                          <div className={cn(dmsansfont)}>
+                            <div className="grid grid-cols-2 gap-4 mt-5">
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi5.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google docs"
+                                />
+                                <p className="text-sm">MS Word</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi6.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google sheets"
+                                />
+                                <p className="text-sm">MS Excel</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi7.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google slides"
+                                />
+                                <p className="text-sm">MS PowerPoint</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi2.webp"
+                                  width={25}
+                                  height={25}
+                                  alt="gmail"
+                                />
+                                <p className="text-sm">MS Outlook</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi18.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google slides"
+                                />
+                                <p className="text-sm">MS OneNote</p>
+                              </div>
+                            </div>
+                          </div>
+                        </EachPlans>
+                        <EachPlans
+                          border="border-y-[2px] border-[#e5e7eb]"
+                          height={"min-h-[1070px] bg-white/50"}
+                          productTitle="Office LTSC Standard 2024"
+                          productMoto="Elevate Your Workflow with Office LSTC Standard for Windows 2024"
+                          price={updatedPrices["office-ltsc-standard-2024"].annually}
+                          billingCycle={"monthly"}
+                          buyLink="https://myaccount.nestwebhost.com/store/office-ltsc/office-ltsc-standard-2024"
+                          duration="device"
+                          buttonName={"Buy Now"}
+                          savings="Receive Quotation in Your Mail"
+                          renews={"No Renewal Required"}
+                        >
+                          {ltscStandard?.map((item, index) => (
+                            <ul key={index} className="space-y-1 mt-4">
+                              {item.divider ? (
+                                <div className="min-h-[1px] w-full bg-gray-200"></div>
+                              ) : (
+                                <li className="flex items-center justify-start gap-1">
+                                  <Check size={18} color="#00A871" strokeWidth={2} />
+
+                                  <div
+                                    className={cn(item.bg, "text-sm")}
+                                    dangerouslySetInnerHTML={{
+                                      __html: item.feature,
+                                    }}
+                                  ></div>
+                                </li>
+                              )}
+                            </ul>
+                          ))}
+                          <div className={cn(dmsansfont)}>
+                            <div className="grid grid-cols-2 gap-4 mt-5">
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi5.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google docs"
+                                />
+                                <p className="text-sm">MS Word</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi6.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google sheets"
+                                />
+                                <p className="text-sm">MS Excel</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi7.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google slides"
+                                />
+                                <p className="text-sm">MS PowerPoint</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi2.webp"
+                                  width={25}
+                                  height={25}
+                                  alt="gmail"
+                                />
+                                <p className="text-sm">MS Outlook</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi18.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google slides"
+                                />
+                                <p className="text-sm">MS OneNote</p>
+                              </div>
+                            </div>
+                          </div>
+                        </EachPlans>
+                        <EachPlans
+                          border="border-[2px] border-[#e5e7eb]"
+                          height={"min-h-[1070px] bg-white/50"}
+                          productTitle="Office LTSC Professional Plus 2024"
+                          productMoto="Enhance Your Efficiency with Office LSTC Professional Plus 2024"
+                          featured={true}
+                          price={
+                            updatedPrices["office-ltsc-professional-plus-2024"].annually
+                          }
+                          billingCycle={"monthly"}
+                          buyLink="https://myaccount.nestwebhost.com/store/office-ltsc/office-ltsc-professional-plus-2024"
+                          duration="device"
+                          buttonName="Buy Now"
+                          savings="Receive Quotation in Your Mail"
+                          renews={"No Renewal Required"}
+                        >
+                          {ltscProfessional?.map((item, index) => (
+                            <ul key={index} className="space-y-1 mt-4">
+                              {item.divider ? (
+                                <div className="min-h-[1px] w-full bg-gray-200"></div>
+                              ) : (
+                                <li className="flex items-center justify-start gap-1">
+                                  <Check size={18} color="#00A871" strokeWidth={2} />
+
+                                  <div
+                                    className={cn(item.bg, "text-sm")}
+                                    dangerouslySetInnerHTML={{
+                                      __html: item.feature,
+                                    }}
+                                  ></div>
+                                </li>
+                              )}
+                            </ul>
+                          ))}
+                          <div className={cn(dmsansfont)}>
+                            <div className="grid grid-cols-2 gap-4 mt-5">
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi5.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google docs"
+                                />
+                                <p className="text-sm">MS Word</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi6.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google sheets"
+                                />
+                                <p className="text-sm">MS Excel</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi7.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google slides"
+                                />
+                                <p className="text-sm">MS PowerPoint</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi2.webp"
+                                  width={25}
+                                  height={25}
+                                  alt="gmail"
+                                />
+                                <p className="text-sm">MS Outlook</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi18.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google slides"
+                                />
+                                <p className="text-sm">MS OneNote</p>
+                              </div>
+                              <div className="flex items-center gap-3">
+                                <Image
+                                  src="/images/optimized/microsoft-ltsc/pi12.png"
+                                  width={25}
+                                  height={25}
+                                  alt="google surveys"
+                                />
+                                <p className="text-sm">MS Access (PC Only)</p>
+                              </div>
+                            </div>
+                          </div>
+                        </EachPlans>
+                        <EachPlans
+                          height={"min-h-[1070px] bg-white/50"}
+                          border="border-y-[2px] border-r-[2px] border-[#e5e7eb]"
+                          productTitle="Apps for business"
+                          productMoto="Transform Your Business with 365 Apps for Business"
+                          price={updatedPrices["apps-for-business"].annually}
+                          billingCycle={billingCycle}
+                          buyLink="https://myaccount.nestwebhost.com/store/microsoft-office-365/apps-for-business"
+                          duration="user/mo"
+                          buttonName="Buy Now"
+                          savings="Receive Quotation in Your Mail"
+                        >
+                          <div className={cn(dmsansfont)}>
+                            <div className="mt-8 space-y-4">
+                              <div>
+                                <h3 className="font-semibold">Storage</h3>
+                                <ul className="space-y-2 mt-2">
+                                  <li className="flex items-center gap-3">
+                                    <Image
+                                      src="/images/optimized/microsoft-ltsc/pi1.svg"
+                                      width={25}
+                                      height={25}
+                                      alt="Google drive"
+                                    />
+                                    <p className="text-sm">
+                                      <span className="font-semibold">1 TB&nbsp;</span>
+                                      Cloud Storage
+                                    </p>
+                                  </li>
+                                </ul>
+                              </div>
+                              <div>
+                                <h3 className="font-semibold">Communicate</h3>
+                                <ul className="space-y-2 mt-2">
+                                  <li className="flex items-center gap-3">
+                                    <p className="text-sm">
+                                      (No dedicated email or calendar services included)
+                                    </p>
+                                  </li>
+                                </ul>
+                              </div>
+                              <div>
+                                <h3 className="font-semibold">Collaborate</h3>
+                                <ul className="space-y-2 mt-2">
+                                  <li className="flex items-center gap-3">
+                                    <Image
+                                      src="/images/optimized/microsoft-ltsc/pi5.png"
+                                      width={25}
+                                      height={25}
+                                      alt="google docs"
+                                    />
+                                    <p className="text-sm">
+                                      Full Desktop and Online Versions
+                                    </p>
+                                  </li>
+                                  <li className="flex items-center gap-3">
+                                    <Image
+                                      src="/images/optimized/microsoft-ltsc/pi6.png"
+                                      width={25}
+                                      height={25}
+                                      alt="google sheets"
+                                    />
+                                    <p className="text-sm">
+                                      Full Desktop and Online Versions
+                                    </p>
+                                  </li>
+                                  <li className="flex items-center gap-3">
+                                    <Image
+                                      src="/images/optimized/microsoft-ltsc/pi7.png"
+                                      width={25}
+                                      height={25}
+                                      alt="google slides"
+                                    />
+                                    <p className="text-sm">
+                                      Full Desktop and Online Versions
+                                    </p>
+                                  </li>
+                                  <li className="flex items-center gap-3">
+                                    <Image
+                                      src="/images/optimized/microsoft-ltsc/pi18.png"
+                                      width={25}
+                                      height={25}
+                                      alt="google slides"
+                                    />
+                                    <p className="text-sm">
+                                      Full Desktop and Online Versions
+                                    </p>
+                                  </li>
+                                </ul>
+                              </div>
+
+                              <div>
+                                <h3 className="font-semibold">Control</h3>
+                                <ul className="space-y-2 mt-2">
+                                  <li className="flex items-center gap-3">
+                                    <Image
+                                      src="/images/optimized/microsoft-ltsc/pi9.png"
+                                      width={25}
+                                      height={25}
+                                      alt="google admin console"
+                                    />
+                                    <p className="text-sm">
+                                      <span className="font-semibold">Basic </span>
+                                      Admin Control
+                                    </p>
+                                  </li>
+                                  <li className="flex items-center gap-3">
+                                    <Image
+                                      src="/images/optimized/microsoft-ltsc/pi10.png"
+                                      width={25}
+                                      height={25}
+                                      alt="google endpoint"
+                                    />
+                                    <p className="text-sm">
+                                      <span className="font-semibold">Advanced </span>
+                                      Device Management (Optional Addon)
+                                    </p>
+                                  </li>
+                                  <li className="flex items-center gap-3">
+                                    <Image
+                                      src="/images/optimized/microsoft-ltsc/pi15.png"
+                                      width={25}
+                                      height={25}
+                                      alt="google endpoint"
+                                    />
+                                    <p className="text-sm">
+                                      <span className="font-semibold">Advanced </span>
+                                      Data Encryption (Optional Addon)
+                                    </p>
+                                  </li>
+                                  <li className="flex items-center gap-3">
+                                    <Image
+                                      src="/images/optimized/microsoft-ltsc/pi11.png"
+                                      width={25}
+                                      height={25}
+                                      alt="smart search"
+                                    />
+                                    <p className="text-sm">
+                                      Advanced Threat Protection (Optional Addon)
+                                    </p>
+                                  </li>
+                                  <li className="flex items-center gap-3">
+                                    <Image
+                                      src="/images/optimized/microsoft-ltsc/pi16.png"
+                                      width={25}
+                                      height={25}
+                                      alt="smart search"
+                                    />
+                                    <p className="text-sm">
+                                      Identity and Access Management (Optional Addon)
+                                    </p>
+                                  </li>
+                                  <li className="flex items-center gap-3">
+                                    <Image
+                                      src="/images/optimized/microsoft-ltsc/pi17.svg"
+                                      width={25}
+                                      height={25}
+                                      alt="smart search"
+                                    />
+                                    <p className="text-sm">
+                                      Intelligent Security Management
+                                    </p>
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        </EachPlans>
                       </div>
                     </div>
                   </div>
-                </EachPlans>
+
+                  <div className="flex justify-between items-center gap-8 flex-wrap my-4 text-sm tracking-wide text-[5F6368]">
+                    <p>All plans billed monthly</p>
+                    <p>All Price in NPR</p>
+                  </div>
+
+                  <div className="lg:max-w-[90%] mx-auto mt-8 text-center text-sm">
+                    <p>Business Starter, Business Standard, and Business Plus plans can be purchased for a maximum of 300 users. There is no minimum or maximum user limit for Enterprise plans. Google Workspace customers may have access to additional features for a limited promotional period.</p>
+                  </div>
               </div>
-            </div>
-          </div>
-
-          <div className="flex justify-between items-center gap-8 flex-wrap my-4 text-sm tracking-wide text-[5F6368]">
-            <p>All plans billed monthly</p>
-            <p>All Price in NPR</p>
-          </div>
-
-          <div className="lg:max-w-[90%] mx-auto mt-8 text-center text-sm">
-            <p>Business Starter, Business Standard, and Business Plus plans can be purchased for a maximum of 300 users. There is no minimum or maximum user limit for Enterprise plans. Google Workspace customers may have access to additional features for a limited promotional period.</p>
-          </div>
-        </div>
 
 
-      </section>
-    </>
-  );
+            </section>
+          </>
+          );
 }
 
-export default Plans;
+          export default Plans;
 
-const cloudRamro = [
-  {
-    feature: "<b>5</b> Website",
-    bg: "",
+          const cloudRamro = [
+          {
+            feature: "<b>5</b> Website",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited</b> nvme-SSD Storage",
-    bg: "",
+          {
+            feature: "<b>Unlimited</b> nvme-SSD Storage",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited</b> Bandwidth",
-    bg: "",
+          {
+            feature: "<b>Unlimited</b> Bandwidth",
+          bg: "",
   },
-  {
-    feature: "<b>Daily Backups</b>",
-    bg: "",
+          {
+            feature: "<b>Daily Backups</b>",
+          bg: "",
   },
-  {
-    feature: "<b>30</b> MySQL Databases",
-    bg: "",
+          {
+            feature: "<b>30</b> MySQL Databases",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited Free</b> SSL",
-    bg: "",
+          {
+            feature: "<b>Unlimited Free</b> SSL",
+          bg: "",
   },
-  {
-    feature: "<b>50</b> E-mail Accounts",
-    bg: "",
+          {
+            feature: "<b>50</b> E-mail Accounts",
+          bg: "",
   },
-  {
-    feature: "<b>cPanel + 1 Click Installer</b>",
-    bg: "",
+          {
+            feature: "<b>cPanel + 1 Click Installer</b>",
+          bg: "",
   },
-  {
-    feature: "<b>Managed WordPress</b>",
-    bg: "",
+          {
+            feature: "<b>Managed WordPress</b>",
+          bg: "",
   },
-  {
-    feature: "<b>Multiple PHP Versions</b>",
-    bg: "",
+          {
+            feature: "<b>Multiple PHP Versions</b>",
+          bg: "",
   },
-  {
-    feature: "<b>PHP, NodeJS & Python</b> Support",
-    bg: "",
+          {
+            feature: "<b>PHP, NodeJS & Python</b> Support",
+          bg: "",
   },
-  {
-    feature: "<b>Free</b> Website Migration",
-    bg: "",
+          {
+            feature: "<b>Free</b> Website Migration",
+          bg: "",
   },
-  {
-    feature: "<b>24/7</b> Support",
-    bg: "",
+          {
+            feature: "<b>24/7</b> Support",
+          bg: "",
   },
-  {
-    feature: "<b>Single</b> Data Centers",
-    bg: "",
+          {
+            feature: "<b>Single</b> Data Centers",
+          bg: "",
   },
-  {
-    feature: "<b>99.99%</b> Uptime Guarantee",
-    bg: "",
+          {
+            feature: "<b>99.99%</b> Uptime Guarantee",
+          bg: "",
   },
   // {
   //   divider: true,
@@ -762,66 +1123,66 @@ const cloudRamro = [
   //   bg: "bg-[#BBFFAA]",
   // },
 ];
-const cloudThikka = [
-  {
-    feature: "<b>1</b> Website",
-    bg: "",
+          const cloudThikka = [
+          {
+            feature: "<b>1</b> Website",
+          bg: "",
   },
-  {
-    feature: "<b>5GB</b> nvme-SSD Storage",
-    bg: "",
+          {
+            feature: "<b>5GB</b> nvme-SSD Storage",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited</b> Bandwidth",
-    bg: "",
+          {
+            feature: "<b>Unlimited</b> Bandwidth",
+          bg: "",
   },
-  {
-    feature: "<b>Weekly Backups</b>",
-    bg: "",
+          {
+            feature: "<b>Weekly Backups</b>",
+          bg: "",
   },
-  {
-    feature: "<b>10</b> MySQL Databases",
-    bg: "",
+          {
+            feature: "<b>10</b> MySQL Databases",
+          bg: "",
   },
-  {
-    feature: "<b>Free</b> SSL",
-    bg: "",
+          {
+            feature: "<b>Free</b> SSL",
+          bg: "",
   },
-  {
-    feature: "<b>10</b> E-mail Accounts",
-    bg: "",
+          {
+            feature: "<b>10</b> E-mail Accounts",
+          bg: "",
   },
-  {
-    feature: "<b>cPanel + 1 Click Installer</b>",
-    bg: "",
+          {
+            feature: "<b>cPanel + 1 Click Installer</b>",
+          bg: "",
   },
-  {
-    feature: "<b>Managed WordPress</b>",
-    bg: "",
+          {
+            feature: "<b>Managed WordPress</b>",
+          bg: "",
   },
-  {
-    feature: "<b>Multiple PHP Versions</b>",
-    bg: "",
+          {
+            feature: "<b>Multiple PHP Versions</b>",
+          bg: "",
   },
-  {
-    feature: "<b>PHP, NodeJS & Python</b> Support",
-    bg: "",
+          {
+            feature: "<b>PHP, NodeJS & Python</b> Support",
+          bg: "",
   },
-  {
-    feature: "<b>Free</b> Website Migration",
-    bg: "",
+          {
+            feature: "<b>Free</b> Website Migration",
+          bg: "",
   },
-  {
-    feature: "<b>24/7</b> Support",
-    bg: "",
+          {
+            feature: "<b>24/7</b> Support",
+          bg: "",
   },
-  {
-    feature: "<b>Single</b> Data Centers",
-    bg: "",
+          {
+            feature: "<b>Single</b> Data Centers",
+          bg: "",
   },
-  {
-    feature: "<b>99.99%</b> Uptime Guarantee",
-    bg: "",
+          {
+            feature: "<b>99.99%</b> Uptime Guarantee",
+          bg: "",
   },
   // {
   //   divider: true,
@@ -831,67 +1192,67 @@ const cloudThikka = [
   //   bg: "bg-[#BBFFAA]",
   // },
 ];
-const cloudBabaal = [
-  {
-    feature: "<b>Unlimited</b> Website",
-    bg: "",
+          const cloudBabaal = [
+          {
+            feature: "<b>Unlimited</b> Website",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited</b> nvme-SSD Storage",
-    bg: "",
+          {
+            feature: "<b>Unlimited</b> nvme-SSD Storage",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited</b> Bandwidth",
-    bg: "",
+          {
+            feature: "<b>Unlimited</b> Bandwidth",
+          bg: "",
   },
-  {
-    feature: "<b>Daily Backups</b>",
-    bg: "",
+          {
+            feature: "<b>Daily Backups</b>",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited</b> MySQL Databases",
-    bg: "",
+          {
+            feature: "<b>Unlimited</b> MySQL Databases",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited Free</b> SSL",
-    bg: "",
+          {
+            feature: "<b>Unlimited Free</b> SSL",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited</b> E-mail Accounts",
-    bg: "",
+          {
+            feature: "<b>Unlimited</b> E-mail Accounts",
+          bg: "",
   },
-  {
-    feature: "<b>cPanel + 1 Click Installer</b>",
-    bg: "",
+          {
+            feature: "<b>cPanel + 1 Click Installer</b>",
+          bg: "",
   },
 
-  {
-    feature: "<b>Managed WordPress</b>",
-    bg: "",
+          {
+            feature: "<b>Managed WordPress</b>",
+          bg: "",
   },
-  {
-    feature: "<b>Multiple PHP Versions</b>",
-    bg: "",
+          {
+            feature: "<b>Multiple PHP Versions</b>",
+          bg: "",
   },
-  {
-    feature: "<b>PHP, NodeJS & Python</b> Support",
-    bg: "",
+          {
+            feature: "<b>PHP, NodeJS & Python</b> Support",
+          bg: "",
   },
-  {
-    feature: "<b>Free</b> Website Migration",
-    bg: "",
+          {
+            feature: "<b>Free</b> Website Migration",
+          bg: "",
   },
-  {
-    feature: "<b>24/7</b> Support",
-    bg: "",
+          {
+            feature: "<b>24/7</b> Support",
+          bg: "",
   },
-  {
-    feature: "<b>Multiple</b> Data Centers",
-    bg: "",
+          {
+            feature: "<b>Multiple</b> Data Centers",
+          bg: "",
   },
-  {
-    feature: "<b>99.99%</b> Uptime Guarantee",
-    bg: "",
+          {
+            feature: "<b>99.99%</b> Uptime Guarantee",
+          bg: "",
   },
 
   // {
@@ -914,67 +1275,67 @@ const cloudBabaal = [
   //   bg: "bg-[#BBFFAA]",
   // },
 ];
-const cloudMazzako = [
-  {
-    feature: "<b>Unlimited</b> Website",
-    bg: "",
+          const cloudMazzako = [
+          {
+            feature: "<b>Unlimited</b> Website",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited</b> nvme-SSD Storage",
-    bg: "",
+          {
+            feature: "<b>Unlimited</b> nvme-SSD Storage",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited</b> Bandwidth",
-    bg: "",
+          {
+            feature: "<b>Unlimited</b> Bandwidth",
+          bg: "",
   },
-  {
-    feature: "<b>Daily Backups</b>",
-    bg: "",
+          {
+            feature: "<b>Daily Backups</b>",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited</b> MySQL Databases",
-    bg: "",
+          {
+            feature: "<b>Unlimited</b> MySQL Databases",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited Free</b> SSL",
-    bg: "",
+          {
+            feature: "<b>Unlimited Free</b> SSL",
+          bg: "",
   },
-  {
-    feature: "<b>Unlimited</b> E-mail Accounts",
-    bg: "",
+          {
+            feature: "<b>Unlimited</b> E-mail Accounts",
+          bg: "",
   },
-  {
-    feature: "<b>cPanel + 1 Click Installer</b>",
-    bg: "",
+          {
+            feature: "<b>cPanel + 1 Click Installer</b>",
+          bg: "",
   },
 
-  {
-    feature: "<b>Managed WordPress</b>",
-    bg: "",
+          {
+            feature: "<b>Managed WordPress</b>",
+          bg: "",
   },
-  {
-    feature: "<b>Multiple PHP Versions</b>",
-    bg: "",
+          {
+            feature: "<b>Multiple PHP Versions</b>",
+          bg: "",
   },
-  {
-    feature: "<b>PHP, NodeJS & Python</b> Support",
-    bg: "",
+          {
+            feature: "<b>PHP, NodeJS & Python</b> Support",
+          bg: "",
   },
-  {
-    feature: "<b>Free</b> Website Migration",
-    bg: "",
+          {
+            feature: "<b>Free</b> Website Migration",
+          bg: "",
   },
-  {
-    feature: "<b>24/7</b> Support",
-    bg: "",
+          {
+            feature: "<b>24/7</b> Support",
+          bg: "",
   },
-  {
-    feature: "<b>Multiple</b> Data Centers",
-    bg: "",
+          {
+            feature: "<b>Multiple</b> Data Centers",
+          bg: "",
   },
-  {
-    feature: "<b>99.99%</b> Uptime Guarantee",
-    bg: "",
+          {
+            feature: "<b>99.99%</b> Uptime Guarantee",
+          bg: "",
   },
 
   // {
@@ -1005,91 +1366,91 @@ const cloudMazzako = [
 
 
 
-const ltscStandard = [
-  {
-    feature:
-      "<b>Classic 2024 Versions</b> of Word, Excel, PowerPoint, and Outlook installed on one PC",
-    bg: "",
+          const ltscStandard = [
+          {
+            feature:
+          "<b>Classic 2024 Versions</b> of Word, Excel, PowerPoint, and Outlook installed on one PC",
+          bg: "",
   },
-  {
-    feature: "<b>Administrator</b> Group Policy and Volume Activation",
-    bg: "",
+          {
+            feature: "<b>Administrator</b> Group Policy and Volume Activation",
+          bg: "",
   },
-  {
-    feature:
-      "<b>Terminal Services</b> for Remote Computers and Virtual Machines",
-    bg: "",
+          {
+            feature:
+          "<b>Terminal Services</b> for Remote Computers and Virtual Machines",
+          bg: "",
   },
-  {
-    feature: "<b>App</b> Telemetry",
-    bg: "",
+          {
+            feature: "<b>App</b> Telemetry",
+          bg: "",
   },
-  {
-    feature: "<b>Windows Rights Management Services</b> for Windows Server",
-    bg: "",
+          {
+            feature: "<b>Windows Rights Management Services</b> for Windows Server",
+          bg: "",
   },
-  {
-    divider: true,
+          {
+            divider: true,
   },
-  {
-    feature: "<b>Applications Included:</b>",
-    bg: "bg-[#BBFFAA]",
+          {
+            feature: "<b>Applications Included:</b>",
+          bg: "bg-[#BBFFAA]",
   },
-];
+          ];
 
-const ltscStandardMac = [
-  {
-    feature:
-      "<b>Classic 2024 Versions</b> of Word, Excel, PowerPoint, and Outlook installed on one PC",
-    bg: "",
+          const ltscStandardMac = [
+          {
+            feature:
+          "<b>Classic 2024 Versions</b> of Word, Excel, PowerPoint, and Outlook installed on one PC",
+          bg: "",
   },
-  {
-    feature: "<b>Administrator</b> Volume Activation",
-    bg: "",
+          {
+            feature: "<b>Administrator</b> Volume Activation",
+          bg: "",
   },
-  {
-    divider: true,
+          {
+            divider: true,
   },
-  {
-    feature: "<b>Applications Included:</b>",
-    bg: "bg-[#BBFFAA]",
+          {
+            feature: "<b>Applications Included:</b>",
+          bg: "bg-[#BBFFAA]",
   },
-];
+          ];
 
-const ltscProfessional = [
-  {
-    feature:
-      "<b>Classic 2024 Versions</b> of Word, Excel, PowerPoint, and Outlook installed on one PC",
-    bg: "",
+          const ltscProfessional = [
+          {
+            feature:
+          "<b>Classic 2024 Versions</b> of Word, Excel, PowerPoint, and Outlook installed on one PC",
+          bg: "",
   },
-  {
-    feature: "<b>Administrator</b> Group Policy and Volume Activation",
-    bg: "",
+          {
+            feature: "<b>Administrator</b> Group Policy and Volume Activation",
+          bg: "",
   },
-  {
-    feature:
-      "<b>Terminal Services</b> for Remote Computers and Virtual Machines",
-    bg: "",
+          {
+            feature:
+          "<b>Terminal Services</b> for Remote Computers and Virtual Machines",
+          bg: "",
   },
-  {
-    feature: "<b>App</b> Telemetry",
-    bg: "",
+          {
+            feature: "<b>App</b> Telemetry",
+          bg: "",
   },
-  {
-    feature: "<b>Windows Rights Management Services</b> for Windows Server",
-    bg: "",
+          {
+            feature: "<b>Windows Rights Management Services</b> for Windows Server",
+          bg: "",
   },
-  {
-    divider: true,
+          {
+            divider: true,
   },
-  {
-    feature: "<b>Microsoft Access (PC only)</b>",
-    bg: "bg-[#BBFFAA]",
+          {
+            feature: "<b>Microsoft Access (PC only)</b>",
+          bg: "bg-[#BBFFAA]",
   },
-  {
-    feature: "<b>Applications Included:</b>",
-    bg: "bg-[#BBFFAA]",
+          {
+            feature: "<b>Applications Included:</b>",
+          bg: "bg-[#BBFFAA]",
   },
-];
+          ];
 
 

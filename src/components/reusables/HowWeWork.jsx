@@ -33,7 +33,7 @@ border border-white/20 `}
                 className="object-contain h-auto  w-[40px] mr-auto "
               />
               <h6 className=" text-white heading6">{step.title}</h6>
-              <p className=" font-[400] text-[16px] leading-6 text-[#D2D2D2]">
+              <p className=" font-normal text-[16px] leading-6 text-[#D2D2D2]">
                 {step.description}
               </p>
             </div>

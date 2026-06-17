@@ -1,52 +1,11 @@
 "use client";
-import Image from "next/image";
-import React, { useEffect, useState, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import CountUp from "react-countup";
 
-const defaultStats = [
-  {
-    num: 95,
-    suffix: "%",
-    description: "Of our customers would recommend us to a friend",
-  },
-  {
-    num: 20000,
-    suffix: "+",
-    description: "Clients served through pure dedication and support",
-  },
-  {
-    num: 10000,
-    suffix: "+",
-    description: "Websites have been hosted using our services",
-  },
-];
-
-const AboutStats = ({
-  desktop_cover = "/images/optimized/about/cover_desktop.png",
-  mobile_cover = "/images/optimized/about/mobile_cover.png",
-  gradient,
-}) => {
+// Fix 1: Accept `stat` as a prop (num + suffix), not just `percentage`
+const StatCard = ({ stat, description }) => {
   const [isVisible, setIsVisible] = useState(false);
   const containerRef = useRef(null);
-
-  // Updated stats: CountUp needs 'end' to be a Number, not a string with % or +
-  const stats = [
-    {
-      num: 95,
-      suffix: "%",
-      description: "Nepal-Hosted Infrastructure",
-    },
-    {
-      num: 10000,
-      suffix: "",
-      description: "ISP-Optimized Connectivity",
-    },
-    {
-      num: 10000,
-      suffix: "+",
-      description: "Optimized Bandwidth for Local Use",
-    },
-  ];
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -66,7 +25,9 @@ const AboutStats = ({
     return () => observer.disconnect();
   }, []);
 
-  const formatStatValue = (value, suffix) => {
+  const formatStatValue = (value) => {
+    // Fix 2: Use stat.suffix from the prop, not a separate argument
+    const suffix = stat.suffix;
     if (value >= 1000) {
       return `${Math.round(value / 1000)}k${suffix}`;
     }
@@ -74,53 +35,73 @@ const AboutStats = ({
   };
 
   return (
-    <div
-      ref={containerRef}
-      className={`relative ${
-        gradient || "bg-linear-to-r from-[#042c50] via-[#072e53] to-[#083256]"
-      }`}
-    >
-      <Image
-        fill
-        src={desktop_cover}
-        alt="blue_cover"
-        className="object-cover hidden md:block"
-        priority
-      />
-      <Image
-        fill
-        src={mobile_cover}
-        alt="blue_cover"
-        className="object-cover block md:hidden"
-      />
+    // Fix 3: Attach containerRef here so IntersectionObserver actually watches this card
+    <div ref={containerRef} className="relative w-full max-w-md mx-auto group">
+      <div className="absolute right-10 -bottom-6">
+        <svg xmlns="http://www.w3.org/2000/svg" width="267" height="32" viewBox="0 0 267 32" fill="none">
+          <path d="M267 0H0L53.6023 32H267V0Z" fill="#D4DFFD" />
+        </svg>
+      </div>
+      <div className="absolute left-10 -top-6">
+        <svg xmlns="http://www.w3.org/2000/svg" width="267" height="34" viewBox="0 0 267 34" fill="none">
+          <path d="M196.462 0H0V34H267L196.462 0Z" fill="#D4DFFD" />
+        </svg>
+      </div>
 
-      <div className="container relative z-[2] px-4  mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 2xl:gap-20 py-10 lg:py-20">
-        {stats.map((stat, index) => (
-          <div
-            key={index}
-            className="text-white! border-b-2 border-white pb-[30px] flex flex-col gap-4"
-          >
-            <h2 className="font-bold! text-[28px] sm:text-[40px] 2xl:text-[50px] leading-[100%] tracking-normal md:tracking-[-0.8px] text-white!">
+      <div className="relative overflow-hidden rounded-3xl bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] p-8 sm:p-10 text-white min-h-55 flex flex-col justify-between">
+        <div className="absolute inset-0 translate-x-12 pointer-events-none transform skew-x-12" />
+
+        <div className="relative z-10 flex flex-col justify-between h-full space-y-6">
+          <div>
+            <h3 className="text-5xl sm:text-[50px] font-semibold tracking-tight mb-3">
+              {/* Fix 4: Use stat.num from prop; guard with isVisible */}
               {isVisible ? (
                 <CountUp
                   end={stat.num}
-                  duration={1.2} // Fast, unified runtime across all properties
-                  useEasing={false} // FORCED LINEAR: Ensures 95%, 20k, and 10k terminate at the identical millisecond frame
-                  formattingFn={(value) => formatStatValue(value, stat.suffix)}
+                  duration={1.2}
+                  useEasing={false}
+                  formattingFn={formatStatValue}
                   className="inline-block tabular-nums"
                 />
               ) : (
-                "0"
+                <span className="inline-block tabular-nums">
+                  {formatStatValue(0)}
+                </span>
               )}
-            </h2>
-            <p className="text-[14px] sm:text-[16px] tracking-normal leading-[125%] font-medium">
-              {stat.description}
+            </h3>
+            <p className="text-blue-100/90 text-sm sm:text-base leading-relaxed max-w-[240px]">
+              {description}
             </p>
           </div>
-        ))}
+
+          <div className="w-full h-[3px] bg-white mt-auto" />
+        </div>
       </div>
     </div>
   );
 };
 
-export default AboutStats;
+export default function StatsSection() {
+  const stats = [
+    { num: 95,    suffix: "%",  description: "Nepal-Hosted Infrastructure" },
+    { num: 10000, suffix: "",   description: "ISP-Optimized Connectivity" },
+    { num: 10000, suffix: "+",  description: "Optimized Bandwidth for Local Use" },
+  ];
+
+  return (
+    <section className="bg-white py-16 container xl:px-0 w-full flex items-center justify-center">
+      <div className=" w-full mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-8 pt-6">
+          {/* Fix 5: Use `stats` (not `statsData`), pass `stat` + `description` as props */}
+          {stats.map((stat, index) => (
+            <StatCard
+              key={index}
+              stat={stat}
+              description={stat.description}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

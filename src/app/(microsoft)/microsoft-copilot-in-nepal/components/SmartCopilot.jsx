@@ -20,9 +20,12 @@ export default function Solutions() {
             Designed to adapt to your workflow, Smart Mode delivers quick
             answers for simple tasks and deeper insights when needed.
           </p>
+          <a href="#plans">
+
           <button className="rounded-full bg-[#37482D]  text-[#E7CAAD] font-semibold px-7 py-2.5 text-sm transition-colors duration-200 shadow-sm">
-            Learn more
+           View Plans
           </button>
+          </a>
         </div>
 
         {/* Right Side: Shield Icon Container */}

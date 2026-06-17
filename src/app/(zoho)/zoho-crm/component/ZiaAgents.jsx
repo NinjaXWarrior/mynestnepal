@@ -3,19 +3,19 @@ import Image from 'next/image';
 
 export default function ZiaAgentsSection() {
   return (
-    <section className="w-full bg-[#FCF5E9] py-16 px-4 md:py-24 md:px-8 flex flex-col items-center justify-center font-sans">
-      
+    <section className="w-full bg-[#FCF5E9] py-16 px-4 md:py-12 md:px-8 flex flex-col items-center justify-center ">
+
       {/* --- Header / Content Container --- */}
-      <div className="max-w-5xl w-full text-center mb-12 md:mb-16 flex flex-col items-center">
-        
+      <div className="max-w-7xl w-full text-center mb-12 md:mb-16 flex flex-col items-center">
+
         {/* Icon & Title */}
         <div className="mb-6">
           {/* Custom SVG replicating the gradient star/sparkle icon */}
-        
-          
+
+
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight">
             <span className="w-10 h-10 lg:size-12  inline-flex">
-         <Image 
+              <Image
                 src="/revamp/zoho/ai.png" // Replace with your actual icon file name
 
                 alt="Zia Agents Icon"
@@ -23,18 +23,18 @@ export default function ZiaAgentsSection() {
                 height={35}
                 className="object-contain translate-y-2"
               />
-          </span>   Supercharge Your Sales with Autonomous Zia Agents
+            </span>   Supercharge Your Sales with Autonomous Zia Agents
           </h2>
         </div>
 
         {/* Description */}
         <p className="text-base md:text-lg text-gray-700 max-w-2xl font-medium leading-relaxed mb-6">
-          Unlock the power of AI-driven automation that analyzes context and executes multi-step sales tasks autonomously. 
+          Unlock the power of AI-driven automation that analyzes context and executes multi-step sales tasks autonomously.
         </p>
 
         {/* CTA Link */}
-        <a 
-          href="#talk-to-sales" 
+        <a
+          href="#talk-to-sales"
           className="group inline-flex items-center gap-2 text-blue-600 font-semibold text-base hover:text-blue-700 transition-colors duration-200"
         >
           Talk to Sales
@@ -46,7 +46,7 @@ export default function ZiaAgentsSection() {
 
       {/* --- Dashboard Wrapper & Backdrop Glow --- */}
       <div className="relative w-full max-w-5xl mx-auto px-2 sm:px-6">
-        
+
         {/* Decorative Ambient Background Glow matching the image */}
         <div className="absolute inset-0 bg-gradient-to-tr from-blue-300 via-purple-200 to-pink-200 opacity-60 rounded-2xl md:rounded-3xl blur-xl pointer-events-none transform scale-[0.98]" />
 

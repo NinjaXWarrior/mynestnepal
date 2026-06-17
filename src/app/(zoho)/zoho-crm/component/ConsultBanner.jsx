@@ -53,7 +53,7 @@ const ConsultBanner = ({
             </h2>
             <p
               className={
-                " text-[14px] md:text-[16px] leading-[150%] tracking-normal font-[400]  sm:max-w-[82% text-justify sm:text-left max-w-xl "
+                " text-[14px] md:text-[16px] leading-[150%] tracking-normal font-normal  sm:max-w-[82% text-justify sm:text-left max-w-xl "
               }
             >
               {content}
@@ -63,7 +63,7 @@ const ConsultBanner = ({
               {list.map((item, index) => (
                 <li
                   key={index}
-                  className="flex gap-x-3 items-center font-[400] text-[16px]  "
+                  className="flex gap-x-3 items-center font-normal text-[16px]  "
                 >
                   <button
                     className={`  rounded-full ${contentColor ? `text-black` : "text-white"}  ${contentColor ? `bg-${contentColor}` : "bg-black"} p-1 `}
@@ -81,7 +81,7 @@ const ConsultBanner = ({
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
                 <Button
                   aria-label="Get a quotation"
-                  className={`bg-white  ${newColor} w-fit  font-[400] `}
+                  className={`bg-white  ${newColor} w-fit  font-normal `}
                   variant="default"
                   onClick={() => setIsModalOpen(true)}
                 >
@@ -92,7 +92,7 @@ const ConsultBanner = ({
               <div className="flex flex-col sm:flex-row mt-3 gap-3 sm:gap-6">
                 <Button
                   aria-label="Get a quotation"
-                  className={`bg-[#4285f4]  ${btnColor || "bg-[#4285f4]"} ${btnColor ? "text-black" : "text-white"}  font-[400] `}
+                  className={`bg-[#4285f4]  ${btnColor || "bg-[#4285f4]"} ${btnColor ? "text-black" : "text-white"}  font-normal `}
                   variant="default"
                   onClick={() => setIsModalOpen(true)}
                 >

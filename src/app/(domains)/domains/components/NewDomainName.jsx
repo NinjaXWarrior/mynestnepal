@@ -71,7 +71,7 @@ function NewDomainNames() {
               </h2>
               <h3
                 className={
-                  "font-[400] text-base md:text-lg leading-7 text-start text-[#707070] mt-2 sm:mt-4 "
+                  "font-normal text-base md:text-lg leading-7 text-start text-[#707070] mt-2 sm:mt-4 "
                 }
               >
                 Start Your Website & Flourish Your Business Online with the Best
@@ -124,7 +124,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " 
+                        "font-normal text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr
@@ -195,7 +195,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " 
+                        "font-normal text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr
@@ -279,7 +279,7 @@ function NewDomainNames() {
                       </p>
                       <span
                         className={
-                          "font-[400] text-base leading-7 text-[#242424] " +
+                          "font-normal text-base leading-7 text-[#242424] " +
                           dmsansfont
                         }
                       >
@@ -356,7 +356,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " 
+                        "font-normal text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr
@@ -429,7 +429,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " 
+                        "font-normal text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr
@@ -508,7 +508,7 @@ function NewDomainNames() {
                       </p>
                       <span
                         className={
-                          "font-[400] text-base leading-7 text-[#242424] " +
+                          "font-normal text-base leading-7 text-[#242424] " +
                           dmsansfont
                         }
                       >
@@ -583,7 +583,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " 
+                        "font-normal text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr
@@ -654,7 +654,7 @@ function NewDomainNames() {
                     </p>
                     <span
                       className={
-                        "font-[400] text-base leading-7 text-[#242424] " 
+                        "font-normal text-base leading-7 text-[#242424] " 
                       }
                     >
                       /yr

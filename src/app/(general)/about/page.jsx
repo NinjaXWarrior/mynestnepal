@@ -5,14 +5,18 @@ import OurClient from "./components/OurClient";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 
+import TopHeader from "@/components/TopHeader";
 import AboutStats from "@/components/home/AboutStats";
 import PeoplesChoice from "@/components/home/PeoplesChoice";
+import Ratings from "@/components/home/Ratings";
 import Why from "@/components/reusables/Why";
 import AboutWeWork from "./components/AboutWeWork";
 import Core from "./components/Core";
 import FAQS from "./components/FAQS";
 import NextHero from "./components/NextHero";
-import RootedTrust from "./components/RootedTrust";
+import Banner from "./components/CTA";
+import OurTeam from "./OutTeam";
+import Journey from "./components/Journey";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -39,19 +43,20 @@ export const metadata = {
 const About = () => {
   return (
     <Suspense>
+      <TopHeader />
       <Header />
       <SEOScript />
       <SEOSchema />
       <NextHero />
-      {/* <ReviewTab /> */}
-      <RootedTrust />
-      {/* <Fuel /> */}
-      {/* <Workspace /> */}
-      <Core />
+      <Ratings />
+      <Banner />
+      {/* <AboutStats /> */}
       <AboutWeWork />
-      <PeoplesChoice />
-      <AboutStats />
+      <Core />
+      <Journey />
       <OurClient />
+      <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
+      <OurTeam />
       {/* <Testimonials /> */}
       {/* <OurTeam /> */}
       <Why />

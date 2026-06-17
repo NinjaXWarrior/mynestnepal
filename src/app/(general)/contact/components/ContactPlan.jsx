@@ -29,7 +29,7 @@ const ContactPlan = () => {
               </p>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base leading-6 text-[#393939] sm:py-2 max-w-[280px] "
+                  "font-normal text-sm sm:text-base leading-6 text-[#393939] sm:py-2 max-w-[280px] "
                 }
               >
                 Don't hesitate to reach out to us - whether by email, WhatsApp,
@@ -90,7 +90,7 @@ const ContactPlan = () => {
               </p>
               <p
                 className={
-                  "font-[400] text-sm sm:text-base leading-6 text-[#393939] py-2 max-w-[261px] "
+                  "font-normal text-sm sm:text-base leading-6 text-[#393939] py-2 max-w-[261px] "
                 }
               >
                 Our Team is Ready to Assist You - Dial Our Number for Instant

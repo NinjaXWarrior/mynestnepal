@@ -139,8 +139,7 @@ const DesktopNavReverse = () => {
         <div
           className={
             opened
-              ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " +
-                poppinsfont
+              ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " 
               : "w-max font-[500] text-white cursor-pointer "
           }
           onClick={() => {
@@ -154,8 +153,7 @@ const DesktopNavReverse = () => {
         <div
           className={
             opened
-              ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " +
-                poppinsfont
+              ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " 
               : "w-max font-[500] text-white cursor-pointer "
           }
           onClick={() => {
@@ -169,8 +167,7 @@ const DesktopNavReverse = () => {
         <div
           className={
             opened
-              ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " +
-                poppinsfont
+              ? "w-max font-[500] text-[#6b7280] hover:text-black cursor-pointer " 
               : "w-max font-[500] text-white cursor-pointer "
           }
           onClick={() => {

@@ -24,85 +24,108 @@ export const useNavigation = () => {
     setIsContactOpen(false);
   }, []);
 
-  const handleNavbarContentState = useCallback((item) => {
-    if (!isDomainOpen && !isCloudOpen && !isHostingOpen && !isContactOpen) {
-      buttonRef.current = true;
-    }
+  const handleNavbarContentState = useCallback(
+    (item) => {
+      if (!isDomainOpen && !isCloudOpen && !isHostingOpen && !isContactOpen) {
+        buttonRef.current = true;
+      }
 
-    if (item === "domain") {
-      setIsDomainOpen((prev) => !prev);
-      setVisible(true);
-      if (isDomainOpen) {
-        buttonRef.current = false;
-        setVisible(false);
+      if (item === "domain") {
+        setIsDomainOpen((prev) => !prev);
+        setVisible(true);
+        if (isDomainOpen) {
+          buttonRef.current = false;
+          setVisible(false);
+        }
+        setIsCloudOpen(false);
+        setIsHostingOpen(false);
+        setIsContactOpen(false);
+      } else if (item === "hosting") {
+        setIsHostingOpen((prev) => !prev);
+        setVisible(true);
+        if (isHostingOpen) {
+          buttonRef.current = false;
+          setVisible(false);
+        }
+        setIsCloudOpen(false);
+        setIsDomainOpen(false);
+        setIsContactOpen(false);
+      } else if (item === "cloud") {
+        setIsCloudOpen((prev) => !prev);
+        setVisible(true);
+        if (isCloudOpen) {
+          buttonRef.current = false;
+          setVisible(false);
+        }
+        setIsHostingOpen(false);
+        setIsDomainOpen(false);
+        setIsContactOpen(false);
+      } else if (item === "contact") {
+        setIsContactOpen((prev) => !prev);
+        setVisible(true);
+        if (isContactOpen) {
+          buttonRef.current = false;
+          setVisible(false);
+        }
+        setIsCloudOpen(false);
+        setIsHostingOpen(false);
+        setIsDomainOpen(false);
+      } else if (item === "child") {
+        closeAll();
       }
-      setIsCloudOpen(false);
-      setIsHostingOpen(false);
-      setIsContactOpen(false);
-    } else if (item === "hosting") {
-      setIsHostingOpen((prev) => !prev);
-      setVisible(true);
-      if (isHostingOpen) {
-        buttonRef.current = false;
-        setVisible(false);
-      }
-      setIsCloudOpen(false);
-      setIsDomainOpen(false);
-      setIsContactOpen(false);
-    } else if (item === "cloud") {
-      setIsCloudOpen((prev) => !prev);
-      setVisible(true);
-      if (isCloudOpen) {
-        buttonRef.current = false;
-        setVisible(false);
-      }
-      setIsHostingOpen(false);
-      setIsDomainOpen(false);
-      setIsContactOpen(false);
-    } else if (item === "contact") {
-      setIsContactOpen((prev) => !prev);
-      setVisible(true);
-      if (isContactOpen) {
-        buttonRef.current = false;
-        setVisible(false);
-      }
-      setIsCloudOpen(false);
-      setIsHostingOpen(false);
-      setIsDomainOpen(false);
-    } else if (item === "child") {
-      closeAll();
-    }
-  }, [isDomainOpen, isCloudOpen, isHostingOpen, isContactOpen, closeAll]);
+    },
+    [isDomainOpen, isCloudOpen, isHostingOpen, isContactOpen, closeAll]
+  );
 
-  const handleOutsideClick = useCallback((e) => {
-    if (
-      mainLinksRef.current &&
-      !mainLinksRef.current.contains(e.target) &&
-      sideLinksRef.current &&
-      !megamenuRef.current?.contains(e.target) &&
-      !sideLinksRef.current.contains(e.target) &&
-      focusRef.current &&
-      !focusRef.current.contains(e.target)
-    ) {
+  const handleOutsideClick = useCallback(
+    (e) => {
+      if (
+        mainLinksRef.current &&
+        !mainLinksRef.current.contains(e.target) &&
+        sideLinksRef.current &&
+        !megamenuRef.current?.contains(e.target) &&
+        !sideLinksRef.current.contains(e.target) &&
+        focusRef.current &&
+        !focusRef.current.contains(e.target)
+      ) {
+        closeAll();
+      }
+    },
+    [closeAll]
+  );
+
+  // Close navbar when scrolling outside the megamenu
+  const handleScroll = useCallback(
+    (e) => {
+      // Only act if at least one menu is open
+      const isOpen = isCloudOpen || isDomainOpen || isHostingOpen || isContactOpen;
+      if (!isOpen) return;
+
+      // If the scroll target is inside the megamenu, allow it without closing
+      const target = e.target;
+      if (megamenuRef.current && megamenuRef.current.contains(target)) {
+        return;
+      }
+
+      // Otherwise, close everything
       closeAll();
-    }
-  }, [closeAll]);
+    },
+    [isCloudOpen, isDomainOpen, isHostingOpen, isContactOpen, closeAll]
+  );
 
   const updatePreviousOrder = useCallback(() => {
     setPreviousOrder(currentOrder);
   }, [currentOrder]);
 
-  // Handle body overflow
+  // Attach scroll listener on mount
   useEffect(() => {
-    const body = document.querySelector("body");
-    if (isCloudOpen || isDomainOpen || isHostingOpen || isContactOpen) {
-      body.classList.add("overflow-hidden");
-    } else {
-      body.classList.remove("overflow-hidden");
-    }
-  }, [isCloudOpen, isDomainOpen, isHostingOpen, isContactOpen]);
+    window.addEventListener("scroll", handleScroll, true); // capture phase to catch all scroll events
+    return () => {
+      window.removeEventListener("scroll", handleScroll, true);
+    };
+  }, [handleScroll]);
 
-  // Handle outside click
+  // Attach outside click listener (kept from original)
   useEffect(() => {
     document.addEventListener("mousedown", handleOutsideClick);
     return () => {

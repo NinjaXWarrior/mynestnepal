@@ -185,7 +185,7 @@ const Plans = () => {
                     </Link>
                   </div>
 
-                  <ul className="space-y-3 sm:space-y-4 font-[400] text-sm sm:text-base leading-5 sm:leading-6 text-[#202020] pt-4">
+                  <ul className="space-y-3 sm:space-y-4 font-normal text-sm sm:text-base leading-5 sm:leading-6 text-[#202020] pt-4">
                     {content.bullets.map((bullet, idx) => (
                       <li className="flex items-start gap-3" key={idx}>
                         <div className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#2A446F] text-white p-0.5">

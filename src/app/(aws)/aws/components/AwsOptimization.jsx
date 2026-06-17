@@ -46,7 +46,7 @@ export default function AwsOptimization({
             {title}
           </h2>
 
-          <p className=" text-[16px] leading-6 font-[400] text-justify sm:text-left 2xl:max-w-3xl">
+          <p className=" text-[16px] leading-6 font-normal text-justify sm:text-left 2xl:max-w-3xl">
             {content}
           </p>
 

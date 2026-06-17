@@ -15,7 +15,7 @@ function RightLeft(props) {
   const [activeTab, setActiveTab] = useState("/");
   return (
     <section
-      className="container mx-auto px-4 mb-4 lg:my-12 overflow-hidden"
+      className="container mx-auto px-4 mb-4 lg:my-10 overflow-hidden"
       style={props.style ? props.style : null}
     >
       <Suspense fallback={null}>
@@ -60,7 +60,7 @@ function RightLeft(props) {
           {props.subtitle && (
             <div
               className={cn(
-                "font-medium text-base sm:text-[18px] ps-0.5 text-left w-full text-[#2347EF]",
+                "font-medium text-base sm:text-[16px] ps-0.5 text-left w-full text-[#2347EF]",
                 props.subtitleClass,
               )}
             >
@@ -70,12 +70,12 @@ function RightLeft(props) {
           <h3 className="title text-[22px] text-[#0A1616] sm:text-3xl md:text-4xl font-bold text-left !leading-tight sm:!leading-[44px] md:!leading-[52px] mt-2 max-w-2xl">
             {props.title}
           </h3>
-          <div className="des text-sm sm:text-base font-[400] text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-3 sm:mt-5">
+          <div className=" sm:text-lg font-normal text-left !leading-[28px] max-w-[650px] text-[#0A1616] mt-2">
             {props.des}
           </div>
           
           {props.points && (
-            <div className="text-[14px] sm:text-[16px] mt-4">
+            <div className="text-[14px] sm:text-[16px] mt-3">
               {props.points.map((point, index) => (
                 <div key={index} className="mt-2 first:mt-0">
                   <ul>
@@ -95,7 +95,7 @@ function RightLeft(props) {
                 role="button"
                 tabIndex={0}
                 aria-label={props.buttonName}
-                className={`${props.buttonBg || "bg-[#F18C46]"} text-white mt-6 sm:mt-8`}
+                className={`${props.buttonBg || "bg-[#F18C46]"} text-white mt-6 `}
               >
                 <div className="flex items-center justify-center gap-3">
                   <span>{props.buttonName}</span>

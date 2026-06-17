@@ -41,12 +41,6 @@ export const metadata = {
 const page = () => {
   return (
     <div>
-      {/* <TopHeader /> */}
-      {/* <Header /> */}
-
-      {/* <Hero /> */}
-
-
       <GradientWrapper
         gradientUrl="/revamp/nord-vpn/hero-bg.webp"
         customGradientStyle={{

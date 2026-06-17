@@ -40,7 +40,7 @@ const Hero = () => {
             <h1>Terms and Conditions</h1>
             <div
               className={
-                "font-[400] text-[16px] mt-8 pb-4 leading-6 "
+                "font-normal text-[16px] mt-8 pb-4 leading-6 "
               }
             >
               Please read this agreement carefully, as it contains important

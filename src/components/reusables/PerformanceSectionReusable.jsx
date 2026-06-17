@@ -33,7 +33,7 @@ const PerformanceSectionReusable = ({
         <h3 className="font-bold text-[28px] sm:text-[32px] lg:text-[36px] 2xl:text-[48px] leading-[125%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-3xl">
           {title}
         </h3>
-        <p className="font-[400] text-[14px] lg:text-[16px] xl:text-[18px] leading-[150%] md:leading-6 2xl:leading-[28px] tracking-[0px] text-justify sm:text-left xl:max-w-[540px] 2xl:max-w-3xl">
+        <p className="font-normal text-[14px] lg:text-[16px] xl:text-[18px] leading-[150%] md:leading-6 2xl:leading-[28px] tracking-[0px] text-justify sm:text-left xl:max-w-[540px] 2xl:max-w-3xl">
           {content}
         </p>
 
@@ -43,7 +43,7 @@ const PerformanceSectionReusable = ({
               <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 24 24"
                 className="size-[20px] mt-1 sm:mt-0 text-[#3174F0] lg:size-5 shrink-0"
               ><path fill="currentColor" d="m10.6 13.8l-2.15-2.15q-.275-.275-.7-.275t-.7.275t-.275.7t.275.7L9.9 15.9q.3.3.7.3t.7-.3l5.65-5.65q.275-.275.275-.7t-.275-.7t-.7-.275t-.7.275zM12 22q-2.075 0-3.9-.788t-3.175-2.137T2.788 15.9T2 12t.788-3.9t2.137-3.175T8.1 2.788T12 2t3.9.788t3.175 2.137T21.213 8.1T22 12t-.788 3.9t-2.137 3.175t-3.175 2.138T12 22"></path></svg>
-              <p className="font-[400] text-[15px] xl:text-[16px] leading-[130%] tracking-[0px]">
+              <p className="font-normal text-[15px] xl:text-[16px] leading-[130%] tracking-[0px]">
                 {feature}
               </p>
             </div>

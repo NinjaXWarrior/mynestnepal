@@ -18,7 +18,7 @@ function NewBenefit({ title }) {
           </h2>
           <h3
             className={
-              "text-[#707070] mt-2 md:mt-[20px] text-sm sm:text-base leading-6 font-[400] " 
+              "text-[#707070] mt-2 md:mt-[20px] text-sm sm:text-base leading-6 font-normal " 
             }
           >
             Optimize your website with our secure, high-performance Python-based

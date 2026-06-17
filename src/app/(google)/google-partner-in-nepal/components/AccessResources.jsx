@@ -27,7 +27,7 @@ const AccessResources = () => {
             </h2>
             <div
               className={
-                "font-[400] text-sm sm:text-base leading-6 sm:leading-7 text-[#12141D] max-w-[556px] "
+                "font-normal text-sm sm:text-base leading-6 sm:leading-7 text-[#12141D] max-w-[556px] "
               }
             >
               <p className="py-6 md:py-8">
@@ -59,7 +59,7 @@ const AccessResources = () => {
               </h2>
               <div
                 className={
-                  " font-[400] text-sm sm:text-base leading-7 text-[#12141D] max-w-[556px] "
+                  " font-normal text-sm sm:text-base leading-7 text-[#12141D] max-w-[556px] "
                 }
               >
                 <p className="py-6 md:py-8">

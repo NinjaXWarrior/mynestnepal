@@ -14,7 +14,7 @@ function PlanCard({ features = [], ...planProps }) {
                         <li className="flex items-center justify-start gap-1">
                             <Check size={18} color="#00A871" strokeWidth={2} />
                             <div
-                                className={cn(item.bg, "text-sm", dmsansfont)}
+                                className={cn(item.bg, "text-sm")}
                                 dangerouslySetInnerHTML={{
                                     __html: item.feature,
                                 }}

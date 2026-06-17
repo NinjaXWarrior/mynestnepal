@@ -26,7 +26,7 @@ const WhatIsGCP = () => {
         <div className="col-span-12 lg:col-span-2"></div>
         <div
           className={
-            "col-span-12 lg:col-span-7 font-[400] text-sm sm:text-[16px] text-[#424B57] sm:leading-[28px] text-center lg:text-start "
+            "col-span-12 lg:col-span-7 font-normal text-sm sm:text-[16px] text-[#424B57] sm:leading-[28px] text-center lg:text-start "
           }
         >
           Google Cloud Console provides the robust capabilities that streamline

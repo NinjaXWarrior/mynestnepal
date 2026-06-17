@@ -45,7 +45,7 @@ export default function FeaturesCarousel({
           {title}
         </h2>
         <p
-          className={`text-[16px] font-[400] text-[#0A1616] leading-[24px]  mx-auto ${descWidth || " max-w-xl 2xl:max-w-lg "}  text-center`}
+          className={`text-[16px] font-normal text-[#0A1616] leading-[24px]  mx-auto ${descWidth || " max-w-xl 2xl:max-w-lg "}  text-center`}
         >
           {content}
         </p>
@@ -71,7 +71,7 @@ export default function FeaturesCarousel({
                   <h3 className="font-bold paragraph mb-[24px]">
                     {feature.title}
                   </h3>
-                  <p className="text-[16px] font-[400] text-[#0A1616] leading-[24px]">
+                  <p className="text-[16px] font-normal text-[#0A1616] leading-[24px]">
                     {feature.description}
                   </p>
                 </div>

@@ -277,7 +277,7 @@ function Comparison() {
               >
                 <div className="flex flex-col items-start justify-center">
                   <span
-                    className={`text-[#707070] text-[18px] font-[400] ${poppinsfont}`}
+                    className={`text-[#707070] text-[18px] font-normal ${poppinsfont}`}
                   >
                     {plan.planName}
                   </span>
@@ -301,7 +301,7 @@ function Comparison() {
                   </div>
 
                   <p
-                    className={`text-[14px] font-[400] text-[#707070] mt-4 ${montserratfont}`}
+                    className={`text-[14px] font-normal text-[#707070] mt-4 ${montserratfont}`}
                   >
                     {`You pay Rs. ${
                       plan.price[billingCycle]

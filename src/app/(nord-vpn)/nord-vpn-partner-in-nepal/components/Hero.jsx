@@ -27,22 +27,22 @@ function Hero() {
             <div className="flex flex-col justify-center">
               <p className={"pb-5 font-medium text-xs leading-4 "}>
                 <span className="text-white! aws-badge-gradient px-3 py-2 rounded-md text-[14px] font-medium">
-                  Nord VPN Partner
+                  NordVPN  Partner
                 </span>
               </p>
               <h1
                 className={
-                  "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-[40px]! sm:leading-[44px] md:leading-[50px] max-w-xl text-white!"}
+                  "font-bold sm:font-bold text-[22px] sm:text-3xl md:text-[40px]! sm:leading-[44px] lg:leading-[120%]! max-w-2xl text-white!"}
               >
-                Nepal's Trusted NordVPN Partner - Secure, Fast & Private Internet Access
+                Nest Nepal - Authorized NordVPN Partner for Secure and Private Internet Access
               </h1>
 
               <p
                 className={
-                  "text-white leading-6 sm:leading-7 text-sm sm:text-base pt-[10px] sm:pt-[18px] lg:max-w-xl "
+                  "text-white leading-6 sm:leading-7 text-sm md:text-lg pt-[10px] sm:pt-[18px] lg:max-w-xl "
                 }
               >
-                Tired of blocked websites and online tracking? NordVPN gives you back control of your internet. Nest Nepal is your local partner for secure, fast, and private browsing across all your devices.
+                Nest Nepal offers secure, encrypted internet access that protects your business data from online tracking, malware, and cyber threats, backed by  24/7 local support 
               </p>
 
               <div className="flex flex-col sm:flex-row mt-7 gap-3 sm:gap-6">

@@ -18,7 +18,7 @@ export default function DataStrategyHero() {
     };
 
     return (
-        <section className=" flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 font-sans overflow-hidden">
+        <section className=" flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8  overflow-hidden">
             <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center纵">
 
                 {/* LEFT COLUMN: TEXT CONTENT */}

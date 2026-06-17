@@ -1,7 +1,6 @@
-import React from "react";
-import Link from "next/link";
 import HoverButton from "@/components/ui/HoverButton";
-import Button from "@/components/reusables/Button";
+import Link from "next/link";
+import React from "react";
 
 const AuthButtons = React.memo(({ 
   desktopNavTextClassName,

@@ -1,9 +1,7 @@
 "use client";
 
 import { dmsansfont } from "@/components/font/dmsans";
-import { montserratfont } from "@/components/font/montserrat";
-import { poppinsfont } from "@/components/font/poppins";
-import { Globe, Upload, Search, Users, FileCheck, Rocket } from "lucide-react";
+import { FileCheck, Globe, Rocket, Search, Upload, Users } from "lucide-react";
 
 const steps = [
   {
@@ -70,45 +68,59 @@ export default function ApplicationJourney() {
         </p>
       </div>
 
-      <div className="space-y-8">
-        {steps?.map((item, index) => (
-          <div
-            key={index}
-            className="flex flex-col sm:flex-row items-start gap-6 sm:gap-8 bg-white rounded-2xl p-6 shadow-sm border-b-[1px] border-[#EFEFEF]"
-          >
-            <div className="flex items-center justify-center w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#0073FF] text-blue-600 shrink-0 mx-auto">
-              <item.icon
-                fill="#0073FF"
-                color="#fff"
-                size={36}
-                className=""
-              />
-            </div>
-            <div className="text-center sm:text-left">
-              <h3
-                className={
-                  "font-medium text-base md:text-lg lg:text-[24px] text-[#12141D] "
-                }
-              >
-                {item.step} |{" "}
-                <span
+      <div className="grid lg:grid-cols-3 gap-10">
+        <div className="space-y-8 col-span-2">
+          {steps?.map((item, index) => (
+            <div
+              key={index}
+              className="flex flex-col sm:flex-row items-start gap-6 sm:gap-8 bg-white  p-6  border-b-1 border-[#DADADA]"
+            >
+              <div className="flex items-center justify-center w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[linear-gradient(115deg,#1A326D_28.83%,#045DC3_118.14%)] shrink-0 mx-auto">
+                <item.icon
+                  fill="none"
+                  color="#fff"
+                  size={36}
+                  className=""
+                />
+              </div>
+              <div className="text-center sm:text-left">
+                <h3
                   className={
-                    "!text-black font-bold text-lg sm:text-xl md:text-2xl "
+                    "font-medium text-base md:text-lg lg:text-[24px] text-[#12141D] "
                   }
                 >
-                  {item.title}
-                </span>
-              </h3>
-              <p
-                className={
-                  "text-[#000000CC]/80 mt-2 text-sm md:text-base lg:text-lg leading-relaxed font-medium "
-                }
-              >
-                {item.description}
-              </p>
+                  {item.step} |{" "}
+                  <span
+                    className={
+                      "!text-black font-bold text-lg sm:text-xl md:text-2xl "
+                    }
+                  >
+                    {item.title}
+                  </span>
+                </h3>
+                <p
+                  className={
+                    "text-[#000000CC]/80 mt-2 text-sm md:text-base lg:text-lg leading-relaxed font-medium "
+                  }
+                >
+                  {item.description}
+                </p>
+              </div>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
+        <div className="lg:sticky top-5 h-fit rounded-2xl space-y-4 p-4 xl:p-6 text-white w-full bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)]">
+          <h3 className="text-[20px] font-bold">Stay Updated on Openings</h3>
+
+          <p>Don't worry if you don't see the perfect role for you right now. Be sure to follow Nest Nepal on LinkedIn and you'll see all our roles as they go live!</p>
+
+          <button className="flex gap-2 items-center font-medium">Follow us on Linkedin
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="28" viewBox="0 0 36 28" fill="none">
+              <path d="M12.168 8.16699H23.8346V19.8337" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M12.168 19.8337L23.8346 8.16699" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
       </div>
     </section>
   );

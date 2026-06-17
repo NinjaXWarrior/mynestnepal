@@ -28,7 +28,7 @@ const TrustedCrm = () => {
                 </h2>
                 <p
                   className={
-                    "font-[400] text-sm sm:text-lg leading-6 sm:leading-7 " 
+                    "font-normal text-sm sm:text-lg leading-6 sm:leading-7 " 
                   }
                 >
                   Why work harder when you can streamline your business

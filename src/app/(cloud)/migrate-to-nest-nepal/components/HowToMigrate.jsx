@@ -187,7 +187,7 @@ export default function HowToMigrate() {
               </h3>
               <p
                 className={
-                  "text-[#646464] font-[400] text-sm sm:text-base max-w-md "
+                  "text-[#646464] font-normal text-sm sm:text-base max-w-md "
                 }
               >
                 {steps[currentStep].content}

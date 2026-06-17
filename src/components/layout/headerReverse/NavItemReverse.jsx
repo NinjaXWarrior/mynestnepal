@@ -27,7 +27,7 @@ const NavItemReverse = ({
         </div>
         <div className="flex flex-col items-start justify-start gap-[2px]">
           <div className="text-left">{menuName}</div>
-          <div className="text-left text-[12px] text-gray-500 font-[400]">
+          <div className="text-left text-[12px] text-gray-500 font-normal">
             {menuDesc}
           </div>
         </div>

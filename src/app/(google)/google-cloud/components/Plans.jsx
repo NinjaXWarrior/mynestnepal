@@ -181,7 +181,7 @@ function Plans() {
         <div className="flex items-center justify-center w-full mt-12 pb-10 md:pb-0 relative">
           <div
             className={
-              "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-[400] text-[13px] md:text-[14px] relative items-center justify-center " 
+              "flex bg-transparent border border-gray-300 rounded-[46px] px-1 py-1 font-normal text-[13px] md:text-[14px] relative items-center justify-center " 
             }
           >
             <div
@@ -348,7 +348,7 @@ function Plans() {
                         <Check size={18} color="#00A871" strokeWidth={2} />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -406,7 +406,7 @@ function Plans() {
                         <Check size={18} color="#00A871" strokeWidth={2} />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -464,7 +464,7 @@ function Plans() {
                         <Check size={18} color="#00A871" strokeWidth={2} />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}
@@ -521,7 +521,7 @@ function Plans() {
                         <Check size={18} color="#00A871" strokeWidth={2} />
 
                         <div
-                          className={cn(item.bg, "text-sm", dmsansfont)}
+                          className={cn(item.bg, "text-sm")}
                           dangerouslySetInnerHTML={{
                             __html: item.feature,
                           }}

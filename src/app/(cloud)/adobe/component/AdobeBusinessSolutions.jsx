@@ -106,7 +106,7 @@ function SolutionCard({ solution }) {
         >
           {solution.title}
         </h3>
-        <p className={`text-[11px] sm:text-sm leading-[18px] md:leading-relaxed mb-3.5 md:mb-5 tracking-[0.6px] font-[400] ${solution.textColor}`}>
+        <p className={`text-[11px] sm:text-sm leading-[18px] md:leading-relaxed mb-3.5 md:mb-5 tracking-[0.6px] font-normal ${solution.textColor}`}>
           {solution.description}
         </p>
         <LearnMoreButton href={solution.learnMoreHref} dark={isDark} />

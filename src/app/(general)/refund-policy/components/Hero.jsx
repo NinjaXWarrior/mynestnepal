@@ -41,7 +41,7 @@ const Hero = () => {
             <h1>Refund Policy</h1>
             <div
               className={
-                "font-[400] text-[16px] mt-8 pb-4 leading-6 "
+                "font-normal text-[16px] mt-8 pb-4 leading-6 "
               }
             >
               Please review our refund policy for important details about your

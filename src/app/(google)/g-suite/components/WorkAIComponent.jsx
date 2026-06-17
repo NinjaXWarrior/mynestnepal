@@ -119,7 +119,7 @@ const cardData = [
 
 export default function WorkAIComponent() {
   return (
-    <div className="w-full bg-transparent font-sans antialiased container">
+    <div className="w-full bg-transparent  antialiased container">
       <div className="w-full mx-auto py-8 my-16">
         {/* Header */}
         <div className="flex items-center gap-3 mb-10">

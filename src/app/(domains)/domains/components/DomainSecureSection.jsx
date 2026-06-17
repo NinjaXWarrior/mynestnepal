@@ -27,7 +27,7 @@ const DomainSecureSection = ({
         <h3 className="font-bold text-[28px] sm:text-[32px] 2xl:text-[48px] leading-[110%] lg:leading-[120%] tracking-[0px] xl:max-w-[500px] 2xl:max-w-2xl">
           {title}
         </h3>
-        <p className="font-[400] text-[14px] md:text-[17px] 2xl:text-[16.6px] leading-[130%] md:leading-[140%] xl:leading-[145%] 2xl:leading-[155%] tracking-[0px] xl:max-w-xl 2xl:max-w-3xl text-justify md:text-left lg:text-justify xl:text-left">
+        <p className="font-normal text-[14px] md:text-[17px] 2xl:text-[16.6px] leading-[130%] md:leading-[140%] xl:leading-[145%] 2xl:leading-[155%] tracking-[0px] xl:max-w-xl 2xl:max-w-3xl text-justify md:text-left lg:text-justify xl:text-left">
           {content}
         </p>
 
@@ -43,7 +43,7 @@ const DomainSecureSection = ({
                   <Check className="size-[9px] mx-auto" />
                 </div>
 
-                <p className="font-[400] text-[14px] md:text-[15px] leading-[120%] 2xl:leading-[115%] tracking-[0px] 2xl:text-justify">
+                <p className="font-normal text-[14px] md:text-[15px] leading-[120%] 2xl:leading-[115%] tracking-[0px] 2xl:text-justify">
                   {feature.title}
                 </p>
               </div>

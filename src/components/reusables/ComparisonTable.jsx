@@ -353,7 +353,7 @@ export default function ComparisonTable({
                   </p>
                 )}
                 {plan.renewalNoteLine2 && (
-                  <p className="text-[13px] font-[400] text-[#535353] leading-snug">
+                  <p className="text-[13px] font-normal text-[#535353] leading-snug">
                     {plan.renewalNoteLine2}
                   </p>
                 )}

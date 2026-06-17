@@ -3,7 +3,7 @@ import React from "react";
 
 export default function CopilotHealth() {
   return (
-    <section className="bg-[#2D4029] py-16 sm:px-6 md:px-12 lg:px-16 w-full font-sans text-white">
+    <section className="bg-[#2D4029] py-16 sm:px-6 md:px-12 lg:px-16 w-full  text-white">
       <div className="container mx-auto">
         {/* Main Section Header */}
         <div className="text-center mb-14">

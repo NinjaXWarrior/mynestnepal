@@ -15,7 +15,7 @@ const CompanyStats = () => {
       )}
     >
       <div className="container p-10 flex flex-col gap-2 items-center justify-center">
-        <div className="text-lg sm:text-2xl text-white font-[400]">
+        <div className="text-lg sm:text-2xl text-white font-normal">
           Best Hosting in Nepal
         </div>
         <div className="text-[22px] sm:text-3xl font-bold text-white">
@@ -24,7 +24,7 @@ const CompanyStats = () => {
         <div className="text-[22px] sm:text-3xl font-bold text-white">
           10,000+ Websites
         </div>
-        <div className="text-sm sm:text-base font-[400] text-white">
+        <div className="text-sm sm:text-base font-normal text-white">
           We’re only missing yours!
         </div>
         <div className="bg-linear-to-r from-transparent via-[#fff] to-transparent min-h-[1px] w-full max-w-[200px] mt-2"></div>

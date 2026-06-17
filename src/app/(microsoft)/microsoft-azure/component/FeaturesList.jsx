@@ -15,7 +15,7 @@ export default function AzureFeatures() {
 
             <div className="relative z-10 container">
                 {/* Component Header Title */}
-                <h2 className="text-center font-sans font-semibold text-3xl md:text-4xl text-gray-900 mb-12 tracking-tight">
+                <h2 className="text-center  font-semibold text-3xl md:text-4xl text-gray-900 mb-12 tracking-tight">
                     {badge}
                 </h2>
 

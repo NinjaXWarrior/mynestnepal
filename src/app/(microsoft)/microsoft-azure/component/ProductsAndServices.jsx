@@ -8,11 +8,22 @@ const { tag, title, gradient, featured, items } = azureData.products_section;
 
 const ProductsAndServices = () => {
   return (
-  <section
-  className="w-full py-16 px-4 bg-cover bg-center bg-no-repeat"
-  style={{ backgroundImage: `url('/revamp/microsoft-azure/bg-pro.webp')` }}
->
-      <div className="container mx-auto">
+    <section
+      className="w-full py-16 pt-4 px-4 bg-cover relative bg-center bg-no-repeat"
+    >
+
+      <div className="absolute inset-0">
+        <Image
+          src="/revamp/microsoft-azure/azuregradient.png"
+          fill
+          alt="Background"
+
+        />
+      </div>
+
+      <div className="absolute inset-0 bg-linear-to-b from-[#F1FAF9] via-transparent"></div>
+
+      <div className="container relative z-20 mx-auto">
         {/* Tag */}
         <span className="inline-block text-sm text-[#444] bg-[#0078D436] rounded-full px-4 py-1 mb-4">
           {tag}
@@ -27,7 +38,7 @@ const ProductsAndServices = () => {
         <div className="grid grid-cols-1 md:grid-cols-[280px_1fr] gap-4 items-stretch">
 
           {/* Featured card */}
-          <div className="relative rounded-2xl overflow-hidden min-h-[500px]">
+          <div className="relative rounded-2xl overflow-hidden min-h-125">
             <Image
               src={featured.image}
               alt={featured.title}
@@ -35,7 +46,7 @@ const ProductsAndServices = () => {
               className="object-cover"
             />
             {/* Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
+            <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/30 to-transparent" />
             <div className="absolute bottom-0 left-0 p-6 text-white">
               <h3 className="text-[28px] font-medium mb-2">{featured.title}</h3>
               <p className="text-sm text-[#DCEEF8] mb-4 leading-relaxed">

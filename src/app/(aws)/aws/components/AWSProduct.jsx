@@ -59,7 +59,7 @@ const AWSProduct = () => {
         <h2>Access the Full Range of AWS Products</h2>
         <h3
           className={
-            "font-[400] text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-5 "}>
+            "font-normal text-sm sm:text-base text-center leading-[22px] text-[#393939] pt-5 "}>
           Supercharge your Amazon Cloud Experience — now just a click away!
         </h3>
       </div>

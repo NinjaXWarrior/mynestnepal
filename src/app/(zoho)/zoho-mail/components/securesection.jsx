@@ -46,7 +46,7 @@ const SecureSectionReusable = ({
                   <Check className=" size-[9px] mx-auto" />
                 </div>
 
-                <p className=" font-[400] text-[14px] md:text-[15px] 2xl:text-[16px] leading-[120%] 2xl:leading-[115%] tracking-[0px] 2xl:text-justify">
+                <p className=" font-normal text-[14px] md:text-[15px] 2xl:text-[16px] leading-[120%] 2xl:leading-[115%] tracking-[0px] 2xl:text-justify">
                   {feature.title}
                 </p>
               </div>

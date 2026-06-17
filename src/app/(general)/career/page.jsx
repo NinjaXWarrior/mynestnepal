@@ -10,6 +10,9 @@ import "./components/Scrollbar.css";
 import SEOSchema from "./components/SEOSchema";
 import SEOScript from "./components/SEOScript";
 import Vacancy from "./components/Vacancy";
+import Ratings from "@/components/home/Ratings";
+import ApplicationJourney from "./components/Application";
+import Why from "@/components/reusables/Why";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -59,20 +62,23 @@ const stats = [
 
 export default async function page() {
   return (
-    <div className=" overflow-x-hidden no-scrollbar-x space-y-16  mb-10 ">
+    <div className="  space-y-16  mb-10 ">
       <SEOSchema />
       <SEOScript />
       <div className="">
         <Hero />
         <TrustedBy />
+        <Ratings />
+        {/* <AboutStats stasts={stats} /> */}
         <CoreValues />
-        <AboutStats stats={stats} />
-        <Vacancy />
+        <Opening />
       </div>
-      <StayUpdatedBanner />
+     
+      <ApplicationJourney />
+      <PeoplesChoice trustedText="white" padding="py-18 mb-12 bg-[radial-gradient(186.47%_128.92%_at_50%_50%,#0953A8_0%,#042142_100%)] " textClassName={"text-white!"} bgImage="radial-gradient(186.47% 128.92% at 50% 50%, #0953A8 0%, #042142 100%)" />
 
-      <Opening />
-      <PeoplesChoice bgColor="#F2F7FF" padding="py-[4rem]" />
+      <Why />
+      
       <FAQS />
     </div>
   );

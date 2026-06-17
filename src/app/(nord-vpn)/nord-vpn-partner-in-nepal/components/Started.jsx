@@ -19,7 +19,7 @@ const Started = () => {
           </h2>
           <p
             className={
-              "py-4 font-[400] text-sm sm:text-xl sm:leading-[130%] text-[#FFFFFF] max-w-xl " +
+              "py-4 font-normal text-sm sm:text-xl sm:leading-[130%] text-[#FFFFFF] max-w-xl " +
               dmsansfont
             }
           >

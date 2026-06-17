@@ -5,7 +5,7 @@ import "./hero.css";
 
 const FloatingIcon = ({ src, alt = "Icon", config, className = "" }) => (
   <div className={`absolute z-30 flex items-center justify-center rounded-full ${config.position} ${config.size} ${className}`}>
-    <div className="relative w-[110%] h-[110%]">
+    <div className="relative w-[60%] h-[60%]">
       <Image src={src} alt={alt} fill className="object-contain" />
     </div>
   </div>
@@ -40,18 +40,18 @@ const NewHero = () => {
       show: true,
       text: "Get a Quotation",
       href: "#contact",
-      className: "border-2 border-gray-600 text-gray-600 hover:border-blue-500 hover:text-blue-500 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
+      className: "border-2 border-gray-600 text-gray-600 active:scale-95 rounded-lg text-xs sm:text-sm md:text-base px-3 py-2 md:px-4 md:py-3 transition-all duration-200",
     },
   };
 
   return (
-    <section className="relative min-h-[75vh] overflow-hidden flex items-center">
+    <section className="relative  overflow-hidden flex items-center">
 
       {/* Background Gradient Blurs */}
       <div className="absolute inset-0 z-0 pointer-events-none">
-        <div className="absolute top-[50%] -left-[10%] w-[40%] h-[20%] rounded-full bg-[#d9aa00] opacity-40 blur-[120px]" />
+        <div className="absolute top-[50%] left-[-10%] w-[40%] h-[20%] rounded-full bg-[#d9aa00] opacity-40 blur-[120px]" />
         
-        <div className="absolute bottom-[50%] -right-[5%] w-[45%] h-[20%] rounded-full bg-[#9ba3e7] opacity-50 blur-[100px]" />
+        <div className="absolute bottom-[50%] right-[-5%] w-[45%] h-[20%] rounded-full bg-[#9ba3e7] opacity-50 blur-[100px]" />
 
       </div>
 

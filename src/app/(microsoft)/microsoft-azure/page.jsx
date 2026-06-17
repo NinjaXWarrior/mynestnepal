@@ -3,6 +3,7 @@ import TrustedBy from "@/components/home/TrustedBy";
 import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header/Header";
 import Why from "@/components/reusables/Why";
+import TopHeader from "@/components/TopHeader";
 import Benefits from "./component/Benefits";
 import Complete from "./component/Complete";
 import FAQS from "./component/FAQS";
@@ -12,7 +13,7 @@ import ProductsAndServices from "./component/ProductsAndServices";
 import Secured from "./component/Secured";
 import SEOSchema from "./component/SEOSchema";
 import GradientWrapper from "../microsoft-office-365/components/GradientWrapper";
-import TopHeader from "@/components/TopHeader";
+import AzureProductsSection from "./component/AzureProducts";
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
 
@@ -37,25 +38,27 @@ export const metadata = {
 
 function page() {
   return (
-    <>
-      <div className="bg-[#F4FAFD]">
+    <main className="bg-[#F4FAFF]">
+      <GradientWrapper gradientUrl="/revamp/microsoft-azure/azure.png" gradientClassName={"opacity-100"} whiteOverlay={false}>
+
         <TopHeader />
         <Header />
         <SEOSchema />
         <MainHero />
         <SEOSchema />
-        <TrustedBy bgColor="#F4FAFD" />
-        <Complete />
-        <ProductsAndServices />
-        <Benefits />
-        <FeaturesList />
-        <Secured />
-        <PeoplesChoice bgImage="/revamp/microsoft-azure/bg-peoples-choice.png" />
-        <Why />
-        <FAQS />
-        <Footer />
-      </div>
-    </>
+      </GradientWrapper>
+      <TrustedBy bgColor="#F4FAFD" />
+      <Complete />
+      <ProductsAndServices />
+      <Benefits />
+      <FeaturesList />
+      <Secured />
+      <AzureProductsSection />
+      <PeoplesChoice bgImage="/revamp/microsoft-azure/bg-peoples-choice.png" />
+      <Why />
+      <FAQS />
+      <Footer />
+    </main>
   );
 }
 

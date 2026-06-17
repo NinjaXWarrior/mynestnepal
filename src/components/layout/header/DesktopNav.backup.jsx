@@ -74,14 +74,14 @@ const DesktopNav = ({
   };
 
   const dropdownDescColorMap = {
-    "/aws/": "text-left text-[12px] font-[400] text-[#C86B2A]", // Darker orange for AWS
-    "/microsoft-office-ltsc/": "text-left text-[12px] font-[400] text-[#4F87E2]", // Blue for Microsoft Office
-    "/zoom-partner-in-nepal/": "text-left text-[12px] font-[400] text-[#1A326D]", // Dark blue for Zoom
-    "/microsoft-defender-in-nepal/": "text-left text-[12px] font-[400] text-[#2A446F]", // Dark blue for Defender
-    "/zoho-bigin/": "text-left text-[12px] font-[400] text-gray-100", // Light gray for Zoho (dark bg)
-    "/microsoft-power-bi-in-nepal/": "text-left text-[12px] font-[400] text-[#CC5E04]", // Dark orange for Power BI
-    "/google-cloud/": "text-left text-[12px] font-[400] text-[#1A73E8]", // Google blue
-    default: "text-left text-[12px] font-[400] text-gray-500"
+    "/aws/": "text-left text-[12px] font-normal text-[#C86B2A]", // Darker orange for AWS
+    "/microsoft-office-ltsc/": "text-left text-[12px] font-normal text-[#4F87E2]", // Blue for Microsoft Office
+    "/zoom-partner-in-nepal/": "text-left text-[12px] font-normal text-[#1A326D]", // Dark blue for Zoom
+    "/microsoft-defender-in-nepal/": "text-left text-[12px] font-normal text-[#2A446F]", // Dark blue for Defender
+    "/zoho-bigin/": "text-left text-[12px] font-normal text-gray-100", // Light gray for Zoho (dark bg)
+    "/microsoft-power-bi-in-nepal/": "text-left text-[12px] font-normal text-[#CC5E04]", // Dark orange for Power BI
+    "/google-cloud/": "text-left text-[12px] font-normal text-[#1A73E8]", // Google blue
+    default: "text-left text-[12px] font-normal text-gray-500"
   };
 
   const dropdownHoverBorderColorMap = {
