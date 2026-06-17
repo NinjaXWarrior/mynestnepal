@@ -13,9 +13,7 @@ import GradientWrapper from "../microsoft-office-365/components/GradientWrapper"
 import OfficeLTSCSection from "./components/OfficeLTSCSection";
 import Workspaces from "./components/Workspace";
 import ReusableFAQSection from "./components/ReusableFAQ";
-import Comparison from "./components/ComparisonSection";
-import ComparisonTable1 from "@/components/reusables/ComparisonTable1";
-import { ALL_PLANS, BILLING_CONFIGS, COMPARISON_SLUGS, MICROSOFT_LTSC_2024_SECTIONS } from "@/constants/comparisonValues";
+import ComparisonPlansTable from "./components/ComparisonPlansTable";
 
 export const metadata = {
   metadataBase: new URL("https://nestnepal.com/"),
@@ -42,7 +40,7 @@ export const metadata = {
 export default async function page() {
   return (
     <>
-      <GradientWrapper gradientUrl="/revamp/microsoft/bg.jpg" gradientClassName="opacity-50!  " >
+      <GradientWrapper gradientUrl="/revamp/microsoft/microsoftgradient.webp" gradientClassName="opacity-50!  " >
         <TopHeader />
         <Header />
         <SEOScript />
@@ -50,28 +48,15 @@ export default async function page() {
         <NewHero />
         <TrustedBy />
         <Plans />
-        <ReusableFAQSection />
-        {/* <Comparison /> */}
-        <ComparisonTable1
-          // baseMonthlyPrices={{
-          //   starter: 400,
-          //   growth: 800,
-          //   babal: 1400,
-          //   ultimate: 2400,
-          // }}
-          featuredIndex={2}
-          planInfo={ALL_PLANS.MICROSOFT_LTSC_2024}
-          slugs={COMPARISON_SLUGS["microsoft-ltsc-2024"]}
-          sections={MICROSOFT_LTSC_2024_SECTIONS}
-          billingOptions={BILLING_CONFIGS["microsoft-ltsc-2024"]}
-        />
-        <OfficeLTSCSection />
-        <Workspaces />
-        <PeoplesChoice />
-        <Why />
-        <FAQS />
-        <Footer />
       </GradientWrapper>
+      <ReusableFAQSection />
+      <ComparisonPlansTable />
+      <OfficeLTSCSection />
+      <Workspaces />
+      <PeoplesChoice />
+      <Why />
+      <FAQS />
+      <Footer />
     </>
   );
 }

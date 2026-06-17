@@ -14,7 +14,7 @@ function optimize() {
     </svg>
   );
   return (
-    <div className="my-12">
+    <div className="py-2 lg:py-8">
       <RightLeft
         title=" Reliable Office Software for Expanding Teams "
         image="/revamp/microsoft/backups.webp"

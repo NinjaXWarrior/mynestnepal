@@ -50,6 +50,10 @@ export const UseCases = () => {
   return (
     <section
       className="relative w-full  px-8 py-16 md:px-16 lg:px-24 bg-cover bg-center bg-no-repeat flex flex-col justify-center text-[#111111]"
+
+      style={{
+        backgroundImage: "url('/revamp/microsoft-powerbi/usecasebg.webp')"
+      }}
     >
       {/* Header Area */}
       <div className="max-w-7xl mx-auto w-full mb-16">

@@ -5,11 +5,9 @@ export default function OfficeLTSCSection() {
   const [isPlaying, setIsPlaying] = useState(true);
 
   return (
-    <section className="relative  py-20 px-4 flex flex-col items-center justify-center ">
+    <section className="relative  pt-12 pb-8 lg:pt-20 px-4 flex flex-col items-center justify-center ">
 
-      {/* Decorative background glows to match the aesthetic */}
-      {/* <div className="absolute top-12 left-1/4 w-96 h-96 bg-blue-200/30 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-12 right-1/4 w-96 h-96 bg-pink-200/20 rounded-full blur-3xl pointer-events-none" /> */}
+  
 
       {/* Content Container */}
       <div className="relative z-10 max-w-5xl w-full text-center flex flex-col items-center">

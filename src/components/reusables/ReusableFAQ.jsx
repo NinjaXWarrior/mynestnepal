@@ -7,8 +7,17 @@ import { cn } from "@/lib/utils";
 
 // ─── Accordion (internal) ────────────────────────────────────────────────────
 
-const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "text-black", element, imageBg="bg-white/20",tabBorder = " divide-gray-300/30"}) => {
+const Accordion = ({ 
+  accordionData, 
+  activeBarColor = "#4580FF", 
+  textColor = "text-black", 
+  imageBg="bg-white/20",
+  tabBorder = "divide-gray-300/30",
+  minHeight = "min-h-100"
+}) => {
   const [openIndex, setOpenIndex] = useState(0);
+  const [isDesktop, setIsDesktop] = useState(true);
+  
   const imageContainerRef = useRef(null);
   const imageRefs = useRef([]);
   const contentRefs = useRef([]);
@@ -17,12 +26,28 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
   const prevIndexRef = useRef(0);
   const autoRotateTimerRef = useRef(null);
 
-
+  // Track screen size to safely toggle animations off on mobile
+  useEffect(() => {
+    const checkScreen = () => {
+      setIsDesktop(window.innerWidth >= 1024); // 1024px is Tailwind's lg breakpoint
+    };
+    
+    checkScreen();
+    window.addEventListener("resize", checkScreen);
+    return () => window.removeEventListener("resize", checkScreen);
+  }, []);
 
   const toggleAccordion = useCallback(
     (index, resetTimer = true) => {
-      if (index === openIndex) return;
+      if (index === openIndex && isDesktop) return;
 
+      // Mobile behavior: standard toggle behavior (can close itself)
+      if (!isDesktop) {
+        setOpenIndex(openIndex === index ? -1 : index);
+        return;
+      }
+
+      // Desktop GSAP Animations
       const currentContent = contentRefs.current[openIndex];
       if (currentContent) {
         gsap.to(currentContent, {
@@ -34,7 +59,6 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
         });
       }
 
-      // Reset ALL bars first to ensure only one is active
       barRefs.current.forEach((bar, i) => {
         if (bar && i !== index) {
           gsap.to(bar, {
@@ -49,22 +73,19 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
       const currentImage = imageRefs.current[openIndex];
       const nextImage = imageRefs.current[index];
 
-      // Set z-index: current image needs to be on TOP to slide over the next one
       if (currentImage) {
-        gsap.set(currentImage, { zIndex: 20 }); // Put current on top
+        gsap.set(currentImage, { zIndex: 20 });
       }
       if (nextImage) {
-        gsap.set(nextImage, { zIndex: 10, x: "0%" }); // Next image ready underneath
+        gsap.set(nextImage, { zIndex: 10, x: "0%" });
       }
 
-      // Slide the CURRENT (top) image to the right
       if (currentImage) {
         gsap.to(currentImage, {
           x: "100%",
           duration: 0.6,
           ease: "linear",
           onComplete: () => {
-            // Reset position and move to back of stack after animation
             gsap.set(currentImage, { x: "0%", zIndex: 1 });
           }
         });
@@ -79,15 +100,11 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
           duration: 0.3,
           ease: "linear",
           delay: 0.1,
- 
         });
       }
 
-
-
       setOpenIndex(index);
 
-      // Reset auto-rotate timer when user manually clicks
       if (resetTimer) {
         if (autoRotateTimerRef.current) {
           clearInterval(autoRotateTimerRef.current);
@@ -95,39 +112,35 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
         startAutoRotate();
       }
     },
-    [openIndex, activeBarColor]
+    [openIndex, activeBarColor, isDesktop]
   );
 
-  // Auto-rotate function
+  // Auto-rotate function (Only active on desktop screen sizes)
   const startAutoRotate = useCallback(() => {
+    if (!isDesktop) return;
+    
     autoRotateTimerRef.current = setInterval(() => {
       setOpenIndex((prevIndex) => {
         const nextIndex = (prevIndex + 1) % accordionData.length;
-        // Call toggle without resetting timer (to avoid recursive resets)
         requestAnimationFrame(() => {
           toggleAccordion(nextIndex, false);
         });
-        return prevIndex; // Return prev to avoid state update here
+        return prevIndex;
       });
     }, 4000);
-  }, [accordionData.length, toggleAccordion]);
+  }, [accordionData.length, toggleAccordion, isDesktop]);
 
-  // Image slide-in on tab change
+  // Initial GSAP State Setup for desktop
   useEffect(() => {
-    if (prevIndexRef.current !== openIndex && prevIndexRef.current !== null) {
-      // Image animations are now handled in toggleAccordion for better control
-    }
-    prevIndexRef.current = openIndex;
-  }, [openIndex]);
+    if (!isDesktop) return;
 
-  // Initial state
-  useEffect(() => {
     contentRefs.current.forEach((el, i) => {
       if (!el) return;
       i === 0
         ? gsap.set(el, { display: "block", height: "auto", opacity: 1 })
         : gsap.set(el, { display: "none", height: 0, opacity: 0 });
     });
+    
     barRefs.current.forEach((el, i) => {
       if (!el) return;
       if (i === 0) {
@@ -137,94 +150,114 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
         gsap.set(el, { height: 20, backgroundColor: "transparent" });
       }
     });
-    // Initialize all images stacked with full opacity - proper z-index ordering
+
     imageRefs.current.forEach((el, i) => {
       if (!el) return;
-      // All start at x: 0, first image on top (z-index 10)
       gsap.set(el, { x: "0%", zIndex: i === 0 ? 10 : 1 });
     });
-  }, [activeBarColor]);
+  }, [activeBarColor, isDesktop]);
 
-  // Auto-rotate effect
+  // Auto-rotate effect trigger
   useEffect(() => {
-    startAutoRotate();
+    if (isDesktop) {
+      startAutoRotate();
+    } else if (autoRotateTimerRef.current) {
+      clearInterval(autoRotateTimerRef.current);
+    }
 
     return () => {
       if (autoRotateTimerRef.current) {
         clearInterval(autoRotateTimerRef.current);
       }
     };
-  }, [startAutoRotate]);
+  }, [startAutoRotate, isDesktop]);
 
   return (
     <div className="flex flex-col lg:flex-row gap-6 md:gap-8 lg:gap-10 items-start justify-center lg:items-center">
       {/* LEFT — Title and Accordion list */}
       <div className={cn("flex flex-col w-full lg:w-1/2", textColor)}>
-        <div className={`space-y-3 md:space-y-6 divide-y  ${tabBorder}`}>
-          {accordionData.map((item, index) => (
-            <div
-              key={index}
-              onClick={() => toggleAccordion(index)}
-              className="pb-8 cursor-pointer transition-all duration-500"
-            >
-              <div className={`flex items-stretch gap-5  pl-4  `}
-              
-              style={{
-                borderLeft: openIndex === index && `3px solid ${activeBarColor}`
-              }}>
-      
-                <div className="flex-1" ref={(el) => (rowRefs.current[index] = el)}>
-                  <button
-                    className="flex justify-between  items-center w-full"
-                    aria-expanded={openIndex === index}
-                  >
-                    <h3 className={cn("text-[18px] lg:text-[20px] leading-[100%] text-left", textColor)}>
-                      {item.title}
-                    </h3>
-                    <span className="ml-4 shrink-0">
-                      {openIndex === index ? (
-                        <ChevronUp size={24} />
-                      ) : (
-                        <ChevronDown size={24} />
-                      )}
-                    </span>
-                  </button>
+        <div className={`space-y-3 md:space-y-6 divide-y ${tabBorder}`}>
+          {accordionData.map((item, index) => {
+            const isOpen = openIndex === index;
+            return (
+              <div
+                key={index}
+                onClick={() => toggleAccordion(index)}
+                className="pt-6 pb-6 cursor-pointer transition-all duration-500 first:pt-0"
+              >
+                <div 
+                  className="flex items-stretch gap-5 pl-4"
+                  style={{
+                    borderLeft: isDesktop && isOpen ? `3px solid ${activeBarColor}` : 'none'
+                  }}
+                >
+                  <div className="flex-1" ref={(el) => (rowRefs.current[index] = el)}>
+                    <button
+                      className="flex justify-between items-center w-full"
+                      aria-expanded={isOpen}
+                    >
+                      <h3 className={cn("text-[18px] lg:text-[20px] leading-[100%] text-left font-medium", textColor)}>
+                        {item.title}
+                      </h3>
+                      <span className="ml-4 shrink-0">
+                        {isOpen ? <ChevronUp size={24} /> : <ChevronDown size={24} />}
+                      </span>
+                    </button>
 
-                  <div
-                    ref={(el) => (contentRefs.current[index] = el)}
-                    className="overflow-hidden  "
-                    style={{ display: "none", height: 0, opacity: 0 }}
-                  >
-                    <p className={cn("mt-4 text-[14px] md:text-base leading-[130%] max-w-xl pr-5", textColor)}>
-                      {item.content}
-                    </p>
+                    {/* Accordion Content Block */}
+                    <div
+                      ref={(el) => (contentRefs.current[index] = el)}
+                      className={cn(
+                        "overflow-hidden transition-all duration-300 lg:transition-none",
+                        !isDesktop && (isOpen ? "max-h-[1000px] opacity-100" : "max-h-0 opacity-0")
+                      )}
+                      style={isDesktop ? { display: "none", height: 0, opacity: 0 } : undefined}
+                    >
+                      <p className={cn("mt-4 text-[14px] md:text-base leading-[130%] max-w-xl pr-5", textColor)}>
+                        {item.content}
+                      </p>
+
+                      {/* MOBILE/TABLET ONLY: Image displayed directly inside its item block */}
+                      {!isDesktop && isOpen && (
+                        <div className={cn("mt-6 w-full rounded-xl overflow-hidden shadow-sm", imageBg)}>
+                          <div className="relative w-full h-52 sm:h-72">
+                            <Image
+                              src={item.image}
+                              alt={item.title}
+                              fill
+                              className="object-cover object-left"
+                              sizes="100vw"
+                            />
+                          </div>
+                        </div>
+                      )}
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
 
-      {/* RIGHT — Image Stack */}
-      <div className={`flex ${imageBg} sm:rounded-xl overflow-hidden  justify-center items-center w-full lg:w-1/2 lg:sticky md:top-8`}>
+      {/* DESKTOP ONLY — Sticky Image Stack right side */}
+      <div className={cn(`hidden lg:flex ${imageBg} sm:rounded-xl overflow-hidden justify-center items-center w-full lg:w-1/2 lg:sticky top-8`, minHeight)}>
         <div
           ref={imageContainerRef}
-          className="relative w-full min-h-100   rounded-xl overflow-hidden "
+          className="relative w-full h-[400px] rounded-xl overflow-hidden"
         >
-          {/* Render all images stacked on top of each other */}
           {accordionData.map((item, index) => (
             <div
               key={index}
               ref={(el) => (imageRefs.current[index] = el)}
-              className="absolute inset-0 w-full  min-h-52!"
+              className="absolute inset-0 w-full h-full"
             >
               <Image
                 src={item.image}
                 alt={item.title}
-              fill
-                className="h-full w-full object-cover object-left   min-h-52"
-                sizes="(max-width: 768px) 100vw, 50vw"
+                fill
+                className="h-full w-full object-cover object-left"
+                sizes="50vw"
                 priority={index === 0}
               />
             </div>
@@ -237,16 +270,6 @@ const Accordion = ({ accordionData, activeBarColor = "#4580FF", textColor = "tex
 
 // ─── Background resolver ──────────────────────────────────────────────────────
 
-/**
- * Renders the section background.
- *
- * background prop accepts:
- *   { type: "image",    src: "/path/to/image.webp" }
- *   { type: "gradient", value: "linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%)" }
- *   { type: "solid",    value: "#0f172a" }
- *   { type: "custom",   element: <YourCustomComponent /> }
- *   undefined / null  →  falls back to defaultBg (dark navy)
- */
 const SectionBackground = ({ background }) => {
   if (!background) {
     return (
@@ -271,7 +294,6 @@ const SectionBackground = ({ background }) => {
           className="object-cover object-top"
           priority
         />
-        {/* Optional dark overlay for readability */}
         {background.overlay !== false && (
           <div
             className="absolute inset-0"
@@ -317,22 +339,6 @@ const Tabs = ({ tabs, activeTab, onTabChange, activeBarColor }) => (
 
 // ─── AccordionSection (main export) ──────────────────────────────────────────
 
-/**
- * AccordionSection — fully reusable
- *
- * Props:
- * ┌─────────────────┬──────────────────────────────────────────────────────────┐
- * │ badge           │ string — small pill above the title                      │
- * │ title           │ string / ReactNode — main heading                        │
- * │ description     │ string / ReactNode — optional subtext below the title    │
- * │ tabsData        │ Array<{ label: string, accordion: AccordionItem[] }>     │
- * │                 │   AccordionItem: { title, content, image }               │
- * │ background      │ BackgroundConfig (see SectionBackground above)           │
- * │ activeBarColor  │ string — hex/rgb for the active accordion bar & tab      │
- * │ badgeClassName  │ string — extra Tailwind classes for the badge pill       │
- * │ className       │ string — extra Tailwind classes on the outer <section>   │
- * └─────────────────┴──────────────────────────────────────────────────────────┘
- */
 const AccordionSection = ({
   badge = "Solutions",
   title = "Here's a list of features that Bigin offers for your business:",
@@ -352,23 +358,23 @@ const AccordionSection = ({
 
   return (
     <section
-      className={cn("relative container  sm:mx-auto rounded-none!  sm:rounded-[30px]! my-12 overflow-hidden ", textColor, className)}
+      className={cn("relative container sm:mx-auto rounded-none sm:rounded-[30px] my-12 overflow-hidden", textColor, className)}
     >
       {background && <SectionBackground background={background} />}
 
-      <div className={` ${background && "p-4 py-12 sm:p-8 lg:p-12 md:pb-20"} relative z-30`}>
-              <div className="pb-10">
-                {badge && (
-                  <span
-                    className={cn("bg-white/20 px-4 py-1.5 rounded-full text-sm", badgeClassName, textColor)}
-                  >
-                    {badge}
-                  </span>
-                )}
-                <h2 className={cn("mt-6! lg:leading-tight!", textColor)}>{title}</h2>
-              </div>
+      <div className={cn("relative z-30", background && "p-4 py-12 sm:p-8 lg:p-12 md:pb-20")}>
+        <div className="pb-10">
+          {badge && (
+            <span
+              className={cn("bg-white/20 px-4 py-1.5 rounded-full text-sm", badgeClassName, textColor)}
+            >
+              {badge}
+            </span>
+          )}
+          <h2 className={cn("mt-6 lg:leading-tight font-bold text-2xl lg:text-4xl", textColor)}>{title}</h2>
+          {description && <p className="mt-2 text-sm opacity-80">{description}</p>}
+        </div>
 
-        {/* Tabs (only rendered when there are multiple tab groups) */}
         {hasTabs && (
           <Tabs
             tabs={tabsData}
@@ -378,7 +384,6 @@ const AccordionSection = ({
           />
         )}
 
-        {/* Accordion — key resets internal state on tab switch */}
         {tabsData.length > 0 && (
           <Accordion
             key={activeTab}

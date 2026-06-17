@@ -90,7 +90,7 @@ const Plans = () => {
 
   return (
     <section
-      className="bg-gradient-to-tr from-[#F6FAE5] via-[#F9EDD9] to-[#F8E0C7] py-10 sm:py-12 lg:py-16"
+      className="py-10 lg:py-0 lg:pt-12"
       id="plans"
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 my-6">
@@ -106,7 +106,7 @@ const Plans = () => {
               {CONFIG.pageText.subtitle}
             </h3>
           </div>
-          <div className="bg-[#F8F9FA] pt-3 p-5 rounded-[36px] mt-8">
+          <div className="pt-3 p-5 rounded-[36px] mt-8">
             <div className="justify-between flex flex-row items-center py-2 px-1">
               {/* Displaying feature icons using explicit source definitions */}
               <div className="flex flex-wrap items-center gap-3">
@@ -125,7 +125,7 @@ const Plans = () => {
                 {CONFIG.pageText.billedText}
               </p>
             </div>
-            <div className="rounded-[24px] border border-white/50 bg-white p-4 shadow-[0_20px_80px_rgba(15,23,42,0.08)] sm:p-6 lg:p-8 divide-y lg:divide-y-0 lg:divide-x divide-slate-200 flex flex-col lg:flex-row ">
+            <div className="rounded-[24px] border border-white/50 bg-white p-4  sm:p-6 lg:p-8 divide-y lg:divide-y-0 lg:divide-x divide-slate-200 flex flex-col lg:flex-row ">
               {Object.entries(CONFIG.plansContent).map(([key, content]) => (
                 <div
                   className="flex flex-col gap-2 py-6 lg:py-0 lg:px-6 w-full"
